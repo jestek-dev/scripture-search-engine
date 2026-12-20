@@ -162,3 +162,10 @@ effort.
 - Whether Versed's 546 passages were compiled by hand or from a topical Bible is unknown
   (it decides whether the list counts as its own lineage in Item 10).
 - No consumer app was run.
+
+## GitHub platform facts behind Item 9's keyed scoring (read 2026-12-20)
+
+- `pull_request_target` is blocked by default in public repositories from 2026-12-02 unless an Actions event policy allows it; a policy can target single workflow files. https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2 (read by the architect, stored copy of 2026-11-30).
+- For `pull_request_target`, the workflow file, default checkout and environment branch-policy check use the default branch. https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/ (cited by two critics; not re-read by the architect).
+- Checkout refuses fork pull-request heads under `pull_request_target` by default. https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout (cited by a critic; not re-read by the architect).
+These are proved by Item 9's rehearsals (9.3b), not assumed.

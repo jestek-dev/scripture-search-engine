@@ -486,3 +486,27 @@ Five fresh Opus critics. Passed: Item 4. Fixes below are in draft g.
 - R1, R2 closed (facts re-checked in Maskil).
 - S1 major: the proof 14.3b needs a Maskil staging environment that does not exist and no step creates. → a staging step before (iii), in Touches, named in 14.3b and 14.4.
 - S2, S3 minor (language profile of the export script; no guard on the deploy). → kept; pre-deploy `import_complete` check.
+
+## Round 7 (commit 342793b, plan rev 1 draft g)
+
+Four fresh Opus critics. All four passed. Minors below are fixed in draft h.
+
+### Item 3 (High) · critic afae2821 · PASS · 10/10/10/10/9/10
+- S1 to S3 closed: the four expected full scans re-derived over all 35 statements; six unused indexes and both row counts re-confirmed.
+- T1 minor ("bounded" would also cover `verseExists`). → bounded means `LIMIT 1` with no `WHERE`.
+
+### Item 7 (High) · critic aae23d96 · PASS · 9/10/10/10/9/10
+- S1 to S4 closed; the recommended choice measured viable on today's engine (no must-not verse in the top twelve).
+- T1 to T3 minor (must-not list had four of the parent fixture's seven; the general bare-cue rule; class B wording). → fixed.
+
+### Item 9 (High) · critic a4088469 · PASS · 10/9/10/9/9/9
+- R3 closed (file lists re-derived, match the plan exactly), S1, S2 closed (changelog read).
+- T1 to T3 minor (list edits and arming in a train PR; fork behaviour; which ref the environment policy sees). → fixed.
+
+### Item 14 (High) · critic a743c6af · PASS · 10/9/10/9/9/10
+- S1 to S3 closed (single Worker and no staging confirmed in Maskil).
+- T1, T2 minor (staging origin; guard wording and a line range). → fixed.
+
+## Item status after the item rounds
+
+14 of 15 items PASS. Item 12 is UNVERIFIED (tier limit; fix applied, unreviewed by an item critic).
