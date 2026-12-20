@@ -616,3 +616,22 @@ Two new Opus critics, given rounds 1 to 6. Fixes are in draft o.
 ### Sweep critic B (regression, security) · a9988bcb · PASS · regression 9, security 9
 - Every earlier major of this lens set closed; covenants, crisis path, Maskil order and each rollback hold.
 - T1 to T7 minor (keyed job pinned to the approved head sha; scope of a care exclusion; frame precedence; battery count wording; how an asset is removed; logs on a forced throw; two Maskil test files). → fixed.
+
+## Final sweep, round 8 (commit 9daba5b, plan rev 1 draft o): last round allowed
+
+Two new Opus critics, given rounds 1 to 7. Fixes are in draft p and **have not been reviewed**.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · ab53fbd3 · NOT PASS · coverage 9, consistency 7, handoff 9, top-tier 7
+- Every earlier finding of this lens set closed.
+- S1 major: a trailing version tag was still a `locating` frame, so a topic or felt-need search with "kjv" or "niv" appended would be answered "not found in the named editions"; no committed list holds such a query, so the census could not see it. → `version-tag` kind, stripped only; only the three wording-asking frames can produce "not found"; every matching frame stripped; generated census inputs; 12.11 and fixtures.
+- S2, S3 minor (care-list files and the allow-list; which splitter decides "verbatim" before Item 11). → care-list edits are their own PRs outside trains; named.
+
+### Sweep critic B (regression, security) · a67a93ee · PASS · regression 9, security 9
+- Every earlier major closed; covenants, crisis path, keyed scoring, Maskil order hold.
+- S1 to S5 minor (the census had no locating-frame inputs; database names collide between staging and production; gzip bytes vary by Node version; care-policy rows not tied to a ruling; Item 10 rollback target). → fixed.
+
+## Outcome
+
+- Items: 14 of 15 PASS. Item 12 UNVERIFIED (5 of 5 rounds).
+- Final sweep: UNVERIFIED. 8 of 8 rounds used; no round had both critics pass. Lens set B passed rounds 7 and 8; lens set A passed rounds 2 to 4 and failed 5 to 8, each time on a false "not found" answer inside Item 12's deliverable 4.
+- Status: PLAN UNVERIFIED, rev 1 (draft p).

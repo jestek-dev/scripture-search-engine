@@ -1,6 +1,34 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft o, after sweep round 7), 2026-12-20
+Status: PLAN UNVERIFIED, rev 1 (draft p), 2026-12-20. Item 12 and the final sweep did not pass; see the two boxes (here and under Item 12).
+
+> **FINAL SWEEP: UNVERIFIED.** The whole-plan sweep used all 8 rounds without one
+> round in which both reviewers passed.
+> - **Result by round:** the regression and security reviewer passed rounds 7 and 8
+>   (regression 9, security 9, minors only). The coverage, consistency, handoff and
+>   top-tier reviewer passed rounds 2, 3 and 4 and did not pass rounds 5 to 8
+>   (last scores: coverage 9, consistency 7, handoff 9, top-tier result 7).
+> - **What the reviewer is still not satisfied with, in its words (round 8):** "Built
+>   exactly as written, a common search shape ("<topic or felt need> kjv/niv", with or
+>   without "bible verses about") can be answered "not found in WEB, KJV, BSB or ASV",
+>   and no committed list or test would see it. It needs only more work, not a
+>   decision from Jesse."
+> - **Open defect:** S1, major, top-tier result and consistency, Items 8 and 12 (and
+>   Item 14's SHOULD). Evidence: a trailing version tag was a `locating` frame, and
+>   December's not-found rule fires when four words remain and no window matches.
+> - **Why it did not converge:** every round closed the majors it was given; rounds
+>   3, 5, 6 and 8 each found the same class of fault (a false "not found" answer)
+>   entering by a different wording, all inside Item 12's deliverable 4, which is the
+>   one item that never passed its own review. The rule was patched case by case
+>   instead of being re-reviewed as a whole.
+> - **What was done:** the round 8 fix is written into this draft (version tags
+>   strip only and never yield "not found"; every matching frame is stripped;
+>   generated census inputs; line 12.11) with the round 8 minors. **No reviewer has
+>   read the round 8 fixes.**
+> - **Options:** (1) one more item review of Item 12 plus one more sweep round
+>   (Decision 26, recommended); (2) build Releases A and B, which do not depend on
+>   Item 12, and hold Release C until (1) is done; (3) drop the "not found" answer
+>   from Item 12 altogether and keep only the labels.
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -627,7 +655,7 @@ details below fixed.
 | 3.3 | On local D1 (miniflare) with the fixture artifact: `createEngine` and the long-input cases run inside the limits, and every statement's plan equals the Node plan. | CI job | CI | PASS |
 | 3.4 | The built artifact is at most 126 MiB; latency by 2.6's method is within 2.6's noise band of the v0.14.0 artifact. | G10 report; timing output | cloud | PASS |
 | 3.5 | A fixture artifact with one alias of each kind, a range alias with two parallels and a permitted one-word `entity` key returns the declared range as one result with three verses, each parallel as its own result, and the label for each kind, the declared range ranking before its parallels in declared order; a note appears as `Reason.note`. | Golden fixtures | CI | PASS |
-| 3.6 | A `misquotes` row of each note class carries its label ("Not a Bible quotation: …", "Often misquoted: …") and never "Saying:", read from `note_class` in the artifact; a `misquotes` row with a concept target, without a classed note, or (class `not-a-quotation`) found verbatim in WEB is refused. Each importer refusal listed in deliverable 2 has a test that fails without the rule; the converted hymn file rebuilds byte-identical pre-existing columns (`source_id` `hymn-aliases` included) and the hymn golden fixtures are unchanged: six pass and `how-great-thou-art` stays pending, as today. | Importer unit tests; G3 | CI | PASS |
+| 3.6 | A `misquotes` row of each note class carries its label ("Not a Bible quotation: …", "Often misquoted: …") and never "Saying:", read from `note_class` in the artifact; a `misquotes` row with a concept target, without a classed note, or (class `not-a-quotation`) found verbatim in WEB (in Releases A and B by the importer's `normalizeRaw` over the cleaned WEB text; from Item 12 by `exactWords` over every indexed edition) is refused. Each importer refusal listed in deliverable 2 has a test that fails without the rule; the converted hymn file rebuilds byte-identical pre-existing columns (`source_id` `hymn-aliases` included) and the hymn golden fixtures are unchanged: six pass and `how-great-thou-art` stays pending, as today. | Importer unit tests; G3 | CI | PASS |
 | 3.7 | The engine after the release commit opens schema 9 and schema 10; published engine 0.14.0 refuses schema 10 with its unsupported-schema message. | Unit test; one run of published 0.14.0 | cloud | PASS |
 | 3.8 | `pipeline/test/buildCandidate.test.ts`: the reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with `kind`, `note`, `note_class` and `parallel` rows; and still reproduces the v0.14.0 descriptor's fingerprint from the schema-9 base (absent columns read as `hymn`, no note, not parallel). Changing one `note` changes the fingerprint. | Unit tests | CI | PASS |
 
@@ -922,7 +950,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      the assets and their hashes into the descriptor, and is run **both** by the
      mint and by the gauntlet's reproduction step before its `git diff`. A test
      builds twice and requires byte-identical assets. The item that adds an asset
-     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch (or, for an asset a train first ships such as `reviewed-pack.json`, in that train's descriptor PR), so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. The reverse case is closed the same way `release.tag` is handled today (`gauntlet.yml:436-450`): the command writes an asset's fields only when the committed descriptor already names that asset or when the mint passes `--add-asset <name>`, so an asset the command can build but no release has shipped adds nothing to the descriptor and the reproduction step's `git diff` stays clean (tested both ways). Together they let an app without an engine call (Maskil
+     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). A compressed asset is hashed over its **uncompressed** bytes (the import and `release-integrity.mjs` verify after gunzip), since gzip output can differ between Node versions and the workflows float Node 24. An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch (or, for an asset a train first ships such as `reviewed-pack.json`, in that train's descriptor PR), so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. The reverse case is closed the same way `release.tag` is handled today (`gauntlet.yml:436-450`): the command writes an asset's fields only when the committed descriptor already names that asset or when the mint passes `--add-asset <name>`, so an asset the command can build but no release has shipped adds nothing to the descriptor and the reproduction step's `git diff` stays clean (tested both ways). Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -1598,9 +1626,9 @@ and the deltas below. Where they differ, this item wins.
    by an `abstain` phrase is not listed as a mention: a passage reviewed for a name is
    not reviewed for a crisis. Item 5's property test (5.5) is extended to assert both
    fields absent whenever `care` is present.
-4. **Frames are artifact data.** Table `query_frames(kind, prefix, suffix)` (a row sets `prefix`, or `suffix`, or both; a row with both is a wrapper that matches only when both ends match with at least one word between; Release B seeds prefix rows and December's suffix rows, Item 12 adds the first wrappers; all columns feed `layerFingerprint`; Item 15's leading-frame lookup reads prefix rows only). **Order:** when several frames match, the longest (in tokens) is taken first, ties broken by the fixed kind order `locating`, `saying-question`, `name`, `topic`, then by phrase; a fixture shows "where in the bible does it say" winning over "where in the bible". The importer refuses a frame whose words are all stopwords, so bare "where is" is not stored at all (the authority rule already ignores stopwords). Kinds: `name`
+4. **Frames are artifact data.** Table `query_frames(kind, prefix, suffix)` (a row sets `prefix`, or `suffix`, or both; a row with both is a wrapper that matches only when both ends match with at least one word between; Release B seeds prefix rows and December's suffix rows, Item 12 adds the first wrappers; all columns feed `layerFingerprint`; Item 15's leading-frame lookup reads prefix rows only). **Order:** every matching frame is stripped, one prefix and one suffix pass repeated until none matches; when several match at the same end, the longest (in tokens) is taken first, ties broken by the fixed kind order `locating`, `saying-question`, `name`, `topic`, `version-tag`, then by phrase; a fixture shows "where in the bible does it say" winning over "where in the bible". The importer refuses a frame whose words are all stopwords, so bare "where is" is not stored at all (the authority rule already ignores stopwords). Kinds: `name`
    ("story of", "parable of"), `topic` ("what does the bible say about", "verses
-   about"), `locating` (December's list exactly, frames that ask where a *wording* is: "where is the verse that says", "what verse says", "where in the bible does it say", and a trailing version tag; bare "where is" and "where in the bible" are **not** locating frames: the first is not a frame, the second is a `topic` frame), `saying-question` (added by Item 12), `determiner`,
+   about"), `locating` (December's list exactly, frames that ask where a *wording* is: "where is the verse that says", "what verse says", "where in the bible does it say"; a trailing version tag (`kjv`, `niv`, `esv`) is its own kind `version-tag`, which is stripped and never by itself makes a query a locating query; bare "where is" and "where in the bible" are **not** locating frames: the first is not a frame, the second is a `topic` frame), `saying-question` (added by Item 12), `determiner`,
    `negator`, and `abstain` (plus `gods-before` / `gods-after` only if Item 7's
    possessive fallback is needed). `abstain` rows withhold concept and alias evidence for the topics Jesse
    rules the engine should not answer from curated packs; care is evaluated first, so
@@ -1837,7 +1865,7 @@ Rules:
       `eval/baselines/probes.json`, `eval/baselines/census.json`, `sweep/universe/**`,
       `sweep/test/fixtures/hand-checked-expansions.json`, and Item 7's
       `eval/lexicon-scope.json`, which every train regenerates; the allow-list unit
-      test has a case for each path),
+      test has a case for each path; care-list edits, `pipeline/telemetry/sensitive-categories.json`, `ontology/care/**` and `eval/care/**`, are deliberately **not** on it (the `ontology/**` entry excludes `ontology/care/**`): they go in their own PRs, never in a train, are CODEOWNERS paths, and are scored after merge; a train that adds an anchor to a care concept is preceded by the care-policy PR that rules it, which is possible because a reviewed-set row may name an anchor that does not exist yet),
       it copies those files from
       the head over the base checkout **as data**, deletes the allow-listed files the
       pull request deletes, builds the candidate layer with
@@ -1884,8 +1912,8 @@ Rules:
     The secret sits on that environment with Jesse as required
     reviewer, as a second lock: no run of this workflow gets it without his approval
     (one per data pull request, on its final state, which also stops hill-climbing on
-    the counts). `.github/workflows/`, `eval/demand/*.mjs`, `eval/src/gates/demand.ts`
-    and `.github/CODEOWNERS` itself are CODEOWNERS paths (Jesse). The job prints
+    the counts). `.github/workflows/`, `eval/demand/*.mjs`, `eval/src/gates/demand.ts`,
+    `ontology/care/care-policy.yaml`, `pipeline/telemetry/sensitive-categories.json` and `.github/CODEOWNERS` itself are CODEOWNERS paths (Jesse); each reviewed-set and not-to-show entry in `care-policy.yaml` carries the id of an answered rulings row, and `plan-lints` fails without it and prints a headline line whenever that file changes. The job prints
     **only** totals and a per-stratum table; it never prints a query. The scoring step
     runs in a child process whose standard output and standard error are discarded
     (merged engine or pipeline code that logs a query cannot reach the public log; a
@@ -2216,8 +2244,7 @@ report and candidate sheets need no engine change and are prepared beside Train 
 - Wholesale import is impossible by construction (10.3).
 - Covenant 6: the engine reports that sources name a passage; it does not adjudicate.
 
-**Tests and rollback.** As above. Rollback is re-pinning Release B (engine 0.15.x with
-a schema 11 artifact), which stays published. The constants are engine code, so
+**Tests and rollback.** As above. Rollback is re-pinning the last schema-11 artifact (Release B or the latest train after it, engine 0.15.x), which stays published. The constants are engine code, so
 "switching the merge off" is an engine patch release, not a data change.
 
 **Not fixed here.** The merge does not help a search that reaches no theme; that is
@@ -2479,7 +2506,10 @@ With these deltas:
    "not found in the named editions" response is given only for a true `locating`
    frame with no matching window, and the `locating` kind holds only December's
    wording-asking frames (`rev12:1105-1110`: "where is the verse that says", "what
-   verse says", "where in the bible does it say", a trailing version tag). Bare
+   verse says", "where in the bible does it say"). **Only those three frames can
+   produce `found: false`.** A trailing version tag is kind `version-tag` (Item 8):
+   stripped, and never a reason for "not found", because people append "kjv" or
+   "niv" to topic and felt-need searches. Bare
    "where is" is no frame and "where in the bible" is a topic frame (Item 8): "where is God when it
    hurts" is a question about suffering, not a request to locate a wording, and must
    never be answered "not found". **Stored shape.** A `query_frames` row is a prefix,
@@ -2489,7 +2519,15 @@ With these deltas:
    the `tune` half, the everyday questions and the Versed strings that receives
    `found: false` is listed on sheet C with its frame, and Jesse answers each; a
    property test requires that no query of the felt-needs, everyday or questions
-   strata is in that list. 12.5 has a
+   strata is in that list. Because none of those lists holds a tagged or locating
+   query today, the census also reads **generated inputs**, built by a seeded script
+   and committed: every felt-needs, everyday and questions entry of `tune` (and
+   "where is god when it hurts") with each version tag appended, with and without a
+   topic frame, none of which may receive `found: false`; and each true locating
+   frame applied to 100 fragments of the modern set and 100 memory-style paraphrases
+   of well-known verses, whose `found: false` rate on real verses is reported on
+   sheet C for Jesse to accept or to narrow the rule. The keyed job reports the count
+   of hidden-half entries that receive `found: false`, as a number only. 12.5 has a
    fixture for both wordings and five `expectedQuotation: absent` fixtures for
    doctrine and how-to questions of this shape (a doctrine of perseverance, the
    Trinity, the age of accountability, dealing with anger, whether drinking is a
@@ -2590,7 +2628,7 @@ Item 13 (import path).
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
 | 12.10 | `createEngine` on a Release C artifact issues at most the budgeted number of statements (12, Item 2's test), the edition probe counted as one. If earlier items have used the twelfth, the number is raised only by changing Item 2's asserted limit (line 2.2) in a reviewed change named in this item's PR and in the changelog, never by an uncounted statement. | Item 2's statement-count test on the candidate build | CI | PASS |
-| 12.11 | Every battery, `tune`, everyday-question and Versed query that receives `quotation.found: false` is listed on sheet C with the frame that caused it and has Jesse's answer; none belongs to the felt-needs, everyday or questions strata. | Census script; property test; sheet C | CI, Jesse | PASS |
+| 12.11 | Every battery, `tune`, everyday-question, Versed and generated census query that receives `quotation.found: false` is listed on sheet C with the frame that caused it and has Jesse's answer; none belongs to the felt-needs, everyday or questions strata, with or without a trailing version tag or a topic frame (fixtures: a topic phrase with a tag, a topic frame plus a tag, "where is god when it hurts niv", all `expectedQuotation: absent`); only the three wording-asking frames ever produce it; the `found: false` rate of those frames on paraphrased real verses is reported and answered. | Census script with generated inputs; property test; golden fixtures; sheet C | CI, Jesse | PASS |
 | 12.9 | A local D1 loaded from the D1 import asset returns the same quotation results as Node on the fragment set sample (100 per edition); a D1 without an edition lists it as unavailable and returns no quotation evidence for it. | Parity test on miniflare | CI | PASS |
 
 **Critic focus.**
@@ -2687,7 +2725,7 @@ decision with their own review.
    `DROP`, `ALTER`, `CREATE`, `ATTACH`, `DETACH`, `VACUUM`, `REINDEX`, `PRAGMA`):
    SQLite runs `WITH … DELETE`, so the first keyword alone is not enough. The Worker
    source has no other path to the binding (lint: `env.DB` is referenced in one file). Each artifact identity is
-   imported into its own D1 database (`scripture-<fingerprint12>` for the service, where the fingerprint is the first 12 characters of the artifact's `databaseSha256`, which differs for every release and train, not the corpus fingerprint, which Release A and Train 1 share; Maskil's own copies in Item 14 are named `maskil-scripture-<fingerprint12>` the same way, so the two never collide in one account) from the mint's D1
+   imported into its own D1 database (`scripture-<fingerprint12>-<env>-<attempt>` for the service, for example `…-prod-1`, so staging and production never share a database, a cut-off import is retried under the next attempt number, and retention acts per environment; the runbooks say so; the same suffixes apply to Maskil's names; where the fingerprint is the first 12 characters of the artifact's `databaseSha256`, which differs for every release and train, not the corpus fingerprint, which Release A and Train 1 share; Maskil's own copies in Item 14 are named `maskil-scripture-<fingerprint12>` the same way, so the two never collide in one account) from the mint's D1
    import asset (Item 12; for Releases A and B the import script writes the same
    format from `content.db`; every full-text index is built by the import from
    inserted text and verified as below). The import **refuses a target database that
@@ -2696,7 +2734,7 @@ decision with their own review.
    is retried into a new database. A release switches the binding; the previous database is kept.
 6. **A half-imported database is never served.**
    - **The expected counts come from the build, not the descriptor** (the descriptor
-     holds a hash and the identities, no row counts). The mint writes
+     holds a hash, the identities and a few summary counts, not per-table row counts). The mint writes
      `content.counts.json` beside the artifact, attested with it: every ordinary
      table's name and row count, computed from `content.db`. For Releases A and B the
      import script computes the same file from the hash-verified `content.db`.
@@ -2922,7 +2960,7 @@ and the required credits. Each app adopts only what fits it.
    `noteClass` shows that class's label ("Not a Bible quotation", "Often
    misquoted") with it. An app SHOULD also render `Reason.note` beside its label
    (Item 12's longer note on a saying that is not Scripture; the label alone already
-   says so). An app SHOULD show `quotation: { found: false }` (Item 12, Release C) in
+   says so). An app that shows `quotation: { found: false }` MUST word it as this exact wording not being found in the named editions; it SHOULD show `quotation: { found: false }` (Item 12, Release C) in
    plain words naming the editions searched, and never as "not in the Bible": the
    field says only that those wordings were not found in those editions. A checklist
    version is `docs/consumer-checklist.md`.
