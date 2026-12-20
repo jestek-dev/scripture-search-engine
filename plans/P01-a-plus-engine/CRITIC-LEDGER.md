@@ -510,3 +510,21 @@ Four fresh Opus critics. All four passed. Minors below are fixed in draft h.
 ## Item status after the item rounds
 
 14 of 15 items PASS. Item 12 is UNVERIFIED (tier limit; fix applied, unreviewed by an item critic).
+
+## Final sweep, round 1 (commit 9f7efcf, plan rev 1 draft h)
+
+Two fresh Opus critics that saw no item round and did not read this ledger. Both NOT PASS. Fixes are in draft i.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a6cded56 · NOT PASS · coverage 7, consistency 7, order 9, regression/security 9, handoff 9, top-tier 7
+- W1 major: Items 11 and 12 rely on December's `exactWords`, a second word splitter that December called an edit to covenant 4 with its own gate and sheet row; P01 was silent on all three. → Item 11 deliverable 7 states it; Decision 22; a unit test in the gate's place; `EXACT_WORDS_VERSION`.
+- W2 major: the request centres on what people search for, and the approved gap-mining loop's consumer half is in no item and not deferred in words. → stated under "What this plan does not do"; Decision 23.
+- W3 to W9 minor (care label vs 4a fixtures; the mint step for `content.counts.json`; Item 7's dependency on Item 6; the offline pack and misquotes; database name collision; sweep ledgers; a file path, 5.12's asset, settings decisions). → fixed; Decision 25.
+- On Item 12: "It holds." Residuals fixed: Item 14 now requires reason labels verbatim; misquote rows are range-target only.
+
+### Sweep critic B (regression, security) · a98e913a · NOT PASS · intent 7, code truth 9, no regression 7, security 7, executability 9, system strength 9
+- W1 major: Maskil serves its own v0.14.0 database until Release B, so Release A's crisis fixes and Train 1 would not reach the only production app. → Item 14 step 3(i-b), line 14.3a, Decision 24.
+- W2 major: a session could create a new `release-*` branch carrying its own workflow; the environment's name-based policy would admit it. → ruleset restricts creating `release-*` branches; sixth rehearsal; decision 20.
+- W3 major: misquote rows could ship in Train 1 labelled "Saying:" before Item 12's label existed. → the label case moves to Item 3 (Release A).
+- W4 to W8 minor (crisis text sent to other endpoints was cached; label false for a shortened real verse; pack; scoring output; Touches). → `isSensitive` on every endpoint; two labels by note class; child process with output discarded.
+- Covenant check: no item or pair of items breaks one. Crisis path holds end to end apart from W1 and W4.
+- On Item 12: the fix "holds for what it targets".
