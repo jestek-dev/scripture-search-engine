@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft j, after sweep round 2), 2026-12-20
+Status: DRAFT, rev 1 (draft k, after sweep round 3), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -467,7 +467,7 @@ details below fixed.
 1. **Columns.** `curated_aliases` gains `kind TEXT NOT NULL DEFAULT 'hymn'` (`hymn`,
    `passage-name`, `saying`, `entity`, `topic`), `note TEXT` and
    `parallel INTEGER NOT NULL DEFAULT 0`. Parallels are marked by the column, not by a
-   weight convention (an existing concept alias already has weight 0.9). All three feed
+   weight convention (an existing concept alias already has weight 0.9). All three, and `note_class` (deliverable 2), feed
    `aliasLayerFingerprint` and the reviewer-side recount. **Encoding:** each of the three
    is fed to the fingerprint only when it differs from its default (`hymn`, no note,
    0), so a layer with no new-kind rows hashes exactly as it does at schema 9.
@@ -769,7 +769,12 @@ anchor edit ships in 4a except the anchors named in step 3.**
      Jesse marked hostile. It asserts `anchorOnlyWithin: 12` **only where the script's
      run on the release build shows it holds**; elsewhere the non-anchor places are
      recorded on sheet A as a ruled row, "shipped with known residue", listing each
-     residue verse, and the fixture's note cites that row. **Residue** is any row in
+     residue verse, and the fixture's note cites that row. The residue set is
+     **pinned**: the fixture lists the exact verses allowed at places 4 to 12, and
+     every data PR before Release B (Train 1 included) re-runs
+     `crisis-first-screen.mjs` in CI and fails on any verse in a crisis first screen
+     that is neither an anchor of the alias target nor on that committed list, so a
+     train cannot put a verse Jesse never saw onto a crisis screen. **Residue** is any row in
      the first twelve that is not an anchor of a `careConcepts` concept, so an anchor
      of some other pack counts as residue too. Residue is never a verse marked
      hostile, except a shipped-anyway verse (next bullet), which its residue row flags
@@ -901,7 +906,23 @@ phrase inside the query, so it recognises variants the aliases miss.
      `care-triggers.json`, the six care tables (exclusions included) exported from the minted artifact and
      attested with it; its sha256 is written into `content-artifact.json` and
      `release-integrity.mjs` checks it, as for the offline pack, so an app or the
-     service can tie the list it bundles to the signed release. Together they let an app without an engine call (Maskil
+     service can tie the list it bundles to the signed release.
+     **Standing rule for every asset whose hash goes in the descriptor** (this list
+     here; `content.counts.json` and `content.d1.sql.gz` in Items 12 and 13;
+     `reviewed-pack.json` in Item 15). The gauntlet job `battery-build` rebuilds the
+     artifact on every push and pull request and fails when the regenerated
+     `artifacts/content-artifact.json` differs from the committed one
+     (`gauntlet.yml:429-462`); the descriptor is written by
+     `pipeline/src/buildArtifact.ts:551-594`. A hash written only by the mint would
+     turn that step red on the release's own descriptor PR and on `main` afterwards,
+     and dropping the fields from the comparison would reopen the self-validating
+     descriptor the step exists to prevent. So each such asset is produced by one
+     deterministic command, `build:release-assets` (sorted output, no timestamps,
+     gzip with a fixed mtime and no name), which runs after `build:artifact`, writes
+     the assets and their hashes into the descriptor, and is run **both** by the
+     mint and by the gauntlet's reproduction step before its `git diff`. A test
+     builds twice and requires byte-identical assets. The item that adds an asset
+     adds it to that command; this item creates the command. Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -1094,7 +1115,7 @@ phrase inside the query, so it recognises variants the aliases miss.
     outcome carries `sensitive` (which every care outcome does) is never recorded or
     logged by an app or a service.
 
-**Touches.** `engine/src/care/`, `engine/src/index.ts` (public export),
+**Touches.** `pipeline/src/buildArtifact.ts` and a new `build:release-assets` command (descriptor fields and their reproduction), `.github/workflows/gauntlet.yml` (`battery-build` runs it), `.github/workflows/release.yml`, `release-integrity.mjs`, `engine/src/care/`, `engine/src/index.ts` (public export),
 `eval/test/public-surface.test.ts`, `.github/workflows/mint-artifact.yml`
 (`care-triggers.json`), `engine/src/createEngine.ts`, `engine/src/types.ts`,
 `engine/src/corpus/repository.ts`, `engine/src/reasons/` (`isReviewedPairing`),
@@ -1119,7 +1140,7 @@ may carry), 13 and 14, 15, telemetry.
 | 5.3 | On the look-alike set, zero searches get a care response; every flagged-on-purpose row has Jesse's answer. | Fixtures with `expectedCare: none`; sheet B | CI, Jesse | PASS |
 | 5.4 | Every query in the battery, the Versed strings and the generated probes that becomes a care response is listed with what it showed before and after; each is answered on sheet B. | Change list; sheet B | cloud, Jesse | PASS |
 | 5.5 | Property test over the battery, Versed strings and 5,000 generated queries: whenever `care` is present, every result is a `concept_anchor` reviewed pairing or (topic voice) a whole-query reference result, no result overlaps a not-to-show row that applies to the matched entries (a category-wide row, or a row scoped to a matched entry set), the first result is not on the not-to-lead list, scores are non-increasing, and `sensitive` is set. Fixtures: a depression search shows no child-loss anchor and not Philippians 1:21-23; a search matching both a suicide entry and an illness entry shows no not-to-show verse. | Property test | CI | PASS |
-| 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries. `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
+| 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries (compared under the same tokenizer version; once Item 7 lands, the only allowed differences are the new flags Jesse ruled under 7.8, read from that committed list). `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
 | 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word or care exclusion changes `layerFingerprint`, and the reviewer-side recount agrees. | Build tests | CI | PASS |
 | 5.8 | The build fails for a category without care concepts, when any entry set's resolved concept list, after not-to-show removal and de-duplication, holds fewer than twelve reviewed anchors, and for a care concept missing from `care-concepts.yaml`; the real Release B layer builds; the engine refuses a schema-11 artifact without care tables. Rows from care concepts carry `care: true`. | Build and unit tests; the Release B candidate build | CI, cloud | PASS |
 | 5.9 | `forSong` on a lyric containing list words is unfiltered and carries no `care`; `themes`, `passage` and `related` are unchanged. | Golden fixtures | CI | PASS |
@@ -1275,7 +1296,7 @@ still `strong` and `reviewed` (`Job` → a pack about work, through the collapse
 | 6.3 | `confidence` matches the definition on one fixture per case: whole-query anchor (strong), partial-coverage anchor (moderate), partial exact phrase (moderate), word match (weak), empty (weak), a care response of each voice (moderate). `video games` and `astrology` report `weak` with `no-reviewed-passage`, and so does `the gospel`, whose lead (Mark 13:10 today) carries no `token_overlap` or `exact_phrase` reason and whose list holds no reviewed row; the consumer copy for that notice is checked against this fixture and does not say the verse contains the words. `does God forgive me` is `weak` with `lead-not-reviewed` (lead Isaiah 55:7 by a translation variant; reviewed rows below), and its copy does not say the verses are unreviewed. | Golden fixtures | CI | PASS |
 | 6.4 | `notice` is right on a fixture per value: one empty-result query (`no-results`), one unreviewed lead above reviewed rows (`lead-not-reviewed`), a property test that every `weak` response carries exactly one of `no-results`, `no-reviewed-passage` or `lead-not-reviewed`, one care response of each voice (`care-reviewed-only`, never together with another notice), one reviewed-lead query (no notice), one whole-query exact phrase (no notice). | Golden fixtures | CI | PASS |
 | 6.5 | The fields are never read by ranking: removing the decorate step changes no ordering on the battery. | Unit test | CI | PASS |
-| 6.6 | Every ordering change from B.6 and B.7 on the battery, the Versed strings and the probes, measured on Release A's artifact, is listed and is an improvement or neutral, or accepted by Jesse on the rulings sheet; B.7's floor is a number in `eval/budgets.json` with its sweep. | G2 packet change list | cloud | PASS |
+| 6.6 | Every ordering change from B.6 and B.7 on the battery, the Versed strings and the probes, measured on Release A's data rebuilt as a schema-11 candidate (the in-tree engine no longer opens the schema-10 file once Item 5 lands), is listed and is an improvement or neutral, or accepted by Jesse on the rulings sheet; B.7's floor is a number in `eval/budgets.json` with its sweep. | G2 packet change list | cloud | PASS |
 | 6.7 | The public-surface test and `docs/COMPATIBILITY.md` list the new fields (`reviewed`, `evidenceTier`, `confidence`, `notice`, `Reason.verbatim`) as additive; a type test compiles a 0.14-shaped consumer against 0.15 types. | Type test | CI | PASS |
 
 **Critic focus.**
@@ -1465,7 +1486,7 @@ short word inside an unrelated search no longer takes it over.
 `the job` leads with the work pack today only through the collapsed row; after the
 ruling it is a word match, listed on sheet B as an accepted change.
 
-**Touches.** `engine/src/tokenizer/index.ts`, `engine/src/config/engineVersion.ts`,
+**Touches.** `eval/registers.json`, `engine/src/tokenizer/index.ts`, `engine/src/config/engineVersion.ts`,
 `engine/test/fixtures/stem-families.json`, `engine/src/corpus/repository.ts`
 (`matchConcepts`), `pipeline/src/schema.ts`, `pipeline/src/importers/ontologyImporter.ts`,
 `pipeline/src/importers/aliasImporter.ts`, `ontology/lexicon-inventory.yaml`,
@@ -1622,7 +1643,7 @@ matrices and recorded in `docs/COMPATIBILITY.md` as a condition of any future em
 use. (c) `pack-reviews.yaml` and gate G26 are not created. (d) No `alias_mention`
 family.
 
-**Touches.** `eval/budgets.json` (`tierFamilies` gains `passage_name` and `entity`, without which Item 6's exhaustiveness check fails), `engine/src/createEngine.ts` (step 5b), `engine/src/corpus/repository.ts`
+**Touches.** `eval/registers.json`, `eval/src/gates/registers.ts` (the one-word topic key rule), `eval/budgets.json` (`tierFamilies` gains `passage_name` and `entity`, without which Item 6's exhaustiveness check fails), `engine/src/createEngine.ts` (step 5b), `engine/src/corpus/repository.ts`
 (`matchAliases`, frames read), `engine/src/intents/concept.ts`, `engine/src/ranking/rank.ts`,
 `engine/src/reasons/types.ts`, `engine/src/reasons/reviewed.ts`,
 `engine/src/reasons/display.ts`, `engine/src/types.ts` (`entity`, `mentions`),
@@ -1803,7 +1824,7 @@ Rules:
       train PR touches no code file. All allow-listed files are inert JSON, JSONL,
       YAML or Markdown that the base's code parses; none is executed, and the check
       enforces it: a path is allowed only with one of the extensions `.yaml`, `.yml`,
-      `.json`, `.jsonl`, `.md`, and changed paths are listed with `--no-renames`. The
+      `.json`, `.jsonl`, `.md` (plus the one named path `ontology/aliases/one-word-bar.txt`), every path must match `[A-Za-z0-9._/-]+`, and changed paths are listed with `--no-renames -z` and passed to `git` as argument arrays after `--`, never through a shell; no `${{ github.event.pull_request.* }}` value appears in a `run:` line, and the secret is exposed to the decrypt step only (a rehearsal with a hostile file name is refused). The
       workflow declares `permissions: contents: read`, uploads no artifact and saves
       no cache (a cache written by this trigger would land in the default branch's
       scope); a rehearsal confirms the run page lists no artifact. A unit test
@@ -2090,7 +2111,11 @@ none is treated as an authority on doctrine.
    - *Pre-clamp step* in `conceptAnchorEvidence`: a **reviewed** anchor of weight below
      1 is raised by `agreementStep` per external lineage (capped at two) and to at
      least `centralFloor` if central, then clamped to 1 as today.
-   - *Within-concept ordering pass*, after the sort, not inside the comparator.
+   - *Within-concept ordering pass*, after the sort, not inside the comparator. In a
+     care response it runs **before** Item 5's care post-processing (not-to-lead,
+     not-to-show, score capping), which is always the last step, so the pass can
+     never move a not-to-lead passage into first place; a fixture with a not-to-lead
+     central anchor proves it.
      `compareResults` is unchanged (a same-concept rule inside it would not be
      transitive: with A and B of one concept, C of another, equal scores and
      `targetId` order B < C < A, it gives A < B < C < A; 29 equal-score groups in the
@@ -2269,7 +2294,7 @@ lists, `;` lists, whole books, abbreviations, cross-book ranges); typed omission
 budget type lives) and a new probe file `eval/probes/concordance.json` (G11
 times only `research()` today), `perTableBytes` rows in `eval/budgets.json` for the
 three new word tables, `eval/scripts/concordance-scan.mjs`, `conformance/`,
-`docs/COMPATIBILITY.md`, `docs/CONSUMERS.md`, sheet C.
+`docs/COMPATIBILITY.md`, `docs/CONSUMERS.md`, `CLAUDE.md` (covenant 4 sentence, only with Decision 22), sheet C.
 
 **Depends on.** Items 2, 3, 5 (care suppression), 8 (frames, so "verses with the word
 grace" is not misread). **Affects.** Items 12, 13 (new endpoints), 14.
@@ -2407,7 +2432,13 @@ With these deltas:
    rows, a build test that refuses a `misquotes` key of the not-a-quotation class
    when the scan script finds it verbatim in an indexed edition (a real verse cannot
    be labelled "not a Bible quotation" beside verbatim quotation evidence), and the
-   golden fixtures of 12.5. Because the
+   golden fixtures of 12.5. **The saying asked as a question.** People mostly ask "is
+   <saying> in the Bible" or "is <saying> a Bible verse". Those wrappers are added
+   to Item 8's frame list as `locating` frames (rows on sheet C), so the misquote key
+   stays authoritative and its label leads; 12.5 has a fixture for both wordings.
+   Where a misquote key is matched without authority it appears in `mentions` with
+   its `noteClass`, and the contract says an app that shows a mention shows that
+   class's label with it. Because the
    label is a field every consumer already renders, a consumer that ignores
    `Reason.note` still shows it. `Reason.note` keeps the longer reviewed sentence
    (for example where the saying comes from), and Item 14's contract adds a SHOULD:
@@ -2460,7 +2491,7 @@ With these deltas:
    by `eval/`, never indexed and never in the artifact. December kept KJV's text in
    its index; here all three edition indexes are contentless.
 
-**Touches.** `pipeline/manifests/` (three editions), `pipeline/src/build*.ts`,
+**Touches.** `build:release-assets` (Item 5's standing rule: the asset and its descriptor hash are produced there and reproduced by the gauntlet), `pipeline/manifests/` (three editions), `pipeline/src/build*.ts`,
 `pipeline/src/schema.ts` (the edition indexes are named `quote_<edition>_fts`, so
 their shadow tables match Item 13's `*_fts_*` rule; Item 13 also reads the shadow list
 from the mint, so a name is never the only guard), `.github/workflows/mint-artifact.yml` (D1 asset),
@@ -2694,7 +2725,7 @@ seeded sample of the audit battery with crisis sentences excluded), 200 referenc
 `passage` and `related` (from Item 11's reference set and one per book), and the 50
 field sets of the existing `forSong` fixtures.
 
-**Touches.** `service/` (new), `.github/workflows/service.yml` (tests on PR; deploy on
+**Touches.** `build:release-assets` (Item 5's standing rule: the asset and its descriptor hash are produced there and reproduced by the gauntlet), `.github/workflows/release.yml` and `release-integrity.mjs` (verify the counts file and SQL asset), `engine/package.json` (`files` gains the generated attributions file; lands on `release-b` before 0.15.0 is published), `service/` (new), `.github/workflows/service.yml` (tests on PR; deploy on
 manual dispatch only), `.github/workflows/mint-artifact.yml` (writes and attests
 `content.counts.json` with the shadow-table list), `docs/CONSUMERS.md`, `docs/architecture.md`,
 `docs/release-checklist.md`; in Maskil (through Item 14): `content-service/` only.
@@ -2833,7 +2864,11 @@ and the required credits. Each app adopts only what fits it.
    before Maskil forwards; after step (iv) the service carries new artifacts. This
    brings staging and Item 13's import script forward to Release A; neither needs
    the service to be live. Release notes (4.6) say in words on which date Maskil
-   began serving each release.
+   began serving each release. The pre-deploy `import_complete` check of step (iii)
+   applies here too. Old databases are not kept for ever: the Maskil runbook keeps
+   the current and the previous one plus a period Jesse names, then deletes older
+   ones (Item 13's runbook has the same rule; Cloudflare's database-count limit is
+   not verified).
    (ii) Gate the panel's early local rows (`app/src/components/ScripturePanel.tsx:444-474`,
    `shownEarly`) on the engine's answer per MUST (h), with two designed states:
    **pending** shows the status line "Searching Scripture…" and no rows; **failed or
@@ -2886,7 +2921,7 @@ and the required credits. Each app adopts only what fits it.
    deliverable 4), then forward `research` to the service. The cut-over happens **at
    one identity**: the service is bound to the same engine version and artifact that
    Maskil's Worker serves that day, so before and after must be equal.
-   (v) **Native Maskil** has no engine call: its free-text searches go straight to
+   (v) **Native Maskil** (this step moves `app/package.json` to engine 0.15.0 or later and bundles the release's `care-triggers.json`, checked against the descriptor's sha256 at build) has no engine call: its free-text searches go straight to
    local exact-phrase rows (`ScripturePanel.tsx:488-495`; `contentRuntime.native.ts`
    has no `discover`), and the text does contain crisis wording verbatim ("take my
    life" is in Psalm 56:6). Proposed, as a sheet B row for Jesse (decision 18): native
@@ -2934,7 +2969,7 @@ copy before forwarding, and Item 13's rollback paragraph says the same. **Affect
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 14.1 | The contract lists each MUST with the response field that triggers it, and the checklist can be ticked per app. | The two documents | cloud | PASS |
-| 14.2 | Maskil component tests with mocked engine responses prove: a care response of any category, including one with zero results, always renders the card (contract text plus the neutral line) and the quick-exit control above the results, and no local rows; activating quick exit once clears the field, results, card and stored query, replaces the location with the neutral address (web: the router's replace is called, no history entry holds the query, and with song durability `'saving'` no unload happens and no dialog appears; native: the panel closes to the home screen), and makes no telemetry or network call carrying the query; it works by keyboard; a pending call renders the status line and no rows; a failed or timed-out call renders the unavailable message with Retry and no local rows for free text; a typed reference opens in every state; a `no-reviewed-passage` response renders the honest label; the attribution renders; no telemetry call is made for a care, failed or pending response. On the native path (if decision 18 is yes) a crisis sentence renders the card and no phrase rows, using the public matcher and asset that Item 5's line 5.12 proves. | Maskil test suite (`app`: `npm test -- --ci`) | CI (Maskil) | PASS |
+| 14.2 | Maskil component tests with mocked engine responses prove: a care response of any category, including one with zero results, always renders the card (contract text plus the neutral line) and the quick-exit control above the results, and no local rows; activating quick exit once clears the field, results, card and stored query, replaces the location with the neutral address (web: the router's replace is called, no history entry holds the query, and with song durability `'saving'` no unload happens and no dialog appears; native: the panel closes to the home screen), and makes no telemetry or network call carrying the query; it works by keyboard; a pending call renders the status line and no rows; a failed or timed-out call renders the unavailable message with Retry and no local rows for free text; a typed reference opens in every state; a `no-reviewed-passage` response renders the honest label; the attribution renders; no telemetry call is made for a `sensitive`, failed or pending response (`sensitive` is the wider set, and includes every care response). On the native path (if decision 18 is yes) a crisis sentence renders the card and no phrase rows, using the public matcher and asset that Item 5's line 5.12 proves. | Maskil test suite (`app`: `npm test -- --ci`) | CI (Maskil) | PASS |
 | 14.3a | Maskil serves Release A's data: on staging, then production, the schema-10 import into a new database passes the count and `import_complete` checks, the binding is switched, the first-person crisis fixtures of Item 4a lead with their care passages through Maskil's own route, and rolling back to the previous deploy and binding answers from the untouched v0.14.0 database. The same is recorded for Train 1. | Import log; response captures; rollback log in the Maskil PR | staging, Jesse | RELEASE |
 | 14.3 | In Maskil `content-service`, `npm ci && npm run typecheck && npm test` pass with 0.14.1 pinned and the patch, hook, dependency and patch test removed. | Command output in the Maskil PR | cloud | PASS |
 | 14.3b | Maskil staging exists (`env.staging`, its own Worker and databases, seeded from production's artifact). On it, step (iii)'s deploy: the pre-deploy check refuses a database without `import_complete`; the schema-11 import into a new database passes the count and `import_complete` checks (care tables present); the panel answers a topic search and a care search; rolling back to the previous deploy and binding answers the same topic search from the untouched previous database. | Import log; screenshots; rollback log in the Maskil PR | staging, Jesse | RELEASE |
@@ -2998,7 +3033,7 @@ engine.
    when the engine lists it among the first ten (177 of 216 own-pack labels have one
    there today). Results shared by many keys are stored once in a result table. Roles
    are added from Release C.
-4. **Care.** The pack carries no care list and makes no care decision of its own. For
+4. **Care.** The pack carries no care list and makes no care decision of its own. Each key also stores the engine's `sensitive` value, so an offline app can apply the never-record rule from a pack hit. For
    **every** key whose engine response carries `care` or a `notice` (Item 4a's sayings
    and variants, and labels the list flags, such as "Grief and loss"), it stores the
    engine's exact `care` object and `notice` with the passages. A miss in the pack is
@@ -3060,7 +3095,7 @@ engine.
    `release-integrity.mjs` call it. The pack is attached to the release and not
    committed to the repo.
 
-**Touches.** `pipeline/src/buildReviewedPack.ts`, `artifacts/content-artifact.json`
+**Touches.** `build:release-assets` (Item 5's standing rule: the asset and its descriptor hash are produced there and reproduced by the gauntlet), `pipeline/src/buildReviewedPack.ts`, `artifacts/content-artifact.json`
 (descriptor fields), `.github/workflows/mint-artifact.yml`,
 `.github/workflows/release.yml`, `.github/scripts/verify-pack.mjs`,
 `release-integrity.mjs`, `docs/CONSUMERS.md` (the offline section; Item 14 owns the

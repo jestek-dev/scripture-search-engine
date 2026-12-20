@@ -544,3 +544,17 @@ Two new Opus critics, given round 1's findings. Fixes are in draft j.
 - X1 minor (the label's note class was not stored in the artifact). → notes become a data file with a class; `note_class` column in the fingerprint; 3.6 asserts both labels.
 - X3 to X6 minor (staging before step (i); a care flag could be ruled away under the new tokenizer; keyed workflow permissions, artifacts, cache, extensions; attribution file not in the package). → fixed.
 - Covenants, the crisis path end to end, keyed scoring and every rollback claim: checked clean.
+
+## Final sweep, round 3 (commit fcfc0c0, plan rev 1 draft j)
+
+Two new Opus critics, given rounds 1 and 2. Fixes are in draft k.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · abe207ae · PASS · 9/9/9/9/9
+- All earlier findings of this lens set closed; cross-item seams hold.
+- Y1 to Y6 minor (a misquote asked as "is … in the Bible" would only be a mention; 5.6 vs 7.8; 6.6's artifact; native app pin; Touches lists; a `.txt` file outside the allow-list). → locating frames and a 12.5 fixture; fixed.
+
+### Sweep critic B (regression, security) · a9e3ee38 · NOT PASS · no regression 7, security 9
+- Rounds 1 and 2 findings closed.
+- Y1 major: hashes of the new release assets written into the descriptor only by the mint would break the gauntlet's build-reproduction check (`gauntlet.yml:429-462`, confirmed by the architect) on the release's own PR and on `main`. → one deterministic `build:release-assets` command run by both the mint and the reproduction step; byte-identical test; Touches in Items 5, 12, 13, 15.
+- Y2 to Y7 minor (hostile file names in the keyed job; Train 1 could add an unseen verse to a crisis screen; care step vs Item 10's ordering pass; 5.6 vs 7.8; database retention; pack lacks `sensitive`). → fixed.
+- Covenants: no break found.
