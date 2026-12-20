@@ -403,3 +403,56 @@ now passed). Every defect was accepted. Fixes are in draft e.
 ### Item 15 (Normal) · critic a2cec51c · PASS · 10/9/10/10/9/9
 - P1 closed: a framed care key always misses; framed answers verified with the engine.
 - Q1 to Q3 minor (apostrophe normalisation, longest frame, size remedy). → fixed.
+
+## Round 5 (commit 4332301, plan rev 1 draft e)
+
+Nine fresh Opus critics, one per item still open. Passed: Items 1, 5, 6. Item 12 reached
+its tier limit (Normal, 5 rounds) without a PASS. Fixes below are in draft f.
+
+### Item 1 (Normal) · critic a1b6c755 · PASS · 10/10/10/9/10/9
+- Q1, Q2 closed.
+- R1, R2 minor (a lowered threshold on an integration branch; the lint files not in CODEOWNERS). → approval file records the armed values and G14 compares; lint, held-out lint and workflow added to CODEOWNERS; checklist step for the required check.
+
+### Item 3 (High) · critic a8ce4063 · NOT PASS · 9/7/9/10/9/7
+- Q1 closed in part; Q2 to Q5 closed.
+- R1 major: the max-votes read (`repository.ts:849`) walks the whole cross-reference index (341,095 entries, 8.8 ms) but prints as `SEARCH`, so the "full scan" definition cannot see it. → full scan defined by bytecode (and by a `SEARCH … INDEX` line with no constraint); the statement is on the exception list with its rows; a classification table covers every repository statement.
+- R2 minor (a parallel weight could reach zero). → importer refuses.
+- R3 minor (statements enumerated by running queries would drop an index an uncalled method needs). → static enumeration; the six indexes named.
+
+### Item 4 (High) · critic ad28b363 · NOT PASS · 7/9/10/n/a/9/10
+- Q1 closed, but its fix caused R1.
+- R1 major: the combined list left out anchors of any concept added to `careConcepts`, so Ecclesiastes 2:17 ("I hated life", place 7 for one exception sentence) would ship as reviewed without ever being shown to Jesse. → the list leaves out only the alias target's anchors; the exception fixture requires a hope anchor in the top three.
+- R2 to R4 minor (a failing variant; residue wording; counts). → fixed.
+
+### Item 5 (High) · critic a61bfeaf · PASS · 9/9/10/10/9/9
+- Q1 to Q4 closed (anchor counts re-derived on the release).
+- R1 to R4 minor (5.8 wording; exclusions had no artifact table; entry-set key; grief entries have no valid default, 16 not 17). → sixth table `care_exclusions`; `care_triggers.entry_set`; grief default is added anchors; range de-duplication.
+
+### Item 6 (High) · critic a73a9c8b · PASS · 9/10/9/10/9/10
+- Q1, Q2 closed, measured on the release.
+- R1 to R4 minor (`expectedTier` field; Item 7's `Job` notice; a reviewed lead with no literal coverage; copy for `lead-not-reviewed`). → fixed.
+
+### Item 7 (High) · critic a9f8a7d2 · NOT PASS · 7/10/7/10/7/9
+- Q1 closed, but its fix caused R2; Q2 closed.
+- R1 major: ruling the self-harm phrase as `surface` silently takes the reviewed answer away from the one-word search for its first word, leaving word matches that include Mark 5:5. No battery, probe or care list holds that word. → a `crisis` fixture for the word with a must-not list; a sheet B row with three choices; the scope script lists every bare cue a care row collapses to.
+- R2 major: the `the Lord's day` fixture could not pass: with the pack silent, Isaiah 13:6 still leads by exact phrase. → a reviewed named-passage alias to Revelation 1:10 (Item 8's table), expectation restated for both rulings.
+
+### Item 9 (High) · critic a9121baf · NOT PASS · 7/9/10/7/7/7
+- Q1, Q3 closed. Q2 not closed (first failed fix).
+- Q2 major: the filtered common list holds only 257 topics, so a `tune` sample of 200 takes about 78% of the common words. → the common list is split by seed; `tune` draws only from its half; the other half is reserved; `eval` entries are removed only on collision with `tune`.
+- R1 major: any pushed branch could name the environment, leaving Jesse's click as the only lock. → deployment-branch policy (`main`, `release-*`), branch filter on the trigger, push restriction, two more rehearsals.
+- R3 major: every real pack PR also changes two baseline files, the sweep universe and a test file holding the census, so no train PR would be scored at PR time. → allow-list extended; census moved to a data file; unit test on six real PR file lists.
+- R2, R4 minor (lineage wording; errors could carry a query). → aligned with Item 10; error wrapper and rehearsal.
+
+### Item 12 (Normal) · critic afca73f6 · NOT PASS · 7/10/7/9/9/9 · TIER LIMIT REACHED
+- Q1 to Q3 closed.
+- R1 major: a saying that is not Scripture would show as a reviewed result labelled "Saying: …", with the not-Scripture fact only on `Reason.note`, which no app is required to render. → the critic's fix (a): rows of the `misquotes` source get the label "Not a Bible quotation: <title>" (COPY DRAFT), asserted in 12.5; Item 14 adds a SHOULD for `Reason.note`.
+- R2 to R6 minor (shadow-table names, `quotation` field in a care response, topical draw, wording for a matched supporting phrase, Touches). → fixed.
+- Critic's closing statement: "What I am still not satisfied with is R1: the 'not in the Bible' answer does not reach a user in any required consumer surface, and the row is presented as reviewed. Either fix (a) or fix (b) above would satisfy me. It needs only more work, not a decision from Jesse; the label wording itself goes on sheet C as COPY DRAFT."
+- Outcome: the fix is in draft f but no item critic has reviewed it, because the item's five rounds are used. Marked UNVERIFIED in the plan; the final sweep reads it with clean eyes.
+- For the sweep: December's `exactWords` is a second tokenizer function; check covenant 4, gate G18 and the sheet row against P01.
+
+### Item 14 (High) · critic a66a91ec · NOT PASS · 10/10/7/10/9/7
+- Q1 to Q3 closed.
+- R1 major: step 3(iii) overwrote Maskil's only Scripture database in place, with an export script that has no care tables, so the stated rollback was false. → import into a new database with Item 13's script, switch the binding, keep the old database; staging proof 14.3b.
+- R2 minor (order of care adoption and forwarding differed between Items 13 and 14). → one order stated in both.
