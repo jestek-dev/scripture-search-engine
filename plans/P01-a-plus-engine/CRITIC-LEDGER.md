@@ -587,3 +587,19 @@ Two new Opus critics, given rounds 1 to 4. Fixes are in draft m.
 - Rounds 1 to 4 majors closed; the fixes broke nothing.
 - V1 major: the Cloudflare credential that deploys the service and imports its database had no stated protection. → "The deploy credential" in Item 13: (a) no token in GitHub, deploys from Jesse's machine, or (b) two protected environments limited to `main` with Jesse as reviewer and a token scoped to the service's own Workers and databases; CODEOWNERS; line 13.11 with a refusal rehearsal; Decision 27.
 - V2 to V4 minor (`care_reviewed` in the fingerprint; command creation order; Item 12's per-edition probe against the 12-statement budget). → fixed; one compound probe statement and line 12.10.
+
+## Final sweep, round 6 (commit 411b10a, plan rev 1 draft m)
+
+Two new Opus critics, given rounds 1 to 5. Fixes are in draft n.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a2418306 · NOT PASS · coverage 9, consistency 7, handoff 9, top-tier 7
+- Round 5 findings closed for what they targeted.
+- U1 major (same finding as critic B's U2): the plan named bare "where is" and "where in the bible" as locating frames, wider than December's measured list, so a battery question about suffering ("where is god when it hurts", no four-word window in WEB) would be answered "not found in the named editions", and line 12.5 required it. → `locating` is December's wording-asking list exactly; bare forms are topic frames; three `absent` fixtures; census of every `found: false` on sheet C with a property test over the felt-needs, everyday and questions strata (line 12.11).
+- U2 to U5 minor (where the schema number moves; `saying-question` missing from Item 8's kinds and Item 12's Touches, and no budget key for the statement count; Item 14 lacked the re-import step; Item 12's box and Decision 26 overstated the sweep's view). → fixed (step 3(iv-b); 12.10 points at Item 2's test).
+
+### Sweep critic B (regression, security) · ad33ad6b · NOT PASS · regression 7, security 7
+- Rounds 1 to 5 majors closed.
+- U1 major: route (b) of the deploy credential claimed a token limited to named Workers and databases; Cloudflare permissions are believed to be per account, so in a shared account the token could change Maskil. → route (b) requires a Cloudflare account that holds only the service; claim struck from 13.11 and Decision 27; added to "Not verified".
+- U2 major: as critic A's U1.
+- U3 to U6 minor (a database missing an edition vs covenant 2; how a two-part frame is stored; asset fields written on `main` before a mint; "removed" Maskil copy vs its reader routes). → service and Maskil refuse a partial database, Decision 28 for self-hosters; wrapper rows with both ends required; fields written only when the descriptor names the asset or the mint passes a flag; reader database stays.
+- Crisis path end to end, keyed scoring, Maskil order and rollback: hold.

@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft m, after sweep round 5), 2026-12-20
+Status: DRAFT, rev 1 (draft n, after sweep round 6), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -106,8 +106,8 @@ beside Train 1.
 
 Each engine release is built on an integration branch (`release-a`, `release-b`,
 `release-c`) from PRs that leave `ENGINE_VERSION` alone; one release commit per branch
-sets the engine version, tokenizer version and schema together, and the branch merges
-to `main` only with that commit. `main` never holds an ordering change without its
+sets the engine version and tokenizer version, and the branch merges
+to `main` only with that commit. The schema number and `SUPPORTED_SCHEMA_VERSIONS` move earlier, on the same branch, in the item PR that first needs the new schema (Item 3 for 10, Item 5 for 11, the first of Items 10 and 11 for 12), because that PR's own tests need an artifact of that schema; this changes no ordering on `main`, which sees the branch only with its release commit. Item 1's `untilSchema` deadlines therefore fire from that item PR on the branch, not from the release commit. `main` never holds an ordering change without its
 version bump (covenant 2).
 
 **Standing rules for every item.**
@@ -922,7 +922,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      the assets and their hashes into the descriptor, and is run **both** by the
      mint and by the gauntlet's reproduction step before its `git diff`. A test
      builds twice and requires byte-identical assets. The item that adds an asset
-     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch, so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. Together they let an app without an engine call (Maskil
+     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch, so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. The reverse case is closed the same way `release.tag` is handled today (`gauntlet.yml:436-450`): the command writes an asset's fields only when the committed descriptor already names that asset or when the mint passes `--add-asset <name>`, so an asset the command can build but no release has shipped adds nothing to the descriptor and the reproduction step's `git diff` stays clean (tested both ways). Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -1482,8 +1482,8 @@ short word inside an unrelated search no longer takes it over.
 8. September B.2 (sole-evidence predicate), B.4 (parity dominance) and B.9 (explanations
    use surface words) as written.
 9. **Version bump.** Items 5 to 8 land on the integration branch `release-b`. One
-   release commit sets `ENGINE_VERSION = '0.15.0'`, `TOKENIZER_VERSION = '2.0.0'` and
-   schema `'11'` together; no intermediate commit on `main` changes ordering without the
+   release commit sets `ENGINE_VERSION = '0.15.0'` and `TOKENIZER_VERSION = '2.0.0'`
+   together (schema `'11'` is already set on the branch by Item 5's PR); no intermediate commit on `main` changes ordering without the
    bump. Statement budget: `createEngine` stays at most 12, `research` at most 24
    (Item 2's limits); the mode column is read by the existing lexicon statement.
 
@@ -1595,7 +1595,7 @@ and the deltas below. Where they differ, this item wins.
    fields absent whenever `care` is present.
 4. **Frames are artifact data.** Table `query_frames(kind, phrase)` with kinds `name`
    ("story of", "parable of"), `topic` ("what does the bible say about", "verses
-   about"), `locating` ("where is", "where in the bible"), `determiner`,
+   about"), `locating` (December's list exactly, frames that ask where a *wording* is: "where is the verse that says", "what verse says", "where in the bible does it say", and a trailing version tag; bare "where is" and "where in the bible" are **not** locating frames, they are `topic` frames), `saying-question` (added by Item 12), `determiner`,
    `negator`, and `abstain` (plus `gods-before` / `gods-after` only if Item 7's
    possessive fallback is needed). `abstain` rows withhold concept and alias evidence for the topics Jesse
    rules the engine should not answer from curated packs; care is evaluated first, so
@@ -2372,7 +2372,12 @@ an independent re-implementation).
 >   for one. Both sweep critics read it anyway and said the label fix holds for what
 >   it targets; they found three further gaps around it (the rows could ship before
 >   the label existed, the label was false for a shortened real verse, the offline
->   pack dropped it), which are fixed in Items 3, 12 and 15.
+>   pack dropped it), which are fixed in Items 3, 12 and 15. Sweep rounds 5 and 6
+>   then each found a major in this same deliverable (the question wording, then the
+>   "where is" frames, would have answered doctrine and suffering questions "not
+>   found"); both are fixed in the text (the `saying-question` kind, December's
+>   locating list, the census of line 12.11), and **none of that text has had an
+>   item review either**.
 > - **Last scores:** intent 7, code truth 10, no regression 7, security 9,
 >   executability 9, system strength 9. Rounds used: 5 of 5.
 > - **Options (Decision 26):** (1) accept the sweep's reading of the fix; (2) Jesse
@@ -2466,7 +2471,21 @@ With these deltas:
    `topic` frame December seeded; when a `saying-question` frame and a `topic` frame
    both match, both are stripped and the remainder is searched as a topic; the
    "not found in the named editions" response is given only for a true `locating`
-   frame ("where is", "where in the bible") with no matching window. 12.5 has a
+   frame with no matching window, and the `locating` kind holds only December's
+   wording-asking frames (`rev12:1105-1110`: "where is the verse that says", "what
+   verse says", "where in the bible does it say", a trailing version tag). Bare
+   "where is" and "where in the bible" are topic frames: "where is God when it
+   hurts" is a question about suffering, not a request to locate a wording, and must
+   never be answered "not found". **Stored shape.** A `query_frames` row is a prefix,
+   a suffix, or (new with this item, columns `prefix` and `suffix` both set) a
+   wrapper that matches only when both ends match with at least one word between
+   them; "is … in the bible" is one wrapper row, so the word "is" alone is never a
+   frame and "is it a sin for a man to cry" is untouched. The importer refuses a
+   frame whose only words are stopwords. **Census.** Every query in the battery,
+   the `tune` half, the everyday questions and the Versed strings that receives
+   `found: false` is listed on sheet C with its frame, and Jesse answers each; a
+   property test requires that no query of the felt-needs, everyday or questions
+   strata is in that list. 12.5 has a
    fixture for both wordings and five `expectedQuotation: absent` fixtures for
    doctrine and how-to questions of this shape (a doctrine of perseverance, the
    Trinity, the age of accountability, dealing with anger, whether drinking is a
@@ -2493,8 +2512,16 @@ With these deltas:
    `meta.edition_probe_<id>` from that edition's own text), and an edition that fails
    it is reported in `identity` as unavailable and gives `not-applicable` quotation
    evidence, never silently none. Availability is a property of the database a
-   consumer loaded, so it is part of what `identity` reports; `docs/COMPATIBILITY.md`
-   says ordering is promised for a complete artifact.
+   consumer loaded, so it is part of what `identity` reports. **Covenant 2.** The
+   three identities promise one ordering for the artifact as minted. A database
+   that lost an edition is not that artifact, so the hosted service refuses to serve
+   it: its startup check returns 503 on `/health` and on every endpoint when any
+   listed edition is unavailable (a 13.5 case), and Maskil's pre-deploy check does
+   the same. What remains is a self-hoster who loads a partial database: there the
+   engine still answers, `identity` says which edition is missing, and
+   `docs/COMPATIBILITY.md` says in words that the ordering promise holds only when
+   `identity` lists no unavailable edition. That sentence narrows how covenant 2
+   reads for damaged copies and is put to Jesse (Decision 28).
 7. **Size.** About +12 MiB [Dec] on Release A's lean 119.67 MiB. `eval/budgets.json`
    G10 is set to 140 MiB total, with each new table at its measured size plus 10%.
 8. **Test sets, named.**
@@ -2536,7 +2563,7 @@ from the mint, so a name is never the only guard), `.github/workflows/mint-artif
 `engine/src/ranking/rank.ts`, `engine/src/reasons/types.ts`, Item 6's tier,
 confidence and notice code (the `exact` rule and the notice rule gain the verbatim
 quotation case),
-`ontology/aliases/misquotes.yaml`, `eval/quotation/`, `eval/golden/`,
+`ontology/aliases/misquotes.yaml`, `ontology/frames.yaml` and the frame importer with its kind check (kind `saying-question`; wrapper rows), `eval/quotation/`, `eval/golden/`,
 `eval/budgets.json` (`size`, and `tierFamilies` gains `quotation`, without which
 Item 6's exhaustiveness check fails), `docs/ATTRIBUTIONS.md` (generated),
 `docs/COMPATIBILITY.md`, `conformance/`, `eval/test/public-surface.test.ts`, sheet C.
@@ -2554,11 +2581,12 @@ Item 13 (import path).
 | 12.2 | Zero firings on the 200 topical queries; every battery first-result change is listed on sheet C and none is worse except residue rows, each named on sheet C with Jesse's answer and given a fixture by this PR. | Report; sheet C | cloud, Jesse | PASS |
 | 12.3 | The everyday questions keep their accepted first results, and for every `what-is` question whose first result changes with quotations on, the new first result is on its accept list. | Golden fixtures; change report | CI | PASS |
 | 12.4 | In a care response no result carries quotation evidence, for a crisis sentence that contains a full verse; and no care response carries a `quotation` field, for a crisis sentence typed with a locating frame. | Golden fixtures; Item 5's property test extended | CI | PASS |
-| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row; five doctrine and how-to questions in the same wording, none of whose four-word windows is in any edition, carry **no** `quotation` field (`expectedQuotation: absent`) and are answered as topic searches; no `saying-question` frame is stored with kind `locating`, and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a true `locating` frame ("where is", "where in the bible") and no match the response says not found in the named editions. | Golden fixtures; build test on frame kinds; sheet C | CI, Jesse | PASS |
+| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row; five doctrine and how-to questions in the same wording, none of whose four-word windows is in any edition, carry **no** `quotation` field (`expectedQuotation: absent`) and are answered as topic searches; no `saying-question` frame is stored with kind `locating`; the `locating` rows are exactly December's wording-asking frames, and the three battery questions that begin "where is god when" carry no `quotation` field; a wrapper frame matches only when both its ends match ("is it a sin for a man to cry" keeps every word); and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a true `locating` frame ("where in the bible does it say <words in no edition>") and no match the response says not found in the named editions. | Golden fixtures; build test on frame kinds; sheet C | CI, Jesse | PASS |
 | 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, a quotation spanning two verses, and any query over 40 words are not `strong`, not `exact`, not called verbatim, and carry no `Reason.verbatim`; the `strong` case carries it. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
-| 12.10 | `createEngine` on a Release C artifact issues at most the budgeted number of statements (12, Item 3's test), the edition probe counted as one. If earlier items have used the twelfth, the number is raised only as a reviewed change to `eval/budgets.json` named in this item's PR, never by an uncounted statement. | Item 3's statement-count test on the candidate build | CI | PASS |
+| 12.10 | `createEngine` on a Release C artifact issues at most the budgeted number of statements (12, Item 2's test), the edition probe counted as one. If earlier items have used the twelfth, the number is raised only by changing Item 2's asserted limit (line 2.2) in a reviewed change named in this item's PR and in the changelog, never by an uncounted statement. | Item 2's statement-count test on the candidate build | CI | PASS |
+| 12.11 | Every battery, `tune`, everyday-question and Versed query that receives `quotation.found: false` is listed on sheet C with the frame that caused it and has Jesse's answer; none belongs to the felt-needs, everyday or questions strata. | Census script; property test; sheet C | CI, Jesse | PASS |
 | 12.9 | A local D1 loaded from the D1 import asset returns the same quotation results as Node on the fragment set sample (100 per edition); a D1 without an edition lists it as unavailable and returns no quotation evidence for it. | Parity test on miniflare | CI | PASS |
 
 **Critic focus.**
@@ -2777,12 +2805,12 @@ up by a new import and binding switch. **Affects.** Items 14, 15; Maskil product
 | 13.2 | Limits hold: a 17 KB body and a 501-character query are refused; exceeding the per-key ceiling returns 429 with `retry-after` (deterministic fake); a non-listed method or path is refused. | Worker tests | CI | PASS |
 | 13.3 | For the committed parity inputs of each endpoint, the body equals the engine's direct output on the same artifact, plus the attribution block: on the fixture artifact in CI and on the full published artifact in a cloud session. A cache hit returns the same body as a miss. Item 13 is built on 0.14.1, where caching is off, so the cache-hit clause runs in CI through a test seam that injects the version gate, and is re-run for real at the Release B import. | Parity test | CI, cloud | PASS |
 | 13.4 | `readOnlyPort` refuses `INSERT`, `UPDATE`, `DELETE`, `DROP`, `PRAGMA`, `ATTACH`, a two-statement string, and `WITH … DELETE / INSERT / UPDATE`; it accepts every statement the engine issues on the battery; `env.DB` appears in one file. | Unit tests; lint | CI | PASS |
-| 13.5 | The import fails on an unknown table, an ordinary-table row-count difference, a `meta` difference, a failed full-text integrity check or a non-empty target, and **passes** for a correct full-text index whose shadow-table row counts differ from the artifact's (built in batches of 100 and of 1,000 in the test); a Worker bound to a mismatched database, or to one whose `verses` or `concept_anchors` table is truncated while its `meta` rows are intact but the completion row is absent or wrong, returns 503 on `/health`; the deploy script refuses a database without the completion row. | Import tests; Worker test; deploy-script test | CI | PASS |
+| 13.5 | The import fails on an unknown table, an ordinary-table row-count difference, a `meta` difference, a failed full-text integrity check or a non-empty target, and **passes** for a correct full-text index whose shadow-table row counts differ from the artifact's (built in batches of 100 and of 1,000 in the test); a Worker bound to a mismatched database, or to one whose `verses` or `concept_anchors` table is truncated while its `meta` rows are intact but the completion row is absent or wrong, returns 503 on `/health`; from Release C a Worker bound to a database in which a listed edition fails its probe returns 503 on every endpoint; the deploy script refuses a database without the completion row; the post-import digest of `meta` is taken before the completion row is written. | Import tests; Worker test; deploy-script test | CI | PASS |
 | 13.6 | Cache: a repeated request is served from cache; a different build id or identity misses; a test reads the raw stored entry and its key and finds no token of any test query in them, a misspelt query and a `themes` call included, and cannot decrypt the entry without the request body; a care response is never stored (tested with an injected outcome that carries `care`, since 0.14.1 produces none); with a 0.14.1 fixture identity nothing is stored; an unauthenticated request never reads the cache. | Worker tests | CI | PASS |
 | 13.7 | Logs contain no query text: a test greps captured logs for the test queries, including a care query. | Worker test | CI | PASS |
 | 13.8 | Every repository statement's plan on local D1 equals Node's and scans no large table; `createEngine` plus the worst call stays under 50 statements. | CI job | CI | PASS |
 | 13.9 | On staging: the smoke script passes, including the 429 burst against the real limiter, the edge rate rule and the cache-status check; p95 latency for a cached and an uncached `research` is recorded; key rotation was rehearsed. | Smoke output; rehearsal log | staging, Jesse | RELEASE |
-| 13.11 | The deploy credential is fenced as Jesse chose. Route (a): no Cloudflare secret exists in the repository, its environments or the organisation, and `service.yml` has no deploy job. Route (b): a rehearsal workflow pushed to an unprotected branch that names `service-production` is refused by the environment's branch policy before any step runs, a dispatch from `main` waits for Jesse's review, and the token's listed permissions name only the service's Workers and `scripture-*` databases. | Settings read through the API; rehearsal run log; Jesse's token screen | GitHub, Jesse | PASS |
+| 13.11 | The deploy credential is fenced as Jesse chose. Route (a): no Cloudflare secret exists in the repository, its environments or the organisation, and `service.yml` has no deploy job. Route (b): a rehearsal workflow pushed to an unprotected branch that names `service-production` is refused by the environment's branch policy before any step runs, a dispatch from `main` waits for Jesse's review, and the token belongs to a Cloudflare account that holds only the service (Jesse's account screen lists no Maskil Worker or database) and carries only the Workers and D1 edit permissions for that account. | Settings read through the API; rehearsal run log; Jesse's token screen | GitHub, Jesse | PASS |
 | 13.10 | Production: Maskil's route has its per-client limit, Maskil's Worker forwards `research` to the service and the panel works; on staging, one client hammering Maskil's route is limited by Maskil and Maskil's key does not reach its ceiling; rollback was rehearsed once on staging. | Jesse's check; staging burst log; rehearsal log | staging, Jesse | RELEASE |
 
 **Critic focus.**
@@ -2805,11 +2833,13 @@ binding. Maskil's Worker can also point back at its own engine copy by one varia
 forwards to the service afterwards (step 3(iv)), at one identity. So at the cut-over
 Maskil's own copy has the care fields and stays a valid rollback target; it is kept
 at the service's identity until forwarding has run for a period Jesse sets in the
-Maskil plan file, and removed in a later Maskil PR. While it is the rollback target
-it is re-imported at every release and train the service takes (Item 14's import
-steps, the same binding switch), so a rollback never serves older Scripture data
-than the service did; once it is removed, Maskil imports nothing and the service's
-own previous database is the rollback.
+Maskil plan file, and removed in a later Maskil PR. "Removed" means the engine call
+and its per-release imports only: Maskil's reader routes (passage, chapter, exact
+phrase; `index.ts:285-338`) keep their `SCRIPTURE_DB` binding and database. While it
+is the rollback target it is re-imported at every release and train the service
+takes (Item 14 step 3(iv-b)), so a rollback never serves older Scripture data than
+the service did; once the engine call is removed, the service's own previous
+database is the rollback for search.
 
 **Option to check at build.** If Maskil's Worker and the service are in one Cloudflare
 account, a service binding would replace the public hop and the key for Maskil; the
@@ -2821,7 +2851,9 @@ rate-rule and Cache API behaviour; whether Workers logs record request headers (
 they do, the `authorization` header must be excluded or the key moved); which internal
 tables D1 creates; the implementing session re-reads the platform
 documentation first and corrects this item if it differs. The agent has no Cloudflare
-access: deploys, secrets and key issue are Jesse's steps or need a token he provides.
+access: deploys, secrets and key issue are Jesse's steps or need a token he provides. Whether a
+Cloudflare token can be limited to named Workers or databases is also unverified; the
+plan assumes it cannot.
 
 **The deploy credential.** A Cloudflare token that can deploy the Worker or import a
 database can replace the Scripture every consumer receives, so it gets the same care
@@ -2833,9 +2865,15 @@ as the mint. Two routes, Jesse's choice (Decision 27):
 - **(b) Token in GitHub, fenced.** Two environments, `service-staging` and
   `service-production`, each with a deployment-branch policy of `main` only and
   Jesse as required reviewer; the token is an environment secret in those two
-  environments and nowhere else (not a repository or organisation secret). It is
-  scoped to the `scripture-api` Workers and the `scripture-*` D1 databases only, so
-  it cannot touch Maskil's Worker or database. The deploy job is the only job that
+  environments and nowhere else (not a repository or organisation secret). **The
+  service then lives in a Cloudflare account of its own**, holding nothing but the
+  service's Workers and databases, and the token is limited to that account. This
+  plan does not assume a token can be limited to named Workers or databases inside
+  an account (as far as is known, Workers and D1 permissions apply to a whole
+  account; not verified here), so in a shared account the token could redeploy
+  Maskil's Worker and replace its database, and route (b) is not offered there.
+  A separate account also rules out the service binding of "Option to check at
+  build". The deploy job is the only job that
   names the environment, pins its actions by commit, and never runs on
   `pull_request` or `pull_request_target`.
 
@@ -2928,7 +2966,7 @@ and the required credits. Each app adopts only what fits it.
    9 and 10, so both directions work). It is never an in-place re-import, and never
    done before step (i) is live, because the 0.14.0 engine refuses schema 10. The
    same procedure is repeated for Train 1 (trains after Release B are schema 11 and
-   follow step (iii)'s import instead) until Maskil forwards; after step (iv) the service carries new artifacts. This
+   follow step (iii)'s import instead) until Maskil forwards; after step (iv) the service carries new artifacts and step (iv-b) keeps the rollback copy level with it. This
    brings staging and Item 13's import script forward to Release A; neither needs
    the service to be live. Release notes (4.6) say in words on which date Maskil
    began serving each release. The pre-deploy `import_complete` check of step (iii)
@@ -2988,6 +3026,12 @@ and the required credits. Each app adopts only what fits it.
    deliverable 4), then forward `research` to the service. The cut-over happens **at
    one identity**: the service is bound to the same engine version and artifact that
    Maskil's Worker serves that day, so before and after must be equal.
+   (iv-b) **While Maskil's own engine copy is the rollback target** (the period of
+   Item 13's order paragraph), each later train and release the service takes is
+   also imported into a new Maskil database with the binding switch of step (iii),
+   and `content-service`'s engine pin moves in the same deploy when the release
+   needs it (Release C: 0.16.0 with the schema-12 database, since 0.15.0 opens only
+   schema 11). The step ends with the Maskil PR that removes the engine call.
    (v) **Native Maskil** (this step moves `app/package.json` to engine 0.15.0 or later and bundles the release's `care-triggers.json`, checked against the descriptor's sha256 at build) has no engine call: its free-text searches go straight to
    local exact-phrase rows (`ScripturePanel.tsx:488-495`; `contentRuntime.native.ts`
    has no `discover`), and the text does contain crisis wording verbatim ("take my
@@ -3028,7 +3072,7 @@ Versed and Setlist: plan files only.
 **Depends on.** Release A for step 3(i) and 3(ii); Items 5 and 6 for 3(iii); Item 13
 for 3(iv); Item 13's import script (not the live service) for 3(i-b) and 3(iii), so
 that script and Maskil staging are built beside Release A. The Maskil
-steps run in the order staging, (i), (i-b), (ii), (iii), (iv), with (v) (native) any time after (iii): care is adopted on Maskil's own engine
+steps run in the order staging, (i), (i-b), (ii), (iii), (iv), (iv-b), with (v) (native) any time after (iii): care is adopted on Maskil's own engine
 copy before forwarding, and Item 13's rollback paragraph says the same. **Affects.** The three apps.
 
 **Done when.**
@@ -3301,10 +3345,17 @@ plan assumes were accepted by "build this implementation plan".
     service's rate rules need a paid Cloudflare plan (Item 13), that cost is yours to
     accept. **Recommended: yes.**
 26. Item 12 (quotation and "not in the Bible") used its review rounds without a pass;
-    its last fix is written and both whole-plan reviewers judged it sound. Allow one
-    more item review of it before it is built. **Recommended: yes.**
+    its last fix is written and the whole-plan reviewers judged the label sound, but
+    they then found two more faults in the same part (a "not found" answer on
+    doctrine and suffering questions), fixed in the text and not yet item-reviewed.
+    Allow one more item review of it before it is built. **Recommended: yes.**
 27. How the hosted service is deployed (Item 13). (a) From your machine only, with no
     Cloudflare token stored in GitHub; (b) from GitHub through two protected
-    environments that only `main` can use, with you approving each deploy, and a token
-    limited to the service's own Workers and databases. **Recommended: (a)** until
-    deploys are frequent enough to be a burden.
+    environments that only `main` can use, with you approving each deploy; this route
+    needs the service in a Cloudflare account of its own, because a token in a shared
+    account could also change Maskil. **Recommended: (a)** until deploys are frequent
+    enough to be a burden.
+28. From Release C, a self-hosted copy of the database that is missing a Bible edition
+    still answers, says in `identity` which edition is missing, and is outside the
+    ordering promise (covenant 2); the hosted service and Maskil refuse such a copy.
+    **Recommended: yes.** If no, the engine refuses to open it at all.
