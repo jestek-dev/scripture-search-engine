@@ -558,3 +558,17 @@ Two new Opus critics, given rounds 1 and 2. Fixes are in draft k.
 - Y1 major: hashes of the new release assets written into the descriptor only by the mint would break the gauntlet's build-reproduction check (`gauntlet.yml:429-462`, confirmed by the architect) on the release's own PR and on `main`. → one deterministic `build:release-assets` command run by both the mint and the reproduction step; byte-identical test; Touches in Items 5, 12, 13, 15.
 - Y2 to Y7 minor (hostile file names in the keyed job; Train 1 could add an unseen verse to a crisis screen; care step vs Item 10's ordering pass; 5.6 vs 7.8; database retention; pack lacks `sensitive`). → fixed.
 - Covenants: no break found.
+
+## Final sweep, round 4 (commit 950555e, plan rev 1 draft k)
+
+Two new Opus critics, given rounds 1 to 3. Fixes are in draft l.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a32afbc3 · PASS · 9/9/9/9
+- Every earlier finding of this lens set closed; all cross-item seams hold.
+- Z1 to Z3 minor (`noteClass` on mentions not in Item 8's type or Item 14's contract; counts-file wording; the deferred phrase-label feature not listed). → fixed.
+
+### Sweep critic B (regression, security) · a3a37895 · NOT PASS · regression 7, security 9
+- Rounds 1 to 3 majors closed; the fixes broke nothing.
+- Z1 major: after Release B nothing forced a review of anchors that trains or the merge add to care packs, or that topic voice pulls from other packs, so a passage that speaks well of dying could enter a crisis answer unseen. → per-category reviewed set in `care-policy.yaml`; the build fails on any reachable anchor outside it; topic voice keeps only reviewed anchors at run time (`care_reviewed` table); line 5.8b.
+- Z2 to Z6 minor (database names by corpus fingerprint collide for Train 1; `sensitive` absent below 0.15.0; mention type; lyric length; wording). → fixed.
+- Crisis path otherwise holds end to end; keyed workflow sound as written.

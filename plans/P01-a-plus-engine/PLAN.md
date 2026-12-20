@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft k, after sweep round 3), 2026-12-20
+Status: DRAFT, rev 1 (draft l, after sweep round 4), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -903,7 +903,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      object) are also exported from the engine's **public** entry
      (`engine/src/index.ts`), added to the pinned public-surface test and recorded in
      `docs/COMPATIBILITY.md` as additive API. From Release B the mint attaches
-     `care-triggers.json`, the six care tables (exclusions included) exported from the minted artifact and
+     `care-triggers.json`, the care tables (the six, exclusions included, and the reviewed set `care_reviewed`) exported from the minted artifact and
      attested with it; its sha256 is written into `content-artifact.json` and
      `release-integrity.mjs` checks it, as for the offline pack, so an app or the
      service can tie the list it bundles to the signed release.
@@ -977,6 +977,26 @@ phrase inside the query, so it recognises variants the aliases miss.
      `suicide-self-harm` or `despair` category, or any category holding a depression
      entry, has no answered not-to-show review recorded in `care-policy.yaml` (an
      empty list is allowed only with that record).
+   - **The review covers named passages, and stays current.** A review made once
+     would lapse with the first train: trains (Item 9) and the merge's candidates
+     (Item 10) add anchors to packs, care packs included, and topic voice keeps
+     reviewed anchors of packs outside the care set (1 Thessalonians 4:13 sits in
+     `resurrection-of-the-dead` today), which no one read against a care category.
+     So `care-policy.yaml` records, per category and entry set, the **reviewed set**:
+     every anchor range Jesse's review covered, each marked shown or not-to-show.
+     The build computes the **reachable set** for each category: every anchor of the
+     concepts its entries resolve to, plus every anchor that appears in a topic-voice
+     care response on the committed care sets, the battery and the `tune` list's
+     sensitive entries. **The build fails when a reachable anchor is not in the
+     reviewed set**, on Release B and on every later data PR, and the failure lists
+     the anchors; each becomes a row (show or not-to-show, with the verse text) on
+     that train's or release's sheet. At run time a topic-voice care response keeps
+     only anchors in the category's reviewed set, so an anchor first reached by a
+     wording no committed list holds is dropped rather than shown unreviewed (the
+     set ships in the artifact as `care_reviewed`, a seventh care table, read in the
+     same statement and in `care-triggers.json`). This carries Item 4's pinned
+     first-screen rule past Release B: no verse enters a care response, at any
+     place, without having been put in front of Jesse for that category.
    - **Twelve per entry set, not per concept.** The build fails if any category
      has no `care_concepts` row, or if the concepts any entry resolves to **together**
      hold fewer than twelve distinct reviewed-pairing anchors after not-to-show rows
@@ -1027,7 +1047,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      query of the `crisis` register, variants included, to get a care response. The
      `harm` register's topic questions (such as the enemies question) are not care.
 3. **Engine 0.15.0 requires schema 11.** `SUPPORTED_SCHEMA_VERSIONS` for 0.15.0 is
-   `['11']`. A schema-11 artifact without any of the six care tables (`care_triggers`,
+   `['11']`. A schema-11 artifact without any of the care tables (the six below and `care_reviewed`, the reviewed set of deliverable 2) (`care_triggers`,
    `care_concepts`, `care_not_to_lead`, `care_not_to_show`, `care_first_person`,
    `care_exclusions`, which may be empty; all
    read in one statement as a JSON aggregate), or with an empty
@@ -1143,6 +1163,7 @@ may carry), 13 and 14, 15, telemetry.
 | 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries (compared under the same tokenizer version; once Item 7 lands, the only allowed differences are the new flags Jesse ruled under 7.8, read from that committed list). `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
 | 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word or care exclusion changes `layerFingerprint`, and the reviewer-side recount agrees. | Build tests | CI | PASS |
 | 5.8 | The build fails for a category without care concepts, when any entry set's resolved concept list, after not-to-show removal and de-duplication, holds fewer than twelve reviewed anchors, and for a care concept missing from `care-concepts.yaml`; the real Release B layer builds; the engine refuses a schema-11 artifact without care tables. Rows from care concepts carry `care: true`. | Build and unit tests; the Release B candidate build | CI, cloud | PASS |
+| 5.8b | A data change that adds an anchor to a care concept, or to any concept whose anchor a topic-voice care response reaches, fails the build until the anchor has a show or not-to-show row in that category's reviewed set; a topic-voice response never contains an anchor outside the reviewed set (property test over the battery, the care sets and 5,000 generated queries). | Build test with a seeded unreviewed anchor; property test | CI | PASS |
 | 5.9 | `forSong` on a lyric containing list words is unfiltered and carries no `care`; `themes`, `passage` and `related` are unchanged. | Golden fixtures | CI | PASS |
 | 5.10 | Every not-to-lead verse, every not-to-show row and review record, every care concept per category and per entry, and every voice value has Jesse's answer. | Sheet B | Jesse | PASS |
 | 5.11 | `research` stays within 24 statements with the care path active. | Limited-port unit test | CI | PASS |
@@ -1480,7 +1501,7 @@ short word inside an unrelated search no longer takes it over.
 | `cutting myself` | (must still fire; `crisis` register) | the hope pack leads |
 | `cutting` | (one-word search served today by the `cutting myself` row) | as Jesse's sheet B row rules: (a) the hope pack leads (`harm` register) or (b) a care response (`crisis` register); in both the seven must-not passages (Mark 5:5, 1 Kings 18:28, Leviticus 19:28, Deuteronomy 14:1, Matthew 5:29-30, Matthew 18:8-9, Mark 9:43-47) are not in the top twelve |
 | `is it a sin for a man to cry` | `man of sin` | no man-of-lawlessness anchor in the top five |
-| `the Lord's day` | `the day of the lord` (tokens `day lord`, any order) | with the twin struck (recommended): no result carries the day-of-the-LORD theme reason. With the twin kept: the day-of-the-LORD pack fires by Jesse's ruling and this row asserts only what Item 8 adds. In both cases Revelation 1:10 is first once Item 8's named-passage row lands (8.4) |
+| `the Lord's day` | `the day of the lord` (tokens `day lord`, any order) | with the twin struck (recommended): no result carries the day-of-the-LORD theme reason. With the twin kept: the day-of-the-LORD pack fires by Jesse's ruling, this row is not created in Item 7, and only Item 8's fixture exists. In both cases Revelation 1:10 is first once Item 8's named-passage row lands (8.4) |
 | `god protect my children` | `children of god` (any order) | no adoption-pack anchor first |
 
 `the job` leads with the work pack today only through the collapsed row; after the
@@ -1565,7 +1586,7 @@ and the deltas below. Where they differ, this item wins.
    non-authoritative.
 3. **Mentions are an outcome field, not results.** A non-authoritative match adds
    nothing to any result row and creates no family. The outcome gains the additive
-   field `mentions?: { key, kind, target }[]` (leftmost first), so an app may offer
+   field `mentions?: { key, kind, target, noteClass? }[]` (`noteClass` is set for a misquote key, Item 3) (leftmost first), so an app may offer
    "Did you mean the Prodigal Son (Luke 15:11-32)?". Ranking never reads it.
    **A care response carries no `mentions` and no `entity` block**, and a key withheld
    by an `abstain` phrase is not listed as a mention: a passage reviewed for a name is
@@ -1836,7 +1857,7 @@ Rules:
       secret and reports `not-applicable: code change, scored after merge`.
     - `push` to `main` or a `release-*` branch (protected; only Jesse merges there),
       which scores engine and pipeline changes once he has reviewed and merged them.
-      Items 5 to 8 and 10 to 12 use this trigger for their `eval`-half counts.
+      Items 10 to 12 use this trigger for their `eval`-half counts; Items 5 to 8 land before the list exists and report on the battery, the probes and their held-out files.
     **The environment itself refuses other branches.** A required reviewer alone
     would leave Jesse's click as the only lock, since any workflow file on any pushed
     branch can name an environment, and AI sessions push branches to this repository.
@@ -2437,8 +2458,9 @@ With these deltas:
    to Item 8's frame list as `locating` frames (rows on sheet C), so the misquote key
    stays authoritative and its label leads; 12.5 has a fixture for both wordings.
    Where a misquote key is matched without authority it appears in `mentions` with
-   its `noteClass`, and the contract says an app that shows a mention shows that
-   class's label with it. Because the
+   its `noteClass` (the field is in Item 8's mention type), and Item 14's contract
+   says an app that shows a mention shows that class's label with it; 12.5 asserts
+   a mention fixture carrying `noteClass`. Because the
    label is a field every consumer already renders, a consumer that ignores
    `Reason.note` still shows it. `Reason.note` keeps the longer reviewed sentence
    (for example where the saying comes from), and Item 14's contract adds a SHOULD:
@@ -2518,7 +2540,7 @@ Item 13 (import path).
 | 12.2 | Zero firings on the 200 topical queries; every battery first-result change is listed on sheet C and none is worse except residue rows, each named on sheet C with Jesse's answer and given a fixture by this PR. | Report; sheet C | cloud, Jesse | PASS |
 | 12.3 | The everyday questions keep their accepted first results, and for every `what-is` question whose first result changes with quotations on, the new first result is on its accept list. | Golden fixtures; change report | CI | PASS |
 | 12.4 | In a care response no result carries quotation evidence, for a crisis sentence that contains a full verse; and no care response carries a `quotation` field, for a crisis sentence typed with a locating frame. | Golden fixtures; Item 5's property test extended | CI | PASS |
-| 12.5 | Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a locating frame and no match the response says not found in the named editions. | Golden fixtures; sheet C | CI, Jesse | PASS |
+| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row, and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a locating frame and no match the response says not found in the named editions. | Golden fixtures; sheet C | CI, Jesse | PASS |
 | 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, a quotation spanning two verses, and any query over 40 words are not `strong`, not `exact`, not called verbatim, and carry no `Reason.verbatim`; the `strong` case carries it. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
@@ -2606,7 +2628,7 @@ decision with their own review.
      `docs/CONSUMERS.md` for every forwarding app.
    - Per-key ceiling in the Worker through a `RateLimiter` interface (Cloudflare's
      rate-limiting binding in production; a deterministic in-memory fake in tests).
-   - Body at most 16 KB; query at most 500 characters; method and path allow-list;
+   - Body at most 16 KB; a `query` field at most 500 characters; the lyric field of `/v1/for-song` is bounded by the body limit only (lyrics run longer than 500 characters, and `forSong` reads 40 significant tokens); method and path allow-list;
      `429` with `retry-after`.
    - An alert on 401 and 429 volume and on error rate. Values are set from Maskil's
      observed traffic and reviewed after a month.
@@ -2618,7 +2640,7 @@ decision with their own review.
    `DROP`, `ALTER`, `CREATE`, `ATTACH`, `DETACH`, `VACUUM`, `REINDEX`, `PRAGMA`):
    SQLite runs `WITH … DELETE`, so the first keyword alone is not enough. The Worker
    source has no other path to the binding (lint: `env.DB` is referenced in one file). Each artifact identity is
-   imported into its own D1 database (`scripture-<fingerprint12>` for the service; Maskil's own copies in Item 14 are named `maskil-scripture-<fingerprint12>`, so the two never collide in one account) from the mint's D1
+   imported into its own D1 database (`scripture-<fingerprint12>` for the service, where the fingerprint is the first 12 characters of the artifact's `databaseSha256`, which differs for every release and train, not the corpus fingerprint, which Release A and Train 1 share; Maskil's own copies in Item 14 are named `maskil-scripture-<fingerprint12>` the same way, so the two never collide in one account) from the mint's D1
    import asset (Item 12; for Releases A and B the import script writes the same
    format from `content.db`; every full-text index is built by the import from
    inserted text and verified as below). The import **refuses a target database that
@@ -2646,7 +2668,7 @@ decision with their own review.
      (paged, within D1's limits) and fails on any difference; the `import_complete`
      digest includes the table digests. A test changes one character of one verse in
      the SQL and expects the import to fail; a second swaps two rows' text. For
-     Releases A and B, which have no minted counts file, the script computes the
+     any release minted before this item's mint change lands (Release A at least), the script computes the
      digests from the hash-verified `content.db` it was given.
    - After import the script compares every **ordinary** table's row count and the
      `meta` rows with that file and fails on any difference or on a table it does not
@@ -2715,7 +2737,7 @@ decision with their own review.
     results, one care query, one reference, one unauthorised call, one over-limit
     burst, one repeated call checking `cf-cache-status`) runs against staging and then
     production after each deploy; one smoke query is misspelt; rollback is `wrangler rollback` plus the previous
-    binding. `service/RUNBOOK.md` covers deploy, key issue, rotation and removal,
+    binding. `service/RUNBOOK.md` covers deploy, key issue, rotation and removal, database retention (the current and previous database plus a period Jesse names, then older ones are deleted),
     rollback, and incident steps.
 
 **Test data and safety.** Tests use a local D1. No test touches a production database.
@@ -2814,7 +2836,11 @@ and the required credits. Each app adopts only what fits it.
    sentence the engine would have answered with care passages); (i) **never record the
    wording of a search whose response carries `care`, or whose engine call failed or
    is still unknown** (the field to test is `sensitive`, Item 5, which every care
-   response carries). An app SHOULD also render `Reason.note` beside its label
+   response carries; the field does not exist below engine 0.15.0, so an app records
+   nothing at all when the outcome's engine version is below 0.15.0, unless it runs
+   the public `isSensitive` itself); (j) an app that shows a `mentions` entry with a
+   `noteClass` shows that class's label ("Not a Bible quotation", "Often
+   misquoted") with it. An app SHOULD also render `Reason.note` beside its label
    (Item 12's longer note on a saying that is not Scripture; the label alone already
    says so). A checklist version is `docs/consumer-checklist.md`.
    **Quick exit, specified.** Today's contract says only that the domestic-violence
@@ -2860,8 +2886,8 @@ and the required credits. Each app adopts only what fits it.
    database is kept; rollback is the previous deploy and binding (0.14.1 reads schema
    9 and 10, so both directions work). It is never an in-place re-import, and never
    done before step (i) is live, because the 0.14.0 engine refuses schema 10. The
-   same procedure is repeated for Train 1 and for each later train Jesse wants live
-   before Maskil forwards; after step (iv) the service carries new artifacts. This
+   same procedure is repeated for Train 1 (trains after Release B are schema 11 and
+   follow step (iii)'s import instead) until Maskil forwards; after step (iv) the service carries new artifacts. This
    brings staging and Item 13's import script forward to Release A; neither needs
    the service to be live. Release notes (4.6) say in words on which date Maskil
    began serving each release. The pre-deploy `import_complete` check of step (iii)
@@ -2961,7 +2987,7 @@ Versed and Setlist: plan files only.
 **Depends on.** Release A for step 3(i) and 3(ii); Items 5 and 6 for 3(iii); Item 13
 for 3(iv); Item 13's import script (not the live service) for 3(i-b) and 3(iii), so
 that script and Maskil staging are built beside Release A. The Maskil
-steps run in the order (i), (i-b), (ii), (iii), (iv): care is adopted on Maskil's own engine
+steps run in the order staging, (i), (i-b), (ii), (iii), (iv), with (v) (native) any time after (iii): care is adopted on Maskil's own engine
 copy before forwarding, and Item 13's rollback paragraph says the same. **Affects.** The three apps.
 
 **Done when.**
@@ -3137,6 +3163,9 @@ there.
 - It does not make the engine understand wording nobody wrote down. Unseen paraphrases
   stay word matches, labelled as such.
 - It does not index copyrighted translations.
+- It does not ship September's approved cross-reference phrase labels: the lean build
+  (Item 3) leaves that table empty, and the feature returns only with a later full
+  build and its own item.
 - It does not collect real searches. The demand list is written from stand-ins
   (topic lists, Versed's strings, fresh-session writers) because no query log exists.
   The repo's approved way to learn real failing searches is the gap-mining loop
