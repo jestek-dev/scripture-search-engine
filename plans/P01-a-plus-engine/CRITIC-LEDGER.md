@@ -572,3 +572,18 @@ Two new Opus critics, given rounds 1 to 3. Fixes are in draft l.
 - Z1 major: after Release B nothing forced a review of anchors that trains or the merge add to care packs, or that topic voice pulls from other packs, so a passage that speaks well of dying could enter a crisis answer unseen. → per-category reviewed set in `care-policy.yaml`; the build fails on any reachable anchor outside it; topic voice keeps only reviewed anchors at run time (`care_reviewed` table); line 5.8b.
 - Z2 to Z6 minor (database names by corpus fingerprint collide for Train 1; `sensitive` absent below 0.15.0; mention type; lyric length; wording). → fixed.
 - Crisis path otherwise holds end to end; keyed workflow sound as written.
+
+## Final sweep, round 5 (commit 59023b7, plan rev 1 draft l)
+
+Two new Opus critics, given rounds 1 to 4. Fixes are in draft m.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a8daf779 · NOT PASS · coverage 9, consistency 7, order 9, handoff 9, top-tier 7
+- Round 4 findings closed.
+- V1 major: the round 3 fix stored "is … in the Bible" and "is … a Bible verse" as `locating` frames, so December's rule would answer ordinary doctrine and how-to questions in that wording with "not found in the named editions" (five examples checked against WEB: no four-word window in any). December had ruled this shape a topic search. → own frame kind `saying-question`, removed for the authority test, never yields `found: false`; `in the bible` stays a topic frame; precedence stated; five `expectedQuotation: absent` fixtures and a build test on frame kinds in 12.5.
+- V2 to V5 minor (which item creates `build:release-assets`; `care_reviewed` not named as feeding the fingerprint; review hours summed wrong; whether Maskil re-imports while its copy is the rollback target). → fixed (63 to 95 hours).
+- Suggestion taken: Item 14 SHOULD on how an app words `found: false`.
+
+### Sweep critic B (regression, security) · a95628d6 · NOT PASS · regression and consistency 9, security 7
+- Rounds 1 to 4 majors closed; the fixes broke nothing.
+- V1 major: the Cloudflare credential that deploys the service and imports its database had no stated protection. → "The deploy credential" in Item 13: (a) no token in GitHub, deploys from Jesse's machine, or (b) two protected environments limited to `main` with Jesse as reviewer and a token scoped to the service's own Workers and databases; CODEOWNERS; line 13.11 with a refusal rehearsal; Decision 27.
+- V2 to V4 minor (`care_reviewed` in the fingerprint; command creation order; Item 12's per-edition probe against the 12-statement budget). → fixed; one compound probe statement and line 12.10.

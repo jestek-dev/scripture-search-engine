@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft l, after sweep round 4), 2026-12-20
+Status: DRAFT, rev 1 (draft m, after sweep round 5), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -922,7 +922,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      the assets and their hashes into the descriptor, and is run **both** by the
      mint and by the gauntlet's reproduction step before its `git diff`. A test
      builds twice and requires byte-identical assets. The item that adds an asset
-     adds it to that command; this item creates the command. Together they let an app without an engine call (Maskil
+     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch, so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -957,7 +957,8 @@ phrase inside the query, so it recognises variants the aliases miss.
    `care_not_to_lead(start_verse_id, end_verse_id)` and
    `care_not_to_show(category, start_verse_id, end_verse_id)`, compiled from
    `pipeline/telemetry/sensitive-categories.json` (path unchanged, gaining a `voice` per
-   entry) and a new reviewed file `ontology/care/care-policy.yaml`. All feed
+   entry) and a new reviewed file `ontology/care/care-policy.yaml`. All of them, with
+   `care_exclusions` and the reviewed set `care_reviewed` below, feed
    `layerFingerprint`. Read once at `createEngine` inside the budget of 12.
    - **An entry can name its own concepts.** A category such as illness and loss holds
      entries for different situations (cancer, a lost baby, depression). Pooling all
@@ -1161,7 +1162,7 @@ may carry), 13 and 14, 15, telemetry.
 | 5.4 | Every query in the battery, the Versed strings and the generated probes that becomes a care response is listed with what it showed before and after; each is answered on sheet B. | Change list; sheet B | cloud, Jesse | PASS |
 | 5.5 | Property test over the battery, Versed strings and 5,000 generated queries: whenever `care` is present, every result is a `concept_anchor` reviewed pairing or (topic voice) a whole-query reference result, no result overlaps a not-to-show row that applies to the matched entries (a category-wide row, or a row scoped to a matched entry set), the first result is not on the not-to-lead list, scores are non-increasing, and `sensitive` is set. Fixtures: a depression search shows no child-loss anchor and not Philippians 1:21-23; a search matching both a suicide entry and an illness entry shows no not-to-show verse. | Property test | CI | PASS |
 | 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries (compared under the same tokenizer version; once Item 7 lands, the only allowed differences are the new flags Jesse ruled under 7.8, read from that committed list). `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
-| 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word or care exclusion changes `layerFingerprint`, and the reviewer-side recount agrees. | Build tests | CI | PASS |
+| 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word, care exclusion or `care_reviewed` row (one added, one removed, one moved to another category) changes `layerFingerprint`, and the reviewer-side recount, which reads `care_reviewed` too, agrees. | Build tests | CI | PASS |
 | 5.8 | The build fails for a category without care concepts, when any entry set's resolved concept list, after not-to-show removal and de-duplication, holds fewer than twelve reviewed anchors, and for a care concept missing from `care-concepts.yaml`; the real Release B layer builds; the engine refuses a schema-11 artifact without care tables. Rows from care concepts carry `care: true`. | Build and unit tests; the Release B candidate build | CI, cloud | PASS |
 | 5.8b | A data change that adds an anchor to a care concept, or to any concept whose anchor a topic-voice care response reaches, fails the build until the anchor has a show or not-to-show row in that category's reviewed set; a topic-voice response never contains an anchor outside the reviewed set (property test over the battery, the care sets and 5,000 generated queries). | Build test with a seeded unreviewed anchor; property test | CI | PASS |
 | 5.9 | `forSong` on a lyric containing list words is unfiltered and carries no `care`; `themes`, `passage` and `related` are unchanged. | Golden fixtures | CI | PASS |
@@ -2455,8 +2456,21 @@ With these deltas:
    be labelled "not a Bible quotation" beside verbatim quotation evidence), and the
    golden fixtures of 12.5. **The saying asked as a question.** People mostly ask "is
    <saying> in the Bible" or "is <saying> a Bible verse". Those wrappers are added
-   to Item 8's frame list as `locating` frames (rows on sheet C), so the misquote key
-   stays authoritative and its label leads; 12.5 has a fixture for both wordings.
+   to Item 8's `query_frames` table under **their own kind, `saying-question`** (rows
+   on sheet C), not as `locating` frames. A `saying-question` frame is removed before
+   the authority test, so a misquote key stays authoritative and its label leads, and
+   it **never** produces `quotation: { found: false }`: most searches of this shape are
+   doctrine questions ("is <a doctrine> in the Bible"), whose words are in no edition
+   as a phrase, and December had already ruled that shape a topic search
+   (`rev12:740`, `rev12:1733-1734`). Precedence, stated once: `in the bible` stays the
+   `topic` frame December seeded; when a `saying-question` frame and a `topic` frame
+   both match, both are stripped and the remainder is searched as a topic; the
+   "not found in the named editions" response is given only for a true `locating`
+   frame ("where is", "where in the bible") with no matching window. 12.5 has a
+   fixture for both wordings and five `expectedQuotation: absent` fixtures for
+   doctrine and how-to questions of this shape (a doctrine of perseverance, the
+   Trinity, the age of accountability, dealing with anger, whether drinking is a
+   sin).
    Where a misquote key is matched without authority it appears in `mentions` with
    its `noteClass` (the field is in Item 8's mention type), and Item 14's contract
    says an app that shows a mention shows that class's label with it; 12.5 asserts
@@ -2474,7 +2488,7 @@ With these deltas:
    the same build and attested like the artifact) that **inserts each edition's cleaned
    text into its contentless table**, so the index is built by the import itself. Item
    13 uses this one mechanism. `meta.editions` lists the editions; at `createEngine`
-   the engine also runs one known-fragment `MATCH` per listed edition (a contentless
+   the engine also checks each listed edition with a known-fragment `MATCH`, **all editions in one compound statement** (at most four terms, inside D1's five), so `createEngine` gains one statement and not one per edition (a contentless
    table cannot be counted; the fragment is written by the builder to
    `meta.edition_probe_<id>` from that edition's own text), and an edition that fails
    it is reported in `identity` as unavailable and gives `not-applicable` quotation
@@ -2540,10 +2554,11 @@ Item 13 (import path).
 | 12.2 | Zero firings on the 200 topical queries; every battery first-result change is listed on sheet C and none is worse except residue rows, each named on sheet C with Jesse's answer and given a fixture by this PR. | Report; sheet C | cloud, Jesse | PASS |
 | 12.3 | The everyday questions keep their accepted first results, and for every `what-is` question whose first result changes with quotations on, the new first result is on its accept list. | Golden fixtures; change report | CI | PASS |
 | 12.4 | In a care response no result carries quotation evidence, for a crisis sentence that contains a full verse; and no care response carries a `quotation` field, for a crisis sentence typed with a locating frame. | Golden fixtures; Item 5's property test extended | CI | PASS |
-| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row, and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a locating frame and no match the response says not found in the named editions. | Golden fixtures; sheet C | CI, Jesse | PASS |
+| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row; five doctrine and how-to questions in the same wording, none of whose four-word windows is in any edition, carry **no** `quotation` field (`expectedQuotation: absent`) and are answered as topic searches; no `saying-question` frame is stored with kind `locating`, and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a true `locating` frame ("where is", "where in the bible") and no match the response says not found in the named editions. | Golden fixtures; build test on frame kinds; sheet C | CI, Jesse | PASS |
 | 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, a quotation spanning two verses, and any query over 40 words are not `strong`, not `exact`, not called verbatim, and carry no `Reason.verbatim`; the `strong` case carries it. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
+| 12.10 | `createEngine` on a Release C artifact issues at most the budgeted number of statements (12, Item 3's test), the edition probe counted as one. If earlier items have used the twelfth, the number is raised only as a reviewed change to `eval/budgets.json` named in this item's PR, never by an uncounted statement. | Item 3's statement-count test on the candidate build | CI | PASS |
 | 12.9 | A local D1 loaded from the D1 import asset returns the same quotation results as Node on the fragment set sample (100 per edition); a D1 without an edition lists it as unavailable and returns no quotation evidence for it. | Parity test on miniflare | CI | PASS |
 
 **Critic focus.**
@@ -2747,8 +2762,7 @@ seeded sample of the audit battery with crisis sentences excluded), 200 referenc
 `passage` and `related` (from Item 11's reference set and one per book), and the 50
 field sets of the existing `forSong` fixtures.
 
-**Touches.** `build:release-assets` (Item 5's standing rule: the asset and its descriptor hash are produced there and reproduced by the gauntlet), `.github/workflows/release.yml` and `release-integrity.mjs` (verify the counts file and SQL asset), `engine/package.json` (`files` gains the generated attributions file; lands on `release-b` before 0.15.0 is published), `service/` (new), `.github/workflows/service.yml` (tests on PR; deploy on
-manual dispatch only), `.github/workflows/mint-artifact.yml` (writes and attests
+**Touches.** `build:release-assets` (Item 5's standing rule: the asset and its descriptor hash are produced there and reproduced by the gauntlet), `.github/workflows/release.yml` and `release-integrity.mjs` (verify the counts file and SQL asset), `engine/package.json` (`files` gains the generated attributions file; lands on `release-b` before 0.15.0 is published), `service/` (new), `.github/workflows/service.yml` (tests on PR; deploy only by the route Jesse picks under "The deploy credential" below: from his machine, or on manual dispatch through a protected environment), `.github/CODEOWNERS` (gains `service.yml` and `service/scripts/`), `.github/workflows/mint-artifact.yml` (writes and attests
 `content.counts.json` with the shadow-table list), `docs/CONSUMERS.md`, `docs/architecture.md`,
 `docs/release-checklist.md`; in Maskil (through Item 14): `content-service/` only.
 
@@ -2768,6 +2782,7 @@ up by a new import and binding switch. **Affects.** Items 14, 15; Maskil product
 | 13.7 | Logs contain no query text: a test greps captured logs for the test queries, including a care query. | Worker test | CI | PASS |
 | 13.8 | Every repository statement's plan on local D1 equals Node's and scans no large table; `createEngine` plus the worst call stays under 50 statements. | CI job | CI | PASS |
 | 13.9 | On staging: the smoke script passes, including the 429 burst against the real limiter, the edge rate rule and the cache-status check; p95 latency for a cached and an uncached `research` is recorded; key rotation was rehearsed. | Smoke output; rehearsal log | staging, Jesse | RELEASE |
+| 13.11 | The deploy credential is fenced as Jesse chose. Route (a): no Cloudflare secret exists in the repository, its environments or the organisation, and `service.yml` has no deploy job. Route (b): a rehearsal workflow pushed to an unprotected branch that names `service-production` is refused by the environment's branch policy before any step runs, a dispatch from `main` waits for Jesse's review, and the token's listed permissions name only the service's Workers and `scripture-*` databases. | Settings read through the API; rehearsal run log; Jesse's token screen | GitHub, Jesse | PASS |
 | 13.10 | Production: Maskil's route has its per-client limit, Maskil's Worker forwards `research` to the service and the panel works; on staging, one client hammering Maskil's route is limited by Maskil and Maskil's key does not reach its ceiling; rollback was rehearsed once on staging. | Jesse's check; staging burst log; rehearsal log | staging, Jesse | RELEASE |
 
 **Critic focus.**
@@ -2790,7 +2805,11 @@ binding. Maskil's Worker can also point back at its own engine copy by one varia
 forwards to the service afterwards (step 3(iv)), at one identity. So at the cut-over
 Maskil's own copy has the care fields and stays a valid rollback target; it is kept
 at the service's identity until forwarding has run for a period Jesse sets in the
-Maskil plan file, and removed in a later Maskil PR.
+Maskil plan file, and removed in a later Maskil PR. While it is the rollback target
+it is re-imported at every release and train the service takes (Item 14's import
+steps, the same binding switch), so a rollback never serves older Scripture data
+than the service did; once it is removed, Maskil imports nothing and the service's
+own previous database is the rollback.
 
 **Option to check at build.** If Maskil's Worker and the service are in one Cloudflare
 account, a service binding would replace the public hop and the key for Maskil; the
@@ -2803,6 +2822,25 @@ they do, the `authorization` header must be excluded or the key moved); which in
 tables D1 creates; the implementing session re-reads the platform
 documentation first and corrects this item if it differs. The agent has no Cloudflare
 access: deploys, secrets and key issue are Jesse's steps or need a token he provides.
+
+**The deploy credential.** A Cloudflare token that can deploy the Worker or import a
+database can replace the Scripture every consumer receives, so it gets the same care
+as the mint. Two routes, Jesse's choice (Decision 27):
+
+- **(a) Recommended: no token in GitHub.** `service.yml` runs tests only. Deploy and
+  import are run from Jesse's machine with the runbook's script, which refuses a
+  database without the completion row (13.5) and prints the identity it deployed.
+- **(b) Token in GitHub, fenced.** Two environments, `service-staging` and
+  `service-production`, each with a deployment-branch policy of `main` only and
+  Jesse as required reviewer; the token is an environment secret in those two
+  environments and nowhere else (not a repository or organisation secret). It is
+  scoped to the `scripture-api` Workers and the `scripture-*` D1 databases only, so
+  it cannot touch Maskil's Worker or database. The deploy job is the only job that
+  names the environment, pins its actions by commit, and never runs on
+  `pull_request` or `pull_request_target`.
+
+Either way `service.yml` and the deploy script are in CODEOWNERS (Item 1), and the
+token is never printed, logged or written to an artifact.
 
 ---
 
@@ -2842,7 +2880,10 @@ and the required credits. Each app adopts only what fits it.
    `noteClass` shows that class's label ("Not a Bible quotation", "Often
    misquoted") with it. An app SHOULD also render `Reason.note` beside its label
    (Item 12's longer note on a saying that is not Scripture; the label alone already
-   says so). A checklist version is `docs/consumer-checklist.md`.
+   says so). An app SHOULD show `quotation: { found: false }` (Item 12, Release C) in
+   plain words naming the editions searched, and never as "not in the Bible": the
+   field says only that those wordings were not found in those editions. A checklist
+   version is `docs/consumer-checklist.md`.
    **Quick exit, specified.** Today's contract says only that the domestic-violence
    surface "should honour quick-exit design". The contract now defines it, as rulings
    rows on sheet B (label `COPY DRAFT`: "Leave quickly"): the control is shown with
@@ -3175,7 +3216,7 @@ there.
   in Maskil web after Release B, when `sensitive` exists to keep crisis wording out,
   or leave it deferred. Until it exists, promise 2 is measured on stand-ins, and the
   plan says so wherever it reports a demand figure.
-- It does not replace Jesse's review. Recounted after critic round 3: about 67 to 98 hours of
+- It does not replace Jesse's review. Recounted after critic round 3: about 63 to 95 hours of
   his review across the sheets (Item 4: 4 to 6; Items 5, 7, 8 on sheet B: 12 to 17,
   now including the not-to-show review and per-entry care concepts;
   Item 9: 27 to 42; Items 10, 11, 12 on sheet C: 20 to 30, most of it central roles and
@@ -3262,3 +3303,8 @@ plan assumes were accepted by "build this implementation plan".
 26. Item 12 (quotation and "not in the Bible") used its review rounds without a pass;
     its last fix is written and both whole-plan reviewers judged it sound. Allow one
     more item review of it before it is built. **Recommended: yes.**
+27. How the hosted service is deployed (Item 13). (a) From your machine only, with no
+    Cloudflare token stored in GitHub; (b) from GitHub through two protected
+    environments that only `main` can use, with you approving each deploy, and a token
+    limited to the service's own Workers and databases. **Recommended: (a)** until
+    deploys are frequent enough to be a burden.
