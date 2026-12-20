@@ -528,3 +528,19 @@ Two fresh Opus critics that saw no item round and did not read this ledger. Both
 - W4 to W8 minor (crisis text sent to other endpoints was cached; label false for a shortened real verse; pack; scoring output; Touches). → `isSensitive` on every endpoint; two labels by note class; child process with output discarded.
 - Covenant check: no item or pair of items breaks one. Crisis path holds end to end apart from W1 and W4.
 - On Item 12: the fix "holds for what it targets".
+
+## Final sweep, round 2 (commit b59c5b0, plan rev 1 draft i)
+
+Two new Opus critics, given round 1's findings. Fixes are in draft j.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a93d2e81 · PASS · 9/9/9/9
+- Round 1 W1 and W2 closed. All listed cross-item seams consistent; versions and dependencies agree.
+- X1 to X6 minor (ledger paths; admitted notes lived in code; `job-bare` and the register; where the service gets the care list; `tierFamilies` in Item 8, `entry_set`; Item 12's option as a decision). → fixed; Decision 26.
+- On Item 12: the fix holds; formally still UNVERIFIED.
+
+### Sweep critic B (regression, security) · aaa1f966 · NOT PASS · no regression 7, security 7, consistency 9, order 9, handoff 9
+- Round 1 W1 to W3 closed and the fixes broke nothing.
+- X2 major: an imported database (service and Maskil) was checked by row counts only, and the Release C D1 SQL asset was not tied to the signed descriptor, so changed verse text could be served with every check green. → ordered content digest per table at the mint; counts file and SQL asset hashed into the descriptor and verified at release; the import recomputes digests from D1; one-character test.
+- X1 minor (the label's note class was not stored in the artifact). → notes become a data file with a class; `note_class` column in the fingerprint; 3.6 asserts both labels.
+- X3 to X6 minor (staging before step (i); a care flag could be ruled away under the new tokenizer; keyed workflow permissions, artifacts, cache, extensions; attribution file not in the package). → fixed.
+- Covenants, the crisis path end to end, keyed scoring and every rollback claim: checked clean.

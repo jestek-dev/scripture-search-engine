@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft i, after sweep round 1), 2026-12-20
+Status: DRAFT, rev 1 (draft j, after sweep round 2), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -58,7 +58,7 @@ right words, concepts, and phrases to the proper scripture."
 - Use the concordance material already provided: Torrey's topical data in the repo, the
   Torrey and Nave's lineage record, OpenBible topic votes, the uploaded concordances
   (as far as rights allow), and the September and August sweep ledgers (the 66
-  per-book ledgers under `sweep/` and the 2026-08-27 theology rulings ledger are read
+  per-book ledgers under `project-handoff/project-files/research/bible-rollout/sweep/` and the 2026-08-27 theology rulings ledger are read
   as candidate sources by Item 9's trains and Item 10's candidate sheets; nothing in
   them is admitted without the same fixtures and sheet rows as any other candidate).
 - Strengthen it with what people actually search for: a written demand list drawn from
@@ -507,8 +507,16 @@ details below fixed.
    concept target; a `hymn` entry without `title`; a concept alias whose words contain a lexicon phrase of its own
    target (the existing same-concept guard); a `note` id not in the admitted list
    (September B.10's `ADMITTED_SAYING_NOTES`: notes stay an admitted vocabulary, never
-   free text). The admitted list lives in `aliasImporter.ts` as id → text; the importer
-   stores the **text** in the `note` column, so the fingerprint covers the wording.
+   free text). The admitted list is **data**, `ontology/aliases/admitted-notes.yaml`
+   (id → `text` and `class`; classes today: `plain`, `not-a-quotation`,
+   `misquotation`), seeded from September B.10's list, a CODEOWNERS path, and on Item
+   9's data allow-list, so a train that adds a note stays a data-only PR. The importer
+   stores the **text** in the `note` column and the **class** in a `note_class`
+   column; both feed the fingerprint (only when non-default, like `kind`), so the
+   engine reads the class from the artifact and never from a list in code. A note
+   row is answered on the sheet of the release or train that ships it. The importer
+   also refuses a `not-a-quotation` key that occurs verbatim in an indexed edition
+   (WEB from Release A; Item 12 extends the scan to KJV, BSB and ASV).
    Each file declares one `kind` and one `sourceId` in its header:
    `hymn-lines.yaml` (hymn; it **keeps its existing sourceId `hymn-aliases`**, the
    manifest `pipeline/manifests/hymn-aliases.json` and the `sourceLabel` case at
@@ -619,9 +627,9 @@ details below fixed.
 | 3.3 | On local D1 (miniflare) with the fixture artifact: `createEngine` and the long-input cases run inside the limits, and every statement's plan equals the Node plan. | CI job | CI | PASS |
 | 3.4 | The built artifact is at most 126 MiB; latency by 2.6's method is within 2.6's noise band of the v0.14.0 artifact. | G10 report; timing output | cloud | PASS |
 | 3.5 | A fixture artifact with one alias of each kind, a range alias with two parallels and a permitted one-word `entity` key returns the declared range as one result with three verses, each parallel as its own result, and the label for each kind, the declared range ranking before its parallels in declared order; a note appears as `Reason.note`. | Golden fixtures | CI | PASS |
-| 3.6 | Each importer refusal listed in deliverable 2 has a test that fails without the rule; the converted hymn file rebuilds byte-identical pre-existing columns (`source_id` `hymn-aliases` included) and the hymn golden fixtures are unchanged: six pass and `how-great-thou-art` stays pending, as today. | Importer unit tests; G3 | CI | PASS |
+| 3.6 | A `misquotes` row of each note class carries its label ("Not a Bible quotation: …", "Often misquoted: …") and never "Saying:", read from `note_class` in the artifact; a `misquotes` row with a concept target, without a classed note, or (class `not-a-quotation`) found verbatim in WEB is refused. Each importer refusal listed in deliverable 2 has a test that fails without the rule; the converted hymn file rebuilds byte-identical pre-existing columns (`source_id` `hymn-aliases` included) and the hymn golden fixtures are unchanged: six pass and `how-great-thou-art` stays pending, as today. | Importer unit tests; G3 | CI | PASS |
 | 3.7 | The engine after the release commit opens schema 9 and schema 10; published engine 0.14.0 refuses schema 10 with its unsupported-schema message. | Unit test; one run of published 0.14.0 | cloud | PASS |
-| 3.8 | `pipeline/test/buildCandidate.test.ts`: the reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with `kind`, `note` and `parallel` rows; and still reproduces the v0.14.0 descriptor's fingerprint from the schema-9 base (absent columns read as `hymn`, no note, not parallel). Changing one `note` changes the fingerprint. | Unit tests | CI | PASS |
+| 3.8 | `pipeline/test/buildCandidate.test.ts`: the reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with `kind`, `note`, `note_class` and `parallel` rows; and still reproduces the v0.14.0 descriptor's fingerprint from the schema-9 base (absent columns read as `hymn`, no note, not parallel). Changing one `note` changes the fingerprint. | Unit tests | CI | PASS |
 
 **Critic focus.**
 
@@ -891,7 +899,9 @@ phrase inside the query, so it recognises variants the aliases miss.
      (`engine/src/index.ts`), added to the pinned public-surface test and recorded in
      `docs/COMPATIBILITY.md` as additive API. From Release B the mint attaches
      `care-triggers.json`, the six care tables (exclusions included) exported from the minted artifact and
-     attested with it. Together they let an app without an engine call (Maskil
+     attested with it; its sha256 is written into `content-artifact.json` and
+     `release-integrity.mjs` checks it, as for the offline pack, so an app or the
+     service can tie the list it bundles to the signed release. Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -922,7 +932,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      a reviewed exception list (the false positives the left boundary removes and the
      glued forms rule (c) does not cover), each exception answered by Jesse on sheet B.
 2. **The list ships in the artifact.** Tables `care_triggers(category, kind, value,
-   voice, concepts)`, `care_concepts(category, concept_id, position)`,
+   voice, concepts, entry_set)`, `care_concepts(category, concept_id, position)`,
    `care_not_to_lead(start_verse_id, end_verse_id)` and
    `care_not_to_show(category, start_verse_id, end_verse_id)`, compiled from
    `pipeline/telemetry/sensitive-categories.json` (path unchanged, gaining a `voice` per
@@ -1243,7 +1253,7 @@ differ, this item wins.
 **Known limit, named with its fixture.** A whole-query match from the wrong pack is
 still `strong` and `reviewed` (`Job` → a pack about work, through the collapsed row
 `my job`). The mark cannot detect that; Item 7 removes the cause. Fixture
-`hijack/job-bare` is committed pending in this item and turns green in Item 7 (7.1).
+`hijack/job-bare` is written in this item but joins the `hijack` register only in Item 7's PR, where it is green (7.1); a pending fixture inside a register fails G13, and Item 1 keeps `hijack` empty until Item 7.
 
 **Touches.** `engine/src/types.ts`, `engine/src/reasons/types.ts`,
 `engine/src/reasons/reviewed.ts` (shared predicate, from Item 5),
@@ -1480,7 +1490,7 @@ Items 8, 9, 12; `corpusFingerprint` and `layerFingerprint` both change.
 | 7.5 | Held-out paraphrase recall per ruled row is reported beside the 0.14.1 value. A row whose recall falls is repaired with variants; the held-out lines used for the repair are retired and replaced (Item 1's protocol). | Held-out report | cloud | ADVISORY |
 | 7.6 | B.1's derivation was re-run at the branch point and its differences published; the September must-merge and must-not-merge family tests pass against the re-signed new-families file; the five generated tokenizer reports are committed. | `npm test --workspace engine`; the re-signed file | CI, Jesse | PASS |
 | 7.7 | A build whose engine and pipeline tokenizer versions differ is refused at `createEngine` by default (the test asserts the default, not only the explicit option). | Version-check test (`createEngine.ts:161`) | CI | PASS |
-| 7.8 | The care list flags the same battery strings before and after the tokenizer change, or each difference is listed and ruled; `eval/care/must-stay-flagged.txt` still passes. | Diff report; unit test | cloud, Jesse | PASS |
+| 7.8 | The care list flags the same battery strings before and after the tokenizer change. Nothing may become un-flagged: `tokens` entries pass through the word-form rules, so the must-stay-flagged set is regenerated with inflected forms of every `tokens` entry as well as every phrase entry, and any string flagged before and not after fails the build (the entry is pinned to its old forms rather than ruled away). Only a **new** flag is a listed difference Jesse rules; `eval/care/must-stay-flagged.txt` still passes. | Diff report; unit test | cloud, Jesse | PASS |
 | 7.9 | After the v2 re-key, every Release A alias resolves to its target; merged duplicate keys are reported; no key has two targets. | Importer test and report | CI | PASS |
 | 7.10 | `eval/possessives/battery.v1.txt` holds, per line, the apostrophe form, the apostrophe-less form and an "of" form written by this item's first PR. The apostrophe and apostrophe-less forms lead with the **same first result**. All three forms are **reached** (same concept set); the "of" form may lead differently, because it earns exact-phrase evidence the possessive forms cannot ("made in the image of god" leads with James 3:9, "made in God's image" with Genesis 1:26-27), and each such difference is listed in the PR, not failed. Named fixtures: "God's children", "God's peace", "the Lord's house" and "Christ's return" each fire the concept of their "of" row (`children of god`, `peace of god`, `house of the lord`, `the return of christ`). | Golden fixtures | CI | PASS |
 | 7.11 | The possessive must-not set holds (`other gods`, `false gods`, `gods of egypt`, `fear other gods`, `fear other gods kjv`, `house of their gods kjv`, `seeking other gods for help`, `gods they did not know`, and the child-sacrifice case of `reference/…rev12.md:680`): none leads with a pack about the true God. Every line of `eval/possessives/topics.v1.txt` is reached in all three forms. Sheet B records which possessive design shipped. | `harm` register fixtures; a topic report | CI | PASS |
@@ -1612,7 +1622,7 @@ matrices and recorded in `docs/COMPATIBILITY.md` as a condition of any future em
 use. (c) `pack-reviews.yaml` and gate G26 are not created. (d) No `alias_mention`
 family.
 
-**Touches.** `engine/src/createEngine.ts` (step 5b), `engine/src/corpus/repository.ts`
+**Touches.** `eval/budgets.json` (`tierFamilies` gains `passage_name` and `entity`, without which Item 6's exhaustiveness check fails), `engine/src/createEngine.ts` (step 5b), `engine/src/corpus/repository.ts`
 (`matchAliases`, frames read), `engine/src/intents/concept.ts`, `engine/src/ranking/rank.ts`,
 `engine/src/reasons/types.ts`, `engine/src/reasons/reviewed.ts`,
 `engine/src/reasons/display.ts`, `engine/src/types.ts` (`entity`, `mentions`),
@@ -1791,7 +1801,12 @@ Rules:
       copy of the pack census ("288 -> 289"). That copy moves to the data file
       `eval/baselines/census.json`, which the test reads, in this item's code PR, so a
       train PR touches no code file. All allow-listed files are inert JSON, JSONL,
-      YAML or Markdown that the base's code parses; none is executed. A unit test
+      YAML or Markdown that the base's code parses; none is executed, and the check
+      enforces it: a path is allowed only with one of the extensions `.yaml`, `.yml`,
+      `.json`, `.jsonl`, `.md`, and changed paths are listed with `--no-renames`. The
+      workflow declares `permissions: contents: read`, uploads no artifact and saves
+      no cache (a cache written by this trigger would land in the default branch's
+      scope); a rehearsal confirms the run page lists no artifact. A unit test
       runs the allow-list check on the file lists of those six PRs, read from git at
       test time (`git show --name-only`, not a hand copy), with the census path
       mapped, and expects every one to be scoreable. No code, workflow, script, `package.json` or
@@ -1908,7 +1923,11 @@ The number of later trains is **set after Train 2** from its measured yield.
    not derived (Nave's first reference is right for 23 of 44 [Dec]).
 4. Anchor depth: a pack reached by the demand list has at least four anchors or a
    recorded exemption (52 concepts have fewer today [Dec]); depth candidates come from
-   Item 10's candidate sheets, which need no engine change.
+   Item 10's candidate sheets, which need no engine change. Those sheets and each
+   train's candidate list also read the 66 per-book sweep ledgers
+   (`project-handoff/project-files/research/bible-rollout/sweep/`) and the theology
+   rulings ledger (`project-handoff/project-files/rulings/2026-08-27-theology-rulings-ledger.md`)
+   as candidate sources; a candidate from them is admitted like any other.
 5. Each train's sheet lists every first-result change; zero unlisted.
 
 **The target, and how it is set.** The plan's aim is right-first at least 90% and
@@ -2309,8 +2328,9 @@ an independent re-implementation).
 >   pack dropped it), which are fixed in Items 3, 12 and 15.
 > - **Last scores:** intent 7, code truth 10, no regression 7, security 9,
 >   executability 9, system strength 9. Rounds used: 5 of 5.
-> - **Options:** (1) accept the sweep's reading of the fix; (2) Jesse allows one more
->   item round for this item. Recommendation: (2) is cheap and removes the doubt.
+> - **Options (Decision 26):** (1) accept the sweep's reading of the fix; (2) Jesse
+>   allows one more item round for this item. Recommendation: (2) is cheap and removes
+>   the doubt.
 
 **Goal.** A half-remembered verse in King James or modern public-domain wording finds
 its verse; a famous saying that is not Scripture is answered honestly.
@@ -2366,8 +2386,12 @@ With these deltas:
    themselves", "cleanliness is next to godliness", "this too shall pass", "God won't
    give you more than you can handle", and others Jesse adds. Each row's note text and
    target passages are a **row on sheet C** answered by Jesse; an answered note text is
-   added to the admitted note list (`ADMITTED_SAYING_NOTES`, Item 3), which is how
-   sheet C extends that vocabulary. The note is carried on `Reason.note` of the alias
+   added, with its class, to the admitted note file (`ontology/aliases/admitted-notes.yaml`,
+   Item 3), which is how a sheet extends that vocabulary (a misquote row that an
+   earlier train ships is answered on that train's sheet instead). A golden fixture
+   pins the one case where both are true: "money is the root of all evil" carries
+   "Often misquoted:" and, being a run of words of KJV 1 Timothy 6:10, verbatim
+   quotation evidence for that verse. The note is carried on `Reason.note` of the alias
    reason on each returned row.
    **The label itself says it is not Scripture.** These rows are a reviewed pairing
    (Jesse answered the passages that respond to the saying), so Item 6 marks them
@@ -2388,8 +2412,8 @@ With these deltas:
    `Reason.note` still shows it. `Reason.note` keeps the longer reviewed sentence
    (for example where the saying comes from), and Item 14's contract adds a SHOULD:
    render `Reason.note` beside its label.
-5. **Quoted input and operators.** The typed query is split into word windows by the
-   tokenizer and each window is passed to the phrase index as a quoted string; no typed
+5. **Quoted input and operators.** The typed query is split into word windows by
+   `exactWords` (Item 11) and each window is passed to the phrase index as a quoted string; no typed
    character reaches the index as an operator.
 6. **D1.** A contentless index cannot be rebuilt from an exported table, and writing an
    index's internal tables directly may be refused by the platform. The mint therefore
@@ -2440,7 +2464,7 @@ With these deltas:
 `pipeline/src/schema.ts` (the edition indexes are named `quote_<edition>_fts`, so
 their shadow tables match Item 13's `*_fts_*` rule; Item 13 also reads the shadow list
 from the mint, so a name is never the only guard), `.github/workflows/mint-artifact.yml` (D1 asset),
-`pipeline/src/importers/aliasImporter.ts` (`ADMITTED_SAYING_NOTES`),
+`ontology/aliases/admitted-notes.yaml`, `pipeline/src/importers/aliasImporter.ts` (verbatim scan over the three editions),
 `engine/src/intents/quotation.ts`, `engine/src/createEngine.ts`,
 `engine/src/ranking/rank.ts`, `engine/src/reasons/types.ts`, Item 6's tier,
 confidence and notice code (the `exact` rule and the notice rule gain the verbatim
@@ -2576,6 +2600,23 @@ decision with their own review.
      `content.counts.json` beside the artifact, attested with it: every ordinary
      table's name and row count, computed from `content.db`. For Releases A and B the
      import script computes the same file from the hash-verified `content.db`.
+   - **Content is verified, not only counts.** A count check passes when an escaping
+     or encoding bug in the SQL writer, or a replaced release asset, changes a verse's
+     text (Maskil's own exporter has had a silent bug of that kind,
+     `export-d1-sql.ts:98-100`). So at the mint `content.counts.json` also carries,
+     for every ordinary table, an **ordered content digest** (sha256 over the rows in
+     primary-key order, each value length-prefixed with its type), computed from the
+     hash-verified `content.db`. The sha256 of `content.counts.json` and of
+     `content.d1.sql.gz` (Item 12) are written into `content-artifact.json`, the
+     descriptor Jesse's signing covers, and `release.yml` and
+     `release-integrity.mjs` verify both beside `content.db`; the import script
+     refuses an asset whose hash is not the descriptor's. After the import the
+     script recomputes each table's digest from D1 with the same ordered `SELECT`
+     (paged, within D1's limits) and fails on any difference; the `import_complete`
+     digest includes the table digests. A test changes one character of one verse in
+     the SQL and expects the import to fail; a second swaps two rows' text. For
+     Releases A and B, which have no minted counts file, the script computes the
+     digests from the hash-verified `content.db` it was given.
    - After import the script compares every **ordinary** table's row count and the
      `meta` rows with that file and fails on any difference or on a table it does not
      know (platform tables that D1 itself creates are listed as ignored, by name).
@@ -2592,7 +2633,7 @@ decision with their own review.
      one, and by the known-phrase query (for a contentless edition index, the probe
      fragment of Item 12).
    - Only then, as its **last** statement, it writes the row `meta.import_complete`,
-     whose value is a digest of every ordinary table's name and row count. The deploy
+     whose value is a digest of every ordinary table's name, row count and content digest. The deploy
      script refuses to switch the binding to a database without that row.
    - At startup (first request per isolate) the Worker reads `meta` and checks the
      schema, both fingerprints **and the `import_complete` digest** against the values
@@ -2621,7 +2662,9 @@ decision with their own review.
      `themes`, `forSong` and `concordance` outcomes carry no `sensitive` field, so
      from Release B the Worker also runs the engine's public `isSensitive` on the
      request text of **every** endpoint and, when it holds, skips the cache and logs
-     no `kind`; a test sends a crisis fixture to each endpoint and finds no cache
+     no `kind`; the list object it needs is the release's `care-triggers.json`,
+     bundled with the Worker at deploy and checked against its sha256 in the
+     descriptor (Item 5 writes that digest and `release-integrity.mjs` checks it); a test sends a crisis fixture to each endpoint and finds no cache
      write.
    - **Caching is off for an engine that cannot mark care.** Engine 0.14.x has no care
      signal, so while the bound identity's engine is below 0.15.0 the Worker caches
@@ -2820,7 +2863,7 @@ and the required credits. Each app adopts only what fits it.
    `import_complete` row matching the pinned artifact (Item 13's check, reused), so a
    cut-off import cannot be put live by a mistaken deploy.
    **Staging comes first, and does not exist today.** `content-service/wrangler.jsonc`
-   has one Worker (`maskil-content-api`) and no staging environment. Before (i-b),
+   has one Worker (`maskil-content-api`) and no staging environment. **Before step (i)**, so that engine 0.14.1's new statement shapes and probes meet real D1 on staging before production (they are otherwise proved only on local D1),
    in its own Maskil PR, Jesse (the Cloudflare account is his) creates `env.staging`:
    Worker `maskil-content-api-staging`, its own `SCRIPTURE_DB` seeded from the
    artifact production serves that day with the current export script (so the
@@ -2838,7 +2881,7 @@ and the required credits. Each app adopts only what fits it.
    through to local rows (today it returns `[]` for any non-discovery kind,
    `remoteRepository.ts:130`); keep the 12-result cap. Until Maskil
    forwards to the service, its Worker adds the attribution block itself from the
-   `ATTRIBUTIONS.md` shipped in the engine package.
+   `ATTRIBUTIONS.md` shipped in the engine package (the package ships `dist` only today, `engine/package.json:28-30`; Item 13's PR adds the generated file to `files` with a pack test).
    (iv) After Item 13: add a per-client-IP limit to Maskil's `research` route (Item 13,
    deliverable 4), then forward `research` to the service. The cut-over happens **at
    one identity**: the service is bound to the same engine version and artifact that
@@ -3129,7 +3172,8 @@ plan assumes were accepted by "build this implementation plan".
     one file `demand-eval.yml` (GitHub blocks that trigger in public repositories
     since 2 December 2026), a branch policy on the environment (`main`, `release-*`),
     and a ruleset on those branches that restricts pushes and the creation of any
-    `release-*` branch to you. **Recommended: yes.**
+    `release-*` branch to you (so you create each integration branch; the release
+    checklist says so). **Recommended: yes.**
 21. Quick exit: one tap clears the search and leaves to a neutral screen you name, with
     nothing left in history. **Recommended: yes; the label and the screen are yours on
     sheet B.**
@@ -3151,3 +3195,6 @@ plan assumes were accepted by "build this implementation plan".
     check and turn on code-owner review for `main` and `release-*`. If the hosted
     service's rate rules need a paid Cloudflare plan (Item 13), that cost is yours to
     accept. **Recommended: yes.**
+26. Item 12 (quotation and "not in the Bible") used its review rounds without a pass;
+    its last fix is written and both whole-plan reviewers judged it sound. Allow one
+    more item review of it before it is built. **Recommended: yes.**
