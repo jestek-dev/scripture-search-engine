@@ -54,6 +54,16 @@ concepts today without adding a verse, and (b) supply a reviewable candidate poo
 depth. It cannot be imported wholesale: 5,720 unreviewed verses against 588 reviewed
 anchors would swamp the packs.
 
+*Correction after critic round 1:* of the 304 anchors, 130 are Torrey's own anchors
+(source `torrey`), so Torrey naming them is not a second witness; 174 are editorial
+anchors that would gain one external attestation. Editorial anchors are not an
+independent lineage either: the curation policy had the curator choose with Torrey open
+(`docs/research/2026-08-06-torrey-miller-topical-concordance.md:89-100`). Item 10 counts
+only external lineages. Of the 105 `openbible-topics` anchor rows in the release, 78
+are named by OpenBible alone and 67 (concept, verse) pairs exist only through the eight
+pack subscriptions, not in pack YAML (critic-measured on the release; Item 6 and Item 10
+rely on these and re-measure them in their build tests).
+
 **M2a. Versed's list against the packs.** Versed ships 38 topics and 546 suggested
 passages (395 distinct references). 307 of the 395 overlap some existing anchor. 28 of
 the 38 topic names fire a concept; of the 394 passages under those 28, 142 overlap an
@@ -64,8 +74,11 @@ distinct short phrasings ("afraid of the future", "god still loves me"). Typed i
 engine: 148 lead with a reviewed anchor, 28 with an exact phrase, **174 with a word match
 only**, and 5 return nothing (`downcast`, `numb`, `emotionally numb`, `depleted`,
 `overthinking`). Word-match examples: "i'm scared about the future" → Proverbs 23:18;
-"god works for good" → Ephesians 2:10. This list is real app wording written
-independently of the engine's trigger strings, and half of it misses the reviewed layer.
+"god works for good" → Ephesians 2:10. This list was written independently of the engine's trigger strings, and half of it
+misses the reviewed layer. *Correction after critic round 1:* the strings are produced
+for the app by `scripts/generate-explore-topics.py` in the Versed repo and are app
+glosses, probably AI-assisted; they are not user search logs. No query log exists for
+any app. Item 9 labels its demand list as a stand-in for real demand for that reason.
 
 **M3. Sensitive list coverage** (`evidence/m4.mjs`). Of the 1,448 distinct queries in
 the battery plus the Versed strings, the approved list flags 16 (illness or loss 6,
