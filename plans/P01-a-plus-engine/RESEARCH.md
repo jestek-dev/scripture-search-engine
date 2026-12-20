@@ -54,7 +54,9 @@ concepts today without adding a verse, and (b) supply a reviewable candidate poo
 depth. It cannot be imported wholesale: 5,720 unreviewed verses against 588 reviewed
 anchors would swamp the packs.
 
-*Correction after critic round 1:* of the 304 anchors, 130 are Torrey's own anchors
+*Correction after critic round 2:* `evidence/m.mjs` sums per topic, and 8 concepts are reached by two or three topics, so the figures above double-count. Counted once per concept: 495 anchors, 298 named by Torrey, 127 of them Torrey's own, 171 editorial. Item 10 uses these. OpenBible is also partly derived from Nave's (its technical notes; `reference/2026-12-09-theme-association-report.md:32`), so every external source in the repo is one lineage today.
+
+*Correction after critic round 1 (superseded by the figures above):* of the 304 anchors, 130 are Torrey's own anchors
 (source `torrey`), so Torrey naming them is not a second witness; 174 are editorial
 anchors that would gain one external attestation. Editorial anchors are not an
 independent lineage either: the curation policy had the curator choose with Torrey open
@@ -129,7 +131,7 @@ effort.
   three ADMIT runs (repo rule).
 - **The December plan's full gate programme** (19 scoreboard rows, 12 new gates, sealed
   encrypted hold-outs). It is sound but it is why nothing has shipped: every row needs a
-  ruling and a role nobody fills. This plan keeps two new gates and plain held-out files.
+  ruling and a role nobody fills. This plan keeps two new gates and plain held-out files. (One exception added after critic round 2: the demand list's evaluation half is kept encrypted, with a key only Jesse and CI hold, because it carries the promise-2 target. It is one file with one key, not a sealed-role programme.)
 
 ## 6. Consumer facts [App]
 

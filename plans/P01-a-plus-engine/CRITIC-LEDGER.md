@@ -152,3 +152,116 @@ was accepted (none contested) and is addressed in draft b; "→" gives the fix.
 - D4 major: the pack is unattested. → built, attested and verified in the release workflows.
 - D5 major: dependencies wrong. → corrected.
 - D6, D7 minor. → fixed.
+
+## Round 2 (commit 8a83e38, plan rev 1 draft b)
+
+Fifteen new Opus 5.5 critics, each given its item's round 1 record. Every critic checked
+the round 1 defects first, then the rewritten item afresh. All defects accepted (none
+contested). "→" gives the fix made in draft c. Scores in the same lens order.
+
+### Item 1 (Normal) · critic aab357a5 · NOT PASS · 9/10/7/10/7/7
+- Round 1 D1 to D9: closed (critic ran the gauntlet on main: rejects on G2 and G8 only; all 20 backfilled fixtures pass against their own lists).
+- N1 major: a held-back crisis fixture either blocks Release A on G13 or is quietly dropped. → `deferred` list with a target release, reported; lint on removal.
+- N2 major: no approved way to lower a G14 threshold; `null` is a back door. → approval file for any lowering, `null` counts as lowering, "previous" defined by merge-base or last tag.
+- N3 major: the held-out lint in the importers could throw or drop shipped rows when a new held-out file lands. → check at PR time on new rows only; equal held-out lines are removed from the held-out file.
+- N4, N5 minor. → fixed.
+
+### Item 2 (High) · critic a907ba93 · NOT PASS · 7/7/7/10/7/9
+- D1, D3 to D8: closed. D2 major still open: no 0.14.0 run can reproduce "left uncorrected". → reference run through a port wrapper that returns no spelling candidates after the sixteenth unknown word.
+- N1 major: the lexicon tie-break changes `research` and `forSong` first results on some inputs (measured: Matthew 11:28-30 → Isaiah 40:31 on one fuzz query). → exception class by sorted-port reference run; every first-result change listed; "same answers" wording corrected.
+- N2, N3 minor. → fixed.
+
+### Item 3 (High) · critic ab27a386 · NOT PASS · 7/7/7/10/7/9
+- D1 to D7: closed.
+- N1 major: the new alias entry shape loses hymn title, author, year (seven golden chips). → fields added; byte-identical rebuild test.
+- N2 major: engine refuses schema 10 inside Item 3's own PR. → `'10'` added to the supported set in Item 3's PR.
+- N3 major: `normalized_raw UNIQUE` blocks parallel rows; plan identity cannot hold for the alias statement. → DDL written out; one named plan exception; duplicate concept-key refusal.
+- N4 to N9 minor. → fixed.
+
+### Item 4 (High) · critic aa364e0b · NOT PASS · 7/7/7/10/7/7
+- D2 to D11: closed. D1's fix caused N1 to N3.
+- N1 major: "the row waits for Release B" leaves most crisis sentences with a harmful first result and no owner. → ship when the first screen strictly improves; twelve-reviewed is the target, not a bar; each short pack's anchor work is named.
+- N2 major: the cited anchor source does not exist; added anchors move other queries. → citation corrected; candidate anchors on sheet A; listed and ruled changes allowed.
+- N3 major: fixtures cannot assert places 11 and 12. → window 12 and an all-reviewed check added to the golden gate.
+- N4 major: the enemies row fails its own fixture. → top-three must-not, as December measured.
+- N5 minor. → fixed.
+
+### Item 5 (High) · critic a85fb813 · NOT PASS · 5/7/5/5/5/7
+- D1, D4, D6, D7, D8: closed.
+- D2 blocker still open: quoted or punctuated crisis phrases are un-flagged by the left-boundary rule. → boundary is any non-letter, non-digit; punctuation forms in the must-stay set.
+- D3 major still open on the topic path: "my husband is abusive" keeps marriage anchors under a care notice. → first-person words make the voice personal.
+- N1 major: care-concepts file and row flag are said to exist but do not. → built here, with a Done-when line.
+- N2 blocker: the twelve-anchor build rule fails on today's packs (10, 10, 7, 8). → threshold per category across its concepts; anchor work named; counts on sheet B.
+- N3 major: two look-alike strings are flagged by the list itself. → sheet B narrows entries; "flagged on purpose" list.
+
+### Item 6 (High) · critic acf9fafe · NOT PASS · 7/7/9/10/7/7
+- D1, D3: closed. D2 major half open: the family list was invented (six names do not exist). → real `SignalFamily` union and an explicit table registered in G6.
+- N1 major: tier `reviewed` contradicts the `reviewed` flag. → tier derives from the predicate over all reasons; property test.
+- N2 major: fixture 6.2 is false on the data. → corrected queries (critic-measured).
+- N3 major: a care response would be labelled `weak`. → confidence defined for care responses.
+- N4 to N6 minor. → fixed.
+
+### Item 7 (High) · critic a81c6a8e · NOT PASS · 7/9/7/10/7/7
+- D2, D3, D4, D5, D6: closed. D1 caused N2.
+- N1 major: scope is about 430 rows, not 68, and one criterion is not computable. → mechanical committed scope; class rulings; row-by-row only for listed hijack candidates.
+- N2 major: `job loss` and `the job` cannot both hold by ruling existing rows. → new variant rows named as sheet B data.
+- N3 major: narrowing the alias guard double-counts before Item 8's no-sum rule. → no-sum rule moves into Item 7.
+- N4 major: possessive must-nots have no proof line. → PASS line.
+- N5 major: "exactly as B.1" deletes a self-harm phrase. → superseded; kept as `surface` with a crisis fixture.
+- N6 major: B.1's signed family file is stale after Items 4 and 5. → re-derive and re-sign at the branch point.
+- N7, N8 minor. → fixed.
+
+### Item 8 (High) · critic a6fcc676 · NOT PASS · 7/7/10/10/7/9
+- D2, D3, D5, D6, D7: closed. D1 narrowed: 8.4 names no ranges and three rows have no owner. → ranges stated; rows owned here.
+- N1 major: the one-word rule refuses every topic word (laziness, anxiety). → rule applies to entity and passage-name keys; topic keys get their own rule.
+- N2 major: `mentions` and `entity` are unfiltered in care and abstain responses. → absent there; fixtures; Item 5's property extended.
+- N3 major: the reference-beats-name clause is unreachable. → moved to Item 11.
+- N4 to N6 minor. → fixed.
+
+### Item 9 (High) · critic af07cfdf · NOT PASS · 7/9/10/10/7/n/a
+- D2, D3, D4, D6: closed. D1 major still open: eval wording comes from sources the authors can read; equality lint is too weak. → eval half written fresh by a separate session after sources are frozen; containment lint; counts-only reporting.
+- N1 major: the encrypted half is not wired into CI or G14. → Actions secret, PR job, Where = CI.
+- N3 major: whole Torrey topics as accepted sets inflate the score. → accepted = concept anchors plus reviewed additions, capped at 8.
+- D5, N2, N4 minor. → fixed.
+
+### Item 10 (High) · critic ad74127f · NOT PASS · 7/7/5/10/9/9
+- D1, D3 to D6, D9: closed.
+- N2 blocker: the same-concept tie-break makes the comparator non-transitive (29 such groups in the battery). → post-sort pass inside each equal-score block; transitivity and shuffle property tests.
+- N1 major: [M1] double-counts; correct figures 495 / 298 / 171 / 127. → corrected.
+- N3 major: OpenBible is partly derived from Nave. → sheet C decision; default joins the lineage.
+- N4 major: OpenBible-only anchors would gain a step. → boost only for reviewed pairings, per external lineage.
+- D2, D6, D8, N5 to N7 minor. → fixed.
+
+### Item 11 (Normal) · critic a6377683 · NOT PASS · 9/7/9/10/7/7
+- D2, D4, D5: closed. D1 minor leftover. → Jesse reads every numbering and note row.
+- D3 major: latency proof names the wrong gate and cannot run. → G11, probe file, separate budget key.
+- N3 major: three counting paths are not covered by the scan. → strata named; scan reads the reviewed lists.
+- N1, N2 minor. → fixed.
+
+### Item 12 (Normal) · critic a9b47e5a · NOT PASS · 7/9/7/10/7/9
+- D1, D2, D3, D6, D7: closed. D4 major: the everyday-questions file has no author. → written in Item 9a with sheet rows.
+- N1 major: precision is never gated. → two PASS lines.
+- N2 major: the claim about modern wording is false. → corrected; wrong dominant firings reported; `strong` needs an unjoined run.
+- N3 to N5 minor. → fixed.
+
+### Item 13 (High) · critic a4275948 · NOT PASS · 7/10/7/7/9/7
+- D1, D2, D4, D6, D7: closed. D5 major narrowed: a truncated database with intact `meta` is served. → completion row with counts, checked at start.
+- N2 major: the cache stores query wording, and before Release B nothing marks a crisis search. → wording stripped before storing; no caching below 0.15.0.
+- N3 major: Maskil's open route can drain its key and take the panel down. → per-client limit on Maskil's route before forwarding.
+- N4 to N6 minor. → fixed.
+
+### Item 14 (High) · critic a5d6d015 · NOT PASS · 5/5/7/10/7/7
+- D1 to D4, D6, D7: closed.
+- N1 blocker: Maskil has no crisis card or quick-exit to "keep". → Maskil builds them; MUST applies to every care category.
+- N2 major: pending and failed states undesigned. → specified with copy.
+- N3 major: the cut-over comparison can cross identities. → same identity required.
+- N4 major: native Maskil has no engine call. → explicit ruling and test.
+- N5 minor. → fixed.
+
+### Item 15 (Normal) · critic a9b9c819 · NOT PASS · 7/9/10/10/7/7
+- D1 to D5: closed.
+- N1 major: the pack copies word-match rows as reviewed. → reviewed rows only.
+- N2 major: `care` missing on other flagged keys. → stored for every key that carries it.
+- N3 major: care keys may fail the admission rule. → explicit rule.
+- N4 major: vectors undefined for misses. → defined; order of checks fixed.
+- N5 to N8 minor. → fixed.
