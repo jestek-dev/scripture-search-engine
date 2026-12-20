@@ -265,3 +265,81 @@ contested). "→" gives the fix made in draft c. Scores in the same lens order.
 - N3 major: care keys may fail the admission rule. → explicit rule.
 - N4 major: vectors undefined for misses. → defined; order of checks fixed.
 - N5 to N8 minor. → fixed.
+
+## Round 3 (commit 833b313, plan rev 1 draft c)
+
+Fifteen fresh Opus critics (subagents cannot be resumed here, so each received its
+item's full ledger history). Four items passed. Every defect was accepted; none was
+contested. Fixes are in draft d.
+
+### Item 1 (Normal) · critic a3c91a11 · NOT PASS · 7/10/10/9/7/7
+- Round 1 and 2 defects closed.
+- P1 major: the merge-base and "last tag" checks cannot run at mint or release (shallow checkouts, no tags). → both checks moved to a PR-time lint; `not-applicable: no base`, never pass.
+- P2 major: "the release being built" has no defined input, and deferred sentences left the register. → deferred fixtures stay in the register; deadline is the artifact schema version.
+- P3 major: an id can be dropped from `deferred` quietly. → an id can leave a register only through a printed `retired` entry.
+- P4 minor: approval files unsigned. → CODEOWNERS and a headline line.
+
+### Item 2 (High) · critic a1db8e6b · PASS · 10/10/10/10/9/10
+- All earlier defects closed; critic re-ran the sorted-port reference (0 differences on 2,660 inputs).
+- P1 minor: reference-port choices unstated. → stated.
+
+### Item 3 (High) · critic a486ffb0 · NOT PASS · 9/7/9/10/7/9
+- P1 major: the hymn file's sourceId is `hymn-aliases`, not `hymn-lines`; as written the byte-identical rebuild fails. → kept as `hymn-aliases`.
+- P2 major: the plan exception covered one statement; three read `curated_aliases`. → exception widened, each plan committed.
+- P3 to P5 minor (entity chip label, ordering triple, never drop UNIQUE indexes). → fixed.
+
+### Item 4 (High) · critic ade6a353 · NOT PASS · 9/10/10/10/7/9
+- P1 major: twelve reviewed places cannot be reached for some sentences (a word match outscores low-weight anchors), so the Done-when forced deferral, the worse outcome. → assert twelve only where measured; elsewhere a ruled "known residue" row.
+- P2 major: one sentence leads with a `rest-for-the-weary` anchor. → second named exception; fixtures carry `careConcepts`.
+- P3 to P5 minor (one fixture per sentence, anchor weight and place on the sheet, harm clause). → fixed.
+
+### Item 5 (High) · critic aa623c8f · NOT PASS · 7/10/7/10/9/9
+- D2 major, still open, narrower: a phrase glued to a letter is flagged today and would be un-flagged. → two answers: `isSensitive` is today's rule and governs recording; `careMatch` adds the boundary plus first-person glue.
+- P2 major: a category pools concepts for different situations (a depression search would get child-loss passages and Philippians 1:21-23). → per-entry concepts and a reviewed not-to-show table.
+- P3, P4 minor. → fixed.
+
+### Item 6 (High) · critic add58ca1 · NOT PASS · 7/9/9/10/9/10
+- P1 major: the copy "Verses containing these words" is false for about a fifth of weak leads. → copy changed; fixture added.
+- P2 to P4 minor (retire unused mirrors, new fixture, coverage after frames). → fixed.
+
+### Item 7 (High) · critic a99e32cb · NOT PASS · 7/9/9/10/9/9
+- P1 major: the `ordered` class ruling cut "God's X" off from 17 "X of God" rows. → class C-poss emits the twin row; apostrophe fixtures added.
+- P2 to P5 minor (scope inputs, default mode, citation, committed possessive lists). → fixed.
+
+### Item 8 (High) · critic afa56155 · PASS · 9/9/9/10/9/9
+- All earlier defects closed.
+- P1 to P4 minor (name rows in a topic-voice care response, hijack-fixture lint, stale Touches entry, abstain fixture). → fixed.
+
+### Item 9 (High) · critic a17caa85 · NOT PASS · 7/10/10/7/7/n/a
+- P1 major: committed hashes of one- and two-word queries can be reversed. → no hashes committed; leakage check runs only in the keyed job.
+- P2 major: nobody named to classify the hidden half. → one throwaway classification session, chain of custody, Jesse encrypts.
+- P3 major: a pull-request branch can print the decrypted list. → environment secret with Jesse as required reviewer; CODEOWNERS; rehearsal proof.
+- P4 major: the felt-needs stratum cannot reach 250 from Versed alone. → second writer tops it up.
+- P5, P6 minor. → fixed.
+
+### Item 10 (High) · critic adba02dd · PASS · 9/9/9/10/9/9
+- N2 blocker closed (post-sort pass cannot cycle; critic re-measured 885 pairs and 29 groups). N1, N3, N4 closed.
+- P1 to P4 minor (attestation never makes a row reviewed, decision 17 in 10.8, unreviewed rows in the pass, wording). → fixed.
+
+### Item 11 (Normal) · critic a535320c · PASS · 9/9/9/10/9/9
+- D1, D3, N3 closed.
+- P1 to P5 minor (gauntlet.ts in Touches, all changelog cases listed, outside abbreviation source, wording). → fixed.
+
+### Item 12 (Normal) · critic a6b02447 · NOT PASS · 7/10/9/10/7/9
+- P1 major: "verbatim" was claimed although only the first 16 words are checked. → the whole phrase is matched, up to 40 words; anything else is `moderate`.
+- P2 major: a correct synoptic parallel would be scored wrong. → "wrong" now checks the indexed snapshots.
+- P3 to P7 minor. → fixed.
+
+### Item 13 (High) · critic a3f8172b · NOT PASS · 7/7/9/7/7/7
+- N2 major, still open: typed words survive in reason labels and `matchedOn`. → stored bodies encrypted under a key derived from the request body; HMAC cache key.
+- P1 major: the row-count check fails on a correct full-text index. → shadow tables excluded; integrity check instead; counts file from the build.
+- P2 to P4 minor. → fixed.
+
+### Item 14 (High) · critic a129edb1 · NOT PASS · 10/9/9/10/7/7
+- All earlier defects closed.
+- P1 major: quick exit had no defined behaviour, only a presence test. → behaviour specified and tested.
+- P2 to P4 minor (0.15.0 pin, path, public export of the matcher). → fixed.
+
+### Item 15 (Normal) · critic a8231970 · NOT PASS · 7/10/9/10/9/7
+- P1 major: a first-person framed crisis search could be answered offline with topic-voice passages the engine withholds. → a framed care key is always a miss; framed answers are compared with the engine per key.
+- P2 to P4 minor. → fixed.
