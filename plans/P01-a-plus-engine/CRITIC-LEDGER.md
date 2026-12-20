@@ -603,3 +603,16 @@ Two new Opus critics, given rounds 1 to 5. Fixes are in draft n.
 - U2 major: as critic A's U1.
 - U3 to U6 minor (a database missing an edition vs covenant 2; how a two-part frame is stored; asset fields written on `main` before a mint; "removed" Maskil copy vs its reader routes). → service and Maskil refuse a partial database, Decision 28 for self-hosters; wrapper rows with both ends required; fields written only when the descriptor names the asset or the mint passes a flag; reader database stays.
 - Crisis path end to end, keyed scoring, Maskil order and rollback: hold.
+
+## Final sweep, round 7 (commit c428469, plan rev 1 draft n)
+
+Two new Opus critics, given rounds 1 to 6. Fixes are in draft o.
+
+### Sweep critic A (coverage, consistency, handoff, top-tier) · a22a27de · NOT PASS · coverage 9, consistency 7, handoff 9, top-tier 9
+- Every earlier finding of this lens set closed; the false "not found" rule now holds against December's text and the battery.
+- T2 major: Item 7's committed scope file changes whenever a train adds lexicon rows, but it was not on Item 9's data allow-list and the plan did not say whether its regeneration check runs on data PRs; either trains fall off keyed scoring (9.4 unobtainable) or the file goes stale and a train's new row ships unruled. → regenerated and committed in every PR that changes a row or an input, checked in the ordinary gauntlet; on the allow-list; 7.2 extended with seeded cases.
+- T1, T3 to T7 minor (bare "where is" is all stopwords; frame table columns; 8.4 conditional on Jesse's row; Nave's data is not in the repo; where a train's asset enters the descriptor; two Touches lists). → fixed.
+
+### Sweep critic B (regression, security) · a9988bcb · PASS · regression 9, security 9
+- Every earlier major of this lens set closed; covenants, crisis path, Maskil order and each rollback hold.
+- T1 to T7 minor (keyed job pinned to the approved head sha; scope of a care exclusion; frame precedence; battery count wording; how an asset is removed; logs on a forced throw; two Maskil test files). → fixed.

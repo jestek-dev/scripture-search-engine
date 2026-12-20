@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft n, after sweep round 6), 2026-12-20
+Status: DRAFT, rev 1 (draft o, after sweep round 7), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -821,7 +821,7 @@ anchor edit ships in 4a except the anchors named in step 3.**
    ruling (`reference/2026-12-08-independent-audit.md`), each as a failing fixture first.
 9. Rulings sheet `docs/rulings/2027-01-train-1.md`.
 
-**Touches.** `ontology/aliases/sayings.yaml`, `ontology/aliases/named-passages.yaml`,
+**Touches.** `.github/workflows/gauntlet.yml` (runs `crisis-first-screen.mjs` on every data PR before Release B), `ontology/aliases/sayings.yaml`, `ontology/aliases/named-passages.yaml`,
 `ontology/concepts/*.yaml`, `ontology/lexicon-inventory.yaml`, `eval/golden/`,
 `eval/src/gates/corpusGolden.ts` and its test (window 12, `anchorOnlyWithin`, and
 `careConcepts` added to the accepted fixture fields),
@@ -922,7 +922,7 @@ phrase inside the query, so it recognises variants the aliases miss.
      the assets and their hashes into the descriptor, and is run **both** by the
      mint and by the gauntlet's reproduction step before its `git diff`. A test
      builds twice and requires byte-identical assets. The item that adds an asset
-     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch, so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. The reverse case is closed the same way `release.tag` is handled today (`gauntlet.yml:436-450`): the command writes an asset's fields only when the committed descriptor already names that asset or when the mint passes `--add-asset <name>`, so an asset the command can build but no release has shipped adds nothing to the descriptor and the reproduction step's `git diff` stays clean (tested both ways). Together they let an app without an engine call (Maskil
+     adds it to that command. **Whichever of Items 5 and 13 lands first creates the command** (Item 13's counts file and SQL asset may be built on `main` before Release B's branch merges; the other item then only adds its asset). An asset's fields enter the committed descriptor only at the mint of the release that first ships it, on that release's integration branch (or, for an asset a train first ships such as `reviewed-pack.json`, in that train's descriptor PR), so `main`'s descriptor never names an asset the gauntlet's reproduction step on `main` cannot yet produce. The reverse case is closed the same way `release.tag` is handled today (`gauntlet.yml:436-450`): the command writes an asset's fields only when the committed descriptor already names that asset or when the mint passes `--add-asset <name>`, so an asset the command can build but no release has shipped adds nothing to the descriptor and the reproduction step's `git diff` stays clean (tested both ways). Together they let an app without an engine call (Maskil
      native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
@@ -1123,8 +1123,7 @@ phrase inside the query, so it recognises variants the aliases miss.
       not a crisis ("relapse into sin", "my back is hurting me", "sin is hurting me").
       Each is a row on sheet B where Jesse either accepts the flag (a care response is
       the safe error) or excludes it from care. An exclusion is a row of a care-only
-      list in `care-policy.yaml` (`care_exclusions`, a phrase that cancels a care match
-      it contains; in `layerFingerprint`; compiled into the artifact table
+      list in `care-policy.yaml` (`care_exclusions`, a phrase that cancels only the trigger match lying inside its own span, never the whole query: a sentence holding an excluded phrase and a separate trigger elsewhere is still a care response, with a fixture under 5.5; in `layerFingerprint`; compiled into the artifact table
       `care_exclusions`, read with the other care tables in the one statement and
       included in `care-triggers.json` and in the list object `careMatch` takes, since
       the engine does no I/O and native Maskil must cancel the same matches); it never edits the approved list, so
@@ -1160,7 +1159,7 @@ may carry), 13 and 14, 15, telemetry.
 | 5.2 | On the held-out care set, per category: the share of first-person lines recognised, and the share that got the wrong voice. Every missed or wrong-voice line is shown to Jesse and becomes a list entry, a first-person word, or a recorded ruling. | Held-out report; sheet B rows | cloud, Jesse | RELEASE |
 | 5.3 | On the look-alike set, zero searches get a care response; every flagged-on-purpose row has Jesse's answer. | Fixtures with `expectedCare: none`; sheet B | CI, Jesse | PASS |
 | 5.4 | Every query in the battery, the Versed strings and the generated probes that becomes a care response is listed with what it showed before and after; each is answered on sheet B. | Change list; sheet B | cloud, Jesse | PASS |
-| 5.5 | Property test over the battery, Versed strings and 5,000 generated queries: whenever `care` is present, every result is a `concept_anchor` reviewed pairing or (topic voice) a whole-query reference result, no result overlaps a not-to-show row that applies to the matched entries (a category-wide row, or a row scoped to a matched entry set), the first result is not on the not-to-lead list, scores are non-increasing, and `sensitive` is set. Fixtures: a depression search shows no child-loss anchor and not Philippians 1:21-23; a search matching both a suicide entry and an illness entry shows no not-to-show verse. | Property test | CI | PASS |
+| 5.5 | Property test over the battery, Versed strings and 5,000 generated queries: whenever `care` is present, every result is a `concept_anchor` reviewed pairing or (topic voice) a whole-query reference result, no result overlaps a not-to-show row that applies to the matched entries (a category-wide row, or a row scoped to a matched entry set), the first result is not on the not-to-lead list, scores are non-increasing, and `sensitive` is set. Fixtures: a depression search shows no child-loss anchor and not Philippians 1:21-23; a search matching both a suicide entry and an illness entry shows no not-to-show verse; a sentence with an excluded phrase and a separate trigger outside it is a care response. | Property test | CI | PASS |
 | 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries (compared under the same tokenizer version; once Item 7 lands, the only allowed differences are the new flags Jesse ruled under 7.8, read from that committed list). `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
 | 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word, care exclusion or `care_reviewed` row (one added, one removed, one moved to another category) changes `layerFingerprint`, and the reviewer-side recount, which reads `care_reviewed` too, agrees. | Build tests | CI | PASS |
 | 5.8 | The build fails for a category without care concepts, when any entry set's resolved concept list, after not-to-show removal and de-duplication, holds fewer than twelve reviewed anchors, and for a care concept missing from `care-concepts.yaml`; the real Release B layer builds; the engine refuses a schema-11 artifact without care tables. Rows from care concepts carry `care: true`. | Build and unit tests; the Release B candidate build | CI, cloud | PASS |
@@ -1416,8 +1415,14 @@ short word inside an unrelated search no longer takes it over.
    are in its hijack-candidate listing too); G4 reads that file, so "in scope" is data, never judgement. Its query
    inputs are the audit battery, the probe lists and, once Item 9 lands, the plaintext
    `tune` half of the demand list only (never the encrypted half), so it regenerates
-   identically wherever it runs; a candidate that a later list change adds goes on
-   that train's sheet. Every multi-token row outside classes A to C, and every row
+   identically wherever it runs. **The file is regenerated and committed in every PR
+   that changes a lexicon row or one of its query inputs, data PRs and trains
+   included**; a test in the ordinary gauntlet (no key needed) regenerates it and
+   fails on any difference, so it cannot go stale, and a train's new class A, C or
+   C-poss row, or new hijack candidate, appears in the PR's diff of this file and
+   goes on that train's sheet, where G4 fails until it is ruled. The file is inert
+   JSON and is on Item 9's data allow-list, so regenerating it does not take a train
+   off keyed scoring. Every multi-token row outside classes A to C, and every row
    added later without a ruling, has mode `tokens` (today's behaviour). "Most frequent
    corpus tokens" means by WEB document (verse) count. Counts under
    today's tokenizer (critic-measured on the release; they move a little under v2):
@@ -1508,7 +1513,7 @@ short word inside an unrelated search no longer takes it over.
 `the job` leads with the work pack today only through the collapsed row; after the
 ruling it is a word match, listed on sheet B as an accepted change.
 
-**Touches.** `eval/registers.json`, `engine/src/tokenizer/index.ts`, `engine/src/config/engineVersion.ts`,
+**Touches.** `eval/registers.json`, `eval/care/must-stay-flagged.txt` (regenerated under 7.8), `eval/lexicon-scope.json` and its regeneration test, `engine/src/tokenizer/index.ts`, `engine/src/config/engineVersion.ts`,
 `engine/test/fixtures/stem-families.json`, `engine/src/corpus/repository.ts`
 (`matchConcepts`), `pipeline/src/schema.ts`, `pipeline/src/importers/ontologyImporter.ts`,
 `pipeline/src/importers/aliasImporter.ts`, `ontology/lexicon-inventory.yaml`,
@@ -1527,7 +1532,7 @@ Items 8, 9, 12; `corpusFingerprint` and `layerFingerprint` both change.
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 7.1 | Each row of the fixture table holds, as a `hijack` register fixture (`crisis` for `cutting myself`; `harm` or `crisis` for `cutting`, by its ruling) with the stated expectation. The `Revelation 1:10 first` clause of the `the Lord's day` row is a separate fixture that joins the `hijack` register only in Item 8's PR (8.4), since a pending fixture in a register fails G13; this line does not include it. | G13 | CI | PASS |
-| 7.2 | `eval/lexicon-scope.json` is committed and regenerates identically from the battery, the probes and the `tune` half; every class A row, every listed candidate, the three class rulings and the 17 twins have Jesse's answer; zero `pending` remain; the YAML mode and the inventory agree; each individually ruled row shows before and after first results. | G4; sheet B | CI, Jesse | PASS |
+| 7.2 | `eval/lexicon-scope.json` is committed and regenerates identically from the battery, the probes and the `tune` half, checked on every PR including data PRs (a seeded PR that adds a class A row without regenerating fails; one that regenerates fails G4 until the row is ruled); every class A row, every listed candidate, the three class rulings and the 17 twins have Jesse's answer; zero `pending` remain; the YAML mode and the inventory agree; each individually ruled row shows before and after first results. | G4; sheet B | CI, Jesse | PASS |
 | 7.3 | On the frozen pair set, 100% of inflection pairs fire the same concept set, except the reviewed exempt list. | Unit and golden tests | CI | PASS |
 | 7.4 | Zero battery, Versed-string or probe query loses a reviewed first result unless listed on sheet B as an improvement or an accepted loss with Jesse's answer. | G2 packet; sheet B | cloud, Jesse | PASS |
 | 7.5 | Held-out paraphrase recall per ruled row is reported beside the 0.14.1 value. A row whose recall falls is repaired with variants; the held-out lines used for the repair are retired and replaced (Item 1's protocol). | Held-out report | cloud | ADVISORY |
@@ -1593,9 +1598,9 @@ and the deltas below. Where they differ, this item wins.
    by an `abstain` phrase is not listed as a mention: a passage reviewed for a name is
    not reviewed for a crisis. Item 5's property test (5.5) is extended to assert both
    fields absent whenever `care` is present.
-4. **Frames are artifact data.** Table `query_frames(kind, phrase)` with kinds `name`
+4. **Frames are artifact data.** Table `query_frames(kind, prefix, suffix)` (a row sets `prefix`, or `suffix`, or both; a row with both is a wrapper that matches only when both ends match with at least one word between; Release B seeds prefix rows and December's suffix rows, Item 12 adds the first wrappers; all columns feed `layerFingerprint`; Item 15's leading-frame lookup reads prefix rows only). **Order:** when several frames match, the longest (in tokens) is taken first, ties broken by the fixed kind order `locating`, `saying-question`, `name`, `topic`, then by phrase; a fixture shows "where in the bible does it say" winning over "where in the bible". The importer refuses a frame whose words are all stopwords, so bare "where is" is not stored at all (the authority rule already ignores stopwords). Kinds: `name`
    ("story of", "parable of"), `topic` ("what does the bible say about", "verses
-   about"), `locating` (December's list exactly, frames that ask where a *wording* is: "where is the verse that says", "what verse says", "where in the bible does it say", and a trailing version tag; bare "where is" and "where in the bible" are **not** locating frames, they are `topic` frames), `saying-question` (added by Item 12), `determiner`,
+   about"), `locating` (December's list exactly, frames that ask where a *wording* is: "where is the verse that says", "what verse says", "where in the bible does it say", and a trailing version tag; bare "where is" and "where in the bible" are **not** locating frames: the first is not a frame, the second is a `topic` frame), `saying-question` (added by Item 12), `determiner`,
    `negator`, and `abstain` (plus `gods-before` / `gods-after` only if Item 7's
    possessive fallback is needed). `abstain` rows withhold concept and alias evidence for the topics Jesse
    rules the engine should not answer from curated packs; care is evaluated first, so
@@ -1686,7 +1691,7 @@ this), 12, 13.
 | 8.1 | Every named passage **that has an alias row at Release B** (Item 4b's seed) returns its range first under each committed `name` and `topic` frame. Where two such rows' ranges overlap, the fixture expects the longer key's range. | Golden fixtures generated from rows × frames | CI | PASS |
 | 8.2 | Must-not fixtures hold: `not giving up` (against a `giving` key), `love of money` and `faith without works` (against one-word topic keys), `who wrote the ten commandments`, `i have no money`, one per barred one-word name; each yields at most a `mentions` entry and no change to results. `my job` still leads with the work pack. | `hijack` register fixtures | CI | PASS |
 | 8.3 | On the battery and Versed strings, every first-result change is listed; zero are worse. | G2 packet | cloud | PASS |
-| 8.4 | Each key of the table in deliverable 7 behaves as its row says, with the range Jesse answered: the six passage rows lead with their range (for `the Lord's day`, Revelation 1:10 is first whether or not Jesse struck the `lord day` twin); `the cross` and `the devil` lead with their pack and show the named passage directly below. | Golden fixtures; sheet B | CI, Jesse | PASS |
+| 8.4 | Each key of the table in deliverable 7 behaves as its row says, with the range Jesse answered: the six passage rows lead with their range (for `the Lord's day`, if Jesse admits that row on sheet B, Revelation 1:10 is first whether or not he struck the `lord day` twin; if he declines it, the fixture is removed with the row); `the cross` and `the devil` lead with their pack and show the named passage directly below. | Golden fixtures; sheet B | CI, Jesse | PASS |
 | 8.5 | A changed row in any of the four new tables changes `layerFingerprint`, and an empty table still contributes a fixed digest; the reviewer recount agrees. | Build tests | CI | PASS |
 | 8.6 | Alias matching issues no statement; one statement fetches matched targets; `research` stays within 24 statements and `createEngine` within 12 with keys and frames loaded. | Limited-port test | CI | PASS |
 | 8.7 | On a 35 KB query of repeated key words the engine performs at most 64 × (longest key in words) lookups (asserted on its counter) and the call stays inside G11's `p95Ms` budget. | Unit test on the counter; G11 probe | CI | PASS |
@@ -1830,7 +1835,9 @@ Rules:
       `eval/demand/demand-v1.jsonl`, `docs/rulings/**`, and the generated data files
       every real pack PR also changes: `eval/baselines/ordering.snapshot.json`,
       `eval/baselines/probes.json`, `eval/baselines/census.json`, `sweep/universe/**`,
-      `sweep/test/fixtures/hand-checked-expansions.json`),
+      `sweep/test/fixtures/hand-checked-expansions.json`, and Item 7's
+      `eval/lexicon-scope.json`, which every train regenerates; the allow-list unit
+      test has a case for each path),
       it copies those files from
       the head over the base checkout **as data**, deletes the allow-listed files the
       pull request deletes, builds the candidate layer with
@@ -1889,7 +1896,7 @@ Rules:
     `not-applicable: no key` and scores `tune` only. A pull request **from a fork**
     is reported `not-applicable: fork` before the environment step and is scored
     after merge. Head files are fetched as data (`git fetch` of the pull request ref,
-    then `git show <head>:<path>` per allow-listed path), never by checking the head
+    then `git show <sha>:<path>` per allow-listed path, where `<sha>` is `github.event.pull_request.head.sha` of the run Jesse approved; the job fails if the fetched ref no longer points at that sha, so a push after approval is never scored under the old approval), never by checking the head
     out, and changed paths are listed from the merge base. **A train's bridge PR
     holds data only:** edits to the demand list, threshold arming or lowering, and new
     held-out files go in their own PR (they touch `eval/budgets.json`,
@@ -1961,8 +1968,7 @@ The number of later trains is **set after Train 2** from its measured yield.
    concordance is imported wholesale.
 3. **People and places** (`ontology/aliases/entities.yaml`): name key, reviewed
    principal passage (one narrative unit of at most two chapters), first mention, other
-   bearers with a one-line identifier. Candidates come from Nave's proper-name entries
-   (after its re-admission ruling, decision 8) and by hand; principals are reviewed,
+   bearers with a one-line identifier. Candidates come from the hand list until Nave's is pinned: `pipeline/manifests/nave.json` is `lineageOnly` with no data in the repo, so if decision 8 re-admits it, Jesse supplies the public-domain text and the implementing session pins its sha256 in the manifest in a PR of its own before any candidate is drawn from it; without that, by hand only; principals are reviewed,
    not derived (Nave's first reference is right for 23 of 44 [Dec]).
 4. Anchor depth: a pack reached by the demand list has at least four anchors or a
    recorded exemption (52 concepts have fewer today [Dec]); depth candidates come from
@@ -2474,14 +2480,12 @@ With these deltas:
    frame with no matching window, and the `locating` kind holds only December's
    wording-asking frames (`rev12:1105-1110`: "where is the verse that says", "what
    verse says", "where in the bible does it say", a trailing version tag). Bare
-   "where is" and "where in the bible" are topic frames: "where is God when it
+   "where is" is no frame and "where in the bible" is a topic frame (Item 8): "where is God when it
    hurts" is a question about suffering, not a request to locate a wording, and must
    never be answered "not found". **Stored shape.** A `query_frames` row is a prefix,
-   a suffix, or (new with this item, columns `prefix` and `suffix` both set) a
-   wrapper that matches only when both ends match with at least one word between
-   them; "is … in the bible" is one wrapper row, so the word "is" alone is never a
-   frame and "is it a sin for a man to cry" is untouched. The importer refuses a
-   frame whose only words are stopwords. **Census.** Every query in the battery,
+   a suffix, or a wrapper with both set (Item 8 defines the columns, the order of
+   precedence and the stopword refusal; this item adds the first wrapper rows); "is … in the bible" is one wrapper row, so the word "is" alone is never a
+   frame and "is it a sin for a man to cry" is untouched. **Census.** Every query in the battery,
    the `tune` half, the everyday questions and the Versed strings that receives
    `found: false` is listed on sheet C with its frame, and Jesse answers each; a
    property test requires that no query of the felt-needs, everyday or questions
@@ -2581,7 +2585,7 @@ Item 13 (import path).
 | 12.2 | Zero firings on the 200 topical queries; every battery first-result change is listed on sheet C and none is worse except residue rows, each named on sheet C with Jesse's answer and given a fixture by this PR. | Report; sheet C | cloud, Jesse | PASS |
 | 12.3 | The everyday questions keep their accepted first results, and for every `what-is` question whose first result changes with quotations on, the new first result is on its accept list. | Golden fixtures; change report | CI | PASS |
 | 12.4 | In a care response no result carries quotation evidence, for a crisis sentence that contains a full verse; and no care response carries a `quotation` field, for a crisis sentence typed with a locating frame. | Golden fixtures; Item 5's property test extended | CI | PASS |
-| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row; five doctrine and how-to questions in the same wording, none of whose four-word windows is in any edition, carry **no** `quotation` field (`expectedQuotation: absent`) and are answered as topic searches; no `saying-question` frame is stored with kind `locating`; the `locating` rows are exactly December's wording-asking frames, and the three battery questions that begin "where is god when" carry no `quotation` field; a wrapper frame matches only when both its ends match ("is it a sin for a man to cry" keeps every word); and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a true `locating` frame ("where in the bible does it say <words in no edition>") and no match the response says not found in the named editions. | Golden fixtures; build test on frame kinds; sheet C | CI, Jesse | PASS |
+| 12.5 | The two question wordings ("is <saying> in the Bible", "is <saying> a Bible verse") lead with the labelled row; five doctrine and how-to questions in the same wording, none of whose four-word windows is in any edition, carry **no** `quotation` field (`expectedQuotation: absent`) and are answered as topic searches; no `saying-question` frame is stored with kind `locating`; the `locating` rows are exactly December's wording-asking frames, and the one battery query and two Versed strings that begin "where is god when" carry no `quotation` field; a wrapper frame matches only when both its ends match ("is it a sin for a man to cry" keeps every word); and a misquote key matched without authority appears in `mentions` with its `noteClass`. Each listed non-biblical saying returns the reviewed passages with the chip label "Not a Bible quotation: <title>" (or "Often misquoted: <title>" by note class; asserted on the exact label, which is what an app shows and Item 14 requires apps to render) and its reviewed note on `Reason.note`; no `misquotes` row carries the "Saying:" label; every such row has Jesse's answer; with a true `locating` frame ("where in the bible does it say <words in no edition>") and no match the response says not found in the named editions. | Golden fixtures; build test on frame kinds; sheet C | CI, Jesse | PASS |
 | 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, a quotation spanning two verses, and any query over 40 words are not `strong`, not `exact`, not called verbatim, and carry no `Reason.verbatim`; the `strong` case carries it. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
@@ -2807,7 +2811,7 @@ up by a new import and binding switch. **Affects.** Items 14, 15; Maskil product
 | 13.4 | `readOnlyPort` refuses `INSERT`, `UPDATE`, `DELETE`, `DROP`, `PRAGMA`, `ATTACH`, a two-statement string, and `WITH … DELETE / INSERT / UPDATE`; it accepts every statement the engine issues on the battery; `env.DB` appears in one file. | Unit tests; lint | CI | PASS |
 | 13.5 | The import fails on an unknown table, an ordinary-table row-count difference, a `meta` difference, a failed full-text integrity check or a non-empty target, and **passes** for a correct full-text index whose shadow-table row counts differ from the artifact's (built in batches of 100 and of 1,000 in the test); a Worker bound to a mismatched database, or to one whose `verses` or `concept_anchors` table is truncated while its `meta` rows are intact but the completion row is absent or wrong, returns 503 on `/health`; from Release C a Worker bound to a database in which a listed edition fails its probe returns 503 on every endpoint; the deploy script refuses a database without the completion row; the post-import digest of `meta` is taken before the completion row is written. | Import tests; Worker test; deploy-script test | CI | PASS |
 | 13.6 | Cache: a repeated request is served from cache; a different build id or identity misses; a test reads the raw stored entry and its key and finds no token of any test query in them, a misspelt query and a `themes` call included, and cannot decrypt the entry without the request body; a care response is never stored (tested with an injected outcome that carries `care`, since 0.14.1 produces none); with a 0.14.1 fixture identity nothing is stored; an unauthenticated request never reads the cache. | Worker tests | CI | PASS |
-| 13.7 | Logs contain no query text: a test greps captured logs for the test queries, including a care query. | Worker test | CI | PASS |
+| 13.7 | Logs contain no query text: a test greps captured logs for the test queries, including a care query, on the normal path and on a forced throw (the Worker catches every error and logs a fixed class name; nothing uncaught reaches the platform's exception record). | Worker tests | CI | PASS |
 | 13.8 | Every repository statement's plan on local D1 equals Node's and scans no large table; `createEngine` plus the worst call stays under 50 statements. | CI job | CI | PASS |
 | 13.9 | On staging: the smoke script passes, including the 429 burst against the real limiter, the edge rate rule and the cache-status check; p95 latency for a cached and an uncached `research` is recorded; key rotation was rehearsed. | Smoke output; rehearsal log | staging, Jesse | RELEASE |
 | 13.11 | The deploy credential is fenced as Jesse chose. Route (a): no Cloudflare secret exists in the repository, its environments or the organisation, and `service.yml` has no deploy job. Route (b): a rehearsal workflow pushed to an unprotected branch that names `service-production` is refused by the environment's branch policy before any step runs, a dispatch from `main` waits for Jesse's review, and the token belongs to a Cloudflare account that holds only the service (Jesse's account screen lists no Maskil Worker or database) and carries only the Workers and D1 edit permissions for that account. | Settings read through the API; rehearsal run log; Jesse's token screen | GitHub, Jesse | PASS |
@@ -3058,7 +3062,7 @@ and the required credits. Each app adopts only what fits it.
    changes documents only. Versed and Setlist get plan files only; Maskil's code
    changes happen in Maskil under its approved plan file.
 
-**Touches.** This repo: `docs/CONSUMERS.md`, `docs/implementation-plan.md` §5,
+**Touches.** In Maskil also `app/__tests__/engine-artifact-admission.test.ts` (expects `'0.14.0'`) and `app/src/scripture/contentArtifact.ts` (`ENGINE_CONTENT_SCHEMA_VERSION = '9'`): both move with steps (i) and (v), and because that suite skips unless `MASKIL_ENGINE_ARTIFACT_DIR` is set, each step's PR records a run of it against the release artifact. This repo: `docs/CONSUMERS.md`, `docs/implementation-plan.md` §5,
 `docs/consumer-checklist.md`, sheet B rows (documents only; the matcher export and
 the `care-triggers.json` asset are Item 5's). Maskil: `content-service/`
 (`package.json`, `patches/`, route limit, tests),
@@ -3237,7 +3241,7 @@ there.
 - An offline app cannot read a pack miss as "safe".
 - It cannot go stale silently: the identity is inside the file and it is attested.
 
-**Tests and rollback.** Build tests above. Rollback: stop attaching the file.
+**Tests and rollback.** Build tests above. Rollback: a PR that removes the asset from `build:release-assets` and its fields from the descriptor, and `verify-pack.mjs` from `release.yml`, followed by a re-mint; this is the reverse rule for any release asset (Item 5's standing rule).
 
 **Not fixed here.** Offline free-text search.
 
