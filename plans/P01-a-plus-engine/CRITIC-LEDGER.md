@@ -343,3 +343,63 @@ contested. Fixes are in draft d.
 ### Item 15 (Normal) · critic a8231970 · NOT PASS · 7/10/9/10/9/7
 - P1 major: a first-person framed crisis search could be answered offline with topic-voice passages the engine withholds. → a framed care key is always a miss; framed answers are compared with the engine per key.
 - P2 to P4 minor. → fixed.
+
+## Round 4 (commit 5e99b0f, plan rev 1 draft d)
+
+Eleven fresh Opus critics, on the items still open. Two passed (six of fifteen have
+now passed). Every defect was accepted. Fixes are in draft e.
+
+### Item 1 (Normal) · critic a6b07d83 · NOT PASS · 10/7/10/10/9/7
+- P1 to P4 closed as text.
+- Q1 major: the PR lint would sit in a job that is red or skipped on every pull request until signing, so it protects nothing while Release A is built; an id added and removed inside a branch is invisible at the merge to main. → separate `plan-lints` job with no `needs:`; lint reads the file's history, not only the merge base.
+- Q2 minor: "next schema" formula. → stated.
+
+### Item 3 (High) · critic adcb7b42 · NOT PASS · 9/9/9/10/7/7
+- P1 to P5 closed.
+- Q1 major: 3.2's "no full scan" clause cannot pass: two v0.14.0 plans it also freezes scan `verses` through a covering index. → "full scan" defined; committed exception list.
+- Q2 to Q5 minor (fingerprint encoding, parallel order, a wrong tie count, range key in several entries). → fixed.
+
+### Item 4 (High) · critic a4f0079d · NOT PASS · 7/9/10/10/9/10
+- P1 to P5 closed (critic simulated all 29 sentences: first three are care anchors).
+- Q1 major: the hostile-verse review showed Jesse one first screen per sentence, but about 330 variant keys ship and their places 7 to 12 differ. → the script runs every key; one combined list per fixture; rules judged per query.
+- Q2 to Q4 minor. → fixed.
+
+### Item 5 (High) · critic af943b14 · NOT PASS · 9/7/10/10/7/10
+- D2 and P2 closed.
+- Q1 major: with per-entry concept sets the twelve-anchor rule fails for child loss (7), grief (10) and cancer after not-to-show (about 9); the work was not sized. → per-entry projection; two-concept lists offered as the default; counts printed per entry list.
+- Q2 to Q4 minor (five tables, 5.7 coverage, care-only exclusions). → fixed.
+
+### Item 6 (High) · critic a79b6154 · NOT PASS · 7/7/9/10/7/9
+- Q1 major: the new fixture `does God forgive me` has reviewed rows below its lead, so it cannot carry `no-reviewed-passage`. → fixture changed to `the gospel`.
+- Q2 major: the copy called a weak response "not reviewed" even when reviewed rows sit below the lead. → new notice `lead-not-reviewed` with its own sentence and fixture.
+
+### Item 7 (High) · critic a92ce6ec · NOT PASS · 7/10/7/10/7/9
+- P1 closed, but its fix caused Q1 and Q2.
+- Q1 major: `ordered` twins bring back reversed-word hijacks; "the Lord's day" is answered with the day-of-the-LORD judgment theme. → twins are `surface`; per-twin evidence on the sheet; `lord day` recommended struck; two hijack fixtures.
+- Q2 major: 7.10 required the "of" form to lead identically, which exact-phrase evidence prevents. → possessive forms lead alike; all three are reached; "of" differences listed.
+- Q3 minor. → fixed.
+
+### Item 9 (High) · critic a7bd9b79 · NOT PASS · 7/9/10/7/7/n/a
+- P1, P2, P4 closed.
+- Q1 major: the keyed job ran pull-request code (any script or install hook could print the list to a public log). → keyed scoring only runs merged code: base checkout with the PR's data files, or a push to a protected branch.
+- Q2 major: removing tune-equal entries strips the common words from the hidden half with no refill. → writer produces twice the quota; seeded cut; top-up; tune topics sampled.
+- Q3 major: the plaintext would be readable in project threads. → both sessions run outside the project.
+- Q4, Q5 minor. → fixed.
+
+### Item 12 (Normal) · critic a16134a7 · NOT PASS · 10/9/10/9/7/9
+- P1, P2 closed.
+- Q1 major: 12.1c depends on an OEB snapshot the item called optional. → required, pinned, eval-only.
+- Q2, Q3 minor (phrase escaping, two-verse runs, `Reason.verbatim`). → fixed.
+
+### Item 13 (High) · critic a5ad03eb · PASS · 10/10/10/9/9/9
+- N2 and P1 closed.
+- Q1 to Q3 minor (overclaim about the cache, empty-target wording, edge-rule fallback). → fixed.
+
+### Item 14 (High) · critic a650acf1 · NOT PASS · 7/10/10/10/7/9
+- P1 to P3 closed.
+- Q2 major: the public matcher export was promised by Item 14 but owned by no item. → Item 5 owns the export and the asset, with its own Done-when line.
+- Q1, Q3 minor (quick exit and the unsaved-changes guard; scope wording). → fixed.
+
+### Item 15 (Normal) · critic a2cec51c · PASS · 10/9/10/10/9/9
+- P1 closed: a framed care key always misses; framed answers verified with the engine.
+- Q1 to Q3 minor (apostrophe normalisation, longest frame, size remedy). → fixed.

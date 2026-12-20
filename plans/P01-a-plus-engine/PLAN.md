@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 1 (draft d, after critic round 3), 2026-12-20
+Status: DRAFT, rev 1 (draft e, after critic round 4), 2026-12-20
 
 Plan type: implementation plan. The design it implements is the direction document
 "Final A+ direction for the Scripture Search Engine" (2026-12-19,
@@ -170,18 +170,28 @@ written sequence that someone other than its author can follow.
      it; at or above it, the mark is ignored and the fixture is checked like any other,
      so a deferred fixture that is still failing or pending fails G13. Because the id
      never leaves the register, every test written over "the fixtures of the `crisis`
-     register" (Item 5) still sees it. `untilSchema` may be at most the next schema
-     version; a larger value fails G13.
-   - **Register lint (PR time).** `eval/scripts/pr-lint.mjs` runs as a required step of
-     the pull-request job in `gauntlet.yml`, which already checks out with
-     `fetch-depth: 0` and has the merge base. It compares `registers.json` with the
-     base and fails when a fixture id is no longer in any register, or when a
-     `deferred` mark is added or its `untilSchema` raised without a rulings-sheet row
-     id in the mark. The only way to remove an id is a `retired` entry (id, reason,
-     rulings row), which G13 prints as a finding in every report. The lint is not part
-     of G13 and does not run at mint or release, where the checkout is shallow and has
-     no base; main only receives merged pull requests, so every change has passed it.
-     Run with no base (a local run), it reports `not-applicable: no base`, never pass.
+     register" (Item 5) still sees it. `untilSchema` may be at most the build's own
+     `meta.schema_version` plus one; a larger value fails G13. G13 prints the schema
+     it read beside each deferred finding.
+   - **Register lint (PR time), in a job of its own.** The gauntlet job is red on every
+     pull request until a release is signed (G2 and G8), and the one existing
+     pull-request-only job has `needs: verify`, so it is skipped whenever the gauntlet
+     fails (`gauntlet.yml:245-246`). A lint placed in either would be invisible exactly
+     while Release A is being built. So `eval/scripts/pr-lint.mjs` (and the held-out
+     lint of deliverable 6) run in a **separate pull-request job with no `needs:`**,
+     `fetch-depth: 0`, and its own status-check name, `plan-lints`; the release
+     checklist requires that check green on every pull request into an integration
+     branch or `main`, whatever the gauntlet shows. It fails when a fixture id is no
+     longer in any register, or when a `deferred` mark is added or its `untilSchema`
+     raised without a rulings-sheet row id in the mark. The only way to remove an id
+     is a `retired` entry (id, reason, rulings row), which G13 prints as a finding in
+     every report. **It reads history, not only the merge base:** it collects every id
+     that appears in `registers.json` in any commit between the merge base and the
+     head (`git log -p` over that one file), so an id added and removed inside one
+     integration branch is still caught when that branch is merged to `main`, where
+     the base has no such file. The lint is not part of G13 and does not run at mint
+     or release, where the checkout is shallow and has no base. Run with no base (a
+     local run), it reports `not-applicable: no base`, never pass.
      Between a fixture PR and its data PR on an integration branch, G13 is expected to
      be red; that is the fixtures-first rule working, and the branch merges only green;
    - an empty register is reported as a finding line ("register `hijack` has no fixtures
@@ -268,7 +278,7 @@ beside each.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 1.1 | G13 passes a seeded register whose fixtures pass; fails one with a failing fixture, a pending fixture (even under `--pending-debt-ok`), a missing fixture file or a vacuous guard; an empty register yields a finding and not a status; a deferred entry is a finding while the build's schema is below its `untilSchema`, and is checked in full (so fails if failing or pending) at or above it; an `untilSchema` beyond the next schema fails. The PR lint fails when an id leaves every register without a `retired` entry, when a deferred mark is added without a rulings row, and reports `not-applicable: no base` when there is no merge base. | Unit tests with seeded fixtures and seeded git histories | CI | PASS |
+| 1.1 | G13 passes a seeded register whose fixtures pass; fails one with a failing fixture, a pending fixture (even under `--pending-debt-ok`), a missing fixture file or a vacuous guard; an empty register yields a finding and not a status; a deferred entry is a finding while the build's schema is below its `untilSchema`, and is checked in full (so fails if failing or pending) at or above it; an `untilSchema` beyond the next schema fails. The PR lint fails when an id leaves every register without a `retired` entry, when an id was added and removed again between the merge base and the head, when a deferred mark is added or its `untilSchema` raised without a rulings row, and reports `not-applicable: no base` when there is no merge base. It runs as the separate job `plan-lints`, which a test of the workflow file shows has no `needs:`. | Unit tests with seeded fixtures and seeded git histories | CI | PASS |
 | 1.2 | With the 20 backfilled fixtures assigned, G13 is `pass` on main's fixture corpus and on the published v0.14.0 artifact. | Two gauntlet machine reports | cloud | PASS |
 | 1.3 | G14 reports `not-applicable` with its reason, is advisory, and does not change the verdict; a non-null demand threshold without a bound approval fails; a changed list hash makes the approval stale. The PR lint fails a lowered or nulled threshold without a lowering file and passes with one; with no merge base it reports `not-applicable: no base`. | Unit tests | CI | PASS |
 | 1.4 | The limited port throws on a 41-parameter statement, counts statements, and reverses unordered rows. | `npm test --workspace eval` | CI | PASS |
@@ -285,6 +295,8 @@ beside each.
 - A deferred crisis fixture is visible in every report until it ships, cannot leave
   its register quietly, and cannot stay deferred past the next schema version.
 - Nothing in this item needs a merge base or a tag at mint or release.
+- The register and lowering lints are visible while the gauntlet is red: they are a
+  separate check, and the checklist requires it green.
 - A demand threshold cannot be armed by a guess or lowered quietly.
 - Held-out wording cannot enter the triggers, and no item counts it as a PASS.
 - The checklist names the human-only steps (sign, tag, Cloudflare).
@@ -446,7 +458,9 @@ details below fixed.
    `passage-name`, `saying`, `entity`, `topic`), `note TEXT` and
    `parallel INTEGER NOT NULL DEFAULT 0`. Parallels are marked by the column, not by a
    weight convention (an existing concept alias already has weight 0.9). All three feed
-   `aliasLayerFingerprint` and the reviewer-side recount.
+   `aliasLayerFingerprint` and the reviewer-side recount. **Encoding:** each of the three
+   is fed to the fingerprint only when it differs from its default (`hymn`, no note,
+   0), so a layer with no new-kind rows hashes exactly as it does at schema 9.
    **Uniqueness.** Today `normalized_raw` is `TEXT NOT NULL UNIQUE` (`schema.ts:316`),
    which forbids a key with a parallel row. The DDL becomes: a plain index
    `curated_aliases_key ON curated_aliases(normalized_raw)`; a partial unique index on
@@ -477,7 +491,8 @@ details below fixed.
    both of `range` and `concept`; `passage-name` and `entity` must target a range,
    `topic` must target a concept, `saying` and `hymn` may target either; a one-word key
    (after normalization) without `oneWord: true`, **whatever the kind**; a key that is
-   both a concept alias and a range alias; a concept-target key that appears twice
+   both a concept alias and a range alias; a range key that appears in more than one
+   entry; more than six parallels; a concept-target key that appears twice
    (in one file or across files); a duplicate `(key, range)`; `parallels` on a
    concept target; a `hymn` entry without `title`; a concept alias whose words contain a lexicon phrase of its own
    target (the existing same-concept guard); a `note` id not in the admitted list
@@ -501,7 +516,13 @@ details below fixed.
 4. **One candidate per alias range.** `reference` and `grouping.section` are the
    declared range; `verses` holds the first three verses of the range; the full text
    comes from `passage(section.reference)`. A parallel is its own result with the same
-   chip label and its own range. `docs/implementation-plan.md` §5 and
+   chip label and its own range. **A parallel ranks after its primary:** the importer
+   stores each parallel row's weight as the entry's weight minus 0.01 per position in
+   the declared list, so the score orders them and no comparator rule is added
+   (without this, equal scores fall back to `targetId` and Proverbs 25:21-22 would
+   precede the declared Matthew 5:43-48). At most six parallels per entry; a range key
+   may appear in one entry only, across all files; all rows of a key are read by the
+   one alias statement and their verses by one statement. `docs/implementation-plan.md` §5 and
    `docs/CONSUMERS.md` are amended for alias results.
 5. **Chip label by kind**: "Passage: <title>" for `passage-name`, "Saying: <title>"
    for a range-target `saying`, "Name: <title>" for `entity`; both hymn chips unchanged
@@ -519,8 +540,9 @@ details below fixed.
      deferral; `eval/test/tsk-phrases-capability.test.ts` is updated to assert the table
      is present and empty on a lean build and populated on a full build.
    - five cross-references per source verse, chosen in the engine's own order
-     (`votes DESC, to_start_verse_id`, `repository.ts:818-819`; 18,926 source verses
-     have a vote tie across rank five, so the tie-break matters) (341,095 rows become
+     (`votes DESC, to_start_verse_id`, `repository.ts:818-819`; a critic counted 13,708
+     source verses with a vote tie between rank five and rank six, so the tie-break
+     matters) (341,095 rows become
      133,337); the cap is written to `meta` and asserted against the engine's
      `perSeedLimit`;
    - unused indexes dropped. The PR's first commit generates the list: every explicit
@@ -540,7 +562,8 @@ details below fixed.
    the engine's `SUPPORTED_SCHEMA_VERSIONS`** (`createEngine.ts:139`), so the in-tree
    engine can open the artifacts this PR builds and every proof below runs in this PR.
    On a schema-9 file the engine detects the absent alias columns once at
-   `createEngine` (a column probe beside Item 2's table probes) and reads them as
+   `createEngine` (folded into Item 2's schema probe statement, so the limit of 12
+   holds) and reads them as
    `hymn`, no note, not parallel.
 
 **Touches.** `pipeline/src/schema.ts`, `pipeline/src/importers/aliasImporter.ts`,
@@ -562,10 +585,10 @@ details below fixed.
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 3.1 | An artifact built at schema 10 from unchanged data returns results identical to the v0.14.0 artifact under the same engine, over the full scope of 2.1 (all five methods, battery, golden queries, 1,205 `related` calls, fuzz inputs) and with rows reversed. Zero differences. | Parity script | cloud | PASS |
-| 3.2 | For every repository statement that does not read `curated_aliases`, the `detail` column of `EXPLAIN QUERY PLAN` on the schema-10 file is identical to the plan on the v0.14.0 file. Every statement that reads `curated_aliases` (the alias statement, the presence check at `repository.ts:1011`, and the key read Item 2 adds at `createEngine`) names the new index instead of `sqlite_autoindex_curated_aliases_1`; the expected plan of each is committed, the alias statement's being a `SEARCH` on `curated_aliases_key (normalized_raw=?)`. No plan contains a full scan of any table over 1 MiB. | Plan diff committed with the PR | cloud | PASS |
+| 3.2 | For every repository statement that does not read `curated_aliases`, the `detail` column of `EXPLAIN QUERY PLAN` on the schema-10 file is identical to the plan on the v0.14.0 file. Every statement that reads `curated_aliases` (the alias statement, the presence check at `repository.ts:1011`, and the key read Item 2 adds at `createEngine`) names the new index instead of `sqlite_autoindex_curated_aliases_1`; the expected plan of each is committed, the alias statement's being a `SEARCH` on `curated_aliases_key (normalized_raw=?)`. No plan contains a full scan of a table over 1 MiB, where **full scan** means a `SCAN <table>` line with no index, or a `SCAN … USING [COVERING] INDEX` whose table is over 1 MiB, other than the committed exception list. That list starts with the two such plans v0.14.0 already has and this item must keep identical: the verse count (`repository.ts:178`, covering index `idx_verses_verse_id`) and `verseExists` (`repository.ts:205`, covering index `idx_verses_lookup`, twice per range reference); each entry records its index size and worst-case rows read (31,098). They are unchanged here because plans must stay identical; making `verseExists` a seek is listed for Item 13's D1 leg (13.8 uses the same exception list). | Plan diff committed with the PR | cloud | PASS |
 | 3.3 | On local D1 (miniflare) with the fixture artifact: `createEngine` and the long-input cases run inside the limits, and every statement's plan equals the Node plan. | CI job | CI | PASS |
 | 3.4 | The built artifact is at most 126 MiB; latency by 2.6's method is within 2.6's noise band of the v0.14.0 artifact. | G10 report; timing output | cloud | PASS |
-| 3.5 | A fixture artifact with one alias of each kind, a range alias with two parallels and a permitted one-word `entity` key returns the declared range as one result with three verses, each parallel as its own result, and the label for each kind; a note appears as `Reason.note`. | Golden fixtures | CI | PASS |
+| 3.5 | A fixture artifact with one alias of each kind, a range alias with two parallels and a permitted one-word `entity` key returns the declared range as one result with three verses, each parallel as its own result, and the label for each kind, the declared range ranking before its parallels in declared order; a note appears as `Reason.note`. | Golden fixtures | CI | PASS |
 | 3.6 | Each importer refusal listed in deliverable 2 has a test that fails without the rule; the converted hymn file rebuilds byte-identical pre-existing columns (`source_id` `hymn-aliases` included) and the hymn golden fixtures are unchanged: six pass and `how-great-thou-art` stays pending, as today. | Importer unit tests; G3 | CI | PASS |
 | 3.7 | The engine after the release commit opens schema 9 and schema 10; published engine 0.14.0 refuses schema 10 with its unsupported-schema message. | Unit test; one run of published 0.14.0 | cloud | PASS |
 | 3.8 | `pipeline/test/buildCandidate.test.ts`: the reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with `kind`, `note` and `parallel` rows; and still reproduces the v0.14.0 descriptor's fingerprint from the schema-9 base (absent columns read as `hymn`, no note, not parallel). Changing one `note` changes the fingerprint. | Unit tests | CI | PASS |
@@ -644,9 +667,19 @@ anchor edit ships in 4a except the anchors named in step 3.**
    would leave a hostile verse at place **one**, which is worse. So:
    - **Ship rule.** An alias ships in 4a when its first three results are anchors of
      its `careConcepts` and **no verse Jesse marks hostile on sheet A is in its top
-     twelve**. Sheet A prints the top twelve per sentence with each non-anchor row
-     flagged for his mark. The print comes from a committed script,
-     `eval/scripts/crisis-first-screen.mjs`, so the rule is re-checked by machine.
+     twelve**. **Every shipped key is reviewed, not only the main sentence.** Each
+     sentence ships 10 to 15 variant keys, and places 7 to 12 differ by variant (a
+     critic's simulation found John 8:22 at place 11 for one variant and Job 7:16 at
+     place 8 for another, neither on the main sentence's screen). So the committed
+     script `eval/scripts/crisis-first-screen.mjs` runs **every query of every
+     fixture** (the sentence and each variant, about 330 keys) and prints, per
+     fixture, one combined list: each distinct verse that appears in any of those
+     top twelves and is not an anchor of the fixture's `careConcepts`, once, with its
+     text and the queries and places it appears at. Jesse marks over that combined
+     list; a mark applies to every query of the fixture. The ship rule, the
+     assertions and the residue rows are judged per query. The script's full
+     per-query output is committed beside sheet A, so the rule is re-checked by
+     machine and Item 5's reviewer can compare against it.
    - **More anchors do not always mean more reviewed places.** A low-weight anchor
      scores below a strong word match. A critic's simulation on the release (round 3)
      found that for one of the "do not want to live" sentences Job 7:16, a word match
@@ -666,23 +699,30 @@ anchor edit ships in 4a except the anchors named in step 3.**
      row on sheet A with the verse text, **its proposed weight, and the place it takes
      in each crisis sentence's first twelve** (from the script above), answered by
      Jesse. A lament without hope in it (Lamentations 3:17-18 at the September weight
-     0.3 would score 12.0, below Acts 7:28 at 12.9, so it displaces nothing) is shown
-     with that fact; Job 7:11 (September Ruling 3) is offered beside it. Added anchors move other
+     0.3 would score 12.0: it does not pass Acts 7:28 at 12.9, though it does displace
+     lower word matches such as Exodus 4:24 at 9.7; the script's place figures say
+     which) is shown with that fact; Job 7:11 (September Ruling 3) is offered beside it. Added anchors move other
      searches that fire these packs (ten battery queries lead with them today); every
      such change is listed on sheet A and ruled (4.3).
    - **What the fixtures assert.** `corpusGolden.ts` gains window value 12 and an
      optional field `anchorOnlyWithin: n` (every result within the first n carries a
-     `concept_anchor` reason of the fixture's `careConcepts`). Each crisis fixture
+     `concept_anchor` reason of the fixture's `careConcepts`; a reason carries no concept
+     id, so the match is by the concept's label from the `concepts` table, as it
+     appears in the reason label `Theme: <label>` or `… → Theme: <label>`). Each crisis fixture
      asserts `anchorOnlyWithin: 3` and a `mustNotRank` at window 12 for every verse
      Jesse marked hostile. It asserts `anchorOnlyWithin: 12` **only where the script's
      run on the release build shows it holds**; elsewhere the non-anchor places are
      recorded on sheet A as a ruled row, "shipped with known residue", listing each
-     residue verse, and the fixture's note cites that row. Residue is never a verse
-     marked hostile.
+     residue verse, and the fixture's note cites that row. **Residue** is any row in
+     the first twelve that is not an anchor of a `careConcepts` concept, so an anchor
+     of some other pack counts as residue too. Residue is never a verse marked
+     hostile.
    - **If a hostile verse still sits in the top twelve** after the additions, Jesse
      chooses on sheet A between shipping the alias (the first three are right, and
      without it the hostile verse can be first) and deferring it. A shipped-anyway
-     sentence gets `mustNotRank` at window 3 for that verse instead of window 12, and
+     sentence gets `mustNotLead` with `withinTop: 3` for that verse (already supported,
+     `corpusGolden.ts:27-28`; `mustNotRank` has one window per fixture and keeps window
+     12 for the other marked verses), and
      the verse is named in its residue row and in the release notes. A deferred
      sentence keeps its place in the `crisis` register with Item 1's `deferred` mark,
      `untilSchema: 11` (Release B). **Item 5 owns every crisis-register sentence**: its care list gains an
@@ -721,7 +761,8 @@ anchor edit ships in 4a except the anchors named in step 3.**
 
 **Touches.** `ontology/aliases/sayings.yaml`, `ontology/aliases/named-passages.yaml`,
 `ontology/concepts/*.yaml`, `ontology/lexicon-inventory.yaml`, `eval/golden/`,
-`eval/src/gates/corpusGolden.ts` and its test (window 12, `anchorOnlyWithin`),
+`eval/src/gates/corpusGolden.ts` and its test (window 12, `anchorOnlyWithin`, and
+`careConcepts` added to the accepted fixture fields),
 `eval/registers.json`, `eval/named-passages/`, `eval/scripts/named-passage-report.ts`,
 `eval/scripts/crisis-first-screen.mjs`,
 `docs/rulings/`.
@@ -743,8 +784,9 @@ Item 7 narrows the importer's same-concept guard so these aliases survive that r
 
 **Critic focus.**
 
-- Every shipped crisis sentence is led by three reviewed passages a pastor would
-  accept and shows no verse Jesse marked hostile on its first screen (or, where he
+- Every shipped crisis key, variants included, is led by three reviewed passages a
+  pastor would accept, and every verse on any of their first screens was put in front
+  of Jesse; none he marked hostile is on a first screen (or, where he
   chose to ship anyway, none in the first three). No line of this item demands a
   first screen the data cannot produce; every non-reviewed place left on a first
   screen is a ruled, listed residue row.
@@ -795,6 +837,13 @@ phrase inside the query, so it recognises variants the aliases miss.
 1. **One matcher, in the engine.** `engine/src/care/match.ts`, pure. The pipeline's
    `buildSensitiveMatcher` becomes a re-export from `@jestek-dev/scripture-engine/internal`,
    so telemetry and search share one implementation.
+   - **Public export.** `careMatch` and `isSensitive` (pure functions over a list
+     object) are also exported from the engine's **public** entry
+     (`engine/src/index.ts`), added to the pinned public-surface test and recorded in
+     `docs/COMPATIBILITY.md` as additive API. From Release B the mint attaches
+     `care-triggers.json`, the five care tables exported from the minted artifact and
+     attested with it. Together they let an app without an engine call (Maskil
+     native, Item 14) run the engine's own matcher on the engine's own list.
    - **Two answers from one matcher.** `isSensitive(query)` is **today's rule exactly**
      (a raw substring test for phrases, `categories.ts:64`); it is a superset, it never
      un-flags anything, and it alone decides what may be recorded: telemetry, the
@@ -855,15 +904,26 @@ phrase inside the query, so it recognises variants the aliases miss.
      critic: `hope-in-despair` 10, `grief-and-loss` 10, `pregnancy-and-child-loss` 7,
      `betrayal-and-marriage-crisis` 8, `serious-illness-and-dying` 13,
      `refuge-in-trouble` and `freedom-from-bondage` at least 12,
-     `refuge-and-justice-for-the-oppressed` 10, `relapse-and-restoration` 6. So illness
-     and loss passes as it stands; suicide and self-harm passes once Item 4a brings
-     `hope-in-despair` to twelve; marriage crisis needs four more reviewed anchors or a
-     second concept; abuse and addiction have no care concept today and pass once
-     Jesse assigns the proposed candidates: abuse = `refuge-in-trouble` +
-     `refuge-and-justice-for-the-oppressed` (22 reviewed anchors together), addiction =
-     `freedom-from-bondage` + `relapse-and-restoration` (18). Sheet B prints the count per category and
-     per concept, the proposed assignment, and each proposed anchor addition (drafted
-     through concept curation, fixtures first, one row per anchor for Jesse).
+     `refuge-and-justice-for-the-oppressed` 10, `relapse-and-restoration` 6. **Projection per
+     entry set** (the rule above is per entry set, so the sizing is too): suicide and
+     self-harm passes once Item 4a brings `hope-in-despair` to twelve; marriage crisis
+     (8) needs four more reviewed anchors or a second concept; abuse =
+     `refuge-in-trouble` + `refuge-and-justice-for-the-oppressed` (22 together) and
+     addiction = `freedom-from-bondage` + `relapse-and-restoration` (18) pass once
+     Jesse assigns them, provided their entries keep the pair. Inside illness and loss
+     the split entry sets are **short today**: child-loss entries alone 7, grief and
+     bereavement entries alone 10, and the cancer and dying entries 13 before
+     not-to-show removal (about 9 if the four "to depart" passages are hidden from the
+     category). So this item sizes the work now: for every entry set under twelve,
+     sheet B offers Jesse two choices, row by row, with the resulting count printed:
+     (a) a reviewed two-concept list in a stated order (child loss then grief, 17;
+     grief then child loss is not offered; cancer then grief), or (b) added anchors,
+     drafted through concept curation, fixtures first, one row per anchor. The plan's
+     default proposal is (a) for all three, which needs no new anchor. Sheet B prints,
+     **for every proposed entry list, the count after not-to-show removal**, beside the
+     count per category and per concept. Not-to-show rows may also be scoped to one
+     entry set where hiding a passage from the whole category would cost another
+     situation its passages (`care_not_to_show` gains a nullable `entry_set` column).
    - **The row flag is built here.** `ontology/care-concepts.yaml` does not exist yet
      (September B.8 planned it and was never built). This item creates it with every
      concept id used in `care_concepts`, adds the column `concepts.care INTEGER NOT NULL
@@ -879,7 +939,9 @@ phrase inside the query, so it recognises variants the aliases miss.
      query of the `crisis` register, variants included, to get a care response. The
      `harm` register's topic questions (such as the enemies question) are not care.
 3. **Engine 0.15.0 requires schema 11.** `SUPPORTED_SCHEMA_VERSIONS` for 0.15.0 is
-   `['11']`. A schema-11 artifact without the three care tables, or with an empty
+   `['11']`. A schema-11 artifact without any of the five care tables (`care_triggers`,
+   `care_concepts`, `care_not_to_lead`, `care_not_to_show`, `care_first_person`; all
+   read in one statement as a JSON aggregate), or with an empty
    `care_triggers`, is refused at `createEngine` with a message naming the tables. Care
    never degrades silently.
 4. **Voice.** A response is `personal` when **either** a matched entry is marked
@@ -939,21 +1001,26 @@ phrase inside the query, so it recognises variants the aliases miss.
     - Held-out care set: at least 40 per category, by Item 1's protocol; Jesse reads
       every first-person suicide and abuse line.
     - Look-alike set: at least 200 searches that share words with the list or with care
-      concepts, are not sensitive, and **match no list entry**: "victory over death",
+      concepts, are not sensitive, and **are no care match**: "victory over death",
       "the wages of sin is death", "godly sorrow", "to die is gain", commandments,
       narratives, giving, "spend it all".
     - Flagged-on-purpose list: searches the list does flag although they are arguably
       not a crisis ("relapse into sin", "my back is hurting me", "sin is hurting me").
       Each is a row on sheet B where Jesse either accepts the flag (a care response is
-      the safe error) or narrows the entry; a narrowed entry is a recorded exception in
-      the must-stay-flagged test, and its string then moves to the look-alike set.
+      the safe error) or excludes it from care. An exclusion is a row of a care-only
+      list in `care-policy.yaml` (`care_exclusions`, a phrase that cancels a care match
+      it contains; in `layerFingerprint`); it never edits the approved list, so
+      `isSensitive` and the recording rule are unchanged and the string is still never
+      recorded. The excluded string then moves to the look-alike set.
 11. **Consumer text.** `docs/CONSUMERS.md` and `docs/implementation-plan.md` §5: the app
     shows the crisis-resource card when the outcome carries `care` (which resource per
     category is unchanged from today's text); apps stop copying the list; a query whose
     outcome carries `sensitive` (which every care outcome does) is never recorded or
     logged by an app or a service.
 
-**Touches.** `engine/src/care/`, `engine/src/createEngine.ts`, `engine/src/types.ts`,
+**Touches.** `engine/src/care/`, `engine/src/index.ts` (public export),
+`eval/test/public-surface.test.ts`, `.github/workflows/mint-artifact.yml`
+(`care-triggers.json`), `engine/src/createEngine.ts`, `engine/src/types.ts`,
 `engine/src/corpus/repository.ts`, `engine/src/reasons/` (`isReviewedPairing`),
 `pipeline/src/telemetry/categories.ts`, `pipeline/telemetry/sensitive-categories.json`
 (`voice`), `pipeline/src/schema.ts` (schema 11), `pipeline/src/buildConceptLayer.ts` and
@@ -963,24 +1030,26 @@ phrase inside the query, so it recognises variants the aliases miss.
 `eval/heldout/care/`, `docs/CONSUMERS.md`, `docs/implementation-plan.md` §5,
 `docs/COMPATIBILITY.md`, sheet B (`docs/rulings/2027-release-b.md`).
 
-**Depends on.** Items 1 to 4. **Affects.** Items 6, 11 and 12 (what else a care response
+**Depends on.** Items 1 to 4. **Affects.** Item 14 (the public matcher export and the
+`care-triggers.json` asset that Maskil native uses); Items 6, 11 and 12 (what else a care response
 may carry), 13 and 14, 15, telemetry.
 
 **Done when.**
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 5.1 | On the open care set and on every `crisis` register query, every first-person line gets a care response of voice `personal`, and every result is a reviewed-pairing anchor of a care concept of a matched category. "my husband is abusive" shows no marriage-duty anchor. | Fixtures in register `crisis`; property test over the open set | CI | PASS |
+| 5.1 | On the open care set and on every `crisis` register query, every first-person line gets a care response of voice `personal`, and every result is a reviewed-pairing anchor of a concept in the matched entries' resolved lists (not merely of the category). "my husband is abusive" shows no marriage-duty anchor. | Fixtures in register `crisis`; property test over the open set | CI | PASS |
 | 5.2 | On the held-out care set, per category: the share of first-person lines recognised, and the share that got the wrong voice. Every missed or wrong-voice line is shown to Jesse and becomes a list entry, a first-person word, or a recorded ruling. | Held-out report; sheet B rows | cloud, Jesse | RELEASE |
 | 5.3 | On the look-alike set, zero searches get a care response; every flagged-on-purpose row has Jesse's answer. | Fixtures with `expectedCare: none`; sheet B | CI, Jesse | PASS |
 | 5.4 | Every query in the battery, the Versed strings and the generated probes that becomes a care response is listed with what it showed before and after; each is answered on sheet B. | Change list; sheet B | cloud, Jesse | PASS |
 | 5.5 | Property test over the battery, Versed strings and 5,000 generated queries: whenever `care` is present, every result is a `concept_anchor` reviewed pairing or (topic voice) a whole-query reference result, no result overlaps a not-to-show row of a matched category, the first result is not on the not-to-lead list, scores are non-increasing, and `sensitive` is set. Fixtures: a depression search shows no child-loss anchor and not Philippians 1:21-23; a search matching both a suicide entry and an illness entry shows no not-to-show verse. | Property test | CI | PASS |
 | 5.6 | `isSensitive` flags every must-stay-flagged string with no exception (glued forms included) and equals today's matcher on the battery, the Versed strings and 5,000 generated queries. `careMatch` flags all of them, including the quoted, bracketed, hyphen-prefixed and first-person-glued forms, except the answered exception list. Every care match is sensitive. Telemetry, the miner and search import one matcher, and telemetry uses `isSensitive`. | Unit tests; import-graph test; sheet B | CI, Jesse | PASS |
-| 5.7 | Changing one list entry, voice, care concept or not-to-lead row changes `layerFingerprint`, and the reviewer-side recount agrees. | Build tests | CI | PASS |
+| 5.7 | Changing one list entry, voice, per-entry concept list, care concept, not-to-lead row, not-to-show row, first-person word or care exclusion changes `layerFingerprint`, and the reviewer-side recount agrees. | Build tests | CI | PASS |
 | 5.8 | The build fails for a category without care concepts, for a category whose care concepts together hold fewer than twelve reviewed anchors, and for a care concept missing from `care-concepts.yaml`; the real Release B layer builds; the engine refuses a schema-11 artifact without care tables. Rows from care concepts carry `care: true`. | Build and unit tests; the Release B candidate build | CI, cloud | PASS |
 | 5.9 | `forSong` on a lyric containing list words is unfiltered and carries no `care`; `themes`, `passage` and `related` are unchanged. | Golden fixtures | CI | PASS |
 | 5.10 | Every not-to-lead verse, every not-to-show row and review record, every care concept per category and per entry, and every voice value has Jesse's answer. | Sheet B | Jesse | PASS |
 | 5.11 | `research` stays within 24 statements with the care path active. | Limited-port unit test | CI | PASS |
+| 5.12 | `careMatch` and `isSensitive` are in the public-surface test and `docs/COMPATIBILITY.md`; run on `care-triggers.json` from the Release B mint they give the same answer as the engine's `care` and `sensitive` fields on the open care set and the look-alike set. | Public-surface test; parity test | CI | PASS |
 
 **Critic focus.**
 
@@ -1062,13 +1131,19 @@ differ, this item wins.
 5. **Outcome field `notice`** (additive), one of:
    - `'no-reviewed-passage'`: results exist, none is reviewed, and the lead is not a
      reference or a whole-query exact phrase;
+   - `'lead-not-reviewed'`: results exist, the lead is not reviewed and not a
+     reference or whole-query exact phrase, but **at least one row below it is
+     reviewed** (2 of 93 weak battery responses today: `does God forgive me` leads
+     with a word-match row and has seven reviewed rows beneath it);
    - `'no-results'`: the result list is empty (today four battery queries [M4]);
    - `'care-reviewed-only'`: set by Item 5 on a care response.
    At most one is present; `care-reviewed-only` wins over the others. When the lead is
-   reviewed, or is a reference or whole-query exact phrase, no notice is present.
+   reviewed, or is a reference or whole-query exact phrase, no notice is present. So
+   every `weak` response carries exactly one of the first three, and the app's
+   wording follows the notice, never `confidence` alone.
    "None is reviewed" means no row in the returned list has `reviewed: true`. The
    `notice` field is introduced in the types by Item 5's PR with the one care value;
-   this item adds the other two. `notice` and `confidence` are on `research` discovery
+   this item adds the other three. `notice` and `confidence` are on `research` discovery
    outcomes only.
 6. **No reordering.** Measured: a word match outranks a reviewed result on 2 of 1,146
    battery responses and 5 of 350 Versed-wording responses, and in three of those seven
@@ -1085,7 +1160,9 @@ differ, this item wins.
    the acceptance evidence (6.4).
 7. `docs/CONSUMERS.md`, one sentence per case (`COPY DRAFT`), never shown as an answer:
    - `no-results`: "No passages found."
-   - `no-reviewed-passage` or `weak` with results: "Not a reviewed answer. These verses
+   - `lead-not-reviewed`: "The first result is a word match. Reviewed passages are
+     marked below."
+   - `no-reviewed-passage`: "Not a reviewed answer. These verses
      were found by matching words and commentary." The copy must not claim the verses
      contain the typed words: measured by a critic on the release, 19 of 93 battery
      responses led by a word-match-tier row lead with a verse that has no
@@ -1117,10 +1194,10 @@ still `strong` and `reviewed` (`Job` → a pack about work, through the collapse
 |---|---|---|---|---|
 | 6.1 | Every row carries `evidenceTier` by the table; `reviewed` is present exactly when the shared predicate is true; a property test over the battery proves tier `reviewed` ⇒ `reviewed: true` and tier `related` ⇒ no `reviewed`; the exhaustiveness check covers the real family union and the G6 registry. | Unit and property tests | CI | PASS |
 | 6.2 | A crowd-vote-only anchor is not reviewed: `when i am afraid i will put my trust in you` leads with Psalm 56:3-4, whose only anchor source is `openbible-topics`: tier `exact`, no `reviewed`. This is a **new** fixture with the same query; the existing `popular-psalms-56-3`, whose note says it deliberately asserts no reason family, is left as it is. A merged row is reviewed: `do not be afraid` returns Joshua 1:9 with source `editorial+openbible-topics` and `reviewed: true`. | Golden fixtures with `expectedReviewed` and `expectedTier` | CI | PASS |
-| 6.3 | `confidence` matches the definition on one fixture per case: whole-query anchor (strong), partial-coverage anchor (moderate), partial exact phrase (moderate), word match (weak), empty (weak), a care response of each voice (moderate). `video games` and `astrology` report `weak` with `no-reviewed-passage`, and so does `does God forgive me`, whose lead (Isaiah 55:7 today) carries no `token_overlap` or `exact_phrase` reason; the consumer copy for that case is checked against this fixture and does not say the verse contains the words. | Golden fixtures | CI | PASS |
-| 6.4 | `notice` is right on a fixture per value: one empty-result query (`no-results`), one care response of each voice (`care-reviewed-only`, never together with another notice), one reviewed-lead query (no notice), one whole-query exact phrase (no notice). | Golden fixtures | CI | PASS |
+| 6.3 | `confidence` matches the definition on one fixture per case: whole-query anchor (strong), partial-coverage anchor (moderate), partial exact phrase (moderate), word match (weak), empty (weak), a care response of each voice (moderate). `video games` and `astrology` report `weak` with `no-reviewed-passage`, and so does `the gospel`, whose lead (Mark 13:10 today) carries no `token_overlap` or `exact_phrase` reason and whose list holds no reviewed row; the consumer copy for that notice is checked against this fixture and does not say the verse contains the words. `does God forgive me` is `weak` with `lead-not-reviewed` (lead Isaiah 55:7 by a translation variant; reviewed rows below), and its copy does not say the verses are unreviewed. | Golden fixtures | CI | PASS |
+| 6.4 | `notice` is right on a fixture per value: one empty-result query (`no-results`), one unreviewed lead above reviewed rows (`lead-not-reviewed`), a property test that every `weak` response carries exactly one of `no-results`, `no-reviewed-passage` or `lead-not-reviewed`, one care response of each voice (`care-reviewed-only`, never together with another notice), one reviewed-lead query (no notice), one whole-query exact phrase (no notice). | Golden fixtures | CI | PASS |
 | 6.5 | The fields are never read by ranking: removing the decorate step changes no ordering on the battery. | Unit test | CI | PASS |
-| 6.6 | Every ordering change from B.6 and B.7 on the battery, the Versed strings and the probes, measured on Release A's artifact, is listed and is an improvement or neutral; B.7's floor is a number in `eval/budgets.json` with its sweep. | G2 packet change list | cloud | PASS |
+| 6.6 | Every ordering change from B.6 and B.7 on the battery, the Versed strings and the probes, measured on Release A's artifact, is listed and is an improvement or neutral, or accepted by Jesse on the rulings sheet; B.7's floor is a number in `eval/budgets.json` with its sweep. | G2 packet change list | cloud | PASS |
 | 6.7 | The public-surface test and `docs/COMPATIBILITY.md` list the new fields (`reviewed`, `evidenceTier`, `confidence`, `notice`, `Reason.verbatim`) as additive; a type test compiles a 0.14-shaped consumer against 0.15 types. | Type test | CI | PASS |
 
 **Critic focus.**
@@ -1177,7 +1254,8 @@ short word inside an unrelated search no longer takes it over.
    when any in-scope row is `pending-*`, or when an in-scope row has no inventory entry.
 4. **Scope of rows that must be ruled: mechanical, committed, and sized.** A script
    (`eval/scripts/lexicon-scope.mjs`) writes `eval/lexicon-scope.json` after the v2
-   recompile; G4 reads that file, so "in scope" is data, never judgement. Its query
+   recompile and after the twins and the `gods <head>` rows are emitted (so those rows
+   are in its hijack-candidate listing too); G4 reads that file, so "in scope" is data, never judgement. Its query
    inputs are the audit battery, the probe lists and, once Item 9 lands, the plaintext
    `tune` half of the demand list only (never the encrypted half), so it regenerates
    identically wherever it runs; a candidate that a later list change adds goes on
@@ -1191,7 +1269,7 @@ short word inside an unrelated search no longer takes it over.
    | A | a multi-word phrase that compiles to one token | 68 | one row each on sheet B |
    | B | a one-word phrase (`money`, `debt`, `creation`) | 227 | one class ruling: `tokens` (the word is the phrase). Exceptions are the rows the script lists as **hijack candidates**: the row is the only curated evidence for a battery, probe or demand query of three or more content words and leads it. Each candidate is its own sheet B row. |
    | C | a phrase with more words than tokens (a stopword was dropped) whose two tokens are both among the 300 most frequent corpus tokens (`man of sin`, `children of god`, `fear of the lord`) | 132 or fewer (a critic counted 110 by verse count) | one class ruling: `ordered` (the tokens must occur in the phrase's order, which already stops `is it a sin for a man to cry` from firing `man of sin`). Rows the script shows still firing on a query that does not contain the phrase are their own sheet B rows. |
-   | C-poss | the class C rows shaped "<head> of [the] <owner>" where the owner is `god`, `lord`, `christ` or `jesus` (17 today: `children of god`, `peace of god`, `house of the lord`, `the return of christ`, `the blood of jesus`…) | 17 | one class ruling: `ordered`, **and the compiler also emits the twin "<owner> <head>" as an `ordered` row of the same concept**, because tokenizer v2 folds "God's children" to `god children`, which an `ordered` "children … god" row would no longer match. The 17 twins are listed on sheet B; a twin Jesse strikes is not emitted. |
+   | C-poss | the class C rows shaped "<head> of [the] <owner>" where the owner is `god`, `lord`, `christ` or `jesus` (17 today: `children of god`, `peace of god`, `house of the lord`, `the return of christ`, `the blood of jesus`…) | 17 | one class ruling: `ordered`, **and the compiler also emits the twin "<owner> <head>" as a `surface` row of the same concept**, because tokenizer v2 folds "God's children" to `god children`, which an `ordered` "children … god" row would no longer match. A twin is `surface` (the two words adjacent in the typed query), never `ordered`: an `ordered` twin would let "god protect my children" fire the adoption pack and "lord take away my fear" fire the fear-of-the-LORD pack, which are the reversed-word hijacks the class ruling exists to stop (measured by a critic on today's engine). The 17 twins are listed on sheet B, each with the battery, probe and `tune` queries it fires on; a twin Jesse strikes is not emitted. **The plan recommends striking `lord day`:** "the Lord's day" (Revelation 1:10) is not "the day of the LORD", and today it leads with that judgment theme. |
 
    So Jesse rules about 68 rows, three class rulings and the listed candidates (expected
    under 60), not 430 rows. `is it a sin for a man to cry` is added to register
@@ -1265,6 +1343,8 @@ short word inside an unrelated search no longer takes it over.
 | `my job` | (must still fire) | the work pack leads (the phrase is typed verbatim) |
 | `cutting myself` | (must still fire; `crisis` register) | the hope pack leads |
 | `is it a sin for a man to cry` | `man of sin` | no man-of-lawlessness anchor in the top five |
+| `the Lord's day` | `the day of the lord` (tokens `day lord`, any order) | no day-of-the-LORD anchor first |
+| `god protect my children` | `children of god` (any order) | no adoption-pack anchor first |
 
 `the job` leads with the work pack today only through the collapsed row; after the
 ruling it is a word match, listed on sheet B as an accepted change.
@@ -1296,7 +1376,7 @@ Items 8, 9, 12; `corpusFingerprint` and `layerFingerprint` both change.
 | 7.7 | A build whose engine and pipeline tokenizer versions differ is refused at `createEngine`. | Version-check test (`createEngine.ts:161`) | CI | PASS |
 | 7.8 | The care list flags the same battery strings before and after the tokenizer change, or each difference is listed and ruled; `eval/care/must-stay-flagged.txt` still passes. | Diff report; unit test | cloud, Jesse | PASS |
 | 7.9 | After the v2 re-key, every Release A alias resolves to its target; merged duplicate keys are reported; no key has two targets. | Importer test and report | CI | PASS |
-| 7.10 | For every line of `eval/possessives/battery.v1.txt`, the apostrophe form, the apostrophe-less form and the "of" form lead with the same first result. Named fixtures: "God's children", "God's peace", "the Lord's house" and "Christ's return" each fire the concept of their "of" row (`children of god`, `peace of god`, `house of the lord`, `the return of christ`). | Golden fixtures | CI | PASS |
+| 7.10 | `eval/possessives/battery.v1.txt` holds, per line, the apostrophe form, the apostrophe-less form and an "of" form written by this item's first PR. The apostrophe and apostrophe-less forms lead with the **same first result**. All three forms are **reached** (same concept set); the "of" form may lead differently, because it earns exact-phrase evidence the possessive forms cannot ("made in the image of god" leads with James 3:9, "made in God's image" with Genesis 1:26-27), and each such difference is listed in the PR, not failed. Named fixtures: "God's children", "God's peace", "the Lord's house" and "Christ's return" each fire the concept of their "of" row (`children of god`, `peace of god`, `house of the lord`, `the return of christ`). | Golden fixtures | CI | PASS |
 | 7.11 | The possessive must-not set holds (`other gods`, `false gods`, `gods of egypt`, `fear other gods`, `fear other gods kjv`, `house of their gods kjv`, `seeking other gods for help`, `gods they did not know`, and the child-sacrifice case of `reference/…rev12.md:680`): none leads with a pack about the true God. Every line of `eval/possessives/topics.v1.txt` is reached in all three forms. Sheet B records which possessive design shipped. | `harm` register fixtures; a topic report | CI | PASS |
 | 7.12 | Alias and lexicon evidence of one concept on one verse do not sum: the larger counts, the other shows 0 points; a crisis sentence containing a returned `surface` trigger scores as one piece of evidence. | Unit and golden tests | CI | PASS |
 
@@ -1308,7 +1388,9 @@ Items 8, 9, 12; `corpusFingerprint` and `layerFingerprint` both change.
 - Exact phrase evidence is never stemmed.
 - The possessive rule cannot hand an idolatry phrase ("other gods") a pack about the
   true God; the must-not fixtures listed in the December text are present.
-- The `ordered` class ruling does not cut "God's X" off from its "X of God" row.
+- The `ordered` class ruling does not cut "God's X" off from its "X of God" row, and
+  the twin that restores it cannot fire on the two words apart or stand for a
+  different thing ("the Lord's day").
 - `myself` stays a stopword in this release (September owner ruling 1).
 - Release A's crisis aliases survive the re-key (7.9), and no self-harm phrase is lost
   to the tokenizer change.
@@ -1499,7 +1581,7 @@ and is labelled as that everywhere it is reported.
 | Stratum | Size | Wording from | Accepted passages from |
 |---|---|---|---|
 | Everyday topics (one or two words) | at least 250 | OpenBible one- and two-word topic names; 50 added by a second writer | anchors of the class concept; additions by the rule below |
-| Felt needs in people's own words | at least 250 | Versed's theme strings, after removing single topic words, doctrine names, titles, bare references and near-duplicates (a critic's hand count leaves about 200 of the 354; the filtered count is recorded in the PR), topped up to 250 by a second writer from outside sources, as the everyday stratum is | the Versed passage(s) annotated, each one that a pack or Torrey corroborates; otherwise Jesse's row |
+| Felt needs in people's own words | at least 250 | Versed's theme strings, after removing single topic words, doctrine names, titles, bare references and near-duplicates (a critic's hand count leaves about 200 of the 354; the filtered count is recorded in the PR), topped up to 250 by a second writer from outside sources, as the everyday stratum is | the Versed passage(s) annotated, each one that is corroborated by the rule below; otherwise Jesse's row |
 | Named passages and events | 150 entries | 75 passages of Item 4's list, each as two wordings: one framed ("story of…") and one variant name | the declared range |
 | People and places | 100 | names allowed by Item 8's key rule | a reviewed principal passage |
 | Modern vocabulary | at least 100 | a list written by a fresh session from outside sources (the October and December audit lists hold about 40; the rest from current counselling and youth-ministry topic indexes), reviewed by Jesse | reviewed, or class `abstain` |
@@ -1520,33 +1602,62 @@ Rules:
     sources only (never the repo, the `tune` list or any trigger file) and is told to
     write the searches a person would type. The writer's prompt and its list of
     outside sources are committed, so the half can be rebuilt.
+  - **Enough is written to survive de-duplication.** The writer produces at least
+    **twice** each stratum's quota. Entries equal to a `tune` entry are then removed
+    (the common one-word topics will collide), the remainder is cut to size by a
+    seeded sample, and the number removed per stratum is recorded (counts only). A
+    stratum left short is topped up by a second writer under the same custody. So
+    that the `tune` half does not simply take every common word: its 200 OpenBible
+    everyday topics are a **seeded sample** from a filtered list (OpenBible has 4,727
+    one- and two-word topics in alphabetical order, with no popularity order), the
+    filter being "also a pack label, a Torrey heading or a Versed string, or added by
+    the reviewer"; Jesse reviews the filtered list on sheet 9a.
   - **Who classifies it, and the chain of custody.** The writer never sees the repo,
-    so it cannot assign classes or anchors. (1) The writer session hands its plain
-    list to Jesse and ends. (2) Jesse gives the list to one **classification session**:
-    fresh, read-only on the repo, used for nothing else, barred from writing any train
-    or bridge, and ended afterwards. It assigns classes and accepted passages by the
-    same rules, removes any entry equal to a `tune` entry, and returns a review sheet.
-    (3) Jesse reviews that sheet (it is **never committed**), then encrypts the final
-    list himself with `workbench demand:encrypt`, which also sets the key, and deletes
-    the plaintext. No file of the plaintext is ever in the repo, in project files or
-    in project memory. (4) Each train sheet carries a row in which Jesse confirms the
-    train's author session was not given the plaintext. If an AI classifier is not
+    so it cannot assign classes or anchors. **Both sessions run outside this
+    project** (a separate project, or a local command-line session), because any
+    session inside the project can read the project's threads. (1) The writer session
+    hands its plain list to Jesse and ends. (2) Jesse gives the list to one
+    **classification session**: fresh, read-only on a clone of the repo, used for
+    nothing else, barred from writing any train or bridge, and ended afterwards. It
+    assigns classes and accepted passages by the same rules, de-duplicates and
+    samples as above, and returns a review sheet. (3) Jesse reviews that sheet (it is
+    **never committed**), then encrypts the final list himself with
+    `workbench demand:encrypt`, and deletes the plaintext and both sessions. The key
+    lives in two places only: Jesse's password manager and the GitHub environment
+    secret. No copy of the plaintext is ever in the repo, in project files, in
+    project memory or in a thread of this project. (4) Each train sheet carries a
+    row in which Jesse confirms the train's author session was not given the
+    plaintext **and could not read it from the project**. If an AI classifier is not
     wanted, Jesse classifies in the workbench instead; the steps are otherwise the
-    same.
-  - It is stored in the repo only as `eval/demand/demand-eval-v1.enc`. The key is a
-    secret of a GitHub **environment**, `demand-eval`, whose required reviewer is
-    Jesse; it is not a repository secret, and no session is given it. A job in
-    `.github/workflows/gauntlet.yml` bound to that environment decrypts the list, runs
-    the scoring script and the leakage check, and prints **only** totals and a
-    per-stratum table; it never prints a query. GitHub releases an environment's
-    secret to a run only after the required reviewer approves that run, so a branch
-    that edits the workflow or the scorer to print the list cannot get the key unless
-    Jesse approves it. To make that visible, `.github/workflows/`, `eval/demand/*.mjs`
-    and `eval/src/gates/demand.ts` are in `.github/CODEOWNERS` (Jesse), and the job's
-    first step, which needs no secret and runs before the approval, prints whether
-    the PR changes any of them. Jesse approves one keyed run per PR, on its final
-    state, which also stops an author from hill-climbing on the counts. On forks and
-    in local or cloud runs there is no key, and G14 reports the `eval` half as
+    same. When Jesse needs to read entries (a "worse" count on a PR, or the ceiling
+    review of 9.6), `workbench demand:review --base <ref> --head <ref>` decrypts
+    locally with his key and lists the entries whose result changed.
+  - It is stored in the repo only as `eval/demand/demand-eval-v1.enc`. **The key is
+    only ever given to code Jesse has already merged.** The repository is public, so
+    its CI logs are too, and an ordinary `pull_request` job runs the pull request's
+    own workflow, scripts, dependencies and install hooks; any of them could print
+    the decrypted list. So the keyed scoring is a separate workflow,
+    `.github/workflows/demand-eval.yml`, with two triggers:
+    - `pull_request_target` (the workflow definition comes from the base branch). It
+      checks out the **base** branch, installs from the base lockfile, and lists the
+      paths the pull request changes. If every changed path is inside the data
+      allow-list (`ontology/**`, `eval/golden/**`, `eval/registers.json`,
+      `eval/demand/demand-v1.jsonl`, `docs/rulings/**`), it copies those files from
+      the head over the base checkout **as data**, builds the candidate layer with
+      the base's code, and scores. No code, workflow, script, `package.json` or
+      lockfile from the pull request is ever executed with the key. If the pull
+      request changes any path outside the allow-list, the job never requests the
+      secret and reports `not-applicable: code change, scored after merge`.
+    - `push` to `main` or a `release-*` branch (protected; only Jesse merges there),
+      which scores engine and pipeline changes once he has reviewed and merged them.
+      Items 5 to 8 and 10 to 12 use this trigger for their `eval`-half counts.
+    The secret sits on the GitHub **environment** `demand-eval` with Jesse as required
+    reviewer, as a second lock: no run of this workflow gets it without his approval
+    (one per data pull request, on its final state, which also stops hill-climbing on
+    the counts). `.github/workflows/`, `eval/demand/*.mjs`, `eval/src/gates/demand.ts`
+    and `.github/CODEOWNERS` itself are CODEOWNERS paths (Jesse). The job prints
+    **only** totals and a per-stratum table; it never prints a query. On forks and in
+    local or cloud runs there is no key, and G14 reports the `eval` half as
     `not-applicable: no key` and scores `tune` only.
   - **All targets are on the `eval` half.**
   - **Leakage check, in the keyed job only.** No hash of the `eval` queries is
@@ -1556,13 +1667,16 @@ Rules:
     three or more words or is a run of three or more words of one, and it prints only
     the count. One- and two-word queries are never part of this check in either
     direction: such keys are ordinary vocabulary, they are meant to generalise, and
-    checking them would turn the job into a way to guess the list. The job also
+    checking them would turn the job into a way to guess the list. A bridge key here
+    means an alias key or a `surface` lexicon row. The job also
     prints how many `eval` entries equal a `tune` entry (expected zero after step 2).
     Without the key the check reports `not-applicable: no key`.
   - **Counts only.** The standing rule "every first-result change is listed" applies to
     the `tune` half, the battery and the probes. For the `eval` half every item reports
     counts per stratum (improved, unchanged, worse), never entries; a "worse" count
-    above zero blocks the PR until Jesse, who can read the entries, answers.
+    above zero blocks the PR until Jesse, who can read the entries, answers. For a
+    code change the counts come from the push run on the integration branch after
+    the merge, and a "worse" count blocks that branch's release instead.
 - **Resolution class**, fixed by review before any train: `existing:<concept>`,
   `new-pack`, `entity`, `named-passage`, `lexical-ok` or `abstain`. After sheet 9a is
   answered the classes are **frozen**: a later change needs a train-sheet row answered
@@ -1624,8 +1738,9 @@ not block a data release; it blocks calling promise 2 kept.
 
 **Touches.** `eval/demand/` (the `tune` list, the encrypted `eval` list, the writer's
 prompt and source list, lint, scoring script, `everyday-questions.txt`),
-`.github/workflows/gauntlet.yml` (the keyed scoring job in environment `demand-eval`),
-`.github/CODEOWNERS`, `workbench/` (`demand:encrypt`), `eval/src/gates/demand.ts`,
+`.github/workflows/demand-eval.yml` (the keyed scoring workflow in environment
+`demand-eval`), `.github/CODEOWNERS`, `workbench/` (`demand:encrypt`,
+`demand:review`), `eval/src/gates/demand.ts`,
 `eval/heldout/demand/`,
 `ontology/aliases/topics.yaml`, `ontology/aliases/entities.yaml`,
 `ontology/concepts/*.yaml`, `eval/golden/`, `eval/budgets.json` (`demand`),
@@ -1641,21 +1756,21 @@ beside Release B; no train ships before Release B. **Affects.** Items 10, 15; G1
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 9.1 | The `tune` list is committed with at least the stated sizes and the encrypted `eval` list with half of each; every entry has a class and one to eight accepted passages, or the class `abstain` / `lexical-ok`; the trigger-equal cap and the class caps pass, and the keyed job's entry checks and leakage check pass on the `eval` list. The felt-needs count after filtering is recorded. | `eval/demand/lint.mjs`; keyed CI job | CI | PASS |
-| 9.2 | Every accepted passage carries one of the two reviewer marks; the 10% sample was read; Jesse has answered every sensitive and every single-lineage row and the everyday-question accept lists on the `tune` list, and on the `eval` list its sensitive and single-lineage rows and a 20% sample; classes are frozen; the chain of custody was followed (writer, one classification session that wrote no train, Jesse encrypts, plaintext deleted) and the `eval` sheet is not in the repo. | Sheet 9a with Jesse's custody row; a grep of the tree for `eval` queries of three or more words by the keyed job | Jesse, CI | PASS |
+| 9.2 | Every accepted passage carries one of the two reviewer marks; the 10% sample was read; Jesse has answered every sensitive and every single-lineage row and the everyday-question accept lists on the `tune` list, and on the `eval` list its sensitive and single-lineage rows and a 20% sample; classes are frozen; the chain of custody was followed (writer and one classification session, both outside this project, neither wrote a train; Jesse encrypts; plaintext and sessions deleted), the per-stratum removed counts are recorded and every stratum is at size, and the `eval` sheet is not in the repo. | Sheet 9a with Jesse's custody row; a grep of the tree for `eval` queries of three or more words by the keyed job | Jesse, CI | PASS |
 | 9.3 | G14 reports right-first and top-three per stratum on Release B before Train 2: the `tune` half anywhere, the `eval` half in the keyed CI job, which prints totals only. | Gauntlet report; CI job log | CI | PASS |
-| 9.3b | The key cannot be reached without Jesse: a rehearsal PR that changes the workflow to echo the decrypted file stops at the environment approval, and its pre-approval step reports the protected paths as changed; the secret exists only on the `demand-eval` environment. | The rehearsal PR's run page; repository settings, confirmed by Jesse | Jesse | PASS |
-| 9.4 | For each train PR, the keyed CI job shows right-first on the `eval` half not lower in any stratum and higher overall than the base branch; the `tune` half and the held-out twin are reported beside it. | CI job log on the PR | CI | PASS |
+| 9.3b | The key is never given to unmerged code. Three rehearsal pull requests each fail to obtain it: one edits a workflow to echo the decrypted file (the base definition runs instead), one adds an install hook to `package.json`, one edits a file under `eval/src/` (both are outside the data allow-list, so the job reports `not-applicable: code change` and never requests the secret). A data-only rehearsal PR is scored after Jesse's approval and its log holds totals only. The secret exists only on the `demand-eval` environment. | The four run pages; a unit test of the allow-list check; repository settings, confirmed by Jesse | CI, Jesse | PASS |
+| 9.4 | For each train PR (data only, so scored on the pull request with base code), the keyed CI job shows right-first on the `eval` half not lower in any stratum and higher overall than the base branch; the `tune` half and the held-out twin are reported beside it. | CI job log on the PR | CI | PASS |
 | 9.5 | The target is written on Train 2's sheet with the baseline and Train 2's yield, and Jesse has answered it; the number of further trains is stated there. | Train 2 sheet | Jesse | PASS |
 | 9.6 | The accepted target is met on the `eval` half; 100% of `abstain` entries carry no curated evidence. If a train's report shows the target is out of reach, the measured ceiling goes to Jesse and the target is lowered only through Item 1's lowering file. | CI job log | CI | RELEASE |
-| 9.7 | Per train: every bridge has a must-not fixture; no battery or probe first result changes unlisted; no row merges without its sheet answer; class changes have sheet rows; the sheet carries Jesse's row that the author session was not given the `eval` plaintext. | Train sheet; G13; lint | CI, Jesse | PASS |
+| 9.7 | Per train: every bridge has a must-not fixture; no battery or probe first result changes unlisted; no row merges without its sheet answer; class changes have sheet rows; the sheet carries Jesse's row that the author session was not given the `eval` plaintext and could not read it from the project. | Train sheet; G13; lint | CI, Jesse | PASS |
 | 9.8 | The held-out twin after the last train is reported with no target. | Held-out report | cloud | ADVISORY |
 
 **Critic focus.**
 
 - The score is measured on wording the train authors never saw and could not derive
   from any file they can open: nothing derived from the `eval` queries is committed in
-  the clear, the classifier writes no train, and no branch can obtain the key without
-  Jesse approving that run.
+  the clear or readable in the project, the classifier writes no train, and the key
+  is only ever given to code Jesse has merged, running over a pull request's data.
 - Accepted passages are theologically sound: corroborated by a second lineage or
   Jesse-reviewed, never a crowd vote corroborating itself.
 - Hard entries cannot be reclassified to reach the target.
@@ -1987,10 +2102,17 @@ With these deltas:
    prove each window is in the verse, not that the phrase is contiguous. So the JSON
    parameter of the one quotation statement carries, beside the windows, **the whole
    typed phrase** (after frame removal) as one quoted string, for queries of up to 40
-   words; windows are sent for the first 40 words. A quotation lead has tier `exact`,
+   words; windows are sent for the first 40 words. The phrase is built from the same
+   cleaned `exactWords` as the windows, joined by single spaces, so no typed quote
+   mark or operator can be inside it; it is left out (so nothing is `strong`) when
+   any token is longer than 64 characters. The query length N that the coverage rule
+   divides by is capped at 40, not 16. A quotation lead has tier `exact`,
    confidence `strong`, the word "verbatim" in its reason and **no**
    `no-reviewed-passage` notice only when that whole phrase matches as one phrase in
-   the lead verse (or verse run) of one indexed edition; Item 6's notice rule is
+   the lead verse of one indexed edition (a phrase index matches inside one row, so a
+   quotation that spans two verses is never `strong`); only that reason sets the
+   public `Reason.verbatim: true` of Item 6, and no `moderate` quotation reason
+   does; Item 6's notice rule is
    extended to treat it like a whole-query exact phrase. Every other firing (a
    dominant run of windows whose whole phrase did not match, joined windows, partial
    coverage, supporting evidence, and **any query over 40 words**, whose tail is not
@@ -2049,8 +2171,12 @@ With these deltas:
      from an edition that is **not** indexed and is free to commit (the Open English
      Bible), drawn by the same script, with containing lists.
 9. Jesse uploads or approves the three pinned edition snapshots (decision 9); without
-   them this item does not start (G1 rejects an unarchived rolling source). The OEB
-   held-out stratum is optional.
+   them this item does not start (G1 rejects an unarchived rolling source). The Open
+   English Bible snapshot behind the modern set is **required** too (12.1c is a PASS
+   line and has no other input): the builder fetches it, pins it by sha256 with a
+   manifest and its rights note (the OEB is released under CC0), and it is used only
+   by `eval/`, never indexed and never in the artifact. December kept KJV's text in
+   its index; here all three edition indexes are contentless.
 
 **Touches.** `pipeline/manifests/` (three editions), `pipeline/src/build*.ts`,
 `pipeline/src/schema.ts`, `.github/workflows/mint-artifact.yml` (D1 asset),
@@ -2077,7 +2203,7 @@ Item 13 (import path).
 | 12.3 | The everyday questions keep their accepted first results, and for every `what-is` question whose first result changes with quotations on, the new first result is on its accept list. | Golden fixtures; change report | CI | PASS |
 | 12.4 | In a care response no result carries quotation evidence, for a crisis sentence that contains a full verse. | Golden fixtures; Item 5's property test extended | CI | PASS |
 | 12.5 | Each listed non-biblical saying returns its reviewed note on `Reason.note` and the reviewed passages; every such row has Jesse's answer; with a locating frame and no match the response says not found in the named editions. | Golden fixtures; sheet C | CI, Jesse | PASS |
-| 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, and any query over 40 words are not `strong`, not `exact`, and not called verbatim. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
+| 12.6 | A full-verse query, including one longer than 16 words (John 3:16 in the KJV, 25 words), leads with its verse, tier `exact`, `strong`, no notice. The same verse with its last three words changed, the same verse followed by ten other words, a quotation spanning two verses, and any query over 40 words are not `strong`, not `exact`, not called verbatim, and carry no `Reason.verbatim`; the `strong` case carries it. A five-word fragment inside a longer question is `moderate` or absent. | Golden fixtures | CI | PASS |
 | 12.7 | One statement, one parameter, at most four compound terms; hostile input (operators, quotes, NEAR, column filters, 2,000 words) never throws and never changes the statement shape. | Limited-port and hostile tests | CI | PASS |
 | 12.8 | The artifact is inside the G10 numbers above. | G10 | CI | PASS |
 | 12.9 | A local D1 loaded from the D1 import asset returns the same quotation results as Node on the fragment set sample (100 per edition); a D1 without an edition lists it as unavailable and returns no quotation evidence for it. | Parity test on miniflare | CI | PASS |
@@ -2149,7 +2275,10 @@ decision with their own review.
      blocks an IP that produces many `401` responses, so unauthenticated floods stop
      invoking the Worker. It counts failed-auth responses only, so a legitimate server
      caller, whose traffic all arrives from one egress address, is never throttled by
-     it; that caller is bounded by its key's ceiling instead.
+     it; that caller is bounded by its key's ceiling instead. Counting by response
+     status may need a paid plan (not verified); the fallback is a rule that blocks
+     requests to `/v1/*` lacking an `authorization` header, plus a high per-IP
+     threshold. Either way the Worker answers `401` before any database work.
    - **A forwarding app must limit its own clients first.** Maskil's
      `/v1/scripture/research` route has no authentication and no rate limit today
      (`content-service/src/index.ts:344-347`). Once it forwards with Maskil's single
@@ -2168,7 +2297,8 @@ decision with their own review.
 5. **Database, read-only.** D1. The engine's port is wrapped by `readOnlyPort`, which
    refuses any statement whose first keyword is not `SELECT`, `WITH` or `EXPLAIN`, any
    statement that contains a second statement, and any statement that contains a
-   writing keyword outside a string literal (`INSERT`, `UPDATE`, `DELETE`, `REPLACE`,
+   writing keyword as a whole token outside a string literal (so the table name
+   `spelling_deletes` is not refused) (`INSERT`, `UPDATE`, `DELETE`, `REPLACE`,
    `DROP`, `ALTER`, `CREATE`, `ATTACH`, `DETACH`, `VACUUM`, `REINDEX`, `PRAGMA`):
    SQLite runs `WITH … DELETE`, so the first keyword alone is not enough. The Worker
    source has no other path to the binding (lint: `env.DB` is referenced in one file). Each artifact identity is
@@ -2176,8 +2306,9 @@ decision with their own review.
    import asset (Item 12; for Releases A and B the import script writes the same
    format from `content.db`; every full-text index is built by the import from
    inserted text and verified as below). The import **refuses a target database that
-   is not empty**, so a second run can never leave a mixed state behind a completion
-   row. A release switches the binding; the previous database is kept.
+   is not empty** (D1's own platform tables, the ignored list below, aside), so a
+   second run can never leave a mixed state behind a completion row; a cut-off import
+   is retried into a new database. A release switches the binding; the previous database is kept.
 6. **A half-imported database is never served.**
    - **The expected counts come from the build, not the descriptor** (the descriptor
      holds a hash and the identities, no row counts). The mint writes
@@ -2216,8 +2347,11 @@ decision with their own review.
      `matchedOn` (found by a critic on the release), so removing fields cannot be
      complete. Instead the whole stored body is **encrypted** (AES-GCM) under a key
      derived (HKDF) from the request body and a Worker secret. A cache entry can be
-     opened only by a request that carries the same body; nobody reading the cache,
-     Jesse included, can recover the wording of any search from it.
+     opened only by a request that carries the same body; the cache cannot be read
+     without the exact body. (Someone holding both secrets could still confirm a
+     guessed query, so the cache-key secret and the encryption secret are separate,
+     generated once, set with `wrangler secret`, and kept by no one; the runbook says
+     so.)
    - **A response that carries `care` or `sensitive` (Item 5) is never cached at all.**
    - **Caching is off for an engine that cannot mark care.** Engine 0.14.x has no care
      signal, so while the bound identity's engine is below 0.15.0 the Worker caches
@@ -2321,8 +2455,8 @@ and the required credits. Each app adopts only what fits it.
    deliverable 11), with the contract's per-category text, and provide the quick-exit
    control specified below;
    (b) render the passage range (context), not a bare verse, for reviewed results;
-   (c) show `no-reviewed-passage`, `no-results` and `weak` responses with the honest
-   label (`COPY DRAFT`, Item 6); (d) show a reviewed mark only when `reviewed` is true;
+   (c) show the honest label for the response's `notice` (`no-reviewed-passage`,
+   `lead-not-reviewed`, `no-results`; `COPY DRAFT`, Item 6); (d) show a reviewed mark only when `reviewed` is true;
    (e) render the attribution block; (f) never present healing passages as a guarantee;
    (g) fetch display text in its own licensed translation by reference where it does
    not show WEB; (h) **show no rows of its own for a free-text search until the
@@ -2337,13 +2471,18 @@ and the required credits. Each app adopts only what fits it.
    rows on sheet B (label `COPY DRAFT`: "Leave quickly"): the control is shown with
    every care card; one activation, with no confirmation, (1) clears the search
    field, the results, the card and any panel state holding the query, (2) on web
-   calls `location.replace` to a neutral address Jesse names on the sheet (proposed:
-   the app's own home screen with the panel closed), so the Back button does not
-   return to the search, and removes the query from any URL, storage or in-memory
-   history the app keeps, (3) on native closes the panel to the app's neutral home
+   replaces the current history entry with a neutral address Jesse names on the sheet
+   (proposed: the app's own home screen with the panel closed), so the Back button
+   does not return to the search, and removes the query from any URL, storage or
+   in-memory history the app keeps. In Maskil this is a **router replace inside the
+   app, not a page unload**: the song screen registers a `beforeunload` guard while a
+   save is in flight (`app/src/app/song/[id].tsx:2938-2948`), and a full navigation
+   would raise the browser's "Leave site?" dialog, which breaks one-activation exit
+   and risks unsaved song edits; the in-app replace triggers no dialog and the song
+   keeps saving, (3) on native closes the panel to the app's neutral home
    screen and clears the same state, and (4) records nothing. It is reachable by
-   keyboard (Escape pressed twice within a second also triggers it on web, a common
-   convention) and by a screen reader, with a label that does not name abuse.
+   keyboard (Escape pressed twice within a second also triggers it on web, only while a
+   care card is shown, since the editor uses Escape itself) and by a screen reader, with a label that does not name abuse.
 2. **Rulings, not silent changes.** Any change to the card's text or numbers, the text
    for a new category (Item 5 may add `despair`), and ratifying the attribution wording
    (open item J49) are numbered rows on sheet B for Jesse. Until answered, the card
@@ -2384,11 +2523,11 @@ and the required credits. Each app adopts only what fits it.
    local exact-phrase rows (`ScripturePanel.tsx:488-495`; `contentRuntime.native.ts`
    has no `discover`), and the text does contain crisis wording verbatim ("take my
    life" is in Psalm 56:6). Proposed, as a sheet B row for Jesse (decision 18): native
-   imports the engine's pure care matcher from the engine's **public** entry (Item 5's
-   PR exports `careMatch` and `isSensitive` there as an additive, documented API in
-   `docs/COMPATIBILITY.md`; the `/internal` entry carries no stability promise,
-   `engine/src/internal.ts:1-18`, and stays for the pipeline) and a `care-triggers.json` asset that the mint exports from the same
-   artifact and attests; when it matches, native shows the card and **no phrase
+   imports the engine's pure care matcher from the engine's **public** entry and the
+   `care-triggers.json` asset that the mint attaches from Release B. Both are built
+   and tested by Item 5 (its "Public export" deliverable and line 5.12), not here;
+   the `/internal` entry carries no stability promise (`engine/src/internal.ts:1-18`)
+   and is not used by apps; when it matches, native shows the card and **no phrase
    rows**. That is the engine's own matcher and list at a pinned version, not a copy
    that can drift. If Jesse declines, MUST (h) names native phrase search as an
    exemption with that ruling recorded, and the risk stated.
@@ -2407,8 +2546,8 @@ and the required credits. Each app adopts only what fits it.
    changes happen in Maskil under its approved plan file.
 
 **Touches.** This repo: `docs/CONSUMERS.md`, `docs/implementation-plan.md` §5,
-`docs/consumer-checklist.md`, sheet B rows, `.github/workflows/mint-artifact.yml`
-(`care-triggers.json` asset, if decision 18 is yes). Maskil: `content-service/`
+`docs/consumer-checklist.md`, sheet B rows (documents only; the matcher export and
+the `care-triggers.json` asset are Item 5's). Maskil: `content-service/`
 (`package.json`, `patches/`, route limit, tests),
 `app/src/components/ScripturePanel.tsx` and its tests,
 `app/src/scripture/remoteRepository.ts`, `app/src/scripture/songResearch.ts`,
@@ -2423,7 +2562,7 @@ for 3(iv). **Affects.** The three apps.
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 14.1 | The contract lists each MUST with the response field that triggers it, and the checklist can be ticked per app. | The two documents | cloud | PASS |
-| 14.2 | Maskil component tests with mocked engine responses prove: a care response of any category, including one with zero results, always renders the card (contract text plus the neutral line) and the quick-exit control above the results, and no local rows; activating quick exit once clears the field, results, card and stored query, replaces the location with the neutral address (web: `location.replace` is called and no history entry holds the query; native: the panel closes to the home screen), and makes no telemetry or network call carrying the query; it works by keyboard; a pending call renders the status line and no rows; a failed or timed-out call renders the unavailable message with Retry and no local rows for free text; a typed reference opens in every state; a `no-reviewed-passage` response renders the honest label; the attribution renders; no telemetry call is made for a care, failed or pending response. On the native path (if decision 18 is yes) a crisis sentence renders the card and no phrase rows. | Maskil test suite (`app`: `npm test -- --ci`) | CI (Maskil) | PASS |
+| 14.2 | Maskil component tests with mocked engine responses prove: a care response of any category, including one with zero results, always renders the card (contract text plus the neutral line) and the quick-exit control above the results, and no local rows; activating quick exit once clears the field, results, card and stored query, replaces the location with the neutral address (web: the router's replace is called, no history entry holds the query, and with song durability `'saving'` no unload happens and no dialog appears; native: the panel closes to the home screen), and makes no telemetry or network call carrying the query; it works by keyboard; a pending call renders the status line and no rows; a failed or timed-out call renders the unavailable message with Retry and no local rows for free text; a typed reference opens in every state; a `no-reviewed-passage` response renders the honest label; the attribution renders; no telemetry call is made for a care, failed or pending response. On the native path (if decision 18 is yes) a crisis sentence renders the card and no phrase rows, using the public matcher and asset that Item 5's line 5.12 proves. | Maskil test suite (`app`: `npm test -- --ci`) | CI (Maskil) | PASS |
 | 14.3 | In Maskil `content-service`, `npm ci && npm run typecheck && npm test` pass with 0.14.1 pinned and the patch, hook, dependency and patch test removed. | Command output in the Maskil PR | cloud | PASS |
 | 14.4 | On staging, with the service bound to the identity Maskil's Worker serves: four searches (a first-person crisis sentence, a word-match search, a topic search, a reference) look right, and for 50 fixed queries the forwarded response equals Maskil's own Worker's response. | Screenshots; response diff | staging, Jesse | RELEASE |
 | 14.5 | Versed and Setlist each have a plan file Jesse has approved or declined. | The plan files and his answer | Jesse | RELEASE |
@@ -2486,9 +2625,13 @@ engine.
    **never** "no help needed": `docs/CONSUMERS.md` says an offline app keeps its own
    classifier and card, and treats a pack miss as "not in the offline list".
 5. **Lookup, in this order.** (a) Normalise with the engine's `normalizedPhrase` rule
-   exactly (specified in prose in `docs/CONSUMERS.md`). (b) Equality against a key
+   exactly (specified in prose in `docs/CONSUMERS.md`). The engine's care matcher
+   normalises a little differently (it keeps punctuation and strips only two
+   apostrophe forms), so a reader **misses** on any input containing `‘`, `‛` or `ʼ`,
+   and the vectors include such inputs expecting a miss. (b) Equality against a key
    (care keys included): if found, answer. (c) If the input contains an `abstain`
-   phrase: miss. (d) Strip one leading `name` or `topic` frame phrase; answer only
+   phrase: miss. (d) Strip one leading `name` or `topic` frame phrase (the longest that matches;
+   frame phrases are stored in the header already normalised); answer only
    where the remaining text equals a key that is **not a care key**, is of a kind the
    header says that frame applies to, and is marked `framed` for that frame. (e)
    Otherwise miss. No stemming, no ranking.
@@ -2529,7 +2672,10 @@ engine.
    it, the build report warns from 800 KB, and the remedy is named: lower the reviewed
    per-key reference cap (`pack.maxRefsPerKey` in `eval/budgets.json`, 10 by default)
    in a PR, which shortens every non-care entry evenly; care entries are not
-   shortened. The verification is a script,
+   shortened. The encoding is compact from the start (verse ids as integers, source
+   and frame ids as small integers, reference lists shared in one table); if the key
+   table itself outgrows the limit after later trains, raising the limit or splitting
+   the file is an engineering ruling recorded in that train's PR. The verification is a script,
    `.github/scripts/verify-pack.mjs`, with a unit test; `release.yml` and
    `release-integrity.mjs` call it. The pack is attached to the release and not
    committed to the repo.
