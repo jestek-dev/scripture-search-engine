@@ -644,3 +644,24 @@ the plan to be updated and checked with a simplified loop: whole-plan critics on
 per-item loops (the skill's light mode, at his request). Rev 2 keeps rev 1 Items 2, 3
 and 11 (which passed) by reference with deltas and rewrites the rest. Critics are new
 Opus subagents each round, given this ledger.
+
+## Rev 2, overall review round 1 (commit bf13d77, draft a)
+
+Both critics said the smaller design is the right one. Fixes are in draft b.
+
+### Critic A (coverage, consistency, handoff, top-tier) · af66c6fc · Opus · NOT PASS · consistency 7, coverage 7, order 7, regression/security 7, handoff 9, top-tier 7
+- A1 major: a concept claim still joined two approvals (wording to concept, concept to verse), so about 370 of about 776 battery leads would be called answers wrongly (a covenant phrase leading a new-covenant passage; a claim surviving "after", "before"). → new `theme` standing; `answer` only from a key's own range or a `wording_answers` ruling; `query_neutral` allow-list replaces guard words; line 7.1b.
+- A2 major: ordering rule 7.1 conflicted with 7.5 and harmed short phrase searches. → two rules: with a claim, today's order with answers first; with no claim, verses holding the whole typed query (3 words or more) first; `text` decided by a literal test.
+- A3 major: a misspelled crisis word was corrected back to a listed word after the care check (239 of 325 one-letter slips). → rule (d): the care check runs again on the corrected query; line 4.2b.
+- A4 major: the mint's `builtAt` made the hash-equality step always fail. → `candidate` and `promote` modes; promote downloads the attested candidate or rebuilds with the descriptor's `--built-at`; line 1.4 has a success case.
+- A5 major: data trains were not committed work (268 of 355 Versed strings make no claim). → five committed trains with targets, a stop rule, Decision 10.
+- A6 to A12 minor (combination table and an undefined `voice`; schema 9 parity against "schema 10 only"; `suggestion` not a discovery field; rev 1 line 11.8 dropped; zero-width characters and the squeezed rule covering 11 of 27; baseline before train 1 and the sealed target; Item 11's reuse of rev 1 Item 12 not specified). → fixed.
+
+### Critic B (regression, security and safety) · a42c356a · Opus · NOT PASS · regression 6, security/safety 6
+- B1r major: same as A3.
+- B2r major: same as A4, and the G2 approval file has no field for a database hash. → approval files unchanged; the committed descriptor is the record.
+- B3r major: prerelease versions are rejected by `eval/test/public-surface.test.ts:64` and `changelog-guard.mjs:58`. → both changed to accept `-a.N` on `release-*` branches only; line 1.5.
+- B4r major: today's rule also flags look-alikes (14 battery queries, 4 Versed strings, 101 WEB verses) and exclusions cannot cancel it, so known verse lookups would lose their verse. → `care_result_exceptions`: exact whole queries Jesse approves keep ordinary results, still marked sensitive with the card and no recording; census of every flagged committed query; Decision 3 reworded. **Needs Jesse's decision.**
+- B5r major: a database without the care tables silently disabled care (Maskil's export script has a hand-written table list). → care tables mandatory, counts and digest in `meta`, `createEngine` refuses; table list read from `sqlite_master`; lines 3.10, 6.2.
+- B6r major: same as A2.
+- B7r to B11r minor (`themes` return shape; short entries under the squeezed rule; `enforceCare` and answer-only against forSong; over-500-character queries; nested ranges in an intersection, Item 11 reports against refuses, `suggestion` against `book`). → fixed.

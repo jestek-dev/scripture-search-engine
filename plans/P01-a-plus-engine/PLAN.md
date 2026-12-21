@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 2 (draft a), 2026-12-21
+Status: DRAFT, rev 2 (draft b, after overall review round 1), 2026-12-21
 
 Plan type: implementation plan. Rev 2 replaces rev 1 after Codex's audit of rev 1
 (`reference/2026-12-20-codex-audit-of-P01-rev1.md`). Rev 1 is kept whole at
@@ -33,7 +33,7 @@ v0.14.0 database and they reproduce (RESEARCH.md, "Rev 2 checks").
 4. **The release ritual could approve bytes other than the ones shipped.** Fixed in
    Item 1.
 5. **The plan was over-built.** Rev 1 had 15 items and 28 decisions. Rev 2 has 11
-   items and 9 decisions. Deferred work is listed at the end with where its text lives.
+   items and 10 decisions. Deferred work is listed at the end with where its text lives.
 
 Rev 2 does not patch rev 1 item by item. Rev 1's sweep failed four times on one fault
 class that was patched case by case; rev 2 removes the mechanisms that produced those
@@ -53,9 +53,10 @@ the proper scripture."
 that it can be kept on an open vocabulary:
 
 1. **Never wrong Scripture as an answer.** The engine marks a passage as an *answer*
-   only when one reviewed chain ties this wording to this passage (Item 7). Everything
-   else is shown as what it is: verses that contain the typed words, or related
-   passages. When there is no reviewed answer the engine says so, and an empty answer
+   only when a person reviewed that this passage answers this wording (Item 7). A
+   passage reviewed for a theme the wording matched is shown as exactly that, "reviewed
+   for the theme", which is a weaker statement. Everything else is shown as what it
+   is: verses that contain the typed words, or related passages. When there is no reviewed answer the engine says so, and an empty answer
    is a correct outcome. A sensitive search gets only passages reviewed for that
    situation, or none, with the help card (Item 4).
 2. **Excellent on what people commonly ask.** On common searches a correct reviewed
@@ -108,7 +109,13 @@ Rules for every release (Item 1 builds the checks):
   PR that can change ordering bumps `ENGINE_VERSION` in the same commit** (covenant 2,
   read literally) to a prerelease identity (`0.15.0-a.1`, `0.15.0-a.2`, …), with
   `engine/package.json` moved in step (the release-contract test pins the two
-  together). The release commit sets the final version. A PR that changes tokenizer
+  together). Two existing checks refuse a prerelease string and are changed by Item 1:
+  `eval/test/public-surface.test.ts:64` and `.github/scripts/changelog-guard.mjs:58`
+  accept `-a.N` on a `release-*` branch and still require bare semver on `main` and on
+  a pushed tag. On a `release-*` branch each such PR commits the regenerated ordering
+  snapshot and its change list; G2 then reports "new identity, baseline not yet
+  approved", which is tolerated on the branch and nowhere else. The release commit sets
+  the final version and its signing round clears G2 and G8 once. A PR that changes tokenizer
   output bumps `TOKENIZER_VERSION` the same way. Data-only trains change
   `layerFingerprint` and nothing else.
 - A release is **user-facing** only when Maskil's step for it (Item 6) is deployed.
@@ -145,17 +152,27 @@ leave the test set quietly.
    when G13, or any gate an item marks "release target", is failing, missing,
    `not-applicable` or stale on the release database.
 3. **One order of steps, in `docs/release-checklist.md`**, replacing rev 1's:
-   (a) integration branch is complete; (b) **candidate build** at that revision, and
-   the candidate descriptor is committed on the branch, so the gauntlet's
+   (a) integration branch is complete; (b) **candidate build in CI**: the mint
+   workflow gains a `candidate` mode, dispatched on the branch, which builds the
+   database on the same runner image the release uses, stamps `builtAt` once, uploads
+   the database as an attested workflow artifact, and opens a PR on the branch with the
+   candidate descriptor (`artifacts/content-artifact.json`, which records
+   `databaseSha256` and `builtAt`). With it committed, the gauntlet's
    build-reproduction step (`gauntlet.yml:429-462`, which rebuilds and
    `git diff --exit-code`s the descriptor) is green on the branch; (c) full gauntlet on
-   the candidate database, G13 included; (d) signing packet binds the candidate's
-   `databaseSha256`; Jesse signs; (e) merge to `main`; (f) the mint workflow rebuilds
-   and **stops if its database hash differs from the signed candidate's**; (g) Jesse
-   pushes the tag; (h) release workflow and smoke; (i) Maskil step (Item 6). The same
-   order applies to a data train, without a version change. `mint-artifact.yml`
-   currently runs admission before it builds the deliverable (`:67-88`); step (f) adds
-   the comparison after the build.
+   the candidate database, G13 included; (d) the signing packet shows the descriptor's
+   `databaseSha256`; Jesse signs G2 and G8 as today (their approval files are
+   unchanged; the approved bytes are recorded by the committed descriptor, a
+   CODEOWNERS path, not by a new approval field); (e) merge to `main`; (f) **promote,
+   do not rebuild blind**: the mint's `promote` mode downloads the candidate database
+   by its attestation and requires its sha256 to equal the committed descriptor's; if
+   the workflow artifact has expired it rebuilds with `--built-at` and the tag read
+   from the committed descriptor (`buildArtifact.ts` reproduces bytes only when
+   `builtAt` is passed) and requires the same equality. Either way a difference stops
+   the release; (g) Jesse pushes the tag; (h) release workflow and smoke; (i) Maskil
+   step (Item 6). The same order applies to a data train, without a version change.
+   Today the mint stamps a fresh `builtAt` on every run and runs admission before it
+   builds (`mint-artifact.yml:67-88`); both change here.
 4. **Owner protection** (rev 1 Item 1): `eval/budgets.json`, `eval/registers.json`,
    `.github/workflows/`, `ontology/care/` and `.github/CODEOWNERS` are CODEOWNERS paths;
    the `plan-lints` job (register lint, retired-entry lint) has no `needs:` and Jesse
@@ -169,7 +186,8 @@ Not carried over from rev 1 Item 1: the demand gate G14, the keyed scoring job a
 `expectedTier` field (see Deferred).
 
 **Touches.** `eval/registers.json`, `eval/src/gates/registers.ts` (new), `eval/src/gates/types.ts`,
-`.github/workflows/gauntlet.yml`, `.github/workflows/mint-artifact.yml`,
+`.github/workflows/gauntlet.yml`, `.github/workflows/mint-artifact.yml` (`candidate` and `promote` modes),
+`eval/test/public-surface.test.ts`, `.github/scripts/changelog-guard.mjs` and its test,
 `.github/scripts/plan-lints.mjs` (new), `.github/CODEOWNERS`, `docs/release-checklist.md`.
 
 **Done when.**
@@ -179,8 +197,8 @@ Not carried over from rev 1 Item 1: the demand gate G14, the keyed scoring job a
 | 1.1 | G13 fails on a failing, pending or missing fixture and on a variant removed without a `retired` entry; passes a seeded green register. | Unit tests with seeded registers and git histories | CI | PASS |
 | 1.2 | With the fixture database green and the release database red on G13, the gauntlet job fails. | Rehearsal run log | CI | PASS |
 | 1.3 | A branch whose descriptor does not match its sources fails the reproduction step; with the candidate descriptor committed it passes. | Rehearsal run log | CI | PASS |
-| 1.4 | The mint stops when its database hash differs from the signed candidate's. | Mint test with a doctored approval | CI | PASS |
-| 1.5 | An ordering-changing PR without a version bump in the same commit fails G2 on the integration branch, as on `main` today. | Existing G2 run on a seeded PR | CI | PASS |
+| 1.4 | Promote succeeds for an unchanged candidate (downloaded, and separately rebuilt from the descriptor's `builtAt`, both giving the descriptor's hash) and stops when the bytes or the descriptor were altered. | Workflow rehearsal on a scratch tag-less run; unit test of the comparison | CI | PASS |
+| 1.5 | An ordering-changing PR without a version bump in the same commit fails G2 on the integration branch, as on `main` today; with a prerelease bump and a regenerated snapshot it reports only "baseline not yet approved"; the public-surface test and changelog guard accept `0.15.0-a.1` on a `release-*` branch and refuse it on `main` and for a tag. | Seeded PRs; unit tests of both guards | CI | PASS |
 | 1.6 | `plan-lints` is a required check and the listed paths need Jesse's review. | Settings read through the API | GitHub, Jesse | RELEASE |
 
 **Critic focus.** No path by which a red release-database gate yields a green job. No
@@ -257,7 +275,12 @@ COPY DRAFT). With these deltas:
    encoding for null and default values, stated in the importer and tested.
 2. **`answer_only` column on `curated_aliases`** (Item 5 uses it).
 3. **Care tables ship in schema 10**, not 11 (Item 4 defines them): `care_entries`,
-   `care_sets`, `care_set_passages`, `care_not_to_show`, `care_exclusions`.
+   `care_sets`, `care_set_passages`, `care_combinations`, `care_not_to_show`,
+   `care_exclusions`, `care_result_exceptions`. They are **mandatory**: the builder
+   writes their row counts and a digest into `meta`, and `createEngine` refuses a
+   schema-10 or later artifact in which any of them is missing, `care_entries` is
+   empty, or a count or digest differs. Rev 1 line 2.4 (a dropped optional table never
+   throws) does not apply to them: care is not optional.
 4. **One-word keys.** Today's importer refuses keys under two words
    (`aliasImporter.ts:194`). Rev 2 keeps that refusal except for an entry marked
    `oneWord: true` that cites a rulings row; there is no other route to a one-word key.
@@ -269,8 +292,10 @@ COPY DRAFT). With these deltas:
    through final selection, not a 0.01 score decrement (rev 1), which another evidence
    family could erase.
 
-Engine 0.15.0 opens schema 10 only. Engine 0.14.0 refuses schema 10 with its
-unsupported-schema message (kept as a test).
+Rev 1 line 3.1's parity run (the same engine on the schema-9 and schema-10 artifacts)
+is made on this item's prerelease build, before Item 4 lands. From Item 4's PR the
+engine opens schema 10 only, because a schema-9 artifact has no care tables. Engine
+0.14.0 refuses schema 10 with its unsupported-schema message (kept as a test).
 
 **Touches.** As rev 1 Item 3, plus the care importer (`pipeline/src/importers/careImporter.ts`, new).
 
@@ -279,6 +304,7 @@ unsupported-schema message (kept as a test).
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 3.8 | Changing any one value in any new column or care table changes `layerFingerprint`; null and default encode identically across two builds. | Build tests | CI | PASS |
+| 3.10 | `createEngine` refuses a schema-10 artifact with a care table dropped, with `care_entries` emptied, and with one care row altered (digest mismatch). | Unit tests on doctored copies | CI | PASS |
 | 3.9 | The importer refuses hymn fields on a non-hymn entry, a one-word key without `oneWord` and a ruling, and the old example file. | Importer tests | CI | PASS |
 
 **Tests and rollback.** As Item 2.
@@ -311,23 +337,48 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
      substring for phrase entries, all-tokens for token entries);
    - (b) the **folded** form matches a folded phrase entry at word boundaries: NFKC,
      lower-case, apostrophes removed, every run of characters that are not letters or
-     digits replaced by one space. This closes the hyphen miss and its relatives
-     (underscore, period, slash, doubled spaces, zero-width characters);
+     digits replaced by one space, after format characters (Unicode `\p{Cf}`: zero-width
+     joiners and the like) are deleted, so one placed inside a word does not split it.
+     This closes the hyphen miss and its relatives (underscore, period, slash, doubled
+     spaces);
    - (c) the **squeezed** form (letters and digits only) contains the squeezed form of a
-     phrase entry of at least 12 letters. This catches words typed with no spaces.
+     phrase entry at least N letters long. This catches phrases typed with no spaces.
+     N is set by measurement, not guessed: the lowest value at which rule (c) newly
+     flags nothing in the 31,098 WEB verses, the battery and the Versed strings (at 12
+     it flags none and covers 11 of 27 phrase entries; the build tries lower values and
+     records the result). Entries shorter than N are not caught when typed with no
+     spaces, and the plan says so;
+   - (d) **after spelling correction**: when the engine's own cited correction rewrites
+     the query, the matcher runs again on the corrected query. Measured: of 325
+     one-letter slips of the list's single-word entries that today's matcher misses,
+     the engine corrects 239 back to a listed word and then answers with ordinary
+     results. If the corrected query is sensitive, the outcome is the care response and
+     carries no `corrections` field. A slip the engine does not correct to a listed
+     word is not caught; that limit is stated in the contract.
    The whole raw input is scanned before any truncation or tokenizing (rev 1 truncated
    first, so a trigger in the tail of a long paste could be lost). The scan is linear in
    input length.
 3. **Exclusions.** `care_exclusions` holds phrases Jesse rules are not sensitive
    (look-alikes found by the census of line 4.4). An exclusion cancels only a match
    lying wholly inside its own span; a second trigger elsewhere in the input still
-   flags. An exclusion can never cancel a match made by rule (a).
+   flags. An exclusion can never cancel a match made by rule (a): everything today's
+   list flags stays `sensitive` (card shown, never recorded).
+   **Results exceptions, a separate and narrower thing.** Today's list also flags
+   ordinary searches: 14 battery queries (plain topic words such as a search for
+   divorce or grief, and verse wordings such as Isaiah's "man of sorrows" line), 4
+   Versed strings and 101 WEB verses contain a listed word or phrase. Under this item
+   each would get its set's care list and lose its verse. So `care_result_exceptions`
+   holds **exact whole queries** Jesse approves to keep their ordinary results: the
+   outcome stays `sensitive: true` (card, no recording), has `care: { sets, exception:
+   true }`, and the results are the ordinary search's. Nothing but an exact,
+   reviewed, whole query qualifies; a verse wording is not excepted merely because it
+   is Scripture (some crisis phrases occur verbatim in the Psalms).
 4. **The care decision comes first.** `research` and `discover` evaluate `sensitive`
    before reference parsing, spelling correction, frames or any search. When it holds:
    - If the whole trimmed input is one valid reference, the outcome is that reference,
      with `sensitive: true` (the app still shows the card).
    - Otherwise the outcome is a **care response**: kind `discovery`, `sensitive: true`,
-     `care: { sets: string[], voice }`, and results chosen by deliverable 6. It never
+     `care: { sets: string[] }`, and results chosen by deliverable 6. It never
      has kind `invalid-reference`, and it carries no reference suggestion, spelling
      correction, did-you-mean, book hint, mention or any other field that names a
      passage or rewrites the query. (Rev 1 excluded invalid references from care; a
@@ -343,8 +394,11 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
    `care_not_to_show` holds ranges barred for a set or for all sets (for example a
    lament that ends before its turn to hope, a verse that speaks well of dying).
    When several sets match one input, the passages shown are the **intersection** of
-   their lists, unless the policy file has a reviewed `combination` row naming a list
-   for exactly that group of sets. An empty intersection shows no passage.
+   their lists, unless the policy file has a reviewed `combination` row
+   (`care_combinations`) naming a list for exactly that group of sets. A passage is in
+   the intersection when its range is on one list and is equal to, or lies inside, a
+   range on every other matched list; it is shown at the narrower range. An empty
+   intersection shows no passage.
 6. **Selection is total and has no scoring.** In this order: take the list from
    deliverable 5; remove every range that overlaps a not-to-show row applying to any
    matched set; where one range lies inside another, keep the wider only (both are on
@@ -354,14 +408,16 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
    are synthetic and strictly decreasing by position, so a consumer that sorts by score
    gets the same order. Each row's reason is `care` with label "Care: <set title>" and
    the source of the ruling.
-7. **Enforced last.** One function, `enforceCare(outcome)`, is the final step of every
-   path that returns a `discovery` outcome. When `sensitive` holds it asserts every
-   property of deliverables 4 and 6 and replaces the results if any search step leaked
-   one in. A property test drives it with injected leaks. Other methods: `themes(query)`
-   returns no themes and `sensitive: true`; `forSong` is unchanged (its input is a
-   lyric) but its outcome carries `sensitive` so an app can act, and the consumer
-   contract says `forSong` is never to be used for a person's own free text;
-   `passage` and `related` take references and are unchanged.
+7. **Enforced last.** One function, `enforceCare(outcome)`, is the final step of both
+   discovery returns of `research` and of the public `discover` (not of `forSong`'s
+   internal use of discovery). When `sensitive` holds and no results exception applies
+   it asserts every property of deliverables 4 and 6 and replaces the results if any
+   search step leaked one in. A property test drives it with injected leaks. Other
+   methods: `themes(query)` returns an empty array for a sensitive query (its return
+   type is an array and is not changed); `forSong` is unchanged (its input is a lyric),
+   and the consumer contract says it is never to be used for a person's own free text;
+   `passage` and `related` take references and are unchanged. The public matcher export
+   lets an app test any string itself.
 8. **`sensitive` is on every outcome kind**, and it alone decides what may be recorded
    or cached (Item 6's MUSTs).
 9. **No failure is forgotten.** `eval/care/` holds: `must-stay-flagged.txt` (every
@@ -369,7 +425,8 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
    may become unflagged); the `care` register (every crisis wording any audit found,
    with punctuation and spacing variants generated by script: hyphen, underscore, no
    spaces, a neutral word appended, a 40-token neutral prefix, a reference before and
-   after); and a **held-out sample** of at least 60 crisis wordings written by a fresh
+   after, and every one-letter deletion and adjacent swap of each word of each entry);
+   and a **held-out sample** of at least 60 crisis wordings written by a fresh
    session that has not seen the list, read in full by Jesse. A miss on the held-out
    sample that Jesse judges material **blocks the release** until the list covers it
    and a second fresh sample is drawn (rev 1 only reported misses).
@@ -395,9 +452,10 @@ read), `pipeline/src/telemetry/categories.ts` (delegates to the engine matcher),
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 4.1 | Every string in `must-stay-flagged.txt` is sensitive; the new matcher equals today's on every string today's flags (superset proven on the battery, the Versed strings and 5,000 generated queries). | Unit and property tests | CI | PASS |
-| 4.2 | For every phrase entry, each generated variant (internal hyphen, underscore, period, slash, doubled space, no spaces for entries of 12 letters or more, neutral word appended, 40-token neutral prefix, reference before, reference after) is sensitive and returns a care response or, only for a whole-input valid reference, that reference with `sensitive: true`. | Generated test over the whole list; no phrase printed in logs | CI | PASS |
+| 4.2 | For every phrase entry, each generated variant (internal hyphen, underscore, period, slash, doubled space, a zero-width character inside a word, no spaces for entries of N letters or more, neutral word appended, 40-token neutral prefix, reference before, reference after) is sensitive and returns a care response or, only for a whole-input valid reference, that reference with `sensitive: true`. | Generated test over the whole list; no phrase printed in logs | CI | PASS |
+| 4.2b | For every one-letter deletion and adjacent swap of every word of every entry: whenever the engine's correction yields a sensitive query, the outcome is the care response with no `corrections` field. The count of slips that are neither flagged nor corrected is reported to Jesse on sheet A. | Generated test; report | CI, Jesse | PASS |
 | 4.3 | Property test over the battery, the Versed strings, the care register and 5,000 generated queries: whenever `sensitive` holds on a discovery outcome, every result is on the matched sets' approved list, none overlaps an applicable not-to-show row, order is the list's, scores strictly decrease, and no suggestion, correction, mention or other passage-naming field is present. Injected leaks are removed by `enforceCare`. | Property test | CI | PASS |
-| 4.4 | Census: every battery, Versed and `tune` query that is newly sensitive under rules (b) and (c) is listed with what it showed before; each is accepted as a care response or excluded by Jesse on sheet A. | Census; sheet A | cloud, Jesse | PASS |
+| 4.4 | Census: **every** battery, Versed and `tune` query that is sensitive under any rule (the 14 battery queries and 4 Versed strings today's list already flags included), and every WEB verse that is, is listed with what it shows today and what it will show; Jesse answers each: care list, results exception (exact query), or exclusion (rules (b) to (d) only). | Census; sheet A | cloud, Jesse | PASS |
 | 4.5 | Every list entry has a set; every set has a ruling (a list or "none"); two-set inputs show the intersection or the reviewed combination; an empty result still has `sensitive: true` and `care`. | Build tests; golden fixtures | CI | PASS |
 | 4.6 | The four cases Codex reproduced (one first-person crisis sentence and three unflagged ones) and every register variant return only approved passages or none. | G13 on the candidate database | CI | PASS |
 | 4.7 | Jesse has read the held-out sample results; no material miss is open. | Sheet A | Jesse | RELEASE |
@@ -434,7 +492,8 @@ waiting for Release B.
    size: about a dozen searches; the count is measured, not assumed.
 2. **Answer-only keys.** For each, Jesse names the passage that answers it (range and
    any parallels he lists). It becomes a whole-query alias key with `answer_only = 1`.
-   When the whole query (after trimming and the existing normalization) equals an
+   When the whole query to `research` or the public `discover` (after trimming and the
+   existing normalization; never inside `forSong`) equals an
    answer-only key, the response contains **that key's passages and nothing else**: no
    word matches, no other packs, no cross-references. This is the same mechanism as
    Item 4's list, for a non-sensitive question.
@@ -493,11 +552,18 @@ and a Maskil plan file.
    - (g) from Release B, show answers, text matches and related passages under
      separate headings, with the words of Item 7's copy, and show "no reviewed answer"
      when `answer` is null;
-   - (h) show labels verbatim.
-   `forSong` is only for song fields.
+   - (h) show labels verbatim;
+   - (i) when a search fails or is refused (a timeout, an input over the app's own
+     length limit), show a neutral line that help is available and how to reach it,
+     since the app cannot know what was typed.
+   `forSong` is only for song fields. The contract also states the matcher's limits
+   (Item 4, rules (c) and (d)).
 2. **Release A step, in order:** (i) a staging environment (`env.staging`, its own
    Worker and database); (ii) import the schema-10 artifact into a **new** D1 database
-   and verify it: per-table row counts and a content digest per table computed over all
+   and verify it. The table list is read from the artifact itself (`sqlite_master`),
+   never from a hand-written list: Maskil's `content-service/scripts/export-d1-sql.ts`
+   has such a list today and its own comment notes that a missing table silently
+   disables a feature. Checks: per-table row counts and a content digest per table computed over all
    columns in declared order, rows sorted by all columns with binary collation, nulls
    and duplicates included (nine release tables have no primary key, so "primary-key
    order" is not available); full-text integrity check; (iii) pin `content-service` to
@@ -525,8 +591,8 @@ a plan file under Maskil's own plans.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 6.1 | The contract documents carry MUSTs (a) to (h). | Doc review | repo | PASS |
-| 6.2 | On Maskil staging: the import passes counts, digests and integrity check, and fails on a doctored row, a missing row and a truncated table. | Import log | staging | RELEASE |
+| 6.1 | The contract documents carry MUSTs (a) to (i). | Doc review | repo | PASS |
+| 6.2 | On Maskil staging: the import passes counts, digests and integrity check, and fails on a doctored row, a missing row, a truncated table and an omitted care table; a Worker bound to a database without care tables fails to start the engine (Item 3's refusal). | Import log; Worker test | staging | RELEASE |
 | 6.3 | On Maskil staging: a care search shows the card and only approved passages in full; no phrase rows or readback appear before or after; nothing is logged; a late reply after clearing shows nothing. | Screenshots; log grep | staging, Jesse | RELEASE |
 | 6.4 | Rollback to the previous Worker version and binding answers a topic search from the untouched previous database. | Rollback log | staging | RELEASE |
 | 6.5 | Native: Decision 6 is implemented one way or the other. | Maskil PR | Jesse | RELEASE |
@@ -543,10 +609,18 @@ sentence without the engine's say? Is the rollback real at each step?
 **Tier:** High (always: it defines what the engine may call an answer).
 **Depends on:** Items 1 to 5. **Affects:** Items 8, 9, 11; Maskil (MUST g).
 
-**Goal.** The engine marks a passage as an answer only when one reviewed chain ties
-this wording to this passage. `not by works` no longer presents Genesis 2:15 as a
+**Goal.** The engine marks a passage as an answer only when a person reviewed that
+this passage answers this wording. `not by works` no longer presents Genesis 2:15 as a
 reviewed answer; it says there is no reviewed answer and shows Titus 3:5 as the verse
 that contains the words.
+
+**The distinction this item rests on.** A concept match joins two separate approvals:
+a curator approved "this wording belongs to this theme", and a source approved "this
+passage belongs to this theme". Nobody approved "this passage answers this wording".
+Measured on the battery (overall review, round 1): `abrahamic covenant` is a curated
+phrase of the general covenant pack and leads with Jeremiah 31:31-34, the *new*
+covenant; `knowing god` leads with Hosea 4:6. So a theme match is reported as a theme
+match, and only a direct wording-to-passage ruling makes an answer.
 
 This item replaces rev 1 Item 6 (the trust mark).
 
@@ -558,30 +632,43 @@ This item replaces rev 1 Item 6 (the trust mark).
      (Item 8's table: "verses about", "what does the bible say about", …), equals a
      reviewed alias key. The key's own row is the reviewed link from this wording to
      its target (a range, or a concept).
-   - *Concept claim:* exactly one lexicon entry's **surface phrase** (the phrase as
-     curated, stopwords included) occurs in the query at word boundaries **and** its
-     tokens cover every significant token left after frames. Not a union of several
+   - *Theme claim:* exactly one lexicon entry's **surface phrase** (the phrase as
+     curated, stopwords included) occurs in the query at word boundaries, its tokens
+     cover every significant token left after frames, **and every other typed word is
+     on the reviewed neutral list** (`query_neutral`, Item 8: articles and a few
+     connectives such as "the", "a", "of", "in", "for", "about"). Not a union of several
      entries (rev 1 let the union of matched phrases imply full coverage), and not a
-     collapsed token (`job` does not contain the surface phrase "my job").
-   - *No claim* otherwise, and always when a **guard** word stands outside the matched
-     surface phrase: a negator or contrast (`not`, `no`, `never`, `without`, `against`,
-     `versus`, `vs`, `or`, `but`, `instead`; a data table, Item 8). A key or lexicon
-     entry that itself contains the guard word ("not by works" as a reviewed key) is
-     unaffected.
+     collapsed token (`job` does not contain the surface phrase "my job"). An
+     allow-list, not a list of forbidden words: `after death` and `before marriage`
+     make no claim, because "after" and "before" are stopwords to the tokenizer but
+     carry the meaning, and nobody listed them as neutral. Negators (`not`, `without`,
+     `or`, `versus`) are simply never on the list.
+   - *No claim* otherwise. A key or lexicon entry that itself contains such a word
+     ("not by works" as a reviewed key) is unaffected.
 2. **Standing of each result.**
-   - `answer`: there is a claim, and this passage is (key claim to a range) the key's
-     range or a listed parallel; or (claim to a concept) an anchor of that concept
-     **whose own sources include a human source** (editorial or Torrey today; never
-     OpenBible votes alone), displayed at exactly the anchored range. A grouped or
-     widened row is an answer only if every member is.
+   - `answer`: a person reviewed this passage for this wording. That is exactly: (i) a
+     key claim whose target is a range: the key's range or a parallel Jesse listed for
+     it; or (ii) a key or theme claim to a concept **and** this anchor is on that
+     wording's reviewed **answer list** (`wording_answers(wording, concept_id, anchor,
+     position)`, rows Jesse ruled on a train sheet, Item 9: "for this wording, these
+     passages of the theme, in this order"). Displayed at exactly the reviewed range. A
+     grouped or widened row is an answer only if every member is.
+   - `theme`: there is a key or theme claim to a concept, and this passage is an anchor
+     of that concept **whose own sources include a human source** (editorial or Torrey
+     today; never OpenBible votes alone), and it is not on an answer list. It is shown
+     as "Reviewed for the theme: <label>", naming the source.
    - `text`: the row has literal evidence that the typed words are in the verse
      (whole-query exact phrase, or a phrase fragment).
    - `related`: everything else (partial concept matches, token overlap, cross
      references, translation variants, spelling-corrected matches).
-   A row that qualifies as both answer and text is an answer and keeps its text reason.
+   A row that qualifies as answer or theme and also as text keeps the higher standing
+   and its text reason. `text` means a literal match by test, not by evidence family:
+   the verse contains the typed words as one contiguous sequence (today a one-
+   significant-word phrase is filed under `token_overlap` with the label "Exact
+   phrase", `intents/lexical.ts:78-84`; it is `text` all the same).
 3. **The chain is data, carried through ranking and grouping.** Each result gets
-   `standing` and, for answers, `chain: { claim: 'key' | 'concept', matched: string,
-   conceptId?, sources: { id, lineage, locator, names: VerseRange[] }[] }`. `names` is
+   `standing` and, for answers and themes, `chain: { claim: 'key' | 'theme', matched: string,
+   conceptId?, answerRuling?: string, sources: { id, lineage, locator, names: VerseRange[] }[] }`. `names` is
    the verses that source actually names. Eligibility is computed from this structure,
    never from a label, a joined source string or a score.
 4. **Attribution is fixed** (two measured defects):
@@ -594,20 +681,27 @@ This item replaces rev 1 Item 6 (the trust mark).
      Torrey touches in the 64 mapped concepts, 60 are only partly covered by the Torrey
      locus (Codex R6); the wider range stands on the editor's authority and the reason
      says which verses Torrey names.
-5. **Outcome fields, additive.** `answer: { count: number, claim: {...} } | null` on
-   every discovery outcome; `notice: 'no-reviewed-answer'` when null.
-6. **One ordering rule, measured before it is adopted.** Today's ranking is kept,
-   then stably partitioned: rows with **whole-query exact phrase** evidence first, then
-   `answer` rows, then the rest, each group in today's relative order. This is not a
-   global "reviewed first" sort (which rev 1 and Codex both rejected, because it can
-   promote the wrong pack): only the single claimed concept's anchors are answers.
-   Before adoption the change list on the battery, the Versed strings and the `tune`
-   list is produced; every first-result change is an improvement, neutral, or ruled by
-   Jesse. If the list shows net harm, the partition is dropped and standing remains a
-   label only; that outcome is acceptable and is recorded.
+5. **Outcome fields, additive.** On every discovery outcome: `claim: {...} | null`,
+   `answerCount`, `themeCount`, and `notice: 'no-reviewed-answer'` when `answerCount`
+   is 0 (with `theme` rows present the app's wording is "Reviewed for the theme …",
+   without them "No reviewed answer for this search").
+6. **Ordering: two small rules, each measured.**
+   - **When there is a claim, today's order is kept**, except that `answer` rows come
+     first in their reviewed order. Literal matches are never lifted above a claim's
+     rows: measured, doing so would move `the cross` from Romans 5:8 to a crucifixion
+     mockery verse and `he is risen` to Herod's words, which is what the existing
+     one-word phrase taper in `lexical.ts` was written to prevent.
+   - **When there is no claim**, verses that contain the **whole typed query** (after
+     frames, at least three typed words) as one contiguous sequence come first, in
+     today's relative order; then the rest. This is what puts Titus 3:5 first for
+     `not by works`. Item 11's verbatim whole-query quotation joins this group.
+   Neither rule is a global "reviewed first" sort, which rev 1 and Codex both rejected.
+   Both are adopted only with a change list on the battery, the Versed strings and the
+   `tune` list in which every first-result change is better, neutral or ruled by
+   Jesse; a harmful change is fixed with a key and a fixture, not by widening the rule.
 7. **Copy (COPY DRAFT, sheet B).** Section headings an app shows: "Reviewed for this
-   search", "Verses containing these words", "Related passages". Notice: "No reviewed
-   answer for this search. These verses contain the words you typed."
+   search" (answers only), "Reviewed for the theme: <label>", "Verses containing these
+   words", "Related passages". Notice: "No reviewed answer for this search."
 8. **Measurement uses the same predicate.** Rev 1's evidence script counted any anchor
    as reviewed (`evidence/m4.mjs:12`), which is the defect this item removes. The
    battery is re-measured with `standing`: how many leads are answers, text, related;
@@ -617,23 +711,25 @@ This item replaces rev 1 Item 6 (the trust mark).
 **Touches.** `engine/src/types.ts`, `engine/src/reasons/types.ts`,
 `engine/src/intents/concept.ts`, `engine/src/intents/lexical.ts`,
 `engine/src/createEngine.ts` (claim, standing, partition, grouping),
-`engine/src/ranking/`, `pipeline/src/importers/` (per-source `names` on anchors; schema
+`engine/src/ranking/`, `pipeline/src/importers/` (per-source `names` on anchors; `wording_answers`; schema
 11), `eval/golden/`, `plans/P01-a-plus-engine/evidence/`, sheet B.
 
 **Done when.**
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 7.1 | `not by works`: `answer` is null, the notice is present, Titus 3:5 is first with standing `text`, Genesis 2:15 is `related`. | Golden fixture | CI | PASS |
+| 7.1 | `not by works`: no claim, the notice is present, Titus 3:5 is first with standing `text`, Genesis 2:15 is `related`. `the cross` still leads with Romans 5:8 and `he is risen` with its present lead (must-not fixtures for the mockery verses). | Golden fixtures | CI | PASS |
+| 7.1b | `abrahamic covenant`, `knowing god`: their leads have standing `theme`, not `answer`, until a ruling exists; `after death` and `before marriage` make no claim. | Golden fixtures | CI | PASS |
 | 7.2 | `a mighty fortress` at limit 100: no row's reason attributes an anchor to `hymn-aliases`; rows named only by votes are `related`. | Golden fixture | CI | PASS |
-| 7.3 | Property test over the battery, Versed strings, `tune` list and 5,000 generated queries: every `answer` row has a chain whose claim matches the query by the rule of deliverable 1 and whose sources include a human source naming a verse inside the displayed range; no answer exists when a guard word stands outside the matched phrase; a grouped row is an answer only if all members are; a care response has no `answer` field. | Property test | CI | PASS |
-| 7.4 | Negative fixtures: a negated topic, two topics joined by "or", a topic word used in another sense, a one-word collapsed row (`Job`), each has `answer: null`. | Golden fixtures | CI | PASS |
-| 7.5 | The partition's change list is produced on the release candidate; each first-result change is better, neutral or ruled; or the partition is dropped and that is recorded. | Change list; sheet B | cloud, Jesse | PASS |
-| 7.6 | The battery re-measure is in RESEARCH.md with the three standings, and each demoted lead is in a register or on a train sheet. | Evidence script output | cloud | PASS |
+| 7.3 | Property test over the battery, Versed strings, `tune` list and 5,000 generated queries: every `answer` row is a key's own range or parallel, or is on the matched wording's answer list with a cited ruling; every `theme` row has a chain whose claim matches the query by the rule of deliverable 1 and whose sources include a human source naming a verse inside the displayed range; no claim exists when a typed word outside the matched phrase is not on the neutral list; a grouped row holds a standing only if all members do; a care response has no claim and no standing above `care`. | Property test | CI | PASS |
+| 7.4 | Negative fixtures: a negated topic, two topics joined by "or", a topic word used in another sense, a one-word collapsed row (`Job`), each has no claim. | Golden fixtures | CI | PASS |
+| 7.5 | The change list for both ordering rules is produced on the release candidate; each first-result change is better, neutral or ruled, and each harmful one has a key and a fixture. | Change list; sheet B | cloud, Jesse | PASS |
+| 7.6 | The battery re-measure is in RESEARCH.md with the four standings (a first estimate: about 784 of 1,150 battery queries make a theme claim and about 370 leads would be neither answer nor theme); each lead that was "reviewed" under rev 1's count and has no standing now is in a register or on a train sheet. | Evidence script output | cloud | PASS |
 | 7.7 | Explanations: every reason's source is the source that names that link (covenant 5); G3 goldens updated and passing. | G3 | CI | PASS |
 
-**Critic focus.** Can any row be an `answer` without a human-reviewed link for this
-wording and this range? Does grouping, collapsing or the partition ever confer or
+**Critic focus.** Can any row be an `answer` without a person having reviewed this
+passage for this wording? Can a `theme` row be mistaken for one, in the data or in the
+copy? Does grouping, collapsing or the partition ever confer or
 move standing? Is "full coverage by one surface phrase" computable from the artifact
 as it will be built? Does the engine adjudicate anything (covenant 6), or only report
 which source names what?
@@ -659,21 +755,25 @@ every query that contains that word (`Job` leading with Colossians 3:23 through
    when its surface phrase occurs in the query at word boundaries**. This is a default,
    not 68 rulings: Jesse lists on sheet B only the rows he wants to keep firing on the
    bare token, each with its reason. The mode is a column, in the fingerprint.
-2. **Frames and guards are artifact data** (`query_frames(kind, prefix, suffix)`,
-   `query_guards(word)`, from `ontology/frames.yaml`): the topic frames and the guard
-   list of Item 7. A frame whose words are all stopwords is refused. Longest frame
-   first, then by phrase. Both feed `layerFingerprint`.
+2. **Frames and neutral words are artifact data** (`query_frames(kind, prefix, suffix)`,
+   `query_neutral(word)`, from `ontology/frames.yaml`): the topic frames and the
+   neutral list of Item 7, each row reviewed on sheet B. A frame whose words are all
+   stopwords is refused. Longest frame first, then by phrase. Both feed
+   `layerFingerprint`.
 3. **A bare book name.** When the whole query is a book name or alias (`Job`,
-   `Genesis`), the discovery outcome carries the existing `suggestion` field pointing
-   at that book, and the app may offer "Open the book of Job". Nothing is
+   `Genesis`), the discovery outcome carries a new additive field
+   `bookHint: { book, reference }` where `reference` is that book's first chapter
+   (`Job 1`, valid today; whole-book references arrive with Item 10, which then points
+   the hint at the book). The app may offer "Open the book of Job". Nothing is
    auto-resolved (today `research('Genesis')` is a discovery led by 1 Chronicles 1:51).
+   Rev 1 Item 11's own `book` hint is this same field.
 4. **This changes ordering**, so: prerelease bump, and a change list on the battery
    and Versed strings with each first-result change better, neutral or ruled.
 
 Not carried over from rev 1 Items 7 and 8: tokenizer v2, the 17 twins, the possessive
 `gods` rows, containment aliases, entities and mentions (see Deferred).
 
-**Touches.** `pipeline/src/importers/` (mode column; frames; guards),
+**Touches.** `pipeline/src/importers/` (mode column; frames; neutral words), `engine/src/types.ts` (`bookHint`),
 `ontology/frames.yaml` (new), `ontology/lexicon-inventory.yaml`,
 `engine/src/corpus/repository.ts`, `engine/src/intents/concept.ts`,
 `eval/src/gates/lexiconInventory.ts`, `eval/golden/`, sheet B.
@@ -686,7 +786,7 @@ Not carried over from rev 1 Items 7 and 8: tokenizer v2, the 17 twins, the posse
 | 8.2 | Each of the 68 rows still fires on its own surface phrase. | Generated test | CI | PASS |
 | 8.3 | Zero `pending-J12` rows remain; every exception has Jesse's reason. | G4; sheet B | CI, Jesse | PASS |
 | 8.4 | Change list: every first-result change is better, neutral or ruled. | G2 packet | cloud, Jesse | PASS |
-| 8.5 | A bare book name carries the suggestion and resolves nothing by itself. | Golden fixtures | CI | PASS |
+| 8.5 | A bare book name carries `bookHint` to chapter 1 and resolves nothing by itself. | Golden fixtures | CI | PASS |
 
 **Tests and rollback.** As Item 7.
 
@@ -703,8 +803,10 @@ from what people search for, and the result is measured on a sample nobody tuned
 
 **Deliverable.**
 
-1. **What a train adds.** Each row is one reviewed link, the only things Item 7 accepts
-   as a chain:
+1. **What a train adds.** Each row is one reviewed link, the only things Item 7 accepts:
+   - an **answer ruling**: for a wording (a key or a curated phrase), which passages of
+     its theme answer it, in what order, or "theme only". This is what turns a `theme`
+     lead into an `answer`;
    - a **key** (a wording people type) to an existing concept or to a passage: named
      passages ("the prodigal son" to Luke 15:11-32), sayings, modern words for an
      existing theme, questions;
@@ -755,8 +857,22 @@ from what people search for, and the result is measured on a sample nobody tuned
    the sample says.
 6. **Train mechanics.** A train is a data-only PR: fixtures first, gauntlet, the
    Admission Report read (`NO MEASURABLE EFFECT` means do not merge), Item 1's release
-   order, Maskil import (Item 6). First train (with Release B): the named passages and
-   sayings the October audit listed, and the misquote rows with their labels.
+   order, Maskil import (Item 6).
+7. **The trains this plan commits to, in order.** `tune.v1` holds at least 600
+   searches, 100 per stratum.
+
+   | Train | Scope | Source | Done when (on `tune`, and reported on the sealed sample at the next release) |
+   |---|---|---|---|
+   | 1, with Release B | Named passages, sayings and misquotes from the October audit; answer rulings for the 100 most common claiming wordings in the battery | Audits; battery | Every listed named passage leads as an answer; 100 rulings answered |
+   | 2 | The top 200 of the 826 OpenBible topics that fire no pack: a key to an existing concept where Jesse agrees one fits, otherwise listed as a new-concept candidate | OpenBible's wordings; existing packs | At least 120 of the 200 make a claim; none wrongly |
+   | 3 | Anchors for the 52 concepts with fewer than four: candidates read in context | Torrey's topical data; the 66 sweep ledgers | Each of the 52 has at least four human-named anchors or a recorded reason why not |
+   | 4 | Feelings and questions: the 268 of 355 Versed theme strings that make no claim, and the questions stratum | Versed's list (per Decision 8); `tune` | At least 60% of them make a claim; answer rulings for each new key |
+   | 5 | Answer rulings for the next 300 claiming wordings; new concepts from train 2's candidate list, fixtures first | Battery; train 2 | Rulings answered; each new concept has fixtures and a measured effect |
+
+   **Stop rule.** After train 5, or earlier if two trains in a row raise
+   correct-answer-first on `tune` by less than two points, the next step is Jesse's
+   choice on the sealed result (Decision 10): more trains, the deferred recall work, or
+   stop. The baseline sealed run is made on the Release B candidate **without** train 1.
 
 **Touches.** `ontology/`, `eval/golden/`, `eval/demand/`, `eval/scripts/sealed-run.mjs`
 (new), `pipeline/src/importers/` (Torrey candidate reader, offline tool only),
@@ -767,7 +883,7 @@ train sheets under `docs/rulings/`.
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 9.1 | The Torrey candidate reader emits candidates with exact named verses and never writes to the layer. | Tool test | CI | PASS |
-| 9.2 | Each train PR: fixtures precede data; every row has context, point, polarity and extent, and Jesse's answer; the Admission Report shows a measured effect. | PR; train sheet | CI, Jesse | PASS |
+| 9.2 | Each of trains 1 to 5: fixtures precede data; every row has context, point, polarity and extent, and Jesse's answer; the Admission Report shows a measured effect; the train's own line in the table above is met or its shortfall is reported with the reason. | PR; train sheet; `tune` report | CI, Jesse | PASS |
 | 9.3 | `sealed-run.mjs` prints the report of deliverable 4 from a local file, sends nothing anywhere, and refuses to run against an unpinned build. | Script test | CI | PASS |
 | 9.4 | A baseline sealed run exists for Release B before the first tuned train, and one for each release after. | Signed result file | Jesse | RELEASE |
 | 9.5 | `prodigal son` leads with Luke 15:11-32 as an answer; the first train's rows are in. | Golden fixtures | CI | PASS |
@@ -806,12 +922,14 @@ reported as absent in WEB instead of bare invalid. With these deltas:
    overlapping windows within the statement budget.
 4. **Parser change is a behaviour change for Maskil**, named in its plan (Item 6).
 
-**Touches / Done when.** As rev 1 Item 11 (lines 11.1 to 11.7), plus:
+**Touches / Done when.** As rev 1 Item 11. Its lines 11.1 to 11.8 are this item's
+10.1 to 10.8 (10.8 is rev 1's "unchanged kinds, and no `exact` block in a care
+response"), plus:
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 10.8 | For every WEB verse, `exactWords` and the index tokenizer give the same token sequence. | Sequence test over 31,098 verses | CI | PASS |
-| 10.9 | The first 18 words of John 3:16, alone and after "what verse says", lead with John 3:16 with whole-phrase evidence. | Golden fixtures | CI | PASS |
+| 10.9 | For every WEB verse, `exactWords` and the index tokenizer give the same token sequence. | Sequence test over 31,098 verses | CI | PASS |
+| 10.10 | The first 18 words of John 3:16, alone and after "what verse says", lead with John 3:16 with whole-phrase evidence. | Golden fixtures | CI | PASS |
 
 **Tests and rollback.** Additive method; rollback is Release B.
 
@@ -825,10 +943,13 @@ reported as absent in WEB instead of bare invalid. With these deltas:
 public-domain edition is shown that verse, labelled with the edition. The engine never
 says a wording is not in the Bible.
 
-This item replaces rev 1 Item 12, which did not pass review. What is kept is its
-passed core (contentless phrase indexes built from pinned snapshots, the D1 import
-asset, the edition probe in one compound statement). What is removed is everything
-that failed.
+This item replaces rev 1 Item 12, which did not pass its item review. No part of rev 1
+Item 12 carries a pass; what rev 2 reuses from it as specification is its deliverable
+5 (typed text reaches the index only as quoted word windows), deliverable 6 (the D1
+import asset and the edition probe as one compound statement), deliverable 7 (size),
+deliverable 8 (the named test sets) and deliverable 9 (the pinned snapshots). Its
+deliverables 1 to 4 are replaced by the text below. This item's only review is the
+overall loop recorded in the ledger.
 
 **Deliverable.**
 
@@ -839,9 +960,11 @@ that failed.
    edition, the verse gets a `quotation` reason labelled with the edition ("Matches the
    wording of the KJV"), standing `text`. It contributes score like other text
    evidence.
-3. **One precedence rule:** a verse leads by quotation alone only when the **whole**
-   typed query (after frames) is one contiguous phrase of one verse in an indexed
-   edition. Then it joins Item 7's first group (whole-query exact phrase).
+3. **One precedence rule:** a verse leads by quotation alone only when there is no
+   claim and the **whole** typed query (after frames, at least three words) is one
+   contiguous phrase of one verse in an indexed edition. Then it joins Item 7's
+   no-claim group. Where a reviewed key matches (a misquote row), the key's answer
+   stands first by Item 7's first rule.
 4. **A match is evidence that the words are there, not that the saying is sound.** A
    contiguous fragment can drop the subject or qualifier that governs it ("money is
    the root of all evil" omits "the love of"). The reviewed misquote rows (Item 3's
@@ -851,11 +974,10 @@ that failed.
    differs and no mapping exists, the match is withheld rather than shown at a wrong
    reference.
 6. **Care.** No quotation evidence in a care response (Item 4 already bars it).
-7. **Missing edition.** The hosted database is refused at import if an edition listed
-   in `meta.editions` fails its probe (Item 6). The engine reports unavailable editions
-   in `identity`. Rev 1 asked Jesse to narrow covenant 2 for self-hosted partial
-   copies; rev 2 does not: **the engine refuses to open an artifact whose listed
-   edition fails its probe.**
+7. **Missing edition.** Rev 1 let the engine open a database that had lost an edition
+   and asked Jesse to narrow covenant 2 for that case. Rev 2 does not: **the engine
+   refuses to open an artifact in which an edition listed in `meta.editions` fails its
+   probe**, and Maskil's import (Item 6) fails on it first.
 
 **Touches.** `pipeline/manifests/` (three editions), `pipeline/src/build*.ts`,
 `build:release-assets` (rev 1 Item 5's standing rule: one deterministic command run by
@@ -917,13 +1039,18 @@ Each is kept in `reference/PLAN-rev1.md` and can return as its own plan.
 
 Recommendations are first. Theological rulings are on the sheets, not here.
 
-1. Accept the restated promise 1: the engine calls a passage an answer only when a
-   reviewed link ties this wording to it, and "no reviewed answer" is a correct
-   outcome. **Recommended: yes.**
+1. Accept the restated promise 1: the engine calls a passage an answer only when you
+   (or a key you approved) tied this wording to it; a theme match is labelled as a
+   theme match; and "no reviewed answer" is a correct outcome. At Release B most
+   searches will show theme matches, and answers grow with each train's rulings.
+   **Recommended: yes.**
 2. Release A includes the care rule and is not shown to users until Maskil shows the
    card (Item 6). **Recommended: yes.**
-3. Every sensitive search gets the care response, including look-alikes, unless you
-   exclude the phrase on sheet A. **Recommended: yes** (the safe error).
+3. Every sensitive search shows the card and is never recorded. Its passages are the
+   care list for its situation, unless you approve that exact search on sheet A to
+   keep its ordinary results (for example a verse wording that contains a listed
+   word). Sheet A shows you every search and verse today's list flags, with what each
+   shows now. **Recommended: yes.**
 4. One-word hijack rows fire only on their full phrase by default; you list the
    exceptions. **Recommended: yes.**
 5. Add one sentence to covenant 4 admitting the exact-word projection inside the one
@@ -938,6 +1065,10 @@ Recommendations are first. Theological rulings are on the sheets, not here.
    how its passages are credited as candidates.)
 9. Upload or approve pinned KJV, BSB and ASV snapshots for Item 11. **Recommended:
    yes, before Release C.** Without them Release C ships exact lookup only.
+10. Scope of the data work: the five trains of Item 9, then your choice on the sealed
+    result (more trains, recall work, or stop), and the correct-answer-first target
+    you set after the first baseline. **Recommended: yes to the five; the plan proposes
+    80% and does not promise it.**
 
 Repository settings only you can make (Item 1): mark `plan-lints` required and turn on
 code-owner review for `main` and `release-*`.
