@@ -665,3 +665,20 @@ Both critics said the smaller design is the right one. Fixes are in draft b.
 - B5r major: a database without the care tables silently disabled care (Maskil's export script has a hand-written table list). → care tables mandatory, counts and digest in `meta`, `createEngine` refuses; table list read from `sqlite_master`; lines 3.10, 6.2.
 - B6r major: same as A2.
 - B7r to B11r minor (`themes` return shape; short entries under the squeezed rule; `enforceCare` and answer-only against forSong; over-500-character queries; nested ranges in an intersection, Item 11 reports against refuses, `suggestion` against `book`). → fixed.
+
+## Rev 2, overall review round 2 (commit cc2dcb9, draft b)
+
+Two new Opus critics, given round 1's findings. Both confirmed every round 1 major closed for versioned releases. Fixes are in draft c.
+
+### Critic A (coverage, consistency, handoff, top-tier) · ae9b9b57 · Opus · NOT PASS · coverage 9, consistency 7, order 7, regression/security 9, handoff 7, top-tier 9 once A2-3 is fixed
+- A2-1 major: the care register held one-letter slips the rules say they will not catch (measured: 103 of 365 single-word and 449 of 510 phrase slips uncaught), so G13 could never go green. → register holds only variants the rules promise; uncaught slips are a counted report for Jesse; new rule (e), one slip inside a listed phrase or word, its width chosen by Jesse from measured flag lists; rule (c)'s N measured down to 6.
+- A2-2 major: Item 2's own fix (source and locator selected together) breaks rev 1 line 2.1 on 156 battery queries. → exceptions E5 and E6.
+- A2-3 major: a data train cannot be published (`release.yml` runs only on `v*` tags). → `artifact/<date>` tags start the release workflow with the same checks and no package publish; line 1.7; rehearsal.
+- A2-4 to A2-13 minor (4.3 against results exceptions; "public `discover`" does not exist; frames tables built after the item that needs them; the limited port dropped; no alias kind or source for a question key; a phrase match across a sentence end; MUSTs (h) and (i) unscheduled; rev 1 line 3.8 dropped; sheet C's mapping lists; descriptor red between candidates). → fixed.
+- Item 7 tried on real data: computable; 758 theme claims, 14 key claims, 373 no claim of 1,150; bad leads left unmarked; nothing adjudicates theology.
+
+### Critic B (regression, security and safety) · a1a9c342 · Opus · NOT PASS · regression 7, security/safety 7, consistency 7, coverage 9, order 7, handoff 9
+- B2-1 major: a care response would carry "no reviewed answer" from Release B, and `care` was not a defined standing. → `care` is a fifth standing; no sensitive outcome carries `notice`; a care response has no claim or counts; `enforceCare` deletes them; MUST (g) reworded; lines 4.3, 7.3, 6.3.
+- B2-2 major: same as A2-3.
+- B2-3 major: the tolerated G2 state could not tell a bumped PR from an unbumped one (three seeded cases gave the same finding codes). → branch mode defined in Item 1 deliverable 6 (gate, provenance job, G8); four seeded PRs in line 1.5.
+- B2-4 to B2-9 minor (rule (d) never ran on the invalid-reference path, and corrections are stems; token entries missed by rules (b) and (c); an excepted query's rows unseen and able to drift; no public `discover`; mint token permissions and commit order; `concordance()` and free text). → fixed (rule (d) before reference parsing with stem comparison; folded token rule; exception rows digest-pinned; MUST (j)).
