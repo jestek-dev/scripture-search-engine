@@ -682,3 +682,16 @@ Two new Opus critics, given round 1's findings. Both confirmed every round 1 maj
 - B2-2 major: same as A2-3.
 - B2-3 major: the tolerated G2 state could not tell a bumped PR from an unbumped one (three seeded cases gave the same finding codes). → branch mode defined in Item 1 deliverable 6 (gate, provenance job, G8); four seeded PRs in line 1.5.
 - B2-4 to B2-9 minor (rule (d) never ran on the invalid-reference path, and corrections are stems; token entries missed by rules (b) and (c); an excepted query's rows unseen and able to drift; no public `discover`; mint token permissions and commit order; `concordance()` and free text). → fixed (rule (d) before reference parsing with stem comparison; folded token rule; exception rows digest-pinned; MUST (j)).
+
+## Rev 2, overall review round 3 (commit 13a6570, draft c)
+
+Two new Opus critics, given rounds 1 and 2. Fixes are in draft d.
+
+### Critic A (coverage, consistency, handoff, top-tier) · a84b0dd0 · Opus · NOT PASS · coverage 9, consistency 7, order 9, regression/security 7, handoff 9, top-tier 9
+- Every earlier major closed. Item 7's claim rule re-run: 748 theme and 14 key claims; the no-claim rule changes 2 leads, both better.
+- A3-1 major: rule (d)'s stem comparison, read on stopword-stripped tokens, would flag 1,114 WEB verses (the sixth commandment among them) and was not limited to inputs actually corrected. → runs only when a word was corrected; compares the full folded word sequence with stopwords kept (2 new WEB flags measured); must-not-flag fixtures; precision count in 4.2b.
+- A3-2 to A3-7 minor (one length for phrase and single-word slips; dispatch has no base ref and needs `actions: write`; public-surface test pins exports; care digest algorithm and D1's five compound terms; `bookHint` against rev 1's `book`; `themes` on an excepted query, frames rows on sheet B). → fixed (two lengths, L-phrase and L-word, each chosen by Jesse from its measured list).
+
+### Critic B (regression, security and safety) · ae1c39e9 · Opus · PASS · regression 9, security/safety 9, consistency 9, order 9, executability 9
+- Every earlier major closed. Matcher tested: rules (b) and (c) flag nothing new at N 6 to 12; rule (e) is linear and pure.
+- B3-1 to B3-9 minor (a third prerelease check, `release-contract.test.ts`, met by the descriptor's `stale` block; one L for two risks; a narrowed range in an intersection lacks the wider list's context; dispatch base ref; the miner's screen lacks rule (d); slips of inflected forms uncounted; `forSong` and "every discovery outcome"; answer-only keys against frames; digest algorithm). → fixed.

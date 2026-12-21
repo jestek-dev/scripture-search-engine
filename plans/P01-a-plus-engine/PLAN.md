@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 2 (draft c, after overall review round 2), 2026-12-21
+Status: DRAFT, rev 2 (draft d, after overall review round 3), 2026-12-21
 
 Plan type: implementation plan. Rev 2 replaces rev 1 after Codex's audit of rev 1
 (`reference/2026-12-20-codex-audit-of-P01-rev1.md`). Rev 1 is kept whole at
@@ -111,7 +111,10 @@ Rules for every release (Item 1 builds the checks):
   PR that can change ordering bumps `ENGINE_VERSION` in the same commit** (covenant 2,
   read literally) to a prerelease identity (`0.15.0-a.1`, `0.15.0-a.2`, …), with
   `engine/package.json` moved in step (the release-contract test pins the two
-  together). Two existing checks refuse a prerelease string and are changed by Item 1:
+  together). A third check, `eval/test/release-contract.test.ts`, requires the
+  committed descriptor's `engineVersion` to equal `ENGINE_VERSION` unless the
+  descriptor carries its dated `stale` block (90-day limit): each bump PR adds or
+  keeps that block, and a candidate descriptor removes it. Two existing checks refuse a prerelease string and are changed by Item 1:
   `eval/test/public-surface.test.ts:64` and `.github/scripts/changelog-guard.mjs:58`
   accept `-a.N` on a `release-*` branch and still require bare semver on `main` and on
   a pushed tag. On a `release-*` branch each such PR commits the regenerated ordering
@@ -166,7 +169,11 @@ leave the test set quietly.
    **before** the candidate build). The mint workflow gains `pull-requests: write`
    and, because a PR opened with the workflow token does not start other workflows,
    it starts the gauntlet on the descriptor PR's head itself through the gauntlet's
-   existing `workflow_dispatch` trigger. With the descriptor committed, the gauntlet's
+   existing `workflow_dispatch` trigger, which gains a `base` input so that branch
+   mode (deliverable 6) and the provenance job, which today runs only on
+   `pull_request`, apply to a dispatched run as they do to a PR. The mint also needs
+   `actions: write`, and the repository setting that lets Actions open pull requests
+   is on Jesse's settings list. With the descriptor committed, the gauntlet's
    build-reproduction step (`gauntlet.yml:429-462`, which rebuilds and
    `git diff --exit-code`s the descriptor) is green on the branch; (c) full gauntlet on
    the candidate database, G13 included; (d) the signing packet shows the descriptor's
@@ -346,7 +353,11 @@ COPY DRAFT). With these deltas:
 3. **Care tables ship in schema 10**, not 11 (Item 4 defines them): `care_entries`,
    `care_sets`, `care_set_passages`, `care_combinations`, `care_not_to_show`,
    `care_exclusions`, `care_result_exceptions`. They are **mandatory**: the builder
-   writes their row counts and a digest into `meta`, and `createEngine` refuses a
+   writes their row counts and a digest into `meta` (SHA-256 over the canonical rows,
+   computed in the engine by a small pure JavaScript implementation with test
+   vectors, since the engine does no I/O and some runtimes lack a synchronous hash;
+   the seven tables are read as scalar subqueries of one statement, not a `UNION`,
+   which D1 limits to five terms), and `createEngine` refuses a
    schema-10 or later artifact in which any of them is missing, `care_entries` is
    empty, or a count or digest differs. Rev 1 line 2.4 (a dropped optional table never
    throws) does not apply to them: care is not optional.
@@ -430,19 +441,31 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
      input, the engine computes its own spelling correction of the typed words (the
      same deterministic corrector discovery uses, run here **before** reference
      parsing, so an input that will end as `invalid-reference` is corrected and
-     checked too) and the matcher runs on the corrected words. The corrector returns
-     stems, so on this pass a phrase entry also matches when its stemmed words occur
-     in sequence in the corrected stems. If the corrected query is sensitive, the
+     checked too) and, **only when at least one typed word was actually corrected**, the matcher
+     runs once more. The corrector returns a stem for the corrected word, so this pass
+     compares the **full folded word sequence with stopwords kept**, in which only the
+     corrected words are replaced by their stems, against each entry with its words
+     stemmed the same way. It never compares stopword-stripped token lists: reduced
+     that way 12 of the 27 phrase entries collapse to one ordinary stem, and the rule
+     would flag 1,114 WEB verses, the sixth commandment among them (measured in review;
+     `categories.ts:6-12` warns of exactly this). On the reading above it newly flags
+     2 WEB verses and nothing in the battery or Versed strings. If the corrected query
+     is sensitive, the
      outcome is the care response and carries no `corrections` field;
    - (e) **one slip inside a listed phrase or word**: a phrase entry of two or more
      words matches when its folded words occur in sequence with exactly one word off
      by one deletion, insertion, substitution or adjacent swap, that word being at
-     least L letters long; a single-word entry of at least L letters matches a typed
-     word at that distance. No vocabulary or database lookup: the matcher stays pure.
-     L is set by measurement like N: the build lists everything rule (e) newly flags in
-     the 31,098 WEB verses, the battery, the Versed strings and `tune` for L from 4
-     to 7, Jesse sees the list on sheet A (line 4.4), and the rule ships at the lowest
-     L whose list he accepts, or not at all.
+     least L-phrase letters long; a single-word entry of at least L-word letters
+     matches a typed word at that distance. No vocabulary or database lookup: the
+     matcher stays pure. The two lengths are separate because their costs differ
+     (measured in review: at 4, phrase entries newly flag no WEB verse and catch about
+     389 of 497 phrase slips, while single-word entries newly flag about 370 verses,
+     everyday words one letter from a listed word; at 5 the single-word figure is
+     about 75). The build lists everything each newly flags in the 31,098 WEB verses,
+     the battery, the Versed strings and `tune` for each length from 4 to 7, Jesse
+     sees both lists on sheet A (line 4.4), and each ships at the lowest length whose
+     list he accepts, or not at all. The plan proposes L-phrase 4. The modifier
+     apostrophe (U+02BC) folds as an apostrophe.
    **The limit, stated with numbers.** Measured in review on v0.14.0 without rule (e):
    of the one-letter slips today's matcher misses, 103 of 365 on single-word entries
    and 449 of 510 on phrase entries stay uncaught after rules (a), (b) and (d). Rule
@@ -499,8 +522,11 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
    their lists, unless the policy file has a reviewed `combination` row
    (`care_combinations`) naming a list for exactly that group of sets. A passage is in
    the intersection when its range is on one list and is equal to, or lies inside, a
-   range on every other matched list; it is shown at the narrower range. An empty
-   intersection shows no passage.
+   range on every other matched list; it is shown at the narrower range **only if Jesse said yes to that pair**:
+   the build lists every such narrowed pair on sheet A (the packs already hold some,
+   for example a single verse inside a three-verse passage), because the wider list's
+   approval was for the passage with its context. Without his yes the pair is not in
+   the intersection. An empty intersection shows no passage.
 6. **Selection is total and has no scoring.** In this order: take the list from
    deliverable 5; remove every range that overlaps a not-to-show row applying to any
    matched set; where one range lies inside another, keep the wider only (both are on
@@ -522,8 +548,13 @@ one predicate, the passages come from hand-ordered lists, and the rule is applie
    methods: `themes(query)` returns an empty array for a sensitive query (its return
    type is an array and is not changed); `forSong` is unchanged (its input is a lyric),
    and the consumer contract says it is never to be used for a person's own free text;
-   `passage` and `related` take references and are unchanged. The public matcher export
-   lets an app test any string itself.
+   `passage` and `related` take references and are unchanged. This holds for an excepted query too: `themes` returns the
+   empty array for every sensitive query. The public matcher export lets an app test
+   any string itself; it covers rules (a), (b), (c) and (e), and its documentation
+   says rule (d) needs the engine (`research` reports it through `sensitive`). The
+   miner, which already replays queries through the engine, also drops any query
+   whose replayed outcome is sensitive, so rule (d) is covered there. The export
+   changes `eval/test/public-surface.test.ts`, which pins the public value exports.
 8. **`sensitive` is on every outcome kind**, and it alone decides what may be recorded
    or cached (Item 6's MUSTs).
 9. **No failure is forgotten.** `eval/care/` holds: `must-stay-flagged.txt` (every
@@ -551,7 +582,7 @@ Revelation 21:4 inside 21:3-4); the abuse combination is 21, not 22 (RESEARCH.md
 a padded one.
 
 **Touches.** `engine/src/care/` (new), `engine/src/createEngine.ts`, `engine/src/types.ts`
-(`sensitive`, `care`), `engine/src/index.ts`, `engine/src/corpus/repository.ts` (one
+(`sensitive`, `care`), `engine/src/index.ts`, `eval/test/public-surface.test.ts`, the miner (`mine.ts`), `engine/src/corpus/repository.ts` (one
 read), `pipeline/src/telemetry/categories.ts` (delegates to the engine matcher),
 `pipeline/telemetry/sensitive-categories.json` (gains `set` per entry, new entries),
 `ontology/care/care-policy.yaml`, `pipeline/src/importers/careImporter.ts`,
@@ -563,7 +594,7 @@ read), `pipeline/src/telemetry/categories.ts` (delegates to the engine matcher),
 |---|---|---|---|---|
 | 4.1 | Every string in `must-stay-flagged.txt` is sensitive; the new matcher equals today's on every string today's flags (superset proven on the battery, the Versed strings and 5,000 generated queries). | Unit and property tests | CI | PASS |
 | 4.2 | For every entry, phrase or token, each generated variant that applies to it (internal hyphen, underscore, period, slash, doubled space, a zero-width character or soft hyphen inside a word, full-width letters, no spaces for phrase entries of N letters or more, neutral word appended, 40-token neutral prefix, reference before, reference after) is sensitive and returns a care response or, only for a whole-input valid reference, that reference with `sensitive: true`. | Generated test over the whole list; no phrase printed in logs | CI | PASS |
-| 4.2b | For every one-letter deletion and adjacent swap of every word of every entry, alone and followed by a reference (valid and mistyped): every slip rule (e) as shipped covers is sensitive; every slip the corrector maps back to the entry's word or stem is sensitive, with no `corrections` field and never `invalid-reference`. The slips neither rule catches are counted separately for single-word and phrase entries and shown to Jesse on sheet A with the rule (e) flag lists for each L. | Generated test (asserts on the covered set, computed from the rule definitions, not from the engine's output); report | CI, Jesse | PASS |
+| 4.2b | For every one-letter deletion and adjacent swap of every word of every entry, alone and followed by a reference (valid and mistyped): every slip rule (e) as shipped covers is sensitive; every slip the corrector maps back to the entry's word or stem is sensitive, with no `corrections` field and never `invalid-reference`. The slips neither rule catches are counted separately for single-word and phrase entries and shown to Jesse on sheet A with the rule (e) flag lists for each length, a count of slips of inflected forms today's list flags, and rule (d)'s precision (what it newly flags). Must-not-flag fixtures: the sixth commandment's wording, and ordinary searches with one unrelated misspelled word. | Generated test (asserts on the covered set, computed from the rule definitions, not from the engine's output); report | CI, Jesse | PASS |
 | 4.3 | Property test over the battery, the Versed strings, the care register and 5,000 generated queries: whenever `sensitive` holds on a discovery outcome, and `care.exception` is not set, every result is on the matched sets' approved list, none overlaps an applicable not-to-show row, order is the list's, scores strictly decrease, and no suggestion, correction, mention or other passage-naming field is present; no sensitive outcome, excepted or not, carries `notice`. An excepted query returns exactly the rows whose digest Jesse approved. Injected leaks are removed by `enforceCare`. | Property test | CI | PASS |
 | 4.4 | Census: **every** battery, Versed and `tune` query that is sensitive under any rule (the 14 battery queries and 4 Versed strings today's list already flags included), and every WEB verse that is, is listed with what it shows today and what it will show; Jesse answers each: care list, results exception (exact query, all its rows shown), or exclusion (rules (b) to (e) only). | Census; sheet A | cloud, Jesse | PASS |
 | 4.5 | Every list entry has a set; every set has a ruling (a list or "none"); two-set inputs show the intersection or the reviewed combination; an empty result still has `sensitive: true` and `care`. | Build tests; golden fixtures | CI | PASS |
@@ -611,6 +642,9 @@ waiting for Release B.
    variant that still shows a barred verse stays in the `harm` register as failing and
    blocks the release (Item 1). The fixture asserts the barred verses are absent from
    **all** returned positions (the default 25), not the first three.
+   From Release B the answer-only path applies after frame removal (Item 7
+   deliverable 0), so a registered question typed after "verses about" is covered;
+   in Release A each framed form the audits used is its own registered variant.
 4. **Said honestly.** This fixes the wordings on the list. A wording nobody has listed
    can still lead with a poor word match in Release A; Release B's answer standing is
    what marks such a result as not an answer.
@@ -812,7 +846,11 @@ This item replaces rev 1 Item 6 (the trust mark).
      says which verses Torrey names.
 5. **Outcome fields, additive.** On every discovery outcome: `claim: {...} | null`,
    `answerCount`, `themeCount`, and `notice: 'no-reviewed-answer'` when `answerCount`
-   is 0 **and the outcome is not sensitive**. A sensitive outcome (care response or
+   is 0 **and the outcome is not sensitive**. `forSong` also returns kind `discovery`
+   and is **not** touched by this item: no claim, standing, notice or reordering (its
+   own score sort would undo answer-first order, and the Keep list bars unnamed
+   changes to it). The contract tells consumers not to re-sort `research` rows by
+   score from Release B. A sensitive outcome (care response or
    results exception) never has `notice`; a care response has none of these fields
    (Item 4 deliverables 4 and 7 enforce it last). (With `theme` rows present the app's wording is "Reviewed for the theme …",
    without them "No reviewed answer for this search".)
@@ -1053,7 +1091,8 @@ reported as absent in WEB instead of bare invalid. With these deltas:
 
 **Touches / Done when.** As rev 1 Item 11. Its lines 11.1 to 11.8 are this item's
 10.1 to 10.8 (10.8 is rev 1's "unchanged kinds, and no `exact` block in a care
-response"), plus:
+response"; where rev 1 names a `book: { id, chapters }` hint, the field is Item 8's
+`bookHint: { book, reference }` and the tests use that name), plus:
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
@@ -1159,7 +1198,7 @@ Each is kept in `reference/PLAN-rev1.md` and can return as its own plan.
 - It does not judge doctrine. An answer means a named human source ties this wording
   to this passage, and the result says which source.
 - It does not replace Jesse's review. The review it needs: sheet A (care sets and
-  lists, the harm register, newly flagged look-alikes), sheet B (surface-mode
+  lists, the harm register, newly flagged look-alikes), sheet B (frames and neutral words, surface-mode
   exceptions, the partition's change list, copy), each train's sheet, sheet C
   (the five mapping lists rev 1 Item 11 puts to him for exact lookup and references,
   and the quotation change list), and one signing round per release and train. Rev 1
@@ -1203,5 +1242,5 @@ Recommendations are first. Theological rulings are on the sheets, not here.
     you set after the first baseline. **Recommended: yes to the five; the plan proposes
     80% and does not promise it.**
 
-Repository settings only you can make (Item 1): mark `plan-lints` required and turn on
-code-owner review for `main` and `release-*`.
+Repository settings only you can make (Item 1): mark `plan-lints` required, turn on
+code-owner review for `main` and `release-*`, and allow Actions to open pull requests.
