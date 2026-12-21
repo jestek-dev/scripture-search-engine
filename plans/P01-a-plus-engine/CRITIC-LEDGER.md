@@ -695,3 +695,23 @@ Two new Opus critics, given rounds 1 and 2. Fixes are in draft d.
 ### Critic B (regression, security and safety) · ae1c39e9 · Opus · PASS · regression 9, security/safety 9, consistency 9, order 9, executability 9
 - Every earlier major closed. Matcher tested: rules (b) and (c) flag nothing new at N 6 to 12; rule (e) is linear and pure.
 - B3-1 to B3-9 minor (a third prerelease check, `release-contract.test.ts`, met by the descriptor's `stale` block; one L for two risks; a narrowed range in an intersection lacks the wider list's context; dispatch base ref; the miner's screen lacks rule (d); slips of inflected forms uncounted; `forSong` and "every discovery outcome"; answer-only keys against frames; digest algorithm). → fixed.
+
+## Rev 2, overall review round 4 (commit a8c5c88, draft d): PASS
+
+Two new Opus critics, given rounds 1 to 3. Both passed the same revision.
+
+### Critic A (coverage, consistency, handoff, top-tier) · ae8afb3c · Opus · PASS · coverage 10, consistency 9, order 9, regression/security 10, handoff 9, top-tier 9
+- Every earlier major closed. Claim rule coded from the v0.14.0 tables: 748 theme claims, 14 key claims, 371 no claim; leads 746 theme, 192 text, 198 related; nothing called an answer without a ruling.
+- A4-1 to A4-6 minor (`tune` is read by Release A lines but first made in Item 9; a phrase fragment counted as `text`; Item 3's seed data; contract names rule (e); where the care list is published; three inherited loose ends). → recorded in PLAN.md, "Minors from the passing round".
+- Final challenge: at Release B almost no search has an `answer` until rulings arrive; the plan says so (Decision 1); not a defect.
+
+### Critic B (regression, security and safety) · a7a622ba · Opus · PASS · regression 9, security/safety 9
+- Every earlier major closed. Rule (d) built as written: 821 corrected queries, none newly flagged; the sixth commandment not flagged.
+- B4-1 to B4-7 minor (token entries are stems, so inflected forms escape the folded test; spelling tables optional; exception rows beyond the approved 25 at a larger limit; panel and Worker deploy order; a dispatched tolerant run beside a strict one; schema 11 tables not mandatory; census over the three editions). → recorded in PLAN.md, same section.
+
+## Rev 2 outcome
+
+- Overall loop: 4 of 8 rounds used. Round 4: both lens sets PASS on a8c5c88.
+- Not done, by Jesse's instruction: per-item critics. Item 11 in particular has had no item review.
+- The 13 round 4 minors are listed in the plan and are not worked into the items; that section is unreviewed.
+- Status: AWAITING APPROVAL, rev 2.

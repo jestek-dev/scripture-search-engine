@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 2 (draft d, after overall review round 3), 2026-12-21
+Status: AWAITING APPROVAL, rev 2, 2026-12-21. Overall review round 4: both critics PASS on commit a8c5c88 (overall-only loop at Jesse's request; no per-item critics). The section "Minors from the passing round" was added afterwards and is not itself reviewed.
 
 Plan type: implementation plan. Rev 2 replaces rev 1 after Codex's audit of rev 1
 (`reference/2026-12-20-codex-audit-of-P01-rev1.md`). Rev 1 is kept whole at
@@ -1204,6 +1204,35 @@ Each is kept in `reference/PLAN-rev1.md` and can return as its own plan.
   and the quotation change list), and one signing round per release and train. Rev 1
   estimated hours without timing anything; rev 2 times a pilot on sheet A's first two
   care sets and reports the rate before the rest is scheduled.
+
+## Minors from the passing round (binding on the builder)
+
+Round 4 passed the text above with these minor findings. They are recorded here, not
+worked into the items, so that the text both critics passed stays as they read it. Each
+is to be applied when its item is built. IDs are the ledger's.
+
+| ID | Item | What to do |
+|---|---|---|
+| A4-1 | 4, 7, 9 | Write `eval/demand/tune.v1.jsonl` (wordings only) before Item 4's census; accepted passages are added in Item 9. |
+| A4-2 | 7, 11 | A phrase **fragment** is not `text`. Only a whole-query contiguous match is `text` ("Verses containing these words"); a fragment or an edition window match is `related` and keeps its "Contains …" reason. Add a `text` clause to line 7.3. (Measured: 29 battery leads rest on a fragment alone, one of them the opposing party's demand in Acts 15:5.) |
+| A4-3 | 3, 4 | Item 3 seeds today's 55 entries with a placeholder set and empty lists; Item 4 replaces them. |
+| A4-4 | 6 | The contract states the limits of rules (c), (d) and (e). |
+| A4-5 | 4, 6 | The care list is attached to each release as an asset with its digest (the `meta` digest), for native Maskil to bundle. |
+| A4-6 | 3, 6 | Rev 1 Item 3's "Item 9's data allow-list" and its 0.01 parallel step with the matching refusal are dropped; `docs/consumer-checklist.md` is a new file. |
+| B4-1 | 4 | Rule (b) for token entries runs the one tokenizer's `significantWords` on the folded text, so inflected forms are caught (measured: 9 of 20 forms escaped otherwise; 0 new flags). Line 4.2 generates inflected forms too. |
+| B4-2 | 2, 3, 4 | The spelling tables are mandatory from schema 10 (rule (d) needs them); add them to line 3.11. |
+| B4-3 | 4 | An excepted query returns at most the rows Jesse approved, whatever limit the caller passes; line 4.3 also runs at limit 100. |
+| B4-4 | 6 | Deploy the panel before the Worker; a response with no `sensitive` field shows the neutral help line; line 6.4 includes a sensitive search after rollback. |
+| B4-5 | 1 | A dispatched gauntlet run uses distinct job names, and branch mode is refused when an open PR to `main` has that head commit. |
+| B4-6 | 7 | Engine 0.16.0 opens schema 11 only and refuses it when `wording_answers`, `query_frames` or `query_neutral` is missing. |
+| B4-7 | 4, 11 | Before Release C the census of line 4.4 is run again over the KJV, BSB and ASV texts. |
+
+Suggestions taken as notes: the care fold is not a second tokenizer under covenant 4
+(it never feeds ranking or term profiles) and Item 4 says so; a data-only release is
+not marked latest; Maskil's `logResearch` line (length, kind, count) is not written for
+a sensitive search; a test asserts `themes` returns an empty array for a sensitive
+query; sheet B reports how many theme claims come from a one-word phrase; exception
+re-approvals are shown to Jesse as differences only.
 
 ## Decisions for Jesse
 
