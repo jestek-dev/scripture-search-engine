@@ -169,3 +169,51 @@ effort.
 - For `pull_request_target`, the workflow file, default checkout and environment branch-policy check use the default branch. https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/ (cited by two critics; not re-read by the architect).
 - Checkout refuses fork pull-request heads under `pull_request_target` by default. https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout (cited by a critic; not re-read by the architect).
 These are proved by Item 9's rehearsals (9.3b), not assumed.
+
+## Rev 2 checks (2026-12-20 and 21): Codex's audit of rev 1, re-run
+
+Codex audited rev 1 at commit f630dd0 (`reference/2026-12-20-codex-audit-of-P01-rev1.md`).
+Its main probes were re-run here on the published v0.14.0 `content.db` with the built
+engine, by read-only scripts (not committed). All reproduce unless noted.
+
+- `research('not by works')`: first is Genesis 2:15, score 19.8, one reason
+  (`concept_anchor`, "Theme: Work and diligence", source `torrey`). Titus 3:5 is fifth,
+  score 10. WEB has exactly one verse containing the phrase (Titus 3:5).
+- `research('a mighty fortress')` at limit 100: Proverbs 18:10 (place 35), Psalm 18:30
+  (80) and Psalm 62:8 (81) carry a `concept_anchor` reason with
+  `provenance.sourceId = hymn-aliases`. In `concept_anchors`, `refuge-in-trouble` names
+  those verses only through `openbible-topics` (weights 0.02, 0.04, 0.04).
+  `aliasConceptEvidence` (`engine/src/intents/concept.ts:98-131`) builds the provenance
+  from the alias row alone.
+- Sensitive matcher (`pipeline/src/telemetry/categories.ts:41-70`): the list has 26
+  multi-word phrase entries (55 entries in 5 categories). Spaced: 26 flagged. Internal
+  spaces replaced by hyphens: 0 flagged. `significantWords` gives identical tokens for
+  both forms in 26 of 26.
+- Nine ordinary release tables have no primary key: `concept_anchors`,
+  `concept_lexicon`, `cross_reference_phrases`, `cross_references`, `pericopes`,
+  `spelling_deletes`, `verse_terms`, `verse_tokens`, `verse_translation_tokens`.
+- First 18 words of John 3:16 (WEB): alone, John 3:16 leads with an `exact_phrase`
+  reason (60 points); after "what verse says", John 3:16 still leads but no row has
+  exact-phrase evidence. `searchLongestFragment` returns null above 14 words
+  (`engine/src/corpus/repository.ts:580-602`).
+- `passage('Genesis')` is `invalid-reference`; `research('Genesis')` is a discovery led
+  by 1 Chronicles 1:51.
+- `research` echoes the trimmed query on discovery and invalid-reference and no `query`
+  on a reference; `forSong` builds themes, then title, then lyric words, with only
+  lyrics capped (40 tokens).
+
+Figures recounted:
+
+| Figure | Rev 1 said | Recount | Right |
+|---|---|---|---|
+| Distinct Versed theme strings | 355 | 355 (the file has no final newline, so `wc -l` says 354) | rev 1 |
+| `pending-J12` rows | 68 | 68 rows, 69 text hits with a comment | rev 1 |
+| Golden fixtures | not stated | 549 files: 534 active, 15 pending | Codex |
+| `forSong` fixture field sets | "the 50 existing" | none; seven concrete calls in two test files | Codex |
+| Concepts with over eight anchors; maximum | 65; 24 | 60; 22 once vote-only anchors are excluded (52 concepts under four either way) | Codex |
+| Child loss plus grief | 16 | 16 distinct ranges, 14 under the containment rule | Codex |
+| Battery leads with a concept anchor | 955 "reviewed" | 955 have an anchor reason; 954 include a source other than OpenBible; 941 include editorial or Torrey | both: the script's predicate was too loose |
+
+Not re-run: Codex's reversal test (80 of 1,160 `themes` payloads change), its Torrey
+partial-coverage count (60 of 171), and its app source readings. Rev 2 cites those as
+Codex's.

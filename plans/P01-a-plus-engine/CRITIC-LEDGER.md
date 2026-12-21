@@ -635,3 +635,12 @@ Two new Opus critics, given rounds 1 to 7. Fixes are in draft p and **have not b
 - Items: 14 of 15 PASS. Item 12 UNVERIFIED (5 of 5 rounds).
 - Final sweep: UNVERIFIED. 8 of 8 rounds used; no round had both critics pass. Lens set B passed rounds 7 and 8; lens set A passed rounds 2 to 4 and failed 5 to 8, each time on a false "not found" answer inside Item 12's deliverable 4.
 - Status: PLAN UNVERIFIED, rev 1 (draft p).
+
+# Rev 2 (2026-12-21)
+
+Rev 1 ended PLAN UNVERIFIED. Codex audited it (`reference/2026-12-20-codex-audit-of-P01-rev1.md`);
+its main probes were re-run and reproduce (RESEARCH.md, "Rev 2 checks"). Jesse asked for
+the plan to be updated and checked with a simplified loop: whole-plan critics only, no
+per-item loops (the skill's light mode, at his request). Rev 2 keeps rev 1 Items 2, 3
+and 11 (which passed) by reference with deltas and rewrites the rest. Critics are new
+Opus subagents each round, given this ledger.
