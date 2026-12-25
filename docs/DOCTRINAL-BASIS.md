@@ -33,6 +33,9 @@ What this document does **not** do:
   judgment stays human, named, and attributed. The machine never makes the
   call; it can only be taught, by fixtures, to hold a call that was already
   made.
+  (Since 2026-12-25, §6 sets out how a connection is admitted when the
+  maintainer does not rule on each one. The engine at runtime still makes no
+  call.)
 
 The enforcement arms of this standard are the ones the repo already has:
 golden fixtures (the `prosperity-*` family in `eval/golden/` encodes the
@@ -227,8 +230,9 @@ straight to a passage (a named passage, a saying, a question key).
 
 **6.1 Existing connections are trusted.** A connection already in the curated layer is
 kept and built upon. It is changed only when a measured defect shows it leading a
-search to a passage that is hostile, commanding or plainly wrong for that search, and
-then by the procedure below.
+search to a passage that is hostile, commanding or plainly wrong for that search, or
+when the lead audit (6.2b) rejects what it leads with, and then by the procedure
+below.
 
 **6.2 A new wording-to-passage or theme-to-passage connection is admitted only when
 all of these hold.**
@@ -245,7 +249,11 @@ all of these hold.**
    answered), OpenBible's votes, cross-reference tables, lineage-only records, an
    app's own lists, and the editorial packs. Editorial rows that existed at v0.14.0
    are trusted under 6.1 and may be built upon; a new row cannot cite "editorial" as
-   what names its passage.
+   what names its passage, nor the source id under which rows added by this standard
+   are themselves stored (6.4). Where the source is an expositor, whose commentary has
+   a locator for nearly every verse, the record quotes the sentence in which the
+   expositor ties the passage to the subject, taken from the pinned text, and the
+   second reader checks the quotation against it.
 2. **The passage is read in its context,** with the verses around it, and the row
    records the point the passage makes about the subject, its polarity (a warning,
    objection or lament filed under a positive heading is marked or left out), who is
@@ -253,7 +261,8 @@ all of these hold.**
 3. **It passes the first principle.** It is consistent with the shared core of §2; it
    does not rest on a matter listed in §4; it does not fall under §3; and it reads the
    passage the way Scripture as a whole, centred on Jesus Christ, reads it. A passage
-   need not mention Jesus to pass. A subject listed in §4 stays searchable: its
+   need not mention Jesus to pass. Where faithful traditions differ on how a promise
+   or command applies in him (§4), §4 governs and neither reading is preferred. A subject listed in §4 stays searchable: its
    connections are the passages that speak to it, not one tradition's selection of
    them.
 4. **A second reader who did not write the row agrees,** working from the passage, the
@@ -275,6 +284,16 @@ the theme is what a person typing it means and that the first passage suits the
 wording itself, not only the theme. If the theme fits and the first passage does not,
 the wording is given a direct passage under 6.2 or the row is dropped. The record
 keeps the three passages shown. Points 3 to 6 of 6.2 apply.
+
+**6.2b The lead audit.** A wording that matches a theme is shown the theme's passages
+as reviewed results, so what comes first is checked. Every curated wording in the
+layer (every lexicon phrase and every key that targets a theme), typed as curated, is
+read once under 6.2a. After that, any change that alters the first three passages of
+any such wording, whether by adding a wording, adding or re-weighting an anchor, or
+changing the engine, sends that wording through 6.2a again before release. A lead
+either reader rejects is fixed before release: by a direct passage under 6.2, by
+re-ordering, or by removing the wording from the theme, which is always possible. A
+new anchor's weight and the reason for it are part of its record.
 
 **6.3 The record.** Each admitted row carries, in `docs/rulings/`: its source id from
 the closed list and exact locator (6.2) or the passages shown (6.2a); the point,

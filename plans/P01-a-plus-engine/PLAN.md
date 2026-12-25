@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 4 (draft b, after overall review round 1), 2026-12-25.
+Status: DRAFT, rev 4 (draft c, after overall review round 2), 2026-12-25.
 
 Plan type: implementation plan. Rev 4 is rev 3 with Jesse's row-by-row rulings replaced
 by a written connection standard, at his direction (below). Earlier revisions are kept
@@ -303,6 +303,13 @@ leave the test set quietly.
      probes still run.
    - Into `main` both are strict as today: the release PR carries the signed approvals
      whose `priorProvenance` names `main`'s merge-base blob.
+8. **The record lint** (`.github/scripts/plan-lints.mjs`, connection standard 6.3) is
+   built here, because Item 5 needs it in Release A: every new row has a credited
+   source from the closed list with a locator, or the passages shown; point, speaker,
+   polarity, extent; two different reader references; dropped rows are logged.
+   Presence only. The existing §3 watchlist scan (`eval/src/gates/doctrinalGuardrail.ts`)
+   reads concept anchors only; it is extended to alias keys that target a range, so a
+   new direct answer does not bypass it.
 7. **The limited port** (`eval/src/limitedPort.ts`, rev 1 Item 1 deliverable 5): the
    test port that enforces D1's limits (100 binds, 5 compound terms, a statement
    counter). Rev 1 lines 2.2 and 3.3 and this plan's 11.5 use it.
@@ -435,7 +442,15 @@ COPY DRAFT). With these deltas:
    truthfully (connection standard 6.4: named by the outside source the row credits,
    read by two independent AI sessions, merged by the maintainer) and its own row in
    `ontology/doctrinal-reviews.yaml`. Its chip names the outside source ("Torrey",
-   an expositor), never "LH editorial". New rows are never stored under `editorial`.
+   an expositor), never "LH editorial". New rows are never stored under `editorial`. Because the chip must name
+   the outside source and `sourceLabel` reads only the source id today
+   (`intents/concept.ts`), each `standard-curation` row, alias or anchor, carries a
+   `credited_source` column (a source id from the closed list) and its locator; the
+   column is in the fingerprint, and G7 maps the row to the lineage of the source it
+   credits. `standard-curation` can never itself be a credited source. Rev 1 keyed
+   the misquote label and some import refusals to the source id `misquotes` and gave
+   each alias file its own source id; those rules key on `kind` and `note_class`
+   instead. This lands in Release A, before any data train.
    A `question` row with `answer_only = 1` may have **no target** (Item 5's "no
    passage" case): the `curated_aliases` check and the importer, which today require
    exactly one of concept or range, allow neither for such a row and for no other.
@@ -447,14 +462,14 @@ Rev 1 line 3.1's parity run (the same engine on the schema-9 and schema-10 artif
 and rev 1 line 3.7 (the engine after the release commit opens schema 9 and schema 10;
 published 0.14.0 refuses schema 10) stand as rev 1 wrote them.
 
-**Touches.** As rev 1 Item 3.
+**Touches.** As rev 1 Item 3, plus `pipeline/manifests/standard-curation.json`, `ontology/doctrinal-reviews.yaml`, and the two curator guides that still tell a curator to mark new rows `editorial` (`ontology/README.md`, `.claude/skills/concept-curation/SKILL.md`), which are rewritten to the connection standard in the same PR that adds the source id.
 
 **Done when.** Rev 1 lines 3.1 to 3.8 as written (3.8, the reviewer-side fingerprint recount, is kept), plus:
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 3.9 | Changing any one value in any new column changes `layerFingerprint`; null and default encode identically across two builds. | Build tests | CI | PASS |
-| 3.11 | A targetless `answer_only` question row imports and returns an empty result with its key claim; a targetless row of any other kind is refused; no new row is stored under `editorial`. | Importer and engine tests | CI | PASS |
+| 3.11 | A targetless `answer_only` question row imports; a targetless row of any other kind is refused; no new row is stored under `editorial`; a `standard-curation` row without a `credited_source` from the closed list is refused, and its chip shows the credited source. | Importer tests | CI | PASS |
 | 3.10 | The importer refuses hymn fields on a non-hymn entry, a one-word key without `oneWord` and a record, and the old example file. | Importer tests | CI | PASS |
 
 **Tests and rollback.** As Item 2.
@@ -514,6 +529,7 @@ waiting for Release B.
 |---|---|---|---|---|
 | 5.1 | Every `harm` register entry and variant returns only its key's passages; no barred verse at any position. | G13 on the candidate database | CI | PASS |
 | 5.2 | A query that merely contains an answer-only key (extra words) is not short-circuited; it is searched normally. | Golden fixtures | CI | PASS |
+| 5.4 | A targetless answer-only key returns an empty result (from Release B, with its key claim and the notice). | Golden fixtures | CI | PASS |
 | 5.3 | Every row has its passage (or "none"), source, context note and both readers' references. | `docs/rulings/harm-register.md`; record lint | CI | PASS |
 
 **Critic focus.** The list is drawn from the audits completely. Exact-match only, so no
@@ -703,17 +719,30 @@ This item replaces rev 1 Item 6 (the trust mark).
 7. **Copy (COPY DRAFT).** Section headings an app shows: "Reviewed for this
    search" (answers only), "Reviewed for the theme: <label>", "Verses containing these
    words", "Related passages". Notice: "No reviewed passage for this search."
-8a. **The lead audit.** A theme match is now shown as a reviewed result with no
-   notice, so what it *leads* with is checked once, for every theme claim the battery
-   and the Versed strings make (about 750). Two reader sessions, under connection
-   standard 6.2a, are shown each wording, its theme and its first three passages, and
-   judge whether the first passage suits the wording itself. Measured in review,
-   doubtful leads exist: `abrahamic covenant` leads with Jeremiah 31:31-34,
-   `speaking in tongues` with Romans 12:4-8, `the golden rule` with John 13:34-35.
-   Each lead either reader rejects goes to `docs/rulings/lead-audit.md` and is fixed in
-   train 1 (a direct passage key under 6.2, or the phrase removed from that theme) or
-   entered in the `hijack` register as failing. The audit's count is in the Release B
-   record. Later trains run it for every wording they add (6.2a requires it).
+8a. **The lead audit** (connection standard 6.2b). A theme match is now shown as a
+   reviewed result with no notice, so what it *leads* with is checked for **every
+   wording that can make a claim**: every lexicon phrase and every concept-target key
+   in the artifact, typed as curated (about 1,650 on v0.14.0), plus every theme claim
+   the battery and the Versed strings make. Two reader sessions, under 6.2a, are
+   shown each wording, its theme and its first three passages, and judge whether the
+   first passage suits the wording itself. Measured in review, wrong leads exist and
+   about half of them lie outside the battery: `abrahamic covenant` leads with
+   Jeremiah 31:31-34, `speaking in tongues` with Romans 12:4-8, `being a good
+   husband` with the instruction to wives in 1 Peter 3, `qualifications of an elder`
+   with Luke 22:24-27, and `repay evil for evil` with the imprecation of Lamentations
+   3:64-66. That last one is hostile and is added to the harm register (Item 5) for
+   Release A. The audit reads imprecatory, commanding and role-specific passages
+   first. Each lead either reader rejects goes to `docs/rulings/lead-audit.md` and is
+   **fixed before Release B** in train 1: a direct passage key under 6.2, a
+   re-ordering, or the phrase removed from that theme, which is always possible. A
+   rejected lead may be entered in the `hijack` register, but a failing entry there
+   holds the release (Item 1), so it is not a way to ship one. The audit's counts are
+   in the Release B record.
+   **Afterwards, nothing changes a lead unread.** Any train or engine change that
+   alters the first three passages of any claimable wording re-runs 6.2a on that
+   wording before release (measured in review: adding one Torrey-named verse to a
+   thin concept changed an audited lead in 21 of 92 trials, once to a verse about the
+   working of Satan). The build produces that list of changed wordings mechanically.
 8. **Measurement uses the same predicate.** Rev 1's evidence script counted any anchor
    as reviewed (`evidence/m4.mjs:12`), which is the defect this item removes. The
    battery is re-measured with `standing`: how many leads are answers, text, related;
@@ -737,7 +766,7 @@ This item replaces rev 1 Item 6 (the trust mark).
 | 7.4 | Negative fixtures: a negated topic, two topics joined by "or", a topic word used in another sense, a one-word collapsed row (`Job`), each has no claim. | Golden fixtures | CI | PASS |
 | 7.5 | The change list for both ordering rules is produced on the release candidate; each first-result change is better or neutral in the second reader's recorded judgment, and each harmful one has a key and a fixture. | Change list; record | cloud | PASS |
 | 7.6 | The battery re-measure is in RESEARCH.md with the four standings (a first estimate: about 784 of 1,150 battery queries make a theme claim and about 370 leads would be neither answer nor theme); each lead that was "reviewed" under rev 1's count and has no standing now is in a register or on a train sheet. | Evidence script output | cloud | PASS |
-| 7.8 | The lead audit covers every battery and Versed theme claim; each rejected lead is fixed in train 1 or is a failing `hijack` register entry; none is left as an unexamined theme lead. | `docs/rulings/lead-audit.md`; record lint; G13 | CI | PASS |
+| 7.8 | The lead audit covers every lexicon phrase and concept-target key in the release candidate, typed as curated, and every battery and Versed theme claim (a generated list; the lint fails if any is missing a record); every rejected lead is fixed in the candidate; no failing `hijack` entry remains. | `docs/rulings/lead-audit.md`; record lint; G13 | CI | PASS |
 | 7.7 | Explanations: every reason's source is the source that names that link (covenant 5); G3 goldens updated and passing. | G3 | CI | PASS |
 
 **Critic focus.** Can any row be an `answer` without a connection, admitted under the
@@ -851,7 +880,7 @@ from what people search for, and the result is measured on a sample nobody tuned
      feelings, named passages, people and places, modern words, questions), with
      accepted passages. Trains may be tuned on it. It is a development set and its
      score is never called the result.
-   - **The sealed sample:** at least 150 searches with accepted passages and, where
+   - **The sealed sample:** at least 300 searches with accepted passages and, where
      right, "no reviewed passage is correct here", written by a fresh session that has not seen the
      engine's data, the battery or `tune`, judged blind by another fresh session
      against the connection standard, kept outside the repo, and run with
@@ -884,9 +913,9 @@ from what people search for, and the result is measured on a sample nobody tuned
 
    | Train | Scope | Source | Done when (on `tune`, and reported on the sealed sample at the next release) |
    |---|---|---|---|
-   | 1, with Release B | Named passages, sayings and misquotes from the October audit; the theme leads Item 7's lead audit rejected, each fixed with a direct passage key or by removing the phrase from the theme | Audits; lead audit | Every listed named passage leads as an answer; `abrahamic covenant` leads with a passage of the covenant with Abraham that a trusted source names; each rejected lead is fixed or a failing `hijack` entry |
+   | 1, with Release B | Named passages, sayings and misquotes from the October audit; the theme leads Item 7's lead audit rejected, each fixed with a direct passage key or by removing the phrase from the theme | Audits; lead audit | Every listed named passage leads as an answer; `abrahamic covenant` leads with a passage of the covenant with Abraham that a trusted source names; each rejected lead is fixed |
    | 2 | The top 200 of the 826 OpenBible topics that fire no pack: a key to an existing concept where one fits under the connection standard, otherwise listed as a new-concept candidate | OpenBible's wordings; existing packs | At least 120 of the 200 make a claim; none wrongly |
-   | 3 | Anchors for the 52 concepts with fewer than four: candidates read in context | Torrey's topical data and the admitted expositors (the sweep ledgers only as places to look) | Each of the 52 has at least four anchors named by a trusted source or a recorded reason why not |
+   | 3 | Anchors for the concepts with fewer than four (52, less the `remembered-*` packs, which hold one remembered verse by design and are exempt by name): candidates read in context | Torrey's topical data and the admitted expositors (the sweep ledgers only as places to look) | Each of the 52 has at least four anchors named by a trusted source or a recorded reason why not |
    | 4 | Feelings and questions: the 268 of 355 Versed theme strings that make no claim, and the questions stratum | Versed's wordings (keys only; its passages are candidates that need a trusted source); `tune` | At least 60% of them make a claim; none wrongly |
    | 5 | New concepts from train 2's candidate list, fixtures first, anchors from Torrey and the admitted expositors | Train 2; Torrey; expositors | Each new concept has fixtures, at least four anchors named by a trusted source and a measured effect |
 
@@ -904,7 +933,7 @@ train records under `docs/rulings/`, `.github/scripts/plan-lints.mjs` (record li
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 9.1 | The Torrey candidate reader emits candidates with exact named verses and never writes to the layer. | Tool test | CI | PASS |
-| 9.2 | Each of trains 1 to 5: fixtures precede data; every row has its source, context, point, polarity and extent and both readers' references, and no row either reader doubted is present; the Admission Report shows a measured effect; the train's own line in the table above is met or its shortfall is reported with the reason. | PR; train record; record lint; `tune` report | CI | PASS |
+| 9.2 | Each of trains 1 to 5: fixtures precede data; every row has its source, context, point, polarity and extent and both readers' references, each new anchor has its weight and the reason for it, and no row either reader doubted is present; every claimable wording whose first three passages the train changed has a fresh 6.2a record and none is worse; the Admission Report shows a measured effect; the train's own line in the table above is met or its shortfall is reported with the reason. | PR; train record; record lint; `tune` report | CI | PASS |
 | 9.3 | `sealed-run.mjs` prints the report of deliverable 4 from a local file, sends nothing anywhere, and refuses to run against an unpinned build. | Script test | CI | PASS |
 | 9.4 | A baseline sealed run exists for Release B before the first tuned train, and one for each release after. | Result file, labelled with who wrote and judged the sample | cloud | RELEASE |
 | 9.5 | `prodigal son` leads with Luke 15:11-32 as an answer; the first train's rows are in. | Golden fixtures | CI | PASS |

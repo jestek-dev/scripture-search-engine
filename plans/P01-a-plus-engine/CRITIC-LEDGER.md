@@ -758,3 +758,16 @@ Both critics found the core texts faithful to Jesse's words, with no conflict wi
 - F1-1 major: same as E1-1.
 - F1-2 major: new AI-reviewed rows would be stored as `editorial` and shown as "LH editorial", the church's own human judgment. → `standard-curation` source id, chip names the outside source, never stored under `editorial` (line 3.11).
 - F1-3 to F1-7 minor (inherited ruling lines; targetless keys; the basis header; the lint thinner than the standard and drops untraced; correlated error unstated). → fixed (record fields, drop log, 6.5, label attached to any A+ claim).
+
+## Rev 4, overall review round 2 (commit a964521, draft b)
+
+Both confirmed the core texts faithful, the closed source list real and not too narrow (Torrey's 311 topics name Genesis 15 and 17 for the covenant with Abraham and Luke 15:11-32 as the prodigal son), and the replacement clean. Fixes are in draft c.
+
+### Critic A · a79eec21 · Opus · NOT PASS · coverage 7, consistency 9, order 9, regression/security 9, handoff 9, top-tier 7
+- E2-1 major: the lead audit read only battery and Versed claims, about half of the roughly 1,640 curated wordings that can make a claim; among the unread, `repay evil for evil` leads with an imprecation (Lamentations 3:64-66). → audit every lexicon phrase and concept-target key; that search added to the harm register.
+- E2-2 to E2-8 minor (line 3.11 tested later items; no column for the credited source; rev 1 labels keyed to source ids; an expositor "names" nearly every verse; 6.1 against the audit; curator guides still say `editorial`; `remembered-*` packs). → fixed (credited_source column; expositor's sentence quoted from the pinned text).
+
+### Critic B · afcb1df5 · Opus · NOT PASS · consistency 9, coverage 7, order 9, regression 7, security/safety 7, handoff 9
+- F2-1 major: same as E2-1 (also `being a good husband` → 1 Peter 3:1-6, `who betrayed jesus` → Psalm 55:12-14).
+- F2-2 major: a later train's new anchor can change an audited lead unread (simulated: 21 of 92 single additions to one thin concept changed a lead, once to a verse about the working of Satan). → standard 6.2b: any change to the first three passages of a claimable wording is re-read before release; anchor weight and reason recorded; line 9.2.
+- F2-3 to F2-9 minor (a failing hijack entry holds the release; labels keyed to kind; `standard-curation` never a naming source; watchlist scan skips range keys; record lint needed in Release A; 6.1; disputed applications fall under §4). → fixed.
