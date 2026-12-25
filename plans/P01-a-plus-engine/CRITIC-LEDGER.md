@@ -719,3 +719,21 @@ Two new Opus critics, given rounds 1 to 3. Both passed the same revision.
 # Rev 3 (2026-12-25)
 
 Jesse, 2026-12-25: "I don't really want to press any more into the safer part with cards and all that. I just want to worry about connecting to scripture. So, let's pull back on that aspect of the plan." Rev 3 is rev 2 (kept at `reference/PLAN-rev2.md`) with Item 4, the care tables, the care standing and fields, the care MUSTs, the native Maskil matcher and Decisions 2, 3 and 6 removed, and nothing put in their place. Rev 2's PASS does not carry to rev 3: the removal touches Items 1, 3, 5, 6, 7, 9, 10 and 11. Review is the same overall-only loop.
+
+## Rev 3, overall review round 1 (commit e9ca1e0): PASS
+
+Two new Opus critics, told the removal is Jesse's decision and asked whether it is clean.
+
+### Critic A (coverage, consistency, handoff, top-tier) · aeebddc0 · Opus · PASS · coverage 10, consistency 9, order 10, regression/security 10, handoff 9, top-tier 9
+- Removal clean; nothing non-care lost; build order and schema statements hold; "10 items and 7 decisions" correct.
+- C1-1 to C1-6 minor (the harm register's definition varies; a question row's label would echo a first-person statement; "what they get today" loose after Release B; answer-only against Item 10's additive fields; inherited care text not voided; an unused "release target" phrase). → recorded in the plan's minors table.
+
+### Critic B (regression, security and safety) · a17f29ca · Opus · PASS · regression 9, security/safety 9
+- Removal clean. Codex's four cases re-run on v0.14.0: all reproduce.
+- D1-1 to D1-5 minor (the sealed sample's harm veto narrowed too far with the removal; schema-9 defaults for new columns; line 6.1 against Item 3's §5 amendment; rev 1 Item 11 deliverable 4's care sentence; Release A slightly oversold). → recorded in the plan's minors table.
+
+## Rev 3 outcome
+
+- Both lens sets PASS on e9ca1e0 in one round. Status: AWAITING APPROVAL, rev 3.
+- Codex's blocker B2 (crisis-rule bypasses) is not answered: withdrawn with the care work by Jesse's decision, and the plan says so.
+- No per-item critics (as for rev 2).

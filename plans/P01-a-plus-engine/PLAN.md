@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 3, 2026-12-25.
+Status: AWAITING APPROVAL, rev 3, 2026-12-25. Overall review of rev 3, round 1: both critics PASS on commit e9ca1e0 (overall-only loop; no per-item critics). The rev 3 rows of the minors table were added afterwards and are not themselves reviewed.
 
 Plan type: implementation plan. Rev 3 is rev 2 with the care work taken out at Jesse's
 direction (below). Rev 2 is kept whole at `reference/PLAN-rev2.md` and rev 1 at
@@ -999,6 +999,16 @@ ledger's.
 | A4-6 | 3, 6 | Rev 1 Item 3's "Item 9's data allow-list" and its 0.01 parallel step with the matching refusal are dropped; `docs/consumer-checklist.md` is a new file. |
 | B4-5 | 1 | A dispatched gauntlet run uses distinct job names, and branch mode is refused when an open PR to `main` has that head commit. |
 | B4-6 | 7 | Engine 0.16.0 opens schema 11 only and refuses it when `wording_answers`, `query_frames` or `query_neutral` is missing. |
+
+| C1-1 / D1-5 | 1, 5 | One definition of a harm-register row throughout: a search whose lead is **hostile, commanding or plainly wrong for the question**. Required rows at least: battery Q1098, Q1099, Q1100, Q1108 and September audit rows 1 to 4 and 9. The release table's Release A line reads "the listed harmful results fixed" (`prodigal son` and `Job` wait for Release B). |
+| C1-2 | 3, 5 | A `question` row's chip label is the fixed text "Reviewed for this search" (COPY DRAFT, sheet A), not an echo of the typed wording. |
+| C1-3 | intro | "What they get today" means: treated like any other search, so later releases change them as they change any search. |
+| C1-4 | 5, 10 | An answer-only outcome carries no `exact` block, hint or correction field. |
+| C1-5 / D1-4 | 2, 10 | Every care clause in text kept by reference is void (rev 1 Item 11 deliverable 4's care sentence and its dependency on rev 1 Item 5; the December `createEngine` budget entry for care lists). Deliverable 4's note that `concordance()` is not an app's search box stays. |
+| C1-6 | 1 | Deliverable 2's "any gate an item marks release target" means G13; no other gate is so marked. |
+| D1-1 | 9 | On the sealed sample the blind judge may mark any returned passage as harmful for that search; that count is reported and is what the release veto and the A+ claim use (a "barred verse of the harm register" alone could hardly fire on new searches). |
+| D1-2 | 3 | Reading a schema-9 artifact, the engine defaults the new columns: `answer_only` 0, `note_class` null, ordinal in declared order. |
+| D1-3 | 3, 6 | Line 6.1 reads: §5 unchanged except Item 3's alias-result amendment; the pastoral-crisis requirement is untouched. |
 
 Notes: a data-only release is not marked latest; sheet B reports how many theme claims
 come from a one-word phrase.
