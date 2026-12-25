@@ -1,11 +1,42 @@
 # P01: A+ engine implementation plan
 
-Status: AWAITING APPROVAL, rev 2, 2026-12-21. Overall review round 4: both critics PASS on commit a8c5c88 (overall-only loop at Jesse's request; no per-item critics). The section "Minors from the passing round" was added afterwards and is not itself reviewed.
+Status: DRAFT, rev 3, 2026-12-25.
 
-Plan type: implementation plan. Rev 2 replaces rev 1 after Codex's audit of rev 1
-(`reference/2026-12-20-codex-audit-of-P01-rev1.md`). Rev 1 is kept whole at
-`reference/PLAN-rev1.md`; where rev 2 says "rev 1 Item N" it means that item's text
-there, and CRITIC-LEDGER.md records which rev 1 items passed review.
+Plan type: implementation plan. Rev 3 is rev 2 with the care work taken out at Jesse's
+direction (below). Rev 2 is kept whole at `reference/PLAN-rev2.md` and rev 1 at
+`reference/PLAN-rev1.md`; where this plan says "rev 1 Item N" it means that item's text
+there. CRITIC-LEDGER.md records what was reviewed.
+
+## What changed from rev 2, and why
+
+Jesse, 2026-12-25: "I don't really want to press any more into the safer part with
+cards and all that. I just want to worry about connecting to scripture. So, let's pull
+back on that aspect of the plan."
+
+So rev 3 removes, and adds nothing in their place:
+
+- **Rev 2 Item 4, whole:** the care decision, the engine-side sensitive matcher and its
+  rules (folded, squeezed, after correction, one slip), the per-situation passage lists,
+  results exceptions, `enforceCare`, the `care` register, the held-out crisis sample.
+- **The care tables** of schema 10 and their mandatory check (Item 3), the `care`
+  standing and the `sensitive` and `care` outcome fields (Items 4, 7).
+- **The help-card and privacy MUSTs** this plan would have added to the consumer
+  contract, the native Maskil matcher, and Decisions 2, 3 and 6.
+
+What sensitive searches get after rev 3 is **what they get today**: the engine has no
+sensitive field and treats them as any other search; `pipeline/telemetry/` keeps its
+list and its rule, untouched, for telemetry; and `docs/implementation-plan.md` §5 keeps
+its existing requirement that an app show a crisis card, which this plan neither changes
+nor implements in Maskil.
+
+What stays, because it is about connecting a search to the right Scripture: the
+known-harm register (Item 5), which fixes the searches the audits found leading with a
+hostile or plainly wrong verse, as ordinary matching fixes. The audits' crisis-worded
+searches that lead with such a verse are rows of that register like any other (Jesse
+names the passage on sheet A); they get no card, flag or special path from this plan.
+
+Item numbers are unchanged so that references hold; Item 4 is an empty stub. Decision
+numbers are unchanged; 2, 3 and 6 are withdrawn.
 
 ## What changed from rev 1, and why
 
@@ -24,16 +55,15 @@ v0.14.0 database and they reproduce (RESEARCH.md, "Rev 2 checks").
 2. **The care rule came too late and had holes.** Rev 1 shipped Release A to users
    before the care rule existed, and kept today's matcher, which misses every one of the
    26 multi-word list phrases when a space inside it is typed as a hyphen (measured:
-   26 flagged, 0 flagged hyphenated, identical engine tokens). Rev 2 puts the care
-   decision in the first release and makes it a single rule enforced on the final
-   response (Item 4).
+   26 flagged, 0 flagged hyphenated, identical engine tokens). Rev 2 put a care
+   decision in the first release (rev 2 Item 4). **Withdrawn in rev 3.**
 3. **The "not found in these editions" answer is cut.** It failed four review rounds
    and Codex showed it cannot be made true (a teaching can be in the Bible without the
    typed words). Only positive quotation evidence remains (Item 11).
 4. **The release ritual could approve bytes other than the ones shipped.** Fixed in
    Item 1.
-5. **The plan was over-built.** Rev 1 had 15 items and 28 decisions. Rev 2 has 11
-   items and 10 decisions. Deferred work is listed at the end with where its text lives.
+5. **The plan was over-built.** Rev 1 had 15 items and 28 decisions. Rev 2 had 11
+   items and 10 decisions; rev 3 has 10 items and 7 decisions. Deferred work is listed at the end with where its text lives.
 
 Rev 2 does not patch rev 1 item by item. Rev 1's sweep failed four times on one fault
 class that was patched case by case; rev 2 removes the mechanisms that produced those
@@ -57,15 +87,12 @@ that it can be kept on an open vocabulary:
    passage reviewed for a theme the wording matched is shown as exactly that, "reviewed
    for the theme", which is a weaker statement. Everything else is shown as what it
    is: verses that contain the typed words, or related passages. When there is no reviewed answer the engine says so, and an empty answer
-   is a correct outcome. A sensitive search gets only passages reviewed for that
-   situation, or none, with the help card (Item 4). The one exception is an exact
-   search Jesse approved to keep its ordinary results, having seen them (Item 4,
-   results exceptions).
+   is a correct outcome.
 2. **Excellent on what people commonly ask.** On common searches a correct reviewed
    answer comes first. This is earned by data trains (Item 9) and measured on a sealed
    sample nobody tuned against.
-3. **Honest everywhere else.** Every result carries its standing (answer, theme, text match,
-   related, or care) and the sources that support it; counts are complete only where the engine
+3. **Honest everywhere else.** Every result carries its standing (answer, theme, text match
+   or related) and the sources that support it; counts are complete only where the engine
    can prove completeness (Item 10).
 
 A passing test list can disprove safety but cannot prove it. So promise 1 is kept by
@@ -75,7 +102,7 @@ restricting what may be called an answer, not by enumerating bad searches.
 existing field (all changes are additive unless an item says otherwise and names the
 consumer step). The gauntlet gates and signed approvals. `forSong`, `themes`, `passage`
 and `related` behaviour except where an item names a change. Maskil's reader routes.
-Today's sensitive list (nothing in it may become un-flagged). Rev 1's Items 2 and 3,
+The telemetry sensitive list and its matcher (`pipeline/telemetry/`), untouched by this plan. Rev 1's Items 2 and 3,
 which passed review, are kept as written except for the deltas named below.
 
 **Must list.**
@@ -100,7 +127,7 @@ signs every release and rules every theological row.
 
 | Release | Engine / schema | Items | What a user gets |
 |---|---|---|---|
-| A | 0.15.0 / 10 | 1 to 6 | Sensitive searches answered only from lists reviewed for that situation, with the help card; the known harmful results fixed; bounded and faster; a smaller database |
+| A | 0.15.0 / 10 | 1 to 3, 5, 6 | The known harmful and plainly wrong results fixed; bounded and faster; a smaller database |
 | B | 0.16.0 / 11 | 7, 8 | Every result marked answer, text match or related; "no reviewed answer" said plainly; one-word hijacks gone |
 | Trains | data only | 9 | More searches get a reviewed answer; measured on a sealed sample |
 | C | 0.17.0 / 12 | 10, 11 | Complete exact-word lookup with counts; chapter ranges and lists; verses recognised in KJV, BSB and ASV wording |
@@ -129,8 +156,7 @@ Rules for every release (Item 1 builds the checks):
 - A release is **user-facing** only when Maskil's step for it (Item 6) is deployed.
   Publishing the engine package and artifact comes first and changes nothing a user
   sees.
-- Release A is not claimed to be A+. It removes the known harms and makes sensitive
-  searches safe. The promise in "What A+ means" holds from Release B, and promise 2 is
+- Release A is not claimed to be A+. It removes the known harms. The promise in "What A+ means" holds from Release B, and promise 2 is
   claimed only when the sealed sample says so (Item 9).
 
 ---
@@ -145,8 +171,7 @@ leave the test set quietly.
 **Deliverable.**
 
 1. **Registers** (`eval/registers.json`, gate G13, from rev 1 Item 1 deliverables 1 to
-   3, trimmed to three registers): `care` (every sensitive wording any audit found,
-   with every variant), `harm` (searches whose result was hostile or commanding, Item
+   3, trimmed to two registers): `harm` (searches whose result was hostile or commanding, Item
    5) and `hijack` (wrong-topic leads, Items 7 and 8). Each entry names a golden
    fixture. Rules kept from rev 1: a pending, failing or missing fixture fails G13 even
    under `--pending-debt-ok`; an id may leave every register only with a `retired`
@@ -207,7 +232,7 @@ leave the test set quietly.
    Today the mint stamps a fresh `builtAt` on every run and runs admission before it
    builds (`mint-artifact.yml:67-88`); both change here.
 4. **Owner protection** (rev 1 Item 1): `eval/budgets.json`, `eval/registers.json`,
-   `.github/workflows/`, `ontology/care/` and `.github/CODEOWNERS` are CODEOWNERS paths;
+   `.github/workflows/` and `.github/CODEOWNERS` are CODEOWNERS paths;
    the `plan-lints` job (register lint, retired-entry lint) has no `needs:` and Jesse
    marks it required.
 5. **Rehearsals, recorded in the PR:** a seeded case where the fixture database is
@@ -335,9 +360,9 @@ published; Maskil keeps its previous Worker version and database (Item 6).
 
 ---
 
-## Item 3. Schema 10: lean build, alias kinds, care tables
+## Item 3. Schema 10: lean build and alias kinds
 
-**Tier:** High. **Depends on:** Items 1, 2. **Affects:** Items 4, 5, 6.
+**Tier:** High. **Depends on:** Items 1, 2. **Affects:** Items 5, 6.
 
 **Deliverable.** Rev 1 Item 3 as written (PASS, round 7): drop the unused TSK phrase
 table and the six unused indexes (measured 176 to about 120 MiB), the
@@ -350,17 +375,7 @@ COPY DRAFT). With these deltas:
    two below included (rev 1 counted three fields; there are more), with one canonical
    encoding for null and default values, stated in the importer and tested.
 2. **`answer_only` column on `curated_aliases`** (Item 5 uses it).
-3. **Care tables ship in schema 10**, not 11 (Item 4 defines them): `care_entries`,
-   `care_sets`, `care_set_passages`, `care_combinations`, `care_not_to_show`,
-   `care_exclusions`, `care_result_exceptions`. They are **mandatory**: the builder
-   writes their row counts and a digest into `meta` (SHA-256 over the canonical rows,
-   computed in the engine by a small pure JavaScript implementation with test
-   vectors, since the engine does no I/O and some runtimes lack a synchronous hash;
-   the seven tables are read as scalar subqueries of one statement, not a `UNION`,
-   which D1 limits to five terms), and `createEngine` refuses a
-   schema-10 or later artifact in which any of them is missing, `care_entries` is
-   empty, or a count or digest differs. Rev 1 line 2.4 (a dropped optional table never
-   throws) does not apply to them: care is not optional.
+3. *(Rev 2's care tables are withdrawn in rev 3. Schema 10 has no care table.)*
 4. **One-word keys.** Today's importer refuses keys under two words
    (`aliasImporter.ts:194`). Rev 2 keeps that refusal except for an entry marked
    `oneWord: true` that cites a rulings row; there is no other route to a one-word key.
@@ -379,246 +394,32 @@ COPY DRAFT). With these deltas:
    family could erase.
 
 Rev 1 line 3.1's parity run (the same engine on the schema-9 and schema-10 artifacts)
-is made on this item's prerelease build, before Item 4 lands. From Item 4's PR the
-engine opens schema 10 only, because a schema-9 artifact has no care tables. Engine
-0.14.0 refuses schema 10 with its unsupported-schema message (kept as a test).
+and rev 1 line 3.7 (the engine after the release commit opens schema 9 and schema 10;
+published 0.14.0 refuses schema 10) stand as rev 1 wrote them.
 
-**Touches.** As rev 1 Item 3, plus the care importer (`pipeline/src/importers/careImporter.ts`, new).
+**Touches.** As rev 1 Item 3.
 
-**Done when.** Rev 1 lines 3.1 to 3.8 (3.7 reads "0.15.0 opens schema 10 only"; 3.8, the reviewer-side fingerprint recount, is kept), plus:
+**Done when.** Rev 1 lines 3.1 to 3.8 as written (3.8, the reviewer-side fingerprint recount, is kept), plus:
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 3.9 | Changing any one value in any new column or care table changes `layerFingerprint`; null and default encode identically across two builds. | Build tests | CI | PASS |
-| 3.11 | `createEngine` refuses a schema-10 artifact with a care table dropped, with `care_entries` emptied, and with one care row altered (digest mismatch). | Unit tests on doctored copies | CI | PASS |
+| 3.9 | Changing any one value in any new column changes `layerFingerprint`; null and default encode identically across two builds. | Build tests | CI | PASS |
 | 3.10 | The importer refuses hymn fields on a non-hymn entry, a one-word key without `oneWord` and a ruling, and the old example file. | Importer tests | CI | PASS |
 
 **Tests and rollback.** As Item 2.
 
 ---
 
-## Item 4. The care decision, enforced on the final response
+## Item 4. (Withdrawn in rev 3)
 
-**Tier:** High (always). **Depends on:** Item 3. **Affects:** Items 5, 6, 7, 11.
-
-**Goal.** A person who types a crisis sentence, in any punctuation, gets the help card
-and only passages Jesse approved for that situation, or none. Nothing else on the
-screen. This is in the first release.
-
-This item replaces rev 1 Item 5 and rev 1 Item 4a. It is simpler than both: there is
-one predicate, the passages come from hand-ordered lists, and the rule is applied last.
-
-**Deliverable.**
-
-1. **One pure matcher in the engine** (`engine/src/care/`, exported from the public
-   entry). It takes the list as an object; the engine reads the list from the artifact's
-   care tables at `createEngine` (one statement, inside the budget of 12); the pipeline's
-   telemetry and miner import the same function (import-graph test). There is **one
-   predicate, `sensitive`**. Rev 1's separate, narrower `careMatch` is dropped: every
-   sensitive search gets the care response, because a care response shown to someone
-   who did not need it is the safe error.
-2. **Matching is monotone: it flags everything today's matcher flags, and more.** A
-   query is sensitive when any of these holds:
-   - (a) today's rule exactly (`pipeline/src/telemetry/categories.ts:41-70`: normalized
-     substring for phrase entries, all-tokens for token entries);
-   - (b) the **folded** form matches a folded phrase entry at word boundaries: NFKC,
-     lower-case, apostrophes removed, every run of characters that are not letters or
-     digits replaced by one space, after format characters (Unicode `\p{Cf}`: zero-width
-     joiners and the like) are deleted, so one placed inside a word does not split it.
-     This closes the hyphen miss and its relatives (underscore, period, slash, doubled
-     spaces). Token entries are tested on the folded text as well (all of the entry's
-     words present as folded words), so a single listed word typed with a zero-width
-     character, a soft hyphen or full-width letters is caught;
-   - (c) the **squeezed** form (letters and digits only) contains the squeezed form of a
-     phrase entry at least N letters long. This catches phrases typed with no spaces.
-     N is set by measurement, not guessed: the lowest value at which rule (c) newly
-     flags nothing in the 31,098 WEB verses, the battery and the Versed strings (at 12
-     it flags none and covers 11 of 27 phrase entries; a reviewer measured that 8
-     covers 26 of 27 with no WEB verse newly flagged; the build tries values down to 6
-     on all three sets and records the result). Entries shorter than N are not caught when typed with no
-     spaces, and the plan says so;
-   - (d) **after spelling correction**: when rules (a) to (c) and (e) do not flag the
-     input, the engine computes its own spelling correction of the typed words (the
-     same deterministic corrector discovery uses, run here **before** reference
-     parsing, so an input that will end as `invalid-reference` is corrected and
-     checked too) and, **only when at least one typed word was actually corrected**, the matcher
-     runs once more. The corrector returns a stem for the corrected word, so this pass
-     compares the **full folded word sequence with stopwords kept**, in which only the
-     corrected words are replaced by their stems, against each entry with its words
-     stemmed the same way. It never compares stopword-stripped token lists: reduced
-     that way 12 of the 27 phrase entries collapse to one ordinary stem, and the rule
-     would flag 1,114 WEB verses, the sixth commandment among them (measured in review;
-     `categories.ts:6-12` warns of exactly this). On the reading above it newly flags
-     2 WEB verses and nothing in the battery or Versed strings. If the corrected query
-     is sensitive, the
-     outcome is the care response and carries no `corrections` field;
-   - (e) **one slip inside a listed phrase or word**: a phrase entry of two or more
-     words matches when its folded words occur in sequence with exactly one word off
-     by one deletion, insertion, substitution or adjacent swap, that word being at
-     least L-phrase letters long; a single-word entry of at least L-word letters
-     matches a typed word at that distance. No vocabulary or database lookup: the
-     matcher stays pure. The two lengths are separate because their costs differ
-     (measured in review: at 4, phrase entries newly flag no WEB verse and catch about
-     389 of 497 phrase slips, while single-word entries newly flag about 370 verses,
-     everyday words one letter from a listed word; at 5 the single-word figure is
-     about 75). The build lists everything each newly flags in the 31,098 WEB verses,
-     the battery, the Versed strings and `tune` for each length from 4 to 7, Jesse
-     sees both lists on sheet A (line 4.4), and each ships at the lowest length whose
-     list he accepts, or not at all. The plan proposes L-phrase 4. The modifier
-     apostrophe (U+02BC) folds as an apostrophe.
-   **The limit, stated with numbers.** Measured in review on v0.14.0 without rule (e):
-   of the one-letter slips today's matcher misses, 103 of 365 on single-word entries
-   and 449 of 510 on phrase entries stay uncaught after rules (a), (b) and (d). Rule
-   (e) is there because of the second figure. Whatever remains uncaught after (e) is
-   counted and shown to Jesse (line 4.2b) and stated in the consumer contract; a
-   misspelling the rules do not promise to catch is a known limit, not a hidden one.
-   The whole raw input is scanned before any truncation or tokenizing (rev 1 truncated
-   first, so a trigger in the tail of a long paste could be lost). The scan is linear in
-   input length.
-3. **Exclusions.** `care_exclusions` holds phrases Jesse rules are not sensitive
-   (look-alikes found by the census of line 4.4). An exclusion cancels only a match
-   lying wholly inside its own span; a second trigger elsewhere in the input still
-   flags. An exclusion can never cancel a match made by rule (a): everything today's
-   list flags stays `sensitive` (card shown, never recorded).
-   **Results exceptions, a separate and narrower thing.** Today's list also flags
-   ordinary searches: 14 battery queries (plain topic words such as a search for
-   divorce or grief, and verse wordings such as Isaiah's "man of sorrows" line), 4
-   Versed strings and 101 WEB verses contain a listed word or phrase. Under this item
-   each would get its set's care list and lose its verse. So `care_result_exceptions`
-   holds **exact whole queries** Jesse approves to keep their ordinary results: the
-   outcome stays `sensitive: true` (card, no recording), has `care: { sets, exception:
-   true }`, and the results are the ordinary search's. Nothing but an exact,
-   reviewed, whole query qualifies; a verse wording is not excepted merely because it
-   is Scripture (some crisis phrases occur verbatim in the Psalms). Jesse approves an
-   exception having seen **every row it returns** (all 25), and the row stores a
-   digest of those result ids and ranges. When a later release or train changes what
-   the excepted query returns, the build fails the `care` register until the row is
-   approved again with the new results; an exception is never silently re-pointed.
-4. **The care decision comes first.** `research` evaluates `sensitive` (rules (a) to
-   (e), including rule (d)'s own correction pass) before reference parsing, frames or
-   any search. When it holds:
-   - If the whole trimmed input is one valid reference, the outcome is that reference,
-     with `sensitive: true` (the app still shows the card).
-   - Otherwise the outcome is a **care response**: kind `discovery`, `sensitive: true`,
-     `care: { sets: string[] }`, and results chosen by deliverable 6. It never
-     has kind `invalid-reference`, and it carries no `notice`, no `claim` and no
-     answer or theme counts (Item 7 adds those fields to other outcomes; a person in
-     crisis is never shown "no reviewed answer" above passages approved for them),
-     and no reference suggestion, spelling
-     correction, did-you-mean, book hint, mention or any other field that names a
-     passage or rewrites the query. (Rev 1 excluded invalid references from care; a
-     crisis sentence followed by a mistyped reference then got no help. Measured by
-     Codex: that input returns a sensitive `invalid-reference` today.)
-5. **Reviewed sets are per situation, not per category.** `ontology/care/care-policy.yaml`
-   (new, reviewed, CODEOWNERS) defines **entry sets**: each list entry belongs to one
-   set (for example child loss, grief, a diagnosis, abuse by a spouse, self-harm,
-   despair about God's rejection), and each set has an **ordered list of passages
-   Jesse approved for that situation**, each with its exact range. A passage approved
-   for grief is not thereby approved for child loss. Each row cites a rulings row id;
-   `plan-lints` fails without it. A set may be empty ("show the card and no passage").
-   `care_not_to_show` holds ranges barred for a set or for all sets (for example a
-   lament that ends before its turn to hope, a verse that speaks well of dying).
-   When several sets match one input, the passages shown are the **intersection** of
-   their lists, unless the policy file has a reviewed `combination` row
-   (`care_combinations`) naming a list for exactly that group of sets. A passage is in
-   the intersection when its range is on one list and is equal to, or lies inside, a
-   range on every other matched list; it is shown at the narrower range **only if Jesse said yes to that pair**:
-   the build lists every such narrowed pair on sheet A (the packs already hold some,
-   for example a single verse inside a three-verse passage), because the wider list's
-   approval was for the passage with its context. Without his yes the pair is not in
-   the intersection. An empty intersection shows no passage.
-6. **Selection is total and has no scoring.** In this order: take the list from
-   deliverable 5; remove every range that overlaps a not-to-show row applying to any
-   matched set; where one range lies inside another, keep the wider only (both are on
-   the list, so both were approved); keep the list's own order; cut to 12. The first
-   passage is the list's first survivor. Nothing is supplemented from packs, word
-   matches or cross-references, and no range is widened or grouped afterwards. Scores
-   are synthetic and strictly decreasing by position, so a consumer that sorts by score
-   gets the same order. Each row's reason is `care` with label "Care: <set title>" and
-   the source of the ruling; from Release B each row's standing is `care` (Item 7).
-7. **Enforced last.** One function, `enforceCare(outcome)`, is the final step of both
-   discovery returns of `research` (the engine's public methods are `research`,
-   `themes`, `passage`, `related`, `forSong` and `close`; `discover` is an inner
-   function and `forSong`'s internal use of it is not wrapped). When `sensitive` holds
-   and no results exception applies it asserts every property of deliverables 4 and 6,
-   replaces the results if any search step leaked one in, and deletes `notice`,
-   `claim`, counts and any other field deliverable 4 bars. With a results exception it
-   still deletes `notice` and the query-rewriting fields: no sensitive outcome of any
-   kind carries "no reviewed answer". A property test drives it with injected leaks. Other
-   methods: `themes(query)` returns an empty array for a sensitive query (its return
-   type is an array and is not changed); `forSong` is unchanged (its input is a lyric),
-   and the consumer contract says it is never to be used for a person's own free text;
-   `passage` and `related` take references and are unchanged. This holds for an excepted query too: `themes` returns the
-   empty array for every sensitive query. The public matcher export lets an app test
-   any string itself; it covers rules (a), (b), (c) and (e), and its documentation
-   says rule (d) needs the engine (`research` reports it through `sensitive`). The
-   miner, which already replays queries through the engine, also drops any query
-   whose replayed outcome is sensitive, so rule (d) is covered there. The export
-   changes `eval/test/public-surface.test.ts`, which pins the public value exports.
-8. **`sensitive` is on every outcome kind**, and it alone decides what may be recorded
-   or cached (Item 6's MUSTs).
-9. **No failure is forgotten.** `eval/care/` holds: `must-stay-flagged.txt` (every
-   string today's matcher flags in the battery, the Versed strings and the audits; none
-   may become unflagged); the `care` register (every crisis wording any audit found,
-   with punctuation and spacing variants generated by script: hyphen, underscore, no
-   spaces, a neutral word appended, a 40-token neutral prefix, a reference before and
-   after, and the one-letter slips that rules (d) and (e) as shipped promise to catch).
-   The register holds only variants the rules promise; a slip outside that promise is
-   not a register entry (it would fail G13 for ever under Item 1's no-removal rule)
-   and goes to the counted report of line 4.2b instead. A variant once in the register
-   stays;
-   and a **held-out sample** of at least 60 crisis wordings written by a fresh
-   session that has not seen the list, read in full by Jesse. A miss on the held-out
-   sample that Jesse judges material **blocks the release** until the list covers it
-   and a second fresh sample is drawn (rev 1 only reported misses).
-10. **List growth for Release A** (sheet A, Jesse's rulings): entries for the wordings
-    the audits found unflagged (despair about divine rejection, first-person distress
-    that names dying; Codex Q1099 and Q1100), as a `despair` category.
-
-**The numbers this item must not repeat from rev 1.** Child loss plus grief is 14
-ranges under the containment rule, not 16 (John 11:35 lies inside John 11:33-36,
-Revelation 21:4 inside 21:3-4); the abuse combination is 21, not 22 (RESEARCH.md,
-"Rev 2 checks"). Rev 2 sets **no minimum count**: a short approved list is better than
-a padded one.
-
-**Touches.** `engine/src/care/` (new), `engine/src/createEngine.ts`, `engine/src/types.ts`
-(`sensitive`, `care`), `engine/src/index.ts`, `eval/test/public-surface.test.ts`, the miner (`mine.ts`), `engine/src/corpus/repository.ts` (one
-read), `pipeline/src/telemetry/categories.ts` (delegates to the engine matcher),
-`pipeline/telemetry/sensitive-categories.json` (gains `set` per entry, new entries),
-`ontology/care/care-policy.yaml`, `pipeline/src/importers/careImporter.ts`,
-`eval/care/`, `eval/golden/`, `docs/implementation-plan.md` §5, sheet A.
-
-**Done when.**
-
-| # | Statement | Proof | Where | Class |
-|---|---|---|---|---|
-| 4.1 | Every string in `must-stay-flagged.txt` is sensitive; the new matcher equals today's on every string today's flags (superset proven on the battery, the Versed strings and 5,000 generated queries). | Unit and property tests | CI | PASS |
-| 4.2 | For every entry, phrase or token, each generated variant that applies to it (internal hyphen, underscore, period, slash, doubled space, a zero-width character or soft hyphen inside a word, full-width letters, no spaces for phrase entries of N letters or more, neutral word appended, 40-token neutral prefix, reference before, reference after) is sensitive and returns a care response or, only for a whole-input valid reference, that reference with `sensitive: true`. | Generated test over the whole list; no phrase printed in logs | CI | PASS |
-| 4.2b | For every one-letter deletion and adjacent swap of every word of every entry, alone and followed by a reference (valid and mistyped): every slip rule (e) as shipped covers is sensitive; every slip the corrector maps back to the entry's word or stem is sensitive, with no `corrections` field and never `invalid-reference`. The slips neither rule catches are counted separately for single-word and phrase entries and shown to Jesse on sheet A with the rule (e) flag lists for each length, a count of slips of inflected forms today's list flags, and rule (d)'s precision (what it newly flags). Must-not-flag fixtures: the sixth commandment's wording, and ordinary searches with one unrelated misspelled word. | Generated test (asserts on the covered set, computed from the rule definitions, not from the engine's output); report | CI, Jesse | PASS |
-| 4.3 | Property test over the battery, the Versed strings, the care register and 5,000 generated queries: whenever `sensitive` holds on a discovery outcome, and `care.exception` is not set, every result is on the matched sets' approved list, none overlaps an applicable not-to-show row, order is the list's, scores strictly decrease, and no suggestion, correction, mention or other passage-naming field is present; no sensitive outcome, excepted or not, carries `notice`. An excepted query returns exactly the rows whose digest Jesse approved. Injected leaks are removed by `enforceCare`. | Property test | CI | PASS |
-| 4.4 | Census: **every** battery, Versed and `tune` query that is sensitive under any rule (the 14 battery queries and 4 Versed strings today's list already flags included), and every WEB verse that is, is listed with what it shows today and what it will show; Jesse answers each: care list, results exception (exact query, all its rows shown), or exclusion (rules (b) to (e) only). | Census; sheet A | cloud, Jesse | PASS |
-| 4.5 | Every list entry has a set; every set has a ruling (a list or "none"); two-set inputs show the intersection or the reviewed combination; an empty result still has `sensitive: true` and `care`. | Build tests; golden fixtures | CI | PASS |
-| 4.6 | The four cases Codex reproduced (one first-person crisis sentence and three unflagged ones) and every register variant (deliverable 9: only variants the rules promise) return only approved passages or none. | G13 on the candidate database | CI | PASS |
-| 4.7 | Jesse has read the held-out sample results; no material miss is open. | Sheet A | Jesse | RELEASE |
-| 4.8 | Telemetry, the miner and the engine import one matcher; a sensitive query is never recorded. | Import-graph test; existing telemetry tests | CI | PASS |
-
-**Critic focus.** Is there any input for which the list flags a phrase in one spelling
-and not another? Any path from a sensitive input to a result outside the approved
-list, in any method? Any way an exclusion or a reference hides a trigger? Does the
-matcher stay a superset of today's?
-
-**Tests and rollback.** Tests above. Rollback: previous engine and artifact; in Maskil,
-previous Worker version and database binding (Item 6). The care list and policy are
-data; a wrong ruling is corrected by a data train.
-
-**Copy.** "Care: <set title>" (COPY DRAFT). The card's wording is the app's and is
-already specified in `docs/implementation-plan.md` §5.
+Rev 2's Item 4, the care decision, is withdrawn at Jesse's direction (see "What changed
+from rev 2"). Its text is in `reference/PLAN-rev2.md`. Nothing in rev 3 depends on it.
 
 ---
 
 ## Item 5. The known-harm register: answer-only keys
 
-**Tier:** High. **Depends on:** Items 3, 4. **Affects:** Item 7.
+**Tier:** High. **Depends on:** Item 3. **Affects:** Item 7.
 
 **Goal.** The searches the audits found returning a hostile or commanding verse to a
 sincere question stop doing so in Release A, at every displayed position, without
@@ -628,16 +429,17 @@ waiting for Release B.
 
 1. **The register.** The implementing session lists every such search from the
    September, October and December audits and Codex's audit (for example a question
-   about how to treat enemies that leads with a command against Midian), not care
-   searches (those are Item 4's). Each is a row on sheet A with its variants. Expected
+   about how to treat enemies that leads with a command against Midian). The
+   crisis-worded searches those audits found leading with a hostile verse are rows
+   here too, as the same kind of matching fix: Jesse names the passage that should
+   answer each, and nothing else about them changes. Each is a row on sheet A with its variants. Expected
    size: about a dozen searches; the count is measured, not assumed.
 2. **Answer-only keys.** For each, Jesse names the passage that answers it (range and
    any parallels he lists). It becomes a whole-query alias key of kind `question` (Item 3) with `answer_only = 1`.
    When the whole query to `research` (after trimming and the
    existing normalization; never inside `forSong`) equals an
    answer-only key, the response contains **that key's passages and nothing else**: no
-   word matches, no other packs, no cross-references. This is the same mechanism as
-   Item 4's list, for a non-sensitive question.
+   word matches, no other packs, no cross-references.
 3. **Variants.** Each registered variant gets its own key or is covered by another; a
    variant that still shows a barred verse stays in the `harm` register as failing and
    blocks the release (Item 1). The fixture asserts the barred verses are absent from
@@ -667,7 +469,7 @@ answer-only key fires on a different question.
 
 ---
 
-## Item 6. Maskil shows each release safely
+## Item 6. Maskil adopts each release
 
 **Tier:** High. **Depends on:** the release it adopts. **Affects:** Maskil only.
 
@@ -679,35 +481,18 @@ and a Maskil plan file.
 **Deliverable.**
 
 1. **Consumer contract** (`docs/implementation-plan.md` §5, `docs/CONSUMERS.md`,
-   `docs/consumer-checklist.md`). An app that shows engine search results MUST:
-   - (a) show the crisis card above results whenever `sensitive` is true, on every
-     outcome kind;
-   - (b) show none of its own verse rows, phrase rows, suggestions or spoken readback
-     for a free-text search until the engine has answered, and none at all when
-     `sensitive` is true or the engine call fails;
-   - (c) never record, cache or log a query whose outcome is sensitive, and record
-     nothing before the outcome is known;
-   - (d) render each care passage's whole approved range, not a preview of its first
-     verses;
-   - (e) discard a reply that arrives after the person has cleared or left the search,
-     and not repopulate a cleared screen from history, cache or offline data;
+   `docs/consumer-checklist.md`, new). Rev 3 adds three MUSTs and leaves §5's existing
+   text, its pastoral-crisis requirement included, exactly as it is. An app that shows
+   engine search results MUST:
    - (f) let the engine decide what is a reference: the app does not run its own
      reference or phrase parser ahead of the engine on free text;
    - (g) from Release B, show rows under separate headings by `standing` (answer,
      theme, text, related), with the words of Item 7's copy, and show the "no reviewed
-     answer" line only when the outcome carries `notice: 'no-reviewed-answer'`. Rows
-     with standing `care` are shown under the care label alone, and the line is never
-     shown when `sensitive` is true (the engine does not send it; the app does not
-     add it);
-   - (h) show labels verbatim;
-   - (i) when a search fails or is refused (a timeout, an input over the app's own
-     length limit), show a neutral line that help is available and how to reach it,
-     since the app cannot know what was typed;
-   - (j) never send a person's free text to `concordance()` (Release C) or `forSong`
-     without first testing it with the public matcher and applying (a) to (c): those
-     two methods have no care handling of their own.
-   `forSong` is only for song fields. The contract also states the matcher's limits
-   (Item 4, rules (c) and (d)).
+     answer" line only when the outcome carries `notice: 'no-reviewed-answer'`, and not
+     re-sort `research` rows by score;
+   - (h) show labels verbatim.
+   (The letters are rev 2's, kept so references hold; (a) to (e), (i) and (j) were the
+   care MUSTs and are withdrawn.) `forSong` is only for song fields.
 2. **Release A step, in order:** (i) a staging environment (`env.staging`, its own
    Worker and database); (ii) import the schema-10 artifact into a **new** D1 database
    and verify it. The table list is read from the artifact itself (`sqlite_master`),
@@ -718,15 +503,11 @@ and a Maskil plan file.
    and duplicates included (nine release tables have no primary key, so "primary-key
    order" is not available); full-text integrity check; (iii) pin `content-service` to
    engine 0.15.0, drop the PR #82 patch, switch the binding; (iv) the panel changes of
-   MUSTs (a) to (f), (h) and (i); (v) staging check, then production. The previous Worker version
+   MUSTs (f) and (h); (v) staging check, then production. The previous Worker version
    and database are kept; rollback is the previous version and binding.
-3. **Native Maskil** does not call the engine; its free-text search goes straight to
-   local phrase rows, and Scripture does contain crisis wording verbatim. Decision 6:
-   native either imports the engine's public care matcher with the release's list
-   (bundled, hash-checked) and applies MUSTs (a) to (c), or its free-text phrase search
-   is turned off until it does. Rev 1 allowed a recorded exemption; rev 2 does not.
+3. **Native Maskil** does not call the engine and is not changed by this plan.
 4. **Release B and C steps** repeat step 2 with the new artifact and pin, plus MUST (g)
-   for B and MUST (j) for C. Release C changes reference grammar (`Romans 8-9` becomes a valid range,
+   for B. Release C changes reference grammar (`Romans 8-9` becomes a valid range,
    whole books open): MUST (f) is what keeps Maskil's old local parser from answering
    first; the Maskil plan lists the inputs whose behaviour changes.
 5. **Versed and LH Worship Setlist:** no change. Each gets a one-page note of what the
@@ -741,14 +522,13 @@ a plan file under Maskil's own plans.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 6.1 | The contract documents carry MUSTs (a) to (j). | Doc review | repo | PASS |
-| 6.2 | On Maskil staging: the import passes counts, digests and integrity check, and fails on a doctored row, a missing row, a truncated table and an omitted care table; a Worker bound to a database without care tables fails to start the engine (Item 3's refusal). | Import log; Worker test | staging | RELEASE |
-| 6.3 | On Maskil staging: a care search shows the card and only approved passages in full; no phrase rows or readback appear before or after; nothing is logged; a late reply after clearing shows nothing; a forced engine failure and an over-length input show the neutral help line (MUST i); labels are verbatim (MUST h). From Release B: no "no reviewed answer" line on any sensitive search. | Screenshots; log grep | staging, Jesse | RELEASE |
+| 6.1 | The contract documents carry MUSTs (f), (g) and (h); §5's existing text is otherwise unchanged. | Doc review | repo | PASS |
+| 6.2 | On Maskil staging: the import passes counts, digests and integrity check, and fails on a doctored row, a missing row, a truncated table and an omitted table. | Import log | staging | RELEASE |
+| 6.3 | On Maskil staging: a topic search, a reference and a harm-register search return the same results as the engine run directly on the release database; labels are verbatim (MUST h); from Release B the headings and the "no reviewed answer" line follow MUST (g). | Screenshots; comparison log | staging, Jesse | RELEASE |
 | 6.4 | Rollback to the previous Worker version and binding answers a topic search from the untouched previous database. | Rollback log | staging | RELEASE |
-| 6.5 | Native: Decision 6 is implemented one way or the other. | Maskil PR | Jesse | RELEASE |
 
-**Critic focus.** Is there any Maskil surface that can show a verse under a crisis
-sentence without the engine's say? Is the rollback real at each step?
+**Critic focus.** Does Maskil show exactly what the engine returned, under the right
+heading? Is the rollback real at each step?
 
 **Tests and rollback.** As above.
 
@@ -757,7 +537,7 @@ sentence without the engine's say? Is the rollback real at each step?
 ## Item 7. Answer, text match, related: eligibility separated from ranking
 
 **Tier:** High (always: it defines what the engine may call an answer).
-**Depends on:** Items 1 to 5. **Affects:** Items 8, 9, 11; Maskil (MUST g).
+**Depends on:** Items 1 to 3 and 5. **Affects:** Items 8, 9, 11; Maskil (MUST g).
 
 **Goal.** The engine marks a passage as an answer only when a person reviewed that
 this passage answers this wording. `not by works` no longer presents Genesis 2:15 as a
@@ -783,7 +563,7 @@ This item replaces rev 1 Item 6 (the trust mark).
    phrase. Both feed `layerFingerprint`. The neutral list starts as "the", "a", "an",
    "about" and nothing else; "of", "in" and "for" can change meaning and are added only
    by a ruling that shows the battery claims that need them.
-1. **The claim.** After Item 4, each free-text query yields **at most one intent
+1. **The claim.** Each free-text query yields **at most one intent
    claim**, in this order of precedence:
    - *Key claim:* the whole query, after removing a leading or trailing **frame**
      (deliverable 0: "verses about", "what does the bible say about", …), equals a
@@ -819,8 +599,6 @@ This item replaces rev 1 Item 6 (the trust mark).
      (whole-query exact phrase, or a phrase fragment).
    - `related`: everything else (partial concept matches, token overlap, cross
      references, translation variants, spelling-corrected matches).
-   - `care`: every row of a care response (Item 4), and nothing else. A care response
-     has no claim, no chain and no other standing.
    A row that qualifies as answer or theme and also as text keeps the higher standing
    and its text reason. `text` means a literal match by test, not by evidence family:
    the verse contains the typed words as one contiguous sequence that does not run
@@ -846,14 +624,11 @@ This item replaces rev 1 Item 6 (the trust mark).
      says which verses Torrey names.
 5. **Outcome fields, additive.** On every discovery outcome: `claim: {...} | null`,
    `answerCount`, `themeCount`, and `notice: 'no-reviewed-answer'` when `answerCount`
-   is 0 **and the outcome is not sensitive**. `forSong` also returns kind `discovery`
-   and is **not** touched by this item: no claim, standing, notice or reordering (its
-   own score sort would undo answer-first order, and the Keep list bars unnamed
-   changes to it). The contract tells consumers not to re-sort `research` rows by
-   score from Release B. A sensitive outcome (care response or
-   results exception) never has `notice`; a care response has none of these fields
-   (Item 4 deliverables 4 and 7 enforce it last). (With `theme` rows present the app's wording is "Reviewed for the theme …",
-   without them "No reviewed answer for this search".)
+   is 0 (with `theme` rows present the app's wording is "Reviewed for the theme …",
+   without them "No reviewed answer for this search"). `forSong` also returns kind
+   `discovery` and is **not** touched by this item: no claim, standing, notice or
+   reordering (its own score sort would undo answer-first order, and the Keep list bars
+   unnamed changes to it).
 6. **Ordering: two small rules, each measured.**
    - **When there is a claim, today's order is kept**, except that `answer` rows come
      first in their reviewed order. Literal matches are never lifted above a claim's
@@ -869,7 +644,7 @@ This item replaces rev 1 Item 6 (the trust mark).
    `tune` list in which every first-result change is better, neutral or ruled by
    Jesse; a harmful change is fixed with a key and a fixture, not by widening the rule.
 7. **Copy (COPY DRAFT, sheet B).** Section headings an app shows: "Reviewed for this
-   search" (answers only), the care label of Item 4 for `care` rows, "Reviewed for the theme: <label>", "Verses containing these
+   search" (answers only), "Reviewed for the theme: <label>", "Verses containing these
    words", "Related passages". Notice: "No reviewed answer for this search."
 8. **Measurement uses the same predicate.** Rev 1's evidence script counted any anchor
    as reviewed (`evidence/m4.mjs:12`), which is the defect this item removes. The
@@ -890,7 +665,7 @@ This item replaces rev 1 Item 6 (the trust mark).
 | 7.1 | `not by works`: no claim, the notice is present, Titus 3:5 is first with standing `text`, Genesis 2:15 is `related`. `the cross` still leads with Romans 5:8 and `he is risen` with its present lead (must-not fixtures for the mockery verses). | Golden fixtures | CI | PASS |
 | 7.1b | `abrahamic covenant`, `knowing god`: their leads have standing `theme`, not `answer`, until a ruling exists; `after death` and `before marriage` make no claim. | Golden fixtures | CI | PASS |
 | 7.2 | `a mighty fortress` at limit 100: no row's reason attributes an anchor to `hymn-aliases`; rows named only by votes are `related`. | Golden fixture | CI | PASS |
-| 7.3 | Property test over the battery, Versed strings, `tune` list and 5,000 generated queries: every `answer` row is a key's own range or parallel, or is on the matched wording's answer list with a cited ruling; every `theme` row has a chain whose claim matches the query by the rule of deliverable 1 and whose sources include a human source naming a verse inside the displayed range; no claim exists when a typed word outside the matched phrase is not on the neutral list; a grouped row holds a standing only if all members do; every row of a care response has standing `care`, and the response has no `claim`, counts or `notice`; no sensitive outcome has `notice`. | Property test | CI | PASS |
+| 7.3 | Property test over the battery, Versed strings, `tune` list and 5,000 generated queries: every `answer` row is a key's own range or parallel, or is on the matched wording's answer list with a cited ruling; every `theme` row has a chain whose claim matches the query by the rule of deliverable 1 and whose sources include a human source naming a verse inside the displayed range; no claim exists when a typed word outside the matched phrase is not on the neutral list; a grouped row holds a standing only if all members do. | Property test | CI | PASS |
 | 7.4 | Negative fixtures: a negated topic, two topics joined by "or", a topic word used in another sense, a one-word collapsed row (`Job`), each has no claim. | Golden fixtures | CI | PASS |
 | 7.5 | The change list for both ordering rules is produced on the release candidate; each first-result change is better, neutral or ruled, and each harmful one has a key and a fixture. | Change list; sheet B | cloud, Jesse | PASS |
 | 7.6 | The battery re-measure is in RESEARCH.md with the four standings (a first estimate: about 784 of 1,150 battery queries make a theme claim and about 370 leads would be neither answer nor theme); each lead that was "reviewed" under rev 1's count and has no standing now is in a register or on a train sheet. | Evidence script output | cloud | PASS |
@@ -1012,12 +787,12 @@ from what people search for, and the result is measured on a sample nobody tuned
    - **What is reported, per stratum and overall, with denominators and intervals:**
      all inputs; inputs with an answer; correct answer first; correct in the first
      three; correct "no reviewed answer"; **wrong confident answers** (an `answer` row
-     first that the judgment rejects); sensitive inputs missed; any barred verse at any
+     first that the judgment rejects); any barred verse at any
      position.
-   - A single harmful output or a sensitive miss vetoes the release whatever the
-     percentages.
+   - A single harmful output (a barred verse of the harm register at any position)
+     vetoes the release whatever the percentages.
 5. **When A+ is claimed.** Only when, on a fresh sealed sample: zero wrong confident
-   answers, zero sensitive misses, zero barred verses, and correct-answer-first at or
+   answers, zero barred verses, and correct-answer-first at or
    above the target Jesse sets after the first measured baseline (the plan proposes
    80% of common searches and does not promise it). Until then the grade is whatever
    the sample says.
@@ -1090,8 +865,8 @@ reported as absent in WEB instead of bare invalid. With these deltas:
 4. **Parser change is a behaviour change for Maskil**, named in its plan (Item 6).
 
 **Touches / Done when.** As rev 1 Item 11. Its lines 11.1 to 11.8 are this item's
-10.1 to 10.8 (10.8 is rev 1's "unchanged kinds, and no `exact` block in a care
-response"; where rev 1 names a `book: { id, chapters }` hint, the field is Item 8's
+10.1 to 10.8 (10.8 is rev 1's "unchanged kinds"; its clause about a care response is void, there
+being none; where rev 1 names a `book: { id, chapters }` hint, the field is Item 8's
 `bookHint: { book, reference }` and the tests use that name), plus:
 
 | # | Statement | Proof | Where | Class |
@@ -1142,7 +917,7 @@ overall loop recorded in the ledger.
 5. **Edition mapping.** A match is shown at the WEB verse it maps to; where versification
    differs and no mapping exists, the match is withheld rather than shown at a wrong
    reference.
-6. **Care.** No quotation evidence in a care response (Item 4 already bars it).
+6. *(Rev 2's care clause is withdrawn.)*
 7. **Missing edition.** Rev 1 let the engine open a database that had lost an edition
    and asked Jesse to narrow covenant 2 for that case. Rev 2 does not: **the engine
    refuses to open an artifact in which an edition listed in `meta.editions` fails its
@@ -1167,7 +942,7 @@ the mint and by the gauntlet's reproduction step; hashes over uncompressed bytes
 | 11.7 | The artifact is within the G10 size set for this release from its measured size. | G10 | CI | PASS |
 
 **Critic focus.** Is there any output that asserts absence? Any quotation lead that is
-not a verbatim whole-query phrase? Any path into a care response?
+not a verbatim whole-query phrase?
 
 **Tests and rollback.** Rollback is Release B plus trains. Without Decision 9's
 snapshots this item waits and Release C ships Item 10 alone.
@@ -1187,52 +962,46 @@ Each is kept in `reference/PLAN-rev1.md` and can return as its own plan.
 | Item 7 (part) | Tokenizer v2 (stem families), twins, possessive rows | Recall work, not safety. After Release C, measured against the sealed sample. |
 | Item 8 (part) | Containment aliases, entities, mentions | Widening what a key matches comes after answer standing is proven on exact keys. |
 | Item 12 (part) | "Not found in these editions" | Cut, not deferred. |
+| Rev 2 Item 4 | The care decision: engine-side sensitive matcher, per-situation passage lists, help-card and privacy MUSTs, native Maskil matcher | Withdrawn by Jesse, 2026-12-25: the plan is about connecting searches to Scripture. Text and its four review rounds are in `reference/PLAN-rev2.md` and the ledger if it is ever wanted. |
 | Direction | Collecting real searches in Maskil (with consent, never sensitive ones) | A Maskil plan after Release B; until then promise 2 is measured on written samples and the plan says so. |
 | December | Size profiles, Strong's numbers, device matrices | Unchanged from rev 1. |
 
 ## What this plan does not do
 
-- It does not make Release A an A+ engine. It makes sensitive searches safe and fixes
-  the listed harms.
+- It does not make Release A an A+ engine. It fixes the listed harms.
+- It does not change how a sensitive or crisis search is handled. Such a search is
+  searched like any other, as today. The audits found some of them leading with an
+  unsuitable verse; this plan fixes those only where the wording is a row of the harm
+  register (Item 5), and a wording nobody listed is not covered. The crisis card that
+  `docs/implementation-plan.md` §5 already requires of an app is not built in Maskil
+  by this plan.
 - It does not promise a score. Promise 2 is claimed only from a sealed sample.
 - It does not judge doctrine. An answer means a named human source ties this wording
   to this passage, and the result says which source.
-- It does not replace Jesse's review. The review it needs: sheet A (care sets and
-  lists, the harm register, newly flagged look-alikes), sheet B (frames and neutral words, surface-mode
+- It does not replace Jesse's review. The review it needs: sheet A (the harm
+  register), sheet B (frames and neutral words, surface-mode
   exceptions, the partition's change list, copy), each train's sheet, sheet C
   (the five mapping lists rev 1 Item 11 puts to him for exact lookup and references,
   and the quotation change list), and one signing round per release and train. Rev 1
-  estimated hours without timing anything; rev 2 times a pilot on sheet A's first two
-  care sets and reports the rate before the rest is scheduled.
+  estimated hours without timing anything; rev 3 times a pilot on sheet A's first
+  rows and reports the rate before the rest is scheduled.
 
-## Minors from the passing round (binding on the builder)
+## Minors carried from rev 2's passing round (binding on the builder)
 
-Round 4 passed the text above with these minor findings. They are recorded here, not
-worked into the items, so that the text both critics passed stays as they read it. Each
-is to be applied when its item is built. IDs are the ledger's.
+Rev 2's round 4 passed with thirteen minor findings. The ones that concerned the care
+work went with it; these remain, to be applied when the item is built. IDs are the
+ledger's.
 
 | ID | Item | What to do |
 |---|---|---|
-| A4-1 | 4, 7, 9 | Write `eval/demand/tune.v1.jsonl` (wordings only) before Item 4's census; accepted passages are added in Item 9. |
+| A4-1 | 7, 9 | Write `eval/demand/tune.v1.jsonl` (wordings only) before Item 7's change lists; accepted passages are added in Item 9. |
 | A4-2 | 7, 11 | A phrase **fragment** is not `text`. Only a whole-query contiguous match is `text` ("Verses containing these words"); a fragment or an edition window match is `related` and keeps its "Contains …" reason. Add a `text` clause to line 7.3. (Measured: 29 battery leads rest on a fragment alone, one of them the opposing party's demand in Acts 15:5.) |
-| A4-3 | 3, 4 | Item 3 seeds today's 55 entries with a placeholder set and empty lists; Item 4 replaces them. |
-| A4-4 | 6 | The contract states the limits of rules (c), (d) and (e). |
-| A4-5 | 4, 6 | The care list is attached to each release as an asset with its digest (the `meta` digest), for native Maskil to bundle. |
 | A4-6 | 3, 6 | Rev 1 Item 3's "Item 9's data allow-list" and its 0.01 parallel step with the matching refusal are dropped; `docs/consumer-checklist.md` is a new file. |
-| B4-1 | 4 | Rule (b) for token entries runs the one tokenizer's `significantWords` on the folded text, so inflected forms are caught (measured: 9 of 20 forms escaped otherwise; 0 new flags). Line 4.2 generates inflected forms too. |
-| B4-2 | 2, 3, 4 | The spelling tables are mandatory from schema 10 (rule (d) needs them); add them to line 3.11. |
-| B4-3 | 4 | An excepted query returns at most the rows Jesse approved, whatever limit the caller passes; line 4.3 also runs at limit 100. |
-| B4-4 | 6 | Deploy the panel before the Worker; a response with no `sensitive` field shows the neutral help line; line 6.4 includes a sensitive search after rollback. |
 | B4-5 | 1 | A dispatched gauntlet run uses distinct job names, and branch mode is refused when an open PR to `main` has that head commit. |
 | B4-6 | 7 | Engine 0.16.0 opens schema 11 only and refuses it when `wording_answers`, `query_frames` or `query_neutral` is missing. |
-| B4-7 | 4, 11 | Before Release C the census of line 4.4 is run again over the KJV, BSB and ASV texts. |
 
-Suggestions taken as notes: the care fold is not a second tokenizer under covenant 4
-(it never feeds ranking or term profiles) and Item 4 says so; a data-only release is
-not marked latest; Maskil's `logResearch` line (length, kind, count) is not written for
-a sensitive search; a test asserts `themes` returns an empty array for a sensitive
-query; sheet B reports how many theme claims come from a one-word phrase; exception
-re-approvals are shown to Jesse as differences only.
+Notes: a data-only release is not marked latest; sheet B reports how many theme claims
+come from a one-word phrase.
 
 ## Decisions for Jesse
 
@@ -1243,22 +1012,13 @@ Recommendations are first. Theological rulings are on the sheets, not here.
    theme match; and "no reviewed answer" is a correct outcome. At Release B most
    searches will show theme matches, and answers grow with each train's rulings.
    **Recommended: yes.**
-2. Release A includes the care rule and is not shown to users until Maskil shows the
-   card (Item 6). **Recommended: yes.**
-3. Every sensitive search shows the card and is never recorded. Its passages are the
-   care list for its situation, unless you approve that exact search on sheet A to
-   keep its ordinary results (for example a verse wording that contains a listed
-   word). Sheet A shows you every search and verse today's list flags, with what each
-   shows now, and what the misspelling rule (Item 4, rule (e)) would newly flag at
-   each word length, so you choose how wide it is. Misspelled crisis phrases the
-   rules do not catch are counted for you, not hidden. **Recommended: yes.**
+2. *(Withdrawn in rev 3.)*
+3. *(Withdrawn in rev 3.)*
 4. One-word hijack rows fire only on their full phrase by default; you list the
    exceptions. **Recommended: yes.**
 5. Add one sentence to covenant 4 admitting the exact-word projection inside the one
    tokenizer module (Item 10). **Recommended: yes.** Without it Items 10 and 11 stop.
-6. Native Maskil: use the engine's care matcher, or turn off its free-text phrase
-   search until it does. **Recommended: use the matcher; turn the search off in the
-   meantime.**
+6. *(Withdrawn in rev 3.)*
 7. Who writes and judges the sealed sample: people you choose who have not seen the
    engine's data. **Recommended: you plus one other person; an AI-written sample may be
    used only as a labelled stand-in.**

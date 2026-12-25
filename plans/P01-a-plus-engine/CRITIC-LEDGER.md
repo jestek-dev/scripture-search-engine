@@ -715,3 +715,7 @@ Two new Opus critics, given rounds 1 to 3. Both passed the same revision.
 - Not done, by Jesse's instruction: per-item critics. Item 11 in particular has had no item review.
 - The 13 round 4 minors are listed in the plan and are not worked into the items; that section is unreviewed.
 - Status: AWAITING APPROVAL, rev 2.
+
+# Rev 3 (2026-12-25)
+
+Jesse, 2026-12-25: "I don't really want to press any more into the safer part with cards and all that. I just want to worry about connecting to scripture. So, let's pull back on that aspect of the plan." Rev 3 is rev 2 (kept at `reference/PLAN-rev2.md`) with Item 4, the care tables, the care standing and fields, the care MUSTs, the native Maskil matcher and Decisions 2, 3 and 6 removed, and nothing put in their place. Rev 2's PASS does not carry to rev 3: the removal touches Items 1, 3, 5, 6, 7, 9, 10 and 11. Review is the same overall-only loop.
