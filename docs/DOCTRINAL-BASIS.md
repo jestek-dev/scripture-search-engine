@@ -1,12 +1,12 @@
 # Doctrinal basis for source admission
 
 **Date:** 2026-08-15
-**Status:** Drafted for Jesse's review. Every doctrinal sentence in this
-document is a claim he must approve, reject, or amend — the document has no
-authority until he has. The criteria here were recommended in the 2026-08-15
-theological-guardrail research; the anchor choice (the shared core below,
-rather than any one congregation's statement adopted whole) is the
-recommendation, not yet a ruling.
+**Status:** Sections 1 to 5 were drafted for Jesse's review on 2026-08-15 and
+ratified by his merge of PR #22 on 2026-08-16. Section 6 was added on 2026-12-25
+on the authority of his message quoted there, and is ratified when he merges
+the change that carries it. The criteria were recommended in the 2026-08-15
+theological-guardrail research; the anchor is the shared core below, rather
+than any one congregation's statement adopted whole.
 
 ---
 
@@ -230,24 +230,35 @@ kept and built upon. It is changed only when a measured defect shows it leading 
 search to a passage that is hostile, commanding or plainly wrong for that search, and
 then by the procedure below.
 
-**6.2 A new connection is admitted only when all of these hold.**
+**6.2 A new wording-to-passage or theme-to-passage connection is admitted only when
+all of these hold.**
 
-1. **A trusted source names it.** Trusted sources are the ones already admitted under
-   §2 and recorded in `ontology/doctrinal-reviews.yaml` (Torrey's topical data, the
-   public-domain expositors, the editorial packs), together with the project's own
-   chapter sweep ledgers and rulings ledger. The source is credited for exactly the verses it names.
-   Lists of what people type (OpenBible's topic wordings, an app's theme strings) may
-   supply the *wording* of a key. They never supply the passage.
+1. **A trusted source, outside this project, names the passage for that subject.** The
+   trusted sources are a closed list: the sources whose row in
+   `ontology/doctrinal-reviews.yaml` has the verdict `compatible` and that themselves
+   tie passages to subjects, which today means Torrey's topical data (credited for
+   exactly the verses an entry names, with the entry's own point, not only its
+   heading) and the admitted public-domain expositors (by locator). Nothing else
+   names a passage. In particular these are **candidate finders only** and can never
+   be the source of a row: the project's chapter sweep ledgers and its rulings ledger
+   (both are AI-written worklists, and the rulings ledger's calls were never
+   answered), OpenBible's votes, cross-reference tables, lineage-only records, an
+   app's own lists, and the editorial packs. Editorial rows that existed at v0.14.0
+   are trusted under 6.1 and may be built upon; a new row cannot cite "editorial" as
+   what names its passage.
 2. **The passage is read in its context,** with the verses around it, and the row
-   records the point the passage makes about the wording, its polarity (a warning,
+   records the point the passage makes about the subject, its polarity (a warning,
    objection or lament filed under a positive heading is marked or left out), who is
    speaking, and the exact extent. A proof-text list is never copied wholesale.
 3. **It passes the first principle.** It is consistent with the shared core of §2; it
    does not rest on a matter listed in §4; it does not fall under §3; and it reads the
-   passage the way Scripture as a whole, centred on Jesus Christ, reads it.
-4. **A second reader who did not write the row agrees,** working from the passage and
-   this document, not from the writer's reasoning. Offline AI assistance is permitted
-   for both readings (`CLAUDE.md` non-negotiable 1); the two must be independent
+   passage the way Scripture as a whole, centred on Jesus Christ, reads it. A passage
+   need not mention Jesus to pass. A subject listed in §4 stays searchable: its
+   connections are the passages that speak to it, not one tradition's selection of
+   them.
+4. **A second reader who did not write the row agrees,** working from the passage, the
+   source and this document, not from the writer's reasoning. Offline AI assistance is
+   permitted for both readings (`CLAUDE.md` non-negotiable 1); they must be separate
    sessions. **If the two disagree, or either is unsure, the row is dropped.** It is
    not escalated and not softened into a weaker row.
 5. **Fixtures first, and a measured effect** (`CLAUDE.md`, "Adding data").
@@ -255,11 +266,34 @@ then by the procedure below.
    description lists, at most ten, the rows the readers judged closest to the line, so
    that a short look is possible; it does not ask for a ruling on each row.
 
-**6.3 The record.** Each admitted row carries its source, its context note and the two
-readers' session references in `docs/rulings/`. A check confirms the record is present
-for every new row. It never scores the theology (`CLAUDE.md` non-negotiable 6).
+**6.2a A new wording-to-theme connection** (a phrase or key that sends what people type
+to an existing theme) names no passage, so no source names it. Lists of what people
+type (OpenBible's topic wordings, an app's theme strings, the audits' miss lists)
+supply the wording. It is admitted only when both readers, shown the wording, the
+theme and **the first three passages the wording would actually return**, agree that
+the theme is what a person typing it means and that the first passage suits the
+wording itself, not only the theme. If the theme fits and the first passage does not,
+the wording is given a direct passage under 6.2 or the row is dropped. The record
+keeps the three passages shown. Points 3 to 6 of 6.2 apply.
 
-**6.4 Said plainly.** This standard lowers the chance of a wrong connection; it cannot
-remove it. Two careful readings are not the same as the maintainer's own. Every row is
-attributed and can be removed by a data-only release, and a reported wrong connection
-is treated as a defect with a fixture, never argued away.
+**6.3 The record.** Each admitted row carries, in `docs/rulings/`: its source id from
+the closed list and exact locator (6.2) or the passages shown (6.2a); the point,
+speaker, polarity and extent; and the two readers' session references, which must
+differ. Each dropped row is logged with its reason, and returns only with a trusted
+source it did not have before, so that a doubtful row cannot be retried until a reader
+agrees. A check confirms every field is present for every new row. It never scores the
+theology (`CLAUDE.md` non-negotiable 6).
+
+**6.4 What a result may say about itself.** Rows added under this standard are stored
+under a source id of their own whose manifest states the process truthfully (named by
+the outside source it credits, read by two independent AI sessions, merged by the
+maintainer). They are never stored or shown as the church's own editorial judgment or
+as reviewed by a person, and each new source id gets its own row in
+`ontology/doctrinal-reviews.yaml`.
+
+**6.5 Said plainly.** This standard lowers the chance of a wrong connection; it cannot
+remove it. Both readers are AI sessions, and separate sessions can share the same
+blind spot, so their agreement is weaker evidence than two people's and far weaker
+than the maintainer's own review. Every row is attributed and can be removed by a
+data-only release, and a reported wrong connection is treated as a defect with a
+fixture, never argued away.

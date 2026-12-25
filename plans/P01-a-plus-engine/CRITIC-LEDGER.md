@@ -741,3 +741,20 @@ Two new Opus critics, told the removal is Jesse's decision and asked whether it 
 # Rev 4 (2026-12-25)
 
 Jesse, 2026-12-25: he will not rule on individual connections ("There are way too many connections. I'm going to put trust in the connections that are there and that you will add"), and wants biblical integrity and theological accuracy, from a non-denominational, Jesus-centered view, as the absolute priority, written into the core documentation. Rev 4 writes that into `CLAUDE.md` ("First principle") and `docs/DOCTRINAL-BASIS.md` §6 (the connection standard), replaces every row-by-row ruling in the plan with that standard, removes `wording_answers` and the answer rulings, and closes the decisions list. Rev 3 is at `reference/PLAN-rev3.md`. Rev 3's PASS does not carry over.
+
+## Rev 4, overall review round 1 (commit 10edcc4, draft a)
+
+Both critics found the core texts faithful to Jesse's words, with no conflict with non-negotiables 1 or 6. Fixes are in draft b.
+
+### Critic A (coverage, consistency, handoff, top-tier) · a47e866e · Opus · NOT PASS · coverage 7, consistency 7, order 9, handoff 7, regression/security 9, top-tier 7
+- E1-1 major: "trusted source" admitted the sweep ledgers and the rulings ledger (AI-written worklists; the rulings ledger's 45 calls are blank) and "editorial" (circular). → closed list: sources with a `compatible` review row that tie passages to subjects (Torrey by exact verses, admitted expositors); ledgers, votes, cross-references, app lists and editorial are candidate finders only.
+- E1-2 major: no workable test for a wording-to-theme key (it names no passage). → standard 6.2a: both readers see the wording, the theme and the first three passages it returns.
+- E1-3 major: no step finds wrong theme leads, and line 7.1b pinned two. → Item 7 deliverable 8a, the lead audit of every battery and Versed theme claim; line 7.8; 7.1b restated; train 1 fixes rejected leads.
+- E1-4 major: rev 1 line 11.6 and deliverable 5, and line 11.3, still waited on Jesse. → replaced; the intro rule now covers text kept by reference.
+- E1-5 major: the plan still said "a person reviewed". → reworded; new rows get source id `standard-curation` with a truthful manifest; the consumer contract says what "reviewed" means.
+- E1-6 to E1-11 minor (targetless answer-only key refused by the table check; the basis document's "no authority" header; a passage need not mention Jesus and §4 subjects stay searchable; both readers are AI; review rows for new source ids; rev 1 sheet A references). → fixed.
+
+### Critic B (regression, security and safety) · aefc1760 · Opus · NOT PASS · regression 9, security/safety 7, intent 7, consistency 9, order 9, handoff 9
+- F1-1 major: same as E1-1.
+- F1-2 major: new AI-reviewed rows would be stored as `editorial` and shown as "LH editorial", the church's own human judgment. → `standard-curation` source id, chip names the outside source, never stored under `editorial` (line 3.11).
+- F1-3 to F1-7 minor (inherited ruling lines; targetless keys; the basis header; the lint thinner than the standard and drops untraced; correlated error unstated). → fixed (record fields, drop log, 6.5, label attached to any A+ claim).
