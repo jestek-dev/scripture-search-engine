@@ -781,3 +781,17 @@ Both confirmed round 2's fixes present, the audit bounded (1,646 distinct phrase
 - E3-1 / F3-1 major: the claim is decided after removing frames and neutral words, but ranking ran on the full typed text, so a framed form of an audited wording could lead with an unread passage (measured: after "what does the bible say about", 471 of 1,646 phrases change their lead; `saved not by works` leads with Genesis 2:15). → Item 7 deliverable 5a: a claim is searched on its own curated wording; line 7.9 (property test over every wording × frame × neutral word; framed fixtures).
 - E3-2 / F3-2 minor: the re-read on an engine change had no Done-when in Release C. → line 10.11, `eval/scripts/changed-leads.mjs`.
 - F3-3, F3-4 minor (basis §5 needed a pointer to §6; "train sheet"). → fixed.
+
+## Rev 4, overall review round 4 (commit ac32dd8, draft d): PASS
+
+Both critics PASS on the same revision. Status set to AWAITING APPROVAL. Minors are recorded in the plan's minors table, binding on the builder, not worked into the passed text and not reviewed.
+
+### Critic A · a3962bc2 · Opus · PASS · coverage 10, consistency 9, order 10, regression/security 10, handoff 9, top-tier 9
+- Round 3 major confirmed fixed against v0.14.0 (1,641 of 1,646 phrases make a claim; substitution belongs in `research()`).
+- E4-1 to E4-4 minor (line 7.9 stricter than 5a; first theme row outside the first three for 8 wordings; frame-only query; bookHint after frames).
+- Strongest remaining shortfall, in its words: writer, second reader, sample author and judge may share one model family's blind spot; disclosed, follows from Jesse's decision, every row removable.
+
+### Critic B · abd869ff · Opus · PASS · regression 9, security/safety 9, consistency 9, coverage 9, order 10, handoff 9
+- F4-1 to F4-6 minor (as E4-1, E4-2, E4-3; strip-order; `the wicked get away with it` leads with Psalm 139:19; five two-concept phrases make no claim).
+
+Not verified by either: workflow rehearsals, D1 parity, Maskil staging, edition snapshots, figures marked [Dec], the 471 and 21-of-92 totals in round 4.

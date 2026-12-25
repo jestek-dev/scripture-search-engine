@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 4 (draft d, after overall review round 3), 2026-12-25.
+Status: AWAITING APPROVAL, rev 4, 2026-12-25. Overall review only (no per-item reviews, by Jesse's instruction): round 4, both critics PASS on commit ac32dd8. Eight minors from that round are in the minors table, unreviewed.
 
 Plan type: implementation plan. Rev 4 is rev 3 with Jesse's row-by-row rulings replaced
 by a written connection standard, at his direction (below). Earlier revisions are kept
@@ -1138,6 +1138,14 @@ ledger's.
 | D1-1 | 9 | On the sealed sample the blind judge may mark any returned passage as harmful for that search; that count is reported and is what the release veto and the A+ claim use (a "barred verse of the harm register" alone could hardly fire on new searches). |
 | D1-2 | 3 | Reading a schema-9 artifact, the engine defaults the new columns: `answer_only` 0, `note_class` null, ordinal in declared order. |
 | D1-3 | 3, 6 | Line 6.1 reads: §5 unchanged except Item 3's alias-result amendment; the pastoral-crisis requirement is untouched. |
+| E4-1/F4-1 | 7 | Line 7.9 excepts a framed form that is itself a curated phrase or key: it equals its own curated form, not the bare wording's (17 such forms measured, e.g. `covenant in the bible`). A key claim also ignores a leading neutral word. Line 7.9 may be run by comparing the resolved claim and search string for every form, plus full results on a sample. |
+| F4-2 | 7 | Frame removal checks for a claim after each strip and stops at the first stripped form that makes one (`women teaching in the bible` is curated; `women teaching` is not). |
+| E4-2/F4-3 | 6, 7, 9 | The lead audit (standard 6.2b) and `changed-leads.mjs` also cover the first `answer` or `theme` row when it lies outside the first three passages (8 wordings measured, e.g. `hope in god`, `how to seek god`), since apps show it at the head of the reviewed section. |
+| F4-4 | 5 | Add `the wicked get away with it` (leads with Psalm 139:19 through a match across a sentence end) to the harm register for Release A. |
+| F4-5 | 7, 9 | Five curated phrases belong to two concepts and so make no claim (`want to give up`, `hallowed be your name`, `confidence in what we hope for`, `consider it pure joy`, `overdose`). Train 1 gives each a direct passage under the standard or removes it from one theme. |
+| E4-3/F4-6 | 7 | A frame is not removed when nothing would remain; the typed text is searched. |
+| E4-4 | 8 | `bookHint` is tested after frame removal ("verses about Job"). |
+| S4 | 7 | Suggestions taken: seed `frames.yaml` from the framed forms already in the lexicon; record framed searches whose lead changes as fixtures. Keep the curated-wording substitution in `research()`, out of `discover()`, which `forSong` shares. |
 
 Notes: a data-only release is not marked latest; the Release B record reports how many theme
 claims come from a one-word phrase.
