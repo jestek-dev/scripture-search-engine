@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 4 (draft c, after overall review round 2), 2026-12-25.
+Status: DRAFT, rev 4 (draft d, after overall review round 3), 2026-12-25.
 
 Plan type: implementation plan. Rev 4 is rev 3 with Jesse's row-by-row rulings replaced
 by a written connection standard, at his direction (below). Earlier revisions are kept
@@ -702,6 +702,22 @@ This item replaces rev 1 Item 6 (the trust mark).
    `discovery` and is **not** touched by this item: no claim, standing, notice or
    reordering (its own score sort would undo answer-first order, and the Keep list bars
    unnamed changes to it).
+5a. **A claim is searched on its own wording.** Frames and neutral words are removed
+   to decide the claim, so they are removed for the search too: when there is a claim,
+   matching and ranking run on the claim's **curated wording** (the key, or the
+   lexicon phrase as curated), not on the full typed text. `query` still echoes what
+   was typed. Every framed or padded form of a claimable wording therefore returns
+   exactly the results of the bare curated wording, which is the form the lead audit
+   reads. Measured in review on v0.14.0, where today's order is computed on the full
+   typed text: after "what does the bible say about", 471 of 1,646 lexicon phrases
+   lead with a different passage than their bare form, among them `saved not by
+   works`, which bare leads with Ephesians 2:8-9 and framed leads with Genesis 2:15,
+   the fault this item exists to remove (the frame's own words match other curated
+   phrases out of order). Two details: where a full framed question is itself a
+   curated phrase or key, that phrase is the claim and is searched as curated; and a
+   no-claim search has its frames removed for the search as well, by the same table.
+   This changes results for framed searches, so its first-result changes are in line
+   7.5's change list.
 6. **Ordering: two small rules, each measured.**
    - **When there is a claim, today's order is kept**, except that `answer` rows come
      first in their reviewed order. Literal matches are never lifted above a claim's
@@ -742,7 +758,9 @@ This item replaces rev 1 Item 6 (the trust mark).
    alters the first three passages of any claimable wording re-runs 6.2a on that
    wording before release (measured in review: adding one Torrey-named verse to a
    thin concept changed an audited lead in 21 of 92 trials, once to a verse about the
-   working of Satan). The build produces that list of changed wordings mechanically.
+   working of Satan). The build produces that list of changed wordings mechanically
+   (`eval/scripts/changed-leads.mjs`: first-three lists of every claimable wording, old
+   build against new; measured, a full pass takes about a minute).
 8. **Measurement uses the same predicate.** Rev 1's evidence script counted any anchor
    as reviewed (`evidence/m4.mjs:12`), which is the defect this item removes. The
    battery is re-measured with `standing`: how many leads are answers, text, related;
@@ -751,7 +769,7 @@ This item replaces rev 1 Item 6 (the trust mark).
 
 **Touches.** `engine/src/types.ts`, `engine/src/reasons/types.ts`,
 `engine/src/intents/concept.ts`, `engine/src/intents/lexical.ts`,
-`engine/src/createEngine.ts` (claim, standing, partition, grouping),
+`engine/src/createEngine.ts` (claim, search on the curated wording, standing, partition, grouping), `eval/scripts/changed-leads.mjs` (new),
 `engine/src/ranking/`, `pipeline/src/importers/` (per-source `names` on anchors;
 `query_frames`; `query_neutral`; schema 11), `ontology/frames.yaml` (new), `eval/golden/`, `plans/P01-a-plus-engine/evidence/`, `docs/rulings/`.
 
@@ -765,7 +783,8 @@ This item replaces rev 1 Item 6 (the trust mark).
 | 7.3 | Property test over the battery, Versed strings, `tune` list and 5,000 generated queries: every `answer` row is a key's own range or recorded parallel; every `theme` row has a chain whose claim matches the query by the rule of deliverable 1 and whose sources include a trusted source (deliverable 2) naming a verse inside the displayed range; no claim exists when a typed word outside the matched phrase is not on the neutral list; a grouped row holds a standing only if all members do. | Property test | CI | PASS |
 | 7.4 | Negative fixtures: a negated topic, two topics joined by "or", a topic word used in another sense, a one-word collapsed row (`Job`), each has no claim. | Golden fixtures | CI | PASS |
 | 7.5 | The change list for both ordering rules is produced on the release candidate; each first-result change is better or neutral in the second reader's recorded judgment, and each harmful one has a key and a fixture. | Change list; record | cloud | PASS |
-| 7.6 | The battery re-measure is in RESEARCH.md with the four standings (a first estimate: about 784 of 1,150 battery queries make a theme claim and about 370 leads would be neither answer nor theme); each lead that was "reviewed" under rev 1's count and has no standing now is in a register or on a train sheet. | Evidence script output | cloud | PASS |
+| 7.6 | The battery re-measure is in RESEARCH.md with the four standings (a first estimate: about 784 of 1,150 battery queries make a theme claim and about 370 leads would be neither answer nor theme); each lead that was "reviewed" under rev 1's count and has no standing now is in a register or on a train record. | Evidence script output | cloud | PASS |
+| 7.9 | For every claimable wording, with every frame of `query_frames` and with each neutral word placed before it, result ids, ranges, order, standings and notice equal the bare curated wording's. Framed fixtures: `saved not by works` (Ephesians 2:8-9 first, Genesis 2:15 absent from the first three), `marriage`, `learn war no more`, `faith`. | Generated property test over the whole lexicon and key list; golden fixtures | CI | PASS |
 | 7.8 | The lead audit covers every lexicon phrase and concept-target key in the release candidate, typed as curated, and every battery and Versed theme claim (a generated list; the lint fails if any is missing a record); every rejected lead is fixed in the candidate; no failing `hijack` entry remains. | `docs/rulings/lead-audit.md`; record lint; G13 | CI | PASS |
 | 7.7 | Explanations: every reason's source is the source that names that link (covenant 5); G3 goldens updated and passing. | G3 | CI | PASS |
 
@@ -880,7 +899,7 @@ from what people search for, and the result is measured on a sample nobody tuned
      feelings, named passages, people and places, modern words, questions), with
      accepted passages. Trains may be tuned on it. It is a development set and its
      score is never called the result.
-   - **The sealed sample:** at least 300 searches with accepted passages and, where
+   - **The sealed sample:** at least 300 searches, a third of them typed as questions or with a frame, with accepted passages and, where
      right, "no reviewed passage is correct here", written by a fresh session that has not seen the
      engine's data, the battery or `tune`, judged blind by another fresh session
      against the connection standard, kept outside the repo, and run with
@@ -982,6 +1001,7 @@ being none; where rev 1 names a `book: { id, chapters }` hint, the field is Item
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
 | 10.9 | For every WEB verse, `exactWords` and the index tokenizer give the same token sequence. | Sequence test over 31,098 verses | CI | PASS |
+| 10.11 | The build's list of claimable wordings whose first three passages this release changes is produced (`eval/scripts/changed-leads.mjs`, the same script Item 9's trains use); each has a fresh 6.2a record and none is worse. The same line applies to Item 11. | Generated list; record lint | CI | PASS |
 | 10.10 | The first 18 words of John 3:16, alone and after "what verse says", lead with John 3:16 with whole-phrase evidence. | Golden fixtures | CI | PASS |
 
 **Tests and rollback.** Additive method; rollback is Release B.

@@ -771,3 +771,13 @@ Both confirmed the core texts faithful, the closed source list real and not too 
 - F2-1 major: same as E2-1 (also `being a good husband` → 1 Peter 3:1-6, `who betrayed jesus` → Psalm 55:12-14).
 - F2-2 major: a later train's new anchor can change an audited lead unread (simulated: 21 of 92 single additions to one thin concept changed a lead, once to a verse about the working of Satan). → standard 6.2b: any change to the first three passages of a claimable wording is re-read before release; anchor weight and reason recorded; line 9.2.
 - F2-3 to F2-9 minor (a failing hijack entry holds the release; labels keyed to kind; `standard-curation` never a naming source; watchlist scan skips range keys; record lint needed in Release A; 6.1; disputed applications fall under §4). → fixed.
+
+## Rev 4, overall review round 3 (commit 91d2650, draft c)
+
+Both confirmed round 2's fixes present, the audit bounded (1,646 distinct phrases; a full pass about a minute) and the core texts faithful. One shared major. Fix is in draft d.
+
+### Critic A · a51bb18f · Opus · NOT PASS · coverage 7, consistency 7, order 9, regression/security 10, handoff 9, top-tier 7
+### Critic B · a4e73c94 · Opus · NOT PASS · regression 7, security/safety 7, consistency 9, coverage 7, order 9, handoff 9
+- E3-1 / F3-1 major: the claim is decided after removing frames and neutral words, but ranking ran on the full typed text, so a framed form of an audited wording could lead with an unread passage (measured: after "what does the bible say about", 471 of 1,646 phrases change their lead; `saved not by works` leads with Genesis 2:15). → Item 7 deliverable 5a: a claim is searched on its own curated wording; line 7.9 (property test over every wording × frame × neutral word; framed fixtures).
+- E3-2 / F3-2 minor: the re-read on an engine change had no Done-when in Release C. → line 10.11, `eval/scripts/changed-leads.mjs`.
+- F3-3, F3-4 minor (basis §5 needed a pointer to §6; "train sheet"). → fixed.

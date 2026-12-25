@@ -180,6 +180,9 @@ without adjudicating between them.
 
 ## 5. Limits, and the process that remains human
 
+*(This section is about admitting a **source**. How a single connection is admitted
+when the maintainer does not rule on each one is §6, added 2026-12-25.)*
+
 **What a written standard catches:** explicit seed-faith framing — the
 Murdocks, where the word→verse transaction is on the cover. That case is now
 citable and repeatable.
