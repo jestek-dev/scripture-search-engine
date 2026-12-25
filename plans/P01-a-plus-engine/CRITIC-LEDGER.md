@@ -737,3 +737,7 @@ Two new Opus critics, told the removal is Jesse's decision and asked whether it 
 - Both lens sets PASS on e9ca1e0 in one round. Status: AWAITING APPROVAL, rev 3.
 - Codex's blocker B2 (crisis-rule bypasses) is not answered: withdrawn with the care work by Jesse's decision, and the plan says so.
 - No per-item critics (as for rev 2).
+
+# Rev 4 (2026-12-25)
+
+Jesse, 2026-12-25: he will not rule on individual connections ("There are way too many connections. I'm going to put trust in the connections that are there and that you will add"), and wants biblical integrity and theological accuracy, from a non-denominational, Jesus-centered view, as the absolute priority, written into the core documentation. Rev 4 writes that into `CLAUDE.md` ("First principle") and `docs/DOCTRINAL-BASIS.md` §6 (the connection standard), replaces every row-by-row ruling in the plan with that standard, removes `wording_answers` and the answer rulings, and closes the decisions list. Rev 3 is at `reference/PLAN-rev3.md`. Rev 3's PASS does not carry over.

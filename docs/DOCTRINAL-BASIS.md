@@ -209,3 +209,57 @@ is information for the human merge, and the check never scores whether
 theology is "correct" (CLAUDE.md #6) — it only reports that a recorded human
 decision is missing, orphaned, or contradicted by a pairing a human said to
 watch for.
+
+## 6. The connection standard (2026-12-25)
+
+**Authority.** Jesse, 2026-12-25: "I'm going to put trust in the connections that are
+there and that you will add. However, I want the absolute priority to be biblical
+integrity and theological accuracy. … Every decision must align with the goal of
+ensuring everything is valid theologically with a non denominational, Jesus centered
+view of scripture. Use the resources for connections and trusted sources. Build off
+the connections already made." He will not rule on connections one by one. This
+section is what stands in the place of that row-by-row ruling. It is restated at the
+head of `CLAUDE.md`.
+
+A **connection** is any row that ties what a person types to Scripture: a wording to a
+theme (a lexicon phrase or alias key), a theme to a passage (an anchor), or a wording
+straight to a passage (a named passage, a saying, a question key).
+
+**6.1 Existing connections are trusted.** A connection already in the curated layer is
+kept and built upon. It is changed only when a measured defect shows it leading a
+search to a passage that is hostile, commanding or plainly wrong for that search, and
+then by the procedure below.
+
+**6.2 A new connection is admitted only when all of these hold.**
+
+1. **A trusted source names it.** Trusted sources are the ones already admitted under
+   §2 and recorded in `ontology/doctrinal-reviews.yaml` (Torrey's topical data, the
+   public-domain expositors, the editorial packs), together with the project's own
+   chapter sweep ledgers and rulings ledger. The source is credited for exactly the verses it names.
+   Lists of what people type (OpenBible's topic wordings, an app's theme strings) may
+   supply the *wording* of a key. They never supply the passage.
+2. **The passage is read in its context,** with the verses around it, and the row
+   records the point the passage makes about the wording, its polarity (a warning,
+   objection or lament filed under a positive heading is marked or left out), who is
+   speaking, and the exact extent. A proof-text list is never copied wholesale.
+3. **It passes the first principle.** It is consistent with the shared core of §2; it
+   does not rest on a matter listed in §4; it does not fall under §3; and it reads the
+   passage the way Scripture as a whole, centred on Jesus Christ, reads it.
+4. **A second reader who did not write the row agrees,** working from the passage and
+   this document, not from the writer's reasoning. Offline AI assistance is permitted
+   for both readings (`CLAUDE.md` non-negotiable 1); the two must be independent
+   sessions. **If the two disagree, or either is unsure, the row is dropped.** It is
+   not escalated and not softened into a weaker row.
+5. **Fixtures first, and a measured effect** (`CLAUDE.md`, "Adding data").
+6. **The human gate remains the PR merge.** Jesse merges a change as a whole. The PR
+   description lists, at most ten, the rows the readers judged closest to the line, so
+   that a short look is possible; it does not ask for a ruling on each row.
+
+**6.3 The record.** Each admitted row carries its source, its context note and the two
+readers' session references in `docs/rulings/`. A check confirms the record is present
+for every new row. It never scores the theology (`CLAUDE.md` non-negotiable 6).
+
+**6.4 Said plainly.** This standard lowers the chance of a wrong connection; it cannot
+remove it. Two careful readings are not the same as the maintainer's own. Every row is
+attributed and can be removed by a data-only release, and a reported wrong connection
+is treated as a defect with a fixture, never argued away.
