@@ -128,3 +128,32 @@ Author's runs after round 5:
 `results/topic-words-resorted.json` was re-filed: ten ready words, seven
 that cannot be taught by key words (81 in all, as before).
 
+## Critic round 6
+
+`critic-round6/` holds what the three critics produced on the sixth draft
+(commit `6153b89`): `item4/neg6.mts`, `neg6.out`, `neg7.mts` (26 longer
+searches against the ten words); `item7/r6.mts` (the Psalm 116:15 link
+removed and the psalm planted as a section row); `themes/ship5.mts`,
+`one.mts`, `five-fixture.txt`, `five-content.txt` (about 120 longer
+searches, all words taught together and then alone, both databases).
+
+Author's runs after round 6:
+
+| Claim | Command | Result |
+|---|---|---|
+| Which words pass the written test of Item 4(c) | `node --experimental-strip-types word-takeover-test.mts <repo> <database> <scratch path> longer-searches-round6.txt <out.json> "word=theme-id" ...` | `results/word-takeover-test-fixture.txt` and `.json` (test database), `results/word-takeover-test-shipped.txt` and `.json` |
+| The pool of longer searches | both critics' lists merged | `longer-searches-round6.txt` (121; written by critics, not from logs) |
+| Today's engine lets a second topic take first place from a crisis theme | `CALIBRATE="prayer,hope,marriage,money,anger,forgiveness,heaven,faith,christmas,tithing" node --experimental-strip-types word-takeover-test.mts <repo> <database> ...` | `results/crisis-pairing-today.txt` (both databases) |
+
+In the test's output, "A", "B" and "C" are: a barred passage enters or
+rises; today's leading theme leaves the first three; a crisis theme no
+longer leads. Item 4(c)'s condition 1 is A, and its conditions 2 and 3
+are B (for crisis searches and for the rest). C is reported and is not a
+condition: the engine already behaves that way with words it knows.
+`gods promises` and `reading the bible` appear in the output with only
+their crisis endings; the searches that withdrew them are in
+`results/negative-fixtures-round5.txt`.
+
+`results/topic-words-resorted.json` was re-filed: 4 ready, 3 waiting, 1 not
+needed, 9 that cannot be taught by key words (81 in all, as before).
+

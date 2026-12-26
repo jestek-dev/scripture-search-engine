@@ -1,17 +1,19 @@
 {
- "note": "Fourth reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 3). Changes from the third: 'gods plan' moved from ready to cannot-be-taught-by-key-words (it captures 'was my rape gods plan'; providence.yaml records that exclusion); 'bullying' moved to ready after a critic read its run; 'second chance' moved to decision-first ('is there a second chance after death'). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The author's reading plus those runs; none is a decision. Fifth reading (2026-12-26, after critic round 5): 'gods promises' and 'reading the bible' moved from ready to cannot-be-taught-by-key-words; each takes over the longer searches named as its negative fixtures (results/negative-fixtures-round5.txt).",
+ "note": "Fourth reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 3). Changes from the third: 'gods plan' moved from ready to cannot-be-taught-by-key-words (it captures 'was my rape gods plan'; providence.yaml says the theme carries no trust or plan wording on purpose); 'bullying' moved to ready after a critic read its run; 'second chance' moved to decision-first ('is there a second chance after death'). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The author's reading plus those runs; none is a decision. Fifth reading (2026-12-26, after critic round 5): 'gods promises' and 'reading the bible' moved from ready to cannot-be-taught-by-key-words; each takes over the longer searches named as its negative fixtures (results/negative-fixtures-round5.txt). Sixth reading (2026-12-26, after critic round 6): a written test replaces 'no negative fixture changes' (results/word-takeover-test-fixture.txt, -shipped.txt). Four words pass; 'thankfulness', 'unforgiveness' and 'bullying' wait for named longer searches; 'decision making' and 'strength in hard times' moved to cannot-be-taught-by-key-words; 'bad company' is not needed.",
  "classes": {
-  "ready: taught alone on a scratch database, results read by the author and by a critic, no new golden failure": [
+  "ready: taught alone on a copy of each database and passes the written takeover test (word-takeover-test.mts)": [
    "easter",
    "greed",
+   "orphans",
+   "retirement"
+  ],
+  "waits: right for its own search, wrong for a few named longer ones; taught once those have their own answer": [
    "thankfulness",
    "unforgiveness",
-   "orphans",
-   "retirement",
-   "decision making",
-   "strength in hard times",
-   "bad company",
    "bullying"
+  ],
+  "not needed: the theme already answers it": [
+   "bad company"
   ],
   "theme (or a narrower new one) must gain the right passages first": [
    "laziness",
@@ -83,7 +85,9 @@
    "hard times",
    "gods plan",
    "reading the bible",
-   "gods promises"
+   "gods promises",
+   "decision making",
+   "strength in hard times"
   ],
   "on hold for Jesse (sensitive subjects)": [
    "masturbation",

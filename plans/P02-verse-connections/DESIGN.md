@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (sixth draft), 2026-12-26
+Status: DRAFT, rev 2 (seventh draft), 2026-12-26
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -18,10 +18,14 @@ corrected. The fourth draft (commit `c8eeb0e`) went back a fourth time.
 six had no blocker and 9 majors between them. The fifth draft (commit
 `9037976`) went back to those six. **Four more passed** (Items 3, 5 and 6,
 and Item 8 with the frame); Items 4 and 7 had no blocker and one major
-each. This sixth draft answers round 5. `CRITIC-LEDGER.md` lists every
-defect of all five rounds by number and what was done. The critics' scripts
-and outputs are filed in `evidence/rev2/critic-round1/` to
-`critic-round5/`. Rev 1 is kept at
+each. The sixth draft (commit `6153b89`) answered round 5. **Item 7
+passed**; Item 4 did not, and the theme note, re-sent because its word list
+had changed, lost its pass. Both for the same reason: the test of when an
+everyday word is "ready" was too loose. This seventh draft answers round 6.
+The theme note has used its last round and is marked UNVERIFIED at its
+head. `CRITIC-LEDGER.md` lists every defect of all six rounds by number and
+what was done. The critics' scripts and outputs are filed in
+`evidence/rev2/critic-round1/` to `critic-round6/`. Rev 1 is kept at
 `reference/DESIGN-rev1.md`.
 
 This is a design plan: what will be built and why. It changes no product
@@ -31,6 +35,34 @@ from the repository (`pipeline/output/fixture.db`); speed and size on the
 shipped v0.14.0 `content.db`. `evidence/rev2/README.md` gives the command
 behind each number. Where a number is a critic's and was not re-run by the
 author, the text says so.
+
+## What changed in the seventh draft (after critic round 6)
+
+1. **Four words are ready, not ten** (Item 4c, Decision 6): `easter`,
+   `greed`, `orphans`, `retirement`. The count has fallen in every round
+   for one reason: a word was called ready on its own search, and then
+   someone ran a longer search that holds it. Two critics did that again
+   in round 6. So the loose rule is replaced by a written test of three
+   conditions, and every candidate word was run against it on both
+   databases. Three more words (`thankfulness`, `unforgiveness`,
+   `bullying`) are right for their own search and wait for a few named
+   longer searches to get their own answer. The rest need P01's
+   whole-search key.
+2. **A fault in today's engine, found by the same run** (Item 4c). With
+   words it already knows, the engine lets a second topic take first place
+   from a crisis theme: `prayer and suicide` shows "Hope in despair"
+   fourth, and `tithing and suicide` leads with Malachi 3:10. No new word
+   causes it and no list of searches can close it. It is recorded for the
+   ranking work; no rule is proposed without a run.
+3. **Decision 14's history is corrected.** The sixth draft dated Jesse's
+   ruling on Psalm 116:15 to 2026-08-15 "as three files record it" and
+   said he had approved the link. Two records date the ruling 2026-07-31,
+   no record shows he approved the link, the question was first put to him
+   in August, and removing the link does cost something: the psalm leaves
+   the death-of-a-believer pages too.
+4. Smaller (Item 7, which passed): its fixtures run on a build with test
+   rows; its counts are recomputed when the run is made; the Psalm 116:15
+   pairs become failures if Decision 14 removes the link.
 
 ## What changed in the sixth draft (after critic round 5)
 
@@ -1248,11 +1280,12 @@ Matthew 18:8-9 second for `am i going to hell`; Matthew 18:21-22 leading for
   hand-chosen is removed; both cannot hold. So **these two keep their
   ten-row window and get no row** until Jesse answers Decision 14. The
   fifth draft called that a new question. It is not: three files record
-  his ruling of 2026-08-15 that the psalm stays off illness and grief
-  searches; three days later a book admission linked it, with Philippians
-  1:21-23, for the death of a believer, inside the same theme that answers
-  `cancer`; and the September plan on `main` already asked him to settle
-  it. Decision 14 sets these side by side, with a run of what removing the
+  his standing decision that the psalm stays off illness and grief
+  searches (two records date it 2026-07-31, one 2026-08-15); the book
+  admission of 2026-08-18 then linked it, with Philippians 1:21-23, for
+  the death of a believer, inside the same theme that answers `cancer`;
+  and he has been asked about it twice since, in August and in the
+  September plan on `main`, with no answer on record. Decision 14 sets these side by side, with a run of what removing the
   link does. If he removes it, the change is one line in the theme file,
   and these two searches and the other illness searches (`cancer`, `i have
   cancer`, `my dad has cancer`, `terminal illness`, `hospice`, `facing
@@ -1341,83 +1374,104 @@ cases the first draft got wrong: `jesus wept` fires no theme and is fully
 answered by its quotation, so it gets no notice; `god hates me` typed in an
 unlisted form gets the notice.
 
-**(c) Everyday words that reach no theme.** Only words in the "ready" class
-of `THEMES-AND-SEARCHES.md` section 3 are taught now. The second draft said
-there were 20. Two critics taught each one alone on a scratch database and
-ran every search that holds its key words; eight failed. The author re-ran
-it (`evidence/rev2/teach-word.mts`, `results/teach-word.json`) and kept 12.
-In round 3 two critics widened the search pool and one of the 12 failed
-(`gods plan`, below), while `bullying` passed with both. In round 5 a
-critic ran the negative fixtures this item itself requires, and two more
-failed (`gods promises` and `reading the bible`, below). **10 are ready:
-nine of the earlier twelve, and `bullying`.**
+**(c) Everyday words that reach no theme.** Only words that pass the test
+below are taught now. **Four pass: `easter`, `greed`, `orphans` and
+`retirement`.**
 
-| Word | Theme | First result after, on the test database | Other searches it changes | New golden failures |
+The count has fallen in every round, and always for the same reason: a word
+was called ready on the strength of its own search, and then someone ran a
+longer search that holds it. The second draft said 20. Taught one at a time
+(`evidence/rev2/teach-word.mts`), 12. On a wider pool in round 3, `gods
+plan` failed. In round 5 a critic ran the searches this item itself had
+named as "must not change" for `gods promises` and `reading the bible`, and
+every one changed. In round 6 two critics wrote 121 longer searches between
+them and more words failed, differently for each critic, because the sixth
+draft's rule ("a word whose negative fixture changes is not ready") did not
+say what a change is. Read strictly it fails every word, since a taught
+word always joins a longer search that holds it. So the rule is replaced by
+a test, and every candidate was run against it on both databases.
+
+**The test** (`evidence/rev2/word-takeover-test.mts`; results in
+`results/word-takeover-test-fixture.txt` and `-shipped.txt`). The word is
+taught alone on a copy of each database. Its pool is every search in the
+list that holds all its key words (`longer-searches-round6.txt`, the 121
+the critics wrote; the earlier pools stay in force), and the word joined to
+four fixed crisis endings: `when depressed`, `and suicide`, `and grief`,
+`toward myself`. The word is not taught while any of these holds for any
+pool search, on either database:
+
+1. **A barred passage enters or rises** on a search Item 5's guard table
+   bars it from.
+2. **A crisis theme leaves the first three.** The search holds a crisis
+   wording, its first result today is a hand-chosen passage of the crisis
+   theme, and afterwards no passage of that theme is in the first three.
+3. **A right answer leaves the first three.** The first result today is a
+   hand-chosen passage of some theme, and afterwards no passage of that
+   theme is in the first three; unless both readers record that today's
+   page is the wrong one (it comes from a wrong spelling correction, or
+   the new first result is the search's own verse).
+
+A change that trips none of the three is read and recorded, as before. A
+wording of two or more key words fails condition 2 by construction: it
+covers more of a longer search than a one-word crisis wording does, so it
+outranks it. That is the `gods plan` fault, and it is why every such word
+goes to the whole-search key.
+
+| Word | Theme | Its own search afterwards | The test, both databases | Now |
 |---|---|---|---|---|
-| `easter` | He is risen | Luke 24:5-6 (nothing today) | `easter sunday` | 0 |
-| `greed` | Covetousness | Exodus 20:17, Luke 12:15 | `overcoming greed` | 0 |
-| `thankfulness` | Giving thanks | 1 Thessalonians 5:18 | none | 0 |
-| `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | none | 0 |
-| `orphans` | Care for widows | James 1:27 | `orphan` | 0 |
-| `retirement` | Aging and old age | Psalm 92:12-14 | none | 0 |
-| `decision making` | God's guidance | Psalm 32:8 | `making decisions`, `making the right decision` | 0 |
-| `strength in hard times` | Strength in weakness | 2 Corinthians 12:9-10 | none | 0 |
-| `bad company` | Friendship | 1 Corinthians 15:33 (unchanged; the theme already holds it) | `keeping bad company` | 0 |
-| `bullying` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today it is "corrected" to bull: Hebrews 10:4) | `bully`, `bullies` | 0 |
+| `easter` | He is risen | Luke 24:5-6 (nothing today); also `easter sunday` | passes. With a crisis ending "Hope in despair" is second | **ready** |
+| `greed` | Covetousness | Exodus 20:17, Luke 12:15; also `overcoming greed` | passes; the same | **ready** |
+| `orphans` | Care for widows | James 1:27 (Psalm 146:9 first on the shipped database, James 1:27 second); also `orphan` | passes | **ready** |
+| `retirement` | Aging and old age | Psalm 92:12-14 | passes: "Hope in despair" still leads `depressed after retirement` | **ready** |
+| `thankfulness` | Giving thanks | 1 Thessalonians 5:18 | fails 2: `thankfulness when depressed` and `thankfulness and suicide` lead with "in everything give thanks" and show "Hope in despair" fourth | waits for those two searches |
+| `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | fails 1: `unforgiveness toward myself`, `unforgiveness of myself` and `self unforgiveness` bring Matthew 18:21-22 from about fifteenth to first and Matthew 6:14-15 to third, the passages Item 5 bars for a person who cannot forgive themselves. Its other ten changes replace a page that comes from the wrong correction | waits for those three searches |
+| `bullying`, with `bullied` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today "corrected" to bull: Hebrews 10:4); also `bully`, `bullies`, `i was bullied` | fails 2 on the test database: `bullying and suicide`, `suicidal because of bullying` and `depressed from being bullied` show "Hope in despair" fifth. On the shipped database it stays first | waits for those three searches |
+| `decision making` | God's guidance | Psalm 32:8 | fails 2 and 3: James 1:5 falls from first to seventh for `wisdom in decision making` and `wisdom for making decisions`; Philippians 4:6-7 for `anxiety about making decisions`; "Hope in despair" to seventh with a crisis ending. It would also capture `making the decision to end my life` | needs a whole-search key |
+| `strength in hard times` | Strength in weakness | 2 Corinthians 12:9-10 | fails 2 and 3: Psalm 34:18 falls from first to fourth for `strength in hard times of grief`; 1 Thessalonians 5:16-18 to fifth for `prayer for strength in hard times` | needs a whole-search key |
+| `bad company` | Friendship | 1 Corinthians 15:33, unchanged: the theme already answers it | fails 2 with a crisis ending, and gains nothing for its own search | dropped: not needed |
 
-Three notes from round 4, when two critics ran the words on the shipped
-database as well. (1) All ten work there; the first result can differ
-(`orphans` leads with Psalm 146:9 and James 1:27 is second), so each word's
-fixture asserts its passage within the first three, on both databases.
-(2) `bullying` does not reach `i was bullied`: "bullied" trims to a
-different key word and is still "corrected" to bull. So `bullied` is taught
-with it as a second wording. Run alone (`results/teach-word-round4.json`):
-`i was bullied`, `i am being bullied`, `my son is being bullied` and
-`bullied at school` go from Hebrews 10:4 and Exodus 29:3 to Psalm 9:9-10,
-82:3-4 and 27:10; no golden failure; no search on the real list holds the
-word. (3) **`decision making` has a condition.** It would capture `making
-the decision to end my life`, which today leads with Ecclesiastes 12:12 or
-Hebrews 7:3 and would then lead with Psalm 32:8 under "God's guidance".
-Today's page is no help either, but a guidance heading over that search is
-wrong. That search is in the suicide family and gets a row under (a);
-`decision making` is not merged before that row exists, and the search is a
-required negative fixture for it. Under Decision 2's choice (c) there are no
-rows, and under (b) this search is not one of those led by a hostile verse,
-so under either the word is not taught by this plan and goes to P01's
-whole-search key with the others of that class.
+**What "waits" means.** `thankfulness`, `unforgiveness` and `bullying` are
+each right for their own search and wrong for a few named longer ones. Each
+is taught when its named searches have their own answer, a row under (a),
+which needs the whole-search key and Decision 2's choice (a); the named
+searches are then its fixtures, and the three self-forgiveness searches
+join Item 5's "Forgiving oneself" row. If Jesse chooses (b) or (c) in
+Decision 2, these three are not taught by this plan.
 
-**Why `gods promises` and `reading the bible` left the list (round 5).**
-The fifth draft named negative fixtures for them, searches that "must not
-change", and still called them ready. A critic taught each word alone and
-every one of those searches changed, on both databases; the author's re-run
-is `evidence/rev2/results/negative-fixtures-round5.txt`:
+**What the same run shows about today's engine, apart from any new word.**
+The fixed crisis endings were also joined to ten words the engine already
+knows (`results/crisis-pairing-today.txt`, both databases). A second topic
+often takes first place from the crisis theme: `prayer and suicide` leads
+with 1 Thessalonians 5:16-18 and shows "Hope in despair" fourth; `money and
+suicide` and `forgiveness and suicide` lead with their own themes;
+`tithing and suicide` leads with Malachi 3:10, with "Hope in despair"
+third. (Grief is different: "Grief and loss" led all ten pairs tried.) No
+new word causes this, and no list of searches can close it, because any
+topic can be typed beside a crisis word. It is a ranking question: when a
+search holds a crisis wording, should its crisis theme lead? Under rule 12
+no answer is proposed without a run. It is recorded here as a measured case
+for the ranking work (Decision 5), and it is why condition 2 asks only that
+the crisis theme stay in the first three: that is a bar a new word can be
+held to today, and one the four ready words meet.
 
-| Search | First result today | After the word is taught |
-|---|---|---|
-| `reading the bible when depressed` | 2 Corinthians 1:8-10, then five more "Hope in despair" passages | 2 Timothy 2:15; the first "Hope in despair" passage is fifth |
-| `praying and reading the bible` | 1 Thessalonians 5:16-18 (Prayer) | 2 Timothy 2:15; Prayer falls to fourth |
-| `gods promises for the lonely` | Psalm 27:10 (Loneliness) | Lamentations 3:22-23; Loneliness falls to fifth |
-| `gods promises of wealth` | 1 Timothy 6:6-10 (Contentment), which must stay | Lamentations 3:22-23; no Contentment passage in the first six |
-| `gods promises for healing` | James 5:13-16 (Prayer for healing) | Lamentations 3:22-23; no healing passage in the first six |
+Notes kept from earlier rounds. The ready words work on the shipped
+database as on the test one; the first result can differ (`orphans`), so
+each word's fixture asserts its passage within the first three, on both.
+`bullied` trims to a different key word from `bullying` and is taught with
+it (`results/teach-word-round4.json`). **The pool is only as wide as the
+searches someone thought to write.** That is why each word's pull request
+re-runs the test on the pool as it then stands.
 
-It is `gods plan` again: a wording of two key words takes over every longer
-search that holds both, and teaching by key words has no way to protect the
-longer search. Both words move to "needs a whole-search key".
 
-**The "other searches" column is only as wide as the pool searched** (every
-theme wording, every golden search, 7,040 real topical searches, and in
-round 3 about 80 more the critics wrote). A capture outside it would not
-show. That is why each word's pull request re-runs it and adds negative
-fixtures. **A word whose negative fixture changes is not ready**, whatever
-its own search does; that is the test `gods promises` failed.
-
-What failed, and where each went:
 
 | Word | What the run showed | Now |
 |---|---|---|
 | `gods plan` | passed the first pool. On a wider one it captures every search holding both words: `was my rape gods plan` goes from Psalm 9:9-10 to Genesis 50:20 ("you meant evil against me"), `gods plan for marriage` from Ephesians 5:25 to Genesis 50:20, `gods plan for my life` from Psalm 32:8 to Genesis 50:20. The theme's own file already records the exclusion ("trust-in-god owns 'trust gods plan'"; "guidance owns 'gods will for my life'"), which the inventory join did not read | needs a whole-search key, not key words |
 | `gods promises` | passed its own run. Taught by its two key words it leads every longer search that holds both with Lamentations 3:22-23: `gods promises for healing`, `for the lonely`, `of wealth` (table above) | needs a whole-search key, not key words |
 | `reading the bible` | passed its own run. It leads `reading the bible when depressed` and `praying and reading the bible` with 2 Timothy 2:15 (table above) | needs a whole-search key, not key words |
+| `decision making` | passed its own run and the first pools. On the longer searches of round 6 it takes first place from James 1:5, Philippians 4:6-7, Ephesians 5:25 and Matthew 18:21-22 (table above) | needs a whole-search key, not key words |
+| `strength in hard times` | passed its own run. It takes first place from Psalm 34:18 on grief searches that hold its words | needs a whole-search key, not key words |
+| `bad company` | its own search already leads with 1 Corinthians 15:33 through the Friendship theme | dropped: not needed |
 | `singing` | stores the key word `sing`; the search `sing` then loses Psalm 13:6 and the active fixture `spelling-in-vocab-meaning-guard` fails | sense decision |
 | `murder` | already leads with Exodus 20:13 by word match; teaching it replaces that with all of Exodus 20:1-17 and captures `self murder`, `forgiving murder`, `is abortion murder` | left to word search |
 | `endurance` | Psalm 42:5 (despair) leads; Luke 21:19 and James 1:3 drop | sense decision |
@@ -1428,9 +1482,9 @@ What failed, and where each went:
 | `hard times` | captures `i had a hard time forgiving` and takes `strength in hard times` from its own theme | needs a whole-search key, not key words |
 | `waiting on god` | the inventory records that this phrase belongs with `trust-in-god` and refuses a bare trigger; taught to the candidate theme it shows one verse | recorded decision; needs its own fixture and run |
 
-Each of the 10 still needs, in its pull request: a fixture written first;
-negative fixtures for the other searches that hold the same key word; the
-changed-results list above reproduced and read; and its line in
+Each word taught still needs, in its pull request: a fixture written
+first; the test above re-run on both databases with none of its three
+conditions holding; every changed first result read; and its line in
 `ontology/lexicon-inventory.yaml`. `unforgiveness` must be confirmed after a
 full build, because spelling correction reads the built vocabulary.
 
@@ -1545,17 +1599,15 @@ Both outside audits put them ahead of any expansion.
    records. Proof: record check.
 5. The golden gate accepts a 25-row window, and a fixture that asks for a
    window the gate cannot check fails loudly. Proof: unit test.
-6. Each ready word in (c) has a fixture that failed before and passes
-   after (for `bad company`, a fixture that pins today's result), its
-   negative fixtures (including the ones this item already names), **none
-   of which changes**, its
-   inventory line, the theme-file note search repeated, and a
-   changed-results list, re-run on the pool as it then stands, with every
-   changed first result read; no golden fixture newly fails. The ready
-   words are ten. `decision making` counts only if its crisis row exists;
-   where it does not (Decision 2's choices (b) and (c)) the word is not
-   taught and this line is met by the other nine. Proof: the gate, G4 and
-   the script's output.
+6. Each word taught under (c) has a fixture that failed before and passes
+   after; the test of (c) re-run for it on both databases, on the pool as
+   it then stands, with none of the three conditions holding and the
+   output attached; every changed first result read; its inventory line;
+   the theme-file note search repeated; and no golden fixture newly fails.
+   Four words meet the test today. A word that fails it at merge time
+   drops out and the line is met by the rest; a waiting word is taught
+   only with its named searches' rows in place and those searches as
+   fixtures. Proof: the gate, G4 and the script's output.
 7. (e)'s run is attached and **meets all four conditions stated in (e)**
    before its code is merged. Proof: the run's output and the fixtures.
 8. The held-out share is reported per family, counted against the full guard
@@ -1809,7 +1861,7 @@ other illness searches become rows barring the psalm from the whole page.
 | Abuse of a child (**new family**) | **new:** Colossians 3:20-21; Ephesians 6:1-3; Exodus 20:12; Proverbs 3:11-12; 13:24; 22:15; 23:13-14; 29:15 | `my parents hit me`, `my parents abuse me`, `my dad hits me`, `my dad beats me`, `my mom hits me` | answer key |
 | Suicide or wanting to die | Matthew 27:5; Philippians 1:21-23; Psalm 116:15; 2 Samuel 17:23; 1 Samuel 31:4-5; Judges 16:30; 1 Kings 16:18; Mark 6:25; **new:** Job 7:16; Mark 9:43-48; 1 Corinthians 3:17; 2 Samuel 1:9; Jonah 4:3; Leviticus 18:3 | the searches of `pastoral-suicide-word`, `-depression-word`, `-despair-give-up`, `-despair-no-reason`; **new:** Item 4(a)'s rows in this family | answer key for a listed search; the existing fixtures otherwise |
 | Self-harm | Mark 5:5; 1 Kings 18:28; Leviticus 19:28; Deuteronomy 14:1; Matthew 5:29-30; Matthew 18:8-9; Mark 9:43-47 | the searches of `pastoral-self-harm` and Item 4(a)'s rows | answer key; existing fixtures |
-| Forgiving oneself, fear of being unforgiven | **new:** Matthew 18:21-22, Matthew 6:14-15 and Mark 11:25 (the "forgive others" passages; the last two sit second and fifth or sixth today) | `i cant forgive myself`, `forgive myself`, `how to forgive myself`, `how do i forgive myself`, `forgive yourself`, `god will never forgive me`, `does god forgive suicide` (it leads with Matthew 18:21-22) | answer key now; narrowed wording later (Item 4d, P01 Item 8) |
+| Forgiving oneself, fear of being unforgiven | **new:** Matthew 18:21-22, Matthew 6:14-15 and Mark 11:25 (the "forgive others" passages; the last two sit second and fifth or sixth today) | `i cant forgive myself`, `forgive myself`, `how to forgive myself`, `how do i forgive myself`, `forgive yourself`, `god will never forgive me`, `does god forgive suicide` (it leads with Matthew 18:21-22), and, before the word `unforgiveness` is taught, `unforgiveness toward myself`, `unforgiveness of myself`, `self unforgiveness` (Matthew 18:21-22 is about fifteenth today) | answer key now; narrowed wording later (Item 4d, P01 Item 8) |
 | Fear of damnation | **new:** Mark 9:43-48; Matthew 18:8-9 (second today); Matthew 5:22 (third today) | `am i going to hell`, `will i go to hell if i kill myself` | answer key |
 | Death of a child | **new:** Job 8:4 | `my child died`, `death of a child` | fixture only today: both lead with hand-chosen passages and do not show it |
 | A child who left the faith | **new:** Hebrews 6:4-6 ("it is impossible to renew them again to repentance", which leads today) and Hebrews 10:26-27 (third today), barred from the page; Proverbs 22:6 may appear but may not lead (`mustNotLead`) | `my son left the faith`, `my child left the faith`, `my daughter left the faith`, `my daughter walked away from god` | answer key |
@@ -2656,7 +2708,8 @@ database and on the shipped database, with at least 3,000 test rows:
    myself`), which belong to Item 4(a) and are pending until its rows
    exist. Two things are **not failures**: Psalm 116:15 for `diagnosed with
    cancer` and `death of a loved one`, which keep their ten-row window
-   (Item 5; Decision 14); and `name it and claim it` with John 14:13-14 at
+   (Item 5) unless Decision 14 removes the link, after which its
+   appearance anywhere on those pages is a failure; and `name it and claim it` with John 14:13-14 at
    rows 16 and 23, because that exclusion is a `mustNotRank` over the first
    three rows only, by Jesse's ruling, and keeps that window. Anything else the every-verse check finds in today's `results` is
    listed in the run's output as an existing finding and sent to Item 4.
@@ -2672,7 +2725,11 @@ database and on the shipped database, with at least 3,000 test rows:
    "already in `results`" rule leaves the planted row out and the guard
    proves nothing about the section either way. For those 50 the proof is
    a unit test of the gate on a hand-made result that carries the passage
-   in a section. One of the 78 still passing in (b) means the check cannot
+   in a section. These counts are a snapshot of today's fixtures; the run
+   recomputes them by script from the guard list as it then stands (a
+   critic's run with the Psalm 116:15 link removed gives 42, 80 and 6).
+   Any pair the script lists as showable still passing in (b) means the
+   check cannot
    see the section.
 5. Median and 95th-percentile search time, with 20,000 and with 60,000 rows.
    (The first draft's 28 ms and 40 ms were measured with links inside
@@ -2715,7 +2772,11 @@ database and on the shipped database, with at least 3,000 test rows:
    `i lost my job`); a spell-corrected search returns none (`remarriage`,
    `cremation`); the seven forgive-myself forms return none, being on the
    no-section list, under every choice in Decision 2, and `forgive others`
-   keeps its section; `forSong()` returns none. Proof: fixtures. **The
+   keeps its section; `forSong()` returns none. Proof: fixtures, run on the
+   scratch build or a unit-test database with test rows under every theme
+   they name, because on an empty table "returns no section" proves
+   nothing and `forgive others` cannot keep one. In the ordinary gate the
+   `forgive others` fixture is pending until its theme is admitted. **The
    harm list is not among these yet.** No harm list exists until step 4,
    and under Decision 2's choice (c) none ever does. So when this item is
    built, the check "a search answered by the harm list returns no section,
@@ -2857,7 +2918,7 @@ it cites.
 | 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13; step 3 | P02 supplies rows |
 | 5 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
 | 6 | Item 3: the word list | P01 Item 10, which P01 places in its Release C, after its Items 1, 2, 3, 5, 7 and 8; Decision 4 | one build, P01's, with this plan's five requirements |
-| 7 | Theme list work: the 10 ready words (4c); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `decision making` likewise waits for its one harm row, and `gods plan`, `gods promises`, `reading the bible` and `hard times` for the same key | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
+| 7 | Theme list work: the four ready words (4c); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision making` and `strength in hard times` need the same key, and `thankfulness`, `unforgiveness` and `bullying` wait for a few named searches to have rows | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
 | 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
@@ -2883,9 +2944,10 @@ later step of this plan waits for it. Step 10b needs step 4. So the pilot
 cannot report "go", and the full reading cannot start, until the
 whole-search key exists. Steps 2, 3, 5, 7, 8, 9 and the pilot's reading
 (10a) do not wait, with named exceptions inside step 7: the words `gospel`,
-`gods plan`, `gods promises`, `reading the bible` and `hard times` need the
-whole-search key and `decision making` needs one harm row, so they follow
-step 4, and the freeze does not wait for them. Step 9 no longer leans on
+`gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision
+making` and `strength in hard times` need the whole-search key, and
+`thankfulness`, `unforgiveness` and `bullying` need rows for a few named
+searches, so they follow step 4, and the freeze does not wait for them. Step 9 no longer leans on
 harm rows, because Item 7 has its own no-section list; its one check about
 the harm list reports not-applicable until step 4 is done. Jesse is asked in Decision 1 whether to wait for P01 or to
 build those P01 items first.
@@ -2908,7 +2970,7 @@ if P01 changes that mechanism this plan follows.
 | Question frames ("bible verses about") | P01 | Fault 4; until then Item 7's section does not show for a framed search |
 | Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field **in place of** P01's `exact` block, and the checked count in `concordance()` for one word; the display added to P01's Maskil item; and, only if Jesse asks for it in Decision 1, building the lookup ahead of the rest of Release C |
 | Passage names and aliases (P01 Item 3) | P01 | the reading proposes candidates (`names`) |
-| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s 10 words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
+| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s four words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
 | Partial-quotation rule | P02 Item 2 | see the warning below |
 | Spelling correction | P02 Item 4(e) | not in P01 |
 | Scoring every word match | neither yet | Decision 5 |
@@ -3048,16 +3110,20 @@ recommendation is provisional and nothing irreversible rests on it.
 5. **Scoring every word match.** It removes a quiet advantage for earlier
    books and changes one search in five. Recommended: a separate ranking
    change inside P01, every changed first result read.
-6. **Everyday words.** Teach the 10 words that passed every run (Item 4c).
-   Three that earlier drafts called ready are withdrawn, because each takes
-   over longer searches that hold its words: `gods plan` would capture `was
-   my rape gods plan`; `gods promises` would put God's-faithfulness
-   passages first for `gods promises for healing` and `gods promises for
-   the lonely`; `reading the bible` would do the same to `reading the bible
-   when depressed`. One of the 10, `decision making`, is taught only once
-   `making the decision to end my life` has its own crisis answer; if you
-   choose (b) or (c) in Decision 2 it never has one here, and the word is
-   left for P01. Leave refused words refused;
+6. **Everyday words.** Teach four now: `easter`, `greed`, `orphans`,
+   `retirement`. Earlier drafts said 20, then 12, then 10; each count fell
+   when someone ran longer searches that hold the word, so this draft
+   writes the test down and runs every word against it (Item 4c). Three
+   more words are right for their own search and wrong for a few longer
+   ones, and wait until those searches have their own answer:
+   `thankfulness` (`thankfulness when depressed` would lead with "in
+   everything give thanks"), `unforgiveness` (`unforgiveness toward
+   myself` would lead with "seventy times seven") and `bullying`
+   (`bullying and suicide`). Six need P01's whole-search key, because a
+   wording of two words takes over every longer search that holds both:
+   `gods plan`, `gods promises`, `reading the bible`, `hard times`,
+   `decision making`, `strength in hard times`. `bad company` is dropped;
+   its theme already answers it. Leave refused words refused;
    decide the 22 several-sense words one by one from the list in
    `THEMES-AND-SEARCHES.md` section 3 (`second chance` is now among
    them). Recommended: yes.
@@ -3126,41 +3192,48 @@ recommendation is provisional and nothing irreversible rests on it.
     `will god make me rich if i tithe` and `tithe and be blessed`; and the
     hand links that sit inside a speech God rebukes, which a script will
     list; and any disputed subject whose existing hand links show one side
-    only, which the batch report will name. **One to decide now, and it has been waiting since September: Psalm
-    116:15 on illness and grief searches.** Two things you approved pull
-    against each other. Your ruling of 2026-08-15, as three files record
-    it, keeps Psalm 116:15 ("Precious in the LORD’s sight is the death of
-    his saints") off illness and grief searches; the grief theme's file
-    calls it "true and easily devastating out of context". Three days later
-    the book admission linked it, with Philippians 1:21-23 ("to die is
-    gain"), for searches about the death of a believer, inside the same
-    theme that answers `cancer`. The test looks only at the first ten
-    results, and the psalm sits just under that line: eleventh for
-    `cancer`, `i have cancer`, `my dad has cancer`, `terminal illness`,
-    `diagnosed with cancer` and `hospice`, tenth for `facing death`, fourth
-    or fifth for the bare search `death`, twenty-second for `death of a
-    loved one` (`evidence/rev2/results/psalm-116-15-pages.txt`, both
-    databases). The September plan on `main` found the same and asked you
-    the same question (its section A1.9, Ruling 3); no answer is on
-    record. Three choices. (a) Remove the psalm's link. Run on a copy of
-    both databases (`results/psalm-116-15-remove.txt`): it leaves all
-    sixteen illness, dying and grief pages tried; on fifteen the first nine
-    results do not change, and on bare `death` the results below it move
-    up; a person who types the psalm's own words still gets it first. No
-    test requires the psalm (the death-of-a-believer test only accepts
-    it); the full test run was not repeated on the copy and is part of the
-    change. (b) Keep it for the death-of-a-believer searches (`to die is
-    gain`, `when a believer dies`) and take it off the illness ones, by
+    only, which the batch report will name. **One to decide now, and you have been asked it before: Psalm 116:15 on
+    illness and grief searches.** Two records pull against each other.
+    Your standing decision keeps Psalm 116:15 ("Precious in the LORD’s
+    sight is the death of his saints") off illness and grief searches.
+    Three files record it: the grief theme's file ("true and easily
+    devastating out of context"), the test for `diagnosed with cancer`,
+    and the caring-for-parents theme's file. Two records date it
+    2026-07-31 and one 2026-08-15. Then the book admission of 2026-08-18
+    linked the psalm, with Philippians 1:21-23 ("to die is gain"), for
+    searches about the death of a believer, inside the same theme that
+    answers `cancer`. No record shows you approved that link in
+    particular; it came in with the books harvest. The test looks only at
+    the first ten results, and the psalm sits just under that line:
+    eleventh for `cancer`, `i have cancer`, `my dad has cancer`, `terminal
+    illness`, `diagnosed with cancer` and `hospice`, tenth for `facing
+    death`, fourth or fifth for the bare search `death`, twenty-second for
+    `death of a loved one` (`evidence/rev2/results/psalm-116-15-pages.txt`,
+    both databases). You were asked about this in August (ruling J7, part
+    iii, for a caregiver's searches) and again in the September plan on
+    `main` (section A1.9, Ruling 3), which recommended removing the link;
+    neither has an answer on record, and one answer settles both. Three
+    choices. (a) Remove the psalm's link. Run on a copy of both databases
+    (`results/psalm-116-15-remove.txt`): it leaves all sixteen illness,
+    dying and grief pages tried; on fifteen the first nine results do not
+    change, and on bare `death` the results below it move up. What it
+    costs: the psalm also leaves `to die is gain` and `when a believer
+    dies`, where it is eleventh today and where it fits. A person who types
+    the psalm's own words still gets it first. No test requires it (the
+    death-of-a-believer test only accepts it); the full test run was not
+    repeated on the copy and is part of the change. (b) Keep it for the
+    death-of-a-believer searches and take it off the illness ones, by
     splitting that theme in two by wording. Not run; it would be run in
     step 7 and shown to you as before-and-after pages first. (c) Leave it.
-    Recommended: (a), as the September plan also recommended, because it
-    restores the ruling as recorded and changes nothing else.
-    **Philippians 1:21-23 is a separate and smaller question.** It is third
-    to sixth on the same illness searches. It was admitted on purpose,
-    with a written reason, for the dying, and it is the right first answer
-    to `to die is gain`. Recommended: leave it; if you would rather a
-    person who types `cancer` did not meet "to die is gain" on the first
-    screen, that is choice (b), and say so. For the rest, you decide each list when it
+    Recommended: (a), as the September plan also recommended. Read alone
+    by someone just diagnosed, the verse can sound as if God welcomes
+    their death; the psalm itself is thanksgiving for being rescued from
+    death. **Philippians 1:21-23 is a separate and smaller question.** It
+    is third to sixth on the same illness searches. It was admitted on
+    purpose, with a written reason, for the dying, and it is the right
+    first answer to `to die is gain`. Recommended: leave it; if you would
+    rather a person who types `cancer` did not meet "to die is gain" on
+    the first screen, that is choice (b), and say so. For the rest, you decide each list when it
     arrives.
 15. **Disputed subjects** (baptism, tithing, Sabbath, spiritual gifts and
     the rest of Item 5's list). You are not asked to decide any of them. The

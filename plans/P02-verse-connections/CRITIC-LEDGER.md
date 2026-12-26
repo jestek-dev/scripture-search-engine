@@ -667,3 +667,60 @@ with a measured recommendation, three months earlier.
 Also noticed and not acted on: `my mom died` leads with Romans 6:8 by a word
 match and reaches no grief theme (both databases). It belongs with the "X
 died" wordings already in Item 5's grief row and is left for step 7.
+
+### Round 6 (rev 2, sixth draft, commit `6153b89`)
+
+Three units went back (model: Opus): Items 4 and 7, still open, and the
+theme note, re-sent for its fifth and last round because round 5 had
+changed its word list. **Item 7 PASS. Item 4 NOT PASS (0 blockers, 1
+major). Theme note NOT PASS (1 major); its critic withdrew its round 4
+pass.** Eight of the nine units have passed at some point; seven stand as
+passed (Items 1, 2, 3, 5, 6, 7, and 8 with the frame). Scripts and outputs:
+`evidence/rev2/critic-round6/`. No defect was contested.
+
+| Unit | Critic id | Round | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|---|
+| 4 | acea40dcf70f82adf | 6 | NOT PASS | 0 / 1 / 1 | 10/9/7/n-a/7/10 | The "negative fixture" test is absolute and nearly empty. Supplied with searches, `unforgiveness` puts "seventy times seven" first for `unforgiveness toward myself`. Decision 14 gave Jesse the wrong history of his own ruling |
+| 7 | ad97dbd3fd686131b | 6 | **PASS** | 0 / 0 / 2 | 10/9/10/10/10/9 | Ran the Psalm 116:15 removal against condition 4(b): the rule holds, only the printed counts go stale. The fixtures of Done-when 9 prove nothing on an empty table |
+| Theme note | a48d51390c4c09908 | 5 (last) | NOT PASS | 0 / 1 / 3 | 9/7/7/n-a/9/9 | About 120 longer searches on both databases: `decision making` takes first place from James 1:5 for `wisdom in decision making`; the row claimed a run that the evidence does not contain |
+
+The two critics who tested the ten words used different searches and
+different bars, and named different words. Item 4's critic: bar the word
+only for crisis searches (a barred passage, or a lost first result);
+`unforgiveness` is the serious one. The theme note's critic: today's first
+passage must stay in the first three; `decision making` and `strength in
+hard times` fail; the honest number is eight.
+
+#### Outcome of each round 6 defect in the seventh draft
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 4 | R6-D1 | M | The test is undefined; `unforgiveness` and others fail when longer searches are supplied | Fixed by a run, and further than either critic asked. A written test of three conditions (Item 4c) replaces the rule; the author wrote `word-takeover-test.mts`, pooled both critics' 121 longer searches with four fixed crisis endings, and ran every candidate on both databases. Four words pass (`easter`, `greed`, `orphans`, `retirement`). `thankfulness`, `unforgiveness` and `bullying` wait for named searches to have rows, as the critic prescribed for `unforgiveness`; the three self-forgiveness searches join Item 5's guard row. `decision making` and `strength in hard times` go to the whole-search key. `bad company` is dropped (its own search is already answered). Done-when 6 lets a failing word drop out |
+| 4 | R6-D2 | m | Decision 14's history | Fixed in Decision 14 and Item 4(a): the dates as the records give them (2026-07-31 twice, 2026-08-15 once; checked in the rulings ledger item 20 and the approvals file); no claim that Jesse approved the link; asked in August (J7 part iii) and in September; the cost of removal stated (the psalm also leaves the death-of-a-believer pages). The critic's reading of the psalm is used in the recommendation |
+| 7 | R6-D1 | m | Which database Done-when 9's fixtures run on | Fixed as prescribed |
+| 7 | R6-D2 | m | Decision 14's outcome not carried into the run conditions | Fixed as prescribed: condition 3; 4(b)'s counts are a snapshot recomputed by script, with the critic's 42 / 80 / 6 quoted |
+| Themes | R5-D1 | M | Two more words fail; the "none changes" claim is unsupported | Fixed after its last round, so not re-reviewed by its critic: both words moved; the claim removed; the row now says what was run. The count is four, not the critic's eight, because the written test also weighs the other critic's crisis searches |
+| Themes | R5-D2 | m | `bullying` needs the crisis condition | Fixed: it waits for the three named searches |
+| Themes | R5-D3 | m | The rule is too loose to apply | Fixed: the written test; the critic's "first three" bar is conditions 2 and 3, by theme |
+| Themes | R5-D4 | m | Two stale statements | Fixed: the limits section; the JSON note |
+
+**The theme note stops here without a pass** (Normal tier, five rounds
+used). It is marked UNVERIFIED at its head, with the critic's own
+statement, what was done afterwards, and that the fixes have not been back
+to its critic. Its word list is the same as Item 4(c)'s, which goes to its
+critic in round 7, and the final sweep reads the note.
+
+**What the author's run found beyond the defects.** The crisis endings were
+also joined to ten words the engine already knows
+(`results/crisis-pairing-today.txt`). On both databases a second topic
+often takes first place from "Hope in despair": `prayer and suicide` (it
+falls to fourth), `forgiveness and suicide`, `faith and suicide`, `tithing
+and suicide` (Malachi 3:10 leads). "Grief and loss" led all ten of its
+pairs. This is today's behaviour and no new word causes it. It is recorded
+in Item 4(c) as a measured case for the ranking work; no rule is proposed
+without a run (rule 12).
+
+**Lesson recorded.** Three drafts in a row called words ready on their own
+search. A word taught by key words joins every longer search that holds
+it, so "ready" is a claim about those searches, and it needs a stated test
+and a stated pool before it is made.

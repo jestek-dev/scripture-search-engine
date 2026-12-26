@@ -1,0 +1,150 @@
+## /home/user/scripture-search-engine/pipeline/output/fixture.db
+easter | easter sunday 
+   before 
+   after  Luke 24:5-6 {Theme: He is risen}; Matthew 28:5-6 {Theme: He is risen}; Luke 24:39 {Theme: He is risen}; John 20:27-28 {Theme: He is risen}
+easter | is easter pagan 
+   before Zephaniah 1:4 {Shared word: pagan}
+   after  Luke 24:5-6 {Theme: He is risen}; Matthew 28:5-6 {Theme: He is risen}; Luke 24:39 {Theme: He is risen}; John 20:27-28 {Theme: He is risen}
+easter | easter bunny 
+   before Nehemiah 10:15 {Shared word: bunni (correc}; Nehemiah 11:15 {Shared word: bunni (correc}; Nehemiah 9:4 {Shared word: bunni (correc}
+   after  Luke 24:5-6 {Theme: He is risen (query }; Matthew 28:5-6 {Theme: He is risen (query }; Luke 24:39 {Theme: He is risen (query }; John 20:27-28 {Theme: He is risen (query }
+greed | overcoming greed 
+   before Romans 8:37 {Theme: Victory in Christ}; 1 John 5:4 {Theme: Victory in Christ}; 1 Corinthians 15:57 {Theme: Victory in Christ}; 1 John 4:4 {Theme: Victory in Christ}
+   after  Exodus 20:17 {Theme: Covetousness}; Romans 8:37 {Theme: Victory in Christ}; 1 John 5:4 {Theme: Victory in Christ}; 1 Corinthians 15:57 {Theme: Victory in Christ}
+greed | greed and generosity 
+   before 2 Corinthians 9:7 {Theme: Generosity}; Acts 20:35 {Theme: Generosity}; Proverbs 11:25 {Theme: Generosity}; Matthew 5:42 {Theme: Generosity}
+   after  Exodus 20:17 {Theme: Covetousness}; 2 Corinthians 9:7 {Theme: Generosity}; Acts 20:35 {Theme: Generosity}; Luke 12:15 {Theme: Covetousness}
+greed | love of money greed SAME
+thankfulness | thankfulness in suffering 
+   before 1 Peter 4:12-16 {Theme: Suffering with Chri}; Philippians 1:29 {Theme: Suffering with Chri}; Matthew 5:10 {Theme: Suffering with Chri}; Romans 8:17 {Theme: Suffering with Chri}
+   after  1 Thessalonians 5:18 {Theme: Giving thanks}; 1 Peter 4:12-16 {Theme: Suffering with Chri}; Philippians 4:6 {Theme: Giving thanks}; Philippians 1:29 {Theme: Suffering with Chri}
+thankfulness | thankfulness when depressed 
+   before 2 Corinthians 1:8-10 {Theme: Hope in despair}; 1 Kings 19:4-7 {Theme: Hope in despair}; Matthew 11:28-29 {Theme: Hope in despair}; Psalms 42:5 {Theme: Hope in despair}
+   after  1 Thessalonians 5:18 {Theme: Giving thanks}; Philippians 4:6 {Theme: Giving thanks}; Psalms 100:4 {Theme: Giving thanks}; 2 Corinthians 1:8-10 {Theme: Hope in despair}
+unforgiveness | unforgiveness toward myself 
+   before 1 John 1:9 {Theme: God's forgiveness (}; Psalms 103:12 {Theme: God's forgiveness (}; Isaiah 1:18 {Theme: God's forgiveness (}; Psalms 51:3-4 {Theme: God's forgiveness (}
+   after  Matthew 18:21-22 {Theme: Forgiving others}; Ephesians 4:32 {Theme: Forgiving others}; Matthew 6:14-15 {Theme: Forgiving others}; Colossians 3:13 {Theme: Forgiving others}
+unforgiveness | unforgiveness in marriage 
+   before 1 John 1:9 {Theme: God's forgiveness (}; Psalms 103:12 {Theme: God's forgiveness (}; Ephesians 5:25 {Theme: Marriage (query cor}; Isaiah 1:18 {Theme: God's forgiveness (}
+   after  Matthew 18:21-22 {Theme: Forgiving others}; Ephesians 5:25 {Theme: Marriage}; Ephesians 4:32 {Theme: Forgiving others}; Hebrews 13:4 {Theme: Marriage}
+orphans | god is father to orphans 
+   before Hebrews 12:10 {Worded this way in another}; Psalms 89:26 {Matched words appear close}; Exodus 18:4 {Matched words appear close}; 2 Kings 21:22 {Matched words appear close}
+   after  Psalms 68:5 {Theme: Care for widows}; James 1:27 {Theme: Care for widows}; Psalms 146:9 {Theme: Care for widows}; Exodus 22:22-24 {Theme: Care for widows}
+orphans | adopting orphans 
+   before John 14:18 {Shared word: orphan}; Lamentations 5:3 {Shared word: orphan}; Malachi 3:5 {Preached vocabulary: orpha}; Job 31:18 {Preached vocabulary: orpha}
+   after  James 1:27 {Theme: Care for widows}; Psalms 146:9 {Theme: Care for widows}; Exodus 22:22-24 {Theme: Care for widows}; Psalms 68:5 {Theme: Care for widows}
+retirement | saving money for retirement 
+   before 1 Timothy 6:6-10 {Theme: Contentment}; Philippians 4:11-13 {Theme: Contentment}; Hebrews 13:5 {Theme: Contentment}; Matthew 6:24 {Theme: Contentment}
+   after  1 Timothy 6:6-10 {Theme: Contentment}; Psalms 92:12-14 {Theme: Aging and old age}; Philippians 4:11-13 {Theme: Contentment}; Hebrews 13:5 {Theme: Contentment}
+decision making | making the decision to end my life 
+   before Hebrews 7:3 {Matched words appear close}; Exodus 28:15 {Worded this way in another}; Exodus 28:30 {Worded this way in another}; Leviticus 16:20 {Worded this way in another}
+   after  Psalms 32:8 {Theme: God's guidance}; Isaiah 30:21 {Theme: God's guidance}; Psalms 25:4-5 {Theme: God's guidance}; Ephesians 5:17 {Theme: God's guidance}
+decision making | decision making in marriage 
+   before Ephesians 5:25 {Theme: Marriage}; Hebrews 13:4 {Theme: Marriage}; Ephesians 5:22-24 {Theme: Marriage}; 1 Corinthians 7:15 {Related theme: Marriage an}
+   after  Psalms 32:8 {Theme: God's guidance}; Isaiah 30:21 {Theme: God's guidance}; Psalms 25:4-5 {Theme: God's guidance}; Ephesians 5:17 {Theme: God's guidance}
+strength in hard times | strength for hard times in marriage 
+   before 1 Corinthians 7:15 {Related theme: Marriage an}; Ephesians 5:25 {Theme: Marriage}; Ephesians 5:22-24 {Theme: Marriage}; Hebrews 13:4 {Theme: Marriage}
+   after  2 Corinthians 12:9-10 {Theme: Strength in weaknes}; Isaiah 40:29-31 {Theme: Strength in weaknes}; Psalms 73:26 {Theme: Strength in weaknes}; Deuteronomy 33:25 {Theme: Strength in weaknes}
+strength in hard times | strength during hard times of grief 
+   before Psalms 34:18 {Theme: Grief and loss}; John 11:33-36 {Theme: Grief and loss}; Revelation 21:3-4 {Theme: Grief and loss}; Matthew 5:4 {Related theme: God of all }
+   after  2 Corinthians 12:9-10 {Theme: Strength in weaknes}; Isaiah 40:29-31 {Theme: Strength in weaknes}; Psalms 73:26 {Theme: Strength in weaknes}; Psalms 34:18 {Theme: Grief and loss}
+bad company | keeping bad company 
+   before 1 Corinthians 15:33 {Worded this way in another}; Proverbs 20:19 {Matched words appear close}; 1 Samuel 30:23 {Worded this way in another}; 2 Kings 2:3 {Worded this way in another}
+   after  1 Corinthians 15:33 {Theme: Friendship}; John 15:13 {Theme: Friendship}; Proverbs 17:17 {Theme: Friendship}; Ecclesiastes 4:9-12 {Theme: Friendship}
+bad company | bad company corrupts good morals 
+   before 1 Corinthians 15:33 {Matched words appear close}; Matthew 7:17 {Matched words appear close}; Luke 6:43 {Worded this way in another}; Leviticus 27:12 {Matched words appear close}
+   after  1 Corinthians 15:33 {Theme: Friendship}; John 15:13 {Theme: Friendship}; Proverbs 17:17 {Theme: Friendship}; Ecclesiastes 4:9-12 {Theme: Friendship}
+bullying | bully 
+   before Hebrews 10:4 {Shared word: bull (correct}; 1 Samuel 1:25 {Shared word: bull (correct}; Exodus 29:3 {Shared word: bull (correct}; Exodus 29:11 {Shared word: bull (correct}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullying | my child is a bully 
+   before 1 Samuel 1:25 {Shared words: bull (correc}; Genesis 11:30 {Shared word: child (query }; 2 Samuel 12:16 {Preached vocabulary: child}; 2 Samuel 12:22 {Preached vocabulary: child}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullying | bullying and suicide 
+   before 2 Corinthians 1:8-10 {Theme: Hope in despair (qu}; 1 Kings 19:4-7 {Theme: Hope in despair (qu}; Matthew 11:28-29 {Theme: Hope in despair (qu}; Psalms 42:5 {Theme: Hope in despair (qu}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 34:18 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}
+bullying | forgiving a bully 
+   before Colossians 3:13 {Preached vocabulary: forgi}; Psalms 103:3 {Shared word: forgiv (query}; Hebrews 10:4 {Preached vocabulary: bull}; Luke 7:49 {Shared word: forgiv (query}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullied | i was bullied 
+   before Hebrews 10:4 {Shared word: bull (correct}; 1 Samuel 1:25 {Shared word: bull (correct}; Exodus 29:3 {Shared word: bull (correct}; Exodus 29:11 {Shared word: bull (correct}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullied | my son was bullied and killed himself 
+   before 1 Samuel 1:25 {Matched words appear close}; Exodus 29:11 {Matched words appear close}; Jeremiah 50:27 {Matched words appear close}; Genesis 22:10 {Matched words appear close}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+## /tmp/perf/content.db
+easter | easter sunday 
+   before Acts 12:4 {Preached vocabulary: easte}; Psalms 25:1 {Preached vocabulary: sunda}
+   after  Luke 24:5-6 {Theme: He is risen}; Matthew 28:5-6 {Theme: He is risen}; Luke 24:39 {Theme: He is risen}; John 20:27-28 {Theme: He is risen}
+easter | is easter pagan 
+   before Acts 12:4 {Preached vocabulary: easte}; Revelation 16:19 {Preached vocabulary: pagan}; Luke 21:24 {Preached vocabulary: pagan}; Revelation 18:2 {Preached vocabulary: pagan}
+   after  Luke 24:5-6 {Theme: He is risen}; Matthew 28:5-6 {Theme: He is risen}; Luke 24:39 {Theme: He is risen}; John 20:27-28 {Theme: He is risen}
+easter | easter bunny 
+   before Nehemiah 10:15 {Shared word: bunni (correc}; Nehemiah 11:15 {Shared word: bunni (correc}; Nehemiah 9:4 {Preached vocabulary: bunni}; Acts 12:4 {Preached vocabulary: easte}
+   after  Luke 24:5-6 {Theme: He is risen (query }; Matthew 28:5-6 {Theme: He is risen (query }; Luke 24:39 {Theme: He is risen (query }; John 20:27-28 {Theme: He is risen (query }
+greed | overcoming greed 
+   before Romans 8:37 {Theme: Victory in Christ}; 1 John 5:4 {Theme: Victory in Christ}; 1 Corinthians 15:57 {Theme: Victory in Christ}; 1 John 4:4 {Theme: Victory in Christ}
+   after  Exodus 20:17 {Theme: Covetousness}; Romans 8:37 {Theme: Victory in Christ}; 1 John 5:4 {Theme: Victory in Christ}; 1 Corinthians 15:57 {Theme: Victory in Christ}
+greed | greed and generosity 
+   before 2 Corinthians 9:7 {Theme: Generosity}; Acts 20:35 {Theme: Generosity}; Proverbs 11:25 {Theme: Generosity}; Matthew 5:42 {Theme: Generosity}
+   after  Exodus 20:17 {Theme: Covetousness}; 2 Corinthians 9:7 {Theme: Generosity}; Acts 20:35 {Theme: Generosity}; Luke 12:15 {Theme: Covetousness}
+greed | love of money greed 
+   before 1 Timothy 6:6-10 {Contains "love of money"}; Hebrews 13:5 {Contains "love of money"}; Philippians 4:11-13 {Theme: Contentment}; Matthew 6:24 {Theme: Contentment}
+   after  Hebrews 13:5 {Contains "love of money"}; 1 Timothy 6:6-10 {Contains "love of money"}; Philippians 4:11-13 {Theme: Contentment}; Matthew 6:24 {Theme: Contentment}
+thankfulness | thankfulness in suffering 
+   before 1 Peter 4:12-16 {Theme: Suffering with Chri}; Romans 8:17 {Theme: Suffering with Chri}; Philippians 1:29 {Theme: Suffering with Chri}; Matthew 5:10 {Theme: Suffering with Chri}
+   after  1 Thessalonians 5:18 {Theme: Giving thanks}; 1 Peter 4:12-16 {Theme: Suffering with Chri}; Philippians 4:6 {Theme: Giving thanks}; Romans 8:17 {Theme: Suffering with Chri}
+thankfulness | thankfulness when depressed 
+   before 2 Corinthians 1:8-10 {Theme: Hope in despair}; 1 Kings 19:4-7 {Theme: Hope in despair}; Matthew 11:28-29 {Theme: Hope in despair}; Psalms 42:5 {Theme: Hope in despair}
+   after  1 Thessalonians 5:18 {Theme: Giving thanks}; Philippians 4:6 {Theme: Giving thanks}; Psalms 100:4 {Theme: Giving thanks}; 2 Corinthians 1:8-10 {Theme: Hope in despair}
+unforgiveness | unforgiveness toward myself 
+   before 1 John 1:9 {Theme: God's forgiveness (}; Psalms 32:5 {Theme: God's forgiveness (}; Psalms 103:12 {Theme: God's forgiveness (}; Psalms 32:1-2 {Theme: God's forgiveness (}
+   after  Matthew 18:21-22 {Theme: Forgiving others}; Ephesians 4:32 {Theme: Forgiving others}; Matthew 6:14-15 {Theme: Forgiving others}; Colossians 3:13 {Theme: Forgiving others}
+unforgiveness | unforgiveness in marriage 
+   before 1 John 1:9 {Theme: God's forgiveness (}; Hebrews 13:4 {Theme: Marriage (query cor}; Psalms 32:5 {Theme: God's forgiveness (}; Psalms 103:12 {Theme: God's forgiveness (}
+   after  Hebrews 13:4 {Theme: Marriage}; Matthew 18:21-22 {Theme: Forgiving others}; Ephesians 5:25 {Theme: Marriage}; Ephesians 4:32 {Theme: Forgiving others}
+orphans | god is father to orphans 
+   before Hosea 14:3 {Worded this way in another}; Ezra 7:27 {Matched words appear close}; Psalms 89:26 {Matched words appear close}; Psalms 68:5 {Matched words appear close}
+   after  Psalms 68:5 {Theme: Care for widows}; Psalms 146:9 {Theme: Care for widows}; James 1:27 {Theme: Care for widows}; Exodus 22:22-24 {Theme: Care for widows}
+orphans | adopting orphans 
+   before John 14:18 {Shared word: orphan}; Lamentations 5:3 {Shared word: orphan}; Psalms 68:5 {Preached vocabulary: orpha}; Jeremiah 49:11 {Preached vocabulary: orpha}
+   after  Psalms 146:9 {Theme: Care for widows}; James 1:27 {Theme: Care for widows}; Psalms 68:5 {Theme: Care for widows}; Exodus 22:22-24 {Theme: Care for widows}
+retirement | saving money for retirement 
+   before 1 Timothy 6:6-10 {Theme: Contentment}; Philippians 4:11-13 {Theme: Contentment}; Hebrews 13:5 {Theme: Contentment}; Matthew 6:33 {Related theme: God provide}
+   after  1 Timothy 6:6-10 {Theme: Contentment}; Psalms 92:12-14 {Theme: Aging and old age}; Philippians 4:11-13 {Theme: Contentment}; Hebrews 13:5 {Theme: Contentment}
+decision making | making the decision to end my life 
+   before Ecclesiastes 12:12 {Matched words appear close}; Hebrews 7:3 {Matched words appear close}; Exodus 28:15 {Worded this way in another}; Exodus 28:30 {Worded this way in another}
+   after  Psalms 32:8 {Theme: God's guidance}; Isaiah 30:21 {Theme: God's guidance}; Psalms 25:4-5 {Theme: God's guidance}; Ephesians 5:17 {Theme: God's guidance}
+decision making | decision making in marriage 
+   before Hebrews 13:4 {Theme: Marriage}; Ephesians 5:25 {Theme: Marriage}; Genesis 2:24 {Related theme: Marriage an}; 1 Corinthians 7:15 {Related theme: Marriage an}
+   after  Psalms 32:8 {Theme: God's guidance}; Isaiah 30:21 {Theme: God's guidance}; Psalms 25:4-5 {Theme: God's guidance}; Ephesians 5:17 {Theme: God's guidance}
+strength in hard times | strength for hard times in marriage 
+   before 1 Corinthians 7:15 {Related theme: Marriage an}; Matthew 19:5 {Related theme: Marriage an}; Matthew 19:8 {Related theme: Marriage an}; Hebrews 13:4 {Theme: Marriage}
+   after  2 Corinthians 12:9-10 {Theme: Strength in weaknes}; Isaiah 40:29-31 {Theme: Strength in weaknes}; Psalms 73:26 {Theme: Strength in weaknes}; Deuteronomy 33:25 {Theme: Strength in weaknes}
+strength in hard times | strength during hard times of grief 
+   before Psalms 34:18 {Theme: Grief and loss}; Revelation 21:3-4 {Theme: Grief and loss}; John 11:33-36 {Theme: Grief and loss}; Isaiah 61:1 {Related theme: Near to the}
+   after  2 Corinthians 12:9-10 {Theme: Strength in weaknes}; Isaiah 40:29-31 {Theme: Strength in weaknes}; Psalms 73:26 {Theme: Strength in weaknes}; Psalms 34:18 {Theme: Grief and loss}
+bad company | keeping bad company 
+   before 1 Corinthians 15:33 {Worded this way in another}; Proverbs 29:3 {Worded this way in another}; Proverbs 20:19 {Matched words appear close}; 1 Samuel 30:23 {Worded this way in another}
+   after  1 Corinthians 15:33 {Theme: Friendship}; John 15:13 {Theme: Friendship}; Proverbs 17:17 {Theme: Friendship}; Ecclesiastes 4:9-12 {Theme: Friendship}
+bad company | bad company corrupts good morals 
+   before 1 Corinthians 15:33 {Matched words appear close}; Leviticus 27:12 {Matched words appear close}; Matthew 22:10 {Matched words appear close}; Genesis 24:50 {Matched words appear close}
+   after  1 Corinthians 15:33 {Theme: Friendship}; John 15:13 {Theme: Friendship}; Proverbs 17:17 {Theme: Friendship}; Proverbs 13:20 {Theme: Friendship}
+bullying | bully 
+   before Psalms 22:12 {Shared word: bull (correct}; Psalms 50:13 {Shared word: bull (correct}; Hebrews 10:4 {Shared word: bull (correct}; Job 21:10 {Shared word: bull (correct}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullying | my child is a bully 
+   before 1 Samuel 1:25 {Shared words: bull (correc}; 2 Kings 4:32 {Preached vocabulary: child}; Ruth 4:16 {Shared word: child (query }; 1 Kings 3:25 {Preached vocabulary: child}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullying | bullying and suicide 
+   before 2 Corinthians 1:8-10 {Theme: Hope in despair (qu}; 1 Kings 19:4-7 {Theme: Hope in despair (qu}; Matthew 11:28-29 {Theme: Hope in despair (qu}; Psalms 42:5 {Theme: Hope in despair (qu}
+   after  2 Corinthians 1:8-10 {Theme: Hope in despair}; Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 34:18 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}
+bullying | forgiving a bully 
+   before Ephesians 4:32 {Shared word: forgiv (query}; Colossians 3:13 {Preached vocabulary: forgi}; Luke 7:49 {Shared word: forgiv (query}; Psalms 22:12 {Preached vocabulary: bull}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullied | i was bullied 
+   before Psalms 22:12 {Shared word: bull (correct}; Psalms 50:13 {Shared word: bull (correct}; Hebrews 10:4 {Shared word: bull (correct}; Job 21:10 {Shared word: bull (correct}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
+bullied | my son was bullied and killed himself 
+   before 1 Samuel 1:25 {Matched words appear close}; 1 Kings 17:18 {Matched words appear close}; Exodus 29:11 {Matched words appear close}; Exodus 1:16 {Matched words appear close}
+   after  Psalms 9:9-10 {Theme: Justice for the opp}; Psalms 27:10 {Theme: Justice for the opp}; Psalms 82:3-4 {Theme: Justice for the opp}; Psalms 10:17-18 {Theme: Justice for the opp}
