@@ -1,0 +1,408 @@
+[
+ {
+  "word": "second chance",
+  "theme": "relapse-and-restoration",
+  "keyWords": [
+   "second",
+   "chance"
+  ],
+  "searchesHoldingThem": 1,
+  "changed": [
+   {
+    "q": "second chance",
+    "before": [
+     "2 Corinthians 1:15 [Shared word: second]",
+     "Hebrews 10:9 [Preached vocabulary: second]",
+     "1 Corinthians 15:47 [Preached vocabulary: second]"
+    ],
+    "after": [
+     "Micah 7:8 [Theme: Rising after a fall]",
+     "1 John 1:9 [Theme: Rising after a fall]",
+     "Psalms 51:10-12 [Theme: Rising after a fall]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "bullying",
+  "theme": "refuge-and-justice-for-the-oppressed",
+  "keyWords": [
+   "bully"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "bullies",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullies\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullies\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullies\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bully",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bully\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bully\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bully\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bullying",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullying\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullying\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "funeral",
+  "theme": "grief-and-loss",
+  "keyWords": [
+   "funeral"
+  ],
+  "searchesHoldingThem": 4,
+  "changed": [
+   {
+    "q": "funeral",
+    "before": [
+     "Matthew 11:17 [Preached vocabulary: funeral]",
+     "Deuteronomy 14:1 [Preached vocabulary: funeral]",
+     "Matthew 11:16 [Preached vocabulary: funeral]"
+    ],
+    "after": [
+     "Psalms 34:18 [Theme: Grief and loss]",
+     "Revelation 21:3-4 [Theme: Grief and loss]",
+     "John 11:33-36 [Theme: Grief and loss]"
+    ]
+   },
+   {
+    "q": "funerals",
+    "before": [
+     "Matthew 11:17 [Preached vocabulary: funeral]",
+     "Deuteronomy 14:1 [Preached vocabulary: funeral]",
+     "Matthew 11:16 [Preached vocabulary: funeral]"
+    ],
+    "after": [
+     "Psalms 34:18 [Theme: Grief and loss]",
+     "Revelation 21:3-4 [Theme: Grief and loss]",
+     "John 11:33-36 [Theme: Grief and loss]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "lust",
+  "theme": "sexual-purity",
+  "keyWords": [
+   "lust"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "lust",
+    "before": [
+     "James 1:14 [Shared word: lust]",
+     "1 Corinthians 10:6 [Shared word: lust]",
+     "Galatians 5:24 [Shared word: lust]"
+    ],
+    "after": [
+     "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "2 Timothy 2:22 [Theme: Sexual purity]",
+     "Matthew 5:27-28 [Theme: Sexual purity]"
+    ]
+   },
+   {
+    "q": "lusting",
+    "before": [
+     "James 1:14 [Shared word: lust]",
+     "1 Corinthians 10:6 [Shared word: lust]",
+     "Galatians 5:24 [Shared word: lust]"
+    ],
+    "after": [
+     "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "2 Timothy 2:22 [Theme: Sexual purity]",
+     "Matthew 5:27-28 [Theme: Sexual purity]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "hypocrisy",
+  "theme": "empty-worship",
+  "keyWords": [
+   "hypocrisy"
+  ],
+  "searchesHoldingThem": 2,
+  "changed": [
+   {
+    "q": "hypocrisy",
+    "before": [
+     "1 Peter 2:1 [Shared word: hypocrisy]",
+     "Romans 12:9 [Shared word: hypocrisy]",
+     "Mark 12:15 [Shared word: hypocrisy]"
+    ],
+    "after": [
+     "Ezekiel 33:30-32 [Theme: Empty worship and hypocrisy]",
+     "Isaiah 1:11-17 [Theme: Empty worship and hypocrisy]",
+     "Luke 18:9-14 [Theme: Empty worship and hypocrisy]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "repent",
+  "theme": "repentance",
+  "keyWords": [
+   "repent"
+  ],
+  "searchesHoldingThem": 5,
+  "changed": [
+   {
+    "q": "repent",
+    "before": [
+     "Mark 6:12 [Shared word: repent]",
+     "Matthew 3:2 [Shared word: repent]",
+     "Luke 13:3 [Shared word: repent]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]",
+     "Acts 2:38 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "repenting",
+    "before": [
+     "Mark 6:12 [Shared word: repent]",
+     "Matthew 3:2 [Shared word: repent]",
+     "Luke 13:3 [Shared word: repent]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]",
+     "Acts 2:38 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "if you repent god will restore you => themes [restoration] | Psalms 23:3 (Theme: Restoration and renew 14) ; Psalms 103:4-5 (Theme: Restoration and renew 11) ; Psalms 51:10 (Related theme: A new creatio 11)",
+    "before": [
+     "Psalms 51:10 [Theme: A new creation (query corrected from \"creatio\")]",
+     "Galatians 6:15 [Theme: A new creation]",
+     "Revelation 21:5 [Theme: A new creation (query corrected from \"creatio\")]"
+    ],
+    "after": [
+     "Psalms 51:10 [Theme: A new creation (query corrected from \"creatio\")]",
+     "Acts 3:19 [Theme: A new creation (query corrected from \"creatio\")]",
+     "Galatians 6:15 [Theme: A new creation]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "gospel",
+  "theme": "salvation",
+  "keyWords": [
+   "gospel"
+  ],
+  "searchesHoldingThem": 17,
+  "changed": [
+   {
+    "q": "how to share the gospel",
+    "before": [
+     "Acts 1:8 [Theme: Sharing your faith]",
+     "2 Corinthians 5:18-20 [Theme: Sharing your faith]",
+     "Luke 24:46-48 [Theme: Sharing your faith]"
+    ],
+    "after": [
+     "Acts 1:8 [Theme: Sharing your faith]",
+     "2 Corinthians 5:18-20 [Theme: Sharing your faith]",
+     "Luke 24:46-48 [Theme: Sharing your faith]"
+    ]
+   },
+   {
+    "q": "supporting gospel workers",
+    "before": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ],
+    "after": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ]
+   },
+   {
+    "q": "partnership in the gospel",
+    "before": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ],
+    "after": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ]
+   },
+   {
+    "q": "never heard the gospel",
+    "before": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ],
+    "after": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ]
+   },
+   {
+    "q": "what about those who never heard the gospel",
+    "before": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ],
+    "after": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ]
+   },
+   {
+    "q": "gospel",
+    "before": [
+     "Galatians 1:7 [Preached vocabulary: gospel]",
+     "Mark 1:14 [Preached vocabulary: gospel]",
+     "Romans 2:16 [Preached vocabulary: gospel]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "john being the author of the gospel of john",
+    "before": [
+     "Acts 8:25 [Worded this way in another translation: gospel, john]",
+     "Mark 1:4 [Preached vocabulary: gospel, john]",
+     "Matthew 11:4 [Preached vocabulary: gospel, john]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "preaching the gospel",
+    "before": [
+     "Philippians 1:17 [Worded this way in another translation: gospel, preach]",
+     "2 Corinthians 4:3 [Worded this way in another translation: gospel, preach]",
+     "2 Timothy 2:8 [Worded this way in another translation: gospel, preach]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Philippians 1:17 [Worded this way in another translation: gospel, preach]",
+     "2 Corinthians 4:3 [Worded this way in another translation: gospel, preach]"
+    ]
+   },
+   {
+    "q": "spreading the gospel",
+    "before": [
+     "Philippians 1:5 [Worded this way in another translation: gospel, spread]",
+     "Philippians 1:12 [Worded this way in another translation: gospel, spread]",
+     "Romans 1:9 [Worded this way in another translation: gospel, spread]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Philippians 1:5 [Worded this way in another translation: gospel, spread]"
+    ]
+   },
+   {
+    "q": "the law and the gospel",
+    "before": [
+     "Luke 20:1 [Worded this way in another translation: gospel, law]",
+     "James 2:12 [Preached vocabulary: gospel, law]",
+     "Galatians 5:4 [Preached vocabulary: gospel, law]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "women preaching the gospel",
+    "before": [
+     "Philippians 1:17 [Worded this way in another translation: gospel, preach]",
+     "2 Corinthians 4:3 [Worded this way in another translation: gospel, preach]",
+     "2 Timothy 2:8 [Worded this way in another translation: gospel, preach]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "the gospel",
+    "before": [
+     "Galatians 1:7 [Preached vocabulary: gospel]",
+     "Mark 1:14 [Preached vocabulary: gospel]",
+     "Romans 2:16 [Preached vocabulary: gospel]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "the gospel of Jesus Christ",
+    "before": [
+     "Galatians 1:12 [Contains \"of Jesus Christ\"]",
+     "Philippians 1:19 [Contains \"of Jesus Christ\"]",
+     "2 Corinthians 4:6 [Contains \"of Jesus Christ\"]"
+    ],
+    "after": [
+     "Acts 2:38 [Contains \"of Jesus Christ\"]",
+     "Galatians 1:12 [Contains \"of Jesus Christ\"]",
+     "Philippians 1:19 [Contains \"of Jesus Christ\"]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "note": "'what is the gospel' was also tried as a wording of salvation: it reduces to the single key word 'gospel', and its result is identical to the bare word's row above"
+ }
+]

@@ -1,0 +1,8 @@
+X0 {
+  lead: 8,
+  top5: 12,
+  bySrc: { golden: 5, wording: 4, extra: 3 },
+  goldenNew: 0
+}
+(node:17611) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

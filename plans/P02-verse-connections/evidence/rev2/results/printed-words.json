@@ -1,0 +1,132 @@
+{
+ "verses": 31098,
+ "distinctPrintedWords": 12730,
+ "counts": {
+  "father": 951,
+  "father’s": 140,
+  "fathers": 532,
+  "fathers’": 0,
+  "god": 3552,
+  "god’s": 358,
+  "gods": 208,
+  "go": 1421,
+  "ox": 52,
+  "og": 22,
+  "might": 398,
+  "willing": 33,
+  "others": 83,
+  "will": 5582,
+  "love": 318,
+  "loved": 88,
+  "stumbling-block": 1,
+  "stumbling": 30,
+  "block": 16,
+  "obed-edom’s": 1
+ },
+ "godsPossessiveWithoutGod": 309,
+ "apostropheFormsNotS": [
+  [
+   "don’t",
+   1209
+  ],
+  [
+   "didn’t",
+   780
+  ],
+  [
+   "doesn’t",
+   305
+  ],
+  [
+   "won’t",
+   237
+  ],
+  [
+   "can’t",
+   187
+  ],
+  [
+   "isn’t",
+   159
+  ],
+  [
+   "aren’t",
+   97
+  ],
+  [
+   "haven’t",
+   87
+  ],
+  [
+   "wouldn’t",
+   73
+  ],
+  [
+   "couldn’t",
+   51
+  ],
+  [
+   "hasn’t",
+   49
+  ],
+  [
+   "wasn’t",
+   48
+  ],
+  [
+   "weren’t",
+   28
+  ],
+  [
+   "shouldn’t",
+   23
+  ],
+  [
+   "i’m",
+   14
+  ],
+  [
+   "hadn’t",
+   6
+  ],
+  [
+   "we’ll",
+   4
+  ],
+  [
+   "you’ll",
+   3
+  ],
+  [
+   "i’ll",
+   3
+  ],
+  [
+   "you’ve",
+   3
+  ],
+  [
+   "we’re",
+   1
+  ]
+ ],
+ "sFormsOnPronounLikeBases": [
+  [
+   "let’s",
+   166
+  ],
+  [
+   "it’s",
+   18
+  ],
+  [
+   "that’s",
+   1
+  ]
+ ],
+ "hyphenatedForms": 172,
+ "hyphenAndApostrophe": [
+  "obed-edom’s"
+ ],
+ "digits": []
+}

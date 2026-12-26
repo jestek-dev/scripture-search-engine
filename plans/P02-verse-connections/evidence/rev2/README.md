@@ -29,6 +29,12 @@ Set up once, from the repository root:
 | Fault 2 and Item 3: scoring every match changes 394 of 2,008 | `HEAD_JSON=$E/head-searches.json ONEWORD_JSON=$E/one-word-searches.json tsx $E/score-every-match.mts $PWD pipeline/output/fixture.db` | `results/score-every-match.json` |
 | Fault 3 and THEMES-AND-SEARCHES: which real searches reach a theme | `tsx $E/theme-reach.mts pipeline/output/fixture.db <topic-scores.txt> $E/head-searches.json <battery lists>` | `results/theme-reach.json` |
 | THEMES-AND-SEARCHES: 251 everyday topic words, 119 fire a theme | `ENGINE_DIST=$PWD/engine/dist DB=pipeline/output/fixture.db WORDS=$E/topic-words.json OUT=out.json tsx $E/topic-words.mts` | `results/topic-words.json`; the author's sorting of the 132 misses is `results/topic-words-classified.json` (a reading, not a measurement) |
+| Item 2: the Caesar repair at weight 0.85 and 0.80 (0.80 chosen: 5 searches change their first five, 0 first results, 0 new golden failures) | `SCRATCH_ENGINE=… WEIGHT=0.80 EXTRA=$E/real-searches.txt tsx $E/caesar-repair.mts $PWD pipeline/output/fixture.db /tmp/caesar.db out.json` | `results/caesar-repair-080.json`, `results/caesar-repair-085.json` |
+| Item 4(c) and THEMES-AND-SEARCHES: which everyday words are safe to teach (each alone, on a scratch copy; 12 ready) | `EXTRA=$E/real-searches.txt tsx $E/teach-word.mts $PWD pipeline/output/fixture.db /tmp/teach.db out.json "word=theme-id" …` | `results/teach-word.json` (16 words), `results/teach-word-round3.json` (7 more, after critic round 2) |
+| Item 3: counts of printed word forms (father 951, father’s 140, fathers 532; God 3,552, God’s 358, gods 208) | `python3 -I $E/printed-words.py pipeline/output/fixture.db out.json` | `results/printed-words.json` |
+| Item 5: the exclusions already in the golden fixtures (135 exclusions, 65 passages, 51 fixtures) | `python3 -I $E/existing-guards.py $PWD out.json` | `results/existing-guards.json` |
+| THEMES-AND-SEARCHES: every unreached topic that fits no family, listed for reading | `python3 -I $E/family-grouping.py` | `results/unsorted-topics.txt` (2,999 lines) |
+| THEMES-AND-SEARCHES and Item 4(a): what distress words from that list return today | `tsx $E/first-results.mts $PWD "taking your own life" "why me" …` | `results/unsorted-distress-leads.txt` |
 | Speed and size with more themes and links | `python3 $E/build-larger-databases.py content.db <dir>` then `tsx $E/speed-bench.mts <db> $E/speed-searches.json <label>` | `results/speed.jsonl` |
 
 `topic-scores.txt` is the OpenBible.info topical data (CC BY 4.0), taken from
@@ -57,3 +63,12 @@ folders, and their scratch engines and databases are not filed. Numbers in
 so. `real-searches.txt` is the 7,040-search list used for rule 12: the
 topical site's topics, the 251 everyday words, and the critics' crisis and
 quotation sets.
+
+## Critic round 2
+
+`critic-round2/` holds what the same nine critics produced when they
+re-checked the second draft (commit `a3fff26`), filed the same way: only
+files that are new or changed since round 1, no databases and no scratch
+engines. The third draft's numbers that come from a critic's run and were
+not re-run by the author say so (design D and rule 9 in Item 7; the quiet
+speed run in the theme note).

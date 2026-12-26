@@ -1,27 +1,23 @@
 {
- "note": "Second reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 1), made against each candidate theme's hand-chosen passages (results/inventory-join.json) and the recorded decisions in ontology/lexicon-inventory.yaml. The author's reading, not a measurement; none is a decision.",
+ "note": "Third reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 2). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The join that printed each candidate theme's passages was corrected first (it had dropped 14 themes whose file is named pastoral-<id>). The author's reading plus those runs; none is a decision.",
  "classes": {
-  "ready: the theme's first passages answer the word, no recorded refusal, no shared key word with a harmful search": [
+  "ready: taught alone on a scratch database, results read by the author and by a critic, no new golden failure": [
    "easter",
-   "christmas",
-   "crucifixion",
-   "murder",
    "greed",
    "thankfulness",
    "unforgiveness",
    "orphans",
-   "music",
-   "singing",
    "retirement",
-   "missions",
    "reading the bible",
    "decision making",
-   "hard times",
    "strength in hard times",
    "gods plan",
    "gods promises",
-   "waiting on god",
-   "endurance"
+   "bad company"
+  ],
+  "passed the same run after the join was corrected; not yet read by a critic": [
+   "second chance",
+   "bullying"
   ],
   "theme (or a narrower new one) must gain the right passages first": [
    "laziness",
@@ -31,9 +27,6 @@
    "homeless",
    "immigrants",
    "stealing",
-   "bad company",
-   "bullying",
-   "second chance",
    "wedding",
    "teenagers",
    "youth",
@@ -45,9 +38,12 @@
    "gods timing",
    "hearing gods voice",
    "loving your enemies",
-   "adultery"
+   "adultery",
+   "christmas",
+   "missions",
+   "crucifixion"
   ],
-  "several senses: a recorded sense decision first": [
+  "several senses, or a bad capture in the run: a recorded decision first": [
    "inspiration",
    "dating",
    "wine",
@@ -62,9 +58,13 @@
    "justice",
    "poor",
    "prophecy",
-   "funeral",
    "drugs",
-   "giving"
+   "giving",
+   "endurance",
+   "music",
+   "singing",
+   "waiting on god",
+   "dying"
   ],
   "recorded refusal in ontology/lexicon-inventory.yaml stands": [
    "alcohol",
@@ -76,15 +76,16 @@
    "glory",
    "assurance"
   ],
-  "record says \"deferred pending a measured gap\": candidate, with the record updated": [
+  "record says deferred or revisit: now measured; candidate, with the record updated": [
    "lust",
-   "dying",
-   "meditation"
+   "meditation",
+   "funeral"
   ],
-  "cannot be taught by key words today (the distinguishing word is dropped)": [
+  "cannot be taught by key words today (the distinguishing word is dropped, or the bare key word captures other searches)": [
    "gods will",
    "forgiving yourself",
-   "killing"
+   "killing",
+   "hard times"
   ],
   "on hold for Jesse (sensitive subjects)": [
    "masturbation",
@@ -92,13 +93,16 @@
    "divorce and remarriage",
    "remarriage"
   ],
-  "not a subject the Bible names: word search plus the plain statement": [
+  "not a subject the Bible names": [
    "voting",
    "gambling"
   ],
-  "belongs on the names list, not the theme list": [
+  "a name, not a theme": [
    "pentecost",
    "nativity"
+  ],
+  "left to word search (the theme link ranked a 17-verse range over the one verse)": [
+   "murder"
   ]
  }
 }

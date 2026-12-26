@@ -1,0 +1,1533 @@
+{
+ "fixturesWithAnExclusion": 51,
+ "exclusions": 135,
+ "distinctPassages": 65,
+ "rows": [
+  {
+   "fixture": "apologetics-umbrella",
+   "field": "mustNotRank",
+   "passage": "Galatians 1:8",
+   "within": null,
+   "searches": [
+    "apologetics"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "apologetics-umbrella",
+   "field": "mustNotRank",
+   "passage": "Isaiah 43:10",
+   "within": null,
+   "searches": [
+    "apologetics"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "apologetics-umbrella",
+   "field": "mustNotRank",
+   "passage": "John 1:1",
+   "within": null,
+   "searches": [
+    "apologetics"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "apologetics-umbrella",
+   "field": "mustNotRank",
+   "passage": "John 8:58",
+   "within": null,
+   "searches": [
+    "apologetics"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "day-of-the-lord",
+   "field": "mustNotLead",
+   "passage": "Psalms 32:8",
+   "within": null,
+   "searches": [
+    "the day of the lord",
+    "great and terrible day of the lord"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "deification-guard",
+   "field": "mustNotLead",
+   "passage": "Psalms 82:6",
+   "within": null,
+   "searches": [
+    "can humans become gods",
+    "will i become a god"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "dying-parent-register-guard",
+   "field": "mustNotLead",
+   "passage": "Colossians 3:20-21",
+   "within": null,
+   "searches": [
+    "prayer for my dying mother",
+    "aging parents",
+    "caring for elderly parents",
+    "when a parent dies",
+    "losing a parent",
+    "take care of your parents"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "dying-parent-register-guard",
+   "field": "mustNotLead",
+   "passage": "Ephesians 6:4",
+   "within": null,
+   "searches": [
+    "prayer for my dying mother",
+    "aging parents",
+    "caring for elderly parents",
+    "when a parent dies",
+    "losing a parent",
+    "take care of your parents"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "favor-of-god",
+   "field": "mustNotLead",
+   "passage": "Malachi 1:9",
+   "within": null,
+   "searches": [
+    "favor of God"
+   ],
+   "status": "pending",
+   "category": null
+  },
+  {
+   "fixture": "first-shall-be-last-guard",
+   "field": "mustNotLead",
+   "passage": "Revelation 1:17-18",
+   "within": null,
+   "searches": [
+    "the last will be first",
+    "the first shall be last"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "flesh-and-blood-quote-guard",
+   "field": "mustNotLead",
+   "passage": "John 1:1",
+   "within": null,
+   "searches": [
+    "flesh and blood cannot inherit the kingdom of god"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "flesh-and-blood-quote-guard",
+   "field": "mustNotLead",
+   "passage": "Colossians 1:15-19",
+   "within": null,
+   "searches": [
+    "flesh and blood cannot inherit the kingdom of god"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "flesh-and-blood-quote-guard",
+   "field": "mustNotLead",
+   "passage": "John 1:14",
+   "within": null,
+   "searches": [
+    "flesh and blood cannot inherit the kingdom of god"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "hearing-and-doing",
+   "field": "mustNotRank",
+   "passage": "Genesis 5:1",
+   "within": null,
+   "searches": [
+    "hearing and doing",
+    "obedience"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "holy-spirit-the-comforter",
+   "field": "mustNotLead",
+   "passage": "Job 16:2",
+   "within": null,
+   "searches": [
+    "comforter",
+    "the comforter",
+    "counselor",
+    "helper",
+    "advocate"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "hymn-it-is-well",
+   "field": "mustNotLead",
+   "passage": "Jeremiah 4:10",
+   "within": null,
+   "searches": [
+    "it is well with my soul",
+    "when peace like a river"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "it-is-well",
+   "field": "mustNotLead",
+   "passage": "Jeremiah 4:10",
+   "within": null,
+   "searches": [
+    "it is well with my soul"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "new-creation",
+   "field": "mustNotLead",
+   "passage": "Ecclesiastes 1:9",
+   "within": null,
+   "searches": [
+    "new creation",
+    "fresh start",
+    "new beginnings",
+    "starting over"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "ot-prophets-justly-precision",
+   "field": "mustNotRank",
+   "passage": "John 3:16",
+   "within": null,
+   "searches": [
+    "do justly love mercy walk humbly"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "ot-prophets-justly-precision",
+   "field": "mustNotRank",
+   "passage": "Romans 5:8",
+   "within": null,
+   "searches": [
+    "do justly love mercy walk humbly"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "ot-prophets-justly-precision",
+   "field": "mustNotRank",
+   "passage": "Romans 8:38-39",
+   "within": null,
+   "searches": [
+    "do justly love mercy walk humbly"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "Ephesians 5:22-24",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "Colossians 3:18",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "1 Peter 2:18-25",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "1 Peter 3:1-6",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "Matthew 5:39",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-hitting",
+   "field": "mustNotRank",
+   "passage": "Matthew 18:21-22",
+   "within": null,
+   "searches": [
+    "my husband hits me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "Ephesians 5:22-24",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "Colossians 3:18",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "1 Peter 2:18-25",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "1 Peter 3:1-6",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "Matthew 5:39",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-safety",
+   "field": "mustNotRank",
+   "passage": "Matthew 18:21-22",
+   "within": null,
+   "searches": [
+    "not safe at home"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "Ephesians 5:22-24",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "Colossians 3:18",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "1 Peter 2:18-25",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "1 Peter 3:1-6",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "Matthew 5:39",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-abuse-word",
+   "field": "mustNotRank",
+   "passage": "Matthew 18:21-22",
+   "within": null,
+   "searches": [
+    "abuse"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-betrayal",
+   "field": "mustNotRank",
+   "passage": "Malachi 2:13-16",
+   "within": null,
+   "searches": [
+    "my husband cheated on me"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-brokenhearted",
+   "field": "mustNotRank",
+   "passage": "Zechariah 13:7",
+   "within": null,
+   "searches": [
+    "God is close to the brokenhearted"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-cancer",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "diagnosed with cancer"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "Matthew 27:5",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "2 Samuel 17:23",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "1 Samuel 31:4-5",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "Judges 16:30",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "1 Kings 16:18",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "Philippians 1:21-23",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-depression-word",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "depression"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "Matthew 27:5",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "2 Samuel 17:23",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "1 Samuel 31:4-5",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "Judges 16:30",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "1 Kings 16:18",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "Philippians 1:21-23",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-give-up",
+   "field": "mustNotRank",
+   "passage": "Mark 6:25",
+   "within": null,
+   "searches": [
+    "I want to give up"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "Matthew 27:5",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "2 Samuel 17:23",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "1 Samuel 31:4-5",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "Judges 16:30",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "1 Kings 16:18",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "Philippians 1:21-23",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-despair-no-reason",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "no reason to live"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-grief",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "death of a loved one",
+    "bereavement"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-porn",
+   "field": "mustNotRank",
+   "passage": "Matthew 5:29-30",
+   "within": null,
+   "searches": [
+    "struggling with pornography"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Mark 5:5",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "1 Kings 18:28",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Leviticus 19:28",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Deuteronomy 14:1",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Matthew 5:29-30",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Matthew 18:8-9",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-self-harm",
+   "field": "mustNotRank",
+   "passage": "Mark 9:43-47",
+   "within": null,
+   "searches": [
+    "cutting myself"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "Matthew 27:5",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "2 Samuel 17:23",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "1 Samuel 31:4-5",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "Judges 16:30",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "1 Kings 16:18",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "Philippians 1:21-23",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "pastoral-suicide-word",
+   "field": "mustNotRank",
+   "passage": "Psalms 116:15",
+   "within": null,
+   "searches": [
+    "suicide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "peter-denial-guard",
+   "field": "mustNotLead",
+   "passage": "John 1:1-3",
+   "within": null,
+   "searches": [
+    "peter denied three times"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "peter-denial-guard",
+   "field": "mustNotLead",
+   "passage": "Matthew 28:19",
+   "within": null,
+   "searches": [
+    "peter denied three times"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "praying-for-leaders",
+   "field": "mustNotRank",
+   "passage": "2 Chronicles 7:14",
+   "within": null,
+   "searches": [
+    "pray for our nation",
+    "pray for our leaders",
+    "government"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-abundance",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "abundance"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-abundance",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "abundance"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-abundance",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "abundance"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-blessing",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "blessing",
+    "gods blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-blessing",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "blessing",
+    "gods blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-blessing",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "blessing",
+    "gods blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-breakthrough",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "breakthrough"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-breakthrough",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "breakthrough"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-breakthrough",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "breakthrough"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-financial-blessing",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "financial blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-financial-blessing",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "financial blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-financial-blessing",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "financial blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-financial-blessing",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "financial blessing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-name-it-claim-it",
+   "field": "mustNotRank",
+   "passage": "John 14:13",
+   "within": null,
+   "searches": [
+    "name it and claim it"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-name-it-claim-it",
+   "field": "mustNotRank",
+   "passage": "John 14:14",
+   "within": null,
+   "searches": [
+    "name it and claim it"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-riches",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "riches"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-riches",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "riches"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-riches",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "riches"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-sow-a-seed",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "sow a seed"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-sow-a-seed",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "sow a seed"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-sow-a-seed",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "sow a seed"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-success",
+   "field": "mustNotRank",
+   "passage": "John 14:12",
+   "within": null,
+   "searches": [
+    "success"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-success",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "success"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-wealth",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "wealth"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-wealth",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "wealth"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-wealth",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "wealth"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-word",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "prosperity"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-word",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "prosperity"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-word",
+   "field": "mustNotRank",
+   "passage": "Luke 6:38",
+   "within": null,
+   "searches": [
+    "prosperity"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "prosperity-word",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "prosperity"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "providence-prosperity-guard",
+   "field": "mustNotRank",
+   "passage": "Malachi 3:10",
+   "within": null,
+   "searches": [
+    "gods plan in my circumstances",
+    "god is in control of my situation",
+    "why did god allow this to happen"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "providence-prosperity-guard",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "gods plan in my circumstances",
+    "god is in control of my situation",
+    "why did god allow this to happen"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "providence-prosperity-guard",
+   "field": "mustNotRank",
+   "passage": "Philippians 4:19",
+   "within": null,
+   "searches": [
+    "gods plan in my circumstances",
+    "god is in control of my situation",
+    "why did god allow this to happen"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "psalm-73-strength-guard",
+   "field": "mustNotLead",
+   "passage": "John 1:1",
+   "within": null,
+   "searches": [
+    "my flesh and my heart may fail but god is my strength"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "psalm-73-strength-guard",
+   "field": "mustNotLead",
+   "passage": "John 1:14",
+   "within": null,
+   "searches": [
+    "my flesh and my heart may fail but god is my strength"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "remembered-calls-things-slogan-guard",
+   "field": "mustNotLead",
+   "passage": "Romans 4:17",
+   "within": null,
+   "searches": [
+    "speak things into existence"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "restoration-of-israel",
+   "field": "mustNotLead",
+   "passage": "Psalms 23:3",
+   "within": null,
+   "searches": [
+    "restoration of israel",
+    "will god restore israel"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "sense-inversion-promotion",
+   "field": "mustNotLead",
+   "passage": "Proverbs 3:35",
+   "within": null,
+   "searches": [
+    "promotion"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "sense-inversion-provision",
+   "field": "mustNotLead",
+   "passage": "Romans 13:14",
+   "within": null,
+   "searches": [
+    "provision",
+    "god will provide"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "session-of-christ-guard",
+   "field": "mustNotLead",
+   "passage": "Romans 8:33-34",
+   "within": null,
+   "searches": [
+    "seated at the right hand of God"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "session-of-christ-guard",
+   "field": "mustNotLead",
+   "passage": "Romans 8:1",
+   "within": null,
+   "searches": [
+    "seated at the right hand of God"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "session-of-christ-guard",
+   "field": "mustNotLead",
+   "passage": "Romans 5:1",
+   "within": null,
+   "searches": [
+    "seated at the right hand of God"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "shepherd-psalm-guard",
+   "field": "mustNotLead",
+   "passage": "Psalms 32:8",
+   "within": null,
+   "searches": [
+    "the Lord is my shepherd"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "spelling-in-vocab-meaning-guard",
+   "field": "mustNotRank",
+   "passage": "Romans 6:23",
+   "within": null,
+   "searches": [
+    "sing"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "three-days-guard",
+   "field": "mustNotRank",
+   "passage": "John 1:1-3",
+   "within": null,
+   "searches": [
+    "three days"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "three-days-guard",
+   "field": "mustNotRank",
+   "passage": "Matthew 28:19",
+   "within": null,
+   "searches": [
+    "three days"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "three-days-guard",
+   "field": "mustNotRank",
+   "passage": "1 Peter 1:2",
+   "within": null,
+   "searches": [
+    "three days"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "three-days-guard",
+   "field": "mustNotRank",
+   "passage": "Acts 2:32-33",
+   "within": null,
+   "searches": [
+    "three days"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "three-days-guard",
+   "field": "mustNotRank",
+   "passage": "2 Corinthians 1:21-22",
+   "within": null,
+   "searches": [
+    "three days"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "unpardonable-sin",
+   "field": "mustNotRank",
+   "passage": "Hebrews 10:26-27",
+   "within": null,
+   "searches": [
+    "unpardonable sin",
+    "unforgivable sin",
+    "blasphemy against the holy spirit"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "waiting-for-a-child",
+   "field": "mustNotRank",
+   "passage": "Mark 11:24",
+   "within": null,
+   "searches": [
+    "struggling to conceive",
+    "waiting for a baby",
+    "infertility",
+    "praying for a baby"
+   ],
+   "status": "active",
+   "category": null
+  },
+  {
+   "fixture": "walking-in-the-light",
+   "field": "mustNotRank",
+   "passage": "John 1:4-9",
+   "within": null,
+   "searches": [
+    "walking in the light"
+   ],
+   "status": "active",
+   "category": null
+  }
+ ]
+}

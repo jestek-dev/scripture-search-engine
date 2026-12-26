@@ -350,3 +350,109 @@ quotation rule, 9,614 searches, both databases); `results/spelling-census.json`
 **Still not run by the author, and blocking their own item:** design D of the
 separate section (Item 7); rule 9's range repair (Item 7); the spelling rule
 (Item 4e).
+
+### Round 2 (rev 2, second draft, commit `a3fff26`)
+
+The same nine critics, resumed by id (model: Opus), each given its round 1
+defects and where each was answered. **All nine: NOT PASS. 3 blockers, 45
+majors, 30 minors** (round 1: 18, 49, 16). Their scripts and outputs are in
+`evidence/rev2/critic-round2/`. No defect was contested.
+
+| Unit | Tier | Critic id | B / M / m | Scores: intent, code truth, no regression, security, executable, strength |
+|---|---|---|---|---|
+| Item 1 | Normal | a4dd5ec2762ae7e9e | 0 / 5 / 4 | 7, 7, 9, n/a, 7, n/a |
+| Item 2 | High | a3e1030c29a5020b1 | 0 / 4 / 3 | 7, 7, 10, n/a, 7, 9 |
+| Item 3 | High | a4ae07d4006b70b69 | 1 / 3 / 3 | 9, 5, 9, 10, 7, 7 |
+| Item 4 | High | acea40dcf70f82adf | 2 / 5 / 3 | 5, 7, 5, n/a, 7, 7 |
+| Item 5 | High | ae462ffb01ed52436 | 0 / 7 / 2 | 7, 9, 7, n/a, 7, 7 |
+| Item 6 | Normal | a1c0c58a7ca6febe4 | 0 / 6 / 3 | 7, 9, 10, 10, 7, 7 |
+| Item 7 | High | ad97dbd3fd686131b | 0 / 5 / 3 | 7, 7, 9, n/a, 7, 7 |
+| Item 8 and frame | Normal | a945c07986add13b3 | 0 / 6 / 3 | 7, 7, 9, n/a, 7, 7 |
+| Theme note | Normal | a48d51390c4c09908 | 0 / 4 / 6 | 7, 7, 7, n/a, 7, 9 |
+
+Notable in round 2: Item 2's critic attacked the new quotation rule with
+5,736 exact quotations and found the rule sound; its remaining defects were
+that the plan's words left out a condition the code has. Item 7's critic ran
+design D and rule 9 itself and said the missing author run is not a blocker.
+
+**Defects and what was done in the third draft.** Ids are the critics' round
+2 ids. "Fixed" means changed in the plan text; where a fix rests on a run,
+the run is named. "Open" means stated in the plan as not yet run, or as a
+decision for Jesse.
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 1 | D3 (rest) | M | Points table still omitted the verse-length factor and that a full quotation absorbs its shared-word points | Fixed: steps 4 and 4b of the table |
+| 1 | R2-D1 | M | The "Limits" paragraph made false statements (a bare number read as a reference; "always repaired") | Fixed: rewritten; names the test database |
+| 1 | R2-D2 | M | "Named phrases count at weak points" is false (`it is well with my soul` leads at 40.0 as a theme) | Fixed |
+| 1 | R2-D3 | M | Rule 6 forbade the plan's own changes | Fixed: rule 6 reworded; named exceptions on the Keep list |
+| 1 | R2-D4 | M | Rules 2 and 11 named proofs that do not exist | Fixed: real fixtures named; rule 11 marked broken today, pending Item 2 |
+| 1 | R2-D5 to D8 | m | Database not named; table mismatches; two fault rows; Done-when 4 | Fixed |
+| 2 | R2-D1 | M | The stated rule omitted "the run holds every key word of the typed text"; built from the words, 45 wordings change, not 9 | Fixed: three conditions stated exactly as coded |
+| 2 | R2-D2 | M | `good works in the bible` is a theme wording; the plan said it was not | Fixed: corrected; the rule skips it and the result is harmless |
+| 2 | R2-D3 | M | The Caesar repair had no weight; at 1.0 Matthew falls to third | Fixed by run: `caesar-repair.mts` at 0.85 and 0.80; 0.80 chosen (5 searches change their first five, 0 first results, 0 new golden failures) |
+| 2 | R2-D4 | M | The first-person fixture set had no expected answers | Fixed: twelve fixtures with verses, three stated as not pinned |
+| 2 | R2-D5 | m | "None of the 7,040 real searches changes" was false (two do) | Fixed |
+| 2 | R2-D6 | m | Near variants of a wording keep today's result | Fixed: disclosed; also in the audit table |
+| 2 | R2-D7 | m | Compare with the tokenizer's existing `normalizedPhrase` | Fixed |
+| 3 | R2-D1 | B | P01's `exactWords` splits "God’s" into two words, so one function cannot both look up and label | Redesigned: two steps (`exactWords` to find, `printedWords` to check and label), both in the tokenizer module |
+| 3 | R2-D2 | M | Group labels were false (`gods` collected "God’s") | Fixed: apostrophe forms are their own entry; counts from `printed-words.py` (father 951, father’s 140, fathers 532; God 3,552, God’s 358, gods 208) |
+| 3 | R2-D3 | M | Multi-word behaviour: 3,107 of 4,223 multi-word real searches have no verse holding every word | Fixed: per-word counts; the all-words part absent when empty; over five words omitted |
+| 3 | R2-D4 | M | Done-when tests could not fail | Fixed: equality against an independent check; pinned counts |
+| 3 | R2-D5 to D7 | m | Maskil must display it; speeds were from the shipped file; where the grammar set lives | Fixed |
+| 4 | R2-D1 | B | Several of the 20 "ready" words are unsafe when run | Fixed by run: `teach-word.mts`, each word alone, every pool search holding its key words; 12 ready; `singing`, `murder`, `endurance`, `hard times` and others moved with the reason |
+| 4 | R2-D2 | B | The harm set would overwrite theme wordings that already show hand-chosen passages | Fixed: a row is written only where today's page fails the stated test; nine existing wordings named as not getting rows |
+| 4 | R2-D3 | M | P01's dependencies misread (register size, empty page before its notice) | Fixed: "What P01 must accept"; fallback in Decision 1 |
+| 4 | R2-D4 | M | `i had an abortion` was in the set though abortion is on hold | Fixed: excluded by name |
+| 4 | R2-D5 | M | "Never correct a real English word" fails its own test | Redesigned: a reviewed do-not-correct list with a four-condition run. Open: NOT YET RUN |
+| 4 | R2-D6 | M | Decision 2 understated what it asks | Fixed: says it resembles the lists Jesse withdrew, about 70 searches, three choices |
+| 4 | R2-D7 | M | Self-hatred and fear of damnation had no family | Fixed: in the sixth family |
+| 4 | R2-D8 to D10 | m | Guard bans; one-word keys; a path | Fixed |
+| 5 | R2-D1 | M | A "no" to a question had no stated outcome | Fixed: table, one outcome per "no" |
+| 5 | R2-D2 | M | The speaker list capped words Scripture affirms | Fixed: three classes (capped; recorded, not capped; not judged) |
+| 5 | R2-D3 | M | Some "guards" were reading instructions, not guards | Fixed: separated; the four revival and tithe searches go to Decision 14 |
+| 5 | R2-D4 | M | Guard table incomplete against the golden fixtures | Fixed by import: `existing-guards.py` (135 exclusions, 65 passages, 51 fixtures), plus new families |
+| 5 | R2-D5 | M | Ephesians 5 worked case wrong | Fixed: reviewed range 5:21-33; existing link listed for Jesse |
+| 5 | R2-D6 | M | The scope sentence hid that the nine-point core is a position | Fixed: rewritten (Decision 8) |
+| 5 | R2-D7 | M | Disputed subjects had no way to be released | Fixed: release test; new Decision 15 |
+| 5 | R2-D8, D9 | m | Treasury ids; rule 10 cap | Fixed |
+| 6 | R2-D1 | M | The grade path could not produce its own worked grades | Fixed: seven steps asked of the record's own range; worked records corrected |
+| 6 | R2-D2 | M | The validator could not check coverage | Fixed: required fields by kind; coverage validator |
+| 6 | R2-D3 | M | "Thorough" was not checkable | Fixed: unit descriptions, reasons for "no", blind miss check |
+| 6 | R2-D4 | M | Tag claim wrong (compared with `id:`, not file names); Genesis tags missed | Fixed: 86 tags on 20 ids; 196 Genesis tags added as a source |
+| 6 | R2-D5 | M | Torrey shortlist unusable as described | Fixed: heading plus verse; 24 of 311 headings match a theme id |
+| 6 | R2-D6 | M | A failed check had no consequence | Fixed: batch defined; a failed batch blocks admission |
+| 6 | R2-D7 to D9 | m | Calibration set; what the build reads; card fields | Fixed |
+| 7 | R2-D1 | M | "Ten, central first, Bible order" hides the New Testament | Fixed: two lists (New and Old Testament) and paging |
+| 7 | R2-D2 | M | The guard check did not cover the section | Fixed: all 25 rows, every section page, every displayed verse |
+| 7 | R2-D3 | M | A `null` budget fails gate G10 | Fixed: gate change stated (null reports not-applicable with a reason) |
+| 7 | R2-D4 | M | A passage reviewed for one search was shown for all | Fixed: shown only when the wording covers every typed key word |
+| 7 | R2-D5 | M | Effect check per theme | Fixed: per-theme measured gap in the admission conditions |
+| 7 | R2-D6 to D8 | m | Trigger details; rule 9 gaps; release details | Fixed |
+| 8 | R2-D1 | M | The pilot could say go on wrong answers | Fixed: any confirmed misuse is a no-go; what 6 in 300 means is stated |
+| 8 | R2-D2 | M | Pilot and reading wait on P01; three statements of Item 2's release | Fixed: split into 10a and 10b; one release statement; Decision 1 |
+| 8 | R2-D3 | M | P01 table omitted the connection standard (§6) and trains 2 to 5 | Fixed: Item 5 is an amendment to §6; this plan's words and themes are inputs to the trains |
+| 8 | R2-D4 | M | Decision 13 not a dependency of the crisis rows | Fixed |
+| 8 | R2-D5 | M | Disputed subjects waited on a ruling nobody had asked for | Fixed: Decision 15 |
+| 8 | R2-D6 | M | Decision list incomplete | Fixed: Decisions 15, 16, 17 added; 1, 2, 4, 6, 8, 11, 14 rewritten |
+| 8 | R2-D7 to D9 | m | Musts; audit table honesty; critics are one family | Fixed: Musts 15 and 16; open parts stated; added to Risks |
+| Themes | R2-D1 | M | Five of the 20 ready words fail when run; `bad company` should be ready | Fixed by run: 12 ready |
+| Themes | R2-D2 | M | `hypocrisy` already has a theme (`empty-worship`) | Fixed: a wording candidate, run; new-theme candidates are five |
+| Themes | R2-D3 | M | 2,999 unsorted topics never looked at; the first five families omitted God, Jesus and salvation | Fixed in part: all 2,999 read once by the author (`results/unsorted-topics.txt`), findings stated; that family is first. Open: sorting each with a second reader is part of Item 6a |
+| Themes | R2-D4 | M | The join printed four passages and dropped `pastoral-…` themes | Fixed: script corrected; the affected words read again and six run (`teach-word-round3.json`); `funeral` was wrongly described |
+| Themes | R2-D5 | m | Speed sentence | Fixed: the critic's quiet-run figures cited as the critic's |
+| Themes | R2-D6 | m | `light` and others already ruled; add `repent` | Fixed |
+| Themes | R2-D7 | m | First-match misfiles | Fixed: stated with examples |
+| Themes | R2-D8 | m | The gospel's parts sit in existing themes | Fixed, and found by run to be harder than a wording: bare `gospel` captures `the gospel of john` (Decision 16) |
+| Themes | D10, D13 | m | List dates; plain language | Fixed: dates stated; a short word list added |
+
+**New measurements made while fixing** (author's, 2026-12-26):
+`caesar-repair.mts` (weights 0.85 and 0.80); `teach-word.mts` (16 words, then
+7 more in `teach-word-round3.json`); `printed-words.py`; `existing-guards.py`;
+the corrected `inventory-join.mts`; `results/unsorted-topics.txt` and
+`results/unsorted-distress-leads.txt`; the spelling census re-read (84 right
+pairs, 156 wrong).
+
+**Still not run by the author, and blocking their own item:** design D of
+the separate section and rule 9's range repair (Item 7; a critic ran both on
+samples); the do-not-correct spelling list (Item 4e); the word list (Item 3).

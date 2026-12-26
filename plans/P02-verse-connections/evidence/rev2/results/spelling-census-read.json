@@ -1,5 +1,5 @@
 {
- "note": "The author's reading of every correction pair in spelling-census.json (2026-12-26): 'right' means a misspelling repaired or the same word in another form; 'wrong' means a real word replaced by a different word.",
+ "note": "The author's reading of every correction pair in spelling-census.json (2026-12-26, revised after critic round 2): 'right' means a misspelling repaired or the same word in another form; 'wrong' means the typed word was replaced by a different word. Two pairs first read as right change the meaning and were moved to wrong (tolerance, multiple). Five of the wrong pairs start from a misspelling, not a real word.",
  "right": [
   "absolutes",
   "achitophel",
@@ -56,7 +56,6 @@
   "marrage",
   "marrige",
   "mortgage",
-  "multiple",
   "necromancy",
   "nightmares",
   "nonbelievers",
@@ -85,7 +84,6 @@
   "tattos",
   "teenage",
   "terrorism",
-  "tolerance",
   "tombstones"
  ],
  "wrong": [
@@ -186,6 +184,7 @@
   "monkeys>donkey",
   "motherhood>brotherhood",
   "motivation>mutilation",
+  "multiple>multiply",
   "nationalism>nationality",
   "negativity>nativity",
   "nervousness>seriousness",
@@ -223,6 +222,7 @@
   "suing>sing",
   "tardiness>hardness",
   "timing>tiding",
+  "tolerance>tolerable",
   "tough>touch",
   "tounges>young",
   "transformers>transform",
@@ -264,5 +264,18 @@
   "unhappiness>happiness",
   "unselfishness>selfishness",
   "unthankfulness>thankfulness"
- ]
+ ],
+ "misspellingsCorrectedToTheWrongWord": [
+  "filty>fifty",
+  "lieing>living",
+  "sueing>seeing",
+  "tounges>young",
+  "walfare>warfare"
+ ],
+ "counts": {
+  "rightPairs": 84,
+  "wrongPairs": 156,
+  "searchesBehindWrongPairs": 190,
+  "searchesBehindRightPairs": 101
+ }
 }

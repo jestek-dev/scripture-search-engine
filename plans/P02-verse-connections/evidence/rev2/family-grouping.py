@@ -67,6 +67,9 @@ out = {
  'examples': {k: v[:40] for k, v in ex.items()}, 'unclassifiedSample': unclassified[:200],
 }
 json.dump(out, open(os.path.join(HERE, 'results/search-families.json'), 'w'), indent=1)
+# Every unreached topic that fits no family, one per line, so that it can be read (critic round 2,
+# theme note R2-D3: the first two drafts never looked at these).
+open(os.path.join(HERE, 'results/unsorted-topics.txt'), 'w').write('\n'.join(sorted(unclassified)) + '\n')
 print('topics', out['topics'], 'unreached', out['unreached'], 'unreached in no family', out['unreachedInNoFamily'])
 for name, _ in sorted(allc.items(), key=lambda kv: -kv[1]):
     print(f"| {name} | {allc[name]} | {missc[name]} |")

@@ -1,0 +1,17 @@
+import { createEngine } from '/home/user/scripture-search-engine/engine/dist/index.js';
+import { significantWords } from '/home/user/scripture-search-engine/engine/dist/internal.js';
+import { DatabaseSync } from 'node:sqlite'; import { readFileSync, writeFileSync } from 'node:fs';
+const R='/home/user/scripture-search-engine/', E=R+'plans/P02-verse-connections/evidence/rev2/';
+const mk=async(p:string)=>{const db=new DatabaseSync(p);return {db,e:await createEngine({async execute(q:string,a:any=[]){return {rows:db.prepare(q).all(...a) as any[]}},async close(){}} as any,{})}};
+const add:[string,string][]=[['easter','resurrection'],['christmas','incarnation'],['crucifixion','the-cross'],['murder','the-ten-commandments'],['greed','covetousness'],['thankfulness','thanksgiving'],['unforgiveness','forgiving-others'],['orphans','care-for-widows'],['music','praise'],['singing','praise'],['retirement','aging-and-old-age'],['missions','sharing-your-faith'],['reading the bible','studying-the-word'],['decision making','guidance'],['hard times','refuge-in-trouble'],['strength in hard times','strength-in-weakness'],['gods plan','providence'],['gods promises','gods-faithfulness'],['waiting on god','remembered-wait-for-the-lord'],['endurance','do-not-lose-heart']];
+const p='/tmp/critic-themes/db/r2.db'; const w=new DatabaseSync(p);
+for(const [q,t] of add){ if(!w.prepare('select 1 from concepts where id=?').get(t)) console.log('NO THEME',t); const n=significantWords(q); w.prepare('insert into concept_lexicon values(?,?,?,?)').run(t,q,n.join(' '),n.length);} w.close();
+const A=await mk(R+'pipeline/output/fixture.db'),B=await mk(p);
+const top=(r:any)=>(r.results??[]).slice(0,4).map((x:any)=>`${x.reference}(${(x.reasons[0]?.label??'').slice(0,18)} ${Math.round(x.score)})`).join('; ');
+const ob=JSON.parse(readFileSync(E+'results/theme-reach.json','utf8')).map((x:any)=>x.q);
+const gold=JSON.parse(readFileSync(E+'speed-searches.json','utf8'));
+const extra=['my son was murdered','my brother was murdered','murdered','mass murder','cain murdered abel','i murdered someone','is abortion murder','celebrating christmas','is christmas pagan','christmas tree','easter bunny','unforgiven','hard times bible','hard hearted','god is hard','how hard it is for the rich','times are hard','it is hard to forgive','what time is it hard','making a hard decision','make decisions','read my bible','gods plan for israel','plan of the wicked','waiting for a husband','god is waiting','wait for god to answer','waiting on god for a baby','endure','love endures all things','his mercy endures forever','god endures forever','endure to the end','orphan spirit','not leave you orphans','retire','missionaries','the great commission','sing a new song','is secular music a sin','musical instruments in worship','singing angels','greedy','greedy for gain','god keeps promises','breaking promises','gods promises to israel','gods promises to abraham','false gods promises'];
+const pool=[...new Set([...ob,...gold,...extra])] as string[];
+for(const [q,t] of add){const n=significantWords(q);
+ console.log(`\n## ${q} [${n}] -> ${t}\n  before ${top(await A.e.research(q))}\n  after  ${top(await B.e.research(q))}`);
+ let k=0; for(const s of pool){ if(s===q)continue; const sw=new Set(significantWords(s)); if(!n.every(x=>sw.has(x)))continue; const a=top(await A.e.research(s)),b=top(await B.e.research(s)); if(a!==b&&k++<14)console.log(`   ~ ${s} :: ${a.split('; ')[0]} => ${b.split('; ').slice(0,2).join('; ')}`);} console.log('   changed',k);}
