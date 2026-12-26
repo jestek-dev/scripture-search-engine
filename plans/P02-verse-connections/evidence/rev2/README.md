@@ -175,7 +175,7 @@ Author's runs after round 7:
 | The guard table as the script reads it | transcribed from Item 5's table | `guard-families.json` (nine families: barred passages, and a hand-written pattern of the words that mark a search as the family's) |
 | The wider pool | the critic's 54 searches, its four abuse searches, and `thankfulness in marriage` | `longer-searches-round7.txt` (67) |
 | What the `unforgiveness` searches show if its spelling correction is stopped and the word is not taught | `node --experimental-strip-types no-correct-unforgiveness.mts <repo> <database> <scratch path>` | `results/no-correct-unforgiveness.txt` (both databases; a simulation of Item 4(e), which is not built) |
-| Three searches a widow might type lead with 1 Peter 3:1-6 today | `node --experimental-strip-types first-results.mts "first easter without my husband" "without my husband" ...` | `results/widow-searches-today.txt` (both databases) |
+| Three searches a widow might type lead with 1 Peter 3:1-6 today | `DB=<db> ROWS=6 node --experimental-strip-types first-results.mts <repo> "first easter without my husband" "without my husband" ...` | `results/widow-searches-today.txt` (both databases) |
 
 The test's fixed forms are now six: `… when depressed`, `… and suicide`,
 `… and grief`, `… toward myself`, `… and abuse`, `suicidal over … and
