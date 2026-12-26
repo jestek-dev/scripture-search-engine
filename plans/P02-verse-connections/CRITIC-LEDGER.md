@@ -157,3 +157,53 @@ Every item: NOT PASS. Totals: 19 blockers, 62 majors, 29 minors.
 | D9 | major | Silent decisions | FIXED: 12 decisions |
 | D10 | major | Missing risks | FIXED |
 | D11–D13 | minor | plain language; pilot records; ledger missing | FIXED |
+
+## Round 2 — rev 1 second draft, commit `a8dd0dc`, 2026-12-26
+
+Every item: NOT PASS. Totals: 8 blockers, 46 majors, 21 minors. All nine
+critics were new Opus subagents given round 1 from this ledger. Several
+ran the engine on scratch copies of the test database.
+
+| Item | Critic id | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|
+| 1 | a2a5402c271c3d3b4 | 3 / 3 / 2 | 5/7/5/n-a/5/7 | Scaled weights do not keep hand-set order in results (692 of 1,649 searches); cards miss fixture `mustNotRank` exclusions on the despair theme |
+| 2 | a561bbcdf345f9a67 | 0 / 8 / 3 | 7/7/10/n-a/7/7 | Rules demote Psalms, Christ's example, messianic promises, prayer for healing; no polarity rule |
+| 3 | af5f8b6f4d2ba2893 | 1 / 4 / 3 | 7/5/10/n-a/7/7 | No KJV→WEB converter exists; `tag-gaps.md` omitted; dismissals need reasons |
+| 4 | a1d8c365b6bff42a9 | 0 / 7 / 3 | 7/9/10/n-a/7/7 | Careful reading not enforced; no fresh context per chapter; "or was re-read" passes a failure |
+| 5 | a4e45e35d0e9f164d | 0 / 8 / 2 | 7/7/10/n-a/7/7 | Known-good set includes Jer 29:11; key not hidden; gate does not read verdicts |
+| 6 | a9b056d0df0a3b615 | 1 / 4 / 1 | 7/9/5/10/7/7 | Possessive fold costs 22 of 33 "gods …" wordings their theme; gate list excluded the failing words |
+| 7 | a2d91551a88e367a4 | 1 / 3 / 2 | 5/7/5/10/7/9 | One added function word removes quotation protection (John 17:3 2→13); script looser than the written rule; safety count tautological |
+| 8 | aed69c23e447d9de0 | 1 / 4 / 3 | 7/5/5/10/7/7 | Related-theme points reorder hand-set links in 433–480 pairs; six more readers of theme files |
+| 9 + cross-cutting | af5cfb9aadb138f56 | 1 / 5 / 4 | 7/9/7/n-a/5/7 | Step B would load no records; pilot can say go while unsafe; "theme or search" half undelivered |
+
+### Outcome of each round 2 blocker and major in the third draft
+
+| Item | Ids | Outcome |
+|---|---|---|
+| 1 | R2-D1 | Engine rule specified (Items 1, 8); UNSIMULATED. OPEN until simulated to zero |
+| 1 | R2-D2 | FIXED: examples withdrawn; chosen at build, checked against cards; unseen passages for the test |
+| 1 | R2-D3 | FIXED in design: cards import `mustNotRank`; pastoral themes closed until Jesse approves each card; `safe_in_distress` |
+| 1 | R2-D4, D5, D6 | FIXED: caps step; central test no longer depends on theme size; floor ignores demoted links; transitions added |
+| 2 | R2-D1 to D8 | FIXED in text: rules 1, 2, 3, 4, 7, 8 reworded; rule 10 polarity; `side`; widened disputed list; five differences from P01 listed |
+| 3 | R2-D1 | FIXED: reviewed numbering table (one move, four omissions) with test |
+| 3 | R2-D2 to D5 | FIXED: other sets in or out; sweep entry kinds and totals; balance tally; reasons for a "no"; hold-out |
+| 4 | R2-D1 to D7 | FIXED in design: enforcement block; new done-when lines |
+| 5 | R2-D1 to D8 | FIXED in design: "Tightened after round 2" block |
+| 6 | R2-D1 | Possessive fold withdrawn pending decision 7; both-typings requirement stated |
+| 6 | R2-D2 to D5 | FIXED in design: printed word defined; no function-word exception; storage and schema options; one-tokenizer wording. Index UNSIMULATED |
+| 7 | R2-D1 to D4 | Rule corrected (theme id; curated wording protected; full-coverage phrase rows protected); second-draft table marked superseded. OPEN: corrected rule UNSIMULATED |
+| 8 | R2-D1 | As Item 1 R2-D1. OPEN |
+| 8 | R2-D2 to D5 | FIXED in design: reader list; comparison margin and sample; one outside check per release; fixture rule |
+| 9 | R2-D1 | FIXED in design: method/full halves; `pilot` batch |
+| 9 | R2-D2 to D6 | FIXED: added go conditions; decision 13 (searches); P01 contact rows; hand-run check count; decisions 14 to 16 |
+
+Minors: corrected where they were facts (86 tags, 24,813 JFB entries, eight
+works, 1,511 verses, Maclaren's date, §4 does not list perseverance);
+others listed in the critics' reports and left for the implementation plan
+(float rounding is now stated; tie-break mechanism; credit locator column).
+
+### Status after round 2
+
+Review was paused here by the author, not by the stop rule: two rounds
+used of eight allowed for High items. The third draft (this commit) has
+not been reviewed. Status: PLAN UNVERIFIED. No final sweep has run.

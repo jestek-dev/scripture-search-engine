@@ -1,6 +1,15 @@
 # P02 — Verse connections and word coverage (design plan)
 
-Status: DRAFT, rev 1 (second draft, after critic round 1), 2026-12-26
+Status: PLAN UNVERIFIED, rev 1 (third draft), 2026-12-26
+
+**Review state.** Two rounds of internal review, nine critics each. No item
+has passed yet. Round 1 raised 19 blockers and round 2 raised 8; this third
+draft answers round 2 and has **not** been re-reviewed. Each item carries an
+"Open after round 2" note saying what its critic was not satisfied with and
+what this draft changed. Three things in this draft are designed but not yet
+simulated, and are marked UNSIMULATED where they appear: the engine rule that
+keeps hand-chosen order (Items 1 and 8), the corrected lift rule (Item 7),
+and the exact-word index (Item 6).
 
 This is a design plan: what will be built and why. It changes no product
 code. An implementation plan (files, steps, tests, rollback) follows only
@@ -75,7 +84,11 @@ exact change.
    reasoning and not only the result.
 9. Quick, but thorough.
 
-**Out of scope.** Jesse excluded nothing. Nothing he asked for is deferred.
+**Out of scope.** Jesse excluded nothing. One part of what he asked for is
+only half delivered here and is put to him as decision 13: he said "what
+theme **or search**" a verse could coordinate with. This plan records
+themes, and collects search phrases as candidates ("ways in") without
+making them work in the engine.
 Two neighbouring jobs are named and not done here, each with its owner
 stated in "Relation to P01": reviewing today's 1,654 search wordings, and
 fixing known wrong first results.
@@ -208,9 +221,17 @@ at the first yes.
 3. Is the theme the main subject of the passage, such that removing the
    theme would leave the passage without its point? → go to 4. Otherwise →
    **supporting**.
-4. Would a teacher choosing three passages to teach this theme from the
-   whole Bible plausibly choose this one, and does a listed source place it
-   under the theme? → **central**. Otherwise → **direct**.
+4. Does the passage state the theme outright, as its own teaching (not by
+   example or implication), and does a listed source place it under the
+   theme? → **central**. Otherwise → **direct**.
+5. Apply the caps. Any rule in Item 2 that sets a highest grade (corrected
+   words, conduct drawn from narrative, terms that do not carry, no listed
+   source, commentator-only typology) lowers the result to that grade.
+
+Because each thread sees only its own books, "central" is checked once more
+across the whole Bible: before admission, every theme's central records
+from all eight groups are laid side by side and one challenger confirms
+they are of a kind (Item 4).
 
 **Range rule.** The record covers the smallest run of consecutive verses
 that states the point with its necessary context: a corrected saying
@@ -218,16 +239,38 @@ travels with its correction (Matthew 5:43-44, never 5:43 alone), a
 question with its answer. A record may cross a chapter break inside one
 book (Isaiah 52:13–53:12) and is filed under its first chapter.
 
-**Worked grades** (they go into the standard as the anchor examples):
-James 1:2-4 for joy in trials: central. James 1:2-4 for `testing`: direct.
-Job 1:20-22 for surrender to God: direct, because verse 22 draws the
-lesson. Matthew 5:43-44 for love of enemies: central. Matthew 5:43 alone:
-not a valid range.
+**Worked grades.** The standard carries five worked examples, chosen
+while Item 1 is built: each on a theme that accepts connections, each
+checked against that theme's card, each with the path written out. (The
+second draft's examples broke this plan's own rules: one sat on a
+single-passage theme, one on a passage its theme file reserves, one on a
+theme that does not exist. They are withdrawn.) The grader test does not
+use the printed examples; it uses ten unseen passages with grades fixed
+beforehand by the calibration builder (Item 5). One range example is
+fixed now: Matthew 5:43 alone is never a valid range; it travels with
+verse 44.
 
 **Weights: new links sit beneath hand-set links.** A new link's stored
-weight is its theme's lowest hand-set weight multiplied by 0.95 (central),
-0.80 (direct) or 0.60 (supporting). In a theme whose lowest hand-set
-weight is 0.70 that gives 0.665, 0.56 and 0.42.
+weight is its theme's *floor* multiplied by 0.95 (central), 0.80 (direct)
+or 0.60 (supporting), rounded to three decimals. The floor is the lowest
+hand-set weight in the theme file, ignoring links the file deliberately
+demotes (weight under 0.50: Psalm 88:1-2 at 0.35 in `hope-in-despair`,
+Job 19:25-27 at 0.40 in `resurrection-of-the-dead`). It is read from the
+theme files, never from the built table. With a floor of 0.70 the three
+weights are 0.665, 0.560 and 0.420.
+
+**Stored weight alone does not protect what people see** (found in round
+2, by simulation with about 3,800 test links). The engine adds points
+across themes: a new link in a *related* theme lifts a passage, and a
+verse can collect points from several themes and from its words. With
+scaled weights alone, a new link ranked above a hand-set link of the same
+theme in 692 of 1,649 searches, and hand-set links changed order among
+themselves in 433 to 480. So the protection is an engine rule as well
+(Item 8): links from this programme add no "related theme" points, add no
+points to a passage that a hand-set link already supports for the search,
+and sort beneath their theme's hand-set results. The critic's partial
+test (removing only the related-theme points) cut the changed orders from
+456 to 53. The full rule is UNSIMULATED; Item 8's done-when requires zero.
 
 Why this and not fixed weights: with fixed weights such as 0.90, a new
 AI-graded link would outrank 1,091 of the 1,821 hand-set links, and where
@@ -259,7 +302,10 @@ provisional; the pilot reports what they do (Item 9).
 | `sources` | list of source id, locator, hash of the sentence relied on | script: id is on the closed list; the hash matches a sentence at that locator in the pinned extract (Item 3); a Torrey locator must cite a verse inside `passage` |
 | `sources_consulted` | listed sources that speak on the passage and were not used, with a reason; `disagrees` is one allowed reason | script: present |
 | `web_witness` | optional: address, date read, hash of the saved page text, sentence relied on | script: shape |
-| `nt_link` | the New Testament verse that makes the connection | script: required when an Old Testament record's `why` claims fulfilment in Christ |
+| `claims_fulfilment` and `nt_link` | reader's yes or no: does the record claim fulfilment in Christ; if yes, the kind (cited in the New Testament, clearly echoed there, or a plainly messianic promise) and the New Testament verse where there is one | script: `nt_link` present for the first two kinds; challenger confirms the yes or no |
+| `polarity` | supports, warns, objects, or laments (Item 2 rule 10) | script: allowed; challenger |
+| `side` | for a disputed question, which reading the passage is cited for | script: present when `disputed_question` is set |
+| `safe_in_distress` | for themes marked pastoral or crisis: yes or no, is this safe to show someone in that distress | challenger; "no" rejects |
 | `disputed_question` | id of a disputed question, or null (Item 2 rule 6) | script: allowed id |
 | `origins` | any of `august-tag`, `august-sweep`, `torrey`, `reading`, each with its locator | script |
 | `status` | candidate, proposed, challenged, admitted, rejected, held, withdrawn | script: transition table below |
@@ -270,8 +316,11 @@ record (after the reader) needs every field except the challenger's. An
 **admitted** record needs two complete reviews.
 
 Transitions: candidate → proposed or rejected; proposed → challenged;
-challenged → admitted, rejected or held; admitted → withdrawn; rejected →
-proposed only by the reopening rule in Item 5. Each change is appended to
+challenged → admitted, rejected or held; held → admitted or rejected, on
+Jesse's ruling only; admitted → stale when its card, the standard or the
+brief changes, and stale → challenged; admitted → withdrawn; rejected →
+proposed only by the reopening rule in Item 5. A stale record does not
+enter a new release until re-challenged. Each change is appended to
 a history file; the validator checks the history, not one snapshot.
 
 Reviews are stored apart from records, in `reviews/<book>.jsonl`, one line
@@ -294,7 +343,17 @@ it does not, each citing the line of the theme file it is drawn from;
 nearest neighbours; `kind` (topical, or single-passage);
 `accepts_connections` (false for the 16 `remembered-…` themes and any
 other theme whose file says it is deliberately narrow); and `ruled_out`,
-the passages the theme file's comments exclude. Where a theme file has no
+the passages the theme file's comments exclude **and every passage the
+golden fixtures forbid for the theme's wordings** (`mustNotRank`; for the
+despair and suicide theme these include Matthew 27:5, Philippians 1:21-23
+and Psalm 116:15, which the theme file names only in general terms). The
+14 `pastoral-…` themes and any theme whose wordings include crisis words
+are marked `kind: pastoral`; they accept no connections until Jesse has
+approved that theme's card by name, and every record on them carries
+`safe_in_distress`. Why: in the round 2 test, `suicide` returned Jeremiah
+20:14-18 ("Cursed is the day in which I was born") on its first page. A
+passage can truly be about despair and still be the wrong thing to hand
+someone in it. Where a theme file has no
 comments to draw from (for example `building-on-the-rock.yaml`) the card
 says so and the theme is listed for Jesse, and accepts no connections
 until he has seen the card. All 289 cards are challenged, not a sample.
@@ -318,12 +377,25 @@ cards.
   Class: PASS.
 - A planted record on a `remembered-…` theme, and one on a ruled-out
   passage, are refused. Proof: test. Class: PASS.
-- Ten graders' runs on the five worked examples give the stated grades.
-  Proof: calibration log. Class: PASS.
+- Ten graders' runs on ten unseen passages give the pre-set grades in at
+  least the share Jesse sets after the pilot. Proof: calibration log.
+  Class: PASS, closes in pilot.
+- Every `mustNotRank` pairing in the fixtures appears in a card's
+  `ruled_out`. Proof: script. Class: PASS.
+
+**Open after round 2** (critic: 3 blockers, 3 majors). The critic's
+statement: "the central promise, that hand-chosen passages keep their
+place, holds only for stored numbers and not for what people see. The
+worked examples break the plan's own rules… nothing in the cards stops a
+true but dangerous passage from being linked to the suicide and despair
+theme." This draft: adds the engine rule (UNSIMULATED), withdraws the
+examples, imports fixture exclusions, closes pastoral themes until Jesse
+approves each card, adds the caps step, the floor rule and the missing
+transitions. Not yet re-reviewed.
 
 **Critic focus.**
 
-- Walk the four-step path on a hard passage of your choosing: do two
+- Walk the five-step path on a hard passage of your choosing: do two
   honest graders land on the same grade?
 - Find a hand-set link that a new link could outrank or override under the
   scaling rule.
@@ -354,9 +426,13 @@ the extent that its meaning in context supports the connection presented.
 
 1. **Who speaks, and how Scripture treats the words.** The reader records
    the speakers and whether the text affirms, corrects, or leaves unjudged
-   what is said. A connection that rests on words the text corrects or
-   leaves unjudged is at most supporting, unless the theme is about that
-   speaker or event itself. Affirmed words count whoever speaks them:
+   what is said. A connection that rests on words the text corrects, or on a
+   speaker whose reliability the context puts in doubt, is at most
+   supporting, unless the theme is about that speaker or event itself.
+   Prayer and praise in the Psalms, and true confessions of Christ (John
+   4:42; Mark 15:39), count as affirmed by default; no verdict in the text
+   is needed. A cry for vengeance (Psalm 137:9) is recorded as the
+   sufferer's cry, never as a command or a model. Affirmed words count whoever speaks them:
    Caiaphas in John 11:50 (verse 51 says he prophesied); the evil spirit's
    "Holy One of God" in Mark 1:24; Balaam in Numbers 24:17. Eliphaz in
    Job 4:8 is corrected by Job 42:7, even though Torrey lists the verse.
@@ -364,7 +440,10 @@ the extent that its meaning in context supports the connection presented.
    *model for conduct* is at most supporting unless the text draws the
    lesson. This does not limit narratives that *are* the theme: the
    resurrection accounts for `resurrection`, the crucifixion for the cross,
-   God's own acts for themes about what God has done.
+   God's own acts for themes about what God has done. Nor does it limit
+   Christ's own conduct where the New Testament holds him up as the
+   example (1 Peter 2:21; Philippians 2:5): Gethsemane for surrender to
+   God stays where it is.
 3. **To whom, and on what terms.** For a promise, command, law or wisdom
    saying the reader records who was addressed and how the words reach a
    reader today. A promise made to a named people at a named time (Jeremiah
@@ -373,10 +452,16 @@ the extent that its meaning in context supports the connection presented.
    condition; a proverb (Proverbs 22:6) is recorded as wisdom, never as a
    guarantee; a saying from a limited viewpoint (Ecclesiastes 9:5, "under
    the sun") is recorded as such. Where the terms do not carry to the
-   theme, the grade is at most supporting or the record is not-about.
-4. **A narrow question is not answered from a broad theme.** A passage is
-   connected to the most specific theme it fits. A passage addressed to
-   wives is not a central passage for a theme about husbands.
+   theme, the grade is at most supporting or the record is not-about. A
+   promise the New Testament itself applies to believers (Jeremiah 31 in
+   Hebrews 8) carries. Where *how the words reach a reader today* is
+   itself a disputed question (1 Timothy 2:12; Sabbath law; Malachi 3:10;
+   promises to Israel), the reader writes "disputed", names the readings,
+   and the grade is not lowered on that ground.
+4. **A passage must answer the theme's own question.** A passage may
+   serve several themes, but for each it must speak to what that theme
+   asks. A passage addressed to wives is not a central passage for a theme
+   about husbands.
 5. **Sources are witnesses, never sufficient.** Central and direct records
    need a source from the closed list. Rules 1 to 4 and 6 to 8 override
    any source. A listed source's known hazards are named in the standard
@@ -389,29 +474,49 @@ the extent that its meaning in context supports the connection presented.
    questions are those in `docs/DOCTRINAL-BASIS.md` §4 (mode and subjects
    of baptism, election and free will, the order of end-time events,
    continuation of spiritual gifts, perseverance, church government, roles
-   of men and women) plus divorce and remarriage, alcohol, and covenant
-   continuity from the P01 audits. The id names the *question*, not the
+   of men and women, as §4 lists them) plus perseverance, divorce and
+   remarriage, alcohol, covenant continuity, whether baptism is necessary
+   for salvation, and Christ's presence in the Supper. The id names the *question*, not the
    whole subject: Matthew 28:19 for baptism is not disputed; a passage
    cited for infant or believers' baptism is. A disputed record is graded
    by the same path as any other; the dispute is carried as a label and
    never changes the grade. For each disputed question the batch report
-   lists the passages on each side, *including hand-set links*, and flags
-   any question where only one side is present.
+   lists the passages on each side, *including hand-set links* (which are
+   labelled once for this purpose), and any question where only one side
+   is present goes to Jesse by name before the batch ships. So that the
+   old source list does not tilt the result, a disputed record needs its
+   source only to place the passage under the *subject*, not to agree
+   with the reading. A challenger may hold a disputed record only where
+   it cannot tell which question applies; holding is applied to both
+   sides or neither.
 7. **The shared core and the prosperity exclusion.** A connection that
    implies or promotes the denial of a point of the shared core (§2) is
    rejected. So is one that presents faith, giving or obedience as a
-   means to wealth or health (§3). Every record is checked against
+   guaranteed return, an entitlement or a technique for wealth, health or
+   personal success (§3; its own example is John 14:12 used for
+   achievement, and Philippians 4:13 used that way is the same error).
+   Prayer for healing and provision is not excluded: James 5:15 and "your
+   faith has made you well" stay, as §3 itself says God heals and provides. Every record is checked against
    `ontology/flagged-pairings.yaml` and against the pattern, not only the
    listed verses: Deuteronomy 28:11 under a theme of blessing or provision
    is the worked counter-example.
 8. **Christ at the centre, on Scripture's authority.** An Old Testament
-   passage is connected to Christ where the New Testament makes that
-   connection (`nt_link`). Typology named only by a commentator is at most
-   supporting and is attributed to that commentator.
+   passage is connected to Christ in one of three recorded ways: the New
+   Testament cites it; the New Testament clearly echoes it (Isaiah 9:6-7
+   in Luke 1:32-33); or it is a plainly messianic promise (Jeremiah
+   33:14-16; Genesis 3:15). None of these is capped. Only typology that a
+   commentator alone proposes is capped at supporting and attributed to
+   that commentator.
 9. **Doubt drops.** If either judge doubts that the connection holds at
    all, the record is rejected, as P01's draft standard already says. If
    both hold that it stands and differ only on how strongly, the lower
-   grade stands. The cost of this caution is measured (Item 5).
+   grade stands. If either judge says not-about, the record is stored as
+   not-about. The cost of this caution is measured (Item 5).
+10. **A warning is not a comfort.** Every record says whether the passage
+    supports the theme, warns about it, raises an objection, or laments.
+    Hebrews 6:4-6 or Matthew 7:22-23 under an assurance theme is a
+    warning, and is never central or direct there. Polarity is its own
+    trap family in calibration.
 
 **The closed source list.** By manifest id, with what each covers:
 
@@ -432,7 +537,10 @@ lineage-only records with no data, and the build refuses any row citing
 them; `tsk-text` awaits Jesse's ruling J55; `openbible-topics` is
 crowd-voted and admitted only "with bound", so it may suggest a candidate
 and never be a record's source. Every named witness is therefore a
-Protestant writer of the nineteenth century or earlier. That is a real
+Protestant writer of the nineteenth century or the first years of the
+twentieth. Clarke's unusual view of Christ's eternal Sonship, noted in
+his doctrinal review, is added to the hazards screened (Psalm 2:7; Luke
+1:35; Hebrews 1:5). That is a real
 narrowness, stated in decision 5.
 
 Two sources (`mhc`, `jfb`) were admitted on the basis that their prose is
@@ -455,9 +563,12 @@ asked for, and he decides it.
 
 **One standard, not two.** P01 revision 4 drafted a "connection standard"
 in `docs/DOCTRINAL-BASIS.md` §6 on its own branch. This standard differs
-from that draft in two places, both stated: it allows a source-less
-record, but only as supporting; and on a grade difference it keeps the
-lower grade where the draft drops the row. The implementation plan
+from that draft in five places: it allows a source-less record, as
+supporting only; on a grade difference it keeps the lower grade where the
+draft drops the row; it admits a connection on a disputed question with a
+label where the draft bars it; it stores a hash of the commentator's
+sentence where the draft quotes it; and it reopens a rejection on a new
+argument from the text as well as on a new source. The implementation plan
 produces one merged text; the two differences are in decision 4.
 
 **Deliverable.** `ontology/connections/STANDARD.md`: the rules, each with
@@ -480,10 +591,20 @@ none of which is reused as a calibration trap (Item 5).
 - The standard is exercised by the calibration run with no trap family
   missed. Proof: Item 5. Class: PASS, closes in pilot.
 
+**Open after round 2** (critic: 0 blockers, 8 majors). The critic's
+statement: "several rules are worded too bluntly. Read literally, they
+push down the Psalms, Christ's own example, messianic promises and prayer
+for healing. They let a warning pass as comfort. They also make readers
+rule on questions the plan promises to leave open, and the fairness
+report meant to catch that cannot be produced from the data recorded."
+This draft: rewords rules 1, 2, 3, 4, 7 and 8, adds rule 10 and the
+`polarity` and `side` fields, widens the disputed list, and lists all
+five differences from P01. Not yet re-reviewed.
+
 **Critic focus.**
 
 - Name a passage a faithful non-denominational reader would call misused
-  that all nine rules let through.
+  that all ten rules let through.
 - Is any rule, or the source list, a denominational position in disguise?
 - Does any rule demote a passage that is central to the gospel?
 
@@ -526,7 +647,7 @@ reader judges each candidate under Items 1 and 2.
    A script checks that none is left unanswered.
 3. **Ids that match no theme.** 128 August tags use a file name whose
    theme id differs (the 14 `pastoral-…` files; two differ by more than
-   the prefix and are mapped by a written, reviewed table). 88 tags use 20
+   the prefix and are mapped by a written, reviewed table). 86 tags use 20
    ids the engine has no theme for (`false-teachers`, `confession-of-sin`,
    `exile-and-captivity` and others). Those are not forced onto a
    neighbour; they go to "ways in".
@@ -538,10 +659,13 @@ reader judges each candidate under Items 1 and 2.
    Torrey references inside the speeches of Job's three friends
    (critic-measured) are pre-flagged for rule 1.
 5. **Verse numbering.** Torrey and the commentary modules use King James
-   numbering; the corpus is WEB. The existing versification layer
-   (`stepbible-tvtms`) maps them, and references that do not map (Acts
-   8:37; Romans 16:25-27, which WEB prints at 14:24-26) are logged, not
-   dropped silently.
+   numbering; the corpus is WEB. No converter exists in the repository
+   (the `stepbible-tvtms` layer only checks the corpus's shape). The
+   differences are few: one move (Romans 16:25-27, which WEB prints at
+   14:24-26) and four verses WEB omits (Luke 17:36; Acts 8:37, 15:34,
+   24:7). The pack builder uses a small reviewed table of exactly these,
+   with a test that the table accounts for every difference between the
+   King James verse list and the corpus.
 6. **Commentary extracts.** Each listed commentary is fetched once,
    checksummed and decoded into a local per-verse extract before any
    reading. A review critic fetched and decoded Jamieson-Fausset-Brown
@@ -558,8 +682,29 @@ reader judges each candidate under Items 1 and 2.
    by point across three witnesses; the rest matched on headings and
    checked against one other text. This plan owns that re-admission.
 
+8. **Other existing sets, each in or out.** In: `bible-rollout/tag-gaps.md`
+   (verse references for 172 proposed themes, 151 of them now engine
+   themes; roughly 1,400 references with no hand-set link, critic's rough
+   count). In: the sweep ledgers, by the entry kinds and totals already
+   counted in `plans/2026-08-27-sweep-adjudication-plan.md` in the shared
+   folder (400 adds, 12 drops, 2,137 passage candidates, 1,101 wordings,
+   44 new themes); passage entries must be answered, wording and new-theme
+   entries go straight to "ways in", and a drop is attached to the tag it
+   dropped. In, as unattributed candidates: the 24 references in Torrey's
+   review queue. Out, said plainly: the 309 Torrey topics the repository's
+   file does not hold. To be opened and ruled in or out when the builder
+   is written: `apologetics-tags/apologetics-concept-map.json`.
+9. **A "no" needs a reason.** "Not-about" and "no fitting theme" each need
+   a short reason specific to the passage; a script flags reasons repeated
+   across many candidates and checks that "became record X" names a record
+   that overlaps the candidate. A seeded sample of dismissals per thread
+   is challenged (level set after the pilot).
+10. **Calibration hold-out.** The connections Item 5 holds out are kept out
+    of the packs, from every source including hand-set links, by a list
+    the reading threads cannot see.
+
 **Deliverable.** The pack builder, the local extracts, 1,189 packs, the
-id table, the Torrey manifest change.
+id table, the numbering table, the Torrey manifest change.
 
 **Touches.** New scripts and files under `ontology/connections/`;
 `pipeline/manifests/torrey.json`; reads the shared-folder documents.
@@ -568,15 +713,25 @@ id table, the Torrey manifest change.
 
 **Done when.**
 
-- A per-book tally shows, for all 66 books, the count of August tags,
-  sweep entries and Torrey citations placed in packs, and each total
-  equals the count in its source. Proof: script. Class: PASS.
+- A per-book tally shows, for all 66 books and each source, that placed +
+  held out + unmapped + excluded equals the count in the source, with
+  each list published (the held-out list by count only). Proof: script.
+  Class: PASS.
 - Every listed commentary has a local extract whose checksum is recorded;
   coverage by book is reported. Proof: script. Class: PASS.
 - The build reads Torrey from the repository with a matching checksum.
   Proof: build log. Class: PASS.
 - No record has a status beyond `candidate` when the packs are built.
   Proof: validator. Class: PASS.
+
+**Open after round 2** (critic: 1 blocker, 4 majors). The critic's
+statement: "the plan relies on a verse-numbering converter that does not
+exist, and forgets the August gap log. Its completeness count cannot
+balance as written, and a thread could dismiss thousands of candidates
+with one empty answer." This draft: steps 5, 8, 9 and 10 and the new
+tally line. Counts corrected: 86 tags on 20 ids have no theme (140
+renamed tags once Genesis is included); the repository's importer yields
+24,813 Jamieson-Fausset-Brown entries. Not yet re-reviewed.
 
 **Critic focus.**
 
@@ -622,6 +777,38 @@ order.
    and such verses are still found by their words (Item 6).
 4. Where no listed source speaks on a passage, the thread may consult a
    trusted web page as a second witness, recorded under `web_witness`.
+
+**How careful reading is enforced, not just asked for** (added after
+round 2).
+
+- *Text before candidates.* The chapter's text and its candidates are
+  separate files. A script releases the candidates only after the
+  chapter's passage division is committed, and logs its hash; later
+  changes to the division are logged.
+- *A fresh start for every chapter.* Each chapter, or small block of
+  chapters, is read in a fresh context that reloads the standard, the
+  brief and the relevant theme cards, and is committed before the next.
+  A progress file lets a thread resume from the last validated chapter.
+  Why: over 250 chapters a single long session would be working from a
+  faded memory of the rules. A sample of early and late chapters per
+  thread is re-challenged to measure drift.
+- *One brief for all threads*, versioned. A change to the brief or the
+  standard marks earlier records stale (Item 1), in every thread.
+- *Flags a script raises*, each of which must be challenged and closed:
+  a passage longer than a set length; a chapter where every candidate was
+  answered "no"; a chapter whose record count is far below its group's;
+  a chapter with no records at all. No-theme reasons come from a closed
+  list plus one specific sentence.
+- *Who writes what.* The reader writes proposals; the challenger writes
+  reviews; only a script applies a verdict to a record's grade and
+  status; history is one file per book. The blind completeness reader's
+  proposals go to their own file.
+- *One theme across the whole Bible.* Before admission, each theme's
+  records from all eight groups are reviewed together, so that "central"
+  means the same in Genesis as in Romans.
+- *A way to report a bad existing link.* A reader who finds a hand-set
+  link misused writes a "hand-set link concern" for Jesse. It changes
+  nothing automatically.
 
 **The reading log.** One file per book, `log/<book>.jsonl`, one line per
 passage: range, what it is about, speakers, mode, record ids or the
@@ -679,10 +866,28 @@ files.
 - Every candidate in every pack is answered. Proof: script. Class: PASS.
 - Every record passes the validator. Proof: script. Class: PASS.
 - The completeness check has run for all eight threads with its seed
-  recorded, and each thread is at or under the miss level, or was re-read.
+  recorded. The miss level is a number of missed central or direct
+  connections per chapter sampled. A thread over the level is re-read and
+  must pass on a *new* sample; a second failure goes to Jesse. The report
+  prints what eight chapters can show for one thread (no miss in eight
+  still allows misses in up to three chapters in ten) beside the pooled
+  figure, and seeds known connections to measure the checker itself.
   Proof: check reports. Class: PASS.
+- Every script flag is closed; candidates were released only after the
+  division was committed, for every chapter. Proof: logs. Class: PASS.
+- A planted "ways in" line is ignored by the build. Proof: test.
+  Class: PASS.
 - Share of records with a commentary source, by book group. Proof: script.
   Class: ADVISORY.
+
+**Open after round 2** (critic: 0 blockers, 7 majors). The critic's
+statement: "a thread could see the old tags first, skim a hard chapter,
+drift late in a long run, fail its completeness check twice, and still
+meet every 'done when'. Nobody would compare a theme across the whole
+Bible or report a bad existing link." This draft: the enforcement block
+above and the new done-when lines. The stop rule now repeats every 25
+chapters, counts chapters with no records, and has the same level for
+all threads. Not yet re-reviewed.
 
 **Critic focus.**
 
@@ -781,6 +986,48 @@ committed.
 "No record known to be wrong ships" is true of known errors only. The
 published estimate says how many unknown ones may remain.
 
+**Tightened after round 2.**
+
+- *The answer key.* Known-good items are re-judged against the standard
+  before use, each with two listed supports and a written grade range;
+  hand-set links that the standard itself would question (Jeremiah 29:11
+  under a hope theme) are not used as "good". Themes that accept no
+  connections, and passages printed in the standard, are excluded. The
+  key and the seeded records are built by a context that never reads or
+  challenges, are stored outside the threads' checkout with only a hash
+  committed beforehand, and are reviewed once by an outside model. Seeded
+  wrong records carry reserved ids the importer refuses.
+- *The standard, the theme cards and the key go to an outside model
+  once, before the pilot.* Why: all three layers rely on them, and an
+  error there would look like agreement everywhere.
+- *The blind grade is a ceiling.* The challenger's blind grade caps the
+  record; a blind not-about rejects it. Seeing the reader's case can
+  lower the grade, never raise it.
+- *Outside "doubtful" has a consequence.* A central record the outside
+  model doubts ships as supporting or is held, never as central.
+- *One wrong record triggers a sweep.* The cause is named, every record
+  sharing that theme, source or error family is re-challenged, and a
+  fresh sample is drawn.
+- *The machine gate reads the verdicts.* The importer parses the outside
+  model's raw output, matches record ids and content hashes, and refuses
+  a batch with a missing verdict, an unresolved wrong or doubtful
+  verdict, or a record edited after the check.
+- *The outside file.* Fields are fixed: passage with its chapter, theme
+  card, the claimed connection; the reader's reasons and all markings
+  are left out. It is split into numbered parts under a size limit. One
+  outside check is run **per data release** (two), on the merged
+  batches, plus the pilot's; the count of hand-overs is stated in
+  decision 11.
+- *Numbers are worded honestly.* Bounds are given per grade (none wrong
+  in 100 still allows about 3%), adjusted for the outside judge's own
+  catch rate, and described as "wrong in the outside model's opinion".
+  Rejected and lowered records are sampled separately.
+- *Pass marks that can fail.* Marks Jesse sets from the first run apply
+  to a second run on fresh traps. Any miss in three families counts as a
+  family missed from the start: corrected words, prosperity, wrong
+  audience. A second failed run stops the work. Any change of model,
+  brief or standard means recalibrating.
+
 **After shipping.** An error reported later: the record is withdrawn, the
 report logged, and the correction goes out in the next data release.
 
@@ -827,6 +1074,13 @@ folder) and `plans/P01-a-plus-engine/` on branch
   Proof: the pilot's report. Where: needs Jesse. Class: PASS, closes in
   pilot.
 
+**Open after round 2** (critic: 0 blockers, 8 majors). The critic's
+statement: "The test's 'good' examples include a verse the plan's own
+standard warns about. The answers are not truly hidden. A record the
+outside AI doubts can still ship at the top grade, and the automatic gate
+does not read the verdicts." This draft: the "Tightened after round 2"
+block. Not yet re-reviewed.
+
 **Critic focus.**
 
 - Can a wrong record ship under any reading of these rules?
@@ -868,17 +1122,26 @@ What does not work today:
 
 **What is specified.**
 
-- **The promise.** (a) For every printed word that is not one of the 173
-  function words, an exact-word list returns every verse that prints it,
-  to the end. (b) The ranked search is unchanged on its first page except
-  as (d) and Item 7 state.
+- **The promise.** (a) For every printed word, function words included,
+  an exact-word list returns every verse that prints it, to the end. (b)
+  The ranked search is unchanged on its first page except as (c), (d) and
+  Item 7 state.
+- **What a printed word is.** Letters between spaces or punctuation, case
+  ignored. An apostrophe, straight or curly, stays inside the word, so
+  `God's` and `gods` are two words. The parts of a hyphenated word are
+  findable on their own and, typed together, must be adjacent
+  (`twenty-one` finds 7 verses, not the 65 that hold both parts). The
+  gate's word list is derived from the text by this rule; it is not a
+  fixed number. (The second draft's 12,558 left out exactly the words
+  that fail today.)
 - **(a) An exact-word list.** One new engine method that takes one or more
   words exactly as printed and returns the verses that contain all of
   them, in Bible order, with the total count, 100 per page at most, each
   row carrying the plain reason "Contains the word". It matches printed
   forms, not stems, so `ox`, `Og`, `willing` and `God's` each find their
-  verses. Function words alone return a typed "too common to list"
-  result, never an error and never a blank. A malformed or stale
+  verses. A function word is listed like any other (`mine` 58 verses,
+  `art` 5); a word this translation never prints (`thee`, `hath`) returns
+  a typed "not printed in this translation" result, never a blank. A malformed or stale
   continuation token returns a typed failure. It is a separate method, so
   the ranked search's page one is byte-identical to today's for existing
   callers. P01 revision 4 specifies the same idea as its Item 10
@@ -886,22 +1149,38 @@ What does not work today:
   requirement and the test, and one method is built for both plans.
   The ranked search gains one optional field, the total of exact-word
   matches for a one-word search, so an app can offer "see all 1,608".
-- **(b) A gate over every pair.** For each of the 12,558 printed word
-  forms, the list is paged to its end and the set of verses compared with
-  the set of verses that print the word. A review critic ran every form
-  in 52 seconds. The function-word exception is checked by name. The two
+- **(b) A gate over every pair.** For every printed word form in the
+  text, the list is paged to its end and the set of verses compared with
+  the set of verses that print the word. A review critic ran about
+  12,500 forms in 52 seconds. The two
   rarest-words measure is recorded as a count over all verses with a fixed
   word-pair rule (today 30,444 of 31,098, critic-measured); it may fall
   only with the lost verses listed and the change approved, because Items
   7 and 8 move word matches on purpose.
-- **(c) The possessive.** The tokenizer folds a possessive onto its base
-  word, so `God's` is indexed with `God` and no longer with false gods.
-  This is a tokenizer change: `TOKENIZER_VERSION` and `ENGINE_VERSION` are
-  bumped and every verse profile is rebuilt, which changes baselines Jesse
-  signs. It is listed as decision 7 because of that cost. The wider
-  word-form repair (the 478 splits) is deferred in P01 to after its last
-  release and has no owner; decision 7 also asks whether this plan should
-  own it.
+- **Where the index lives.** Preferred: the full-text index the artifact
+  already carries (`verses_fts`), which adds no bytes; it splits `God's`
+  into two tokens, so results are filtered against the verse text.
+  Fallback: a compact table (measured by the critic at 3.9 MiB for
+  non-function words, 7.1 MiB for all words; the artifact has about 8.2
+  MiB of room and the new links need some of it). A new table would need
+  a schema number and a typed "not available" answer on older artifacts;
+  the full-text route needs neither. The choice is made by measurement in
+  the implementation plan. UNSIMULATED.
+- **One tokenizer.** Matching printed words is a second way of splitting
+  text. It follows the wording P01 Item 10 already drafted: one module,
+  one version, two projections, a sequence test, and one sentence added
+  to `CLAUDE.md` that Jesse merges. The method goes through
+  `ContentQueryPort`, so the engine still does no I/O.
+- **(c) The possessive, in the ranked search.** Folding `God's` onto
+  `God` in the tokenizer is **not** done as first drafted. 33 curated
+  wordings are stored without the apostrophe ("gods wrath", "gods
+  word"); they work today only because `God's` and `gods` share a stem.
+  A simple fold would cost 22 of them their theme (`God's judgment` would
+  fall from Romans 2:5-11 to 1 Chronicles 16:14). The repair therefore
+  has to make both typings, with and without the apostrophe, reach the
+  theme, which means naming those 33 wordings as a Keep-list change. It
+  is specified only if Jesse says yes to decision 7; until then (a)
+  already lets `God's` find its 358 verses exactly.
 - **(d) Which 200 are ranked.** Three arms are measured in the pilot on a
   set of 40 common one-word searches fixed beforehand: today's (first 200
   in Bible order); scoring every match (72 ms at worst on the test
@@ -931,25 +1210,42 @@ ship first, by itself. **Affects:** the three apps (additive), Item 7.
 
 **Done when.**
 
-- For all 12,558 printed forms, the listed verses equal the verses that
+- For every printed form, the listed verses equal the verses that
   print the word; no verse appears twice; the union over pages is the
   whole set. Proof: gate output. Where: cloud. Class: PASS.
-- `ox`, `Og`, `go`, `willing`, `others`, `might` and `God's` each return
-  their verses; `father` paged to the end includes John 10:30. Proof:
+- `ox`, `Og`, `go`, `willing`, `others`, `might`, `mine` and `God's` each
+  return their verses; `father` paged to the end includes John 10:30. Proof:
   fixtures. Class: PASS.
-- A search for function words only returns the typed result. Proof: test.
+- A word the translation never prints returns the typed result; a mixed
+  search (`the ox`) returns the verses holding both. Proof: test.
   Class: PASS.
+- `twenty-one` returns its 7 verses. Proof: fixture. Class: PASS.
 - With part (a) alone, every existing fixture and ordering snapshot is
   unchanged. Proof: gauntlet. Class: PASS.
-- After part (c), `God` and `God's` return the same ranked verses, and
-  "no other gods before me" does not lead `God's`. Proof: fixtures.
-  Class: PASS.
+- If part (c) is approved: every one of the 33 possessive wordings, typed
+  with and without the apostrophe, keeps its theme and first result, and
+  "no other gods before me" does not lead `God's`. Proof: script and
+  fixtures. Class: PASS.
 - Pages are identical across platforms and across two runs. Proof: the
   determinism gate extended to the new method. Class: PASS.
-- The three timed words meet the per-search maximum on every page tested.
-  Proof: timing test. Class: PASS.
+- The three timed words meet the per-search maximum on every page tested;
+  the maximum is unset until the first build is timed, then recorded in
+  `eval/budgets.json` as reviewed data. Proof: timing test. Class: PASS.
 - Part (d): the three-arm table is produced and the rule applied. Proof:
   pilot report. Class: PASS, closes in pilot.
+
+**Open after round 2** (critic: 1 blocker, 4 majors). The critic's
+statement: "The 'God's' repair would make searches such as 'God's
+judgment' and 'God's sovereignty' lose their themes… The test meant to
+prove every word is findable leaves out the words that fail today, and
+the plan promises both to list `might` and to refuse it." This draft:
+the function-word exception is dropped, a printed word is defined, the
+gate's list is derived from the text, the possessive fold is withdrawn
+pending decision 7, and storage, schema and the one-tokenizer rule are
+addressed. For part (d) the critic ran the three arms on 40 words of
+its own choosing: links found 136 (today), 222 (score every match), 208
+(fewest key words); the rule would pick "score every match". Not yet
+re-reviewed.
 
 **Critic focus.**
 
@@ -984,16 +1280,46 @@ before being written here.
 **The rule.** For a search matched by a curated wording of two or more key
 words that accounts for every key word of the search:
 
-- Results that carry a theme link for that theme, and results whose text
-  contains the whole search word for word (function words included), keep
-  exactly the order they have today among themselves.
+- Results that carry a theme link **for that theme** (a link from some
+  other theme the search happened to touch does not count), results
+  whose text contains the whole search word for word (function words
+  included), and results whose text contains the matched **curated
+  wording** word for word, keep exactly the order they have today among
+  themselves.
 - Every other result follows them, in today's order.
 
 Searches matched only by a one-word wording, searches a wording explains
 only in part, and reference lookups are ordered exactly as today.
 
-**Simulated effect** (script `evidence/lift-rule-simulation.mts`, all
-1,649 wordings, today's data):
+**What round 2 found, and what changed.** The critic re-ran the
+author's script (it reproduces) and found three faults. (1) The script
+lifted results linked by *any* theme, which the written rule does not;
+that looser version promotes wrong-theme passages (`zealous for good
+works` put Genesis 2:15 above Ephesians 2:9-10). The rule as written
+gives 7 first-result changes, 46 first-five changes and 89 page changes,
+not 55 and 218. (2) The protection for quoted verses failed when one
+small word was added: `what is eternal life` dropped John 17:3 ("This is
+eternal life…") from 2nd to 13th; `and you will know the truth` dropped
+John 8:32 from 1st to 4th. The third bullet above (protect the curated
+wording) is the fix. (3) Near-quotations fall where WEB adds a word:
+`what God has joined together`, Mark 10:9, 2nd to 6th; `i desire mercy
+not sacrifice`, Matthew 12:7, 5th to 9th; and `does god change his mind`
+loses Numbers 23:19 from its first five. The author's "0 quotations
+moved down" could not have been anything but zero, because it used the
+same test that defines the protected group.
+
+So the rule gains a fourth protected kind: a result the engine already
+labels as phrase evidence covering every key word of the search in
+order keeps its place. **The corrected rule is UNSIMULATED.** Before
+approval it must be re-run, by someone other than the author, over the
+plain wordings, the same wordings with "what is", "and", "is" and
+"about" in front, and every fixture query, with an independent measure
+(the engine's own "Exact phrase" rows), and every result that leaves
+the first five listed and judged. The table below is the second draft's
+and is kept only as the record of what was first claimed.
+
+**Second draft's simulation, superseded** (script
+`evidence/lift-rule-simulation.mts`, all 1,649 wordings, today's data):
 
 | Measure | Result |
 |---|---|
@@ -1077,11 +1403,28 @@ optional fields).
   the fixture, unless Jesse re-adjudicates that fixture by name;
   `popular-…` guards are never re-adjudicated for this. Proof: gauntlet.
   Class: PASS.
-- The seven first-result changes and 55 first-five changes are listed in
-  the release notes with before and after. Proof: the list. Class: PASS.
+- Every first-result change and every result leaving the first five is
+  listed with before and after and a written judgement, in this plan
+  before approval and again in the release notes. Proof: the list.
+  Class: PASS.
+- The framed-form run (four prefixes over all wordings) moves no result
+  containing the curated wording down. Fixtures are added for `what is
+  eternal life`, `and you will know the truth` and `what is the only
+  true god`. Proof: script and fixtures. Class: PASS.
 - For 500 random results from new links, the grade and credited source
   shown equal the record's. Proof: script. Class: PASS, closes in pilot.
 - Ordering is identical across platforms. Proof: G2. Class: PASS.
+
+**Open after round 2** (critic: 1 blocker, 3 majors). The critic's
+statement: "its promise that quoted verses stay put holds only when the
+search matches the text exactly. Add 'and' or 'what is' and John 8:32 or
+John 17:3 drops. The published numbers come from a looser rule than the
+one written, and the safety count could never have been anything but
+zero." Also from the critic: no active fixture breaks (0 of 532); five of
+the seven new first results are clearly better, two are neutral (the
+same saying in another Gospel leads). On P01: the like-for-like figure
+is 31 wrong leads in 1,649, not 345, and this rule changes 7, which
+partly supports P01's finding. Not yet re-reviewed.
 
 **Critic focus.**
 
@@ -1121,8 +1464,18 @@ currently fire. Each is addressed below.
   is noted as agreeing. Not-about records write nothing; a script turns
   them into candidate guard tests.
 - **Weights and overlap.** As Item 1: every new weight is below the
-  theme's lowest hand-set weight, so where ranges overlap the hand-set
-  link governs its verses.
+  theme's floor, so where ranges overlap the hand-set link governs its
+  verses.
+- **The engine rule that keeps hand-chosen order** (an `ENGINE_VERSION`
+  change, shipped in Item 7's release). Links from this programme's
+  source: add no "related theme" points to any passage; add no points to
+  a passage that a hand-set link already supports for the search; and
+  sort beneath their own theme's hand-set results. Why: round 2's
+  simulation of about 3,800 test links showed stored weights alone leave
+  hand-set links reordered in 433 to 480 of 1,654 wording-and-theme
+  pairs, even with every new link at the lowest grade, and 6 to 22 golden
+  fixture failures. Removing only the related-theme points left 53 pairs
+  and 2 fixture failures. UNSIMULATED in full; the done-when is zero.
 - **Attribution.** Every new row carries one new source id for this
   programme's reviewed work. The credited source and its locator (for
   example "torrey: JOY > Under trials") travel with the row and are
@@ -1132,6 +1485,17 @@ currently fire. Each is addressed below.
   which marks links individually admitted by a person. The new id needs a
   manifest, a row in `ontology/doctrinal-reviews.yaml`, and a display
   label; the label ships in the engine release before any data does.
+- **Every reader of the theme files is listed.** Besides the gauntlet and
+  the workbench builder: `eval/src/gauntletMachineReport.ts` (its input
+  list must include `ontology/connections`, or an edit there would not
+  change the gauntlet's input identity), `pipeline/src/buildArtifact.ts`,
+  `pipeline/src/buildFixtureDb.ts`, `workbench/src/updatesOperations.ts`,
+  `workbench/src/healthSources.ts`, `curation/src/repo.ts`. Each is
+  marked "uses the loader" or "theme files only, because…".
+- **Fixtures first, with a number.** Each theme that gains links needs at
+  least one fixture that fails before and passes after, written before
+  the data. A theme with no such fixture gains no links in that release
+  unless Jesse waives it by name.
 - **A safeguard that can fail.** Today "NO MEASURABLE EFFECT" cannot fire:
   the rank-metrics baseline file it needs does not exist, and fixture
   runs skip the check. Prerequisites: that baseline is established and
@@ -1140,9 +1504,13 @@ currently fire. Each is addressed below.
   searches by seed (100 curated wordings touching the batch's themes, 50
   one-word wordings), and writes the first ten results before and after,
   unlabelled and in random order. The outside model judges each pair
-  better, same or worse. The release is merged only if better outnumbers
-  worse and every "worse" has been looked at and either fixed or accepted
-  by Jesse by name. This can fail, and the party judging is not the party
+  better, same or worse. The release is merged only if a preset minimum number of
+  pairs changed at all, better exceeds worse by a preset margin beyond
+  chance, and every "worse" has been looked at and either fixed or
+  accepted by Jesse by name. Both numbers are unset until the pilot. Half
+  the searches come from the 84-query battery and the audits' real
+  questions, not the engine's own wordings; reasons and source labels are
+  stripped; identical and swapped pairs are seeded to test the judge. This can fail, and the party judging is not the party
   that wrote the data.
 - **Hard limits.** No active fixture may fail without being re-adjudicated
   by name; `popular-…` guards are never re-adjudicated for a data batch.
@@ -1198,9 +1566,10 @@ three apps on their next re-pin.
 - The table holds exactly one row per admitted record not marked as
   agreeing, with the scaled weight and the new source id. Proof: script.
   Class: PASS.
-- No new row's weight is at or above any hand-set weight of its theme, and
-  for every wording the hand-set links appear in the same relative order
-  as before. Proof: script over all wordings. Class: PASS.
+- No new row's weight is at or above its theme's floor, and for every
+  wording the hand-set links appear in the same relative order as before
+  and no new link sits above a hand-set link of its theme. Proof: script
+  over all wordings, on a test load of at least 3,000 links. Class: PASS.
 - With no admitted records the layer fingerprint equals today's. Proof:
   build. Class: PASS.
 - The rank-metrics baseline exists and is approved, and the
@@ -1212,6 +1581,17 @@ three apps on their next re-pin.
   Proof: build. Class: PASS.
 - Maskil shows the new fields correctly. Proof: screenshot. Where: the
   app. Class: RELEASE.
+
+**Open after round 2** (critic: 1 blocker, 4 majors). The critic's
+statement: "The plan promises that new links can never disturb Jesse's
+hand-chosen order. In simulation they changed it in more than a quarter
+of wordings, even at the weakest grade, because related themes add
+points to each other's passages. One engine rule removes most of this."
+This draft: the engine rule, the full reader list, the fixture rule, a
+comparison test with a margin, and one outside check per release. Also
+to settle in the implementation plan: where the credit locator is
+stored, and that it is hashed for new-source rows only so today's
+fingerprint is unchanged. Not yet re-reviewed.
 
 **Critic focus.**
 
@@ -1238,7 +1618,9 @@ and 66% of its verses already linked, against 14 per 100 and 1% for
 
 **Step A: the method** (no engine work). Items 1, 2 and 5's deliverables;
 packs and extracts for the pilot passages; reading and challenge; one
-outside check with two outside models. Passages, about 1,300 verses:
+outside check with two outside models. Passages, about 1,650 verses
+(the second draft's list was 1,511 by the critic's count; Proverbs and a
+discourse of Jesus are added):
 
 | Kind | Passages |
 |---|---|
@@ -1253,6 +1635,8 @@ outside check with two outside models. Passages, about 1,300 verses:
 | Vision | Revelation 12 to 13 |
 | Disputed questions | Romans 9; Hebrews 6; 1 Corinthians 14 |
 | Narrative that is not a model | Judges 19 |
+| Proverbs | Proverbs 3; 22 |
+| A long discourse of Jesus | Matthew 5 to 7 |
 
 **Step B: the search effect** (private engine build on the test database).
 Item 6 parts (a) to (d); Item 7; Item 8's loader with the pilot's admitted
@@ -1285,7 +1669,24 @@ outnumbering worse; Jesse has read the report and set the unset levels.
 Each row of the table has one of three outcomes written next to it: go;
 change and re-pilot; stop.
 
-**The pilot's records.** They stay `challenged` and unshipped. They enter
+**How the pilot can run before the things it tests are finished.** Items
+4 and 8 each have two halves. The *method* half (Item 4's reader brief,
+log, flags and completeness check; Item 8's loader) is built for the
+pilot. The *full* half (the whole reading; the releases) waits for the
+go decision. Item 5's importer test closes in the pilot. Pilot records
+may be `admitted` only inside a batch marked `pilot`, which a private
+build accepts and a release build refuses.
+
+**Conditions added after round 2.** The pilot says "go" only if, as well:
+first-pass errors among direct and supporting records, the false
+rejection rate on known-good items, and each outside judge's catch rate
+on seeded errors are each within a level; either outside model saying
+"wrong" counts; levels Jesse sets from the first run are tested on a
+second, fresh set of passages named in advance (Philippians; Jonah;
+Psalms 42 to 51); Step A is repeated at most twice.
+
+**The pilot's records.** Outside the `pilot` batch they stay `challenged`
+and unshipped. They enter
 the full reading as candidates in their books' packs and are re-graded if
 any rule or card changed after the pilot.
 
@@ -1298,6 +1699,15 @@ any rule or card changed after the pilot.
 **Done when.** The report exists with every row filled from a run and
 split by kind of passage, and each go or no-go condition is marked met or
 not met with its evidence. Proof: report and logs. Class: PASS.
+
+**Open after round 2** (critic: 1 blocker, 5 majors). The critic's
+statement: "its second half would load no records under the plan's own
+rules, and one check needed before it starts depends on something built
+after it. It could also approve the full reading while many lower-grade
+connections were wrong. Jesse is not told that matching verses to
+searches has no owner, or how many checks he must run by hand." This
+draft: the two-halves paragraph, the added conditions, decisions 13 to
+16, and the corrected count of hand-run checks. Not yet re-reviewed.
 
 **Critic focus.**
 
@@ -1314,7 +1724,9 @@ not met with its evidence. Proof: report and logs. Class: PASS.
 4. **Jesse reads the pilot report**, sets the unset levels, and decides.
 5. **Item 3** in full, then **Item 4** with eight threads, with a
    stop-and-ask checkpoint after each book group reports its cost.
-6. **Item 7 and Item 6 parts (c) and (d)** in one engine release.
+6. **Item 7, Item 8's engine rule and Item 6 part (d)** in one engine
+   release. This does not need the full reading and can ship straight
+   after the pilot.
 7. **Item 8**: two data releases, each through the gates and a signing
    round.
 
@@ -1325,7 +1737,9 @@ Musts 5 and 6 for the links that exist today.
 
 P01 (the A+ programme) is on branch `claude/project-thread-vfila3`,
 revision 4, awaiting approval, with two outside audits open and a
-revision 5 only proposed. **P02 needs nothing from P01.** Four points of
+revision 5 only proposed. **No P02 item waits on P01 work** (Item 5's
+traps and Item 2's disputed list read P01's branch and audits as they
+stand today, at a pinned commit). Four points of
 contact must be settled so the two plans do not build the same thing
 twice or contradict each other:
 
@@ -1335,6 +1749,8 @@ twice or contradict each other:
 | Connection standard | draft §6 in the doctrinal basis | Item 2 | one merged text; two differences in decision 4 |
 | Result order | "today's order is kept" | Item 7 lifts theme passages narrowly | decision 6 |
 | Torrey's pinned source | found broken by its audit | Item 3 re-admits the repository copy | P02 owns it |
+| Adding passages to thin themes; new themes | Item 9, trains 3 and 5 | Items 4 and 8 add links to the same themes | one owner per theme per release; scaled weights are recomputed at build from the theme files as they then stand |
+| Version and schema numbers | Release A claims 0.15.0 / schema 10 | Item 6 may ship first | whichever ships first takes the number; the other renumbers |
 
 Not done by either plan as written, and named so it is not lost: a review
 of today's 1,654 wordings (P01 revision 4 removed it; revision 5 proposes
@@ -1349,9 +1765,9 @@ Nothing here is measured. The pilot exists to replace it.
 |---|---|---|
 | Item 6 (a) and (b) | one to two days of thread time | ordinary engine work with a clear test |
 | Items 1, 2, 5 and Item 3 for the pilot | one to two days | 289 theme cards, a 200-item calibration set, commentary extracts |
-| Pilot Step A | one day of thread time, plus waiting on two outside checks that Jesse runs by hand | about 1,300 verses, each record read twice |
+| Pilot Step A | one day of thread time, plus waiting on two outside checks that Jesse runs by hand | about 1,650 verses, each record read twice |
 | Pilot Step B | one to two days | three engine changes on a private build |
-| The full reading | unknown: plausibly one to two weeks on eight threads | about 22 times the pilot's verses; the only comparison, the August chapter sweep, wrote tag decisions with no sourcing or challenge and is not a usable basis |
+| The full reading | unknown: plausibly one to two weeks on eight threads | about 19 times the pilot's verses; the only comparison, the August chapter sweep, wrote tag decisions with no sourcing or challenge and is not a usable basis |
 | Admission | two releases, each needing a signing round and an outside check from Jesse | paced by Jesse |
 
 Usage cost is not estimated. The stop-and-ask checkpoint after each book
@@ -1374,7 +1790,7 @@ next group starts.
 - **New links cannot lead a theme without Jesse.** A deliberate cost of
   protecting hand-set links.
 - **The pilot may not represent the Bible.** It is spread over kinds of
-  passage and reported by kind, and it is still 4% of the text.
+  passage and reported by kind, and it is still about 5% of the text.
 - **Rules may change after the pilot.** Then pilot records are re-graded.
 - **The source list is narrow**: Protestant, nineteenth century or
   earlier. Hazards are screened; the narrowness remains.
@@ -1405,20 +1821,25 @@ Each says what changes, and what happens if the answer is no.
    grade is kept.** Recommended: yes. If no: every connection needs a
    named source and any disagreement drops it, as P01's draft says, and
    fewer connections survive.
-5. **The source list and the internet.** The named sources are the nine
+5. **The source list and the internet.** The named sources are the eight
    works listed in Item 2, all Protestant and old. Internet pages are a
    second witness only and never the sole basis; you approve the list of
    trusted sites. Recommended: yes to both. If no: say which sources or
    sites to add, and whether a web page may stand alone.
 6. **Lift theme passages above loose word matches (Item 7), although
-   P01's plan keeps today's order.** Recommended: yes; simulated to change
-   7 first results, each for the better, and to move no exact quotation
-   down. If no: order stays as today and new lower-weight links will sit
+   P01's plan keeps today's order.** Recommended: yes in principle, and
+   not before the corrected rule has been re-run and every result that
+   leaves the first five has been shown to you. The second draft's
+   simulation changed 7 first results (a critic judged five better and
+   two neutral) but let some near-quotations slip, which the corrected
+   rule is written to stop. If no: order stays as today and new lower-weight links will sit
    among word matches.
-7. **Fix "God's" now, which changes the tokenizer and needs a signing
-   round; and let this plan own the wider word-form repair that P01
-   deferred.** Recommended: yes to the first; the second after the pilot.
-   If no: `God's` keeps leading with "no other gods" until P01 reaches it.
+7. **Repair "God's" in the ranked search.** It needs a tokenizer change,
+   a signing round, and edits to 33 of your stored wordings so both
+   "God's wrath" and "gods wrath" still reach their theme. Recommended:
+   yes, as its own small piece of work after the word list ships. If no:
+   the ranked search for `God's` keeps leading with "no other gods",
+   while the new word list finds its verses exactly.
 8. **Show the grade word ("central", "direct", "supporting") to users.**
    Recommended: no for now; store it, show the credited source. If yes:
    the wording needs a check that it does not read as a ruling on
@@ -1430,11 +1851,31 @@ Each says what changes, and what happens if the answer is no.
     Recommended: yes. If no: links are admitted only theme by theme
     against a named failing search, which is far slower.
 11. **Outside checks.** Every top-grade connection and a sample of the
-    rest go to another company's AI, which needs you to pass a file each
-    time. Recommended: yes. If no: the only check is the same AI family
+    rest go to another company's AI, which needs you to pass files by
+    hand: about four times in the pilot (the standard and answer key
+    once, two outside models on the pilot records, one before-and-after
+    comparison), then twice per data release, and again after any
+    failure. Recommended: yes. If no: the only check is the same AI family
     reviewing itself.
 12. **Run the pilot before the full reading, and Item 6's word list
     first of all.** Recommended: yes.
+
+13. **Searches, not only themes.** You asked what theme *or search* a
+    verse fits. This plan records themes and gathers search phrases as a
+    list of candidates; making those phrases work is the wording review
+    that no plan currently owns. Recommended: let P02 own it as a
+    follow-on item after the pilot. If no: the phrases wait for P01.
+14. **Torrey.** The pinned copy online is gone. The copy in the
+    repository holds 311 of Torrey's 620 topics. Recommended: re-admit
+    that copy as the source, and say plainly that half of Torrey is not
+    in it.
+15. **Torrey's sensitive topics and the crisis themes.** Torrey's "Tier
+    D" topics, and every theme about despair, suicide, grief and the
+    like, take no new links until you have approved that theme's card by
+    name. Recommended: yes.
+16. **The name users may see** for this programme's links (shown beside
+    the credited source). Recommended: "Reviewed connection"; yours to
+    word.
 
 Decided in the plan, reversible on your word: the unit of record is a
 passage, not a single verse; the 16 single-passage themes take no new
@@ -1448,10 +1889,14 @@ and pass marks are left unset until the pilot and you set them.
   Every measurement and its command is in `RESEARCH.md`; scripts are in
   `evidence/` and run with `node_modules/.bin/tsx` or `python3`.
 - `CRITIC-LEDGER.md` lists every defect raised in internal review, its
-  severity, and what was done. Round 1 raised about 90; this draft is the
-  response.
+  severity, and what was done. Round 1 raised about 110 and round 2 about
+  70; this draft answers round 2 and has not been re-reviewed. Each item's
+  "Open after round 2" note quotes its critic.
+- Three mechanisms are UNSIMULATED and most need an outside eye: the
+  engine rule protecting hand-chosen order (Items 1, 8), the corrected
+  lift rule (Item 7), the exact-word index (Item 6).
 - The claims most worth attacking: the four-step grade path is
-  reproducible (Item 1); the nine rules catch misuse without demoting
+  reproducible (Item 1); the ten rules catch misuse without demoting
   gospel passages (Item 2); no literal quotation moves down (Item 7); a
   wrong record cannot ship past the machine gate and the outside check
   (Items 5, 8); every printed word finds its verses (Item 6); hand-set
