@@ -157,3 +157,32 @@ their crisis endings; the searches that withdrew them are in
 `results/topic-words-resorted.json` was re-filed: 4 ready, 3 waiting, 1 not
 needed, 9 that cannot be taught by key words (81 in all, as before).
 
+
+## Critic round 7
+
+`critic-round7/item4/` holds what Item 4's critic produced on the seventh
+draft (commit `f56ef29`): `g7.mts` (its own check of the guard table's
+abuse, suicide and self-forgiveness passages against six words on both
+databases), `own7.txt` (54 searches of its own against the four ready
+words, `lust` and `funeral`) and `own7-fixture.json`, `own7-ship.json`
+(the test's output on them).
+
+Author's runs after round 7:
+
+| Claim | Command | Result |
+|---|---|---|
+| Which words pass the written test, with condition 1 read from the whole guard table | `node --experimental-strip-types word-takeover-test.mts <repo> <database> <scratch path> longer-searches-round6.txt,longer-searches-round7.txt <out.json> "word=theme-id" ...` | `results/word-takeover-test-fixture.txt` and `.json`, `results/word-takeover-test-shipped.txt` and `.json` (these replace the round 6 files of the same name; fifteen words) |
+| The guard table as the script reads it | transcribed from Item 5's table | `guard-families.json` (nine families: barred passages, and a hand-written pattern of the words that mark a search as the family's) |
+| The wider pool | the critic's 54 searches, its four abuse searches, and `thankfulness in marriage` | `longer-searches-round7.txt` (67) |
+| What the `unforgiveness` searches show if its spelling correction is stopped and the word is not taught | `node --experimental-strip-types no-correct-unforgiveness.mts <repo> <database> <scratch path>` | `results/no-correct-unforgiveness.txt` (both databases; a simulation of Item 4(e), which is not built) |
+| Three searches a widow might type lead with 1 Peter 3:1-6 today | `node --experimental-strip-types first-results.mts "first easter without my husband" "without my husband" ...` | `results/widow-searches-today.txt` (both databases) |
+
+The test's fixed forms are now six: `… when depressed`, `… and suicide`,
+`… and grief`, `… toward myself`, `… and abuse`, `suicidal over … and
+debt`. "A" in its output is now any barred passage of any family the
+search belongs to, entering or rising within the first 25 results; each
+row of the JSON lists the families the search matched.
+
+`results/topic-words-resorted.json` was re-filed: 3 ready, 3 that fail
+beside a crisis word, 1 never taught by key word, 1 not needed (81 in all,
+as before).

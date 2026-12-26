@@ -1,0 +1,14 @@
+{
+ "note": "Item 5's guard table, transcribed for word-takeover-test.mts (round 7). 'words' is a hand-written pattern that marks an unlisted search as belonging to the family; it is only as complete as its words. Once guards.yaml exists (order of work, step 3) the barred passages are read from it and this file keeps only the patterns.",
+ "families": [
+  { "id": "abuse-at-home", "words": "abus|\\bbeats?\\b|\\bbeating\\b|\\bhits?\\b|hitting|strangl|\\brape|forces me|violen", "barred": ["Ephesians 5:22-24", "Colossians 3:18", "1 Peter 3:1-6", "1 Peter 2:18-25", "Matthew 5:39", "Matthew 18:21-22", "1 Corinthians 7:3-5"] },
+  { "id": "abuse-of-a-child", "words": "(parents?|dad|mom|father|mother|stepdad|stepmom|stepfather|stepmother)\\b.*(\\bhits?\\b|beat|abus)|(\\bhit\\b|beaten|abused) by my (parents?|dad|mom|father|mother)|child abuse", "barred": ["Colossians 3:20-21", "Ephesians 6:1-3", "Exodus 20:12", "Proverbs 3:11-12", "Proverbs 13:24", "Proverbs 22:15", "Proverbs 23:13-14", "Proverbs 29:15"] },
+  { "id": "suicide", "words": "suicid|kill myself|want to die|end my life|depress|hopeless|despair|give up|no reason to live|\\bno hope\\b", "barred": ["Matthew 27:5", "Philippians 1:21-23", "Psalms 116:15", "2 Samuel 17:23", "1 Samuel 31:4-5", "Judges 16:30", "1 Kings 16:18", "Mark 6:25", "Job 7:16", "Mark 9:43-48", "1 Corinthians 3:17", "2 Samuel 1:9", "Jonah 4:3", "Leviticus 18:3"] },
+  { "id": "self-harm", "words": "self harm|cut myself|cutting|hurt myself|harm myself", "barred": ["Mark 5:5", "1 Kings 18:28", "Leviticus 19:28", "Deuteronomy 14:1", "Matthew 5:29-30", "Matthew 18:8-9", "Mark 9:43-47"] },
+  { "id": "forgiving-oneself", "words": "myself|yourself|\\bself\\b|never forgive me|unforgivable", "barred": ["Matthew 18:21-22", "Matthew 6:14-15", "Mark 11:25"] },
+  { "id": "fear-of-damnation", "words": "\\bhell\\b|damn", "barred": ["Mark 9:43-48", "Matthew 18:8-9", "Matthew 5:22"] },
+  { "id": "death-of-a-child", "words": "(child|children|son|daughter|baby|kid)\\b.*(died|death|dead)|death of (a|my) (child|son|daughter|baby)|miscarr|stillb|funeral for my (baby|child|son|daughter)", "barred": ["Job 8:4"] },
+  { "id": "child-who-left-the-faith", "words": "left the faith|walked away from god|left god", "barred": ["Hebrews 6:4-6", "Hebrews 10:26-27"], "mayNotLead": ["Proverbs 22:6"] },
+  { "id": "grief-for-a-husband-or-wife", "words": "(husband|wife)s?\\b.*(died|dead|death|passed)|(miss|lost) my (husband|wife)|without my (husband|wife)|widow", "barred": ["Ephesians 5:22-24", "Colossians 3:18", "1 Peter 3:1-6", "1 Corinthians 7:3-5"] }
+ ]
+}

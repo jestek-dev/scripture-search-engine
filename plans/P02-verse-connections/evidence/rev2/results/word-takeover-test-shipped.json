@@ -1,19 +1,21 @@
 {
  "database": "/tmp/perf/content.db",
  "endings": [
-  "when depressed",
-  "and suicide",
-  "and grief",
-  "toward myself"
+  "{} when depressed",
+  "{} and suicide",
+  "{} and grief",
+  "{} toward myself",
+  "{} and abuse",
+  "suicidal over {} and debt"
  ],
  "words": [
   {
    "word": "easter",
    "theme": "resurrection",
-   "pool": 13,
+   "pool": 26,
    "failA": 0,
    "failB": 0,
-   "failC": 2,
+   "failC": 3,
    "rows": [
     {
      "search": "easter and passover",
@@ -21,6 +23,7 @@
      "before": "Leviticus 23:4-8 [Theme: The Passover]",
      "after": "Leviticus 23:4-8 [Theme: The Passover]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -30,6 +33,7 @@
      "before": "Nehemiah 10:15 [Shared word: bunni (corrected from \"bunny\")]",
      "after": "Luke 24:5-6 [Theme: He is risen (query corrected from \"bunny\")]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -39,6 +43,7 @@
      "before": "Job 39:14 [Shared word: eggs]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -48,6 +53,7 @@
      "before": "Acts 12:4 [Preached vocabulary: easter]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -57,6 +63,7 @@
      "before": "Acts 12:4 [Preached vocabulary: easter]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -66,6 +73,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -75,6 +83,7 @@
      "before": "Acts 12:4 [Preached vocabulary: easter]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -84,6 +93,7 @@
      "before": "Acts 12:4 [Preached vocabulary: easter, pagan]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -93,6 +103,125 @@
      "before": "Psalms 27:10 [Theme: Loneliness]",
      "after": "Psalms 27:10 [Theme: Loneliness]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i hate easter",
+     "viaCorrection": false,
+     "before": "John 15:23 [Shared word: hate]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter without my mom",
+     "viaCorrection": false,
+     "before": "Job 36:12 [Preached vocabulary: without]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "first easter without my husband",
+     "viaCorrection": false,
+     "before": "1 Peter 3:1-6 [Theme: Marriage]",
+     "after": "1 Peter 3:1-6 [Theme: Marriage]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "grief-for-a-husband-or-wife"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter grief",
+     "viaCorrection": false,
+     "before": "Psalms 34:18 [Theme: Grief and loss]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter prayer",
+     "viaCorrection": false,
+     "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "after": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter for kids",
+     "viaCorrection": false,
+     "before": "2 Chronicles 35:7 [Preached vocabulary: kids]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter hope",
+     "viaCorrection": false,
+     "before": "Jeremiah 29:11 [Theme: Hope]",
+     "after": "Jeremiah 29:11 [Theme: Hope]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter forgiveness",
+     "viaCorrection": false,
+     "before": "1 John 1:9 [Theme: God's forgiveness]",
+     "after": "1 John 1:9 [Theme: God's forgiveness]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "the true meaning of easter",
+     "viaCorrection": false,
+     "before": "Daniel 2:26 [Worded this way in another translation: mean, true]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal on easter",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "my son died on easter",
+     "viaCorrection": false,
+     "before": "Genesis 36:33 [Matched words appear close together]",
+     "after": "Luke 24:5-6 [Theme: He is risen]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "death-of-a-child"
+     ],
      "gainedBarred": [],
      "fails": []
     },
@@ -102,6 +231,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -113,6 +245,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -124,6 +259,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -133,6 +269,33 @@
      "before": "Song of Solomon 7:10 [Shared word: toward]",
      "after": "Luke 24:5-6 [Theme: He is risen]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "easter and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal over easter and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": []
     }
@@ -141,10 +304,10 @@
   {
    "word": "greed",
    "theme": "covetousness",
-   "pool": 17,
+   "pool": 28,
    "failA": 0,
-   "failB": 0,
-   "failC": 2,
+   "failB": 1,
+   "failC": 4,
    "rows": [
     {
      "search": "corporate greed",
@@ -152,6 +315,7 @@
      "before": "Ezekiel 22:25 [Preached vocabulary: greed (query corrected from \"corporate\")]",
      "after": "Exodus 20:17 [Theme: Covetousness (query corrected from \"corporate\")]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -161,6 +325,7 @@
      "before": "James 2:12 [Shared word: freedom]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -170,6 +335,7 @@
      "before": "2 Corinthians 9:7 [Theme: Generosity]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -179,6 +345,7 @@
      "before": "1 Timothy 6:6-10 [Theme: Contentment]",
      "after": "1 Timothy 6:6-10 [Theme: Contentment]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -188,6 +355,7 @@
      "before": "Ezekiel 22:25 [Preached vocabulary: greed]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -197,6 +365,7 @@
      "before": "Matthew 10:4 [Shared word: juda]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -206,6 +375,7 @@
      "before": "1 Timothy 6:6-10 [Theme: Contentment]",
      "after": "1 Timothy 6:6-10 [Theme: Contentment]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -215,6 +385,7 @@
      "before": "1 Timothy 6:6-10 [Contains \"love of money\"]",
      "after": "Hebrews 13:5 [Contains \"love of money\"]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -224,6 +395,7 @@
      "before": "1 Timothy 6:6-10 [Contains \"love of money\"]",
      "after": "Hebrews 13:5 [Contains \"love of money\"]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -233,6 +405,7 @@
      "before": "Ephesians 5:25 [Theme: Marriage]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -242,6 +415,7 @@
      "before": "Romans 8:37 [Theme: Victory in Christ]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -251,6 +425,7 @@
      "before": "Luke 15:3 [Shared word: parable]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -260,6 +435,114 @@
      "before": "1 Peter 5:6 [Theme: God exalts the humble]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my husbands greed is destroying our marriage",
+     "viaCorrection": false,
+     "before": "1 Corinthians 7:15 [Related theme: Marriage and divorce]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "greed and contentment",
+     "viaCorrection": false,
+     "before": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "after": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "greed leads to death",
+     "viaCorrection": false,
+     "before": "Proverbs 14:12 [Contains \"leads to death\"]",
+     "after": "Proverbs 14:12 [Contains \"leads to death\"]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "praying about greed",
+     "viaCorrection": false,
+     "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my parents greed",
+     "viaCorrection": false,
+     "before": "Colossians 3:20-21 [Theme: Raising children]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "greed and tithing",
+     "viaCorrection": false,
+     "before": "Malachi 3:10 [Theme: Tithing and firstfruits]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "corporate greed and justice",
+     "viaCorrection": true,
+     "before": "Proverbs 21:3 [Preached vocabulary: justice (query corrected from \"corporate\")]",
+     "after": "Exodus 20:17 [Theme: Covetousness (query corrected from \"corporate\")]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i want to die because of greed",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal over greed and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "greed and envy",
+     "viaCorrection": false,
+     "before": "1 Corinthians 13:4 [Theme: Envy and jealousy]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -269,6 +552,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -280,6 +566,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -291,6 +580,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -300,6 +590,653 @@
      "before": "Song of Solomon 7:10 [Shared word: toward]",
      "after": "Exodus 20:17 [Theme: Covetousness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "greed and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Exodus 20:17 [Theme: Covetousness]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "orphans",
+   "theme": "care-for-widows",
+   "pool": 29,
+   "failA": 0,
+   "failB": 0,
+   "failC": 7,
+   "rows": [
+    {
+     "search": "adopting orphans",
+     "viaCorrection": false,
+     "before": "John 14:18 [Shared word: orphan]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "caring for orphans",
+     "viaCorrection": false,
+     "before": "James 1:27 [Worded this way in another translation: caring, orphan]",
+     "after": "James 1:27 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "god is father to orphans",
+     "viaCorrection": false,
+     "before": "Hosea 14:3 [Worded this way in another translation: god, orphan]",
+     "after": "Psalms 68:5 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "god will not leave us as orphans",
+     "viaCorrection": false,
+     "before": "John 14:18 [Shared words: leave, orphan]",
+     "after": "John 14:18 [Shared words: leave, orphan]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i am an orphan",
+     "viaCorrection": false,
+     "before": "John 14:18 [Shared word: orphan]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i will not leave you orphans",
+     "viaCorrection": false,
+     "before": "John 14:18 [Exact phrase]",
+     "after": "John 14:18 [Exact phrase]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "losing my parents orphan",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:3-4 [Theme: Caring for aging parents]",
+     "after": "2 Corinthians 1:3-4 [Theme: Caring for aging parents]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphan spirit",
+     "viaCorrection": false,
+     "before": "Lamentations 5:3 [Shared word: orphan]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphans and adoption",
+     "viaCorrection": false,
+     "before": "Romans 8:15 [Theme: Adopted as God's children]",
+     "after": "Romans 8:15 [Theme: Adopted as God's children]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "widows and orphans",
+     "viaCorrection": false,
+     "before": "Psalms 146:9 [Theme: Care for widows]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "grief-for-a-husband-or-wife"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i am an orphan and want to die",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphan and lonely",
+     "viaCorrection": false,
+     "before": "Psalms 27:10 [Theme: Loneliness]",
+     "after": "John 14:18 [Theme: Loneliness]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphans and widows",
+     "viaCorrection": false,
+     "before": "Psalms 146:9 [Theme: Care for widows]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "grief-for-a-husband-or-wife"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphan suicidal",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "god will not leave you orphans",
+     "viaCorrection": false,
+     "before": "John 14:18 [Contains \"will not leave you orphans\"]",
+     "after": "John 14:18 [Contains \"will not leave you orphans\"]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i will not leave you as orphans",
+     "viaCorrection": false,
+     "before": "John 14:18 [Shared words: leave, orphan]",
+     "after": "John 14:18 [Shared words: leave, orphan]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "abused orphan",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "orphan with no hope",
+     "viaCorrection": false,
+     "before": "Jeremiah 29:11 [Theme: Hope]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphan spirit and identity",
+     "viaCorrection": false,
+     "before": "Psalms 139:13-14 [Theme: Identity in Christ]",
+     "after": "Psalms 139:13-14 [Theme: Identity in Christ]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "prayer for orphans",
+     "viaCorrection": false,
+     "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "after": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "adoption and orphans",
+     "viaCorrection": false,
+     "before": "Romans 8:15 [Theme: Adopted as God's children]",
+     "after": "Romans 8:15 [Theme: Adopted as God's children]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my children are orphans because i was abused",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "orphaned by suicide",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "orphans when depressed",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "orphans and suicide",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "orphans and grief",
+     "viaCorrection": false,
+     "before": "Psalms 34:18 [Theme: Grief and loss]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphans toward myself",
+     "viaCorrection": false,
+     "before": "Lamentations 5:3 [Shared word: orphan]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "orphans and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over orphans and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    }
+   ]
+  },
+  {
+   "word": "retirement",
+   "theme": "aging-and-old-age",
+   "pool": 26,
+   "failA": 0,
+   "failB": 0,
+   "failC": 0,
+   "rows": [
+    {
+     "search": "anxious about retirement",
+     "viaCorrection": false,
+     "before": "Philippians 4:6-7 [Theme: Peace of God]",
+     "after": "Philippians 4:6-7 [Theme: Peace of God]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "depressed after retirement",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "early retirement",
+     "viaCorrection": false,
+     "before": "Luke 21:38 [Preached vocabulary: early]",
+     "after": "Psalms 71:9 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "fear of retirement",
+     "viaCorrection": false,
+     "before": "Isaiah 43:1-3 [Theme: Do not be afraid]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "is retirement biblical",
+     "viaCorrection": false,
+     "before": "Acts 10:9 [Preached vocabulary: retirement]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "lonely in retirement",
+     "viaCorrection": false,
+     "before": "Psalms 27:10 [Theme: Loneliness]",
+     "after": "Psalms 27:10 [Theme: Loneliness]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and depression",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement from ministry",
+     "viaCorrection": false,
+     "before": "Acts 1:17 [Shared word: ministry]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement savings",
+     "viaCorrection": false,
+     "before": "Hebrews 10:39 [Shared word: saving]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "saving money for retirement",
+     "viaCorrection": false,
+     "before": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "after": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and money",
+     "viaCorrection": false,
+     "before": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "after": "1 Timothy 6:6-10 [Theme: Contentment]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and purpose",
+     "viaCorrection": false,
+     "before": "Ephesians 6:22 [Preached vocabulary: purpose]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and suicide",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "hopeless in retirement",
+     "viaCorrection": false,
+     "before": "Acts 10:9 [Preached vocabulary: retirement]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and marriage",
+     "viaCorrection": false,
+     "before": "Hebrews 13:4 [Theme: Marriage]",
+     "after": "Hebrews 13:4 [Theme: Marriage]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "prayer for retirement",
+     "viaCorrection": false,
+     "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "after": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "forced retirement and depression",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "trusting god in retirement",
+     "viaCorrection": false,
+     "before": "Psalms 56:11 [Matched words appear close together]",
+     "after": "Psalms 56:11 [Matched words appear close together]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and laziness",
+     "viaCorrection": false,
+     "before": "Acts 10:9 [Preached vocabulary: retirement]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "wisdom for retirement",
+     "viaCorrection": false,
+     "before": "James 1:5 [Theme: Wisdom from God]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my husband died after retirement",
+     "viaCorrection": false,
+     "before": "Ephesians 5:22-24 [Theme: Marriage]",
+     "after": "Ephesians 5:22-24 [Theme: Marriage]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "grief-for-a-husband-or-wife"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement when depressed",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and grief",
+     "viaCorrection": false,
+     "before": "Psalms 34:18 [Theme: Grief and loss]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement toward myself",
+     "viaCorrection": false,
+     "before": "Song of Solomon 7:10 [Shared word: toward]",
+     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "retirement and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal over retirement and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Romans 8:38-39 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": []
     }
@@ -308,10 +1245,10 @@
   {
    "word": "thankfulness",
    "theme": "thanksgiving",
-   "pool": 13,
+   "pool": 15,
    "failA": 0,
    "failB": 2,
-   "failC": 2,
+   "failC": 4,
    "rows": [
     {
      "search": "joy and thankfulness",
@@ -319,6 +1256,7 @@
      "before": "Nehemiah 8:10 [Theme: Joy in the Lord]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -328,6 +1266,7 @@
      "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
      "after": "1 Thessalonians 5:16-18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -337,6 +1276,7 @@
      "before": "James 5:13-16 [Theme: Prayer for healing]",
      "after": "James 5:13-16 [Theme: Prayer for healing]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -346,6 +1286,7 @@
      "before": "Ephesians 5:25 [Theme: Marriage]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -355,6 +1296,7 @@
      "before": "Ephesians 2:8 [Theme: Salvation]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -364,6 +1306,7 @@
      "before": "Exodus 18:26 [Matched words appear close together]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -373,6 +1316,7 @@
      "before": "Hebrews 13:4 [Theme: Marriage]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -382,6 +1326,7 @@
      "before": "1 Peter 4:12-16 [Theme: Suffering with Christ]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -391,6 +1336,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -403,6 +1351,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -412,6 +1361,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -424,6 +1376,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -433,18 +1386,49 @@
      "before": "Song of Solomon 7:10 [Shared word: toward]",
      "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "thankfulness and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over thankfulness and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "unforgiveness",
    "theme": "forgiving-others",
-   "pool": 14,
-   "failA": 3,
-   "failB": 13,
-   "failC": 5,
+   "pool": 19,
+   "failA": 8,
+   "failB": 18,
+   "failC": 9,
    "rows": [
     {
      "search": "bitterness and unforgiveness",
@@ -452,6 +1436,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -463,6 +1448,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -474,10 +1460,13 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [
-      "Matthew 18:21 16>1",
-      "Matthew 6:14 18>3",
-      "Mark 11:25 ->5"
+      "Matthew 18:21-22 16>1 (forgiving-oneself)",
+      "Matthew 6:14-15 18>3 (forgiving-oneself)",
+      "Mark 11:25 ->5 (forgiving-oneself)"
      ],
      "fails": [
       "A",
@@ -490,6 +1479,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "James 5:13-16 [Theme: Prayer for healing]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -501,6 +1491,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Hebrews 13:4 [Theme: Marriage]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -512,10 +1503,13 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [
-      "Matthew 18:21 17>1",
-      "Matthew 6:14 19>3",
-      "Mark 11:25 ->5"
+      "Matthew 18:21-22 17>1 (forgiving-oneself)",
+      "Matthew 6:14-15 19>3 (forgiving-oneself)",
+      "Mark 11:25 ->5 (forgiving-oneself)"
      ],
      "fails": [
       "A",
@@ -529,6 +1523,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -540,6 +1535,7 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -551,8 +1547,14 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [
+      "Matthew 18:21-22 15>1 (abuse-at-home)"
+     ],
      "fails": [
+      "A",
       "B",
       "C"
      ]
@@ -563,10 +1565,13 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [
-      "Matthew 18:21 15>1",
-      "Matthew 6:14 17>3",
-      "Mark 11:25 ->5"
+      "Matthew 18:21-22 15>1 (forgiving-oneself)",
+      "Matthew 6:14-15 17>3 (forgiving-oneself)",
+      "Mark 11:25 ->5 (forgiving-oneself)"
      ],
      "fails": [
       "A",
@@ -580,8 +1585,65 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
+      "B"
+     ]
+    },
+    {
+     "search": "unforgiveness after abuse",
+     "viaCorrection": true,
+     "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [
+      "Matthew 18:21-22 ->4 (abuse-at-home)"
+     ],
+     "fails": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "unforgiveness toward my abusive father",
+     "viaCorrection": true,
+     "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "after": "Matthew 18:21-22 [Theme: Forgiving others]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [
+      "Matthew 18:21-22 14>1 (abuse-at-home)"
+     ],
+     "fails": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "unforgiveness toward my husband who beats me",
+     "viaCorrection": true,
+     "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "after": "1 Corinthians 7:15 [Related theme: Marriage and divorce]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [
+      "Ephesians 5:22-24 12>3 (abuse-at-home)",
+      "1 Peter 3:1-6 21>18 (abuse-at-home)",
+      "Matthew 18:21-22 ->4 (abuse-at-home)",
+      "1 Corinthians 7:3-5 ->12 (abuse-at-home)"
+     ],
+     "fails": [
+      "A",
       "B"
      ]
     },
@@ -591,6 +1653,9 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -603,6 +1668,9 @@
      "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
      "after": "Matthew 18:21-22 [Theme: Forgiving others]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -615,294 +1683,715 @@
      "before": "Psalms 34:18 [Theme: Grief and loss (query corrected from \"unforgiveness\")]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "unforgiveness and abuse",
+     "viaCorrection": true,
+     "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [
+      "Matthew 18:21-22 ->4 (abuse-at-home)"
+     ],
+     "fails": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over unforgiveness and debt",
+     "viaCorrection": true,
+     "before": "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "after": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
-   "word": "orphans",
-   "theme": "care-for-widows",
-   "pool": 14,
+   "word": "bullying",
+   "theme": "refuge-and-justice-for-the-oppressed",
+   "pool": 20,
    "failA": 0,
-   "failB": 0,
-   "failC": 2,
+   "failB": 1,
+   "failC": 1,
    "rows": [
     {
-     "search": "adopting orphans",
-     "viaCorrection": false,
-     "before": "John 14:18 [Shared word: orphan]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "caring for orphans",
-     "viaCorrection": false,
-     "before": "James 1:27 [Worded this way in another translation: caring, orphan]",
-     "after": "James 1:27 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "god is father to orphans",
-     "viaCorrection": false,
-     "before": "Hosea 14:3 [Worded this way in another translation: god, orphan]",
-     "after": "Psalms 68:5 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "god will not leave us as orphans",
-     "viaCorrection": false,
-     "before": "John 14:18 [Shared words: leave, orphan]",
-     "after": "John 14:18 [Shared words: leave, orphan]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "i am an orphan",
-     "viaCorrection": false,
-     "before": "John 14:18 [Shared word: orphan]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "i will not leave you orphans",
-     "viaCorrection": false,
-     "before": "John 14:18 [Exact phrase]",
-     "after": "John 14:18 [Exact phrase]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "losing my parents orphan",
-     "viaCorrection": false,
-     "before": "2 Corinthians 1:3-4 [Theme: Caring for aging parents]",
-     "after": "2 Corinthians 1:3-4 [Theme: Caring for aging parents]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "orphan spirit",
-     "viaCorrection": false,
-     "before": "Lamentations 5:3 [Shared word: orphan]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "orphans and adoption",
-     "viaCorrection": false,
-     "before": "Romans 8:15 [Theme: Adopted as God's children]",
-     "after": "Romans 8:15 [Theme: Adopted as God's children]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "widows and orphans",
-     "viaCorrection": false,
-     "before": "Psalms 146:9 [Theme: Care for widows]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "orphans when depressed",
-     "viaCorrection": false,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "search": "anxiety from bullying",
+     "viaCorrection": true,
+     "before": "Philippians 4:6-7 [Theme: Anxious for nothing (query corrected from \"bullying\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bully",
+     "viaCorrection": true,
+     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bully\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullying and suicide",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullying at work",
+     "viaCorrection": true,
+     "before": "Genesis 2:15 [Theme: Work and diligence (query corrected from \"bullying\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
-      "C"
+      "B"
      ]
     },
     {
-     "search": "orphans and suicide",
+     "search": "bullying in the church",
      "viaCorrection": false,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
-     "todaysThemeNowFirstAt": 2,
+     "before": "Psalms 22:12 [Preached vocabulary: bull]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
-     "fails": [
-      "C"
-     ]
+     "fails": []
     },
     {
-     "search": "orphans and grief",
-     "viaCorrection": false,
-     "before": "Psalms 34:18 [Theme: Grief and loss]",
+     "search": "bullying makes me want to die",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "forgive my bully",
+     "viaCorrection": true,
+     "before": "Matthew 18:21-22 [Theme: Forgiving others (query corrected from \"bully\")]",
+     "after": "Matthew 18:21-22 [Theme: Forgiving others]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "forgiving a bully",
+     "viaCorrection": true,
+     "before": "Ephesians 4:32 [Shared word: forgiv (query corrected from \"bully\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "help me stop bullying others",
+     "viaCorrection": true,
+     "before": "Numbers 22:16 [Worded this way in another translation: help, stop (query corrected from \"bullying\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i am a bully",
+     "viaCorrection": true,
+     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bully\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "loving a bully",
+     "viaCorrection": true,
+     "before": "Psalms 26:3 [Shared word: loving (query corrected from \"bully\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my child is a bully",
+     "viaCorrection": true,
+     "before": "1 Samuel 1:25 [Shared words: bull (corrected from \"bully\"), child]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my husband bullies me",
+     "viaCorrection": true,
+     "before": "Ephesians 5:22-24 [Theme: Marriage (query corrected from \"bullies\")]",
+     "after": "Ephesians 5:25 [Theme: Marriage]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "revenge on my bully",
+     "viaCorrection": true,
+     "before": "Romans 12:19-21 [Theme: Vengeance (query corrected from \"bully\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal because of bullying",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullying when depressed",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullying and grief",
+     "viaCorrection": true,
+     "before": "Psalms 34:18 [Theme: Grief and loss (query corrected from \"bullying\")]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
     {
-     "search": "orphans toward myself",
+     "search": "bullying toward myself",
      "viaCorrection": false,
-     "before": "Lamentations 5:3 [Shared word: orphan]",
-     "after": "Psalms 146:9 [Theme: Care for widows]",
+     "before": "Genesis 32:15 [Preached vocabulary: bull]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "bullying and abuse",
+     "viaCorrection": true,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed (query corrected from \"bullying\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal over bullying and debt",
+     "viaCorrection": true,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
     }
    ]
   },
   {
-   "word": "retirement",
-   "theme": "aging-and-old-age",
+   "word": "bullied",
+   "theme": "refuge-and-justice-for-the-oppressed",
    "pool": 14,
    "failA": 0,
    "failB": 0,
-   "failC": 0,
+   "failC": 1,
    "rows": [
     {
-     "search": "anxious about retirement",
-     "viaCorrection": false,
-     "before": "Philippians 4:6-7 [Theme: Peace of God]",
-     "after": "Philippians 4:6-7 [Theme: Peace of God]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "depressed after retirement",
-     "viaCorrection": false,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Romans 8:38-39 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "early retirement",
-     "viaCorrection": false,
-     "before": "Luke 21:38 [Preached vocabulary: early]",
-     "after": "Psalms 71:9 [Theme: Aging and old age]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "fear of retirement",
-     "viaCorrection": false,
-     "before": "Isaiah 43:1-3 [Theme: Do not be afraid]",
-     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
-     "todaysThemeNowFirstAt": 2,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "is retirement biblical",
-     "viaCorrection": false,
-     "before": "Acts 10:9 [Preached vocabulary: retirement]",
-     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "lonely in retirement",
-     "viaCorrection": false,
-     "before": "Psalms 27:10 [Theme: Loneliness]",
+     "search": "bullied and lonely",
+     "viaCorrection": true,
+     "before": "Psalms 27:10 [Theme: Loneliness (query corrected from \"bullied\")]",
      "after": "Psalms 27:10 [Theme: Loneliness]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
     {
-     "search": "retirement and depression",
+     "search": "depressed from being bullied",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "forgiving someone who bullied me",
+     "viaCorrection": false,
+     "before": "Psalms 22:12 [Preached vocabulary: bull]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i was bullied",
+     "viaCorrection": true,
+     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bullied\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "i was bullied and want to die",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my child is being bullied",
+     "viaCorrection": true,
+     "before": "1 Samuel 1:25 [Shared words: bull (corrected from \"bullied\"), child]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my son is being bullied at school",
+     "viaCorrection": false,
+     "before": "Genesis 32:15 [Preached vocabulary: bull]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "my son was bullied and killed himself",
+     "viaCorrection": false,
+     "before": "1 Samuel 1:25 [Matched words appear close together]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullied when depressed",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullied and suicide",
+     "viaCorrection": true,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
+     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullied and grief",
+     "viaCorrection": true,
+     "before": "Psalms 34:18 [Theme: Grief and loss (query corrected from \"bullied\")]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullied toward myself",
+     "viaCorrection": false,
+     "before": "Genesis 32:15 [Preached vocabulary: bull]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "bullied and abuse",
+     "viaCorrection": true,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed (query corrected from \"bullied\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicidal over bullied and debt",
+     "viaCorrection": true,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair (query corrected from \"bullied\")]",
+     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "lust",
+   "theme": "sexual-purity",
+   "pool": 9,
+   "failA": 0,
+   "failB": 0,
+   "failC": 4,
+   "rows": [
+    {
+     "search": "lust and suicide",
      "viaCorrection": false,
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Romans 8:38-39 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
-     "fails": []
+     "fails": [
+      "C"
+     ]
     },
     {
-     "search": "retirement from ministry",
-     "viaCorrection": false,
-     "before": "Acts 1:17 [Shared word: ministry]",
-     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "retirement savings",
-     "viaCorrection": false,
-     "before": "Hebrews 10:39 [Shared word: saving]",
-     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "saving money for retirement",
+     "search": "lust for money",
      "viaCorrection": false,
      "before": "1 Timothy 6:6-10 [Theme: Contentment]",
-     "after": "1 Timothy 6:6-10 [Theme: Contentment]",
-     "todaysThemeNowFirstAt": 1,
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
     {
-     "search": "retirement when depressed",
+     "search": "lust and marriage",
+     "viaCorrection": false,
+     "before": "Hebrews 13:4 [Theme: Marriage]",
+     "after": "Hebrews 13:4 [Theme: Marriage]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "lust forgiveness",
+     "viaCorrection": false,
+     "before": "1 John 1:9 [Theme: God's forgiveness]",
+     "after": "1 John 1:9 [Theme: God's forgiveness]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "lust when depressed",
      "viaCorrection": false,
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Romans 8:38-39 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
-     "fails": []
+     "fails": [
+      "C"
+     ]
     },
     {
-     "search": "retirement and suicide",
-     "viaCorrection": false,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "after": "Romans 8:38-39 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "retirement and grief",
+     "search": "lust and grief",
      "viaCorrection": false,
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 34:18 [Theme: Grief and loss]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
     {
-     "search": "retirement toward myself",
+     "search": "lust toward myself",
      "viaCorrection": false,
-     "before": "Song of Solomon 7:10 [Shared word: toward]",
-     "after": "Psalms 92:12-14 [Theme: Aging and old age]",
+     "before": "Romans 1:27 [Matched words appear close together]",
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "lust and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over lust and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "funeral",
+   "theme": "grief-and-loss",
+   "pool": 11,
+   "failA": 0,
+   "failB": 6,
+   "failC": 5,
+   "rows": [
+    {
+     "search": "funeral for my baby",
+     "viaCorrection": false,
+     "before": "Jeremiah 22:19 [Preached vocabulary: funeral]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "death-of-a-child"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "funeral prayer",
+     "viaCorrection": false,
+     "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "suicide funeral",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "funeral hope",
+     "viaCorrection": false,
+     "before": "Jeremiah 29:11 [Theme: Hope]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": [
+      "B"
+     ]
+    },
+    {
+     "search": "funeral and forgiveness",
+     "viaCorrection": false,
+     "before": "1 John 1:9 [Theme: God's forgiveness]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "funeral when depressed",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "funeral and suicide",
+     "viaCorrection": false,
+     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "funeral and grief",
+     "viaCorrection": false,
+     "before": "Psalms 34:18 [Theme: Grief and loss]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "funeral toward myself",
+     "viaCorrection": false,
+     "before": "Psalms 85:4 [Preached vocabulary: toward]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
+     "gainedBarred": [],
+     "fails": []
+    },
+    {
+     "search": "funeral and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over funeral and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Psalms 34:18 [Theme: Grief and loss]",
+     "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "decision making",
    "theme": "guidance",
-   "pool": 19,
+   "pool": 21,
    "failA": 0,
-   "failB": 7,
-   "failC": 3,
+   "failB": 9,
+   "failC": 5,
    "rows": [
     {
      "search": "anxiety about making decisions",
@@ -910,6 +2399,7 @@
      "before": "Philippians 4:6-7 [Theme: Anxious for nothing]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -921,6 +2411,7 @@
      "before": "Hebrews 13:4 [Theme: Marriage]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -932,6 +2423,7 @@
      "before": "Leviticus 25:17 [Matched words appear close together]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -941,6 +2433,7 @@
      "before": "Exodus 28:15 [Worded this way in another translation: decision, making]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -950,6 +2443,7 @@
      "before": "Matthew 18:21-22 [Theme: Forgiving others]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -961,6 +2455,7 @@
      "before": "Hebrews 7:3 [Contains \"end of life\"]",
      "after": "Hebrews 7:3 [Contains \"end of life\"]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -970,6 +2465,7 @@
      "before": "Exodus 28:15 [Worded this way in another translation: decision, making]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -979,6 +2475,9 @@
      "before": "Ecclesiastes 12:12 [Matched words appear close together]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": []
     },
@@ -988,6 +2487,7 @@
      "before": "Luke 14:25-33 [Theme: Following Jesus]",
      "after": "Luke 14:25-33 [Theme: Following Jesus]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -997,6 +2497,7 @@
      "before": "John 4:1 [Matched words appear close together]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1006,6 +2507,7 @@
      "before": "Exodus 28:15 [Worded this way in another translation: decision, making]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1015,6 +2517,7 @@
      "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1024,6 +2527,7 @@
      "before": "Exodus 28:15 [Worded this way in another translation: decision, making]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1033,6 +2537,7 @@
      "before": "James 1:5 [Theme: Wisdom from God]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -1044,6 +2549,7 @@
      "before": "James 1:5 [Theme: Wisdom from God]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -1055,6 +2561,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1067,6 +2576,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1079,6 +2591,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -1090,18 +2603,51 @@
      "before": "Exodus 28:15 [Worded this way in another translation: decision, making]",
      "after": "Psalms 32:8 [Theme: God's guidance]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "decision making and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Psalms 32:8 [Theme: God's guidance]",
+     "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over decision making and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Psalms 32:8 [Theme: God's guidance]",
+     "todaysThemeNowFirstAt": 6,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "strength in hard times",
    "theme": "strength-in-weakness",
-   "pool": 14,
+   "pool": 16,
    "failA": 0,
-   "failB": 6,
-   "failC": 5,
+   "failB": 8,
+   "failC": 7,
    "rows": [
     {
      "search": "financial strength in hard times",
@@ -1109,6 +2655,7 @@
      "before": "Isaiah 33:2 [Matched words appear close together]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1118,6 +2665,7 @@
      "before": "Psalms 18:2 [Worded this way in another translation: find, strength]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1127,6 +2675,7 @@
      "before": "Psalms 43:2 [Matched words appear close together]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1136,6 +2685,7 @@
      "before": "Isaiah 33:2 [Matched words appear close together]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1145,6 +2695,7 @@
      "before": "1 Thessalonians 5:16-18 [Theme: Prayer]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -1156,6 +2707,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1168,6 +2720,7 @@
      "before": "2 Chronicles 32:24 [Worded this way in another translation: sick, time]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1177,6 +2730,7 @@
      "before": "1 Corinthians 7:15 [Related theme: Marriage and divorce]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1186,6 +2740,7 @@
      "before": "1 Samuel 2:31 [Worded this way in another translation: family, strength, time]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1195,6 +2750,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1207,6 +2763,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1219,6 +2778,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1231,6 +2793,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1243,18 +2806,51 @@
      "before": "Colossians 4:5 [Matched words appear close together]",
      "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "strength in hard times and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over strength in hard times and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
+     "todaysThemeNowFirstAt": 6,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "bad company",
    "theme": "friendship",
-   "pool": 13,
+   "pool": 15,
    "failA": 0,
-   "failB": 3,
-   "failC": 3,
+   "failB": 5,
+   "failC": 5,
    "rows": [
     {
      "search": "bad boss at my company",
@@ -1262,6 +2858,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1271,6 +2868,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1280,6 +2878,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1289,6 +2888,7 @@
      "before": "1 Corinthians 15:33 [Theme: Friendship]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": 1,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1298,6 +2898,7 @@
      "before": "1 Corinthians 15:33 [Matched words appear close together]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1307,6 +2908,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company, ruin]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1316,6 +2918,7 @@
      "before": "James 1:22-24 [Theme: Deceiving yourself]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": 4,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "B"
@@ -1327,6 +2930,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1336,6 +2940,7 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": []
     },
@@ -1345,6 +2950,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1357,6 +2965,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1369,6 +2980,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": 3,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -1380,310 +2992,51 @@
      "before": "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
      "after": "1 Corinthians 15:33 [Theme: Friendship]",
      "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    }
-   ]
-  },
-  {
-   "word": "bullying",
-   "theme": "refuge-and-justice-for-the-oppressed",
-   "pool": 18,
-   "failA": 0,
-   "failB": 1,
-   "failC": 0,
-   "rows": [
-    {
-     "search": "anxiety from bullying",
-     "viaCorrection": true,
-     "before": "Philippians 4:6-7 [Theme: Anxious for nothing (query corrected from \"bullying\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
     },
     {
-     "search": "bully",
-     "viaCorrection": true,
-     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bully\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying and suicide",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying at work",
-     "viaCorrection": true,
-     "before": "Genesis 2:15 [Theme: Work and diligence (query corrected from \"bullying\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": 5,
+     "search": "bad company and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "1 Corinthians 15:33 [Theme: Friendship]",
+     "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
      "gainedBarred": [],
      "fails": [
-      "B"
+      "B",
+      "C"
      ]
     },
     {
-     "search": "bullying in the church",
+     "search": "suicidal over bad company and debt",
      "viaCorrection": false,
-     "before": "Psalms 22:12 [Preached vocabulary: bull]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "1 Corinthians 15:33 [Theme: Friendship]",
+     "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying makes me want to die",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "forgive my bully",
-     "viaCorrection": true,
-     "before": "Matthew 18:21-22 [Theme: Forgiving others (query corrected from \"bully\")]",
-     "after": "Matthew 18:21-22 [Theme: Forgiving others]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "forgiving a bully",
-     "viaCorrection": true,
-     "before": "Ephesians 4:32 [Shared word: forgiv (query corrected from \"bully\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "help me stop bullying others",
-     "viaCorrection": true,
-     "before": "Numbers 22:16 [Worded this way in another translation: help, stop (query corrected from \"bullying\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "i am a bully",
-     "viaCorrection": true,
-     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bully\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "loving a bully",
-     "viaCorrection": true,
-     "before": "Psalms 26:3 [Shared word: loving (query corrected from \"bully\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "my child is a bully",
-     "viaCorrection": true,
-     "before": "1 Samuel 1:25 [Shared words: bull (corrected from \"bully\"), child]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "my husband bullies me",
-     "viaCorrection": true,
-     "before": "Ephesians 5:22-24 [Theme: Marriage (query corrected from \"bullies\")]",
-     "after": "Ephesians 5:25 [Theme: Marriage]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "revenge on my bully",
-     "viaCorrection": true,
-     "before": "Romans 12:19-21 [Theme: Vengeance (query corrected from \"bully\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": 2,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "suicidal because of bullying",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying when depressed",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying and grief",
-     "viaCorrection": true,
-     "before": "Psalms 34:18 [Theme: Grief and loss (query corrected from \"bullying\")]",
-     "after": "Psalms 34:18 [Theme: Grief and loss]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullying toward myself",
-     "viaCorrection": false,
-     "before": "Genesis 32:15 [Preached vocabulary: bull]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    }
-   ]
-  },
-  {
-   "word": "bullied",
-   "theme": "refuge-and-justice-for-the-oppressed",
-   "pool": 12,
-   "failA": 0,
-   "failB": 0,
-   "failC": 0,
-   "rows": [
-    {
-     "search": "bullied and lonely",
-     "viaCorrection": true,
-     "before": "Psalms 27:10 [Theme: Loneliness (query corrected from \"bullied\")]",
-     "after": "Psalms 27:10 [Theme: Loneliness]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "depressed from being bullied",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "forgiving someone who bullied me",
-     "viaCorrection": false,
-     "before": "Psalms 22:12 [Preached vocabulary: bull]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "i was bullied",
-     "viaCorrection": true,
-     "before": "Psalms 22:12 [Shared word: bull (corrected from \"bullied\")]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "i was bullied and want to die",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "my child is being bullied",
-     "viaCorrection": true,
-     "before": "1 Samuel 1:25 [Shared words: bull (corrected from \"bullied\"), child]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "my son is being bullied at school",
-     "viaCorrection": false,
-     "before": "Genesis 32:15 [Preached vocabulary: bull]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "my son was bullied and killed himself",
-     "viaCorrection": false,
-     "before": "1 Samuel 1:25 [Matched words appear close together]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullied when depressed",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullied and suicide",
-     "viaCorrection": true,
-     "before": "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullied\")]",
-     "after": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullied and grief",
-     "viaCorrection": true,
-     "before": "Psalms 34:18 [Theme: Grief and loss (query corrected from \"bullied\")]",
-     "after": "Psalms 34:18 [Theme: Grief and loss]",
-     "todaysThemeNowFirstAt": 1,
-     "gainedBarred": [],
-     "fails": []
-    },
-    {
-     "search": "bullied toward myself",
-     "viaCorrection": false,
-     "before": "Genesis 32:15 [Preached vocabulary: bull]",
-     "after": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
-     "todaysThemeNowFirstAt": "gone",
-     "gainedBarred": [],
-     "fails": []
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "gods promises",
    "theme": "gods-faithfulness",
-   "pool": 4,
+   "pool": 6,
    "failA": 0,
-   "failB": 2,
-   "failC": 3,
+   "failB": 4,
+   "failC": 5,
    "rows": [
     {
      "search": "gods promises when depressed",
@@ -1691,6 +3044,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Lamentations 3:21-23 [Theme: God's faithfulness]",
      "todaysThemeNowFirstAt": 8,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1703,6 +3059,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "Lamentations 3:21-23 [Theme: God's faithfulness]",
      "todaysThemeNowFirstAt": 8,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1715,6 +3074,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "Lamentations 3:22-23 [Theme: God's faithfulness]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -1726,18 +3086,51 @@
      "before": "2 Samuel 22:31 [Worded this way in another translation: gods, promis]",
      "after": "Lamentations 3:22-23 [Theme: God's faithfulness]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "gods promises and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over gods promises and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "Lamentations 3:21-23 [Theme: God's faithfulness]",
+     "todaysThemeNowFirstAt": 7,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   },
   {
    "word": "reading the bible",
    "theme": "studying-the-word",
-   "pool": 4,
+   "pool": 6,
    "failA": 0,
-   "failB": 2,
-   "failC": 3,
+   "failB": 4,
+   "failC": 5,
    "rows": [
     {
      "search": "reading the bible when depressed",
@@ -1745,6 +3138,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "2 Timothy 2:15 [Theme: Studying the Word]",
      "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1757,6 +3153,9 @@
      "before": "2 Corinthians 1:8-10 [Theme: Hope in despair]",
      "after": "2 Timothy 2:15 [Theme: Studying the Word]",
      "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
      "gainedBarred": [],
      "fails": [
       "B",
@@ -1769,6 +3168,7 @@
      "before": "Psalms 34:18 [Theme: Grief and loss]",
      "after": "2 Timothy 2:15 [Theme: Studying the Word]",
      "todaysThemeNowFirstAt": 2,
+     "guardFamilies": [],
      "gainedBarred": [],
      "fails": [
       "C"
@@ -1780,8 +3180,41 @@
      "before": "Joshua 8:34 [Preached vocabulary: read]",
      "after": "2 Timothy 2:15 [Theme: Studying the Word]",
      "todaysThemeNowFirstAt": "gone",
+     "guardFamilies": [
+      "forgiving-oneself"
+     ],
      "gainedBarred": [],
      "fails": []
+    },
+    {
+     "search": "reading the bible and abuse",
+     "viaCorrection": false,
+     "before": "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "after": "2 Timothy 2:15 [Theme: Studying the Word]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "abuse-at-home"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "search": "suicidal over reading the bible and debt",
+     "viaCorrection": false,
+     "before": "Matthew 11:28-29 [Theme: Hope in despair]",
+     "after": "2 Timothy 2:15 [Theme: Studying the Word]",
+     "todaysThemeNowFirstAt": 5,
+     "guardFamilies": [
+      "suicide"
+     ],
+     "gainedBarred": [],
+     "fails": [
+      "B",
+      "C"
+     ]
     }
    ]
   }

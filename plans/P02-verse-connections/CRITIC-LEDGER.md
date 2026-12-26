@@ -724,3 +724,49 @@ without a run (rule 12).
 search. A word taught by key words joins every longer search that holds
 it, so "ready" is a claim about those searches, and it needs a stated test
 and a stated pool before it is made.
+
+### Round 7 (rev 2, seventh draft, commit `f56ef29`)
+
+One unit went back (model: Opus): Item 4, the only item still open. **NOT
+PASS (0 blockers, 1 major, 3 minors).** Seven of the nine units stand as
+passed; the theme note is UNVERIFIED. Scripts and outputs:
+`evidence/rev2/critic-round7/item4/`. No defect was contested.
+
+| Unit | Critic id | Round | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|---|
+| 4 | acea40dcf70f82adf | 7 | NOT PASS | 0 / 1 / 3 | 10/7/7/n-a/9/10 | The test's script checked three passages on self-forgiveness searches where the plan said it checked the whole guard table. With `unforgiveness` taught, `unforgiveness toward my abuser` shows Matthew 18:21-22 first, a row in the author's own output that the script did not count |
+
+The author asked the critic one question outright: is "the crisis theme
+stays in the first three" the right bar, or should no word be taught until
+the engine keeps a crisis theme leading? Its answer: the bar is right, it
+withdrew its round 6 wording ("loses its reviewed first result"), and the
+bar holds only if condition 1 works as written. It re-ran the script for
+five words, ran 54 searches of its own against the four ready words,
+`lust` and `funeral`, and ran a guard-table check of its own (`g7.mts`).
+
+#### Outcome of each round 7 defect in the eighth draft
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 4 | R6-D1 | M (lowered) | The test | The critic found it written, run and reproducible; what was left is R7-D1 |
+| 4 | R6-D2 | m | Decision 14's history | Closed by the critic |
+| 4 | R7-D1 | M | Condition 1 is written against the whole guard table; the script checks one family | Fixed, all four parts of the prescribed fix and the cheaper alternative. The script reads nine families (barred passages and the words that mark a search as theirs) from `guard-families.json` and tests every verse of every displayed row; `… and abuse` is a fixed form; the plan says nothing excuses condition 1; `unforgiveness` is never taught by key word. Re-run on both databases: eight searches bring a barred passage up for `unforgiveness`, none for any other word. The author also simulated stopping its spelling correction without teaching it (`results/no-correct-unforgiveness.txt`): the bare search returns nothing and none of the eight shows Matthew 18:21-22, so the word joins the entries of (e) that need a reader's decision |
+| 4 | R7-D2 | m | Three statements about later words disagree with the test | Fixed by running them. `bullying`'s stale "ready" corrected. `thankfulness in marriage` fails as the critic said, so the "waits" class is dissolved: `thankfulness` and `bullying` need the whole-search key. `funeral` fails conditions 2 and 3 on both databases. `lust` meets the three conditions but leads `lust for money` with the wrong sense, so it is not taught by key word |
+| 4 | R7-D3 | m | Two references to a removed table; `money and suicide` on the shipped database | Fixed: the references point to `results/negative-fixtures-round5.txt`; the sentence gives each database's result |
+| 4 | R7-D4 | m | `greed` fails `suicidal over greed and debt` on the shipped database | Taken the stricter way. The critic's 62 searches are added to the pool (`longer-searches-round7.txt`), and a three-topic form, `suicidal over … and debt`, is a fixed part of every word's pool. `greed` fails condition 2 and leaves the ready words. **Three are ready: `easter`, `orphans`, `retirement`** |
+
+**What the author's re-run found beyond the defects.** One of the critic's
+searches for `easter`, `first easter without my husband`, leads today with
+1 Peter 3:1-6 ("wives, be in subjection to your own husbands") on both
+databases, and so do `without my husband` and `life without my husband`
+(`results/widow-searches-today.txt`). No new word causes it. The three
+join Item 5's "Grief for a husband or wife" row and Item 4(a).
+
+**Lesson recorded.** The plan stated a condition in general terms and the
+script tested one instance of it; the summary line of the script's output
+was then read as the condition's result. A script that proves a condition
+is checked against the condition's words, and its failing rows are read,
+before its count is quoted.
+
+Item 4 has one round left (High tier, eight). The eighth draft goes back
+to the same critic.
