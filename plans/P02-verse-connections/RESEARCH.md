@@ -129,3 +129,40 @@ phrase of two key words earns 40 and of three or more 60.
 - The size estimate beyond the per-row figure above.
 - The effect of the band rule and of the new weights on real results. No
   engine code was changed to produce this plan.
+
+## 7. Added after critic round 1 (2026-12-26)
+
+Corrections to the sections above, and figures the second draft relies on.
+
+- **Hand-set weights** are not all 0.5 to 1.0. Lowest: Psalms 88:1-2 at 0.35
+  (`hope-in-despair`), Job 19:25-27 at 0.40. 1,091 of 1,821 are below 0.90.
+  Command: the YAML loop in section 1 with `weight` collected.
+- **Genesis tags** are not in `research/bible-rollout/`. They are in
+  `/mnt/project-files/research/2026-08-22-genesis-pilot-summaries.md`:
+  50 tag lines, 196 tags. Sections 2's totals cover 65 books.
+- **Tags on ids with no theme file match**: 128 use a file name whose theme
+  id differs; 88 use an id with no theme at all (author's recount; the
+  critic counted 86 on 20 ids with a stricter parser).
+- **Lift rule simulation** (`evidence/lift-rule-simulation.mts`, 1,649
+  wordings, limit 75, about 4 minutes): 1,355 wordings have two or more key
+  words; inversions 351 before, 4 after; first result changes in 7; first
+  five in 55; any of first 25 in 218; results containing the whole search
+  word for word that move down: 0. The seven are listed in DESIGN Item 7.
+  The run's "before" count is 351, not section 4's 345, because it tests
+  the first 25 of a 75-row request.
+- **Critic-measured, spot-checked not re-derived**: 104,114 of 292,353
+  verse-and-word pairs beyond the 200-row window; all 12,558 printed forms
+  queried at limit 500 in 52 s; two-rarest-words full run 30,444 of 31,098;
+  501 verses affected by possessives, 309 of 358 "God's" verses not under
+  `god`; union of links, Torrey and August tags 19,153 verses; 104 Torrey
+  references in Job's friends' speeches; first-draft band rule: John 11:25
+  to 19th for its own words, 44 literal matches displaced, 7 golden
+  fixtures failing; injecting 3,792 August tags at 0.70: 29 golden fixture
+  failures, 1,053 of 1,649 searches change their first five;
+  `eval/baselines/rank-metrics.json` absent, so NO MEASURABLE EFFECT cannot
+  fire; `loadConcepts` in `eval/src/gauntlet.ts` reads only the YAML files;
+  JFB module decodes to prose for 26,070 verses.
+- **P01 revision 4** (branch `origin/claude/project-thread-vfila3`):
+  tokenizer repair deferred to after Release C; per-wording review removed;
+  exact lookup is Item 10 in Release C; RESEARCH M5 "Is ordering the
+  problem? No".
