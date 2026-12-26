@@ -334,6 +334,48 @@ given. "NOT YET RUN" means it must be run before its item can be approved.
 
 ## The plan items
 
+**Tiers, dependencies and critic focus.** Every "Done when" below is class
+PASS (the item cannot pass a build without that proof) unless it says
+otherwise. Proofs are obtainable in a cloud container with the repository,
+`engine/dist` and `pipeline/output/fixture.db`.
+
+| Item | Tier | Depends on | Affects |
+|---|---|---|---|
+| 1 Rules page | Normal | none | Items 2, 3, 4 and 7 each add their fixture to the page |
+| 2 Quotation fix | High (changes ordering) | 1 | every search that uses the partial-match step; `ENGINE_VERSION`; the three consumer apps' pins |
+| 3 Key-word list | High (public method) | none; replaces P01 Item 10 | consumer contract (§5); the Caesar check in Item 2 |
+| 4 Unreached, wrong and crisis searches | High (harm) | (a), (b): none. (c) to (e): Item 5 and Jesse's decisions on the theme list | golden gate (`mustNotRank` range); a public result field (§5); spelling correction |
+| 5 Soundness standard | High | none | Items 4(c) to (e), 6, 7; `docs/DOCTRINAL-BASIS.md` |
+| 6 Reading as inventory | Normal (cannot reach search) | 5; the frozen list; Jesse's decisions | Items 7, 8 |
+| 7 Admission shelf | High (schema and ordering) | 5, 6; its own engine run | schema; `ENGINE_VERSION`; size budget; consumer pins |
+| 8 Pilot | Normal | 2, 4(a), 7's engine run | go or no-go for Item 6 at full scale |
+
+Critic focus, per item:
+
+- **1.** Each rule matches the code at a cited file and line. Each rule names
+  a fixture that fails when the rule is broken. The worked example reproduces.
+- **2.** The three changes are exact enough that two builders would write the
+  same code: the opener list is closed and printed; "in front of it" and "key
+  word" are defined. The result table reproduces from `evidence/rev2/`. The
+  changed results were read, not only counted. Searches outside the tested
+  set were tried. Labels stay true (CLAUDE.md non-negotiable 5).
+- **3.** The list is complete for a tested word. No existing ranked result
+  changes. Apostrophe and hyphen behaviour is specified by example. The public
+  method is checked against §5. The engine still does no I/O.
+- **4.** Every crisis wording has a fixture written first. "No word-only
+  result on the first page" is defined so a test can check it. The public
+  field is checked against §5. Teaching a word to stop spelling correction
+  does not break a real misspelling fixture.
+- **5.** Each rule can be applied by a reviewer and checked by a second. The
+  scope statement labels and does not adjudicate (non-negotiable 6). Each
+  guard and the speaker flag name the mechanism that enforces them, or are
+  marked NOT YET RUN.
+- **6.** Nothing a reader writes can reach a search result. The fixed list
+  exists before reading starts. The record's fields are defined.
+- **7.** The engine-run conditions are complete and measurable. The admission
+  gate cannot report a pass for a check that did not run.
+- **8.** The hard set and the go conditions are fixed before the pilot runs.
+
 ### Item 1 — Write the search rules into the repository
 
 **What.** The two sections above become `docs/SEARCH-RULES.md`, with one
@@ -519,6 +561,14 @@ recorded reason on every link. Changed after the audits:
   "supporting" stays in the inventory; only "central" and "direct" passages
   are eligible for the shelf.
 
+**Done when.** The standard is written into `docs/DOCTRINAL-BASIS.md`, each
+rule with one worked example that meets it and one that fails it. Every guard
+is a fixture: the named search must not show the guarded passage anywhere on
+its first page. The speaker flag is run on a scratch engine over the speeches
+of Job's friends before this item is approved (NOT YET RUN): the run lists
+every search among the theme wordings and question forms whose first result
+is a flagged verse on word standing, before and after.
+
 ### Item 6 — The verse-by-verse reading, as an inventory
 
 Kept from rev 1 Items 1, 3, 4 and 5: one record per passage and theme, four
@@ -543,6 +593,12 @@ What changes:
 - **Start from what exists.** The 3,807 August chapter tags not yet linked
   and Torrey's references are candidates the reader confirms or refuses, as
   in rev 1.
+
+**Done when.** The frozen list exists as files in the repository before any
+reading. A script validates every record against the format and the list. A
+test shows that adding or removing an inventory file leaves the built database
+byte-identical. Every record carries the challenger's verdict, and a record
+the challenger doubts is dropped.
 
 ### Item 7 — Admission, one theme at a time, on its own shelf
 
@@ -576,6 +632,11 @@ Hebrews 6 and 10, 1 Peter 2 and 3, Revelation 20. The pilot cannot report
 "go" unless Items 2 and 4(a) have shipped, the shelf has passed its engine
 run, and an outside model family has checked a sample of the answers, not of
 the links.
+
+**Done when.** A pilot report gives counts by grade, the challenger's
+disagreement rate, the calibration-trap results, the outside-family result on
+a sample of answers, and the admission report for each theme tried, and
+states go or no-go against the conditions above.
 
 ## Order of work
 
