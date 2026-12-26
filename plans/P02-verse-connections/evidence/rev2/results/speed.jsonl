@@ -1,0 +1,10 @@
+{"label":"content","searches":511,"medianMs":15.9,"p95Ms":38.8,"maxMs":62.7,"meanMs":17.1,"themedSearches":194,"themedMedianMs":24.2,"themedP95Ms":44.3,"meanLexiconScanMs":1.6,"meanSqlMs":15.1}
+{"label":"themes_x2","searches":511,"medianMs":16.5,"p95Ms":38.1,"maxMs":77.9,"meanMs":17.7,"themedSearches":194,"themedMedianMs":23.3,"themedP95Ms":41.4,"meanLexiconScanMs":2.8,"meanSqlMs":15.4}
+{"label":"themes_x5","searches":511,"medianMs":23,"p95Ms":47.5,"maxMs":83.2,"meanMs":24.6,"themedSearches":194,"themedMedianMs":31.2,"themedP95Ms":55.1,"meanLexiconScanMs":7.2,"meanSqlMs":20.7}
+{"label":"themes_x20","searches":511,"medianMs":62.4,"p95Ms":94.4,"maxMs":146,"meanMs":64.9,"themedSearches":194,"themedMedianMs":72.7,"themedP95Ms":101.2,"meanLexiconScanMs":33.3,"meanSqlMs":47.1}
+{"label":"wordings_plus20","searches":511,"medianMs":19.7,"p95Ms":42.2,"maxMs":154,"meanMs":21.2,"themedSearches":194,"themedMedianMs":27.3,"themedP95Ms":46.7,"meanLexiconScanMs":5.4,"meanSqlMs":18.4}
+{"label":"links_20k","searches":511,"medianMs":16.1,"p95Ms":46.8,"maxMs":90,"meanMs":18.8,"themedSearches":194,"themedMedianMs":27.9,"themedP95Ms":57.7,"meanLexiconScanMs":1.4,"meanSqlMs":15.8}
+{"label":"links_60k","searches":511,"medianMs":16.1,"p95Ms":61.7,"maxMs":126.7,"meanMs":23.7,"themedSearches":190,"themedMedianMs":40.1,"themedP95Ms":70.5,"meanLexiconScanMs":1.3,"meanSqlMs":18.3}
+{"label":"oneword_first200","searches":35,"medianMs":13,"p95Ms":22.5,"maxMs":31.9,"meanMs":14.5,"themedSearches":13,"themedMedianMs":19.8,"themedP95Ms":31.9,"meanLexiconScanMs":1.2,"meanSqlMs":12.8}
+{"label":"oneword_all_matches","searches":35,"medianMs":19.7,"p95Ms":38.1,"maxMs":69.5,"meanMs":20.5,"themedSearches":13,"themedMedianMs":19.6,"themedP95Ms":69.5,"meanLexiconScanMs":1.4,"meanSqlMs":15.5}
+{"label":"mixed_all_matches","searches":511,"medianMs":15.2,"p95Ms":51.5,"maxMs":127.6,"meanMs":18.2,"themedSearches":196,"themedMedianMs":21.2,"themedP95Ms":66.6,"meanLexiconScanMs":1.3,"meanSqlMs":14.7}

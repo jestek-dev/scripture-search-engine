@@ -1,0 +1,533 @@
+{
+ "note": "Classification is the plan author's reading on 2026-12-26, not a measurement. Theme ids are candidates for a sense review, not decisions.",
+ "classes": {
+  "inspiration": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "hope-in-god, do-not-lose-heart"
+  },
+  "homosexuality": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "gods promises": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "gods-faithfulness"
+  },
+  "anger": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "human anger"
+  },
+  "angry": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "human anger"
+  },
+  "patient": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "patience"
+  },
+  "alcohol": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "drunkenness"
+  },
+  "drinking": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "drunkenness"
+  },
+  "wine": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "drunkenness"
+  },
+  "drunk": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "drunkenness"
+  },
+  "tattoos": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "honouring God with the body"
+  },
+  "dating": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "unequally-yoked, singleness, romantic-love-and-intimacy"
+  },
+  "christmas": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "incarnation, virgin-birth"
+  },
+  "easter": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "resurrection, the-cross"
+  },
+  "purpose": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "purpose and calling"
+  },
+  "calling": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "purpose and calling"
+  },
+  "gods will": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "asking-in-gods-will, guidance"
+  },
+  "loving your enemies": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "loving-others"
+  },
+  "abortion": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "gay": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "lust": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-sexual-purity"
+  },
+  "adultery": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-sexual-purity, the-ten-commandments"
+  },
+  "heaven": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "heavenly-reward, new-heaven-and-earth, kingdom-of-heaven"
+  },
+  "end times": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "church": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "gathering-together, unity-of-the-church"
+  },
+  "forgiving yourself": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "forgiveness-of-sins, shame"
+  },
+  "bitterness": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "forgiving-others"
+  },
+  "demons": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "deliverance-from-demons"
+  },
+  "laziness": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "work-and-diligence"
+  },
+  "greed": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "covetousness"
+  },
+  "giving": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "generosity"
+  },
+  "sleep": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "rest-for-the-weary"
+  },
+  "dying": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "mortality, pastoral-serious-illness"
+  },
+  "decision making": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "guidance, wisdom-from-god"
+  },
+  "courage": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "courage"
+  },
+  "strength in hard times": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-strength-in-weakness"
+  },
+  "hard times": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "refuge-in-trouble"
+  },
+  "trials": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "remembered-joy-in-trials, testing"
+  },
+  "endurance": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "do-not-lose-heart"
+  },
+  "thankfulness": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "thanksgiving"
+  },
+  "gentleness": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "gentleness"
+  },
+  "justice": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "justice-and-oppression"
+  },
+  "racism": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "favoritism, image-of-god"
+  },
+  "women": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "men": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "gender": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "modesty": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "modesty"
+  },
+  "music": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "praise, worship"
+  },
+  "singing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "praise"
+  },
+  "pets": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "animals": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "sickness": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-prayer-for-healing, pastoral-serious-illness"
+  },
+  "orphans": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "care-for-widows"
+  },
+  "poor": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "good-news-for-the-poor, generosity"
+  },
+  "homeless": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "good-news-for-the-poor, hospitality"
+  },
+  "immigrants": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "sojourners-and-strangers"
+  },
+  "voting": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "governing-authorities"
+  },
+  "war": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "warfare, peace-among-nations"
+  },
+  "killing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "the-ten-commandments"
+  },
+  "murder": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "the-ten-commandments"
+  },
+  "stealing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "the-ten-commandments, restitution"
+  },
+  "cursing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "taming-the-tongue"
+  },
+  "swearing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "oaths-and-vows, taming-the-tongue"
+  },
+  "gambling": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "money-and-possessions, covetousness"
+  },
+  "smoking": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "honouring God with the body"
+  },
+  "drugs": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-freedom-from-bondage"
+  },
+  "masturbation": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-sexual-purity"
+  },
+  "premarital sex": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-sexual-purity"
+  },
+  "divorce and remarriage": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-marriage-divorce-teaching"
+  },
+  "remarriage": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-marriage-divorce-teaching"
+  },
+  "single": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "singleness"
+  },
+  "bad company": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "friendship"
+  },
+  "enemies": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "loving-others, vengeance"
+  },
+  "bullying": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-refuge-and-justice"
+  },
+  "unforgiveness": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "forgiving-others"
+  },
+  "waiting on god": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "remembered-wait-for-the-lord"
+  },
+  "gods timing": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "remembered-wait-for-the-lord, providence"
+  },
+  "gods plan": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "providence"
+  },
+  "hearing gods voice": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "guidance"
+  },
+  "prophecy": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "messianic-prophecy, false-prophets, spiritual-gifts"
+  },
+  "tribulation": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "mark of the beast": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "assurance": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "assurance-of-salvation"
+  },
+  "free will": {
+   "class": "needs a ruling first",
+   "detail": ""
+  },
+  "second chance": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "restoration, pastoral-relapse-and-restoration"
+  },
+  "new year": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "birthday": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "wedding": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "godly-marriage"
+  },
+  "funeral": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "pastoral-grief-and-loss, death-and-burial"
+  },
+  "graduation": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "mothers": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "fathers": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "mothers day": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "fathers day": {
+   "class": "broad word or occasion, no theme by design",
+   "detail": ""
+  },
+  "grandparents": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "family": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "siblings": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "brothers": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "sisters": {
+   "class": "no theme fits, new theme candidate",
+   "detail": "family and honouring parents"
+  },
+  "teenagers": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "parenting"
+  },
+  "youth": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "parenting"
+  },
+  "retirement": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "aging-and-old-age"
+  },
+  "pastors": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "shepherds-and-the-flock"
+  },
+  "elders": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "shepherds-and-the-flock, leadership"
+  },
+  "deacons": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "servanthood, leadership"
+  },
+  "missions": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "sharing-your-faith"
+  },
+  "reading the bible": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "studying-the-word"
+  },
+  "memorizing scripture": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "delight-in-the-word, studying-the-word"
+  },
+  "meditation": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "delight-in-the-word"
+  },
+  "quiet time": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "seeking-god, prayer"
+  },
+  "glory": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "glory-of-god"
+  },
+  "salt and light": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "narrow gate": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "lost sheep": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "mustard seed": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "sower": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "talents": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "woman at the well": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "road to emmaus": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "damascus road": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "pentecost": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "empowered-by-the-spirit, holy-spirit"
+  },
+  "transfiguration": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "crucifixion": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "the-cross"
+  },
+  "nativity": {
+   "class": "existing theme fits, needs wordings",
+   "detail": "incarnation, virgin-birth"
+  },
+  "ten plagues": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "exodus": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "adam and eve": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "noahs ark": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "david and goliath": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "jonah": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "ruth": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  },
+  "esther": {
+   "class": "name of a passage, story or person",
+   "detail": ""
+  }
+ }
+}

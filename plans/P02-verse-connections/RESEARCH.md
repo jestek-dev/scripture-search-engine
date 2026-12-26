@@ -166,3 +166,71 @@ Corrections to the sections above, and figures the second draft relies on.
   tokenizer repair deferred to after Release C; per-wording review removed;
   exact lookup is Item 10 in Release C; RESEARCH M5 "Is ordering the
   problem? No".
+
+## 8. Rev 2 measurements (2026-12-26, afternoon)
+
+Scripts and result files: `evidence/rev2/` (see its README for commands).
+
+**Correction to §7 and to rev 1.** P01 rev 4 does contain a review of every
+theme wording's first result (its PLAN.md step 8a, with
+`eval/scripts/changed-leads.mjs`). The statement in this file and in rev 1
+that it had been removed was wrong.
+
+**8.1 The search process.** Read from `engine/src/createEngine.ts` lines
+237-650 and 762-808, `engine/src/intents/lexical.ts` 64-116,
+`engine/src/intents/concept.ts` 23-69 and 210-223,
+`engine/src/corpus/repository.ts` 258-365, 596-614 and 693-724,
+`engine/src/ranking/rank.ts` and `budgets.ts`. Theme matching reads the whole
+wording table on every search (`matchConcepts`), which is why its cost grows
+with the number of wordings (8.5).
+
+**8.2 Partial-quotation fault.** 8,534 searches (1,649 wordings; four
+question forms of each, 6,588 after de-duplication; 255 golden; 34 battery; 8
+named). The partial-match step fired in 1,515. In 619 the partial match held
+every key word of the search while being shorter than the typed text (16
+wordings, 602 question forms, 1 golden search); in 597 of those the first
+result was labelled "Exact phrase".
+
+**8.3 Candidate rules.**
+
+| Rule | Pool | First result changed | First five changed | Golden new failures |
+|---|---|---|---|---|
+| share of typed words | 619 | 92 | 194 | not run |
+| fault case to word standing | 619 | 172 | 300 | not run |
+| every partial match under three key words to word standing | 1,515 | 239 | 508 | not run |
+| label only | 8,549 | 0 | 0 | 0 |
+| two-key-word fault case to word standing | 8,549 | 132 | 236 | 0 |
+| no match across `.` `?` `!` | 8,549 | 9 | 9 | 0 |
+| **chosen: openers rule plus no match across `.` `?`** | 2,518 | 10 | 13 | 0 |
+
+The 8,549 are 1,953 plain searches (wordings, golden, battery, named) and
+6,596 question forms. The `!` version demoted Romans 8:15 for `abba father` ("Abba! Father!"), so
+the chosen rule uses the full stop and question mark only.
+
+**8.4 Scoring every word match.** 2,008 searches (golden, wordings, head
+list, 35 single words). First five changed in 394, first result in 59 (22
+golden searches, 14 wordings, 10 head, 13 single words). Golden: 4 new
+failures (Psalm 147:11 for two searches; the `rightousness` spelling fixture
+twice); the 14 pending findings all cleared. Of the 34 changed first results
+that were theme passages: new lead later in the Bible 25, same book 7,
+earlier 2; Old Testament to New 14, New to Old 0.
+
+**8.5 Speed and size**, shipped v0.14.0 `content.db`, 511 searches, this
+container, Node 22 with `node:sqlite`:
+
+| Database | Themes | Wordings | Links | Median | 95th | Wording scan | Bytes added |
+|---|---|---|---|---|---|---|---|
+| shipped | 288 | 1,651 | 1,920 | 15.9 ms | 38.8 ms | 1.6 ms | 0 |
+| themes ×2 | 576 | 3,302 | 3,840 | 16.5 | 38.1 | 2.8 | 417,792 |
+| themes ×5 | 1,440 | 8,255 | 9,600 | 23.0 | 47.5 | 7.2 | 1,691,648 |
+| themes ×20 | 5,760 | 33,020 | 38,400 | 62.4 | 94.4 | 33.3 | 8,220,672 |
+| +20 wordings per theme | 288 | 7,411 | 1,920 | 19.7 | 42.2 | 5.4 | 507,904 |
+| +20,000 links | 288 | 1,651 | 21,920 | 16.1 | 46.8 | 1.4 | 2,146,304 |
+| +60,000 links | 288 | 1,651 | 61,920 | 16.1 | 61.7 | 1.3 | 6,512,640 |
+
+Searches that lead with a theme passage: median 24.2 ms shipped, 27.9 with
+20,000 links, 40.1 with 60,000. Single-word searches: 13.0 ms median today,
+19.7 when every match is scored (slowest 69.5). Some runs overlapped with a
+simulation on another core; ratios matter more than absolute values.
+
+**8.6 Theme reach.** See `THEMES-AND-SEARCHES.md`.

@@ -1,0 +1,2780 @@
+{
+ "rules": {
+  "P1": {
+   "unframed": {
+    "lead": 0,
+    "top5": 0,
+    "rows": []
+   },
+   "framed": {
+    "lead": 0,
+    "top5": 0
+   },
+   "filteredMatches": 0,
+   "queriesWithFiltered": 0,
+   "named": {
+    "ready to give up": {
+     "before": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ]
+    },
+    "how to seek god": {
+     "before": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ],
+     "after": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ]
+    },
+    "the wicked get away with it": {
+     "before": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ],
+     "after": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ]
+    },
+    "want to give up": {
+     "before": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ]
+    },
+    "god will deliver you": {
+     "before": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ],
+     "after": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ]
+    },
+    "be doers of the word not hearers only": {
+     "before": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ],
+     "after": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ]
+    },
+    "i desire mercy and not sacrifice": {
+     "before": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ],
+     "after": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ]
+    },
+    "the stone the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ],
+     "after": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ]
+    },
+    "the stone which the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ],
+     "after": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ]
+    },
+    "give us this day our daily bread": {
+     "before": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ],
+     "after": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ]
+    },
+    "i am the light of the world": {
+     "before": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ],
+     "after": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ]
+    },
+    "confess with your mouth that jesus is lord": {
+     "before": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ],
+     "after": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ]
+    },
+    "god is not a man that he should lie": {
+     "before": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ],
+     "after": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ]
+    },
+    "for god so loved the world that he gave his son": {
+     "before": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ],
+     "after": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ]
+    },
+    "the lord is my shepherd i shall not want": {
+     "before": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ],
+     "after": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ]
+    },
+    "i can do all things through christ": {
+     "before": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ],
+     "after": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ]
+    },
+    "trust in the lord with all your heart": {
+     "before": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ],
+     "after": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ]
+    },
+    "be still and know that i am god": {
+     "before": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ],
+     "after": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ]
+    },
+    "for i know the plans i have for you": {
+     "before": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ],
+     "after": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ]
+    },
+    "love is patient love is kind": {
+     "before": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ],
+     "after": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ]
+    },
+    "the truth will set you free": {
+     "before": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ],
+     "after": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ]
+    },
+    "my god my god why have you forsaken me": {
+     "before": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ],
+     "after": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ]
+    },
+    "what is eternal life": {
+     "before": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ],
+     "after": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ]
+    },
+    "what God has joined together": {
+     "before": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ],
+     "after": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ]
+    },
+    "give to caesar what is caesars": {
+     "before": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ],
+     "after": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ]
+    }
+   }
+  },
+  "P2": {
+   "unframed": {
+    "lead": 6,
+    "top5": 9,
+    "rows": [
+     {
+      "q": "do not lose heart",
+      "tag": "wording",
+      "frag": "not lose heart",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Ephesians 3:13",
+        "score": 51,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 48,
+        "why": "concept_anchor:Theme: Do not lose heart | translation_variant:Worded this way in another translation: heart, lose"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ],
+      "after": [
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 48,
+        "why": "concept_anchor:Theme: Do not lose heart | translation_variant:Worded this way in another translation: heart, lose"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "Hebrews 10:35",
+        "score": 33.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: lose"
+       }
+      ]
+     },
+     {
+      "q": "give to caesar what is caesars",
+      "tag": "wording",
+      "frag": "give to caesar",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Luke 20:25",
+        "score": 49.2,
+        "why": "exact_phrase:Exact phrase | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Mark 12:17",
+        "score": 47.8,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Matthew 22:15-22",
+        "score": 46.5,
+        "why": "concept_anchor:Theme: Governing authorities | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Romans 13:1-7",
+        "score": 43.4,
+        "why": "concept_anchor:Theme: Governing authorities | concept_lexicon:Related theme: Praying for leaders and the nation"
+       },
+       {
+        "ref": "Acts 4:19-20",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Matthew 22:15-22",
+        "score": 46.5,
+        "why": "concept_anchor:Theme: Governing authorities | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Romans 13:1-7",
+        "score": 43.4,
+        "why": "concept_anchor:Theme: Governing authorities | concept_lexicon:Related theme: Praying for leaders and the nation"
+       },
+       {
+        "ref": "Acts 4:19-20",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       },
+       {
+        "ref": "Acts 5:29",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       },
+       {
+        "ref": "Titus 3:1-2",
+        "score": 34,
+        "why": "concept_anchor:Theme: Governing authorities"
+       }
+      ]
+     },
+     {
+      "q": "god is testing me",
+      "tag": "wording",
+      "frag": "god is testing",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Genesis 22:1-14",
+        "score": 51.7,
+        "why": "concept_anchor:Theme: God tests his people | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Deuteronomy 13:3",
+        "score": 45.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 66:10",
+        "score": 44.4,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "1 Peter 1:6-7",
+        "score": 42.8,
+        "why": "concept_anchor:Theme: God tests his people | concept_lexicon:Related theme: Suffering with Christ"
+       },
+       {
+        "ref": "Deuteronomy 8:2-3",
+        "score": 37.9,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Genesis 22:1-14",
+        "score": 51.7,
+        "why": "concept_anchor:Theme: God tests his people | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 66:10",
+        "score": 44.4,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "1 Peter 1:6-7",
+        "score": 42.8,
+        "why": "concept_anchor:Theme: God tests his people | concept_lexicon:Related theme: Suffering with Christ"
+       },
+       {
+        "ref": "Deuteronomy 8:2-3",
+        "score": 37.9,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "Hebrews 11:17",
+        "score": 34,
+        "why": "concept_anchor:Theme: God tests his people"
+       }
+      ]
+     },
+     {
+      "q": "god will deliver you",
+      "tag": "wording",
+      "frag": "god will deliver",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Deuteronomy 7:23",
+        "score": 50.1,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Joshua 8:7",
+        "score": 49.3,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 32:11",
+        "score": 48.2,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 18:5",
+        "score": 47.9,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "1 Samuel 17:37",
+        "score": 40,
+        "why": "concept_anchor:Theme: Deliverance"
+       }
+      ],
+      "after": [
+       {
+        "ref": "1 Samuel 17:37",
+        "score": 40,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "2 Samuel 22:17-20",
+        "score": 36,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "Ezra 8:31",
+        "score": 35,
+        "why": "concept_anchor:Theme: Deliverance | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Judges 3:9",
+        "score": 32,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "1 Samuel 7:10-11",
+        "score": 30,
+        "why": "concept_anchor:Theme: Deliverance"
+       }
+      ]
+     },
+     {
+      "q": "how to seek god",
+      "tag": "wording",
+      "frag": "to seek god",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Job 8:5",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 19:3",
+        "score": 48.9,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 30:19",
+        "score": 47.7,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 26:5",
+        "score": 43.1,
+        "why": "exact_phrase:Exact phrase | token_overlap:Shared words: god, seek"
+       },
+       {
+        "ref": "Jeremiah 29:12-13",
+        "score": 41.4,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Jeremiah 29:12-13",
+        "score": 41.4,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       },
+       {
+        "ref": "Deuteronomy 4:29",
+        "score": 39.5,
+        "why": "concept_anchor:Theme: Seeking God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Isaiah 55:6",
+        "score": 38,
+        "why": "concept_anchor:Theme: Seeking God"
+       },
+       {
+        "ref": "Psalms 27:8",
+        "score": 37.6,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       },
+       {
+        "ref": "1 Chronicles 16:10-11",
+        "score": 36,
+        "why": "concept_anchor:Theme: Seeking God"
+       }
+      ]
+     },
+     {
+      "q": "no god besides me",
+      "tag": "wording",
+      "frag": "god besides me",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Isaiah 44:8",
+        "score": 82.4,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: No other God"
+       },
+       {
+        "ref": "Isaiah 45:21-22",
+        "score": 78.8,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: No other God"
+       },
+       {
+        "ref": "Isaiah 43:10",
+        "score": 44.8,
+        "why": "concept_anchor:Theme: No other God | concept_lexicon:Related theme: God's unchanging nature"
+       },
+       {
+        "ref": "Isaiah 44:6",
+        "score": 44.1,
+        "why": "concept_anchor:Theme: No other God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Deuteronomy 4:35",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Shared words: besid, god"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Isaiah 44:8",
+        "score": 47.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Contains \"god besides me\""
+       },
+       {
+        "ref": "Isaiah 43:10",
+        "score": 44.8,
+        "why": "concept_anchor:Theme: No other God | concept_lexicon:Related theme: God's unchanging nature"
+       },
+       {
+        "ref": "Isaiah 44:6",
+        "score": 44.1,
+        "why": "concept_anchor:Theme: No other God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Isaiah 45:21-22",
+        "score": 43.9,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Contains \"god besides me\""
+       },
+       {
+        "ref": "Deuteronomy 4:35",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Shared words: besid, god"
+       }
+      ]
+     },
+     {
+      "q": "ready to give up",
+      "tag": "wording",
+      "frag": "ready to give",
+      "lead": true,
+      "before": [
+       {
+        "ref": "1 Peter 3:15",
+        "score": 49.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 35.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: ready"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 35.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: ready"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "Isaiah 41:10",
+        "score": 32,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ]
+     },
+     {
+      "q": "what is eternal life",
+      "tag": "golden",
+      "frag": "is eternal life",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Romans 6:23",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 17:3",
+        "score": 50,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 12:50",
+        "score": 49.3,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 16:30-31",
+        "score": 40,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "John 14:6",
+        "score": 38.1,
+        "why": "concept_anchor:Theme: Salvation | passage_terms:Preached vocabulary: eternal, life"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Acts 16:30-31",
+        "score": 40,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "John 14:6",
+        "score": 38.1,
+        "why": "concept_anchor:Theme: Salvation | passage_terms:Preached vocabulary: eternal, life"
+       },
+       {
+        "ref": "Romans 10:9",
+        "score": 38,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "Ephesians 2:8",
+        "score": 38,
+        "why": "concept_anchor:Theme: Salvation | concept_lexicon:Related theme: Grace, not earned"
+       },
+       {
+        "ref": "John 3:16",
+        "score": 37.1,
+        "why": "concept_anchor:Theme: Salvation | proximity:Matched words appear close together"
+       }
+      ]
+     },
+     {
+      "q": "who is the holy spirit",
+      "tag": "golden",
+      "frag": "is the holy spirit",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Acts 1:4-5",
+        "score": 51.4,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 5:32",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 2:1-4",
+        "score": 45,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       },
+       {
+        "ref": "Luke 11:13",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 4:31",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Acts 1:4-5",
+        "score": 51.4,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 2:1-4",
+        "score": 45,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       },
+       {
+        "ref": "Luke 11:13",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 4:31",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 1:32-33",
+        "score": 37.1,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       }
+      ]
+     }
+    ]
+   },
+   "framed": {
+    "lead": 126,
+    "top5": 227
+   },
+   "filteredMatches": 0,
+   "queriesWithFiltered": 0,
+   "named": {
+    "ready to give up": {
+     "before": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40",
+      "2 Corinthians 4:8-10 35.4"
+     ]
+    },
+    "how to seek god": {
+     "before": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ],
+     "after": [
+      "Jeremiah 29:12-13 41.4",
+      "Deuteronomy 4:29 39.5",
+      "Isaiah 55:6 38"
+     ]
+    },
+    "the wicked get away with it": {
+     "before": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ],
+     "after": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ]
+    },
+    "want to give up": {
+     "before": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ]
+    },
+    "god will deliver you": {
+     "before": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ],
+     "after": [
+      "1 Samuel 17:37 40",
+      "2 Samuel 22:17-20 36",
+      "Ezra 8:31 35"
+     ]
+    },
+    "be doers of the word not hearers only": {
+     "before": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ],
+     "after": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ]
+    },
+    "i desire mercy and not sacrifice": {
+     "before": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ],
+     "after": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ]
+    },
+    "the stone the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ],
+     "after": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ]
+    },
+    "the stone which the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ],
+     "after": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ]
+    },
+    "give us this day our daily bread": {
+     "before": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ],
+     "after": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ]
+    },
+    "i am the light of the world": {
+     "before": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ],
+     "after": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ]
+    },
+    "confess with your mouth that jesus is lord": {
+     "before": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ],
+     "after": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ]
+    },
+    "god is not a man that he should lie": {
+     "before": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ],
+     "after": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ]
+    },
+    "for god so loved the world that he gave his son": {
+     "before": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ],
+     "after": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ]
+    },
+    "the lord is my shepherd i shall not want": {
+     "before": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ],
+     "after": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ]
+    },
+    "i can do all things through christ": {
+     "before": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ],
+     "after": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ]
+    },
+    "trust in the lord with all your heart": {
+     "before": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ],
+     "after": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ]
+    },
+    "be still and know that i am god": {
+     "before": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ],
+     "after": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ]
+    },
+    "for i know the plans i have for you": {
+     "before": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ],
+     "after": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ]
+    },
+    "love is patient love is kind": {
+     "before": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ],
+     "after": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ]
+    },
+    "the truth will set you free": {
+     "before": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ],
+     "after": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ]
+    },
+    "my god my god why have you forsaken me": {
+     "before": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ],
+     "after": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ]
+    },
+    "what is eternal life": {
+     "before": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ],
+     "after": [
+      "Acts 16:30-31 40",
+      "John 14:6 38.1",
+      "Romans 10:9 38"
+     ]
+    },
+    "what God has joined together": {
+     "before": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ],
+     "after": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ]
+    },
+    "give to caesar what is caesars": {
+     "before": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ],
+     "after": [
+      "Matthew 22:15-22 46.5",
+      "Romans 13:1-7 43.4",
+      "Acts 4:19-20 38"
+     ]
+    }
+   }
+  },
+  "P3": {
+   "unframed": {
+    "lead": 3,
+    "top5": 3,
+    "rows": [
+     {
+      "q": "abba father",
+      "tag": "wording",
+      "frag": null,
+      "lead": true,
+      "before": [
+       {
+        "ref": "Romans 8:15",
+        "score": 81.9,
+        "why": "concept_anchor:Theme: Adopted as God's children | exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 4:4-7",
+        "score": 72,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Mark 14:36",
+        "score": 40,
+        "why": "exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 3:26",
+        "score": 38,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Ephesians 1:5",
+        "score": 36,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Galatians 4:4-7",
+        "score": 72,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Romans 8:15",
+        "score": 51.2,
+        "why": "concept_anchor:Theme: Adopted as God's children | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Mark 14:36",
+        "score": 40,
+        "why": "exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 3:26",
+        "score": 38,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Ephesians 1:5",
+        "score": 36,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       }
+      ]
+     },
+     {
+      "q": "good works in the bible",
+      "tag": "wording",
+      "frag": "good works in",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Titus 2:7",
+        "score": 70.2,
+        "why": "concept_anchor:Theme: Good works | exact_phrase:Contains \"good works in\""
+       },
+       {
+        "ref": "Titus 2:14",
+        "score": 49,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 3:14",
+        "score": 41.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 1:16",
+        "score": 31.4,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Ephesians 2:9-10",
+        "score": 14.5,
+        "why": "proximity:Matched words appear close together | concept_lexicon:Related theme: Grace, not earned"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Titus 2:14",
+        "score": 49,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 2:7",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 3:14",
+        "score": 41.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 1:16",
+        "score": 31.4,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Ephesians 2:9-10",
+        "score": 14.5,
+        "why": "proximity:Matched words appear close together | concept_lexicon:Related theme: Grace, not earned"
+       }
+      ]
+     },
+     {
+      "q": "the wicked get away with it",
+      "tag": "wording",
+      "frag": "the wicked get away",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Psalms 139:19",
+        "score": 73,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 73:3",
+        "score": 45.7,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Envy and jealousy"
+       },
+       {
+        "ref": "Psalms 73:16-17",
+        "score": 43.1,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Wrestling with God"
+       },
+       {
+        "ref": "Psalms 73:12",
+        "score": 34,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 37:35-36",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Psalms 73:3",
+        "score": 45.7,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Envy and jealousy"
+       },
+       {
+        "ref": "Psalms 73:16-17",
+        "score": 43.1,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Wrestling with God"
+       },
+       {
+        "ref": "Psalms 73:12",
+        "score": 34,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 37:35-36",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 73:26",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       }
+      ]
+     }
+    ]
+   },
+   "framed": {
+    "lead": 6,
+    "top5": 6
+   },
+   "filteredMatches": 4,
+   "queriesWithFiltered": 4,
+   "named": {
+    "ready to give up": {
+     "before": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ]
+    },
+    "how to seek god": {
+     "before": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ],
+     "after": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ]
+    },
+    "the wicked get away with it": {
+     "before": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ],
+     "after": [
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1",
+      "Psalms 73:12 34"
+     ]
+    },
+    "want to give up": {
+     "before": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ]
+    },
+    "god will deliver you": {
+     "before": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ],
+     "after": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ]
+    },
+    "be doers of the word not hearers only": {
+     "before": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ],
+     "after": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ]
+    },
+    "i desire mercy and not sacrifice": {
+     "before": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ],
+     "after": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ]
+    },
+    "the stone the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ],
+     "after": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ]
+    },
+    "the stone which the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ],
+     "after": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ]
+    },
+    "give us this day our daily bread": {
+     "before": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ],
+     "after": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ]
+    },
+    "i am the light of the world": {
+     "before": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ],
+     "after": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ]
+    },
+    "confess with your mouth that jesus is lord": {
+     "before": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ],
+     "after": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ]
+    },
+    "god is not a man that he should lie": {
+     "before": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ],
+     "after": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ]
+    },
+    "for god so loved the world that he gave his son": {
+     "before": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ],
+     "after": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ]
+    },
+    "the lord is my shepherd i shall not want": {
+     "before": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ],
+     "after": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ]
+    },
+    "i can do all things through christ": {
+     "before": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ],
+     "after": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ]
+    },
+    "trust in the lord with all your heart": {
+     "before": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ],
+     "after": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ]
+    },
+    "be still and know that i am god": {
+     "before": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ],
+     "after": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ]
+    },
+    "for i know the plans i have for you": {
+     "before": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ],
+     "after": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ]
+    },
+    "love is patient love is kind": {
+     "before": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ],
+     "after": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ]
+    },
+    "the truth will set you free": {
+     "before": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ],
+     "after": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ]
+    },
+    "my god my god why have you forsaken me": {
+     "before": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ],
+     "after": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ]
+    },
+    "what is eternal life": {
+     "before": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ],
+     "after": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ]
+    },
+    "what God has joined together": {
+     "before": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ],
+     "after": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ]
+    },
+    "give to caesar what is caesars": {
+     "before": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ],
+     "after": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ]
+    }
+   }
+  },
+  "P2P3": {
+   "unframed": {
+    "lead": 9,
+    "top5": 12,
+    "rows": [
+     {
+      "q": "abba father",
+      "tag": "wording",
+      "frag": null,
+      "lead": true,
+      "before": [
+       {
+        "ref": "Romans 8:15",
+        "score": 81.9,
+        "why": "concept_anchor:Theme: Adopted as God's children | exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 4:4-7",
+        "score": 72,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Mark 14:36",
+        "score": 40,
+        "why": "exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 3:26",
+        "score": 38,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Ephesians 1:5",
+        "score": 36,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Galatians 4:4-7",
+        "score": 72,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Romans 8:15",
+        "score": 51.2,
+        "why": "concept_anchor:Theme: Adopted as God's children | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Mark 14:36",
+        "score": 40,
+        "why": "exact_phrase:Exact phrase"
+       },
+       {
+        "ref": "Galatians 3:26",
+        "score": 38,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       },
+       {
+        "ref": "Ephesians 1:5",
+        "score": 36,
+        "why": "concept_anchor:Theme: Adopted as God's children"
+       }
+      ]
+     },
+     {
+      "q": "do not lose heart",
+      "tag": "wording",
+      "frag": "not lose heart",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Ephesians 3:13",
+        "score": 51,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 48,
+        "why": "concept_anchor:Theme: Do not lose heart | translation_variant:Worded this way in another translation: heart, lose"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ],
+      "after": [
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 48,
+        "why": "concept_anchor:Theme: Do not lose heart | translation_variant:Worded this way in another translation: heart, lose"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "Hebrews 10:35",
+        "score": 33.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: lose"
+       }
+      ]
+     },
+     {
+      "q": "give to caesar what is caesars",
+      "tag": "wording",
+      "frag": "give to caesar",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Luke 20:25",
+        "score": 49.2,
+        "why": "exact_phrase:Exact phrase | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Mark 12:17",
+        "score": 47.8,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Matthew 22:15-22",
+        "score": 46.5,
+        "why": "concept_anchor:Theme: Governing authorities | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Romans 13:1-7",
+        "score": 43.4,
+        "why": "concept_anchor:Theme: Governing authorities | concept_lexicon:Related theme: Praying for leaders and the nation"
+       },
+       {
+        "ref": "Acts 4:19-20",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Matthew 22:15-22",
+        "score": 46.5,
+        "why": "concept_anchor:Theme: Governing authorities | token_overlap:Shared words: caesar, give"
+       },
+       {
+        "ref": "Romans 13:1-7",
+        "score": 43.4,
+        "why": "concept_anchor:Theme: Governing authorities | concept_lexicon:Related theme: Praying for leaders and the nation"
+       },
+       {
+        "ref": "Acts 4:19-20",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       },
+       {
+        "ref": "Acts 5:29",
+        "score": 38,
+        "why": "concept_anchor:Theme: Governing authorities"
+       },
+       {
+        "ref": "Titus 3:1-2",
+        "score": 34,
+        "why": "concept_anchor:Theme: Governing authorities"
+       }
+      ]
+     },
+     {
+      "q": "god is testing me",
+      "tag": "wording",
+      "frag": "god is testing",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Genesis 22:1-14",
+        "score": 51.7,
+        "why": "concept_anchor:Theme: God tests his people | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Deuteronomy 13:3",
+        "score": 45.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 66:10",
+        "score": 44.4,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "1 Peter 1:6-7",
+        "score": 42.8,
+        "why": "concept_anchor:Theme: God tests his people | concept_lexicon:Related theme: Suffering with Christ"
+       },
+       {
+        "ref": "Deuteronomy 8:2-3",
+        "score": 37.9,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Genesis 22:1-14",
+        "score": 51.7,
+        "why": "concept_anchor:Theme: God tests his people | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 66:10",
+        "score": 44.4,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "1 Peter 1:6-7",
+        "score": 42.8,
+        "why": "concept_anchor:Theme: God tests his people | concept_lexicon:Related theme: Suffering with Christ"
+       },
+       {
+        "ref": "Deuteronomy 8:2-3",
+        "score": 37.9,
+        "why": "concept_anchor:Theme: God tests his people | token_overlap:Shared words: god, test"
+       },
+       {
+        "ref": "Hebrews 11:17",
+        "score": 34,
+        "why": "concept_anchor:Theme: God tests his people"
+       }
+      ]
+     },
+     {
+      "q": "god will deliver you",
+      "tag": "wording",
+      "frag": "god will deliver",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Deuteronomy 7:23",
+        "score": 50.1,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Joshua 8:7",
+        "score": 49.3,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 32:11",
+        "score": 48.2,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 18:5",
+        "score": 47.9,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "1 Samuel 17:37",
+        "score": 40,
+        "why": "concept_anchor:Theme: Deliverance"
+       }
+      ],
+      "after": [
+       {
+        "ref": "1 Samuel 17:37",
+        "score": 40,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "2 Samuel 22:17-20",
+        "score": 36,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "Ezra 8:31",
+        "score": 35,
+        "why": "concept_anchor:Theme: Deliverance | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Judges 3:9",
+        "score": 32,
+        "why": "concept_anchor:Theme: Deliverance"
+       },
+       {
+        "ref": "1 Samuel 7:10-11",
+        "score": 30,
+        "why": "concept_anchor:Theme: Deliverance"
+       }
+      ]
+     },
+     {
+      "q": "good works in the bible",
+      "tag": "wording",
+      "frag": "good works in",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Titus 2:7",
+        "score": 70.2,
+        "why": "concept_anchor:Theme: Good works | exact_phrase:Contains \"good works in\""
+       },
+       {
+        "ref": "Titus 2:14",
+        "score": 49,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 3:14",
+        "score": 41.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 1:16",
+        "score": 31.4,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Ephesians 2:9-10",
+        "score": 14.5,
+        "why": "proximity:Matched words appear close together | concept_lexicon:Related theme: Grace, not earned"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Titus 2:14",
+        "score": 49,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 2:7",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 3:14",
+        "score": 41.5,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Titus 1:16",
+        "score": 31.4,
+        "why": "concept_anchor:Theme: Good works | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Ephesians 2:9-10",
+        "score": 14.5,
+        "why": "proximity:Matched words appear close together | concept_lexicon:Related theme: Grace, not earned"
+       }
+      ]
+     },
+     {
+      "q": "how to seek god",
+      "tag": "wording",
+      "frag": "to seek god",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Job 8:5",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 19:3",
+        "score": 48.9,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 30:19",
+        "score": 47.7,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "2 Chronicles 26:5",
+        "score": 43.1,
+        "why": "exact_phrase:Exact phrase | token_overlap:Shared words: god, seek"
+       },
+       {
+        "ref": "Jeremiah 29:12-13",
+        "score": 41.4,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Jeremiah 29:12-13",
+        "score": 41.4,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       },
+       {
+        "ref": "Deuteronomy 4:29",
+        "score": 39.5,
+        "why": "concept_anchor:Theme: Seeking God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Isaiah 55:6",
+        "score": 38,
+        "why": "concept_anchor:Theme: Seeking God"
+       },
+       {
+        "ref": "Psalms 27:8",
+        "score": 37.6,
+        "why": "concept_anchor:Theme: Seeking God | passage_terms:Preached vocabulary: seek"
+       },
+       {
+        "ref": "1 Chronicles 16:10-11",
+        "score": 36,
+        "why": "concept_anchor:Theme: Seeking God"
+       }
+      ]
+     },
+     {
+      "q": "no god besides me",
+      "tag": "wording",
+      "frag": "god besides me",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Isaiah 44:8",
+        "score": 82.4,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: No other God"
+       },
+       {
+        "ref": "Isaiah 45:21-22",
+        "score": 78.8,
+        "why": "exact_phrase:Exact phrase | concept_anchor:Theme: No other God"
+       },
+       {
+        "ref": "Isaiah 43:10",
+        "score": 44.8,
+        "why": "concept_anchor:Theme: No other God | concept_lexicon:Related theme: God's unchanging nature"
+       },
+       {
+        "ref": "Isaiah 44:6",
+        "score": 44.1,
+        "why": "concept_anchor:Theme: No other God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Deuteronomy 4:35",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Shared words: besid, god"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Isaiah 44:8",
+        "score": 47.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Contains \"god besides me\""
+       },
+       {
+        "ref": "Isaiah 43:10",
+        "score": 44.8,
+        "why": "concept_anchor:Theme: No other God | concept_lexicon:Related theme: God's unchanging nature"
+       },
+       {
+        "ref": "Isaiah 44:6",
+        "score": 44.1,
+        "why": "concept_anchor:Theme: No other God | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Isaiah 45:21-22",
+        "score": 43.9,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Contains \"god besides me\""
+       },
+       {
+        "ref": "Deuteronomy 4:35",
+        "score": 43.5,
+        "why": "concept_anchor:Theme: No other God | token_overlap:Shared words: besid, god"
+       }
+      ]
+     },
+     {
+      "q": "ready to give up",
+      "tag": "wording",
+      "frag": "ready to give",
+      "lead": true,
+      "before": [
+       {
+        "ref": "1 Peter 3:15",
+        "score": 49.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 35.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: ready"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Psalms 42:5",
+        "score": 41.6,
+        "why": "concept_anchor:Theme: Do not lose heart | concept_lexicon:Related theme: Hope in despair"
+       },
+       {
+        "ref": "Galatians 6:9",
+        "score": 40,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "2 Corinthians 4:8-10",
+        "score": 35.4,
+        "why": "concept_anchor:Theme: Do not lose heart | passage_terms:Preached vocabulary: ready"
+       },
+       {
+        "ref": "2 Corinthians 4:16-18",
+        "score": 34,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       },
+       {
+        "ref": "Isaiah 41:10",
+        "score": 32,
+        "why": "concept_anchor:Theme: Do not lose heart"
+       }
+      ]
+     },
+     {
+      "q": "the wicked get away with it",
+      "tag": "wording",
+      "frag": "the wicked get away",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Psalms 139:19",
+        "score": 73,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Psalms 73:3",
+        "score": 45.7,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Envy and jealousy"
+       },
+       {
+        "ref": "Psalms 73:16-17",
+        "score": 43.1,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Wrestling with God"
+       },
+       {
+        "ref": "Psalms 73:12",
+        "score": 34,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 37:35-36",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Psalms 73:3",
+        "score": 45.7,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Envy and jealousy"
+       },
+       {
+        "ref": "Psalms 73:16-17",
+        "score": 43.1,
+        "why": "concept_anchor:Theme: The prosperity of the wicked | concept_lexicon:Related theme: Wrestling with God"
+       },
+       {
+        "ref": "Psalms 73:12",
+        "score": 34,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 37:35-36",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       },
+       {
+        "ref": "Psalms 73:26",
+        "score": 32,
+        "why": "concept_anchor:Theme: The prosperity of the wicked"
+       }
+      ]
+     },
+     {
+      "q": "what is eternal life",
+      "tag": "golden",
+      "frag": "is eternal life",
+      "lead": true,
+      "before": [
+       {
+        "ref": "Romans 6:23",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 17:3",
+        "score": 50,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 12:50",
+        "score": 49.3,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 16:30-31",
+        "score": 40,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "John 14:6",
+        "score": 38.1,
+        "why": "concept_anchor:Theme: Salvation | passage_terms:Preached vocabulary: eternal, life"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Acts 16:30-31",
+        "score": 40,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "John 14:6",
+        "score": 38.1,
+        "why": "concept_anchor:Theme: Salvation | passage_terms:Preached vocabulary: eternal, life"
+       },
+       {
+        "ref": "Romans 10:9",
+        "score": 38,
+        "why": "concept_anchor:Theme: Salvation"
+       },
+       {
+        "ref": "Ephesians 2:8",
+        "score": 38,
+        "why": "concept_anchor:Theme: Salvation | concept_lexicon:Related theme: Grace, not earned"
+       },
+       {
+        "ref": "John 3:16",
+        "score": 37.1,
+        "why": "concept_anchor:Theme: Salvation | proximity:Matched words appear close together"
+       }
+      ]
+     },
+     {
+      "q": "who is the holy spirit",
+      "tag": "golden",
+      "frag": "is the holy spirit",
+      "lead": false,
+      "before": [
+       {
+        "ref": "Acts 1:4-5",
+        "score": 51.4,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 5:32",
+        "score": 50.4,
+        "why": "exact_phrase:Exact phrase | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 2:1-4",
+        "score": 45,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       },
+       {
+        "ref": "Luke 11:13",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 4:31",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       }
+      ],
+      "after": [
+       {
+        "ref": "Acts 1:4-5",
+        "score": 51.4,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 2:1-4",
+        "score": 45,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       },
+       {
+        "ref": "Luke 11:13",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "Acts 4:31",
+        "score": 44.9,
+        "why": "concept_anchor:Theme: The Holy Spirit | proximity:Matched words appear close together"
+       },
+       {
+        "ref": "John 1:32-33",
+        "score": 37.1,
+        "why": "concept_anchor:Theme: The Holy Spirit | token_overlap:Shared words: holy, spirit"
+       }
+      ]
+     }
+    ]
+   },
+   "framed": {
+    "lead": 132,
+    "top5": 233
+   },
+   "filteredMatches": 4,
+   "queriesWithFiltered": 4,
+   "named": {
+    "ready to give up": {
+     "before": [
+      "1 Peter 3:15 49.4",
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 41.6",
+      "Galatians 6:9 40",
+      "2 Corinthians 4:8-10 35.4"
+     ]
+    },
+    "how to seek god": {
+     "before": [
+      "Job 8:5 50.4",
+      "2 Chronicles 19:3 48.9",
+      "2 Chronicles 30:19 47.7"
+     ],
+     "after": [
+      "Jeremiah 29:12-13 41.4",
+      "Deuteronomy 4:29 39.5",
+      "Isaiah 55:6 38"
+     ]
+    },
+    "the wicked get away with it": {
+     "before": [
+      "Psalms 139:19 73",
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1"
+     ],
+     "after": [
+      "Psalms 73:3 45.7",
+      "Psalms 73:16-17 43.1",
+      "Psalms 73:12 34"
+     ]
+    },
+    "want to give up": {
+     "before": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ],
+     "after": [
+      "Psalms 42:5 73.2",
+      "2 Corinthians 1:8-10 40",
+      "Galatians 6:9 40"
+     ]
+    },
+    "god will deliver you": {
+     "before": [
+      "Deuteronomy 7:23 50.1",
+      "Joshua 8:7 49.3",
+      "2 Chronicles 32:11 48.2"
+     ],
+     "after": [
+      "1 Samuel 17:37 40",
+      "2 Samuel 22:17-20 36",
+      "Ezra 8:31 35"
+     ]
+    },
+    "be doers of the word not hearers only": {
+     "before": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ],
+     "after": [
+      "James 1:22-25 63.7",
+      "Luke 6:46-49 38.1",
+      "Matthew 7:24-27 36.4"
+     ]
+    },
+    "i desire mercy and not sacrifice": {
+     "before": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ],
+     "after": [
+      "Hosea 6:6 98",
+      "Matthew 9:13 60",
+      "Matthew 12:7 60"
+     ]
+    },
+    "the stone the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ],
+     "after": [
+      "1 Peter 2:4-7 79.4",
+      "Psalms 118:22 39.2",
+      "Luke 20:17 36.6"
+     ]
+    },
+    "the stone which the builders rejected": {
+     "before": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ],
+     "after": [
+      "1 Peter 2:4-7 103.1",
+      "Psalms 118:22 60",
+      "Matthew 21:42 60"
+     ]
+    },
+    "give us this day our daily bread": {
+     "before": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ],
+     "after": [
+      "Luke 11:3 59.8",
+      "Matthew 6:11 50.8",
+      "Matthew 6:31-33 41.4"
+     ]
+    },
+    "i am the light of the world": {
+     "before": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ],
+     "after": [
+      "John 8:12 80.5",
+      "John 3:19-21 45.4",
+      "John 9:5 40"
+     ]
+    },
+    "confess with your mouth that jesus is lord": {
+     "before": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ],
+     "after": [
+      "Romans 10:9 60",
+      "Romans 12:1 19.8",
+      "Luke 9:23 18.8"
+     ]
+    },
+    "god is not a man that he should lie": {
+     "before": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ],
+     "after": [
+      "Numbers 23:19 60",
+      "Colossians 3:9-10 14.1",
+      "Ephesians 4:25 12.7"
+     ]
+    },
+    "for god so loved the world that he gave his son": {
+     "before": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ],
+     "after": [
+      "John 3:16 83.6",
+      "1 John 4:9-10 32.1",
+      "Romans 5:8 29.1"
+     ]
+    },
+    "the lord is my shepherd i shall not want": {
+     "before": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ],
+     "after": [
+      "Psalms 23:1 65.4",
+      "Acts 20:28-31 26.8",
+      "Isaiah 40:11 23.3"
+     ]
+    },
+    "i can do all things through christ": {
+     "before": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ],
+     "after": [
+      "Philippians 4:13 41.9",
+      "Philippians 2:21 12.1",
+      "Romans 14:18 11.8"
+     ]
+    },
+    "trust in the lord with all your heart": {
+     "before": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ],
+     "after": [
+      "Proverbs 3:5-6 85.1",
+      "Psalms 37:5 32.2",
+      "Psalms 27:14 22.8"
+     ]
+    },
+    "be still and know that i am god": {
+     "before": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ],
+     "after": [
+      "Psalms 46:10 95.5",
+      "Psalms 46:1-3 40",
+      "Psalms 91:1-2 38"
+     ]
+    },
+    "for i know the plans i have for you": {
+     "before": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ],
+     "after": [
+      "Jeremiah 29:11 40",
+      "Hebrews 6:19 38",
+      "Hebrews 11:1 34"
+     ]
+    },
+    "love is patient love is kind": {
+     "before": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ],
+     "after": [
+      "1 Corinthians 13:4-8 74.1",
+      "John 13:34-35 43.6",
+      "Matthew 5:44-45 39.7"
+     ]
+    },
+    "the truth will set you free": {
+     "before": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ],
+     "after": [
+      "John 18:37-38 40",
+      "John 17:17 39.1",
+      "John 1:17 32"
+     ]
+    },
+    "my god my god why have you forsaken me": {
+     "before": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ],
+     "after": [
+      "Matthew 27:46 41.5",
+      "Psalms 22:1 40",
+      "Mark 15:34 40"
+     ]
+    },
+    "what is eternal life": {
+     "before": [
+      "Romans 6:23 50.4",
+      "John 17:3 50",
+      "John 12:50 49.3"
+     ],
+     "after": [
+      "Acts 16:30-31 40",
+      "John 14:6 38.1",
+      "Romans 10:9 38"
+     ]
+    },
+    "what God has joined together": {
+     "before": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ],
+     "after": [
+      "Matthew 19:3-9 111.7",
+      "Mark 10:9 72",
+      "1 Corinthians 7:10-16 36"
+     ]
+    },
+    "give to caesar what is caesars": {
+     "before": [
+      "Luke 20:25 49.2",
+      "Mark 12:17 47.8",
+      "Matthew 22:15-22 46.5"
+     ],
+     "after": [
+      "Matthew 22:15-22 46.5",
+      "Romans 13:1-7 43.4",
+      "Acts 4:19-20 38"
+     ]
+    }
+   }
+  }
+ },
+ "wordings": 1649,
+ "framedLeadEqualsBare": {
+  "V0": {
+   "what does the bible say about": 1184,
+   "bible verses about": 1415,
+   "what is": 1574,
+   "how to": 1568
+  },
+  "P1": {
+   "what does the bible say about": 1184,
+   "bible verses about": 1415,
+   "what is": 1574,
+   "how to": 1568
+  },
+  "P2": {
+   "what does the bible say about": 1184,
+   "bible verses about": 1415,
+   "what is": 1580,
+   "how to": 1581
+  },
+  "P3": {
+   "what does the bible say about": 1183,
+   "bible verses about": 1413,
+   "what is": 1573,
+   "how to": 1566
+  },
+  "P2P3": {
+   "what does the bible say about": 1183,
+   "bible verses about": 1413,
+   "what is": 1579,
+   "how to": 1579
+  }
+ },
+ "golden": {
+  "V0": {
+   "status": "warn",
+   "findings": 14,
+   "metrics": {
+    "activeCorpusFixtures": 532,
+    "pendingCorpusFixtures": 14,
+    "expectedTopAssertions": 580,
+    "preferredOrderAssertions": 36,
+    "mustNotLeadAssertions": 25,
+    "fixtureValidationFailures": 0,
+    "vacuousGuards": 0,
+    "pendingFailures": 14
+   }
+  },
+  "P1": {
+   "status": "warn",
+   "findings": 14,
+   "newFailures": [],
+   "fixed": []
+  },
+  "P2": {
+   "status": "warn",
+   "findings": 14,
+   "newFailures": [],
+   "fixed": []
+  },
+  "P3": {
+   "status": "warn",
+   "findings": 14,
+   "newFailures": [],
+   "fixed": []
+  },
+  "P2P3": {
+   "status": "warn",
+   "findings": 14,
+   "newFailures": [],
+   "fixed": []
+  }
+ }
+}

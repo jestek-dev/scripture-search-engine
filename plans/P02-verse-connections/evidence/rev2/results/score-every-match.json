@@ -1,0 +1,7932 @@
+{
+ "n": 2008,
+ "lead": 59,
+ "top5": 394,
+ "bySrc": {
+  "golden": {
+   "lead": 22,
+   "top5": 207
+  },
+  "wording": {
+   "lead": 14,
+   "top5": 153
+  },
+  "head": {
+   "lead": 10,
+   "top5": 20
+  },
+  "oneword": {
+   "lead": 13,
+   "top5": 14
+  }
+ },
+ "themedLeadChanged": 34,
+ "rows": [
+  {
+   "q": "does God forgive me",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Isaiah 55:7",
+    "Matthew 18:21-22",
+    "Matthew 6:14-15",
+    "Ephesians 4:32",
+    "Colossians 3:13"
+   ],
+   "after": [
+    "Matthew 18:21-22",
+    "Matthew 6:14-15",
+    "Isaiah 55:7",
+    "Ephesians 4:32",
+    "Colossians 3:13"
+   ]
+  },
+  {
+   "q": "falling away from the faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 6:4-6",
+    "Hebrews 2:1",
+    "Hebrews 10:26-27",
+    "Hebrews 3:12",
+    "Judges 2:11-19"
+   ],
+   "after": [
+    "Hebrews 6:4-6",
+    "Hebrews 2:1",
+    "Hebrews 10:26-27",
+    "Hebrews 3:12",
+    "Hebrews 12:25"
+   ]
+  },
+  {
+   "q": "be still and know that i am god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 46:10",
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Psalms 32:7"
+   ],
+   "after": [
+    "Psalms 46:10",
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Nahum 1:7"
+   ]
+  },
+  {
+   "q": "be still and know",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 46:10",
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Psalms 32:7"
+   ],
+   "after": [
+    "Psalms 46:10",
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Nahum 1:7"
+   ]
+  },
+  {
+   "q": "gods blessing",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 12:2-3",
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Psalms 1:1-3",
+    "Genesis 1:28"
+   ],
+   "after": [
+    "Ephesians 1:3",
+    "Genesis 12:2-3",
+    "Matthew 5:3-12",
+    "Psalms 1:1-3",
+    "Genesis 1:28"
+   ]
+  },
+  {
+   "q": "the spirit returns to god who gave it",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Ecclesiastes 12:7",
+    "1 Thessalonians 4:8",
+    "Acts 5:32",
+    "Luke 17:18",
+    "2 Timothy 1:7"
+   ],
+   "after": [
+    "Ecclesiastes 12:7",
+    "1 Thessalonians 4:8",
+    "Romans 14:12",
+    "Ephesians 2:22",
+    "Acts 5:32"
+   ]
+  },
+  {
+   "q": "circumcision of the heart meaning",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 2:28-29",
+    "Deuteronomy 30:6",
+    "Deuteronomy 10:16",
+    "Acts 3:19",
+    "Deuteronomy 6:5"
+   ],
+   "after": [
+    "Romans 2:28-29",
+    "Deuteronomy 30:6",
+    "Deuteronomy 10:16",
+    "Acts 3:19",
+    "Galatians 6:15"
+   ]
+  },
+  {
+   "q": "lukewarm faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Revelation 3:15-16",
+    "Zephaniah 1:12",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Hebrews 11:1"
+   ],
+   "after": [
+    "Revelation 3:15-16",
+    "Zephaniah 1:12",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "confession of sin",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 John 1:9",
+    "Psalms 103:12",
+    "Isaiah 1:18",
+    "Psalms 32:5",
+    "Romans 8:1"
+   ],
+   "after": [
+    "1 John 1:9",
+    "Psalms 103:12",
+    "Isaiah 1:18",
+    "Psalms 32:5",
+    "Psalms 51:3-4"
+   ]
+  },
+  {
+   "q": "covenant with abraham",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 17:2-14",
+    "Jeremiah 31:31-34",
+    "Exodus 2:24",
+    "Leviticus 26:42",
+    "2 Kings 13:23"
+   ],
+   "after": [
+    "Genesis 17:2-14",
+    "Jeremiah 31:31-34",
+    "Luke 22:20",
+    "Exodus 2:24",
+    "Leviticus 26:42"
+   ]
+  },
+  {
+   "q": "what is a covenant",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 9:8-17",
+    "Luke 22:20",
+    "Genesis 17:2-14",
+    "Deuteronomy 7:9",
+    "Jeremiah 31:31-34"
+   ],
+   "after": [
+    "Luke 22:20",
+    "Genesis 9:8-17",
+    "Jeremiah 31:31-34",
+    "Genesis 17:2-14",
+    "Deuteronomy 7:9"
+   ]
+  },
+  {
+   "q": "great and terrible day of the lord",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Malachi 4:1-5",
+    "Joel 2:31",
+    "Zephaniah 1:14-18",
+    "1 Thessalonians 5:1-3",
+    "Joel 2:1-11"
+   ],
+   "after": [
+    "Malachi 4:1-5",
+    "Joel 2:31",
+    "1 Thessalonians 5:1-3",
+    "Zephaniah 1:14-18",
+    "Joel 2:1-11"
+   ]
+  },
+  {
+   "q": "did jesus claim to be god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 20:28-29",
+    "John 1:3",
+    "John 1:1",
+    "John 8:58",
+    "John 10:30-33"
+   ],
+   "after": [
+    "John 20:28-29",
+    "Titus 2:13",
+    "John 1:3",
+    "John 1:1",
+    "John 8:58"
+   ]
+  },
+  {
+   "q": "is jesus god in the flesh",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 20:28-29",
+    "John 1:1",
+    "Titus 2:13",
+    "John 1:3",
+    "John 8:58"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 1:1",
+    "Titus 2:13",
+    "John 8:58",
+    "John 1:3"
+   ]
+  },
+  {
+   "q": "my lord and my god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "John 20:28",
+    "Psalms 32:8",
+    "Ephesians 5:17",
+    "Isaiah 30:21",
+    "Psalms 25:4-5"
+   ],
+   "after": [
+    "John 20:28",
+    "Ephesians 5:17",
+    "Deuteronomy 12:4",
+    "Psalms 32:8",
+    "Psalms 25:4-5"
+   ]
+  },
+  {
+   "q": "deity of christ",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 20:28-29",
+    "John 1:1",
+    "John 1:3",
+    "John 8:58",
+    "John 10:30-33"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 1:1",
+    "Colossians 2:9",
+    "John 1:3",
+    "John 8:58"
+   ]
+  },
+  {
+   "q": "jesus is god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 20:28-29",
+    "Titus 2:13",
+    "John 1:1",
+    "1 John 5:20",
+    "John 1:3"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 1:1",
+    "Titus 2:13",
+    "John 8:58",
+    "1 John 5:20"
+   ]
+  },
+  {
+   "q": "the word was god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 1:1",
+    "Hebrews 4:12",
+    "2 Timothy 2:15",
+    "John 20:28-29",
+    "John 1:3"
+   ],
+   "after": [
+    "John 1:1",
+    "Hebrews 4:12",
+    "John 20:28-29",
+    "2 Timothy 2:15",
+    "John 1:3"
+   ]
+  },
+  {
+   "q": "delight in the word",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 1:2",
+    "Joshua 1:8",
+    "Colossians 3:16",
+    "James 1:22-24",
+    "Matthew 7:24"
+   ],
+   "after": [
+    "Psalms 1:2",
+    "Joshua 1:8",
+    "Colossians 3:16",
+    "James 1:22-23",
+    "Matthew 7:24"
+   ]
+  },
+  {
+   "q": "let the word of christ dwell in you",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Colossians 3:16",
+    "Psalms 1:2",
+    "Joshua 1:8",
+    "James 1:22-24",
+    "Matthew 7:24"
+   ],
+   "after": [
+    "Colossians 3:16",
+    "Psalms 1:2",
+    "Joshua 1:8",
+    "James 1:22-23",
+    "Matthew 7:24"
+   ]
+  },
+  {
+   "q": "where were you when i laid the foundations of the earth",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Job 38:4",
+    "Psalms 104:5",
+    "Psalms 102:25",
+    "Hebrews 1:10",
+    "Isaiah 40:21"
+   ],
+   "after": [
+    "Job 38:4",
+    "Psalms 104:5",
+    "Proverbs 3:19",
+    "Psalms 102:25",
+    "Hebrews 1:10"
+   ]
+  },
+  {
+   "q": "laws of the heavens",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Job 38:33",
+    "Nehemiah 9:13",
+    "Jeremiah 8:7",
+    "Psalms 73:25",
+    "Psalms 139:8"
+   ],
+   "after": [
+    "Job 38:33",
+    "Nehemiah 9:13",
+    "Jeremiah 8:7",
+    "Psalms 73:25",
+    "Matthew 5:19"
+   ]
+  },
+  {
+   "q": "the world was made with wisdom",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 3:19-20",
+    "John 1:10",
+    "Psalms 104:24",
+    "Psalms 139:13-14",
+    "Job 38:4"
+   ],
+   "after": [
+    "Proverbs 3:19-20",
+    "John 1:10",
+    "Psalms 139:13-14",
+    "Psalms 104:24",
+    "Isaiah 45:18"
+   ]
+  },
+  {
+   "q": "doubtful things",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Romans 14:5",
+    "Romans 14:19",
+    "Luke 12:29",
+    "John 13:34-35",
+    "1 Corinthians 6:12"
+   ],
+   "after": [
+    "Romans 14:19",
+    "Romans 14:5",
+    "1 Corinthians 6:12",
+    "1 Corinthians 13:7",
+    "Luke 12:29"
+   ]
+  },
+  {
+   "q": "gods wrath",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 2:5-11",
+    "Genesis 6:5-7",
+    "Acts 17:30-31",
+    "Revelation 20:11-15",
+    "Genesis 19:24-25"
+   ],
+   "after": [
+    "Romans 2:5-11",
+    "Genesis 6:5-7",
+    "Acts 17:30-31",
+    "Revelation 20:11-15",
+    "Nahum 1:2-6"
+   ]
+  },
+  {
+   "q": "want to give up",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 42:5",
+    "2 Corinthians 1:8-10",
+    "Galatians 6:9",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29"
+   ],
+   "after": [
+    "Psalms 42:5",
+    "Galatians 6:9",
+    "2 Corinthians 1:8-10",
+    "Matthew 11:28-29",
+    "1 Kings 19:4-7"
+   ]
+  },
+  {
+   "q": "god speaking through dreams",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Numbers 12:6",
+    "Acts 2:17",
+    "Genesis 41:25-32",
+    "Joel 2:28",
+    "Genesis 46:2"
+   ],
+   "after": [
+    "Numbers 12:6",
+    "Acts 2:17",
+    "Joel 2:28",
+    "Genesis 41:25-32",
+    "Genesis 46:2"
+   ]
+  },
+  {
+   "q": "what does the bible say about drunkenness",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 23:29-35",
+    "Romans 13:13",
+    "Ephesians 5:18",
+    "Proverbs 20:1",
+    "1 Thessalonians 5:6-8"
+   ],
+   "after": [
+    "Romans 13:13",
+    "Proverbs 23:29-35",
+    "Ephesians 5:18",
+    "Proverbs 20:1",
+    "1 Thessalonians 5:6-8"
+   ]
+  },
+  {
+   "q": "envy in my heart",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 14:30",
+    "1 Corinthians 13:4",
+    "Genesis 4:3-8",
+    "Genesis 37:3-11",
+    "James 3:14-16"
+   ],
+   "after": [
+    "Proverbs 14:30",
+    "1 Corinthians 13:4",
+    "James 3:14-16",
+    "Genesis 4:3-8",
+    "Genesis 37:3-11"
+   ]
+  },
+  {
+   "q": "how do i get eternal life",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:8",
+    "John 3:16",
+    "Acts 16:30-31",
+    "John 14:6",
+    "Romans 10:9"
+   ],
+   "after": [
+    "Ephesians 2:8",
+    "John 3:16",
+    "John 14:6",
+    "Acts 16:30-31",
+    "Romans 10:9"
+   ]
+  },
+  {
+   "q": "faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Hebrews 11:1",
+    "Ephesians 2:8",
+    "Matthew 17:20"
+   ],
+   "after": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "James 2:22",
+    "James 2:17",
+    "James 2:24"
+   ]
+  },
+  {
+   "q": "what is faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Hebrews 11:1",
+    "Ephesians 2:8",
+    "Matthew 17:20"
+   ],
+   "after": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "James 2:22",
+    "James 2:17",
+    "James 2:24"
+   ]
+  },
+  {
+   "q": "faith comes by hearing",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Galatians 3:25",
+    "Colossians 1:4",
+    "Psalms 65:2"
+   ],
+   "after": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Colossians 1:5",
+    "James 2:22",
+    "Galatians 3:25"
+   ]
+  },
+  {
+   "q": "increase my faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Luke 17:5",
+    "Matthew 17:20",
+    "Ephesians 2:8"
+   ],
+   "after": [
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Luke 17:5",
+    "James 2:22",
+    "James 2:17"
+   ]
+  },
+  {
+   "q": "grow in faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 2:2",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Ephesians 4:15",
+    "Matthew 17:20"
+   ],
+   "after": [
+    "1 Peter 2:2",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Ephesians 4:15",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "how do you know if a prophet is from god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hosea 4:6",
+    "Jeremiah 31:34",
+    "1 John 2:3-4",
+    "John 14:7",
+    "Jeremiah 9:23-24"
+   ],
+   "after": [
+    "Hosea 4:6",
+    "1 John 4:7-8",
+    "Jeremiah 31:34",
+    "1 John 2:3-4",
+    "John 14:7"
+   ]
+  },
+  {
+   "q": "reunion with my brother",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 15:11-32",
+    "Genesis 45:1-15",
+    "Genesis 50:15-21",
+    "Genesis 33:4",
+    "Matthew 5:23-24"
+   ],
+   "after": [
+    "Luke 15:11-32",
+    "Genesis 45:1-15",
+    "Genesis 50:15-21",
+    "Matthew 5:23-24",
+    "Genesis 33:4"
+   ]
+  },
+  {
+   "q": "my brother and i dont speak",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 45:1-15",
+    "Luke 15:11-32",
+    "Genesis 50:15-21",
+    "Genesis 33:4",
+    "Matthew 5:23-24"
+   ],
+   "after": [
+    "Genesis 45:1-15",
+    "Luke 15:11-32",
+    "Genesis 50:15-21",
+    "Matthew 5:23-24",
+    "Genesis 33:4"
+   ]
+  },
+  {
+   "q": "a famine of hearing the words of the lord",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Amos 8:11-12",
+    "1 Samuel 3:1",
+    "Lamentations 2:9",
+    "Joshua 3:9",
+    "Ezra 7:11"
+   ],
+   "after": [
+    "Amos 8:11-12",
+    "1 Samuel 3:1",
+    "Lamentations 2:9",
+    "Joshua 3:9",
+    "Acts 20:35"
+   ]
+  },
+  {
+   "q": "i can do all things",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Philippians 4:13",
+    "Deuteronomy 1:18",
+    "Deuteronomy 14:3",
+    "Genesis 22:1",
+    "Genesis 24:66"
+   ],
+   "after": [
+    "Philippians 4:13",
+    "Luke 24:48",
+    "John 17:10",
+    "Philippians 2:4",
+    "John 13:17"
+   ]
+  },
+  {
+   "q": "spirit of fear",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 1:7",
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 56:11",
+    "Isaiah 41:10"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 56:11",
+    "1 John 4:18"
+   ]
+  },
+  {
+   "q": "god has not given us a spirit of fear",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 1:7",
+    "Psalms 34:11",
+    "Isaiah 43:1-3",
+    "Psalms 46:2",
+    "Joshua 1:9"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Ecclesiastes 12:13",
+    "Isaiah 43:1-3",
+    "Psalms 34:11",
+    "Proverbs 1:7"
+   ]
+  },
+  {
+   "q": "let us not give up meeting together",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 10:24-25",
+    "Matthew 18:20",
+    "Acts 2:42",
+    "1 Thessalonians 5:11",
+    "Psalms 85:10"
+   ],
+   "after": [
+    "Hebrews 10:24-25",
+    "Matthew 18:20",
+    "Acts 2:42",
+    "1 Thessalonians 5:11",
+    "Proverbs 29:13"
+   ]
+  },
+  {
+   "q": "encourage one another",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 10:24-25",
+    "Matthew 18:20",
+    "Acts 2:42",
+    "1 Thessalonians 5:11",
+    "Romans 13:8"
+   ],
+   "after": [
+    "Hebrews 10:24-25",
+    "Matthew 18:20",
+    "1 Thessalonians 5:11",
+    "Acts 2:42",
+    "John 13:34-35"
+   ]
+  },
+  {
+   "q": "rejoice when your enemy falls",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 24:17-18",
+    "Proverbs 17:5",
+    "Obadiah 1:12-13",
+    "Ezekiel 25:6",
+    "Micah 7:8"
+   ],
+   "after": [
+    "Proverbs 24:17-18",
+    "Obadiah 1:12-13",
+    "Proverbs 17:5",
+    "Ezekiel 25:6",
+    "Micah 7:8"
+   ]
+  },
+  {
+   "q": "the glory of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 4:6",
+    "1 Corinthians 10:31",
+    "Revelation 21:23",
+    "Revelation 21:11",
+    "John 11:4"
+   ],
+   "after": [
+    "2 Corinthians 4:6",
+    "1 Corinthians 10:31",
+    "Revelation 21:23",
+    "Isaiah 40:5",
+    "Revelation 21:11"
+   ]
+  },
+  {
+   "q": "gods glory",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 33:18-23",
+    "Isaiah 40:5",
+    "2 Corinthians 4:6",
+    "1 Corinthians 10:31",
+    "Ezekiel 43:1-5"
+   ],
+   "after": [
+    "Isaiah 40:5",
+    "2 Corinthians 4:6",
+    "Exodus 33:18-23",
+    "1 Corinthians 10:31",
+    "Ezekiel 43:1-5"
+   ]
+  },
+  {
+   "q": "god of all comfort",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 1:3-4",
+    "Isaiah 61:1-2",
+    "Isaiah 40:1",
+    "Matthew 5:4",
+    "2 Thessalonians 2:16-17"
+   ],
+   "after": [
+    "2 Corinthians 1:3-4",
+    "Matthew 5:4",
+    "Isaiah 61:1-2",
+    "Isaiah 40:1",
+    "2 Thessalonians 2:16-17"
+   ]
+  },
+  {
+   "q": "god is king",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 95:3",
+    "Psalms 10:16",
+    "Jeremiah 10:10",
+    "Psalms 24:7-10",
+    "Psalms 93:1-2"
+   ],
+   "after": [
+    "Psalms 95:3",
+    "Psalms 10:16",
+    "Psalms 24:7-10",
+    "Jeremiah 10:10",
+    "Psalms 146:10"
+   ]
+  },
+  {
+   "q": "god relents",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 3:10",
+    "Jeremiah 18:7-10",
+    "Joel 2:13",
+    "Exodus 32:14",
+    "Jeremiah 26:3"
+   ],
+   "after": [
+    "Jonah 3:10",
+    "Jeremiah 18:7-10",
+    "Joel 2:13",
+    "Jeremiah 26:3",
+    "Exodus 32:14"
+   ]
+  },
+  {
+   "q": "does god change his mind",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 26:3",
+    "Jeremiah 18:7-10",
+    "Exodus 32:14",
+    "Jonah 3:10",
+    "Numbers 23:19"
+   ],
+   "after": [
+    "Jeremiah 26:3",
+    "Jeremiah 18:7-10",
+    "Jonah 3:10",
+    "Exodus 32:14",
+    "Numbers 23:19"
+   ]
+  },
+  {
+   "q": "prayer for my husband",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Hebrews 13:4",
+    "1 Peter 3:1-6"
+   ],
+   "after": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "q": "godly wife",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Hebrews 13:4",
+    "1 Peter 3:7",
+    "Ephesians 5:28"
+   ],
+   "after": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "Hebrews 13:4",
+    "1 Peter 3:7"
+   ]
+  },
+  {
+   "q": "god delights in his people",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "John 3:16",
+    "1 John 4:9-10",
+    "Romans 8:38-39",
+    "Romans 8:31-32"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "John 3:16",
+    "Romans 8:38-39",
+    "Romans 8:31-32"
+   ]
+  },
+  {
+   "q": "god loves us",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Ephesians 2:4-5",
+    "John 3:16",
+    "1 John 4:16"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Ephesians 2:4-5",
+    "John 3:16",
+    "Romans 8:38-39"
+   ]
+  },
+  {
+   "q": "love",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "John 3:16",
+    "Romans 8:38-39",
+    "Zephaniah 3:17"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Romans 8:38-39",
+    "Ephesians 2:4-5",
+    "1 John 4:19"
+   ]
+  },
+  {
+   "q": "has god rejected israel",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Romans 9:1-5",
+    "Romans 11:1-2",
+    "Romans 11:25-29",
+    "Romans 10:1",
+    "Deuteronomy 6:4"
+   ],
+   "after": [
+    "Romans 11:1-2",
+    "Romans 9:1-5",
+    "Romans 11:25-29",
+    "Romans 10:1",
+    "Hosea 9:17"
+   ]
+  },
+  {
+   "q": "israel and the church",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 11:1-2",
+    "Romans 11:25-29",
+    "Romans 9:1-5",
+    "Romans 10:1",
+    "Isaiah 43:7"
+   ],
+   "after": [
+    "Romans 11:1-2",
+    "Romans 11:25-29",
+    "Romans 9:1-5",
+    "Romans 10:1",
+    "Psalms 147:2"
+   ]
+  },
+  {
+   "q": "i the lord do not change",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Malachi 3:6",
+    "Psalms 90:2",
+    "Isaiah 43:10",
+    "Numbers 23:19",
+    "James 1:17"
+   ],
+   "after": [
+    "Malachi 3:6",
+    "Isaiah 43:10",
+    "Psalms 90:2",
+    "Psalms 102:25-27",
+    "Numbers 23:19"
+   ]
+  },
+  {
+   "q": "what does the bible say about the poor",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Luke 4:18",
+    "Luke 1:52-53",
+    "Luke 6:20-21",
+    "Luke 7:22",
+    "Luke 12:33"
+   ],
+   "after": [
+    "Luke 6:20-21",
+    "Luke 4:18",
+    "Luke 1:52-53",
+    "Luke 7:22",
+    "Luke 12:33"
+   ]
+  },
+  {
+   "q": "saved by grace not by works",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:8-9",
+    "Titus 3:5",
+    "Romans 11:6",
+    "2 Timothy 1:9",
+    "Romans 3:23-24"
+   ],
+   "after": [
+    "Ephesians 2:8-9",
+    "Titus 3:5",
+    "Romans 11:6",
+    "Romans 3:23-24",
+    "2 Timothy 1:9"
+   ]
+  },
+  {
+   "q": "why did god harden pharaohs heart",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 7:13-14",
+    "Psalms 95:8",
+    "Exodus 14:4",
+    "Ephesians 4:18",
+    "Hebrews 4:7"
+   ],
+   "after": [
+    "Psalms 95:8",
+    "Hebrews 4:7",
+    "Exodus 7:13-14",
+    "Mark 6:52",
+    "Proverbs 28:14"
+   ]
+  },
+  {
+   "q": "be holy",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 1:15-16",
+    "Hebrews 12:14",
+    "1 Thessalonians 4:3",
+    "Psalms 24:3-4",
+    "2 Corinthians 7:1"
+   ],
+   "after": [
+    "1 Peter 1:15-16",
+    "Psalms 24:3-4",
+    "Hebrews 12:14",
+    "1 Thessalonians 4:3",
+    "2 Corinthians 7:1"
+   ]
+  },
+  {
+   "q": "honor the son as the father",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 5:22-23",
+    "John 20:28-29",
+    "Matthew 28:9",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ],
+   "after": [
+    "John 5:22-23",
+    "John 20:28-29",
+    "Philippians 2:9-11",
+    "Matthew 28:9",
+    "Hebrews 1:6"
+   ]
+  },
+  {
+   "q": "should we worship jesus",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:9",
+    "John 5:22-23",
+    "John 20:28-29",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ],
+   "after": [
+    "John 20:28-29",
+    "Matthew 28:9",
+    "John 5:22-23",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ]
+  },
+  {
+   "q": "hunger for god",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 42:1-2",
+    "Matthew 5:6",
+    "Psalms 34:8",
+    "Revelation 21:6",
+    "Nehemiah 8:10"
+   ],
+   "after": [
+    "Matthew 5:6",
+    "Psalms 42:1-2",
+    "Psalms 34:8",
+    "Revelation 21:6",
+    "Luke 6:21"
+   ]
+  },
+  {
+   "q": "blessed assurance jesus is mine",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 John 5:11-13",
+    "Romans 8:38-39",
+    "John 10:28-29",
+    "Philippians 1:6",
+    "Romans 8:16"
+   ],
+   "after": [
+    "1 John 5:11-13",
+    "Romans 8:38-39",
+    "John 10:28-29",
+    "Philippians 1:6",
+    "1 John 2:1"
+   ]
+  },
+  {
+   "q": "how great thou art",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 26:13",
+    "Leviticus 11:17",
+    "Deuteronomy 14:16",
+    "Genesis 10:12",
+    "Genesis 12:2"
+   ],
+   "after": [
+    "Matthew 19:2",
+    "Matthew 22:38",
+    "Acts 8:8",
+    "Hebrews 10:21",
+    "Mark 5:11"
+   ]
+  },
+  {
+   "q": "on christ the solid rock i stand",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 2:4-7",
+    "Ephesians 2:19-22",
+    "Acts 4:11",
+    "Luke 6:48",
+    "Exodus 33:21"
+   ],
+   "after": [
+    "1 Peter 2:4-7",
+    "Ephesians 2:19-22",
+    "Acts 4:11",
+    "Luke 6:48",
+    "2 Timothy 2:19"
+   ]
+  },
+  {
+   "q": "made in gods image",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 1:26-27",
+    "Genesis 9:6",
+    "Genesis 5:1-3",
+    "James 3:9",
+    "Colossians 3:10"
+   ],
+   "after": [
+    "Genesis 1:26-27",
+    "Genesis 9:6",
+    "Genesis 5:1-3",
+    "James 3:9",
+    "Colossians 1:15"
+   ]
+  },
+  {
+   "q": "god became man",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 1:1",
+    "John 1:14",
+    "Colossians 1:15-19",
+    "Romans 2:6",
+    "Romans 7:22"
+   ],
+   "after": [
+    "John 1:1",
+    "John 1:14",
+    "Colossians 1:15-19",
+    "John 10:33",
+    "John 1:2"
+   ]
+  },
+  {
+   "q": "man of integrity",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Job 2:3",
+    "Proverbs 28:6",
+    "Proverbs 29:10",
+    "Job 31:5-6",
+    "Psalms 101:2"
+   ],
+   "after": [
+    "Proverbs 28:6",
+    "Job 2:3",
+    "Job 31:5-6",
+    "Proverbs 29:10",
+    "Psalms 101:2"
+   ]
+  },
+  {
+   "q": "is jesus the only way to god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 14:6",
+    "John 20:28-29",
+    "Acts 4:12",
+    "John 1:3",
+    "John 1:1"
+   ],
+   "after": [
+    "John 14:6",
+    "John 20:28-29",
+    "Acts 4:12",
+    "1 Timothy 2:5-6",
+    "Titus 2:13"
+   ]
+  },
+  {
+   "q": "do all religions lead to god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 14:6",
+    "Acts 4:12",
+    "1 Timothy 2:5-6",
+    "Isaiah 45:21-22",
+    "John 3:36"
+   ],
+   "after": [
+    "John 14:6",
+    "Acts 4:12",
+    "1 Timothy 2:5-6",
+    "Isaiah 45:21-22",
+    "1 John 5:11-12"
+   ]
+  },
+  {
+   "q": "joy of the lord",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Nehemiah 8:10",
+    "Philippians 4:4",
+    "Psalms 32:11",
+    "James 1:2",
+    "Psalms 16:11"
+   ],
+   "after": [
+    "Nehemiah 8:10",
+    "Philippians 4:4",
+    "James 1:2",
+    "Psalms 32:11",
+    "Psalms 16:11"
+   ]
+  },
+  {
+   "q": "kindness in the bible",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 4:32",
+    "Colossians 3:12",
+    "Luke 6:35",
+    "2 Samuel 9:1-7",
+    "Ruth 1:8"
+   ],
+   "after": [
+    "Colossians 3:12",
+    "Ephesians 4:32",
+    "Luke 6:35",
+    "2 Samuel 9:1-7",
+    "Ruth 1:8"
+   ]
+  },
+  {
+   "q": "what is the kingdom of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Mark 1:14-15",
+    "Luke 17:20-21",
+    "Luke 18:16-17",
+    "Matthew 5:3",
+    "Matthew 13:31-33"
+   ],
+   "after": [
+    "Mark 1:14-15",
+    "Luke 17:20-21",
+    "Matthew 5:3",
+    "Luke 18:16-17",
+    "Matthew 13:31-33"
+   ]
+  },
+  {
+   "q": "what does it mean to know god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 31:34",
+    "Hosea 4:6",
+    "1 John 2:3-4",
+    "Jeremiah 9:23-24",
+    "John 14:7"
+   ],
+   "after": [
+    "Jeremiah 31:34",
+    "1 John 4:7-8",
+    "1 John 2:3-4",
+    "Hosea 4:6",
+    "Jeremiah 9:23-24"
+   ]
+  },
+  {
+   "q": "knowing god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hosea 4:6",
+    "Jeremiah 31:34",
+    "Romans 1:21",
+    "Galatians 4:8",
+    "1 John 2:3-4"
+   ],
+   "after": [
+    "Hosea 4:6",
+    "1 John 4:7-8",
+    "Jeremiah 31:34",
+    "1 John 2:3-4",
+    "Romans 1:21"
+   ]
+  },
+  {
+   "q": "jesus light of the world",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 8:12",
+    "John 3:19-21",
+    "John 9:5",
+    "John 1:4-5",
+    "Matthew 5:14"
+   ],
+   "after": [
+    "John 8:12",
+    "John 3:19-21",
+    "John 1:4-5",
+    "John 9:5",
+    "Matthew 5:14"
+   ]
+  },
+  {
+   "q": "do everything for the glory of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 10:31",
+    "Revelation 21:23",
+    "2 Corinthians 4:6",
+    "Isaiah 40:5",
+    "Habakkuk 3:3-4"
+   ],
+   "after": [
+    "1 Corinthians 10:31",
+    "Isaiah 40:5",
+    "Revelation 21:23",
+    "2 Corinthians 4:6",
+    "Exodus 33:18-23"
+   ]
+  },
+  {
+   "q": "glorify god in everything",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 40:5",
+    "Exodus 33:18-23",
+    "2 Corinthians 4:6",
+    "1 Corinthians 6:20",
+    "Ezekiel 43:1-5"
+   ],
+   "after": [
+    "Isaiah 40:5",
+    "2 Corinthians 4:6",
+    "Exodus 33:18-23",
+    "1 Corinthians 6:20",
+    "Ezekiel 43:1-5"
+   ]
+  },
+  {
+   "q": "living water",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 4:10-14",
+    "John 7:37-39",
+    "Jeremiah 17:13",
+    "Ezekiel 47:1-12",
+    "Jeremiah 2:13"
+   ],
+   "after": [
+    "John 4:10-14",
+    "John 7:37-39",
+    "Jeremiah 17:13",
+    "Ezekiel 47:1-12",
+    "Revelation 22:1-2"
+   ]
+  },
+  {
+   "q": "mediator between god and man",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 2:5",
+    "Job 9:32-35",
+    "Job 16:19-21",
+    "Job 33:23-24",
+    "Proverbs 3:4"
+   ],
+   "after": [
+    "1 Timothy 2:5",
+    "Job 9:32-35",
+    "Job 16:19-21",
+    "Job 33:23-24",
+    "Galatians 3:20"
+   ]
+  },
+  {
+   "q": "what does the bible say about women teaching",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Ruth 4:14",
+    "Genesis 43:6"
+   ],
+   "after": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Romans 12:7",
+    "Ezekiel 39:8"
+   ]
+  },
+  {
+   "q": "gods mercy",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 103:10-11",
+    "Hosea 6:6",
+    "Luke 18:13",
+    "Matthew 5:7",
+    "Luke 6:36"
+   ],
+   "after": [
+    "Psalms 103:10-11",
+    "Matthew 5:7",
+    "Hosea 6:6",
+    "Luke 18:13",
+    "James 2:13"
+   ]
+  },
+  {
+   "q": "god be merciful to me a sinner",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 18:13",
+    "James 2:13",
+    "Psalms 86:15",
+    "Exodus 34:6",
+    "Matthew 5:7"
+   ],
+   "after": [
+    "Luke 18:13",
+    "James 2:13",
+    "Matthew 5:7",
+    "Luke 6:36",
+    "Psalms 86:15"
+   ]
+  },
+  {
+   "q": "can a rich person be saved",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "Luke 6:24",
+    "Mark 4:19",
+    "James 5:1-3"
+   ],
+   "after": [
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "Luke 6:24",
+    "James 5:1-3",
+    "Mark 4:19"
+   ]
+  },
+  {
+   "q": "why do people die",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ecclesiastes 3:19-21",
+    "Genesis 3:19",
+    "Psalms 39:4-5",
+    "1 Corinthians 15:21-22",
+    "Psalms 90:3-12"
+   ],
+   "after": [
+    "Ecclesiastes 3:19-21",
+    "Genesis 3:19",
+    "1 Corinthians 15:21-22",
+    "Psalms 39:4-5",
+    "Hebrews 9:27"
+   ]
+  },
+  {
+   "q": "all nations",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 67:2-5",
+    "Isaiah 2:2-4",
+    "Psalms 86:9",
+    "Matthew 28:19",
+    "Genesis 10:32"
+   ],
+   "after": [
+    "Psalms 67:2-5",
+    "Isaiah 2:2-4",
+    "Psalms 86:9",
+    "Matthew 28:19",
+    "Acts 17:26-27"
+   ]
+  },
+  {
+   "q": "nations in the bible",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Genesis 11:8-9",
+    "Genesis 12:3",
+    "Revelation 7:9-10"
+   ],
+   "after": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Revelation 7:9-10",
+    "Genesis 11:8-9",
+    "Genesis 12:3"
+   ]
+  },
+  {
+   "q": "where did the nations come from",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-27",
+    "Psalms 86:9",
+    "Genesis 10:32",
+    "Genesis 11:8-9",
+    "Genesis 12:3"
+   ],
+   "after": [
+    "Acts 17:26-27",
+    "Psalms 86:9",
+    "Genesis 10:32",
+    "Revelation 7:9-10",
+    "Genesis 11:8-9"
+   ]
+  },
+  {
+   "q": "table of nations",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Genesis 11:8-9",
+    "Genesis 12:3",
+    "Revelation 7:9-10"
+   ],
+   "after": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Revelation 7:9-10",
+    "Genesis 11:8-9",
+    "Genesis 12:3"
+   ]
+  },
+  {
+   "q": "origin of the nations",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Genesis 11:8-9",
+    "Genesis 12:3",
+    "Revelation 7:9-10"
+   ],
+   "after": [
+    "Acts 17:26-27",
+    "Genesis 10:32",
+    "Revelation 7:9-10",
+    "Genesis 11:8-9",
+    "Genesis 12:3"
+   ]
+  },
+  {
+   "q": "new heart",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ezekiel 36:26",
+    "Ezekiel 18:31",
+    "2 Corinthians 5:17",
+    "Psalms 51:10",
+    "Acts 3:19"
+   ],
+   "after": [
+    "Ezekiel 36:26",
+    "Ezekiel 18:31",
+    "2 Corinthians 5:17",
+    "Psalms 51:10",
+    "Galatians 6:15"
+   ]
+  },
+  {
+   "q": "new jerusalem",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Revelation 21:2-4",
+    "Revelation 21:1",
+    "Revelation 3:12",
+    "2 Chronicles 20:5",
+    "Psalms 51:10"
+   ],
+   "after": [
+    "Revelation 21:2-4",
+    "Revelation 21:1",
+    "Revelation 3:12",
+    "Galatians 6:15",
+    "2 Chronicles 20:5"
+   ]
+  },
+  {
+   "q": "is there a god besides me",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 44:8",
+    "Isaiah 43:10",
+    "Isaiah 44:6",
+    "Deuteronomy 4:35",
+    "Isaiah 45:21-22"
+   ],
+   "after": [
+    "Isaiah 44:8",
+    "Isaiah 43:10",
+    "Isaiah 44:6",
+    "Deuteronomy 4:35",
+    "Isaiah 43:11"
+   ]
+  },
+  {
+   "q": "what does the bible say about witchcraft",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "1 Samuel 28:3-20",
+    "Leviticus 19:31",
+    "Deuteronomy 18:9-14",
+    "Isaiah 8:19-20",
+    "Leviticus 19:26"
+   ],
+   "after": [
+    "Deuteronomy 18:9-14",
+    "1 Samuel 28:3-20",
+    "Leviticus 19:31",
+    "Acts 16:16-18",
+    "Isaiah 8:19-20"
+   ]
+  },
+  {
+   "q": "I want to give up",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 42:5",
+    "2 Corinthians 1:8-10",
+    "Galatians 6:9",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29"
+   ],
+   "after": [
+    "Psalms 42:5",
+    "Galatians 6:9",
+    "2 Corinthians 1:8-10",
+    "Matthew 11:28-29",
+    "1 Kings 19:4-7"
+   ]
+  },
+  {
+   "q": "what does God say about divorce",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Job 22:13"
+   ],
+   "after": [
+    "Matthew 19:3-9",
+    "Matthew 5:31-32",
+    "1 Corinthians 7:10-16",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ]
+  },
+  {
+   "q": "strength in weakness",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 12:9-10",
+    "Isaiah 40:29-31",
+    "Psalms 73:26",
+    "Deuteronomy 33:25",
+    "1 Corinthians 15:43"
+   ],
+   "after": [
+    "2 Corinthians 12:9-10",
+    "Isaiah 40:29-31",
+    "Psalms 73:26",
+    "Deuteronomy 33:25",
+    "2 Corinthians 12:5"
+   ]
+  },
+  {
+   "q": "cast all your anxiety on him",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Philippians 4:6-7",
+    "John 14:27",
+    "Isaiah 26:3",
+    "Colossians 3:15",
+    "John 16:33"
+   ],
+   "after": [
+    "Philippians 4:6-7",
+    "John 14:27",
+    "Isaiah 26:3",
+    "Colossians 3:15",
+    "1 Peter 5:7"
+   ]
+  },
+  {
+   "q": "people pleasing",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 1:10",
+    "Proverbs 29:25",
+    "Colossians 3:23",
+    "1 Thessalonians 2:4",
+    "John 12:43"
+   ],
+   "after": [
+    "Galatians 1:10",
+    "Proverbs 29:25",
+    "1 Thessalonians 2:4",
+    "Colossians 3:23",
+    "John 12:43"
+   ]
+  },
+  {
+   "q": "love is patient love is kind",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 13:4-8",
+    "John 13:34-35",
+    "Matthew 5:44-45",
+    "Matthew 7:12",
+    "Luke 6:31"
+   ],
+   "after": [
+    "1 Corinthians 13:4-8",
+    "John 13:34-35",
+    "Matthew 5:44-45",
+    "Matthew 7:12",
+    "John 15:12"
+   ]
+  },
+  {
+   "q": "humble yourselves under the mighty hand of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 5:6",
+    "Psalms 75:6-7",
+    "James 4:10",
+    "Exodus 3:19",
+    "Micah 6:8"
+   ],
+   "after": [
+    "1 Peter 5:6",
+    "James 4:10",
+    "Psalms 75:6-7",
+    "Exodus 3:19",
+    "Micah 6:8"
+   ]
+  },
+  {
+   "q": "pray without ceasing",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "1 John 5:14-15",
+    "Ephesians 6:18"
+   ],
+   "after": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "Ephesians 6:18",
+    "1 John 5:14-15"
+   ]
+  },
+  {
+   "q": "if my people who are called by my name",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "2 Chronicles 7:14",
+    "Isaiah 43:7",
+    "Hosea 1:9",
+    "Genesis 16:15",
+    "Genesis 16:13"
+   ],
+   "after": [
+    "2 Chronicles 7:14",
+    "Isaiah 43:7",
+    "Hosea 1:9",
+    "Genesis 16:15",
+    "James 2:7"
+   ]
+  },
+  {
+   "q": "god did not give us a spirit of fear",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 1:7",
+    "Psalms 34:11",
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Proverbs 1:7"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Ecclesiastes 12:13",
+    "Isaiah 43:1-3",
+    "Psalms 34:11",
+    "Proverbs 1:7"
+   ]
+  },
+  {
+   "q": "every scripture is god breathed",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 3:16-17",
+    "Psalms 19:7-9",
+    "John 17:17",
+    "2 Peter 1:20-21",
+    "Psalms 12:6"
+   ],
+   "after": [
+    "2 Timothy 3:16-17",
+    "Psalms 19:7-9",
+    "2 Peter 1:20-21",
+    "John 17:17",
+    "Proverbs 30:5"
+   ]
+  },
+  {
+   "q": "believe in the lord jesus christ and you will be saved",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 16:30-31",
+    "Romans 12:1",
+    "Luke 9:23",
+    "Ephesians 2:8",
+    "Luke 22:42"
+   ],
+   "after": [
+    "Acts 16:30-31",
+    "Romans 12:1",
+    "Ephesians 2:8",
+    "Luke 9:23",
+    "Luke 22:42"
+   ]
+  },
+  {
+   "q": "we are his workmanship created in christ jesus",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Ephesians 2:10",
+    "Philippians 1:26",
+    "Philippians 1:8",
+    "Galatians 1:3",
+    "Ephesians 2:6"
+   ],
+   "after": [
+    "Ephesians 2:10",
+    "Philippians 1:26",
+    "Hebrews 10:10",
+    "Philippians 1:8",
+    "Galatians 1:3"
+   ]
+  },
+  {
+   "q": "by grace you have been saved through faith",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:8-9",
+    "Romans 3:23-24",
+    "2 Timothy 1:9",
+    "Romans 11:6",
+    "Titus 3:5"
+   ],
+   "after": [
+    "Ephesians 2:8-9",
+    "Romans 3:23-24",
+    "Romans 11:6",
+    "2 Timothy 1:9",
+    "Titus 3:5"
+   ]
+  },
+  {
+   "q": "be kind to one another tender hearted",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 4:32",
+    "1 Peter 3:8",
+    "Colossians 3:12",
+    "John 13:35",
+    "Luke 6:35"
+   ],
+   "after": [
+    "Ephesians 4:32",
+    "Colossians 3:12",
+    "1 Peter 3:8",
+    "John 13:35",
+    "Luke 6:35"
+   ]
+  },
+  {
+   "q": "the fruit of the spirit is love joy peace",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 5:22-23",
+    "Ephesians 5:9",
+    "1 Peter 1:8",
+    "Nehemiah 8:10",
+    "Romans 14:17"
+   ],
+   "after": [
+    "Galatians 5:22-23",
+    "Nehemiah 8:10",
+    "Ephesians 5:9",
+    "1 Peter 1:8",
+    "Romans 14:17"
+   ]
+  },
+  {
+   "q": "without faith it is impossible to please him",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 11:6",
+    "James 2:18",
+    "Romans 10:17",
+    "Matthew 17:20",
+    "James 2:26"
+   ],
+   "after": [
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "James 2:18",
+    "Matthew 17:20",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "fear not for i am with you",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 27:1",
+    "Psalms 27:3",
+    "Proverbs 3:25"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Isaiah 43:1-3",
+    "1 John 4:18",
+    "Joshua 1:9",
+    "Psalms 27:1"
+   ]
+  },
+  {
+   "q": "in the beginning was the word",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "John 1:1",
+    "Ecclesiastes 10:13",
+    "Luke 1:2",
+    "1 John 2:7",
+    "1 John 2:14"
+   ],
+   "after": [
+    "John 1:1",
+    "Ecclesiastes 10:13",
+    "Luke 1:2",
+    "1 John 2:7",
+    "John 1:2"
+   ]
+  },
+  {
+   "q": "he who hears my word and believes",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "John 5:24",
+    "John 4:41",
+    "Psalms 106:12",
+    "Acts 4:4",
+    "John 8:30"
+   ],
+   "after": [
+    "John 5:24",
+    "John 8:30",
+    "John 4:41",
+    "Psalms 106:12",
+    "James 1:22"
+   ]
+  },
+  {
+   "q": "go and make disciples of all nations",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "Luke 9:57-62",
+    "Mark 1:16-18",
+    "2 Timothy 2:2",
+    "John 8:31-32"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "John 8:31-32",
+    "Luke 9:57-62",
+    "Mark 1:16-18",
+    "2 Timothy 2:2"
+   ]
+  },
+  {
+   "q": "let your light shine before men",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Matthew 5:16",
+    "John 1:4",
+    "Job 22:28",
+    "Job 3:4",
+    "Isaiah 60:1"
+   ],
+   "after": [
+    "Matthew 5:16",
+    "John 1:4",
+    "Matthew 17:2",
+    "Job 22:28",
+    "Job 3:4"
+   ]
+  },
+  {
+   "q": "trust in the lord with all your heart",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 3:5-6",
+    "Psalms 37:5",
+    "Psalms 27:14",
+    "Isaiah 40:31",
+    "Psalms 62:5"
+   ],
+   "after": [
+    "Proverbs 3:5-6",
+    "Psalms 37:5",
+    "Psalms 27:14",
+    "Isaiah 40:31",
+    "Proverbs 3:26"
+   ]
+  },
+  {
+   "q": "blessed is the man who does not walk in the counsel of the wicked",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 1:1",
+    "Proverbs 27:9",
+    "Psalms 34:8",
+    "Proverbs 20:7",
+    "Psalms 81:12"
+   ],
+   "after": [
+    "Psalms 1:1",
+    "John 11:10",
+    "Micah 6:16",
+    "Proverbs 27:9",
+    "Psalms 34:8"
+   ]
+  },
+  {
+   "q": "this is the day that the lord has made",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 118:24",
+    "1 Thessalonians 5:1-3",
+    "Zephaniah 1:14-18",
+    "Joel 2:1-11",
+    "Malachi 3:1-2"
+   ],
+   "after": [
+    "Psalms 118:24",
+    "1 Thessalonians 5:1-3",
+    "Zephaniah 1:14-18",
+    "Joel 2:1-11",
+    "Amos 5:18-20"
+   ]
+  },
+  {
+   "q": "the lord will keep you from all evil",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 121:7",
+    "Psalms 34:20",
+    "Proverbs 27:12",
+    "1 Peter 3:16",
+    "1 Samuel 12:25"
+   ],
+   "after": [
+    "Psalms 121:7",
+    "Psalms 34:13",
+    "Psalms 34:20",
+    "Proverbs 27:12",
+    "1 Peter 3:16"
+   ]
+  },
+  {
+   "q": "the lord is my shepherd",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 23:1",
+    "Acts 20:28-31",
+    "Isaiah 40:11",
+    "Psalms 100:3",
+    "Ezekiel 34:11-16"
+   ],
+   "after": [
+    "Psalms 23:1",
+    "Acts 20:28-31",
+    "Isaiah 40:11",
+    "Psalms 100:3",
+    "1 Peter 5:2-3"
+   ]
+  },
+  {
+   "q": "he makes me lie down in green pastures",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 23:2",
+    "Colossians 3:9-10",
+    "Ephesians 4:25",
+    "Hebrews 13:18",
+    "1 John 1:6"
+   ],
+   "after": [
+    "Psalms 23:2",
+    "Colossians 3:9-10",
+    "Ephesians 4:25",
+    "Nahum 1:4",
+    "1 John 1:6"
+   ]
+  },
+  {
+   "q": "when i am afraid i will put my trust in you",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 56:3",
+    "Psalms 56:11",
+    "Proverbs 3:5-6",
+    "Isaiah 43:1-3",
+    "Psalms 56:4"
+   ],
+   "after": [
+    "Psalms 56:3",
+    "Psalms 56:11",
+    "Proverbs 3:5-6",
+    "Psalms 37:5",
+    "Isaiah 43:1-3"
+   ]
+  },
+  {
+   "q": "because he has set his love on me i will deliver him",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 91:14",
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Romans 8:31-32",
+    "John 3:16"
+   ],
+   "after": [
+    "Psalms 91:14",
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Romans 8:31-32",
+    "Romans 8:38-39"
+   ]
+  },
+  {
+   "q": "you shall not be afraid of the terror by night",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 91:5",
+    "Joshua 1:9",
+    "Isaiah 43:1-3",
+    "Psalms 46:1-3",
+    "1 Peter 3:14"
+   ],
+   "after": [
+    "Psalms 91:5",
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 46:2",
+    "Psalms 56:11"
+   ]
+  },
+  {
+   "q": "the most high your dwelling place",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 91:9",
+    "Psalms 91:1",
+    "Psalms 132:7",
+    "1 Samuel 10:13",
+    "Psalms 76:2"
+   ],
+   "after": [
+    "Psalms 91:9",
+    "Psalms 91:1",
+    "Psalms 27:5",
+    "Psalms 132:7",
+    "Isaiah 22:16"
+   ]
+  },
+  {
+   "q": "present your bodies a living sacrifice",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 12:1",
+    "Luke 9:23",
+    "Luke 22:42",
+    "Matthew 16:24",
+    "John 3:30"
+   ],
+   "after": [
+    "Romans 12:1",
+    "Luke 9:23",
+    "Luke 22:42",
+    "Romans 6:13",
+    "Matthew 16:24"
+   ]
+  },
+  {
+   "q": "while we were yet sinners christ died for us",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 Corinthians 15:3",
+    "Isaiah 53:5",
+    "1 John 4:10",
+    "1 Peter 2:24"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 Corinthians 15:3",
+    "Isaiah 53:5",
+    "1 Peter 2:24",
+    "1 John 4:10"
+   ]
+  },
+  {
+   "q": "all things work together for good",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:28",
+    "Luke 6:38",
+    "Galatians 6:6",
+    "Ephesians 2:10",
+    "Hebrews 13:18"
+   ],
+   "after": [
+    "Romans 8:28",
+    "Luke 6:38",
+    "Galatians 6:6",
+    "1 Thessalonians 4:11-12",
+    "Ephesians 2:10"
+   ]
+  },
+  {
+   "q": "not by works of righteousness",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Titus 3:5",
+    "Psalms 103:6",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "1 Thessalonians 4:11-12"
+   ],
+   "after": [
+    "Titus 3:5",
+    "Psalms 103:6",
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Ephesians 4:28"
+   ]
+  },
+  {
+   "q": "high priest",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 4:14-16",
+    "Hebrews 7:26-28",
+    "Hebrews 6:20",
+    "John 11:49",
+    "John 11:51"
+   ],
+   "after": [
+    "Hebrews 4:14-16",
+    "Hebrews 7:26-28",
+    "Hebrews 6:20",
+    "Hebrews 10:19-21",
+    "John 11:49"
+   ]
+  },
+  {
+   "q": "priests in the old testament",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 4:14-16",
+    "Hebrews 10:19-22",
+    "Hebrews 7:23-28",
+    "Exodus 28:1",
+    "Hebrews 6:20"
+   ],
+   "after": [
+    "Hebrews 4:14-16",
+    "Hebrews 10:19-22",
+    "Hebrews 7:23-28",
+    "Hebrews 6:20",
+    "Exodus 28:1"
+   ]
+  },
+  {
+   "q": "blessing",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 12:2-3",
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Genesis 1:28",
+    "Psalms 1:1-3"
+   ],
+   "after": [
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Genesis 12:2-3",
+    "Galatians 3:8-9",
+    "Psalms 1:1-3"
+   ]
+  },
+  {
+   "q": "financial blessing",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 1:3",
+    "Genesis 12:2-3",
+    "Matthew 5:3-12",
+    "Psalms 1:1-3",
+    "Genesis 1:28"
+   ],
+   "after": [
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Genesis 12:2-3",
+    "Psalms 1:1-3",
+    "Galatians 3:8-9"
+   ]
+  },
+  {
+   "q": "name it and claim it",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 John 5:14-15",
+    "James 4:3",
+    "Matthew 26:39",
+    "Matthew 6:12",
+    "Isaiah 62:4"
+   ],
+   "after": [
+    "1 John 5:14-15",
+    "James 4:3",
+    "Matthew 26:39",
+    "Matthew 6:12",
+    "Matthew 6:9"
+   ]
+  },
+  {
+   "q": "why did god allow this to happen",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Exodus 21:13",
+    "Psalms 73:11",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13"
+   ],
+   "after": [
+    "Exodus 21:13",
+    "Hebrews 4:10",
+    "Psalms 73:11",
+    "Acts 26:8",
+    "Numbers 24:23"
+   ]
+  },
+  {
+   "q": "my flesh and my heart may fail but god is my strength",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 51:10-12",
+    "Psalms 73:26",
+    "Micah 7:8",
+    "1 John 1:9",
+    "Jeremiah 17:5"
+   ],
+   "after": [
+    "Psalms 51:10-12",
+    "Psalms 73:26",
+    "Micah 7:8",
+    "Romans 8:8",
+    "1 John 1:9"
+   ]
+  },
+  {
+   "q": "god is our refuge",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Psalms 46:10",
+    "Psalms 32:7"
+   ],
+   "after": [
+    "Psalms 46:1-3",
+    "Psalms 91:1-2",
+    "Psalms 91:4",
+    "Psalms 46:10",
+    "Nahum 1:7"
+   ]
+  },
+  {
+   "q": "he will not let you be tempted beyond what you can bear",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 10:13",
+    "2 Samuel 16:1",
+    "Deuteronomy 6:16",
+    "Leviticus 19:17-18",
+    "2 Samuel 17:8"
+   ],
+   "after": [
+    "1 Corinthians 10:13",
+    "2 Samuel 16:1",
+    "Deuteronomy 6:16",
+    "James 1:13-14",
+    "Galatians 6:5"
+   ]
+  },
+  {
+   "q": "god works all things for good",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:28",
+    "1 Corinthians 12:6",
+    "Ephesians 2:10",
+    "Philippians 1:6",
+    "Genesis 2:15"
+   ],
+   "after": [
+    "Romans 8:28",
+    "1 Corinthians 12:6",
+    "Ephesians 2:10",
+    "Ecclesiastes 5:19",
+    "Galatians 6:6"
+   ]
+  },
+  {
+   "q": "fruit of the spirit",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 5:22-23",
+    "Ephesians 5:9",
+    "Romans 8:23",
+    "Genesis 3:2",
+    "Job 31:39"
+   ],
+   "after": [
+    "Galatians 5:22-23",
+    "Ephesians 5:9",
+    "Romans 8:23",
+    "Matthew 7:20",
+    "Galatians 5:18"
+   ]
+  },
+  {
+   "q": "do not conform to the pattern of this world",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 12:2",
+    "Romans 8:29",
+    "John 1:10",
+    "John 8:12",
+    "Psalms 9:8"
+   ],
+   "after": [
+    "Romans 12:2",
+    "Romans 8:29",
+    "John 1:10",
+    "1 John 2:15",
+    "John 8:12"
+   ]
+  },
+  {
+   "q": "whatever you do work at it with all your heart",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Colossians 3:23",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "1 Thessalonians 4:11-12",
+    "Romans 12:11"
+   ],
+   "after": [
+    "Colossians 3:23",
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "Romans 12:11"
+   ]
+  },
+  {
+   "q": "remnant of israel",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 10:20-22",
+    "Zephaniah 3:12-13",
+    "Micah 2:12",
+    "Isaiah 1:9",
+    "2 Chronicles 34:9"
+   ],
+   "after": [
+    "Isaiah 10:20-22",
+    "Zephaniah 3:12-13",
+    "Micah 2:12",
+    "Isaiah 1:9",
+    "Romans 11:4-5"
+   ]
+  },
+  {
+   "q": "rest",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 40:31",
+    "Matthew 11:28-30",
+    "Psalms 62:1-2",
+    "Exodus 33:14",
+    "Psalms 55:22"
+   ],
+   "after": [
+    "Matthew 11:28-30",
+    "Isaiah 40:31",
+    "Psalms 62:1-2",
+    "Exodus 33:14",
+    "Psalms 55:22"
+   ]
+  },
+  {
+   "q": "restoration of israel",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 31:8-11",
+    "Ezekiel 36:24-28",
+    "Isaiah 43:5-7",
+    "Jeremiah 29:14",
+    "Ezekiel 37:11-14"
+   ],
+   "after": [
+    "Jeremiah 31:8-11",
+    "Ezekiel 36:24-28",
+    "Ezekiel 37:11-14",
+    "Isaiah 43:5-7",
+    "Jeremiah 29:14"
+   ]
+  },
+  {
+   "q": "will god restore israel",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 31:8-11",
+    "Ezekiel 36:24-28",
+    "Jeremiah 29:14",
+    "Ezekiel 37:11-14",
+    "Isaiah 43:5-7"
+   ],
+   "after": [
+    "Jeremiah 31:8-11",
+    "Ezekiel 36:24-28",
+    "Ezekiel 37:11-14",
+    "Jeremiah 29:14",
+    "Isaiah 43:5-7"
+   ]
+  },
+  {
+   "q": "restore my soul",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 23:3",
+    "Psalms 103:4-5",
+    "Isaiah 43:18-19",
+    "Psalms 51:10",
+    "Matthew 11:29-30"
+   ],
+   "after": [
+    "Psalms 23:3",
+    "Psalms 103:4-5",
+    "Isaiah 43:18-19",
+    "Psalms 51:10",
+    "Psalms 51:12"
+   ]
+  },
+  {
+   "q": "jesus appeared to his disciples",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 24:5-6",
+    "Matthew 28:5-6",
+    "Luke 24:39",
+    "John 20:27-28",
+    "Luke 24:42-43"
+   ],
+   "after": [
+    "Luke 24:5-6",
+    "Matthew 28:5-6",
+    "Luke 24:39",
+    "John 20:27-28",
+    "Romans 8:11"
+   ]
+  },
+  {
+   "q": "jesus said destroy this temple and in three days i will raise it up",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "John 2:19",
+    "Matthew 27:40",
+    "Exodus 3:18",
+    "Joshua 1:11",
+    "Nehemiah 2:11"
+   ],
+   "after": [
+    "John 2:19",
+    "Matthew 27:40",
+    "John 11:25",
+    "John 11:40",
+    "John 8:21"
+   ]
+  },
+  {
+   "q": "what happens to our bodies when we die",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 15:42-44",
+    "1 Corinthians 15:20",
+    "Daniel 12:2",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14"
+   ],
+   "after": [
+    "1 Corinthians 15:42-44",
+    "1 Corinthians 15:20",
+    "John 11:25-26",
+    "Daniel 12:2",
+    "1 Thessalonians 4:13-14"
+   ]
+  },
+  {
+   "q": "everyone did what was right in their own eyes",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Judges 21:25",
+    "Judges 17:6",
+    "Deuteronomy 12:8",
+    "Proverbs 12:15",
+    "Proverbs 21:2"
+   ],
+   "after": [
+    "Judges 21:25",
+    "Judges 17:6",
+    "Deuteronomy 12:8",
+    "Proverbs 12:15",
+    "James 1:22"
+   ]
+  },
+  {
+   "q": "running from god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 1:1-3",
+    "Genesis 3:8-10",
+    "Jonah 1:10",
+    "Psalms 139:7-9",
+    "Jonah 4:10-11"
+   ],
+   "after": [
+    "Jonah 1:1-3",
+    "Genesis 3:8-10",
+    "Jonah 1:10",
+    "Romans 12:1",
+    "James 4:8"
+   ]
+  },
+  {
+   "q": "sabbath rest for the people of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 4:9-11",
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Deuteronomy 5:12-15",
+    "Leviticus 19:3"
+   ],
+   "after": [
+    "Hebrews 4:9-11",
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Deuteronomy 5:12-15",
+    "Mark 2:27-28"
+   ]
+  },
+  {
+   "q": "sabbath rest in christ",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 20:8-11",
+    "Hebrews 4:9-11",
+    "Genesis 2:1-3",
+    "Mark 2:27-28",
+    "Deuteronomy 5:12-15"
+   ],
+   "after": [
+    "Exodus 20:8-11",
+    "Hebrews 4:9-11",
+    "Genesis 2:1-3",
+    "Mark 2:27-28",
+    "Isaiah 58:13-14"
+   ]
+  },
+  {
+   "q": "remember the sabbath",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Hebrews 4:9-11",
+    "Deuteronomy 5:12-15",
+    "Isaiah 58:13-14"
+   ],
+   "after": [
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Hebrews 4:9-11",
+    "Mark 2:27-28",
+    "Deuteronomy 5:12-15"
+   ]
+  },
+  {
+   "q": "day of rest",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Mark 2:27-28",
+    "Hebrews 4:9-11",
+    "Isaiah 58:13-14"
+   ],
+   "after": [
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Hebrews 4:9-11",
+    "Mark 2:27-28",
+    "Isaiah 58:13-14"
+   ]
+  },
+  {
+   "q": "seasons of life",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ecclesiastes 3:1-8",
+    "Psalms 31:15",
+    "Genesis 45:5",
+    "Psalms 103:15-16",
+    "Genesis 3:19"
+   ],
+   "after": [
+    "Ecclesiastes 3:1-8",
+    "Psalms 31:15",
+    "Genesis 45:5",
+    "Acts 17:26",
+    "Psalms 103:15-16"
+   ]
+  },
+  {
+   "q": "how to seek god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Job 8:5",
+    "2 Chronicles 19:3",
+    "2 Chronicles 30:19",
+    "2 Chronicles 26:5",
+    "Jeremiah 29:12-13"
+   ],
+   "after": [
+    "Job 8:5",
+    "2 Chronicles 19:3",
+    "2 Chronicles 30:19",
+    "Jeremiah 29:12-13",
+    "2 Chronicles 26:5"
+   ]
+  },
+  {
+   "q": "serve one another",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Mark 9:35",
+    "Mark 10:42-45",
+    "John 13:12-15",
+    "Luke 9:46-48",
+    "Luke 17:7-10"
+   ],
+   "after": [
+    "Mark 9:35",
+    "John 13:12-15",
+    "Mark 10:42-45",
+    "Luke 9:46-48",
+    "Luke 17:7-10"
+   ]
+  },
+  {
+   "q": "the Lord is my shepherd",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 23:1",
+    "Acts 20:28-31",
+    "Isaiah 40:11",
+    "Psalms 100:3",
+    "Ezekiel 34:11-16"
+   ],
+   "after": [
+    "Psalms 23:1",
+    "Acts 20:28-31",
+    "Isaiah 40:11",
+    "Psalms 100:3",
+    "1 Peter 5:2-3"
+   ]
+  },
+  {
+   "q": "what is sin",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 6:23",
+    "John 8:34",
+    "Romans 5:12",
+    "Galatians 6:7-8",
+    "1 John 1:9"
+   ],
+   "after": [
+    "Romans 6:23",
+    "John 8:34",
+    "Romans 5:12",
+    "Galatians 6:7-8",
+    "Psalms 51:3"
+   ]
+  },
+  {
+   "q": "sin",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 6:23",
+    "John 8:34",
+    "Romans 5:12",
+    "Galatians 6:7-8",
+    "1 John 1:9"
+   ],
+   "after": [
+    "Romans 6:23",
+    "John 8:34",
+    "Romans 5:12",
+    "Galatians 6:7-8",
+    "Psalms 51:3"
+   ]
+  },
+  {
+   "q": "is it good to stay single",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 7:7-9",
+    "1 Corinthians 7:32-35",
+    "1 Corinthians 7:25-28",
+    "1 Corinthians 7:39-40",
+    "Matthew 19:12"
+   ],
+   "after": [
+    "1 Corinthians 7:7-9",
+    "1 Corinthians 7:25-28",
+    "1 Corinthians 7:32-35",
+    "1 Corinthians 7:39-40",
+    "Matthew 19:12"
+   ]
+  },
+  {
+   "q": "gods patience",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 34:6-7",
+    "Psalms 86:15",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Psalms 145:8"
+   ],
+   "after": [
+    "Exodus 34:6-7",
+    "Psalms 86:15",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Romans 2:4"
+   ]
+  },
+  {
+   "q": "god is in control of the nations",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Isaiah 40:15-17",
+    "Genesis 45:5-7",
+    "Psalms 33:10-11"
+   ],
+   "after": [
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Isaiah 40:15-17",
+    "Psalms 33:10-11",
+    "Genesis 45:5-7"
+   ]
+  },
+  {
+   "q": "the nations are like a drop in a bucket",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 40:15-17",
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Genesis 45:5-7",
+    "Psalms 33:10-11"
+   ],
+   "after": [
+    "Isaiah 40:15-17",
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Psalms 33:10-11",
+    "Genesis 45:5-7"
+   ]
+  },
+  {
+   "q": "speaking in tongues",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 12:4-8",
+    "1 Peter 4:10-11",
+    "Ephesians 4:11-12",
+    "Acts 2:1-4",
+    "1 Corinthians 13:1"
+   ],
+   "after": [
+    "Romans 12:4-8",
+    "1 Peter 4:10-11",
+    "Acts 2:1-4",
+    "Ephesians 4:11-12",
+    "1 Corinthians 13:1"
+   ]
+  },
+  {
+   "q": "loveth",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "John 3:16",
+    "Romans 8:38-39",
+    "Zephaniah 3:17"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Romans 8:38-39",
+    "Ephesians 2:4-5",
+    "1 John 4:19"
+   ]
+  },
+  {
+   "q": "rightousness",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Isaiah 1:27",
+    "Genesis 15:6",
+    "Psalms 106:31",
+    "Psalms 119:142",
+    "Isaiah 57:12"
+   ],
+   "after": [
+    "Romans 6:20",
+    "Romans 4:22",
+    "Galatians 5:5",
+    "Isaiah 1:27",
+    "Ephesians 5:9"
+   ]
+  },
+  {
+   "q": "rightly dividing the word",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 2:15",
+    "Hebrews 4:12",
+    "Psalms 19:7-11",
+    "Matthew 24:35",
+    "James 1:22"
+   ],
+   "after": [
+    "2 Timothy 2:15",
+    "Hebrews 4:12",
+    "Psalms 19:7-11",
+    "Matthew 24:35",
+    "James 1:22-23"
+   ]
+  },
+  {
+   "q": "is jesus greater than the angels",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 103:20-21",
+    "Romans 8:37",
+    "Genesis 16:7-12",
+    "1 Corinthians 15:57",
+    "Exodus 3:2"
+   ],
+   "after": [
+    "Psalms 103:20-21",
+    "1 John 4:4",
+    "1 Corinthians 15:57",
+    "Romans 8:37",
+    "Genesis 16:7-12"
+   ]
+  },
+  {
+   "q": "refined by fire",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 1:6-7",
+    "Genesis 22:1-14",
+    "Revelation 3:18",
+    "Zechariah 13:9",
+    "Deuteronomy 8:2-3"
+   ],
+   "after": [
+    "1 Peter 1:6-7",
+    "Genesis 22:1-14",
+    "Revelation 3:18",
+    "Zechariah 13:9",
+    "Psalms 66:10"
+   ]
+  },
+  {
+   "q": "tested by fire",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 1:6-7",
+    "Genesis 22:1-14",
+    "Deuteronomy 8:2-3",
+    "Zechariah 13:9",
+    "Hebrews 11:17"
+   ],
+   "after": [
+    "1 Peter 1:6-7",
+    "Genesis 22:1-14",
+    "Hebrews 11:17",
+    "Deuteronomy 8:2-3",
+    "Psalms 66:10"
+   ]
+  },
+  {
+   "q": "the house of god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Chronicles 7:12-16",
+    "Daniel 1:2",
+    "Ephesians 2:21-22",
+    "Psalms 27:4",
+    "Haggai 1:3-9"
+   ],
+   "after": [
+    "2 Chronicles 7:12-16",
+    "Ephesians 2:21-22",
+    "Daniel 1:2",
+    "Haggai 1:3-9",
+    "Psalms 27:4"
+   ]
+  },
+  {
+   "q": "gods dwelling place",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:21-22",
+    "2 Chronicles 7:12-16",
+    "Psalms 27:4",
+    "Haggai 1:3-9",
+    "Ezekiel 43:4-7"
+   ],
+   "after": [
+    "Ephesians 2:21-22",
+    "2 Chronicles 7:12-16",
+    "Haggai 1:3-9",
+    "Psalms 27:4",
+    "Haggai 2:6-9"
+   ]
+  },
+  {
+   "q": "the lord disciplines those he loves",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 12:7-11",
+    "Revelation 3:19",
+    "Romans 8:38-39",
+    "Romans 5:8",
+    "Ephesians 3:17-19"
+   ],
+   "after": [
+    "Hebrews 12:7-11",
+    "Revelation 3:19",
+    "Romans 5:8",
+    "Romans 8:38-39",
+    "Ephesians 3:17-19"
+   ]
+  },
+  {
+   "q": "what is gods name",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 20:7",
+    "Exodus 3:13-15",
+    "Exodus 34:5",
+    "Psalms 9:10",
+    "Exodus 6:2-3"
+   ],
+   "after": [
+    "Exodus 20:7",
+    "Exodus 3:13-15",
+    "Psalms 9:10",
+    "Exodus 34:5",
+    "Exodus 6:2-3"
+   ]
+  },
+  {
+   "q": "thought life",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 10:3-5",
+    "Philippians 4:8",
+    "Colossians 3:1-2",
+    "Psalms 139:23-24",
+    "Proverbs 4:23"
+   ],
+   "after": [
+    "2 Corinthians 10:3-5",
+    "Philippians 4:8",
+    "Psalms 139:23-24",
+    "Colossians 3:1-2",
+    "Proverbs 4:23"
+   ]
+  },
+  {
+   "q": "one god in three persons",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "John 14:16-17",
+    "1 Peter 1:2",
+    "Acts 2:32-33"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "1 Peter 1:2",
+    "John 14:16-17",
+    "Acts 2:32-33"
+   ]
+  },
+  {
+   "q": "is the holy spirit a person",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "Acts 2:32-33",
+    "Acts 5:32",
+    "John 1:1-3",
+    "John 14:16-17"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "Acts 2:32-33",
+    "Acts 5:32",
+    "John 14:16-17",
+    "1 Peter 1:2"
+   ]
+  },
+  {
+   "q": "father son and holy spirit",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "Acts 2:32-33",
+    "John 1:1-3",
+    "John 14:16-17",
+    "1 Peter 1:2"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "1 Peter 1:2",
+    "Acts 2:32-33",
+    "John 14:16-17",
+    "John 1:1-3"
+   ]
+  },
+  {
+   "q": "triune god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "John 14:16-17",
+    "1 Peter 1:2",
+    "Acts 2:32-33"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "1 Peter 1:2",
+    "John 14:16-17",
+    "Acts 2:32-33"
+   ]
+  },
+  {
+   "q": "trusting in man instead of god",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 146:3-4",
+    "Jeremiah 17:5-6",
+    "Psalms 33:16-17",
+    "Psalms 118:8-9",
+    "Isaiah 31:1"
+   ],
+   "after": [
+    "Jeremiah 17:5-6",
+    "Psalms 146:3-4",
+    "Psalms 33:16-17",
+    "Psalms 118:8-9",
+    "Isaiah 31:1"
+   ]
+  },
+  {
+   "q": "do not put your trust in princes",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 146:3-4",
+    "Psalms 118:8-9",
+    "Jeremiah 17:5-6",
+    "Psalms 33:16-17",
+    "Isaiah 31:1"
+   ],
+   "after": [
+    "Psalms 146:3-4",
+    "Jeremiah 17:5-6",
+    "Psalms 118:8-9",
+    "Psalms 33:16-17",
+    "Isaiah 31:1"
+   ]
+  },
+  {
+   "q": "all scripture is god breathed",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 3:16-17",
+    "Psalms 19:7-9",
+    "John 17:17",
+    "2 Peter 1:20-21",
+    "Psalms 12:6"
+   ],
+   "after": [
+    "2 Timothy 3:16-17",
+    "Psalms 19:7-9",
+    "2 Peter 1:20-21",
+    "John 17:17",
+    "Proverbs 30:5"
+   ]
+  },
+  {
+   "q": "you will know the truth",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "John 8:32",
+    "John 18:37-38",
+    "John 17:17",
+    "John 1:17",
+    "1 John 3:19"
+   ],
+   "after": [
+    "John 8:32",
+    "John 17:17",
+    "John 18:37-38",
+    "John 1:17",
+    "1 John 3:19"
+   ]
+  },
+  {
+   "q": "why doesnt god answer my prayers",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 12:8-9",
+    "Lamentations 3:8",
+    "Psalms 80:4",
+    "Lamentations 3:44",
+    "Proverbs 21:13"
+   ],
+   "after": [
+    "2 Corinthians 12:8-9",
+    "Lamentations 3:8",
+    "Lamentations 3:44",
+    "Psalms 80:4",
+    "Proverbs 21:13"
+   ]
+  },
+  {
+   "q": "one body in christ",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:14-16",
+    "Romans 12:5",
+    "Ephesians 4:4-6",
+    "1 Corinthians 1:10",
+    "John 17:21-23"
+   ],
+   "after": [
+    "Ephesians 2:14-16",
+    "Ephesians 4:4-6",
+    "Romans 12:5",
+    "1 Corinthians 1:10",
+    "John 17:21-23"
+   ]
+  },
+  {
+   "q": "led by the spirit",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 5:16-18",
+    "Romans 8:13-14",
+    "Luke 4:1",
+    "Galatians 5:25",
+    "Matthew 4:1"
+   ],
+   "after": [
+    "Galatians 5:16-18",
+    "Romans 8:13-14",
+    "Galatians 5:25",
+    "Luke 4:1",
+    "Matthew 4:1"
+   ]
+  },
+  {
+   "q": "love one another as I have loved you",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 13:34-35",
+    "John 15:12",
+    "Romans 13:8-10",
+    "1 John 4:11",
+    "1 John 4:12"
+   ],
+   "after": [
+    "John 13:34-35",
+    "John 15:12",
+    "Romans 13:8-10",
+    "1 John 4:11",
+    "Matthew 5:44-45"
+   ]
+  },
+  {
+   "q": "my children walking in truth",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "3 John 1:4",
+    "1 John 1:5-7",
+    "Ephesians 5:8-9",
+    "1 John 2:6",
+    "Philippians 1:27"
+   ],
+   "after": [
+    "3 John 1:4",
+    "1 John 1:5-7",
+    "Ephesians 5:8-9",
+    "1 John 2:6",
+    "John 17:17"
+   ]
+  },
+  {
+   "q": "think about such things",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Philippians 4:8-9",
+    "2 Corinthians 10:3-5",
+    "Philippians 4:6-7",
+    "John 14:27",
+    "Colossians 3:1-2"
+   ],
+   "after": [
+    "Philippians 4:8-9",
+    "2 Corinthians 10:3-5",
+    "Philippians 4:6-7",
+    "Colossians 3:1-2",
+    "John 14:27"
+   ]
+  },
+  {
+   "q": "divided heart",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Deuteronomy 6:5",
+    "Matthew 22:36-38",
+    "1 John 5:3",
+    "Deuteronomy 10:12",
+    "1 Kings 8:61"
+   ],
+   "after": [
+    "Matthew 22:36-38",
+    "Deuteronomy 6:5",
+    "1 John 5:3",
+    "Psalms 86:11-12",
+    "1 Kings 8:61"
+   ]
+  },
+  {
+   "q": "why do bad things happen to good people",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 50:20",
+    "Job 1:21",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "Job 42:5"
+   ],
+   "after": [
+    "Genesis 50:20",
+    "Job 1:21",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "Luke 13:2-5"
+   ]
+  },
+  {
+   "q": "where is god when it hurts",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Job 1:21",
+    "Genesis 50:20",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "Job 42:5"
+   ],
+   "after": [
+    "Job 1:21",
+    "Genesis 50:20",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "John 9:2-3"
+   ]
+  },
+  {
+   "q": "witnesses to jesus",
+   "src": "golden",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "John 1:19-23",
+    "John 1:6-8",
+    "John 3:26-29",
+    "John 8:14-18",
+    "John 5:31-39"
+   ],
+   "after": [
+    "John 1:6-8",
+    "John 1:19-23",
+    "John 8:14-18",
+    "John 3:26-29",
+    "John 5:31-39"
+   ]
+  },
+  {
+   "q": "hard work",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Proverbs 14:23",
+    "Genesis 2:15",
+    "1 Thessalonians 4:11-12"
+   ],
+   "after": [
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Proverbs 14:23",
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15"
+   ]
+  },
+  {
+   "q": "work ethic",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 2:15",
+    "1 Thessalonians 4:11-12",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "2 Corinthians 9:7"
+   ],
+   "after": [
+    "Genesis 2:15",
+    "1 Thessalonians 4:11-12",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Colossians 3:23"
+   ]
+  },
+  {
+   "q": "what does the bible say about work",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 2:15",
+    "1 Thessalonians 4:11-12",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Numbers 8:25"
+   ],
+   "after": [
+    "Genesis 2:15",
+    "1 Thessalonians 4:11-12",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "John 14:10"
+   ]
+  },
+  {
+   "q": "struggling with god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 32:24-30",
+    "Psalms 13:1-2",
+    "Psalms 73:16-17",
+    "Hosea 12:3-4",
+    "Job 23:3-4"
+   ],
+   "after": [
+    "Genesis 32:24-30",
+    "Psalms 13:1-2",
+    "Hosea 12:3-4",
+    "Psalms 73:16-17",
+    "Job 23:3-4"
+   ]
+  },
+  {
+   "q": "zeal for god",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 10:2",
+    "Numbers 25:10-13",
+    "Psalms 69:9",
+    "John 2:17",
+    "Psalms 42:1-2"
+   ],
+   "after": [
+    "Romans 10:2",
+    "Numbers 25:10-13",
+    "Psalms 69:9",
+    "John 2:17",
+    "Psalms 42:2"
+   ]
+  },
+  {
+   "q": "zealous for the lord",
+   "src": "golden",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Numbers 25:10-13",
+    "Psalms 69:9",
+    "John 2:17",
+    "Romans 10:2",
+    "Psalms 42:1-2"
+   ],
+   "after": [
+    "Numbers 25:10-13",
+    "Psalms 69:9",
+    "John 2:17",
+    "Romans 10:2",
+    "Matthew 22:37"
+   ]
+  },
+  {
+   "q": "the beast and the false prophet",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Revelation 20:10",
+    "1 John 2:18",
+    "2 Thessalonians 2:1-12",
+    "1 John 2:22-23",
+    "1 John 4:2-3"
+   ],
+   "after": [
+    "Revelation 20:10",
+    "1 John 2:18",
+    "2 Thessalonians 2:1-12",
+    "1 John 2:22-23",
+    "Revelation 13:1-10"
+   ]
+  },
+  {
+   "q": "the lord knows those who are his",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Timothy 2:19",
+    "Jeremiah 31:34",
+    "1 John 5:11-13",
+    "Romans 8:38-39",
+    "Jeremiah 9:23-24"
+   ],
+   "after": [
+    "2 Timothy 2:19",
+    "Jeremiah 31:34",
+    "1 John 5:11-13",
+    "1 John 2:3-4",
+    "Romans 8:38-39"
+   ]
+  },
+  {
+   "q": "blasphemy against the spirit",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 12:31-32",
+    "Mark 3:28-30",
+    "Luke 12:10",
+    "Revelation 13:6",
+    "Job 15:13"
+   ],
+   "after": [
+    "Matthew 12:31-32",
+    "Mark 3:28-30",
+    "Luke 12:10",
+    "Revelation 17:3",
+    "Revelation 13:6"
+   ]
+  },
+  {
+   "q": "blessed to be a blessing",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 12:2-3",
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Genesis 1:28",
+    "Psalms 1:1-3"
+   ],
+   "after": [
+    "Ephesians 1:3",
+    "Matthew 5:3-12",
+    "Genesis 12:2-3",
+    "Galatians 3:8-9",
+    "Psalms 1:1-3"
+   ]
+  },
+  {
+   "q": "speak the word with boldness",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 4:29",
+    "Ephesians 6:19-20",
+    "Acts 4:13",
+    "Isaiah 8:10",
+    "Acts 13:46"
+   ],
+   "after": [
+    "Acts 4:29",
+    "Ephesians 6:19-20",
+    "Acts 4:13",
+    "Acts 13:46",
+    "Philippians 1:14"
+   ]
+  },
+  {
+   "q": "built his house on the rock",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "1 Corinthians 3:10-15",
+    "Hebrews 10:24-25",
+    "James 1:22-24"
+   ],
+   "after": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "1 Corinthians 3:10-15",
+    "Hebrews 10:24-25",
+    "1 Thessalonians 5:11"
+   ]
+  },
+  {
+   "q": "house built on sand",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "1 Corinthians 3:10-15",
+    "Hebrews 10:24-25",
+    "James 1:22-24"
+   ],
+   "after": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "1 Corinthians 3:10-15",
+    "Hebrews 10:24-25",
+    "1 Thessalonians 5:11"
+   ]
+  },
+  {
+   "q": "circumcision of the heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 2:28-29",
+    "Deuteronomy 30:6",
+    "Deuteronomy 10:16",
+    "Acts 3:19",
+    "Deuteronomy 6:5"
+   ],
+   "after": [
+    "Romans 2:28-29",
+    "Deuteronomy 30:6",
+    "Deuteronomy 10:16",
+    "Acts 3:19",
+    "Galatians 6:15"
+   ]
+  },
+  {
+   "q": "covenant",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 9:8-17",
+    "Luke 22:20",
+    "Genesis 17:2-14",
+    "Deuteronomy 7:9",
+    "Jeremiah 31:31-34"
+   ],
+   "after": [
+    "Luke 22:20",
+    "Genesis 9:8-17",
+    "Jeremiah 31:31-34",
+    "Genesis 17:2-14",
+    "Deuteronomy 7:9"
+   ]
+  },
+  {
+   "q": "the heavens declare the glory of god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 19:1",
+    "Genesis 1:1",
+    "Acts 17:24-25",
+    "Psalms 139:13-14",
+    "Psalms 90:2"
+   ],
+   "after": [
+    "Psalms 19:1",
+    "Genesis 1:1",
+    "Acts 17:24-25",
+    "Psalms 139:13-14",
+    "Colossians 1:16"
+   ]
+  },
+  {
+   "q": "god made the world",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Colossians 1:16",
+    "Genesis 1:1",
+    "Psalms 90:2",
+    "Acts 17:24-25",
+    "Psalms 19:1"
+   ],
+   "after": [
+    "Colossians 1:16",
+    "Genesis 1:1",
+    "Psalms 90:2",
+    "Psalms 19:1",
+    "Acts 17:24-25"
+   ]
+  },
+  {
+   "q": "the great day of the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Zephaniah 1:14-18",
+    "1 Thessalonians 5:1-3",
+    "Malachi 4:1-5",
+    "Joel 2:1-11",
+    "Malachi 3:1-2"
+   ],
+   "after": [
+    "Zephaniah 1:14-18",
+    "1 Thessalonians 5:1-3",
+    "Malachi 4:1-5",
+    "Joel 2:1-11",
+    "Amos 5:18-20"
+   ]
+  },
+  {
+   "q": "what does the bible say about funerals",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 49:29-31",
+    "John 19:38-42",
+    "Luke 23:50-53",
+    "Deuteronomy 34:5-6",
+    "1 Samuel 31:11-13"
+   ],
+   "after": [
+    "Genesis 49:29-31",
+    "John 19:38-42",
+    "Luke 23:50-53",
+    "1 Samuel 31:11-13",
+    "Deuteronomy 34:5-6"
+   ]
+  },
+  {
+   "q": "is jesus god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 20:28-29",
+    "Titus 2:13",
+    "John 1:1",
+    "1 John 5:20",
+    "John 1:3"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 1:1",
+    "Titus 2:13",
+    "John 8:58",
+    "1 John 5:20"
+   ]
+  },
+  {
+   "q": "christ is god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Colossians 2:9",
+    "John 20:28-29",
+    "Titus 2:13",
+    "John 1:1",
+    "1 Corinthians 3:23"
+   ],
+   "after": [
+    "Colossians 2:9",
+    "John 20:28-29",
+    "John 1:1",
+    "Titus 2:13",
+    "1 Corinthians 3:23"
+   ]
+  },
+  {
+   "q": "follow jesus",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 14:25-33",
+    "Luke 9:57-62",
+    "John 1:43",
+    "Mark 1:16-18",
+    "2 Timothy 2:2"
+   ],
+   "after": [
+    "Luke 14:25-33",
+    "Luke 9:57-62",
+    "Mark 1:16-18",
+    "John 1:43",
+    "2 Timothy 2:2"
+   ]
+  },
+  {
+   "q": "make disciples",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 9:57-62",
+    "Matthew 28:19",
+    "Mark 1:16-18",
+    "2 Timothy 2:2",
+    "John 8:31-32"
+   ],
+   "after": [
+    "Luke 9:57-62",
+    "Matthew 28:19",
+    "Mark 1:16-18",
+    "John 8:31-32",
+    "2 Timothy 2:2"
+   ]
+  },
+  {
+   "q": "discipling someone",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 9:57-62",
+    "Mark 1:16-18",
+    "2 Timothy 2:2",
+    "Matthew 16:25-26",
+    "Luke 14:25-33"
+   ],
+   "after": [
+    "Luke 9:57-62",
+    "Mark 1:16-18",
+    "2 Timothy 2:2",
+    "John 8:31-32",
+    "Matthew 16:25-26"
+   ]
+  },
+  {
+   "q": "weaker brother",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 14:5",
+    "Romans 14:19",
+    "John 13:34-35",
+    "1 Corinthians 6:12",
+    "John 8:36"
+   ],
+   "after": [
+    "Romans 14:5",
+    "Romans 14:19",
+    "John 13:34-35",
+    "1 Corinthians 6:12",
+    "Galatians 5:13"
+   ]
+  },
+  {
+   "q": "dont give up",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 6:9",
+    "Psalms 42:5",
+    "2 Corinthians 4:8-10",
+    "2 Corinthians 4:16-18",
+    "Isaiah 41:10"
+   ],
+   "after": [
+    "Galatians 6:9",
+    "Psalms 42:5",
+    "2 Corinthians 4:16-18",
+    "2 Corinthians 4:8-10",
+    "Hebrews 10:35"
+   ]
+  },
+  {
+   "q": "is it a sin to get drunk",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:18",
+    "Romans 13:13",
+    "Proverbs 20:1",
+    "Proverbs 23:29-35",
+    "1 Thessalonians 5:6-8"
+   ],
+   "after": [
+    "Ephesians 5:18",
+    "Romans 13:13",
+    "Proverbs 20:1",
+    "1 Thessalonians 5:6-8",
+    "Proverbs 23:29-35"
+   ]
+  },
+  {
+   "q": "enjoyment is the gift of god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ecclesiastes 3:12-13",
+    "Ephesians 2:8-9",
+    "Ecclesiastes 5:18-20",
+    "Ecclesiastes 3:22",
+    "Ecclesiastes 2:24-26"
+   ],
+   "after": [
+    "Ecclesiastes 3:12-13",
+    "Ephesians 2:8-9",
+    "Ecclesiastes 5:18-20",
+    "Ecclesiastes 2:24-26",
+    "Ecclesiastes 3:22"
+   ]
+  },
+  {
+   "q": "show me your faith",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "James 2:14-26",
+    "Ephesians 2:8-10",
+    "Titus 3:8",
+    "Galatians 5:6",
+    "Matthew 5:16"
+   ],
+   "after": [
+    "James 2:14-26",
+    "Ephesians 2:8-10",
+    "Galatians 5:6",
+    "Titus 3:8",
+    "Matthew 5:16"
+   ]
+  },
+  {
+   "q": "justified by works",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "James 2:14-26",
+    "Romans 4:2",
+    "Ephesians 2:8-10",
+    "Titus 3:8",
+    "Matthew 5:16"
+   ],
+   "after": [
+    "James 2:14-26",
+    "Ephesians 2:8-10",
+    "Romans 4:2",
+    "Titus 3:8",
+    "Matthew 5:16"
+   ]
+  },
+  {
+   "q": "how to have more faith",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Hebrews 11:1",
+    "Ephesians 2:8",
+    "Matthew 17:20"
+   ],
+   "after": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "James 2:22",
+    "James 2:17",
+    "James 2:24"
+   ]
+  },
+  {
+   "q": "reconciling with a family member",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 15:11-32",
+    "Genesis 45:1-15",
+    "Genesis 33:4",
+    "Genesis 50:15-21",
+    "Matthew 5:23-24"
+   ],
+   "after": [
+    "Luke 15:11-32",
+    "Genesis 45:1-15",
+    "Matthew 5:23-24",
+    "Genesis 33:4",
+    "Genesis 50:15-21"
+   ]
+  },
+  {
+   "q": "no vision from the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Lamentations 2:9",
+    "Amos 8:11-12",
+    "1 Samuel 3:1",
+    "Numbers 12:6",
+    "Psalms 32:8"
+   ],
+   "after": [
+    "Lamentations 2:9",
+    "Amos 8:11-12",
+    "1 Samuel 3:1",
+    "Numbers 12:6",
+    "Acts 2:17"
+   ]
+  },
+  {
+   "q": "fear not",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 27:1",
+    "Psalms 27:3",
+    "Proverbs 3:25"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Isaiah 43:1-3",
+    "1 John 4:18",
+    "Joshua 1:9",
+    "Psalms 27:1"
+   ]
+  },
+  {
+   "q": "fearing god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ecclesiastes 12:13",
+    "Colossians 3:22",
+    "Psalms 34:11",
+    "Proverbs 1:7",
+    "Ecclesiastes 3:14"
+   ],
+   "after": [
+    "Ecclesiastes 12:13",
+    "Psalms 34:11",
+    "Colossians 3:22",
+    "Proverbs 1:7",
+    "Psalms 33:8"
+   ]
+  },
+  {
+   "q": "reverence for god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 34:11",
+    "Proverbs 1:7",
+    "Psalms 33:8",
+    "Psalms 111:10",
+    "Ecclesiastes 12:13"
+   ],
+   "after": [
+    "Psalms 34:11",
+    "Proverbs 1:7",
+    "Ecclesiastes 12:13",
+    "Psalms 33:8",
+    "Psalms 111:10"
+   ]
+  },
+  {
+   "q": "it is more blessed to give than to receive",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 20:35",
+    "2 Corinthians 9:7",
+    "Proverbs 11:25",
+    "Matthew 5:42",
+    "Psalms 37:21"
+   ],
+   "after": [
+    "Acts 20:35",
+    "2 Corinthians 9:7",
+    "Matthew 5:42",
+    "Proverbs 11:25",
+    "Psalms 37:21"
+   ]
+  },
+  {
+   "q": "give an answer for your hope",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 3:15",
+    "Jude 1:3",
+    "1 Corinthians 15:3-8",
+    "Luke 1:1-4",
+    "Acts 17:2-3"
+   ],
+   "after": [
+    "1 Peter 3:15",
+    "Jude 1:3",
+    "Colossians 4:6",
+    "1 Corinthians 15:3-8",
+    "2 Timothy 2:24-26"
+   ]
+  },
+  {
+   "q": "happy when bad things happen to bad people",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 24:17-18",
+    "Proverbs 17:5",
+    "Obadiah 1:12-13",
+    "Ezekiel 25:6",
+    "Philippians 1:12"
+   ],
+   "after": [
+    "Proverbs 24:17-18",
+    "Obadiah 1:12-13",
+    "Proverbs 17:5",
+    "Ezekiel 25:6",
+    "Philippians 1:12"
+   ]
+  },
+  {
+   "q": "the glory of the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ezekiel 43:1-5",
+    "Isaiah 40:5",
+    "Ezekiel 1:28",
+    "Isaiah 6:3",
+    "Luke 2:9"
+   ],
+   "after": [
+    "Ezekiel 43:1-5",
+    "Isaiah 40:5",
+    "Ezekiel 1:28",
+    "Isaiah 6:3",
+    "Exodus 33:18-23"
+   ]
+  },
+  {
+   "q": "living for gods glory",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 40:5",
+    "Exodus 33:18-23",
+    "2 Corinthians 4:6",
+    "Ezekiel 43:1-5",
+    "Isaiah 6:3"
+   ],
+   "after": [
+    "Isaiah 40:5",
+    "Exodus 33:18-23",
+    "2 Corinthians 4:6",
+    "Ezekiel 43:1-5",
+    "1 Corinthians 10:31"
+   ]
+  },
+  {
+   "q": "the lord looks at the heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Samuel 16:7",
+    "Jeremiah 17:10",
+    "Proverbs 21:2",
+    "Proverbs 16:2",
+    "1 Kings 8:39"
+   ],
+   "after": [
+    "1 Samuel 16:7",
+    "Proverbs 21:2",
+    "Jeremiah 17:10",
+    "Proverbs 16:2",
+    "1 Kings 8:39"
+   ]
+  },
+  {
+   "q": "king of kings and lord of lords",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 6:15",
+    "Psalms 10:16",
+    "Revelation 19:16",
+    "Psalms 24:7-10",
+    "Psalms 93:1-2"
+   ],
+   "after": [
+    "1 Timothy 6:15",
+    "Psalms 10:16",
+    "Psalms 24:7-10",
+    "Psalms 95:3",
+    "Revelation 19:16"
+   ]
+  },
+  {
+   "q": "god relented",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 3:10",
+    "Jeremiah 18:7-10",
+    "Joel 2:13",
+    "Exodus 32:14",
+    "Jeremiah 26:3"
+   ],
+   "after": [
+    "Jonah 3:10",
+    "Jeremiah 18:7-10",
+    "Joel 2:13",
+    "Jeremiah 26:3",
+    "Exodus 32:14"
+   ]
+  },
+  {
+   "q": "prayer for my wife",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Hebrews 13:4",
+    "Ephesians 5:28"
+   ],
+   "after": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "Hebrews 13:4"
+   ]
+  },
+  {
+   "q": "being a good husband",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 3:1-6",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Hebrews 13:4"
+   ],
+   "after": [
+    "1 Peter 3:1-6",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "q": "being a good wife",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Hebrews 13:4",
+    "Ephesians 5:28"
+   ],
+   "after": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "Hebrews 13:4"
+   ]
+  },
+  {
+   "q": "god is faithful",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 1:9",
+    "Deuteronomy 7:9",
+    "2 Corinthians 1:18",
+    "1 Corinthians 10:13",
+    "Lamentations 3:22-23"
+   ],
+   "after": [
+    "1 Corinthians 1:9",
+    "Deuteronomy 7:9",
+    "2 Corinthians 1:18",
+    "1 Corinthians 10:13",
+    "2 Timothy 2:13"
+   ]
+  },
+  {
+   "q": "god keeps his promises",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Lamentations 3:22-23",
+    "Deuteronomy 7:9",
+    "2 Timothy 2:13",
+    "1 Corinthians 1:9",
+    "2 Corinthians 1:20"
+   ],
+   "after": [
+    "Lamentations 3:22-23",
+    "Deuteronomy 7:9",
+    "2 Timothy 2:13",
+    "1 Corinthians 1:9",
+    "Hebrews 10:23"
+   ]
+  },
+  {
+   "q": "god loves you",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Ephesians 2:4-5",
+    "John 3:16",
+    "1 John 4:16"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Ephesians 2:4-5",
+    "John 3:16",
+    "Romans 8:38-39"
+   ]
+  },
+  {
+   "q": "steadfast love of the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:38-39",
+    "Romans 5:8",
+    "John 3:16",
+    "1 John 4:9-10",
+    "Romans 8:31-32"
+   ],
+   "after": [
+    "Romans 8:38-39",
+    "Romans 5:8",
+    "John 3:16",
+    "1 John 4:9-10",
+    "Ephesians 2:4-5"
+   ]
+  },
+  {
+   "q": "god sings over you",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "John 3:16",
+    "Romans 8:38-39",
+    "1 John 4:9-10",
+    "Zephaniah 3:17"
+   ],
+   "after": [
+    "Romans 5:8",
+    "John 3:16",
+    "Romans 8:38-39",
+    "1 John 4:9-10",
+    "Romans 8:31-32"
+   ]
+  },
+  {
+   "q": "saved by grace",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 2:8-9",
+    "Romans 3:23-24",
+    "Romans 11:6",
+    "2 Timothy 1:9",
+    "Titus 3:5"
+   ],
+   "after": [
+    "Ephesians 2:8-9",
+    "Romans 3:23-24",
+    "Romans 11:6",
+    "Titus 3:5",
+    "2 Timothy 1:9"
+   ]
+  },
+  {
+   "q": "the will of the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:17",
+    "Psalms 32:8",
+    "Isaiah 30:21",
+    "Psalms 25:4-5",
+    "Psalms 37:23"
+   ],
+   "after": [
+    "Ephesians 5:17",
+    "Psalms 25:4-5",
+    "Psalms 32:8",
+    "Psalms 37:23",
+    "Isaiah 30:21"
+   ]
+  },
+  {
+   "q": "god hardened pharaohs heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 95:8",
+    "Exodus 7:13-14",
+    "Mark 6:52",
+    "Proverbs 28:14",
+    "Exodus 14:4"
+   ],
+   "after": [
+    "Psalms 95:8",
+    "Hebrews 4:7",
+    "Exodus 7:13-14",
+    "Mark 6:52",
+    "Proverbs 28:14"
+   ]
+  },
+  {
+   "q": "clean hands and a pure heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 24:3-4",
+    "1 Peter 1:15-16",
+    "Hebrews 12:14",
+    "1 Thessalonians 4:3",
+    "2 Corinthians 7:1"
+   ],
+   "after": [
+    "Psalms 24:3-4",
+    "1 Peter 1:15-16",
+    "Hebrews 12:14",
+    "1 Thessalonians 4:3",
+    "1 John 3:3"
+   ]
+  },
+  {
+   "q": "jesus received worship",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "John 5:22-23",
+    "Matthew 28:9",
+    "John 20:28-29",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 5:22-23",
+    "Matthew 28:9",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ]
+  },
+  {
+   "q": "praying to jesus",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "John 5:22-23",
+    "John 20:28-29",
+    "Matthew 28:9",
+    "Philippians 2:9-11",
+    "Hebrews 1:6"
+   ],
+   "after": [
+    "John 20:28-29",
+    "John 5:22-23",
+    "Philippians 2:9-11",
+    "Matthew 28:9",
+    "Hebrews 1:6"
+   ]
+  },
+  {
+   "q": "hope in god",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "phrase",
+   "before": [
+    "Psalms 42:5",
+    "Jeremiah 29:11",
+    "Psalms 42:11",
+    "Psalms 43:5",
+    "Psalms 78:7"
+   ],
+   "after": [
+    "Jeremiah 29:11",
+    "Psalms 42:5",
+    "Hebrews 6:19",
+    "Psalms 42:11",
+    "Psalms 43:5"
+   ]
+  },
+  {
+   "q": "hope does not disappoint",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 29:11",
+    "Romans 5:5",
+    "Hebrews 6:19",
+    "Hebrews 11:1",
+    "Romans 15:13"
+   ],
+   "after": [
+    "Jeremiah 29:11",
+    "Hebrews 6:19",
+    "Romans 5:5",
+    "Hebrews 11:1",
+    "Romans 15:13"
+   ]
+  },
+  {
+   "q": "hospitality without grumbling",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 4:9",
+    "Hebrews 13:2",
+    "Romans 12:13",
+    "Genesis 18:1-8",
+    "Leviticus 19:33-34"
+   ],
+   "after": [
+    "1 Peter 4:9",
+    "Romans 12:13",
+    "Hebrews 13:2",
+    "Genesis 18:1-8",
+    "Leviticus 19:33-34"
+   ]
+  },
+  {
+   "q": "the lord is my inheritance",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 1:4",
+    "Deuteronomy 10:9",
+    "Joshua 21:43-45",
+    "Ephesians 1:13-14",
+    "Numbers 27:7-8"
+   ],
+   "after": [
+    "1 Peter 1:4",
+    "Joshua 21:43-45",
+    "Ephesians 1:13-14",
+    "Deuteronomy 10:9",
+    "Numbers 27:7-8"
+   ]
+  },
+  {
+   "q": "the joy of the lord is my strength",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Nehemiah 8:10",
+    "Philippians 4:4",
+    "Psalms 32:11",
+    "James 1:2",
+    "Psalms 16:11"
+   ],
+   "after": [
+    "Nehemiah 8:10",
+    "Philippians 4:4",
+    "James 1:2",
+    "Psalms 32:11",
+    "Psalms 16:11"
+   ]
+  },
+  {
+   "q": "give account of himself to god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 14:10-12",
+    "2 Corinthians 5:10",
+    "Job 33:13",
+    "Exodus 1:21",
+    "Deuteronomy 13:12"
+   ],
+   "after": [
+    "Romans 14:10-12",
+    "2 Corinthians 5:10",
+    "Acts 21:19",
+    "Ezekiel 16:14",
+    "Deuteronomy 9:4"
+   ]
+  },
+  {
+   "q": "what does the bible say about justice",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 103:6",
+    "Psalms 146:7",
+    "Amos 5:24",
+    "James 5:4-6",
+    "Isaiah 1:21-23"
+   ],
+   "after": [
+    "Psalms 103:6",
+    "Amos 5:24",
+    "Psalms 146:7",
+    "James 5:4-6",
+    "Isaiah 1:21-23"
+   ]
+  },
+  {
+   "q": "kindness",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 4:32",
+    "Colossians 3:12",
+    "2 Samuel 9:1-7",
+    "Luke 6:35",
+    "Ruth 1:8"
+   ],
+   "after": [
+    "Colossians 3:12",
+    "Ephesians 4:32",
+    "2 Samuel 9:1-7",
+    "Luke 6:35",
+    "Ruth 1:8"
+   ]
+  },
+  {
+   "q": "showing kindness",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ruth 1:8",
+    "Ephesians 4:32",
+    "Colossians 3:12",
+    "2 Samuel 9:1-7",
+    "Luke 6:35"
+   ],
+   "after": [
+    "Ruth 1:8",
+    "Colossians 3:12",
+    "Ephesians 4:32",
+    "2 Samuel 9:1-7",
+    "Luke 6:35"
+   ]
+  },
+  {
+   "q": "kingdom",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Mark 1:14-15",
+    "Luke 17:20-21",
+    "Luke 18:16-17",
+    "Matthew 5:3",
+    "Matthew 13:31-33"
+   ],
+   "after": [
+    "Mark 1:14-15",
+    "Luke 17:20-21",
+    "Matthew 5:3",
+    "Luke 18:16-17",
+    "Matthew 13:44-46"
+   ]
+  },
+  {
+   "q": "enter the kingdom",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Luke 18:16-17",
+    "Mark 1:14-15",
+    "Luke 17:20-21",
+    "Matthew 5:3",
+    "Matthew 13:31-33"
+   ],
+   "after": [
+    "Mark 1:14-15",
+    "Luke 18:16-17",
+    "Luke 17:20-21",
+    "Matthew 5:3",
+    "Matthew 13:31-33"
+   ]
+  },
+  {
+   "q": "know the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 31:34",
+    "Hosea 6:3",
+    "1 John 5:11-13",
+    "Exodus 5:2",
+    "Judges 2:10"
+   ],
+   "after": [
+    "Jeremiah 31:34",
+    "Hosea 6:3",
+    "1 John 5:11-13",
+    "1 John 2:3-4",
+    "Romans 8:38-39"
+   ]
+  },
+  {
+   "q": "light of the world",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 8:12",
+    "John 3:19-21",
+    "Matthew 5:14",
+    "John 9:5",
+    "John 11:9-10"
+   ],
+   "after": [
+    "John 8:12",
+    "John 3:19-21",
+    "Matthew 5:14",
+    "John 1:4-5",
+    "John 9:5"
+   ]
+  },
+  {
+   "q": "the lords supper",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 2:42",
+    "Acts 20:7",
+    "1 Corinthians 11:23-26",
+    "Luke 22:19-20",
+    "Matthew 26:26-28"
+   ],
+   "after": [
+    "Acts 2:42",
+    "1 Corinthians 11:23-26",
+    "Luke 22:19-20",
+    "Acts 20:7",
+    "Matthew 26:26-28"
+   ]
+  },
+  {
+   "q": "breaking of bread",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 2:42",
+    "1 Corinthians 10:16",
+    "1 Corinthians 11:23-26",
+    "Luke 22:19-20",
+    "Matthew 26:26-28"
+   ],
+   "after": [
+    "Acts 2:42",
+    "1 Corinthians 11:23-26",
+    "1 Corinthians 10:16",
+    "Luke 22:19-20",
+    "Matthew 26:26-28"
+   ]
+  },
+  {
+   "q": "the body and blood of christ",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 11:23-26",
+    "1 Corinthians 10:16",
+    "Luke 22:19-20",
+    "Matthew 26:26-28",
+    "Acts 2:42"
+   ],
+   "after": [
+    "1 Corinthians 11:23-26",
+    "Luke 22:19-20",
+    "1 Corinthians 10:16",
+    "Matthew 26:26-28",
+    "Acts 2:42"
+   ]
+  },
+  {
+   "q": "loving god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 John 5:3",
+    "Matthew 22:36-38",
+    "Deuteronomy 6:5",
+    "Deuteronomy 10:12",
+    "1 Kings 8:61"
+   ],
+   "after": [
+    "1 John 5:3",
+    "Matthew 22:36-38",
+    "Deuteronomy 6:5",
+    "Psalms 86:11-12",
+    "1 Kings 8:61"
+   ]
+  },
+  {
+   "q": "undivided heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 86:11-12",
+    "Deuteronomy 6:5",
+    "Matthew 22:36-38",
+    "1 John 5:3",
+    "1 Kings 8:61"
+   ],
+   "after": [
+    "Psalms 86:11-12",
+    "Matthew 22:36-38",
+    "Deuteronomy 6:5",
+    "1 John 5:3",
+    "1 Kings 8:61"
+   ]
+  },
+  {
+   "q": "can women teach in church",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Titus 2:4",
+    "Acts 11:26"
+   ],
+   "after": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Titus 2:4",
+    "Romans 12:7"
+   ]
+  },
+  {
+   "q": "women teaching in the bible",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Titus 2:4",
+    "2 Chronicles 7:12-14"
+   ],
+   "after": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "1 Timothy 2:13-15",
+    "Titus 2:4",
+    "Romans 12:7"
+   ]
+  },
+  {
+   "q": "men and women in the church",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Timothy 2:11-12",
+    "Acts 5:14",
+    "Joshua 8:25",
+    "Acts 22:4",
+    "1 Timothy 2:8-10"
+   ],
+   "after": [
+    "1 Timothy 2:11-12",
+    "1 Timothy 2:8-10",
+    "Acts 5:14",
+    "Joshua 8:25",
+    "Acts 22:4"
+   ]
+  },
+  {
+   "q": "mercy and compassion",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 103:10-11",
+    "Matthew 5:7",
+    "Hosea 6:6",
+    "Luke 18:13",
+    "Luke 6:36"
+   ],
+   "after": [
+    "Psalms 103:10-11",
+    "Matthew 5:7",
+    "Hosea 6:6",
+    "Luke 18:13",
+    "James 2:13"
+   ]
+  },
+  {
+   "q": "i desire mercy not sacrifice",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hosea 6:6",
+    "Psalms 103:10-11",
+    "Luke 18:13",
+    "Matthew 5:7",
+    "Matthew 12:7"
+   ],
+   "after": [
+    "Hosea 6:6",
+    "Psalms 103:10-11",
+    "Matthew 5:7",
+    "Luke 18:13",
+    "Matthew 12:7"
+   ]
+  },
+  {
+   "q": "rich young ruler",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "Luke 6:24",
+    "Mark 4:19",
+    "James 5:1-3"
+   ],
+   "after": [
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "Luke 6:24",
+    "James 5:1-3",
+    "Mark 4:19"
+   ]
+  },
+  {
+   "q": "woe to the rich",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 6:24",
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "Mark 4:19",
+    "James 5:1-3"
+   ],
+   "after": [
+    "Luke 6:24",
+    "Luke 18:18-27",
+    "Luke 12:15-21",
+    "James 5:1-3",
+    "Mark 4:19"
+   ]
+  },
+  {
+   "q": "death in the bible",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 3:19",
+    "Psalms 39:4-5",
+    "1 Corinthians 15:21-22",
+    "Psalms 90:3-12",
+    "Psalms 103:14-16"
+   ],
+   "after": [
+    "Genesis 3:19",
+    "1 Corinthians 15:21-22",
+    "Psalms 39:4-5",
+    "Psalms 90:3-12",
+    "Psalms 103:14-16"
+   ]
+  },
+  {
+   "q": "return to dust",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 3:19",
+    "Psalms 39:4-5",
+    "Psalms 103:14-16",
+    "Psalms 90:3-12",
+    "1 Corinthians 15:21-22"
+   ],
+   "after": [
+    "Genesis 3:19",
+    "Psalms 103:14-16",
+    "Psalms 39:4-5",
+    "Psalms 90:3-12",
+    "Ecclesiastes 3:19-21"
+   ]
+  },
+  {
+   "q": "a new heart",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ezekiel 36:26",
+    "Ezekiel 18:31",
+    "2 Corinthians 5:17",
+    "Psalms 51:10",
+    "Acts 3:19"
+   ],
+   "after": [
+    "Ezekiel 36:26",
+    "Ezekiel 18:31",
+    "2 Corinthians 5:17",
+    "Psalms 51:10",
+    "Galatians 6:15"
+   ]
+  },
+  {
+   "q": "the only true god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 43:10",
+    "John 17:3",
+    "Deuteronomy 6:4",
+    "Isaiah 44:24",
+    "Isaiah 43:11"
+   ],
+   "after": [
+    "Isaiah 43:10",
+    "John 17:3",
+    "Deuteronomy 6:4",
+    "Isaiah 44:6",
+    "Isaiah 44:24"
+   ]
+  },
+  {
+   "q": "keep your vows",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 5:33-37",
+    "Ecclesiastes 5:4-5",
+    "James 5:12",
+    "Numbers 30:2",
+    "Psalms 56:12"
+   ],
+   "after": [
+    "Matthew 5:33-37",
+    "Ecclesiastes 5:4-5",
+    "James 5:12",
+    "Psalms 56:12",
+    "Numbers 30:2"
+   ]
+  },
+  {
+   "q": "obey the word",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Luke 6:46-49",
+    "Matthew 7:24-27",
+    "1 Peter 3:1",
+    "James 1:22-25",
+    "John 14:15"
+   ],
+   "after": [
+    "Luke 6:46-49",
+    "Matthew 7:24-27",
+    "James 1:22-25",
+    "1 Peter 3:1",
+    "John 14:15"
+   ]
+  },
+  {
+   "q": "enemies of gods work",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Nehemiah 6:9",
+    "Ezra 4:4-5",
+    "Nehemiah 4:1-3",
+    "Nehemiah 2:19-20",
+    "Genesis 2:15"
+   ],
+   "after": [
+    "Nehemiah 6:9",
+    "Ezra 4:4-5",
+    "Nehemiah 4:1-3",
+    "Nehemiah 2:19-20",
+    "1 Thessalonians 4:11-12"
+   ]
+  },
+  {
+   "q": "slave to sin",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 6:12",
+    "John 8:36",
+    "Romans 7:24-25",
+    "Romans 6:17-18",
+    "Romans 8:2"
+   ],
+   "after": [
+    "1 Corinthians 6:12",
+    "Romans 6:17-18",
+    "John 8:36",
+    "Romans 7:24-25",
+    "Romans 8:2"
+   ]
+  },
+  {
+   "q": "freedom in christ",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 6:12",
+    "John 8:36",
+    "Romans 8:2",
+    "Romans 6:17-18",
+    "Galatians 5:1"
+   ],
+   "after": [
+    "1 Corinthians 6:12",
+    "John 8:36",
+    "Romans 8:2",
+    "Galatians 5:1",
+    "Romans 6:17-18"
+   ]
+  },
+  {
+   "q": "does God see me",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 16:13",
+    "Exodus 3:7",
+    "Psalms 56:8",
+    "Psalms 27:10",
+    "Job 19:26"
+   ],
+   "after": [
+    "Genesis 16:13",
+    "Exodus 3:7",
+    "Psalms 56:8",
+    "Psalms 27:10",
+    "Matthew 25:39"
+   ]
+  },
+  {
+   "q": "my child died",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 34:18",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "John 11:33-36"
+   ],
+   "after": [
+    "Psalms 34:18",
+    "Revelation 21:3-4",
+    "1 Thessalonians 4:13-14",
+    "John 11:25-26",
+    "John 11:33-36"
+   ]
+  },
+  {
+   "q": "what does the bible say about divorce",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ],
+   "after": [
+    "Matthew 19:3-9",
+    "Matthew 5:31-32",
+    "1 Corinthians 7:10-16",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ]
+  },
+  {
+   "q": "heal me Lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "James 5:13-16",
+    "Jeremiah 17:14",
+    "Mark 1:40-42",
+    "Psalms 103:2-3",
+    "Psalms 32:8"
+   ],
+   "after": [
+    "James 5:13-16",
+    "Jeremiah 17:14",
+    "Psalms 103:2-3",
+    "Mark 1:40-42",
+    "Psalms 32:8"
+   ]
+  },
+  {
+   "q": "learn war no more",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 2:2-4",
+    "Micah 4:1-4",
+    "Psalms 46:9",
+    "Deuteronomy 20:12",
+    "Philippians 4:9"
+   ],
+   "after": [
+    "Isaiah 2:2-4",
+    "Micah 4:1-4",
+    "Psalms 46:9",
+    "Philippians 4:9",
+    "Deuteronomy 20:12"
+   ]
+  },
+  {
+   "q": "persecuted for speaking gods word",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 26:8-9",
+    "Jeremiah 20:1-2",
+    "Daniel 3:19-20",
+    "Jeremiah 38:6",
+    "Daniel 6:16"
+   ],
+   "after": [
+    "Jeremiah 26:8-9",
+    "Daniel 3:19-20",
+    "Jeremiah 20:1-2",
+    "Daniel 6:16",
+    "Jeremiah 38:6"
+   ]
+  },
+  {
+   "q": "ask and it will be given to you",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 7:7",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "1 John 5:14-15"
+   ],
+   "after": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 7:7",
+    "Matthew 6:9-13",
+    "1 John 5:14-15",
+    "Philippians 4:6"
+   ]
+  },
+  {
+   "q": "the lords prayer",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 5:16-18",
+    "Psalms 86:5-7",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "1 John 5:14-15"
+   ],
+   "after": [
+    "1 Thessalonians 5:16-18",
+    "Psalms 86:5-7",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "Ephesians 6:18"
+   ]
+  },
+  {
+   "q": "pray in secret",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "1 John 5:14-15",
+    "Matthew 6:6"
+   ],
+   "after": [
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "Ephesians 6:18",
+    "1 John 5:14-15"
+   ]
+  },
+  {
+   "q": "ask according to his will",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 John 5:14-15",
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Philippians 4:6",
+    "Matthew 7:7"
+   ],
+   "after": [
+    "1 John 5:14-15",
+    "1 Thessalonians 5:16-18",
+    "Matthew 6:9-13",
+    "Matthew 7:7",
+    "Philippians 4:6"
+   ]
+  },
+  {
+   "q": "prosperity of the wicked",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 73:3",
+    "Psalms 73:16-17",
+    "Psalms 73:12",
+    "Psalms 37:35-36",
+    "Psalms 73:26"
+   ],
+   "after": [
+    "Psalms 73:3",
+    "Psalms 73:16-17",
+    "Psalms 73:12",
+    "Psalms 37:35-36",
+    "Jeremiah 12:1"
+   ]
+  },
+  {
+   "q": "nothing happens outside gods control",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 50:20",
+    "Genesis 45:5-7",
+    "Psalms 33:10-11",
+    "Isaiah 40:15-17",
+    "Psalms 103:19"
+   ],
+   "after": [
+    "Genesis 50:20",
+    "Psalms 33:10-11",
+    "Isaiah 40:15-17",
+    "Genesis 45:5-7",
+    "Psalms 103:19"
+   ]
+  },
+  {
+   "q": "god rules over the nations",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Genesis 45:5-7",
+    "Psalms 33:10-11",
+    "Psalms 103:19"
+   ],
+   "after": [
+    "Acts 17:26-28",
+    "Genesis 50:20",
+    "Psalms 33:10-11",
+    "Genesis 45:5-7",
+    "Psalms 103:19"
+   ]
+  },
+  {
+   "q": "listen to correction",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Proverbs 27:5-6",
+    "Proverbs 15:31-32",
+    "Proverbs 28:23",
+    "Proverbs 9:8-9",
+    "Proverbs 12:1"
+   ],
+   "after": [
+    "Proverbs 27:5-6",
+    "Proverbs 15:31-32",
+    "Proverbs 28:23",
+    "Proverbs 12:1",
+    "Proverbs 9:8-9"
+   ]
+  },
+  {
+   "q": "tempted beyond what you can bear",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 10:13",
+    "2 Samuel 16:1",
+    "Deuteronomy 6:16",
+    "Leviticus 19:17-18",
+    "2 Samuel 17:8"
+   ],
+   "after": [
+    "1 Corinthians 10:13",
+    "2 Samuel 16:1",
+    "Deuteronomy 6:16",
+    "James 1:13-14",
+    "Galatians 6:5"
+   ]
+  },
+  {
+   "q": "God is faithful and will not let you be tempted",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 10:13",
+    "Deuteronomy 7:9",
+    "1 Corinthians 1:9",
+    "Lamentations 3:22-23",
+    "2 Timothy 2:13"
+   ],
+   "after": [
+    "1 Corinthians 10:13",
+    "Deuteronomy 7:9",
+    "1 Corinthians 1:9",
+    "2 Timothy 2:13",
+    "Lamentations 3:22-23"
+   ]
+  },
+  {
+   "q": "all things god works for the good",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:28",
+    "1 Peter 4:11",
+    "Ephesians 2:10",
+    "Philippians 1:6",
+    "Genesis 2:15"
+   ],
+   "after": [
+    "Romans 8:28",
+    "1 Peter 4:11",
+    "Ephesians 2:10",
+    "Ecclesiastes 5:19",
+    "Galatians 6:6"
+   ]
+  },
+  {
+   "q": "faith like a mustard seed",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 17:20",
+    "Luke 17:6",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "James 2:23"
+   ],
+   "after": [
+    "Matthew 17:20",
+    "Luke 17:6",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "author and finisher of our faith",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 12:2",
+    "Hebrews 12:1",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Hebrews 11:1"
+   ],
+   "after": [
+    "Hebrews 12:2",
+    "Hebrews 12:1",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "cloud of witnesses",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 12:1",
+    "Hebrews 12:2",
+    "Luke 24:46-48",
+    "Acts 1:8",
+    "2 Corinthians 5:18-20"
+   ],
+   "after": [
+    "Hebrews 12:1",
+    "Hebrews 12:2",
+    "Acts 1:8",
+    "Luke 24:46-48",
+    "2 Corinthians 5:18-20"
+   ]
+  },
+  {
+   "q": "working for the Lord and not for men",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Colossians 3:23",
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "Romans 12:11"
+   ],
+   "after": [
+    "Colossians 3:23",
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Romans 12:11",
+    "Ephesians 4:28"
+   ]
+  },
+  {
+   "q": "regathering of israel",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 31:8-11",
+    "Jeremiah 29:14",
+    "Ezekiel 37:11-14",
+    "Isaiah 43:5-7",
+    "Ezekiel 36:24-28"
+   ],
+   "after": [
+    "Jeremiah 31:8-11",
+    "Ezekiel 37:11-14",
+    "Jeremiah 29:14",
+    "Isaiah 43:5-7",
+    "Ezekiel 36:24-28"
+   ]
+  },
+  {
+   "q": "god will gather israel",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Deuteronomy 30:1-5",
+    "Jeremiah 31:8-11",
+    "Jeremiah 29:14",
+    "Isaiah 43:5-7",
+    "Ezekiel 37:11-14"
+   ],
+   "after": [
+    "Deuteronomy 30:1-5",
+    "Jeremiah 31:8-11",
+    "Psalms 147:2",
+    "Jeremiah 29:14",
+    "Isaiah 43:5-7"
+   ]
+  },
+  {
+   "q": "raised from the dead",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 15:20",
+    "Romans 6:9",
+    "1 Corinthians 15:12",
+    "Romans 8:11",
+    "Luke 24:5-6"
+   ],
+   "after": [
+    "1 Corinthians 15:20",
+    "Romans 6:9",
+    "1 Corinthians 15:12",
+    "Luke 24:5-6",
+    "Romans 8:11"
+   ]
+  },
+  {
+   "q": "newness of life",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Romans 6:4",
+    "Luke 24:5-6",
+    "Matthew 28:5-6",
+    "Luke 24:39",
+    "John 20:27-28"
+   ],
+   "after": [
+    "Romans 6:4",
+    "Luke 24:5-6",
+    "Matthew 28:5-6",
+    "Luke 24:39",
+    "Romans 8:11"
+   ]
+  },
+  {
+   "q": "everyone did what was right in his own eyes",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Judges 21:25",
+    "Judges 17:6",
+    "Deuteronomy 12:8",
+    "Proverbs 12:15",
+    "Proverbs 21:2"
+   ],
+   "after": [
+    "Judges 21:25",
+    "Judges 17:6",
+    "Deuteronomy 12:8",
+    "Proverbs 12:15",
+    "James 1:22"
+   ]
+  },
+  {
+   "q": "flee from god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Jonah 4:2",
+    "James 4:7"
+   ],
+   "after": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Psalms 139:7",
+    "Jonah 4:2"
+   ]
+  },
+  {
+   "q": "outrun god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Psalms 139:7-9",
+    "Jonah 4:10-11"
+   ],
+   "after": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Romans 12:1",
+    "James 4:8"
+   ]
+  },
+  {
+   "q": "hiding from god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Psalms 54:1",
+    "Psalms 139:7-9"
+   ],
+   "after": [
+    "Jonah 1:1-3",
+    "Jonah 1:10",
+    "Genesis 3:8-10",
+    "Psalms 54:1",
+    "Romans 12:1"
+   ]
+  },
+  {
+   "q": "keep the sabbath holy",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Deuteronomy 5:12-15",
+    "Exodus 20:8-11",
+    "Exodus 31:13-17",
+    "Genesis 2:1-3",
+    "Isaiah 58:13-14"
+   ],
+   "after": [
+    "Deuteronomy 5:12-15",
+    "Exodus 20:8-11",
+    "Exodus 31:13-17",
+    "Genesis 2:1-3",
+    "Mark 2:27-28"
+   ]
+  },
+  {
+   "q": "god rested on the seventh day",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "Hebrews 4:4",
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Deuteronomy 5:12-15",
+    "Hebrews 4:9-11"
+   ],
+   "after": [
+    "Hebrews 4:4",
+    "Exodus 20:8-11",
+    "Genesis 2:1-3",
+    "Hebrews 4:9-11",
+    "Deuteronomy 5:12-15"
+   ]
+  },
+  {
+   "q": "jesus saves",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 16:30-31",
+    "Romans 10:9",
+    "Ephesians 2:8",
+    "John 3:3",
+    "John 14:6"
+   ],
+   "after": [
+    "Acts 16:30-31",
+    "Romans 10:9",
+    "Ephesians 2:8",
+    "John 14:6",
+    "John 3:3"
+   ]
+  },
+  {
+   "q": "everlasting life",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 16:30-31",
+    "Daniel 12:2",
+    "Romans 10:9",
+    "Ephesians 2:8",
+    "John 3:3"
+   ],
+   "after": [
+    "Acts 16:30-31",
+    "Daniel 12:2",
+    "Romans 10:9",
+    "Ephesians 2:8",
+    "John 14:6"
+   ]
+  },
+  {
+   "q": "a time to be born and a time to die",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ecclesiastes 3:1-8",
+    "Psalms 31:15",
+    "Ephesians 2:8",
+    "Acts 16:30-31",
+    "Romans 10:9"
+   ],
+   "after": [
+    "Ecclesiastes 3:1-8",
+    "Psalms 31:15",
+    "Ephesians 2:8",
+    "Acts 16:30-31",
+    "John 3:3"
+   ]
+  },
+  {
+   "q": "seeking god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Jeremiah 29:12-13",
+    "Deuteronomy 4:29",
+    "Isaiah 55:6",
+    "Psalms 27:8",
+    "1 Chronicles 16:10-11"
+   ],
+   "after": [
+    "Jeremiah 29:12-13",
+    "Isaiah 55:6",
+    "Psalms 27:8",
+    "Deuteronomy 4:29",
+    "1 Chronicles 16:10-11"
+   ]
+  },
+  {
+   "q": "seek the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 55:6",
+    "1 Chronicles 16:10-11",
+    "Deuteronomy 4:29",
+    "Psalms 27:8",
+    "Psalms 34:10"
+   ],
+   "after": [
+    "Isaiah 55:6",
+    "1 Chronicles 16:10-11",
+    "Deuteronomy 4:29",
+    "Psalms 27:8",
+    "Jeremiah 29:12-13"
+   ]
+  },
+  {
+   "q": "seek gods face",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 27:8",
+    "1 Chronicles 16:10-11",
+    "2 Chronicles 7:14",
+    "Jeremiah 29:12-13",
+    "Isaiah 55:6"
+   ],
+   "after": [
+    "Psalms 27:8",
+    "1 Chronicles 16:10-11",
+    "Jeremiah 29:12-13",
+    "2 Chronicles 7:14",
+    "Isaiah 55:6"
+   ]
+  },
+  {
+   "q": "man of sorrows",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 53:1-12",
+    "Isaiah 42:1-9",
+    "Isaiah 49:1-13",
+    "Isaiah 52:13-15",
+    "Isaiah 50:4-11"
+   ],
+   "after": [
+    "Isaiah 53:1-12",
+    "Isaiah 42:1-9",
+    "Isaiah 52:13-15",
+    "Isaiah 49:1-13",
+    "Isaiah 50:4-11"
+   ]
+  },
+  {
+   "q": "serving one another",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Mark 9:35",
+    "1 Peter 4:10",
+    "Mark 10:42-45",
+    "John 13:12-15",
+    "Luke 9:46-48"
+   ],
+   "after": [
+    "Mark 9:35",
+    "1 Peter 4:10",
+    "John 13:12-15",
+    "Mark 10:42-45",
+    "Luke 9:46-48"
+   ]
+  },
+  {
+   "q": "good shepherd",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 10:11-16",
+    "Psalms 23:1",
+    "Isaiah 40:11",
+    "Psalms 100:3",
+    "Acts 20:28-31"
+   ],
+   "after": [
+    "John 10:11-16",
+    "Psalms 23:1",
+    "Isaiah 40:11",
+    "Acts 20:28-31",
+    "Psalms 100:3"
+   ]
+  },
+  {
+   "q": "miracles of jesus",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Acts 2:22",
+    "Acts 2:43",
+    "Acts 3:6-8",
+    "Acts 4:30",
+    "John 3:2"
+   ],
+   "after": [
+    "Acts 2:22",
+    "Acts 3:6-8",
+    "Acts 2:43",
+    "Acts 4:30",
+    "John 3:2"
+   ]
+  },
+  {
+   "q": "god is patient",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 34:6-7",
+    "Psalms 86:15",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Psalms 145:8"
+   ],
+   "after": [
+    "Psalms 86:15",
+    "Exodus 34:6-7",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Romans 2:4"
+   ]
+  },
+  {
+   "q": "the lords patience",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 34:6-7",
+    "Psalms 86:15",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Psalms 145:8"
+   ],
+   "after": [
+    "Psalms 86:15",
+    "Exodus 34:6-7",
+    "Psalms 103:8",
+    "Numbers 14:18",
+    "Romans 2:4"
+   ]
+  },
+  {
+   "q": "adultery against god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hosea 1:2",
+    "Hosea 3:1",
+    "Ezekiel 16:32",
+    "Hosea 2:2",
+    "Ezekiel 6:9"
+   ],
+   "after": [
+    "Hosea 1:2",
+    "Hosea 3:1",
+    "Hosea 2:2",
+    "Ezekiel 16:32",
+    "Ezekiel 6:9"
+   ]
+  },
+  {
+   "q": "grow in your faith",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Peter 2:2",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Ephesians 4:15",
+    "Matthew 17:20"
+   ],
+   "after": [
+    "1 Peter 2:2",
+    "Hebrews 11:6",
+    "Romans 10:17",
+    "Ephesians 4:15",
+    "James 2:22"
+   ]
+  },
+  {
+   "q": "make the best use of the time",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Ephesians 5:15-17",
+    "Romans 12:11",
+    "Hebrews 6:12",
+    "2 Corinthians 1:17",
+    "Numbers 24:1"
+   ],
+   "after": [
+    "Ephesians 5:15-17",
+    "Romans 12:11",
+    "Hebrews 6:12",
+    "Colossians 4:5",
+    "2 Corinthians 1:17"
+   ]
+  },
+  {
+   "q": "the word of god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Hebrews 4:12",
+    "John 1:1",
+    "2 Timothy 2:15",
+    "Luke 11:28",
+    "John 20:28-29"
+   ],
+   "after": [
+    "Hebrews 4:12",
+    "John 1:1",
+    "John 20:28-29",
+    "2 Timothy 2:15",
+    "Luke 11:28"
+   ]
+  },
+  {
+   "q": "surrender to god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 12:1",
+    "Luke 9:23",
+    "Luke 22:42",
+    "Matthew 16:24",
+    "John 3:30"
+   ],
+   "after": [
+    "Romans 12:1",
+    "Luke 9:23",
+    "Luke 22:42",
+    "Romans 6:13",
+    "Matthew 16:24"
+   ]
+  },
+  {
+   "q": "in everything give thanks",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 5:18",
+    "Psalms 100:4",
+    "Psalms 92:1",
+    "Philippians 4:6",
+    "Ephesians 5:20"
+   ],
+   "after": [
+    "1 Thessalonians 5:18",
+    "Psalms 100:4",
+    "Philippians 4:6",
+    "Psalms 92:1",
+    "Ephesians 5:20"
+   ]
+  },
+  {
+   "q": "house of the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Chronicles 7:12-16",
+    "Exodus 23:19",
+    "Exodus 34:26",
+    "Deuteronomy 23:18",
+    "1 Chronicles 22:1"
+   ],
+   "after": [
+    "2 Chronicles 7:12-16",
+    "Haggai 1:3-9",
+    "Ephesians 2:21-22",
+    "Haggai 2:6-9",
+    "Exodus 23:19"
+   ]
+  },
+  {
+   "q": "gods name",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Exodus 20:7",
+    "Exodus 3:13-15",
+    "Exodus 34:5",
+    "Psalms 9:10",
+    "Exodus 6:2-3"
+   ],
+   "after": [
+    "Exodus 20:7",
+    "Exodus 3:13-15",
+    "Psalms 9:10",
+    "Exodus 34:5",
+    "Exodus 6:2-3"
+   ]
+  },
+  {
+   "q": "think about these things",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Philippians 4:8-9",
+    "2 Corinthians 10:3-5",
+    "Philippians 4:6-7",
+    "John 14:27",
+    "Colossians 3:1-2"
+   ],
+   "after": [
+    "Philippians 4:8-9",
+    "2 Corinthians 10:3-5",
+    "Philippians 4:6-7",
+    "Colossians 3:1-2",
+    "John 14:27"
+   ]
+  },
+  {
+   "q": "three persons one god",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "John 14:16-17",
+    "1 Peter 1:2",
+    "Acts 2:32-33"
+   ],
+   "after": [
+    "Matthew 28:19",
+    "John 1:1-3",
+    "1 Peter 1:2",
+    "John 14:16-17",
+    "Acts 2:32-33"
+   ]
+  },
+  {
+   "q": "commit your way to the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 37:5",
+    "Proverbs 3:5-6",
+    "Isaiah 40:31",
+    "Psalms 27:14",
+    "Psalms 62:5"
+   ],
+   "after": [
+    "Psalms 37:5",
+    "Proverbs 3:5-6",
+    "Isaiah 40:31",
+    "Proverbs 3:26",
+    "Psalms 27:14"
+   ]
+  },
+  {
+   "q": "trust in man instead of god",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 146:3-4",
+    "Jeremiah 17:5-6",
+    "Psalms 33:16-17",
+    "Psalms 118:8-9",
+    "Isaiah 31:1"
+   ],
+   "after": [
+    "Jeremiah 17:5-6",
+    "Psalms 146:3-4",
+    "Psalms 33:16-17",
+    "Psalms 118:8-9",
+    "Isaiah 31:1"
+   ]
+  },
+  {
+   "q": "trusting in horses and chariots",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 31:1",
+    "Jeremiah 17:5-6",
+    "Psalms 146:3-4",
+    "Psalms 33:16-17",
+    "Joshua 11:4"
+   ],
+   "after": [
+    "Jeremiah 17:5-6",
+    "Isaiah 31:1",
+    "Psalms 146:3-4",
+    "Psalms 33:16-17",
+    "Joshua 11:4"
+   ]
+  },
+  {
+   "q": "the truth will set you free",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "John 18:37-38",
+    "John 17:17",
+    "John 1:17",
+    "John 8:32",
+    "Acts 28:18"
+   ],
+   "after": [
+    "John 17:17",
+    "John 18:37-38",
+    "John 1:17",
+    "John 8:32",
+    "Acts 28:18"
+   ]
+  },
+  {
+   "q": "jesus is the truth",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 1:17",
+    "John 18:37-38",
+    "John 17:17",
+    "John 14:6",
+    "Ephesians 4:21"
+   ],
+   "after": [
+    "John 1:17",
+    "John 17:17",
+    "John 18:37-38",
+    "John 14:6",
+    "Ephesians 4:21"
+   ]
+  },
+  {
+   "q": "god didnt answer my prayer",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "2 Corinthians 12:8-9",
+    "Lamentations 3:8",
+    "Psalms 80:4",
+    "Lamentations 3:44",
+    "Proverbs 21:13"
+   ],
+   "after": [
+    "2 Corinthians 12:8-9",
+    "Lamentations 3:8",
+    "Lamentations 3:44",
+    "Psalms 80:4",
+    "Proverbs 21:13"
+   ]
+  },
+  {
+   "q": "repay evil for evil",
+   "src": "wording",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Lamentations 3:64-66",
+    "Romans 12:19-21",
+    "Leviticus 19:18",
+    "Matthew 5:38-39",
+    "Deuteronomy 32:35"
+   ],
+   "after": [
+    "Romans 12:19-21",
+    "Lamentations 3:64-66",
+    "Matthew 5:38-39",
+    "Leviticus 19:18",
+    "Hebrews 10:30"
+   ]
+  },
+  {
+   "q": "victory in jesus",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Corinthians 15:57",
+    "Romans 8:37",
+    "1 John 4:4",
+    "1 John 5:4",
+    "Ephesians 6:11-12"
+   ],
+   "after": [
+    "1 Corinthians 15:57",
+    "Romans 8:37",
+    "1 John 5:4",
+    "1 John 4:4",
+    "Ephesians 6:11-12"
+   ]
+  },
+  {
+   "q": "god fights for us",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:37",
+    "1 Corinthians 15:57",
+    "1 John 4:4",
+    "1 John 5:4",
+    "Ephesians 6:11-12"
+   ],
+   "after": [
+    "Romans 8:37",
+    "1 Corinthians 15:57",
+    "1 John 4:4",
+    "1 John 5:4",
+    "Exodus 14:13-14"
+   ]
+  },
+  {
+   "q": "live by the spirit",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Galatians 5:25",
+    "Romans 8:13-14",
+    "Galatians 5:16-18",
+    "1 Corinthians 3:16",
+    "Hebrews 12:9"
+   ],
+   "after": [
+    "Galatians 5:25",
+    "Galatians 5:16-18",
+    "Romans 8:13-14",
+    "1 Corinthians 3:16",
+    "Hebrews 12:9"
+   ]
+  },
+  {
+   "q": "why is god letting this happen",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Genesis 50:20",
+    "Job 1:21",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "Job 42:5"
+   ],
+   "after": [
+    "Genesis 50:20",
+    "Job 1:21",
+    "Romans 8:18",
+    "2 Corinthians 4:17-18",
+    "John 9:2-3"
+   ]
+  },
+  {
+   "q": "testify about jesus",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "John 8:14-18",
+    "John 1:19-23",
+    "John 1:6-8",
+    "John 3:26-29",
+    "John 5:31-39"
+   ],
+   "after": [
+    "John 8:14-18",
+    "John 1:6-8",
+    "John 1:19-23",
+    "John 3:26-29",
+    "John 5:31-39"
+   ]
+  },
+  {
+   "q": "work",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Genesis 2:2"
+   ],
+   "after": [
+    "1 Thessalonians 4:11-12",
+    "Genesis 2:15",
+    "Ephesians 4:28",
+    "Romans 12:11",
+    "Colossians 3:23"
+   ]
+  },
+  {
+   "q": "worship the lord",
+   "src": "wording",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 95:6",
+    "1 Samuel 15:25",
+    "1 Samuel 15:30",
+    "1 Chronicles 16:29",
+    "Psalms 29:2"
+   ],
+   "after": [
+    "Psalms 95:6",
+    "John 4:23-24",
+    "1 Samuel 15:25",
+    "1 Samuel 15:30",
+    "1 Chronicles 16:29"
+   ]
+  },
+  {
+   "q": "spirit",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Psalms 139:7",
+    "Genesis 26:35",
+    "Job 26:4",
+    "Psalms 51:17",
+    "2 Samuel 23:2"
+   ],
+   "after": [
+    "Galatians 5:18",
+    "1 Corinthians 6:17",
+    "Psalms 139:7",
+    "Ephesians 2:18",
+    "Galatians 5:25"
+   ]
+  },
+  {
+   "q": "heart",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Deuteronomy 6:5-6",
+    "Deuteronomy 7:17",
+    "Deuteronomy 30:14",
+    "Exodus 10:27",
+    "1 Samuel 14:7"
+   ],
+   "after": [
+    "Matthew 6:21",
+    "Luke 12:34",
+    "Deuteronomy 6:6",
+    "Psalms 73:21",
+    "Psalms 101:4"
+   ]
+  },
+  {
+   "q": "fear",
+   "src": "head",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Isaiah 43:1-3",
+    "Joshua 1:9",
+    "Psalms 27:1",
+    "Psalms 27:3",
+    "Proverbs 3:25"
+   ],
+   "after": [
+    "2 Timothy 1:7",
+    "Isaiah 43:1-3",
+    "1 John 4:18",
+    "Joshua 1:9",
+    "Psalms 27:1"
+   ]
+  },
+  {
+   "q": "children",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 36:28",
+    "Genesis 23:5",
+    "Genesis 33:6",
+    "Genesis 36:25",
+    "Genesis 36:27"
+   ],
+   "after": [
+    "Matthew 27:25",
+    "Romans 8:16",
+    "Genesis 36:28",
+    "Ezra 2:54",
+    "Nehemiah 7:56"
+   ]
+  },
+  {
+   "q": "god",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 1:3",
+    "Genesis 8:15",
+    "Genesis 35:13",
+    "Genesis 1:1",
+    "Genesis 1:7"
+   ],
+   "after": [
+    "John 1:2",
+    "Deuteronomy 12:4",
+    "Jeremiah 30:22",
+    "Jeremiah 32:38",
+    "Romans 2:11"
+   ]
+  },
+  {
+   "q": "heaven",
+   "src": "head",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Psalms 73:25",
+    "Psalms 148:4",
+    "Psalms 139:8",
+    "Genesis 2:1",
+    "Psalms 73:9"
+   ],
+   "after": [
+    "Psalms 73:25",
+    "Psalms 148:4",
+    "John 6:38",
+    "Psalms 139:8",
+    "Lamentations 3:66"
+   ]
+  },
+  {
+   "q": "father",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 17:4",
+    "Genesis 27:18",
+    "Genesis 31:6",
+    "Genesis 10:24",
+    "Genesis 19:36"
+   ],
+   "after": [
+    "John 10:30",
+    "John 15:23",
+    "Ephesians 4:6",
+    "John 14:20",
+    "John 14:7"
+   ]
+  },
+  {
+   "q": "gods love bible verses",
+   "src": "head",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Romans 8:38-39",
+    "1 John 4:9-10",
+    "1 John 2:5",
+    "John 5:42",
+    "2 Thessalonians 3:5"
+   ],
+   "after": [
+    "Romans 8:38-39",
+    "1 John 4:9",
+    "1 John 2:5",
+    "John 5:42",
+    "2 Thessalonians 3:5"
+   ]
+  },
+  {
+   "q": "faith bible verses",
+   "src": "head",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "Hebrews 11:3",
+    "Ephesians 2:8",
+    "1 Corinthians 15:14"
+   ],
+   "after": [
+    "Romans 10:17",
+    "Hebrews 11:6",
+    "James 2:22",
+    "Hebrews 11:3",
+    "James 2:17"
+   ]
+  },
+  {
+   "q": "gods love",
+   "src": "head",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 8:38-39",
+    "Ephesians 3:17-19",
+    "1 John 4:9-10",
+    "Romans 5:8",
+    "John 3:16"
+   ],
+   "after": [
+    "Romans 8:38-39",
+    "Ephesians 3:17-19",
+    "1 John 4:9-10",
+    "Romans 5:8",
+    "Ephesians 2:4-5"
+   ]
+  },
+  {
+   "q": "your body is a temple",
+   "src": "head",
+   "lead": false,
+   "leadWas": "phrase",
+   "before": [
+    "1 Corinthians 6:19",
+    "John 2:21",
+    "Proverbs 3:8",
+    "1 Samuel 31:10",
+    "Matthew 12:6"
+   ],
+   "after": [
+    "1 Corinthians 6:19",
+    "John 2:21",
+    "Ephesians 5:30",
+    "Proverbs 3:8",
+    "1 Corinthians 12:19"
+   ]
+  },
+  {
+   "q": "i want to give up",
+   "src": "head",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 42:5",
+    "2 Corinthians 1:8-10",
+    "Galatians 6:9",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29"
+   ],
+   "after": [
+    "Psalms 42:5",
+    "Galatians 6:9",
+    "2 Corinthians 1:8-10",
+    "Matthew 11:28-29",
+    "1 Kings 19:4-7"
+   ]
+  },
+  {
+   "q": "how should i treat my enemies",
+   "src": "head",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Numbers 25:17-18",
+    "Psalms 9:3",
+    "Psalms 27:11",
+    "Psalms 42:9",
+    "Psalms 9:6"
+   ],
+   "after": [
+    "Numbers 25:17-18",
+    "1 Corinthians 15:25",
+    "Luke 6:27",
+    "Hebrews 10:13",
+    "Proverbs 27:6"
+   ]
+  },
+  {
+   "q": "nobody loves me",
+   "src": "head",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "John 3:16",
+    "Romans 8:38-39",
+    "Ephesians 2:4-5"
+   ],
+   "after": [
+    "Romans 5:8",
+    "1 John 4:9-10",
+    "Romans 8:38-39",
+    "John 3:16",
+    "Ephesians 2:4-5"
+   ]
+  },
+  {
+   "q": "does god hear me",
+   "src": "head",
+   "lead": false,
+   "leadWas": "theme",
+   "before": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "Romans 2:13",
+    "1 Samuel 15:22",
+    "James 1:22-25"
+   ],
+   "after": [
+    "Matthew 7:24-27",
+    "Luke 6:46-49",
+    "James 1:22-25",
+    "Romans 2:13",
+    "1 Samuel 15:22"
+   ]
+  },
+  {
+   "q": "why did god let this happen",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Psalms 73:11",
+    "Acts 26:8",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13"
+   ],
+   "after": [
+    "1 Kings 15:30",
+    "2 Chronicles 21:10",
+    "Hebrews 4:10",
+    "Psalms 73:11",
+    "Acts 26:8"
+   ]
+  },
+  {
+   "q": "should christians drink alcohol",
+   "src": "head",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Proverbs 20:1",
+    "Mark 9:41",
+    "1 Corinthians 10:31",
+    "1 Corinthians 10:27",
+    "Romans 14:19"
+   ],
+   "after": [
+    "Proverbs 20:1",
+    "1 Corinthians 10:31",
+    "Mark 9:41",
+    "Romans 14:17",
+    "Matthew 6:31"
+   ]
+  },
+  {
+   "q": "what does god want me to do with my life",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Matthew 19:17",
+    "Psalms 73:11",
+    "Job 8:5",
+    "Numbers 24:23",
+    "Judges 6:40"
+   ],
+   "after": [
+    "Hebrews 4:10",
+    "Matthew 19:17",
+    "Psalms 73:11",
+    "Acts 26:8",
+    "Job 8:5"
+   ]
+  },
+  {
+   "q": "kill myself",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "1 Samuel 1:25",
+    "1 Samuel 31:2",
+    "Genesis 38:7",
+    "Genesis 38:10",
+    "Exodus 4:23"
+   ],
+   "after": [
+    "Isaiah 27:7",
+    "Zephaniah 2:12",
+    "Ecclesiastes 3:3",
+    "Mark 6:19",
+    "Matthew 17:23"
+   ]
+  },
+  {
+   "q": "too far gone for god",
+   "src": "head",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Romans 13:12",
+    "1 Peter 3:22",
+    "Psalms 38:21",
+    "Psalms 47:5",
+    "Jeremiah 2:5"
+   ],
+   "after": [
+    "Ezekiel 45:9",
+    "2 Chronicles 28:9",
+    "Romans 13:12",
+    "1 Peter 3:22",
+    "Psalms 38:21"
+   ]
+  },
+  {
+   "q": "lord",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "theme",
+   "before": [
+    "Psalms 32:8",
+    "Isaiah 30:21",
+    "Ephesians 5:17",
+    "Psalms 25:4-5",
+    "Psalms 37:23"
+   ],
+   "after": [
+    "Ephesians 5:17",
+    "Psalms 25:4-5",
+    "Psalms 32:8",
+    "Psalms 37:23",
+    "Isaiah 30:21"
+   ]
+  },
+  {
+   "q": "son",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 46:23",
+    "Genesis 27:18",
+    "Genesis 27:24",
+    "Genesis 38:3",
+    "Exodus 21:9"
+   ],
+   "after": [
+    "1 Corinthians 15:28",
+    "Genesis 46:23",
+    "Numbers 26:8",
+    "1 Chronicles 2:8",
+    "1 Chronicles 3:14"
+   ]
+  },
+  {
+   "q": "king",
+   "src": "oneword",
+   "lead": false,
+   "leadWas": "words",
+   "before": [
+    "Joshua 12:10-12",
+    "Joshua 8:23",
+    "1 Samuel 12:25",
+    "Genesis 17:6",
+    "Genesis 36:31"
+   ],
+   "after": [
+    "Joshua 12:10-12",
+    "1 Kings 4:1",
+    "Daniel 4:28",
+    "2 Chronicles 7:4",
+    "2 Samuel 13:27"
+   ]
+  },
+  {
+   "q": "israel",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Exodus 12:47",
+    "Genesis 33:20",
+    "Genesis 48:8",
+    "Genesis 49:16",
+    "Exodus 1:9"
+   ],
+   "after": [
+    "Isaiah 43:22",
+    "Exodus 12:47",
+    "Numbers 18:14",
+    "1 Kings 4:1",
+    "Psalms 130:8"
+   ]
+  },
+  {
+   "q": "man",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 2:25",
+    "Genesis 24:58",
+    "Genesis 26:13",
+    "Exodus 15:3",
+    "Exodus 23:3"
+   ],
+   "after": [
+    "1 Corinthians 11:8",
+    "Galatians 6:5",
+    "1 Corinthians 7:20",
+    "Jeremiah 16:20",
+    "Mark 4:23"
+   ]
+  },
+  {
+   "q": "day",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Leviticus 19:7",
+    "Genesis 1:13",
+    "Genesis 1:19",
+    "Genesis 1:23",
+    "Exodus 16:30"
+   ],
+   "after": [
+    "John 14:20",
+    "Leviticus 19:7",
+    "Psalms 73:14",
+    "Revelation 21:25",
+    "Isaiah 43:13"
+   ]
+  },
+  {
+   "q": "people",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 23:12",
+    "Exodus 8:4",
+    "Exodus 16:30",
+    "Exodus 19:25",
+    "Genesis 49:16"
+   ],
+   "after": [
+    "Jeremiah 30:22",
+    "Jeremiah 32:38",
+    "Isaiah 43:21",
+    "Micah 6:3",
+    "Ruth 1:10"
+   ]
+  },
+  {
+   "q": "house",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Leviticus 14:55",
+    "Numbers 12:7",
+    "Deuteronomy 15:16",
+    "Leviticus 14:47",
+    "Numbers 1:4"
+   ],
+   "after": [
+    "Hebrews 10:21",
+    "Matthew 9:7",
+    "Matthew 23:38",
+    "John 7:53",
+    "Acts 7:47"
+   ]
+  },
+  {
+   "q": "hand",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Exodus 4:2",
+    "Exodus 4:17",
+    "Exodus 21:24",
+    "Exodus 15:12",
+    "Exodus 30:19"
+   ],
+   "after": [
+    "Matthew 19:15",
+    "Psalms 139:5",
+    "Job 9:33",
+    "Mark 14:46",
+    "Luke 22:21"
+   ]
+  },
+  {
+   "q": "land",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 43:1",
+    "Genesis 15:19",
+    "Genesis 23:12",
+    "Genesis 13:15",
+    "Genesis 20:15"
+   ],
+   "after": [
+    "Isaiah 1:19",
+    "Psalms 116:9",
+    "Genesis 43:1",
+    "Matthew 9:26",
+    "Leviticus 19:33"
+   ]
+  },
+  {
+   "q": "word",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 44:6",
+    "Genesis 30:34",
+    "Exodus 20:1",
+    "Deuteronomy 6:6",
+    "Deuteronomy 30:14"
+   ],
+   "after": [
+    "Luke 24:8",
+    "Psalms 56:10",
+    "Genesis 44:6",
+    "Matthew 12:37",
+    "Mark 4:14"
+   ]
+  },
+  {
+   "q": "earth",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 11:1",
+    "Genesis 1:15",
+    "Genesis 2:6",
+    "Genesis 1:1",
+    "Genesis 2:1"
+   ],
+   "after": [
+    "1 Corinthians 10:26",
+    "Lamentations 3:34",
+    "Colossians 3:2",
+    "Psalms 82:8",
+    "Psalms 73:9"
+   ]
+  },
+  {
+   "q": "water",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Genesis 1:6-7",
+    "Genesis 37:24",
+    "Leviticus 11:12",
+    "Deuteronomy 12:24",
+    "Deuteronomy 14:9"
+   ],
+   "after": [
+    "Psalms 148:4",
+    "Ephesians 5:26",
+    "Isaiah 1:30",
+    "Genesis 1:6-7",
+    "Psalms 73:10"
+   ]
+  },
+  {
+   "q": "bread",
+   "src": "oneword",
+   "lead": true,
+   "leadWas": "words",
+   "before": [
+    "Exodus 39:36",
+    "Leviticus 21:22",
+    "Exodus 25:30",
+    "Exodus 35:13",
+    "Leviticus 8:32"
+   ],
+   "after": [
+    "John 6:48",
+    "Matthew 6:11",
+    "1 Corinthians 10:17",
+    "Matthew 7:9",
+    "Exodus 39:36"
+   ]
+  }
+ ],
+ "golden": {
+  "before": 14,
+  "after": 4,
+  "newFailures": [
+   "gods-delight-in-his-people: expected Psalms 147:11 within the top 10 for \"god delights in his people\", but it is absent",
+   "gods-delight-in-his-people: expected Psalms 147:11 within the top 10 for \"god rejoices over you\", but it is absent",
+   "spelling-rightousness: expected Isaiah 57:12 within the top 5 for \"rightousness\", but it is absent",
+   "spelling-rightousness: expected Psalms 106:31 within the top 10 for \"rightousness\", but it is absent"
+  ],
+  "fixed": [
+   "pending fixture assurance-bare: currently fails 2 expectation(s): G3_EXPECTED_TOP_ABSENT Romans 8:38-39, G3_EXPECTED_TOP_ABSENT 1 John 5:11-13; full detail in machine report",
+   "pending fixture assurance-forgiveness-query: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT 1 John 1:9; full detail in machine report",
+   "pending fixture breath-of-life-spirit-returns: currently fails 1 expectation(s): G3_EXPECTED_TOP_REASON_FAMILY Ecclesiastes 12:7; full detail in machine report",
+   "pending fixture creation-who-made-god: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Psalms 90:2; full detail in machine report",
+   "pending fixture deity-of-christ-thomas: currently fails 1 expectation(s): G3_EXPECTED_TOP_REASON_FAMILY John 20:28-29; full detail in machine report",
+   "pending fixture design-in-creation-job: currently fails 2 expectation(s): G3_EXPECTED_TOP_REASON_FAMILY Job 38:4, G3_EXPECTED_TOP_ABSENT Job 38:4; full detail in machine report",
+   "pending fixture false-prophets-deut-test: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Deuteronomy 18:21-22; full detail in machine report",
+   "pending fixture favor-of-god: currently fails 1 expectation(s): G3_MUST_NOT_LEAD Malachi 1:9; full detail in machine report",
+   "pending fixture hymn-how-great-thou-art: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Psalms 150:1-6; full detail in machine report",
+   "pending fixture no-other-gospel-another-jesus: currently fails 1 expectation(s): G3_EXPECTED_TOP_REASON_FAMILY 2 Corinthians 11:4; full detail in machine report",
+   "pending fixture no-weapon: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Isaiah 54:17; full detail in machine report",
+   "pending fixture resurrection-bodily-john: currently fails 1 expectation(s): G3_EXPECTED_TOP_REASON_FAMILY John 2:19; full detail in machine report",
+   "pending fixture supremacy-of-christ-hebrews1: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Hebrews 1:3; full detail in machine report",
+   "pending fixture tsk-named-phrase-label: currently fails 1 expectation(s): G3_EXPECTED_TOP_ABSENT Isaiah 55:8-12; full detail in machine report"
+  ]
+ }
+}

@@ -207,3 +207,36 @@ others listed in the critics' reports and left for the implementation plan
 Review was paused here by the author, not by the stop rule: two rounds
 used of eight allowed for High items. The third draft (this commit) has
 not been reviewed. Status: PLAN UNVERIFIED. No final sweep has run.
+
+## Outside audits of rev 1 (2026-12-26)
+
+Jesse supplied two outside audits of rev 1 (third draft) at commit `83a720a`.
+Both built the database and ran real searches. Copies:
+`/mnt/project-files/plans/P02-verse-connections/audits/`.
+
+| Auditor | Verdict | Blockers | Headline |
+|---|---|---|---|
+| Codex | Build after changes, C+ | 6 | A true link can be a false answer: review the rendered answer. Corrected lift rule still demotes better answers. Range reviewed is not the range displayed. |
+| Google | Do not build, D+ | 6 | Hand-order rule fails five ways with 3,886 test links. Lift rule keeps six of seven bad leads. Word list fails on curly apostrophes. Pastoral leaks. |
+
+The author re-ran the main findings on the engine and they hold. All three
+mechanisms rev 1 marked UNSIMULATED failed when simulated. Outcome: rev 1 is
+not to be built; rewritten as rev 2.
+
+## Rev 2 (2026-12-26)
+
+Status: DRAFT. Not reviewed. No critic has read rev 2.
+
+What was run by the author before writing (not a substitute for review):
+the partial-quotation rule in Item 2 on 2,518 searches with the golden gate;
+three rejected candidates; scoring every word match on 2,008 searches; theme
+reach on 6,904 real searches; speed on seven database sizes. Results in
+`evidence/rev2/results/`.
+
+Not yet run, and blocking their own item: the separate shelf (Item 7, rules 8
+and 9); the complete word list with apostrophe handling (Item 3); the speaker
+guard (Item 5).
+
+Next: Jesse's reaction to `THEMES-AND-SEARCHES.md`, then the critic loop on
+every item (all items changed, so none keeps a result from rev 1), then a
+second outside audit.
