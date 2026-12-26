@@ -186,3 +186,27 @@ row of the JSON lists the families the search matched.
 `results/topic-words-resorted.json` was re-filed: 3 ready, 3 that fail
 beside a crisis word, 1 never taught by key word, 1 not needed (81 in all,
 as before).
+
+## Critic round 8
+
+`critic-round8/item4/` holds what Item 4's critic produced on the eighth
+draft (commit `87f0488`): `own8.txt` and `own8b.txt` (66 searches of its
+own), `sys8.txt` (21 searches of Item 5's table joined to each of the
+three words), `pg8.mts` (a before-and-after page printer), and the
+script's text output on each list for both databases (`o8-*`, `o8b-*`,
+`s8-*`).
+
+Author's runs after round 8:
+
+| Claim | Command | Result |
+|---|---|---|
+| No word passes the written test once every guarded family supplies fixed forms | `node --experimental-strip-types word-takeover-test.mts <repo> <database> <scratch path> longer-searches-round6.txt,longer-searches-round7.txt,longer-searches-round8.txt <out.json> "word=theme-id" ...` | `results/word-takeover-test-fixture.txt` and `.json`, `results/word-takeover-test-shipped.txt` and `.json` (these replace the round 7 files; fifteen words; each line ends with the verdict and the searches run per family) |
+| The fixed forms and the searches the table names in full | added to the guard file | `guard-families.json` (`forms`, `listed`) |
+| The wider pool | the critic's 66 searches and `first christmas without my husband` | `longer-searches-round8.txt` (67) |
+
+The round 7 and round 8 runs overwrite the same result files; the earlier
+outputs are in the history of this branch (`f56ef29` for round 6,
+`87f0488` for round 7).
+
+`results/topic-words-resorted.json` was re-filed: none ready (81 in all,
+as before).

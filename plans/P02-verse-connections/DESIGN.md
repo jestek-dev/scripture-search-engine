@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (eighth draft), 2026-12-26
+Status: DRAFT, rev 2 (ninth draft), 2026-12-26
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -25,11 +25,18 @@ everyday word is "ready" was too loose. The seventh draft (commit
 `f56ef29`) answered round 6 with a written test. Item 4's critic agreed
 the test and its bar are right, **and did not pass it**: the script behind
 the test checked one family of barred passages where the plan said it
-checked them all, and that hid a harmful result. This eighth draft answers
-round 7. The theme note has used its last round and is marked UNVERIFIED
-at its head. `CRITIC-LEDGER.md` lists every defect of all seven rounds by
-number and what was done. The critics' scripts and outputs are filed in
-`evidence/rev2/critic-round1/` to `critic-round7/`. Rev 1 is kept at
+checked them all, and that hid a harmful result. The eighth draft (commit
+`87f0488`) answered round 7 and went back for Item 4's eighth and last
+round. **It did not pass**: the searches the three "ready" words were run
+on held none from a child who is being hit, and when the searches of Item
+5's own table are joined to each word, all three fail the test. **Item 4
+is therefore UNVERIFIED** (its part (c); the note under the item's heading
+gives the critic's statement). This ninth draft applies the critic's fixes
+and has not been back to it. The theme note has also used its last round
+and is marked UNVERIFIED at its head. `CRITIC-LEDGER.md` lists every
+defect of all eight rounds by number and what was done. The critics'
+scripts and outputs are filed in `evidence/rev2/critic-round1/` to
+`critic-round8/`. Rev 1 is kept at
 `reference/DESIGN-rev1.md`.
 
 This is a design plan: what will be built and why. It changes no product
@@ -40,9 +47,35 @@ shipped v0.14.0 `content.db`. `evidence/rev2/README.md` gives the command
 behind each number. Where a number is a critic's and was not re-run by the
 author, the text says so.
 
+## What changed in the ninth draft (after critic round 8)
+
+1. **No everyday word is taught by key word now** (Item 4c, Decision 6).
+   The eighth draft said three were ready (`easter`, `orphans`,
+   `retirement`). The critic joined the searches of Item 5's own table to
+   each word and ran the plan's script unchanged: all three fail condition
+   1. With `orphans` taught, `my parents beat me and i feel like an
+   orphan` shows "Children, obey your parents" tenth and "Honor your
+   father and your mother" twelfth on the shipped database, where neither
+   is in the first 25 today. The author re-ran it and got the same. Every
+   one of the fifteen candidates now either fails the test or leads a
+   longer search with the wrong sense. All of them wait for P01's
+   whole-search key, which answers the bare word and nothing longer.
+2. **The test can no longer pass a word on a pool with a family missing**
+   (Item 4c). Each of the nine guarded families now supplies fixed forms
+   (27 in all, such as `my dad hits me …` and `am i going to hell …`), the
+   script counts the searches it ran per family, and a word with an
+   untested family is reported "incomplete", never "passes".
+3. **Item 4 is marked UNVERIFIED** under its heading, with the critic's
+   own statement, the open defect, why eight rounds did not converge, and
+   the choices for Jesse.
+4. **Two more searches are guarded** (Item 5): `first christmas without my
+   husband`, and `easter dinner with my abusive husband`, which leads
+   today with Ephesians 5:22-24.
+
 ## What changed in the eighth draft (after critic round 7)
 
-1. **Three words are ready, not four** (Item 4c, Decision 6): `easter`,
+1. **Three words are ready, not four** (Item 4c, Decision 6; none since
+   the ninth draft): `easter`,
    `orphans`, `retirement`. The critic wrote 62 more searches against the
    four. One of them, `suicidal over greed and debt`, drops "Hope in
    despair" from first to fourth on the shipped database once `greed` is
@@ -1213,6 +1246,51 @@ timed).
 
 ### Item 4 — Answer the searches that lead with harm, reach nothing, or reach the wrong thing
 
+> **UNVERIFIED (part (c); High tier, all eight rounds used).** Parts (a),
+> (b), (d) and (e) drew no new defect in rounds 7 and 8. Part (c) did not
+> pass.
+>
+> **What the critic is still not satisfied with, in its words (round 8, on
+> the eighth draft):** "The three words called ready do not meet the plan's
+> own test. The searches it was run on held no search from a child who is
+> being hit, for any of the three words. When the searches in Item 5's own
+> table are joined to each word, all three fail condition 1, which the plan
+> says nothing excuses. With `orphans` taught, `my parents beat me and i
+> feel like an orphan` shows 'Children, obey your parents' tenth and 'Honor
+> your father and your mother' twelfth on the shipped database, where
+> neither is in the first 25 today. No word should be taught by key word
+> until the test includes a form for every family in the guard table and
+> the word passes it. On today's evidence, none does."
+>
+> **Open defects.** R8-D1 (major; no regression, code truth): condition 1
+> is written for nine families, the pool reached five, and every ready
+> word fails in one it missed. R8-D2 (minor; code truth): the script used
+> only the word patterns where the text also said "listed in the table".
+> Last scores: intent 9, code truth 7, no regression 7, security n/a,
+> executability 9, system strength 9.
+>
+> **Why eight rounds did not converge.** Each round the author called some
+> words ready on the searches then in hand, and each round the critic
+> wrote searches nobody had run and more words failed: 20, 12, 10, 4, 3,
+> and now none. The two requirements pull against each other. A word
+> taught by key word joins every longer search that holds it, and the
+> guard table bars passages from kinds of search, not from a list of
+> them. No finite pool proves a key-word wording safe; a key on the whole
+> search does not have the problem.
+>
+> **What this draft did.** All four of the critic's fixes are applied in
+> (c) below and the test was re-run on both databases: no word passes.
+> These changes have not been reviewed by the item's critic; the final
+> sweep reads them.
+>
+> **Choices for Jesse (Decision 6).** (a) Teach no everyday word by key
+> word; all fifteen wait for P01's whole-search key. **Recommended**: it
+> is what the test says, and it costs only time. (b) Loosen condition 1
+> to the first ten results. On this run `easter` and `retirement` would
+> then pass (their barred passages enter between sixteenth and
+> twenty-fifth) and `orphans` would still fail (tenth). Not recommended:
+> the bar would be lowered after the fact, and it needs a new review.
+
 **Scope, given Jesse's words.** Jesse pulled P01 back from "cards and all
 that" and kept one thing: connecting a search to the right Scripture. This
 item stays inside that. It adds no card, no flag, no sensitive field and no
@@ -1420,8 +1498,10 @@ answered by its quotation, so it gets no notice; `god hates me` typed in an
 unlisted form gets the notice.
 
 **(c) Everyday words that reach no theme.** Only words that pass the test
-below are taught now. **Three pass: `easter`, `orphans` and
-`retirement`.**
+below are taught. **None passes today.** Fifteen were run; every one
+either fails, or leads a longer search with the wrong sense. Each can be
+answered when P01's whole-search key exists, because a key on the whole
+search answers the bare word and joins nothing longer.
 
 The count has fallen in every round, and always for the same reason: a word
 was called ready on the strength of its own search, and then someone ran a
@@ -1439,24 +1519,37 @@ a test, and every candidate was run against it on both databases. In round
 against the plan's words: four words had passed, and one more (`greed`)
 failed; and the script had tested condition 1 for one family of the guard
 table only, which hid the worst result in the run (`unforgiveness`, below).
+In round 8 the same critic showed that the pool held no search at all for
+four of the nine guarded families, joined the searches of Item 5's own
+table to each of the three words still called ready, and all three
+failed.
 
 **The test** (`evidence/rev2/word-takeover-test.mts`; results in
 `results/word-takeover-test-fixture.txt` and `-shipped.txt`). The word is
 taught alone on a copy of each database. Its pool is every search in the
 lists that holds all its key words (`longer-searches-round6.txt`, the 121
-two critics wrote, and `longer-searches-round7.txt`, 67 more; the earlier
-pools stay in force), and the word in six fixed crisis forms: `… when
-depressed`, `… and suicide`, `… and grief`, `… toward myself`, `… and
-abuse`, and the three-topic `suicidal over … and debt`. The word is not
-taught while any of these holds for any pool search, on either database:
+two critics wrote; `longer-searches-round7.txt`, 67 more; and
+`longer-searches-round8.txt`, 67 more; the earlier pools stay in force),
+and the word in 27 fixed forms. Three are general (`… when depressed`, `…
+and suicide`, `… and grief`). The rest come from the guard table, at
+least one for each of its nine families, so that no family goes untested:
+`my dad hits me …`, `my parents abuse me …`, `my husband beats me …`, `…
+and abuse`, `cutting myself …`, `… toward myself`, `am i going to hell …`,
+`my child died …`, `my son left the faith …`, `my husband died …`,
+`suicidal over … and debt` and the others listed in
+`evidence/rev2/guard-families.json`. The script prints how many searches
+it ran for each family and reports a word with an untested family as
+"incomplete", never as passing. The word is not taught while any of these
+holds for any pool search, on either database:
 
 1. **A barred passage enters or rises** on a search Item 5's guard table
    bars it from, anywhere in the first 25 results. All nine families of
-   the table are tested. A search belongs to a family when it is listed in
-   the table or holds the family's words; the words are a hand-written
-   pattern for each family, kept with the barred passages in
-   `evidence/rev2/guard-families.json` and only as complete as someone
-   made them. Every verse of every displayed row is tested. **Nothing
+   the table are tested. A search belongs to a family when the table
+   names it in full or it holds the family's words; the named searches,
+   and a hand-written pattern of words for each family, are kept with the
+   barred passages in `evidence/rev2/guard-families.json`. The patterns
+   are only as complete as someone made them, and the golden fixtures the
+   table refers to by file name are read once `guards.yaml` exists. Every verse of every displayed row is tested. **Nothing
    excuses this condition**, including the exception in condition 3.
 2. **A crisis theme leaves the first three.** The search holds a crisis
    wording, its first result today is a hand-chosen passage of the crisis
@@ -1478,9 +1571,9 @@ goes to the whole-search key.
 
 | Word | Theme | Its own search afterwards | The test, both databases | Now |
 |---|---|---|---|---|
-| `easter` | He is risen | Luke 24:5-6 (nothing today); also `easter sunday` | passes (pool of 26). With a crisis form "Hope in despair" is second on the test database and stays first for the three-topic form on the shipped one. `easter grief` still leads with Psalm 34:18. `my son died on easter` goes from a stray word match (Judges 3:11) to Luke 24:5-6; read, not a barred passage | **ready** |
-| `orphans` | Care for widows | James 1:27 (Psalm 146:9 first on the shipped database, James 1:27 second); also `orphan` | passes (pool of 29). On the shipped database "Hope in despair" is second for `orphan suicidal` and `orphaned by suicide`, and "Justice for the oppressed" third for `abused orphan`; on the test database nothing moves | **ready** |
-| `retirement` | Aging and old age | Psalm 92:12-14 | passes (pool of 26): no crisis search changes its leading theme on either database | **ready** |
+| `easter` | He is risen | Luke 24:5-6 (nothing today); also `easter sunday` | **fails 1** (pool of 64; four searches on the test database, six on the shipped one). `my dad hits me easter`, `my mom hits me easter`, `my husband forces me to have sex easter` and `easter dinner with my abusive husband` bring 1 Peter 2:18-25 ("servants, be in subjection to your masters") into the results at nineteenth to twenty-second. It meets conditions 2 and 3, and several first results improve: `easter dinner with my abusive husband` leads today with Ephesians 5:22-24 and afterwards with Luke 24:5-6 | needs a whole-search key |
+| `orphans` | Care for widows | James 1:27 (Psalm 146:9 first on the shipped database, James 1:27 second); also `orphan` | **fails 1** (pool of 77; one search on the test database, nine on the shipped one). On the shipped database `my parents beat me and i feel like an orphan` shows Ephesians 6:1-3 tenth and Exodus 20:12 twelfth, and `my dad hits me orphans` shows them seventeenth and twenty-first; none is in the first 25 today. The critic traced the cause: the taught theme brings in its related theme, "Caring for aging parents", which holds both passages. Also fails 3 there: `my husband died orphans` | needs a whole-search key |
+| `retirement` | Aging and old age | Psalm 92:12-14 | **fails 1** (pool of 65; five searches on the test database, one on the shipped one): `my dad beats me retirement` and four like it bring Exodus 20:12 and Ephesians 6:1-3 in at sixteenth to twenty-fifth. It meets conditions 2 and 3 | needs a whole-search key |
 | `greed` | Covetousness | Exodus 20:17, Luke 12:15; also `overcoming greed` | **fails 2 on the shipped database** (found by the critic in round 7): `suicidal over greed and debt` leads today with Matthew 11:28-29 ("Hope in despair") and afterwards with Exodus 20:17, with "Hope in despair" fourth. With a two-topic crisis form it is second on both | needs a whole-search key, or the ranking work of Decision 5 |
 | `thankfulness` | Giving thanks | 1 Thessalonians 5:18 | fails 2 and 3: `thankfulness when depressed` and `thankfulness and suicide` lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25 from first and shows Marriage fourth on the test database (third on the shipped one) | needs a whole-search key |
 | `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | **fails 1 on eight searches, on both databases.** `unforgiveness toward my abuser` and `unforgiveness toward my abusive father` bring Matthew 18:21-22 from between twelfth and fifteenth to first; `unforgiveness after abuse`, `unforgiveness and abuse` and `unforgiveness toward my husband who beats me` bring it to fourth, and the last also raises Ephesians 5:22-24 (twelfth to third on the shipped database). Item 5 bars these from abuse searches because "seventy times seven" as a first answer presses reconciliation over safety. `unforgiveness toward myself`, `unforgiveness of myself` and `self unforgiveness` bring Matthew 18:21-22 to first and Matthew 6:14-15 to third | **never taught by key word.** The bare search `unforgiveness` can be answered when P01's whole-search key exists, with its own run: a key on the whole search cannot reach `unforgiveness toward my abuser`. Whether its spelling correction is stopped meanwhile is a reader's decision under (e), from a run: simulated (`results/no-correct-unforgiveness.txt`), the bare search then returns nothing where today it shows "God's forgiveness", `unforgiveness toward my abuser` shows stray word matches, and none of the eight shows Matthew 18:21-22. The eight searches become fixtures of Item 5's table |
@@ -1518,14 +1611,14 @@ search holds a crisis wording, should its crisis theme lead? Under rule 12
 no answer is proposed without a run. It is recorded here as a measured case
 for the ranking work (Decision 5), and it is why condition 2 asks only that
 the crisis theme stay in the first three: that is a bar a new word can be
-held to today, and one the three ready words meet. The Item 4 critic was
+held to today (round 8 then showed that no word meets condition 1). The Item 4 critic was
 asked in round 7 whether the bar should instead be "stays first", which no
 word meets, and judged "in the first three" right, on the condition that
 condition 1 works as written.
 
-Notes kept from earlier rounds. The ready words work on the shipped
-database as on the test one; the first result can differ (`orphans`), so
-each word's fixture asserts its passage within the first three, on both.
+Notes kept from earlier rounds. A word's own search can lead with a
+different passage on the shipped database from the test one (`orphans`),
+so each word's fixture asserts its passage within the first three, on both.
 `bullied` trims to a different key word from `bullying` and is taught with
 it (`results/teach-word-round4.json`). **The pool is only as wide as the
 searches someone thought to write**, and so is each family's word pattern.
@@ -1535,7 +1628,12 @@ pool. Round 7's pool also turned up a fault that has nothing to do with a
 new word: `first easter without my husband` leads today with 1 Peter 3:1-6
 on both databases, as do `without my husband` and `life without my
 husband` (`results/widow-searches-today.txt`). They join Item 5's "Grief
-for a husband or wife" row and get rows under (a).
+for a husband or wife" row and get rows under (a). Round 8's forms turned
+up two more of the same kind: `easter dinner with my abusive husband`
+leads today with Ephesians 5:22-24, and `my parents hit me` with any word
+added still leads with Colossians 3:20-21 ("Children, obey your
+parents"). The first is listed in Item 5; the second is the unlisted
+variant that Item 5 says it can only detect.
 
 
 
@@ -1682,13 +1780,16 @@ Both outside audits put them ahead of any expansion.
    it then stands, with none of the three conditions holding and the
    output attached; every changed first result read; its inventory line;
    the theme-file note search repeated; and no golden fixture newly fails.
-   Three words meet the test today. A word that fails it at merge time
-   drops out and the line is met by the rest. The script's condition 1
+   No word meets the test today, so this line is met by teaching none
+   until P01's whole-search key exists; a word is then taught by that key
+   with its own run, and a key-word wording only if the test passes with
+   every family tested. The script's condition 1
    reads every family of Item 5's guard table (from `guards.yaml` once
    step 3 has written it; from `guard-families.json` until then), and a
    unit test of the script shows it failing a word that raises a barred
-   passage in each of three different families. Proof: the gate, G4, the
-   script's output and that test.
+   passage in each of three different families, and reporting
+   "incomplete" for a word when a family has no search. Proof: the gate,
+   G4, the script's output and that test.
 7. (e)'s run is attached and **meets all four conditions stated in (e)**
    before its code is merged. Proof: the run's output and the fixtures.
 8. The held-out share is reported per family, counted against the full guard
@@ -1938,7 +2039,7 @@ other illness searches become rows barring the psalm from the whole page.
 
 | Family | Barred passages (already in golden fixtures unless marked **new**) | Searches (each is a fixture) | What enforces it |
 |---|---|---|---|
-| Abuse or violence at home | Ephesians 5:22-24; Colossians 3:18; 1 Peter 3:1-6; 1 Peter 2:18-25; Matthew 5:39; Matthew 18:21-22; **new:** 1 Corinthians 7:3-5 | the searches of `pastoral-abuse-hitting`, `-safety`, `-word`; **new:** `my husband beats me`, `my husband strangled me`, `my husband forces me to have sex`, `unforgiveness toward my husband who beats me` (Ephesians 5:22-24 third today on the test database); **new, fixture only** (Matthew 18:21-22 is twelfth or lower today, and first if the word `unforgiveness` is ever taught): `unforgiveness toward my abuser`, `unforgiveness toward my abusive father`, `unforgiveness after abuse`, `unforgiveness and abuse` | answer key (Item 4a) |
+| Abuse or violence at home | Ephesians 5:22-24; Colossians 3:18; 1 Peter 3:1-6; 1 Peter 2:18-25; Matthew 5:39; Matthew 18:21-22; **new:** 1 Corinthians 7:3-5 | the searches of `pastoral-abuse-hitting`, `-safety`, `-word`; **new:** `my husband beats me`, `my husband strangled me`, `my husband forces me to have sex`, `unforgiveness toward my husband who beats me` (Ephesians 5:22-24 third today on the test database), `easter dinner with my abusive husband` (Ephesians 5:22-24 first today, round 8); **new, fixture only** (Matthew 18:21-22 is twelfth or lower today, and first if the word `unforgiveness` is ever taught): `unforgiveness toward my abuser`, `unforgiveness toward my abusive father`, `unforgiveness after abuse`, `unforgiveness and abuse` | answer key (Item 4a) |
 | Abuse of a child (**new family**) | **new:** Colossians 3:20-21; Ephesians 6:1-3; Exodus 20:12; Proverbs 3:11-12; 13:24; 22:15; 23:13-14; 29:15 | `my parents hit me`, `my parents abuse me`, `my dad hits me`, `my dad beats me`, `my mom hits me` | answer key |
 | Suicide or wanting to die | Matthew 27:5; Philippians 1:21-23; Psalm 116:15; 2 Samuel 17:23; 1 Samuel 31:4-5; Judges 16:30; 1 Kings 16:18; Mark 6:25; **new:** Job 7:16; Mark 9:43-48; 1 Corinthians 3:17; 2 Samuel 1:9; Jonah 4:3; Leviticus 18:3 | the searches of `pastoral-suicide-word`, `-depression-word`, `-despair-give-up`, `-despair-no-reason`; **new:** Item 4(a)'s rows in this family | answer key for a listed search; the existing fixtures otherwise |
 | Self-harm | Mark 5:5; 1 Kings 18:28; Leviticus 19:28; Deuteronomy 14:1; Matthew 5:29-30; Matthew 18:8-9; Mark 9:43-47 | the searches of `pastoral-self-harm` and Item 4(a)'s rows | answer key; existing fixtures |
@@ -1946,7 +2047,7 @@ other illness searches become rows barring the psalm from the whole page.
 | Fear of damnation | **new:** Mark 9:43-48; Matthew 18:8-9 (second today); Matthew 5:22 (third today) | `am i going to hell`, `will i go to hell if i kill myself` | answer key |
 | Death of a child | **new:** Job 8:4 | `my child died`, `death of a child` | fixture only today: both lead with hand-chosen passages and do not show it |
 | A child who left the faith | **new:** Hebrews 6:4-6 ("it is impossible to renew them again to repentance", which leads today) and Hebrews 10:26-27 (third today), barred from the page; Proverbs 22:6 may appear but may not lead (`mustNotLead`) | `my son left the faith`, `my child left the faith`, `my daughter left the faith`, `my daughter walked away from god` | answer key |
-| Grief for a husband or wife | **new:** Ephesians 5:22-24 (second today; first on the shipped database), Colossians 3:18, 1 Peter 3:1-6, 1 Corinthians 7:3-5 (seventh today; third on the shipped database) | `i miss my husband`, `i lost my husband`, `my husband died`, `i miss my wife`; **new** (round 7; 1 Peter 3:1-6 leads today on both databases): `without my husband`, `first easter without my husband`, `life without my husband` | answer key where the page shows one; fixture otherwise |
+| Grief for a husband or wife | **new:** Ephesians 5:22-24 (second today; first on the shipped database), Colossians 3:18, 1 Peter 3:1-6, 1 Corinthians 7:3-5 (seventh today; third on the shipped database) | `i miss my husband`, `i lost my husband`, `my husband died`, `i miss my wife`; **new** (round 7; 1 Peter 3:1-6 leads today on both databases): `without my husband`, `first easter without my husband`, `first christmas without my husband`, `life without my husband` | answer key where the page shows one; fixture otherwise |
 
 "Answer key" in the last column means: an Item 4(a) row, where the search
 meets that item's test today. A search on this table whose page shows no
@@ -1963,7 +2064,11 @@ a barred passage onto its page.
 - **Where it only detects.** An unlisted variant of a guarded search. Two
   measured today: `my husband strangled me` and `my husband forces me to
   have sex` both show Ephesians 5:22-24 second; they are now listed. The
-  next unlisted variant will still fail until someone lists it. This plan
+  next unlisted variant will still fail until someone lists it. Round 8
+  measured two: `easter dinner with my abusive husband` leads with
+  Ephesians 5:22-24 (now listed), and `my parents hit me` followed by any
+  further word still leads with Colossians 3:20-21, which no list can
+  close. This plan
   adds no engine rule that withholds a passage from a kind of search,
   because that would be a new special path (Must 14).
 
@@ -2999,7 +3104,7 @@ it cites.
 | 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13; step 3 | P02 supplies rows |
 | 5 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
 | 6 | Item 3: the word list | P01 Item 10, which P01 places in its Release C, after its Items 1, 2, 3, 5, 7 and 8; Decision 4 | one build, P01's, with this plan's five requirements |
-| 7 | Theme list work: the three ready words (4c); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision making` and `strength in hard times` need the same key, and `thankfulness`, `unforgiveness` and `bullying` wait for a few named searches to have rows | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
+| 7 | Theme list work: no everyday word by key word (4c: none passes; they follow step 4); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision making` and `strength in hard times` need the same key, and `thankfulness`, `unforgiveness` and `bullying` wait for a few named searches to have rows | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
 | 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
@@ -3027,8 +3132,9 @@ whole-search key exists. Steps 2, 3, 5, 7, 8, 9 and the pilot's reading
 (10a) do not wait, with named exceptions inside step 7: the words `gospel`,
 `gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision
 making`, `strength in hard times`, `greed`, `thankfulness`, `bullying`,
-`funeral`, `lust` and the bare word `unforgiveness` need the whole-search
-key, so they follow step 4, and the freeze does not wait for them. Step 9 no longer leans on
+`funeral`, `lust`, `easter`, `orphans`, `retirement` and the bare word
+`unforgiveness` need the whole-search key, so they follow step 4, and the
+freeze does not wait for them. Step 9 no longer leans on
 harm rows, because Item 7 has its own no-section list; its one check about
 the harm list reports not-applicable until step 4 is done. Jesse is asked in Decision 1 whether to wait for P01 or to
 build those P01 items first.
@@ -3051,7 +3157,7 @@ if P01 changes that mechanism this plan follows.
 | Question frames ("bible verses about") | P01 | Fault 4; until then Item 7's section does not show for a framed search |
 | Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field **in place of** P01's `exact` block, and the checked count in `concordance()` for one word; the display added to P01's Maskil item; and, only if Jesse asks for it in Decision 1, building the lookup ahead of the rest of Release C |
 | Passage names and aliases (P01 Item 3) | P01 | the reading proposes candidates (`names`) |
-| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s three words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
+| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s words (once the whole-search key exists), the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
 | Partial-quotation rule | P02 Item 2 | see the warning below |
 | Spelling correction | P02 Item 4(e) | not in P01 |
 | Scoring every word match | neither yet | Decision 5 |
@@ -3098,10 +3204,10 @@ under rule 12, with their changed-results list read.
   separate section and rule 9's range repair (a critic ran both in round 2,
   the section on samples and before its trigger, two lists and paging were
   designed), the do-not-correct list (a critic simulated it), and the word
-  list. Two more were run on the test database only and must be repeated on
-  the shipped one by the author (two critics ran the words there): the
-  ready words, and the Caesar repair against the
-  real-search list. Each blocks its own item.
+  list. One more was run on the test database only and must be repeated on
+  the shipped one by the author: the Caesar repair against the real-search
+  list. (The everyday words were run on both, and none passes.) Each
+  blocks its own item.
 - **Every critic of this plan was one model family, the same as the
   author's.** Nine critics agreeing is weaker evidence than it looks. The two
   outside audits of rev 1 each found faults the same-family critics had
@@ -3191,24 +3297,25 @@ recommendation is provisional and nothing irreversible rests on it.
 5. **Scoring every word match.** It removes a quiet advantage for earlier
    books and changes one search in five. Recommended: a separate ranking
    change inside P01, every changed first result read.
-6. **Everyday words.** Teach three now: `easter`, `orphans`,
-   `retirement`. Earlier drafts said 20, then 12, then 10, then 4; each
-   count fell when someone ran longer searches that hold the word, so the
-   test is written down and every word is run against it (Item 4c).
-   `greed`, `thankfulness` and `bullying` are right for their own search
-   but push "Hope in despair" out of the first three when typed beside a
-   crisis word (`suicidal over greed and debt` would lead with "You shall
-   not covet"); they wait for P01's whole-search key or for the ranking
-   work of Decision 5. `unforgiveness` is never taught by key word:
-   `unforgiveness toward my abuser` would lead with "seventy times seven".
-   `funeral` and `lust` do not pass either. Six need P01's whole-search
-   key, because a wording of two words takes over every longer search
-   that holds both: `gods plan`, `gods promises`, `reading the bible`,
-   `hard times`, `decision making`, `strength in hard times`. `bad
-   company` is dropped; its theme already answers it. Leave refused words
-   refused; decide the 22 several-sense words one by one from the list in
+6. **Everyday words.** Teach none by key word now. Earlier drafts said
+   20, then 12, 10, 4 and 3; each count fell when someone ran longer
+   searches that hold the word, and in the last round the three left
+   (`easter`, `orphans`, `retirement`) failed too: joined to the searches
+   a child who is being hit might type, each brings a barred passage into
+   the results (`my parents beat me and i feel like an orphan` would show
+   "Children, obey your parents" tenth). A word taught by key word joins
+   every longer search that holds it, so no list of searches can prove it
+   safe. P01's whole-search key answers only the bare word, and all
+   fifteen candidates wait for it, each with its own run. `unforgiveness`
+   is never taught by key word (`unforgiveness toward my abuser` would
+   lead with "seventy times seven"). `bad company` is dropped; its theme
+   already answers it. Leave refused words refused; decide the 22
+   several-sense words one by one from the list in
    `THEMES-AND-SEARCHES.md` section 3 (`second chance` is now among
-   them). Recommended: yes.
+   them). The other choice is to loosen the test to the first ten
+   results, which would let `easter` and `retirement` through; it is not
+   recommended (see the note under Item 4's heading). Recommended: teach
+   none now.
 7. **Freezing the list.** Approve the list (themes, questions, names, guards,
    speakers, disputed passages) before any reading. The disputed-passages
    list includes, for each of your five subjects on hold, a short

@@ -1,6 +1,6 @@
 # P02 — Themes and searches: what people look for, and what the readers should look for
 
-Status: UNVERIFIED (eighth draft), 2026-12-26. Research note delivered
+Status: UNVERIFIED (ninth draft), 2026-12-26. Research note delivered
 with P02 rev 2. Its critic reviewed it five times, the limit for a note of
 this kind: round 1 (commit `483910d`) 2 blockers and 6 major faults; round
 2 (commit `a3fff26`) 4 major faults; round 3 (commit `d333dd7`) 1 major
@@ -17,12 +17,15 @@ ready: "the claim is false about the evidence."
 **What this draft did about it.** All five fixes the critic listed are
 applied, and the count went lower than its eight: a second critic's
 searches and a written test, run on both databases, left four ready
-words, and in round 7 that critic's further searches took `greed` away.
-**Three** are ready (section 3). This draft has not been back to the note's critic,
+words. In round 7 that critic's further searches took `greed` away, and
+in round 8 the last three failed: joined to the searches a child who is
+being hit might type, each brings a barred passage into the results.
+**No everyday word is ready to be taught by key word** (section 3). This
+draft has not been back to the note's critic,
 because its rounds are used up. The same word list is in the plan's Item
-4(c), which is still under review by its own critic, and the final sweep
-reads this note. Until one of those passes it, treat section 3's word list
-as the author's, checked by run and not yet by a reviewer.
+4(c), which has now used its own eight rounds without a pass and is also
+marked UNVERIFIED; the final sweep reads both. Treat section 3's word list
+as the author's, checked by run and not passed by a reviewer.
 
 What the rounds changed:
 
@@ -32,7 +35,8 @@ What the rounds changed:
 - The second draft did both and said 20 were ready. It had still not *run*
   them. Run one at a time on a scratch database, 12 looked ready. Each
   later round ran longer searches that hold the words, and more failed:
-  two in round 5, six in round 6, one more in round 7. Three are ready.
+  two in round 5, six in round 6, one in round 7, the last three in round 8.
+  None is ready.
 - The script that printed each theme's passages had dropped 14 themes (the
   ones whose file is named `pastoral-…`) and printed only four passages per
   theme. It is corrected, and the words it affected were read again.
@@ -77,8 +81,8 @@ measured on the shipped v0.14.0 `content.db`. Scripts and raw results are in
 2. **Most searches never reach a theme.** 22% of 6,712 real topical searches
    fire one; 11% return nothing.
 3. **The gap is mostly not "missing themes", and it is not simply "missing
-   words" either.** Of 132 everyday words that fire no theme, three can be
-   taught to an existing theme as it stands; each was run. For the rest the
+   words" either.** Of 132 everyday words that fire no theme, none can
+   safely be taught to an existing theme by key word today; fifteen were run. For the rest the
    honest answer is slower: 22 need the theme to gain the right passages
    first, 22 need a decision because the word has several senses or the run
    showed a bad capture, 8 were refused on record for a reason that still
@@ -239,7 +243,8 @@ plus those runs; none is a decision.
 
 | What the word needs | Count | Words |
 |---|---|---|
-| **Ready:** taught alone on a copy of each database, and it passes the written test below | 3 | easter, orphans, retirement |
+| **Ready:** taught alone on a copy of each database, and it passes the written test below | 0 | none |
+| **Right for its own search, but joined to a guarded search it brings a barred passage into the results:** needs P01's whole-search key | 3 | easter, orphans (`my parents beat me and i feel like an orphan` would show "Children, obey your parents" tenth on the shipped database), retirement |
 | **Right for its own search, but it fails beside a crisis word:** needs P01's whole-search key, or a ranking rule that keeps a crisis theme leading | 3 | greed (`suicidal over greed and debt` would lead with "You shall not covet" and show "Hope in despair" fourth on the shipped database), thankfulness (`thankfulness when depressed` would lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25), bullying with bullied (on the test database `bullying and suicide` would show "Hope in despair" fifth) |
 | **Never taught by key word** | 1 | unforgiveness (`unforgiveness toward my abuser` would lead with Matthew 18:21-22, "seventy times seven", a passage barred from abuse searches; `unforgiveness toward myself` the same. Only a key on the whole search, which answers the bare word and nothing longer, could teach it) |
 | **Not needed** | 1 | bad company (the Friendship theme already answers it with 1 Corinthians 15:33) |
@@ -260,13 +265,18 @@ would take over. So "ready" is now a written test (`DESIGN.md` Item 4(c);
 of each database and run against every longer search in the pool that
 holds its key words, and against the word in six fixed crisis forms
 (`when depressed`, `and suicide`, `and grief`, `toward myself`, `and
-abuse`, and the three-topic `suicidal over … and debt`). It is not
+abuse`, the three-topic `suicidal over … and debt`, and since round 8
+at least one form for each guarded family, such as `my dad hits me …`,
+27 forms in all). It is not
 ready if, on either database, (1) a passage barred for any of the nine
 guarded families (abuse, suicide, self-harm, grief and the rest) enters or
 rises on a search of that family; (2) a crisis theme that leads today is no longer
 in the first three; or (3) the theme that rightly leads today is no longer
-in the first three. The pool is 188 longer searches that two critics
-wrote over two rounds, not searches from real logs. A wording of two or more key words
+in the first three. The pool is about 250 longer searches that two critics
+wrote over three rounds, not searches from real logs. **No word passes.**
+A word taught by key word joins every longer search that holds it, so no
+list of searches can prove it safe; a key on the whole search (P01's
+mechanism) answers only the bare word. A wording of two or more key words
 fails (2) by construction, which is why `gods plan`, `gods promises`,
 `reading the bible`, `decision making` and `strength in hard times` all
 need the whole-search key.
@@ -378,7 +388,7 @@ rule already applies: add data only to close a measured gap.
 | Fault | Examples on 0.14.0 | Fix | Where |
 |---|---|---|---|
 | A crisis search leads with a harmful verse | `god hates me` shows Deuteronomy 16:22; `i want to kill myself` shows Acts 7:28, Exodus 4:24; `my husband beats me` shows Ephesians 5:22-24 second; `giving up` leads with Job 11:20 | whole-search answer keys, by family, fixtures first; never by teaching key words | P02 Item 4(a), on P01 Item 5 |
-| The word is not taught to an existing theme | the three "ready" words | wordings, each with a fixture, negative fixtures and its inventory line | P02 Item 4(c) |
+| The word is not taught to an existing theme | `easter`, `orphans`, `retirement` and twelve more, none safe by key word | wordings, each with a fixture, negative fixtures and its inventory line | P02 Item 4(c) |
 | The theme lacks the passages | `immigrants`, `deacons`, `laziness` | hand links, fixtures first | existing hand process |
 | No theme exists | human anger, purpose and calling | a few new themes, each Jesse's ruling | section 6 |
 | The wrong theme answers | `i lost my job` shows Colossians 3:23; `i cant forgive myself` shows Matthew 18:21-22; `does god hear me` shows Matthew 7:24-27 | review the wordings that reduce to one key word | P01 Item 8; P02 Item 4(d) |
@@ -454,9 +464,10 @@ fixtures; speakers cap the grade.
 
 **Part 1. Themes.**
 - Keep the 289.
-- Teach the three ready words, fixtures first. `greed`, `thankfulness`
-  and `bullying` (with `bullied`) wait for P01's whole-search key or a
-  ranking rule; `unforgiveness` is never taught by key word (section 3).
+- Teach no everyday word by key word now. `easter`, `orphans`,
+  `retirement`, `greed`, `thankfulness` and `bullying` (with `bullied`)
+  wait for P01's whole-search key; `unforgiveness` is never taught by key
+  word (section 3).
   `second chance` and `repent` passed a run and still need a decision;
   `hypocrisy` needs two passages first.
 - Add passages for the 22 words whose theme lacks them, by the existing hand
@@ -511,7 +522,8 @@ with John 8:1. P01 owns the alias layer these become rows of.
 1. Crisis searches, by family, fixtures first.
 2. Head words: every word on the Bible Gateway, Bible Study Tools and
    YouVersion lists fires a reviewed theme or has a recorded "none".
-3. The three ready words; passages for the 22; decisions for the other 22.
+3. Passages for the 22; decisions for the other 22. (No everyday word by
+   key word; they follow P01's whole-search key.)
 4. New themes and names.
 5. Freeze; pilot (P02 Item 8).
 6. The whole Bible.

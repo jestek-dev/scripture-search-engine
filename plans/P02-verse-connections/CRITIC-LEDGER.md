@@ -770,3 +770,56 @@ before its count is quoted.
 
 Item 4 has one round left (High tier, eight). The eighth draft goes back
 to the same critic.
+
+### Round 8 (rev 2, eighth draft, commit `87f0488`)
+
+Item 4's eighth and last round (model: Opus). **NOT PASS (0 blockers, 1
+major, 1 minor).** The item stops without a pass and is marked UNVERIFIED
+in `DESIGN.md` under its heading. Scripts and outputs:
+`evidence/rev2/critic-round8/item4/`. No defect was contested.
+
+| Unit | Critic id | Round | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|---|
+| 4 | acea40dcf70f82adf | 8 (last) | NOT PASS | 0 / 1 / 1 | 9/7/7/n-a/9/9 | The pool held no search for four of the nine guarded families. Joined to the searches of Item 5's own table, all three "ready" words fail condition 1: with `orphans` taught, `my parents beat me and i feel like an orphan` shows Ephesians 6:1-3 tenth and Exodus 20:12 twelfth on the shipped database |
+
+The critic re-ran five words and found every row identical to the saved
+results; checked `guard-families.json` against Item 5's table (the barred
+passages match for all nine families); ran 45 varied searches, 21 on
+family abuse and 63 joined forms on both databases. It closed R7-D1 as
+filed and R7-D2, D3 and D4. It found nothing new in parts (a), (b), (d)
+or (e). It recorded its own miss: its round 7 check had not covered abuse
+of a child either.
+
+**The critic's plain statement** is quoted in full under Item 4's heading
+in `DESIGN.md`.
+
+#### Outcome of each round 8 defect in the ninth draft (not re-reviewed)
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 4 | R8-D1 | M | Condition 1 is written for nine families; the pool reaches five; all three ready words fail | All four parts of the prescribed fix applied, after the item's last round. (1) Every family supplies fixed forms in `guard-families.json`, 27 forms in all with the three general ones. (2) The script counts searches per family and reports "incomplete", never "passes", when a family has none. (3) `easter`, `orphans` and `retirement` move to the whole-search key; the author re-ran all fifteen words on both databases and the three fail as the critic said (`easter` 4 and 6 searches, `orphans` 1 and 9, `retirement` 5 and 1). No word is taught by key word. (4) Decision 6, Done-when 6, step 7, "What waits on P01" and the theme note corrected |
+| 4 | R8-D2 | m | The script used only the word patterns where the text said "listed in the table or" | Fixed: the searches the table names in full are in `guard-families.json` and the script counts a search as a family's when it is one of them or matches the pattern; the text says the fixtures named by file are read once `guards.yaml` exists |
+| 4 | suggestion | | `first christmas without my husband` | Taken: added to Item 5's grief row |
+
+**What the author's re-run found beyond the defects.** Under the new forms
+one word, `lust`, trips none of the three conditions on either database.
+It is still not taught: `lust for money` would lead with a sexual-purity
+passage where Contentment leads today. Two more of today's pages are
+wrong apart from any new word: `easter dinner with my abusive husband`
+leads with Ephesians 5:22-24 (listed in Item 5 now), and `my parents hit
+me` with any word added leads with Colossians 3:20-21.
+
+**Why Item 4 did not converge in eight rounds.** The counts of words
+called ready ran 20, 12, 10, 4, 3, 0. Each fell when a critic ran
+searches nobody had run. A key-word wording joins every longer search
+that holds it, and the guard table bars passages from kinds of search, so
+no finite pool proves one safe. The author kept offering a smaller list
+where the right answer was a different mechanism.
+
+**Lesson recorded.** When a test's result depends on which inputs it was
+given, the test must name the inputs it needs (here, at least one per
+guarded family) and refuse to report a pass without them.
+
+**Standing after eight rounds.** PASS: Items 1, 2, 3, 5, 6, 7, and 8 with
+the frame. UNVERIFIED: Item 4 (part (c)) and the theme note. Next: the
+final sweep by two fresh critics.

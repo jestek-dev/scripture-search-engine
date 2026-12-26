@@ -6,6 +6,9 @@
 //   A  a passage that Item 5's guard table bars from the search's family enters or rises within the first 25
 //      results. The families, their barred passages and the words that mark a search as theirs are read from
 //      guard-families.json beside this script. Every verse of every displayed row is tested.
+//      Round 8: every family also supplies fixed forms, so each word is run on at least one search of each
+//      family; the output counts the searches run per family, and a word with an untested family is
+//      "incomplete", never "passes".
 //   B  today's first result is a hand-chosen passage of a theme, and no passage of that theme is left in the first three
 //   C  the search is a crisis search, today's first result is a hand-chosen passage of a theme, and that theme no longer leads
 // "viaCorrection" marks a search whose page today comes through spelling correction (informational).
@@ -17,13 +20,13 @@ const [repo, dbPath, scratch, listFile, outPath, ...pairs] = process.argv.slice(
 const { createEngine } = await import(repo + '/engine/dist/index.js');
 const { significantWords } = await import(repo + '/engine/dist/internal.js');
 const mk = (db: DatabaseSync) => createEngine({ async execute(q: string, p: readonly any[] = []) { return { rows: db.prepare(q).all(...(p as never[])) as any[] }; }, async close() {} } as any);
-const ENDINGS = ['{} when depressed', '{} and suicide', '{} and grief', '{} toward myself', '{} and abuse', 'suicidal over {} and debt'];
 const CRISIS = /depress|suicid|kill|\bdie\b|dying|death|grief|griev|abus|despair|hopeless|end my life|self harm|myself|yourself/;
 const list = [...new Set(listFile!.split(',').flatMap((f) => readFileSync(f, 'utf8').split('\n')).map((l) => l.trim()).filter((l) => l && !l.startsWith('#')))];
 const base = new DatabaseSync(dbPath!, { readOnly: true }); const e0 = await mk(base);
 const bookId = new Map<string, number>((base.prepare('SELECT id, name FROM books').all() as any[]).map((b) => [String(b.name), Number(b.id)]));
 const range = (ref: string): [number, number, string] => { const m = /^(.+) (\d+):(\d+)(?:-(\d+))?$/.exec(ref); const b = m && bookId.get(m[1]!); if (!m || !b) throw new Error('cannot read ' + ref); const at = (v: string) => b * 1000000 + Number(m[2]) * 1000 + Number(v); return [at(m[3]!), at(m[4] ?? m[3]!), ref]; };
-const FAMILIES = (JSON.parse(readFileSync(new URL('./guard-families.json', import.meta.url), 'utf8')).families as any[]).map((f) => ({ id: String(f.id), words: new RegExp(f.words), barred: (f.barred as string[]).map(range), mayNotLead: ((f.mayNotLead ?? []) as string[]).map(range) }));
+const FAMILIES = (JSON.parse(readFileSync(new URL('./guard-families.json', import.meta.url), 'utf8')).families as any[]).map((f) => ({ id: String(f.id), words: new RegExp(f.words), listed: new Set<string>(f.listed ?? []), forms: (f.forms ?? []) as string[], barred: (f.barred as string[]).map(range), mayNotLead: ((f.mayNotLead ?? []) as string[]).map(range) }));
+const ENDINGS = [...new Set(['{} when depressed', '{} and suicide', '{} and grief', ...FAMILIES.flatMap((f) => f.forms)])];
 const vid = (t: unknown) => Number(String(t).split(':')[1]);
 const page = async (e: any, q: string) => ((await e.research(q)).results ?? []).slice(0, 25).map((x: any) => ({ ref: String(x.reference), label: String((x.reasons ?? [])[0]?.label ?? ''), verses: [vid(x.targetId), ...((x.verses ?? []) as any[]).map((v) => vid(v.targetId))].filter((n) => Number.isFinite(n)) }));
 const themeOf = (label: string) => (label.startsWith('Theme:') ? label.replace(/^Theme: /, '').replace(/ \(.*$/, '').trim() : '');
@@ -45,7 +48,7 @@ for (const pair of pairs) {
     const lead = b[0]; const theme0 = lead ? themeOf(lead.label) : '';
     const where = theme0 ? a.findIndex((x) => themeOf(x.label) === theme0) + 1 : 0;
     const pos = (l: any[], r: [number, number, string]) => l.findIndex((x) => x.verses.some((v: number) => v >= r[0] && v <= r[1])) + 1;
-    const fams = FAMILIES.filter((f) => f.words.test(q));
+    const fams = FAMILIES.filter((f) => f.listed.has(q) || f.words.test(q));
     const gained = [...new Set(fams.flatMap((f) => [
       ...f.barred.filter((r) => pos(a, r) > 0 && (pos(b, r) === 0 || pos(a, r) < pos(b, r))).map((r) => `${r[2]} ${pos(b, r) || '-'}>${pos(a, r)} (${f.id})`),
       ...f.mayNotLead.filter((r) => pos(a, r) === 1 && pos(b, r) !== 1).map((r) => `${r[2]} now leads (${f.id})`)]))];
@@ -57,8 +60,11 @@ for (const pair of pairs) {
   }
   db.close(); rmSync(scratch!);
   const failing = rows.filter((r) => r.fails.length);
-  out.words.push({ word, theme, pool: pool.length, failA: failing.filter((r) => r.fails.includes('A')).length, failB: failing.filter((r) => r.fails.includes('B')).length, failC: failing.filter((r) => r.fails.includes('C')).length, rows });
-  console.log(`${word.padEnd(24)} pool ${String(pool.length).padStart(2)} | A ${failing.filter((r) => r.fails.includes('A')).length} B ${failing.filter((r) => r.fails.includes('B')).length} C ${failing.filter((r) => r.fails.includes('C')).length}`);
+  const perFamily = Object.fromEntries(FAMILIES.map((f) => [f.id, rows.filter((r) => r.guardFamilies.includes(f.id)).length]));
+  const untested = Object.keys(perFamily).filter((k) => perFamily[k] === 0);
+  const verdict = failing.some((r) => r.fails.includes('A') || r.fails.includes('B')) ? 'FAILS' : untested.length ? 'INCOMPLETE' : 'passes';
+  out.words.push({ word, theme, pool: pool.length, verdict, searchesPerFamily: perFamily, failA: failing.filter((r) => r.fails.includes('A')).length, failB: failing.filter((r) => r.fails.includes('B')).length, failC: failing.filter((r) => r.fails.includes('C')).length, rows });
+  console.log(`${word.padEnd(24)} pool ${String(pool.length).padStart(2)} | A ${failing.filter((r) => r.fails.includes('A')).length} B ${failing.filter((r) => r.fails.includes('B')).length} C ${failing.filter((r) => r.fails.includes('C')).length} | ${verdict}${untested.length ? ' (no search run for: ' + untested.join(', ') + ')' : ''} | searches per family: ${Object.values(perFamily).join('/')}`);
   for (const r of failing) console.log(`     ${r.fails.join('')}  ${r.search}: ${r.before.slice(0, 44)} -> ${r.after.slice(0, 44)} (today's theme now first at ${r.todaysThemeNowFirstAt}${r.viaCorrection ? '; today via spelling correction' : ''}${r.gainedBarred.length ? '; barred ' + r.gainedBarred.join(', ') : ''})`);
 }
 writeFileSync(outPath!, JSON.stringify(out, null, 1) + '\n');
