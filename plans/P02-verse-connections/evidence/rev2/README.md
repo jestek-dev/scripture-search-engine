@@ -35,6 +35,9 @@ Set up once, from the repository root:
 | Item 5: the exclusions already in the golden fixtures (135 exclusions, 65 passages, 51 fixtures) | `python3 -I $E/existing-guards.py $PWD out.json` | `results/existing-guards.json` |
 | THEMES-AND-SEARCHES: every unreached topic that fits no family, listed for reading | `python3 -I $E/family-grouping.py` | `results/unsorted-topics.txt` (2,999 lines) |
 | THEMES-AND-SEARCHES and Item 4(a): what distress words from that list return today | `tsx $E/first-results.mts $PWD "taking your own life" "why me" …` | `results/unsorted-distress-leads.txt` |
+| Items 4(a) and 5: where a named passage sits in all 25 rows, on either database | `DB=<db> ROWS=25 FIND="Hebrews 6:4,Ephesians 5:22" tsx $E/first-results.mts $PWD "my son left the faith" "i miss my husband"` | printed; the positions are quoted in Item 5's guard table |
+| Item 4(c): does any candidate theme's own file record an exclusion for its word | `python3 $E/theme-file-notes.py` | `results/theme-file-notes.txt` |
+| Item 4(e): the spelling census re-read after round 3 | (hand reading of `results/spelling-census.json`) | `results/spelling-census-read.json` |
 | Speed and size with more themes and links | `python3 $E/build-larger-databases.py content.db <dir>` then `tsx $E/speed-bench.mts <db> $E/speed-searches.json <label>` | `results/speed.jsonl` |
 
 `topic-scores.txt` is the OpenBible.info topical data (CC BY 4.0), taken from
@@ -72,3 +75,18 @@ files that are new or changed since round 1, no databases and no scratch
 engines. The third draft's numbers that come from a critic's run and were
 not re-run by the author say so (design D and rule 9 in Item 7; the quiet
 speed run in the theme note).
+
+## Critic round 3
+
+`critic-round3/` holds what the same nine critics produced when they
+reviewed the third draft (commit `d333dd7`): their scripts and outputs, by
+item. Notable: `item1/cmpdb.mts` (first results on the shipped database
+against the test one); `item2/cr-t.json` and `cr-s.json` (the Caesar repair
+on both); `item4/nine.out`, `test-*.out`, `ship-*.out` (whole pages for the
+harm searches) and `dnc.out` (the do-not-correct list simulated);
+`item5/r3.txt` (all 135 imported exclusions under a 25-row window);
+`item6/val3.py` (a validator written from the third draft, and what it
+rejected) and `r3.py` (the shortlist load with Torrey); `item7/r3.mts` (which
+real searches qualify for a section); `themes/teach3.json`, `teach4.json`
+(the later words on a wider pool). These are the critics' files, kept as
+they left them; paths inside them point at their scratch folders.

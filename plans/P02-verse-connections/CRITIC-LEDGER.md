@@ -456,3 +456,79 @@ pairs, 156 wrong).
 **Still not run by the author, and blocking their own item:** design D of
 the separate section and rule 9's range repair (Item 7; a critic ran both on
 samples); the do-not-correct spelling list (Item 4e); the word list (Item 3).
+
+### Round 3 (rev 2, third draft, commit `d333dd7`)
+
+The same nine critics, resumed by id (model: Opus), each given its round 2
+defects and where each was answered. **All nine: NOT PASS. 1 blocker, 26
+majors, 26 minors** (round 2: 3, 45, 30). Their scripts and outputs are in
+`evidence/rev2/critic-round3/`. No defect was contested. Scores are in the
+order: intent, code truth, no regression, security, executable, strength.
+
+| Unit | Critic id | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|
+| 1 | a4dd5ec2762ae7e9e | 0 / 2 / 4 | 9/7/9/n-a/7/n-a | "The shipped database differs by a point or two" is false: 97 of 1,652 first results and 729 first fives differ |
+| 2 | a3e1030c29a5020b1 | 0 / 1 / 2 | 10/9/10/n-a/7/9 | Two of the item's own fixtures fail on the shipped database (Isaiah 50:9 and Deuteronomy 4:29 lead there) |
+| 3 | a4ae07d4006b70b69 | 0 / 2 / 3 | 10/7/9/10/7/7 | The sentence proposed for `CLAUDE.md` is untrue of today's code; `wordList` and P01's `exact` block would give two counts for one word |
+| 4 | acea40dcf70f82adf | 0 / 4 / 3 | 7/7/7/n-a/7/9 | The row test skips empty pages and judged on the first result; five harm gaps on real pages; `gods plan` is not ready |
+| 5 | ae462ffb01ed52436 | 1 / 4 / 2 | 7/7/5/n-a/7/7 | **Blocker:** the guard import turned every exclusion into a 25-row ban, overruling Jesse's ruling on John 14:13-14 and failing 26 `mustNotLead` pairs that are right today |
+| 6 | a1c0c58a7ca6febe4 | 0 / 4 / 3 | 7/9/10/10/7/7 | The calibration stop fails a perfect reader; at least 68 batches, each needing a hand-over; the disputed label followed the theme card, not the passage |
+| 7 | ad97dbd3fd686131b | 0 / 4 / 2 | 9/7/9/n-a/7/7 | "A wrong capture never gains a section" is false (`forgive myself`; spell-corrected searches); run conditions 3 and 4 could not pass; paging undefined |
+| 8 and frame | a945c07986add13b3 | 0 / 4 / 3 | 7/7/10/n-a/7/7 | Step 7 and Decision 7 waited on each other; the P01 fallback is five pieces, not two; none found in 300 still allows about 1% |
+| Theme note | a48d51390c4c09908 | 0 / 1 / 4 | 9/9/7/n-a/9/9 | `gods plan` captures `was my rape gods plan`; the theme file records the exclusion |
+
+#### Outcome of each round 3 defect in the fourth draft
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 1 | R3-D1 | M | Rule 4 omitted a condition | Fixed: "holds every key word typed but leaves other typed words out", with the Luke 11:3 note |
+| 1 | R3-D2 | M | Shipped-database statement false | Fixed: the critic's comparison quoted (97 of 1,652 first results, 729 first fives) with examples |
+| 1 | R3-D3 to D6 | m | One-word points; rule 9's run misquoted; constants files; `giving up` in the wrong table | Fixed |
+| 2 | R3-D1 | M | Two fixtures fail on the shipped database | Fixed: `god will help you` asserts Psalm 46:5 within the first three; `how to seek god` asserts Jeremiah 29:12-13 within three and Job 8:5 not leading |
+| 2 | R3-D2, D3 | m | Caesar run test-only; rule 4 wording | Fixed: the critic's shipped run quoted; test database must equal `caesar-repair-080.json`; author's shipped run is a condition |
+| 3 | R3-D1 | M | `CLAUDE.md` sentence false | Fixed: sentence rewritten to be true the day it merges (Decision 4) |
+| 3 | R3-D2 | M | Two counts for one word | Fixed: `wordList` replaces P01's `exact` block; `concordance()` for one word uses the checked count |
+| 3 | R3-D3 to D5 | m | Zero counts; related forms; grammar-set version | Fixed: a word printed nowhere is left out; counts re-run (fathers 532, fathered 2, father-in-law 23); grammar set moves `ENGINE_VERSION` only |
+| 4 | R3-D1 | M | Row test skipped empty pages | Fixed: three-part test on either database; all 25 rows read on both |
+| 4 | R3-D2 | M | Barred-list gaps | Fixed by run (`first-results.mts`, FIND mode): 2 Samuel 1:9, Jonah 4:3, Matthew 18:8-9, Matthew 18:21-22 for `does god forgive suicide`, Ephesians 5:22-24 for `i miss my husband`, all added to Item 5's table |
+| 4 | R3-D3 | M | `gods plan` not ready | Fixed: withdrawn; needs a whole-search key; `bullying` ready after a run and a critic's reading; still 12 |
+| 4 | R3-D4 | M | Do-not-correct list fails its own condition 4 | Fixed: an entry is kept only if its page is not worse; counts re-read (85 right, 155 wrong pairs, 189 searches). NOT YET RUN by the author |
+| 4 | R3-D5 to D7 | m | Rows with several passages; which database; column width | Fixed: asked of P01; both databases; limit stated |
+| 5 | R3-D1 | **B** | Import turned every exclusion into a 25-row ban | Fixed: each imported exclusion keeps its kind and window; the 25-row window applies only to the harm rows; six pairs that fail it today are pending under Item 4(a); `prosperity-name-it-claim-it` unchanged |
+| 5 | R3-D2 | M | Lost-child guard barred the wrong thing | Fixed: Hebrews 6:4-6 and 10:26-27 barred from the page for `my son/child/daughter left the faith`; Proverbs 22:6 may not lead |
+| 5 | R2-D7 | M | A disputed subject's release could be blocked by rules 7, 10 and 5 | Fixed: a passage cited on a disputed subject is labelled, not rejected under rule 7; balance counted per subject across themes; a disputed record's source need only place the passage under the subject |
+| 5 | R3-D3 | M | "Recorded, not capped" over-affirmed Job and Ecclesiastes | Fixed: where the book corrects the words, or a limited viewpoint does not carry, at most supporting (Job 38:2; 40:8; 42:3; Psalm 73:15-17; Ecclesiastes 9:5) |
+| 5 | R3-D4 | M | Claims about P01's §6 inaccurate | Fixed: both amendments stated (§6.2(4), §6.2(3)); what happens if P02 lands first |
+| 5 | R3-D5, D6 | m | "Answer key" where no row exists; child-abuse row thin | Fixed: "fixture only" where the page is clean; Exodus 20:12, Proverbs 3:11-12 and two searches added (verified by run) |
+| 6 | R3-D1 | M | Calibration stop fails a perfect reader | Fixed: fails when both readers grade a passage above its highest allowed grade |
+| 6 | R3-D2 | M | Batch gate not sized | Fixed: nine check batches by book group, three checks each with a sample and a share limit; `batch` field; result file; refusal test in Item 7 |
+| 6 | R3-D3 | M | Disputed label followed the theme card | Fixed: `disputed-passages.yaml` by range; label required on any overlapping record; `not-cited-for-a-side` |
+| 6 | R3-D4 | M | The validator rejected required records | Fixed: notes exempt from the overlap rule; a Torrey heading with no theme is a coverage-log line; Psalm 73 row corrected (`prosperity-of-the-wicked`); "five worked records" |
+| 6 | R3-D5 to D7 | m | Grade path gaps; sample card; shortlist load | Fixed: one source test; rule 1 and rule 3 exceptions in step 7; card `crisis: true`; 52,480 rulings stated |
+| 7 | R3-D1 | M | Run conditions 3 and 4 could not pass | Fixed: baseline with the same checks; existing findings named; 4(b) only where the search gets a section, unit test for the rest |
+| 7 | R3-D2 | M | "Never gains a section" false | Fixed: withdrawn; no section after a spelling correction; the forgive-myself searches get harm rows; single-key-word sections listed and read |
+| 7 | R3-D3 | M | Paging undefined | Fixed: `morePassages({ query, themeId, testament, offset })` specified; `context` mark on `GroupedVerse` in the contract |
+| 7 | R3-D4 | M | `test_search` need only fire the theme | Fixed: must qualify for the section (725 of 7,040 real searches do) |
+| 7 | R3-D5, D6 | m | Rule 9 misquote; "as written below" | Fixed |
+| 8 | R3-D1 | M | Step 7 and Decision 7 circular; reading waits on P01's trains | Fixed: step 7 is P02's, by today's hand process; Decision 7 removed from it |
+| 8 | R3-D2 | M | Decision 1's fallback understated; order of steps | Fixed: P01 Items 1, 2, 3, 5 and Maskil's adoption; the standard moved to step 3; Decision 2(c)'s effect on the pilot stated |
+| 8 | R3-D3 | M | Tolerance | Fixed: "not about the theme" is a misuse; 2% of what is read, applied to H2 alone too; the 1% figure given |
+| 8 | R3-D4 | M | Hand-overs hidden | Fixed: ten in all, stated in Decision 11 |
+| 8 | R3-D5 to D7 | m | Auditor question on a withdrawn rule; not-run lists; "gender" | Fixed: question rewritten; four not-run things and two test-only runs listed; the line between held "gender" and disputed "roles of men and women" stated and put to Jesse (Decision 13) |
+| Themes | R3-D1 | M | `gods plan` not ready | Fixed: moved; theme files searched for recorded exclusions (`theme-file-notes.py`) |
+| Themes | R3-D2 | m | Speed figures credited to the critic | Fixed: they are the author's (`results/speed.jsonl`, lines 1 and 7) |
+| Themes | R3-D3 | m | No check that every unreached topic gets a family | Fixed: Item 6a Done-when 7 |
+| Themes | R3-D4, D5 | m | Gospel captures; distress list | Fixed: wider list; five topics added from the critic's reading |
+
+**New measurements made while fixing** (author's, 2026-12-26):
+`teach-word.mts` on `bullying`, `second chance`, `lust`, `funeral`,
+`hypocrisy`, `repent`, `gospel`; `first-results.mts` rewritten to print the
+position of named passages in all 25 rows on either database, and run on the
+harm searches on both; `theme-file-notes.py`; the printed-form counts; the
+spelling census re-read.
+
+**Still not run by the author, and blocking their own item:** design D of
+the separate section and rule 9's range repair (Item 7; a critic ran both);
+the do-not-correct spelling list (Item 4e; a critic simulated it); the word
+list (Item 3). Run on the test database only: the 12 ready words, and the
+Caesar repair against the real-search list.

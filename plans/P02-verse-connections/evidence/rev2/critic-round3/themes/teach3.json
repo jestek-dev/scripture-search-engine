@@ -1,0 +1,588 @@
+[
+ {
+  "word": "repent",
+  "theme": "repentance",
+  "keyWords": [
+   "repent"
+  ],
+  "searchesHoldingThem": 9,
+  "changed": [
+   {
+    "q": "does god repent",
+    "before": [
+     "Mark 1:4 [Worded this way in another translation: do, god, repent]",
+     "Matthew 11:20 [Matched words appear close together]",
+     "Hebrews 4:10 [Matched words appear close together]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 17:30 [Theme: Repentance]",
+     "Mark 1:4 [Worded this way in another translation: do, god, repent]"
+    ]
+   },
+   {
+    "q": "god repented",
+    "before": [
+     "Mark 1:4 [Worded this way in another translation: god, repent]",
+     "Luke 15:10 [Matched words appear close together]",
+     "Acts 8:22 [Matched words appear close together]"
+    ],
+    "after": [
+     "2 Corinthians 7:10 [Worded this way in another translation: god, repent]",
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 17:30 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "god repented that he had made man",
+    "before": [
+     "Genesis 6:6 [Contains \"that he had made man\"]",
+     "Genesis 9:6 [Matched words appear close together]",
+     "Genesis 1:7 [Matched words appear close together]"
+    ],
+    "after": [
+     "Genesis 6:6 [Contains \"that he had made man\"]",
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "repent and be baptized",
+    "before": [
+     "Acts 2:38 [Exact phrase]",
+     "Luke 3:3 [Worded this way in another translation: baptiz, repent]",
+     "Acts 13:24 [Worded this way in another translation: baptiz, repent]"
+    ],
+    "after": [
+     "Acts 2:38 [Exact phrase]",
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "the lord repented of the evil",
+    "before": [
+     "Psalms 121:7 [Matched words appear close together]",
+     "Proverbs 3:7 [Matched words appear close together]",
+     "Jeremiah 18:8 [Matched words appear close together]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]",
+     "Acts 2:38 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "repent or perish",
+    "before": [
+     "Luke 13:3 [Shared words: perish, repent]",
+     "Luke 13:5 [Shared words: perish, repent]",
+     "Mark 6:12 [Shared word: repent]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]",
+     "Acts 2:38 [Theme: Repentance]"
+    ]
+   },
+   {
+    "q": "can satan repent",
+    "before": [
+     "James 4:7 [Theme: Resisting the devil]",
+     "1 Peter 5:8-9 [Theme: Resisting the devil]",
+     "Ephesians 6:11 [Related theme: The full armor of God]"
+    ],
+    "after": [
+     "1 John 1:9 [Theme: Repentance]",
+     "Acts 3:19 [Theme: Repentance]",
+     "James 4:7 [Theme: Resisting the devil]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "hypocrisy",
+  "theme": "empty-worship",
+  "keyWords": [
+   "hypocrisy"
+  ],
+  "searchesHoldingThem": 5,
+  "changed": [
+   {
+    "q": "hypocrisy in the church",
+    "before": [
+     "1 Peter 2:1 [Preached vocabulary: hypocrisy]",
+     "Psalms 55:10 [Preached vocabulary: hypocrisy]",
+     "John 8:26 [Preached vocabulary: hypocrisy]"
+    ],
+    "after": [
+     "Ezekiel 33:30-32 [Theme: Empty worship and hypocrisy]",
+     "Luke 18:9-14 [Theme: Empty worship and hypocrisy]",
+     "Isaiah 1:11-17 [Theme: Empty worship and hypocrisy]"
+    ]
+   },
+   {
+    "q": "pharisees hypocrisy",
+    "before": [
+     "Luke 12:1 [Matched words appear close together]",
+     "John 1:24 [Shared word: pharise]",
+     "1 Peter 2:1 [Preached vocabulary: hypocrisy]"
+    ],
+    "after": [
+     "Ezekiel 33:30-32 [Theme: Empty worship and hypocrisy]",
+     "Luke 18:9-14 [Theme: Empty worship and hypocrisy]",
+     "Isaiah 1:11-17 [Theme: Empty worship and hypocrisy]"
+    ]
+   },
+   {
+    "q": "leaven of the pharisees hypocrisy",
+    "before": [
+     "Luke 12:1 [Matched words appear close together]",
+     "John 1:24 [Shared word: pharise]",
+     "1 Peter 2:1 [Preached vocabulary: hypocrisy]"
+    ],
+    "after": [
+     "Ezekiel 33:30-32 [Theme: Empty worship and hypocrisy]",
+     "Luke 18:9-14 [Theme: Empty worship and hypocrisy]",
+     "James 1:22-24 [Related theme: Deceiving yourself]"
+    ]
+   },
+   {
+    "q": "hypocrisy",
+    "before": [
+     "1 Peter 2:1 [Shared word: hypocrisy]",
+     "Romans 12:9 [Shared word: hypocrisy]",
+     "Mark 12:15 [Shared word: hypocrisy]"
+    ],
+    "after": [
+     "Ezekiel 33:30-32 [Theme: Empty worship and hypocrisy]",
+     "Isaiah 1:11-17 [Theme: Empty worship and hypocrisy]",
+     "Luke 18:9-14 [Theme: Empty worship and hypocrisy]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "second chance",
+  "theme": "relapse-and-restoration",
+  "keyWords": [
+   "second",
+   "chance"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "second chance at marriage",
+    "before": [
+     "Ephesians 5:25 [Theme: Marriage]",
+     "Hebrews 13:4 [Theme: Marriage]",
+     "Ephesians 5:22-24 [Theme: Marriage]"
+    ],
+    "after": [
+     "Micah 7:8 [Theme: Rising after a fall]",
+     "1 John 1:9 [Theme: Rising after a fall]",
+     "Psalms 51:10-12 [Theme: Rising after a fall]"
+    ]
+   },
+   {
+    "q": "second chance after death",
+    "before": [
+     "2 Corinthians 12:9-10 [Theme: God in the valley]",
+     "Psalms 73:26 [Theme: God in the valley]",
+     "Philippians 1:21-23 [Theme: God in the valley]"
+    ],
+    "after": [
+     "James 5:16 [Theme: Rising after a fall]",
+     "Micah 7:8 [Theme: Rising after a fall]",
+     "1 John 1:9 [Theme: Rising after a fall]"
+    ]
+   },
+   {
+    "q": "is there a second chance after death",
+    "before": [
+     "2 Corinthians 12:9-10 [Theme: God in the valley]",
+     "Psalms 73:26 [Theme: God in the valley]",
+     "Philippians 1:21-23 [Theme: God in the valley]"
+    ],
+    "after": [
+     "James 5:16 [Theme: Rising after a fall]",
+     "Micah 7:8 [Theme: Rising after a fall]",
+     "1 John 1:9 [Theme: Rising after a fall]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "bullying",
+  "theme": "refuge-and-justice-for-the-oppressed",
+  "keyWords": [
+   "bully"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "being a bully",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bully\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bully\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bully\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "my son is a bully",
+    "before": [
+     "Exodus 29:3 [Shared word: bull (corrected from \"bully\")]",
+     "Exodus 29:11 [Shared word: bull (corrected from \"bully\")]",
+     "Genesis 16:15 [Shared word: son (query corrected from \"bully\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bullies",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullies\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullies\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullies\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "gospel",
+  "theme": "salvation",
+  "keyWords": [
+   "gospel"
+  ],
+  "searchesHoldingThem": 19,
+  "changed": [
+   {
+    "q": "how to share the gospel",
+    "before": [
+     "Acts 1:8 [Theme: Sharing your faith]",
+     "2 Corinthians 5:18-20 [Theme: Sharing your faith]",
+     "Luke 24:46-48 [Theme: Sharing your faith]"
+    ],
+    "after": [
+     "Acts 1:8 [Theme: Sharing your faith]",
+     "2 Corinthians 5:18-20 [Theme: Sharing your faith]",
+     "Luke 24:46-48 [Theme: Sharing your faith]"
+    ]
+   },
+   {
+    "q": "supporting gospel workers",
+    "before": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ],
+    "after": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ]
+   },
+   {
+    "q": "partnership in the gospel",
+    "before": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ],
+    "after": [
+     "Philippians 4:15-18 [Theme: Supporting gospel workers]",
+     "1 Corinthians 9:11-14 [Theme: Supporting gospel workers]",
+     "1 Timothy 5:17-18 [Theme: Supporting gospel workers]"
+    ]
+   },
+   {
+    "q": "never heard the gospel",
+    "before": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ],
+    "after": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ]
+   },
+   {
+    "q": "what about those who never heard the gospel",
+    "before": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ],
+    "after": [
+     "Romans 1:18-20 [Theme: God's witness to all]",
+     "Romans 2:14-15 [Theme: God's witness to all]",
+     "John 16:8 [Theme: God's witness to all]"
+    ]
+   },
+   {
+    "q": "gospel of thomas",
+    "before": [
+     "John 14:5 [Preached vocabulary: thoma]",
+     "John 11:16 [Preached vocabulary: thoma]",
+     "John 20:28 [Shared word: thoma]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "John 14:6 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "gospel of matthew",
+    "before": [
+     "Matthew 19:1 [Preached vocabulary: gospel, matthew]",
+     "Luke 6:20 [Preached vocabulary: matthew]",
+     "Luke 6:39 [Preached vocabulary: matthew]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "gospel of mark",
+    "before": [
+     "Ephesians 1:13 [Worded this way in another translation: gospel, mark]",
+     "Lamentations 3:12 [Shared word: mark]",
+     "Leviticus 19:28 [Preached vocabulary: mark]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "gospel singers",
+    "before": [
+     "Ezekiel 33:32 [Preached vocabulary: singer]",
+     "Psalms 42:1 [Preached vocabulary: singer]",
+     "Ephesians 5:19 [Preached vocabulary: singer]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "prosperity gospel",
+    "before": [
+     "Psalms 73:3 [Preached vocabulary: prosperity]",
+     "Lamentations 3:17 [Preached vocabulary: prosperity]",
+     "Psalms 30:6 [Shared word: prosperity]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "social gospel",
+    "before": [
+     "Psalms 73:20 [Preached vocabulary: social]",
+     "1 Peter 3:7 [Preached vocabulary: social]",
+     "James 5:16 [Preached vocabulary: social]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "gospel music",
+    "before": [
+     "2 Chronicles 7:6 [Preached vocabulary: music]",
+     "Ephesians 5:19 [Preached vocabulary: music]",
+     "Lamentations 5:14 [Shared word: music]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "ashamed of the gospel",
+    "before": [
+     "Isaiah 54:4 [Theme: Shame]",
+     "Psalms 34:5 [Theme: Shame]",
+     "Isaiah 61:7 [Theme: Shame]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Isaiah 54:4 [Theme: Shame]",
+     "Psalms 34:5 [Theme: Shame]"
+    ]
+   },
+   {
+    "q": "preach the gospel to every creature",
+    "before": [
+     "Philippians 1:17 [Worded this way in another translation: gospel, preach]",
+     "2 Corinthians 4:3 [Worded this way in another translation: gospel, preach]",
+     "2 Timothy 2:8 [Worded this way in another translation: gospel, preach]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "the gospel of john",
+    "before": [
+     "Acts 8:25 [Worded this way in another translation: gospel, john]",
+     "Matthew 11:4 [Preached vocabulary: gospel, john]",
+     "Matthew 11:13 [Shared word: john]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "gods plan",
+  "theme": "providence",
+  "keyWords": [
+   "gods",
+   "plan"
+  ],
+  "searchesHoldingThem": 6,
+  "changed": [
+   {
+    "q": "gods plan for israel",
+    "before": [
+     "Romans 9:1-5 [Theme: God's plan for Israel]",
+     "Romans 11:1-2 [Theme: God's plan for Israel]",
+     "Romans 11:25-29 [Theme: God's plan for Israel]"
+    ],
+    "after": [
+     "Romans 9:1-5 [Theme: God's plan for Israel]",
+     "Romans 11:1-2 [Theme: God's plan for Israel]",
+     "Romans 11:25-29 [Theme: God's plan for Israel]"
+    ]
+   },
+   {
+    "q": "gods plan in my circumstances",
+    "before": [
+     "1 Chronicles 28:2 [Worded this way in another translation: gods, plan]",
+     "Psalms 107:11 [Worded this way in another translation: gods, plan]",
+     "Luke 7:30 [Worded this way in another translation: gods, plan]"
+    ],
+    "after": [
+     "Genesis 50:20 [Theme: God's providence]",
+     "Psalms 103:19 [Theme: God's providence]",
+     "Genesis 45:5-7 [Theme: God's providence]"
+    ]
+   },
+   {
+    "q": "gods plan of salvation",
+    "before": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Acts 16:30-31 [Theme: Salvation]",
+     "Romans 10:9 [Theme: Salvation]"
+    ],
+    "after": [
+     "Ephesians 2:8 [Theme: Salvation]",
+     "Genesis 50:20 [Theme: God's providence]",
+     "Acts 16:30-31 [Theme: Salvation]"
+    ]
+   },
+   {
+    "q": "gods plan for marriage",
+    "before": [
+     "Ephesians 5:25 [Theme: Marriage]",
+     "Ephesians 5:22-24 [Theme: Marriage]",
+     "1 Corinthians 7:15 [Related theme: Marriage and divorce]"
+    ],
+    "after": [
+     "Genesis 50:20 [Theme: God's providence]",
+     "Genesis 45:5-7 [Theme: God's providence]",
+     "Psalms 33:10-11 [Theme: God's providence]"
+    ]
+   },
+   {
+    "q": "gods plan for my life",
+    "before": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ],
+    "after": [
+     "Genesis 50:20 [Theme: God's providence]",
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Genesis 45:5-7 [Theme: God's providence]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "lust",
+  "theme": "sexual-purity",
+  "keyWords": [
+   "lust"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "lust of the eyes",
+    "before": [
+     "1 John 2:16 [Exact phrase]",
+     "Judges 16:21 [Preached vocabulary: eyes, lust]",
+     "2 Chronicles 7:15 [Preached vocabulary: eyes]"
+    ],
+    "after": [
+     "1 John 2:16 [Exact phrase]",
+     "1 Thessalonians 4:3-5 [Theme: Sexual purity]",
+     "2 Timothy 2:22 [Theme: Sexual purity]"
+    ]
+   },
+   {
+    "q": "lust of the flesh",
+    "before": [
+     "Galatians 5:16 [Exact phrase]",
+     "1 John 2:16 [Exact phrase]",
+     "Galatians 5:24 [Shared words: flesh, lust]"
+    ],
+    "after": [
+     "1 John 2:16 [Exact phrase]",
+     "Galatians 5:16 [Exact phrase]",
+     "1 Thessalonians 4:3-5 [Theme: Sexual purity]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ }
+]

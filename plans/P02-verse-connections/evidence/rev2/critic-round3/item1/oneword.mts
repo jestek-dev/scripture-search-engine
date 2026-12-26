@@ -1,0 +1,4 @@
+import { createEngine } from '/home/user/scripture-search-engine/engine/dist/index.js';
+import { DatabaseSync } from 'node:sqlite';
+const db=new DatabaseSync('/home/user/scripture-search-engine/pipeline/output/fixture.db',{readOnly:true});const e=await createEngine({async execute(q:string,p:any[]=[]){return{rows:db.prepare(q).all(...p)as any[]}},async close(){}}as any,{});
+for(const q of 'spirit|heart|light|children|god|heaven|father|repent|strength|job|gods|hate|hope|love|peace|boaz|selah|jesus|wept|rejoice'.split('|')){const r:any=await e.research(q);const t=(r.results??[]).flatMap((x:any)=>x.reasons.filter((s:any)=>s.family==='token_overlap').map((s:any)=>s.points));const f=r.results[0]?.reasons.find((s:any)=>s.family==='token_overlap');console.log(q,'| first row word pts',f?.points.toFixed(1),'| page max',Math.max(...t).toFixed(1),'min',Math.min(...t).toFixed(1));}

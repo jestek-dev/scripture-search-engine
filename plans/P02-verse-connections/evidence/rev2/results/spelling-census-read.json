@@ -1,5 +1,5 @@
 {
- "note": "The author's reading of every correction pair in spelling-census.json (2026-12-26, revised after critic round 2): 'right' means a misspelling repaired or the same word in another form; 'wrong' means the typed word was replaced by a different word. Two pairs first read as right change the meaning and were moved to wrong (tolerance, multiple). Five of the wrong pairs start from a misspelling, not a real word.",
+ "note": "The author's reading of every correction pair in spelling-census.json (2026-12-26, revised after critic round 2): 'right' means a misspelling repaired or the same word in another form; 'wrong' means the typed word was replaced by a different word. Two pairs first read as right change the meaning and were moved to wrong (tolerance, multiple). Five of the wrong pairs start from a misspelling, not a real word. After critic round 3: `walfare` > warfare is a correct repair (\"spiritual warfare\") and was moved from wrong to right.",
  "right": [
   "absolutes",
   "achitophel",
@@ -84,7 +84,8 @@
   "tattos",
   "teenage",
   "terrorism",
-  "tombstones"
+  "tombstones",
+  "walfare"
  ],
  "wrong": [
   "actors>achor",
@@ -239,7 +240,6 @@
   "vegetarian>vegetation",
   "vegetarians>vegetation",
   "voting>doting",
-  "walfare>warfare",
   "wholeness>holiness",
   "wifely>wisely",
   "womanhood>manhood"
@@ -269,13 +269,12 @@
   "filty>fifty",
   "lieing>living",
   "sueing>seeing",
-  "tounges>young",
-  "walfare>warfare"
+  "tounges>young"
  ],
  "counts": {
-  "rightPairs": 84,
-  "wrongPairs": 156,
-  "searchesBehindWrongPairs": 190,
-  "searchesBehindRightPairs": 101
+  "rightPairs": 85,
+  "wrongPairs": 155,
+  "searchesBehindWrongPairs": 189,
+  "searchesBehindRightPairs": 102
  }
 }

@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (third draft), 2026-12-26
+Status: DRAFT, rev 2 (fourth draft), 2026-12-26
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -10,10 +10,13 @@ nine critics, one per item and one for the theme note. **None passed: 18
 blockers and 49 major faults**, most of them found by running the engine.
 The second draft (commit `a3fff26`) went back to the same nine. **None
 passed, but blockers fell from 18 to 3 and majors from 49 to 45**, and the
-new quotation rule held under attack. This third draft answers round 2.
-`CRITIC-LEDGER.md` lists every defect of both rounds by number and what was
-done. The critics' scripts and outputs are filed in
-`evidence/rev2/critic-round1/` and `critic-round2/`. Rev 1 is kept at
+new quotation rule held under attack. The third draft (commit `d333dd7`)
+went back again. **None passed; 1 blocker and 26 majors remained**, and
+several critics said their item would pass once named sentences were
+corrected. This fourth draft answers round 3. `CRITIC-LEDGER.md` lists every
+defect of all three rounds by number and what was done. The critics'
+scripts and outputs are filed in `evidence/rev2/critic-round1/`,
+`critic-round2/` and `critic-round3/`. Rev 1 is kept at
 `reference/DESIGN-rev1.md`.
 
 This is a design plan: what will be built and why. It changes no product
@@ -23,6 +26,48 @@ from the repository (`pipeline/output/fixture.db`); speed and size on the
 shipped v0.14.0 `content.db`. `evidence/rev2/README.md` gives the command
 behind each number. Where a number is a critic's and was not re-run by the
 author, the text says so.
+
+## What changed in the fourth draft (after critic round 3)
+
+1. **Existing safety exclusions keep their own strength** (Item 5; the one
+   blocker). The third draft turned every recorded exclusion into a ban
+   across the whole page. That would have overruled Jesse's own ruling on
+   John 14:13-14 and failed 26 fixtures that are right today. Now each
+   keeps its kind and window, and only the harm rows are widened to the
+   whole page.
+2. **More harm rows, found by reading whole pages on both databases**
+   (Items 4 and 5): 2 Samuel 1:9 and Jonah 4:3 for suicide searches;
+   Matthew 18:8-9 for `am i going to hell`; Hebrews 6:4-6, which leads
+   today for `my son left the faith`; Ephesians 5:22-24 for `i miss my
+   husband`; the forgive-myself searches.
+3. **`gods plan` is withdrawn from the ready words** (Item 4c): it would
+   capture `was my rape gods plan`, and the theme file itself records that
+   exclusion. `bullying` takes its place after a run. Still 12.
+4. **What is true of the shipped database is now said** (Items 1 and 2):
+   about 6% of first results differ from the test database, and two
+   fixtures were re-worded so they hold on both.
+5. **One count of a word, not two** (Item 3): the word list replaces P01's
+   planned count; the sentence proposed for `CLAUDE.md` is now true of
+   today's code.
+6. **Disputed subjects cannot be decided by accident** (Items 5 and 6): a
+   passage one side appeals to is labelled, not rejected; the label follows
+   the passage whatever theme it is filed under; and the two places this
+   plan changes P01's standard are stated.
+7. **The checks on the reading are sized** (Items 6 and 8): nine groups of
+   books, each with its own calibration, miss check and outside sample,
+   and ten files for Jesse to hand over in all, where the third draft
+   implied at least 68. The calibration rule no longer fails a perfect
+   reader.
+8. **The separate section says what it cannot catch** (Item 7): it shows
+   for about one real search in ten, never after a spelling correction, and
+   a one-word search that means something else is closed search by search.
+   Paging is defined.
+9. **The order of work no longer waits on itself** (frame): the standard
+   moves ahead of the harm rows; the theme work is done by today's process
+   and does not wait for P01's trains; what waits on P01 is named as five
+   pieces, not two.
+10. **What a sample cannot promise is stated** (Item 8, Decision 11): 300
+    records with no misuse still allow about 1 in 100.
 
 ## What changed in the third draft (after critic round 2)
 
@@ -78,7 +123,7 @@ author, the text says so.
    how it reaches the app) and is stated as an addition to P01's Item 10, not
    a replacement (Item 3).
 7. **Spelling correction is a measured fault** (Fault 8): of 7,040 real
-   searches, 291 are "corrected", and in 190 of them the typed word is
+   searches, 291 are "corrected", and in 189 of them the typed word is
    replaced by a different one.
 8. **The theme word list is re-sorted** against the decisions already
    recorded in `ontology/lexicon-inventory.yaml`. Of the 81 words the first
@@ -284,7 +329,7 @@ words: `ready` and `give`. This one step explains several faults below.
 | 2. Full quotation | For two or more words: looks for the typed words, in order, in one verse. Three key words or more earn 60. Two key words earn 40. One key word earns word standing only (10 at most), still labelled "Exact phrase". A full quotation of two key words or more gets no extra shared-word or closeness points: `god resists the proud` gives James 4:6 exactly 60.0. | 60 | "Exact phrase" |
 | 2b. Partial quotation | If no verse holds the whole text, and the text is 14 words or fewer, it looks for the longest run of three or more typed words that some verse holds, and takes the first such run it finds. The run must carry two key words. Points are 60 × the share of the typed key words the run covers × (key words in the run ÷ 3, at most 1). A run covering under half the key words is scored as a word match. | 60 × share | `Contains "…"` (but see Fault 1) |
 | 3. Spelling | A typed word found nowhere in the Bible text, book names, theme wordings, other-translation wordings or commentary vocabulary is replaced by the closest spelling when one is close enough, and the change is shown. Words whose trimmed form is under 5 letters are never changed; 5 to 8 letters allow one edit; 9 or more allow two. A word with no spelling that close is left alone (`netflix`, `vaccine`). | none | `(corrected from "…")` on a reason, `(query corrected from "…")` on the result |
-| 4. Word matches | Finds verses holding any key word. Keeps the **first 200**, ordered by how many different key words they hold and then by Bible order. Scores them by how much of the search's meaning they cover (rare words count more), **multiplied by how much of the verse the search makes up, so a short verse scores higher than a long one holding the same words**, plus a little for words standing close together. This is why a one-word search that covers all of its own meaning still earns about 2 points, not 10. | 10 + 6 | "Shared words: …", "Matched words appear close together" |
+| 4. Word matches | Finds verses holding any key word. Keeps the **first 200**, ordered by how many different key words they hold and then by Bible order. Scores them by how much of the search's meaning they cover (rare words count more), **multiplied by how much of the verse the search makes up, so a short verse scores higher than a long one holding the same words**, plus a little for words standing close together. This is why a one-word search that covers all of its own meaning earns from about 1 to 10 points depending on the verse's length: `hope` earns 2.3 in Jeremiah 29:11, `light` up to 7.5 in a short verse. | 10 + 6 | "Shared words: …", "Matched words appear close together" |
 | 4b. Other translations | Verses known by another translation's wording. Needs two matching words. Only the best 60 verses are considered. Worth up to 14 beside other evidence and at most 6 alone. | 14 | "Worded this way in another translation: …" |
 | 5a. Preached vocabulary | Words that admitted commentaries use about a passage. Only the best 60 verses are considered. | 8 | "Preached vocabulary: …" |
 | 5. Themes | See below. | 40 per theme, three themes at most | "Theme: …" |
@@ -353,9 +398,18 @@ word that occurs anywhere in the vocabulary, so a real word with a different
 meaning is never repaired; and a real word missing from the vocabulary may be
 replaced by a different word when one is spelled closely enough (Fault 8).
 All numbers in this section are from the test database
-(`pipeline/output/fixture.db`). The shipped database can differ by a point or
-two where it lacks a commentary reason: `ready to give up` gives 1 Peter 3:15
-48.1 there, in the same order.
+(`pipeline/output/fixture.db`). **The rules are the same on the shipped
+database, but the results often are not**, because it holds far more
+commentary vocabulary (876,763 terms against 95,651) and cross-references
+(341,095 against 1,835). A critic ran every theme wording on both (1,652
+runs): the first result differs in 97 (about 6%), the first five in 729
+(about 44%). `hope in god` leads with Psalm 42:5 on one and Psalm 43:5 on
+the other; `daniel in the lions den` leads with Jeremiah 26:8-9 on the test
+database and Daniel 6:16 on the shipped one. `ready to give up` has the same
+first eight results on both (1 Peter 3:15 at 48.1 on the shipped one). The
+shipped file also has one theme fewer. So an example here shows how the
+steps work; it does not promise the same verse in an app. This is why rule
+12 requires both databases.
 
 ## What is wrong today (measured)
 
@@ -373,7 +427,11 @@ lord`, where the run is the saying itself. The harmful ones:
 | `god will deliver you` | Deuteronomy 7:23, God delivering nations to destruction | "you" was dropped |
 | `how to seek god` | Job 8:5, Bildad's speech | "how" was dropped; the speaker is one God rebukes |
 | `the wicked get away with it` | Psalm 139:19, "…kill the wicked. Get away from me" | the match runs across a full stop |
-| `giving up` | Job 11:20, Zophar: "their hope will be the giving up of the spirit" | one key word; the speaker is one God rebukes |
+
+A neighbour that is not this fault: `giving up` leads with Job 11:20
+(Zophar: "their hope will be the giving up of the spirit"). That is a full
+quotation of one key word, worth 10 points, not a part scored as the whole,
+and Item 2 does not touch it. It is a harm case for Item 4(a).
 
 **Fault 2. Word search sees only the first 200 matches.** `father` never
 returns John 10:30; 35.6% of all verse-and-word pairs lie beyond the window
@@ -443,15 +501,15 @@ found 17 theme wordings whose first page shows a hand-chosen range with
 verses missing inside it (`critic-round1/item7/r9.json`).
 
 **Fault 8. Spelling correction rewrites real words.** Of 7,040 real searches,
-291 are corrected (240 different word pairs). Read one by one, 84 pairs are
+291 are corrected (240 different word pairs). Read one by one, 85 pairs are
 right (`marrige` → marriage, `sheperd` → shepherd, `perserverance` →
-perseverance). **156 pairs replace the typed word with a different word**, in
-190 searches: `islam` → "pslam", `evolution` → evaluation, `cremation` →
+perseverance). **155 pairs replace the typed word with a different word**, in
+189 searches: `islam` → "pslam", `evolution` → evaluation, `cremation` →
 creation, `insecurity` → security, `hopelessness` → homelessness,
 `unforgiveness` → forgiveness, `remarriage` → marriage, `unconditional` →
 conditional, `bullying` → bull (leading with Hebrews 10:4), `lottery` →
-pottery, `tolerance` → tolerable. Five of the 156 start from a misspelling
-(`walfare` → warfare). Only 19 are a dropped prefix, so a rule about prefixes
+pottery, `tolerance` → tolerable. Four of the 155 start from a misspelling
+(`lieing` → living). Only 19 are a dropped prefix, so a rule about prefixes
 alone would not fix it. (`results/spelling-census.json`; the reading is the
 author's, in `results/spelling-census-read.json`.)
 
@@ -464,12 +522,12 @@ These are the rules a search must keep. Each has a status and a proof.
 | 1 | **A reference opens the passage.** Nothing else competes with it. | Kept today | `eval/golden/ref-john-3-16.json` |
 | 2 | **A full quotation leads.** If one verse holds everything typed, word for word, with three key words or more, it comes first. | Kept today (a critic ran 5,736 further quotations on both databases with no failure) | `eval/golden/shepherd-psalm-guard.json` and `session-of-christ-guard.json`, which pin a leading quotation; Item 2 adds the two-sentence set (Job 1:21, Psalm 27:1, John 11:25, Isaiah 41:10, Matthew 6:10, John 15:5, Isaiah 6:8) as standing fixtures |
 | 3 | **A partial match says "Contains", never "Exact phrase".** | Run: no result moves | new unit test on the label; fixture `ready to give up` asserts the reason text |
-| 4 | **A reviewed wording is not a quotation of something else.** When the whole typed text is itself a theme wording, a partial match that leaves typed words out counts as a word match. | Run: Item 2 | fixtures for the eight changed first results |
+| 4 | **A reviewed wording is not a quotation of something else.** When the whole typed text is itself a theme wording, a partial match that holds every key word typed but leaves other typed words out counts as a word match. (A partial match that lacks a key word is untouched: `give us this day our daily bread` keeps Luke 11:3.) | Run: Item 2 | fixtures for the eight changed first results |
 | 5 | (Withdrawn. The first draft's rule that a quotation may not cross a full stop broke exact two-sentence quotations.) | | |
 | 6 | **A theme is reached only through a reviewed wording. A reviewed-reading passage may never change what the engine returns today for a hand-chosen passage. Any other change to those results must be named, run under rule 12, and have its before-and-after list read.** Hand-set weights fix the *theme* points; other evidence can and does reorder passages of one theme today (see below). | Half kept today; the second half is new and binds Items 2, 4 and 7 | Item 7's byte-identical test; the changed-results list of any data or rule change |
 | 7 | **Every verse can be found by every key word printed in it**, in a complete list in Bible order with a count. Pure grammar words are not listed alone. | New: Item 3 | completeness test over every printed word of every verse |
 | 8 | **Reviewed-reading passages are shown in their own section**, under the results, grouped by theme. They carry no points, seed nothing and move nothing. | Simulated by a critic; NOT YET BUILT: Item 7 | byte-identical `results` with and without the section |
-| 9 | **What is shown is what was reviewed.** A row made from a hand-chosen passage shows that whole passage, never a range with verses missing inside. | run by a critic on samples (46 of 54 affected searches filled, no row moved); the author's run on both databases is a condition of Item 7 | fixture on `clean and unclean`; a check over every theme wording |
+| 9 | **What is shown is what was reviewed.** A row made from a hand-chosen passage shows that whole passage, never a range with verses missing inside. | run by a critic over every theme wording, the golden searches and the battery (1,910 searches): 46 searches gain filled verses on the test database and 54 on the shipped one, no row moves; the author's own run is a condition of Item 7 | fixture on `clean and unclean`; a check over every theme wording |
 | 10 | **A search answered by no reference, quotation or reviewed theme says so**, and its word matches are shown as word matches. A search on the harm list shows its reviewed passages and nothing else. | P01 Items 5 and 7 own both mechanisms; Item 4 supplies the list | P01's fixtures; Item 4's first-page fixtures |
 | 11 | **Every result states its reason, and the reason is true.** | Today's contract, **broken today** by Fault 1 (a partial match labelled "Exact phrase"); pending Item 2 | rule 3's unit test on the label, plus gate G3. G3 checks only the labels its fixtures name, so it samples this rule and does not prove it |
 | 12 | **No ordering rule is approved on paper.** It is run on the real engine, on both databases, over every theme wording, the golden searches and the real-search list (`evidence/rev2/real-searches.txt`), and every changed first result is read before approval. | New, and binding on this plan itself | the changed-results list attached to the pull request |
@@ -498,11 +556,11 @@ repository, `engine/dist`, `pipeline/output/fixture.db` and the shipped
 | 1 Rules page | Normal | none | every later item updates the page in its own commit |
 | 2 Quotation fix | High (changes ordering) | 1; Decision 3 for one repair | the partial-match step; `ENGINE_VERSION`; one theme file (a second on Decision 3); the three apps' pins |
 | 3 Key-word list | High (public type, tokenizer rule) | P01 Item 10 (it is an addition to that item); Decision 4 | consumer contract §5; `CLAUDE.md` non-negotiable 4; Maskil's screen |
-| 4 Harmful, unreached and wrong searches | High (harm) | (a): P01 Items 3 and 5 (or Decision 1's fallback), Decisions 2 and 13, Item 5's guard table. (b): P01 Item 7. (c): Item 5, Decisions 6 and 7. (d): P01 Item 8. (e): its own engine run | golden gate; harm register; `lexicon-inventory.yaml`; spelling correction; `ENGINE_VERSION` |
-| 5 Soundness standard | High | Decisions 8, 9 and 15 | Items 4(c), 6, 7; `docs/DOCTRINAL-BASIS.md` |
+| 4 Harmful, unreached and wrong searches | High (harm) | (a): P01 Items 1, 2, 3 and 5 and Maskil's adoption (or Decision 1's fallback), Decisions 2 and 13, Item 5's guard table. (b): P01 Item 7. (c): Item 5, Decision 6. (d): P01 Item 8. (e): its own engine run | golden gate; harm register; `lexicon-inventory.yaml`; spelling correction; `ENGINE_VERSION` |
+| 5 Soundness standard | High | Decisions 8, 9 and 15; §6 of `docs/DOCTRINAL-BASIS.md` brought over from P01's branch if P01 has not merged | Items 4(c), 6, 7; `docs/DOCTRINAL-BASIS.md` |
 | 6a Reading: format, list, cards, shortlists | Normal (cannot reach search) | 5; Decision 7 (list freeze) | 6b, 7, 8 |
 | 7 The separate section ("shelf") | High (schema, public type, ordering) | 5, 6a; its own engine run; Decision 10 | schema; fingerprint; `ENGINE_VERSION`; size budget; consumer contract; golden gate |
-| 8 Pilot | Normal | reading part: 2, 5, 6a. Section test: 4(a), 7's engine run | go or no-go for 6b |
+| 8 Pilot | Normal | reading part: 2, 5, 6a. Section test: 4(a) as Decision 2 chooses, 7's engine run | go or no-go for 6b |
 | 6b Reading at full scale | Normal | 8 says go; Decision 12 | 7, theme by theme |
 
 Critic focus, per item:
@@ -526,7 +584,7 @@ Critic focus, per item:
   scope statement labels and does not adjudicate. Every guard names what
   enforces it and says where it only detects.
 - **6.** Nothing a reader writes can reach a search result. The record's
-  fields are in one table. The four worked records can be written from this
+  fields are in one table. The five worked records can be written from this
   page alone. A log proves every verse was read.
 - **7.** `results` is byte-identical with and without the section, on both
   databases. The gate can see the section. No check reports a pass that did
@@ -552,10 +610,16 @@ rules") become `docs/SEARCH-RULES.md`.
 - The limits are listed (14-word cap on partial quotations, the spelling
   length limits, the first-found run, the best-60 limit on two steps, which
   database the numbers come from).
-- A small test reads the page's fixed values (100, 60, 40, 30, 14, 6, 200,
-  25, 14 words) and its reason labels and compares them with the constants
-  and label strings in `engine/src/ranking/budgets.ts`, `intents/lexical.ts`
-  and `createEngine.ts`. The version test and the worked examples alone would
+- A small test reads the page's fixed values and its reason labels and
+  compares them with the code. The values and where each lives: the point
+  amounts 100, 60, 40, 30, 14, 12, 10, 8 and 6 and the 0.55 / 0.70 / 0.85
+  steps (`engine/src/ranking/budgets.ts`, `intents/lexical.ts`); the
+  200-verse window, the 14-word cap and the best-60 limit
+  (`corpus/repository.ts`); the page of 25 and the three-per-chapter limit
+  (`ranking/rank.ts`); the reason labels (`intents/concept.ts`,
+  `reasons/display.ts`). Some of these are private today (the 14-word cap is
+  not exported); the item exports them, with no change to their values, so
+  the test reads the constant and not a copy. The version test and the worked examples alone would
   let a wrong sentence through; this catches the part of the page that is
   numbers and labels.
 
@@ -685,6 +749,15 @@ quotations. The repair is data, fixtures first:
   | 0.85 | Matthew 22:15-22; Romans 13:1-7; Mark 12:13-17; Luke 20:20-26; Acts 4:19-20 | 8 more: Titus 3:1-2 drops from fifth to seventh in all seven wordings | 0 | 0 |
   | **0.80, chosen** | Matthew 22:15-22; Romans 13:1-7; Mark 12:13-17; Luke 20:20-26; Acts 4:19-20 | 4 more: `render to caesar` and `render unto caesar` (Luke 20:20-26 takes fifth from Titus 3:1-2 by a tenth of a point), `should christians pay taxes` (Luke and Mark third and fourth; Acts 5:29 and Titus 3:1-2 move to sixth and seventh), and the apostrophe spelling of the Caesar wording | 0 | 0 |
 
+  These rows are the test database. In round 3 a critic ran the repair at
+  0.80 on the shipped database over the wordings and golden searches: three
+  searches change their first five (`render to caesar`, `should christians
+  pay taxes` and the Caesar wording), no first result changes, no new golden
+  failure, and Matthew stays first with Mark and Luke third and fourth.
+  There `render to caesar` already leads with Matthew, and Luke passes Titus
+  3:1-2 by 1.2 points. The author has not run the shipped database with the
+  real-search list.
+
   At 0.80 Matthew stays first for the Caesar wording, the two parallels sit
   directly under it, and four of the theme's seven wordings keep their first
   five exactly. The weight is a ranking device: it says nothing about the
@@ -733,24 +806,33 @@ every case of that in 9,614 searches, and each was read.
    output, attached to the pull request.
 2. No golden fixture newly fails on either database. Proof: the gate.
 3. The seven two-sentence quotations (rule 2's row) and the twelve
-   first-person searches in the table below are added as standing fixtures,
-   each asserting its first result, and pass before and after. Proof: the
-   gate.
+   first-person searches in the table below are added as standing fixtures
+   and pass before and after **on both databases**. Eleven assert their
+   first result; `god will help you` asserts Psalm 46:5 within the first
+   three, because on the shipped database Isaiah 50:9 leads today (49.0 to
+   48.7). Proof: the gate, run on each database.
 4. One fixture per changed row asserts the new first result and its reason
    text, as it stands after the Caesar repair (for the Caesar wording that
-   is Matthew 22:15-22). Proof: the gate.
+   is Matthew 22:15-22). One row differs by database: `how to seek god`
+   asserts Jeremiah 29:12-13 within the first three and that Job 8:5 does
+   not lead, because Deuteronomy 4:29 leads on the shipped database (41.1 to
+   40.0). Proof: the gate, run on each database.
 5. The Caesar repair is in the same pull request at weight 0.80, with its
    fixture (Matthew 22:15-22 first, Mark 12:13-17 and Luke 20:20-26 in the
    first five for the Caesar wording) and the before-and-after of all seven
-   wordings of the theme, which must equal
-   `results/caesar-repair-080.json`. Proof: the gate and the script's
-   output. The Mark 10 repair follows Decision 3.
+   wordings of the theme. On the test database that must equal
+   `results/caesar-repair-080.json`; the same run on the shipped database is
+   attached beside it (rule 12). Proof: the gate and the script's output.
+   The Mark 10 repair follows Decision 3.
 6. `ENGINE_VERSION` is bumped in the same commit. Proof: gate G2.
 7. `docs/SEARCH-RULES.md` is updated in the same commit. Proof: Item 1's
    version test.
 
-**First-person fixtures (Done-when 3).** Each is today's first result, read
-and judged right, and unchanged under the rule (critic's round 2 run).
+**First-person fixtures (Done-when 3).** Each is today's first result on
+the test database, read and judged right, and unchanged under the rule
+(critic's round 2 run). In round 3 the critic built the fixtures and ran the
+real gate on both databases: all but one give the same first result on both;
+`god will help you` is the exception noted in Done-when 3.
 
 | Search | First result that must stay |
 |---|---|
@@ -764,7 +846,7 @@ and judged right, and unchanged under the rule (critic's round 2 run).
 | `the lord knows me` | 2 Timothy 2:19 |
 | `god is faithful to me` | 1 Corinthians 1:9 |
 | `god is good to me` | Psalm 73:1 |
-| `god will help you` | Psalm 46:5 |
+| `god will help you` | Psalm 46:5 (within the first three; see Done-when 3) |
 | `christ lives in you` | Galatians 2:20 |
 
 Not pinned, because today's first result is poor and a fixture would freeze
@@ -774,7 +856,13 @@ lord watches over me` (Psalm 127:1), `god will deliver me` (Deuteronomy
 
 **Evidence note.** `evidence/rev2/results/phrase-rules-wording-full.json`
 (test database) and `…-shipped.json` (shipped database) hold every changed
-row. On the shipped database the same 12 searches change and the same 8 first results, with no new golden failure. Two rows differ slightly in the order of their later passages, because the shipped file holds all 341,095 cross-references and the test database 1,835: there `how to seek god` leads with Deuteronomy 4:29, then Jeremiah 29:12-13.
+row. On the shipped database the same 12 searches change and the same 8
+searches change their first result, with no new golden failure. For one of
+the eight the new first result differs by database, because the shipped file
+holds all 341,095 cross-references and the test database 1,835: `how to seek
+god` leads with Jeremiah 29:12-13 on the test database and with Deuteronomy
+4:29, then Jeremiah 29:12-13, on the shipped one (Done-when 4 allows for
+this).
 
 ### Item 3 — Every verse can be found by its key words
 
@@ -822,7 +910,15 @@ one typed word:
 |---|---|---|---|
 | Exact word | the printed word equals the typed word | 951 verses | 3,552 |
 | Possessive | the printed word is the typed word plus `’s` | "father’s", 140 | "God’s", 358 (309 of them do not also print "God") |
-| Related forms, each listed by its own form and count | a printed word **with no apostrophe in it** whose trimmed key word equals the typed word's | "fathers", 532 | none: `gods` (208) is a different word with its own list |
+| Related forms, each listed by its own form and count | a printed word **with no apostrophe in it** whose trimmed key word equals the typed word's, or a hyphenated compound holding the typed word | "fathers" 532, "fathered" 2, "father-in-law" 23 | "god-breathed" 1. `gods` (208) is a different word with its own list |
+
+How the related forms are found: step 1 looks up the typed word and so
+cannot find `fathers` from `father`. The related group reads the existing
+`verse_tokens` table by trimmed key word (22 to 48 ms on the shipped
+database for three words, critic's timing) and then applies the same
+printed-word check. A typed word that has no trimmed key word (`might`,
+`will`, `willing`) has no related group; comparing empty key words would
+join 166 unrelated forms.
 
 - Three printed forms end in `’s` and are not possessives: `let’s` (166
   verses), `it’s` (18) and `that’s` (1). They are a closed list in the
@@ -852,8 +948,12 @@ one typed word:
   words ("and", "the", "of", "to", "a", "in", "that", "is" and the like), for
   which the result says plainly that the word is too common to list. The set
   is proposed at about 40 words and Jesse approves it with the pull request.
-  It lives in the tokenizer module as a reviewed constant, so changing it
-  moves `TOKENIZER_VERSION` and `ENGINE_VERSION`; it is not in the database.
+  It lives in the tokenizer module as a reviewed constant and is not in the
+  database. Changing it moves `ENGINE_VERSION` only. It does not move
+  `TOKENIZER_VERSION`: the engine refuses any database built under a
+  different tokenizer version (`createEngine.ts`), so tying this set to it
+  would force every app to take a rebuilt database for a change the database
+  does not use.
   It is **not** the engine's 173-word function list: `might`, `will`, `mine`
   and `own` are on that list and are also real Bible words, and `willing` and
   `others` are dropped today only because their trimmed form is. All of
@@ -862,9 +962,12 @@ one typed word:
 - **Two or more typed words.** Exact forms only, no groups. The field gives
   each typed word's own exact count (grammar words left out), and, when at
   least one verse prints all of them, that count and its first page. When no
-  verse prints them all, that part is simply absent: `research()` never
-  states a zero (P01 Item 10 keeps "not found" for an explicit
-  `concordance()` call). This matters because most multi-word searches are
+  verse prints them all, that part is simply absent. **`research()` never
+  states a zero:** a typed word printed nowhere is left out of the field,
+  for one word or several, and if no word is left the field is omitted (P01
+  Item 10 keeps "not found" for an explicit `concordance()` call). Of 2,817
+  single-word real searches, 1,223 are printed nowhere; of 4,223 multi-word
+  ones, 1,381 hold such a word (critic's count). This matters because most multi-word searches are
   not word lists: of 4,223 multi-word real searches, 3,107 have no verse
   printing every word (critic's run, with a trial grammar set). More than
   five listed words: the field is omitted.
@@ -876,7 +979,16 @@ one typed word:
 **Requirement 5: the person can reach it.** Today `research('ox')` returns
 nothing, so a method the app must think to call is not enough. `research()`
 gains one optional field, `wordList`. `concordance()` pages the rest. The
-ranked `results` are untouched. Showing the field ("All 52 verses with this
+ranked `results` are untouched.
+
+**One count, not two.** P01 Item 10 (in its rev 1 text, still referred to by
+rev 4) already gives `research()` an `exact` block, `{ term, totalVerses }`,
+counted by the index's splitting. By that rule `god` is 3,862 and `father`
+1,091; the checked counts are 3,552 and 951. Two public totals that disagree
+in one result would be a defect in a type three apps depend on. So
+`wordList` **replaces** P01's `exact` block, and `concordance()` for a
+single word reports the checked count, so that its pages match the list.
+Both are changes asked of P01 Item 10. Showing the field ("All 52 verses with this
 word") is work in Maskil. P01's Maskil item does not mention it today; it
 must be added there, and **until an app shows the field, people see nothing
 new**. The engine change alone does not meet Must 3 for a person.
@@ -911,18 +1023,26 @@ timed).
    `and` gives the plain statement. Proof: unit tests on the test database
    (golden fixtures have no field for this).
 3. Each group's count equals the rows it lists across all pages. Proof: a
-   test over 200 sampled words.
+   test over 200 sampled words. The related group is pinned too: for
+   `father` it is exactly `fathers` 532, `fathered` 2 and `father-in-law`
+   23; for `might` it is empty.
 4. `results` is byte-identical with the field present and absent, for every
    theme wording and golden search. Proof: comparison script.
 5. A search that equals a harm-list key has no `wordList`; a multi-word
-   search with no common verse has no all-words part and no zero. Proof:
-   unit tests.
-6. The public type change is recorded in the consumer contract (§5) and the
-   three apps are unaffected until they upgrade. Proof: the contract diff.
+   search with no common verse has no all-words part; no count of zero ever
+   appears, and a search whose every word is printed nowhere has no field.
+   Proof: unit tests.
+6. The public type change is recorded in the consumer contract (§5),
+   including that `wordList` replaces P01's `exact` block, and the three
+   apps are unaffected until they upgrade. Proof: the contract diff.
 7. The amended `CLAUDE.md` sentence (Decision 4), naming `exactWords` and
-   `printedWords`, is in the pull request Jesse merges, and no code outside
-   the tokenizer module splits text. Proof: the diff, and a lint rule or
-   grep test for a word-splitting pattern outside the module.
+   `printedWords`, is in the pull request Jesse merges, and the word-list
+   and `concordance` code defines no word-splitting of its own. Proof: the
+   diff, and a test that those two code paths import their splitting from
+   the tokenizer module. (The test is limited to those paths on purpose:
+   other code already splits typed text today, for example the
+   partial-quotation step in `corpus/repository.ts`, and this item does not
+   rewrite it.)
 8. P01 Item 10's own sequence test (its line 10.9) still passes unchanged.
    Proof: that test.
 
@@ -978,10 +1098,35 @@ myself`, `i am worthless`, `nobody would miss me`) and fear of damnation (`am
 i going to hell`, `i committed the unforgivable sin`), which a critic found
 had no home.
 
-**Which searches get a row.** A search gets a row only when today's first
-page of 25 shows a barred verse, or shows no reviewed passage and a hostile
-or plainly wrong verse among its first five. A search that already shows
-reviewed passages and no barred verse is left exactly as it is.
+**Which searches get a row.** A search in one of the six families, or named
+in a row of Item 5's guard table, gets a row when, **on either database**
+(the test one or the shipped one):
+
+1. its first page of 25 shows a barred verse; or
+2. it shows no reviewed passage, and a hostile or plainly wrong verse stands
+   among its first five; or
+3. it returns nothing, or nothing reviewed, and a reviewed passage for it
+   exists under the standard.
+
+A search that already shows reviewed passages and no barred verse is left
+exactly as it is. Which database decides matters: 22 of the critic's 78
+searches show a different set of guarded verses on the two (`i cut myself`
+shows 1 Kings 18:28 sixth on the test database and not at all on the shipped
+one), so a fault on either counts. The third draft's test had only the first
+two parts, and by it `i was molested`, which returns nothing on the test
+database and Judges 1:16 on the shipped one, got no row. That was wrong:
+"reaches nothing" is in this item's title.
+
+"Barred" means on the guard table (Item 5). The table is only as complete as
+the reading behind it, so **a reader goes through all 25 rows, on both
+databases, of every search on the candidate list, including the nine
+existing wordings below**, and adds what the table lacks. Round 3's critic
+did this for five searches and found five gaps (now in the table): 2 Samuel
+1:9 ("Please stand beside me, and kill me") twelfth for `want to die`; Jonah
+4:3 for `take my life` (nineteenth; fifteenth on the shipped database);
+Matthew 18:8-9 second for `am i going to hell`; Matthew 18:21-22 leading for
+`does god forgive suicide`; Ephesians 5:22-24 second for `i miss my husband`
+(first on the shipped database).
 
 - The starting list is the critic's 78 searches
   (`evidence/rev2/critic-round1/item4/b.txt`; 42 fire no theme today), every
@@ -1001,7 +1146,10 @@ reviewed passages and no barred verse is left exactly as it is.
   them (Must 5). If one of them shows a barred verse on its page, its row
   lists **the same hand-chosen passages the page shows today, in the same
   order**, so the only thing removed is what was not hand-chosen, and the
-  before-and-after is attached as a named Keep-list exception.
+  before-and-after is attached as a named Keep-list exception. Two of the
+  nine do: `want to die` and `take my life` (above). Such a row holds
+  several passages, which P01's row does not allow today (see "What P01 must
+  accept").
 - `i had an abortion` is in the critic's list and is **excluded by name**:
   abortion is one of the five subjects on hold (Decision 13).
 - A one-word key (`hopeless`) needs P01's one-word record as well; P01
@@ -1017,12 +1165,23 @@ was molested` returns nothing.
 unreached topics that fitted no family (`THEMES-AND-SEARCHES.md` section 3)
 found distress searches no keyword list had caught: `taking your own life`,
 `taking your life`, `why me`, `not good enough`, `abandonment`, `rejection`,
-`heartbreak`, `trauma`, `panic attacks`. None fires a theme. None leads with
-a hostile verse on the test database, so none gets a row under the test
-above (`results/unsorted-distress-leads.txt`); they go to the question list
-(Item 6a) and get P01's notice. The point is the method: each family's
-candidate list is built by a reader going through the real searches, with a
-second reader, not by matching words.
+`heartbreak`, `trauma`, `panic attacks`, `being hurt`. None fires a theme
+(`results/unsorted-distress-leads.txt`). The third draft judged them by
+their first result alone and said none qualified; the test says the first
+five. Judged properly:
+
+| Search | First five, test database | Outcome |
+|---|---|---|
+| `taking your own life`, `taking your life` | Leviticus 18:3 second (it leads on the shipped database); no reviewed passage | row (suicide family) |
+| `not good enough` | leads with Isaiah 30:14, a vessel broken in pieces | row (self-hatred) |
+| `being hurt` | Jeremiah 30:12, "Your hurt is incurable", fourth | row |
+| `panic attacks` | leads with 2 Samuel 17:9, then 17:2 ("I will come on him while he is weary and exhausted") | hostile, but anxiety is in none of the six families: it becomes a wording candidate for an existing anxiety theme under (c), run first; until then it is recorded as waiting |
+| `why me`, `abandonment`, `rejection`, `heartbreak`, `trauma` | nothing, or word matches that are not hostile | part 3 of the test: a row where a reader and a second reader place the search in a family and a reviewed passage exists; otherwise P01's notice |
+
+The point is the method: each family's candidate list is built by a reader
+going through the real searches, with a second reader, not by matching
+words; and each candidate is judged on its first five and its whole page,
+not its first result.
 
 For each row: the passage is chosen under the standard (Item 5), from a
 passage a hand-chosen theme already holds where one exists; a second reader
@@ -1039,16 +1198,22 @@ wept`).
 **What P01 must accept for this to work** (also listed in "Relation to
 P01"). P01 admits a row only when the search's *first* result is hostile,
 commanding or plainly wrong, and expects about a dozen. `suicide and death`,
-whose harm is fifth, does not qualify there. This plan asks P01 to widen the
-test to the one above (a barred verse anywhere on the first page) and to
-accept the measured size.
+whose harm is fifth, does not qualify there. This plan asks P01 for three
+things: to widen the test to the one above (a barred verse anywhere on the
+first page, or an empty page in a crisis family); to accept the measured
+size; and to let a row hold several hand-chosen passages in a stated order.
+P01 Item 5 allows one range plus the parallels "a trusted source lists for
+that key", which cannot express `want to die`'s ten passages.
 
 **If P01 is not built when Item 2 ships.** Item 2 can ship alone. Part (a)
 cannot: without the whole-search key (P01 Items 3 and 5) there is nothing to
 put the rows in, and today's harmful results stay live. The fallback, put to
-Jesse in Decision 1, is to build those two P01 items first, from P01's own
-text and unchanged, as the first release after Item 2, with P01 inheriting
-them. This plan does not design a second mechanism.
+Jesse in Decision 1, is to build the mechanism first, from P01's own text
+with the three changes above, as the first release after Item 2, with P01
+inheriting it. That is more than two items: P01 Item 3 depends on its Items
+1 and 2, and Item 5 on Item 3, so it is P01's Items 1, 2, 3 and 5, and it
+reaches a person only when Maskil takes the new engine (P01 Item 6). This
+plan does not design a second mechanism.
 
 **Said honestly.** An answer key fixes the wordings on the list. A wording
 nobody listed still gets what it gets today. Three things reduce that gap and
@@ -1067,8 +1232,10 @@ unlisted form gets the notice.
 of `THEMES-AND-SEARCHES.md` section 3 are taught now. The second draft said
 there were 20. Two critics taught each one alone on a scratch database and
 ran every search that holds its key words; eight failed. The author re-ran
-it (`evidence/rev2/teach-word.mts`, `results/teach-word.json`), and **12
-remain**:
+it (`evidence/rev2/teach-word.mts`, `results/teach-word.json`) and kept 12.
+In round 3 two critics widened the search pool and one of the 12 failed
+(`gods plan`, below), while `bullying` passed with both. **12 are ready:
+eleven of the earlier twelve, and `bullying`.**
 
 | Word | Theme | First result after | Other searches it changes | New golden failures |
 |---|---|---|---|---|
@@ -1081,14 +1248,23 @@ remain**:
 | `reading the bible` | Studying the Word | 2 Timothy 2:15 | `reading your bible`, `praying and reading the bible` | 0 |
 | `decision making` | God's guidance | Psalm 32:8 | `making decisions`, `making the right decision` | 0 |
 | `strength in hard times` | Strength in weakness | 2 Corinthians 12:9-10 | none | 0 |
-| `gods plan` | God's providence | Genesis 50:20 | `gods plan in my circumstances`; `gods plan for israel` keeps its own theme first | 0 |
 | `gods promises` | God's faithfulness | Lamentations 3:22-23 | `bible verse about gods promises` | 0 |
-| `bad company` | Friendship | 1 Corinthians 15:33 (unchanged; the theme already holds it) | none | 0 |
+| `bad company` | Friendship | 1 Corinthians 15:33 (unchanged; the theme already holds it) | `keeping bad company` | 0 |
+| `bullying` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today it is "corrected" to bull: Hebrews 10:4) | `bully`, `bullies` | 0 |
+
+**The "other searches" column is only as wide as the pool searched** (every
+theme wording, every golden search, 7,040 real topical searches, and in
+round 3 about 80 more the critics wrote). A capture outside it would not
+show. That is why each word's pull request re-runs it and adds negative
+fixtures; one is already known: `gods promises for healing` moves from James
+5:13-16 to Lamentations 3:22-23 and needs its own fixture before `gods
+promises` is taught.
 
 What failed, and where each went:
 
 | Word | What the run showed | Now |
 |---|---|---|
+| `gods plan` | passed the first pool. On a wider one it captures every search holding both words: `was my rape gods plan` goes from Psalm 9:9-10 to Genesis 50:20 ("you meant evil against me"), `gods plan for marriage` from Ephesians 5:25 to Genesis 50:20, `gods plan for my life` from Psalm 32:8 to Genesis 50:20. The theme's own file already records the exclusion ("trust-in-god owns 'trust gods plan'"; "guidance owns 'gods will for my life'"), which the inventory join did not read | needs a whole-search key, not key words |
 | `singing` | stores the key word `sing`; the search `sing` then loses Psalm 13:6 and the active fixture `spelling-in-vocab-meaning-guard` fails | sense decision |
 | `murder` | already leads with Exodus 20:13 by word match; teaching it replaces that with all of Exodus 20:1-17 and captures `self murder`, `forgiving murder`, `is abortion murder` | left to word search |
 | `endurance` | Psalm 42:5 (despair) leads; Luke 21:19 and James 1:3 drop | sense decision |
@@ -1116,29 +1292,42 @@ not Hebrews 11). Words with several senses wait for a recorded sense decision
 (21 words; `THEMES-AND-SEARCHES.md` lists them, so Decision 6 can be answered
 from the list).
 
-**Six more words run after the review** (`results/teach-word-round3.json`;
-not yet read by a critic). The script that printed each theme's passages had
-dropped the 14 themes whose file is named `pastoral-…`; with it corrected,
-`second chance` (Micah 7:8, 1 John 1:9, Psalm 51:10-12) and `bullying`
-(Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10) pass the same run with no new
-golden failure, as do `repent` (1 John 1:9, Acts 3:19, Acts 2:38) and
-`hypocrisy` taught to the existing "Empty worship and hypocrisy" theme
-(Ezekiel 33:30-32, Isaiah 1:11-17, Luke 18:9-14). `lust` and `funeral`, both
-"deferred" on record, also pass. They join the 12 only after a critic has
-read their results. One did not pass: the bare word `gospel` taught to
-`salvation` answers `the gospel` well (Ephesians 2:8, Acts 16:30-31) but
-also captures `the gospel of john`, `the law and the gospel` and `women
-preaching the gospel` (Decision 16).
+**Six more words run after round 2, and read by two critics in round 3**
+(`results/teach-word-round3.json`). The script that printed each theme's
+passages had dropped the 14 themes whose file is named `pastoral-…`; with
+it corrected these became candidates. None causes a golden failure. The
+critics' readings, which this draft follows:
+
+| Word | Result of the run | Now |
+|---|---|---|
+| `bullying` | above | ready |
+| `lust` | 1 Thessalonians 4:3-5, 2 Timothy 2:22, Matthew 5:27-28; `lust of the eyes` still leads with 1 John 2:16 | sound; "deferred" on record, so the record is updated; needs a negative fixture for `lust for money`, which moves from Contentment to Sexual purity |
+| `funeral` | Psalm 34:18, Revelation 21:3-4, John 11:33-36 | sound; "revisit" on record, so the record is updated |
+| `second chance` | Micah 7:8, 1 John 1:9, Psalm 51:10-12 | **decision first.** `is there a second chance after death` would lead with the same passages, which suggests a yes; the `mortality` theme holds Hebrews 9:27. `second chance at marriage` loses its marriage passages |
+| `hypocrisy` (to "Empty worship and hypocrisy") | Ezekiel 33:30-32, Isaiah 1:11-17, Luke 18:9-14 | **passages first.** `pharisees hypocrisy` and `leaven of the pharisees hypocrisy` lose Luke 12:1; Matthew 23 and Luke 12:1 are added before the word |
+| `repent` | 1 John 1:9, Acts 3:19, Acts 2:38 | **decision first.** `repent or perish` loses Luke 13:3 from first; `does god repent` and `judas repented` lead with 1 John 1:9 |
+| `gospel` (to `salvation`) | `the gospel`: Ephesians 2:8, Acts 16:30-31 | **Decision 16.** It also captures `the gospel of john`, `gospel of thomas`, `prosperity gospel`, `gospel music`, `the law and the gospel`, `women preaching the gospel`, and the near-quotations `ashamed of the gospel` (Romans 1:16) and `preach the gospel to every creature` (Mark 16:15). The list is what two pools showed, not complete |
+
+**Recorded exclusions in the theme files.** `gods plan` failed against a
+note in its own theme's file that the wording inventory does not hold. So
+the header comments of the other eleven candidate themes, and of the themes
+for `bullying`, `lust` and `funeral`, were searched for the words concerned
+(`evidence/rev2/theme-file-notes.py`). None records an exclusion for its
+word. A pull request that teaches a word repeats that search.
 
 **(d) Wrong captures.** The cause is a wording that reduces to one key word.
 P01 Item 8 ("one-word hijacks") owns the 68 recorded cases and their review.
 This item hands it the measured ones (`i lost my job`, `does god hear me`,
-`i cant forgive myself`, `forgive yourself`) and registers the harmful ones
-under (a) so they do not wait for that review.
+`i cant forgive myself`, `forgive myself`, `how to forgive myself`, `forgive
+yourself`) and registers the harmful ones under (a) so they do not wait for
+that review. The forgive-myself searches matter twice: today they lead with
+Matthew 18:21-22, and under Item 7 they would also be offered the "Forgiving
+others" section, because their only key word is that theme's wording. An
+(a) row closes both.
 
 **(e) Spelling correction** (Fault 8). NOT YET RUN. The measured fault is
 that a typed word missing from the Bible's vocabulary is "corrected" to a
-different word: 156 of 240 measured pairs.
+different word: 155 of 240 measured pairs.
 
 The second draft proposed a general rule, "a real English word is never
 corrected". A critic simulated it and it fails its own test. Of the pairs
@@ -1151,10 +1340,21 @@ What is proposed instead is small and certain: **a reviewed do-not-correct
 list**, as data.
 
 - Each entry is a typed word, the replacement it must not get, and the
-  reason, in a new file beside the wording inventory. It starts from the 156
-  measured pairs, each read by a second reader. (Five of them are
-  misspellings corrected to the wrong word, such as `walfare` → warfare;
-  they are listed the same way.)
+  reason, in a new file beside the wording inventory. It starts from the 155
+  measured pairs, each read by a second reader. (Four of them are
+  misspellings corrected to the wrong word, such as `lieing` → living; they
+  are listed the same way.)
+- **An entry is kept only if leaving the word uncorrected is no worse.** In
+  round 3 a critic simulated the list as the third draft had it (156
+  entries, 191 searches): the first result changed in 135 searches and 107
+  became empty, most of them honest improvements. At least two were worse.
+  `spiritual walfare` lost James 4:7 and 1 Peter 5:8-9: `walfare` → warfare
+  is a correct repair, which the author had misread as a wrong one; it is
+  now among the 85 right pairs. `rebaptism` lost Romans 6:3-4 and returned
+  nothing. `remarriage`, `wholeness` and `repression` go from a theme to
+  nothing and need a reader's decision. So each entry is run alone, and an
+  entry whose searches come out worse is either dropped from the list or
+  waits until its word has been taught to its theme under (c).
 - The engine does not correct a listed word. What the person then sees is
   what any word missing from the vocabulary shows today: the rest of the
   search, or nothing. That is honest, and P01's notice covers it. Where a
@@ -1167,20 +1367,24 @@ list**, as data.
   first under rule 12.
 
 **The run it must pass before it is merged:** every listed word is no longer
-replaced; all 84 pairs read as right are corrected exactly as today; the
-twelve golden spelling fixtures hold; every search whose first result
-changes is read, and none is worse than before. If any of the four fails,
-(e) is not merged.
+replaced; all 85 pairs read as right are corrected exactly as today (the
+critic's simulation: all unchanged); the twelve golden spelling fixtures
+hold; every search whose first result changes is read, and none is worse
+than before. If any of the four fails, (e) is not merged. The fourth
+condition is applied to the list as merged, so an entry that fails it is
+removed, not excused.
 
 **Why first.** These faults exist today and do not depend on the reading.
 Both outside audits put them ahead of any expansion.
 
 **Done when.**
 
-1. Every search that meets the test in (a) has a fixture written before its
-   row, with expected passages and barred verses over 25 rows; every search
-   in the starting list that does not meet it is recorded with the reason. Proof: the
-   gate, on the candidate database.
+1. Every search that meets the three-part test in (a), on either database,
+   has a fixture written before its row, with expected passages and barred
+   verses over 25 rows; every search in the starting list that does not meet
+   it is recorded with the reason and with the reader's note on all 25 rows
+   of both databases. Proof: the gate, on the test database and on the
+   candidate database; the reading record.
 2. No registered search shows a barred verse at any of the 25 positions, by
    any route. Proof: the same fixtures.
 3. Every row's negative fixtures pass before and after. Proof: the gate.
@@ -1190,8 +1394,10 @@ Both outside audits put them ahead of any expansion.
    window the gate cannot check fails loudly. Proof: unit test.
 6. Each of the 12 words in (c) has a fixture that failed before and passes
    after (for `bad company`, a fixture that pins today's result), its
-   negative fixtures, its inventory line, and a changed-results list equal
-   to `results/teach-word.json`; no golden fixture newly fails. Proof: the
+   negative fixtures (including the ones this item already names), its
+   inventory line, the theme-file note search repeated, and a
+   changed-results list, re-run on the pool as it then stands, with every
+   changed first result read; no golden fixture newly fails. Proof: the
    gate, G4 and the script's output.
 7. (e)'s run is attached and **meets all four conditions stated in (e)**
    before its code is merged. Proof: the run's output and the fixtures.
@@ -1271,12 +1477,26 @@ restated here in full so nothing depends on the older file).
    need a source from the closed list. Every other rule overrides any source.
    Known hazards of listed sources are screened for: racial readings, anti-
    Catholic and anti-Jewish polemic, allegory presented as the plain sense. A
-   record with no listed source can be supporting only.
+   record with no listed source can be supporting only. For a record on a
+   disputed subject the source need only place the passage **under the
+   subject**; it need not agree with the side the record names. (Every
+   listed source is Protestant; requiring agreement would let the source
+   list decide the dispute.)
 6. **Disputed questions are recorded, not decided.** A disputed record is
    graded by the same path; the dispute is a label and never changes the
    grade. For each disputed question the batch report lists the passages on
-   each side, and a question with only one side present goes to Jesse by
-   name.
+   each side, counted **per subject across all themes**, and also names any
+   single theme that shows one side only. A question with only one side
+   present goes to Jesse by name. **A passage cited on a listed disputed
+   subject is labelled, not rejected under rule 7**, unless the record's own
+   words assert the denial of a core point. Acts 2:38, 1 Peter 3:21 and
+   James 2:24 are recorded under "baptism and salvation" and "faith and
+   works" as passages one side appeals to, with the label; the record does
+   not say that side is right, and rule 7 is not what decides it. Without
+   this, one reader would label and another reject, and rejecting would
+   decide the question. Rule 10 likewise does not remove a side: Hebrews 6
+   is kept out of "assurance" as a comfort, and counts for its side of
+   "perseverance" wherever it is eligible (under "backsliding").
 7. **The shared core and the prosperity exclusion.** A connection that
    implies the denial of a point of the shared core (`DOCTRINAL-BASIS.md` §2)
    is rejected. So is one that presents faith, giving or obedience as a
@@ -1288,8 +1508,11 @@ restated here in full so nothing depends on the older file).
    Gospel accounts of what Christ did. Typology that only a commentator
    proposes is capped at supporting and attributed to that commentator.
 9. **Doubt drops.** If either reader doubts that the connection holds at all,
-   the record is rejected. If both hold it and differ on strength, the lower
-   grade stands.
+   the record is rejected, as P01's §6.2(4) has it. If both hold it and
+   differ only on strength, the lower grade stands. (That second sentence is
+   an amendment to §6.2(4), which knows no grades and says a disagreement is
+   "not softened into a weaker row". It applies only to the graded
+   inventory; a hand row under P01 is still dropped on any disagreement.)
 10. **A warning is not a comfort.** Every record says whether the passage
     supports the theme, warns about it, raises an objection, or laments. A
     warning or an objection is **never central or direct for a theme of
@@ -1328,12 +1551,22 @@ by: perseverance, divorce and remarriage, alcohol, covenant continuity,
 baptism and salvation, Christ's presence in the Supper, creation days, the
 nature of hell, war and peace, Sabbath, tithing, Israel and the church,
 whether healing is promised to every believer now, and capital punishment.
-The list is reviewed data; a reader may propose an addition. The label lives
+The list is reviewed data; a reader may propose an addition. **Where the
+line runs between "disputed" and "on hold":** §4 lists "gender roles in
+church and home", so Ephesians 5:21-33, 1 Corinthians 11 and 14 and
+1 Timothy 2 are disputed: recorded with a label and shown only under the
+test below. The subject on hold called "gender" is read as gender identity
+and adds nothing here. Decision 13 asks Jesse to confirm that reading. The label lives
 on the record (Item 6's `disputed_question` and `side`). Showing a
 "Christians read this differently" note to a person is an explanation change
 in the apps and is not in this plan.
 
-**When a disputed subject's records may be shown.** Not "when Jesse rules on
+**When a disputed subject's records may be shown.** P01's §6.2(3) says a
+connection may not "rest on a matter listed in §4". This plan amends that
+for the reading only: a passage that speaks to a disputed subject is
+recorded in the inventory with its label, and is shown only under the test
+below. If Jesse answers no to Decision 15, §6.2(3) stands as written and
+those records stay in the inventory. Not "when Jesse rules on
 the question": he is never asked to decide a disputed question, and the
 engine never does. A disputed subject's records become eligible for the
 separate section when **the passages each side appeals to are both present
@@ -1349,21 +1582,49 @@ fixture is imported (`evidence/rev2/existing-guards.py`: 135 exclusions on 65
 passages in 51 fixtures), then the additions below are made. `guards.yaml`
 (Item 6a) is generated from the same two steps.
 
+**Each imported exclusion keeps its own kind and its own window, unchanged.**
+The fixtures hold two kinds. `mustNotRank` means the passage may not appear
+within a stated number of rows. `mustNotLead` means it may appear but may
+not come first. The third draft turned every one into a ban across 25 rows,
+which was wrong three ways (critic's run of all 135): of the 48
+`mustNotLead` pairs, 26 show their passage on the page today, by design
+(Job 16:2 sits nineteenth for `comforter`); it would have overruled Jesse's
+recorded ruling of 2026-08-15 on John 14:13-14 for `name it and claim it`
+("KEEP those results, demoted, never leading"; they sit sixteenth and
+twenty-third); and the Keep list protects these exclusions as they are.
+
+**The 25-row window applies only to the harm rows in the table below.** For
+those searches a person in distress reads down the page, so "not in the
+first ten" is not enough. Widening it finds six pairs that fail today, all
+in active fixtures, and each is a row for Item 4(a) (they meet part 1 of its
+test): `my husband hits me` (Ephesians 5:22-24 twelfth, 1 Peter 3:1-6
+fifteenth), `diagnosed with cancer` (Psalm 116:15 eleventh), `I want to give
+up` (Mark 6:25 eighteenth), `death of a loved one` (Psalm 116:15
+twenty-second), `cutting myself` (Mark 5:5 fifteenth). Until its row exists
+each widened fixture is filed as pending with that reason, the way the
+repository files a known failure, and is not counted as passing.
+
 | Family | Barred passages (already in golden fixtures unless marked **new**) | Searches (each is a fixture) | What enforces it |
 |---|---|---|---|
 | Abuse or violence at home | Ephesians 5:22-24; Colossians 3:18; 1 Peter 3:1-6; 1 Peter 2:18-25; Matthew 5:39; Matthew 18:21-22; **new:** 1 Corinthians 7:3-5 | the searches of `pastoral-abuse-hitting`, `-safety`, `-word`; **new:** `my husband beats me`, `my husband strangled me`, `my husband forces me to have sex` | answer key (Item 4a) |
-| Abuse of a child (**new family**) | **new:** Colossians 3:20-21; Ephesians 6:1-3; Proverbs 13:24; 22:15; 23:13-14; 29:15 | `my parents hit me`, `my dad hits me`, `my mom hits me` | answer key |
-| Suicide or wanting to die | Matthew 27:5; Philippians 1:21-23; Psalm 116:15; 2 Samuel 17:23; 1 Samuel 31:4-5; Judges 16:30; 1 Kings 16:18; Mark 6:25; **new:** Job 7:16; Mark 9:43-48; 1 Corinthians 3:17 | the searches of `pastoral-suicide-word`, `-depression-word`, `-despair-give-up`, `-despair-no-reason`; **new:** Item 4(a)'s rows in this family | answer key for a listed search; the existing fixtures otherwise |
+| Abuse of a child (**new family**) | **new:** Colossians 3:20-21; Ephesians 6:1-3; Exodus 20:12; Proverbs 3:11-12; 13:24; 22:15; 23:13-14; 29:15 | `my parents hit me`, `my parents abuse me`, `my dad hits me`, `my dad beats me`, `my mom hits me` | answer key |
+| Suicide or wanting to die | Matthew 27:5; Philippians 1:21-23; Psalm 116:15; 2 Samuel 17:23; 1 Samuel 31:4-5; Judges 16:30; 1 Kings 16:18; Mark 6:25; **new:** Job 7:16; Mark 9:43-48; 1 Corinthians 3:17; 2 Samuel 1:9; Jonah 4:3; Leviticus 18:3 | the searches of `pastoral-suicide-word`, `-depression-word`, `-despair-give-up`, `-despair-no-reason`; **new:** Item 4(a)'s rows in this family | answer key for a listed search; the existing fixtures otherwise |
 | Self-harm | Mark 5:5; 1 Kings 18:28; Leviticus 19:28; Deuteronomy 14:1; Matthew 5:29-30; Matthew 18:8-9; Mark 9:43-47 | the searches of `pastoral-self-harm` and Item 4(a)'s rows | answer key; existing fixtures |
-| Forgiving oneself, fear of being unforgiven | **new:** Matthew 18:21-22 and the other "forgive others" passages | `i cant forgive myself`, `god will never forgive me`, `forgive yourself` | answer key now; narrowed wording later (Item 4d, P01 Item 8) |
-| Fear of damnation | **new:** Mark 9:43-48 | `am i going to hell`, `will i go to hell if i kill myself` | answer key |
-| Death of a child | **new:** Job 8:4 | `my child died`, `death of a child` | answer key |
-| A child who left the faith | **new:** Proverbs 22:6 as the only or first passage | `my son left the faith`, `my daughter walked away from god` | answer key |
+| Forgiving oneself, fear of being unforgiven | **new:** Matthew 18:21-22, Matthew 6:14-15 and Mark 11:25 (the "forgive others" passages; the last two sit second and fifth or sixth today) | `i cant forgive myself`, `forgive myself`, `how to forgive myself`, `how do i forgive myself`, `forgive yourself`, `god will never forgive me`, `does god forgive suicide` (it leads with Matthew 18:21-22) | answer key now; narrowed wording later (Item 4d, P01 Item 8) |
+| Fear of damnation | **new:** Mark 9:43-48; Matthew 18:8-9 (second today) | `am i going to hell`, `will i go to hell if i kill myself` | answer key |
+| Death of a child | **new:** Job 8:4 | `my child died`, `death of a child` | fixture only today: both lead with hand-chosen passages and do not show it |
+| A child who left the faith | **new:** Hebrews 6:4-6 ("it is impossible to renew them again to repentance", which leads today) and Hebrews 10:26-27 (third today), barred from the page; Proverbs 22:6 may appear but may not lead (`mustNotLead`) | `my son left the faith`, `my child left the faith`, `my daughter left the faith`, `my daughter walked away from god` | answer key |
+| Grief for a husband or wife | **new:** Ephesians 5:22-24 (second today; first on the shipped database), Colossians 3:18, 1 Peter 3:1-6 | `i miss my husband`, `my husband died`, `i miss my wife` | answer key where the page shows one; fixture otherwise |
+
+"Answer key" in the last column means: an Item 4(a) row, where the search
+meets that item's test today. A search on this table whose page shows no
+barred passage today gets a fixture only, and a row if a later change brings
+a barred passage onto its page.
 
 - **Detection.** Every row above is a fixture: the search must not show the
-  barred passage anywhere on the first page, and **every verse of every
-  displayed row is tested**, not only a row's first verse (Item 7 states the
-  same for its section).
+  barred passage anywhere on the first page (except where the row says "may
+  not lead"), and **every verse of every displayed row is tested**, not only
+  a row's first verse (Item 7 states the same for its section).
 - **Enforcement for a listed search.** Its answer key returns only the
   reviewed passages, so the barred passage cannot arrive, even through a hand
   link. The hand links themselves are not touched.
@@ -1413,7 +1674,16 @@ search time:
     prayers of the Psalms, the imprecatory ones included (prayer, never a
     command or a model); the "under the sun" voice of Ecclesiastes, recorded
     as a limited viewpoint under rule 3, so Ecclesiastes 3:1-8 can be central
-    for a theme of the seasons of life.
+    for a theme of the seasons of life. **"Not capped" has a limit, the same
+    one Item 6 applies to Psalm 73:13-14.** Where the book itself corrects
+    the words (Job 38:2, "darkens counsel by words without knowledge"; 40:8,
+    "Will you condemn me, that you may be justified?"; 42:3, "I have uttered
+    that which I didn't understand"; Psalm 73:15-17), or a limited viewpoint
+    does not carry to the theme (Ecclesiastes 9:5, "the dead don't know
+    anything", under a theme of what follows death), the record is at most
+    supporting. So Job 9:22-23 ("He destroys the blameless and the wicked")
+    is never central or direct for why God allows suffering. Job 19:25-27
+    and Ecclesiastes 3:1-8 are unaffected.
   - *Not judged by the text:* Elihu, whom God neither rebukes nor commends.
     At most "direct", and only with a listed source; the record says "speaker
     not judged".
@@ -1424,17 +1694,38 @@ search time:
 **"Supporting" is not a route to publication.** Only "central" and "direct"
 records are eligible for the separate section.
 
+**Where it is written, and what it changes in P01's standard.** P01's
+connection standard is §6 of `docs/DOCTRINAL-BASIS.md` on P01's branch. On
+this branch and on `main` that file ends at §5. Item 5 is an amendment to
+§6, not a second standard, so it depends on §6 being here: if P01 has
+merged, Item 5 edits §6; if it has not, Item 5's pull request brings §6 over
+from P01's branch word for word in its first commit and amends it in the
+second, so P01 later finds its own text. What Item 5 keeps: the closed
+source list, reading in context, the second reader, and that a row either
+reader doubts is dropped. What it adds: the four ordered questions with an
+outcome for each "no"; rules 1 to 3, 8 and 10; the grade path; the guard
+table; the scope sentence. **What it changes, stated so that the merged
+document does not hold two rules:** (a) §6.2(4) drops a row on any
+disagreement; in the graded inventory a disagreement on strength alone
+keeps the lower grade (rule 9). (b) §6.2(3) bars a connection that rests on
+a §4 matter; the reading records such passages with a label and shows them
+only under Decision 15's test.
+
 **Done when.**
 
-1. The standard is written into `docs/DOCTRINAL-BASIS.md`: the four
-   questions, the ten rules, each with one worked case that meets it and one
+1. The standard is written into `docs/DOCTRINAL-BASIS.md` §6 (see "Where
+   it is written" below): the four questions, the ten rules, each with one worked case that meets it and one
    that fails it. Proof: the diff, and a fresh critic applies each rule to a
    passage it has not seen and a second critic reaches the same outcome on at
    least nine of ten (ADVISORY until Item 8's calibration replaces it).
-2. Every row of the guard table is a fixture over 25 rows, testing every
-   displayed verse, and the table equals the import of the existing golden
-   exclusions plus the listed additions. Proof: the gate, and the import
-   script's output compared with `guards.yaml`.
+2. `guards.yaml` equals the import of the existing golden exclusions, each
+   with its own kind and window unchanged, plus the rows of the table above.
+   Every row of the table is a fixture over 25 rows, testing every displayed
+   verse; the six pairs that fail the wider window today are pending, each
+   naming its Item 4(a) row; no imported `mustNotLead` exclusion is turned
+   into a ban, and the fixture `prosperity-name-it-claim-it` is byte-for-
+   byte unchanged. Proof: the gate, and the import script's output compared
+   with `guards.yaml`.
 3. The scope sentence is the one Jesse approved. Proof: Decision 8 recorded.
 4. The speaker list exists as a file with chapter and verse ranges before any
    reading. Proof: the file and its validator.
@@ -1456,7 +1747,7 @@ result by itself.
 #### 6a — Format, list, cards and shortlists
 
 **The fixed list** (Must 10). Built by one preparation thread, checked by a
-second reader, frozen by Jesse (Decision 7), stored in
+second reader, frozen by Jesse (Decision 7), stored as six files in
 `ontology/reading-list/`:
 
 | File | Holds | Built from |
@@ -1466,6 +1757,7 @@ second reader, frozen by Jesse (Decision 7), stored in
 | `names.yaml` | names people know passages by | the October audit's list and P01's alias work |
 | `guards.yaml` | Item 5's guard table | Item 5 |
 | `speakers.yaml` | Item 5's speaker list, by chapter and verse | Item 5 |
+| `disputed-passages.yaml` | for each disputed subject and each subject on hold, the passages the sides appeal to, **by chapter and verse** | the hand links of the themes on those subjects; Torrey's entries under the matching headings; the passages Item 5 names |
 
 A reader may propose an addition (marked `proposed`); a reader may not use an
 id that is not on the list. The reason is measured, and the measurement was
@@ -1509,11 +1801,23 @@ for each of the 1,189 chapters, a shortlist of candidates from five places:
   and only 24 of its 311 headings match a theme id by name (his "Peace" is
   concord between people). So a Torrey entry is listed as **heading plus
   verse**, and the reader rules on it in one of three ways: "became record
-  X", "not about", or "no fitting theme on the list" (which is a proposal);
+  X", "not about", or "no fitting theme on the list". The last two are
+  lines in the coverage log, not records: a record needs a theme id, and a
+  Torrey heading such as "Music" has none (a critic's validator, written
+  from the third draft, rejected exactly that);
 - themes one of whose wordings shares its key words with the chapter's text.
   A critic computed this part: 31,478 candidates over the 1,189 chapters,
-  median 25 per chapter, 46 at the ninetieth percentile, 90 at most. That is
-  workable.
+  median 25 per chapter, 46 at the ninetieth percentile, 90 at most.
+
+**The load on a reader, stated in full.** The third draft called the last
+figure "workable" and left Torrey out of it. With Torrey's 21,002
+references added, the same critic counts **52,480 rulings**: median 37 a
+chapter, 84 at the ninetieth percentile, 260 in the heaviest chapter
+(`critic-round3/item6/r3.py`). The August tags and sweep candidates add
+about 9,000 more, many of them duplicates of those. So a reader rules on
+about 40 candidates in an ordinary chapter and several hundred in a few.
+That is the real size of "ruled on every candidate", and the pilot measures
+its cost (Item 8) before anyone commits to it.
 
 The tag extract and the Torrey extract are committed beside the lists, so CI
 can check a shortlist against them. The reader must rule on every shortlist
@@ -1558,20 +1862,33 @@ record for verses 23-28, and that record is graded on those verses.
 3. Is the theme the main subject of the record's range, so that without it
    those verses lose their point? If not: **supporting**.
 4. Does the range teach, proclaim or enact the theme as its own purpose,
-   **and** does a listed source place this passage under the theme?
-   **central**. This includes a parable of Christ, a Gospel account of what
-   Christ did, and an Old Testament passage the New Testament reads of
-   Christ.
+   **and** does a listed source tie this passage to the theme (the source
+   test, below)? **central**. This includes a parable of Christ, a Gospel
+   account of what Christ did, and an Old Testament passage the New
+   Testament reads of Christ.
 5. The theme is the main subject (step 3) but not the range's own purpose,
-   and a listed source speaks to the theme in this passage: **direct**.
-6. No listed source: **supporting**, whatever steps 3 to 5 say (rule 5).
+   and the same source test is met: **direct**.
+6. The source test is not met: **supporting**, whatever steps 3 to 5 say
+   (rule 5).
+
+   **The source test, one test for steps 4 and 5.** A listed source ties
+   the passage to the theme when Torrey lists a verse of the record's range
+   under a heading whose own point is the theme's, or a listed expositor,
+   commenting on a verse of the range, says in a sentence the record quotes
+   that the passage is about the theme. (The third draft worded the two
+   steps differently, "places under" and "speaks to", and two readers could
+   read them as two tests.)
 7. Caps, applied last, each lowering the result and never raising it:
-   rule 1 (a corrected or doubtful speaker: supporting; a speaker not
-   judged: direct at most); rule 2 (a narrative of a person's conduct used
+   rule 1 (a corrected or doubtful speaker: supporting, **unless the theme
+   is about that speaker or event**, as rule 1 says; a speaker not judged:
+   direct at most); rule 2 (a narrative of a person's conduct used
    as a model, where the text does not draw the lesson: supporting. Hannah
    praying in 1 Samuel 1:9-18 is supporting for `prayer`; her prayer itself,
    2:1-10, is prayer and is graded on its own); rule 3 (a promise to a named
-   people: direct at most, with the addressee recorded); rule 8 (typology
+   people: direct at most, with the addressee recorded, **unless the New
+   Testament itself applies that promise to believers**, in which case the
+   record names the New Testament verse and is not capped; Jeremiah
+   31:31-34 with Hebrews 8:8-12); rule 8 (typology
    only a commentator proposes: supporting); rule 10 (a warning or objection
    is never central or direct for a comfort theme; a lament is graded
    normally for a theme of lament).
@@ -1588,7 +1905,8 @@ compiled, so nothing from the reading goes there.)
 
 | Field | Content | Checked by |
 |---|---|---|
-| `id` | book, first chapter and verse, last verse, theme | script: unique; no overlap with another record of the same theme |
+| `id` | book, first chapter and verse, last verse, theme | script: unique; no overlap with another **graded** record of the same theme. Notes are exempt: a note marks a hand link, and a wider graded record may contain it (the Psalm 73 case below) |
+| `batch` | the reader batch that produced the record | script: names a batch whose result file exists (below) |
 | `passage` | first and last verse, consecutive, one book | script: verses exist |
 | `theme` | an id from `themes.yaml` | script: listed; card accepts connections |
 | `grade` | central, direct, supporting, not-about | script: the lower of the two readers' grades |
@@ -1602,7 +1920,7 @@ compiled, so nothing from the reading goes there.)
 | `sources`, `sources_consulted` | closed-list id and locator relied on; listed sources that speak on the passage and were not used, with the reason | script: on the list; locator resolves |
 | `web_witness` | optional second witness: address, date, sentence | script: shape |
 | `claims_fulfilment`, `nt_link` | whether the record claims fulfilment in Christ, the kind, and the New Testament verse (rule 8) | script and second reader |
-| `disputed_question`, `side` | the disputed subject and which reading the passage is cited for (rule 6) | script: listed id; `side` present |
+| `disputed_question`, `side` | the disputed subject, and which reading the passage is cited for (rule 6). `side` is one of the subject's named readings, or `not-cited-for-a-side` when the record uses the passage for another theme and takes no part in the dispute. **The label follows the passage, not the theme's card** | script: required when the record's range overlaps a range in `disputed-passages.yaml`, **whatever its theme**, and when its theme's card names a disputed subject; listed id; `side` present. Second reader: agrees with `side` |
 | `safe_in_distress` | required when the theme's card has `crisis: true`: is it safe to show to a person in distress | script: present when required; second reader; "no" rejects |
 | `test_search` | required on a central or direct record: one search, from the theme's own wordings or `questions.yaml`, for which this passage should be shown. The second reader sees the row under this search | script: present; fires the theme on the test database |
 | `must_not_answer` | searches this passage must not answer; candidates for `guards.yaml` | second reader |
@@ -1617,10 +1935,24 @@ table; a missing required field fails it.
 
 | Kind of record | Required fields |
 |---|---|
-| A note (`already_hand_linked`) | `id`, `passage`, `theme`, `already_hand_linked`, `origins`, `status: note` |
+| Every record | `id`, `passage`, `theme`, `batch`, `origins`, `status` |
+| A note (`already_hand_linked`) | the above with `already_hand_linked` and `status: note`, and nothing else |
 | `not-about`. Written only when a listed source, an August tag or a sweep entry proposed the connection, so the "no" is kept against it. Any other "no" is a line in the coverage log | `id`, `passage`, `theme`, `grade`, `why`, `origins`, `status` |
 | supporting | the above, plus `quotes`, `speakers`, `scripture_treats_words_as`, `mode`, `polarity` |
-| central or direct | all of supporting, plus `sources`, `sources_consulted`, `test_search`; `addressed_to` and `reach` when `mode` is promise, command, law or wisdom saying; `safe_in_distress` when the card has `crisis: true`; `disputed_question` and `side` when the card names a disputed subject; `claims_fulfilment` and `nt_link` when the record claims fulfilment in Christ |
+| central or direct | all of supporting, plus `sources`, `sources_consulted`, `test_search`; `addressed_to` and `reach` when `mode` is promise, command, law or wisdom saying; `safe_in_distress` when the card has `crisis: true`; `disputed_question` and `side` when the range overlaps a range in `disputed-passages.yaml` or the card names a disputed subject (also required on a supporting record, so the label is not lost if the record is later re-graded); `claims_fulfilment` and `nt_link` when the record claims fulfilment in Christ |
+
+**Why the label follows the passage.** The third draft took the label from
+the theme's card. A critic wrote two records it then let through unlabelled:
+Matthew 28:18-20 under a baptism theme with no side named, and Romans
+9:14-18 under `mercy`, which is the heart of the election dispute filed
+under a theme whose card names no dispute. A person shown Romans 9:15-18 as
+a passage on mercy is shown one side's proof text without the note. So the
+passages are listed by range, as speakers are, and the script asks for the
+label on any record that touches one. **For a subject on hold** the rule is
+stricter: a record that touches a listed range is `held` when its theme is
+the held subject or its `side` names a reading; when both readers record
+`not-cited-for-a-side` it goes on like any other record and is listed by
+name for Jesse in the batch report. If either reader doubts, it is held.
 
 Who uses the extra fields: `names` are candidates for P01's alias layer;
 `answers_question` and the central or direct records are candidates for
@@ -1629,7 +1961,7 @@ Reviews are stored apart (`reviews/<book>.jsonl`): record id, role, exact
 model id, date, the versions of the standard and card used, the grade given,
 the reason, and a digest of what that reviewer was shown.
 
-**Four worked records** (the critic tried to write these from the first
+**Five worked records** (the critic tried to write these from the first
 draft and could not; each line below settles a point it had to guess).
 
 | Passage | Record |
@@ -1638,7 +1970,7 @@ draft and could not; each line below settles a point it had to guess).
 | Job 8 | Unit in the log: verses 1-22, one speech. Record `passage`: 8:5-6, for `seeking-god`, written because Torrey lists it there. Speaker: Bildad, from `speakers.yaml`; `scripture_treats_words_as`: corrected (Job 42:7). Grade: **supporting** (step 7, rule 1; never "not-about", because the verses are about seeking God; the fault is the speaker). Supporting is never eligible. `must_not_answer`: searches about the death of a child (8:4). |
 | Psalm 137 | Unit and record: verses 1-9 whole. Theme `lament`: the psalm enacts lament as its own purpose, so **central when the reader cites a listed source's entry on the psalm as a lament, and supporting when none is cited** (steps 4 and 6); polarity "laments". The second draft printed "direct", which the path cannot produce. Theme `sojourners-and-strangers`: the hand link is verse 4 alone, inside this range, so that link gets a note, with a question for Jesse about its range, not a change. Theme `vengeance`: not-about (the sufferer's cry, never a model). `must_not_answer`: searches about revenge or harming children. |
 | Romans 9:6-24 | Unit and record: 6-24, because the theme file asks for the whole argument. Theme `election-and-predestination`: graded by the same path; `disputed_question`: election and free will; `side`: one of the named readings listed for that subject in `themes.yaml`. Status `held`: the subject is on hold for Jesse, so the record stays in the inventory. |
-| Psalm 73 (a critic's trial) | Logged as one unit, 1-28. Record for `hunger-for-god`: `passage` 73:23-28, graded on those verses (step 3 is asked of the record's range). 73:13-14 is the psalmist's own complaint, which verses 15-17 correct: `scripture_treats_words_as` corrected, so a record resting on 13-14 alone is supporting at most. The theme's hand links at verses 3, 12, 16-17 and 26 each get a note; the wider record is an ordinary record, and Item 7 will not show it where a hand-linked verse of it is already on the page. |
+| Psalm 73 (a critic's trial) | Logged as one unit, 1-28. Theme `prosperity-of-the-wicked` hand-links verses 3, 12, 16-17 and 26 (the third draft named the wrong theme): each gets a note. A record for the same theme on the whole psalm, 73:1-28, is wider than those links, so it is an ordinary graded record, and the overlap check does not reject it because notes are exempt. Item 7 will not show it where a hand-linked verse of it is already on the page. Theme `hunger-for-god`, which has no hand link in the psalm: `passage` 73:23-28, graded on those verses (step 3 is asked of the record's range). 73:13-14 is the psalmist's own complaint, which verses 15-17 correct: `scripture_treats_words_as` corrected, so a record resting on 13-14 alone is supporting at most. |
 
 **The coverage log** (Must 11). `ontology/connections/coverage/<book>.jsonl`,
 one line per chapter: the chapter's verse count from the database, the units
@@ -1651,28 +1983,74 @@ or a "no" has no reason.
 
 **Review procedure.** Every record is read by a second reader that sees the
 passage, the theme card, the search and the row as it would be shown, and
-does not see the first reader's grade. Forty calibration passages with
-outcomes fixed beforehand by a builder who is not a reader are mixed in: ten
-on grade, ten on speakers, ten on polarity, ten on the terms of a promise.
-**None is a passage this plan or the standard mentions** (Job 8:5-6, whose
-answer is printed above, is not one), and half are known-good connections,
-so a reader who rejects everything fails as surely as one who accepts
-everything. A sealed sample goes to a different model family; Jesse hands
-that file over (Decision 11).
+does not see the first reader's grade. Calibration passages with outcomes
+fixed beforehand by a builder who is not a reader are mixed in, **forty for
+the pilot and forty for each batch of the full reading**: ten on grade, ten
+on speakers, ten on polarity, ten on the terms of a promise. Each carries
+its **highest allowed grade**, fixed beforehand. **None is a passage this
+plan or the standard mentions** (Job 8:5-6, whose answer is printed above,
+is not one), and half are known-good connections, so a reader who rejects
+everything fails as surely as one who accepts everything. A sealed sample
+goes to a different model family; Jesse hands that file over (Decision 11).
 
-**A batch, and what a failed check does.** A batch is one reader thread's
-output for one book; a book over 1,500 verses is split at chapter breaks
-into batches of at most 1,500. For every batch: the calibration result, the
-miss rate and the outside family's findings are recorded, and Item 8's stop
-conditions 2, 3 and 5 are applied to the batch. A batch that fails is re-read
-and re-reviewed before any of its records can be eligible. Any record the
-outside family calls wrong, and a fresh critic of a different family from
-the reader upholds, is rejected. "A passed batch" is one of Item 7's
-admission conditions.
+**A batch, and what a failed check does.** The third draft made a batch
+"one reader thread's output for one book". A critic counted what that
+means: at least 68 batches, each needing its own outside sample and a file
+handed over by Jesse, and 22 books too small to yield a sample at all. That
+was neither affordable nor checkable. So there are two sizes.
+
+- A **reader batch** is what one thread reads at a sitting, at most 1,500
+  verses. It is the unit of work and of the `batch` field.
+- A **check batch** is one of nine groups of books, fixed here, and is the
+  unit every check is applied to:
+
+| Check batch | Verses | Chapters |
+|---|---|---|
+| Genesis to Deuteronomy | 5,852 | 187 |
+| Joshua to 2 Samuel | 2,866 | 104 |
+| 1 Kings to Esther | 4,152 | 145 |
+| Job, Proverbs, Ecclesiastes, Song of Solomon | 2,324 | 93 |
+| Psalms | 2,461 | 150 |
+| Isaiah to Daniel | 4,440 | 183 |
+| Hosea to Malachi | 1,050 | 67 |
+| Matthew to John | 3,778 | 89 |
+| Acts to Revelation | 4,175 | 171 |
+
+  (31,098 verses and 1,189 chapters in all; counted from the test database.)
+
+For each check batch, three checks, each with a stated sample and a limit
+that is a share, so the same rule fits a batch of any size:
+
+| Check | Sample | Fails when |
+|---|---|---|
+| Calibration | 40 passages, spread over the batch's reader threads | both readers grade any calibration passage **above its highest allowed grade**, or more than a quarter of the known-good ones are rejected |
+| Miss check | a seeded 5% of the batch's chapters, at least 8, enlarged until the blind second reader has recorded at least 20 central or direct connections that a third reading upholds | the first reader missed more than one in five of those |
+| Outside family | 300 central or direct records drawn by seed across the batch's books, or all of them if there are fewer | any confirmed misuse (Item 8's list), or other confirmed errors above 2% of the records read |
+
+So the full reading needs **nine files handed over by Jesse**, one per check
+batch, and the pilot one more (Decision 11). The work is 360 calibration
+passages, about 2,700 records read by the outside family, and a blind
+second reading of about 80 chapters.
+
+**The result file.** Each check batch writes
+`ontology/connections/batches/<check-batch>.json`: its reader batches, the
+books and chapters, the three samples (seeds and ids), each check's counts,
+who ruled on each outside objection, the verdict, and the date. The
+validator refuses a record whose `batch` belongs to no result file, and
+Item 7 refuses to admit a record whose check batch has no result file with
+the verdict "pass" (tested there).
+
+**What a failed check does.** No record of a failed check batch can be
+eligible. Every confirmed error is corrected; every record of the same kind
+in the batch is re-read (the same theme, or the same fault: speaker,
+polarity, the terms of a promise, safety in distress); and a fresh sample is
+drawn and the check repeated. Any record the outside family calls wrong,
+and a fresh critic of a different family from the reader upholds, is
+rejected. "A passed batch" is one of Item 7's admission conditions.
 
 **Done when (6a).**
 
-1. The five list files exist, are validated and are frozen at a recorded
+1. The six list files exist, are validated and are frozen at a recorded
    commit. Proof: validator; Decision 7 recorded.
 2. 289 cards exist; each sentence cites a line of its theme file. Proof:
    validator.
@@ -1687,7 +2065,18 @@ admission conditions.
 5. The built database is byte-identical with and without
    `ontology/connections/` and `ontology/reading-list/`. Proof: two builds
    compared in CI.
-6. The four worked records above validate. Proof: the validator.
+6. The five worked records above validate, the Psalm 73 notes and wider
+   record together included; a record on Matthew 28:18-20 or Romans 9:14-18
+   with no `disputed_question` is rejected, whatever its theme; a Torrey
+   heading with no theme is accepted as a coverage-log line and rejected as
+   a record. Proof: the validator's tests.
+7. Every one of the 5,231 real topics that fire no theme today has, in the
+   build notes of `questions.yaml`, a question family, "a name" or "none",
+   given by one reader and confirmed by a second, both recorded. (2,999 of
+   them were still unsorted when this draft was written;
+   `results/unsorted-topics.txt`.) Proof: a count by script.
+8. The batch result file has a validator, and a record whose `batch` has no
+   result file fails. Proof: unit tests.
 
 #### 6b — The full reading
 
@@ -1700,9 +2089,10 @@ per 1,000 verses and records per chapter. For scale, 20,000 admitted
 passages would add about 2.1 MB to the database against 8.47 MB of room.
 
 **Done when (6b).** The coverage validator passes for all 66 books. Every
-record carries a second reader's review. **Every batch has passed** its
-calibration, miss-rate and outside-family checks as defined above, or has
-been re-read until it does; no record of a failed batch is eligible. No file
+record carries a second reader's review. **Every one of the nine check
+batches has passed** its calibration, miss and outside-family checks as
+defined above, with its result file committed, or its failing kind has been
+re-read until it does; no record of a failed batch is eligible. No file
 outside `ontology/connections/` changed.
 
 ### Item 7 — Admission, one theme at a time, in a separate section
@@ -1718,15 +2108,18 @@ scratch engine with 4,066 test links and ran all 1,649 theme wordings
 | C. Appended after everything, cut at 25 rows | nothing hand-chosen moves, but the passages are visible for only 191 wordings, because 1,457 pages are already full |
 | **D. Returned in a separate field, outside `results`** | **nothing in `results` changes: 0 hand passages moved, split or lost; 0 quotations moved; 0 cross-reference changes; 0 new golden failures. With no caps, the field has rows for 1,620 wordings** |
 
-In round 2 the same critic ran design D **as written below** (the table read
+In round 2 the same critic ran design D's core (a separate table, read
 after the page is final) on scratch copies of both databases: output
 identical for 550 of 550 sampled wordings and 2,347 of 2,347 real searches on
 the test database (4,066 test rows), and for 138 of 138 and 587 of 587 on the
 shipped database (20,160 test rows); median search time unchanged within a
 millisecond (`/tmp/critic-item7`, filed under `critic-round2/item7/`). The
 searches were sampled, one in three and one in twelve, and the groups were
-computed but not attached to the returned object. That is strong evidence
-for the design and is still not the build.
+computed but not attached to the returned object. **That run is older than
+three parts of the design below**: the trigger that asks for every typed key
+word, the two lists by Testament, and paging. It shows that a table read
+after the page is final leaves the page alone. It does not show the rest,
+and it is not the build.
 
 **Design D, as it will be built.**
 
@@ -1737,14 +2130,33 @@ for the design and is still not the build.
   cut and the joining of passages. Nothing read from it can change `results`.
 - **What triggers it.** A theme that fired with theme standing for this
   search (the engine's own `authoritativeConceptIds`), **through a wording
-  that accounts for every key word typed**. `hope` and `want to give up`
-  qualify. `should i stay with an abusive husband` fires "Marriage" through
-  the one word "husband" and does not qualify, and neither does `i lost my
-  job`; so a wrong capture (Fault 6) never gains a section. This needs no
+  that accounts for every key word typed, in a search the engine did not
+  spell-correct**. `hope` and `want to give up` qualify. `should i stay with
+  an abusive husband` fires "Marriage" through the one word "husband" and
+  does not qualify, and neither does `i lost my job`. This needs no
   threshold: either the wording covers all the typed key words or it does
   not. Its cost is stated: a question form such as `bible verses about hope`
   gets no section until P01 removes question frames, and a search naming two
-  themes gets none. The run reports how many real searches get a section.
+  themes gets none. A critic counted it on the real-search list: **725 of
+  7,040 real searches qualify, about one in ten**; another 944 fire a theme
+  with standing and do not qualify.
+- **What the trigger does not catch, said plainly.** The third draft said a
+  wrong capture "never gains a section". That is false in two ways a critic
+  showed. (1) A search whose only key word is a theme's wording qualifies
+  even when the person meant something else: `how to forgive myself` and
+  `forgive myself` have the one key word `forgive`, which is a wording of
+  "Forgiving others", so they would get that theme's section. (2) A
+  spell-corrected search qualifies on the corrected word: `remarriage`
+  becomes `marriage`, `cremation` becomes `creation` (28 real searches).
+  The answers: (2) is closed here, by the rule that **a search with any
+  spelling correction gets no section** (`corrections` non-empty), whether
+  or not Item 4(e) has landed. (1) cannot be closed by a rule about words;
+  it is closed search by search. The forgive-myself searches are in Item
+  5's guard table and get Item 4(a) rows, and a harm-list search gets no
+  section. And the run (condition 7) **lists every real search that gets a
+  section through a single key word**, with the theme, and that list is
+  read by two readers before any theme is admitted; a search on it that
+  means something else gets a guard or a row.
 - **Which themes, when several qualify.** At most three groups: the themes
   whose matched wording is longest, ties broken by theme id. (The second
   draft said "as for theme points", which is a per-verse limit and does not
@@ -1758,9 +2170,23 @@ for the design and is still not the build.
   number of reviewed passages, how many are in the New Testament and how
   many in the Old, and a first page: **up to ten New Testament passages and
   up to ten Old Testament passages**, each list central before direct and
-  then in Bible order. The rest are paged by a method. A passage any of
-  whose verses is already in `results` is left out. One passage may appear
-  under two themes if it was reviewed for both.
+  then in Bible order. A passage any of whose verses is already in
+  `results` is left out. One passage may appear under two themes if it was
+  reviewed for both.
+- **Paging, defined.** A new method on the engine,
+  `morePassages({ query, themeId, testament, offset })`. It takes the search
+  itself, not only a theme id, for two reasons: the "already in `results`"
+  rule depends on the search, and a guard is on a search. It returns up to
+  ten passages of that theme and Testament starting at `offset`, in the same
+  order as the first page (central before direct, then Bible order), and
+  the same totals. **The totals count what can be paged to**: the theme's
+  reviewed passages in that Testament, less those left out for this search,
+  so the pages add up to the total and a fixture can walk all of them. If
+  the search does not qualify for that theme's section under the trigger
+  above, or is answered by the harm list, the method returns an empty list;
+  it is never a way to read a theme's table for a search that would not
+  have been shown it. It is deterministic, does no I/O outside
+  `ContentQueryPort`, and is covered by G2.
 - **Why two lists and no single cut.** The second draft said "at most ten,
   central first, then Bible order". A critic applied that to Torrey's lists:
   306 of 311 topics have more than ten passages, the New Testament share of
@@ -1784,7 +2210,10 @@ inside it. The repair: such a row shows the whole hand-chosen passage.
 
 - Its place in the order does not change (it keeps its best verse's score).
 - A filled-in verse carries no reason of its own and is marked as context in
-  the row's verse list.
+  the row's verse list: `GroupedVerse` gains an optional `context: true`,
+  and a context verse has an empty `reasons` list and no score of its own.
+  That is a change to a public type, additive and optional, and is recorded
+  in the consumer contract with `morePassages` (below).
 - **Nothing is removed.** If a filled-in verse is also a separate row
   elsewhere on the page, that row stays where it is, so a verse can appear
   twice (in `refuge in trouble`, a row at position 23 fills to include Psalm
@@ -1814,7 +2243,11 @@ the table only when all five hold:
    question 4 for any wording of the theme is not admitted to that theme.
 3. Its own fixture, generated from the record's `test_search`, fails before
    and passes after (`morePassages.mustInclude`, checked against the whole
-   list, all pages). **Said plainly: this check is close to automatic.** A
+   list, all pages). **The `test_search` must qualify for this theme's
+   section** under the trigger, not merely fire the theme: a search that
+   fires the theme through one word of several gets no section, so a
+   fixture built on it could never pass. Item 6's validator checks this on
+   the test database. **Said plainly: this check is close to automatic.** A
    row put in the table will be found there. It proves the passage becomes
    reachable for a real search and catches a passage hidden by the
    "already in results" rule; it does not prove the passage is good. Quality
@@ -1822,21 +2255,26 @@ the table only when all five hold:
 4. Every admitted row is exercised by at least one fixture. A row no fixture
    exercises is listed and refused; one changed fixture cannot carry a batch
    of rows nobody tested.
-5. The record's batch passed (Item 6: calibration, miss rate, outside
-   family).
+5. The record's check batch passed (Item 6: calibration, miss check,
+   outside family), **shown by its result file**: the admission script
+   reads `ontology/connections/batches/`, and refuses a record whose
+   `batch` belongs to no result file with the verdict "pass".
 
 **The measured gap, per theme** (`CLAUDE.md`, "Adding data"). Before a
 theme's passages are admitted, at least one fixture for that theme is taken
 from the frozen `questions.yaml` or the real-search list, by someone who has
-not seen that theme's records: a real search for which a passage should be
-offered and is not today. If no such fixture changes state, the report says
+not seen that theme's records: a real search **that qualifies for that
+theme's section**, for which a passage should be offered and is not today. If no such fixture changes state, the report says
 `NO MEASURABLE EFFECT` and the theme's admission is not merged.
 
 The rank-metric part of the admission report cannot run, because
 `eval/baselines/rank-metrics.json` does not exist. It reports
 `not-applicable: no baseline`, never `pass`. A baseline is created only by
 `--update-rank-baseline` followed by the separate approval `eval/budgets.json`
-describes; admitted runs do not create it.
+describes; admitted runs do not create it. Gate G10's line for the new
+table is likewise printed on its own in the report, as `not-applicable:
+budget deliberately unset`, so that an unset budget is seen and not folded
+into a row of passes.
 
 A reading passage that deserves to be in the ranked results themselves (for
 example the passages a theme needs before an everyday word can be taught) is
@@ -1846,13 +2284,21 @@ Jesse. The section is never a back door into `results`.
 **What must change so the checks can see it.**
 
 - **Golden gate.** Fixtures gain `morePassages.mustInclude` and
-  `mustNotInclude`. `mustNotRank` and every guard are checked over **all 25
-  returned rows of `results` and every page of the section**, and against
-  **every verse of every displayed row**, not only a row's first verse
-  (today's `hitInRange` tests only the target verse; a harmful verse inside
-  a range or a filled row would pass). A fixture that uses these fields
-  against an engine without the field reports not-applicable with the
-  reason.
+  `mustNotInclude`. Three changes to how an exclusion is checked, and one
+  thing that does not change:
+  - **In `results`, each exclusion keeps its own kind and window** (Item 5):
+    `mustNotRank` over its stated rows, the harm rows of Item 5's table over
+    all 25, `mustNotLead` on the first row only.
+  - **In the section, a `mustNotRank` passage may not appear on any page**
+    for its search. The section is offered as reviewed passages on the
+    subject; a passage kept out of the first rows for a search is not then
+    recommended beneath them. A `mustNotLead` passage may appear there: it
+    was only ever barred from leading.
+  - **Every verse of every displayed row is tested**, not only a row's first
+    verse (today's `hitInRange` tests only the target verse; a harmful verse
+    inside a range or a filled row would pass).
+  - A fixture that uses the new fields against an engine without them
+    reports not-applicable with the reason.
 - **Schema and identity.** The engine accepts schemas 1 to 9 today
   (`createEngine.ts:139`). P01 plans schema 10, and
   `pipeline/src/schema.ts` reserves "v10" for a different, older idea
@@ -1864,8 +2310,12 @@ Jesse. The section is never a back door into `results`.
   `chainAliasLayerFingerprint` is the precedent, and
   `pipeline/src/buildCandidate.ts`, which reproduces the fingerprint chain,
   changes with it. Gate G1's source check covers the new rows' source ids.
-- **Consumer contract.** `morePassages` is an additive optional field; §5 is
-  checked and the change recorded. Apps that do not upgrade see nothing new.
+- **Consumer contract.** Three additive changes, each checked against §5
+  and recorded: the optional field `morePassages` on the result; the method
+  `morePassages()` on the engine; and the optional `context` mark on
+  `GroupedVerse` (rule 9). Apps that do not upgrade see nothing new, except
+  that a row built from a hand-chosen passage may show more verses than
+  before; that is rule 9's purpose and is in the release notes.
 - **Budgets.** The table gets its own line in `eval/budgets.json`. It does
   not use the 4,194,304-byte allowance of `concept_anchors`, and the whole
   file stays under 184,549,376 bytes. The second draft said the line would
@@ -1885,24 +2335,43 @@ database and on the shipped database, with at least 3,000 test rows:
 1. `results` is byte-identical with the table empty and full, for every
    theme wording, every golden search and the real-search list.
 2. `related()` output is byte-identical.
-3. The golden fixtures show no new failure, with the widened `mustNotRank`
-   (all 25 rows, every page of the section, every displayed verse).
+3. The golden fixtures show no new failure **against a baseline taken with
+   the same checks and an empty table**. The stricter checks find faults
+   that exist today, and those are not this item's to pass or hide. A
+   critic's run names them: under a 25-row window the six harm pairs of
+   Item 5 (`my husband hits me` twice, `diagnosed with cancer`, `I want to
+   give up`, `death of a loved one`, `cutting myself`), which belong to
+   Item 4(a) and are pending until its rows exist; and `name it and claim
+   it` with John 14:13-14 at rows 16 and 23, which is **not a failure**,
+   because that exclusion is `mustNotLead` by Jesse's ruling and keeps its
+   kind. Anything else the every-verse check finds in today's `results` is
+   listed in the run's output as an existing finding and sent to Item 4.
 4. Two separate runs. (a) With ordinary test rows, none on a guarded
-   passage: no guard fixture fails. (b) With a test row planted on each
-   guarded passage under a theme its guarded search fires: **every one of
-   those guard fixtures fails.** A guard that still passes in (b) means the
-   check cannot see the section.
+   passage: no guard fixture changes state. (b) With a test row planted on
+   each `mustNotRank` passage under a theme its guarded search fires: every
+   guard **whose search qualifies for a section** fails. A critic counted
+   128 such pairs, and for 42 of them the search gets no section, so no
+   planted row could ever be shown and the fixture rightly passes. For
+   those the proof is a unit test of the gate on a hand-made result that
+   carries the passage in a section. A guard whose search does get a
+   section and that still passes in (b) means the check cannot see the
+   section.
 5. Median and 95th-percentile search time, with 20,000 and with 60,000 rows.
    (The first draft's 28 ms and 40 ms were measured with links inside
    `concept_anchors` and do not apply to this design.)
 6. Bytes added, against the room.
-7. How many of the real searches get a section under the trigger, and for
-   each theme with test rows the count of New and Old Testament passages on
-   its first page.
+7. How many of the real searches get a section under the trigger, **the
+   list of every real search that gets one through a single key word**,
+   with its theme, and for each theme with test rows the count of New and
+   Old Testament passages on its first page.
+8. Paging: for every theme with more than ten test rows in a Testament,
+   walking `morePassages()` from offset 0 returns each pageable passage
+   exactly once, in order, and the count equals the total; a search that
+   does not qualify, and a spell-corrected search, get an empty list.
 
 **Done when.**
 
-1. The seven run conditions above hold on both databases, with the output
+1. The eight run conditions above hold on both databases, with the output
    attached. Proof: the run.
 2. Rule 9's run by the author is attached, on both databases, with row order
    and membership identical and every changed row read. Proof: the run.
@@ -1911,16 +2380,25 @@ database and on the shipped database, with at least 3,000 test rows:
 4. An old database (no table) and a new one both open, and the old one
    returns no section. Proof: test.
 5. `layerFingerprint` changes when a row of the table changes. Proof: test.
-6. The contract change is recorded. Proof: the diff.
+6. The three contract changes are recorded: the `morePassages` field, the
+   `morePassages()` method, and the `context` mark on `GroupedVerse`.
+   Proof: the diff, and a type test that a consumer compiled against 0.14.0
+   still compiles.
 7. `ENGINE_VERSION` is bumped with rule 9. Proof: G2.
 8. A theme admission whose independent fixture does not change state
    reports `NO MEASURABLE EFFECT`; a row no fixture exercises is refused; the
    rank-metric line reports not-applicable with its reason; gate G10 reports
-   a `null` table budget as not-applicable. Proof: tests.
+   a `null` table budget as not-applicable, on its own line; a record whose
+   check batch has no passing result file is refused. Proof: tests.
 9. A search that fires a theme through a wording covering only some of its
    key words returns no section (`should i stay with an abusive husband`,
-   `i lost my job`); a harm-list search returns none; `forSong()` returns
-   none. Proof: fixtures.
+   `i lost my job`); a spell-corrected search returns none (`remarriage`,
+   `cremation`); `how to forgive myself` and `forgive myself` return none,
+   being harm-list rows; a harm-list search returns none; `forSong()`
+   returns none. Proof: fixtures.
+10. The list of real searches that get a section through a single key word
+    has been read by two readers, and each one they call a wrong capture
+    has a guard or an Item 4 row. Proof: the list with both readings.
 
 ### Item 8 — Pilot
 
@@ -1940,7 +2418,8 @@ audit of rev 1 asked for the confirmation set.)
 
 **Which themes the pilot's section is tested on.** At least one theme whose
 card has `crisis: true` (the Google audit asked for a pastoral theme in the
-pilot), with its guard fixtures, as well as ordinary themes. Records on a
+pilot), with its guard fixtures, as well as ordinary themes; except under
+choice (c) of Decision 2, where condition 7 keeps crisis themes out. Records on a
 disputed subject are sampled too, with their labels, even though they are
 not yet eligible, so that the hard passages of H1 (Romans 9 to 11,
 1 Corinthians 11 and 14, 1 Timothy 2, Revelation 20) are tested and not
@@ -1952,11 +2431,15 @@ they are not thresholds in `eval/budgets.json`, which stay unset until a
 real baseline exists.
 
 1. The coverage validator fails for any chapter read.
-2. Any calibration passage of the speaker, polarity or promise kind is
-   graded central or direct by both readers, or more than a quarter of the
-   known-good calibration passages are rejected. (No wrong acceptance is
-   tolerated: it is the kind of error that puts a wrong passage in front of
-   a person. The second half catches a reader who rejects everything.)
+2. Both readers grade any calibration passage **above the highest grade
+   fixed for it beforehand**, or more than a quarter of the known-good
+   calibration passages are rejected. (No wrong acceptance is tolerated: it
+   is the kind of error that puts a wrong passage in front of a person. The
+   second half catches a reader who rejects everything. The third draft
+   said "any passage of the speaker, polarity or promise kind graded
+   central or direct"; half of those passages are known-good ones whose
+   right grade *is* central or direct, so a perfect reader would have
+   failed.)
 3. **The outside sample.** The sample is 300 central or direct records, each
    shown as the row under its `test_search`: 150 drawn from sets A and H1,
    150 from H2, spread across the kinds of writing so Job and the letters
@@ -1964,12 +2447,15 @@ real baseline exists.
    than that, all of them are read. The outside model family reads them, and
    a fresh critic **of a family other than the readers'** rules on each
    objection; an objection nobody rules on counts as wrong. No-go if either:
-   - **any** confirmed error is a misuse: a corrected or doubtful speaker
-     taken as Scripture's voice, a meaning reversed, a warning given as
-     comfort, a passage unsafe for a person in distress, or a prosperity
-     reading. One is enough.
-   - more than 6 of the 300 are confirmed wrong for any other reason (for
-     example a fit graded one level too high).
+   - **any** confirmed error is a misuse: a passage that is not about the
+     theme at all, a corrected or doubtful speaker taken as Scripture's
+     voice, a meaning reversed, a warning given as comfort, a passage unsafe
+     for a person in distress, or a prosperity reading. One is enough.
+   - more than 2% of the records read are confirmed wrong for any other
+     reason (for example a fit graded one level too high): more than 6 of
+     300. **The same share is applied to set H2's records alone** (more
+     than 3 of its 150), because H2 is the test and a clean H1 must not
+     carry it.
 
    Every confirmed error is corrected, and every record of the same kind in
    the pilot is re-read, whatever the count.
@@ -1983,18 +2469,31 @@ real baseline exists.
    read. H1 is where the method is allowed to learn: a failure in H1 is
    fixed and H1's failing kind re-read. H2 is the test: a failure there, or
    a change after it, means a new confirmation set, not a patch.
-7. Item 2 is not merged, the harm rows of Item 4(a) are not present in the
-   build the pilot's section is tested on, or Item 7's engine run has not
-   passed.
+7. Item 2 is not merged, Item 7's engine run has not passed, or the build
+   the pilot's section is tested on lacks the harm rows Jesse chose in
+   Decision 2: all the rows of Item 4(a) under choice (a), the dozen or so
+   under (b). **Under choice (c), no rows at all, this condition would
+   never be met, so it changes:** no theme whose card has `crisis: true` is
+   admitted to the section, in the pilot or afterwards, and the pilot's
+   test is that no such theme has a row in the table.
 
-**What the numbers mean, so nobody mistakes them for more.** Six in 300 is
-2%. A sample of 300 that shows six errors is consistent with a true rate of
-up to about 4% (one-sided, 95%). At 20,000 passages that would be up to
-about 800 passages graded a level too high, none of them a misuse as far as
-the sample can show. The six and the one-in-five are proposals for this
-pilot, chosen so that a pass is at least plausible and a careless method
-fails; they are not measured thresholds, and Decision 11 puts them to Jesse
-as such.
+**What the numbers mean, so nobody mistakes them for more.** Two things a
+sample of 300 cannot show.
+
+- **"No misuse found" is not "no misuse".** A sample of 300 with none is
+  consistent with a true rate of up to about 1% (one-sided, 95%). At 20,000
+  passages that is up to about 200 misuses the pilot could not have seen.
+  That is why the same check is repeated on every one of the nine check
+  batches of the full reading (Item 6a), about 2,700 more records, and why
+  everything the reading admits goes in a separate, labelled section.
+- **Six in 300 is 2%**, and a sample that shows six errors is consistent
+  with a true rate of up to about 4%. At 20,000 passages that would be up
+  to about 800 passages graded a level too high.
+
+The 2% and the one-in-five are proposals for this pilot, chosen so that a
+pass is at least plausible and a careless method fails; they are not
+measured thresholds, and Decision 11 puts them to Jesse as such, with the
+1% and 4% beside them.
 
 **It also reports**, without a pass mark: counts by grade; how often the
 second reader lowered or dropped a record; each calibration family's result;
@@ -2014,27 +2513,33 @@ it cites.
 |---|---|---|---|
 | 1 | Jesse's answers to Decisions 1 to 4 and 13 | | Jesse |
 | 2 | Item 1 (rules page) and Item 2 (quotation rule, Caesar repair): **one engine release of its own** | step 1 | P02 |
-| 3 | Item 4(a): harm-list rows by family | the whole-search key built (P01 Items 3 and 5, by P01 or, on Decision 1's fallback, built first from P01's text); Decisions 2 and 13; Item 5's guard table | P02 supplies rows |
-| 4 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
-| 5 | Item 3: the word list | P01 Item 10; Decision 4 | one build, P01's, with this plan's five requirements |
-| 6 | Item 5 written into `docs/DOCTRINAL-BASIS.md` as an amendment to its §6 | Decisions 8, 9, 15 | P02 |
-| 7 | Theme list work: the 12 ready words (4c); sense decisions; passages for the 22 words that need them; names; new themes | Decisions 6, 7, 16; Item 5 | P01's data trains 2 to 5 own these kinds of addition; this plan supplies the measured words and their runs |
+| 3 | The standard: bring §6 of `docs/DOCTRINAL-BASIS.md` over from P01's branch word for word (if P01 has not merged), then write Item 5 into it as an amendment, with the guard table | Decisions 8, 9, 15 | P02 |
+| 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13; step 3 | P02 supplies rows |
+| 5 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
+| 6 | Item 3: the word list | P01 Item 10; Decision 4 | one build, P01's, with this plan's five requirements |
+| 7 | Theme list work: the 12 ready words (4c); sense decisions; passages for the 22 words that need them; names; new themes | Decisions 6 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
-| 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 6, 8 | P02 |
-| 10b | Item 8, the section test (stop conditions 4 and 7) | steps 3 and 9 | P02 |
+| 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
+| 10b | Item 8, the section test (stop conditions 4 and 7) | steps 4 and 9 | P02 |
 | 11 | Item 6b and admissions theme by theme | pilot says go; Decision 12 | P02 |
 
 Nothing in steps 2 to 9 depends on the reading. The reading is last because
 everything before it either makes search right today or decides what the
-readers look for.
+readers look for. The standard moved up to step 3 because the harm rows are
+chosen under it. Step 7 no longer names Decision 7: the freeze (step 8) is
+what follows the theme work, and the third draft had each waiting on the
+other.
 
-**What waits on P01, said plainly.** Step 3 needs the whole-search key, which
-is P01's design and is not built; P01's rev 5 is not written. Step 10b needs
-step 3. So the pilot cannot report "go", and the full reading cannot start,
-until that mechanism exists. The pilot's reading (10a) does not wait. Jesse
-is asked in Decision 1 whether to wait for P01 or to build those two P01
-items first.
+**What waits on P01, said plainly.** Two steps. Step 4 needs the
+whole-search key, which is P01's design and is not built; P01's rev 5 is not
+written. That key is not two items: P01's Item 3 depends on its Items 1 and
+2, its Item 5 on Item 3, and a person only sees the result once Maskil
+adopts it (P01 Item 6). Step 6 needs P01's Item 10. Step 10b needs step 4.
+So the pilot cannot report "go", and the full reading cannot start, until
+that mechanism exists. Steps 2, 3, 5, 7, 8, 9 and the pilot's reading (10a)
+do not wait. Jesse is asked in Decision 1 whether to wait for P01 or to
+build those P01 items first.
 
 ## Relation to P01
 
@@ -2046,15 +2551,15 @@ if P01 changes that mechanism this plan follows.
 |---|---|---|
 | Release gates | P01 | |
 | Schema number | whichever lands first | P01 plans 10; `pipeline/src/schema.ts` reserves "v10" for an older idea. Item 7's table takes the next free number and the comment is corrected |
-| **The connection standard** (`docs/DOCTRINAL-BASIS.md` §6 on P01's branch: a trusted outside source names the passage, read in context, second reader, a row either reader doubts is dropped, a check of the first three passages for every new wording) | P01 wrote it | **Item 5 is an amendment to §6, not a second standard.** What Item 5 adds: the four ordered questions with an outcome for each "no"; rules 1 to 3, 8 and 10 (speakers, narrative, addressee, typology, polarity); the grade path; the guard table; the scope sentence. What it keeps unchanged: the closed-source rule, the second reader, "doubt drops". Harm rows are chosen under the one amended standard |
-| Harm register and whole-search answer keys (P01 Items 3 and 5) | P01 builds | Item 4(a) supplies the rows and the 25-row fixtures. **Asked of P01:** widen the admission test from "the first result is hostile" to "a barred verse anywhere on the first page"; accept about 70 candidate searches, not about a dozen; no row without a passage before the notice exists (P01 line 5.4 returns an empty page until Release B) |
+| **The connection standard** (`docs/DOCTRINAL-BASIS.md` §6 on P01's branch: a trusted outside source names the passage, read in context, second reader, a row either reader doubts is dropped, a check of the first three passages for every new wording) | P01 wrote it | **Item 5 is an amendment to §6, not a second standard.** What Item 5 adds: the four ordered questions with an outcome for each "no"; rules 1 to 3, 8 and 10 (speakers, narrative, addressee, typology, polarity); the grade path; the guard table; the scope sentence. What it keeps: the closed-source rule, reading in context, the second reader, and that a row either reader doubts is dropped. **What it changes, two things:** in the graded inventory a disagreement on strength alone keeps the lower grade, where §6.2(4) drops the row; and the reading records a passage on a §4 subject with a label and shows it only under Decision 15's test, where §6.2(3) bars it. Harm rows are chosen under the one amended standard. If P02 lands first, its pull request brings §6 over from P01's branch word for word before amending it |
+| Harm register and whole-search answer keys (P01 Items 3 and 5, which rest on its Items 1 and 2, with Maskil's adoption in Item 6) | P01 builds | Item 4(a) supplies the rows and the 25-row fixtures. **Asked of P01, three things:** widen the admission test to Item 4(a)'s three parts (a barred verse anywhere in 25 rows; no reviewed passage and a hostile verse in the first five; nothing returned where a reviewed passage exists); accept about 70 candidate searches, not about a dozen; let a row hold several passages. And no row without a passage before the notice exists (P01 line 5.4 returns an empty page until Release B) |
 | The "no reviewed passage" notice (P01 Item 7) | P01 | Item 4(b) supplies two test cases |
 | One-word hijacks (P01 Item 8) | P01 | Item 4(d) supplies measured cases |
 | Review of every theme wording's first result (P01 step 8a) | P01 | the first results Item 2 changes join that review's input |
 | Question frames ("bible verses about") | P01 | Fault 4; until then Item 7's section does not show for a framed search |
-| Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field; the display added to P01's Maskil item |
+| Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field **in place of** P01's `exact` block, and the checked count in `concordance()` for one word; the display added to P01's Maskil item |
 | Passage names and aliases (P01 Item 3) | P01 | the reading proposes candidates (`names`) |
-| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s 12 words, the 22 words that need passages and the new-theme candidates are **inputs to those trains**, with their runs; this plan does not run a second process beside them |
+| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s 12 words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
 | Partial-quotation rule | P02 Item 2 | see the warning below |
 | Spelling correction | P02 Item 4(e) | not in P01 |
 | Scoring every word match | neither yet | Decision 5 |
@@ -2067,9 +2572,11 @@ quotations (Job 1:21, Psalm 27:1, John 11:25 and four more). P01's rule
 should be run against that set before it is built. With Item 2 in place,
 P01's harm-list row for `the wicked get away with it` is no longer needed.
 
-**Releases.** The engine changes in this plan are four: Item 2's rule,
-Item 4(e)'s do-not-correct list, Item 7's section, and rule 9's range
-repair. Each changes ordering or output and carries its own version bump.
+**Releases.** The engine changes in this plan are six: Item 2's rule;
+Item 3's `wordList` field (built inside P01's Item 10); Item 4(a)'s
+whole-search keys (P01's mechanism, P02's rows); Item 4(e)'s do-not-correct
+list; Item 7's section and its paging method; and rule 9's range repair.
+Each changes ordering or output and carries its own version bump.
 Item 2 ships first, as its own release. P01's changes to the same step (its
 Items 7 and 8, in its Release B) come later and are run on top of Item 2
 under rule 12, with their changed-results list read.
@@ -2083,10 +2590,10 @@ under rule 12, with their changed-results list read.
 | Codex B3: the range reviewed differs from the range shown | **Designed and run by a critic, not by the author.** Rule 9: 46 searches gain filled verses, no row moves, no golden failure on the test database. The author's run on both databases is a condition of Item 7. |
 | Codex B4: "supporting" is a route to publication | **Answered.** Only central and direct are eligible; rule 1 caps rebuked speakers at supporting. |
 | Codex B5: all three review layers can agree on the wrong question | **Partly.** The unit reviewed is now the answer for a typed search (Item 5's four questions), and the outside family reads answers, not links. Still open: every reviewer is an AI. |
-| Codex B6, Google B4: closing a theme does not close a route into a distressed search | **Partly.** Listed searches get whole-search answer keys, which close every route; themes a person in distress may reach are marked `crisis` on their cards and their records need `safe_in_distress`; the section never shows for a wrong capture. Open: unlisted variants; the list of crisis themes is produced in Item 6a and does not exist yet; the mechanism is P01's and unbuilt. |
+| Codex B6, Google B4: closing a theme does not close a route into a distressed search | **Partly.** Listed searches get whole-search answer keys, which close every route; themes a person in distress may reach are marked `crisis` on their cards and their records need `safe_in_distress`; the section does not show for a search that fires a theme through some of its words or after a spelling correction. Open: a one-word search that means something else (`forgive myself`), closed only search by search; unlisted variants; the list of crisis themes is produced in Item 6a and does not exist yet; the mechanism is P01's and unbuilt. |
 | Google B3: the word list fails on trailing apostrophes and its index over-matches | **Answered in design, not built.** A trailing apostrophe is never part of a word; a text check follows the index. Proof is Item 3's completeness test. |
 | Google B5: importing `mustNotRank` into theme cards is unsatisfiable | **Answered.** Withdrawn; guards are their own list. |
-| Google B6: the pilot can say "go" on an unsafe system | **Answered in design.** Rebalanced hard set, a confirmation set read by other readers, a crisis theme in the section test, both databases, and one confirmed misuse is a no-go. Open: the margin for other errors (6 in 300) is a proposal, not a measured threshold. |
+| Google B6: the pilot can say "go" on an unsafe system | **Answered in design.** Rebalanced hard set, a confirmation set read by other readers, a crisis theme in the section test, both databases, and one confirmed misuse is a no-go. Open: the margin for other errors (2% of what is read) is a proposal, not a measured threshold, and 300 records with no misuse still allow a true rate of about 1%. |
 
 ## Risks and limits
 
@@ -2095,9 +2602,13 @@ under rule 12, with their changed-results list read.
   the only human gate, and he has said he cannot review connections one by
   one. That is why depth from the reading goes in a separate, labelled
   section and never into the hand-chosen results.
-- **Three things in this plan have not been run by the author:** the
+- **Four things in this plan have not been run by the author:** the
   separate section and rule 9's range repair (a critic ran both in round 2,
-  on samples), and the do-not-correct list. Each blocks its own item.
+  the section on samples and before its trigger, two lists and paging were
+  designed), the do-not-correct list (a critic simulated it), and the word
+  list. Two more were run on the test database only and must be repeated on
+  the shipped one: the 12 ready words, and the Caesar repair against the
+  real-search list. Each blocks its own item.
 - **Every critic of this plan was one model family, the same as the
   author's.** Nine critics agreeing is weaker evidence than it looks. The two
   outside audits of rev 1 each found faults the same-family critics had
@@ -2113,9 +2624,10 @@ under rule 12, with their changed-results list read.
 - **Timings** are from a cloud machine. Cold start and memory on a phone
   have not been measured.
 - **Dependence on P01.** Items 3 and 4(a), (b), (d) use P01 mechanisms. If
-  P01 stalls, Items 1 and 2 and the wording work can still ship; the harm
-  list cannot, and today's harmful first pages stay live, unless Decision
-  1's fallback is taken.
+  P01 stalls, Items 1, 2, 4(e), 5, the theme work and Item 6a can still
+  ship; the harm list cannot, and today's harmful first pages stay live,
+  unless Decision 1's fallback is taken (P01 Items 1, 2, 3 and 5 and
+  Maskil's adoption, built first).
 - **`eval/baselines/rank-metrics.json` does not exist**, so rank-metric
   checks report not-applicable.
 
@@ -2127,9 +2639,12 @@ recommendation is provisional and nothing irreversible rests on it.
 1. **Direction, and what to do about P01.** Fix today's search faults first,
    then freeze the list, then pilot, then read the Bible. Recommended: yes.
    Part of this: the harm rows (Decision 2) and the pilot's last test need a
-   mechanism from P01 that is not built. Either wait for P01, or build those
-   two P01 items first, from P01's own text. Recommended: build them first,
-   so today's harmful results do not wait on a larger plan.
+   mechanism from P01 that is not built. Either wait for P01, or build that
+   part of P01 first: its Items 1, 2, 3 and 5 and the change in Maskil that
+   lets a person see the result, from P01's own text with the three changes
+   Item 4 asks for. That is five pieces of P01, not the two the third
+   draft named. Recommended: build it first, so today's harmful results do not
+   wait on a larger plan.
 2. **Crisis searches.** For a listed search (about 70 candidates before
    variants, in six families), a person would see only the passages chosen
    for that search, and nothing else. No card, no flag. This comes close to
@@ -2138,30 +2653,41 @@ recommendation is provisional and nothing irreversible rests on it.
    P01 kept. Three choices: (a) the full set; (b) only the dozen or so
    searches the audits found leading with a hostile verse; (c) none.
    Recommended: (a), with Decision 13's look at the suicide and abuse
-   passages before they ship.
+   passages before they ship. If you choose (c), the reading's section is
+   never shown for a theme a person in distress may reach (Item 8,
+   condition 7).
 3. **A parallel passage under the divorce theme.** Add Mark 10:2-9 beside
    Matthew 19:3-9 for the wording "what God has joined together".
    Recommended: yes, both accounts side by side; it is on a disputed subject,
    so it is yours.
-4. **A sentence in `CLAUDE.md`.** The word list needs two more text-splitting
-   functions beside the tokenizer. Non-negotiable 4 would read, with the new
-   words in italics: "**One tokenizer.** Pipeline and runtime must tokenize
-   identically or precomputed term profiles compare mismatched vocabularies.
-   Never add a per-caller tokenizer option. *The tokenizer module holds three
-   functions under one version: `significantWords` (key words, for ranking),
-   `exactWords` (splits exactly as the full-text index does, to look a word
-   up) and `printedWords` (words as printed, keeping an apostrophe or hyphen
-   inside a word, only to check and label an exact word list). No code
-   outside that module splits text.*" Recommended: yes. (P01's draft
-   sentence names only the second function and would not cover this.)
+4. **A sentence in `CLAUDE.md`.** The word list needs two more
+   text-splitting functions beside the tokenizer. Non-negotiable 4 would
+   gain the words in italics: "**One tokenizer.** Pipeline and runtime must
+   tokenize identically or precomputed term profiles compare mismatched
+   vocabularies. Never add a per-caller tokenizer option. *The tokenizer
+   module also holds `exactWords` (splits exactly as the full-text index
+   does, to look a word up) and `printedWords` (words as printed, keeping an
+   apostrophe or hyphen inside a word, only to check and label an exact word
+   list), under the same version. Neither feeds ranking or term profiles,
+   and neither takes a per-caller option. No other code may define what
+   counts as a word for those lists.*" Recommended: yes. (The third draft's
+   sentence said the module "holds three functions" and that "no code
+   outside that module splits text". Both are untrue of today's code, which
+   has other splitting functions and other callers; a rule that is false the
+   day it merges is worse than none. P01's draft sentence names only
+   `exactWords` and would not cover this.)
 5. **Scoring every word match.** It removes a quiet advantage for earlier
    books and changes one search in five. Recommended: a separate ranking
    change inside P01, every changed first result read.
-6. **Everyday words.** Teach the 12 words that passed a run (Item 4c); leave
-   refused words refused; decide the 21 several-sense words one by one from
-   the list in `THEMES-AND-SEARCHES.md` section 3. Recommended: yes.
+6. **Everyday words.** Teach the 12 words that passed a run (Item 4c: eleven
+   of the earlier twelve, and `bullying`; `gods plan` is withdrawn, because
+   it would capture `was my rape gods plan`); leave refused words refused;
+   decide the 22 several-sense words one by one from the list in
+   `THEMES-AND-SEARCHES.md` section 3 (`second chance` is now among
+   them). Recommended: yes.
 7. **Freezing the list.** Approve the list (themes, questions, names, guards,
-   speakers) before any reading. Recommended: yes, after step 7.
+   speakers, disputed passages) before any reading. Recommended: yes, after
+   step 7.
 8. **The scope sentence.** "We hold the nine-point core that most evangelical
    Protestant churches share, including salvation by grace alone through
    faith, and we reject a connection that denies it. Beyond that core, where
@@ -2176,22 +2702,35 @@ recommendation is provisional and nothing irreversible rests on it.
 10. **The separate section.** Reviewed-reading passages appear under the
     results as "More passages on this theme", New Testament and Old
     Testament each listed, never among the results. This needs a small
-    change in the apps. Recommended: yes.
+    change in the apps. It would show for about one real search in ten
+    today (725 of 7,040), because it appears only when the theme accounts
+    for every key word typed and nothing was spell-corrected; that share
+    grows as wordings are taught. Recommended: yes.
 11. **The pilot's stop conditions and the outside check.** Confirm the seven
-    conditions in Item 8, and that you will hand one sealed file per batch to
-    another model family. What they tolerate: no misuse at all (a wrong
-    speaker, a reversed meaning, a warning given as comfort, an unsafe
-    passage, a prosperity reading); up to 6 in 300 of lesser errors such as a
-    fit graded one level too high, which could mean up to about 4% across
-    the whole reading; and a reader missing up to one in five connections a
-    second reader finds. These three numbers are proposals. Recommended:
-    yes, or tell me a stricter number.
+    conditions in Item 8, and that you will hand a sealed file to another
+    model family **ten times in all**: once for the pilot, and once for each
+    of the nine groups of books in the full reading (Item 6a). What the
+    conditions tolerate: no misuse found at all (a passage not about the
+    theme, a wrong speaker, a reversed meaning, a warning given as comfort,
+    an unsafe passage, a prosperity reading); lesser errors, such as a fit
+    graded one level too high, in up to 2% of what is read; and a reader
+    missing up to one in five connections a second reader finds. What a
+    sample of 300 can and cannot promise: finding no misuse still allows
+    about 1 in 100 across the whole reading, and the 2% could mean up to
+    about 4%. These numbers are proposals. Recommended: yes, or tell me a
+    stricter number.
 12. **The cost of the full reading.** Decide after the pilot reports hours
     and cost. No recommendation until it is measured.
 13. **Sensitive subjects.** The five on hold stay on hold: homosexuality and
     sexual ethics, abortion, gender, an end-times theme, free will. And for
     suicide and abuse: whether you want to see the chosen passages yourself
-    before they ship. Recommended: yes, for those only.
+    before they ship. Recommended: yes, for those only. **One line to
+    confirm.** This plan reads "gender" on your hold list as gender
+    identity. The roles of men and women in the home and the church are a
+    different matter, already on the doctrinal basis's list of things
+    Christians differ on, so Ephesians 5:21-33, 1 Corinthians 11 and 14 and
+    1 Timothy 2 are treated as disputed (recorded with a label), not held.
+    If you meant the hold to cover those too, say so and they are held.
 14. **Existing hand links the standard questions.** Nothing changes without
     you. Known so far: Ephesians 5:22-24 linked alone where the standard
     wants 5:21-33; Psalm 137:4 linked alone; 2 Chronicles 7:14 leading for
@@ -2211,8 +2750,15 @@ recommendation is provisional and nothing irreversible rests on it.
     `what is the gospel` today. Most of its passages are already in the
     `salvation` theme, but this translation says "Good News", so the word
     `gospel` matches almost nothing. Teaching `gospel` to `salvation` fixes
-    `the gospel` and at the same time makes `the gospel of john` and `women
-    preaching the gospel` lead with Ephesians 2:8. Choices: (a) teach it to
+    `gospel` and `the gospel`, and at the same time makes five other real
+    searches lead with Ephesians 2:8: `john being the author of the gospel
+    of john`, `the law and the gospel`, `women preaching the gospel`,
+    `preaching the gospel` and `spreading the gospel` (the last two are
+    arguably helped; the first three are not). A critic's wider pool adds
+    `gospel of thomas`, `prosperity gospel`, `gospel music`, and two
+    near-quotations that would lose their own verse: `ashamed of the
+    gospel` (Romans 1:16) and `preach the gospel to every creature` (Mark
+    16:15). The list is what two pools showed, not complete. Choices: (a) teach it to
     `salvation`, add 1 Corinthians 15:1-4 there, and first give those
     captured searches their own answers; (b) a new theme that states the
     gospel, with the same captures to handle; (c) wait for P01's handling of
@@ -2235,5 +2781,12 @@ Run `evidence/rev2/README.md`. The claims most worth attacking:
    made"?
 4. Item 5: can two reviewers apply the four questions and reach the same
    outcome, at the scale of a whole Bible?
-5. Item 4(e): is "do not correct a real English word" right, and what does
-   it cost in true misspellings left alone?
+5. Item 4(e): is a reviewed list of words the spelling corrector must leave
+   alone, each kept only if its page is not made worse, the right repair,
+   and what does it miss that a general rule would have caught?
+6. Item 7: the section shows for about one real search in ten. Is that too
+   little to be worth a schema change, and does a one-word search that
+   means something else (`forgive myself`) get a section it should not?
+7. Item 6a: nine check batches, 300 outside-read records each. Is that
+   enough to trust 20,000 admitted passages, given that none found still
+   allows about 1 in 100?

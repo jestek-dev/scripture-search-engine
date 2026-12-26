@@ -1,0 +1,24 @@
+easter -> resurrection { key: 'easter', holding: 3, changed: 3, goldenNew: 0 }
+greed -> covetousness { key: 'greed', holding: 4, changed: 4, goldenNew: 0 }
+thankfulness -> thanksgiving { key: 'thankfulness', holding: 2, changed: 2, goldenNew: 0 }
+unforgiveness -> forgiving-others { key: 'unforgiveness', holding: 2, changed: 2, goldenNew: 0 }
+orphans -> care-for-widows { key: 'orphan', holding: 8, changed: 6, goldenNew: 0 }
+retirement -> aging-and-old-age { key: 'retirement', holding: 3, changed: 3, goldenNew: 0 }
+reading the bible -> studying-the-word { key: 'read bible', holding: 6, changed: 6, goldenNew: 0 }
+decision making -> guidance { key: 'decision making', holding: 5, changed: 5, goldenNew: 0 }
+strength in hard times -> strength-in-weakness { key: 'strength hard time', holding: 1, changed: 1, goldenNew: 0 }
+gods plan -> providence { key: 'gods plan', holding: 11, changed: 10, goldenNew: 0 }
+gods promises -> gods-faithfulness { key: 'gods promis', holding: 5, changed: 5, goldenNew: 0 }
+bad company -> friendship { key: 'bad company', holding: 6, changed: 5, goldenNew: 0 }
+second chance -> relapse-and-restoration { key: 'second chance', holding: 5, changed: 5, goldenNew: 0 }
+bullying -> refuge-and-justice-for-the-oppressed { key: 'bully', holding: 7, changed: 7, goldenNew: 0 }
+repent -> repentance { key: 'repent', holding: 14, changed: 12, goldenNew: 0 }
+hypocrisy -> empty-worship { key: 'hypocrisy', holding: 4, changed: 3, goldenNew: 0 }
+lust -> sexual-purity { key: 'lust', holding: 6, changed: 5, goldenNew: 0 }
+funeral -> grief-and-loss { key: 'funeral', holding: 10, changed: 8, goldenNew: 0 }
+(node:23508) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+real	4m41.955s
+user	4m6.011s
+sys	0m42.600s

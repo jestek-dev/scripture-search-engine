@@ -1,5 +1,5 @@
 {
- "note": "Third reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 2). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The join that printed each candidate theme's passages was corrected first (it had dropped 14 themes whose file is named pastoral-<id>). The author's reading plus those runs; none is a decision.",
+ "note": "Fourth reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 3). Changes from the third: 'gods plan' moved from ready to cannot-be-taught-by-key-words (it captures 'was my rape gods plan'; providence.yaml records that exclusion); 'bullying' moved to ready after a critic read its run; 'second chance' moved to decision-first ('is there a second chance after death'). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The author's reading plus those runs; none is a decision.",
  "classes": {
   "ready: taught alone on a scratch database, results read by the author and by a critic, no new golden failure": [
    "easter",
@@ -11,12 +11,8 @@
    "reading the bible",
    "decision making",
    "strength in hard times",
-   "gods plan",
    "gods promises",
-   "bad company"
-  ],
-  "passed the same run after the join was corrected; not yet read by a critic": [
-   "second chance",
+   "bad company",
    "bullying"
   ],
   "theme (or a narrower new one) must gain the right passages first": [
@@ -44,6 +40,7 @@
    "crucifixion"
   ],
   "several senses, or a bad capture in the run: a recorded decision first": [
+   "second chance",
    "inspiration",
    "dating",
    "wine",
@@ -85,7 +82,8 @@
    "gods will",
    "forgiving yourself",
    "killing",
-   "hard times"
+   "hard times",
+   "gods plan"
   ],
   "on hold for Jesse (sensitive subjects)": [
    "masturbation",
