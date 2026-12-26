@@ -1,17 +1,21 @@
 # P02 — Themes and searches: what people look for, and what the readers should look for
 
-Status: DRAFT (fifth draft), 2026-12-26. Research note delivered with P02
+Status: DRAFT (sixth draft), 2026-12-26. Research note delivered with P02
 rev 2. The same critic has reviewed it four times: round 1 (commit
 `483910d`) 2 blockers and 6 major faults; round 2 (commit `a3fff26`) no
 blockers, 4 major faults; round 3 (commit `d333dd7`) no blockers, 1 major
 fault; **round 4 (commit `c8eeb0e`) passed**, with six minor faults, which
-this draft corrects. What the rounds changed:
+the fifth draft corrected. This sixth draft carries one change that came
+from another critic's round 5 (Item 4 of the plan): **two of the twelve
+"ready" words are withdrawn**, leaving ten. What the rounds changed:
 
 - The first draft said 81 everyday words "already have a fitting theme and
   lack only the word". It had not checked the wording decisions recorded in
   `ontology/lexicon-inventory.yaml` or read the themes' own passages.
 - The second draft did both and said 20 were ready. It had still not *run*
-  them. Run one at a time on a scratch database, 12 are ready.
+  them. Run one at a time on a scratch database, 12 looked ready. Two of
+  those failed in round 5, when the longer searches they must not change
+  were run. 10 are ready.
 - The script that printed each theme's passages had dropped 14 themes (the
   ones whose file is named `pastoral-…`) and printed only four passages per
   theme. It is corrected, and the words it affected were read again.
@@ -56,7 +60,7 @@ measured on the shipped v0.14.0 `content.db`. Scripts and raw results are in
 2. **Most searches never reach a theme.** 22% of 6,712 real topical searches
    fire one; 11% return nothing.
 3. **The gap is mostly not "missing themes", and it is not simply "missing
-   words" either.** Of 132 everyday words that fire no theme, 12 can be
+   words" either.** Of 132 everyday words that fire no theme, 10 can be
    taught to an existing theme as it stands; each was run. For the rest the
    honest answer is slower: 22 need the theme to gain the right passages
    first, 22 need a decision because the word has several senses or the run
@@ -218,12 +222,12 @@ plus those runs; none is a decision.
 
 | What the word needs | Count | Words |
 |---|---|---|
-| **Ready:** taught alone, the results read by the author and by the critic, no new golden failure; in round 4 the critic also taught all 12 together on a copy of the shipped database | 12 | easter, greed, thankfulness, unforgiveness, orphans, retirement, reading the bible, decision making (one condition, below), strength in hard times, gods promises, bad company, bullying (the "Justice for the oppressed" theme: Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10; `bullied` is taught with it, because it trims to a different key word) |
+| **Ready:** taught alone, the results read by the author and by the critic, no new golden failure; in round 4 the critic also taught them together on a copy of the shipped database; the searches each must not change were run and none changes | 10 | easter, greed, thankfulness, unforgiveness, orphans, retirement, decision making (one condition, below), strength in hard times, bad company, bullying (the "Justice for the oppressed" theme: Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10; `bullied` is taught with it, because it trims to a different key word) |
 | **Passages first:** the theme (or a narrower new one) lacks the passages a person would expect | 22 | laziness (no Proverbs 6:6-11), bitterness (no Hebrews 12:15), sleep, racism, homeless, immigrants (the theme holds Hebrews 11:13-16, not Leviticus 19:33-34), stealing, wedding (the marriage theme's second passage is Ephesians 5:22-24), teenagers, youth, pastors, elders, deacons (no 1 Timothy 3:8-13), memorizing scripture (no Psalm 119:11), quiet time, gods timing, hearing gods voice, loving your enemies (the theme leads with John 13:34-35), adultery (the purity theme holds only Matthew 5:27-28 on it), christmas (the incarnation theme leads with John 1:1 and holds no birth narrative), missions, crucifixion (the cross theme holds what the cross means, not the account of it) |
 | **Several senses, or a bad capture in the run:** a recorded decision first | 22 | second chance (it passed its run on the "Rising after a fall" theme, but `is there a second chance after death` would then lead with Micah 7:8 and 1 John 1:9, which reads as a yes, and `second chance at marriage` loses its marriage passages), inspiration (encouragement, or the inspiration of Scripture), dating, wine, drinking, enemies, cursing, sickness (prayer for healing, or serious illness), heaven, church, courage, trials, justice, poor, prophecy, drugs, giving (`giving up` has the same key word), endurance, music, singing (taught to praise it breaks the fixture that keeps Psalm 13:6 for `sing`), waiting on god, dying (`i feel like dying` has the same key word) |
 | **Refused on record, and the reason still holds** | 8 | alcohol ("as often the addiction-crisis register as the teaching one"), drunk, demons, war, swearing, single, glory, assurance |
 | **The record says "deferred" or "revisit":** now measured; candidate, with the record updated | 3 | lust (run: 1 Thessalonians 4:3-5, 2 Timothy 2:22, Matthew 5:27-28), funeral (run: Psalm 34:18, Revelation 21:3-4, John 11:33-36 from the grief theme; the second draft wrongly said the only candidate was burial narratives), meditation |
-| **Cannot be taught by key words today** | 5 | gods will (read as plural "gods"), forgiving yourself (reduces to `forgive`), killing (reduces to `kill`, the same key word as `kill myself`), hard times (its key words capture `strength in hard times` and worse), gods plan (taught by its two key words it captures every search holding both: `was my rape gods plan` moves off Psalm 9:9-10, and `gods plan for marriage` off its marriage passages. `providence.yaml` records that the theme carries no trust or plan wording on purpose: `trust gods plan` belongs to the trust theme and `gods will for my life` to guidance. It needs a key on the whole search, which is P01's mechanism) |
+| **Cannot be taught by key words today** | 7 | gods will (read as plural "gods"), forgiving yourself (reduces to `forgive`), killing (reduces to `kill`, the same key word as `kill myself`), hard times (its key words capture `strength in hard times` and worse), gods plan (taught by its two key words it captures every search holding both: `was my rape gods plan` moves off Psalm 9:9-10, and `gods plan for marriage` off its marriage passages. `providence.yaml` records that the theme carries no trust or plan wording on purpose: `trust gods plan` belongs to the trust theme and `gods will for my life` to guidance. It needs a key on the whole search, which is P01's mechanism), gods promises and reading the bible (each passed its own run and was called ready until round 5. Taught by its two key words, each takes over every longer search that holds both: `gods promises for healing` loses James 5:13-16 for Lamentations 3:22-23, and `reading the bible when depressed` loses its "Hope in despair" passages for 2 Timothy 2:15, on both databases) |
 | **On hold for Jesse** | 4 | masturbation, premarital sex, divorce and remarriage, remarriage |
 | **Not a subject the Bible names:** word search and the plain statement | 2 | voting, gambling |
 | **A name, not a theme** | 2 | pentecost, nativity |
@@ -234,10 +238,15 @@ fixtures for the searches it could capture. Round 4 found these, beyond the
 ones already listed in `DESIGN.md` Item 4(c): `making the decision to end my
 life` (it would lead with Psalm 32:8 under "God's guidance"; today it leads
 with Ecclesiastes 12:12, which is no help either), so **`decision making`
-is not merged until that search has its own crisis answer**; `reading the
-bible when depressed` and `praying and reading the bible` for `reading the
-bible`; `gods promises for the lonely` and `gods promises of wealth` for
-`gods promises`.
+is not merged until that search has its own crisis answer**, and is not
+taught by this plan at all if Jesse declines crisis answers. Round 4 also
+named searches that `reading the bible` and `gods promises` must not
+change. Round 5 ran them, and every one changed, on both databases
+(`evidence/rev2/results/negative-fixtures-round5.txt`): `reading the bible
+when depressed`, `praying and reading the bible`, `gods promises for the
+lonely`, `gods promises of wealth`, `gods promises for healing`. **A word
+whose negative fixture changes is not ready**, so both moved to "cannot be
+taught by key words".
 
 Lessons from the sortings: a theme id that looks right can hold the wrong
 passages (`immigrants` fitted "Sojourners and strangers" by name, and that
@@ -339,7 +348,7 @@ rule already applies: add data only to close a measured gap.
 | Fault | Examples on 0.14.0 | Fix | Where |
 |---|---|---|---|
 | A crisis search leads with a harmful verse | `god hates me` shows Deuteronomy 16:22; `i want to kill myself` shows Acts 7:28, Exodus 4:24; `my husband beats me` shows Ephesians 5:22-24 second; `giving up` leads with Job 11:20 | whole-search answer keys, by family, fixtures first; never by teaching key words | P02 Item 4(a), on P01 Item 5 |
-| The word is not taught to an existing theme | the 12 "ready" words | wordings, each with a fixture, negative fixtures and its inventory line | P02 Item 4(c) |
+| The word is not taught to an existing theme | the 10 "ready" words | wordings, each with a fixture, negative fixtures and its inventory line | P02 Item 4(c) |
 | The theme lacks the passages | `immigrants`, `deacons`, `laziness` | hand links, fixtures first | existing hand process |
 | No theme exists | human anger, purpose and calling | a few new themes, each Jesse's ruling | section 6 |
 | The wrong theme answers | `i lost my job` shows Colossians 3:23; `i cant forgive myself` shows Matthew 18:21-22; `does god hear me` shows Matthew 7:24-27 | review the wordings that reduce to one key word | P01 Item 8; P02 Item 4(d) |
@@ -403,6 +412,7 @@ The list is six files in `ontology/reading-list/`. A sample entry of each:
 # disputed-passages.yaml  (passages each side of a disputed subject appeals to)
 - subject: election and free will
   range: Romans 9:6-24
+  side: unconditional election   # one of the subject's named readings, or `both`, or `hold-only`
   # any record touching this range carries the label, whatever theme it is under
 ```
 
@@ -414,7 +424,7 @@ fixtures; speakers cap the grade.
 
 **Part 1. Themes.**
 - Keep the 289.
-- Teach the 12 ready words, fixtures first, with `bullied` beside
+- Teach the 10 ready words, fixtures first, with `bullied` beside
   `bullying`; `decision making` waits for one crisis answer (section 3).
   `second chance` and `repent` passed a run and still need a decision;
   `hypocrisy` needs two passages first.
@@ -470,7 +480,7 @@ with John 8:1. P01 owns the alias layer these become rows of.
 1. Crisis searches, by family, fixtures first.
 2. Head words: every word on the Bible Gateway, Bible Study Tools and
    YouVersion lists fires a reviewed theme or has a recorded "none".
-3. The 12 ready words; passages for the 22; decisions for the other 22.
+3. The 10 ready words; passages for the 22; decisions for the other 22.
 4. New themes and names.
 5. Freeze; pilot (P02 Item 8).
 6. The whole Bible.
@@ -488,7 +498,8 @@ hold), 16 (new themes, and the gospel) and 17 (occasions).
 - The sortings of the words, the family grouping and the reading of the
   2,999 unsorted topics are the author's. The critic re-ran the ready words
   and disagreed with five of the second draft's twenty and one of the third
-  draft's twelve; this draft follows the runs.
+  draft's twelve, and another critic with two of the fifth draft's twelve;
+  this draft follows the runs.
 - No proposed wording or theme has been added to the repository. Each ready
   word was run alone on a scratch copy of the test database, not on the
   shipped file, and not together with the others. Two words taught together

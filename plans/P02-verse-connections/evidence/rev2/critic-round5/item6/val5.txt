@@ -1,0 +1,15 @@
+Luke 15 -> ACCEPT
+Job 8 -> ACCEPT
+Psalm 137 -> ACCEPT
+Romans 9:6-24 -> ACCEPT
+Psalm 73 -> ACCEPT
+Mt 28 baptism unlabelled -> ['label missing']
+Mt 28 baptism not-cited -> ACCEPT
+Mt 28:19 trinity note -> ACCEPT
+Rom 9:14-18 mercy unlabelled -> ['label missing', 'must be held']
+Rom 9:14-18 mercy side, held -> ACCEPT
+Rom 9:14-18 mercy not-cited, proceeding -> ['must be held']
+Rom 1:26-27 idolatry unlabelled -> ['label missing', 'must be held']
+pilot eligible, no pilot.json: ['eligible without pass']
+pilot eligible, pilot.json pass: ACCEPT | scratch ADMIT | real REFUSE
+pilot record kept in the same book file as the later full-reading record: ['duplicate id', 'overlap']

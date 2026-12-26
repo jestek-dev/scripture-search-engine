@@ -1,5 +1,5 @@
 {
- "note": "Fourth reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 3). Changes from the third: 'gods plan' moved from ready to cannot-be-taught-by-key-words (it captures 'was my rape gods plan'; providence.yaml records that exclusion); 'bullying' moved to ready after a critic read its run; 'second chance' moved to decision-first ('is there a second chance after death'). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The author's reading plus those runs; none is a decision.",
+ "note": "Fourth reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 3). Changes from the third: 'gods plan' moved from ready to cannot-be-taught-by-key-words (it captures 'was my rape gods plan'; providence.yaml records that exclusion); 'bullying' moved to ready after a critic read its run; 'second chance' moved to decision-first ('is there a second chance after death'). Each 'ready' word was taught alone on a scratch database and every pool search holding its key words run (results/teach-word.json, results/teach-word-round3.json). The author's reading plus those runs; none is a decision. Fifth reading (2026-12-26, after critic round 5): 'gods promises' and 'reading the bible' moved from ready to cannot-be-taught-by-key-words; each takes over the longer searches named as its negative fixtures (results/negative-fixtures-round5.txt).",
  "classes": {
   "ready: taught alone on a scratch database, results read by the author and by a critic, no new golden failure": [
    "easter",
@@ -8,10 +8,8 @@
    "unforgiveness",
    "orphans",
    "retirement",
-   "reading the bible",
    "decision making",
    "strength in hard times",
-   "gods promises",
    "bad company",
    "bullying"
   ],
@@ -83,7 +81,9 @@
    "forgiving yourself",
    "killing",
    "hard times",
-   "gods plan"
+   "gods plan",
+   "reading the bible",
+   "gods promises"
   ],
   "on hold for Jesse (sensitive subjects)": [
    "masturbation",

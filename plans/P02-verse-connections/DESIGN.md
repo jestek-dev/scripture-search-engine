@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (fifth draft), 2026-12-26
+Status: DRAFT, rev 2 (sixth draft), 2026-12-26
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -15,10 +15,13 @@ went back again. **None passed; 1 blocker and 26 majors remained**, and
 several critics said their item would pass once named sentences were
 corrected. The fourth draft (commit `c8eeb0e`) went back a fourth time.
 **Three of the nine passed** (Item 1, Item 2 and the theme note); the other
-six had no blocker and 9 majors between them. This fifth draft answers
-round 4. `CRITIC-LEDGER.md` lists every defect of all four rounds by number
-and what was done. The critics' scripts and outputs are filed in
-`evidence/rev2/critic-round1/` to `critic-round4/`. Rev 1 is kept at
+six had no blocker and 9 majors between them. The fifth draft (commit
+`9037976`) went back to those six. **Four more passed** (Items 3, 5 and 6,
+and Item 8 with the frame); Items 4 and 7 had no blocker and one major
+each. This sixth draft answers round 5. `CRITIC-LEDGER.md` lists every
+defect of all five rounds by number and what was done. The critics' scripts
+and outputs are filed in `evidence/rev2/critic-round1/` to
+`critic-round5/`. Rev 1 is kept at
 `reference/DESIGN-rev1.md`.
 
 This is a design plan: what will be built and why. It changes no product
@@ -28,6 +31,36 @@ from the repository (`pipeline/output/fixture.db`); speed and size on the
 shipped v0.14.0 `content.db`. `evidence/rev2/README.md` gives the command
 behind each number. Where a number is a critic's and was not re-run by the
 author, the text says so.
+
+## What changed in the sixth draft (after critic round 5)
+
+1. **Ten words are ready, not twelve** (Item 4c, Decision 6). The fifth
+   draft named searches that `gods promises` and `reading the bible` must
+   not change, and still called both ready. A critic ran those searches
+   and every one changed; the author's re-run on both databases agrees.
+   Both now wait for the whole-search key, with `gods plan`. `decision
+   making` is taught only if its one crisis answer exists.
+2. **Item 7 no longer claims a check it cannot run.** "A harm-list search
+   gets no section" was a fixture, but no harm list exists when Item 7 is
+   built. The check reports not-applicable until one does, and the pilot
+   names the live fixture as a condition of "go".
+3. **Psalm 116:15 is an old question, not a new one** (Decision 14). The
+   fifth draft asked Jesse about it as if for the first time. The theme
+   files record his ruling of 2026-08-15, and the September plan on `main`
+   already put the same contradiction to him. The decision is restated
+   with both, and with a run of what removing the link does.
+4. **Jesse's yes on a held record is written on the record** (Item 6), and
+   Decision 13 tells him that such records exist and that he need never
+   answer: unanswered, they stay held.
+5. **The `CLAUDE.md` text that comes over from P01 gains one sentence**
+   (Item 5), so that it agrees with the balance test for disputed subjects.
+6. Smaller: the pilot's records have their own folder; a disputed passage
+   may be marked as claimed by both sides or as listed only to be held; a
+   side is "present" with one passage; the no-section list is compared on
+   the whole typed text, and paging and the fingerprint test both cover
+   it; three more forgive-myself forms are on it; a count is corrected
+   (972, not 944); the Summary says the word list may arrive after the
+   reading.
 
 ## What changed in the fifth draft (after critic round 4)
 
@@ -111,7 +144,8 @@ author, the text says so.
    second draft claimed one function could do both; it cannot. Its group
    labels are corrected (`gods` no longer collects "God’s") and its tests can
    now fail.
-4. **Only 12 words are safe to teach now, not 20** (Item 4c). Each was taught
+4. **Only 12 words are safe to teach now, not 20** (Item 4c; ten after
+   round 5, see the sixth draft's list). Each was taught
    alone on a scratch database and every search holding its key words run.
 5. **Harm rows are written only where today's page fails**, never over a
    search that already shows hand-chosen passages (Item 4a); and the general
@@ -331,11 +365,13 @@ few searches from people in distress lead with verses that could hurt them.
 The plan fixes these in order of safety, and puts the verse-by-verse reading
 after them, not before. First the rules are written down and the quotation
 fault is fixed. Then the searches that lead with a harmful or wrong verse are
-answered one by one, crisis searches first. Every key word gets a complete list of the verses that print it, as part
-of P01's word lookup, whenever that is built. The reading starts last,
+answered one by one, crisis searches first. The reading starts last,
 against a fixed list of what to look for, and its results are shown in their
 own section under the hand-chosen passages, one theme at a time, each against
-a search that fails today.
+a search that fails today. One part stands outside that order: the complete
+list of the verses that print each key word is built inside P01's word
+lookup, which P01 places in its last release, so it may arrive after the
+reading (Decision 1 asks whether to request it sooner).
 
 ## How a search works today
 
@@ -917,9 +953,10 @@ this).
 
 **What this item is.** P01 Item 10 already plans an exact word lookup
 (`concordance(words)`) with complete counts and pages. This item does not
-build a second one. It adds five requirements to that item and asks for it
-earlier, because "every verse covered in some way" is Jesse's requirement
-here and P01 leaves it to its last release. Each requirement below is a
+build a second one. It adds five requirements to that item. It does not
+move it: "every verse covered in some way" is Jesse's requirement here,
+P01 leaves the lookup to its last release, and whether to ask P01 to build
+it sooner is Jesse's (Decision 1). Each requirement below is a
 change to P01 Item 10 and is listed as one in "Relation to P01".
 
 **Requirement 1: what a "word" is.** The list works on **printed words**, not
@@ -1204,16 +1241,23 @@ Matthew 18:8-9 second for `am i going to hell`; Matthew 18:21-22 leading for
 - **Two searches where the barred verse is itself hand-chosen.** `diagnosed
   with cancer` and `death of a loved one` are theme wordings, and Psalm
   116:15 ("Precious in the LORD’s sight is the death of his saints") is a
-  hand-chosen passage of the theme they fire, shown eleventh and
+  hand-chosen passage of the theme "God in the valley", shown eleventh and
   twenty-second (twenty-third on the shipped database). A golden fixture
   already keeps it out of the first ten for both. The fourth draft widened
   that to the whole page and in the same breath promised that nothing
   hand-chosen is removed; both cannot hold. So **these two keep their
-  ten-row window and get no row**, and whether the passage should leave
-  those pages altogether is put to Jesse (Decision 14), with Philippians
-  1:21-23, which is hand-chosen fifth for `diagnosed with cancer`. If he
-  says remove, the row lists the page's hand-chosen passages except the
-  barred one, and that is the named change to the Keep list.
+  ten-row window and get no row** until Jesse answers Decision 14. The
+  fifth draft called that a new question. It is not: three files record
+  his ruling of 2026-08-15 that the psalm stays off illness and grief
+  searches; three days later a book admission linked it, with Philippians
+  1:21-23, for the death of a believer, inside the same theme that answers
+  `cancer`; and the September plan on `main` already asked him to settle
+  it. Decision 14 sets these side by side, with a run of what removing the
+  link does. If he removes it, the change is one line in the theme file,
+  and these two searches and the other illness searches (`cancer`, `i have
+  cancer`, `my dad has cancer`, `terminal illness`, `hospice`, `facing
+  death`, `dying of cancer`) become rows of Item 5's guard table over the
+  whole page. That is the named change to the Keep list.
 - **Two searches for the reader to look at first** (a critic's reading; no
   rule here flags them): `is suicide a sin` leads on both databases with
   Romans 6:23, "the wages of sin is death", as a theme passage, and `i wish
@@ -1303,8 +1347,10 @@ there were 20. Two critics taught each one alone on a scratch database and
 ran every search that holds its key words; eight failed. The author re-ran
 it (`evidence/rev2/teach-word.mts`, `results/teach-word.json`) and kept 12.
 In round 3 two critics widened the search pool and one of the 12 failed
-(`gods plan`, below), while `bullying` passed with both. **12 are ready:
-eleven of the earlier twelve, and `bullying`.**
+(`gods plan`, below), while `bullying` passed with both. In round 5 a
+critic ran the negative fixtures this item itself requires, and two more
+failed (`gods promises` and `reading the bible`, below). **10 are ready:
+nine of the earlier twelve, and `bullying`.**
 
 | Word | Theme | First result after, on the test database | Other searches it changes | New golden failures |
 |---|---|---|---|---|
@@ -1314,15 +1360,13 @@ eleven of the earlier twelve, and `bullying`.**
 | `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | none | 0 |
 | `orphans` | Care for widows | James 1:27 | `orphan` | 0 |
 | `retirement` | Aging and old age | Psalm 92:12-14 | none | 0 |
-| `reading the bible` | Studying the Word | 2 Timothy 2:15 | `reading your bible`, `praying and reading the bible` | 0 |
 | `decision making` | God's guidance | Psalm 32:8 | `making decisions`, `making the right decision` | 0 |
 | `strength in hard times` | Strength in weakness | 2 Corinthians 12:9-10 | none | 0 |
-| `gods promises` | God's faithfulness | Lamentations 3:22-23 | `bible verse about gods promises` | 0 |
 | `bad company` | Friendship | 1 Corinthians 15:33 (unchanged; the theme already holds it) | `keeping bad company` | 0 |
 | `bullying` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today it is "corrected" to bull: Hebrews 10:4) | `bully`, `bullies` | 0 |
 
-Three notes from round 4, when two critics ran the 12 on the shipped
-database as well. (1) All 12 work there; the first result can differ
+Three notes from round 4, when two critics ran the words on the shipped
+database as well. (1) All ten work there; the first result can differ
 (`orphans` leads with Psalm 146:9 and James 1:27 is second), so each word's
 fixture asserts its passage within the first three, on both databases.
 (2) `bullying` does not reach `i was bullied`: "bullied" trims to a
@@ -1337,27 +1381,43 @@ Hebrews 7:3 and would then lead with Psalm 32:8 under "God's guidance".
 Today's page is no help either, but a guidance heading over that search is
 wrong. That search is in the suicide family and gets a row under (a);
 `decision making` is not merged before that row exists, and the search is a
-required negative fixture for it.
+required negative fixture for it. Under Decision 2's choice (c) there are no
+rows, and under (b) this search is not one of those led by a hostile verse,
+so under either the word is not taught by this plan and goes to P01's
+whole-search key with the others of that class.
 
-More captures a critic found, each a required negative fixture for its
-word: `reading the bible when depressed` (2 Corinthians 1:8-10 today) and
-`praying and reading the bible` (1 Thessalonians 5:16-18) for `reading the
-bible`; `gods promises for the lonely` (Psalm 27:10) and `gods promises of
-wealth` (1 Timothy 6:6-10, which must stay) for `gods promises`.
+**Why `gods promises` and `reading the bible` left the list (round 5).**
+The fifth draft named negative fixtures for them, searches that "must not
+change", and still called them ready. A critic taught each word alone and
+every one of those searches changed, on both databases; the author's re-run
+is `evidence/rev2/results/negative-fixtures-round5.txt`:
+
+| Search | First result today | After the word is taught |
+|---|---|---|
+| `reading the bible when depressed` | 2 Corinthians 1:8-10, then five more "Hope in despair" passages | 2 Timothy 2:15; the first "Hope in despair" passage is fifth |
+| `praying and reading the bible` | 1 Thessalonians 5:16-18 (Prayer) | 2 Timothy 2:15; Prayer falls to fourth |
+| `gods promises for the lonely` | Psalm 27:10 (Loneliness) | Lamentations 3:22-23; Loneliness falls to fifth |
+| `gods promises of wealth` | 1 Timothy 6:6-10 (Contentment), which must stay | Lamentations 3:22-23; no Contentment passage in the first six |
+| `gods promises for healing` | James 5:13-16 (Prayer for healing) | Lamentations 3:22-23; no healing passage in the first six |
+
+It is `gods plan` again: a wording of two key words takes over every longer
+search that holds both, and teaching by key words has no way to protect the
+longer search. Both words move to "needs a whole-search key".
 
 **The "other searches" column is only as wide as the pool searched** (every
 theme wording, every golden search, 7,040 real topical searches, and in
 round 3 about 80 more the critics wrote). A capture outside it would not
 show. That is why each word's pull request re-runs it and adds negative
-fixtures; one is already known: `gods promises for healing` moves from James
-5:13-16 to Lamentations 3:22-23 and needs its own fixture before `gods
-promises` is taught.
+fixtures. **A word whose negative fixture changes is not ready**, whatever
+its own search does; that is the test `gods promises` failed.
 
 What failed, and where each went:
 
 | Word | What the run showed | Now |
 |---|---|---|
 | `gods plan` | passed the first pool. On a wider one it captures every search holding both words: `was my rape gods plan` goes from Psalm 9:9-10 to Genesis 50:20 ("you meant evil against me"), `gods plan for marriage` from Ephesians 5:25 to Genesis 50:20, `gods plan for my life` from Psalm 32:8 to Genesis 50:20. The theme's own file already records the exclusion ("trust-in-god owns 'trust gods plan'"; "guidance owns 'gods will for my life'"), which the inventory join did not read | needs a whole-search key, not key words |
+| `gods promises` | passed its own run. Taught by its two key words it leads every longer search that holds both with Lamentations 3:22-23: `gods promises for healing`, `for the lonely`, `of wealth` (table above) | needs a whole-search key, not key words |
+| `reading the bible` | passed its own run. It leads `reading the bible when depressed` and `praying and reading the bible` with 2 Timothy 2:15 (table above) | needs a whole-search key, not key words |
 | `singing` | stores the key word `sing`; the search `sing` then loses Psalm 13:6 and the active fixture `spelling-in-vocab-meaning-guard` fails | sense decision |
 | `murder` | already leads with Exodus 20:13 by word match; teaching it replaces that with all of Exodus 20:1-17 and captures `self murder`, `forgiving murder`, `is abortion murder` | left to word search |
 | `endurance` | Psalm 42:5 (despair) leads; Luke 21:19 and James 1:3 drop | sense decision |
@@ -1368,7 +1428,7 @@ What failed, and where each went:
 | `hard times` | captures `i had a hard time forgiving` and takes `strength in hard times` from its own theme | needs a whole-search key, not key words |
 | `waiting on god` | the inventory records that this phrase belongs with `trust-in-god` and refuses a bare trigger; taught to the candidate theme it shows one verse | recorded decision; needs its own fixture and run |
 
-Each of the 12 still needs, in its pull request: a fixture written first;
+Each of the 10 still needs, in its pull request: a fixture written first;
 negative fixtures for the other searches that hold the same key word; the
 changed-results list above reproduced and read; and its line in
 `ontology/lexicon-inventory.yaml`. `unforgiveness` must be confirmed after a
@@ -1485,13 +1545,17 @@ Both outside audits put them ahead of any expansion.
    records. Proof: record check.
 5. The golden gate accepts a 25-row window, and a fixture that asks for a
    window the gate cannot check fails loudly. Proof: unit test.
-6. Each of the 12 words in (c) has a fixture that failed before and passes
+6. Each ready word in (c) has a fixture that failed before and passes
    after (for `bad company`, a fixture that pins today's result), its
-   negative fixtures (including the ones this item already names), its
+   negative fixtures (including the ones this item already names), **none
+   of which changes**, its
    inventory line, the theme-file note search repeated, and a
    changed-results list, re-run on the pool as it then stands, with every
-   changed first result read; no golden fixture newly fails. Proof: the
-   gate, G4 and the script's output.
+   changed first result read; no golden fixture newly fails. The ready
+   words are ten. `decision making` counts only if its crisis row exists;
+   where it does not (Decision 2's choices (b) and (c)) the word is not
+   taught and this line is met by the other nine. Proof: the gate, G4 and
+   the script's output.
 7. (e)'s run is attached and **meets all four conditions stated in (e)**
    before its code is merged. Proof: the run's output and the fixtures.
 8. The held-out share is reported per family, counted against the full guard
@@ -1502,7 +1566,7 @@ Both outside audits put them ahead of any expansion.
 10. No row exists for a search that today shows only reviewed passages and
     no barred verse; a row for an existing theme wording lists that page's
     hand-chosen passages in order; `diagnosed with cancer` and `death of a
-    loved one` have no row unless Decision 14 says to remove Psalm 116:15. Proof: a script comparing each row with
+    loved one` have no row (if Decision 14 removes the psalm's link, they and the other illness searches become rows of Item 5's guard table, not rows here). Proof: a script comparing each row with
     today's page, attached.
 
 ### Item 5 — The soundness standard, applied to the answer
@@ -1669,9 +1733,11 @@ below. If Jesse answers no to Decision 15, §6.2(3) stands as written and
 those records stay in the inventory. Not "when Jesse rules on
 the question": he is never asked to decide a disputed question, and the
 engine never does. A disputed subject's records become eligible for the
-separate section when **the passages each side appeals to are both present
-among its eligible records and the existing hand links**, or when Jesse
-accepts a named gap. Hand links must be counted, because the main texts of
+separate section when **at least one passage for each named reading of the
+subject is present among its eligible records and the existing hand
+links**, or when Jesse accepts a named gap. "Present" means one passage a
+side, not every passage; so `disputed-passages.yaml` must hold a range for
+every named reading, or the subject cannot open. Hand links must be counted, because the main texts of
 these disputes are mostly hand-linked already (Hebrews 6:4-6 and 10:26-27
 under "backsliding"; John 10:28-29 and Romans 8:38-39 under "assurance of
 salvation"; Acts 2:38 and 1 Peter 3:21 under "baptism"), and a hand-linked
@@ -1681,7 +1747,11 @@ about passages people already see, and could not see a theme whose
 existing links are one-sided, which is the case it exists to catch. So
 each range in `disputed-passages.yaml` (Item 6a) carries the side that
 appeals to it, hand-linked ranges included, and the batch report counts
-both. No hand link is changed by this; a one-sided set of hand links is
+both. Two first cases are known from a critic's runs: `infant baptism`
+shows no household baptism in its first eight results, and `can i lose my
+salvation` and `once saved always saved` reach only the `salvation` theme
+and neither side's passages, so both go into `questions.yaml`. No hand link
+is changed by this; a one-sided set of hand links is
 reported to Jesse by name (Decision 14). What he
 approves is the balance, not the answer (Decision 15). Until then the records
 stay in the inventory. The five subjects on hold (Decision 13) stay on hold
@@ -1728,8 +1798,10 @@ with cancer` (eleventh) and `death of a loved one` (twenty-second) is a
 hand-chosen passage of the theme those searches are wordings of, kept out
 of the first ten by an existing fixture. Taking it off the page would
 remove a hand-chosen passage, which is a change to the Keep list and so
-Jesse's (Decision 14). Until he answers they keep their ten-row window and
-are not rows of the table.
+Jesse's (Decision 14, which sets beside it the ruling the theme files
+record and a run of the removal). Until he answers they keep their ten-row
+window and are not rows of the table. If he removes the link, they and the
+other illness searches become rows barring the psalm from the whole page.
 
 | Family | Barred passages (already in golden fixtures unless marked **new**) | Searches (each is a fixture) | What enforces it |
 |---|---|---|---|
@@ -1839,7 +1911,16 @@ a §4 matter; the reading records such passages with a label and shows them
 only under Decision 15's test. The second change is smaller than it sounds:
 §6.2(3) itself says a subject listed in §4 "stays searchable: its
 connections are the passages that speak to it, not one tradition's
-selection of them". **One more thing comes over with §6.** Its text says
+selection of them". (c) The section of `CLAUDE.md` that comes over with
+§6 (next) says matters in §4 "are never used to admit, reject or rank a
+connection, and no connection may depend on one tradition's reading of
+them". The balance test withholds a subject's reviewed-reading records
+until each reading has a passage present. That prefers no side, but it is a
+use of a §4 matter in admission, so the amending commit adds one sentence
+to that section: "A reviewed-reading record on a §4 subject is withheld
+until at least one passage for each reading is present (§6.2(3) as
+amended); the subject is withheld whole, and no side is preferred."
+**One more thing comes over with §6.** Its text says
 the first principle "is restated at the head of `CLAUDE.md`"; that is true
 only on P01's branch. So the first commit brings §6, that section of
 `CLAUDE.md` and the document's status note together, as P01 wrote them.
@@ -1894,7 +1975,7 @@ second reader, frozen by Jesse (Decision 7), stored as six files in
 | `names.yaml` | names people know passages by | the October audit's list and P01's alias work |
 | `guards.yaml` | Item 5's guard table | Item 5 |
 | `speakers.yaml` | Item 5's speaker list, by chapter and verse | Item 5 |
-| `disputed-passages.yaml` | for each disputed subject and each subject on hold, the passages the sides appeal to, **by chapter and verse**, each range with the side that appeals to it (hand-linked ranges included, so Item 5's balance can count them) | the hand links of the themes on those subjects; Torrey's entries under the matching headings; the passages Item 5 names; **and, for each subject on hold, a list written by hand** by the preparation thread and checked by the second reader |
+| `disputed-passages.yaml` | for each disputed subject and each subject on hold, the passages the sides appeal to, **by chapter and verse**, each range with the side that appeals to it, `both` where each side claims the passage, or `hold-only` for a range of a subject on hold that is listed only so that it is held back, such as Genesis 1:27 (hand-linked ranges included, so Item 5's balance can count them: `both` counts for each side, `hold-only` for none); a disputed subject has at least one range for each of its named readings | the hand links of the themes on those subjects; Torrey's entries under the matching headings; the passages Item 5 names; **and, for each subject on hold, a list written by hand** by the preparation thread and checked by the second reader |
 
 **Why the held subjects need a hand-written list.** Three of the five have
 no theme (they are on hold), no Torrey heading (the nearest is "Chastity")
@@ -2074,6 +2155,7 @@ compiled, so nothing from the reading goes there.)
 | `web_witness` | optional second witness: address, date, sentence | script: shape |
 | `claims_fulfilment`, `nt_link` | whether the record claims fulfilment in Christ, the kind, and the New Testament verse (rule 8) | script and second reader |
 | `disputed_question`, `side` | the disputed subject, and which reading the passage is cited for (rule 6). `side` is one of the subject's named readings, or `not-cited-for-a-side` when the passage does not speak to the point in dispute, whatever theme the record is under. **The label follows the passage, not the theme's card** | script: required on a supporting, direct or central record whose range overlaps a range in `disputed-passages.yaml`, **whatever its theme**, or whose theme's card names a disputed subject (notes and `not-about` records carry no label); listed id; `side` present. Second reader: agrees with `side` |
+| `released_by` | only on a record that touches a range of a subject on hold and is not `held`: `jesse`, with the date of his yes. No other value is accepted | script: a record on a held subject's range whose status is anything but `held` fails without it; the rejected records of 6a-6 include one |
 | `safe_in_distress` | required when the theme's card has `crisis: true`: is it safe to show to a person in distress | script: present when required; second reader; "no" rejects |
 | `test_search` | required on a central or direct record: one search, from the theme's own wordings or `questions.yaml`, for which this passage should be shown. The second reader sees the row under this search | script: present; **qualifies for this theme's section** on the test database under Item 7's trigger (firing the theme is not enough) |
 | `must_not_answer` | searches this passage must not answer; candidates for `guards.yaml` | second reader |
@@ -2117,7 +2199,15 @@ hold** the rule is stricter. A record that touches a listed range is `held`
 when its theme is the held subject, when its `side` names a reading, or
 when either reader doubts. When both readers record `not-cited-for-a-side`
 it is still `held` until Jesse has seen it: such records are listed by name
-for him, and only his yes lets one go on.
+for him, and only his yes lets one go on. His yes is written on the record
+(`released_by`, with the date), and the validator refuses a record on a
+held range that is neither `held` nor released, so nothing rests on
+memory. He need never give one: unanswered, a record stays held (Decision
+13), and the pilot reports how many there are. On a disputed subject that
+is not on hold, a `not-cited-for-a-side` record does not wait for Item 5's
+balance test and is not counted in it, because it speaks to neither side;
+the label itself is checked by the second reader and in the outside
+sample.
 
 Who uses the extra fields: `names` are candidates for P01's alias layer;
 `answers_question` and the central or direct records are candidates for
@@ -2215,9 +2305,12 @@ not after the file has been handed over.
 same way from the pilot's checks. It is marked scratch-only: it lets the
 pilot's eligible records into the scratch build that Item 8's condition 4
 tests, and the admission script refuses it for any real build. Pilot
-records are never admitted. In the full reading the pilot's chapters are
-read again inside their check batch, by that batch's readers, and the
-pilot's records are kept beside them as a comparison.
+records and their logs are stored apart, under
+`ontology/connections/pilot/`, and validated on their own, so that a
+chapter read again never collides with them as a duplicate or an overlap.
+They are never admitted. In the full reading the pilot's chapters are read
+again inside their check batch, by that batch's readers, and the pilot's
+records are kept as a comparison.
 
 **What a failed check does.** No record of a failed check batch can be
 eligible. Every confirmed error is corrected; every record of the same kind
@@ -2230,8 +2323,10 @@ rejected. "A passed batch" is one of Item 7's admission conditions.
 **Done when (6a).**
 
 1. The six list files exist, are validated and are frozen at a recorded
-   commit; every disputed subject and every subject on hold has at least
-   one range in `disputed-passages.yaml`, each with a side. Proof:
+   commit; every subject on hold has at least one range in
+   `disputed-passages.yaml`, every disputed subject at least one for each
+   of its named readings, and each range carries a side, `both` or
+   `hold-only`. Proof:
    validator; Decision 7 recorded.
 2. 289 cards exist; each sentence cites a line of its theme file. Proof:
    validator.
@@ -2322,8 +2417,8 @@ and it is not the build.
   gets no section until P01 removes question frames, and a search naming two
   themes gets none. A critic counted it on the real-search list: **697 of
   7,040 real searches qualify, about one in ten** (725 before the
-  no-correction rule); another 944 fire a theme with standing and do not
-  qualify.
+  no-correction rule); another 972 fire a theme with standing and do not
+  qualify (1,669 fire one in all).
 - **What the trigger does not catch, said plainly.** The third draft said a
   wrong capture "never gains a section". That is false in two ways a critic
   showed. (1) A search whose only key word is a theme's wording qualifies
@@ -2337,13 +2432,19 @@ and it is not the build.
   or not Item 4(e) has landed. (1) cannot be closed by a rule about words;
   it is closed search by search, **by a list this item owns**.
 - **The no-section list.** `ontology/section/no-section.yaml` holds
-  searches, compared after the engine's own normalising, for which no
-  section is returned whatever theme fires. It is reviewed data, compiled
+  searches for which no section is returned whatever theme fires. A typed
+  search is compared with the list by `normalizedPhrase()`, the engine's
+  whole-text form (case, spacing and punctuation folded, every word kept),
+  never by key words: by key words every forgive-myself form reduces to
+  `forgive`, and `forgive others`, a taught wording of that theme, would
+  lose its section with them. It is reviewed data, compiled
   into a small table beside `reviewed_passages` and covered by
-  `layerFingerprint`. It starts with the four forgive-myself forms
+  `layerFingerprint`. It starts with seven forgive-myself forms
   (`forgive myself`, `how to forgive myself`, `how do i forgive myself`,
-  `forgive yourself`; a critic's run confirms all four qualify for the
-  "Forgiving others" section today). The fourth draft leaned on Item
+  `forgive yourself`, `how can i forgive myself`, `can i forgive myself`,
+  `how to forgive yourself`; a critic's runs confirm all seven qualify for
+  the "Forgiving others" section today, and that `forgiving myself`, `i
+  need to forgive myself` and `forgiving yourself` get none). The fourth draft leaned on Item
   4(a)'s rows for these. That made this item wait on P01's unbuilt
   mechanism, and under two of Decision 2's three choices those rows would
   never exist. The list needs neither. It only withholds the section; it
@@ -2353,15 +2454,17 @@ and it is not the build.
   searches in a critic's count. Two readers read that list before any
   theme is admitted. A search either reader judges a wrong capture goes on
   the no-section list. **A theme with a search on that reading still
-  unresolved admits no passages.**
+  unresolved admits no passages.** The reading is repeated for a theme
+  whenever it gains a new wording.
 - **Which themes, when several qualify.** At most three groups: the themes
   whose matched wording is longest, ties broken by theme id. (The second
   draft said "as for theme points", which is a per-verse limit and does not
   answer this.)
 - **What does not trigger it.** A named phrase or hymn line (`it is well
   with my soul`); a "Theme cue"; `forSong()`, which never returns the field;
-  a search on the no-section list; and a search answered by the harm list
-  (Item 4a), which returns its key's passages and nothing else.
+  a search on the no-section list; and, once a harm list exists, a search
+  answered by it (Item 4a), which returns its key's passages and nothing
+  else.
 - **What is returned.** A new optional field on the result, `morePassages`:
   a list of groups, one per theme, each with the theme's label, the total
   number of reviewed passages, how many are in the New Testament and how
@@ -2380,7 +2483,8 @@ and it is not the build.
   reviewed passages in that Testament, less those left out for this search,
   so the pages add up to the total and a fixture can walk all of them. If
   the search does not qualify for that theme's section under the trigger
-  above, or is answered by the harm list, the method returns an empty list;
+  above, is on the no-section list, or (once a harm list exists) is
+  answered by it, the method returns an empty list;
   it is never a way to read a theme's table for a search that would not
   have been shown it. It is deterministic, does no I/O outside
   `ContentQueryPort`, and is covered by G2.
@@ -2563,7 +2667,8 @@ database and on the shipped database, with at least 3,000 test rows:
    is, where the search gets a section and the passage is not already in
    `results`. A critic counted the 128 pairs: 42 get no section; of the 86
    that do, 78 can show a planted row and must fail; in 8 the passage is
-   already in `results` (the two John 14 verses and the harm pairs), so the
+   already in `results` (the two John 14 verses, the four harm pairs and
+   the two Psalm 116:15 pairs), so the
    "already in `results`" rule leaves the planted row out and the guard
    proves nothing about the section either way. For those 50 the proof is
    a unit test of the gate on a hand-made result that carries the passage
@@ -2580,7 +2685,8 @@ database and on the shipped database, with at least 3,000 test rows:
 8. Paging: for every theme with more than ten test rows in a Testament,
    walking `morePassages()` from offset 0 returns each pageable passage
    exactly once, in order, and the count equals the total; a search that
-   does not qualify, and a spell-corrected search, get an empty list.
+   does not qualify, a spell-corrected search and a search on the
+   no-section list each get an empty list.
 
 **Done when.**
 
@@ -2592,7 +2698,8 @@ database and on the shipped database, with at least 3,000 test rows:
    any page, fails the gate. Proof: unit tests, and run condition 4(b).
 4. An old database (no table) and a new one both open, and the old one
    returns no section. Proof: test.
-5. `layerFingerprint` changes when a row of the table changes. Proof: test.
+5. `layerFingerprint` changes when a row of either table changes: the
+   reviewed passages, or the no-section list. Proof: two tests.
 6. The three contract changes are recorded: the `morePassages` field, the
    `morePassages()` method, and the `context` mark on `GroupedVerse`.
    Proof: the diff, and a type test that a consumer compiled against 0.14.0
@@ -2606,12 +2713,20 @@ database and on the shipped database, with at least 3,000 test rows:
 9. A search that fires a theme through a wording covering only some of its
    key words returns no section (`should i stay with an abusive husband`,
    `i lost my job`); a spell-corrected search returns none (`remarriage`,
-   `cremation`); the four forgive-myself forms return none, being on the
-   no-section list, under every choice in Decision 2; a harm-list search
-   returns none; `forSong()` returns none. Proof: fixtures.
+   `cremation`); the seven forgive-myself forms return none, being on the
+   no-section list, under every choice in Decision 2, and `forgive others`
+   keeps its section; `forSong()` returns none. Proof: fixtures. **The
+   harm list is not among these yet.** No harm list exists until step 4,
+   and under Decision 2's choice (c) none ever does. So when this item is
+   built, the check "a search answered by the harm list returns no section,
+   on its first page or by paging" reports `not-applicable: no harm list`,
+   never pass. Its live fixture is written by whichever of Item 4(a) and
+   this item lands second, and Item 8's condition 7 makes it a condition
+   of "go". Under choice (c) the proof is condition 7's own test that no
+   crisis theme has a row.
 10. The list of real searches that get a section through a single key word
-    has been read by two readers; each one either calls a wrong capture is
-    on the no-section list; no theme with an unresolved search on that
+    has been read by two readers; each search either reader calls a wrong
+    capture is on the no-section list; no theme with an unresolved search on that
     reading has a row in the table. Proof: the list with both readings, and
     a script.
 
@@ -2687,7 +2802,9 @@ real baseline exists.
 7. Item 2 is not merged, Item 7's engine run has not passed, or the build
    the pilot's section is tested on lacks the harm rows Jesse chose in
    Decision 2: all the rows of Item 4(a) under choice (a), the dozen or so
-   under (b). **Under choice (c), no rows at all, this condition would
+   under (b). With those rows in the build, the fixture "a search answered
+   by the harm list returns no section, on its first page or by paging"
+   exists and passes (Item 7, Done-when 9). **Under choice (c), no rows at all, this condition would
    never be met, so it changes:** no theme whose card has `crisis: true` is
    admitted to the section, in the pilot or afterwards, and the pilot's
    test is that no such theme has a row in the table.
@@ -2740,7 +2857,7 @@ it cites.
 | 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13; step 3 | P02 supplies rows |
 | 5 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
 | 6 | Item 3: the word list | P01 Item 10, which P01 places in its Release C, after its Items 1, 2, 3, 5, 7 and 8; Decision 4 | one build, P01's, with this plan's five requirements |
-| 7 | Theme list work: the 12 ready words (4c); sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `decision making` likewise waits for its one harm row | Decisions 6 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
+| 7 | Theme list work: the 10 ready words (4c); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `decision making` likewise waits for its one harm row, and `gods plan`, `gods promises`, `reading the bible` and `hard times` for the same key | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
 | 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
@@ -2765,8 +2882,12 @@ key words", which Jesse asked for, arrives when P01 does and no sooner. No
 later step of this plan waits for it. Step 10b needs step 4. So the pilot
 cannot report "go", and the full reading cannot start, until the
 whole-search key exists. Steps 2, 3, 5, 7, 8, 9 and the pilot's reading
-(10a) do not wait: step 9 no longer leans on harm rows, because Item 7 has
-its own no-section list. Jesse is asked in Decision 1 whether to wait for P01 or to
+(10a) do not wait, with named exceptions inside step 7: the words `gospel`,
+`gods plan`, `gods promises`, `reading the bible` and `hard times` need the
+whole-search key and `decision making` needs one harm row, so they follow
+step 4, and the freeze does not wait for them. Step 9 no longer leans on
+harm rows, because Item 7 has its own no-section list; its one check about
+the harm list reports not-applicable until step 4 is done. Jesse is asked in Decision 1 whether to wait for P01 or to
 build those P01 items first.
 
 ## Relation to P01
@@ -2785,9 +2906,9 @@ if P01 changes that mechanism this plan follows.
 | One-word hijacks (P01 Item 8) | P01 | Item 4(d) supplies measured cases |
 | Review of every theme wording's first result (P01 step 8a) | P01 | the first results Item 2 changes join that review's input |
 | Question frames ("bible verses about") | P01 | Fault 4; until then Item 7's section does not show for a framed search |
-| Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field **in place of** P01's `exact` block, and the checked count in `concordance()` for one word; the display added to P01's Maskil item |
+| Exact word lookup and the 14-word gap (P01 Item 10) | P01 | **Asked of P01:** Item 3's five requirements; a second function `printedWords` beside `exactWords`; the amended `CLAUDE.md` sentence in Decision 4; the `wordList` field **in place of** P01's `exact` block, and the checked count in `concordance()` for one word; the display added to P01's Maskil item; and, only if Jesse asks for it in Decision 1, building the lookup ahead of the rest of Release C |
 | Passage names and aliases (P01 Item 3) | P01 | the reading proposes candidates (`names`) |
-| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s 12 words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
+| Data trains 2 to 5 (keys for unreached topics, passages for thin themes, feelings and questions, new themes) | P01 | Item 4(c)'s 10 words, the 22 words that need passages and the new-theme candidates are done **by P02 under today's hand process** (step 7), one pull request each, so that the list can be frozen without waiting for the trains. Whatever is not done when a train starts is handed to it with its runs |
 | Partial-quotation rule | P02 Item 2 | see the warning below |
 | Spelling correction | P02 Item 4(e) | not in P01 |
 | Scoring every word match | neither yet | Decision 5 |
@@ -2835,7 +2956,8 @@ under rule 12, with their changed-results list read.
   the section on samples and before its trigger, two lists and paging were
   designed), the do-not-correct list (a critic simulated it), and the word
   list. Two more were run on the test database only and must be repeated on
-  the shipped one: the 12 ready words, and the Caesar repair against the
+  the shipped one by the author (two critics ran the words there): the
+  ready words, and the Caesar repair against the
   real-search list. Each blocks its own item.
 - **Every critic of this plan was one model family, the same as the
   author's.** Nine critics agreeing is weaker evidence than it looks. The two
@@ -2875,10 +2997,17 @@ recommendation is provisional and nothing irreversible rests on it.
    lets a person see the result, from P01's own text with the three changes
    Item 4 asks for. That is five pieces of P01, not the two the third
    draft named. It does not bring the word list forward; that waits for
-   all of P01. And one thing to know either way: this plan's step 3 brings
-   P01's written connection standard, and the matching section of
-   `CLAUDE.md`, into the main branch before P01 itself is approved, so
-   merging that step approves that text. Recommended: build it first, so today's harmful results do not
+   all of P01. If you want the word list sooner, the thing to ask is that
+   P01 build its word lookup (its Item 10) ahead of the rest of its last
+   release. A critic's prototype of the lookup ran on today's shipped
+   database with the tables it already has, so nothing technical was found
+   that ties it to the items P01 lists before it; P01's own reasons for
+   its order were not examined here. Recommended: ask P01's thread, and do
+   not reorder P01 from this plan. And one thing to know either way: this
+   plan's step 3 brings P01's written connection standard, and the
+   matching section of `CLAUDE.md`, into the main branch before P01 itself
+   is approved, so merging that step approves that text, with one sentence
+   added so that it agrees with Decision 15 (Item 5). Recommended: build it first, so today's harmful results do not
    wait on a larger plan.
 2. **Crisis searches.** For a listed search (about 70 candidates before
    variants, in six families), a person would see only the passages chosen
@@ -2919,15 +3048,25 @@ recommendation is provisional and nothing irreversible rests on it.
 5. **Scoring every word match.** It removes a quiet advantage for earlier
    books and changes one search in five. Recommended: a separate ranking
    change inside P01, every changed first result read.
-6. **Everyday words.** Teach the 12 words that passed a run (Item 4c: eleven
-   of the earlier twelve, and `bullying`; `gods plan` is withdrawn, because
-   it would capture `was my rape gods plan`); leave refused words refused;
+6. **Everyday words.** Teach the 10 words that passed every run (Item 4c).
+   Three that earlier drafts called ready are withdrawn, because each takes
+   over longer searches that hold its words: `gods plan` would capture `was
+   my rape gods plan`; `gods promises` would put God's-faithfulness
+   passages first for `gods promises for healing` and `gods promises for
+   the lonely`; `reading the bible` would do the same to `reading the bible
+   when depressed`. One of the 10, `decision making`, is taught only once
+   `making the decision to end my life` has its own crisis answer; if you
+   choose (b) or (c) in Decision 2 it never has one here, and the word is
+   left for P01. Leave refused words refused;
    decide the 22 several-sense words one by one from the list in
    `THEMES-AND-SEARCHES.md` section 3 (`second chance` is now among
    them). Recommended: yes.
 7. **Freezing the list.** Approve the list (themes, questions, names, guards,
-   speakers, disputed passages) before any reading. Recommended: yes, after
-   step 7.
+   speakers, disputed passages) before any reading. The disputed-passages
+   list includes, for each of your five subjects on hold, a short
+   hand-written list of the passages that subject turns on, so that the
+   hold can be enforced; you see it when you approve the freeze.
+   Recommended: yes, after step 7.
 8. **The scope sentence.** "We hold the nine-point core that most evangelical
    Protestant churches share, including salvation by grace alone through
    faith, and we reject a connection that denies it. Beyond that core, where
@@ -2973,6 +3112,13 @@ recommendation is provisional and nothing irreversible rests on it.
     Christians differ on, so Ephesians 5:21-33, 1 Corinthians 11 and 14 and
     1 Timothy 2 are treated as disputed (recorded with a label), not held.
     If you meant the hold to cover those too, say so and they are held.
+    **One thing the hold now does.** It also covers any record that touches
+    a passage one of the five subjects turns on (Matthew 24, Revelation 20,
+    Genesis 1:27 and the like), whatever theme the record is under. Such a
+    record waits for your yes, one at a time. You have said there are too
+    many connections for you to review, so the default asks nothing of you:
+    they all stay held, nothing is shown, and the pilot reports how many
+    there are. Recommended: leave them held until that count is in.
 14. **Existing hand links the standard questions.** Nothing changes without
     you. Known so far: Ephesians 5:22-24 linked alone where the standard
     wants 5:21-33; Psalm 137:4 linked alone; 2 Chronicles 7:14 leading for
@@ -2980,20 +3126,46 @@ recommendation is provisional and nothing irreversible rests on it.
     `will god make me rich if i tithe` and `tithe and be blessed`; and the
     hand links that sit inside a speech God rebukes, which a script will
     list; and any disputed subject whose existing hand links show one side
-    only, which the batch report will name. **One to decide now:** Psalm
-    116:15 ("Precious in the LORD’s sight is the death of his saints") is a
-    hand-chosen passage shown eleventh for `diagnosed with cancer` and
-    twenty-second for `death of a loved one`, and Philippians 1:21-23 ("to
-    die is gain") is shown fifth for `diagnosed with cancer`. An existing
-    test keeps the psalm out of the first ten for both. Should either leave
-    those pages altogether? Recommended: take both off the `diagnosed with
-    cancer` page, since a diagnosis is not a death, and leave the
-    bereavement page as it is. For the rest, you decide each list when it
+    only, which the batch report will name. **One to decide now, and it has been waiting since September: Psalm
+    116:15 on illness and grief searches.** Two things you approved pull
+    against each other. Your ruling of 2026-08-15, as three files record
+    it, keeps Psalm 116:15 ("Precious in the LORD’s sight is the death of
+    his saints") off illness and grief searches; the grief theme's file
+    calls it "true and easily devastating out of context". Three days later
+    the book admission linked it, with Philippians 1:21-23 ("to die is
+    gain"), for searches about the death of a believer, inside the same
+    theme that answers `cancer`. The test looks only at the first ten
+    results, and the psalm sits just under that line: eleventh for
+    `cancer`, `i have cancer`, `my dad has cancer`, `terminal illness`,
+    `diagnosed with cancer` and `hospice`, tenth for `facing death`, fourth
+    or fifth for the bare search `death`, twenty-second for `death of a
+    loved one` (`evidence/rev2/results/psalm-116-15-pages.txt`, both
+    databases). The September plan on `main` found the same and asked you
+    the same question (its section A1.9, Ruling 3); no answer is on
+    record. Three choices. (a) Remove the psalm's link. Run on a copy of
+    both databases (`results/psalm-116-15-remove.txt`): it leaves all
+    sixteen illness, dying and grief pages tried; on fifteen the first nine
+    results do not change, and on bare `death` the results below it move
+    up; a person who types the psalm's own words still gets it first. No
+    test requires the psalm (the death-of-a-believer test only accepts
+    it); the full test run was not repeated on the copy and is part of the
+    change. (b) Keep it for the death-of-a-believer searches (`to die is
+    gain`, `when a believer dies`) and take it off the illness ones, by
+    splitting that theme in two by wording. Not run; it would be run in
+    step 7 and shown to you as before-and-after pages first. (c) Leave it.
+    Recommended: (a), as the September plan also recommended, because it
+    restores the ruling as recorded and changes nothing else.
+    **Philippians 1:21-23 is a separate and smaller question.** It is third
+    to sixth on the same illness searches. It was admitted on purpose,
+    with a written reason, for the dying, and it is the right first answer
+    to `to die is gain`. Recommended: leave it; if you would rather a
+    person who types `cancer` did not meet "to die is gain" on the first
+    screen, that is choice (b), and say so. For the rest, you decide each list when it
     arrives.
 15. **Disputed subjects** (baptism, tithing, Sabbath, spiritual gifts and
     the rest of Item 5's list). You are not asked to decide any of them. The
     question is when their reviewed passages may be shown: recommended, when
-    the passages each side appeals to are both present, or when you accept a
+    at least one passage for each side is present, or when you accept a
     named gap. Until then they stay in the inventory.
 16. **New themes, and the gospel.** Five new-theme candidates, each built
     fixtures first and each your ruling: human anger, patience, purpose and

@@ -106,3 +106,25 @@ row).
 Author's runs after round 4: `results/teach-word-round4.json` (`bullied`);
 `results/existing-guards.json`, re-made by the corrected
 `existing-guards.py`, which now records each exclusion's real window.
+
+## Critic round 5
+
+`critic-round5/` holds what the critics produced on the fifth draft (commit
+`9037976`): `item4/neg.mts` (each "ready" word taught alone, and the
+searches it must not change, on both databases); `item5/c.mts`, `c.txt`,
+`g.json` (the balance rule tried on the real hand links; the guard import
+re-run); `item6/val5.py`, `val5.txt` (the validator trial with the new
+fields); `item7/r5.mts`, `r5b.mts`, `guards5.json` (which crisis searches
+qualify for a section; how the no-section list must be compared).
+
+Author's runs after round 5:
+
+| Claim | Command | Result |
+|---|---|---|
+| `gods promises` and `reading the bible` change the searches named as their negative fixtures | `node --experimental-strip-types critic-round5/item4/neg.mts` (paths inside the script) | `results/negative-fixtures-round5.txt` |
+| Where Psalm 116:15 and Philippians 1:21-23 stand on illness, dying and grief searches | `DB=<db> FIND="Psalms 116:15,Philippians 1:21" node --experimental-strip-types first-results.mts <repo> "cancer" ...` | `results/psalm-116-15-pages.txt` |
+| What removing the Psalm 116:15 link changes | `node --experimental-strip-types psalm-116-15-remove.mts <repo>` (works on a copy of each database) | `results/psalm-116-15-remove.txt` |
+
+`results/topic-words-resorted.json` was re-filed: ten ready words, seven
+that cannot be taught by key words (81 in all, as before).
+

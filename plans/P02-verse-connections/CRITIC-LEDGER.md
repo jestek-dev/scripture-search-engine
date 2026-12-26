@@ -592,3 +592,78 @@ critics proposed a new guard row barring Psalm 116:15 from the cancer and
 bereavement pages. It is a hand-chosen passage there, and an existing
 fixture already expresses a judgement about it (not in the first ten). The
 fifth draft leaves it and asks Jesse.
+
+### Round 5 (rev 2, fifth draft, commit `9037976`)
+
+The six units still open went back to their same critics (model: Opus).
+**Four PASS: Items 3, 5, 6, and Item 8 with the frame. Two NOT PASS: Items 4
+and 7, each with 0 blockers and 1 major.** Seven of the nine units have now
+passed. Items 1 and 2 and the theme note were not re-sent; their round 4
+PASS stands (the theme note is re-sent in round 6 because round 5 changed
+its word list). Scripts and outputs: `evidence/rev2/critic-round5/`. No
+defect was contested.
+
+| Unit | Critic id | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|
+| 3 | a4ae07d4006b70b69 | **PASS** | 0 / 0 / 1 | 9/10/10/10/9/10 | Item 3 still said it "asks for it earlier" while the frame said the word list waits |
+| 4 | acea40dcf70f82adf | NOT PASS | 0 / 1 / 1 | 9/10/7/n-a/7/10 | Two "ready" words fail the negative fixtures the plan itself requires of them, on both databases |
+| 5 | ae462ffb01ed52436 | **PASS** | 0 / 0 / 2 | 10/10/10/n-a/9/9 | "Present" for a side was not defined; the `CLAUDE.md` text brought from P01 contradicts the balance test |
+| 6 | a1c0c58a7ca6febe4 | **PASS** | 0 / 0 / 3 | 10/10/10/10/9/9 | Pilot records and re-read records would collide in one file; Jesse's yes on a held record had no recorded form |
+| 7 | ad97dbd3fd686131b | NOT PASS | 0 / 1 / 4 | 10/9/10/10/7/7 | Done-when 9 needs a harm list that does not exist when the item is built, so the check could only be skipped or falsely passed |
+| 8 and frame | a945c07986add13b3 | **PASS** | 0 / 0 / 5 | 9/9/10/n-a/9/9 | Decision 14 asked Jesse to decide a removal without saying how it would be done; the hold created a record-by-record duty no decision mentioned |
+
+#### Outcome of each round 5 defect in the sixth draft
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 3 | R5-D1 | m | "Asks for it earlier" | Fixed: Item 3 says it does not move P01's lookup; Decision 1 offers Jesse the choice to ask P01 for it sooner, and the P01 table lists that request as conditional on his answer. The critic's suggestion taken |
+| 4 | R5-D1 | M | `gods promises` and `reading the bible` fail their negative fixtures | Fixed by the critic's first option after the author re-ran the check on both databases (`results/negative-fixtures-round5.txt`): both moved to "needs a whole-search key"; ten ready words; counts corrected in Item 4, Done-when 6, Decision 6, step 7, the P01 table, the theme note and `results/topic-words-resorted.json`. Done-when 6 now requires that no negative fixture changes |
+| 4 | R5-D2 | m | Decision 14 named one cancer search; its siblings show the same verses | Fixed, and widened: see "What the author found" below |
+| 5 | R5-D1 | m | How much makes a side "present" | Fixed: one passage for each named reading; the list must hold a range for every named reading (Item 5, Item 6a Done-when 1, Decision 15) |
+| 5 | R5-D2 | m | The `CLAUDE.md` text from P01 not amended | Fixed: one sentence added to that section in the amending commit; Decision 1 says so. Both suggestions taken (`questions.yaml` entries; `infant baptism` as a first case) |
+| 6 | R5-D1 | m | Where pilot records are stored | Fixed: `ontology/connections/pilot/`, validated apart |
+| 6 | R5-D2 | m | Jesse's yes on a held record | Fixed: `released_by` field with date; validator refuses a non-held record on a held range without it; a rejected test record |
+| 6 | R5-D3 | m | Sample entry without a side; no value for a passage both sides claim or one listed only to be held; Decision 7 silent on the hand-written list | Fixed: `both` and `hold-only`; sample entry; Decision 7. Suggestion taken: a `not-cited-for-a-side` record on a subject not on hold does not wait for the balance test |
+| 7 | R5-D1 | M | Done-when 9's harm-list clause | Fixed as the critic prescribed: taken out of the fixtures; the check reports `not-applicable: no harm list`; the live fixture is written by whichever of Item 4(a) and Item 7 lands second and is named in pilot condition 7; under choice (c) the proof is condition 7's own test. The trigger and paging bullets say "once a harm list exists" |
+| 7 | R5-D2 | m | Which normalising | Fixed: `normalizedPhrase()`; fixture that `forgive others` keeps its section |
+| 7 | R5-D3 | m | Paging did not name the no-section list | Fixed in the paging bullet and run condition 8 |
+| 7 | R5-D4 | m | Fingerprint test covered one table | Fixed: both |
+| 7 | R5-D5 | m | The eight pairs misdescribed; 944 | Fixed: two John 14 verses, four harm pairs, two Psalm 116:15 pairs; 972. Suggestions taken: three more forgive-myself forms; the reading repeated when a theme gains a wording |
+| 8 | R5-D1 | m | `decision making` under Decision 2 (b) or (c) | Fixed: Done-when 6, Decision 6, "What waits on P01" |
+| 8 | R5-D2 | m | How the Psalm 116:15 removal would be done | Fixed by run: see below |
+| 8 | R5-D3 | m | The hold's record-by-record duty | Fixed: Decision 13 tells Jesse; the default asks nothing of him; the pilot reports the count |
+| 8 | R5-D4 | m | `CLAUDE.md` section | Fixed with Item 5's R5-D2 |
+| 8 | R5-D5 | m | The Summary's order | Fixed |
+
+**What the author found while fixing R5-D2 of Items 4 and 8** (2026-12-26).
+The fifth draft put Psalm 116:15 to Jesse as a new question. Reading the
+theme files and the repository's own documents showed it is not:
+
+- `pastoral-grief-and-loss.yaml` says the psalm was "REJECTED from this pack
+  and globally gated"; `caring-for-aging-parents.yaml` cites a ruling of
+  2026-08-15; the `pastoral-cancer` fixture's reason reads "Globally excluded
+  from illness and grief queries".
+- `pastoral-serious-illness.yaml` links it at 0.75, added in the book
+  admission of 2026-08-18 for the death-of-a-believer wordings, and
+  `mortality.yaml` records that this theme "owns" it.
+- The September plan on `main`
+  (`docs/plans/2026-09-04-engine-strengthening-implementation-plan.md`,
+  A1.9 Ruling 3) found the psalm on thirteen illness and grief searches,
+  showed that no weight moves it off the page, asked Jesse whether the link
+  stays, and recommended removing it. No answer is recorded.
+
+New runs: `results/psalm-116-15-pages.txt` (where the psalm and Philippians
+1:21-23 stand on 14 searches, both databases) and
+`psalm-116-15-remove.mts` with `results/psalm-116-15-remove.txt` (the link
+removed on a copy of each database: the psalm leaves all sixteen illness,
+dying and grief pages tried, the first nine results change only for bare
+`death`, and its own words still return it first). The golden gate was not
+re-run on the copy. Decision 14 is restated on these facts.
+
+**Lesson recorded.** Before calling a question for Jesse new, search the
+theme files' comments and `docs/plans/` for it. This one had been asked,
+with a measured recommendation, three months earlier.
+
+Also noticed and not acted on: `my mom died` leads with Romans 6:8 by a word
+match and reaches no grief theme (both databases). It belongs with the "X
+died" wordings already in Item 5's grief row and is left for step 7.

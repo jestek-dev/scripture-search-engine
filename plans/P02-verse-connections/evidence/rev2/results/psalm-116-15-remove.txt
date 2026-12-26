@@ -1,0 +1,38 @@
+## /home/user/scripture-search-engine/pipeline/output/fixture.db | columns: concept_id,start_verse_id,end_verse_id,source_id,weight,locator | theme rows: 13 | rows to remove: 1 {"concept_id":"serious-illness-and-dying","start_verse_id":19116015,"end_verse_id":19116015,"source_id":"torrey","weight":0.75,"locator":"Psalms 116:15"}
+cancer                             | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+i have cancer                      | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+my dad has cancer                  | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+terminal illness                   | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+diagnosed with cancer              | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+hospice                            | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+facing death                       | Ps 116:15 before 10 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Psalms 55:4
+dying of cancer                    | Ps 116:15 before 12 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+stage four                         | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: 1 Kings 18:22
+terminal cancer                    | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 29:12-13
+death of a loved one               | Ps 116:15 before 22 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 61:1-2
+to die is gain                     | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Hebrews 11:25-26
+what happens when a believer dies  | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Deuteronomy 33:25
+when a believer dies               | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: John 11:25
+what happens when we die           | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Psalms 103:2-3
+death                              | Ps 116:15 before 5 after - | first nine unchanged: false | left the 25: Psalms 116:15 | entered: Job 10:21
+precious in the lords sight is the death of his saints | Ps 116:15 before 1 after 1 | first nine unchanged: true | left the 25: none | entered: none
+the death of his saints            | Ps 116:15 before 1 after 1 | first nine unchanged: true | left the 25: none | entered: none
+## /tmp/perf/content.db | columns: concept_id,start_verse_id,end_verse_id,source_id,weight,locator | theme rows: 13 | rows to remove: 1 {"concept_id":"serious-illness-and-dying","start_verse_id":19116015,"end_verse_id":19116015,"source_id":"torrey","weight":0.75,"locator":"Psalms 116:15"}
+cancer                             | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+i have cancer                      | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+my dad has cancer                  | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+terminal illness                   | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+diagnosed with cancer              | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+hospice                            | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+facing death                       | Ps 116:15 before 10 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Mark 1:40-42
+dying of cancer                    | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Mark 1:40-42
+stage four                         | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+terminal cancer                    | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+death of a loved one               | Ps 116:15 before 23 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 40:29-30
+to die is gain                     | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Philippians 4:13
+what happens when a believer dies  | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Jeremiah 17:14
+when a believer dies               | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: Isaiah 41:10
+what happens when we die           | Ps 116:15 before 11 after - | first nine unchanged: true | left the 25: Psalms 116:15 | entered: James 5:13-15
+death                              | Ps 116:15 before 4 after - | first nine unchanged: false | left the 25: Psalms 116:15 | entered: Psalms 18:4
+precious in the lords sight is the death of his saints | Ps 116:15 before 1 after 1 | first nine unchanged: true | left the 25: none | entered: none
+the death of his saints            | Ps 116:15 before 1 after 1 | first nine unchanged: true | left the 25: none | entered: none
