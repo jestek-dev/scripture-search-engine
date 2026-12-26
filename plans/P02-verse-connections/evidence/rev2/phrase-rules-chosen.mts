@@ -41,7 +41,7 @@ let cur = 'V0'; let filtered = 0;
 (globalThis as any).__matchFilter = (phrase: string, text: string) => { if (!rules[cur]!.filter) return true; const ok = withinOneSentence(phrase, text); if (!ok) filtered += 1; return ok; };
 async function run(q: string, v: string) { cur = v; filtered = 0; const r: any = await engine.research(q);
   return { rows: (r.results ?? []).slice(0, 10).map((x: any) => ({ ref: x.reference, score: Math.round(x.score * 10) / 10, why: (x.reasons ?? [])[0]?.label ?? '' })), filtered }; }
-const prev = JSON.parse(readFileSync(process.env.FAULT_JSON!, 'utf8') // output of phrase-fault-census.mts);
+const prev = JSON.parse(readFileSync(process.env.FAULT_JSON!, 'utf8')); // output of phrase-fault-census.mts
 const pool: { q: string; src: string }[] = prev.faultQueries.map((f: any) => ({ q: f.q, src: f.src }));
 // add every unframed search for the sentence rule
 const lex = (db.prepare('SELECT DISTINCT phrase FROM concept_lexicon ORDER BY phrase').all() as any[]).map((r) => r.phrase as string);

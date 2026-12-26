@@ -6,6 +6,6 @@ Older plans without a code live in `docs/plans/` and keep their names.
 | Code | Name | What it is | Type | Status | Rev | Date |
 |---|---|---|---|---|---|---|
 | P01 | a-plus-engine | The A+ programme. Its folder and current line live on branch `claude/project-thread-vfila3` (rev 4 there, two outside audits open); this row only reserves the code on this branch. | implementation | see branch | 4 | 2026-12-25 |
-| P02 | verse-connections | Write down how a search works and the rules it must keep, fix the partial-quotation fault, make every verse findable by its key words, close the real searches that reach nothing, then read the Bible verse by verse against a fixed list and admit passages one theme at a time on their own shelf. Rev 1 kept in `reference/`. | design | DRAFT | 2 | 2026-12-26 |
+| P02 | verse-connections | Write down how a search works and the rules it must keep, fix the partial-quotation fault, answer the searches that lead with harm or reach nothing, make every verse findable by its key words, then read the Bible verse by verse against a fixed list and offer reviewed passages one theme at a time in their own section under the results. Rev 2 second draft, after critic round 1 (none of nine passed). Rev 1 kept in `reference/`. | design | DRAFT | 2 | 2026-12-26 |
 
 Older, uncoded: `docs/plans/2026-08-14-implementation-plan.md`, `docs/plans/2026-08-22-dashboard-implementation-plan.md`, `docs/plans/2026-08-27-votes-to-engine-plan.md`, `docs/plans/2026-09-04-engine-strengthening-implementation-plan.md`.

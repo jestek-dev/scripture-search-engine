@@ -225,18 +225,128 @@ not to be built; rewritten as rev 2.
 
 ## Rev 2 (2026-12-26)
 
-Status: DRAFT. Not reviewed. No critic has read rev 2.
+### Before review
 
-What was run by the author before writing (not a substitute for review):
-the partial-quotation rule in Item 2 on 2,518 searches with the golden gate;
-three rejected candidates; scoring every word match on 2,008 searches; theme
-reach on 6,904 real searches; speed on seven database sizes. Results in
-`evidence/rev2/results/`.
+Rev 2's first draft was written after the outside audits and delivered to
+Jesse as a draft with `THEMES-AND-SEARCHES.md` (commit `137310f`; tiers,
+dependencies, critic focus and missing Done-when lines added in `483910d`).
+What the author had run before writing: the first-draft quotation rule on
+2,518 searches; three rejected candidates; scoring every word match on 2,008
+searches; theme reach on 6,904 real searches; speed on seven database sizes.
 
-Not yet run, and blocking their own item: the separate shelf (Item 7, rules 8
-and 9); the complete word list with apostrophe handling (Item 3); the speaker
-guard (Item 5).
+### Round 1 (rev 2, first draft, commit `483910d`)
 
-Next: Jesse's reaction to `THEMES-AND-SEARCHES.md`, then the critic loop on
-every item (all items changed, so none keeps a result from rev 1), then a
-second outside audit.
+Nine fresh critics (model: Opus; none a fork of the author's session), one
+per item and one for the theme note. Each read `critic-brief.md`, the intent
+sheet, the item, and ran the engine. **All nine: NOT PASS. 18 blockers, 49
+majors, 16 minors.** Their scripts and outputs are in
+`evidence/rev2/critic-round1/`. A critic can be resumed by its id.
+
+| Unit | Tier | Critic id | B / M / m | Scores: intent, code truth, no regression, security, executable, strength |
+|---|---|---|---|---|
+| Item 1 | Normal | a4dd5ec2762ae7e9e | 2 / 3 / 1 | 7, 5, 7, n/a, 7, n/a |
+| Item 2 | High | a3e1030c29a5020b1 | 2 / 5 / 2 | 5, 7, 5, n/a, 7, 7 |
+| Item 3 | High | a4ae07d4006b70b69 | 2 / 5 / 2 | 5, 5, 7, 10, 7, 7 |
+| Item 4 | High | acea40dcf70f82adf | 3 / 6 / 1 | 5, 5, 5, n/a, 5, 7 |
+| Item 5 | High | ae462ffb01ed52436 | 2 / 6 / 1 | 5, 5, 5, n/a, 5, 5 |
+| Item 6 | Normal | a1c0c58a7ca6febe4 | 1 / 6 / 2 | 7, 9, 9, 9, 5, 7 |
+| Item 7 | High | ad97dbd3fd686131b | 2 / 6 / 0 | 5, 7, 5, n/a, 5, 7 |
+| Item 8 and frame | Normal | a945c07986add13b3 | 2 / 6 / 2 | 7, 5, 7, n/a, 5, 7 |
+| Theme note | Normal | a48d51390c4c09908 | 2 / 6 / 5 | 7, 5, 5, n/a, 7, 7 |
+
+**Defects and what was done in the second draft.** B blocker, M major, m
+minor. "Fixed" means changed in the plan text; where a fix rests on a run,
+the run is named. "Open" means stated in the plan as not yet run or as a
+decision for Jesse. No defect was contested.
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 1 | D1 | B | The explanation of how themes and words meet was false (Psalm 42:5's 73 is two themes, not theme plus words; "only way" false; `praying` and `prayer` do not meet) | Fixed: rewritten from `show-reasons.mts` output; `hope` is the theme-plus-word example |
+| 1 | D2 | B | Rule 6 "hand-set order kept today" is false (978 of 1,649 wordings) | Fixed: rule reworded; Keep list reworded |
+| 1 | D3 | M | Points table wrong in eight places | Fixed against `budgets.ts` and `intents/lexical.ts` |
+| 1 | D4 | M | "One fixture per rule" impossible | Fixed: per-rule proof table with status |
+| 1 | D5 | M | Page goes stale on the next engine change | Fixed: version line and test |
+| 1 | D6 | m | Limits undocumented | Fixed: listed |
+| 2 | D1 | B | Sentence rule demotes exact two-sentence quotations | Fixed: rule withdrawn; set added as standing fixtures |
+| 2 | D2 | B | Opener rule demotes first-person variants (22 of 34 changed leads worse) | Fixed: rule replaced by "typed text equals a reviewed wording"; run on 9,614 searches, both databases: 8 first results change, none of the critic's losses occurs, no golden failure |
+| 2 | D3 | M | Plan's words were not the rule simulated | Fixed: rule stated exactly as coded in `phrase-rules-wording.mts` |
+| 2 | D4 | M | Evidence script did not parse | Fixed |
+| 2 | D5 | M | Caesar diagnosis, `god is testing me`, "19 quotations" wrong or unsupported | Fixed: statements corrected or removed; Caesar repaired by a hand link |
+| 2 | D6 | M | Opener list unprinted and unprincipled | Fixed: no list |
+| 2 | D7 | M | Tested pool could not reveal D1 or D2 | Fixed: critic's 512 searches and 7,040 real searches added to the pool |
+| 2 | D8 | m | "!" exemption fitted to one case | Fixed: no sentence rule |
+| 2 | D9 | m | `how to hear god`, `how to seek the lord` still lead badly | Open: not wordings; listed in Item 2 and handed to Item 4 |
+| 3 | D1 | B | Caesar "Done when" cannot be met | Fixed: removed |
+| 3 | D2 | B | A second word-splitting rule breaks non-negotiable 4 | Open as Decision 4; one rule shared with P01 Item 10 |
+| 3 | D3 | M | "Word" undefined | Fixed: defined, with groups and counts |
+| 3 | D4 | M | The person may never see the list | Fixed: `wordList` field on `research()`; app work named |
+| 3 | D5 | M | Multi-word, crisis and function-word behaviour undefined | Fixed |
+| 3 | D6 | M | `might`, `willing`, `others` still unreachable | Fixed: closed grammar-word set, not the 173-word list |
+| 3 | D7 | M | "Replaces P01 Item 10" false | Fixed: an addition to it |
+| 3 | D8 | m | Speed figures were for the wrong thing | Fixed: critic's prototype figures cited as the critic's |
+| 3 | D9 | m | Trailing apostrophe and hyphen edges | Fixed in the definition |
+| 4 | D1 | B | Teaching `kill myself` captures `thou shalt not kill` | Fixed: no crisis wording taught by key words; whole-search answer keys |
+| 4 | D2 | B | Rule 10 had no mechanism | Fixed: P01 Items 5 and 7 named as owners; marked unbuilt |
+| 4 | D3 | B | Worst harms arrive through themes | Fixed: Fault 6 rewritten; criterion is "no barred verse on the first page by any route" |
+| 4 | D4 | M | Guards checked over 10 rows at most | Fixed: 25-row window required |
+| 4 | D5 | M | Crisis set incomplete (42 of 78 fire no theme) | Fixed: built by family; critic's set is the start; held-out measurement |
+| 4 | D6 | M | Ignored the existing crisis-card contract | Fixed: on the Keep list; families reuse its categories |
+| 4 | D7 | M | Plain statement wrong for quotations (`jesus wept`) | Fixed: test cases handed to P01 Item 7 |
+| 4 | D8 | M | Bare `wife`, `divorce`, `courage`, `alcohol` unsafe | Fixed: withdrawn; only the 20 "ready" words |
+| 4 | D9 | M | (d) and (e) treated examples, not causes | Fixed in part: (d) handed to P01 Item 8 with measured cases. (e) measured (188 of 7,040 searches) and a rule proposed; Open: NOT YET RUN |
+| 4 | D10 | m | `sex before marriage` depends on a held subject | Fixed: removed |
+| 5 | D1 | B | Speaker flag never fires for its own case and collides with true quotations | Fixed: flag withdrawn; speaker data caps the grade |
+| 5 | D2 | B | Guards only detect; the Keep list forbids the change they need | Fixed: enforcement named per case; where it only detects is stated |
+| 5 | D3 | M | "Kept from rev 1" not recoverable | Fixed: ten rules restated |
+| 5 | D4 | M | "Faithful thing to show" not decidable | Fixed: four ordered questions with worked cases |
+| 5 | D5 | M | Christ-centred rule one-sided | Fixed: typology cap restored |
+| 5 | D6 | M | "Evangelical Protestant" needs Jesse's approval | Open as Decision 8, in his words |
+| 5 | D7 | M | Disputed list incomplete; label has no home | Fixed: list extended; label is a record field; display is out of scope |
+| 5 | D8 | M | Guard and speaker lists too short | Fixed: extended |
+| 5 | D9 | m | `tsk-text` pending J55 | Fixed: stated |
+| 6 | D1 | B | Record not recoverable; grade tests conflicted with Item 5 | Fixed: one field table, grade path, range rule, four worked records |
+| 6 | D2 | M | Nothing proved every verse was read | Fixed: coverage log and validator; Musts restored |
+| 6 | D3 | M | Fixed list had no owner; 620 to 840 entries per passage; cards missing | Fixed: list files and owner; per-chapter shortlists; cards restored |
+| 6 | D4 | M | August "85 to 44" misdescribed | Fixed: withdrawn; replaced by the measured 214 tags on 34 missing ids |
+| 6 | D5 | M | Review procedure unspecified | Fixed: restated; grade cap for rebuked speakers |
+| 6 | D6 | M | Size and cost absent | Open: measured by the pilot; Decision 12 |
+| 6 | D7 | M | Items 6 and 8 circular | Fixed: 6a, then 8, then 6b |
+| 6 | D8 | m | Inventory path could be compiled by accident | Fixed: path and byte-identical test |
+| 6 | D9 | m | Sources understated; tags had no user | Fixed |
+| 7 | D1 | B | Shelf unspecified | Fixed: design D written out (critic's simulation: nothing in `results` changes). Open: author's own engine run |
+| 7 | D2 | B | Golden gate cannot see a separate field | Fixed: fixture fields and widened `mustNotRank` required |
+| 7 | D3 | M | Measured-effect check cannot run | Fixed: fixture-state test; rank metrics report not-applicable |
+| 7 | D4 | M | Fault 7 had no owner for hand passages | Fixed: rule 9 designed. Open: NOT YET RUN |
+| 7 | D5 | M | Schema, fingerprint and API unstated | Fixed |
+| 7 | D6 | M | Run conditions incomplete | Fixed: six conditions, both databases |
+| 7 | D7 | M | `concept_anchors` budget | Fixed: own table, own budget line, null until baseline |
+| 7 | D8 | M | No Done-when | Fixed |
+| 8 | D1 | B | Pilot could say "go" on bad results | Fixed: books named, sample sizes and six stop conditions |
+| 8 | D2 | M | Hard set 55% Job, missing six kinds | Fixed: rebalanced; confirmation set added |
+| 8 | D3 | B | Caesar repair cannot work | Fixed: removed |
+| 8 | D4 | M | Order of work had gaps | Fixed: eleven steps with owners |
+| 8 | D5 | M | P01 relation incomplete; "one release" incoherent | Fixed |
+| 8 | D6 | M | Jesse's words trimmed; Musts dropped; "pull back" ignored | Fixed: restored; Decision 2 |
+| 8 | D7 | M | Partly answered audit blockers not shown as open | Fixed: table with open parts |
+| 8 | D8 | M | Decisions not decidable; two lists | Fixed: one list of 14 with recommendations |
+| 8 | D9, D10 | m | Minor wording | Fixed where factual |
+| Themes | D1 | B | 19 or more of the 81 words were refused on record | Fixed: joined to the inventory (24 of 132 have a refusal); re-sorted |
+| Themes | D2 | B | Several "fitting themes" give wrong answers | Fixed: each candidate theme's passages read; 20 ready, 22 passages first, 17 several senses |
+| Themes | D3 | M | Missed demand (`gospel`) | Fixed: added; the gospel is the first new-theme candidate |
+| Themes | D4 | M | Family grouping by parts of words; no script | Fixed: `family-grouping.py`, whole words |
+| Themes | D5 | M | Four-part list not hand-able | Fixed: five files with sample entries and where each goes |
+| Themes | D6 | M | Speed claim hid the cost on themed searches | Fixed: limits stated with the critic's figures |
+| Themes | D7 | M | "12" should be 15 | Fixed: 15 fire a theme, 12 lead with a theme passage (re-run) |
+| Themes | D8 | M | Names estimate conflicts with the October audit | Fixed: 250 to 400 cited; own estimate withdrawn |
+| Themes | D9 to D13 | m | Minor facts | Fixed where factual |
+
+**New measurements made while fixing** (author's, 2026-12-26):
+`results/phrase-rules-wording-full.json` and `-shipped.json` (the new
+quotation rule, 9,614 searches, both databases); `results/spelling-census.json`
+(291 of 7,040 real searches corrected; 154 of 240 pairs replace a real word);
+`results/inventory-join.json` and `topic-words-resorted.json`;
+`results/search-families.json` (whole-word grouping).
+
+**Still not run by the author, and blocking their own item:** design D of the
+separate section (Item 7); rule 9's range repair (Item 7); the spelling rule
+(Item 4e).

@@ -1,0 +1,8 @@
+import { DatabaseSync } from 'node:sqlite'; import { readFileSync } from 'node:fs';
+const db=new DatabaseSync('pipeline/output/fixture.db',{readOnly:true});
+const lex=new Set((db.prepare('SELECT phrase FROM concept_lexicon').all() as any[]).map(r=>r.phrase.toLowerCase()));
+const L=(r:any)=>r.rows[0]?.split(' [')[0]; let k=0;
+for(const f of ['r1','r2'])for(const o of JSON.parse(readFileSync(`/tmp/critic-item2/${f}.json`,'utf8')))if(L(o.V0)!==L(o.ZS)){k++;const w=L(o.V0);const pos=o.ZS.rows.findIndex((x:string)=>x.startsWith(w+' ['));console.log(k,lex.has(o.q)?'WORDING':'-',o.ZS.filt.length?'(c)':'(b)',o.q,'|',L(o.V0),'->',L(o.ZS),'| old lead now',pos<0?'out of 5':pos+1);}
+const g=JSON.stringify(readFileSync('plans/P02-verse-connections/evidence/rev2/results/phrase-fault-census.json','utf8'));
+const {readdirSync}=await import('node:fs');const gold=new Set<string>();for(const n of readdirSync('eval/golden').filter(n=>n.endsWith('.json'))){const x=JSON.parse(readFileSync('eval/golden/'+n,'utf8'));for(const q of [x.query,...(x.additionalQueries??[])])gold.add(q);}
+for(const q of ['be doers of the word not hearers only','i desire mercy and not sacrifice','the stone the builders rejected','give us this day our daily bread','i am the light of the world','confess with your mouth that jesus is lord','god is not a man that he should lie','for god so loved the world that he gave his son','the lord is my shepherd i shall not want','i can do all things through christ','trust in the lord with all your heart','be still and know that i am god','for i know the plans i have for you','love is patient love is kind','the truth will set you free','my god my god why have you forsaken me'])console.log(q,'| in ZS pool:',lex.has(q)||gold.has(q));

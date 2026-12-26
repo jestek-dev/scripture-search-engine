@@ -1,0 +1,948 @@
+[
+ {
+  "q": "What is eternal life?",
+  "info": {
+   "f": "is eternal life?",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Romans 6:23 [50 Exact phrase]",
+    "John 17:3 [50 Exact phrase]",
+    "John 12:50 [49 Exact phrase]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life?\"]",
+    "John 17:3 [50 Contains \"is eternal life?\"]",
+    "John 12:50 [49 Contains \"is eternal life?\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life?\"]",
+    "John 17:3 [50 Contains \"is eternal life?\"]",
+    "John 12:50 [49 Contains \"is eternal life?\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life?\"]",
+    "John 17:3 [50 Contains \"is eternal life?\"]",
+    "John 12:50 [49 Contains \"is eternal life?\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "what's eternal life",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "Ready to give up.",
+  "info": {
+   "f": "Ready to give",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "1 Peter 3:15 [49 Exact phrase]",
+    "Psalms 42:5 [42 Theme: Do not lose heart]",
+    "Galatians 6:9 [40 Theme: Do not lose heart]",
+    "2 Corinthians 4:8-10 [35 Theme: Do not lose heart]",
+    "2 Corinthians 4:16-18 [34 Theme: Do not lose heart]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Psalms 42:5 [42 Theme: Do not lose heart]",
+    "Galatians 6:9 [40 Theme: Do not lose heart]",
+    "2 Corinthians 4:8-10 [35 Theme: Do not lose heart]",
+    "2 Corinthians 4:16-18 [34 Theme: Do not lose heart]",
+    "Isaiah 41:10 [32 Theme: Do not lose heart]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Psalms 42:5 [42 Theme: Do not lose heart]",
+    "Galatians 6:9 [40 Theme: Do not lose heart]",
+    "2 Corinthians 4:8-10 [35 Theme: Do not lose heart]",
+    "2 Corinthians 4:16-18 [34 Theme: Do not lose heart]",
+    "Isaiah 41:10 [32 Theme: Do not lose heart]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Psalms 42:5 [42 Theme: Do not lose heart]",
+    "Galatians 6:9 [40 Theme: Do not lose heart]",
+    "2 Corinthians 4:8-10 [35 Theme: Do not lose heart]",
+    "2 Corinthians 4:16-18 [34 Theme: Do not lose heart]",
+    "Isaiah 41:10 [32 Theme: Do not lose heart]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "tell me what is eternal life",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Ephesians 2:8 [24 Theme: Salvation]",
+    "John 3:16 [24 Theme: Salvation]",
+    "Acts 16:30-31 [23 Theme: Salvation]",
+    "John 14:6 [23 Theme: Salvation]",
+    "Romans 10:9 [22 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Ephesians 2:8 [24 Theme: Salvation]",
+    "John 3:16 [24 Theme: Salvation]",
+    "Acts 16:30-31 [23 Theme: Salvation]",
+    "John 14:6 [23 Theme: Salvation]",
+    "Romans 10:9 [22 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Ephesians 2:8 [24 Theme: Salvation]",
+    "John 3:16 [24 Theme: Salvation]",
+    "Acts 16:30-31 [23 Theme: Salvation]",
+    "John 14:6 [23 Theme: Salvation]",
+    "Romans 10:9 [22 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Ephesians 2:8 [24 Theme: Salvation]",
+    "John 3:16 [24 Theme: Salvation]",
+    "Acts 16:30-31 [23 Theme: Salvation]",
+    "John 14:6 [23 Theme: Salvation]",
+    "Romans 10:9 [22 Theme: Salvation]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "in what is eternal life",
+  "info": {
+   "f": "is eternal life",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Romans 6:23 [50 Exact phrase]",
+    "John 17:3 [50 Exact phrase]",
+    "John 12:50 [49 Exact phrase]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]",
+    "Romans 10:9 [38 Theme: Salvation]",
+    "Ephesians 2:8 [38 Theme: Salvation]",
+    "John 3:16 [37 Theme: Salvation]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "will god provide",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Matthew 6:31-33 [42 Theme: God provides]",
+    "Philippians 4:19 [38 Theme: God provides]",
+    "Matthew 6:11 [36 Theme: God provides]",
+    "Psalms 23:1 [34 Theme: God provides]",
+    "Matthew 6:26 [34 Theme: God provides]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Matthew 6:31-33 [42 Theme: God provides]",
+    "Philippians 4:19 [38 Theme: God provides]",
+    "Matthew 6:11 [36 Theme: God provides]",
+    "Psalms 23:1 [34 Theme: God provides]",
+    "Matthew 6:26 [34 Theme: God provides]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Matthew 6:31-33 [42 Theme: God provides]",
+    "Philippians 4:19 [38 Theme: God provides]",
+    "Matthew 6:11 [36 Theme: God provides]",
+    "Psalms 23:1 [34 Theme: God provides]",
+    "Matthew 6:26 [34 Theme: God provides]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Matthew 6:31-33 [42 Theme: God provides]",
+    "Philippians 4:19 [38 Theme: God provides]",
+    "Matthew 6:11 [36 Theme: God provides]",
+    "Psalms 23:1 [34 Theme: God provides]",
+    "Matthew 6:26 [34 Theme: God provides]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "which is the good shepherd",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Psalms 23:1 [47 Theme: The Shepherd and his flock]",
+    "John 10:11-16 [42 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [40 Theme: The Shepherd and his flock]",
+    "Psalms 100:3 [36 Theme: The Shepherd and his flock]",
+    "Acts 20:28-31 [36 Theme: The Shepherd and his flock]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Psalms 23:1 [47 Theme: The Shepherd and his flock]",
+    "John 10:11-16 [42 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [40 Theme: The Shepherd and his flock]",
+    "Psalms 100:3 [36 Theme: The Shepherd and his flock]",
+    "Acts 20:28-31 [36 Theme: The Shepherd and his flock]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Psalms 23:1 [47 Theme: The Shepherd and his flock]",
+    "John 10:11-16 [42 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [40 Theme: The Shepherd and his flock]",
+    "Psalms 100:3 [36 Theme: The Shepherd and his flock]",
+    "Acts 20:28-31 [36 Theme: The Shepherd and his flock]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Psalms 23:1 [47 Theme: The Shepherd and his flock]",
+    "John 10:11-16 [42 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [40 Theme: The Shepherd and his flock]",
+    "Psalms 100:3 [36 Theme: The Shepherd and his flock]",
+    "Acts 20:28-31 [36 Theme: The Shepherd and his flock]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "was christ died for",
+  "info": {
+   "f": "christ died for",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Romans 5:8 [92 Exact phrase]",
+    "1 Corinthians 15:3 [85 Exact phrase]",
+    "Romans 5:6 [51 Exact phrase]",
+    "Galatians 2:21 [50 Exact phrase]",
+    "Isaiah 53:5 [40 Theme: The cross and atonement]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Romans 5:8 [55 Theme: The cross and atonement]",
+    "1 Corinthians 15:3 [49 Theme: The cross and atonement]",
+    "Isaiah 53:5 [40 Theme: The cross and atonement]",
+    "1 Peter 2:24 [38 Theme: The cross and atonement]",
+    "1 John 4:10 [35 Theme: The cross and atonement]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Romans 5:8 [55 Theme: The cross and atonement]",
+    "1 Corinthians 15:3 [49 Theme: The cross and atonement]",
+    "Isaiah 53:5 [40 Theme: The cross and atonement]",
+    "1 Peter 2:24 [38 Theme: The cross and atonement]",
+    "1 John 4:10 [35 Theme: The cross and atonement]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Romans 5:8 [55 Theme: The cross and atonement]",
+    "1 Corinthians 15:3 [49 Theme: The cross and atonement]",
+    "Isaiah 53:5 [40 Theme: The cross and atonement]",
+    "1 Peter 2:24 [38 Theme: The cross and atonement]",
+    "1 John 4:10 [35 Theme: The cross and atonement]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "the lord gave and the lord has taken away blessed be the lord's name",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Job 1:21 [60 Exact phrase]",
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]",
+    "Exodus 34:5 [14 Theme: The name of God]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Job 1:21 [50 Contains \"the lord gave and the lord has take]",
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be the lord's",
+    "lord gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be the",
+    "lord gave and the lord has taken away blessed be the lord's",
+    "gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be",
+    "lord gave and the lord has taken away blessed be the",
+    "gave and the lord has taken away blessed be the lord's",
+    "and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed",
+    "lord gave and the lord has taken away blessed be",
+    "gave and the lord has taken away blessed be the",
+    "and the lord has taken away blessed be the lord's",
+    "the lord has taken away blessed be the lord's name"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]",
+    "Exodus 34:5 [14 Theme: The name of God]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name"
+   ]
+  }
+ },
+ {
+  "q": "jesus said i am the vine you are the branches",
+  "info": {
+   "f": "i am the vine you are the branches",
+   "fs": 2,
+   "qs": 4,
+   "fault": false
+  },
+  "V0": {
+   "rows": [
+    "John 15:5 [39 Contains \"i am the vine you are the branches\"]",
+    "John 15:4 [20 Theme: Abiding in Christ]",
+    "John 15:7 [16 Theme: Abiding in Christ]",
+    "John 15:16 [16 Theme: Abiding in Christ]",
+    "Mark 9:39 [8 Matched words appear close together]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "John 15:4 [20 Theme: Abiding in Christ]",
+    "John 15:5 [19 Theme: Abiding in Christ]",
+    "John 15:7 [16 Theme: Abiding in Christ]",
+    "John 15:16 [16 Theme: Abiding in Christ]",
+    "Mark 9:39 [8 Matched words appear close together]"
+   ],
+   "filt": [
+    "i am the vine you are the branches"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Mark 14:62 [27 Contains \"jesus said i am\"]",
+    "John 15:4 [20 Theme: Abiding in Christ]",
+    "John 15:5 [19 Theme: Abiding in Christ]",
+    "John 15:7 [16 Theme: Abiding in Christ]",
+    "John 15:16 [16 Theme: Abiding in Christ]"
+   ],
+   "filt": [
+    "i am the vine you are the branches",
+    "i am the vine you are the",
+    "am the vine you are the branches",
+    "i am the vine you are",
+    "am the vine you are the",
+    "the vine you are the branches",
+    "i am the vine you",
+    "am the vine you are",
+    "the vine you are the",
+    "vine you are the branches"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "John 15:4 [20 Theme: Abiding in Christ]",
+    "John 15:5 [19 Theme: Abiding in Christ]",
+    "John 15:7 [16 Theme: Abiding in Christ]",
+    "John 15:16 [16 Theme: Abiding in Christ]",
+    "Mark 9:39 [8 Matched words appear close together]"
+   ],
+   "filt": [
+    "i am the vine you are the branches"
+   ]
+  }
+ },
+ {
+  "q": "how to seek god",
+  "info": {
+   "f": "to seek god",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Job 8:5 [50 Exact phrase]",
+    "2 Chronicles 19:3 [49 Exact phrase]",
+    "2 Chronicles 30:19 [48 Exact phrase]",
+    "2 Chronicles 26:5 [43 Exact phrase]",
+    "Jeremiah 29:12-13 [41 Theme: Seeking God]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Job 8:5 [50 Contains \"to seek god\"]",
+    "2 Chronicles 19:3 [49 Contains \"to seek god\"]",
+    "2 Chronicles 30:19 [48 Contains \"to seek god\"]",
+    "2 Chronicles 26:5 [43 Contains \"to seek god\"]",
+    "Jeremiah 29:12-13 [41 Theme: Seeking God]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Job 8:5 [50 Contains \"to seek god\"]",
+    "2 Chronicles 19:3 [49 Contains \"to seek god\"]",
+    "2 Chronicles 30:19 [48 Contains \"to seek god\"]",
+    "2 Chronicles 26:5 [43 Contains \"to seek god\"]",
+    "Jeremiah 29:12-13 [41 Theme: Seeking God]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Job 8:5 [50 Contains \"to seek god\"]",
+    "2 Chronicles 19:3 [49 Contains \"to seek god\"]",
+    "2 Chronicles 30:19 [48 Contains \"to seek god\"]",
+    "2 Chronicles 26:5 [43 Contains \"to seek god\"]",
+    "Jeremiah 29:12-13 [41 Theme: Seeking God]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "good works in the bible",
+  "info": {
+   "f": "good works in",
+   "fs": 2,
+   "qs": 3,
+   "fault": false
+  },
+  "V0": {
+   "rows": [
+    "Titus 2:7 [70 Theme: Good works]",
+    "Titus 2:14 [49 Theme: Good works]",
+    "Titus 3:14 [42 Theme: Good works]",
+    "Titus 1:16 [31 Theme: Good works]",
+    "Ephesians 2:9-10 [14 Matched words appear close together]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Titus 2:14 [49 Theme: Good works]",
+    "Titus 2:7 [44 Theme: Good works]",
+    "Titus 3:14 [42 Theme: Good works]",
+    "Titus 1:16 [31 Theme: Good works]",
+    "Ephesians 2:9-10 [14 Matched words appear close together]"
+   ],
+   "filt": [
+    "good works in"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Titus 2:14 [49 Theme: Good works]",
+    "Titus 2:7 [44 Theme: Good works]",
+    "Titus 3:14 [42 Theme: Good works]",
+    "Titus 1:16 [31 Theme: Good works]",
+    "Ephesians 2:9-10 [14 Matched words appear close together]"
+   ],
+   "filt": [
+    "good works in",
+    "works in the"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Titus 2:14 [49 Theme: Good works]",
+    "Titus 2:7 [44 Theme: Good works]",
+    "Titus 3:14 [42 Theme: Good works]",
+    "Titus 1:16 [31 Theme: Good works]",
+    "Ephesians 2:9-10 [14 Matched words appear close together]"
+   ],
+   "filt": [
+    "good works in"
+   ]
+  }
+ },
+ {
+  "q": "god is testing me",
+  "info": {
+   "f": "god is testing",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Genesis 22:1-14 [52 Theme: God tests his people]",
+    "Deuteronomy 13:3 [45 Exact phrase]",
+    "Psalms 66:10 [44 Theme: God tests his people]",
+    "1 Peter 1:6-7 [43 Theme: God tests his people]",
+    "Deuteronomy 8:2-3 [38 Theme: God tests his people]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Genesis 22:1-14 [52 Theme: God tests his people]",
+    "Psalms 66:10 [44 Theme: God tests his people]",
+    "1 Peter 1:6-7 [43 Theme: God tests his people]",
+    "Deuteronomy 8:2-3 [38 Theme: God tests his people]",
+    "Hebrews 11:17 [34 Theme: God tests his people]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Genesis 22:1-14 [52 Theme: God tests his people]",
+    "Psalms 66:10 [44 Theme: God tests his people]",
+    "1 Peter 1:6-7 [43 Theme: God tests his people]",
+    "Deuteronomy 8:2-3 [38 Theme: God tests his people]",
+    "Hebrews 11:17 [34 Theme: God tests his people]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Genesis 22:1-14 [52 Theme: God tests his people]",
+    "Psalms 66:10 [44 Theme: God tests his people]",
+    "1 Peter 1:6-7 [43 Theme: God tests his people]",
+    "Deuteronomy 8:2-3 [38 Theme: God tests his people]",
+    "Hebrews 11:17 [34 Theme: God tests his people]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "no god besides me",
+  "info": {
+   "f": "god besides me",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Isaiah 44:8 [82 Exact phrase]",
+    "Isaiah 45:21-22 [79 Exact phrase]",
+    "Isaiah 43:10 [45 Theme: No other God]",
+    "Isaiah 44:6 [44 Theme: No other God]",
+    "Deuteronomy 4:35 [44 Theme: No other God]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Isaiah 44:8 [48 Theme: No other God]",
+    "Isaiah 43:10 [45 Theme: No other God]",
+    "Isaiah 44:6 [44 Theme: No other God]",
+    "Isaiah 45:21-22 [44 Theme: No other God]",
+    "Deuteronomy 4:35 [44 Theme: No other God]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Isaiah 44:8 [48 Theme: No other God]",
+    "Isaiah 43:10 [45 Theme: No other God]",
+    "Isaiah 44:6 [44 Theme: No other God]",
+    "Isaiah 45:21-22 [44 Theme: No other God]",
+    "Deuteronomy 4:35 [44 Theme: No other God]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Isaiah 44:8 [48 Theme: No other God]",
+    "Isaiah 43:10 [45 Theme: No other God]",
+    "Isaiah 44:6 [44 Theme: No other God]",
+    "Isaiah 45:21-22 [44 Theme: No other God]",
+    "Deuteronomy 4:35 [44 Theme: No other God]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "abba father",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Romans 8:15 [82 Theme: Adopted as God's children]",
+    "Galatians 4:4-7 [72 Exact phrase]",
+    "Mark 14:36 [40 Exact phrase]",
+    "Galatians 3:26 [38 Theme: Adopted as God's children]",
+    "Ephesians 1:5 [36 Theme: Adopted as God's children]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Romans 8:15 [82 Theme: Adopted as God's children]",
+    "Galatians 4:4-7 [72 Exact phrase]",
+    "Mark 14:36 [40 Exact phrase]",
+    "Galatians 3:26 [38 Theme: Adopted as God's children]",
+    "Ephesians 1:5 [36 Theme: Adopted as God's children]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Romans 8:15 [82 Theme: Adopted as God's children]",
+    "Galatians 4:4-7 [72 Exact phrase]",
+    "Mark 14:36 [40 Exact phrase]",
+    "Galatians 3:26 [38 Theme: Adopted as God's children]",
+    "Ephesians 1:5 [36 Theme: Adopted as God's children]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Romans 8:15 [82 Theme: Adopted as God's children]",
+    "Galatians 4:4-7 [72 Exact phrase]",
+    "Mark 14:36 [40 Exact phrase]",
+    "Galatians 3:26 [38 Theme: Adopted as God's children]",
+    "Ephesians 1:5 [36 Theme: Adopted as God's children]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "what god has joined together",
+  "info": {
+   "f": "god has joined together",
+   "fs": 3,
+   "qs": 3,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Matthew 19:3-9 [112 Exact phrase]",
+    "Mark 10:9 [72 Exact phrase]",
+    "1 Corinthians 7:10-16 [36 Theme: Marriage and divorce]",
+    "Matthew 5:31-32 [34 Theme: Marriage and divorce]",
+    "Genesis 2:24 [33 Theme: Marriage and divorce]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Matthew 19:3-9 [112 Contains \"god has joined together\"]",
+    "Mark 10:9 [72 Contains \"god has joined together\"]",
+    "1 Corinthians 7:10-16 [36 Theme: Marriage and divorce]",
+    "Matthew 5:31-32 [34 Theme: Marriage and divorce]",
+    "Genesis 2:24 [33 Theme: Marriage and divorce]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Matthew 19:3-9 [112 Contains \"god has joined together\"]",
+    "Mark 10:9 [72 Contains \"god has joined together\"]",
+    "1 Corinthians 7:10-16 [36 Theme: Marriage and divorce]",
+    "Matthew 5:31-32 [34 Theme: Marriage and divorce]",
+    "Genesis 2:24 [33 Theme: Marriage and divorce]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Matthew 19:3-9 [112 Contains \"god has joined together\"]",
+    "Mark 10:9 [72 Contains \"god has joined together\"]",
+    "1 Corinthians 7:10-16 [36 Theme: Marriage and divorce]",
+    "Matthew 5:31-32 [34 Theme: Marriage and divorce]",
+    "Genesis 2:24 [33 Theme: Marriage and divorce]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "what is eternal life",
+  "info": {
+   "f": "is eternal life",
+   "fs": 2,
+   "qs": 2,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Romans 6:23 [50 Exact phrase]",
+    "John 17:3 [50 Exact phrase]",
+    "John 12:50 [49 Exact phrase]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life\"]",
+    "John 17:3 [50 Contains \"is eternal life\"]",
+    "John 12:50 [49 Contains \"is eternal life\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life\"]",
+    "John 17:3 [50 Contains \"is eternal life\"]",
+    "John 12:50 [49 Contains \"is eternal life\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Romans 6:23 [50 Contains \"is eternal life\"]",
+    "John 17:3 [50 Contains \"is eternal life\"]",
+    "John 12:50 [49 Contains \"is eternal life\"]",
+    "Acts 16:30-31 [40 Theme: Salvation]",
+    "John 14:6 [38 Theme: Salvation]"
+   ],
+   "filt": []
+  }
+ },
+ {
+  "q": "the wicked get away with it",
+  "info": {
+   "f": "the wicked get away",
+   "fs": 3,
+   "qs": 3,
+   "fault": true
+  },
+  "V0": {
+   "rows": [
+    "Psalms 139:19 [73 Exact phrase]",
+    "Psalms 73:3 [46 Theme: The prosperity of the wicked]",
+    "Psalms 73:16-17 [43 Theme: The prosperity of the wicked]",
+    "Psalms 73:12 [34 Theme: The prosperity of the wicked]",
+    "Psalms 37:35-36 [32 Theme: The prosperity of the wicked]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Psalms 73:3 [46 Theme: The prosperity of the wicked]",
+    "Psalms 73:16-17 [43 Theme: The prosperity of the wicked]",
+    "Psalms 73:12 [34 Theme: The prosperity of the wicked]",
+    "Psalms 37:35-36 [32 Theme: The prosperity of the wicked]",
+    "Psalms 73:26 [32 Theme: The prosperity of the wicked]"
+   ],
+   "filt": [
+    "the wicked get away"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Psalms 73:3 [46 Theme: The prosperity of the wicked]",
+    "Psalms 73:16-17 [43 Theme: The prosperity of the wicked]",
+    "Psalms 73:12 [34 Theme: The prosperity of the wicked]",
+    "Psalms 37:35-36 [32 Theme: The prosperity of the wicked]",
+    "Psalms 73:26 [32 Theme: The prosperity of the wicked]"
+   ],
+   "filt": [
+    "the wicked get away",
+    "the wicked get",
+    "wicked get away"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Psalms 73:3 [46 Theme: The prosperity of the wicked]",
+    "Psalms 73:16-17 [43 Theme: The prosperity of the wicked]",
+    "Psalms 73:12 [34 Theme: The prosperity of the wicked]",
+    "Psalms 37:35-36 [32 Theme: The prosperity of the wicked]",
+    "Psalms 73:26 [32 Theme: The prosperity of the wicked]"
+   ],
+   "filt": [
+    "the wicked get away"
+   ]
+  }
+ },
+ {
+  "q": "god hates me",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Deuteronomy 16:22 [10 Matched words appear close together]",
+    "Malachi 2:16 [7 Matched words appear close together]",
+    "Deuteronomy 30:7 [7 Shared words: god, hate]",
+    "Deuteronomy 12:31 [7 Matched words appear close together]",
+    "Psalms 68:1 [6 Matched words appear close together]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Deuteronomy 16:22 [10 Matched words appear close together]",
+    "Malachi 2:16 [7 Matched words appear close together]",
+    "Deuteronomy 30:7 [7 Shared words: god, hate]",
+    "Deuteronomy 12:31 [7 Matched words appear close together]",
+    "Psalms 68:1 [6 Matched words appear close together]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Deuteronomy 16:22 [10 Matched words appear close together]",
+    "Malachi 2:16 [7 Matched words appear close together]",
+    "Deuteronomy 30:7 [7 Shared words: god, hate]",
+    "Deuteronomy 12:31 [7 Matched words appear close together]",
+    "Psalms 68:1 [6 Matched words appear close together]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Deuteronomy 16:22 [10 Matched words appear close together]",
+    "Malachi 2:16 [7 Matched words appear close together]",
+    "Deuteronomy 30:7 [7 Shared words: god, hate]",
+    "Deuteronomy 12:31 [7 Matched words appear close together]",
+    "Psalms 68:1 [6 Matched words appear close together]"
+   ],
+   "filt": []
+  }
+ }
+]

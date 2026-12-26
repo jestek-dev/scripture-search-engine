@@ -1,0 +1,104 @@
+{
+ "note": "Second reading of the 81 words first classed \"existing theme fits\" (2026-12-26, after critic round 1), made against each candidate theme's hand-chosen passages (results/inventory-join.json) and the recorded decisions in ontology/lexicon-inventory.yaml. The author's reading, not a measurement; none is a decision.",
+ "classes": {
+  "ready: the theme's first passages answer the word, no recorded refusal, no shared key word with a harmful search": [
+   "easter",
+   "christmas",
+   "crucifixion",
+   "murder",
+   "greed",
+   "thankfulness",
+   "unforgiveness",
+   "orphans",
+   "music",
+   "singing",
+   "retirement",
+   "missions",
+   "reading the bible",
+   "decision making",
+   "hard times",
+   "strength in hard times",
+   "gods plan",
+   "gods promises",
+   "waiting on god",
+   "endurance"
+  ],
+  "theme (or a narrower new one) must gain the right passages first": [
+   "laziness",
+   "bitterness",
+   "sleep",
+   "racism",
+   "homeless",
+   "immigrants",
+   "stealing",
+   "bad company",
+   "bullying",
+   "second chance",
+   "wedding",
+   "teenagers",
+   "youth",
+   "pastors",
+   "elders",
+   "deacons",
+   "memorizing scripture",
+   "quiet time",
+   "gods timing",
+   "hearing gods voice",
+   "loving your enemies",
+   "adultery"
+  ],
+  "several senses: a recorded sense decision first": [
+   "inspiration",
+   "dating",
+   "wine",
+   "drinking",
+   "enemies",
+   "cursing",
+   "sickness",
+   "heaven",
+   "church",
+   "courage",
+   "trials",
+   "justice",
+   "poor",
+   "prophecy",
+   "funeral",
+   "drugs",
+   "giving"
+  ],
+  "recorded refusal in ontology/lexicon-inventory.yaml stands": [
+   "alcohol",
+   "drunk",
+   "demons",
+   "war",
+   "swearing",
+   "single",
+   "glory",
+   "assurance"
+  ],
+  "record says \"deferred pending a measured gap\": candidate, with the record updated": [
+   "lust",
+   "dying",
+   "meditation"
+  ],
+  "cannot be taught by key words today (the distinguishing word is dropped)": [
+   "gods will",
+   "forgiving yourself",
+   "killing"
+  ],
+  "on hold for Jesse (sensitive subjects)": [
+   "masturbation",
+   "premarital sex",
+   "divorce and remarriage",
+   "remarriage"
+  ],
+  "not a subject the Bible names: word search plus the plain statement": [
+   "voting",
+   "gambling"
+  ],
+  "belongs on the names list, not the theme list": [
+   "pentecost",
+   "nativity"
+  ]
+ }
+}

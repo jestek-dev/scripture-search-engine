@@ -20,7 +20,12 @@ Set up once, from the repository root:
 |---|---|---|
 | Fault 1: 619 of 8,534 searches score a partial match as whole | `tsx $E/phrase-fault-census.mts $PWD pipeline/output/fixture.db out.json` | `results/phrase-fault-census.json` |
 | Rejected candidates for Item 2 (broad rules) | `tsx $E/phrase-rules-broad.mts $PWD pipeline/output/fixture.db out.json` | `results/phrase-rules-broad.json` |
-| Item 2 as chosen: 13 of 2,518 searches change, no golden failure | `FAULT_JSON=<census output> tsx $E/phrase-rules-chosen.mts $PWD pipeline/output/fixture.db out.json` | `results/phrase-rules-chosen.json` (rule `ZS`) |
+| Item 2, first draft's rule (withdrawn after critic round 1): 13 of 2,518 searches change | `FAULT_JSON=<census output> tsx $E/phrase-rules-chosen.mts $PWD pipeline/output/fixture.db out.json` | `results/phrase-rules-chosen.json` (rule `ZS`) |
+| **Item 2 as chosen now: 12 of 9,614 searches change in their first five, 8 change first result, no golden failure, on both databases** | `SCRATCH_ENGINE=… FAULT_JSON=$E/results/phrase-fault-census.json EXTRA=$E/critic-round1/item2/q1.txt,…q2.txt,…q3.txt,…q4.txt,$E/real-searches.txt RULES=L,X0 tsx $E/phrase-rules-wording.mts $PWD <database> out.json` | `results/phrase-rules-wording-full.json` (test database), `results/phrase-rules-wording-shipped.json` (shipped database); rule `X0`. `results/phrase-rules-wording.json` is the earlier, smaller run with the rejected variants |
+| Worked examples in "How a search works" | `tsx $E/show-reasons.mts "want to give up|hope|ready to give up" 2` | printed |
+| Fault 8: 291 of 7,040 real searches are spelling-corrected, 240 pairs | `tsx $E/spelling-census.mts $E/real-searches.txt out.json` | `results/spelling-census.json`; the author's reading of each pair is `results/spelling-census-read.json` |
+| THEMES-AND-SEARCHES: the unreached words against the recorded wording decisions | `tsx $E/inventory-join.mts` | `results/inventory-join.json`; the second sorting is `results/topic-words-resorted.json` (a reading) |
+| THEMES-AND-SEARCHES: unreached topics by family, whole words | `python3 -I $E/family-grouping.py` | `results/search-families.json` |
 | Fault 2 and Item 3: scoring every match changes 394 of 2,008 | `HEAD_JSON=$E/head-searches.json ONEWORD_JSON=$E/one-word-searches.json tsx $E/score-every-match.mts $PWD pipeline/output/fixture.db` | `results/score-every-match.json` |
 | Fault 3 and THEMES-AND-SEARCHES: which real searches reach a theme | `tsx $E/theme-reach.mts pipeline/output/fixture.db <topic-scores.txt> $E/head-searches.json <battery lists>` | `results/theme-reach.json` |
 | THEMES-AND-SEARCHES: 251 everyday topic words, 119 fire a theme | `ENGINE_DIST=$PWD/engine/dist DB=pipeline/output/fixture.db WORDS=$E/topic-words.json OUT=out.json tsx $E/topic-words.mts` | `results/topic-words.json`; the author's sorting of the 132 misses is `results/topic-words-classified.json` (a reading, not a measurement) |
@@ -41,3 +46,14 @@ shipped one holds 341,095, so search behaviour that depends on
 cross-references is under-represented; speed was therefore measured on the
 shipped database. The shipped database has 288 themes (it predates the
 virgin-birth theme); the test database has 289.
+
+## Critic round 1
+
+`critic-round1/` holds the scripts and outputs the nine critics of rev 2's
+first draft produced (2026-12-26), one folder per item. They are filed as
+the critics left them: paths inside them point at the critics' scratch
+folders, and their scratch engines and databases are not filed. Numbers in
+`DESIGN.md` that come from these files and were not re-run by the author say
+so. `real-searches.txt` is the 7,040-search list used for rule 12: the
+topical site's topics, the 251 everyday words, and the critics' crisis and
+quotation sets.

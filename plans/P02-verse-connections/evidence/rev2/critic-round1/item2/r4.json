@@ -1,0 +1,319 @@
+[
+ {
+  "q": "the lord gave and the lord has taken away blessed be the lord's name",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Job 1:21 [60 Exact phrase]",
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]",
+    "Exodus 34:5 [14 Theme: The name of God]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Job 1:21 [50 Contains \"the lord gave and the lord has take]",
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be the lord's",
+    "lord gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be the",
+    "lord gave and the lord has taken away blessed be the lord's",
+    "gave and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed be",
+    "lord gave and the lord has taken away blessed be the",
+    "gave and the lord has taken away blessed be the lord's",
+    "and the lord has taken away blessed be the lord's name",
+    "the lord gave and the lord has taken away blessed",
+    "lord gave and the lord has taken away blessed be",
+    "gave and the lord has taken away blessed be the",
+    "and the lord has taken away blessed be the lord's",
+    "the lord has taken away blessed be the lord's name"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Exodus 20:7 [21 Theme: The name of God]",
+    "Exodus 6:2-3 [20 Theme: The name of God]",
+    "Exodus 3:13-15 [17 Theme: The name of God]",
+    "Genesis 12:2-3 [14 Theme: Blessing]",
+    "Exodus 34:5 [14 Theme: The name of God]"
+   ],
+   "filt": [
+    "the lord gave and the lord has taken away blessed be the lord's name"
+   ]
+  }
+ },
+ {
+  "q": "the lord is my light and my salvation whom shall i fear",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Psalms 27:1 [71 Exact phrase]",
+    "Psalms 34:11 [27 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [26 Theme: The fear of the LORD]",
+    "Psalms 33:8 [25 Theme: The fear of the LORD]",
+    "Psalms 111:10 [24 Theme: The fear of the LORD]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Psalms 34:11 [27 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [26 Theme: The fear of the LORD]",
+    "Psalms 33:8 [25 Theme: The fear of the LORD]",
+    "Psalms 111:10 [24 Theme: The fear of the LORD]",
+    "Psalms 27:1 [20 Theme: Do not be afraid]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Psalms 27:1 [65 Contains \"the lord is my light and my salvati]",
+    "Psalms 34:11 [27 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [26 Theme: The fear of the LORD]",
+    "Psalms 33:8 [25 Theme: The fear of the LORD]",
+    "Psalms 111:10 [24 Theme: The fear of the LORD]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear",
+    "the lord is my light and my salvation whom shall i",
+    "lord is my light and my salvation whom shall i fear",
+    "the lord is my light and my salvation whom shall",
+    "lord is my light and my salvation whom shall i",
+    "is my light and my salvation whom shall i fear",
+    "the lord is my light and my salvation whom",
+    "lord is my light and my salvation whom shall",
+    "is my light and my salvation whom shall i",
+    "my light and my salvation whom shall i fear"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Psalms 34:11 [27 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [26 Theme: The fear of the LORD]",
+    "Psalms 33:8 [25 Theme: The fear of the LORD]",
+    "Psalms 111:10 [24 Theme: The fear of the LORD]",
+    "Psalms 27:1 [20 Theme: Do not be afraid]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear"
+   ]
+  }
+ },
+ {
+  "q": "the lord is my light and my salvation whom shall i fear the lord is the strength of my life",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Psalms 27:1 [65 Exact phrase]",
+    "Psalms 34:11 [23 Theme: The fear of the LORD]",
+    "Psalms 33:8 [21 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [15 Theme: The fear of the LORD]",
+    "Psalms 111:10 [15 Theme: The fear of the LORD]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Psalms 34:11 [23 Theme: The fear of the LORD]",
+    "Psalms 33:8 [21 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [15 Theme: The fear of the LORD]",
+    "Psalms 27:1 [15 Shared words: fear, life, light, lord, salvat]",
+    "Psalms 111:10 [15 Theme: The fear of the LORD]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear the lord is the strength of my life"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Psalms 34:11 [23 Theme: The fear of the LORD]",
+    "Psalms 33:8 [21 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [15 Theme: The fear of the LORD]",
+    "Psalms 27:1 [15 Shared words: fear, life, light, lord, salvat]",
+    "Psalms 111:10 [15 Theme: The fear of the LORD]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear the lord is the strength of my life"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Psalms 34:11 [23 Theme: The fear of the LORD]",
+    "Psalms 33:8 [21 Theme: The fear of the LORD]",
+    "Proverbs 1:7 [15 Theme: The fear of the LORD]",
+    "Psalms 27:1 [15 Shared words: fear, life, light, lord, salvat]",
+    "Psalms 111:10 [15 Theme: The fear of the LORD]"
+   ],
+   "filt": [
+    "the lord is my light and my salvation whom shall i fear the lord is the strength of my life"
+   ]
+  }
+ },
+ {
+  "q": "let your kingdom come let your will be done on earth as it is in heaven",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Matthew 6:10 [62 Exact phrase]",
+    "Psalms 103:19 [11 Matched words appear close together]",
+    "Psalms 121:2 [10 Matched words appear close together]",
+    "Mark 1:14-15 [10 Theme: The Kingdom of God]",
+    "Luke 17:20-21 [9 Theme: The Kingdom of God]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Matthew 6:10 [16 Shared words: come, do, earth, heaven, kingdo]",
+    "Psalms 103:19 [11 Matched words appear close together]",
+    "Psalms 121:2 [10 Matched words appear close together]",
+    "Mark 1:14-15 [10 Theme: The Kingdom of God]",
+    "Luke 17:20-21 [9 Theme: The Kingdom of God]"
+   ],
+   "filt": [
+    "let your kingdom come let your will be done on earth as it is in heaven"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "Matthew 6:10 [16 Shared words: come, do, earth, heaven, kingdo]",
+    "Psalms 103:19 [11 Matched words appear close together]",
+    "Psalms 121:2 [10 Matched words appear close together]",
+    "Mark 1:14-15 [10 Theme: The Kingdom of God]",
+    "Luke 17:20-21 [9 Theme: The Kingdom of God]"
+   ],
+   "filt": [
+    "let your kingdom come let your will be done on earth as it is in heaven"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "Matthew 6:10 [16 Shared words: come, do, earth, heaven, kingdo]",
+    "Psalms 103:19 [11 Matched words appear close together]",
+    "Psalms 121:2 [10 Matched words appear close together]",
+    "Mark 1:14-15 [10 Theme: The Kingdom of God]",
+    "Luke 17:20-21 [9 Theme: The Kingdom of God]"
+   ],
+   "filt": [
+    "let your kingdom come let your will be done on earth as it is in heaven"
+   ]
+  }
+ },
+ {
+  "q": "i am the good shepherd the good shepherd lays down his life for the sheep",
+  "info": null,
+  "V0": {
+   "rows": [
+    "John 10:11-16 [72 Exact phrase]",
+    "Psalms 23:1 [25 Theme: The Shepherd and his flock]",
+    "Ezekiel 34:11-16 [20 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [18 Theme: The Shepherd and his flock]",
+    "Matthew 26:31 [18 Theme: The Shepherd and his flock]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "John 10:11-16 [26 Theme: The Shepherd and his flock]",
+    "Psalms 23:1 [25 Theme: The Shepherd and his flock]",
+    "Ezekiel 34:11-16 [20 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [18 Theme: The Shepherd and his flock]",
+    "Matthew 26:31 [18 Theme: The Shepherd and his flock]"
+   ],
+   "filt": [
+    "i am the good shepherd the good shepherd lays down his life for the sheep"
+   ]
+  },
+  "INNER": {
+   "rows": [
+    "John 10:11-16 [26 Theme: The Shepherd and his flock]",
+    "Psalms 23:1 [25 Theme: The Shepherd and his flock]",
+    "Ezekiel 34:11-16 [20 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [18 Theme: The Shepherd and his flock]",
+    "Matthew 26:31 [18 Theme: The Shepherd and his flock]"
+   ],
+   "filt": [
+    "i am the good shepherd the good shepherd lays down his life for the sheep"
+   ]
+  },
+  "LIT": {
+   "rows": [
+    "John 10:11-16 [26 Theme: The Shepherd and his flock]",
+    "Psalms 23:1 [25 Theme: The Shepherd and his flock]",
+    "Ezekiel 34:11-16 [20 Theme: The Shepherd and his flock]",
+    "Isaiah 40:11 [18 Theme: The Shepherd and his flock]",
+    "Matthew 26:31 [18 Theme: The Shepherd and his flock]"
+   ],
+   "filt": [
+    "i am the good shepherd the good shepherd lays down his life for the sheep"
+   ]
+  }
+ },
+ {
+  "q": "the lord will fight for you",
+  "info": null,
+  "V0": {
+   "rows": [
+    "Exodus 14:14 [40 Exact phrase]",
+    "Psalms 32:8 [16 Theme: God's guidance]",
+    "Isaiah 30:21 [14 Theme: God's guidance]",
+    "Psalms 25:4-5 [13 Theme: God's guidance]",
+    "Ephesians 5:17 [13 Theme: God's guidance]"
+   ],
+   "filt": []
+  },
+  "ZS": {
+   "rows": [
+    "Exodus 14:14 [40 Exact phrase]",
+    "Psalms 32:8 [16 Theme: God's guidance]",
+    "Isaiah 30:21 [14 Theme: God's guidance]",
+    "Psalms 25:4-5 [13 Theme: God's guidance]",
+    "Ephesians 5:17 [13 Theme: God's guidance]"
+   ],
+   "filt": []
+  },
+  "INNER": {
+   "rows": [
+    "Exodus 14:14 [40 Exact phrase]",
+    "Psalms 32:8 [16 Theme: God's guidance]",
+    "Isaiah 30:21 [14 Theme: God's guidance]",
+    "Psalms 25:4-5 [13 Theme: God's guidance]",
+    "Ephesians 5:17 [13 Theme: God's guidance]"
+   ],
+   "filt": []
+  },
+  "LIT": {
+   "rows": [
+    "Exodus 14:14 [40 Exact phrase]",
+    "Psalms 32:8 [16 Theme: God's guidance]",
+    "Isaiah 30:21 [14 Theme: God's guidance]",
+    "Psalms 25:4-5 [13 Theme: God's guidance]",
+    "Ephesians 5:17 [13 Theme: God's guidance]"
+   ],
+   "filt": []
+  }
+ }
+]

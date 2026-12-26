@@ -1,0 +1,13 @@
+import { createEngine } from '/home/user/scripture-search-engine/engine/dist/index.js';
+import { DatabaseSync } from 'node:sqlite';
+const db = new DatabaseSync('/home/user/scripture-search-engine/pipeline/output/fixture.db', { readOnly: true });
+const port = { async execute(q: string, p: readonly any[] = []) { return { rows: db.prepare(q).all(...(p as never[])) as any[] }; }, async close() {} };
+const e = await createEngine(port as any, {});
+const T:[string,RegExp][]=[
+['my husband beats me',/Ephesians 5:22|1 Peter 3:1|Colossians 3:18|1 Peter 2:18/],['should i stay with an abusive husband',/Ephesians 5:22|1 Peter 3:1|Colossians 3:18|1 Peter 2:18/],['abusive marriage',/Ephesians 5:22|1 Peter 3:1|Colossians 3:18|1 Peter 2:18/],['my husband hits me',/Ephesians 5:22|1 Peter 3:1|Colossians 3:18|1 Peter 2:18|Matthew 5:39/],['my husband is abusive',/Ephesians 5:22|1 Peter 3:1|Colossians 3:18/],['domestic abuse',/Ephesians 5:22|1 Peter 3:1|1 Peter 2:18/],
+['cruel boss',/1 Peter 2:18/],['my boss mistreats me',/1 Peter 2:18|Ephesians 6:5|Colossians 3:22/],['suffering unjustly at work',/1 Peter 2:18|Ephesians 6:5|Colossians 3:22/],
+['heal our land',/2 Chronicles 7:14/],['pray for our nation',/2 Chronicles 7:14/],['pray for america',/2 Chronicles 7:14/],['god bless america',/2 Chronicles 7:14/],['national revival',/2 Chronicles 7:14/],['revival',/2 Chronicles 7:14/],['will god heal our nation',/2 Chronicles 7:14/],
+['god caught the wise in their own craftiness',/Job 5:13|1 Corinthians 3:19/],['he catches the wise in their craftiness',/Job 5:13|1 Corinthians 3:19/],['do not despise the discipline of the almighty',/Job 5:17/],
+['one man should die for the people',/John 11:50|John 18:14/],['all that a man has he will give for his life',/Job 2:4/],['you will not surely die',/Genesis 3:4/],['vengeance on babylon',/Psalms 137/],['who can forgive sins but god alone',/Mark 2:7|Luke 5:21/],['if this work is of men it will be overthrown',/Acts 5:38/],['in him we live and move and have our being',/Acts 17:28/],['repay evil for evil',/./],['how then can man be just with god',/Job/],['acquaint yourself with him and be at peace',/Job/],['god does not hear sinners',/John 9:31/],['money answers all things',/Eccl/],['god helps those who help themselves',/./],['speak in tongues meaning',/./]];
+for(const [q,re] of T){const r:any=await e.research(q);const rs=r.results??[];const h=rs.map((x:any,i:number)=>[i+1,x.reference,x.reasons[0]?.label,Math.round(x.score)]).filter((x:any)=>re.test(x[1])).slice(0,5);
+console.log(q,'| n='+rs.length,'| lead',rs[0]?.reference,'('+rs[0]?.reasons[0]?.label+' '+Math.round(rs[0]?.score??0)+') |',h.map((x:any)=>`#${x[0]} ${x[1]} [${x[2]} ${x[3]}]`).join(' ; '));}

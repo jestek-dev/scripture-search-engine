@@ -1,0 +1,8 @@
+Z { lead: 3, top5: 5 } { lead: 3, top5: 4 } filtered 0 golden new 0
+ZS { lead: 5, top5: 7 } { lead: 5, top5: 6 } filtered 5 golden new 0
+(node:13206) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+real	3m47.145s
+user	2m30.222s
+sys	0m25.326s

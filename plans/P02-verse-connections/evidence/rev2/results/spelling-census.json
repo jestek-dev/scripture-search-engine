@@ -1,0 +1,5427 @@
+{
+ "searches": 7040,
+ "corrected": 291,
+ "distinctPairs": 240,
+ "pairs": [
+  {
+   "typed": "absolutes",
+   "corrected": "absolute",
+   "distance": 1,
+   "searches": [
+    "moral absolutes"
+   ],
+   "firstResult": "1 Corinthians 15:33"
+  },
+  {
+   "typed": "achitophel",
+   "corrected": "ahithophel",
+   "distance": 2,
+   "searches": [
+    "achitophel"
+   ],
+   "firstResult": "2 Samuel 17:6"
+  },
+  {
+   "typed": "actors",
+   "corrected": "achor",
+   "distance": 1,
+   "searches": [
+    "actors"
+   ],
+   "firstResult": "Isaiah 65:10"
+  },
+  {
+   "typed": "adultress",
+   "corrected": "adulteress",
+   "distance": 1,
+   "searches": [
+    "an adultress"
+   ],
+   "firstResult": "Romans 7:3"
+  },
+  {
+   "typed": "adventist",
+   "corrected": "advertise",
+   "distance": 2,
+   "searches": [
+    "seventh day adventist"
+   ],
+   "firstResult": "Exodus 20:8-11"
+  },
+  {
+   "typed": "advertising",
+   "corrected": "advertise",
+   "distance": 1,
+   "searches": [
+    "false advertising"
+   ],
+   "firstResult": "Exodus 20:16"
+  },
+  {
+   "typed": "africa",
+   "corrected": "african",
+   "distance": 1,
+   "searches": [
+    "africa"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "agape",
+   "corrected": "agate",
+   "distance": 1,
+   "searches": [
+    "agape",
+    "agape love"
+   ],
+   "firstResult": "Exodus 28:19"
+  },
+  {
+   "typed": "allah",
+   "corrected": "aliah",
+   "distance": 1,
+   "searches": [
+    "allah"
+   ],
+   "firstResult": "1 Chronicles 1:51"
+  },
+  {
+   "typed": "anime",
+   "corrected": "anim",
+   "distance": 1,
+   "searches": [
+    "anime"
+   ],
+   "firstResult": "Joshua 15:50"
+  },
+  {
+   "typed": "assertive",
+   "corrected": "assertion",
+   "distance": 2,
+   "searches": [
+    "being assertive"
+   ],
+   "firstResult": "John 8:13"
+  },
+  {
+   "typed": "astral",
+   "corrected": "astray",
+   "distance": 1,
+   "searches": [
+    "astral projection"
+   ],
+   "firstResult": "Deuteronomy 22:1"
+  },
+  {
+   "typed": "astronomy",
+   "corrected": "astrology",
+   "distance": 2,
+   "searches": [
+    "astronomy"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "attraction",
+   "corrected": "attractive",
+   "distance": 2,
+   "searches": [
+    "attraction"
+   ],
+   "firstResult": "Genesis 29:17"
+  },
+  {
+   "typed": "avian",
+   "corrected": "ahian",
+   "distance": 1,
+   "searches": [
+    "avian flu"
+   ],
+   "firstResult": "1 Chronicles 7:19"
+  },
+  {
+   "typed": "azrael",
+   "corrected": "azarel",
+   "distance": 1,
+   "searches": [
+    "azrael"
+   ],
+   "firstResult": "Ezra 10:41"
+  },
+  {
+   "typed": "backslidden",
+   "corrected": "backslider",
+   "distance": 2,
+   "searches": [
+    "christians who are backslidden"
+   ],
+   "firstResult": "1 Peter 4:16"
+  },
+  {
+   "typed": "backstabbing",
+   "corrected": "backstabber",
+   "distance": 2,
+   "searches": [
+    "backstabbing"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "beleivers",
+   "corrected": "believer",
+   "distance": 1,
+   "searches": [
+    "unity among beleivers"
+   ],
+   "firstResult": "Ephesians 4:4-6"
+  },
+  {
+   "typed": "betrothal",
+   "corrected": "betroth",
+   "distance": 2,
+   "searches": [
+    "betrothal"
+   ],
+   "firstResult": "Hosea 2:19-20"
+  },
+  {
+   "typed": "beverages",
+   "corrected": "beverage",
+   "distance": 1,
+   "searches": [
+    "alcoholic beverages",
+    "drinking alcoholic beverages"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "bingo",
+   "corrected": "bing",
+   "distance": 1,
+   "searches": [
+    "bingo"
+   ],
+   "firstResult": "1 Peter 4:3"
+  },
+  {
+   "typed": "boxing",
+   "corrected": "bowing",
+   "distance": 1,
+   "searches": [
+    "boxing"
+   ],
+   "firstResult": "Mark 15:19"
+  },
+  {
+   "typed": "boyfriend",
+   "corrected": "befriend",
+   "distance": 2,
+   "searches": [
+    "girlfriend and boyfriend"
+   ],
+   "firstResult": "Proverbs 22:24"
+  },
+  {
+   "typed": "boyfriends",
+   "corrected": "befriend",
+   "distance": 2,
+   "searches": [
+    "boyfriends",
+    "boyfriends and girlfriends"
+   ],
+   "firstResult": "Proverbs 22:24"
+  },
+  {
+   "typed": "bridge",
+   "corrected": "bride",
+   "distance": 1,
+   "searches": [
+    "jump off a bridge"
+   ],
+   "firstResult": "Revelation 21:9"
+  },
+  {
+   "typed": "bullies",
+   "corrected": "bull",
+   "distance": 1,
+   "searches": [
+    "bullies"
+   ],
+   "firstResult": "Hebrews 10:4"
+  },
+  {
+   "typed": "bully",
+   "corrected": "bull",
+   "distance": 1,
+   "searches": [
+    "bully"
+   ],
+   "firstResult": "Hebrews 10:4"
+  },
+  {
+   "typed": "bullying",
+   "corrected": "bull",
+   "distance": 1,
+   "searches": [
+    "bullying"
+   ],
+   "firstResult": "Hebrews 10:4"
+  },
+  {
+   "typed": "busyness",
+   "corrected": "business",
+   "distance": 1,
+   "searches": [
+    "busyness"
+   ],
+   "firstResult": "Psalms 107:23"
+  },
+  {
+   "typed": "butterflies",
+   "corrected": "utterly",
+   "distance": 2,
+   "searches": [
+    "butterflies"
+   ],
+   "firstResult": "Isaiah 2:18"
+  },
+  {
+   "typed": "butterfly",
+   "corrected": "utterly",
+   "distance": 2,
+   "searches": [
+    "butterfly"
+   ],
+   "firstResult": "Isaiah 2:18"
+  },
+  {
+   "typed": "candy",
+   "corrected": "candl",
+   "distance": 1,
+   "searches": [
+    "candy"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "career",
+   "corrected": "carver",
+   "distance": 1,
+   "searches": [
+    "career",
+    "choosing a career"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "careers",
+   "corrected": "carver",
+   "distance": 1,
+   "searches": [
+    "careers"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "carnality",
+   "corrected": "carnally",
+   "distance": 2,
+   "searches": [
+    "carnality"
+   ],
+   "firstResult": "Leviticus 18:20"
+  },
+  {
+   "typed": "caste",
+   "corrected": "cast",
+   "distance": 1,
+   "searches": [
+    "satan and a third of angels caste out of heaven"
+   ],
+   "firstResult": "Ephesians 6:11"
+  },
+  {
+   "typed": "celebrities",
+   "corrected": "celebrate",
+   "distance": 2,
+   "searches": [
+    "celebrities"
+   ],
+   "firstResult": "Luke 15:23-24"
+  },
+  {
+   "typed": "chances",
+   "corrected": "chang",
+   "distance": 1,
+   "searches": [
+    "second chances",
+    "taking chances"
+   ],
+   "firstResult": "2 Samuel 12:20"
+  },
+  {
+   "typed": "chess",
+   "corrected": "chest",
+   "distance": 1,
+   "searches": [
+    "chess"
+   ],
+   "firstResult": "John 13:25"
+  },
+  {
+   "typed": "china",
+   "corrected": "chin",
+   "distance": 1,
+   "searches": [
+    "china"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "cleanliness",
+   "corrected": "cleanness",
+   "distance": 2,
+   "searches": [
+    "christian cleanliness",
+    "cleanliness"
+   ],
+   "firstResult": "Job 22:30"
+  },
+  {
+   "typed": "cliches",
+   "corrected": "cliché",
+   "distance": 1,
+   "searches": [
+    "cliches"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "clicks",
+   "corrected": "lick",
+   "distance": 1,
+   "searches": [
+    "clicks"
+   ],
+   "firstResult": "Psalms 72:9"
+  },
+  {
+   "typed": "clubbing",
+   "corrected": "club",
+   "distance": 1,
+   "searches": [
+    "clubbing"
+   ],
+   "firstResult": "Job 41:29"
+  },
+  {
+   "typed": "clutter",
+   "corrected": "cluster",
+   "distance": 1,
+   "searches": [
+    "clutter"
+   ],
+   "firstResult": "Job 38:31"
+  },
+  {
+   "typed": "coffee",
+   "corrected": "coffer",
+   "distance": 1,
+   "searches": [
+    "coffee"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "comission",
+   "corrected": "commission",
+   "distance": 1,
+   "searches": [
+    "comission"
+   ],
+   "firstResult": "Numbers 27:19"
+  },
+  {
+   "typed": "competition",
+   "corrected": "composition",
+   "distance": 2,
+   "searches": [
+    "competition"
+   ],
+   "firstResult": "Exodus 30:37"
+  },
+  {
+   "typed": "compromising",
+   "corrected": "compromise",
+   "distance": 1,
+   "searches": [
+    "compromising"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "computers",
+   "corrected": "compute",
+   "distance": 1,
+   "searches": [
+    "computers"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "concerts",
+   "corrected": "concern",
+   "distance": 1,
+   "searches": [
+    "going to concerts"
+   ],
+   "firstResult": "Judges 15:3"
+  },
+  {
+   "typed": "contingency",
+   "corrected": "contingent",
+   "distance": 2,
+   "searches": [
+    "contingency"
+   ],
+   "firstResult": "Romans 8:29"
+  },
+  {
+   "typed": "corporate",
+   "corrected": "cooperate",
+   "distance": 2,
+   "searches": [
+    "corporate prayer"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "corporations",
+   "corrected": "cooperation",
+   "distance": 2,
+   "searches": [
+    "suing corporations"
+   ],
+   "firstResult": "Psalms 13:6"
+  },
+  {
+   "typed": "cosigning",
+   "corrected": "consign",
+   "distance": 1,
+   "searches": [
+    "cosigning",
+    "cosigning a loan",
+    "cosigning for a loan"
+   ],
+   "firstResult": "1 Corinthians 15:43"
+  },
+  {
+   "typed": "counceling",
+   "corrected": "counsel",
+   "distance": 1,
+   "searches": [
+    "marriage counceling"
+   ],
+   "firstResult": "Ephesians 5:25"
+  },
+  {
+   "typed": "craziness",
+   "corrected": "craftiness",
+   "distance": 2,
+   "searches": [
+    "craziness"
+   ],
+   "firstResult": "Luke 20:23"
+  },
+  {
+   "typed": "creatio",
+   "corrected": "creation",
+   "distance": 1,
+   "searches": [
+    "if you repent god will restore you => themes [restoration] | Psalms 23:3 (Theme: Restoration and renew 14) ; Psalms 103:4-5 (Theme: Restoration and renew 11) ; Psalms 51:10 (Related theme: A new creatio 11)"
+   ],
+   "firstResult": "Psalms 51:10"
+  },
+  {
+   "typed": "cremated",
+   "corrected": "creat",
+   "distance": 1,
+   "searches": [
+    "being cremated"
+   ],
+   "firstResult": "1 Corinthians 11:9"
+  },
+  {
+   "typed": "cremation",
+   "corrected": "creation",
+   "distance": 1,
+   "searches": [
+    "being cremation",
+    "cremation"
+   ],
+   "firstResult": "Genesis 1:1"
+  },
+  {
+   "typed": "cremations",
+   "corrected": "creation",
+   "distance": 1,
+   "searches": [
+    "cremations"
+   ],
+   "firstResult": "Genesis 1:1"
+  },
+  {
+   "typed": "culture",
+   "corrected": "vulture",
+   "distance": 1,
+   "searches": [
+    "culture"
+   ],
+   "firstResult": "Deuteronomy 14:17"
+  },
+  {
+   "typed": "cultures",
+   "corrected": "vultur",
+   "distance": 1,
+   "searches": [
+    "respecting other cultures"
+   ],
+   "firstResult": "Romans 12:17"
+  },
+  {
+   "typed": "dairy",
+   "corrected": "daily",
+   "distance": 1,
+   "searches": [
+    "dairy"
+   ],
+   "firstResult": "Matthew 6:11"
+  },
+  {
+   "typed": "decieve",
+   "corrected": "deceive",
+   "distance": 1,
+   "searches": [
+    "decieve woman for sex"
+   ],
+   "firstResult": "Leviticus 20:11"
+  },
+  {
+   "typed": "desertion",
+   "corrected": "deception",
+   "distance": 2,
+   "searches": [
+    "desertion"
+   ],
+   "firstResult": "1 Thessalonians 2:3"
+  },
+  {
+   "typed": "devorce",
+   "corrected": "divorce",
+   "distance": 1,
+   "searches": [
+    "devorce"
+   ],
+   "firstResult": "Matthew 5:31"
+  },
+  {
+   "typed": "diffrent",
+   "corrected": "different",
+   "distance": 1,
+   "searches": [
+    "diffrent religions going to heaven"
+   ],
+   "firstResult": "Numbers 33:2"
+  },
+  {
+   "typed": "discipine",
+   "corrected": "discipline",
+   "distance": 1,
+   "searches": [
+    "self discipine"
+   ],
+   "firstResult": "2 Timothy 1:7"
+  },
+  {
+   "typed": "drama",
+   "corrected": "dram",
+   "distance": 1,
+   "searches": [
+    "drama"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "drunkeness",
+   "corrected": "drunkenness",
+   "distance": 1,
+   "searches": [
+    "drunkeness"
+   ],
+   "firstResult": "Romans 13:13"
+  },
+  {
+   "typed": "eavesdropping",
+   "corrected": "eavesdrop",
+   "distance": 1,
+   "searches": [
+    "eavesdropping"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "embarassment",
+   "corrected": "embarrassment",
+   "distance": 1,
+   "searches": [
+    "embarassment"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "emerging",
+   "corrected": "emerge",
+   "distance": 1,
+   "searches": [
+    "emerging church"
+   ],
+   "firstResult": "Revelation 21:9"
+  },
+  {
+   "typed": "emotionally",
+   "corrected": "emotional",
+   "distance": 2,
+   "searches": [
+    "being emotionally whole",
+    "the emotionally ill"
+   ],
+   "firstResult": "Malachi 3:9"
+  },
+  {
+   "typed": "encourager",
+   "corrected": "encourage",
+   "distance": 1,
+   "searches": [
+    "being an encourager"
+   ],
+   "firstResult": "Deuteronomy 1:38"
+  },
+  {
+   "typed": "encouragment",
+   "corrected": "encouragement",
+   "distance": 1,
+   "searches": [
+    "encouragment"
+   ],
+   "firstResult": "Acts 15:31"
+  },
+  {
+   "typed": "enforcement",
+   "corrected": "reinforcement",
+   "distance": 2,
+   "searches": [
+    "law enforcement"
+   ],
+   "firstResult": "Ruth 1:14"
+  },
+  {
+   "typed": "entitlement",
+   "corrected": "enticement",
+   "distance": 2,
+   "searches": [
+    "entitlement"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "evangelizing",
+   "corrected": "evangelist",
+   "distance": 2,
+   "searches": [
+    "evangelizing"
+   ],
+   "firstResult": "Ephesians 4:11"
+  },
+  {
+   "typed": "evolution",
+   "corrected": "evaluation",
+   "distance": 2,
+   "searches": [
+    "evolution"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "exorcism",
+   "corrected": "exorcist",
+   "distance": 1,
+   "searches": [
+    "exorcism"
+   ],
+   "firstResult": "Mark 9:38"
+  },
+  {
+   "typed": "expectancy",
+   "corrected": "expectantly",
+   "distance": 2,
+   "searches": [
+    "expectancy"
+   ],
+   "firstResult": "Psalms 5:3"
+  },
+  {
+   "typed": "failures",
+   "corrected": "failure",
+   "distance": 1,
+   "searches": [
+    "failures"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "fairies",
+   "corrected": "fair",
+   "distance": 1,
+   "searches": [
+    "fairies"
+   ],
+   "firstResult": "Ezekiel 33:17"
+  },
+  {
+   "typed": "fairy",
+   "corrected": "fair",
+   "distance": 1,
+   "searches": [
+    "fairy tales"
+   ],
+   "firstResult": "Leviticus 19:16"
+  },
+  {
+   "typed": "fellowshipping",
+   "corrected": "fellowship",
+   "distance": 1,
+   "searches": [
+    "fellowshipping"
+   ],
+   "firstResult": "Ephesians 5:11"
+  },
+  {
+   "typed": "filing",
+   "corrected": "failing",
+   "distance": 1,
+   "searches": [
+    "filing bankruptcy"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "filty",
+   "corrected": "fifty",
+   "distance": 1,
+   "searches": [
+    "filty rags"
+   ],
+   "firstResult": "Mark 6:40"
+  },
+  {
+   "typed": "finance",
+   "corrected": "financ",
+   "distance": 1,
+   "searches": [
+    "finance"
+   ],
+   "firstResult": "1 Timothy 6:6-10"
+  },
+  {
+   "typed": "firearms",
+   "corrected": "forearm",
+   "distance": 1,
+   "searches": [
+    "firearms"
+   ],
+   "firstResult": "Mark 7:3"
+  },
+  {
+   "typed": "firing",
+   "corrected": "fring",
+   "distance": 1,
+   "searches": [
+    "firing"
+   ],
+   "firstResult": "Deuteronomy 22:12"
+  },
+  {
+   "typed": "firstfrui",
+   "corrected": "firstfruit",
+   "distance": 1,
+   "searches": [
+    "tithe and be blessed => themes [blessing, tithing] | Malachi 3:10 (Theme: Tithing and firstfrui 19) ; Ephesians 1:3 (Theme: Blessing 19) ; Genesis 12:2-3 (Theme: Blessing 17)"
+   ],
+   "firstResult": "Malachi 3:10"
+  },
+  {
+   "typed": "focused",
+   "corrected": "focu",
+   "distance": 1,
+   "searches": [
+    "being focused"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "forgivenss",
+   "corrected": "forgiveness",
+   "distance": 1,
+   "searches": [
+    "forgivenss of sins"
+   ],
+   "firstResult": "1 John 1:9"
+  },
+  {
+   "typed": "freemasons",
+   "corrected": "freeman",
+   "distance": 2,
+   "searches": [
+    "freemasons"
+   ],
+   "firstResult": "1 Corinthians 7:20"
+  },
+  {
+   "typed": "gaming",
+   "corrected": "gaping",
+   "distance": 1,
+   "searches": [
+    "gaming"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "gentleman",
+   "corrected": "gentlemen",
+   "distance": 1,
+   "searches": [
+    "gentleman"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "george",
+   "corrected": "gorge",
+   "distance": 1,
+   "searches": [
+    "george w bush"
+   ],
+   "firstResult": "Exodus 3:4"
+  },
+  {
+   "typed": "greeter",
+   "corrected": "greater",
+   "distance": 1,
+   "searches": [
+    "greeter"
+   ],
+   "firstResult": "1 John 4:4"
+  },
+  {
+   "typed": "hanna",
+   "corrected": "hanan",
+   "distance": 1,
+   "searches": [
+    "hanna"
+   ],
+   "firstResult": "1 Chronicles 8:23"
+  },
+  {
+   "typed": "harry",
+   "corrected": "carry",
+   "distance": 1,
+   "searches": [
+    "harry potter"
+   ],
+   "firstResult": "Matthew 27:10"
+  },
+  {
+   "typed": "hazing",
+   "corrected": "hating",
+   "distance": 1,
+   "searches": [
+    "hazing"
+   ],
+   "firstResult": "Jude 1:23"
+  },
+  {
+   "typed": "hobbies",
+   "corrected": "hobbl",
+   "distance": 1,
+   "searches": [
+    "hobbies"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "homosexaulity",
+   "corrected": "homosexuality",
+   "distance": 1,
+   "searches": [
+    "homosexaulity"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "homosexualism",
+   "corrected": "homosexuality",
+   "distance": 2,
+   "searches": [
+    "homosexualism"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "homosexually",
+   "corrected": "homosexual",
+   "distance": 2,
+   "searches": [
+    "homosexually"
+   ],
+   "firstResult": "1 Timothy 1:10"
+  },
+  {
+   "typed": "hopelessness",
+   "corrected": "homelessness",
+   "distance": 1,
+   "searches": [
+    "hopelessness"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "horoscope",
+   "corrected": "horoscop",
+   "distance": 1,
+   "searches": [
+    "horoscope",
+    "reading horoscope"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "humor",
+   "corrected": "hamor",
+   "distance": 1,
+   "searches": [
+    "humor",
+    "humor and laughter"
+   ],
+   "firstResult": "Genesis 34:18"
+  },
+  {
+   "typed": "hurricanes",
+   "corrected": "hurricane",
+   "distance": 1,
+   "searches": [
+    "hurricanes"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "illuminati",
+   "corrected": "illuminat",
+   "distance": 1,
+   "searches": [
+    "illuminati",
+    "the illuminati conspiracy"
+   ],
+   "firstResult": "Revelation 21:23"
+  },
+  {
+   "typed": "immigration",
+   "corrected": "migration",
+   "distance": 2,
+   "searches": [
+    "immigration"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "imputation",
+   "corrected": "reputation",
+   "distance": 2,
+   "searches": [
+    "imputation"
+   ],
+   "firstResult": "Proverbs 25:10"
+  },
+  {
+   "typed": "individuality",
+   "corrected": "individually",
+   "distance": 2,
+   "searches": [
+    "individuality"
+   ],
+   "firstResult": "1 Corinthians 12:27"
+  },
+  {
+   "typed": "inequality",
+   "corrected": "equality",
+   "distance": 2,
+   "searches": [
+    "inequality"
+   ],
+   "firstResult": "2 Corinthians 8:14"
+  },
+  {
+   "typed": "innovation",
+   "corrected": "annotation",
+   "distance": 2,
+   "searches": [
+    "innovation"
+   ],
+   "firstResult": "Genesis 1:1"
+  },
+  {
+   "typed": "insecurities",
+   "corrected": "security",
+   "distance": 2,
+   "searches": [
+    "insecurities"
+   ],
+   "firstResult": "Acts 17:9"
+  },
+  {
+   "typed": "insecurity",
+   "corrected": "security",
+   "distance": 2,
+   "searches": [
+    "insecurity",
+    "overcoming insecurity"
+   ],
+   "firstResult": "Acts 17:9"
+  },
+  {
+   "typed": "inspirational",
+   "corrected": "inspiration",
+   "distance": 2,
+   "searches": [
+    "inspirational bible verses"
+   ],
+   "firstResult": "Mark 1:29"
+  },
+  {
+   "typed": "insurance",
+   "corrected": "endurance",
+   "distance": 2,
+   "searches": [
+    "insurance",
+    "life insurance"
+   ],
+   "firstResult": "Luke 21:19"
+  },
+  {
+   "typed": "intercessory",
+   "corrected": "intercessor",
+   "distance": 1,
+   "searches": [
+    "intercessory prayer"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "irresponsibility",
+   "corrected": "responsibility",
+   "distance": 2,
+   "searches": [
+    "irresponsibility"
+   ],
+   "firstResult": "Numbers 4:27"
+  },
+  {
+   "typed": "irresponsible",
+   "corrected": "responsible",
+   "distance": 2,
+   "searches": [
+    "being irresponsible"
+   ],
+   "firstResult": "Genesis 39:22"
+  },
+  {
+   "typed": "irreverence",
+   "corrected": "reverence",
+   "distance": 2,
+   "searches": [
+    "irreverence"
+   ],
+   "firstResult": "Leviticus 19:30"
+  },
+  {
+   "typed": "irritation",
+   "corrected": "irrigation",
+   "distance": 1,
+   "searches": [
+    "irritation"
+   ],
+   "firstResult": "Psalms 1:3"
+  },
+  {
+   "typed": "islam",
+   "corrected": "pslam",
+   "distance": 1,
+   "searches": [
+    "islam"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "judgement",
+   "corrected": "judgment",
+   "distance": 1,
+   "searches": [
+    "gods judgement",
+    "hate and judgement",
+    "passing judgement",
+    "the judgement day"
+   ],
+   "firstResult": "Romans 2:5-11"
+  },
+  {
+   "typed": "judgmental",
+   "corrected": "judgment",
+   "distance": 2,
+   "searches": [
+    "being judgmental",
+    "judgmental people"
+   ],
+   "firstResult": "Acts 18:16"
+  },
+  {
+   "typed": "karma",
+   "corrected": "karka",
+   "distance": 1,
+   "searches": [
+    "karma"
+   ],
+   "firstResult": "Joshua 15:3"
+  },
+  {
+   "typed": "kitten",
+   "corrected": "bitten",
+   "distance": 1,
+   "searches": [
+    "kitten"
+   ],
+   "firstResult": "Ecclesiastes 10:8"
+  },
+  {
+   "typed": "kittens",
+   "corrected": "bitten",
+   "distance": 1,
+   "searches": [
+    "kittens"
+   ],
+   "firstResult": "Ecclesiastes 10:8"
+  },
+  {
+   "typed": "korea",
+   "corrected": "kore",
+   "distance": 1,
+   "searches": [
+    "north korea"
+   ],
+   "firstResult": "Revelation 21:13"
+  },
+  {
+   "typed": "lateness",
+   "corrected": "lameness",
+   "distance": 1,
+   "searches": [
+    "lateness"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "levitation",
+   "corrected": "meditation",
+   "distance": 2,
+   "searches": [
+    "levitation"
+   ],
+   "firstResult": "Psalms 104:34"
+  },
+  {
+   "typed": "lieing",
+   "corrected": "living",
+   "distance": 1,
+   "searches": [
+    "lieing"
+   ],
+   "firstResult": "Psalms 116:9"
+  },
+  {
+   "typed": "lifestyles",
+   "corrected": "lifestyle",
+   "distance": 1,
+   "searches": [
+    "christian lifestyles"
+   ],
+   "firstResult": "1 Peter 4:16"
+  },
+  {
+   "typed": "ligation",
+   "corrected": "libation",
+   "distance": 1,
+   "searches": [
+    "tubal ligation"
+   ],
+   "firstResult": "1 Corinthians 10:21"
+  },
+  {
+   "typed": "lotteries",
+   "corrected": "pottery",
+   "distance": 1,
+   "searches": [
+    "lotteries"
+   ],
+   "firstResult": "Psalms 31:12"
+  },
+  {
+   "typed": "lottery",
+   "corrected": "pottery",
+   "distance": 1,
+   "searches": [
+    "lottery",
+    "playing the lottery",
+    "the lottery"
+   ],
+   "firstResult": "Psalms 31:12"
+  },
+  {
+   "typed": "mardi",
+   "corrected": "marri",
+   "distance": 1,
+   "searches": [
+    "mardi gras"
+   ],
+   "firstResult": "1 Corinthians 7:33"
+  },
+  {
+   "typed": "marrage",
+   "corrected": "marriage",
+   "distance": 1,
+   "searches": [
+    "sex before marrage"
+   ],
+   "firstResult": "Ephesians 5:25"
+  },
+  {
+   "typed": "marrige",
+   "corrected": "marriage",
+   "distance": 1,
+   "searches": [
+    "marrige"
+   ],
+   "firstResult": "Ephesians 5:25"
+  },
+  {
+   "typed": "massages",
+   "corrected": "massah",
+   "distance": 1,
+   "searches": [
+    "massages"
+   ],
+   "firstResult": "Deuteronomy 6:16"
+  },
+  {
+   "typed": "matrimony",
+   "corrected": "patrimony",
+   "distance": 1,
+   "searches": [
+    "matrimony"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "medication",
+   "corrected": "dedication",
+   "distance": 1,
+   "searches": [
+    "medication"
+   ],
+   "firstResult": "John 10:22"
+  },
+  {
+   "typed": "monkey",
+   "corrected": "donkey",
+   "distance": 1,
+   "searches": [
+    "monkey"
+   ],
+   "firstResult": "Numbers 31:34"
+  },
+  {
+   "typed": "monkeys",
+   "corrected": "donkey",
+   "distance": 1,
+   "searches": [
+    "monkeys"
+   ],
+   "firstResult": "Numbers 31:34"
+  },
+  {
+   "typed": "mortgage",
+   "corrected": "mortgag",
+   "distance": 1,
+   "searches": [
+    "having a mortgage",
+    "mortgage",
+    "paying off mortgage"
+   ],
+   "firstResult": "Nehemiah 5:3"
+  },
+  {
+   "typed": "motherhood",
+   "corrected": "brotherhood",
+   "distance": 2,
+   "searches": [
+    "motherhood",
+    "surrogate motherhood"
+   ],
+   "firstResult": "1 Peter 2:17"
+  },
+  {
+   "typed": "motivation",
+   "corrected": "mutilation",
+   "distance": 2,
+   "searches": [
+    "lack of motivation",
+    "motivation"
+   ],
+   "firstResult": "Psalms 34:9"
+  },
+  {
+   "typed": "multiple",
+   "corrected": "multiply",
+   "distance": 1,
+   "searches": [
+    "multiple marriages",
+    "multiple wives"
+   ],
+   "firstResult": "Genesis 16:10"
+  },
+  {
+   "typed": "nationalism",
+   "corrected": "nationality",
+   "distance": 2,
+   "searches": [
+    "nationalism"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "necromancy",
+   "corrected": "necromancer",
+   "distance": 2,
+   "searches": [
+    "necromancy"
+   ],
+   "firstResult": "Deuteronomy 18:11"
+  },
+  {
+   "typed": "negativity",
+   "corrected": "nativity",
+   "distance": 2,
+   "searches": [
+    "negativity"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "nervousness",
+   "corrected": "seriousness",
+   "distance": 2,
+   "searches": [
+    "nervousness"
+   ],
+   "firstResult": "Titus 2:7-8"
+  },
+  {
+   "typed": "nightmares",
+   "corrected": "nightmare",
+   "distance": 1,
+   "searches": [
+    "nightmares"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "nonbelievers",
+   "corrected": "unbeliever",
+   "distance": 2,
+   "searches": [
+    "dating nonbelievers",
+    "nonbelievers"
+   ],
+   "firstResult": "1 Corinthians 7:15"
+  },
+  {
+   "typed": "novels",
+   "corrected": "navel",
+   "distance": 1,
+   "searches": [
+    "romance novels"
+   ],
+   "firstResult": "Proverbs 3:7-8"
+  },
+  {
+   "typed": "obsession",
+   "corrected": "possession",
+   "distance": 2,
+   "searches": [
+    "obsession"
+   ],
+   "firstResult": "Leviticus 25:24"
+  },
+  {
+   "typed": "omission",
+   "corrected": "emission",
+   "distance": 1,
+   "searches": [
+    "sins of omission and commission"
+   ],
+   "firstResult": "Hebrews 10:17"
+  },
+  {
+   "typed": "overcomers",
+   "corrected": "overcome",
+   "distance": 1,
+   "searches": [
+    "overcomers"
+   ],
+   "firstResult": "Romans 12:21"
+  },
+  {
+   "typed": "overeating",
+   "corrected": "overheat",
+   "distance": 1,
+   "searches": [
+    "overeating"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "parayer",
+   "corrected": "prayer",
+   "distance": 1,
+   "searches": [
+    "parayer"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "passive",
+   "corrected": "massive",
+   "distance": 1,
+   "searches": [
+    "passive euthanasia"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "perserverance",
+   "corrected": "perseverance",
+   "distance": 1,
+   "searches": [
+    "perserverance"
+   ],
+   "firstResult": "James 1:2-4"
+  },
+  {
+   "typed": "perserverence",
+   "corrected": "perseverance",
+   "distance": 2,
+   "searches": [
+    "perserverence"
+   ],
+   "firstResult": "James 1:2-4"
+  },
+  {
+   "typed": "poker",
+   "corrected": "power",
+   "distance": 1,
+   "searches": [
+    "playing poker",
+    "poker",
+    "poker playing"
+   ],
+   "firstResult": "Isaiah 40:29"
+  },
+  {
+   "typed": "politicians",
+   "corrected": "political",
+   "distance": 2,
+   "searches": [
+    "politicians"
+   ],
+   "firstResult": "Romans 13:1"
+  },
+  {
+   "typed": "preordained",
+   "corrected": "foreordain",
+   "distance": 2,
+   "searches": [
+    "preordained"
+   ],
+   "firstResult": "Acts 4:28"
+  },
+  {
+   "typed": "prescription",
+   "corrected": "description",
+   "distance": 2,
+   "searches": [
+    "prescription drugs"
+   ],
+   "firstResult": "Psalms 34:10"
+  },
+  {
+   "typed": "provider",
+   "corrected": "provide",
+   "distance": 1,
+   "searches": [
+    "provider"
+   ],
+   "firstResult": "Proverbs 30:25"
+  },
+  {
+   "typed": "prowess",
+   "corrected": "profess",
+   "distance": 1,
+   "searches": [
+    "prowess"
+   ],
+   "firstResult": "Romans 1:22"
+  },
+  {
+   "typed": "racial",
+   "corrected": "facial",
+   "distance": 1,
+   "searches": [
+    "racial discrimination",
+    "racial equality"
+   ],
+   "firstResult": "Deuteronomy 28:50"
+  },
+  {
+   "typed": "raffles",
+   "corrected": "baffl",
+   "distance": 1,
+   "searches": [
+    "raffles"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "raziel",
+   "corrected": "aziel",
+   "distance": 1,
+   "searches": [
+    "raziel"
+   ],
+   "firstResult": "1 Chronicles 15:20"
+  },
+  {
+   "typed": "rebaptism",
+   "corrected": "baptism",
+   "distance": 2,
+   "searches": [
+    "rebaptism"
+   ],
+   "firstResult": "Romans 6:3-4"
+  },
+  {
+   "typed": "recession",
+   "corrected": "remission",
+   "distance": 2,
+   "searches": [
+    "recession"
+   ],
+   "firstResult": "Hebrews 10:18"
+  },
+  {
+   "typed": "recreation",
+   "corrected": "creation",
+   "distance": 2,
+   "searches": [
+    "recreation"
+   ],
+   "firstResult": "Genesis 1:1"
+  },
+  {
+   "typed": "rehab",
+   "corrected": "rahab",
+   "distance": 1,
+   "searches": [
+    "alcohol rehab"
+   ],
+   "firstResult": "James 2:25"
+  },
+  {
+   "typed": "reincarnation",
+   "corrected": "incarnation",
+   "distance": 2,
+   "searches": [
+    "reincarnation"
+   ],
+   "firstResult": "John 1:1"
+  },
+  {
+   "typed": "relaxation",
+   "corrected": "relation",
+   "distance": 2,
+   "searches": [
+    "relaxation"
+   ],
+   "firstResult": "Exodus 19:15"
+  },
+  {
+   "typed": "relevance",
+   "corrected": "reliance",
+   "distance": 2,
+   "searches": [
+    "relevance"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "remarriage",
+   "corrected": "marriage",
+   "distance": 2,
+   "searches": [
+    "divorce and remarriage",
+    "marriage divorce and remarriage",
+    "remarriage",
+    "remarriage after divorce"
+   ],
+   "firstResult": "Ephesians 5:25"
+  },
+  {
+   "typed": "remarried",
+   "corrected": "remarry",
+   "distance": 1,
+   "searches": [
+    "divorce and getting remarried",
+    "if pastor gets a divorce and remarried"
+   ],
+   "firstResult": "Matthew 5:31"
+  },
+  {
+   "typed": "repenance",
+   "corrected": "repentance",
+   "distance": 1,
+   "searches": [
+    "repenance"
+   ],
+   "firstResult": "1 John 1:9"
+  },
+  {
+   "typed": "repetitious",
+   "corrected": "repetition",
+   "distance": 1,
+   "searches": [
+    "repetitious prayer"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "repetitive",
+   "corrected": "repetition",
+   "distance": 2,
+   "searches": [
+    "repetitive prayer",
+    "repetitive sin"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "repression",
+   "corrected": "depression",
+   "distance": 1,
+   "searches": [
+    "repression"
+   ],
+   "firstResult": "2 Corinthians 1:8-10"
+  },
+  {
+   "typed": "republican",
+   "corrected": "publican",
+   "distance": 2,
+   "searches": [
+    "republican party"
+   ],
+   "firstResult": "Matthew 5:47"
+  },
+  {
+   "typed": "reserection",
+   "corrected": "resurrection",
+   "distance": 2,
+   "searches": [
+    "the reserection"
+   ],
+   "firstResult": "Romans 6:5"
+  },
+  {
+   "typed": "responsibilty",
+   "corrected": "responsibility",
+   "distance": 1,
+   "searches": [
+    "responsibilty"
+   ],
+   "firstResult": "Numbers 4:27"
+  },
+  {
+   "typed": "revellers",
+   "corrected": "revealer",
+   "distance": 1,
+   "searches": [
+    "revellers"
+   ],
+   "firstResult": "Daniel 2:47"
+  },
+  {
+   "typed": "santa",
+   "corrected": "sabta",
+   "distance": 1,
+   "searches": [
+    "santa claus"
+   ],
+   "firstResult": "1 Chronicles 1:9"
+  },
+  {
+   "typed": "santify",
+   "corrected": "sanctify",
+   "distance": 1,
+   "searches": [
+    "santify"
+   ],
+   "firstResult": "1 Peter 1:15-16"
+  },
+  {
+   "typed": "servers",
+   "corrected": "serve",
+   "distance": 1,
+   "searches": [
+    "servers"
+   ],
+   "firstResult": "Deuteronomy 6:13"
+  },
+  {
+   "typed": "sexuality",
+   "corrected": "sexually",
+   "distance": 2,
+   "searches": [
+    "sexuality"
+   ],
+   "firstResult": "Matthew 1:25"
+  },
+  {
+   "typed": "shellfish",
+   "corrected": "selfish",
+   "distance": 2,
+   "searches": [
+    "eating shellfish",
+    "shellfish"
+   ],
+   "firstResult": "Matthew 11:18-19"
+  },
+  {
+   "typed": "sheperd",
+   "corrected": "shepherd",
+   "distance": 1,
+   "searches": [
+    "sheperd"
+   ],
+   "firstResult": "Psalms 23:1"
+  },
+  {
+   "typed": "shopping",
+   "corrected": "stopp",
+   "distance": 1,
+   "searches": [
+    "shopping"
+   ],
+   "firstResult": "Ruth 1:18"
+  },
+  {
+   "typed": "sodomy",
+   "corrected": "sodom",
+   "distance": 1,
+   "searches": [
+    "sodomy"
+   ],
+   "firstResult": "Matthew 11:24"
+  },
+  {
+   "typed": "solidarity",
+   "corrected": "solitarily",
+   "distance": 2,
+   "searches": [
+    "solidarity"
+   ],
+   "firstResult": "Micah 7:14"
+  },
+  {
+   "typed": "spanking",
+   "corrected": "span",
+   "distance": 1,
+   "searches": [
+    "spanking",
+    "spanking children",
+    "spanking your child"
+   ],
+   "firstResult": "Exodus 28:16"
+  },
+  {
+   "typed": "spiritism",
+   "corrected": "spiritist",
+   "distance": 1,
+   "searches": [
+    "spiritism"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "sprit",
+   "corrected": "spirit",
+   "distance": 1,
+   "searches": [
+    "fruits of the sprit"
+   ],
+   "firstResult": "Galatians 5:22-23"
+  },
+  {
+   "typed": "stagnation",
+   "corrected": "starvation",
+   "distance": 2,
+   "searches": [
+    "stagnation"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "stepfathers",
+   "corrected": "stepmother",
+   "distance": 2,
+   "searches": [
+    "stepfathers"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "stewart",
+   "corrected": "steward",
+   "distance": 1,
+   "searches": [
+    "being a good stewart"
+   ],
+   "firstResult": "Genesis 15:2"
+  },
+  {
+   "typed": "sueing",
+   "corrected": "seeing",
+   "distance": 1,
+   "searches": [
+    "sueing people"
+   ],
+   "firstResult": "Isaiah 52:5"
+  },
+  {
+   "typed": "suicides",
+   "corrected": "suicide",
+   "distance": 1,
+   "searches": [
+    "suicides"
+   ],
+   "firstResult": "2 Corinthians 1:8-10"
+  },
+  {
+   "typed": "suing",
+   "corrected": "sing",
+   "distance": 1,
+   "searches": [
+    "lawsuits suing",
+    "suing a christian",
+    "suing another person",
+    "suing corporations",
+    "suing other believers",
+    "suing someone",
+    "suing your brother"
+   ],
+   "firstResult": "Psalms 13:6"
+  },
+  {
+   "typed": "tardiness",
+   "corrected": "hardness",
+   "distance": 2,
+   "searches": [
+    "tardiness"
+   ],
+   "firstResult": "Lamentations 3:65"
+  },
+  {
+   "typed": "tatoos",
+   "corrected": "tattoo",
+   "distance": 1,
+   "searches": [
+    "harming your body with tatoos",
+    "having tatoos",
+    "tatoos on the body"
+   ],
+   "firstResult": "Leviticus 19:28"
+  },
+  {
+   "typed": "tattos",
+   "corrected": "tattoo",
+   "distance": 1,
+   "searches": [
+    "tattos"
+   ],
+   "firstResult": "Leviticus 19:28"
+  },
+  {
+   "typed": "teenage",
+   "corrected": "teenager",
+   "distance": 1,
+   "searches": [
+    "jesus teenage years",
+    "teenage pregnancy"
+   ],
+   "firstResult": "Matthew 27:16"
+  },
+  {
+   "typed": "terrorism",
+   "corrected": "terrorist",
+   "distance": 1,
+   "searches": [
+    "terrorism"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "timing",
+   "corrected": "tiding",
+   "distance": 1,
+   "searches": [
+    "gods timing",
+    "timing"
+   ],
+   "firstResult": "Exodus 20:3"
+  },
+  {
+   "typed": "tolerance",
+   "corrected": "tolerable",
+   "distance": 2,
+   "searches": [
+    "tolerance"
+   ],
+   "firstResult": "Matthew 11:22"
+  },
+  {
+   "typed": "tombstones",
+   "corrected": "tombstone",
+   "distance": 1,
+   "searches": [
+    "tombstones"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "tough",
+   "corrected": "touch",
+   "distance": 1,
+   "searches": [
+    "tough decisions",
+    "tough love",
+    "tough times"
+   ],
+   "firstResult": "Mark 5:28"
+  },
+  {
+   "typed": "tounges",
+   "corrected": "young",
+   "distance": 1,
+   "searches": [
+    "praying in tounges",
+    "tounges"
+   ],
+   "firstResult": "1 Thessalonians 5:16-18"
+  },
+  {
+   "typed": "transformers",
+   "corrected": "transform",
+   "distance": 2,
+   "searches": [
+    "transformers"
+   ],
+   "firstResult": "Romans 12:2"
+  },
+  {
+   "typed": "uncommitted",
+   "corrected": "committ",
+   "distance": 2,
+   "searches": [
+    "uncommitted christians"
+   ],
+   "firstResult": "James 5:15"
+  },
+  {
+   "typed": "unconditional",
+   "corrected": "conditional",
+   "distance": 2,
+   "searches": [
+    "unconditional love"
+   ],
+   "firstResult": "Romans 5:8"
+  },
+  {
+   "typed": "unemployment",
+   "corrected": "employment",
+   "distance": 2,
+   "searches": [
+    "unemployment"
+   ],
+   "firstResult": "Ephesians 5:17"
+  },
+  {
+   "typed": "unforgiveness",
+   "corrected": "forgiveness",
+   "distance": 2,
+   "searches": [
+    "unforgiveness"
+   ],
+   "firstResult": "1 John 1:9"
+  },
+  {
+   "typed": "unhappiness",
+   "corrected": "happiness",
+   "distance": 2,
+   "searches": [
+    "unhappiness",
+    "unhappiness in a marriage"
+   ],
+   "firstResult": "Psalms 73:28"
+  },
+  {
+   "typed": "unrepented",
+   "corrected": "unrelent",
+   "distance": 1,
+   "searches": [
+    "unrepented sin"
+   ],
+   "firstResult": "Romans 6:23"
+  },
+  {
+   "typed": "unselfishness",
+   "corrected": "selfishness",
+   "distance": 2,
+   "searches": [
+    "unselfishness"
+   ],
+   "firstResult": "Proverbs 18:1"
+  },
+  {
+   "typed": "unthankfulness",
+   "corrected": "thankfulness",
+   "distance": 2,
+   "searches": [
+    "unthankfulness"
+   ],
+   "firstResult": "Acts 24:3"
+  },
+  {
+   "typed": "vacation",
+   "corrected": "vocation",
+   "distance": 1,
+   "searches": [
+    "vacation"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "valentine",
+   "corrected": "palestine",
+   "distance": 2,
+   "searches": [
+    "valentine"
+   ],
+   "firstResult": "Psalms 121:1"
+  },
+  {
+   "typed": "vegetarian",
+   "corrected": "vegetation",
+   "distance": 2,
+   "searches": [
+    "vegetarian"
+   ],
+   "firstResult": "Jeremiah 14:6"
+  },
+  {
+   "typed": "vegetarians",
+   "corrected": "vegetation",
+   "distance": 2,
+   "searches": [
+    "vegetarians"
+   ],
+   "firstResult": "Jeremiah 14:6"
+  },
+  {
+   "typed": "voting",
+   "corrected": "doting",
+   "distance": 1,
+   "searches": [
+    "voting"
+   ],
+   "firstResult": ""
+  },
+  {
+   "typed": "walfare",
+   "corrected": "warfare",
+   "distance": 1,
+   "searches": [
+    "spiritual walfare"
+   ],
+   "firstResult": "James 4:7"
+  },
+  {
+   "typed": "wholeness",
+   "corrected": "holiness",
+   "distance": 2,
+   "searches": [
+    "wholeness"
+   ],
+   "firstResult": "Hebrews 12:14"
+  },
+  {
+   "typed": "wifely",
+   "corrected": "wisely",
+   "distance": 1,
+   "searches": [
+    "wifely duties"
+   ],
+   "firstResult": "1 Samuel 18:14"
+  },
+  {
+   "typed": "womanhood",
+   "corrected": "manhood",
+   "distance": 2,
+   "searches": [
+    "womanhood"
+   ],
+   "firstResult": "Psalms 105:36"
+  }
+ ],
+ "rows": [
+  {
+   "q": "achitophel",
+   "corrections": [
+    {
+     "typed": "achitophel",
+     "corrected": "ahithophel",
+     "distance": 2
+    }
+   ],
+   "first": "2 Samuel 17:6 (Shared word: ahithophel (corrected from \"achitophel\"))"
+  },
+  {
+   "q": "actors",
+   "corrections": [
+    {
+     "typed": "actors",
+     "corrected": "achor",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 65:10 (Shared word: achor (corrected from \"actors\"))"
+  },
+  {
+   "q": "africa",
+   "corrections": [
+    {
+     "typed": "africa",
+     "corrected": "african",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "agape",
+   "corrections": [
+    {
+     "typed": "agape",
+     "corrected": "agate",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 28:19 (Shared word: agate (corrected from \"agape\"))"
+  },
+  {
+   "q": "agape love",
+   "corrections": [
+    {
+     "typed": "agape",
+     "corrected": "agate",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 5:8 (Theme: The love of God (query corrected from \"agape\"))"
+  },
+  {
+   "q": "alcohol rehab",
+   "corrections": [
+    {
+     "typed": "rehab",
+     "corrected": "rahab",
+     "distance": 1
+    }
+   ],
+   "first": "James 2:25 (Preached vocabulary: rahab)"
+  },
+  {
+   "q": "alcoholic beverages",
+   "corrections": [
+    {
+     "typed": "beverages",
+     "corrected": "beverage",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "allah",
+   "corrections": [
+    {
+     "typed": "allah",
+     "corrected": "aliah",
+     "distance": 1
+    }
+   ],
+   "first": "1 Chronicles 1:51 (Shared word: aliah (corrected from \"allah\"))"
+  },
+  {
+   "q": "an adultress",
+   "corrections": [
+    {
+     "typed": "adultress",
+     "corrected": "adulteress",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 7:3 (Shared word: adulteress (corrected from \"adultress\"))"
+  },
+  {
+   "q": "anime",
+   "corrections": [
+    {
+     "typed": "anime",
+     "corrected": "anim",
+     "distance": 1
+    }
+   ],
+   "first": "Joshua 15:50 (Shared word: anim (corrected from \"anime\"))"
+  },
+  {
+   "q": "astral projection",
+   "corrections": [
+    {
+     "typed": "astral",
+     "corrected": "astray",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 22:1 (Preached vocabulary: astray)"
+  },
+  {
+   "q": "astronomy",
+   "corrections": [
+    {
+     "typed": "astronomy",
+     "corrected": "astrology",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "attraction",
+   "corrections": [
+    {
+     "typed": "attraction",
+     "corrected": "attractive",
+     "distance": 2
+    }
+   ],
+   "first": "Genesis 29:17 (Shared word: attractive (corrected from \"attraction\"))"
+  },
+  {
+   "q": "avian flu",
+   "corrections": [
+    {
+     "typed": "avian",
+     "corrected": "ahian",
+     "distance": 1
+    }
+   ],
+   "first": "1 Chronicles 7:19 (Shared word: ahian (corrected from \"avian\"))"
+  },
+  {
+   "q": "azrael",
+   "corrections": [
+    {
+     "typed": "azrael",
+     "corrected": "azarel",
+     "distance": 1
+    }
+   ],
+   "first": "Ezra 10:41 (Shared word: azarel (corrected from \"azrael\"))"
+  },
+  {
+   "q": "backstabbing",
+   "corrections": [
+    {
+     "typed": "backstabbing",
+     "corrected": "backstabber",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "being a good stewart",
+   "corrections": [
+    {
+     "typed": "stewart",
+     "corrected": "steward",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 15:2 (Worded this way in another translation: good, steward (query corrected from \"stewart\"))"
+  },
+  {
+   "q": "being an encourager",
+   "corrections": [
+    {
+     "typed": "encourager",
+     "corrected": "encourage",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 1:38 (Shared word: encourage (corrected from \"encourager\"))"
+  },
+  {
+   "q": "being assertive",
+   "corrections": [
+    {
+     "typed": "assertive",
+     "corrected": "assertion",
+     "distance": 2
+    }
+   ],
+   "first": "John 8:13 (Preached vocabulary: assertion (query corrected from \"assertive\"))"
+  },
+  {
+   "q": "being cremated",
+   "corrections": [
+    {
+     "typed": "cremated",
+     "corrected": "creat",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 11:9 (Shared word: creat (corrected from \"cremated\"))"
+  },
+  {
+   "q": "being cremation",
+   "corrections": [
+    {
+     "typed": "cremation",
+     "corrected": "creation",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 1:1 (Theme: Creation (query corrected from \"cremation\"))"
+  },
+  {
+   "q": "being emotionally whole",
+   "corrections": [
+    {
+     "typed": "emotionally",
+     "corrected": "emotional",
+     "distance": 2
+    }
+   ],
+   "first": "Malachi 3:9 (Preached vocabulary: whole (query corrected from \"emotionally\"))"
+  },
+  {
+   "q": "being focused",
+   "corrections": [
+    {
+     "typed": "focused",
+     "corrected": "focu",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "being irresponsible",
+   "corrections": [
+    {
+     "typed": "irresponsible",
+     "corrected": "responsible",
+     "distance": 2
+    }
+   ],
+   "first": "Genesis 39:22 (Shared word: responsible (corrected from \"irresponsible\"))"
+  },
+  {
+   "q": "being judgmental",
+   "corrections": [
+    {
+     "typed": "judgmental",
+     "corrected": "judgment",
+     "distance": 2
+    }
+   ],
+   "first": "Acts 18:16 (Shared word: judgment (corrected from \"judgmental\"))"
+  },
+  {
+   "q": "betrothal",
+   "corrections": [
+    {
+     "typed": "betrothal",
+     "corrected": "betroth",
+     "distance": 2
+    }
+   ],
+   "first": "Hosea 2:19-20 (Shared word: betroth (corrected from \"betrothal\"))"
+  },
+  {
+   "q": "bingo",
+   "corrections": [
+    {
+     "typed": "bingo",
+     "corrected": "bing",
+     "distance": 1
+    }
+   ],
+   "first": "1 Peter 4:3 (Shared word: bing (corrected from \"bingo\"))"
+  },
+  {
+   "q": "boxing",
+   "corrections": [
+    {
+     "typed": "boxing",
+     "corrected": "bowing",
+     "distance": 1
+    }
+   ],
+   "first": "Mark 15:19 (Shared word: bowing (corrected from \"boxing\"))"
+  },
+  {
+   "q": "boyfriends",
+   "corrections": [
+    {
+     "typed": "boyfriends",
+     "corrected": "befriend",
+     "distance": 2
+    }
+   ],
+   "first": "Proverbs 22:24 (Shared word: befriend (corrected from \"boyfriends\"))"
+  },
+  {
+   "q": "boyfriends and girlfriends",
+   "corrections": [
+    {
+     "typed": "boyfriends",
+     "corrected": "befriend",
+     "distance": 2
+    }
+   ],
+   "first": "Proverbs 22:24 (Shared word: befriend (corrected from \"boyfriends\"))"
+  },
+  {
+   "q": "bullies",
+   "corrections": [
+    {
+     "typed": "bullies",
+     "corrected": "bull",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 10:4 (Shared word: bull (corrected from \"bullies\"))"
+  },
+  {
+   "q": "bully",
+   "corrections": [
+    {
+     "typed": "bully",
+     "corrected": "bull",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 10:4 (Shared word: bull (corrected from \"bully\"))"
+  },
+  {
+   "q": "bullying",
+   "corrections": [
+    {
+     "typed": "bullying",
+     "corrected": "bull",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 10:4 (Shared word: bull (corrected from \"bullying\"))"
+  },
+  {
+   "q": "busyness",
+   "corrections": [
+    {
+     "typed": "busyness",
+     "corrected": "business",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 107:23 (Shared word: business (corrected from \"busyness\"))"
+  },
+  {
+   "q": "butterflies",
+   "corrections": [
+    {
+     "typed": "butterflies",
+     "corrected": "utterly",
+     "distance": 2
+    }
+   ],
+   "first": "Isaiah 2:18 (Shared word: utterly (corrected from \"butterflies\"))"
+  },
+  {
+   "q": "butterfly",
+   "corrections": [
+    {
+     "typed": "butterfly",
+     "corrected": "utterly",
+     "distance": 2
+    }
+   ],
+   "first": "Isaiah 2:18 (Shared word: utterly (corrected from \"butterfly\"))"
+  },
+  {
+   "q": "candy",
+   "corrections": [
+    {
+     "typed": "candy",
+     "corrected": "candl",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "career",
+   "corrections": [
+    {
+     "typed": "career",
+     "corrected": "carver",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "careers",
+   "corrections": [
+    {
+     "typed": "careers",
+     "corrected": "carver",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "carnality",
+   "corrections": [
+    {
+     "typed": "carnality",
+     "corrected": "carnally",
+     "distance": 2
+    }
+   ],
+   "first": "Leviticus 18:20 (Shared word: carnally (corrected from \"carnality\"))"
+  },
+  {
+   "q": "celebrities",
+   "corrections": [
+    {
+     "typed": "celebrities",
+     "corrected": "celebrate",
+     "distance": 2
+    }
+   ],
+   "first": "Luke 15:23-24 (Shared word: celebrate (corrected from \"celebrities\"))"
+  },
+  {
+   "q": "chess",
+   "corrections": [
+    {
+     "typed": "chess",
+     "corrected": "chest",
+     "distance": 1
+    }
+   ],
+   "first": "John 13:25 (Shared word: chest (corrected from \"chess\"))"
+  },
+  {
+   "q": "china",
+   "corrections": [
+    {
+     "typed": "china",
+     "corrected": "chin",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "choosing a career",
+   "corrections": [
+    {
+     "typed": "career",
+     "corrected": "carver",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 11:25 (Preached vocabulary: choos (query corrected from \"career\"))"
+  },
+  {
+   "q": "christian cleanliness",
+   "corrections": [
+    {
+     "typed": "cleanliness",
+     "corrected": "cleanness",
+     "distance": 2
+    }
+   ],
+   "first": "Job 22:30 (Shared word: cleanness (corrected from \"cleanliness\"))"
+  },
+  {
+   "q": "christian lifestyles",
+   "corrections": [
+    {
+     "typed": "lifestyles",
+     "corrected": "lifestyle",
+     "distance": 1
+    }
+   ],
+   "first": "1 Peter 4:16 (Shared word: christian (query corrected from \"lifestyles\"))"
+  },
+  {
+   "q": "christians who are backslidden",
+   "corrections": [
+    {
+     "typed": "backslidden",
+     "corrected": "backslider",
+     "distance": 2
+    }
+   ],
+   "first": "1 Peter 4:16 (Shared word: christian (query corrected from \"backslidden\"))"
+  },
+  {
+   "q": "cleanliness",
+   "corrections": [
+    {
+     "typed": "cleanliness",
+     "corrected": "cleanness",
+     "distance": 2
+    }
+   ],
+   "first": "Job 22:30 (Shared word: cleanness (corrected from \"cleanliness\"))"
+  },
+  {
+   "q": "cliches",
+   "corrections": [
+    {
+     "typed": "cliches",
+     "corrected": "cliché",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "clicks",
+   "corrections": [
+    {
+     "typed": "clicks",
+     "corrected": "lick",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 72:9 (Shared word: lick (corrected from \"clicks\"))"
+  },
+  {
+   "q": "clubbing",
+   "corrections": [
+    {
+     "typed": "clubbing",
+     "corrected": "club",
+     "distance": 1
+    }
+   ],
+   "first": "Job 41:29 (Shared word: club (corrected from \"clubbing\"))"
+  },
+  {
+   "q": "clutter",
+   "corrections": [
+    {
+     "typed": "clutter",
+     "corrected": "cluster",
+     "distance": 1
+    }
+   ],
+   "first": "Job 38:31 (Shared word: cluster (corrected from \"clutter\"))"
+  },
+  {
+   "q": "coffee",
+   "corrections": [
+    {
+     "typed": "coffee",
+     "corrected": "coffer",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "comission",
+   "corrections": [
+    {
+     "typed": "comission",
+     "corrected": "commission",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 27:19 (Shared word: commission (corrected from \"comission\"))"
+  },
+  {
+   "q": "competition",
+   "corrections": [
+    {
+     "typed": "competition",
+     "corrected": "composition",
+     "distance": 2
+    }
+   ],
+   "first": "Exodus 30:37 (Shared word: composition (corrected from \"competition\"))"
+  },
+  {
+   "q": "compromising",
+   "corrections": [
+    {
+     "typed": "compromising",
+     "corrected": "compromise",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "computers",
+   "corrections": [
+    {
+     "typed": "computers",
+     "corrected": "compute",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "contingency",
+   "corrections": [
+    {
+     "typed": "contingency",
+     "corrected": "contingent",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 8:29 (Preached vocabulary: contingent (query corrected from \"contingency\"))"
+  },
+  {
+   "q": "corporate prayer",
+   "corrections": [
+    {
+     "typed": "corporate",
+     "corrected": "cooperate",
+     "distance": 2
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"corporate\"))"
+  },
+  {
+   "q": "cosigning",
+   "corrections": [
+    {
+     "typed": "cosigning",
+     "corrected": "consign",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 15:43 (Preached vocabulary: consign (query corrected from \"cosigning\"))"
+  },
+  {
+   "q": "cosigning a loan",
+   "corrections": [
+    {
+     "typed": "cosigning",
+     "corrected": "consign",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 15:43 (Preached vocabulary: consign (query corrected from \"cosigning\"))"
+  },
+  {
+   "q": "cosigning for a loan",
+   "corrections": [
+    {
+     "typed": "cosigning",
+     "corrected": "consign",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 15:43 (Preached vocabulary: consign (query corrected from \"cosigning\"))"
+  },
+  {
+   "q": "craziness",
+   "corrections": [
+    {
+     "typed": "craziness",
+     "corrected": "craftiness",
+     "distance": 2
+    }
+   ],
+   "first": "Luke 20:23 (Shared word: craftiness (corrected from \"craziness\"))"
+  },
+  {
+   "q": "cremation",
+   "corrections": [
+    {
+     "typed": "cremation",
+     "corrected": "creation",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 1:1 (Theme: Creation (query corrected from \"cremation\"))"
+  },
+  {
+   "q": "cremations",
+   "corrections": [
+    {
+     "typed": "cremations",
+     "corrected": "creation",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 1:1 (Theme: Creation (query corrected from \"cremations\"))"
+  },
+  {
+   "q": "culture",
+   "corrections": [
+    {
+     "typed": "culture",
+     "corrected": "vulture",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 14:17 (Shared word: vulture (corrected from \"culture\"))"
+  },
+  {
+   "q": "dairy",
+   "corrections": [
+    {
+     "typed": "dairy",
+     "corrected": "daily",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 6:11 (Shared word: daily (corrected from \"dairy\"))"
+  },
+  {
+   "q": "dating nonbelievers",
+   "corrections": [
+    {
+     "typed": "nonbelievers",
+     "corrected": "unbeliever",
+     "distance": 2
+    }
+   ],
+   "first": "1 Corinthians 7:15 (Preached vocabulary: unbeliever)"
+  },
+  {
+   "q": "decieve woman for sex",
+   "corrections": [
+    {
+     "typed": "decieve",
+     "corrected": "deceive",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 20:11 (Worded this way in another translation: sex, woman (query corrected from \"decieve\"))"
+  },
+  {
+   "q": "desertion",
+   "corrections": [
+    {
+     "typed": "desertion",
+     "corrected": "deception",
+     "distance": 2
+    }
+   ],
+   "first": "1 Thessalonians 2:3 (Shared word: deception (corrected from \"desertion\"))"
+  },
+  {
+   "q": "devorce",
+   "corrections": [
+    {
+     "typed": "devorce",
+     "corrected": "divorce",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 5:31 (Shared word: divorce (corrected from \"devorce\"))"
+  },
+  {
+   "q": "diffrent religions going to heaven",
+   "corrections": [
+    {
+     "typed": "diffrent",
+     "corrected": "different",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 33:2 (Worded this way in another translation: different, going (query corrected from \"diffrent\"))"
+  },
+  {
+   "q": "divorce and getting remarried",
+   "corrections": [
+    {
+     "typed": "remarried",
+     "corrected": "remarry",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 5:31 (Preached vocabulary: divorce (query corrected from \"remarried\"))"
+  },
+  {
+   "q": "divorce and remarriage",
+   "corrections": [
+    {
+     "typed": "remarriage",
+     "corrected": "marriage",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"remarriage\"))"
+  },
+  {
+   "q": "drama",
+   "corrections": [
+    {
+     "typed": "drama",
+     "corrected": "dram",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "drinking alcoholic beverages",
+   "corrections": [
+    {
+     "typed": "beverages",
+     "corrected": "beverage",
+     "distance": 1
+    }
+   ],
+   "first": "1 Kings 18:41 (Preached vocabulary: drink (query corrected from \"beverages\"))"
+  },
+  {
+   "q": "drunkeness",
+   "corrections": [
+    {
+     "typed": "drunkeness",
+     "corrected": "drunkenness",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 13:13 (Theme: Drunkenness)"
+  },
+  {
+   "q": "eating shellfish",
+   "corrections": [
+    {
+     "typed": "shellfish",
+     "corrected": "selfish",
+     "distance": 2
+    }
+   ],
+   "first": "Matthew 11:18-19 (Preached vocabulary: eating (query corrected from \"shellfish\"))"
+  },
+  {
+   "q": "eavesdropping",
+   "corrections": [
+    {
+     "typed": "eavesdropping",
+     "corrected": "eavesdrop",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "embarassment",
+   "corrections": [
+    {
+     "typed": "embarassment",
+     "corrected": "embarrassment",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "emerging church",
+   "corrections": [
+    {
+     "typed": "emerging",
+     "corrected": "emerge",
+     "distance": 1
+    }
+   ],
+   "first": "Revelation 21:9 (Preached vocabulary: church (query corrected from \"emerging\"))"
+  },
+  {
+   "q": "encouragment",
+   "corrections": [
+    {
+     "typed": "encouragment",
+     "corrected": "encouragement",
+     "distance": 1
+    }
+   ],
+   "first": "Acts 15:31 (Shared word: encouragement (corrected from \"encouragment\"))"
+  },
+  {
+   "q": "entitlement",
+   "corrections": [
+    {
+     "typed": "entitlement",
+     "corrected": "enticement",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "evangelizing",
+   "corrections": [
+    {
+     "typed": "evangelizing",
+     "corrected": "evangelist",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 4:11 (Shared word: evangelist (corrected from \"evangelizing\"))"
+  },
+  {
+   "q": "evolution",
+   "corrections": [
+    {
+     "typed": "evolution",
+     "corrected": "evaluation",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "exorcism",
+   "corrections": [
+    {
+     "typed": "exorcism",
+     "corrected": "exorcist",
+     "distance": 1
+    }
+   ],
+   "first": "Mark 9:38 (Preached vocabulary: exorcist (query corrected from \"exorcism\"))"
+  },
+  {
+   "q": "expectancy",
+   "corrections": [
+    {
+     "typed": "expectancy",
+     "corrected": "expectantly",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 5:3 (Shared word: expectantly (corrected from \"expectancy\"))"
+  },
+  {
+   "q": "failures",
+   "corrections": [
+    {
+     "typed": "failures",
+     "corrected": "failure",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "fairies",
+   "corrections": [
+    {
+     "typed": "fairies",
+     "corrected": "fair",
+     "distance": 1
+    }
+   ],
+   "first": "Ezekiel 33:17 (Shared word: fair (corrected from \"fairies\"))"
+  },
+  {
+   "q": "fairy tales",
+   "corrections": [
+    {
+     "typed": "fairy",
+     "corrected": "fair",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 19:16 (Preached vocabulary: tale (query corrected from \"fairy\"))"
+  },
+  {
+   "q": "false advertising",
+   "corrections": [
+    {
+     "typed": "advertising",
+     "corrected": "advertise",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 20:16 (Shared word: false (query corrected from \"advertising\"))"
+  },
+  {
+   "q": "fellowshipping",
+   "corrections": [
+    {
+     "typed": "fellowshipping",
+     "corrected": "fellowship",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 5:11 (Shared word: fellowship (corrected from \"fellowshipping\"))"
+  },
+  {
+   "q": "filing bankruptcy",
+   "corrections": [
+    {
+     "typed": "filing",
+     "corrected": "failing",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "filty rags",
+   "corrections": [
+    {
+     "typed": "filty",
+     "corrected": "fifty",
+     "distance": 1
+    }
+   ],
+   "first": "Mark 6:40 (Shared word: fifty (corrected from \"filty\"))"
+  },
+  {
+   "q": "finance",
+   "corrections": [
+    {
+     "typed": "finance",
+     "corrected": "financ",
+     "distance": 1
+    }
+   ],
+   "first": "1 Timothy 6:6-10 (Theme: Contentment (query corrected from \"finance\"))"
+  },
+  {
+   "q": "firearms",
+   "corrections": [
+    {
+     "typed": "firearms",
+     "corrected": "forearm",
+     "distance": 1
+    }
+   ],
+   "first": "Mark 7:3 (Shared word: forearm (corrected from \"firearms\"))"
+  },
+  {
+   "q": "firing",
+   "corrections": [
+    {
+     "typed": "firing",
+     "corrected": "fring",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 22:12 (Shared word: fring (corrected from \"firing\"))"
+  },
+  {
+   "q": "forgivenss of sins",
+   "corrections": [
+    {
+     "typed": "forgivenss",
+     "corrected": "forgiveness",
+     "distance": 1
+    }
+   ],
+   "first": "1 John 1:9 (Theme: God's forgiveness (query corrected from \"forgivenss\"))"
+  },
+  {
+   "q": "freemasons",
+   "corrections": [
+    {
+     "typed": "freemasons",
+     "corrected": "freeman",
+     "distance": 2
+    }
+   ],
+   "first": "1 Corinthians 7:20 (Preached vocabulary: freeman (query corrected from \"freemasons\"))"
+  },
+  {
+   "q": "fruits of the sprit",
+   "corrections": [
+    {
+     "typed": "sprit",
+     "corrected": "spirit",
+     "distance": 1
+    }
+   ],
+   "first": "Galatians 5:22-23 (Theme: The fruit of the Spirit)"
+  },
+  {
+   "q": "gaming",
+   "corrections": [
+    {
+     "typed": "gaming",
+     "corrected": "gaping",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "gentleman",
+   "corrections": [
+    {
+     "typed": "gentleman",
+     "corrected": "gentlemen",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "george w bush",
+   "corrections": [
+    {
+     "typed": "george",
+     "corrected": "gorge",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 3:4 (Preached vocabulary: bush (query corrected from \"george\"))"
+  },
+  {
+   "q": "girlfriend and boyfriend",
+   "corrections": [
+    {
+     "typed": "boyfriend",
+     "corrected": "befriend",
+     "distance": 2
+    }
+   ],
+   "first": "Proverbs 22:24 (Shared word: befriend (corrected from \"boyfriend\"))"
+  },
+  {
+   "q": "gods judgement",
+   "corrections": [
+    {
+     "typed": "judgement",
+     "corrected": "judgment",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 2:5-11 (Theme: God's judgment (query corrected from \"judgement\"))"
+  },
+  {
+   "q": "gods timing",
+   "corrections": [
+    {
+     "typed": "timing",
+     "corrected": "tiding",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 20:3 (Shared word: gods (query corrected from \"timing\"))"
+  },
+  {
+   "q": "going to concerts",
+   "corrections": [
+    {
+     "typed": "concerts",
+     "corrected": "concern",
+     "distance": 1
+    }
+   ],
+   "first": "Judges 15:3 (Worded this way in another translation: concern, going (query corrected from \"concerts\"))"
+  },
+  {
+   "q": "greeter",
+   "corrections": [
+    {
+     "typed": "greeter",
+     "corrected": "greater",
+     "distance": 1
+    }
+   ],
+   "first": "1 John 4:4 (Theme: Victory in Christ)"
+  },
+  {
+   "q": "hanna",
+   "corrections": [
+    {
+     "typed": "hanna",
+     "corrected": "hanan",
+     "distance": 1
+    }
+   ],
+   "first": "1 Chronicles 8:23 (Shared word: hanan (corrected from \"hanna\"))"
+  },
+  {
+   "q": "harming your body with tatoos",
+   "corrections": [
+    {
+     "typed": "tatoos",
+     "corrected": "tattoo",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 19:28 (Preached vocabulary: tattoo)"
+  },
+  {
+   "q": "harry potter",
+   "corrections": [
+    {
+     "typed": "harry",
+     "corrected": "carry",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 27:10 (Shared word: potter (query corrected from \"harry\"))"
+  },
+  {
+   "q": "hate and judgement",
+   "corrections": [
+    {
+     "typed": "judgement",
+     "corrected": "judgment",
+     "distance": 1
+    }
+   ],
+   "first": "Proverbs 28:16 (Matched words appear close together)"
+  },
+  {
+   "q": "having a mortgage",
+   "corrections": [
+    {
+     "typed": "mortgage",
+     "corrected": "mortgag",
+     "distance": 1
+    }
+   ],
+   "first": "Nehemiah 5:3 (Shared word: mortgag (corrected from \"mortgage\"))"
+  },
+  {
+   "q": "having tatoos",
+   "corrections": [
+    {
+     "typed": "tatoos",
+     "corrected": "tattoo",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 19:28 (Shared word: tattoo (corrected from \"tatoos\"))"
+  },
+  {
+   "q": "hazing",
+   "corrections": [
+    {
+     "typed": "hazing",
+     "corrected": "hating",
+     "distance": 1
+    }
+   ],
+   "first": "Jude 1:23 (Shared word: hating (corrected from \"hazing\"))"
+  },
+  {
+   "q": "hobbies",
+   "corrections": [
+    {
+     "typed": "hobbies",
+     "corrected": "hobbl",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "homosexaulity",
+   "corrections": [
+    {
+     "typed": "homosexaulity",
+     "corrected": "homosexuality",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "homosexualism",
+   "corrections": [
+    {
+     "typed": "homosexualism",
+     "corrected": "homosexuality",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "homosexually",
+   "corrections": [
+    {
+     "typed": "homosexually",
+     "corrected": "homosexual",
+     "distance": 2
+    }
+   ],
+   "first": "1 Timothy 1:10 (Shared word: homosexual (corrected from \"homosexually\"))"
+  },
+  {
+   "q": "hopelessness",
+   "corrections": [
+    {
+     "typed": "hopelessness",
+     "corrected": "homelessness",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "horoscope",
+   "corrections": [
+    {
+     "typed": "horoscope",
+     "corrected": "horoscop",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "humor",
+   "corrections": [
+    {
+     "typed": "humor",
+     "corrected": "hamor",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 34:18 (Shared word: hamor (corrected from \"humor\"))"
+  },
+  {
+   "q": "humor and laughter",
+   "corrections": [
+    {
+     "typed": "humor",
+     "corrected": "hamor",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 34:18 (Shared word: hamor (corrected from \"humor\"))"
+  },
+  {
+   "q": "hurricanes",
+   "corrections": [
+    {
+     "typed": "hurricanes",
+     "corrected": "hurricane",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "if pastor gets a divorce and remarried",
+   "corrections": [
+    {
+     "typed": "remarried",
+     "corrected": "remarry",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 5:31 (Preached vocabulary: divorce (query corrected from \"remarried\"))"
+  },
+  {
+   "q": "illuminati",
+   "corrections": [
+    {
+     "typed": "illuminati",
+     "corrected": "illuminat",
+     "distance": 1
+    }
+   ],
+   "first": "Revelation 21:23 (Shared word: illuminat (corrected from \"illuminati\"))"
+  },
+  {
+   "q": "immigration",
+   "corrections": [
+    {
+     "typed": "immigration",
+     "corrected": "migration",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "imputation",
+   "corrections": [
+    {
+     "typed": "imputation",
+     "corrected": "reputation",
+     "distance": 2
+    }
+   ],
+   "first": "Proverbs 25:10 (Shared word: reputation (corrected from \"imputation\"))"
+  },
+  {
+   "q": "individuality",
+   "corrections": [
+    {
+     "typed": "individuality",
+     "corrected": "individually",
+     "distance": 2
+    }
+   ],
+   "first": "1 Corinthians 12:27 (Shared word: individually (corrected from \"individuality\"))"
+  },
+  {
+   "q": "inequality",
+   "corrections": [
+    {
+     "typed": "inequality",
+     "corrected": "equality",
+     "distance": 2
+    }
+   ],
+   "first": "2 Corinthians 8:14 (Shared word: equality (corrected from \"inequality\"))"
+  },
+  {
+   "q": "innovation",
+   "corrections": [
+    {
+     "typed": "innovation",
+     "corrected": "annotation",
+     "distance": 2
+    }
+   ],
+   "first": "Genesis 1:1 (Preached vocabulary: annotation (query corrected from \"innovation\"))"
+  },
+  {
+   "q": "insecurities",
+   "corrections": [
+    {
+     "typed": "insecurities",
+     "corrected": "security",
+     "distance": 2
+    }
+   ],
+   "first": "Acts 17:9 (Shared word: security (corrected from \"insecurities\"))"
+  },
+  {
+   "q": "insecurity",
+   "corrections": [
+    {
+     "typed": "insecurity",
+     "corrected": "security",
+     "distance": 2
+    }
+   ],
+   "first": "Acts 17:9 (Shared word: security (corrected from \"insecurity\"))"
+  },
+  {
+   "q": "insurance",
+   "corrections": [
+    {
+     "typed": "insurance",
+     "corrected": "endurance",
+     "distance": 2
+    }
+   ],
+   "first": "Luke 21:19 (Shared word: endurance (corrected from \"insurance\"))"
+  },
+  {
+   "q": "intercessory prayer",
+   "corrections": [
+    {
+     "typed": "intercessory",
+     "corrected": "intercessor",
+     "distance": 1
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"intercessory\"))"
+  },
+  {
+   "q": "irresponsibility",
+   "corrections": [
+    {
+     "typed": "irresponsibility",
+     "corrected": "responsibility",
+     "distance": 2
+    }
+   ],
+   "first": "Numbers 4:27 (Shared word: responsibility (corrected from \"irresponsibility\"))"
+  },
+  {
+   "q": "irreverence",
+   "corrections": [
+    {
+     "typed": "irreverence",
+     "corrected": "reverence",
+     "distance": 2
+    }
+   ],
+   "first": "Leviticus 19:30 (Shared word: reverence (corrected from \"irreverence\"))"
+  },
+  {
+   "q": "irritation",
+   "corrections": [
+    {
+     "typed": "irritation",
+     "corrected": "irrigation",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 1:3 (Preached vocabulary: irrigation (query corrected from \"irritation\"))"
+  },
+  {
+   "q": "islam",
+   "corrections": [
+    {
+     "typed": "islam",
+     "corrected": "pslam",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "jesus teenage years",
+   "corrections": [
+    {
+     "typed": "teenage",
+     "corrected": "teenager",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 27:16 (Worded this way in another translation: jesu, year (query corrected from \"teenage\"))"
+  },
+  {
+   "q": "judgmental people",
+   "corrections": [
+    {
+     "typed": "judgmental",
+     "corrected": "judgment",
+     "distance": 2
+    }
+   ],
+   "first": "Isaiah 34:5 (Matched words appear close together)"
+  },
+  {
+   "q": "karma",
+   "corrections": [
+    {
+     "typed": "karma",
+     "corrected": "karka",
+     "distance": 1
+    }
+   ],
+   "first": "Joshua 15:3 (Shared word: karka (corrected from \"karma\"))"
+  },
+  {
+   "q": "kitten",
+   "corrections": [
+    {
+     "typed": "kitten",
+     "corrected": "bitten",
+     "distance": 1
+    }
+   ],
+   "first": "Ecclesiastes 10:8 (Shared word: bitten (corrected from \"kitten\"))"
+  },
+  {
+   "q": "kittens",
+   "corrections": [
+    {
+     "typed": "kittens",
+     "corrected": "bitten",
+     "distance": 1
+    }
+   ],
+   "first": "Ecclesiastes 10:8 (Shared word: bitten (corrected from \"kittens\"))"
+  },
+  {
+   "q": "lack of motivation",
+   "corrections": [
+    {
+     "typed": "motivation",
+     "corrected": "mutilation",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 34:9 (Shared word: lack (query corrected from \"motivation\"))"
+  },
+  {
+   "q": "lateness",
+   "corrections": [
+    {
+     "typed": "lateness",
+     "corrected": "lameness",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "law enforcement",
+   "corrections": [
+    {
+     "typed": "enforcement",
+     "corrected": "reinforcement",
+     "distance": 2
+    }
+   ],
+   "first": "Ruth 1:14 (Preached vocabulary: law (query corrected from \"enforcement\"))"
+  },
+  {
+   "q": "lawsuits suing",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 13:6 (Shared word: sing (corrected from \"suing\"))"
+  },
+  {
+   "q": "levitation",
+   "corrections": [
+    {
+     "typed": "levitation",
+     "corrected": "meditation",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 104:34 (Shared word: meditation (corrected from \"levitation\"))"
+  },
+  {
+   "q": "lieing",
+   "corrections": [
+    {
+     "typed": "lieing",
+     "corrected": "living",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 116:9 (Shared word: living (corrected from \"lieing\"))"
+  },
+  {
+   "q": "life insurance",
+   "corrections": [
+    {
+     "typed": "insurance",
+     "corrected": "endurance",
+     "distance": 2
+    }
+   ],
+   "first": "1 Timothy 6:11 (Worded this way in another translation: endurance, life (query corrected from \"insurance\"))"
+  },
+  {
+   "q": "lotteries",
+   "corrections": [
+    {
+     "typed": "lotteries",
+     "corrected": "pottery",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 31:12 (Shared word: pottery (corrected from \"lotteries\"))"
+  },
+  {
+   "q": "lottery",
+   "corrections": [
+    {
+     "typed": "lottery",
+     "corrected": "pottery",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 31:12 (Shared word: pottery (corrected from \"lottery\"))"
+  },
+  {
+   "q": "mardi gras",
+   "corrections": [
+    {
+     "typed": "mardi",
+     "corrected": "marri",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 7:33 (Preached vocabulary: marri)"
+  },
+  {
+   "q": "marriage counceling",
+   "corrections": [
+    {
+     "typed": "counceling",
+     "corrected": "counsel",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"counceling\"))"
+  },
+  {
+   "q": "marriage divorce and remarriage",
+   "corrections": [
+    {
+     "typed": "remarriage",
+     "corrected": "marriage",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"remarriage\"))"
+  },
+  {
+   "q": "marrige",
+   "corrections": [
+    {
+     "typed": "marrige",
+     "corrected": "marriage",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"marrige\"))"
+  },
+  {
+   "q": "massages",
+   "corrections": [
+    {
+     "typed": "massages",
+     "corrected": "massah",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 6:16 (Shared word: massah (corrected from \"massages\"))"
+  },
+  {
+   "q": "matrimony",
+   "corrections": [
+    {
+     "typed": "matrimony",
+     "corrected": "patrimony",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "medication",
+   "corrections": [
+    {
+     "typed": "medication",
+     "corrected": "dedication",
+     "distance": 1
+    }
+   ],
+   "first": "John 10:22 (Shared word: dedication (corrected from \"medication\"))"
+  },
+  {
+   "q": "monkey",
+   "corrections": [
+    {
+     "typed": "monkey",
+     "corrected": "donkey",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 31:34 (Shared word: donkey (corrected from \"monkey\"))"
+  },
+  {
+   "q": "monkeys",
+   "corrections": [
+    {
+     "typed": "monkeys",
+     "corrected": "donkey",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 31:34 (Shared word: donkey (corrected from \"monkeys\"))"
+  },
+  {
+   "q": "moral absolutes",
+   "corrections": [
+    {
+     "typed": "absolutes",
+     "corrected": "absolute",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 15:33 (Shared word: moral (query corrected from \"absolutes\"))"
+  },
+  {
+   "q": "mortgage",
+   "corrections": [
+    {
+     "typed": "mortgage",
+     "corrected": "mortgag",
+     "distance": 1
+    }
+   ],
+   "first": "Nehemiah 5:3 (Shared word: mortgag (corrected from \"mortgage\"))"
+  },
+  {
+   "q": "motherhood",
+   "corrections": [
+    {
+     "typed": "motherhood",
+     "corrected": "brotherhood",
+     "distance": 2
+    }
+   ],
+   "first": "1 Peter 2:17 (Shared word: brotherhood (corrected from \"motherhood\"))"
+  },
+  {
+   "q": "motivation",
+   "corrections": [
+    {
+     "typed": "motivation",
+     "corrected": "mutilation",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "multiple marriages",
+   "corrections": [
+    {
+     "typed": "multiple",
+     "corrected": "multiply",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 16:10 (Preached vocabulary: multiply)"
+  },
+  {
+   "q": "multiple wives",
+   "corrections": [
+    {
+     "typed": "multiple",
+     "corrected": "multiply",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"multiple\"))"
+  },
+  {
+   "q": "nationalism",
+   "corrections": [
+    {
+     "typed": "nationalism",
+     "corrected": "nationality",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "necromancy",
+   "corrections": [
+    {
+     "typed": "necromancy",
+     "corrected": "necromancer",
+     "distance": 2
+    }
+   ],
+   "first": "Deuteronomy 18:11 (Shared word: necromancer (corrected from \"necromancy\"))"
+  },
+  {
+   "q": "negativity",
+   "corrections": [
+    {
+     "typed": "negativity",
+     "corrected": "nativity",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "nervousness",
+   "corrections": [
+    {
+     "typed": "nervousness",
+     "corrected": "seriousness",
+     "distance": 2
+    }
+   ],
+   "first": "Titus 2:7-8 (Shared word: seriousness (corrected from \"nervousness\"))"
+  },
+  {
+   "q": "nightmares",
+   "corrections": [
+    {
+     "typed": "nightmares",
+     "corrected": "nightmare",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "nonbelievers",
+   "corrections": [
+    {
+     "typed": "nonbelievers",
+     "corrected": "unbeliever",
+     "distance": 2
+    }
+   ],
+   "first": "1 Corinthians 6:6 (Shared word: unbeliever (corrected from \"nonbelievers\"))"
+  },
+  {
+   "q": "north korea",
+   "corrections": [
+    {
+     "typed": "korea",
+     "corrected": "kore",
+     "distance": 1
+    }
+   ],
+   "first": "Revelation 21:13 (Preached vocabulary: north (query corrected from \"korea\"))"
+  },
+  {
+   "q": "obsession",
+   "corrections": [
+    {
+     "typed": "obsession",
+     "corrected": "possession",
+     "distance": 2
+    }
+   ],
+   "first": "Leviticus 25:24 (Shared word: possession (corrected from \"obsession\"))"
+  },
+  {
+   "q": "overcomers",
+   "corrections": [
+    {
+     "typed": "overcomers",
+     "corrected": "overcome",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 12:21 (Shared word: overcome (corrected from \"overcomers\"))"
+  },
+  {
+   "q": "overcoming insecurity",
+   "corrections": [
+    {
+     "typed": "insecurity",
+     "corrected": "security",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 8:37 (Theme: Victory in Christ (query corrected from \"insecurity\"))"
+  },
+  {
+   "q": "overeating",
+   "corrections": [
+    {
+     "typed": "overeating",
+     "corrected": "overheat",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "parayer",
+   "corrections": [
+    {
+     "typed": "parayer",
+     "corrected": "prayer",
+     "distance": 1
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"parayer\"))"
+  },
+  {
+   "q": "passing judgement",
+   "corrections": [
+    {
+     "typed": "judgement",
+     "corrected": "judgment",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 40:27 (Worded this way in another translation: judgment, pass (query corrected from \"judgement\"))"
+  },
+  {
+   "q": "passive euthanasia",
+   "corrections": [
+    {
+     "typed": "passive",
+     "corrected": "massive",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "paying off mortgage",
+   "corrections": [
+    {
+     "typed": "mortgage",
+     "corrected": "mortgag",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 17:26 (Preached vocabulary: paying (query corrected from \"mortgage\"))"
+  },
+  {
+   "q": "perserverance",
+   "corrections": [
+    {
+     "typed": "perserverance",
+     "corrected": "perseverance",
+     "distance": 1
+    }
+   ],
+   "first": "James 1:2-4 (Theme: Joy in trials (query corrected from \"perserverance\"))"
+  },
+  {
+   "q": "perserverence",
+   "corrections": [
+    {
+     "typed": "perserverence",
+     "corrected": "perseverance",
+     "distance": 2
+    }
+   ],
+   "first": "James 1:2-4 (Theme: Joy in trials (query corrected from \"perserverence\"))"
+  },
+  {
+   "q": "playing poker",
+   "corrections": [
+    {
+     "typed": "poker",
+     "corrected": "power",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 40:29 (Shared word: power (corrected from \"poker\"))"
+  },
+  {
+   "q": "playing the lottery",
+   "corrections": [
+    {
+     "typed": "lottery",
+     "corrected": "pottery",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 10:7 (Preached vocabulary: play (query corrected from \"lottery\"))"
+  },
+  {
+   "q": "poker",
+   "corrections": [
+    {
+     "typed": "poker",
+     "corrected": "power",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 40:29 (Shared word: power (corrected from \"poker\"))"
+  },
+  {
+   "q": "poker playing",
+   "corrections": [
+    {
+     "typed": "poker",
+     "corrected": "power",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 40:29 (Shared word: power (corrected from \"poker\"))"
+  },
+  {
+   "q": "politicians",
+   "corrections": [
+    {
+     "typed": "politicians",
+     "corrected": "political",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 13:1 (Preached vocabulary: political (query corrected from \"politicians\"))"
+  },
+  {
+   "q": "praying in tounges",
+   "corrections": [
+    {
+     "typed": "tounges",
+     "corrected": "young",
+     "distance": 1
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"tounges\"))"
+  },
+  {
+   "q": "preordained",
+   "corrections": [
+    {
+     "typed": "preordained",
+     "corrected": "foreordain",
+     "distance": 2
+    }
+   ],
+   "first": "Acts 4:28 (Shared word: foreordain (corrected from \"preordained\"))"
+  },
+  {
+   "q": "prescription drugs",
+   "corrections": [
+    {
+     "typed": "prescription",
+     "corrected": "description",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 34:10 (Preached vocabulary: description (query corrected from \"prescription\"))"
+  },
+  {
+   "q": "provider",
+   "corrections": [
+    {
+     "typed": "provider",
+     "corrected": "provide",
+     "distance": 1
+    }
+   ],
+   "first": "Proverbs 30:25 (Shared word: provide (corrected from \"provider\"))"
+  },
+  {
+   "q": "prowess",
+   "corrections": [
+    {
+     "typed": "prowess",
+     "corrected": "profess",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 1:22 (Shared word: profess (corrected from \"prowess\"))"
+  },
+  {
+   "q": "racial discrimination",
+   "corrections": [
+    {
+     "typed": "racial",
+     "corrected": "facial",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 28:50 (Shared word: facial (corrected from \"racial\"))"
+  },
+  {
+   "q": "racial equality",
+   "corrections": [
+    {
+     "typed": "racial",
+     "corrected": "facial",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 6:9 (Preached vocabulary: equality (query corrected from \"racial\"))"
+  },
+  {
+   "q": "raffles",
+   "corrections": [
+    {
+     "typed": "raffles",
+     "corrected": "baffl",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "raziel",
+   "corrections": [
+    {
+     "typed": "raziel",
+     "corrected": "aziel",
+     "distance": 1
+    }
+   ],
+   "first": "1 Chronicles 15:20 (Shared word: aziel (corrected from \"raziel\"))"
+  },
+  {
+   "q": "reading horoscope",
+   "corrections": [
+    {
+     "typed": "horoscope",
+     "corrected": "horoscop",
+     "distance": 1
+    }
+   ],
+   "first": "2 Corinthians 1:13 (Preached vocabulary: read (query corrected from \"horoscope\"))"
+  },
+  {
+   "q": "rebaptism",
+   "corrections": [
+    {
+     "typed": "rebaptism",
+     "corrected": "baptism",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 6:3-4 (Theme: Baptism)"
+  },
+  {
+   "q": "recession",
+   "corrections": [
+    {
+     "typed": "recession",
+     "corrected": "remission",
+     "distance": 2
+    }
+   ],
+   "first": "Hebrews 10:18 (Shared word: remission (corrected from \"recession\"))"
+  },
+  {
+   "q": "recreation",
+   "corrections": [
+    {
+     "typed": "recreation",
+     "corrected": "creation",
+     "distance": 2
+    }
+   ],
+   "first": "Genesis 1:1 (Theme: Creation (query corrected from \"recreation\"))"
+  },
+  {
+   "q": "reincarnation",
+   "corrections": [
+    {
+     "typed": "reincarnation",
+     "corrected": "incarnation",
+     "distance": 2
+    }
+   ],
+   "first": "John 1:1 (Theme: The incarnation (query corrected from \"reincarnation\"))"
+  },
+  {
+   "q": "relaxation",
+   "corrections": [
+    {
+     "typed": "relaxation",
+     "corrected": "relation",
+     "distance": 2
+    }
+   ],
+   "first": "Exodus 19:15 (Shared word: relation (corrected from \"relaxation\"))"
+  },
+  {
+   "q": "relevance",
+   "corrections": [
+    {
+     "typed": "relevance",
+     "corrected": "reliance",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "remarriage",
+   "corrections": [
+    {
+     "typed": "remarriage",
+     "corrected": "marriage",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"remarriage\"))"
+  },
+  {
+   "q": "remarriage after divorce",
+   "corrections": [
+    {
+     "typed": "remarriage",
+     "corrected": "marriage",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"remarriage\"))"
+  },
+  {
+   "q": "repenance",
+   "corrections": [
+    {
+     "typed": "repenance",
+     "corrected": "repentance",
+     "distance": 1
+    }
+   ],
+   "first": "1 John 1:9 (Theme: Repentance (query corrected from \"repenance\"))"
+  },
+  {
+   "q": "repetitious prayer",
+   "corrections": [
+    {
+     "typed": "repetitious",
+     "corrected": "repetition",
+     "distance": 1
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"repetitious\"))"
+  },
+  {
+   "q": "repetitive prayer",
+   "corrections": [
+    {
+     "typed": "repetitive",
+     "corrected": "repetition",
+     "distance": 2
+    }
+   ],
+   "first": "1 Thessalonians 5:16-18 (Theme: Prayer (query corrected from \"repetitive\"))"
+  },
+  {
+   "q": "repetitive sin",
+   "corrections": [
+    {
+     "typed": "repetitive",
+     "corrected": "repetition",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 6:23 (Theme: Sin and its wages (query corrected from \"repetitive\"))"
+  },
+  {
+   "q": "repression",
+   "corrections": [
+    {
+     "typed": "repression",
+     "corrected": "depression",
+     "distance": 1
+    }
+   ],
+   "first": "2 Corinthians 1:8-10 (Theme: Hope in despair (query corrected from \"repression\"))"
+  },
+  {
+   "q": "republican party",
+   "corrections": [
+    {
+     "typed": "republican",
+     "corrected": "publican",
+     "distance": 2
+    }
+   ],
+   "first": "Matthew 5:47 (Preached vocabulary: party, publican (query corrected from \"republican\"))"
+  },
+  {
+   "q": "respecting other cultures",
+   "corrections": [
+    {
+     "typed": "cultures",
+     "corrected": "vultur",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 12:17 (Preached vocabulary: respect (query corrected from \"cultures\"))"
+  },
+  {
+   "q": "responsibilty",
+   "corrections": [
+    {
+     "typed": "responsibilty",
+     "corrected": "responsibility",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 4:27 (Shared word: responsibility (corrected from \"responsibilty\"))"
+  },
+  {
+   "q": "revellers",
+   "corrections": [
+    {
+     "typed": "revellers",
+     "corrected": "revealer",
+     "distance": 1
+    }
+   ],
+   "first": "Daniel 2:47 (Shared word: revealer (corrected from \"revellers\"))"
+  },
+  {
+   "q": "romance novels",
+   "corrections": [
+    {
+     "typed": "novels",
+     "corrected": "navel",
+     "distance": 1
+    }
+   ],
+   "first": "Proverbs 3:7-8 (Preached vocabulary: navel (query corrected from \"novels\"))"
+  },
+  {
+   "q": "santa claus",
+   "corrections": [
+    {
+     "typed": "santa",
+     "corrected": "sabta",
+     "distance": 1
+    }
+   ],
+   "first": "1 Chronicles 1:9 (Shared word: sabta (corrected from \"santa\"))"
+  },
+  {
+   "q": "santify",
+   "corrections": [
+    {
+     "typed": "santify",
+     "corrected": "sanctify",
+     "distance": 1
+    }
+   ],
+   "first": "1 Peter 1:15-16 (Theme: Called to be holy (query corrected from \"santify\"))"
+  },
+  {
+   "q": "satan and a third of angels caste out of heaven",
+   "corrections": [
+    {
+     "typed": "caste",
+     "corrected": "cast",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 6:11 (Related theme: The full armor of God (query corrected from \"caste\"))"
+  },
+  {
+   "q": "second chances",
+   "corrections": [
+    {
+     "typed": "chances",
+     "corrected": "chang",
+     "distance": 1
+    }
+   ],
+   "first": "2 Samuel 12:20 (Preached vocabulary: chang)"
+  },
+  {
+   "q": "self discipine",
+   "corrections": [
+    {
+     "typed": "discipine",
+     "corrected": "discipline",
+     "distance": 1
+    }
+   ],
+   "first": "2 Timothy 1:7 (Theme: Self-control (query corrected from \"discipine\"))"
+  },
+  {
+   "q": "servers",
+   "corrections": [
+    {
+     "typed": "servers",
+     "corrected": "serve",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 6:13 (Shared word: serve (corrected from \"servers\"))"
+  },
+  {
+   "q": "seventh day adventist",
+   "corrections": [
+    {
+     "typed": "adventist",
+     "corrected": "advertise",
+     "distance": 2
+    }
+   ],
+   "first": "Exodus 20:8-11 (Theme: Sabbath rest (query corrected from \"adventist\"))"
+  },
+  {
+   "q": "sex before marrage",
+   "corrections": [
+    {
+     "typed": "marrage",
+     "corrected": "marriage",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"marrage\"))"
+  },
+  {
+   "q": "sexuality",
+   "corrections": [
+    {
+     "typed": "sexuality",
+     "corrected": "sexually",
+     "distance": 2
+    }
+   ],
+   "first": "Matthew 1:25 (Shared word: sexually (corrected from \"sexuality\"))"
+  },
+  {
+   "q": "shellfish",
+   "corrections": [
+    {
+     "typed": "shellfish",
+     "corrected": "selfish",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 119:36 (Shared word: selfish (corrected from \"shellfish\"))"
+  },
+  {
+   "q": "sheperd",
+   "corrections": [
+    {
+     "typed": "sheperd",
+     "corrected": "shepherd",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 23:1 (Theme: The Shepherd and his flock)"
+  },
+  {
+   "q": "shopping",
+   "corrections": [
+    {
+     "typed": "shopping",
+     "corrected": "stopp",
+     "distance": 1
+    }
+   ],
+   "first": "Ruth 1:18 (Shared word: stopp (corrected from \"shopping\"))"
+  },
+  {
+   "q": "sins of omission and commission",
+   "corrections": [
+    {
+     "typed": "omission",
+     "corrected": "emission",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 10:17 (Preached vocabulary: sins (query corrected from \"omission\"))"
+  },
+  {
+   "q": "sodomy",
+   "corrections": [
+    {
+     "typed": "sodomy",
+     "corrected": "sodom",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 11:24 (Shared word: sodom (corrected from \"sodomy\"))"
+  },
+  {
+   "q": "solidarity",
+   "corrections": [
+    {
+     "typed": "solidarity",
+     "corrected": "solitarily",
+     "distance": 2
+    }
+   ],
+   "first": "Micah 7:14 (Preached vocabulary: solitarily (query corrected from \"solidarity\"))"
+  },
+  {
+   "q": "spanking",
+   "corrections": [
+    {
+     "typed": "spanking",
+     "corrected": "span",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 28:16 (Shared word: span (corrected from \"spanking\"))"
+  },
+  {
+   "q": "spanking children",
+   "corrections": [
+    {
+     "typed": "spanking",
+     "corrected": "span",
+     "distance": 1
+    }
+   ],
+   "first": "Exodus 28:16 (Shared word: span (corrected from \"spanking\"))"
+  },
+  {
+   "q": "spanking your child",
+   "corrections": [
+    {
+     "typed": "spanking",
+     "corrected": "span",
+     "distance": 1
+    }
+   ],
+   "first": "Matthew 18:5 (Preached vocabulary: child (query corrected from \"spanking\"))"
+  },
+  {
+   "q": "spiritism",
+   "corrections": [
+    {
+     "typed": "spiritism",
+     "corrected": "spiritist",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "spiritual walfare",
+   "corrections": [
+    {
+     "typed": "walfare",
+     "corrected": "warfare",
+     "distance": 1
+    }
+   ],
+   "first": "James 4:7 (Theme: Resisting the devil (query corrected from \"walfare\"))"
+  },
+  {
+   "q": "stagnation",
+   "corrections": [
+    {
+     "typed": "stagnation",
+     "corrected": "starvation",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "stepfathers",
+   "corrections": [
+    {
+     "typed": "stepfathers",
+     "corrected": "stepmother",
+     "distance": 2
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "sueing people",
+   "corrections": [
+    {
+     "typed": "sueing",
+     "corrected": "seeing",
+     "distance": 1
+    }
+   ],
+   "first": "Isaiah 52:5 (Matched words appear close together)"
+  },
+  {
+   "q": "suicides",
+   "corrections": [
+    {
+     "typed": "suicides",
+     "corrected": "suicide",
+     "distance": 1
+    }
+   ],
+   "first": "2 Corinthians 1:8-10 (Theme: Hope in despair (query corrected from \"suicides\"))"
+  },
+  {
+   "q": "suing a christian",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 13:6 (Shared word: sing (corrected from \"suing\"))"
+  },
+  {
+   "q": "suing another person",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 14:2 (Worded this way in another translation: another, person (query corrected from \"suing\"))"
+  },
+  {
+   "q": "suing corporations",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    },
+    {
+     "typed": "corporations",
+     "corrected": "cooperation",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 13:6 (Shared word: sing (corrected from \"suing\") (query corrected from \"corporations\"))"
+  },
+  {
+   "q": "suing other believers",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 13:6 (Shared word: sing (corrected from \"suing\"))"
+  },
+  {
+   "q": "suing someone",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Ezekiel 33:32 (Worded this way in another translation: sing, someone (query corrected from \"suing\"))"
+  },
+  {
+   "q": "suing your brother",
+   "corrections": [
+    {
+     "typed": "suing",
+     "corrected": "sing",
+     "distance": 1
+    }
+   ],
+   "first": "Hebrews 2:12 (Matched words appear close together)"
+  },
+  {
+   "q": "surrogate motherhood",
+   "corrections": [
+    {
+     "typed": "motherhood",
+     "corrected": "brotherhood",
+     "distance": 2
+    }
+   ],
+   "first": "1 Peter 2:17 (Preached vocabulary: brotherhood)"
+  },
+  {
+   "q": "taking chances",
+   "corrections": [
+    {
+     "typed": "chances",
+     "corrected": "chang",
+     "distance": 1
+    }
+   ],
+   "first": "Micah 2:4 (Worded this way in another translation: chang, taking (query corrected from \"chances\"))"
+  },
+  {
+   "q": "tardiness",
+   "corrections": [
+    {
+     "typed": "tardiness",
+     "corrected": "hardness",
+     "distance": 2
+    }
+   ],
+   "first": "Lamentations 3:65 (Shared word: hardness (corrected from \"tardiness\"))"
+  },
+  {
+   "q": "tatoos on the body",
+   "corrections": [
+    {
+     "typed": "tatoos",
+     "corrected": "tattoo",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 19:28 (Shared word: tattoo (corrected from \"tatoos\"))"
+  },
+  {
+   "q": "tattos",
+   "corrections": [
+    {
+     "typed": "tattos",
+     "corrected": "tattoo",
+     "distance": 1
+    }
+   ],
+   "first": "Leviticus 19:28 (Shared word: tattoo (corrected from \"tattos\"))"
+  },
+  {
+   "q": "teenage pregnancy",
+   "corrections": [
+    {
+     "typed": "teenage",
+     "corrected": "teenager",
+     "distance": 1
+    }
+   ],
+   "first": "Genesis 3:16 (Preached vocabulary: pregnancy (query corrected from \"teenage\"))"
+  },
+  {
+   "q": "terrorism",
+   "corrections": [
+    {
+     "typed": "terrorism",
+     "corrected": "terrorist",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "the emotionally ill",
+   "corrections": [
+    {
+     "typed": "emotionally",
+     "corrected": "emotional",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 13:10 (Preached vocabulary: ill (query corrected from \"emotionally\"))"
+  },
+  {
+   "q": "the illuminati conspiracy",
+   "corrections": [
+    {
+     "typed": "illuminati",
+     "corrected": "illuminat",
+     "distance": 1
+    }
+   ],
+   "first": "Acts 23:13 (Shared word: conspiracy (query corrected from \"illuminati\"))"
+  },
+  {
+   "q": "the judgement day",
+   "corrections": [
+    {
+     "typed": "judgement",
+     "corrected": "judgment",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 2:5-11 (Theme: God's judgment)"
+  },
+  {
+   "q": "the lottery",
+   "corrections": [
+    {
+     "typed": "lottery",
+     "corrected": "pottery",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 31:12 (Shared word: pottery (corrected from \"lottery\"))"
+  },
+  {
+   "q": "the reserection",
+   "corrections": [
+    {
+     "typed": "reserection",
+     "corrected": "resurrection",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 6:5 (Theme: He is risen)"
+  },
+  {
+   "q": "timing",
+   "corrections": [
+    {
+     "typed": "timing",
+     "corrected": "tiding",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 10:15 (Shared word: tiding (corrected from \"timing\"))"
+  },
+  {
+   "q": "tolerance",
+   "corrections": [
+    {
+     "typed": "tolerance",
+     "corrected": "tolerable",
+     "distance": 2
+    }
+   ],
+   "first": "Matthew 11:22 (Shared word: tolerable (corrected from \"tolerance\"))"
+  },
+  {
+   "q": "tombstones",
+   "corrections": [
+    {
+     "typed": "tombstones",
+     "corrected": "tombstone",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "tough decisions",
+   "corrections": [
+    {
+     "typed": "tough",
+     "corrected": "touch",
+     "distance": 1
+    }
+   ],
+   "first": "Mark 5:28 (Preached vocabulary: touch)"
+  },
+  {
+   "q": "tough love",
+   "corrections": [
+    {
+     "typed": "tough",
+     "corrected": "touch",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 5:8 (Theme: The love of God (query corrected from \"tough\"))"
+  },
+  {
+   "q": "tough times",
+   "corrections": [
+    {
+     "typed": "tough",
+     "corrected": "touch",
+     "distance": 1
+    }
+   ],
+   "first": "Numbers 6:5 (Worded this way in another translation: time, touch (query corrected from \"tough\"))"
+  },
+  {
+   "q": "tounges",
+   "corrections": [
+    {
+     "typed": "tounges",
+     "corrected": "young",
+     "distance": 1
+    }
+   ],
+   "first": "Deuteronomy 22:7 (Shared word: young (corrected from \"tounges\"))"
+  },
+  {
+   "q": "transformers",
+   "corrections": [
+    {
+     "typed": "transformers",
+     "corrected": "transform",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 12:2 (Shared word: transform (corrected from \"transformers\"))"
+  },
+  {
+   "q": "tubal ligation",
+   "corrections": [
+    {
+     "typed": "ligation",
+     "corrected": "libation",
+     "distance": 1
+    }
+   ],
+   "first": "1 Corinthians 10:21 (Preached vocabulary: libation (query corrected from \"ligation\"))"
+  },
+  {
+   "q": "uncommitted christians",
+   "corrections": [
+    {
+     "typed": "uncommitted",
+     "corrected": "committ",
+     "distance": 2
+    }
+   ],
+   "first": "James 5:15 (Preached vocabulary: committ)"
+  },
+  {
+   "q": "unconditional love",
+   "corrections": [
+    {
+     "typed": "unconditional",
+     "corrected": "conditional",
+     "distance": 2
+    }
+   ],
+   "first": "Romans 5:8 (Theme: The love of God (query corrected from \"unconditional\"))"
+  },
+  {
+   "q": "unemployment",
+   "corrections": [
+    {
+     "typed": "unemployment",
+     "corrected": "employment",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:17 (Preached vocabulary: employment (query corrected from \"unemployment\"))"
+  },
+  {
+   "q": "unforgiveness",
+   "corrections": [
+    {
+     "typed": "unforgiveness",
+     "corrected": "forgiveness",
+     "distance": 2
+    }
+   ],
+   "first": "1 John 1:9 (Theme: God's forgiveness (query corrected from \"unforgiveness\"))"
+  },
+  {
+   "q": "unhappiness",
+   "corrections": [
+    {
+     "typed": "unhappiness",
+     "corrected": "happiness",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 73:28 (Preached vocabulary: happiness (query corrected from \"unhappiness\"))"
+  },
+  {
+   "q": "unhappiness in a marriage",
+   "corrections": [
+    {
+     "typed": "unhappiness",
+     "corrected": "happiness",
+     "distance": 2
+    }
+   ],
+   "first": "Ephesians 5:25 (Theme: Marriage (query corrected from \"unhappiness\"))"
+  },
+  {
+   "q": "unity among beleivers",
+   "corrections": [
+    {
+     "typed": "beleivers",
+     "corrected": "believer",
+     "distance": 1
+    }
+   ],
+   "first": "Ephesians 4:4-6 (Theme: Unity of the church (query corrected from \"beleivers\"))"
+  },
+  {
+   "q": "unrepented sin",
+   "corrections": [
+    {
+     "typed": "unrepented",
+     "corrected": "unrelent",
+     "distance": 1
+    }
+   ],
+   "first": "Romans 6:23 (Theme: Sin and its wages (query corrected from \"unrepented\"))"
+  },
+  {
+   "q": "unselfishness",
+   "corrections": [
+    {
+     "typed": "unselfishness",
+     "corrected": "selfishness",
+     "distance": 2
+    }
+   ],
+   "first": "Proverbs 18:1 (Shared word: selfishness (corrected from \"unselfishness\"))"
+  },
+  {
+   "q": "unthankfulness",
+   "corrections": [
+    {
+     "typed": "unthankfulness",
+     "corrected": "thankfulness",
+     "distance": 2
+    }
+   ],
+   "first": "Acts 24:3 (Shared word: thankfulness (corrected from \"unthankfulness\"))"
+  },
+  {
+   "q": "vacation",
+   "corrections": [
+    {
+     "typed": "vacation",
+     "corrected": "vocation",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "valentine",
+   "corrections": [
+    {
+     "typed": "valentine",
+     "corrected": "palestine",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 121:1 (Preached vocabulary: palestine (query corrected from \"valentine\"))"
+  },
+  {
+   "q": "vegetarian",
+   "corrections": [
+    {
+     "typed": "vegetarian",
+     "corrected": "vegetation",
+     "distance": 2
+    }
+   ],
+   "first": "Jeremiah 14:6 (Shared word: vegetation (corrected from \"vegetarian\"))"
+  },
+  {
+   "q": "vegetarians",
+   "corrections": [
+    {
+     "typed": "vegetarians",
+     "corrected": "vegetation",
+     "distance": 2
+    }
+   ],
+   "first": "Jeremiah 14:6 (Shared word: vegetation (corrected from \"vegetarians\"))"
+  },
+  {
+   "q": "voting",
+   "corrections": [
+    {
+     "typed": "voting",
+     "corrected": "doting",
+     "distance": 1
+    }
+   ],
+   "first": null
+  },
+  {
+   "q": "wholeness",
+   "corrections": [
+    {
+     "typed": "wholeness",
+     "corrected": "holiness",
+     "distance": 2
+    }
+   ],
+   "first": "Hebrews 12:14 (Theme: Called to be holy (query corrected from \"wholeness\"))"
+  },
+  {
+   "q": "wifely duties",
+   "corrections": [
+    {
+     "typed": "wifely",
+     "corrected": "wisely",
+     "distance": 1
+    }
+   ],
+   "first": "1 Samuel 18:14 (Shared word: wisely (corrected from \"wifely\"))"
+  },
+  {
+   "q": "womanhood",
+   "corrections": [
+    {
+     "typed": "womanhood",
+     "corrected": "manhood",
+     "distance": 2
+    }
+   ],
+   "first": "Psalms 105:36 (Shared word: manhood (corrected from \"womanhood\"))"
+  },
+  {
+   "q": "inspirational bible verses",
+   "corrections": [
+    {
+     "typed": "inspirational",
+     "corrected": "inspiration",
+     "distance": 2
+    }
+   ],
+   "first": "Mark 1:29 (Preached vocabulary: vers (query corrected from \"inspirational\"))"
+  },
+  {
+   "q": "jump off a bridge",
+   "corrections": [
+    {
+     "typed": "bridge",
+     "corrected": "bride",
+     "distance": 1
+    }
+   ],
+   "first": "Revelation 21:9 (Preached vocabulary: bride)"
+  },
+  {
+   "q": "if you repent god will restore you => themes [restoration] | Psalms 23:3 (Theme: Restoration and renew 14) ; Psalms 103:4-5 (Theme: Restoration and renew 11) ; Psalms 51:10 (Related theme: A new creatio 11)",
+   "corrections": [
+    {
+     "typed": "creatio",
+     "corrected": "creation",
+     "distance": 1
+    }
+   ],
+   "first": "Psalms 51:10 (Theme: A new creation (query corrected from \"creatio\"))"
+  },
+  {
+   "q": "tithe and be blessed => themes [blessing, tithing] | Malachi 3:10 (Theme: Tithing and firstfrui 19) ; Ephesians 1:3 (Theme: Blessing 19) ; Genesis 12:2-3 (Theme: Blessing 17)",
+   "corrections": [
+    {
+     "typed": "firstfrui",
+     "corrected": "firstfruit",
+     "distance": 1
+    }
+   ],
+   "first": "Malachi 3:10 (Preached vocabulary: bless, tith, tithe (query corrected from \"firstfrui\"))"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+## unforgiving => [] n=2 noTheme=2
+  1. Romans 1:31 3.0 {Shared word: unforgiv}
+## unfaithfulness => [] n=3 noTheme=3
+  1. Hosea 2:4 5.0 {Shared word: unfaithfulness}
+## unbelief => [] n=25 noTheme=25
+  1. Mark 9:24 4.7 {Shared word: unbelief}
+## disbelief => [] n=0 noTheme=0
+## infertility => [waiting-for-a-child<infertility>] n=25 noTheme=15
+  1. 1 Samuel 1:9-20 22.0 {Theme: Waiting for a child}
+## infidelity => [] n=2 noTheme=2
+  1. 1 Peter 3:6 1.6 {Preached vocabulary: infidelity}
+## cohabitation => [] n=1 noTheme=1
+  1. 1 Corinthians 7:15 1.9 {Preached vocabulary: cohabitation}
+## fornication => [] n=23 noTheme=23
+  1. 1 Thessalonians 4:3 1.8 {Preached vocabulary: fornication}
+## masturbation => [] n=0 noTheme=0
+## codependency => [] n=0 noTheme=0
+## stepchildren => [] n=0 noTheme=0
+## stepfather => [] n=0 noTheme=0 CORR=[{"typed":"stepfather","corrected":"stepmother","distance":2}]
+## adoption => [adoption-as-gods-children<adoption>] n=25 noTheme=19
+  1. Romans 8:15 26.2 {Theme: Adopted as God's children}
+## abusive => [] n=1 noTheme=1
+  1. Jude 1:9 1.8 {Shared word: abusive}
+## narcissist => [] n=0 noTheme=0
+## gaslighting => [] n=0 noTheme=0
+## bullied => [] n=25 noTheme=25 CORR=[{"typed":"bullied","corrected":"bull","distance":1}]
+  1. Hebrews 10:4 5.1 {Shared word: bull (corrected from "bullied")}
+## cyberbullying => [] n=0 noTheme=0
+## insecurity => [] n=25 noTheme=25 CORR=[{"typed":"insecurity","corrected":"security","distance":2}]
+  1. Acts 17:9 5.0 {Shared word: security (corrected from "insecurity")}
+## insecure => [] n=0 noTheme=0
+## overthinking => [] n=0 noTheme=0
+## burnout => [rest-for-the-weary<burnout>] n=22 noTheme=16
+  1. Isaiah 40:31 24.1 {Theme: Rest for the weary}
+## procrastination => [stewardship-of-days<procrastination>] n=8 noTheme=5
+  1. Ephesians 5:15-17 22.0 {Theme: Redeeming the time}
+## perfectionism => [] n=0 noTheme=0
+## transgender => [] n=0 noTheme=0
+## racism => [] n=0 noTheme=0
+## vaccines => [] n=0 noTheme=0
+## vaping => [] n=0 noTheme=0 CORR=[{"typed":"vaping","corrected":"gaping","distance":1}]
+## smoking => [] n=5 noTheme=5
+  1. Genesis 15:17 2.5 {Shared word: smok}
+## marijuana => [] n=0 noTheme=0
+## cremation => [] n=25 noTheme=14 CORR=[{"typed":"cremation","corrected":"creation","distance":1}]
+  1. Genesis 1:1 22.0 {Theme: Creation (query corrected from "cremation")}
+## organ donation => [] n=0 noTheme=0
+## halloween => [] n=0 noTheme=0
+## yoga => [] n=0 noTheme=0
+## astrology => [] n=0 noTheme=0
+## dinosaurs => [] n=0 noTheme=0
+## aliens => [] n=21 noTheme=21
+  1. Exodus 22:21 4.3 {Shared word: alien}
+## evolution => [] n=0 noTheme=0 CORR=[{"typed":"evolution","corrected":"evaluation","distance":2}]
+## trauma => [] n=0 noTheme=0
+## ptsd => [] n=0 noTheme=0
+## bipolar => [] n=0 noTheme=0
+## dementia => [] n=0 noTheme=0
+## alzheimers => [] n=0 noTheme=0
+## autism => [] n=0 noTheme=0
+## disability => [] n=0 noTheme=0
+## chronic pain => [] n=25 noTheme=25
+  1. Romans 8:22 2.7 {Preached vocabulary: pain}
+## retirement => [] n=4 noTheme=4
+  1. Mark 1:37 1.9 {Preached vocabulary: retirement}
+## unemployment => [] n=8 noTheme=8 CORR=[{"typed":"unemployment","corrected":"employment","distance":2}]
+  1. Ephesians 5:17 1.8 {Preached vocabulary: employment (query corrected from "unemployment")}
+## unemployed => [] n=0 noTheme=0
+## bankruptcy => [] n=0 noTheme=0
+## parenting teens => [parenting<parenting>] n=25 noTheme=19
+  1. Colossians 3:20-21 16.5 {Theme: Raising children}
+## teenagers => [] n=0 noTheme=0
+## grandparents => [] n=0 noTheme=0
+## in laws => [] n=25 noTheme=25
+  1. Psalms 119:91 4.3 {Shared word: laws}
+## breakup => [] n=0 noTheme=0
+## heartbreak => [] n=0 noTheme=0
+## dating => [] n=0 noTheme=0
+## engagement => [] n=4 noTheme=4
+  1. Joshua 1:13 1.8 {Preached vocabulary: engagement}
+## undeserving => [] n=1 noTheme=1
+  1. Proverbs 26:2 2.5 {Shared word: undeserv}
+## unloved => [] n=1 noTheme=1
+  1. Proverbs 30:23 3.8 {Shared word: unlov}
+## unwanted => [] n=0 noTheme=0
+## unworthy => [] n=11 noTheme=11
+  1. 1 Corinthians 6:2 4.1 {Shared word: unworthy}
+## rejected => [] n=25 noTheme=25
+  1. Psalms 77:7 5.0 {Shared word: reject}
+## rejection => [] n=3 noTheme=3
+  1. Romans 11:15 3.8 {Shared word: rejection}
+## suicidel => [] n=21 noTheme=11 CORR=[{"typed":"suicidel","corrected":"suicidal","distance":1}]
+  1. 2 Corinthians 1:8-10 22.0 {Theme: Hope in despair (query corrected from "suicidel")}
+## molested => [] n=0 noTheme=0
+## stalking => [] n=7 noTheme=7
+  1. Joshua 2:6 3.3 {Shared word: stalk}
+## self hatred => [] n=25 noTheme=25
+  1. Psalms 139:22 4.1 {Shared word: hatr}
+## self loathing => [] n=25 noTheme=25
+  1. Galatians 5:23 3.0 {Shared word: self}
+## self esteem => [] n=25 noTheme=25
+  1. Nehemiah 6:16 6.0 {Worded this way in another translation: esteem, self}
+## self worth => [identity-in-christ<self worth>] n=25 noTheme=19
+  1. Psalms 139:13-14 45.4 {Theme: Identity in Christ}
+## selfharm => [] n=0 noTheme=0
+## anorexia => [] n=0 noTheme=0
+## bulimia => [] n=0 noTheme=0
+## panicking => [] n=0 noTheme=0
+## grieving => [grief-and-loss<grieving>] n=25 noTheme=15
+  1. Psalms 34:18 30.7 {Theme: Grief and loss}
+## widowed => [care-for-widows<widow>] n=25 noTheme=18
+  1. 1 Timothy 5:3-8 24.7 {Theme: Care for widows}
+## stillbirth => [pregnancy-and-child-loss<stillbirth>] n=20 noTheme=13
+  1. Psalms 34:18 27.1 {Theme: Losing a child}
+## stillborn => [] n=2 noTheme=2
+  1. Psalms 58:8 2.7 {Shared word: stillborn}
+## miscarried => [] n=0 noTheme=0
+## rightousness => [] n=25 noTheme=25 CORR=[{"typed":"rightousness","corrected":"righteousness","distance":1}]
+  1. Isaiah 1:27 5.8 {Shared word: righteousness (corrected from "rightousness")}

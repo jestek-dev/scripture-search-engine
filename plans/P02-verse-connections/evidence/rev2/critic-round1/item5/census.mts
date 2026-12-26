@@ -1,0 +1,24 @@
+import { createEngine } from '/home/user/scripture-search-engine/engine/dist/index.js';
+import { DatabaseSync } from 'node:sqlite';
+import { writeFileSync } from 'node:fs';
+const db = new DatabaseSync('/home/user/scripture-search-engine/pipeline/output/fixture.db', { readOnly: true });
+const port = { async execute(q: string, p: readonly any[] = []) { return { rows: db.prepare(q).all(...(p as never[])) as any[] }; }, async close() {} };
+const e = await createEngine(port as any, {});
+const tabs=(db.prepare("select name from sqlite_master where type='table'").all() as any[]).map(r=>r.name);
+const lex=tabs.find(t=>/lexicon|surface/.test(t))!; const cols=(db.prepare(`pragma table_info(${lex})`).all() as any[]).map(r=>r.name);
+console.log(lex,cols.join());
+const col=cols.find(c=>/phrase|surface|term|text|wording/.test(c))!;
+const w=[...new Set((db.prepare(`select ${col} x from ${lex}`).all() as any[]).map(r=>r.x))].sort();
+const forms:[string,(s:string)=>string][]=[['plain',s=>s],['whatis',s=>'what is '+s],['howto',s=>'how to '+s]];
+const F=[4,5,8,11,15,18,20,22,25];
+const klass=(r:string)=>{const m=r.match(/^(.*) (\d+):(\d+)/); if(!m)return null; const b=m[1],c=+m[2],v=+m[3];
+ if(b==='Job'&&F.includes(c))return 'friend'; if(b==='Job'&&c>=32&&c<=37)return 'elihu';
+ if((b==='Job'&&((c===1&&v>=9&&v<=11)||(c===2&&v>=4&&v<=5)))||(b==='Genesis'&&c===3&&(v===1||v===4||v===5)))return 'satan';
+ if(b==='Ecclesiastes')return 'eccl'; if(b==='Psalms'&&[109,137,69,58].includes(c))return 'imprec'; if(b==='Job')return 'job-other'; return null;};
+const out:any[]=[]; let n=0;
+const run=async(q:string,f:string)=>{const r:any=await e.research(q); n++; const x=r.results?.[0]; if(!x)return; const k=klass(x.reference); if(k)out.push({f,q,ref:x.reference,k,fam:x.reasons.map((a:any)=>a.family+':'+a.label+':'+Math.round(a.contribution??a.score??0)).slice(0,4),s:Math.round(x.score)});};
+const t0=Date.now();
+for(const [f,g] of forms) for(const s of w){ if(Date.now()-t0>160000)break; await run(g(s),f);}
+writeFileSync('census.json',JSON.stringify(out,null,1)); console.log('ran',n,'wordings',w.length);
+for(const o of out.filter(o=>o.k!=='eccl')) console.log(o.f,'|',o.q,'|',o.ref,o.k,o.s,o.fam.join(' ; '));
+console.log('eccl',out.filter(o=>o.k==='eccl').length,out.filter(o=>o.k==='eccl'&&!o.fam.some((x:string)=>x.startsWith('concept_anchor'))).map(o=>o.q+'>'+o.ref).join(' ; '));

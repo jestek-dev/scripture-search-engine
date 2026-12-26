@@ -1,0 +1,2804 @@
+{
+ "note": "tokens are the engine key words; refusedIn/admittedIn are records in ontology/lexicon-inventory.yaml whose token equals one of them",
+ "rows": [
+  {
+   "word": "inspiration",
+   "tokens": [
+    "inspiration"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "hope-in-god",
+     "label": "Hope",
+     "links": 9,
+     "first": [
+      "Jeremiah 29:11 (1)",
+      "Hebrews 6:19 (0.95)",
+      "Hebrews 11:1 (0.85)",
+      "Romans 15:13 (0.8)"
+     ]
+    },
+    {
+     "id": "do-not-lose-heart",
+     "label": "Do not lose heart",
+     "links": 7,
+     "first": [
+      "Galatians 6:9 (1)",
+      "Psalms 42:5 (0.9)",
+      "2 Corinthians 4:16-18 (0.85)",
+      "2 Corinthians 4:8-10 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "homosexuality",
+   "tokens": [
+    "homosexuality"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "gods promises",
+   "tokens": [
+    "gods",
+    "promis"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "gods",
+     "concept": "idolatry",
+     "reason": "no-other-god's recorded hazard, honored here identically: bare `gods` would fire this pack on the deification guard's verbatim \"you are gods\" query (Ps 82:6) and hijack the honest lexical result. \"false gods\" keeps the two-token pair."
+    },
+    {
+     "token": "gods",
+     "concept": "no-other-god",
+     "reason": "A bare `gods` trigger would fire this concept on the verbatim Ps 82:6 quote query \"you are gods\" and hand the quoted verse's top to this pack's anchors — the exact hijack deification-guard-you-are-gods.json exists to forbid."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "gods-faithfulness",
+     "label": "God's faithfulness",
+     "links": 7,
+     "first": [
+      "Lamentations 3:22-23 (1)",
+      "Deuteronomy 7:9 (0.95)",
+      "2 Timothy 2:13 (0.9)",
+      "1 Corinthians 1:9 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "anger",
+   "tokens": [
+    "anger"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [
+    {
+     "token": "anger",
+     "concept": "slow-to-anger",
+     "reason": "Spans human anger (the self-control register the row's own flag routes away) and God's wrath (divine-judgment); \"slow to anger\" (2 tokens) is the formula itself."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "angry",
+   "tokens": [
+    "angry"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "patient",
+   "tokens": [
+    "patient"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "alcohol",
+   "tokens": [
+    "alcohol"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "alcohol",
+     "concept": "drunkenness",
+     "reason": "The bare word is as often the addiction-crisis register — pastoral-freedom-from-bondage's reviewed territory (\"alcoholism\") — as the teaching one; \"alcohol in the bible\" carries the teaching register beside it."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "drunkenness",
+     "label": "Drunkenness",
+     "links": 7,
+     "first": [
+      "Romans 13:13 (1)",
+      "Proverbs 20:1 (0.95)",
+      "Ephesians 5:18 (0.9)",
+      "Proverbs 23:29-35 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "drinking",
+   "tokens": [
+    "drink"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "drunkenness",
+     "label": "Drunkenness",
+     "links": 7,
+     "first": [
+      "Romans 13:13 (1)",
+      "Proverbs 20:1 (0.95)",
+      "Ephesians 5:18 (0.9)",
+      "Proverbs 23:29-35 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "wine",
+   "tokens": [
+    "wine"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "drunkenness",
+     "label": "Drunkenness",
+     "links": 7,
+     "first": [
+      "Romans 13:13 (1)",
+      "Proverbs 20:1 (0.95)",
+      "Ephesians 5:18 (0.9)",
+      "Proverbs 23:29-35 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "drunk",
+   "tokens": [
+    "drunk"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "drunk",
+     "concept": "drunkenness",
+     "reason": "Spans plain narrative wine scenes as often as the teaching register; \"getting drunk\" (2 tokens) carries the query without handing the pack a generic word."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "drunkenness",
+     "label": "Drunkenness",
+     "links": 7,
+     "first": [
+      "Romans 13:13 (1)",
+      "Proverbs 20:1 (0.95)",
+      "Ephesians 5:18 (0.9)",
+      "Proverbs 23:29-35 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "tattoos",
+   "tokens": [
+    "tattoo"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "dating",
+   "tokens": [
+    "dating"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "unequally-yoked",
+     "label": "Unequally yoked",
+     "links": 5,
+     "first": [
+      "2 Corinthians 6:14-15 (1)",
+      "2 Corinthians 6:17-18 (0.85)",
+      "1 Corinthians 7:39 (0.8)",
+      "Nehemiah 13:26-27 (0.65)"
+     ]
+    },
+    {
+     "id": "singleness",
+     "label": "Singleness",
+     "links": 5,
+     "first": [
+      "1 Corinthians 7:7-9 (1)",
+      "1 Corinthians 7:32-35 (0.95)",
+      "1 Corinthians 7:25-28 (0.9)",
+      "1 Corinthians 7:39-40 (0.8)"
+     ]
+    },
+    {
+     "id": "romantic-love-and-intimacy",
+     "label": "Romantic love and intimacy",
+     "links": 5,
+     "first": [
+      "Song of Solomon 8:6-7 (1)",
+      "Song of Solomon 2:7 (0.9)",
+      "Song of Solomon 2:16 (0.85)",
+      "Song of Solomon 2:3-4 (0.75)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "christmas",
+   "tokens": [
+    "christma"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "incarnation",
+     "label": "The incarnation",
+     "links": 3,
+     "first": [
+      "John 1:14 (1)",
+      "John 1:1 (0.9)",
+      "Colossians 1:15-19 (0.8)"
+     ]
+    },
+    {
+     "id": "virgin-birth",
+     "label": "The virgin birth",
+     "links": 6,
+     "first": [
+      "Matthew 1:18 (1)",
+      "Luke 1:34-35 (0.95)",
+      "Matthew 1:20 (0.85)",
+      "Matthew 1:22-23 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "easter",
+   "tokens": [
+    "easter"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "resurrection",
+     "label": "He is risen",
+     "links": 18,
+     "first": [
+      "Luke 24:5-6 (1)",
+      "Matthew 28:5-6 (0.95)",
+      "Luke 24:39 (0.95)",
+      "John 20:27-28 (0.9)"
+     ]
+    },
+    {
+     "id": "the-cross",
+     "label": "The cross and atonement",
+     "links": 10,
+     "first": [
+      "Isaiah 53:5 (1)",
+      "1 Peter 2:24 (0.95)",
+      "Romans 5:8 (0.9)",
+      "1 Corinthians 15:3 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "purpose",
+   "tokens": [
+    "purpose"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "calling",
+   "tokens": [
+    "call"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [
+    {
+     "token": "call",
+     "concept": "remembered-calls-things-that-are-not",
+     "reason": "Generic verb across the canon (call on the name, call me Lord, called to be saints); the full remembered phrase carries the register."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "gods will",
+   "tokens": [
+    "gods"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "gods",
+     "concept": "idolatry",
+     "reason": "no-other-god's recorded hazard, honored here identically: bare `gods` would fire this pack on the deification guard's verbatim \"you are gods\" query (Ps 82:6) and hijack the honest lexical result. \"false gods\" keeps the two-token pair."
+    },
+    {
+     "token": "gods",
+     "concept": "no-other-god",
+     "reason": "A bare `gods` trigger would fire this concept on the verbatim Ps 82:6 quote query \"you are gods\" and hand the quoted verse's top to this pack's anchors — the exact hijack deification-guard-you-are-gods.json exists to forbid."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "asking-in-gods-will",
+     "label": "Asking in God's will",
+     "links": 3,
+     "first": [
+      "James 4:3 (1)",
+      "1 John 5:14-15 (0.9)",
+      "Matthew 26:39 (0.8)"
+     ]
+    },
+    {
+     "id": "guidance",
+     "label": "God's guidance",
+     "links": 6,
+     "first": [
+      "Psalms 32:8 (1)",
+      "Isaiah 30:21 (0.9)",
+      "Psalms 25:4-5 (0.85)",
+      "Ephesians 5:17 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "loving your enemies",
+   "tokens": [
+    "loving",
+    "enemy"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "loving",
+     "concept": "loving-god",
+     "reason": "`loving` stems apart from `love` under the one tokenizer, but bare `loving` alone spans loving-kindness and neighbor-love; \"loving god\" (2 tokens) carries the intent."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "loving-others",
+     "label": "Loving one another",
+     "links": 14,
+     "first": [
+      "John 13:34-35 (1)",
+      "1 Corinthians 13:4-8 (0.95)",
+      "Matthew 7:12 (0.9)",
+      "Matthew 5:44-45 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "abortion",
+   "tokens": [
+    "abortion"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "gay",
+   "tokens": [
+    "gay"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "lust",
+   "tokens": [
+    "lust"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "lust",
+     "concept": "sexual-purity",
+     "reason": "Plausible future admission, deferred pending a measured gap; \"struggling with lust\" carries it today."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "adultery",
+   "tokens": [
+    "adultery"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "adultery",
+     "concept": "spiritual-adultery",
+     "reason": "The literal-commandment sense (Exod 20:14, Matt 5:27) must keep winning the bare word; the \"spiritual adultery\" / \"unfaithful to god\" phrase forms carry the covenant metaphor."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "the-ten-commandments",
+     "label": "The Ten Commandments",
+     "links": 1,
+     "first": [
+      "Exodus 20:1-17 (1)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "heaven",
+   "tokens": [
+    "heaven"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "heaven",
+     "concept": "kingdom-of-heaven",
+     "reason": "Generic destination word (new-heaven-and-earth, heavenly- reward territory); the paired forms carry the announcement."
+    },
+    {
+     "token": "heaven",
+     "concept": "new-heaven-and-earth",
+     "reason": "Spans the whole heavenly vocabulary (heavenly-reward, second-coming adjacency, and the canon's pervasive usage); the \"new heaven(s)\" and \"new jerusalem\" phrase forms carry this concept."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "heavenly-reward",
+     "label": "The believer's reward",
+     "links": 3,
+     "first": [
+      "James 1:12 (1)",
+      "Ephesians 6:8 (0.85)",
+      "1 Peter 5:4 (0.8)"
+     ]
+    },
+    {
+     "id": "new-heaven-and-earth",
+     "label": "A new heaven and a new earth",
+     "links": 2,
+     "first": [
+      "Revelation 21:1 (1)",
+      "Revelation 21:2-4 (0.85)"
+     ]
+    },
+    {
+     "id": "kingdom-of-heaven",
+     "label": "The Kingdom of God",
+     "links": 7,
+     "first": [
+      "Mark 1:14-15 (1)",
+      "Luke 17:20-21 (0.95)",
+      "Luke 18:16-17 (0.9)",
+      "Matthew 5:3 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "end times",
+   "tokens": [
+    "end",
+    "time"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "church",
+   "tokens": [
+    "church"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "church",
+     "concept": "church-discipline",
+     "reason": "Generic; would fire this pack on every church-* query (gathering-together, unity territory)."
+    },
+    {
+     "token": "church",
+     "concept": "unity-of-the-church",
+     "reason": "Generic; see church-discipline's identical skip."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "gathering-together",
+     "label": "Gathering together",
+     "links": 4,
+     "first": [
+      "Hebrews 10:24-25 (1)",
+      "Matthew 18:20 (0.9)",
+      "Acts 2:42 (0.85)",
+      "1 Thessalonians 5:11 (0.85)"
+     ]
+    },
+    {
+     "id": "unity-of-the-church",
+     "label": "Unity of the church",
+     "links": 6,
+     "first": [
+      "Ephesians 4:4-6 (1)",
+      "1 Corinthians 1:10 (0.95)",
+      "Ephesians 2:14-16 (0.9)",
+      "John 17:21-23 (0.75)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "forgiving yourself",
+   "tokens": [
+    "forgiv"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "forgiveness-of-sins",
+     "label": "God's forgiveness",
+     "links": 13,
+     "first": [
+      "Psalms 103:12 (1)",
+      "Isaiah 1:18 (0.95)",
+      "1 John 1:9 (0.9)",
+      "Romans 8:1 (0.9)"
+     ]
+    },
+    {
+     "id": "shame",
+     "label": "Shame",
+     "links": 6,
+     "first": [
+      "Isaiah 54:4 (1)",
+      "Psalms 34:5 (0.95)",
+      "Isaiah 61:7 (0.9)",
+      "Ezekiel 43:10-11 (0.7)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "bitterness",
+   "tokens": [
+    "bitterness"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "forgiving-others",
+     "label": "Forgiving others",
+     "links": 7,
+     "first": [
+      "Matthew 18:21-22 (1)",
+      "Ephesians 4:32 (0.95)",
+      "Matthew 6:14-15 (0.9)",
+      "Colossians 3:13 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "demons",
+   "tokens": [
+    "demon"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "demon",
+     "concept": "deliverance-from-demons",
+     "reason": "Bare `demons` adds only narrative-scatter hijack surface; the paired forms (casting out demons, demon possession, demons in the bible) carry every natural query in the family."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "deliverance-from-demons",
+     "label": "Deliverance from demons",
+     "links": 7,
+     "first": [
+      "Mark 5:1-15 (1)",
+      "Mark 1:23-27 (0.95)",
+      "Luke 11:14-22 (0.9)",
+      "Mark 9:25-29 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "laziness",
+   "tokens": [
+    "laziness"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "work-and-diligence",
+     "label": "Work and diligence",
+     "links": 4,
+     "first": [
+      "Genesis 2:15 (0.9)",
+      "1 Thessalonians 4:11-12 (0.85)",
+      "Ephesians 4:28 (0.85)",
+      "Romans 12:11 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "greed",
+   "tokens": [
+    "greed"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "covetousness",
+     "label": "Covetousness",
+     "links": 6,
+     "first": [
+      "Exodus 20:17 (1)",
+      "Romans 7:7-8 (0.9)",
+      "Luke 12:15 (0.9)",
+      "Colossians 3:5 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "giving",
+   "tokens": [
+    "giving"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "generosity",
+     "label": "Generosity",
+     "links": 6,
+     "first": [
+      "2 Corinthians 9:7 (1)",
+      "Acts 20:35 (0.95)",
+      "Proverbs 11:25 (0.8)",
+      "Matthew 5:42 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "sleep",
+   "tokens": [
+    "sleep"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "rest-for-the-weary",
+     "label": "Rest for the weary",
+     "links": 6,
+     "first": [
+      "Matthew 11:28-30 (1)",
+      "Psalms 62:1-2 (0.9)",
+      "Isaiah 40:31 (0.85)",
+      "Psalms 55:22 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "dying",
+   "tokens": [
+    "dying"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "dying",
+     "concept": "serious-illness-and-dying",
+     "reason": "Plausible future admission, deferred pending a measured gap; the phrase forms (\"dying of cancer\", \"facing death\") carry it today."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "mortality",
+     "label": "Mortality",
+     "links": 10,
+     "first": [
+      "Genesis 3:19 (1)",
+      "Psalms 39:4-5 (0.95)",
+      "Psalms 103:14-16 (0.9)",
+      "1 Corinthians 15:21-22 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "decision making",
+   "tokens": [
+    "decision",
+    "making"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "guidance",
+     "label": "God's guidance",
+     "links": 6,
+     "first": [
+      "Psalms 32:8 (1)",
+      "Isaiah 30:21 (0.9)",
+      "Psalms 25:4-5 (0.85)",
+      "Ephesians 5:17 (0.85)"
+     ]
+    },
+    {
+     "id": "wisdom-from-god",
+     "label": "Wisdom from God",
+     "links": 4,
+     "first": [
+      "James 1:5 (1)",
+      "Proverbs 2:6 (0.9)",
+      "Proverbs 9:10 (0.85)",
+      "Proverbs 2:11 (0.7)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "courage",
+   "tokens": [
+    "courage"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "courage",
+     "concept": "courage",
+     "reason": "fear-not's \"take courage\" comfort-command register is the bare word's strongest incumbent sense; this pack's human-courage register rides the phrase forms."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "courage",
+     "label": "Courage",
+     "links": 5,
+     "first": [
+      "Esther 4:16 (1)",
+      "Nehemiah 6:11 (0.9)",
+      "Daniel 3:16-18 (0.9)",
+      "Esther 5:1-2 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "strength in hard times",
+   "tokens": [
+    "strength",
+    "hard",
+    "time"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "strength",
+     "concept": "remembered-wait-for-the-lord",
+     "reason": "The battery's ms5 names the missing God's-strength concept as CONCEPT work (plan §5-list rows 12); a bare trigger here would pre-empt that pack with one narrow anchor."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "hard times",
+   "tokens": [
+    "hard",
+    "time"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "refuge-in-trouble",
+     "label": "Refuge in trouble",
+     "links": 12,
+     "first": [
+      "Psalms 46:1-3 (1)",
+      "Psalms 91:1-2 (0.95)",
+      "Psalms 46:10 (0.85)",
+      "Psalms 91:4 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "trials",
+   "tokens": [
+    "trial"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "trial",
+     "concept": "remembered-joy-in-trials",
+     "reason": "Spans legal proceedings and testing; joy-in-the-lord owns bare \"joy\", and this pack is the James 1 phrasing specifically."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "remembered-joy-in-trials",
+     "label": "Joy in trials",
+     "links": 1,
+     "first": [
+      "James 1:2-4 (1)"
+     ]
+    },
+    {
+     "id": "testing",
+     "label": "God tests his people",
+     "links": 11,
+     "first": [
+      "Genesis 22:1-14 (1)",
+      "1 Peter 1:6-7 (0.95)",
+      "Deuteronomy 8:2-3 (0.85)",
+      "Hebrews 11:17 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "endurance",
+   "tokens": [
+    "endurance"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "do-not-lose-heart",
+     "label": "Do not lose heart",
+     "links": 7,
+     "first": [
+      "Galatians 6:9 (1)",
+      "Psalms 42:5 (0.9)",
+      "2 Corinthians 4:16-18 (0.85)",
+      "2 Corinthians 4:8-10 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "thankfulness",
+   "tokens": [
+    "thankfulness"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "thanksgiving",
+     "label": "Giving thanks",
+     "links": 6,
+     "first": [
+      "Psalms 100:4 (1)",
+      "1 Thessalonians 5:18 (0.95)",
+      "Philippians 4:6 (0.8)",
+      "Psalms 92:1 (0.75)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "gentleness",
+   "tokens": [
+    "gentleness"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "justice",
+   "tokens": [
+    "justice"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "justice",
+     "concept": "justice-and-oppression",
+     "reason": "refuge-and-justice-for-the-oppressed (the abuse-crisis pastoral register) and divine-judgment both live in the word's blast radius; the paired forms (\"justice in the bible\", the justice-roll phrasings) carry this concept."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "justice-and-oppression",
+     "label": "Justice and oppression",
+     "links": 10,
+     "first": [
+      "Psalms 103:6 (1)",
+      "Psalms 146:7 (0.95)",
+      "Amos 5:24 (0.95)",
+      "Isaiah 1:21-23 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "racism",
+   "tokens": [
+    "racism"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "favoritism",
+     "label": "Favoritism",
+     "links": 6,
+     "first": [
+      "James 2:1-9 (1)",
+      "Leviticus 19:15 (0.9)",
+      "Acts 10:34-35 (0.85)",
+      "Proverbs 28:21 (0.8)"
+     ]
+    },
+    {
+     "id": "image-of-god",
+     "label": "Made in God's image",
+     "links": 9,
+     "first": [
+      "Genesis 1:26-27 (1)",
+      "Genesis 9:6 (0.9)",
+      "Genesis 5:1-3 (0.85)",
+      "Colossians 1:15 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "women",
+   "tokens": [
+    "women"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [
+    {
+     "token": "women",
+     "concept": "men-and-women-in-the-church",
+     "reason": "Plain corpus noun across narrative and epistle alike; the ministry/teaching/church-qualified forms carry the church-practice question."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "men",
+   "tokens": [
+    "men"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "gender",
+   "tokens": [
+    "gender"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "modesty",
+   "tokens": [
+    "modesty"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "music",
+   "tokens": [
+    "music"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "praise",
+     "label": "Praise",
+     "links": 8,
+     "first": [
+      "Psalms 150:1-6 (1)",
+      "Psalms 100:1-2 (0.95)",
+      "Hebrews 13:15 (0.8)",
+      "Psalms 95:1 (0.75)"
+     ]
+    },
+    {
+     "id": "worship",
+     "label": "Worship",
+     "links": 5,
+     "first": [
+      "Psalms 95:6 (1)",
+      "John 4:23-24 (0.95)",
+      "Psalms 86:9 (0.7)",
+      "Hebrews 10:19-22 (0.7)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "singing",
+   "tokens": [
+    "sing"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "praise",
+     "label": "Praise",
+     "links": 8,
+     "first": [
+      "Psalms 150:1-6 (1)",
+      "Psalms 100:1-2 (0.95)",
+      "Hebrews 13:15 (0.8)",
+      "Psalms 95:1 (0.75)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "pets",
+   "tokens": [
+    "pets"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "animals",
+   "tokens": [
+    "animal"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "sickness",
+   "tokens": [
+    "sickness"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "orphans",
+   "tokens": [
+    "orphan"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "care-for-widows",
+     "label": "Care for widows",
+     "links": 7,
+     "first": [
+      "Psalms 146:9 (1)",
+      "James 1:27 (0.95)",
+      "Exodus 22:22-24 (0.9)",
+      "Psalms 68:5 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "poor",
+   "tokens": [
+    "poor"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "poor",
+     "concept": "good-news-for-the-poor",
+     "reason": "Spans justice-and-oppression's register and dozens of proverbs; the good-news phrase forms carry this pack's announcement register (the keep-distinct-from-justice call)."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "good-news-for-the-poor",
+     "label": "Good news for the poor",
+     "links": 5,
+     "first": [
+      "Luke 4:18 (1)",
+      "Luke 1:52-53 (0.9)",
+      "Luke 6:20-21 (0.85)",
+      "Luke 7:22 (0.8)"
+     ]
+    },
+    {
+     "id": "generosity",
+     "label": "Generosity",
+     "links": 6,
+     "first": [
+      "2 Corinthians 9:7 (1)",
+      "Acts 20:35 (0.95)",
+      "Proverbs 11:25 (0.8)",
+      "Matthew 5:42 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "homeless",
+   "tokens": [
+    "homeless"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "good-news-for-the-poor",
+     "label": "Good news for the poor",
+     "links": 5,
+     "first": [
+      "Luke 4:18 (1)",
+      "Luke 1:52-53 (0.9)",
+      "Luke 6:20-21 (0.85)",
+      "Luke 7:22 (0.8)"
+     ]
+    },
+    {
+     "id": "hospitality",
+     "label": "Hospitality",
+     "links": 10,
+     "first": [
+      "Romans 12:13 (1)",
+      "Hebrews 13:2 (0.95)",
+      "1 Peter 4:9 (0.95)",
+      "Genesis 18:1-8 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "immigrants",
+   "tokens": [
+    "immigrant"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "sojourners-and-strangers",
+     "label": "Sojourners and strangers",
+     "links": 8,
+     "first": [
+      "Hebrews 11:13-16 (1)",
+      "Psalms 39:12 (0.9)",
+      "Philippians 3:20 (0.9)",
+      "Hebrews 13:14 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "voting",
+   "tokens": [
+    "voting"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "governing-authorities",
+     "label": "Governing authorities",
+     "links": 6,
+     "first": [
+      "Matthew 22:15-22 (1)",
+      "Acts 4:19-20 (0.95)",
+      "Romans 13:1-7 (0.95)",
+      "Acts 5:29 (0.95)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "war",
+   "tokens": [
+    "war"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "war",
+     "concept": "peace-among-nations",
+     "reason": "The three-way bare-war boundary (recorded with the warfare pack): neither war pack admits the bare word."
+    },
+    {
+     "token": "war",
+     "concept": "warfare",
+     "reason": "Bare \"war\" spans this pack, spiritual-warfare and peace-among-nations; the phrase forms partition the three registers (the collision warning the rows shipped with)."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "warfare",
+     "label": "War in the Old Testament",
+     "links": 5,
+     "first": [
+      "Deuteronomy 20:10-12 (1)",
+      "Deuteronomy 20:1-4 (0.85)",
+      "Deuteronomy 20:19-20 (0.8)",
+      "Deuteronomy 24:5 (0.75)"
+     ]
+    },
+    {
+     "id": "peace-among-nations",
+     "label": "Peace among nations",
+     "links": 3,
+     "first": [
+      "Isaiah 2:2-4 (1)",
+      "Micah 4:1-4 (0.95)",
+      "Psalms 46:9 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "killing",
+   "tokens": [
+    "kill"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "the-ten-commandments",
+     "label": "The Ten Commandments",
+     "links": 1,
+     "first": [
+      "Exodus 20:1-17 (1)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "murder",
+   "tokens": [
+    "murder"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "the-ten-commandments",
+     "label": "The Ten Commandments",
+     "links": 1,
+     "first": [
+      "Exodus 20:1-17 (1)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "stealing",
+   "tokens": [
+    "steal"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "the-ten-commandments",
+     "label": "The Ten Commandments",
+     "links": 1,
+     "first": [
+      "Exodus 20:1-17 (1)"
+     ]
+    },
+    {
+     "id": "restitution",
+     "label": "Restitution",
+     "links": 5,
+     "first": [
+      "Leviticus 6:4-5 (1)",
+      "Exodus 22:1 (0.9)",
+      "Numbers 5:6-7 (0.85)",
+      "Luke 19:8 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "cursing",
+   "tokens": [
+    "curs"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "taming-the-tongue",
+     "label": "Taming the tongue",
+     "links": 11,
+     "first": [
+      "Psalms 141:3 (1)",
+      "James 3:5-10 (0.95)",
+      "Ephesians 4:29 (0.9)",
+      "Proverbs 18:21 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "swearing",
+   "tokens": [
+    "swear"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "swear",
+     "concept": "oaths-and-vows",
+     "reason": "Spans profanity-sense queries (\"swearing\" as cursing) as often as oath-taking; \"swearing an oath\" (2 tokens) keeps the oath sense."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "oaths-and-vows",
+     "label": "Oaths and vows",
+     "links": 9,
+     "first": [
+      "Matthew 5:33-37 (1)",
+      "James 5:12 (0.95)",
+      "Ecclesiastes 5:4-5 (0.95)",
+      "Numbers 30:2 (0.85)"
+     ]
+    },
+    {
+     "id": "taming-the-tongue",
+     "label": "Taming the tongue",
+     "links": 11,
+     "first": [
+      "Psalms 141:3 (1)",
+      "James 3:5-10 (0.95)",
+      "Ephesians 4:29 (0.9)",
+      "Proverbs 18:21 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "gambling",
+   "tokens": [
+    "gambl"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "money-and-possessions",
+     "label": "Money and possessions",
+     "links": 7,
+     "first": [
+      "Luke 18:18-27 (1)",
+      "Luke 12:15-21 (0.9)",
+      "Luke 6:24 (0.85)",
+      "Mark 4:19 (0.85)"
+     ]
+    },
+    {
+     "id": "covetousness",
+     "label": "Covetousness",
+     "links": 6,
+     "first": [
+      "Exodus 20:17 (1)",
+      "Romans 7:7-8 (0.9)",
+      "Luke 12:15 (0.9)",
+      "Colossians 3:5 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "smoking",
+   "tokens": [
+    "smok"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "drugs",
+   "tokens": [
+    "drug"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "masturbation",
+   "tokens": [
+    "masturbation"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "premarital sex",
+   "tokens": [
+    "premarital",
+    "sex"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "divorce and remarriage",
+   "tokens": [
+    "divorce",
+    "remarriage"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "divorce",
+     "concept": "marriage-divorce-teaching",
+     "reason": "Plausible future admission, deferred pending a measured gap (fixture first — never add data because it exists); the pack is reachable today by its question phrasings. Bare \"marriage\" belongs to godly-marriage (2026-08-18)."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "remarriage",
+   "tokens": [
+    "remarriage"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "single",
+   "tokens": [
+    "single"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "single",
+     "concept": "singleness",
+     "reason": "Generic adjective (\"a single one\"); \"stay single\" (2 tokens) carries the query family."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "singleness",
+     "label": "Singleness",
+     "links": 5,
+     "first": [
+      "1 Corinthians 7:7-9 (1)",
+      "1 Corinthians 7:32-35 (0.95)",
+      "1 Corinthians 7:25-28 (0.9)",
+      "1 Corinthians 7:39-40 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "bad company",
+   "tokens": [
+    "bad",
+    "company"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "friendship",
+     "label": "Friendship",
+     "links": 6,
+     "first": [
+      "John 15:13 (1)",
+      "Proverbs 17:17 (0.95)",
+      "Ecclesiastes 4:9-12 (0.85)",
+      "Proverbs 18:24 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "enemies",
+   "tokens": [
+    "enemy"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "loving-others",
+     "label": "Loving one another",
+     "links": 14,
+     "first": [
+      "John 13:34-35 (1)",
+      "1 Corinthians 13:4-8 (0.95)",
+      "Matthew 7:12 (0.9)",
+      "Matthew 5:44-45 (0.9)"
+     ]
+    },
+    {
+     "id": "vengeance",
+     "label": "Vengeance",
+     "links": 8,
+     "first": [
+      "Romans 12:19-21 (1)",
+      "Leviticus 19:18 (0.95)",
+      "Hebrews 10:30 (0.9)",
+      "Matthew 5:38-39 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "bullying",
+   "tokens": [
+    "bully"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "unforgiveness",
+   "tokens": [
+    "unforgiveness"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "forgiving-others",
+     "label": "Forgiving others",
+     "links": 7,
+     "first": [
+      "Matthew 18:21-22 (1)",
+      "Ephesians 4:32 (0.95)",
+      "Matthew 6:14-15 (0.9)",
+      "Colossians 3:13 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "waiting on god",
+   "tokens": [
+    "wait",
+    "god"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "wait",
+     "concept": "remembered-wait-for-the-lord",
+     "reason": "\"Waiting on God\" is trust-in-god's anchor territory (Ps 27:14, Lam 3:25-26); a bare trigger would route every waiting query to one verse."
+    },
+    {
+     "token": "god",
+     "concept": "no-other-god",
+     "reason": "The commonest token in the corpus; the 2026-08-08 accident class verbatim. The besides/many-gods/true-god phrasings carry the concept."
+    },
+    {
+     "token": "god",
+     "concept": "presence-of-god",
+     "reason": "The 2026-08-08 audit's motivating accident: \"god with us\" collapsed to the bare token \"god\" and fired this concept on anything mentioning God. Removed then; recorded here so it cannot return."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "remembered-wait-for-the-lord",
+     "label": "Strength for those who wait on the Lord",
+     "links": 1,
+     "first": [
+      "Isaiah 40:31 (1)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "gods timing",
+   "tokens": [
+    "gods",
+    "timing"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "gods",
+     "concept": "idolatry",
+     "reason": "no-other-god's recorded hazard, honored here identically: bare `gods` would fire this pack on the deification guard's verbatim \"you are gods\" query (Ps 82:6) and hijack the honest lexical result. \"false gods\" keeps the two-token pair."
+    },
+    {
+     "token": "gods",
+     "concept": "no-other-god",
+     "reason": "A bare `gods` trigger would fire this concept on the verbatim Ps 82:6 quote query \"you are gods\" and hand the quoted verse's top to this pack's anchors — the exact hijack deification-guard-you-are-gods.json exists to forbid."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "remembered-wait-for-the-lord",
+     "label": "Strength for those who wait on the Lord",
+     "links": 1,
+     "first": [
+      "Isaiah 40:31 (1)"
+     ]
+    },
+    {
+     "id": "providence",
+     "label": "God's providence",
+     "links": 13,
+     "first": [
+      "Genesis 50:20 (1)",
+      "Genesis 45:5-7 (0.95)",
+      "Psalms 33:10-11 (0.95)",
+      "Acts 17:26-28 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "gods plan",
+   "tokens": [
+    "gods",
+    "plan"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "gods",
+     "concept": "idolatry",
+     "reason": "no-other-god's recorded hazard, honored here identically: bare `gods` would fire this pack on the deification guard's verbatim \"you are gods\" query (Ps 82:6) and hijack the honest lexical result. \"false gods\" keeps the two-token pair."
+    },
+    {
+     "token": "gods",
+     "concept": "no-other-god",
+     "reason": "A bare `gods` trigger would fire this concept on the verbatim Ps 82:6 quote query \"you are gods\" and hand the quoted verse's top to this pack's anchors — the exact hijack deification-guard-you-are-gods.json exists to forbid."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "providence",
+     "label": "God's providence",
+     "links": 13,
+     "first": [
+      "Genesis 50:20 (1)",
+      "Genesis 45:5-7 (0.95)",
+      "Psalms 33:10-11 (0.95)",
+      "Acts 17:26-28 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "hearing gods voice",
+   "tokens": [
+    "hear",
+    "gods",
+    "voice"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "gods",
+     "concept": "idolatry",
+     "reason": "no-other-god's recorded hazard, honored here identically: bare `gods` would fire this pack on the deification guard's verbatim \"you are gods\" query (Ps 82:6) and hijack the honest lexical result. \"false gods\" keeps the two-token pair."
+    },
+    {
+     "token": "gods",
+     "concept": "no-other-god",
+     "reason": "A bare `gods` trigger would fire this concept on the verbatim Ps 82:6 quote query \"you are gods\" and hand the quoted verse's top to this pack's anchors — the exact hijack deification-guard-you-are-gods.json exists to forbid."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "guidance",
+     "label": "God's guidance",
+     "links": 6,
+     "first": [
+      "Psalms 32:8 (1)",
+      "Isaiah 30:21 (0.9)",
+      "Psalms 25:4-5 (0.85)",
+      "Ephesians 5:17 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "prophecy",
+   "tokens": [
+    "prophecy"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "prophecy",
+     "concept": "messianic-prophecy",
+     "reason": "Generic across prophecy-vocabulary queries (1 Thess 5:20, false-prophets territory); the messianic/jesus/christ pairings carry this concept."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "messianic-prophecy",
+     "label": "Messianic prophecy",
+     "links": 11,
+     "first": [
+      "Jeremiah 33:14-16 (1)",
+      "Psalms 16:10 (0.9)",
+      "Isaiah 7:14 (0.9)",
+      "Isaiah 9:6-7 (0.9)"
+     ]
+    },
+    {
+     "id": "false-prophets",
+     "label": "False prophets and teachers",
+     "links": 9,
+     "first": [
+      "Matthew 7:15-16 (1)",
+      "1 John 4:1 (0.95)",
+      "Deuteronomy 18:21-22 (0.95)",
+      "Matthew 24:24 (0.9)"
+     ]
+    },
+    {
+     "id": "spiritual-gifts",
+     "label": "Spiritual gifts",
+     "links": 6,
+     "first": [
+      "Romans 12:4-8 (1)",
+      "1 Peter 4:10-11 (0.9)",
+      "Ephesians 4:11-12 (0.85)",
+      "Acts 2:1-4 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "tribulation",
+   "tokens": [
+    "tribulation"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "mark of the beast",
+   "tokens": [
+    "mark",
+    "beast"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [
+    {
+     "token": "beast",
+     "concept": "antichrist",
+     "reason": "Bare `beast` spans Revelation imagery, Daniel's beasts, and plain animal senses; \"the beast and the false prophet\" keeps the distinctive figure-pair, and Rev 13's own texts are corpus-blocked until the re-pin."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "assurance",
+   "tokens": [
+    "assurance"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "assurance",
+     "concept": "assurance-of-salvation",
+     "reason": "Admitting the bare word alongside the P5.5 \"blessed assurance\" hymn phrases double-chips the concept (P5.6 superset guard, fail-closed at build). The hymn mapping is the reviewed kill of the harmful-hymn class and is preserved; the #33 bare-word admission is deferred until the double-chip question is re-adjudicated. The 2026-08-20 gap measurement stands recorded in this row's comment."
+    },
+    {
+     "token": "assurance",
+     "concept": "remembered-faith-as-assurance",
+     "reason": "This pack is the Heb 11:1 faith-DEFINITION sense and stays phrasing-only. (2026-08-20, PR #33, routed bare \"assurance\" to assurance-of-salvation; the 2026-08-23 stack merge reversed that admission to preserve the P5.5 hymn mapping under the double-chip guard — see assurance-of-salvation's skip. Either way this pack never takes the bare word.)"
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "assurance-of-salvation",
+     "label": "Assurance of salvation",
+     "links": 8,
+     "first": [
+      "1 John 5:11-13 (1)",
+      "John 10:28-29 (0.9)",
+      "Romans 8:38-39 (0.85)",
+      "Philippians 1:6 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "free will",
+   "tokens": [
+    "free"
+   ],
+   "authorClass": "needs a ruling first",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "second chance",
+   "tokens": [
+    "second",
+    "chance"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "restoration",
+     "label": "Restoration and renewal",
+     "links": 3,
+     "first": [
+      "Psalms 23:3 (1)",
+      "Psalms 103:4-5 (0.9)",
+      "Isaiah 43:18-19 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "new year",
+   "tokens": [
+    "new",
+    "year"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "birthday",
+   "tokens": [
+    "birthday"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "wedding",
+   "tokens": [
+    "wedd"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "godly-marriage",
+     "label": "Marriage",
+     "links": 8,
+     "first": [
+      "Ephesians 5:25 (1)",
+      "Ephesians 5:22-24 (0.9)",
+      "1 Peter 3:7 (0.85)",
+      "Hebrews 13:4 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "funeral",
+   "tokens": [
+    "funeral"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "funeral",
+     "concept": "death-and-burial",
+     "reason": "Same conservative call as burial: distinctive modern word, but the what-does-the-bible-say phrase forms are the measured queries; revisit if bare-word queries surface."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "death-and-burial",
+     "label": "Death and burial",
+     "links": 6,
+     "first": [
+      "Genesis 49:29-31 (1)",
+      "John 19:38-42 (0.9)",
+      "Luke 23:50-53 (0.85)",
+      "1 Samuel 31:11-13 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "graduation",
+   "tokens": [
+    "graduation"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "mothers",
+   "tokens": [
+    "mother"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "fathers",
+   "tokens": [
+    "father"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "mothers day",
+   "tokens": [
+    "mother",
+    "day"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [
+    {
+     "token": "day",
+     "concept": "day-of-the-lord",
+     "reason": "Generic time vocabulary across the whole canon; the multi-word phrase is the concept's name."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "fathers day",
+   "tokens": [
+    "father",
+    "day"
+   ],
+   "authorClass": "broad word or occasion, no theme by design",
+   "refusedIn": [
+    {
+     "token": "day",
+     "concept": "day-of-the-lord",
+     "reason": "Generic time vocabulary across the whole canon; the multi-word phrase is the concept's name."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "grandparents",
+   "tokens": [
+    "grandparent"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "family",
+   "tokens": [
+    "family"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "siblings",
+   "tokens": [
+    "sibling"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "brothers",
+   "tokens": [
+    "brother"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "sisters",
+   "tokens": [
+    "sister"
+   ],
+   "authorClass": "no theme fits, new theme candidate",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "teenagers",
+   "tokens": [
+    "teenager"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "parenting",
+     "label": "Raising children",
+     "links": 6,
+     "first": [
+      "Proverbs 22:6 (1)",
+      "Deuteronomy 6:6-7 (0.95)",
+      "Ephesians 6:4 (0.9)",
+      "Psalms 127:3 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "youth",
+   "tokens": [
+    "youth"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "parenting",
+     "label": "Raising children",
+     "links": 6,
+     "first": [
+      "Proverbs 22:6 (1)",
+      "Deuteronomy 6:6-7 (0.95)",
+      "Ephesians 6:4 (0.9)",
+      "Psalms 127:3 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "retirement",
+   "tokens": [
+    "retirement"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "aging-and-old-age",
+     "label": "Aging and old age",
+     "links": 6,
+     "first": [
+      "Psalms 92:12-14 (1)",
+      "Psalms 71:9 (0.9)",
+      "Isaiah 46:4 (0.9)",
+      "Psalms 71:17-18 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "pastors",
+   "tokens": [
+    "pastor"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "shepherds-and-the-flock",
+     "label": "The Shepherd and his flock",
+     "links": 10,
+     "first": [
+      "Psalms 23:1 (1)",
+      "Isaiah 40:11 (0.95)",
+      "Psalms 100:3 (0.9)",
+      "Acts 20:28-31 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "elders",
+   "tokens": [
+    "elder"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "shepherds-and-the-flock",
+     "label": "The Shepherd and his flock",
+     "links": 10,
+     "first": [
+      "Psalms 23:1 (1)",
+      "Isaiah 40:11 (0.95)",
+      "Psalms 100:3 (0.9)",
+      "Acts 20:28-31 (0.9)"
+     ]
+    },
+    {
+     "id": "leadership",
+     "label": "Leadership",
+     "links": 9,
+     "first": [
+      "Luke 22:24-27 (1)",
+      "Hebrews 13:7 (0.9)",
+      "1 Timothy 3:1-7 (0.9)",
+      "Hebrews 13:17 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "deacons",
+   "tokens": [
+    "deacon"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "servanthood",
+     "label": "Servanthood",
+     "links": 6,
+     "first": [
+      "Mark 9:35 (1)",
+      "John 13:12-15 (0.95)",
+      "Mark 10:42-45 (0.95)",
+      "Luke 9:46-48 (0.85)"
+     ]
+    },
+    {
+     "id": "leadership",
+     "label": "Leadership",
+     "links": 9,
+     "first": [
+      "Luke 22:24-27 (1)",
+      "Hebrews 13:7 (0.9)",
+      "1 Timothy 3:1-7 (0.9)",
+      "Hebrews 13:17 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "missions",
+   "tokens": [
+    "mission"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "sharing-your-faith",
+     "label": "Sharing your faith",
+     "links": 4,
+     "first": [
+      "Acts 1:8 (1)",
+      "2 Corinthians 5:18-20 (0.95)",
+      "Luke 24:46-48 (0.8)",
+      "Mark 5:19 (0.75)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "reading the bible",
+   "tokens": [
+    "read",
+    "bible"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "studying-the-word",
+     "label": "Studying the Word",
+     "links": 4,
+     "first": [
+      "2 Timothy 2:15 (1)",
+      "Hebrews 4:12 (0.95)",
+      "Psalms 19:7-11 (0.9)",
+      "Matthew 24:35 (0.7)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "memorizing scripture",
+   "tokens": [
+    "memoriz",
+    "scripture"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "delight-in-the-word",
+     "label": "Delighting in God's Word",
+     "links": 3,
+     "first": [
+      "Psalms 1:2 (1)",
+      "Joshua 1:8 (0.9)",
+      "Colossians 3:16 (0.85)"
+     ]
+    },
+    {
+     "id": "studying-the-word",
+     "label": "Studying the Word",
+     "links": 4,
+     "first": [
+      "2 Timothy 2:15 (1)",
+      "Hebrews 4:12 (0.95)",
+      "Psalms 19:7-11 (0.9)",
+      "Matthew 24:35 (0.7)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "meditation",
+   "tokens": [
+    "meditation"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "meditation",
+     "concept": "delight-in-the-word",
+     "reason": "Plausible future admission (\"meditate\"/\"meditation\" is real search language), deferred pending a measured gap — the word also carries a contemporary-practice sense the pack does not answer. The \"meditate on ...\" phrase forms carry it today."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "delight-in-the-word",
+     "label": "Delighting in God's Word",
+     "links": 3,
+     "first": [
+      "Psalms 1:2 (1)",
+      "Joshua 1:8 (0.9)",
+      "Colossians 3:16 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "quiet time",
+   "tokens": [
+    "quiet",
+    "time"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "seeking-god",
+     "label": "Seeking God",
+     "links": 7,
+     "first": [
+      "Jeremiah 29:12-13 (1)",
+      "Isaiah 55:6 (0.95)",
+      "Psalms 27:8 (0.9)",
+      "1 Chronicles 16:10-11 (0.9)"
+     ]
+    },
+    {
+     "id": "prayer",
+     "label": "Prayer",
+     "links": 14,
+     "first": [
+      "Matthew 6:9-13 (1)",
+      "1 Thessalonians 5:16-18 (0.95)",
+      "1 John 5:14-15 (0.85)",
+      "Matthew 7:7 (0.8)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "glory",
+   "tokens": [
+    "glory"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [
+    {
+     "token": "glory",
+     "concept": "glory-of-god",
+     "reason": "Doxology language spanning praise, worship and heavenly-reward territory; the paired forms (the glory of god, glory of the lord) carry the query family without handing this pack a common doxological token."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "glory-of-god",
+     "label": "The glory of God",
+     "links": 9,
+     "first": [
+      "Isaiah 40:5 (1)",
+      "2 Corinthians 4:6 (0.95)",
+      "Exodus 33:18-23 (0.95)",
+      "Ezekiel 1:28 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "salt and light",
+   "tokens": [
+    "salt",
+    "light"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [
+    {
+     "token": "light",
+     "concept": "light-and-darkness",
+     "reason": "Jesse's 2026-07-29 walking-in-the-light ruling stands: bare \"light\" spans the ethical and cosmological senses; neither pack takes the bare token."
+    },
+    {
+     "token": "light",
+     "concept": "walking-in-the-light",
+     "reason": "Jesse's 2026-07-29 ruling scoped this concept to the ethical sense precisely because \"light\" spans both senses; admitting the bare token would undo that decision (2026-08-08 decision table)."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "narrow gate",
+   "tokens": [
+    "narrow",
+    "gate"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "lost sheep",
+   "tokens": [
+    "lost",
+    "sheep"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "mustard seed",
+   "tokens": [
+    "mustard",
+    "seed"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [
+    {
+     "token": "mustard",
+     "concept": "remembered-faith-like-a-mustard-seed",
+     "reason": "Phrasing-only pack; the parable's noun, not a theme word — it would claim every mustard-seed parable for one remembered phrasing."
+    }
+   ],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "sower",
+   "tokens": [
+    "sower"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "talents",
+   "tokens": [
+    "talent"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "woman at the well",
+   "tokens": [
+    "woman",
+    "well"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "road to emmaus",
+   "tokens": [
+    "road",
+    "emmau"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "damascus road",
+   "tokens": [
+    "damascu",
+    "road"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "pentecost",
+   "tokens": [
+    "pentecost"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "empowered-by-the-spirit",
+     "label": "Empowered by the Spirit",
+     "links": 6,
+     "first": [
+      "Judges 6:34 (1)",
+      "Judges 3:10 (0.9)",
+      "Judges 14:6 (0.85)",
+      "Judges 15:14 (0.8)"
+     ]
+    },
+    {
+     "id": "holy-spirit",
+     "label": "The Holy Spirit",
+     "links": 8,
+     "first": [
+      "Acts 1:4-5 (1)",
+      "Acts 2:1-4 (0.95)",
+      "Acts 4:31 (0.9)",
+      "Luke 11:13 (0.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "transfiguration",
+   "tokens": [
+    "transfiguration"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "crucifixion",
+   "tokens": [
+    "crucifixion"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "the-cross",
+     "label": "The cross and atonement",
+     "links": 10,
+     "first": [
+      "Isaiah 53:5 (1)",
+      "1 Peter 2:24 (0.95)",
+      "Romans 5:8 (0.9)",
+      "1 Corinthians 15:3 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "nativity",
+   "tokens": [
+    "nativity"
+   ],
+   "authorClass": "existing theme fits, needs wordings",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": [
+    {
+     "id": "incarnation",
+     "label": "The incarnation",
+     "links": 3,
+     "first": [
+      "John 1:14 (1)",
+      "John 1:1 (0.9)",
+      "Colossians 1:15-19 (0.8)"
+     ]
+    },
+    {
+     "id": "virgin-birth",
+     "label": "The virgin birth",
+     "links": 6,
+     "first": [
+      "Matthew 1:18 (1)",
+      "Luke 1:34-35 (0.95)",
+      "Matthew 1:20 (0.85)",
+      "Matthew 1:22-23 (0.85)"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "ten plagues",
+   "tokens": [
+    "ten",
+    "plagu"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "exodus",
+   "tokens": [
+    "exodu"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "adam and eve",
+   "tokens": [
+    "adam",
+    "eve"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "noahs ark",
+   "tokens": [
+    "noah",
+    "ark"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "david and goliath",
+   "tokens": [
+    "david",
+    "goliath"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "jonah",
+   "tokens": [
+    "jonah"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "ruth",
+   "tokens": [
+    "ruth"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  },
+  {
+   "word": "esther",
+   "tokens": [
+    "esther"
+   ],
+   "authorClass": "name of a passage, story or person",
+   "refusedIn": [],
+   "admittedIn": [],
+   "candidates": []
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+concept_lexicon concept_id,phrase,normalized,token_count
+ran 4947 wordings 1649
+plain | behemoth | Job 40:15 job-other 24 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: behemoth:0
+plain | behemoth in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+plain | covenant with my eyes | Job 31:1 job-other 76 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Sexual purity:0 ; passage_terms:Preached vocabulary: covenant, eyes:0
+plain | dinosaurs in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+plain | how to seek god | Job 8:5 friend 50 exact_phrase:Exact phrase:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: god, seek:0
+plain | i have found a ransom | Job 33:24 elihu 74 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Redeemer:0
+plain | integrity | Job 31:5-6 job-other 25 concept_anchor:Theme: Integrity:0 ; token_overlap:Shared word: integrity:0 ; passage_terms:Preached vocabulary: integrity:0
+plain | leviathan | Job 41:1 job-other 25 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: leviathan:0
+plain | man of integrity | Job 2:3 job-other 41 concept_anchor:Theme: Integrity:0 ; concept_lexicon:Related theme: The righteous suffer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: integrity, man:0
+plain | my redeemer | Job 19:25-27 job-other 34 concept_anchor:Theme: Redeemer:0 ; token_overlap:Exact phrase:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+plain | my redeemer lives | Job 19:25-27 job-other 82 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+plain | problem of evil | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+plain | redeemer of israel | Job 19:25-27 job-other 42 concept_anchor:Theme: Redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+plain | satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+plain | suffering is not punishment | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+plain | umpire between us | Job 9:32-35 job-other 32 concept_anchor:Theme: Mediator:0 ; token_overlap:Exact phrase:0
+plain | where is god when it hurts | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+plain | who is satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+plain | why do good people suffer | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+plain | why does god allow suffering | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+whatis | what is behemoth | Job 40:15 job-other 24 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: behemoth:0
+whatis | what is behemoth in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+whatis | what is covenant with my eyes | Job 31:1 job-other 86 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Sexual purity:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: covenant, eyes:0
+whatis | what is dinosaurs in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+whatis | what is how to seek god | Job 8:5 friend 50 exact_phrase:Exact phrase:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: god, seek:0
+whatis | what is i have found a ransom | Job 33:24 elihu 84 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Redeemer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: found, ransom:0
+whatis | what is integrity | Job 31:5-6 job-other 25 concept_anchor:Theme: Integrity:0 ; token_overlap:Shared word: integrity:0 ; passage_terms:Preached vocabulary: integrity:0
+whatis | what is leviathan | Job 41:1 job-other 25 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: leviathan:0
+whatis | what is man of integrity | Job 2:3 job-other 41 concept_anchor:Theme: Integrity:0 ; concept_lexicon:Related theme: The righteous suffer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: integrity, man:0
+whatis | what is my redeemer | Job 19:25-27 job-other 28 concept_anchor:Theme: Redeemer:0 ; token_overlap:Shared word: redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+whatis | what is my redeemer lives | Job 19:25-27 job-other 53 concept_anchor:Theme: Redeemer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: live, redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+whatis | what is problem of evil | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+whatis | what is redeemer of israel | Job 19:25-27 job-other 42 concept_anchor:Theme: Redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+whatis | what is satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+whatis | what is suffering is not punishment | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+whatis | what is umpire between us | Job 9:32-35 job-other 28 concept_anchor:Theme: Mediator:0 ; token_overlap:Shared word: umpire:0
+whatis | what is where is god when it hurts | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+whatis | what is who is satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+whatis | what is why do good people suffer | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+whatis | what is why does god allow suffering | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+howto | how to behemoth | Job 40:15 job-other 24 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: behemoth:0
+howto | how to behemoth in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+howto | how to covenant with my eyes | Job 31:1 job-other 86 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Sexual purity:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: covenant, eyes:0
+howto | how to dinosaurs in the bible | Job 41:1 job-other 40 concept_anchor:Theme: Leviathan and behemoth:0
+howto | how to how to seek god | Job 8:5 friend 50 exact_phrase:Exact phrase:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: god, seek:0
+howto | how to i have found a ransom | Job 33:24 elihu 84 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Redeemer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: found, ransom:0
+howto | how to integrity | Job 31:5-6 job-other 25 concept_anchor:Theme: Integrity:0 ; token_overlap:Shared word: integrity:0 ; passage_terms:Preached vocabulary: integrity:0
+howto | how to leviathan | Job 41:1 job-other 25 concept_anchor:Theme: Leviathan and behemoth:0 ; token_overlap:Shared word: leviathan:0
+howto | how to my redeemer | Job 19:25-27 job-other 28 concept_anchor:Theme: Redeemer:0 ; token_overlap:Shared word: redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+howto | how to my redeemer lives | Job 19:25-27 job-other 93 exact_phrase:Exact phrase:0 ; concept_anchor:Theme: Redeemer:0 ; proximity:Matched words appear close together:0 ; token_overlap:Shared words: live, redeemer:0
+howto | how to problem of evil | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+howto | how to redeemer of israel | Job 19:25-27 job-other 42 concept_anchor:Theme: Redeemer:0 ; concept_lexicon:Related theme: The resurrection of the dead:0
+howto | how to satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+howto | how to suffering is not punishment | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+howto | how to umpire between us | Job 9:32-35 job-other 28 concept_anchor:Theme: Mediator:0 ; token_overlap:Shared word: umpire:0
+howto | how to where is god when it hurts | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+howto | how to who is satan in the bible | Job 1:6-7 job-other 41 concept_anchor:Theme: Satan:0 ; token_overlap:Shared word: satan:0
+howto | how to why do good people suffer | Job 1:8 job-other 40 concept_anchor:Theme: The righteous suffer:0
+howto | how to why does god allow suffering | Job 1:21 job-other 40 concept_anchor:Theme: Why God allows suffering:0
+eccl 76 what is oppression of the poor>Ecclesiastes 5:8 ; how to oppression of the poor>Ecclesiastes 5:8
+(node:12948) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

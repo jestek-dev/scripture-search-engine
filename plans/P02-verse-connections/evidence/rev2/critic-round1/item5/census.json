@@ -1,0 +1,1555 @@
+[
+ {
+  "f": "plain",
+  "q": "a cord of three strands",
+  "ref": "Ecclesiastes 4:9-12",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Friendship:0",
+   "translation_variant:Worded this way in another translation: strand, three:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "plain",
+  "q": "a season for every activity",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0",
+   "token_overlap:Shared word: season:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "plain",
+  "q": "a time for everything",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, time:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: everyth, time:0"
+  ],
+  "s": 52
+ },
+ {
+  "f": "plain",
+  "q": "a time to be born and a time to die",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: born, die, time:0"
+  ],
+  "s": 103
+ },
+ {
+  "f": "plain",
+  "q": "a time to mourn and a time to dance",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: dance, mourn, time:0",
+   "passage_terms:Preached vocabulary: mourn, time:0"
+  ],
+  "s": 103
+ },
+ {
+  "f": "plain",
+  "q": "behemoth",
+  "ref": "Job 40:15",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: behemoth:0"
+  ],
+  "s": 24
+ },
+ {
+  "f": "plain",
+  "q": "behemoth in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "chasing after wind",
+  "ref": "Ecclesiastes 2:11",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 76
+ },
+ {
+  "f": "plain",
+  "q": "covenant with my eyes",
+  "ref": "Job 31:1",
+  "k": "job-other",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Sexual purity:0",
+   "passage_terms:Preached vocabulary: covenant, eyes:0"
+  ],
+  "s": 76
+ },
+ {
+  "f": "plain",
+  "q": "dinosaurs in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "does god want me to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: enjoy, god:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 47
+ },
+ {
+  "f": "plain",
+  "q": "eat drink and enjoy",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: drink, eat, enjoy:0",
+   "passage_terms:Preached vocabulary: drink, eat, enjoy:0"
+  ],
+  "s": 53
+ },
+ {
+  "f": "plain",
+  "q": "enjoy your work",
+  "ref": "Ecclesiastes 5:18-20",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, work:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "plain",
+  "q": "enjoying gods gifts",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: enjoy, gift, gods:0",
+   "token_overlap:Shared words: enjoy, gift:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "plain",
+  "q": "enjoyment is the gift of god",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "exact_phrase:Contains \"is the gift of god\":0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: gift, god:0"
+  ],
+  "s": 76
+ },
+ {
+  "f": "plain",
+  "q": "fear of god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 45
+ },
+ {
+  "f": "plain",
+  "q": "fearing god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 45
+ },
+ {
+  "f": "plain",
+  "q": "growing old",
+  "ref": "Ecclesiastes 12:1-7",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Aging and old age:0",
+   "translation_variant:Worded this way in another translation: grow, old:0"
+  ],
+  "s": 44
+ },
+ {
+  "f": "plain",
+  "q": "how to seek god",
+  "ref": "Job 8:5",
+  "k": "friend",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: god, seek:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "plain",
+  "q": "i have found a ransom",
+  "ref": "Job 33:24",
+  "k": "elihu",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Redeemer:0"
+  ],
+  "s": 74
+ },
+ {
+  "f": "plain",
+  "q": "integrity",
+  "ref": "Job 31:5-6",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Integrity:0",
+   "token_overlap:Shared word: integrity:0",
+   "passage_terms:Preached vocabulary: integrity:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "plain",
+  "q": "is it okay to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, life:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "plain",
+  "q": "leviathan",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: leviathan:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "plain",
+  "q": "life feels meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "life is meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "making a vow",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared word: vow:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "plain",
+  "q": "man of integrity",
+  "ref": "Job 2:3",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Integrity:0",
+   "concept_lexicon:Related theme: The righteous suffer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: integrity, man:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "plain",
+  "q": "my redeemer",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "token_overlap:Exact phrase:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 34
+ },
+ {
+  "f": "plain",
+  "q": "my redeemer lives",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 82
+ },
+ {
+  "f": "plain",
+  "q": "problem of evil",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "redeemer of israel",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "plain",
+  "q": "satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "plain",
+  "q": "seasons of life",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "plain",
+  "q": "suffering is not punishment",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "to everything there is a season",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, season:0",
+   "proximity:Matched words appear close together:0"
+  ],
+  "s": 93
+ },
+ {
+  "f": "plain",
+  "q": "umpire between us",
+  "ref": "Job 9:32-35",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Mediator:0",
+   "token_overlap:Exact phrase:0"
+  ],
+  "s": 32
+ },
+ {
+  "f": "plain",
+  "q": "vanity of vanities",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0",
+   "token_overlap:Exact phrase:0"
+  ],
+  "s": 32
+ },
+ {
+  "f": "plain",
+  "q": "vow",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared word: vow:0"
+  ],
+  "s": 27
+ },
+ {
+  "f": "plain",
+  "q": "vow to god",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Oaths and vows:0"
+  ],
+  "s": 78
+ },
+ {
+  "f": "plain",
+  "q": "what does it mean to fear god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "plain",
+  "q": "what is the point of life",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "where is god when it hurts",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "who is satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "plain",
+  "q": "why do good people suffer",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "plain",
+  "q": "why do people die",
+  "ref": "Ecclesiastes 3:19-21",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Mortality:0",
+   "translation_variant:Worded this way in another translation: die, people:0",
+   "passage_terms:Preached vocabulary: die:0"
+  ],
+  "s": 46
+ },
+ {
+  "f": "plain",
+  "q": "why does god allow suffering",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is a cord of three strands",
+  "ref": "Ecclesiastes 4:9-12",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Friendship:0",
+   "translation_variant:Worded this way in another translation: strand, three:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "whatis",
+  "q": "what is a season for every activity",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0",
+   "token_overlap:Shared word: season:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "whatis",
+  "q": "what is a time for everything",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, time:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: everyth, time:0"
+  ],
+  "s": 52
+ },
+ {
+  "f": "whatis",
+  "q": "what is a time to be born and a time to die",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: born, die, time:0",
+   "passage_terms:Preached vocabulary: born, die, time:0"
+  ],
+  "s": 112
+ },
+ {
+  "f": "whatis",
+  "q": "what is a time to mourn and a time to dance",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: dance, mourn, time:0",
+   "passage_terms:Preached vocabulary: dance, mourn, time:0"
+  ],
+  "s": 112
+ },
+ {
+  "f": "whatis",
+  "q": "what is behemoth",
+  "ref": "Job 40:15",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: behemoth:0"
+  ],
+  "s": 24
+ },
+ {
+  "f": "whatis",
+  "q": "what is behemoth in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is chasing after wind",
+  "ref": "Ecclesiastes 2:11",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Vanity of life:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: chas, wind:0"
+  ],
+  "s": 85
+ },
+ {
+  "f": "whatis",
+  "q": "what is covenant with my eyes",
+  "ref": "Job 31:1",
+  "k": "job-other",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Sexual purity:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: covenant, eyes:0"
+  ],
+  "s": 86
+ },
+ {
+  "f": "whatis",
+  "q": "what is dinosaurs in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is does god want me to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: enjoy, god:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 47
+ },
+ {
+  "f": "whatis",
+  "q": "what is eat drink and enjoy",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: drink, eat, enjoy:0",
+   "passage_terms:Preached vocabulary: drink, eat, enjoy:0"
+  ],
+  "s": 53
+ },
+ {
+  "f": "whatis",
+  "q": "what is enjoy your work",
+  "ref": "Ecclesiastes 5:18-20",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, work:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "whatis",
+  "q": "what is enjoying gods gifts",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: enjoy, gift, gods:0",
+   "token_overlap:Shared words: enjoy, gift:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "whatis",
+  "q": "what is enjoyment is the gift of god",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "exact_phrase:Contains \"is the gift of god\":0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: gift, god:0"
+  ],
+  "s": 76
+ },
+ {
+  "f": "whatis",
+  "q": "what is fearing god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 45
+ },
+ {
+  "f": "whatis",
+  "q": "what is growing old",
+  "ref": "Ecclesiastes 12:1-7",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Aging and old age:0",
+   "translation_variant:Worded this way in another translation: grow, old:0"
+  ],
+  "s": 44
+ },
+ {
+  "f": "whatis",
+  "q": "what is how to seek god",
+  "ref": "Job 8:5",
+  "k": "friend",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: god, seek:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "whatis",
+  "q": "what is i have found a ransom",
+  "ref": "Job 33:24",
+  "k": "elihu",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Redeemer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: found, ransom:0"
+  ],
+  "s": 84
+ },
+ {
+  "f": "whatis",
+  "q": "what is integrity",
+  "ref": "Job 31:5-6",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Integrity:0",
+   "token_overlap:Shared word: integrity:0",
+   "passage_terms:Preached vocabulary: integrity:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "whatis",
+  "q": "what is is it okay to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, life:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "whatis",
+  "q": "what is leviathan",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: leviathan:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "whatis",
+  "q": "what is life feels meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is life is meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is man of integrity",
+  "ref": "Job 2:3",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Integrity:0",
+   "concept_lexicon:Related theme: The righteous suffer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: integrity, man:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "whatis",
+  "q": "what is my redeemer",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "token_overlap:Shared word: redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "whatis",
+  "q": "what is my redeemer lives",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: live, redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 53
+ },
+ {
+  "f": "whatis",
+  "q": "what is oppression of the poor",
+  "ref": "Ecclesiastes 5:8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: oppression, poor:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "whatis",
+  "q": "what is problem of evil",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is redeemer of israel",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "whatis",
+  "q": "what is satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "whatis",
+  "q": "what is seasons of life",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "whatis",
+  "q": "what is suffering is not punishment",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is to everything there is a season",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, season:0",
+   "proximity:Matched words appear close together:0"
+  ],
+  "s": 93
+ },
+ {
+  "f": "whatis",
+  "q": "what is umpire between us",
+  "ref": "Job 9:32-35",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Mediator:0",
+   "token_overlap:Shared word: umpire:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "whatis",
+  "q": "what is vanity of vanities",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0",
+   "token_overlap:Shared word: vanity:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "whatis",
+  "q": "what is vow",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared word: vow:0"
+  ],
+  "s": 27
+ },
+ {
+  "f": "whatis",
+  "q": "what is vow to god",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared words: god, vow:0"
+  ],
+  "s": 82
+ },
+ {
+  "f": "whatis",
+  "q": "what is what does it mean to fear god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "whatis",
+  "q": "what is what is the point of life",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is where is god when it hurts",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is who is satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "whatis",
+  "q": "what is why do good people suffer",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "whatis",
+  "q": "what is why do people die",
+  "ref": "Ecclesiastes 3:19-21",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Mortality:0",
+   "translation_variant:Worded this way in another translation: die, people:0",
+   "passage_terms:Preached vocabulary: die:0"
+  ],
+  "s": 46
+ },
+ {
+  "f": "whatis",
+  "q": "what is why does god allow suffering",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to a cord of three strands",
+  "ref": "Ecclesiastes 4:9-12",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Friendship:0",
+   "translation_variant:Worded this way in another translation: strand, three:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "howto",
+  "q": "how to a season for every activity",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0",
+   "token_overlap:Shared word: season:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "howto",
+  "q": "how to a time for everything",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, time:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: everyth, time:0"
+  ],
+  "s": 52
+ },
+ {
+  "f": "howto",
+  "q": "how to a time to be born and a time to die",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: born, die, time:0",
+   "passage_terms:Preached vocabulary: born, die, time:0"
+  ],
+  "s": 112
+ },
+ {
+  "f": "howto",
+  "q": "how to a time to mourn and a time to dance",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: dance, mourn, time:0",
+   "passage_terms:Preached vocabulary: dance, mourn, time:0"
+  ],
+  "s": 112
+ },
+ {
+  "f": "howto",
+  "q": "how to behemoth",
+  "ref": "Job 40:15",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: behemoth:0"
+  ],
+  "s": 24
+ },
+ {
+  "f": "howto",
+  "q": "how to behemoth in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to chasing after wind",
+  "ref": "Ecclesiastes 2:11",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Vanity of life:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: chas, wind:0"
+  ],
+  "s": 85
+ },
+ {
+  "f": "howto",
+  "q": "how to covenant with my eyes",
+  "ref": "Job 31:1",
+  "k": "job-other",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Sexual purity:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: covenant, eyes:0"
+  ],
+  "s": 86
+ },
+ {
+  "f": "howto",
+  "q": "how to dinosaurs in the bible",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to does god want me to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: enjoy, god:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 47
+ },
+ {
+  "f": "howto",
+  "q": "how to eat drink and enjoy",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: drink, eat, enjoy:0",
+   "passage_terms:Preached vocabulary: drink, eat, enjoy:0"
+  ],
+  "s": 53
+ },
+ {
+  "f": "howto",
+  "q": "how to enjoy your work",
+  "ref": "Ecclesiastes 5:18-20",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, work:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "howto",
+  "q": "how to enjoying gods gifts",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "proximity:Matched words appear close together:0",
+   "passage_terms:Preached vocabulary: enjoy, gift, gods:0",
+   "token_overlap:Shared words: enjoy, gift:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "howto",
+  "q": "how to enjoyment is the gift of god",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "exact_phrase:Contains \"is the gift of god\":0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: gift, god:0"
+  ],
+  "s": 76
+ },
+ {
+  "f": "howto",
+  "q": "how to fearing god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 45
+ },
+ {
+  "f": "howto",
+  "q": "how to growing old",
+  "ref": "Ecclesiastes 12:1-7",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Aging and old age:0",
+   "translation_variant:Worded this way in another translation: grow, old:0"
+  ],
+  "s": 44
+ },
+ {
+  "f": "howto",
+  "q": "how to how to seek god",
+  "ref": "Job 8:5",
+  "k": "friend",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: god, seek:0"
+  ],
+  "s": 50
+ },
+ {
+  "f": "howto",
+  "q": "how to i have found a ransom",
+  "ref": "Job 33:24",
+  "k": "elihu",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Redeemer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: found, ransom:0"
+  ],
+  "s": 84
+ },
+ {
+  "f": "howto",
+  "q": "how to integrity",
+  "ref": "Job 31:5-6",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Integrity:0",
+   "token_overlap:Shared word: integrity:0",
+   "passage_terms:Preached vocabulary: integrity:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "howto",
+  "q": "how to is it okay to enjoy life",
+  "ref": "Ecclesiastes 3:12-13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Enjoying God's gifts:0",
+   "translation_variant:Worded this way in another translation: enjoy, life:0",
+   "passage_terms:Preached vocabulary: enjoy:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "howto",
+  "q": "how to leviathan",
+  "ref": "Job 41:1",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Leviathan and behemoth:0",
+   "token_overlap:Shared word: leviathan:0"
+  ],
+  "s": 25
+ },
+ {
+  "f": "howto",
+  "q": "how to life feels meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to life is meaningless",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to my redeemer",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "token_overlap:Shared word: redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "howto",
+  "q": "how to my redeemer lives",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Redeemer:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: live, redeemer:0"
+  ],
+  "s": 93
+ },
+ {
+  "f": "howto",
+  "q": "how to oppression of the poor",
+  "ref": "Ecclesiastes 5:8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: oppression, poor:0"
+  ],
+  "s": 48
+ },
+ {
+  "f": "howto",
+  "q": "how to problem of evil",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to redeemer of israel",
+  "ref": "Job 19:25-27",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Redeemer:0",
+   "concept_lexicon:Related theme: The resurrection of the dead:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "howto",
+  "q": "how to satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "howto",
+  "q": "how to seasons of life",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Seasons of life:0",
+   "passage_terms:Preached vocabulary: season:0"
+  ],
+  "s": 42
+ },
+ {
+  "f": "howto",
+  "q": "how to suffering is not punishment",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to to everything there is a season",
+  "ref": "Ecclesiastes 3:1-8",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Seasons of life:0",
+   "token_overlap:Shared words: everyth, season:0",
+   "proximity:Matched words appear close together:0"
+  ],
+  "s": 93
+ },
+ {
+  "f": "howto",
+  "q": "how to umpire between us",
+  "ref": "Job 9:32-35",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Mediator:0",
+   "token_overlap:Shared word: umpire:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "howto",
+  "q": "how to vanity of vanities",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0",
+   "token_overlap:Shared word: vanity:0"
+  ],
+  "s": 28
+ },
+ {
+  "f": "howto",
+  "q": "how to vow",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared word: vow:0"
+  ],
+  "s": 27
+ },
+ {
+  "f": "howto",
+  "q": "how to vow to god",
+  "ref": "Ecclesiastes 5:4-5",
+  "k": "eccl",
+  "fam": [
+   "exact_phrase:Exact phrase:0",
+   "concept_anchor:Theme: Oaths and vows:0",
+   "token_overlap:Shared words: god, vow:0"
+  ],
+  "s": 82
+ },
+ {
+  "f": "howto",
+  "q": "how to what does it mean to fear god",
+  "ref": "Ecclesiastes 12:13",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: The fear of the LORD:0",
+   "proximity:Matched words appear close together:0",
+   "token_overlap:Shared words: fear, god:0"
+  ],
+  "s": 43
+ },
+ {
+  "f": "howto",
+  "q": "how to what is the point of life",
+  "ref": "Ecclesiastes 1:2-3",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Vanity of life:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to where is god when it hurts",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to who is satan in the bible",
+  "ref": "Job 1:6-7",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Satan:0",
+   "token_overlap:Shared word: satan:0"
+  ],
+  "s": 41
+ },
+ {
+  "f": "howto",
+  "q": "how to why do good people suffer",
+  "ref": "Job 1:8",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: The righteous suffer:0"
+  ],
+  "s": 40
+ },
+ {
+  "f": "howto",
+  "q": "how to why do people die",
+  "ref": "Ecclesiastes 3:19-21",
+  "k": "eccl",
+  "fam": [
+   "concept_anchor:Theme: Mortality:0",
+   "translation_variant:Worded this way in another translation: die, people:0",
+   "passage_terms:Preached vocabulary: die:0"
+  ],
+  "s": 46
+ },
+ {
+  "f": "howto",
+  "q": "how to why does god allow suffering",
+  "ref": "Job 1:21",
+  "k": "job-other",
+  "fam": [
+   "concept_anchor:Theme: Why God allows suffering:0"
+  ],
+  "s": 40
+ }
+]

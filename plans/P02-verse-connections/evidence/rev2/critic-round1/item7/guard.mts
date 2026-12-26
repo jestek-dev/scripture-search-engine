@@ -1,0 +1,12 @@
+import { DatabaseSync } from 'node:sqlite'; import { readFileSync, readdirSync } from 'node:fs'; import { join } from 'node:path';
+const R='/home/user/scripture-search-engine'; const { createEngine } = await import(R+'/engine/dist/index.js'); const { parseAnchorRef } = await import(R+'/pipeline/src/importers/ontologyImporter.js').catch(()=>import(R+'/pipeline/src/importers/ontologyImporter.ts'));
+const db=new DatabaseSync('/tmp/critic-item7/shelf.db',{readOnly:true}); const port={async execute(q:string,p:readonly any[]=[]){return {rows:db.prepare(q).all(...(p as never[])) as any[]};},async close(){}};
+const e=await createEngine(port as any,{}); const hits:string[]=[]; let guards=0;
+for(const n of readdirSync(join(R,'eval/golden')).filter(n=>n.endsWith('.json'))){const f=JSON.parse(readFileSync(join(R,'eval/golden',n),'utf8')); if(!f.mustNotRank?.length||!f.query) continue; 
+ for(const q of [f.query,...(f.additionalQueries??[])]){const r:any=await e.research(q); const rows=(r.results??[]).slice(0,10); for(const g of f.mustNotRank){guards++; let a:any; try{a=parseAnchorRef(g.ref??g.reference)}catch{continue}; const s=a.start??a.startVerseId??a.startId,t=a.end??a.endVerseId??a.endId; if(s===undefined){console.log(a);process.exit();}
+  rows.forEach((row:any,i:number)=>{const id=(x:any)=>Number(x.targetId.split(':')[1]); const head=id(row)>=s&&id(row)<=t; const any=(row.verses??[row]).some((x:any)=>id(x)>=s&&id(x)<=t); if(any&&!head) hits.push(`${n} "${q}" guard ${g.ref??g.reference} inside #${i+1} ${row.reference}`);});}}}
+console.log({guards,missedByGate:hits.length,hits:hits.slice(0,10)});
+// how often would a shelf range already be partly on the page
+const qs=(db.prepare('SELECT DISTINCT phrase FROM concept_lexicon ORDER BY phrase').all() as any[]).map(r=>r.phrase); let ov=0,tot=0,sr=0; const st=db.prepare("select start_verse_id s,end_verse_id e from shelf_anchors a join concepts c on c.id=a.concept_id where c.label=?");
+for(const q of qs){const r:any=await e.research(q); const ids=new Set((r.results??[]).flatMap((x:any)=>(x.verses??[x]).map((y:any)=>Number(y.targetId.split(':')[1])))); const labels=new Set((r.results??[]).flatMap((x:any)=>x.reasons.filter((y:any)=>y.label.startsWith('Theme: ')).map((y:any)=>y.label.slice(7)))); let o=false; for(const l of labels) for(const s of st.all(l as string) as any[]){tot++; if([...ids].some((i:any)=>i>=s.s&&i<=s.e)){o=true;sr++;}} if(o)ov++;}
+console.log({searches:qs.length,searchesWithShelfRangeAlreadyPartlyOnPage:ov,rangesOverlapping:sr,ofRanges:tot});

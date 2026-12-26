@@ -1,0 +1,14 @@
+import * as T from '/home/user/scripture-search-engine/engine/src/tokenizer/index.ts';
+import { DatabaseSync } from 'node:sqlite'; import {readFileSync} from 'node:fs';
+const nt=(T as any).normalizeToken; for (const w of ['praying','prayer','prayed','loved','love','loves']) console.log(w,nt(w));
+const src=readFileSync('/home/user/scripture-search-engine/engine/src/tokenizer/index.ts','utf8');
+const SW=new Set([...src.split('new Set([')[1].split(']);')[0].replace(/\/\/.*/g,'').matchAll(/'([^']+)'/g)].map(m=>m[1]));
+const db=new DatabaseSync('/home/user/scripture-search-engine/pipeline/output/fixture.db',{readOnly:true});
+const V=db.prepare('select v.*,b.name bn from verses v join books b on b.id=book_id order by v.id').all() as any[];
+const P=new Map<string,number>(); for(const v of V) for(const w of new Set((v.text.toLowerCase().match(/[\p{L}\p{N}]+(?:[’\-][\p{L}\p{N}]+)*/gu)??[]) as string[])) P.set(w,(P.get(w)??0)+1);
+console.log('unlisted-by-tokenizer, not on function list, >=3 letters:',[...P].filter(([w])=>w.length>2&&!SW.has(w)&&nt(w.replace(/[’]/g,''))===null).map(x=>x.join(':')).join(' '));
+const pos=(re:RegExp,b:string,c:number,vv:number)=>{const l=V.filter(v=>re.test(v.text));return [l.length,l.findIndex(v=>v.bn===b&&v.chapter===c&&v.verse===vv)+1]};
+console.log('father pos John 10:30',pos(/\bfather\b/i,'John',10,30),'love ⊃ John 3:16',pos(/\blove\b/i,'John',3,16),'loved',pos(/\bloved\b/i,'John',3,16));
+const q=(s:string)=>db.prepare('select b.name||" "||chapter||":"||verse r from verses_fts f join verses v on v.id=f.rowid join books b on b.id=book_id where verses_fts match ?'.replaceAll('" "',"' '").replaceAll('":"',"':'")).all('"'+s+'"').map((x:any)=>x.r);
+for(const s of ["give to caesar what is caesar's","give to caesar","what is caesar's","the things that are caesar's"]) console.log(s,q(s));
+console.log('might noun', V.filter(v=>/\b(your|his|my|all|their|of) might\b/i.test(v.text)).length, V.filter(v=>/Deuteronomy/.test(v.bn)&&v.chapter==6&&v.verse==5).map(v=>v.text));
