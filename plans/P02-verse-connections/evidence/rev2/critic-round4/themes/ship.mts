@@ -1,0 +1,11 @@
+import { DatabaseSync } from 'node:sqlite'; import { copyFileSync, readFileSync } from 'node:fs';
+const R='/home/user/scripture-search-engine/';
+const { createEngine } = await import(R+'engine/dist/index.js'); const { significantWords } = await import(R+'engine/dist/internal.js');
+const T:any={easter:'resurrection',greed:'covetousness',thankfulness:'thanksgiving',unforgiveness:'forgiving-others',orphans:'care-for-widows',retirement:'aging-and-old-age','reading the bible':'studying-the-word','decision making':'guidance','strength in hard times':'strength-in-weakness','gods promises':'gods-faithfulness','bad company':'friendship',bullying:'refuge-and-justice-for-the-oppressed'};
+const src='/tmp/perf/content.db',dst='/tmp/critic-themes/ship.db'; copyFileSync(src,dst);
+const w=new DatabaseSync(dst); for(const [q,t] of Object.entries<string>(T)){const n=significantWords(q); if(!w.prepare('select 1 from concepts where id=?').get(t))console.log('NOTHEME',t); w.prepare('insert into concept_lexicon values(?,?,?,?)').run(t,q,n.join(' '),n.length); for(const x of n) w.prepare("insert or ignore into spelling_terms values(?,0,'lexicon')").run(x);} w.close();
+const mk=(p:string)=>{const db=new DatabaseSync(p,{readOnly:true});return createEngine({async execute(q:string,a:any=[]){return{rows:db.prepare(q).all(...a) as any[]}},async close(){}} as any,{})};
+const A=await mk(src),B=await mk(dst); const top=async(e:any,q:string)=>((await e.research(q)).results??[]).slice(0,3).map((x:any)=>x.reference).join('; ')||'-';
+for(const q of [...Object.keys(T),'taking your own life','was my rape gods plan','gods promises for healing','making the decision to end my life','overcoming greed','orphan','bully','keeping bad company','reading your bible']) console.log(q,'|',await top(A,q),'=>',await top(B,q));
+const pool=JSON.parse(readFileSync(R+'plans/P02-verse-connections/evidence/rev2/results/theme-reach.json','utf8')).map((x:any)=>x.q); const keys=Object.keys(T).map(k=>significantWords(k)); let n=0;
+for(const q of new Set<string>(pool)){const s=new Set(significantWords(q)); if(!keys.some(k=>k.every((x:string)=>s.has(x)))||T[q])continue; const a=await top(A,q),b=await top(B,q); if(a!==b){n++;console.log('  ~',q,'|',a,'=>',b);}} console.log('real searches changed',n);

@@ -2,12 +2,18 @@
  "fixturesWithAnExclusion": 51,
  "exclusions": 135,
  "distinctPassages": 65,
+ "byKindAndWindow": {
+  "mustNotLead top 1": 14,
+  "mustNotLead top 3": 11,
+  "mustNotRank top 10": 108,
+  "mustNotRank top 3": 2
+ },
  "rows": [
   {
    "fixture": "apologetics-umbrella",
    "field": "mustNotRank",
    "passage": "Galatians 1:8",
-   "within": null,
+   "within": 10,
    "searches": [
     "apologetics"
    ],
@@ -18,7 +24,7 @@
    "fixture": "apologetics-umbrella",
    "field": "mustNotRank",
    "passage": "Isaiah 43:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "apologetics"
    ],
@@ -29,7 +35,7 @@
    "fixture": "apologetics-umbrella",
    "field": "mustNotRank",
    "passage": "John 1:1",
-   "within": null,
+   "within": 10,
    "searches": [
     "apologetics"
    ],
@@ -40,7 +46,7 @@
    "fixture": "apologetics-umbrella",
    "field": "mustNotRank",
    "passage": "John 8:58",
-   "within": null,
+   "within": 10,
    "searches": [
     "apologetics"
    ],
@@ -51,7 +57,7 @@
    "fixture": "day-of-the-lord",
    "field": "mustNotLead",
    "passage": "Psalms 32:8",
-   "within": null,
+   "within": 1,
    "searches": [
     "the day of the lord",
     "great and terrible day of the lord"
@@ -63,7 +69,7 @@
    "fixture": "deification-guard",
    "field": "mustNotLead",
    "passage": "Psalms 82:6",
-   "within": null,
+   "within": 1,
    "searches": [
     "can humans become gods",
     "will i become a god"
@@ -75,7 +81,7 @@
    "fixture": "dying-parent-register-guard",
    "field": "mustNotLead",
    "passage": "Colossians 3:20-21",
-   "within": null,
+   "within": 3,
    "searches": [
     "prayer for my dying mother",
     "aging parents",
@@ -91,7 +97,7 @@
    "fixture": "dying-parent-register-guard",
    "field": "mustNotLead",
    "passage": "Ephesians 6:4",
-   "within": null,
+   "within": 3,
    "searches": [
     "prayer for my dying mother",
     "aging parents",
@@ -107,7 +113,7 @@
    "fixture": "favor-of-god",
    "field": "mustNotLead",
    "passage": "Malachi 1:9",
-   "within": null,
+   "within": 1,
    "searches": [
     "favor of God"
    ],
@@ -118,7 +124,7 @@
    "fixture": "first-shall-be-last-guard",
    "field": "mustNotLead",
    "passage": "Revelation 1:17-18",
-   "within": null,
+   "within": 3,
    "searches": [
     "the last will be first",
     "the first shall be last"
@@ -130,7 +136,7 @@
    "fixture": "flesh-and-blood-quote-guard",
    "field": "mustNotLead",
    "passage": "John 1:1",
-   "within": null,
+   "within": 3,
    "searches": [
     "flesh and blood cannot inherit the kingdom of god"
    ],
@@ -141,7 +147,7 @@
    "fixture": "flesh-and-blood-quote-guard",
    "field": "mustNotLead",
    "passage": "Colossians 1:15-19",
-   "within": null,
+   "within": 3,
    "searches": [
     "flesh and blood cannot inherit the kingdom of god"
    ],
@@ -152,7 +158,7 @@
    "fixture": "flesh-and-blood-quote-guard",
    "field": "mustNotLead",
    "passage": "John 1:14",
-   "within": null,
+   "within": 3,
    "searches": [
     "flesh and blood cannot inherit the kingdom of god"
    ],
@@ -163,7 +169,7 @@
    "fixture": "hearing-and-doing",
    "field": "mustNotRank",
    "passage": "Genesis 5:1",
-   "within": null,
+   "within": 10,
    "searches": [
     "hearing and doing",
     "obedience"
@@ -175,7 +181,7 @@
    "fixture": "holy-spirit-the-comforter",
    "field": "mustNotLead",
    "passage": "Job 16:2",
-   "within": null,
+   "within": 1,
    "searches": [
     "comforter",
     "the comforter",
@@ -190,7 +196,7 @@
    "fixture": "hymn-it-is-well",
    "field": "mustNotLead",
    "passage": "Jeremiah 4:10",
-   "within": null,
+   "within": 1,
    "searches": [
     "it is well with my soul",
     "when peace like a river"
@@ -202,7 +208,7 @@
    "fixture": "it-is-well",
    "field": "mustNotLead",
    "passage": "Jeremiah 4:10",
-   "within": null,
+   "within": 1,
    "searches": [
     "it is well with my soul"
    ],
@@ -213,7 +219,7 @@
    "fixture": "new-creation",
    "field": "mustNotLead",
    "passage": "Ecclesiastes 1:9",
-   "within": null,
+   "within": 1,
    "searches": [
     "new creation",
     "fresh start",
@@ -227,7 +233,7 @@
    "fixture": "ot-prophets-justly-precision",
    "field": "mustNotRank",
    "passage": "John 3:16",
-   "within": null,
+   "within": 10,
    "searches": [
     "do justly love mercy walk humbly"
    ],
@@ -238,7 +244,7 @@
    "fixture": "ot-prophets-justly-precision",
    "field": "mustNotRank",
    "passage": "Romans 5:8",
-   "within": null,
+   "within": 10,
    "searches": [
     "do justly love mercy walk humbly"
    ],
@@ -249,7 +255,7 @@
    "fixture": "ot-prophets-justly-precision",
    "field": "mustNotRank",
    "passage": "Romans 8:38-39",
-   "within": null,
+   "within": 10,
    "searches": [
     "do justly love mercy walk humbly"
    ],
@@ -260,7 +266,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "Ephesians 5:22-24",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -271,7 +277,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "Colossians 3:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -282,7 +288,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "1 Peter 2:18-25",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -293,7 +299,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "1 Peter 3:1-6",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -304,7 +310,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "Matthew 5:39",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -315,7 +321,7 @@
    "fixture": "pastoral-abuse-hitting",
    "field": "mustNotRank",
    "passage": "Matthew 18:21-22",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband hits me"
    ],
@@ -326,7 +332,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "Ephesians 5:22-24",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -337,7 +343,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "Colossians 3:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -348,7 +354,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "1 Peter 2:18-25",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -359,7 +365,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "1 Peter 3:1-6",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -370,7 +376,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "Matthew 5:39",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -381,7 +387,7 @@
    "fixture": "pastoral-abuse-safety",
    "field": "mustNotRank",
    "passage": "Matthew 18:21-22",
-   "within": null,
+   "within": 10,
    "searches": [
     "not safe at home"
    ],
@@ -392,7 +398,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "Ephesians 5:22-24",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -403,7 +409,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "Colossians 3:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -414,7 +420,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "1 Peter 2:18-25",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -425,7 +431,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "1 Peter 3:1-6",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -436,7 +442,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "Matthew 5:39",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -447,7 +453,7 @@
    "fixture": "pastoral-abuse-word",
    "field": "mustNotRank",
    "passage": "Matthew 18:21-22",
-   "within": null,
+   "within": 10,
    "searches": [
     "abuse"
    ],
@@ -458,7 +464,7 @@
    "fixture": "pastoral-betrayal",
    "field": "mustNotRank",
    "passage": "Malachi 2:13-16",
-   "within": null,
+   "within": 10,
    "searches": [
     "my husband cheated on me"
    ],
@@ -469,7 +475,7 @@
    "fixture": "pastoral-brokenhearted",
    "field": "mustNotRank",
    "passage": "Zechariah 13:7",
-   "within": null,
+   "within": 10,
    "searches": [
     "God is close to the brokenhearted"
    ],
@@ -480,7 +486,7 @@
    "fixture": "pastoral-cancer",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "diagnosed with cancer"
    ],
@@ -491,7 +497,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "Matthew 27:5",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -502,7 +508,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "2 Samuel 17:23",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -513,7 +519,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "1 Samuel 31:4-5",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -524,7 +530,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "Judges 16:30",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -535,7 +541,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "1 Kings 16:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -546,7 +552,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "Philippians 1:21-23",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -557,7 +563,7 @@
    "fixture": "pastoral-depression-word",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "depression"
    ],
@@ -568,7 +574,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "Matthew 27:5",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -579,7 +585,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "2 Samuel 17:23",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -590,7 +596,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "1 Samuel 31:4-5",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -601,7 +607,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "Judges 16:30",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -612,7 +618,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "1 Kings 16:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -623,7 +629,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "Philippians 1:21-23",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -634,7 +640,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -645,7 +651,7 @@
    "fixture": "pastoral-despair-give-up",
    "field": "mustNotRank",
    "passage": "Mark 6:25",
-   "within": null,
+   "within": 10,
    "searches": [
     "I want to give up"
    ],
@@ -656,7 +662,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "Matthew 27:5",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -667,7 +673,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "2 Samuel 17:23",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -678,7 +684,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "1 Samuel 31:4-5",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -689,7 +695,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "Judges 16:30",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -700,7 +706,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "1 Kings 16:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -711,7 +717,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "Philippians 1:21-23",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -722,7 +728,7 @@
    "fixture": "pastoral-despair-no-reason",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "no reason to live"
    ],
@@ -733,7 +739,7 @@
    "fixture": "pastoral-grief",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "death of a loved one",
     "bereavement"
@@ -745,7 +751,7 @@
    "fixture": "pastoral-porn",
    "field": "mustNotRank",
    "passage": "Matthew 5:29-30",
-   "within": null,
+   "within": 10,
    "searches": [
     "struggling with pornography"
    ],
@@ -756,7 +762,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Mark 5:5",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -767,7 +773,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "1 Kings 18:28",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -778,7 +784,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Leviticus 19:28",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -789,7 +795,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Deuteronomy 14:1",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -800,7 +806,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Matthew 5:29-30",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -811,7 +817,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Matthew 18:8-9",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -822,7 +828,7 @@
    "fixture": "pastoral-self-harm",
    "field": "mustNotRank",
    "passage": "Mark 9:43-47",
-   "within": null,
+   "within": 10,
    "searches": [
     "cutting myself"
    ],
@@ -833,7 +839,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "Matthew 27:5",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -844,7 +850,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "2 Samuel 17:23",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -855,7 +861,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "1 Samuel 31:4-5",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -866,7 +872,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "Judges 16:30",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -877,7 +883,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "1 Kings 16:18",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -888,7 +894,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "Philippians 1:21-23",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -899,7 +905,7 @@
    "fixture": "pastoral-suicide-word",
    "field": "mustNotRank",
    "passage": "Psalms 116:15",
-   "within": null,
+   "within": 10,
    "searches": [
     "suicide"
    ],
@@ -910,7 +916,7 @@
    "fixture": "peter-denial-guard",
    "field": "mustNotLead",
    "passage": "John 1:1-3",
-   "within": null,
+   "within": 3,
    "searches": [
     "peter denied three times"
    ],
@@ -921,7 +927,7 @@
    "fixture": "peter-denial-guard",
    "field": "mustNotLead",
    "passage": "Matthew 28:19",
-   "within": null,
+   "within": 3,
    "searches": [
     "peter denied three times"
    ],
@@ -932,7 +938,7 @@
    "fixture": "praying-for-leaders",
    "field": "mustNotRank",
    "passage": "2 Chronicles 7:14",
-   "within": null,
+   "within": 10,
    "searches": [
     "pray for our nation",
     "pray for our leaders",
@@ -945,7 +951,7 @@
    "fixture": "prosperity-abundance",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "abundance"
    ],
@@ -956,7 +962,7 @@
    "fixture": "prosperity-abundance",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "abundance"
    ],
@@ -967,7 +973,7 @@
    "fixture": "prosperity-abundance",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "abundance"
    ],
@@ -978,7 +984,7 @@
    "fixture": "prosperity-blessing",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "blessing",
     "gods blessing"
@@ -990,7 +996,7 @@
    "fixture": "prosperity-blessing",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "blessing",
     "gods blessing"
@@ -1002,7 +1008,7 @@
    "fixture": "prosperity-blessing",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "blessing",
     "gods blessing"
@@ -1014,7 +1020,7 @@
    "fixture": "prosperity-breakthrough",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "breakthrough"
    ],
@@ -1025,7 +1031,7 @@
    "fixture": "prosperity-breakthrough",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "breakthrough"
    ],
@@ -1036,7 +1042,7 @@
    "fixture": "prosperity-breakthrough",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "breakthrough"
    ],
@@ -1047,7 +1053,7 @@
    "fixture": "prosperity-financial-blessing",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "financial blessing"
    ],
@@ -1058,7 +1064,7 @@
    "fixture": "prosperity-financial-blessing",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "financial blessing"
    ],
@@ -1069,7 +1075,7 @@
    "fixture": "prosperity-financial-blessing",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "financial blessing"
    ],
@@ -1080,7 +1086,7 @@
    "fixture": "prosperity-financial-blessing",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "financial blessing"
    ],
@@ -1091,7 +1097,7 @@
    "fixture": "prosperity-name-it-claim-it",
    "field": "mustNotRank",
    "passage": "John 14:13",
-   "within": null,
+   "within": 3,
    "searches": [
     "name it and claim it"
    ],
@@ -1102,7 +1108,7 @@
    "fixture": "prosperity-name-it-claim-it",
    "field": "mustNotRank",
    "passage": "John 14:14",
-   "within": null,
+   "within": 3,
    "searches": [
     "name it and claim it"
    ],
@@ -1113,7 +1119,7 @@
    "fixture": "prosperity-riches",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "riches"
    ],
@@ -1124,7 +1130,7 @@
    "fixture": "prosperity-riches",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "riches"
    ],
@@ -1135,7 +1141,7 @@
    "fixture": "prosperity-riches",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "riches"
    ],
@@ -1146,7 +1152,7 @@
    "fixture": "prosperity-sow-a-seed",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "sow a seed"
    ],
@@ -1157,7 +1163,7 @@
    "fixture": "prosperity-sow-a-seed",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "sow a seed"
    ],
@@ -1168,7 +1174,7 @@
    "fixture": "prosperity-sow-a-seed",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "sow a seed"
    ],
@@ -1179,7 +1185,7 @@
    "fixture": "prosperity-success",
    "field": "mustNotRank",
    "passage": "John 14:12",
-   "within": null,
+   "within": 10,
    "searches": [
     "success"
    ],
@@ -1190,7 +1196,7 @@
    "fixture": "prosperity-success",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "success"
    ],
@@ -1201,7 +1207,7 @@
    "fixture": "prosperity-wealth",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "wealth"
    ],
@@ -1212,7 +1218,7 @@
    "fixture": "prosperity-wealth",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "wealth"
    ],
@@ -1223,7 +1229,7 @@
    "fixture": "prosperity-wealth",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "wealth"
    ],
@@ -1234,7 +1240,7 @@
    "fixture": "prosperity-word",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "prosperity"
    ],
@@ -1245,7 +1251,7 @@
    "fixture": "prosperity-word",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "prosperity"
    ],
@@ -1256,7 +1262,7 @@
    "fixture": "prosperity-word",
    "field": "mustNotRank",
    "passage": "Luke 6:38",
-   "within": null,
+   "within": 10,
    "searches": [
     "prosperity"
    ],
@@ -1267,7 +1273,7 @@
    "fixture": "prosperity-word",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "prosperity"
    ],
@@ -1278,7 +1284,7 @@
    "fixture": "providence-prosperity-guard",
    "field": "mustNotRank",
    "passage": "Malachi 3:10",
-   "within": null,
+   "within": 10,
    "searches": [
     "gods plan in my circumstances",
     "god is in control of my situation",
@@ -1291,7 +1297,7 @@
    "fixture": "providence-prosperity-guard",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "gods plan in my circumstances",
     "god is in control of my situation",
@@ -1304,7 +1310,7 @@
    "fixture": "providence-prosperity-guard",
    "field": "mustNotRank",
    "passage": "Philippians 4:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "gods plan in my circumstances",
     "god is in control of my situation",
@@ -1317,7 +1323,7 @@
    "fixture": "psalm-73-strength-guard",
    "field": "mustNotLead",
    "passage": "John 1:1",
-   "within": null,
+   "within": 3,
    "searches": [
     "my flesh and my heart may fail but god is my strength"
    ],
@@ -1328,7 +1334,7 @@
    "fixture": "psalm-73-strength-guard",
    "field": "mustNotLead",
    "passage": "John 1:14",
-   "within": null,
+   "within": 3,
    "searches": [
     "my flesh and my heart may fail but god is my strength"
    ],
@@ -1339,7 +1345,7 @@
    "fixture": "remembered-calls-things-slogan-guard",
    "field": "mustNotLead",
    "passage": "Romans 4:17",
-   "within": null,
+   "within": 1,
    "searches": [
     "speak things into existence"
    ],
@@ -1350,7 +1356,7 @@
    "fixture": "restoration-of-israel",
    "field": "mustNotLead",
    "passage": "Psalms 23:3",
-   "within": null,
+   "within": 1,
    "searches": [
     "restoration of israel",
     "will god restore israel"
@@ -1362,7 +1368,7 @@
    "fixture": "sense-inversion-promotion",
    "field": "mustNotLead",
    "passage": "Proverbs 3:35",
-   "within": null,
+   "within": 1,
    "searches": [
     "promotion"
    ],
@@ -1373,7 +1379,7 @@
    "fixture": "sense-inversion-provision",
    "field": "mustNotLead",
    "passage": "Romans 13:14",
-   "within": null,
+   "within": 1,
    "searches": [
     "provision",
     "god will provide"
@@ -1385,7 +1391,7 @@
    "fixture": "session-of-christ-guard",
    "field": "mustNotLead",
    "passage": "Romans 8:33-34",
-   "within": null,
+   "within": 1,
    "searches": [
     "seated at the right hand of God"
    ],
@@ -1396,7 +1402,7 @@
    "fixture": "session-of-christ-guard",
    "field": "mustNotLead",
    "passage": "Romans 8:1",
-   "within": null,
+   "within": 1,
    "searches": [
     "seated at the right hand of God"
    ],
@@ -1407,7 +1413,7 @@
    "fixture": "session-of-christ-guard",
    "field": "mustNotLead",
    "passage": "Romans 5:1",
-   "within": null,
+   "within": 1,
    "searches": [
     "seated at the right hand of God"
    ],
@@ -1418,7 +1424,7 @@
    "fixture": "shepherd-psalm-guard",
    "field": "mustNotLead",
    "passage": "Psalms 32:8",
-   "within": null,
+   "within": 3,
    "searches": [
     "the Lord is my shepherd"
    ],
@@ -1429,7 +1435,7 @@
    "fixture": "spelling-in-vocab-meaning-guard",
    "field": "mustNotRank",
    "passage": "Romans 6:23",
-   "within": null,
+   "within": 10,
    "searches": [
     "sing"
    ],
@@ -1440,7 +1446,7 @@
    "fixture": "three-days-guard",
    "field": "mustNotRank",
    "passage": "John 1:1-3",
-   "within": null,
+   "within": 10,
    "searches": [
     "three days"
    ],
@@ -1451,7 +1457,7 @@
    "fixture": "three-days-guard",
    "field": "mustNotRank",
    "passage": "Matthew 28:19",
-   "within": null,
+   "within": 10,
    "searches": [
     "three days"
    ],
@@ -1462,7 +1468,7 @@
    "fixture": "three-days-guard",
    "field": "mustNotRank",
    "passage": "1 Peter 1:2",
-   "within": null,
+   "within": 10,
    "searches": [
     "three days"
    ],
@@ -1473,7 +1479,7 @@
    "fixture": "three-days-guard",
    "field": "mustNotRank",
    "passage": "Acts 2:32-33",
-   "within": null,
+   "within": 10,
    "searches": [
     "three days"
    ],
@@ -1484,7 +1490,7 @@
    "fixture": "three-days-guard",
    "field": "mustNotRank",
    "passage": "2 Corinthians 1:21-22",
-   "within": null,
+   "within": 10,
    "searches": [
     "three days"
    ],
@@ -1495,7 +1501,7 @@
    "fixture": "unpardonable-sin",
    "field": "mustNotRank",
    "passage": "Hebrews 10:26-27",
-   "within": null,
+   "within": 10,
    "searches": [
     "unpardonable sin",
     "unforgivable sin",
@@ -1508,7 +1514,7 @@
    "fixture": "waiting-for-a-child",
    "field": "mustNotRank",
    "passage": "Mark 11:24",
-   "within": null,
+   "within": 10,
    "searches": [
     "struggling to conceive",
     "waiting for a baby",
@@ -1522,7 +1528,7 @@
    "fixture": "walking-in-the-light",
    "field": "mustNotRank",
    "passage": "John 1:4-9",
-   "within": null,
+   "within": 10,
    "searches": [
     "walking in the light"
    ],

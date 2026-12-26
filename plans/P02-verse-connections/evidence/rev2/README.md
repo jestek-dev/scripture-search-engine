@@ -90,3 +90,19 @@ rejected) and `r3.py` (the shortlist load with Torrey); `item7/r3.mts` (which
 real searches qualify for a section); `themes/teach3.json`, `teach4.json`
 (the later words on a wider pool). These are the critics' files, kept as
 they left them; paths inside them point at their scratch folders.
+
+## Critic round 4
+
+`critic-round4/` holds what the nine critics produced on the fourth draft
+(commit `c8eeb0e`). Notable: `item2/gate4b.mts` (all 28 of Item 2's fixtures
+through the real golden gate on both databases, with the rule on, off and
+too broad); `item4/r4.mts` and `r4.txt` (65 harm searches as whole pages);
+`item4/ship12.mts` and `themes/ship.mts` (the 12 ready words on the shipped
+database); `item5/t.mts`, `fixture.txt`, `shipped.txt` (all 135 imported
+exclusions, each with its own kind and window); `item6/val4.py` (the
+validator trial); `item7/r4.mts` (which guarded pairs can show a planted
+row).
+
+Author's runs after round 4: `results/teach-word-round4.json` (`bullied`);
+`results/existing-guards.json`, re-made by the corrected
+`existing-guards.py`, which now records each exclusion's real window.

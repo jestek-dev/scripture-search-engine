@@ -451,7 +451,8 @@ decision for Jesse.
 7 more in `teach-word-round3.json`); `printed-words.py`; `existing-guards.py`;
 the corrected `inventory-join.mts`; `results/unsorted-topics.txt` and
 `results/unsorted-distress-leads.txt`; the spelling census re-read (84 right
-pairs, 156 wrong).
+pairs, 156 wrong; re-read again after round 3: 85 right, 155 wrong, 189
+searches, which are the figures the plan now uses).
 
 **Still not run by the author, and blocking their own item:** design D of
 the separate section and rule 9's range repair (Item 7; a critic ran both on
@@ -475,7 +476,7 @@ order: intent, code truth, no regression, security, executable, strength.
 | 6 | a1c0c58a7ca6febe4 | 0 / 4 / 3 | 7/9/10/10/7/7 | The calibration stop fails a perfect reader; at least 68 batches, each needing a hand-over; the disputed label followed the theme card, not the passage |
 | 7 | ad97dbd3fd686131b | 0 / 4 / 2 | 9/7/9/n-a/7/7 | "A wrong capture never gains a section" is false (`forgive myself`; spell-corrected searches); run conditions 3 and 4 could not pass; paging undefined |
 | 8 and frame | a945c07986add13b3 | 0 / 4 / 3 | 7/7/10/n-a/7/7 | Step 7 and Decision 7 waited on each other; the P01 fallback is five pieces, not two; none found in 300 still allows about 1% |
-| Theme note | a48d51390c4c09908 | 0 / 1 / 4 | 9/9/7/n-a/9/9 | `gods plan` captures `was my rape gods plan`; the theme file records the exclusion |
+| Theme note | a48d51390c4c09908 | 0 / 1 / 4 | 9/9/7/n-a/9/9 | `gods plan` captures `was my rape gods plan`; the theme's own file says it holds no "plan" wording on purpose |
 
 #### Outcome of each round 3 defect in the fourth draft
 
@@ -532,3 +533,62 @@ the separate section and rule 9's range repair (Item 7; a critic ran both);
 the do-not-correct spelling list (Item 4e; a critic simulated it); the word
 list (Item 3). Run on the test database only: the 12 ready words, and the
 Caesar repair against the real-search list.
+
+### Round 4 (rev 2, fourth draft, commit `c8eeb0e`)
+
+The same nine critics, resumed by id (model: Opus). **Three PASS: Item 1,
+Item 2 and the theme note. Six NOT PASS, with 0 blockers, 9 majors and 19
+minors between them** (round 3: 1, 26, 26; the passing three carry 12 more
+minors). Their scripts and outputs are in `evidence/rev2/critic-round4/`
+(copies of the plan text they made for their own comparison are left out).
+No defect was contested.
+
+| Unit | Critic id | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|
+| 1 | a4dd5ec2762ae7e9e | **PASS** | 0 / 0 / 4 | 10/9/10/n-a/9/n-a | Two entries in the constants list pointed at the wrong file |
+| 2 | a3e1030c29a5020b1 | **PASS** | 0 / 0 / 2 | 10/10/10/n-a/9/10 | Built all 28 fixtures and ran the real gate on both databases three ways; one fixture was weak against a too-broad rule |
+| 3 | a4ae07d4006b70b69 | NOT PASS | 0 / 1 / 1 | 10/10/10/10/7/10 | "Neither feeds ranking" would forbid P01's own Item 11 |
+| 4 | acea40dcf70f82adf | NOT PASS | 0 / 1 / 3 | 9/9/7/n-a/7/10 | Psalm 116:15 is hand-chosen on two pages the plan said to bar it from, so two Done-when lines contradicted each other |
+| 5 | ae462ffb01ed52436 | NOT PASS | 0 / 1 / 4 | 9/9/9/n-a/7/9 | The balance test ignored hand-linked passages, which are the main texts of the disputes (R2-D7, narrower) |
+| 6 | a1c0c58a7ca6febe4 | NOT PASS | 0 / 2 / 4 | 7/9/10/10/7/9 | No record could validate until its batch finished; three held subjects had no passages listed, so the hold could fail silently |
+| 7 | ad97dbd3fd686131b | NOT PASS | 0 / 3 / 2 | 9/7/7/n-a/7/9 | `name it and claim it` described as the wrong kind; "first row only" would loosen 11 lead guards, and the import script recorded no windows; the forgive-myself protection leaned on unbuilt rows |
+| 8 and frame | a945c07986add13b3 | NOT PASS | 0 / 1 / 5 | 9/9/10/n-a/7/9 | Steps 7 and 9 were said not to wait on P01 and did |
+| Theme note | a48d51390c4c09908 | **PASS** | 0 / 0 / 6 | 10/9/9/n-a/9/9 | Taught all 12 ready words together on the shipped database; `decision making` would capture `making the decision to end my life` |
+
+#### Outcome of each round 4 defect in the fifth draft
+
+| Unit | Id | Sev | Defect | Outcome |
+|---|---|---|---|---|
+| 1 | R4-D1 to D4 | m | Constants file list; "the battery"; the page points at Faults not on it; step 2 waited on more than it needs | Fixed, all four. Suggestions taken: "several places" |
+| 2 | R4-D1, D2 | m | A weak fixture; three fixtures that test nothing that changes | Fixed: reason "Exact phrase" required; the three assert the label or the row that moves |
+| 3 | R4-D1 | M | The `CLAUDE.md` sentence forbade P01 Item 11 | Fixed: "to look up a word or a quotation"; "neither feeds the ranking term profiles" (P01's own narrower wording) |
+| 3 | R4-D2 | m | Two rules disagreed for compounds | Fixed |
+| 4 | R4-D1 | M | A barred verse that is itself hand-chosen | Fixed, differently from the critic's proposal: the two searches keep their ten-row window and get no row, and removing a hand-chosen passage is put to Jesse (Decision 14), because the Keep list does not let a rule do it. Philippians 1:21-23 put to him with it |
+| 4 | R4-D2 | m | `bullying` does not reach `i was bullied` | Fixed by run: `bullied` taught as a second wording (`results/teach-word-round4.json`) |
+| 4 | R4-D3, D4 | m | Column measured on one database; the ask of P01 shorter than the test | Fixed |
+| 5 | R2-D7 | M | Balance ignored hand links | Fixed: counted over eligible records and existing hand links; each listed range carries its side; the Hebrews 6 sentence corrected |
+| 5 | R4-D1 | m | James 2:24 filed under a subject on no list | Fixed: removed from the example; faith and works is in the core, not disputed; James 2:14-26 recorded whole |
+| 5 | R4-D2 to D4 | m | Limited-viewpoint cap missing from the grade path; guard-table wording; two thin rows | Fixed: cap in step 7; pending rule covers new rows; 1 Corinthians 7:3-5, `i lost my husband` and Matthew 5:22 added after a run on both databases |
+| 6 | R4-D1 | M | Records could not validate before their batch finished; the pilot had no result file | Fixed: a registered batch is enough until `eligible`; scratch-only pilot result file; pilot chapters re-read in the full reading |
+| 6 | R4-D2 | M | The hold could not be enforced for three held subjects | Fixed: a hand-written list of passages per held subject, seen by Jesse at the freeze; validator fails on a subject with no range |
+| 6 | R4-D3 to D6 | m | `not-cited-for-a-side`; "ten" is a floor; Isaiah 9; the two field tables | Fixed: definition and both rulings printed, held records wait for Jesse's yes; "at least ten"; "or reads it of Christ"; label on graded records only |
+| 7 | R4-D1 | M | `name it and claim it` is `mustNotRank` over three rows; 4(b) could not pass for it | Fixed in Items 5 and 7; 4(b) plants under a theme the search qualifies for and requires failure only where the row can be shown (78 of 128) |
+| 7 | R4-D2 | M | "First row only" loosened 11 guards; the script read no windows | Fixed: text; `existing-guards.py` corrected and re-run (108 at ten rows, 2 at three; 14 lead-only, 11 first-three) |
+| 7 | R4-D3 | M | Forgive-myself protection leaned on Item 4(a) | Fixed: Item 7's own no-section list; a theme with an unresolved wrong capture admits nothing |
+| 7 | R4-D4, D5 | m | Item 6's `test_search` cell; `score` of a context verse; 725 is 697 with the new rule | Fixed |
+| 8 | R4-D1 | M | Steps 7 and 9 waited on P01 | Fixed: the no-section list for step 9; `gospel` and `decision making` named as waiting for the whole-search key and left out of the freeze |
+| 8 | R4-D2 to D6 | m | "Ten" is a floor; the word list's wait; `test_search`; `ashamed of the gospel`; 21 and the `CLAUDE.md` sentence in §6 | Fixed: the word list waits on all of P01 (Summary, Order of work, Risks, Decision 1); the false example corrected after a run; §6 comes over with its `CLAUDE.md` section, and Decision 1 says merging it approves that text |
+| Themes | R4-D1 to D6 | m | A stale count; Decision 16 on `hypocrisy`; spelling figures; `providence.yaml` misdescribed; more captures; ledger drift | Fixed, all six; `decision making` waits for its one crisis answer |
+
+**New measurements made while fixing** (author's, 2026-12-26):
+`teach-word.mts` on `bullied`; `existing-guards.py` corrected and re-run;
+`first-results.mts` on both databases for `i miss my husband`, `i lost my
+husband`, `am i going to hell`, `ashamed of the gospel`, `preach the gospel
+to every creature`, `is suicide a sin`, `diagnosed with cancer`, `death of a
+loved one`.
+
+**One choice of the author's that differs from a critic's proposal.** Two
+critics proposed a new guard row barring Psalm 116:15 from the cancer and
+bereavement pages. It is a hand-chosen passage there, and an existing
+fixture already expresses a judgement about it (not in the first ten). The
+fifth draft leaves it and asks Jesse.

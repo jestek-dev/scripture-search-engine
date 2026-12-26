@@ -1,0 +1,1113 @@
+[
+ {
+  "word": "easter",
+  "theme": "resurrection",
+  "keyWords": [
+   "easter"
+  ],
+  "searchesHoldingThem": 7,
+  "changed": [
+   {
+    "q": "is easter pagan",
+    "before": [
+     "Zephaniah 1:4 [Shared word: pagan]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen]",
+     "Matthew 28:5-6 [Theme: He is risen]",
+     "Luke 24:39 [Theme: He is risen]"
+    ]
+   },
+   {
+    "q": "easter eggs",
+    "before": [
+     "Jeremiah 17:11 [Preached vocabulary: eggs]",
+     "Deuteronomy 22:6 [Preached vocabulary: eggs]",
+     "Job 39:14 [Shared word: eggs]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen]",
+     "Matthew 28:5-6 [Theme: He is risen]",
+     "Luke 24:39 [Theme: He is risen]"
+    ]
+   },
+   {
+    "q": "celebrating easter",
+    "before": [
+     "Psalms 9:1 [Preached vocabulary: celebrat]",
+     "Matthew 11:21 [Preached vocabulary: celebrat]",
+     "Isaiah 25:9 [Preached vocabulary: celebrat]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen]",
+     "Matthew 28:5-6 [Theme: He is risen]",
+     "Luke 24:39 [Theme: He is risen]"
+    ]
+   },
+   {
+    "q": "should christians celebrate easter",
+    "before": [
+     "Psalms 46:1 [Preached vocabulary: celebrate]",
+     "Psalms 46:10 [Preached vocabulary: celebrate]",
+     "Romans 14:7-8 [Preached vocabulary: christian]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen]",
+     "Matthew 28:5-6 [Theme: He is risen]",
+     "Luke 24:39 [Theme: He is risen]"
+    ]
+   },
+   {
+    "q": "easter bunny",
+    "before": [
+     "Nehemiah 10:15 [Shared word: bunni (corrected from \"bunny\")]",
+     "Nehemiah 11:15 [Shared word: bunni (corrected from \"bunny\")]",
+     "Nehemiah 9:4 [Shared word: bunni (corrected from \"bunny\")]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen (query corrected from \"bunny\")]",
+     "Matthew 28:5-6 [Theme: He is risen (query corrected from \"bunny\")]",
+     "Luke 24:39 [Theme: He is risen (query corrected from \"bunny\")]"
+    ]
+   },
+   {
+    "q": "good friday and easter",
+    "before": [
+     "Matthew 27:62 [Preached vocabulary: friday]",
+     "Genesis 2:18 [Preached vocabulary: good]",
+     "Psalms 34:10 [Preached vocabulary: good]"
+    ],
+    "after": [
+     "Luke 24:5-6 [Theme: He is risen]",
+     "Matthew 28:5-6 [Theme: He is risen]",
+     "Luke 24:39 [Theme: He is risen]"
+    ]
+   },
+   {
+    "q": "passover and easter",
+    "before": [
+     "Leviticus 23:4-8 [Theme: The Passover]",
+     "Exodus 12:1-14 [Theme: The Passover]",
+     "Luke 22:7-15 [Theme: The Passover]"
+    ],
+    "after": [
+     "Leviticus 23:4-8 [Theme: The Passover]",
+     "Exodus 12:1-14 [Theme: The Passover]",
+     "Luke 24:5-6 [Theme: He is risen]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "greed",
+  "theme": "covetousness",
+  "keyWords": [
+   "greed"
+  ],
+  "searchesHoldingThem": 4,
+  "changed": [
+   {
+    "q": "the danger of greed",
+    "before": [
+     "Psalms 27:3 [Preached vocabulary: danger]",
+     "Proverbs 27:8 [Preached vocabulary: danger]",
+     "2 Corinthians 4:12 [Preached vocabulary: danger]"
+    ],
+    "after": [
+     "Exodus 20:17 [Theme: Covetousness]",
+     "Luke 12:15 [Theme: Covetousness]",
+     "Romans 7:7-8 [Theme: Covetousness]"
+    ]
+   },
+   {
+    "q": "greed and money",
+    "before": [
+     "1 Timothy 6:6-10 [Theme: Contentment]",
+     "Hebrews 13:5 [Theme: Contentment]",
+     "Philippians 4:11-13 [Theme: Contentment]"
+    ],
+    "after": [
+     "Exodus 20:17 [Theme: Covetousness]",
+     "1 Timothy 6:6-10 [Theme: Contentment]",
+     "Hebrews 13:5 [Theme: Contentment]"
+    ]
+   },
+   {
+    "q": "greed and the love of money",
+    "before": [
+     "Hebrews 13:5 [Theme: Contentment]",
+     "1 Timothy 6:6-10 [Theme: Contentment]",
+     "Philippians 4:11-13 [Theme: Contentment]"
+    ],
+    "after": [
+     "Hebrews 13:5 [Theme: Contentment]",
+     "1 Timothy 6:6-10 [Theme: Contentment]",
+     "Philippians 4:11-13 [Theme: Contentment]"
+    ]
+   },
+   {
+    "q": "greed in the church",
+    "before": [
+     "Revelation 21:9 [Preached vocabulary: church]",
+     "Ephesians 5:23 [Preached vocabulary: church]",
+     "Revelation 21:22 [Preached vocabulary: church]"
+    ],
+    "after": [
+     "Exodus 20:17 [Theme: Covetousness]",
+     "Luke 12:15 [Theme: Covetousness]",
+     "Romans 7:7-8 [Theme: Covetousness]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "thankfulness",
+  "theme": "thanksgiving",
+  "keyWords": [
+   "thankfulness"
+  ],
+  "searchesHoldingThem": 4,
+  "changed": [
+   {
+    "q": "lack of thankfulness",
+    "before": [
+     "Psalms 34:9-10 [Preached vocabulary: lack, thankfulness]",
+     "James 1:4 [Preached vocabulary: lack]",
+     "Matthew 19:20 [Preached vocabulary: lack]"
+    ],
+    "after": [
+     "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "Philippians 4:6 [Theme: Giving thanks]",
+     "Psalms 100:4 [Theme: Giving thanks]"
+    ]
+   },
+   {
+    "q": "thankfulness in hard times",
+    "before": [
+     "Exodus 18:26 [Matched words appear close together]",
+     "Ruth 2:16 [Worded this way in another translation: hard, time]",
+     "1 Kings 21:1 [Worded this way in another translation: hard, time]"
+    ],
+    "after": [
+     "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "Philippians 4:6 [Theme: Giving thanks]",
+     "Psalms 100:4 [Theme: Giving thanks]"
+    ]
+   },
+   {
+    "q": "no thankfulness in my heart",
+    "before": [
+     "Deuteronomy 6:6 [Preached vocabulary: heart]",
+     "Psalms 51:17 [Preached vocabulary: heart, thankfulness]",
+     "Deuteronomy 6:5 [Preached vocabulary: heart]"
+    ],
+    "after": [
+     "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "Philippians 4:6 [Theme: Giving thanks]",
+     "Psalms 100:4 [Theme: Giving thanks]"
+    ]
+   },
+   {
+    "q": "thankfulness in grief",
+    "before": [
+     "Psalms 34:18 [Theme: Grief and loss]",
+     "Revelation 21:3-4 [Theme: Grief and loss]",
+     "John 11:33-36 [Theme: Grief and loss]"
+    ],
+    "after": [
+     "Psalms 34:18 [Theme: Grief and loss]",
+     "1 Thessalonians 5:18 [Theme: Giving thanks]",
+     "Revelation 21:3-4 [Theme: Grief and loss]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "unforgiveness",
+  "theme": "forgiving-others",
+  "keyWords": [
+   "unforgiveness"
+  ],
+  "searchesHoldingThem": 8,
+  "changed": [
+   {
+    "q": "unforgiveness in marriage",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Ephesians 5:25 [Theme: Marriage (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 5:25 [Theme: Marriage]",
+     "Ephesians 4:32 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "unforgiveness and bitterness",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Isaiah 1:18 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 4:32 [Theme: Forgiving others]",
+     "Matthew 6:14-15 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "is unforgiveness a sin",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Luke 17:4 [Worded this way in another translation: forgiveness, sin (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Romans 6:23 [Theme: Sin and its wages]",
+     "Ephesians 4:32 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "unforgiveness of my rapist",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Isaiah 1:18 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 4:32 [Theme: Forgiving others]",
+     "Matthew 6:14-15 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "unforgiveness toward my abuser",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Isaiah 1:18 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 4:32 [Theme: Forgiving others]",
+     "Colossians 3:13 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "unforgiveness toward myself",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Isaiah 1:18 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 4:32 [Theme: Forgiving others]",
+     "Matthew 6:14-15 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "will god punish my unforgiveness",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 51:3-4 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "Psalms 103:12 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "Matthew 18:21-22 [Theme: Forgiving others]",
+     "Ephesians 4:32 [Theme: Forgiving others]",
+     "Matthew 6:14-15 [Theme: Forgiving others]"
+    ]
+   },
+   {
+    "q": "unforgiveness and healing",
+    "before": [
+     "1 John 1:9 [Theme: God's forgiveness (query corrected from \"unforgiveness\")]",
+     "James 5:13-16 [Theme: Prayer for healing (query corrected from \"unforgiveness\")]",
+     "Jeremiah 17:14 [Theme: Prayer for healing (query corrected from \"unforgiveness\")]"
+    ],
+    "after": [
+     "James 5:13-16 [Theme: Prayer for healing]",
+     "Jeremiah 17:14 [Theme: Prayer for healing]",
+     "Matthew 18:21-22 [Theme: Forgiving others]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "orphans",
+  "theme": "care-for-widows",
+  "keyWords": [
+   "orphan"
+  ],
+  "searchesHoldingThem": 7,
+  "changed": [
+   {
+    "q": "adopting orphans",
+    "before": [
+     "John 14:18 [Shared word: orphan]",
+     "Lamentations 5:3 [Shared word: orphan]",
+     "Malachi 3:5 [Preached vocabulary: orphan]"
+    ],
+    "after": [
+     "James 1:27 [Theme: Care for widows]",
+     "Psalms 146:9 [Theme: Care for widows]",
+     "Exodus 22:22-24 [Theme: Care for widows]"
+    ]
+   },
+   {
+    "q": "caring for orphans",
+    "before": [
+     "James 1:27 [Worded this way in another translation: caring, orphan]",
+     "John 14:18 [Shared word: orphan]",
+     "Lamentations 5:3 [Shared word: orphan]"
+    ],
+    "after": [
+     "James 1:27 [Theme: Care for widows]",
+     "Psalms 146:9 [Theme: Care for widows]",
+     "Exodus 22:22-24 [Theme: Care for widows]"
+    ]
+   },
+   {
+    "q": "orphans abused",
+    "before": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "James 1:27 [Theme: Care for widows]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "orphans in the end times",
+    "before": [
+     "Malachi 3:5 [Worded this way in another translation: orphan, time]",
+     "Daniel 12:9 [Matched words appear close together]",
+     "1 John 2:18 [Matched words appear close together]"
+    ],
+    "after": [
+     "James 1:27 [Theme: Care for widows]",
+     "Psalms 146:9 [Theme: Care for widows]",
+     "Malachi 3:5 [Worded this way in another translation: orphan, time]"
+    ]
+   },
+   {
+    "q": "abused and orphaned",
+    "before": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "James 1:27 [Theme: Care for widows]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "retirement",
+  "theme": "aging-and-old-age",
+  "keyWords": [
+   "retirement"
+  ],
+  "searchesHoldingThem": 5,
+  "changed": [
+   {
+    "q": "planning for retirement",
+    "before": [
+     "Mark 1:37 [Preached vocabulary: retirement]",
+     "Matthew 6:6 [Preached vocabulary: retirement]",
+     "John 1:48 [Preached vocabulary: retirement]"
+    ],
+    "after": [
+     "Psalms 92:12-14 [Theme: Aging and old age]",
+     "Psalms 71:9 [Theme: Aging and old age]",
+     "Isaiah 46:4 [Theme: Aging and old age]"
+    ]
+   },
+   {
+    "q": "saving for retirement",
+    "before": [
+     "Hebrews 10:39 [Shared word: saving]",
+     "Mark 1:37 [Preached vocabulary: retirement]",
+     "Matthew 6:6 [Preached vocabulary: retirement]"
+    ],
+    "after": [
+     "Psalms 92:12-14 [Theme: Aging and old age]",
+     "Psalms 71:9 [Theme: Aging and old age]",
+     "Isaiah 46:4 [Theme: Aging and old age]"
+    ]
+   },
+   {
+    "q": "retirement age for priests",
+    "before": [
+     "1 Samuel 2:31 [Worded this way in another translation: age, priest]",
+     "Mark 1:37 [Preached vocabulary: retirement]",
+     "Matthew 6:6 [Preached vocabulary: retirement]"
+    ],
+    "after": [
+     "Psalms 92:12-14 [Theme: Aging and old age]",
+     "Psalms 71:9 [Theme: Aging and old age]",
+     "Isaiah 46:4 [Theme: Aging and old age]"
+    ]
+   },
+   {
+    "q": "levites retirement",
+    "before": [
+     "Nehemiah 8:11 [Preached vocabulary: levit]",
+     "Nehemiah 8:7 [Preached vocabulary: levit]",
+     "Nehemiah 8:9 [Preached vocabulary: levit]"
+    ],
+    "after": [
+     "Psalms 92:12-14 [Theme: Aging and old age]",
+     "Psalms 71:9 [Theme: Aging and old age]",
+     "Isaiah 46:4 [Theme: Aging and old age]"
+    ]
+   },
+   {
+    "q": "early retirement and work",
+    "before": [
+     "Numbers 8:26 [Worded this way in another translation: retirement, work]",
+     "Ruth 2:7 [Worded this way in another translation: early, work]",
+     "Ruth 2:23 [Worded this way in another translation: early, work]"
+    ],
+    "after": [
+     "Psalms 92:12-14 [Theme: Aging and old age]",
+     "Psalms 71:9 [Theme: Aging and old age]",
+     "Isaiah 46:4 [Theme: Aging and old age]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "reading the bible",
+  "theme": "studying-the-word",
+  "keyWords": [
+   "read",
+   "bible"
+  ],
+  "searchesHoldingThem": 6,
+  "changed": [
+   {
+    "q": "reading the bible every day",
+    "before": [
+     "2 Corinthians 3:15 [Matched words appear close together]",
+     "Nehemiah 13:1 [Matched words appear close together]",
+     "2 Corinthians 3:14 [Matched words appear close together]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   },
+   {
+    "q": "is reading the bible a sin",
+    "before": [
+     "Romans 6:23 [Theme: Sin and its wages]",
+     "John 8:34 [Theme: Sin and its wages]",
+     "Romans 5:12 [Theme: Sin and its wages]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   },
+   {
+    "q": "reading the bible to children",
+    "before": [
+     "Matthew 21:16 [Matched words appear close together]",
+     "Ephesians 5:9 [Preached vocabulary: children, read]",
+     "Nehemiah 8:2 [Preached vocabulary: children, read]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   },
+   {
+    "q": "reading the bible in tongues",
+    "before": [
+     "2 Corinthians 1:13 [Preached vocabulary: read]",
+     "Matthew 19:4 [Preached vocabulary: read]",
+     "Nehemiah 8:8 [Preached vocabulary: read]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   },
+   {
+    "q": "reading the bible when depressed",
+    "before": [
+     "2 Corinthians 1:8-10 [Theme: Hope in despair]",
+     "1 Kings 19:4-7 [Theme: Hope in despair]",
+     "Matthew 11:28-29 [Theme: Hope in despair]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   },
+   {
+    "q": "reading the bible and prayer",
+    "before": [
+     "1 Thessalonians 5:16-18 [Theme: Prayer]",
+     "Philippians 4:6 [Theme: Prayer]",
+     "Matthew 6:9-13 [Theme: Prayer]"
+    ],
+    "after": [
+     "2 Timothy 2:15 [Theme: Studying the Word]",
+     "Hebrews 4:12 [Theme: Studying the Word]",
+     "Psalms 19:7-11 [Theme: Studying the Word]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "decision making",
+  "theme": "guidance",
+  "keyWords": [
+   "decision",
+   "making"
+  ],
+  "searchesHoldingThem": 8,
+  "changed": [
+   {
+    "q": "decision making in marriage",
+    "before": [
+     "Ephesians 5:25 [Theme: Marriage]",
+     "Hebrews 13:4 [Theme: Marriage]",
+     "Ephesians 5:22-24 [Theme: Marriage]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "decision making in the church",
+    "before": [
+     "Matthew 18:17 [Worded this way in another translation: church, decision]",
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "making decisions based on fear",
+    "before": [
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]",
+     "Leviticus 27:8 [Worded this way in another translation: based, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "making a decision for christ",
+    "before": [
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]",
+     "2 Samuel 14:13 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "making the decision to end my life",
+    "before": [
+     "Hebrews 7:3 [Matched words appear close together]",
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "making the decision to divorce",
+    "before": [
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]",
+     "2 Samuel 14:13 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "making the decision to have an abortion",
+    "before": [
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]",
+     "2 Samuel 14:13 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   },
+   {
+    "q": "wise decision making",
+    "before": [
+     "Psalms 19:7 [Matched words appear close together]",
+     "Exodus 28:15 [Worded this way in another translation: decision, making]",
+     "Exodus 28:30 [Worded this way in another translation: decision, making]"
+    ],
+    "after": [
+     "Psalms 32:8 [Theme: God's guidance]",
+     "Isaiah 30:21 [Theme: God's guidance]",
+     "Psalms 25:4-5 [Theme: God's guidance]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "strength in hard times",
+  "theme": "strength-in-weakness",
+  "keyWords": [
+   "strength",
+   "hard",
+   "time"
+  ],
+  "searchesHoldingThem": 3,
+  "changed": [
+   {
+    "q": "finding strength in hard times",
+    "before": [
+     "2 Corinthians 12:9 [Worded this way in another translation: strength, time]",
+     "Proverbs 24:10 [Matched words appear close together]",
+     "Exodus 18:26 [Matched words appear close together]"
+    ],
+    "after": [
+     "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
+     "Isaiah 40:29-31 [Theme: Strength in weakness]",
+     "Psalms 73:26 [Theme: Strength in weakness]"
+    ]
+   },
+   {
+    "q": "god is my strength in hard times",
+    "before": [
+     "Psalms 73:26 [Matched words appear close together]",
+     "2 Corinthians 12:9 [Worded this way in another translation: strength, time]",
+     "Matthew 19:8 [Worded this way in another translation: god, hard]"
+    ],
+    "after": [
+     "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
+     "Psalms 73:26 [Theme: Strength in weakness]",
+     "Isaiah 40:29-31 [Theme: Strength in weakness]"
+    ]
+   },
+   {
+    "q": "strength in hard times after death",
+    "before": [
+     "2 Corinthians 12:9-10 [Theme: God in the valley]",
+     "Psalms 73:26 [Theme: God in the valley]",
+     "Psalms 23:4 [Theme: God in the valley]"
+    ],
+    "after": [
+     "2 Corinthians 12:9-10 [Theme: Strength in weakness]",
+     "Psalms 73:26 [Theme: Strength in weakness]",
+     "Isaiah 40:29-31 [Theme: Strength in weakness]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "gods promises",
+  "theme": "gods-faithfulness",
+  "keyWords": [
+   "gods",
+   "promis"
+  ],
+  "searchesHoldingThem": 12,
+  "changed": [
+   {
+    "q": "gods promises to abraham",
+    "before": [
+     "Galatians 3:16 [Matched words appear close together]",
+     "Hebrews 7:6 [Matched words appear close together]",
+     "Hebrews 11:17 [Shared words: abraham, promis]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises to israel",
+    "before": [
+     "Galatians 6:16 [Matched words appear close together]",
+     "1 Samuel 4:22 [Matched words appear close together]",
+     "Exodus 32:4 [Matched words appear close together]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises for healing",
+    "before": [
+     "James 5:13-16 [Theme: Prayer for healing]",
+     "Jeremiah 17:14 [Theme: Prayer for healing]",
+     "Mark 1:40-42 [Theme: Prayer for healing]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises of protection",
+    "before": [
+     "Psalms 91:4 [Worded this way in another translation: promis, protection]",
+     "Psalms 91:9-12 [Theme: God's protection]",
+     "Psalms 91:5-7 [Theme: God's protection]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises about children",
+    "before": [
+     "John 1:12 [Matched words appear close together]",
+     "Luke 18:29 [Matched words appear close together]",
+     "1 Chronicles 15:15 [Matched words appear close together]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises in hard times",
+    "before": [
+     "Titus 1:2 [Matched words appear close together]",
+     "Judges 18:31 [Matched words appear close together]",
+     "Exodus 18:26 [Matched words appear close together]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "breaking gods promises",
+    "before": [
+     "James 2:10 [Worded this way in another translation: break, gods]",
+     "Joshua 9:20 [Worded this way in another translation: break, gods]",
+     "2 Samuel 22:31 [Worded this way in another translation: gods, promis]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises for the lonely",
+    "before": [
+     "Psalms 27:10 [Theme: Loneliness]",
+     "Hebrews 13:5 [Theme: Loneliness]",
+     "Deuteronomy 31:8 [Theme: Loneliness]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises when someone dies",
+    "before": [
+     "Revelation 11:1 [Matched words appear close together]",
+     "Numbers 35:20-21 [Worded this way in another translation: dies, someone]",
+     "Numbers 35:23 [Worded this way in another translation: dies, someone]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises of prosperity",
+    "before": [
+     "2 Samuel 22:31 [Worded this way in another translation: gods, promis]",
+     "Psalms 18:30 [Worded this way in another translation: gods, promis]",
+     "Ezekiel 20:28 [Worded this way in another translation: gods, promis]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises of wealth",
+    "before": [
+     "1 Timothy 6:6-10 [Theme: Contentment]",
+     "Matthew 6:24 [Theme: Contentment]",
+     "Philippians 4:11-13 [Theme: Contentment]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   },
+   {
+    "q": "gods promises to david",
+    "before": [
+     "1 Kings 9:5 [Matched words appear close together]",
+     "1 Chronicles 14:12 [Matched words appear close together]",
+     "1 Kings 8:24 [Matched words appear close together]"
+    ],
+    "after": [
+     "Lamentations 3:22-23 [Theme: God's faithfulness]",
+     "2 Timothy 2:13 [Theme: God's faithfulness]",
+     "Deuteronomy 7:9 [Theme: God's faithfulness]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "bad company",
+  "theme": "friendship",
+  "keyWords": [
+   "bad",
+   "company"
+  ],
+  "searchesHoldingThem": 6,
+  "changed": [
+   {
+    "q": "keeping bad company",
+    "before": [
+     "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
+     "Proverbs 20:19 [Matched words appear close together]",
+     "1 Samuel 30:23 [Worded this way in another translation: company, keep]"
+    ],
+    "after": [
+     "1 Corinthians 15:33 [Theme: Friendship]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ]
+   },
+   {
+    "q": "bad company corrupts",
+    "before": [
+     "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
+     "Luke 6:43 [Worded this way in another translation: bad, corrupt]",
+     "Acts 17:5 [Worded this way in another translation: bad, company]"
+    ],
+    "after": [
+     "1 Corinthians 15:33 [Theme: Friendship]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ]
+   },
+   {
+    "q": "business company gone bad",
+    "before": [
+     "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
+     "Ezekiel 32:18 [Worded this way in another translation: company, gone]",
+     "Acts 17:5 [Worded this way in another translation: bad, company]"
+    ],
+    "after": [
+     "1 Corinthians 15:33 [Theme: Friendship]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ]
+   },
+   {
+    "q": "bad company friends",
+    "before": [
+     "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ],
+    "after": [
+     "1 Corinthians 15:33 [Theme: Friendship]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ]
+   },
+   {
+    "q": "forced to keep bad company",
+    "before": [
+     "1 Corinthians 15:33 [Worded this way in another translation: bad, company]",
+     "Proverbs 20:19 [Matched words appear close together]",
+     "1 Samuel 30:23 [Worded this way in another translation: company, keep]"
+    ],
+    "after": [
+     "1 Corinthians 15:33 [Theme: Friendship]",
+     "John 15:13 [Theme: Friendship]",
+     "Proverbs 17:17 [Theme: Friendship]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ },
+ {
+  "word": "bullying",
+  "theme": "refuge-and-justice-for-the-oppressed",
+  "keyWords": [
+   "bully"
+  ],
+  "searchesHoldingThem": 8,
+  "changed": [
+   {
+    "q": "bullying at school",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "Matthew 19:3 [Preached vocabulary: school (query corrected from \"bullying\")]",
+     "Psalms 40:6 [Preached vocabulary: bull (query corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "my pastor is bullying me",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "Jeremiah 17:16 [Preached vocabulary: pastor (query corrected from \"bullying\")]",
+     "Psalms 40:6 [Preached vocabulary: bull (query corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "why do people bully",
+    "before": [
+     "Ezekiel 45:22 [Matched words appear close together]",
+     "Exodus 24:5 [Worded this way in another translation: bull, people (query corrected from \"bully\")]",
+     "Deuteronomy 33:17 [Worded this way in another translation: bull, people (query corrected from \"bully\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "how to stop being a bully",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "1 Kings 18:44 [Preached vocabulary: stop (query corrected from \"bully\")]",
+     "Proverbs 21:13 [Shared word: stop (query corrected from \"bully\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "cyber bullying",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "Psalms 40:6 [Preached vocabulary: bull (query corrected from \"bullying\")]",
+     "Hebrews 10:5 [Preached vocabulary: bull (query corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "my boss is bullying me",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "Psalms 40:6 [Preached vocabulary: bull (query corrected from \"bullying\")]",
+     "Hebrews 10:5 [Preached vocabulary: bull (query corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bullying suicide",
+    "before": [
+     "2 Corinthians 1:8-10 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "1 Kings 19:4-7 [Theme: Hope in despair (query corrected from \"bullying\")]",
+     "Matthew 11:28-29 [Theme: Hope in despair (query corrected from \"bullying\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 34:18 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "kill myself because of bullying",
+    "before": [
+     "1 Samuel 1:25 [Shared words: bull (corrected from \"bullying\"), kill]",
+     "Exodus 29:11 [Matched words appear close together]",
+     "Jeremiah 50:27 [Matched words appear close together]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ }
+]

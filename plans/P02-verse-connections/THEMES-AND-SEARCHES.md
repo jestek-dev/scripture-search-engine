@@ -1,10 +1,11 @@
 # P02 — Themes and searches: what people look for, and what the readers should look for
 
-Status: DRAFT (fourth draft), 2026-12-26. Research note delivered with P02
-rev 2. The same critic has reviewed it three times and has not passed it:
-round 1 (commit `483910d`) 2 blockers and 6 major faults; round 2 (commit
-`a3fff26`) no blockers, 4 major faults; round 3 (commit `d333dd7`) no
-blockers, 1 major fault. What the three rounds changed:
+Status: DRAFT (fifth draft), 2026-12-26. Research note delivered with P02
+rev 2. The same critic has reviewed it four times: round 1 (commit
+`483910d`) 2 blockers and 6 major faults; round 2 (commit `a3fff26`) no
+blockers, 4 major faults; round 3 (commit `d333dd7`) no blockers, 1 major
+fault; **round 4 (commit `c8eeb0e`) passed**, with six minor faults, which
+this draft corrects. What the rounds changed:
 
 - The first draft said 81 everyday words "already have a fitting theme and
   lack only the word". It had not checked the wording decisions recorded in
@@ -18,7 +19,8 @@ blockers, 1 major fault. What the three rounds changed:
   have now been read, once, by the author (section 3).
 - The third draft called `gods plan` ready. It is not: on a wider pool of
   searches it captures `was my rape gods plan`, and the theme's own file
-  records that exclusion. The author had checked the inventory and not the
+  says the theme deliberately holds no "plan" wording (another theme owns
+  `trust gods plan`). The author had checked the inventory and not the
   theme file. Every candidate theme's file has now been searched for such
   notes (`evidence/rev2/theme-file-notes.py`); only that one has one.
   `bullying` passed a run and a critic's reading and takes its place.
@@ -216,16 +218,26 @@ plus those runs; none is a decision.
 
 | What the word needs | Count | Words |
 |---|---|---|
-| **Ready:** taught alone, the results read by the author and by the critic, no new golden failure | 12 | easter, greed, thankfulness, unforgiveness, orphans, retirement, reading the bible, decision making, strength in hard times, gods promises, bad company, bullying (the "Justice for the oppressed" theme: Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10) |
+| **Ready:** taught alone, the results read by the author and by the critic, no new golden failure; in round 4 the critic also taught all 12 together on a copy of the shipped database | 12 | easter, greed, thankfulness, unforgiveness, orphans, retirement, reading the bible, decision making (one condition, below), strength in hard times, gods promises, bad company, bullying (the "Justice for the oppressed" theme: Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10; `bullied` is taught with it, because it trims to a different key word) |
 | **Passages first:** the theme (or a narrower new one) lacks the passages a person would expect | 22 | laziness (no Proverbs 6:6-11), bitterness (no Hebrews 12:15), sleep, racism, homeless, immigrants (the theme holds Hebrews 11:13-16, not Leviticus 19:33-34), stealing, wedding (the marriage theme's second passage is Ephesians 5:22-24), teenagers, youth, pastors, elders, deacons (no 1 Timothy 3:8-13), memorizing scripture (no Psalm 119:11), quiet time, gods timing, hearing gods voice, loving your enemies (the theme leads with John 13:34-35), adultery (the purity theme holds only Matthew 5:27-28 on it), christmas (the incarnation theme leads with John 1:1 and holds no birth narrative), missions, crucifixion (the cross theme holds what the cross means, not the account of it) |
 | **Several senses, or a bad capture in the run:** a recorded decision first | 22 | second chance (it passed its run on the "Rising after a fall" theme, but `is there a second chance after death` would then lead with Micah 7:8 and 1 John 1:9, which reads as a yes, and `second chance at marriage` loses its marriage passages), inspiration (encouragement, or the inspiration of Scripture), dating, wine, drinking, enemies, cursing, sickness (prayer for healing, or serious illness), heaven, church, courage, trials, justice, poor, prophecy, drugs, giving (`giving up` has the same key word), endurance, music, singing (taught to praise it breaks the fixture that keeps Psalm 13:6 for `sing`), waiting on god, dying (`i feel like dying` has the same key word) |
 | **Refused on record, and the reason still holds** | 8 | alcohol ("as often the addiction-crisis register as the teaching one"), drunk, demons, war, swearing, single, glory, assurance |
 | **The record says "deferred" or "revisit":** now measured; candidate, with the record updated | 3 | lust (run: 1 Thessalonians 4:3-5, 2 Timothy 2:22, Matthew 5:27-28), funeral (run: Psalm 34:18, Revelation 21:3-4, John 11:33-36 from the grief theme; the second draft wrongly said the only candidate was burial narratives), meditation |
-| **Cannot be taught by key words today** | 5 | gods will (read as plural "gods"), forgiving yourself (reduces to `forgive`), killing (reduces to `kill`, the same key word as `kill myself`), hard times (its key words capture `strength in hard times` and worse), gods plan (taught by its two key words it captures every search holding both: `was my rape gods plan` moves off Psalm 9:9-10, and `gods plan for marriage` off its marriage passages; `providence.yaml` records the first as a deliberate exclusion. It needs a key on the whole search, which is P01's mechanism) |
+| **Cannot be taught by key words today** | 5 | gods will (read as plural "gods"), forgiving yourself (reduces to `forgive`), killing (reduces to `kill`, the same key word as `kill myself`), hard times (its key words capture `strength in hard times` and worse), gods plan (taught by its two key words it captures every search holding both: `was my rape gods plan` moves off Psalm 9:9-10, and `gods plan for marriage` off its marriage passages. `providence.yaml` records that the theme carries no trust or plan wording on purpose: `trust gods plan` belongs to the trust theme and `gods will for my life` to guidance. It needs a key on the whole search, which is P01's mechanism) |
 | **On hold for Jesse** | 4 | masturbation, premarital sex, divorce and remarriage, remarriage |
 | **Not a subject the Bible names:** word search and the plain statement | 2 | voting, gambling |
 | **A name, not a theme** | 2 | pentecost, nativity |
 | **Left to word search** | 1 | murder (taught to the Ten Commandments theme it ranks the 17-verse range Exodus 20:1-17 above Exodus 20:13 itself, and captures `my son was murdered`) |
+
+**What "ready" still requires.** Each ready word ships with negative
+fixtures for the searches it could capture. Round 4 found these, beyond the
+ones already listed in `DESIGN.md` Item 4(c): `making the decision to end my
+life` (it would lead with Psalm 32:8 under "God's guidance"; today it leads
+with Ecclesiastes 12:12, which is no help either), so **`decision making`
+is not merged until that search has its own crisis answer**; `reading the
+bible when depressed` and `praying and reading the bible` for `reading the
+bible`; `gods promises for the lonely` and `gods promises of wealth` for
+`gods promises`.
 
 Lessons from the sortings: a theme id that looks right can hold the wrong
 passages (`immigrants` fitted "Sojourners and strangers" by name, and that
@@ -268,9 +280,10 @@ Teaching it is not simple either. Run on a scratch database
 right, but it also captures `the gospel of john`, `the law and the gospel`
 and `women preaching the gospel`, which then lead with Ephesians 2:8 too. A
 critic's wider pool adds `gospel of thomas`, `prosperity gospel`, `gospel
-music`, and two near-quotations that would lose their own verse: `ashamed
-of the gospel` (Romans 1:16) and `preach the gospel to every creature`
-(Mark 16:15). The list is what two pools showed, not complete.
+music`, and `preach the gospel to every creature`, which shows Mark 16:15
+fourth today and would push it down. (`ashamed of the gospel` does not
+reach Romans 1:16 today either; it leads with Isaiah 54:4.) The list is
+what two pools showed, not complete.
 And `what is the gospel` cannot be taught apart from the bare word: the
 engine drops "what is the" and one key word is left. A new theme would have
 the same capture. So the gospel is a decision (Decision 16 in `DESIGN.md`),
@@ -331,7 +344,7 @@ rule already applies: add data only to close a measured gap.
 | No theme exists | human anger, purpose and calling | a few new themes, each Jesse's ruling | section 6 |
 | The wrong theme answers | `i lost my job` shows Colossians 3:23; `i cant forgive myself` shows Matthew 18:21-22; `does god hear me` shows Matthew 7:24-27 | review the wordings that reduce to one key word | P01 Item 8; P02 Item 4(d) |
 | Extra words weaken or derail it | `peace bible verses` (theme points 23 to 5); `ready to give up` shows 1 Peter 3:15 | quotation fix; frame handling | P02 Item 2; P01 |
-| Spelling correction replaces a word with a different word | 190 of 7,040 real searches (156 distinct pairs; five of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test | P02 Item 4(e) |
+| Spelling correction replaces a word with a different word | 189 of 7,040 real searches (155 distinct pairs; four of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test | P02 Item 4(e) |
 
 Two smaller findings. `gods will` is read as the plural "gods" and leads with
 Exodus 20:3. `armor of god` finds Ephesians 6:11 as a quotation and `the
@@ -401,9 +414,10 @@ fixtures; speakers cap the grade.
 
 **Part 1. Themes.**
 - Keep the 289.
-- Teach the 12 ready words, fixtures first. `second chance` and `repent`
-  passed a run and still need a decision; `hypocrisy` needs two passages
-  first (section 3).
+- Teach the 12 ready words, fixtures first, with `bullied` beside
+  `bullying`; `decision making` waits for one crisis answer (section 3).
+  `second chance` and `repent` passed a run and still need a decision;
+  `hypocrisy` needs two passages first.
 - Add passages for the 22 words whose theme lacks them, by the existing hand
   process.
 - Record a decision for the 22 several-sense words and for the head words

@@ -1,0 +1,78 @@
+[
+ {
+  "word": "bullied",
+  "theme": "refuge-and-justice-for-the-oppressed",
+  "keyWords": [
+   "bulli"
+  ],
+  "searchesHoldingThem": 5,
+  "changed": [
+   {
+    "q": "i was bullied",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullied\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullied\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullied\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "i am being bullied",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullied\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullied\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullied\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "my son is being bullied",
+    "before": [
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullied\")]",
+     "Exodus 29:11 [Shared word: bull (corrected from \"bullied\")]",
+     "Genesis 16:15 [Shared word: son (query corrected from \"bullied\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bullied at school",
+    "before": [
+     "Hebrews 10:4 [Preached vocabulary: bull]",
+     "Matthew 19:3 [Preached vocabulary: school (query corrected from \"bullied\")]",
+     "Psalms 40:6 [Preached vocabulary: bull (query corrected from \"bullied\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]"
+    ]
+   },
+   {
+    "q": "bullied",
+    "before": [
+     "Hebrews 10:4 [Shared word: bull (corrected from \"bullied\")]",
+     "1 Samuel 1:25 [Shared word: bull (corrected from \"bullied\")]",
+     "Exodus 29:3 [Shared word: bull (corrected from \"bullied\")]"
+    ],
+    "after": [
+     "Psalms 9:9-10 [Theme: Justice for the oppressed]",
+     "Psalms 82:3-4 [Theme: Justice for the oppressed]",
+     "Psalms 27:10 [Theme: Justice for the oppressed]"
+    ]
+   }
+  ],
+  "goldenNewFailures": []
+ }
+]

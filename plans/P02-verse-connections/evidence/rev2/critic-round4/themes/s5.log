@@ -1,0 +1,8 @@
+easter -> resurrection { key: 'easter', holding: 7, changed: 7, goldenNew: 0 }
+greed -> covetousness { key: 'greed', holding: 4, changed: 4, goldenNew: 0 }
+thankfulness -> thanksgiving { key: 'thankfulness', holding: 4, changed: 4, goldenNew: 0 }
+unforgiveness -> forgiving-others { key: 'unforgiveness', holding: 8, changed: 8, goldenNew: 0 }
+orphans -> care-for-widows { key: 'orphan', holding: 7, changed: 5, goldenNew: 0 }
+retirement -> aging-and-old-age { key: 'retirement', holding: 5, changed: 5, goldenNew: 0 }
+reading the bible -> studying-the-word { key: 'read bible', holding: 6, changed: 6, goldenNew: 0 }
+decision making -> guidance { key: 'decision making', holding: 8, changed: 8, goldenNew: 0 }
