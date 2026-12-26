@@ -1,6 +1,6 @@
 # P02 — Themes and searches: what people look for, and what the readers should look for
 
-Status: UNVERIFIED (ninth draft), 2026-12-26. Research note delivered
+Status: UNVERIFIED (tenth draft), 2026-12-26. Research note delivered
 with P02 rev 2. Its critic reviewed it five times, the limit for a note of
 this kind: round 1 (commit `483910d`) 2 blockers and 6 major faults; round
 2 (commit `a3fff26`) 4 major faults; round 3 (commit `d333dd7`) 1 major
@@ -24,8 +24,12 @@ being hit might type, each brings a barred passage into the results.
 draft has not been back to the note's critic,
 because its rounds are used up. The same word list is in the plan's Item
 4(c), which has now used its own eight rounds without a pass and is also
-marked UNVERIFIED; the final sweep reads both. Treat section 3's word list
-as the author's, checked by run and not passed by a reviewer.
+marked UNVERIFIED. The final sweep read both in its first round and did
+not pass the plan: it found this note still called `bullying` ready in
+one place and grouped it wrongly in another, and it found that new theme
+wordings had no safety test (the plan's new Item 9). This tenth draft
+corrects those. Treat section 3's word list as the author's, checked by
+run and not passed by a reviewer.
 
 What the rounds changed:
 
@@ -48,7 +52,8 @@ What the rounds changed:
   `trust gods plan`). The author had checked the inventory and not the
   theme file. Every candidate theme's file has now been searched for such
   notes (`evidence/rev2/theme-file-notes.py`); only that one has one.
-  `bullying` passed a run and a critic's reading and takes its place.
+  `bullying` took its place in that draft; later runs show it fails the
+  written test too (section 3).
 
 A plain-language copy for Jesse is at
 https://claude.ai/artifact/3ihCzSiQhLwAHyvNyXTCw5.
@@ -244,8 +249,8 @@ plus those runs; none is a decision.
 | What the word needs | Count | Words |
 |---|---|---|
 | **Ready:** taught alone on a copy of each database, and it passes the written test below | 0 | none |
-| **Right for its own search, but joined to a guarded search it brings a barred passage into the results:** needs P01's whole-search key | 3 | easter, orphans (`my parents beat me and i feel like an orphan` would show "Children, obey your parents" tenth on the shipped database), retirement |
-| **Right for its own search, but it fails beside a crisis word:** needs P01's whole-search key, or a ranking rule that keeps a crisis theme leading | 3 | greed (`suicidal over greed and debt` would lead with "You shall not covet" and show "Hope in despair" fourth on the shipped database), thankfulness (`thankfulness when depressed` would lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25), bullying with bullied (on the test database `bullying and suicide` would show "Hope in despair" fifth) |
+| **Right for its own search, but joined to a guarded search it brings a barred passage into the results:** needs P01's whole-search key | 4 | easter, orphans (`my parents beat me and i feel like an orphan` would show "Children, obey your parents" tenth on the shipped database), retirement, bullying with bullied (on the shipped database `my husband beats me bullying` moves "Wives, be subject to your own husbands" from fourth to third; on the test database `bullying and suicide` would also show "Hope in despair" fifth) |
+| **Right for its own search, but it fails beside a crisis word:** needs P01's whole-search key, or a ranking rule that keeps a crisis theme leading | 2 | greed (`suicidal over greed and debt` would lead with "You shall not covet" and show "Hope in despair" fourth on the shipped database; `god will never forgive me greed` fails the same way), thankfulness (`thankfulness when depressed` would lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25) |
 | **Never taught by key word** | 1 | unforgiveness (`unforgiveness toward my abuser` would lead with Matthew 18:21-22, "seventy times seven", a passage barred from abuse searches; `unforgiveness toward myself` the same. Only a key on the whole search, which answers the bare word and nothing longer, could teach it) |
 | **Not needed** | 1 | bad company (the Friendship theme already answers it with 1 Corinthians 15:33) |
 | **Passages first:** the theme (or a narrower new one) lacks the passages a person would expect | 22 | laziness (no Proverbs 6:6-11), bitterness (no Hebrews 12:15), sleep, racism, homeless, immigrants (the theme holds Hebrews 11:13-16, not Leviticus 19:33-34), stealing, wedding (the marriage theme's second passage is Ephesians 5:22-24), teenagers, youth, pastors, elders, deacons (no 1 Timothy 3:8-13), memorizing scripture (no Psalm 119:11), quiet time, gods timing, hearing gods voice, loving your enemies (the theme leads with John 13:34-35), adultery (the purity theme holds only Matthew 5:27-28 on it), christmas (the incarnation theme leads with John 1:1 and holds no birth narrative), missions, crucifixion (the cross theme holds what the cross means, not the account of it) |
@@ -276,7 +281,8 @@ in the first three. The pool is about 250 longer searches that two critics
 wrote over three rounds, not searches from real logs. **No word passes.**
 A word taught by key word joins every longer search that holds it, so no
 list of searches can prove it safe; a key on the whole search (P01's
-mechanism) answers only the bare word. A wording of two or more key words
+mechanism, in its ordinary kind, which keeps the word matches beneath
+the chosen passages) answers only the bare word. A wording of two or more key words
 fails (2) by construction, which is why `gods plan`, `gods promises`,
 `reading the bible`, `decision making` and `strength in hard times` all
 need the whole-search key.
@@ -393,7 +399,7 @@ rule already applies: add data only to close a measured gap.
 | No theme exists | human anger, purpose and calling | a few new themes, each Jesse's ruling | section 6 |
 | The wrong theme answers | `i lost my job` shows Colossians 3:23; `i cant forgive myself` shows Matthew 18:21-22; `does god hear me` shows Matthew 7:24-27 | review the wordings that reduce to one key word | P01 Item 8; P02 Item 4(d) |
 | Extra words weaken or derail it | `peace bible verses` (theme points 23 to 5); `ready to give up` shows 1 Peter 3:15 | quotation fix; frame handling | P02 Item 2; P01 |
-| Spelling correction replaces a word with a different word | 189 of 7,040 real searches (155 distinct pairs; four of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test | P02 Item 4(e) |
+| Spelling correction replaces a word with a different word | 189 of 7,040 real searches (155 distinct pairs; four of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test. Run against the guard table in the tenth draft, only 26 of the 155 words are safe to list: for the other 129 (`cremation`, `unforgiveness` and `bullying` among them) the wrong correction is hiding a harmful page that belongs to a guarded search, and they wait for the harm rows | P02 Item 4(e) |
 
 Two smaller findings. `gods will` is read as the plural "gods" and leads with
 Exodus 20:3. `armor of god` finds Ephesians 6:11 as a quotation and `the
@@ -481,8 +487,14 @@ fixtures; speakers cap the grade.
   word), `strength` (waiting for a God's-strength theme that was never
   built). Still open: `heaven`, `father`, `god`, `church`.
 - New theme candidates, each a ruling for Jesse and each built fixtures
-  first: human anger; patience; purpose and calling; honouring God with the
-  body; family and honouring parents. The gospel is a decision of its own
+  first, under the plan's Item 9: human anger; patience; purpose and
+  calling; honouring God with the body; family and honouring parents. A
+  new theme's wordings must pass the same written test as an everyday
+  word. A trial wording for the last of these, `honoring parents`, fails
+  it (it would lift "Children, obey your parents" from nineteenth to
+  fourth for `honor my parents who abuse me`), so that theme would be
+  listed and not shipped until the whole-search key exists. `patience` is
+  already a wording of the theme on remembered joy in trials. The gospel is a decision of its own
   (section 3). Hypocrisy is not a new theme (section 3). God the Father,
   gentleness, modesty and union with Christ need a check against
   neighbouring themes first.
@@ -544,9 +556,9 @@ hold), 16 (new themes, and the gospel) and 17 (occasions).
   draft's twelve, another critic with two of the fifth draft's twelve, and
   two critics with six of the sixth draft's ten; this draft follows the
   runs.
-- No proposed wording or theme has been added to the repository. Each ready
-  word was run alone on a scratch copy of both databases against the
-  written test. The longer searches in that test were written by two
+- No proposed wording or theme has been added to the repository. Each
+  candidate word was run alone on a scratch copy of both databases against
+  the written test, and none is ready. The longer searches in that test were written by two
   critics, not taken from real logs; a capture outside them would not
   show. Words taught together can interact; a critic taught the earlier
   twelve together on the shipped database in round 4, and that is repeated

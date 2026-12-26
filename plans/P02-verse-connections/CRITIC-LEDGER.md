@@ -823,3 +823,55 @@ guarded family) and refuse to report a pass without them.
 **Standing after eight rounds.** PASS: Items 1, 2, 3, 5, 6, 7, and 8 with
 the frame. UNVERIFIED: Item 4 (part (c)) and the theme note. Next: the
 final sweep by two fresh critics.
+
+### Final sweep, round 1 (rev 2, ninth draft, commit `948c06f`)
+
+Two fresh Opus critics that had seen none of the earlier rounds read the
+whole plan and the theme note. Sweep A: coverage, consistency, handoff and
+top-tier result. Sweep B: regression and security. Both ran the engine.
+
+| Critic | Critic id | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|
+| Sweep A | afaf6998eb59cdb71 | NOT PASS | 0 / 4 / 4 | 7/7/7/n-a/7/7 | A theological judgement was written into the guard table and never put to Jesse: Christ's warnings about hell are kept off the page for `am i going to hell`, and Hebrews 6 and 10 off the page for `my son left the faith`. And step 7's theme work had no item and no safety test: `honoring parents` lifts Ephesians 6:1-3 from nineteenth to fourth for `honor my parents who abuse me` |
+| Sweep B | a6792e42d194b61ed | NOT PASS | 0 / 5 / 3 | 7/9/7/7/7/7 | The do-not-correct list was never run against the guard table: with `cremation` listed, `cremation when my husband died` leads with Ephesians 5:22-24 on the shipped database (ninth today). And filing the widened guard fixtures as pending would turn 21 working exclusions into warnings |
+
+Sweep A's statement begins "The plan is not ready to hand to a builder".
+Sweep B's begins "Five things are still wrong". Sweep B's own runs that
+came out clean: the quotation rule over 123 guarded searches; the full
+golden gate on copies of both databases with the Psalm 116:15 link
+removed (findings 14 and 14; 7 and 7; none new).
+
+#### Outcome of each sweep defect in the tenth draft (not yet re-reviewed)
+
+| Id | Sev | Defect | Outcome |
+|---|---|---|---|
+| SA-D1 | M | "Teach none by key word" not carried everywhere: step 7's row, Fault 3 ("12 are safe"), the evidence README ("12 ready"), two lines of the theme note | Fixed in each place named |
+| SA-D2 | M | The round-8 output was not read back: `bullying` fails condition 1 too, `unforgiveness`'s count was stale, `greed` has a second failure, and `bullying` was grouped with words a ranking rule could rescue | Fixed: the three table rows are rebuilt from the result files; "What the failing words have in common" rewritten; the theme note's table and `topic-words-resorted.json` moved `bullying` |
+| SA-D3 | M | Step 7's theme work had no item, done-when lines or safety test; a new theme's wording brings the same harm as a taught word; no exit rule for the freeze; Decision 16 did not warn Jesse | New Item 9 (High), with the written test applied to every new wording, a guard run for every new passage, "listed, not shipped", an exit table and five done-when lines. The author re-ran the critic's trial (`results/new-theme-wording-trial.txt`). Decision 16 now names the risk and that `patience` already has a theme |
+| SA-D4 | M | A theological judgement not put to Jesse (the hell passages and Hebrews 6 and 10); Decision 2 did not name its six families; Decision 13's preview left out spiritual despair; the guard table reached Jesse only at the freeze | Decision 2 names the families, states the judgement with three choices and a recommendation with one condition (the page must state judgment beside the promise), which is also written into Item 4(a). Decision 13's preview covers spiritual despair and fear of damnation. Jesse sees the guard table before step 4. Today's pages filed in `results/hell-and-left-the-faith-today.txt` |
+| SA-D5 | m | Decision 1 asked several questions with two recommendations | Split into four parts, one recommendation each |
+| SA-D6 | m | Decision 2 did not say what its choices change | Table added; "What waits on P01" says what (c) changes |
+| SA-D7 | m | "Fifteen" named different sets of words | Item 4(c) names the words once and defines "the waiting words"; other places use the name |
+| SA-D8 | m | The UNVERIFIED mark was missing from Decision 6, the tier table, step 7 and the risks; Item 5's rows added after its pass were not flagged | Added in each; Item 5 carries a note of what was added after its pass; the risks list everything written after its item passed |
+| SB-D1 | M | Filing widened guard fixtures as "pending" can switch off active guards, since status is per file and a pending fixture only warns | No existing fixture is touched; the 25-row versions are new files; a pending guard records today's positions and fails if a barred passage enters, rises or appears in the section. Done-when 2 of Item 5 rewritten |
+| SB-D2 | M | The do-not-correct list was never tested against the guard table | A fifth condition in Item 4(e). The author ran all 155 entries on both databases: 26 are clean, 129 held, 57 would bring a barred passage to first place. Step 5 now depends on step 3. The conflict is in the risks |
+| SB-D3 | M | Step 7 still said `unforgiveness` waits for rows | Fixed: never taught by key word |
+| SB-D4 | M | The whole-search key was defined as "nothing else" and then assigned to ordinary words, which would hide John 14:18 for `orphans` | Two kinds of key in Item 4(a): answer-only for harm rows, P01's ordinary alias key for everyday words. Neither is built or run, and the text says so |
+| SB-D5 | M | No gate proved that a shipped section row came from an eligible record; `released_by: jesse` could be typed by anyone | Item 7: admitted rows live in `ontology/section/admitted/`; a gauntlet check rebuilds the expected rows and fails on any other; a release cites the merged pull request or dated message; one pull request per theme admission, merged by Jesse. Four new tests in Done-when 8 |
+| SB-D6 | m | How 4(e)'s list reaches the engine and which identity covers it | Stated: an artifact table read through `ContentQueryPort`, under `layerFingerprint`, with one `ENGINE_VERSION` bump |
+| SB-D7 | m | The word list is a display route no guard reads | The word list is withheld for every search on the guard table, and the gate tests guard fixtures against `wordList` |
+| SB-D8 | m | "Followed by any further word still leads" overstated | "often still leads with", with the measured positions |
+
+**Lessons recorded.** (1) The same mistake as round 7, a second time: a
+re-run's failing rows were not read back into the text before its counts
+were quoted. A result file is read row by row before any sentence about
+it is written. (2) Two repairs that each look right alone can undo each
+other: the spelling list and the guard table were never run together
+until a critic did it. Every change that alters what a guarded search
+shows is run against the guard table, whatever item it belongs to. (3) A
+table can hide a decision. Where a row chooses between Scripture
+passages for a person in distress, the choice is named and put to Jesse.
+
+**Not passed, and why.** Both critics found the items sound one by one
+and the faults where they meet. The tenth draft answers all sixteen
+defects and goes back to the same two critics.

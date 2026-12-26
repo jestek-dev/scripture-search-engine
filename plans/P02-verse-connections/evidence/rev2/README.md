@@ -30,7 +30,7 @@ Set up once, from the repository root:
 | Fault 3 and THEMES-AND-SEARCHES: which real searches reach a theme | `tsx $E/theme-reach.mts pipeline/output/fixture.db <topic-scores.txt> $E/head-searches.json <battery lists>` | `results/theme-reach.json` |
 | THEMES-AND-SEARCHES: 251 everyday topic words, 119 fire a theme | `ENGINE_DIST=$PWD/engine/dist DB=pipeline/output/fixture.db WORDS=$E/topic-words.json OUT=out.json tsx $E/topic-words.mts` | `results/topic-words.json`; the author's sorting of the 132 misses is `results/topic-words-classified.json` (a reading, not a measurement) |
 | Item 2: the Caesar repair at weight 0.85 and 0.80 (0.80 chosen: 5 searches change their first five, 0 first results, 0 new golden failures) | `SCRATCH_ENGINE=… WEIGHT=0.80 EXTRA=$E/real-searches.txt tsx $E/caesar-repair.mts $PWD pipeline/output/fixture.db /tmp/caesar.db out.json` | `results/caesar-repair-080.json`, `results/caesar-repair-085.json` |
-| Item 4(c) and THEMES-AND-SEARCHES: which everyday words are safe to teach (each alone, on a scratch copy; 12 ready) | `EXTRA=$E/real-searches.txt tsx $E/teach-word.mts $PWD pipeline/output/fixture.db /tmp/teach.db out.json "word=theme-id" …` | `results/teach-word.json` (16 words), `results/teach-word-round3.json` (7 more, after critic round 2) |
+| Item 4(c) and THEMES-AND-SEARCHES: which everyday words are safe to teach (each alone, on a scratch copy; 12 looked safe on that run, and none is: see the rows for rounds 6 to 8 and `word-takeover-test.mts`) | `EXTRA=$E/real-searches.txt tsx $E/teach-word.mts $PWD pipeline/output/fixture.db /tmp/teach.db out.json "word=theme-id" …` | `results/teach-word.json` (16 words), `results/teach-word-round3.json` (7 more, after critic round 2) |
 | Item 3: counts of printed word forms (father 951, father’s 140, fathers 532; God 3,552, God’s 358, gods 208) | `python3 -I $E/printed-words.py pipeline/output/fixture.db out.json` | `results/printed-words.json` |
 | Item 5: the exclusions already in the golden fixtures (135 exclusions, 65 passages, 51 fixtures) | `python3 -I $E/existing-guards.py $PWD out.json` | `results/existing-guards.json` |
 | THEMES-AND-SEARCHES: every unreached topic that fits no family, listed for reading | `python3 -I $E/family-grouping.py` | `results/unsorted-topics.txt` (2,999 lines) |
@@ -210,3 +210,31 @@ outputs are in the history of this branch (`f56ef29` for round 6,
 
 `results/topic-words-resorted.json` was re-filed: none ready (81 in all,
 as before).
+
+## Final sweep, round 1
+
+Two fresh critics read the ninth draft whole (commit `948c06f`).
+`critic-sweep1/a/l.txt` is the first critic's three searches for a new
+theme's wording. `critic-sweep1/b/` holds the second critic's scripts
+(`lib.mts` and `a.mts` to `h.mts`): the do-not-correct list against the
+guard table, the quotation rule over 123 guarded searches, the word list
+against guarded searches, and the full golden gate with the Psalm 116:15
+link removed. Those are the critics' runs. The critic's golden-gate run
+(findings 14 and 14 on the test database, 7 and 7 on the shipped one, none
+new) has not been repeated by the author.
+
+Author's runs after the sweep (`$E` is this folder; the three list files
+are `longer-searches-round6.txt,longer-searches-round7.txt,longer-searches-round8.txt`):
+
+| Claim | Command | Result |
+|---|---|---|
+| Item 4(e), fifth condition: of the 155 do-not-correct entries, 26 bring no barred passage into or up the first 25 of any guarded search on either database (116 fail on the test database, 107 on the shipped one) | `node --experimental-strip-types word-takeover-test.mts <repo> <database> <scratch path> <the three list files> <out.json> "actors=" "adventist=" …`, one pair per entry of `results/spelling-census-read.json`, with nothing after `=` so that the word is added to the spelling vocabulary only | `results/no-correct-guard-test-fixture.{txt,json}`, `results/no-correct-guard-test-shipped.{txt,json}` |
+| Item 9: a new theme's wording fails the written test (`honoring parents`, taught to `caring-for-aging-parents` as a stand-in) | the same script with `critic-sweep1/a/l.txt` added to the list files and the pair `"honoring parents=caring-for-aging-parents"` | `results/new-theme-wording-trial.txt` (both databases) |
+| Decision 2: what the pages for `am i going to hell` and `my son left the faith` show today, and that `hell` and `backsliding` show the same passages | `DB=<database> ROWS=4 node --experimental-strip-types first-results.mts <repo> "am i going to hell" …` | `results/hell-and-left-the-faith-today.txt` |
+
+`word-takeover-test.mts` gained the empty-theme mode for the first row. In
+that mode conditions 2 and 3 are printed and do not count: the page that
+came from the wrong correction is meant to go.
+
+`results/topic-words-resorted.json` was re-filed: `bullying` moved to the
+class that fails condition 1 (81 in all, as before).

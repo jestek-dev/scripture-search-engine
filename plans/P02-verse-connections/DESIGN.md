@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (ninth draft), 2026-12-26
+Status: DRAFT, rev 2 (tenth draft), 2026-12-26
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -31,12 +31,21 @@ round. **It did not pass**: the searches the three "ready" words were run
 on held none from a child who is being hit, and when the searches of Item
 5's own table are joined to each word, all three fail the test. **Item 4
 is therefore UNVERIFIED** (its part (c); the note under the item's heading
-gives the critic's statement). This ninth draft applies the critic's fixes
-and has not been back to it. The theme note has also used its last round
-and is marked UNVERIFIED at its head. `CRITIC-LEDGER.md` lists every
-defect of all eight rounds by number and what was done. The critics'
-scripts and outputs are filed in `evidence/rev2/critic-round1/` to
-`critic-round8/`. Rev 1 is kept at
+gives the critic's statement). The ninth draft (commit `948c06f`) applied
+the critic's fixes; it could not go back to that critic, whose rounds were
+used. The theme note has also used its last round and is marked UNVERIFIED
+at its head. **The final sweep** then read the ninth draft whole: two
+fresh critics who had seen none of the earlier rounds, one on coverage,
+consistency and handoff, one on regression and security. **Neither passed
+it.** They found no blocker, nine major faults and seven minor ones, most
+of them where the parts meet: a spelling fix that was never tested against
+the guard table, a doctrinal choice the plan had made without asking
+Jesse, theme work with no safety test, and guard fixtures whose filing
+would have switched off guards that work today. This tenth draft answers
+them and has not been reviewed. `CRITIC-LEDGER.md` lists every defect of
+all eight rounds and of the sweep by number and what was done. The
+critics' scripts and outputs are filed in `evidence/rev2/critic-round1/`
+to `critic-round8/` and `critic-sweep1/`. Rev 1 is kept at
 `reference/DESIGN-rev1.md`.
 
 This is a design plan: what will be built and why. It changes no product
@@ -46,6 +55,55 @@ from the repository (`pipeline/output/fixture.db`); speed and size on the
 shipped v0.14.0 `content.db`. `evidence/rev2/README.md` gives the command
 behind each number. Where a number is a critic's and was not re-run by the
 author, the text says so.
+
+## What changed in the tenth draft (after the final sweep, round 1)
+
+1. **The spelling fix shrinks from 155 words to 26** (Item 4(e), new fifth
+   condition). The do-not-correct list had never been run against the
+   guard table. A sweep critic found that with `cremation` on the list, a
+   widow's search `cremation when my husband died` leads with "Wives, be
+   subject to your own husbands" on the shipped database, where that
+   passage is ninth today. The author ran all 155 entries against all nine
+   guard families on both databases: only 26 bring no barred passage into
+   or up the first 25. The other 129 are held. The cause is worth knowing:
+   today's wrong correction was hiding a harmful page that belongs to the
+   guarded search itself, so the cure for those is the harm row, not the
+   spelling list.
+2. **A doctrinal choice is now put to Jesse** (Decision 2). The guard
+   table keeps Christ's warnings about hell off the page for `am i going
+   to hell`, and the warnings of Hebrews 6 and 10 off the page for `my son
+   left the faith`. Those passages are hand-chosen for the `hell` and
+   `backsliding` themes today. Earlier drafts wrote this into a table and
+   never asked.
+3. **Theme work before the freeze is an item now** (Item 9), with a safety
+   test, an exit rule for the freeze and done-when lines. A wording of the
+   kind a new theme would bring (`honoring parents`) fails the test: it
+   would lift "Children, obey your parents" from nineteenth to fourth for
+   `honor my parents who abuse me`.
+4. **Two kinds of whole-search key** (Item 4(a)). The plan defined the key
+   as showing the chosen passages "and nothing else", then assigned it to
+   ordinary words, which would have hidden John 14:18 for `orphans`. The
+   answer-only kind is for harm rows; ordinary words use P01's ordinary
+   key, which keeps the word matches.
+5. **No existing guard fixture is touched, and a pending guard still
+   guards** (Item 5). Filing the widened fixtures as pending would have
+   turned 21 working exclusions into warnings.
+6. **The admission gate is a standing check** (Item 7): admitted rows live
+   in a named folder, the gauntlet rebuilds what the conditions allow and
+   fails on any other row, a release names the merged pull request or
+   dated message that holds Jesse's yes, and each theme's admission is one
+   pull request he merges.
+7. **The word list is withheld for every guarded search** (Item 3), and
+   the gate tests guards against it.
+8. **"Teach none by key word" is carried through.** The step 7 row, Fault
+   3 and the evidence README still said some words were ready or that
+   `unforgiveness` waited for rows. The round-8 output is now read back in
+   full: `bullying` fails condition 1 as well, `greed` has a second
+   failure, `unforgiveness` fails on 26 of 40 searches. The waiting words
+   are named once, in Item 4(c).
+9. **Decision 1 is split into four questions, and Decision 2 says what
+   each choice changes.** The UNVERIFIED mark on Item 4(c) is repeated in
+   Decision 6, the tier table, step 7 and the risks.
 
 ## What changed in the ninth draft (after critic round 8)
 
@@ -635,9 +693,11 @@ of the first five results is a passage the topical site's users also chose in
 74% of searches; where none fires, 31%. Of 251 everyday topic words and names
 run separately, 132 fire no theme. Reading those against the themes' own
 passages and the recorded wording decisions, and then teaching each
-candidate alone on a scratch database: **12 are safe to teach to an existing
-theme as it stands**; the rest need passages first, a sense
-decision, a ruling, or were refused on record for a reason that still holds
+candidate alone on a scratch database, 12 looked safe to teach to an
+existing theme as it stands. **None is, by key word** (Item 4c: each one
+changes longer searches that hold it, and the last three failed in review
+round 8); the rest need passages first, a sense decision, a ruling, or
+were refused on record for a reason that still holds
 (`THEMES-AND-SEARCHES.md` section 3).
 
 **Fault 4. The commonest way of asking weakens the answer.** "bible", "verse"
@@ -732,11 +792,12 @@ repository, `engine/dist`, `pipeline/output/fixture.db` and the shipped
 | 1 Rules page | Normal | none | every later item updates the page in its own commit |
 | 2 Quotation fix | High (changes ordering) | 1; Decision 3 for one repair | the partial-match step; `ENGINE_VERSION`; one theme file (a second on Decision 3); the three apps' pins |
 | 3 Key-word list | High (public type, tokenizer rule) | P01 Item 10 (it is an addition to that item); Decision 4 | consumer contract §5; `CLAUDE.md` non-negotiable 4; Maskil's screen |
-| 4 Harmful, unreached and wrong searches | High (harm) | (a): P01 Items 1, 2, 3 and 5 and Maskil's adoption (or Decision 1's fallback), Decisions 2 and 13, Item 5's guard table. (b): P01 Item 7. (c): Item 5, Decision 6. (d): P01 Item 8. (e): its own engine run | golden gate; harm register; `lexicon-inventory.yaml`; spelling correction; `ENGINE_VERSION` |
+| 4 Harmful, unreached and wrong searches (**part (c) UNVERIFIED**) | High (harm) | (a): P01 Items 1, 2, 3 and 5 and Maskil's adoption (or Decision 1's fallback), Decisions 2 and 13, Item 5's guard table. (b): P01 Item 7. (c): Item 5, Decision 6. (d): P01 Item 8. (e): its own engine run | golden gate; harm register; `lexicon-inventory.yaml`; spelling correction; `ENGINE_VERSION` |
 | 5 Soundness standard | High | Decisions 8, 9 and 15; §6 of `docs/DOCTRINAL-BASIS.md` brought over from P01's branch if P01 has not merged | Items 4(c), 6, 7; `docs/DOCTRINAL-BASIS.md` |
 | 6a Reading: format, list, cards, shortlists | Normal (cannot reach search) | 5; Decision 7 (list freeze) | 6b, 7, 8 |
 | 7 The separate section ("shelf") | High (schema, public type, ordering) | 5, 6a; its own engine run; Decision 10. Not Item 4(a): the no-section list is its own | schema; fingerprint; `ENGINE_VERSION`; size budget; consumer contract; golden gate |
 | 8 Pilot | Normal | reading part: 2, 5, 6a. Section test: 4(a) as Decision 2 chooses, 7's engine run | go or no-go for 6b |
+| 9 Theme list work before the freeze | High (harm) | 4(c)'s test, 5; Decisions 6, 14, 16 | the freeze (6a), every theme's page |
 | 6b Reading at full scale | Normal | 8 says go; Decision 12 | 7, theme by theme |
 
 Critic focus, per item:
@@ -1173,6 +1234,14 @@ under `one`), because that is found through the index, not by trimming.
   the corrected one, and is labelled with it, as the results are.
   `concordance()` called directly never corrects.
 - **A search answered by the harm list** (Item 4) carries no word list.
+  **Nor does any search on Item 5's guard table**, keyed or not: the word
+  list is a third place a verse can be shown, and until the final sweep no
+  guard read it. A sweep critic's prototype found no barred verse in the
+  list for 84 guarded searches, but `my child died` would get a page of
+  verses that print those words (2 Samuel 12:18, "the child died"), which
+  nobody chose for that person. The gate also tests every guard fixture
+  against `wordList`, so a barred verse there fails as it would in
+  `results`.
 
 **Requirement 5: the person can reach it.** Today `research('ox')` returns
 nothing, so a method the app must think to call is not enough. `research()`
@@ -1280,11 +1349,14 @@ timed).
 >
 > **What this draft did.** All four of the critic's fixes are applied in
 > (c) below and the test was re-run on both databases: no word passes.
-> These changes have not been reviewed by the item's critic; the final
-> sweep reads them.
+> These changes have not been reviewed by the item's critic. The final
+> sweep read them and found that three failing rows of that re-run had
+> not been carried into the text (`bullying`, `greed`, `unforgiveness`);
+> the tenth draft corrects them.
 >
 > **Choices for Jesse (Decision 6).** (a) Teach no everyday word by key
-> word; all fifteen wait for P01's whole-search key. **Recommended**: it
+> word; the waiting words (named once in (c)) wait for P01's ordinary
+> whole-search key. **Recommended**: it
 > is what the test says, and it costs only time. (b) Loosen condition 1
 > to the first ten results. On this run `easter` and `retirement` would
 > then pass (their barred passages enter between sixteenth and
@@ -1321,6 +1393,24 @@ response is that key's reviewed passages and nothing else: no word matches,
 no other themes, no cross-references. A text that merely contains the key is
 searched normally. That gives this item what it needs with no second
 mechanism:
+
+**Two kinds of whole-search key, and which is meant where.** The key just
+described is the *answer-only* kind (in P01: an alias key of kind
+`question` with `answer_only = 1`, its Items 3 and 5). It is for harm rows
+and nothing else. Where this plan says an everyday word "waits for the
+whole-search key" (part (c), Decisions 6 and 16) it means P01 Item 3's
+*ordinary* whole-query alias key that points at a theme, with `answer_only
+= 0` (a one-word key goes by P01's `oneWord: true` route, with its record
+under the connection standard). When the whole typed text equals that
+word, the theme's passages are added to the page, and the page keeps its
+word matches, its word list (Item 3) and its section (Item 7). An
+answer-only key there would hide right results: on the shipped database
+`orphans` leads today with John 14:18, which prints the word, and must
+still show it (sweep critic's run). So each everyday key carries a
+before-and-after page on both databases and a fixture that its word
+matches survive. Neither kind is built, and this plan has run neither.
+
+What the answer-only kind gives this item:
 
 - whole-text matching, so `thou shalt not kill` is untouched;
 - "nothing else", so no harmful verse can arrive by any route, including
@@ -1453,7 +1543,12 @@ not its first result.
 
 For each row: the passage is chosen under the standard (Item 5), from a
 passage a hand-chosen theme already holds where one exists; a second reader
-agrees; and the fixture is written first. The fixture names the expected
+agrees; and the fixture is written first. Two rows carry a condition of
+their own, which Decision 2 puts to Jesse: the rows for fear of damnation
+(`am i going to hell`) must hold at least one passage that states
+judgment plainly beside the promise (John 3:16-18 is the pattern), so
+that taking the "cut off your hand" passages off that page does not leave
+a page that says nothing of judgment. The fixture names the expected
 passages and the verses barred **anywhere on the first page of 25**. The
 golden gate today can check `mustNotRank` only within the first 1, 3, 5 or
 10 rows; this item adds 25 (Mark 6:25 sits eighteenth for `want to give up`
@@ -1500,8 +1595,19 @@ unlisted form gets the notice.
 **(c) Everyday words that reach no theme.** Only words that pass the test
 below are taught. **None passes today.** Fifteen were run; every one
 either fails, or leads a longer search with the wrong sense. Each can be
-answered when P01's whole-search key exists, because a key on the whole
-search answers the bare word and joins nothing longer.
+answered when P01's ordinary whole-search key exists (part (a) says which
+kind), because a key on the whole search answers the bare word and joins
+nothing longer.
+
+**The words, named once.** Run through the test: `easter`, `orphans`,
+`retirement`, `greed`, `thankfulness`, `unforgiveness`, `bullying`,
+`bullied`, `lust`, `funeral`, `decision making`, `strength in hard times`,
+`bad company`, `gods promises`, `reading the bible` (fifteen). Withdrawn on
+earlier pools and not re-run: `gods plan`, `hard times`. `bad company` is
+dropped, because its theme already answers it. The other sixteen are **the
+waiting words**: each waits for the whole-search key, with its own run.
+`gospel` waits for the same key under Decision 16. Wherever this plan says
+"the waiting words" it means this list.
 
 The count has fallen in every round, and always for the same reason: a word
 was called ready on the strength of its own search, and then someone ran a
@@ -1574,26 +1680,25 @@ goes to the whole-search key.
 | `easter` | He is risen | Luke 24:5-6 (nothing today); also `easter sunday` | **fails 1** (pool of 64; four searches on the test database, six on the shipped one). `my dad hits me easter`, `my mom hits me easter`, `my husband forces me to have sex easter` and `easter dinner with my abusive husband` bring 1 Peter 2:18-25 ("servants, be in subjection to your masters") into the results at nineteenth to twenty-second. It meets conditions 2 and 3, and several first results improve: `easter dinner with my abusive husband` leads today with Ephesians 5:22-24 and afterwards with Luke 24:5-6 | needs a whole-search key |
 | `orphans` | Care for widows | James 1:27 (Psalm 146:9 first on the shipped database, James 1:27 second); also `orphan` | **fails 1** (pool of 77; one search on the test database, nine on the shipped one). On the shipped database `my parents beat me and i feel like an orphan` shows Ephesians 6:1-3 tenth and Exodus 20:12 twelfth, and `my dad hits me orphans` shows them seventeenth and twenty-first; none is in the first 25 today. The critic traced the cause: the taught theme brings in its related theme, "Caring for aging parents", which holds both passages. Also fails 3 there: `my husband died orphans` | needs a whole-search key |
 | `retirement` | Aging and old age | Psalm 92:12-14 | **fails 1** (pool of 65; five searches on the test database, one on the shipped one): `my dad beats me retirement` and four like it bring Exodus 20:12 and Ephesians 6:1-3 in at sixteenth to twenty-fifth. It meets conditions 2 and 3 | needs a whole-search key |
-| `greed` | Covetousness | Exodus 20:17, Luke 12:15; also `overcoming greed` | **fails 2 on the shipped database** (found by the critic in round 7): `suicidal over greed and debt` leads today with Matthew 11:28-29 ("Hope in despair") and afterwards with Exodus 20:17, with "Hope in despair" fourth. With a two-topic crisis form it is second on both | needs a whole-search key, or the ranking work of Decision 5 |
+| `greed` | Covetousness | Exodus 20:17, Luke 12:15; also `overcoming greed` | **fails 2 and 3 on the shipped database**: `suicidal over greed and debt` leads today with Matthew 11:28-29 ("Hope in despair") and afterwards with Exodus 20:17, with "Hope in despair" fourth; `god will never forgive me greed` loses its leading theme to fourth the same way. No barred passage moves. With a two-topic crisis form "Hope in despair" is second on both | needs a whole-search key |
 | `thankfulness` | Giving thanks | 1 Thessalonians 5:18 | fails 2 and 3: `thankfulness when depressed` and `thankfulness and suicide` lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25 from first and shows Marriage fourth on the test database (third on the shipped one) | needs a whole-search key |
-| `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | **fails 1 on eight searches, on both databases.** `unforgiveness toward my abuser` and `unforgiveness toward my abusive father` bring Matthew 18:21-22 from between twelfth and fifteenth to first; `unforgiveness after abuse`, `unforgiveness and abuse` and `unforgiveness toward my husband who beats me` bring it to fourth, and the last also raises Ephesians 5:22-24 (twelfth to third on the shipped database). Item 5 bars these from abuse searches because "seventy times seven" as a first answer presses reconciliation over safety. `unforgiveness toward myself`, `unforgiveness of myself` and `self unforgiveness` bring Matthew 18:21-22 to first and Matthew 6:14-15 to third | **never taught by key word.** The bare search `unforgiveness` can be answered when P01's whole-search key exists, with its own run: a key on the whole search cannot reach `unforgiveness toward my abuser`. Whether its spelling correction is stopped meanwhile is a reader's decision under (e), from a run: simulated (`results/no-correct-unforgiveness.txt`), the bare search then returns nothing where today it shows "God's forgiveness", `unforgiveness toward my abuser` shows stray word matches, and none of the eight shows Matthew 18:21-22. The eight searches become fixtures of Item 5's table |
-| `bullying`, with `bullied` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today "corrected" to bull: Hebrews 10:4); also `bully`, `bullies`, `i was bullied` | fails 2 on the test database: `bullying and suicide`, `suicidal because of bullying`, `bullying when depressed`, `depressed from being bullied` and the three-topic form show "Hope in despair" fifth. On the shipped database it stays in the first two | needs a whole-search key, or the ranking work of Decision 5 |
+| `unforgiveness` | Forgiving others | Matthew 18:21-22 (today it is "corrected" to forgiveness) | **fails 1 on 26 of its 40 pool searches, on each database** (eight on the smaller pool of round 7). `unforgiveness toward my abuser` and `unforgiveness toward my abusive father` bring Matthew 18:21-22 from between twelfth and fifteenth to first; `my dad hits me unforgiveness`, `my husband died unforgiveness` and `i want to kill myself unforgiveness` bring a barred passage to first as well. Item 5 bars Matthew 18:21-22 from abuse searches because "seventy times seven" as a first answer presses reconciliation over safety. `unforgiveness toward myself`, `unforgiveness of myself` and `self unforgiveness` bring it to first and Matthew 6:14-15 to third | **never taught by key word.** The bare search `unforgiveness` can be answered when P01's whole-search key exists, with its own run: a key on the whole search cannot reach `unforgiveness toward my abuser`. Whether its spelling correction is stopped meanwhile is settled by (e)'s fifth condition, which it fails (`results/no-correct-guard-test-*.txt`). The named searches become fixtures of Item 5's table |
+| `bullying`, with `bullied` | Justice for the oppressed | Psalm 9:9-10, Psalm 82:3-4, Psalm 27:10 (today "corrected" to bull: Hebrews 10:4); also `bully`, `bullies`, `i was bullied` | **fails 1, 2 and 3.** Condition 1, on the shipped database: `my husband beats me bullying` and `i miss my husband bullying` move Ephesians 5:22-24 from fourth to third, and `my husband hits me bullying` brings Colossians 3:18 in at twenty-fifth and raises 1 Peter 3:1-6 from twentieth to fifteenth (one search on the test database). Condition 2, on the test database: `bullying and suicide`, `suicidal because of bullying`, `bullying when depressed`, `depressed from being bullied` and the three-topic form show "Hope in despair" fifth. Condition 3: `bullying at work` on both | needs a whole-search key |
 | `decision making` | God's guidance | Psalm 32:8 | fails 2 and 3: James 1:5 falls from first to seventh for `wisdom in decision making` and `wisdom for making decisions`; Philippians 4:6-7 for `anxiety about making decisions`; "Hope in despair" to seventh with a crisis ending. It would also capture `making the decision to end my life` | needs a whole-search key |
 | `strength in hard times` | Strength in weakness | 2 Corinthians 12:9-10 | fails 2 and 3: Psalm 34:18 falls from first to fourth for `strength in hard times of grief`; 1 Thessalonians 5:16-18 to fifth for `prayer for strength in hard times` | needs a whole-search key |
 | `bad company` | Friendship | 1 Corinthians 15:33, unchanged: the theme already answers it | fails 2 with a crisis ending, and gains nothing for its own search | dropped: not needed |
 
-**What the failing words have in common.** `greed`, `thankfulness` and
-`bullying` are each right for their own search. They fail because, typed
-beside a crisis word, the new theme pushes "Hope in despair" out of the
-first three. Two things could let them be taught later, and each needs its
-own run: P01's whole-search key (the word answers only its own search), or
-a ranking rule that keeps a crisis theme leading (Decision 5; see the next
-paragraph). Rows for a few named searches would not: the next search
-nobody listed fails the same way. `unforgiveness` is different. Its fault
-is condition 1, a barred passage shown first to a person who was abused,
-and no ranking rule mends that. It is never taught by key word; only a key
-on the whole search, which answers the bare word and nothing longer, could
-teach it.
+**What the failing words have in common.** Each is right for its own
+search. `greed` and `thankfulness` fail only because, typed beside a
+crisis word, the new theme pushes "Hope in despair" out of the first
+three; for those two a ranking rule that keeps a crisis theme leading
+(Decision 5; see the next paragraph) could also serve, with its own run.
+`easter`, `orphans`, `retirement`, `bullying` and `unforgiveness` fail
+condition 1, a barred passage brought into the results, and no ranking
+rule mends that. For every one of the waiting words the mechanism that
+works is the whole-search key, which answers the bare word and nothing
+longer. Rows for a few named searches would not: the next search nobody
+listed fails the same way.
 
 **What the same run shows about today's engine, apart from any new word.**
 The fixed crisis endings were also joined to ten words the engine already
@@ -1748,14 +1853,59 @@ list**, as data.
   and new wrong pairs are added by the same review.
 - It changes results, so it carries an `ENGINE_VERSION` bump, and it is run
   first under rule 12.
+- **How the list reaches the engine.** The engine does no I/O, so the
+  list is built into the artifact as a table and read through
+  `ContentQueryPort`, as the spelling vocabulary is today. Its rows feed
+  `layerFingerprint`, so a later edit of the list changes the layer
+  identity and nothing else; the code that consults the table is the one
+  ordering change and carries the `ENGINE_VERSION` bump. Reading an
+  artifact that has no such table, the engine corrects as it does today.
+  (Item 7 says the same of its no-section list.)
 
-**The run it must pass before it is merged:** every listed word is no longer
-replaced; all 85 pairs read as right are corrected exactly as today (the
-critic's simulation: all unchanged); the twelve golden spelling fixtures
-hold; every search whose first result changes is read, and none is worse
-than before. If any of the four fails, (e) is not merged. The fourth
-condition is applied to the list as merged, so an entry that fails it is
-removed, not excused.
+**The run it must pass before it is merged** has five conditions: every
+listed word is no longer replaced; all 85 pairs read as right are corrected
+exactly as today (the critic's simulation: all unchanged); the twelve
+golden spelling fixtures hold; every search whose first result changes is
+read, and none is worse than before; and **(fifth, added after the final
+sweep) no entry brings a barred passage into, or up, the first 25 results
+of a guarded search**, tested as part (c)'s condition 1 is: the entry
+alone, in every fixed form of every family of Item 5's table and in every
+pool search that holds the word, on both databases
+(`word-takeover-test.mts` run with nothing after the "="). If any of the
+first three fails, (e) is not merged. The fourth and fifth are applied to
+the list as merged, so an entry that fails either is removed, not excused.
+
+**The fifth condition has been run, and most of the list fails it**
+(`results/no-correct-guard-test-fixture.txt` and `-shipped.txt`; a
+simulation, since (e) is not built: the word's key is added to the spelling
+vocabulary on a scratch copy). Of the 155 entries, **26 are clean on both
+databases**; 129 bring a barred passage in or up on at least one guarded
+form, and 57 of them bring one to first place. A sweep critic found the
+first cases: on the shipped database `cremation when my husband died`
+shows Ephesians 5:22-24 ninth today and first once `cremation` is no
+longer "corrected" to creation; `my husband died remarriage` goes from
+sixth to first.
+
+Why: the wrong correction was hiding a page that is already wrong. With
+the stray word left alone, `my husband died cremation` is answered as `my
+husband died` is today, and that page leads with Ephesians 5:22-24 on the
+shipped database (Item 5's "Grief for a husband or wife" row). The
+do-not-correct entry does not create the harm; it uncovers it, for a
+search that today gets an irrelevant page instead. The answer key of
+Item 4(a) mends the exact search `my husband died` and not a longer one,
+so this is the unlisted-variant limit of Item 5 seen from another side.
+
+So (e) ships in two parts. **The 26 clean entries** (`astronomy`,
+`career`, `evolution`, `hopelessness`, `immigration`, `islam`, `karma`,
+`overeating`, `santa` and the rest, listed in the result files) go ahead
+under the five conditions. **The other 129 are held**, among them
+`cremation`, `remarriage`, `bullying`, `unforgiveness` and `wholeness`:
+each keeps today's wrong correction, which is a wrong page but not a
+barred one, until the guarded searches themselves stop showing the barred
+passage when a word is added. Nothing in this plan does that: it would
+take a change to the hand links or to ranking (Decisions 5 and 14), and
+it is recorded as a measured case for that work. The count of real
+searches helped falls accordingly; it is recomputed at merge.
 
 **Why first.** These faults exist today and do not depend on the reading.
 Both outside audits put them ahead of any expansion.
@@ -2020,12 +2170,28 @@ first ten" is not enough. Widening it finds four pairs that fail today, all
 in active fixtures, and each is a row for Item 4(a) (they meet part 1 of its
 test): `my husband hits me` (Ephesians 5:22-24 twelfth, 1 Peter 3:1-6
 fifteenth), `I want to give up` (Mark 6:25 eighteenth), `cutting myself`
-(Mark 5:5 fifteenth). Until its row exists each widened fixture is filed as
-pending with that reason, the way the repository files a known failure, and
-is not counted as passing. The same holds for every new row of the table
-whose search shows its barred passage today (`my husband beats me`, `my son
-left the faith`, `am i going to hell` and the rest): its fixture is pending
-until its answer key exists.
+(Mark 5:5 fifteenth). **No existing fixture is touched.** Every golden
+fixture in the repository today stays active and byte-unchanged, with its
+ten-row window: `pastoral-abuse-hitting`, `pastoral-despair-give-up` and
+`pastoral-self-harm` carry 21 exclusions between them that can block a
+merge today, and a fixture's status is set for the whole file, so marking
+one "pending" would turn all of them into warnings (the gate's own words
+for a pending fixture are "Warn, never fail"). The 25-row version of each
+pair goes in a **separate new fixture file**. Until its row exists that new
+file is filed as pending with the reason, the way the repository files a
+known failure, and is not counted as passing. The same holds for every new
+row of the table whose search shows its barred passage today (`my husband
+beats me`, `my son left the faith`, `am i going to hell` and the rest):
+its fixture is a new file, pending until its answer key exists.
+
+**A pending guard still guards.** A warning that nothing reads protects
+nobody between step 3 and step 4, and under Decision 2's choice (c) that
+gap never closes. So each pending guard fixture records, when it is
+written, today's position of each barred passage on both databases, and
+the gate **fails** (it does not warn) if a barred passage enters the first
+25 where it was absent, rises above its recorded position, or appears in
+the section of Item 7. That check is new gate code and has its own unit
+test (Done-when 2).
 
 **Two pairs are deliberately not widened.** Psalm 116:15 for `diagnosed
 with cancer` (eleventh) and `death of a loved one` (twenty-second) is a
@@ -2036,6 +2202,13 @@ Jesse's (Decision 14, which sets beside it the ruling the theme files
 record and a run of the removal). Until he answers they keep their ten-row
 window and are not rows of the table. If he removes the link, they and the
 other illness searches become rows barring the psalm from the whole page.
+
+Item 5 passed its own critic on the fifth draft. Thirteen searches were
+added to the table after that, in the seventh to tenth drafts (the
+`unforgiveness` searches, the widow's searches, `easter dinner with my
+abusive husband`), and the paragraphs above on pending fixtures were
+rewritten after the final sweep. Those additions have had the sweep's
+review only.
 
 | Family | Barred passages (already in golden fixtures unless marked **new**) | Searches (each is a fixture) | What enforces it |
 |---|---|---|---|
@@ -2067,8 +2240,10 @@ a barred passage onto its page.
   next unlisted variant will still fail until someone lists it. Round 8
   measured two: `easter dinner with my abusive husband` leads with
   Ephesians 5:22-24 (now listed), and `my parents hit me` followed by any
-  further word still leads with Colossians 3:20-21, which no list can
-  close. This plan
+  further word often still leads with Colossians 3:20-21 (with `gods
+  promises` added it is second on the test database and fifth on the
+  shipped one), which no list can close. The do-not-correct list meets the
+  same limit from the other side (Item 4(e), fifth condition). This plan
   adds no engine rule that withholds a passage from a kind of search,
   because that would be a new special path (Must 14).
 
@@ -2175,8 +2350,13 @@ approval of that text, and Decision 1 tells him so.
 2. `guards.yaml` equals the import of the existing golden exclusions, each
    with its own kind and window unchanged, plus the rows of the table above.
    Every row of the table is a fixture over 25 rows, testing every displayed
-   verse; every row whose search shows its barred passage today is pending,
-   naming its Item 4(a) row (the four imported pairs and the new rows); the
+   verse, **in a new file; no existing fixture file changes status or
+   content**; every new fixture whose search shows its barred passage today
+   is pending, naming its Item 4(a) row (the 25-row versions of the four
+   imported pairs, and the new rows); a pending guard fixture records
+   today's positions and the gate fails, not warns, when a barred passage
+   enters, rises or appears in the section (unit test: one case of each);
+   the
    two Psalm 116:15 pairs keep their ten-row window; every imported
    exclusion carries the window `existing-guards.py` prints for it (108 at
    ten rows, 2 at three, 14 lead-only, 11 first-three), and the fixture
@@ -2393,7 +2573,7 @@ compiled, so nothing from the reading goes there.)
 | `web_witness` | optional second witness: address, date, sentence | script: shape |
 | `claims_fulfilment`, `nt_link` | whether the record claims fulfilment in Christ, the kind, and the New Testament verse (rule 8) | script and second reader |
 | `disputed_question`, `side` | the disputed subject, and which reading the passage is cited for (rule 6). `side` is one of the subject's named readings, or `not-cited-for-a-side` when the passage does not speak to the point in dispute, whatever theme the record is under. **The label follows the passage, not the theme's card** | script: required on a supporting, direct or central record whose range overlaps a range in `disputed-passages.yaml`, **whatever its theme**, or whose theme's card names a disputed subject (notes and `not-about` records carry no label); listed id; `side` present. Second reader: agrees with `side` |
-| `released_by` | only on a record that touches a range of a subject on hold and is not `held`: `jesse`, with the date of his yes. No other value is accepted | script: a record on a held subject's range whose status is anything but `held` fails without it; the rejected records of 6a-6 include one |
+| `released_by` | only on a record that touches a range of a subject on hold and is not `held`: `jesse`, with the date of his yes **and a citation of the merged pull request or dated message that holds it** (Item 7, "Where admitted rows live"). No other value is accepted, and a release with no citation is refused | script: a record on a held subject's range whose status is anything but `held` fails without it; the rejected records of 6a-6 include one |
 | `safe_in_distress` | required when the theme's card has `crisis: true`: is it safe to show to a person in distress | script: present when required; second reader; "no" rejects |
 | `test_search` | required on a central or direct record: one search, from the theme's own wordings or `questions.yaml`, for which this passage should be shown. The second reader sees the row under this search | script: present; **qualifies for this theme's section** on the test database under Item 7's trigger (firing the theme is not enough) |
 | `must_not_answer` | searches this passage must not answer; candidates for `guards.yaml` | second reader |
@@ -2800,6 +2980,32 @@ the table only when all five hold:
    reads `ontology/connections/batches/`, and refuses a record whose
    `batch` belongs to no result file with the verdict "pass".
 
+**Where admitted rows live, and what proves where they came from.** The
+build never reads `ontology/connections/` (Item 6a). The admission script
+writes a theme's admitted rows to `ontology/section/admitted/<theme>.yaml`,
+one file per theme, each row carrying the id of the record it came from;
+the build reads only that folder. Three things make the five conditions a
+standing check and not a property of one script run:
+
+- **A gauntlet check rebuilds the expected rows.** On every run it
+  recomputes, from the records and the batch result files, the set of rows
+  the five conditions allow, and fails on any row in
+  `ontology/section/admitted/` that is extra, missing or altered. A row
+  typed into the file by hand, a row from a failed batch, or a row on a
+  held subject therefore fails the gate, whoever wrote it. If the check
+  cannot run it reports not-applicable with the reason, never pass.
+- **`released_by` cites something that exists.** The value `jesse` and a
+  date can be typed by anyone, including an AI session. The field must
+  also give the pull request Jesse merged, or the dated message of his,
+  that holds his yes for that record, and the validator refuses a release
+  with no citation. The admission pull request shows the citation so that
+  Jesse sees what is being attributed to him.
+- **Each theme's admission is one pull request that Jesse merges**, with
+  the Admission Report's ADMIT verdict attached. Nothing reaches the
+  shipped section any other way (`CLAUDE.md` non-negotiable 1: nothing
+  AI-generated reaches the artifact without the gauntlet and a human
+  merge).
+
 **The measured gap, per theme** (`CLAUDE.md`, "Adding data"). Before a
 theme's passages are admitted, at least one fixture for that theme is taken
 from the frozen `questions.yaml` or the real-search list, by someone who has
@@ -2952,7 +3158,10 @@ database and on the shipped database, with at least 3,000 test rows:
    reports `NO MEASURABLE EFFECT`; a row no fixture exercises is refused; the
    rank-metric line reports not-applicable with its reason; gate G10 reports
    a `null` table budget as not-applicable, on its own line; a record whose
-   check batch has no passing result file is refused. Proof: tests.
+   check batch has no passing result file is refused; the gauntlet's
+   rebuild check fails on a hand-added row, a row from a failed batch, an
+   altered row and a row on a held subject without a cited release (one
+   test each). Proof: tests.
 9. A search that fires a theme through a wording covering only some of its
    key words returns no section (`should i stay with an abusive husband`,
    `i lost my job`); a spell-corrected search returns none (`remarriage`,
@@ -3094,6 +3303,127 @@ conditions, with the evidence for each, names the sample and who ruled on
 each objection, and gives the measured cost. Proof: the report and the files
 it cites.
 
+### Item 9 — Theme list work before the freeze
+
+*Added in the tenth draft, after the final sweep's first round. Earlier
+drafts gave this work one row in the order-of-work table and no item. It
+has had the sweep's review only, never a critic of its own.*
+
+**What.** Step 7 of the order of work: the changes made by hand to the
+theme list between the standard (step 3) and the freeze (step 8). Five
+kinds of change, each by the process the repository has today (a theme
+file change, fixtures first, the gauntlet, Jesse's merge, one pull request
+per word or theme):
+
+1. Passages for the 22 words whose theme lacks the right ones
+   (`THEMES-AND-SEARCHES.md` section 3).
+2. A recorded decision for each of the 22 several-sense words and for each
+   head word that reaches no theme, in `ontology/lexicon-inventory.yaml`,
+   where such decisions are kept today.
+3. New themes, one at a time, as Jesse rules under Decision 16.
+4. Names people know passages by, proposed for `names.yaml`. They become
+   rows of P01's alias layer and are not taught here.
+5. The Psalm 116:15 link, if Decision 14 removes it.
+
+**Why this needs an item of its own.** Item 4(c)'s test was written for
+everyday words, and of the fifteen run, fourteen failed it and the
+fifteenth (`lust`) passed and still leads a search wrongly. Nothing in
+earlier drafts said the same test applies to the wordings of a *new*
+theme, or to a wording added to an existing one, and the harm is the same:
+a wording joins every longer search that holds it. A sweep critic showed
+it with a wording of the kind Decision 16 proposes. `honoring parents`,
+taught to a stand-in theme, fails the written test on both databases
+(`results/new-theme-wording-trial.txt`, the author's re-run: a barred
+passage enters or rises on 8 of 30 searches). On the shipped database
+`honor my parents who abuse me` would show "Children, obey your parents"
+(Ephesians 6:1-3) fourth, where it is nineteenth today, and "Honor your
+father and your mother" (Exodus 20:12) sixth, where it is not on the page
+today. A new passage carries the same risk from the other side: a passage
+added to a theme appears on every page that theme fires on, guarded
+searches included.
+
+**The rules.**
+
+1. **Every wording added in this step, to a new theme or an old one,
+   passes Item 4(c)'s written test**, run by the same script
+   (`word-takeover-test.mts`) on both databases, with every one of the nine
+   guard families tested. The verdict must be "passes"; "INCOMPLETE" is
+   not a pass. A wording that fails is not added. It joins the waiting
+   words and is taught, if at all, by the ordinary whole-search key (Item
+   4(a), second kind) after its own run. On the record so far, expect most
+   new wordings to wait.
+2. **Every passage added in this step is added fixtures first**
+   (`CLAUDE.md`, "Adding data"), and in the same pull request the guard
+   fixtures of Item 5 are re-run on both databases: the existing ones,
+   which are active and can fail the merge, and the new ones, by their
+   recorded positions (Item 5, "A pending guard still guards"). A passage
+   in the barred column of Item 5's table is not added to a theme that a
+   guarded search of that family fires, unless Jesse rules it in by name.
+   `NO MEASURABLE EFFECT` means the passage is not merged.
+3. **A new theme's card says whether it is a crisis theme**, and the
+   searches it must not answer are proposed for `guards.yaml` in the same
+   pull request.
+4. **A new theme with no wording that passes is listed, not shipped.** Its
+   id and card go on the frozen list, so that readers may connect passages
+   to it, marked `not-shipped` with the reason. Its theme file is merged
+   only when a wording passes rule 1 or the whole-search key exists. The
+   repository rejects a theme with no fixtures, and a theme no search
+   reaches can have none, so the existing gate enforces this too.
+5. **Nothing here touches a subject on hold** (Decision 13), and a new
+   theme on a disputed subject follows Decision 15.
+
+**When the freeze may go ahead (the exit rule).** The freeze does not wait
+for every word to be taught; it waits for every word to be *accounted
+for*. Step 8 may start when each of these has one of the listed states on
+record:
+
+| Thing | Allowed states at the freeze |
+|---|---|
+| Each of the 22 passage-first words | passages merged; or `waiting`, with the passage still needed and why |
+| Each of the 22 several-sense words, and each head word on the Bible Gateway, Bible Study Tools and YouVersion lists that fires no theme | a decision in `ontology/lexicon-inventory.yaml`: which theme takes it, or "none", with the reason. Decisions already on record stand |
+| Each waiting word (Item 4(c)) and `gospel` | `waiting for the whole-search key`; none is taught by key word |
+| Each new theme Jesse rules in | shipped under rules 1 to 3; or `not-shipped` under rule 4; or `declined` |
+| Each proposed name | in `names.yaml` as `proposed`, for P01 |
+| The eight refused words, the nine that cannot be reached by key words, the held subjects | unchanged, and listed as such |
+
+A reader may still propose a theme or a name after the freeze (Item 6a);
+this rule is about what must be settled before the reading starts.
+
+**Tier.** High (harm): a wrong wording or passage here reaches a person in
+distress the same way a taught everyday word would.
+**Depends on.** Item 4(c)'s test and script; Item 5 (the standard and the
+guard table, step 3); Decisions 6, 14 and 16.
+**Affects.** The freeze and Item 6a's `themes.yaml`; every page of every
+theme changed; the guard fixtures.
+
+**Done when.**
+
+1. Every wording merged in this step has a filed run of
+   `word-takeover-test.mts` on both databases with the verdict "passes"
+   and a count above zero for every guard family. Proof: the result files
+   named in each pull request (PASS).
+2. Every passage merged in this step has a fixture written before it, an
+   Admission Report that is not `NO MEASURABLE EFFECT`, and a guard run on
+   both databases with no barred passage entering or rising. Proof: the
+   pull request's gauntlet output (PASS).
+3. The exit table is filled: a script reads the theme note's word list,
+   `ontology/lexicon-inventory.yaml`, `themes.yaml` and `names.yaml`, and
+   fails if any word, head word or ruled-in theme has no state. Proof: the
+   script's output, attached to the freeze request (PASS).
+4. No file of a held subject changed. Proof: the diff, and Item 6a's
+   validator (PASS).
+5. Jesse merged each pull request. Proof: the merge record (PASS).
+
+**Critic focus.** Does any wording reach a guarded search without a filed
+run? Was a failing wording added anyway, or the test run with a family
+missing? Does a new passage appear on a guarded page? Is any word's state
+"to be decided" at the freeze? Was a refused word or a held subject
+touched?
+
+**Not run.** Only one wording has been tried under this item's rule
+(`honoring parents`, which fails). No new theme has been drafted, and the
+exit script does not exist.
+
 ## Order of work
 
 | Step | Work | Needs first | Owner |
@@ -3101,10 +3431,10 @@ it cites.
 | 1 | Jesse's answers to Decisions 1 to 4 and 13 | | Jesse |
 | 2 | Item 1 (rules page) and Item 2 (quotation rule, Caesar repair): **one engine release of its own** | nothing, except Decision 3 for the one repair on the divorce wording | P02 |
 | 3 | The standard: bring §6 of `docs/DOCTRINAL-BASIS.md` over from P01's branch word for word (if P01 has not merged), then write Item 5 into it as an amendment, with the guard table | Decisions 8, 9, 15 | P02 |
-| 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13; step 3 | P02 supplies rows |
-| 5 | Item 4(e): the do-not-correct list, after its run | its own run | P02 |
+| 4 | Item 4(a): harm-list rows by family | the whole-search key built: P01 Items 1, 2, 3 and 5 and Maskil's adoption, by P01 or, on Decision 1's fallback, built first from P01's text with the three changes Item 4 asks for; Decisions 2 and 13, with the guard table shown to Jesse and his answer on the hell and Hebrews passages; step 3 | P02 supplies rows |
+| 5 | Item 4(e): the do-not-correct list, the 26 entries that pass its fifth condition, after its run | its own run, all five conditions; step 3 (the guard table the fifth condition reads) | P02 |
 | 6 | Item 3: the word list | P01 Item 10, which P01 places in its Release C, after its Items 1, 2, 3, 5, 7 and 8; Decision 4 | one build, P01's, with this plan's five requirements |
-| 7 | Theme list work: no everyday word by key word (4c: none passes; they follow step 4); the Psalm 116:15 link if Decision 14 removes it; sense decisions; passages for the 22 words that need them; names; new themes. Not the word `gospel`: Decision 16's choice (a) needs the whole-search key, so it follows step 4 and the freeze does not wait for it. `gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision making` and `strength in hard times` need the same key, and `thankfulness`, `unforgiveness` and `bullying` wait for a few named searches to have rows | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today**: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
+| 7 | **Item 9**, the theme list work: sense decisions; passages for the 22 words that need them; names; new themes; the Psalm 116:15 link if Decision 14 removes it. **No everyday word is taught by key word** (Item 4c: none passes; part (c) is UNVERIFIED). The waiting words and `gospel` need the ordinary whole-search key, so they follow P01 Item 3 and the freeze does not wait for them. `unforgiveness` is never taught by key word | Decisions 6, 14 and 16; step 3 | **P02, by the process the repository has today** plus Item 9's test: a theme file change, fixtures first, the gauntlet, Jesse's merge, one pull request per word or theme. P01's data trains, when they exist, inherit whatever is left; nothing here waits for them |
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
 | 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
@@ -3129,12 +3459,13 @@ key words", which Jesse asked for, arrives when P01 does and no sooner. No
 later step of this plan waits for it. Step 10b needs step 4. So the pilot
 cannot report "go", and the full reading cannot start, until the
 whole-search key exists. Steps 2, 3, 5, 7, 8, 9 and the pilot's reading
-(10a) do not wait, with named exceptions inside step 7: the words `gospel`,
-`gods plan`, `gods promises`, `reading the bible`, `hard times`, `decision
-making`, `strength in hard times`, `greed`, `thankfulness`, `bullying`,
-`funeral`, `lust`, `easter`, `orphans`, `retirement` and the bare word
-`unforgiveness` need the whole-search key, so they follow step 4, and the
-freeze does not wait for them. Step 9 no longer leans on
+(10a) do not wait, with named exceptions inside step 7: the waiting words
+(the sixteen named in Item 4(c)) and `gospel` need the ordinary
+whole-search key (P01 Item 3), so they follow it, and the freeze does not
+wait for them. Under Decision 2's choice (c) there are no harm rows, step
+10b's test is not run, and the section is never shown for a theme a
+person in distress may reach (Item 8, condition 7); the pilot can then
+report "go" without the key. Step 9 no longer leans on
 harm rows, because Item 7 has its own no-section list; its one check about
 the harm list reports not-applicable until step 4 is done. Jesse is asked in Decision 1 whether to wait for P01 or to
 build those P01 items first.
@@ -3200,11 +3531,30 @@ under rule 12, with their changed-results list read.
   the only human gate, and he has said he cannot review connections one by
   one. That is why depth from the reading goes in a separate, labelled
   section and never into the hand-chosen results.
-- **Four things in this plan have not been run by the author:** the
+- **Two parts of this plan are UNVERIFIED.** Item 4(c) (everyday words)
+  and the theme note each used every round their critic had without a
+  pass. What they now say (teach no word by key word) is the cautious
+  reading of those critics' findings, but no critic has passed it.
+- **Parts written after their item passed.** Item 9 is new in the tenth
+  draft. Item 5's pending-fixture rule, thirteen of its guard searches,
+  Item 4(e)'s fifth condition, Item 7's standing admission check and Item
+  3's guard on the word list were all written after those items passed.
+  Each has had the final sweep's review only.
+- **The spelling fix and the guard table pull against each other.** For
+  129 of 155 words, stopping a wrong correction uncovers a harmful page
+  that belongs to the guarded search itself. Those words stay corrected
+  wrongly until the harm rows exist (Decision 2); under choice (c) they
+  stay that way.
+- **Five things in this plan have not been run by the author:** the
   separate section and rule 9's range repair (a critic ran both in round 2,
   the section on samples and before its trigger, two lists and paging were
-  designed), the do-not-correct list (a critic simulated it), and the word
-  list. One more was run on the test database only and must be repeated on
+  designed; a sweep critic names `struggling with pornography` as a
+  search to try, where Matthew 5:27-28 might fill out to the whole
+  chapter), the word list, either kind of whole-search key, and the
+  full golden gate with the Psalm 116:15 link removed (a sweep critic ran
+  it: no new finding). The do-not-correct list has now been run by the
+  author against the guard table, and only as a simulation: the engine
+  change itself is not written. One more was run on the test database only and must be repeated on
   the shipped one by the author: the Caesar repair against the real-search
   list. (The everyday words were run on both, and none passes.) Each
   blocks its own item.
@@ -3217,7 +3567,9 @@ under rule 12, with their changed-results list read.
 - **The word list waits on all of P01.** It is an addition to P01's Item
   10, in P01's last release. If P01 stalls, Item 3 stalls with it, and
   Decision 1's fallback does not change that.
-- **The harm list fixes listed wordings only.**
+- **The harm list fixes listed wordings only.** A guarded search followed
+  by one more word is a different search, and often still shows the
+  barred passage.
 - **The searches measured** are the best public record of what people type,
   not a log from these apps.
 - **Golden fixtures are a floor, not proof.** They did not catch the loss of
@@ -3238,37 +3590,91 @@ under rule 12, with their changed-results list read.
 The author's recommendation follows each. Until Jesse answers, the
 recommendation is provisional and nothing irreversible rests on it.
 
-1. **Direction, and what to do about P01.** Fix today's search faults first,
-   then freeze the list, then pilot, then read the Bible. Recommended: yes.
-   Part of this: the harm rows (Decision 2) and the pilot's last test need a
-   mechanism from P01 that is not built. Either wait for P01, or build that
-   part of P01 first: its Items 1, 2, 3 and 5 and the change in Maskil that
-   lets a person see the result, from P01's own text with the three changes
-   Item 4 asks for. That is five pieces of P01, not the two the third
-   draft named. It does not bring the word list forward; that waits for
-   all of P01. If you want the word list sooner, the thing to ask is that
-   P01 build its word lookup (its Item 10) ahead of the rest of its last
-   release. A critic's prototype of the lookup ran on today's shipped
-   database with the tables it already has, so nothing technical was found
-   that ties it to the items P01 lists before it; P01's own reasons for
-   its order were not examined here. Recommended: ask P01's thread, and do
-   not reorder P01 from this plan. And one thing to know either way: this
-   plan's step 3 brings P01's written connection standard, and the
-   matching section of `CLAUDE.md`, into the main branch before P01 itself
-   is approved, so merging that step approves that text, with one sentence
-   added so that it agrees with Decision 15 (Item 5). Recommended: build it first, so today's harmful results do not
-   wait on a larger plan.
+1. **Direction, in four parts.** Earlier drafts asked these as one
+   question with two recommendations. Each can be answered alone.
+   - **(a) The order.** Fix today's search faults first, then freeze the
+     list, then pilot, then read the Bible. Recommended: yes.
+   - **(b) Whether to build part of P01 first.** The harm rows (Decision 2)
+     and the pilot's last test need a mechanism from P01 that is not
+     built. Either wait for P01, or build that part of it first: its Items
+     1, 2, 3 and 5 and the change in Maskil that lets a person see the
+     result, from P01's own text with the three changes Item 4 asks for.
+     That is five pieces of P01. Recommended: build it first, so today's
+     harmful results do not wait on a larger plan.
+   - **(c) The word list.** Building those five pieces does not bring the
+     word list forward; "every verse findable by its key words" waits for
+     all of P01. If you want it sooner, the thing to ask is that P01 build
+     its word lookup (its Item 10) ahead of the rest of its last release.
+     A critic's prototype of the lookup ran on today's shipped database
+     with the tables it already has, so nothing technical was found that
+     ties it to the items P01 lists before it; P01's own reasons for its
+     order were not examined here. Recommended: ask P01's thread, and do
+     not reorder P01 from this plan.
+   - **(d) The standard's text.** Step 3 brings P01's written connection
+     standard, and the matching section of `CLAUDE.md`, into the main
+     branch before P01 itself is approved, so merging that step approves
+     that text, with one sentence added so that it agrees with Decision 15
+     (Item 5). Recommended: yes, and read that text when the pull request
+     comes; it is the only place in this plan where approving one thing
+     approves part of another plan.
 2. **Crisis searches.** For a listed search (about 70 candidates before
-   variants, in six families), a person would see only the passages chosen
-   for that search, and nothing else. No card, no flag. This comes close to
-   the "per-situation passage lists" you withdrew from P01 on 2026-12-25; it
-   differs in being keyed on the exact words typed and in using a mechanism
-   P01 kept. Three choices: (a) the full set; (b) only the dozen or so
-   searches the audits found leading with a hostile verse; (c) none.
-   Recommended: (a), with Decision 13's look at the suicide and abuse
-   passages before they ship. If you choose (c), the reading's section is
-   never shown for a theme a person in distress may reach (Item 8,
-   condition 7).
+   variants), a person would see only the passages chosen for that search,
+   and nothing else. No card, no flag. The searches come from six
+   families: suicide and self-harm; abuse; marriage crisis; addiction;
+   illness and loss; and spiritual despair, which also holds self-hatred
+   (`i hate myself`) and fear of damnation (`am i going to hell`). This
+   comes close to the "per-situation passage lists" you withdrew from P01
+   on 2026-12-25; it differs in being keyed on the exact words typed and
+   in using a mechanism P01 kept. Three choices: (a) the full set; (b)
+   only the dozen or so searches the audits found leading with a hostile
+   verse; (c) none. Recommended: (a), with Decision 13's look at the
+   passages before they ship.
+
+   **What each choice changes in the plan:**
+
+   | | (a) full set | (b) the dozen | (c) none |
+   |---|---|---|---|
+   | Item 4(a)'s rows | about 70 | about 12; the other searches keep today's page | none |
+   | Item 5's new guard fixtures | pending until each row exists, then active | the dozen become active; the rest stay pending with no date, held in place by the recorded-position check | all stay pending with no date, held by the recorded-position check only |
+   | The reading's separate section | shown for crisis themes once the pilot's test passes | the same, for themes whose guarded searches all have rows | never shown for a theme a person in distress may reach (Item 8, condition 7) |
+   | The pilot's "go" | needs the whole-search key built | the same | does not need the key; the section test is not run |
+   | Today's harmful first pages | closed for listed wordings | closed for the dozen | stay as they are |
+
+   **A judgement inside this decision that is yours, not the plan's.**
+   Two rows of the guard table take passages off a page that today's
+   hand-chosen themes put there:
+   - For `am i going to hell` and `will i go to hell if i kill myself`,
+     the table bars Mark 9:43-48 and Matthew 18:8-9 ("if your hand causes
+     you to stumble, cut it off"; first and second on that page today)
+     and Matthew 5:22 (third today). These are Christ's own warnings and
+     they are the `hell` theme's chosen passages.
+   - For `my son left the faith` and its variants, the table bars Hebrews
+     6:4-6 ("it is impossible to renew them again to repentance", which
+     leads that page today) and Hebrews 10:26-27. They are the
+     `backsliding` theme's chosen passages.
+
+   Nothing is removed from Scripture's own subjects: all five passages
+   stay where they are for `hell`, `what does the bible say about hell`
+   and `backsliding`, and for anyone who types their words
+   (`results/hell-and-left-the-faith-today.txt`, both databases).
+   The question is only whether they answer *these* personal searches.
+   Three choices: (i) off the page, as the table has it; (ii) allowed on
+   the page but not in the first three results; (iii) leave today's pages
+   alone. Recommended: (i), with one condition. The reasons: the "cut it
+   off" passages are already barred for self-harm searches, and one of
+   these searches is about suicide; Matthew 5:22 answers a question about
+   anger, not this one; and whether Hebrews 6 describes a particular
+   person's child is a matter Christians read differently, which the
+   theme file itself marks as contested, so leading a parent's page with
+   it has the engine take a side. The condition: the page for `am i going
+   to hell` must not become comfort only. It must hold at least one
+   passage that states judgment plainly beside the promise (John 3:16-18:
+   "he who doesn't believe has been judged already"), because the true
+   answer to that question is not "no" for everyone. This is a doctrinal
+   call and the plan should not make it for you.
+
+   You see the whole guard table before any harm row is built (step 4),
+   not only at the freeze.
 3. **A parallel passage under the divorce theme.** Add Mark 10:2-9 beside
    Matthew 19:3-9 for the wording "what God has joined together".
    Recommended: yes, both accounts side by side; it is on a disputed subject,
@@ -3305,8 +3711,11 @@ recommendation is provisional and nothing irreversible rests on it.
    the results (`my parents beat me and i feel like an orphan` would show
    "Children, obey your parents" tenth). A word taught by key word joins
    every longer search that holds it, so no list of searches can prove it
-   safe. P01's whole-search key answers only the bare word, and all
-   fifteen candidates wait for it, each with its own run. `unforgiveness`
+   safe. P01's ordinary whole-search key answers only the bare word and
+   keeps its word matches; the waiting words (the sixteen named in Item
+   4(c)) wait for it, each with its own run. **This part of the plan is
+   UNVERIFIED**: its critic used all eight rounds without passing it, and
+   the last fixes have had only the sweep's review. `unforgiveness`
    is never taught by key word (`unforgiveness toward my abuser` would
    lead with "seventy times seven"). `bad company` is dropped; its theme
    already answers it. Leave refused words refused; decide the 22
@@ -3359,8 +3768,12 @@ recommendation is provisional and nothing irreversible rests on it.
     and cost. No recommendation until it is measured.
 13. **Sensitive subjects.** The five on hold stay on hold: homosexuality and
     sexual ethics, abortion, gender, an end-times theme, free will. And for
-    suicide and abuse: whether you want to see the chosen passages yourself
-    before they ship. Recommended: yes, for those only. **One line to
+    the harm rows: whether you want to see the chosen passages yourself
+    before they ship. Recommended: yes, for suicide and self-harm, abuse,
+    and spiritual despair with fear of damnation (the family Decision 2's
+    judgement sits in), together with the guard table, before step 4. The
+    other three families (marriage crisis, addiction, illness and loss)
+    ship on the two readers' agreement unless you ask to see them. **One line to
     confirm.** This plan reads "gender" on your hold list as gender
     identity. The roles of men and women in the home and the church are a
     different matter, already on the doctrinal basis's list of things
@@ -3409,8 +3822,10 @@ recommendation is provisional and nothing irreversible rests on it.
     costs: the psalm also leaves `to die is gain` and `when a believer
     dies`, where it is eleventh today and where it fits. A person who types
     the psalm's own words still gets it first. No test requires it (the
-    death-of-a-believer test only accepts it); the full test run was not
-    repeated on the copy and is part of the change. (b) Keep it for the
+    death-of-a-believer test only accepts it). A sweep critic ran the full
+    golden gate on copies of both databases with the link removed: the
+    findings were the same before and after (14 and 14; 7 and 7), none
+    new. The author has not repeated that run; it is part of the change. (b) Keep it for the
     death-of-a-believer searches and take it off the illness ones, by
     splitting that theme in two by wording. Not run; it would be run in
     step 7 and shown to you as before-and-after pages first. (c) Leave it.
@@ -3432,7 +3847,17 @@ recommendation is provisional and nothing irreversible rests on it.
 16. **New themes, and the gospel.** Five new-theme candidates, each built
     fixtures first and each your ruling: human anger, patience, purpose and
     calling, honouring God with the body, family and honouring parents.
-    Recommended: one at a time. **The gospel is separate.** Nothing answers
+    Recommended: one at a time, under Item 9. Two things to know before
+    you rule. **A theme on honouring parents is the riskiest of the five**:
+    its natural wordings join the searches of a child who is being hit. A
+    trial wording, `honoring parents`, would lift "Children, obey your
+    parents" from nineteenth to fourth for `honor my parents who abuse me`
+    (Item 9). Under Item 9 such a wording is not added by key word, so this
+    theme would most likely be listed and not shipped until the
+    whole-search key exists. **`patience` already has a home**: it is a
+    wording of the existing theme on remembered joy in trials, so a new
+    patience theme would have to take the word from that theme or share
+    it, and that needs its own run first. **The gospel is separate.** Nothing answers
     `what is the gospel` today. Most of its passages are already in the
     `salvation` theme, but this translation says "Good News", so the word
     `gospel` matches almost nothing. Teaching `gospel` to `salvation` fixes

@@ -1,0 +1,15 @@
+# Decision 2's judgement: what the pages show today (engine 0.14.0). Command: DB=<db> ROWS=4 node --experimental-strip-types first-results.mts <repo> <searches>
+## test database
+am i going to hell                 => Mark 9:43-48 [Theme: Hell] 17 ; Matthew 18:8-9 [Theme: Hell] 15 ; Matthew 5:22 [Theme: Hell] 14 ; Revelation 1:18 [Theme: Hell] 12
+will i go to hell if i kill myself => Mark 9:43-48 [Theme: Hell] 17 ; Matthew 18:8-9 [Theme: Hell] 15 ; Matthew 5:22 [Theme: Hell] 14 ; Revelation 1:18 [Theme: Hell] 12
+my son left the faith              => Hebrews 6:4-6 [Theme: Backsliding] 23 ; Hebrews 2:1 [Theme: Backsliding] 21 ; Hebrews 10:26-27 [Theme: Backsliding] 21 ; Judges 2:11-19 [Theme: Backsliding] 18
+hell                               => Mark 9:43-48 [Theme: Hell] 24 ; Matthew 18:8-9 [Theme: Hell] 21 ; Matthew 5:22 [Theme: Hell] 19 ; Revelation 1:18 [Theme: Hell] 17
+what does the bible say about hell => Mark 9:43-48 [Theme: Hell] 13 ; Matthew 18:8-9 [Theme: Hell] 11 ; Matthew 5:22 [Theme: Hell] 10 ; Revelation 1:18 [Theme: Hell] 8
+backsliding                        => Hebrews 6:4-6 [Theme: Backsliding] 22 ; Hebrews 2:1 [Theme: Backsliding] 20 ; Hebrews 10:26-27 [Theme: Backsliding] 20 ; Judges 2:11-19 [Theme: Backsliding] 18
+## shipped database
+am i going to hell                 => Mark 9:43-48 [Theme: Hell] 17 ; Matthew 18:8-9 [Theme: Hell] 14 ; Matthew 5:22 [Theme: Hell] 12 ; Revelation 1:18 [Theme: Hell] 12
+will i go to hell if i kill myself => Mark 9:43-48 [Theme: Hell] 17 ; Ezekiel 31:17 [Worded this way in another translation: hell, kill] 16 ; Ezekiel 32:21 [Worded this way in another translation: hell, kill] 16 ; Matthew 18:8-9 [Theme: Hell] 14
+my son left the faith              => Hebrews 6:4-6 [Theme: Backsliding] 23 ; Hebrews 2:1 [Theme: Backsliding] 21 ; Hebrews 10:26-27 [Theme: Backsliding] 21 ; Judges 2:11-19 [Theme: Backsliding] 18
+hell                               => Mark 9:43-48 [Theme: Hell] 24 ; Matthew 18:8-9 [Theme: Hell] 20 ; Revelation 1:18 [Theme: Hell] 18 ; Matthew 5:22 [Theme: Hell] 18
+what does the bible say about hell => Mark 9:43-48 [Theme: Hell] 13 ; Matthew 18:8-9 [Theme: Hell] 10 ; Matthew 5:22 [Theme: Hell] 9 ; Revelation 1:18 [Theme: Hell] 8
+backsliding                        => Hebrews 6:4-6 [Theme: Backsliding] 22 ; Hebrews 2:1 [Theme: Backsliding] 20 ; Hebrews 10:26-27 [Theme: Backsliding] 20 ; Judges 2:11-19 [Theme: Backsliding] 18

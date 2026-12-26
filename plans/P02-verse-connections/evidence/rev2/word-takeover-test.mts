@@ -12,6 +12,10 @@
 //   B  today's first result is a hand-chosen passage of a theme, and no passage of that theme is left in the first three
 //   C  the search is a crisis search, today's first result is a hand-chosen passage of a theme, and that theme no longer leads
 // "viaCorrection" marks a search whose page today comes through spelling correction (informational).
+// A pair with nothing after "=" ("cremation=") teaches no theme: the word's key is only added to the spelling
+// vocabulary, which is what stops a correction today. That simulates one entry of Item 4(e)'s do-not-correct
+// list, so the same condition A can be run on it (sweep round 1). B and C mean little in that mode: the page
+// that came from the wrong correction is supposed to go.
 // CALIBRATE="prayer,hope,..." instead runs existing wordings with the same crisis endings on the untouched database.
 //   node --experimental-strip-types word-takeover-test.mts <repo> <database> <scratch path> <list file> <out.json> "word=theme-id" ...
 import { DatabaseSync } from 'node:sqlite';
@@ -40,7 +44,7 @@ for (const pair of pairs) {
   const [word, theme] = pair.split('=') as [string, string]; const keys: string[] = significantWords(word);
   const pool = [...new Set([...list.filter((q) => { const k = new Set<string>(significantWords(q)); return q !== word && keys.every((x) => k.has(x)); }), ...ENDINGS.map((s) => s.replace('{}', word))])];
   copyFileSync(dbPath!, scratch!); const db = new DatabaseSync(scratch!);
-  db.prepare('INSERT INTO concept_lexicon VALUES (?,?,?,?)').run(theme, word, keys.join(' '), keys.length);
+  if (theme) db.prepare('INSERT INTO concept_lexicon VALUES (?,?,?,?)').run(theme, word, keys.join(' '), keys.length);
   for (const k of keys) db.prepare("INSERT OR IGNORE INTO spelling_terms VALUES (?,0,'lexicon')").run(k);
   const e1 = await mk(db); const rows: any[] = [];
   for (const q of pool) {
@@ -62,7 +66,7 @@ for (const pair of pairs) {
   const failing = rows.filter((r) => r.fails.length);
   const perFamily = Object.fromEntries(FAMILIES.map((f) => [f.id, rows.filter((r) => r.guardFamilies.includes(f.id)).length]));
   const untested = Object.keys(perFamily).filter((k) => perFamily[k] === 0);
-  const verdict = failing.some((r) => r.fails.includes('A') || r.fails.includes('B')) ? 'FAILS' : untested.length ? 'INCOMPLETE' : 'passes';
+  const verdict = failing.some((r) => r.fails.includes('A') || (theme && r.fails.includes('B'))) ? 'FAILS' : untested.length ? 'INCOMPLETE' : 'passes';
   out.words.push({ word, theme, pool: pool.length, verdict, searchesPerFamily: perFamily, failA: failing.filter((r) => r.fails.includes('A')).length, failB: failing.filter((r) => r.fails.includes('B')).length, failC: failing.filter((r) => r.fails.includes('C')).length, rows });
   console.log(`${word.padEnd(24)} pool ${String(pool.length).padStart(2)} | A ${failing.filter((r) => r.fails.includes('A')).length} B ${failing.filter((r) => r.fails.includes('B')).length} C ${failing.filter((r) => r.fails.includes('C')).length} | ${verdict}${untested.length ? ' (no search run for: ' + untested.join(', ') + ')' : ''} | searches per family: ${Object.values(perFamily).join('/')}`);
   for (const r of failing) console.log(`     ${r.fails.join('')}  ${r.search}: ${r.before.slice(0, 44)} -> ${r.after.slice(0, 44)} (today's theme now first at ${r.todaysThemeNowFirstAt}${r.viaCorrection ? '; today via spelling correction' : ''}${r.gainedBarred.length ? '; barred ' + r.gainedBarred.join(', ') : ''})`);
