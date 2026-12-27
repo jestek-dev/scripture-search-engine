@@ -875,3 +875,48 @@ passages for a person in distress, the choice is named and put to Jesse.
 **Not passed, and why.** Both critics found the items sound one by one
 and the faults where they meet. The tenth draft answers all sixteen
 defects and goes back to the same two critics.
+
+### Final sweep, round 2 (rev 2, tenth draft, commit `b3453e2`)
+
+The same two critics, resumed.
+
+| Critic | Critic id | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|
+| Sweep A | afaf6998eb59cdb71 | NOT PASS | 0 / 3 / 5 | 7/9/9/n-a/7/9 | Decision 2 asked Jesse to take Hebrews 6 off a parent's page without telling him the `backsliding` theme file chose that theme for "my child left the faith" on purpose, and stated its "judgment beside the promise" condition for one page in one place and two in another |
+| Sweep B | a6792e42d194b61ed | NOT PASS | 0 / 4 / 7 | 9/9/7/7/7/7 | The same condition, as Item 4(a) worded it, reached `will i go to hell if i kill myself`. And under Decision 2's choice (c) the pilot could say "go" with its guard check unrun |
+
+Round 1 defects: Sweep A closed SA-D1, D2, D5, D7, D8 and held D3, D4,
+D6 partly open. Sweep B closed SB-D1, D2, D3, D4, D6, D8, held SB-D7
+closed with a minor remainder and SB-D5 partly open, still major. Seven
+majors between them are five distinct faults (two were found by both).
+Sweep B ran 31 guarded forms of its own against the 26 "clean"
+do-not-correct entries: six moved a barred passage, none into the first
+ten.
+
+#### Outcome of each round 2 sweep defect in the eleventh draft (not yet re-reviewed)
+
+| Id | Sev | Defect | Outcome |
+|---|---|---|---|
+| SA2-D1, SB-D11 | M | Decision 2's judgement: the condition covered different pages in two places, one of them a suicide search; the Hebrews case left out what the theme file had decided; the reasons supported "not in the first three" more than "off the page"; no condition for the parent's page; two unlike cases shared one answer | Decision 2 asks three questions (2A, 2B, 2C), each with the case for both sides. 2A keeps the recommendation and the condition, limited to that search. 2B is a suicide row, without that condition, with its own (neither condemn nor promise). 2C quotes the August decision, shows what the page does today (eight warnings; assurance fourteenth or absent), and recommends "not in the first three", with a condition for the parent's page. Item 4(a) states the three conditions in the same words. Item 5's two rows are marked subject to Decision 2. The author accepts that the tenth draft's wording would have put a statement of judgment before a suicidal person |
+| SA2-D2, SB-D10 | M | "Listed, not shipped" is refused by Item 6a: cards cite theme-file lines, `themes.yaml` is built from 289 files, and a strong record's `test_search` must qualify on the database | Item 9 rule 4 rewritten: a draft theme file in `ontology/reading-list/draft-themes/`; records graded and challenged but not eligible; `test_search` proposed and proven when the theme ships. Item 6a's card rule, list table, `test_search` and `status` rows changed to match; Item 9 Done-when 7 added |
+| SA2-D3, SB-D7 remainder | M / m | Withholding the word list for every guarded search is a special path (Must 14), has no run-time mechanism and no done-when line | Withdrawn. The list is withheld only for a search answered by an answer key; the gate tests guard fixtures against `wordList`; the `my child died` case is stated as a limit. Item 3 Done-when 5 extended |
+| SB-D5 (still open) | M | The rebuild check cannot recompute condition 2, and "missing" would keep the gate red | The condition 2 review is stored with a digest in `ontology/section/search-reviews/`; the check requires it and fails on a stale digest; "missing" applies only to themes with an admitted file, with a `left_out` list. Three more tests in Done-when 8 |
+| SB-D9, SA2-D6 | M / m | Under Decision 2 (c) the plan said the section test "is not run", which drops stop condition 4 | Corrected in "What waits on P01", Decision 2's table and Item 8 condition 7: condition 4 runs under every choice |
+| SA2-D4, SB-D13 | m | Three places said the harm rows release the held spelling words; Item 4(e) says nothing does | All three now say what Item 4(e) says |
+| SA2-D5 | m | "`greed` and `thankfulness` fail only because of a crisis word" is untrue | Sentence rewritten; the theme note's grouping label changed |
+| SA2-D7, SB-D14 | m | Does an ordinary whole-search key trigger Item 7's section? | No: it is an alias, like a named phrase. Stated in Item 4(a) |
+| SA2-D8 | m | The 22 several-sense words had no recommendation each | A default ("none: left to word search" where no single theme is proposed) in Item 9's exit table and Decision 6 |
+| SB-D12 | m | "26 clean" overstates a finite pool | The author re-ran the critic's forms (`results/no-correct-extra-forms.txt`): 20 remain. The six are held; the critic's forms join the condition's forms; the text says what the remaining risk is |
+| SB-D15 | m | Decision 2's table gave choice (b) a limit that no item contains | The limit is removed; the table now says what Items 7 and 8 say |
+| SB-D16 | m | Item 9 asked only for the verdict "passes" | Item 4(c)'s other duties carried over (every changed first result read; negative fixtures); Done-when 6 added |
+| (Done-when note) | m | Item 4's Done-when 7 said "four conditions" | Five |
+
+**Lesson recorded.** A condition written for one search was attached to
+a table row that held two, and one of the two was a suicide search. A
+rule about what a page must show names the searches it covers, one by
+one, and is read against every search in the row before it is written
+down.
+
+**Standing.** Round 1: 9 majors. Round 2: 7 (5 distinct), nearly all in
+text new in the tenth draft. The eleventh draft goes back to the same
+two critics.

@@ -238,3 +238,18 @@ came from the wrong correction is meant to go.
 
 `results/topic-words-resorted.json` was re-filed: `bullying` moved to the
 class that fails condition 1 (81 in all, as before).
+
+## Final sweep, round 2
+
+The same two critics read the tenth draft (commit `b3453e2`).
+`critic-sweep2/b/` holds the second critic's two new scripts: `r2.mts`
+(31 guarded forms of its own against the 26 do-not-correct entries) and
+`r3.mts` (the Psalm 116:15 removal against the pending-guard rule: no
+barred passage rose on any guarded search). Both import
+`critic-sweep1/b/lib.mts`.
+
+| Claim | Command | Result |
+|---|---|---|
+| Item 4(e): six of the 26 entries move a barred passage on the critic's forms, none into the first ten; 20 stay clean | the critic's `r2.mts`, run by the author with only its scratch path changed | `results/no-correct-extra-forms.txt` |
+| Decision 2 (2C): a parent's page today shows eight warnings first and the assurance theme fourteenth or not at all | `DB=<database> ROWS=14 node --experimental-strip-types first-results.mts <repo> "my son left the faith" "my child left the faith"` | `results/hell-and-left-the-faith-today.txt` (second part) |
+

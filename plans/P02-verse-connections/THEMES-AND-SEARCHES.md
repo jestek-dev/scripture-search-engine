@@ -1,6 +1,6 @@
 # P02 — Themes and searches: what people look for, and what the readers should look for
 
-Status: UNVERIFIED (tenth draft), 2026-12-26. Research note delivered
+Status: UNVERIFIED (eleventh draft), 2026-12-27. Research note delivered
 with P02 rev 2. Its critic reviewed it five times, the limit for a note of
 this kind: round 1 (commit `483910d`) 2 blockers and 6 major faults; round
 2 (commit `a3fff26`) 4 major faults; round 3 (commit `d333dd7`) 1 major
@@ -27,8 +27,8 @@ because its rounds are used up. The same word list is in the plan's Item
 marked UNVERIFIED. The final sweep read both in its first round and did
 not pass the plan: it found this note still called `bullying` ready in
 one place and grouped it wrongly in another, and it found that new theme
-wordings had no safety test (the plan's new Item 9). This tenth draft
-corrects those. Treat section 3's word list as the author's, checked by
+wordings had no safety test (the plan's new Item 9). The tenth and
+eleventh drafts correct those. Treat section 3's word list as the author's, checked by
 run and not passed by a reviewer.
 
 What the rounds changed:
@@ -250,7 +250,7 @@ plus those runs; none is a decision.
 |---|---|---|
 | **Ready:** taught alone on a copy of each database, and it passes the written test below | 0 | none |
 | **Right for its own search, but joined to a guarded search it brings a barred passage into the results:** needs P01's whole-search key | 4 | easter, orphans (`my parents beat me and i feel like an orphan` would show "Children, obey your parents" tenth on the shipped database), retirement, bullying with bullied (on the shipped database `my husband beats me bullying` moves "Wives, be subject to your own husbands" from fourth to third; on the test database `bullying and suicide` would also show "Hope in despair" fifth) |
-| **Right for its own search, but it fails beside a crisis word:** needs P01's whole-search key, or a ranking rule that keeps a crisis theme leading | 2 | greed (`suicidal over greed and debt` would lead with "You shall not covet" and show "Hope in despair" fourth on the shipped database; `god will never forgive me greed` fails the same way), thankfulness (`thankfulness when depressed` would lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25) |
+| **Right for its own search, but beside another subject it pushes out the theme that should lead:** needs P01's whole-search key (a ranking rule for crisis pairings would mend some of its failing searches, not all) | 2 | greed (`suicidal over greed and debt` would lead with "You shall not covet" and show "Hope in despair" fourth on the shipped database; `god will never forgive me greed` fails the same way), thankfulness (`thankfulness when depressed` would lead with "in everything give thanks" and show "Hope in despair" fourth; `thankfulness in marriage` loses Ephesians 5:25) |
 | **Never taught by key word** | 1 | unforgiveness (`unforgiveness toward my abuser` would lead with Matthew 18:21-22, "seventy times seven", a passage barred from abuse searches; `unforgiveness toward myself` the same. Only a key on the whole search, which answers the bare word and nothing longer, could teach it) |
 | **Not needed** | 1 | bad company (the Friendship theme already answers it with 1 Corinthians 15:33) |
 | **Passages first:** the theme (or a narrower new one) lacks the passages a person would expect | 22 | laziness (no Proverbs 6:6-11), bitterness (no Hebrews 12:15), sleep, racism, homeless, immigrants (the theme holds Hebrews 11:13-16, not Leviticus 19:33-34), stealing, wedding (the marriage theme's second passage is Ephesians 5:22-24), teenagers, youth, pastors, elders, deacons (no 1 Timothy 3:8-13), memorizing scripture (no Psalm 119:11), quiet time, gods timing, hearing gods voice, loving your enemies (the theme leads with John 13:34-35), adultery (the purity theme holds only Matthew 5:27-28 on it), christmas (the incarnation theme leads with John 1:1 and holds no birth narrative), missions, crucifixion (the cross theme holds what the cross means, not the account of it) |
@@ -399,7 +399,7 @@ rule already applies: add data only to close a measured gap.
 | No theme exists | human anger, purpose and calling | a few new themes, each Jesse's ruling | section 6 |
 | The wrong theme answers | `i lost my job` shows Colossians 3:23; `i cant forgive myself` shows Matthew 18:21-22; `does god hear me` shows Matthew 7:24-27 | review the wordings that reduce to one key word | P01 Item 8; P02 Item 4(d) |
 | Extra words weaken or derail it | `peace bible verses` (theme points 23 to 5); `ready to give up` shows 1 Peter 3:15 | quotation fix; frame handling | P02 Item 2; P01 |
-| Spelling correction replaces a word with a different word | 189 of 7,040 real searches (155 distinct pairs; four of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test. Run against the guard table in the tenth draft, only 26 of the 155 words are safe to list: for the other 129 (`cremation`, `unforgiveness` and `bullying` among them) the wrong correction is hiding a harmful page that belongs to a guarded search, and they wait for the harm rows | P02 Item 4(e) |
+| Spelling correction replaces a word with a different word | 189 of 7,040 real searches (155 distinct pairs; four of them are true misspellings corrected to the wrong word): `unforgiveness` to forgiveness, `cremation` to creation, `islam` to "pslam", `bullying` to bull | a reviewed list of words never to correct, after its run. A general rule ("never correct a real English word") was tried on paper and fails its own test. Run against the guard table after the final sweep, only 20 of the 155 words are safe to list: for the other 135 (`cremation`, `unforgiveness` and `bullying` among them) the wrong correction is hiding a harmful page that belongs to a guarded search. Nothing in the plan releases them; a harm row mends the exact search, not the search with a word added | P02 Item 4(e) |
 
 Two smaller findings. `gods will` is read as the plural "gods" and leads with
 Exodus 20:3. `armor of god` finds Ephesians 6:11 as a quotation and `the

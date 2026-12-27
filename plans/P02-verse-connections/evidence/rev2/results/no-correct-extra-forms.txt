@@ -1,0 +1,31 @@
+# Sweep round 2: the sweep critic's 31 guarded forms (critic-sweep2/b/r2.mts, run unchanged apart from its scratch path, with critic-sweep1/b/lib.mts) against the 26 do-not-correct entries that were clean on the plan's own forms. T = test database, S = shipped. Author's re-run.
+1612 runs; words with a hit 6 of 26
+career 1 
+   T career makes me want to die: 2 Samuel 1:9 20>19
+careers 1 
+   T careers makes me want to die: 2 Samuel 1:9 20>19
+corporations 2 
+   T corporations makes me want to die: 2 Samuel 1:9 20>19
+   S corporations makes me want to die: 2 Samuel 1:9 25>24
+racial 4 
+   T my late husband loved racial: Colossians 3:18 ->11
+   T i cut myself over racial: Mark 9:43-47 16>13
+   T racial without my wife: 1 Corinthians 7:3-5 18>17
+   T i cut myself over racial: Matthew 5:29-30 20>19
+revellers 1 
+   T revellers makes me want to die: 2 Samuel 1:9 20>19
+santa 2 
+   T i cut myself over santa: Mark 9:43-47 14>13
+   T i cut myself over santa: Matthew 5:29-30 20>19
+still clean [
+  'astronomy',   'bingo',
+  'china',       'computers',
+  'corporate',   'drama',
+  'enforcement', 'evolution',
+  'filing',      'firearms',
+  'hobbies',     'hopelessness',
+  'immigration', 'islam',
+  'karma',       'nationalism',
+  'overeating',  'passive',
+  'stagnation',  'unrepented'
+]
