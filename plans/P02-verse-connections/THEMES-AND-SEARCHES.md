@@ -28,7 +28,9 @@ marked UNVERIFIED. The final sweep read both in its first round and did
 not pass the plan: it found this note still called `bullying` ready in
 one place and grouped it wrongly in another, and it found that new theme
 wordings had no safety test (the plan's new Item 9). The tenth and
-eleventh drafts correct those. Treat section 3's word list as the author's, checked by
+eleventh drafts correct those, and the sweep passed the plan as a whole
+in its third round. That pass is of how the parts fit; it is not a pass
+of this note's word list, which stays UNVERIFIED. Treat section 3's word list as the author's, checked by
 run and not passed by a reviewer.
 
 What the rounds changed:

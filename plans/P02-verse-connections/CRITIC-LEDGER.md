@@ -920,3 +920,35 @@ down.
 **Standing.** Round 1: 9 majors. Round 2: 7 (5 distinct), nearly all in
 text new in the tenth draft. The eleventh draft goes back to the same
 two critics.
+
+### Final sweep, round 3 (rev 2, eleventh draft, commit `a22bbf4`)
+
+| Critic | Critic id | Verdict | B / M / m | Scores | Most important catch |
+|---|---|---|---|---|---|
+| Sweep A | afaf6998eb59cdb71 | **PASS** | 0 / 0 / 4 | 9/9/10/n-a/9/10 | Decision 2 (2C) described `my daughter walked away from god` as showing warnings today; it shows none, so the recommended choice would add them to that page for the first time |
+| Sweep B | a6792e42d194b61ed | **PASS** | 0 / 0 / 4 | 9/9/9/10/9/9 | The same sentence; and a theme shipped by whole-search key alone could never prove a record's `test_search` |
+
+**The sweep passes.** Both critics closed every round 2 defect. Both
+judged Decision 2's three questions fairly put and 2B's handling safe
+for the person typing it, and Sweep B found no route for unreviewed data
+to reach the artifact. Both re-ran or compared the spelling count (20
+clean entries).
+
+#### Minor defects of round 3, corrected after the pass and not re-read
+
+| Id | Defect | Outcome |
+|---|---|---|
+| SA3-D1, N1 | 2C's figures are wrong for `my daughter walked away from god` (no theme, no warning today) and it is seven warnings, not eight, for `my child left the faith` | 2C corrected; Jesse is told that (ii) would put the warnings on that page for the first time and may choose (i) for that search alone. Author's run filed in `results/hell-and-left-the-faith-today.txt` |
+| SA3-D2 | 2B named one wording; `will i go to hell if i commit suicide`, `do people who commit suicide go to hell` and `am i going to hell for cutting myself` also lead with Mark 9:43-48 | Named in 2B, Item 4(a) and Item 5's row |
+| SA3-D3 | Two items of the tenth-draft change list were stale | Marked as changed in the eleventh draft |
+| SA3-D4 | `plans/INDEX.md` date | Corrected |
+| N2 | A theme shipped by key alone can never prove a `test_search` | Item 9 rule 4: its records wait until a wording passes rule 1 |
+| N3 | Order-of-work row 10b | "(step 9 only under choice (c))" added |
+| N4 | 2B said the search "gets the same page" on both databases | The shipped page is described as it is |
+| (author) | "You merged the `backsliding` theme" could not be shown from the commit | "was merged in August" |
+
+**Final standing of rev 2.** PASS: Items 1, 2, 3, 5, 6, 7, 8 with the
+frame, and the final sweep (round 3 of at most 8). UNVERIFIED: Item 4
+part (c) and the theme note, each after its last round. Item 9 was
+written after the per-item rounds and has had the sweep's review only.
+Status: **PLAN UNVERIFIED**.

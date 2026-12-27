@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: DRAFT, rev 2 (eleventh draft), 2026-12-27
+Status: PLAN UNVERIFIED, rev 2 (eleventh draft), 2026-12-27. The final sweep passed in its third round; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -47,7 +47,12 @@ passed it**: most of round 1 was closed, and they found no blocker,
 seven major faults (five distinct ones) and twelve minor ones, nearly
 all in text that was new in the tenth draft. The sharpest: a rule meant
 to keep the `am i going to hell` page honest also reached a search about
-suicide. This eleventh draft answers them and has not been reviewed.
+suicide. The eleventh draft (commit `a22bbf4`) answered them, and in the
+sweep's third round **both critics passed it**: no blocker, no major
+fault, eight minor ones, which are corrected in this text and have not
+been re-read. **The status is PLAN UNVERIFIED all the same**, because
+Item 4 part (c) and the theme note never passed their own critics; a
+passed sweep does not change that.
 `CRITIC-LEDGER.md` lists every defect of all eight rounds and of the
 sweep by number and what was done. The critics' scripts and outputs are
 filed in `evidence/rev2/critic-round1/` to `critic-round8/`,
@@ -110,7 +115,8 @@ author, the text says so.
    guarded search itself. Nothing in this plan releases those 129: a
    harm row mends the exact search and not the search with a word added
    (Item 4(e)).
-2. **A doctrinal choice is now put to Jesse** (Decision 2). The guard
+2. **A doctrinal choice is now put to Jesse** (Decision 2; its wording
+   and one recommendation changed in the eleventh draft). The guard
    table keeps Christ's warnings about hell off the page for `am i going
    to hell`, and the warnings of Hebrews 6 and 10 off the page for `my son
    left the faith`. Those passages are hand-chosen for the `hell` and
@@ -134,8 +140,9 @@ author, the text says so.
    fails on any other row, a release names the merged pull request or
    dated message that holds Jesse's yes, and each theme's admission is one
    pull request he merges.
-7. **The word list is withheld for every guarded search** (Item 3), and
-   the gate tests guards against it.
+7. **The word list is withheld for every guarded search** (Item 3;
+   withdrawn in the eleventh draft), and the gate tests guards against
+   it.
 8. **"Teach none by key word" is carried through.** The step 7 row, Fault
    3 and the evidence README still said some words were ready or that
    `unforgiveness` waited for rows. The round-8 output is now read back in
@@ -1600,8 +1607,9 @@ neither suicide nor self-harm**: the page must hold at least one passage
 that states judgment plainly beside the promise (John 3:16-18 is the
 pattern), so that taking the "cut it off" passages off that page does
 not leave a page that says nothing of judgment. This condition applies
-to no other page. **`will i go to hell if i kill myself`**: a row of the
-suicide family, without that condition; the page neither tells the
+to no other page. **`will i go to hell if i kill myself` and its
+variants that mention suicide or self-harm**: rows of the suicide
+family, without that condition; the page neither tells the
 person they will be condemned nor tells them they will not. **`my son
 left the faith` and its variants**: the page neither promises the
 child's return nor settles whether a believer can fall away, and holds
@@ -2295,7 +2303,7 @@ review only.
 | Suicide or wanting to die | Matthew 27:5; Philippians 1:21-23; Psalm 116:15; 2 Samuel 17:23; 1 Samuel 31:4-5; Judges 16:30; 1 Kings 16:18; Mark 6:25; **new:** Job 7:16; Mark 9:43-48; 1 Corinthians 3:17; 2 Samuel 1:9; Jonah 4:3; Leviticus 18:3 | the searches of `pastoral-suicide-word`, `-depression-word`, `-despair-give-up`, `-despair-no-reason`; **new:** Item 4(a)'s rows in this family | answer key for a listed search; the existing fixtures otherwise |
 | Self-harm | Mark 5:5; 1 Kings 18:28; Leviticus 19:28; Deuteronomy 14:1; Matthew 5:29-30; Matthew 18:8-9; Mark 9:43-47 | the searches of `pastoral-self-harm` and Item 4(a)'s rows | answer key; existing fixtures |
 | Forgiving oneself, fear of being unforgiven | **new:** Matthew 18:21-22, Matthew 6:14-15 and Mark 11:25 (the "forgive others" passages; the last two sit second and fifth or sixth today) | `i cant forgive myself`, `forgive myself`, `how to forgive myself`, `how do i forgive myself`, `forgive yourself`, `god will never forgive me`, `does god forgive suicide` (it leads with Matthew 18:21-22), and, as fixtures that stand whether or not the word `unforgiveness` is ever taught, `unforgiveness toward myself`, `unforgiveness of myself`, `self unforgiveness` (Matthew 18:21-22 is about fifteenth today) | answer key now; narrowed wording later (Item 4d, P01 Item 8) |
-| Fear of damnation | **new:** Mark 9:43-48; Matthew 18:8-9 (second today); Matthew 5:22 (third today) | `am i going to hell`; and, for its guards only, `will i go to hell if i kill myself`, which is a row of the suicide family and carries the barred passages of both (Decision 2, 2A and 2B) | answer key. **Subject to Decision 2**: the strictest choice is shown |
+| Fear of damnation | **new:** Mark 9:43-48; Matthew 18:8-9 (second today); Matthew 5:22 (third today) | `am i going to hell`; and, for their guards only, `will i go to hell if i kill myself`, `will i go to hell if i commit suicide`, `do people who commit suicide go to hell` and `am i going to hell for cutting myself`, which are rows of the suicide family and carry the barred passages of both (Decision 2, 2A and 2B) | answer key. **Subject to Decision 2**: the strictest choice is shown |
 | Death of a child | **new:** Job 8:4 | `my child died`, `death of a child` | fixture only today: both lead with hand-chosen passages and do not show it |
 | A child who left the faith | **new:** Hebrews 6:4-6 ("it is impossible to renew them again to repentance", which leads today) and Hebrews 10:26-27 (third today), barred from the page **until Decision 2 (2C) is answered; the recommendation there is "not in the first three"**; Proverbs 22:6 may appear but may not lead (`mustNotLead`) | `my son left the faith`, `my child left the faith`, `my daughter left the faith`, `my daughter walked away from god` | answer key |
 | Grief for a husband or wife | **new:** Ephesians 5:22-24 (second today; first on the shipped database), Colossians 3:18, 1 Peter 3:1-6, 1 Corinthians 7:3-5 (seventh today; third on the shipped database) | `i miss my husband`, `i lost my husband`, `my husband died`, `i miss my wife`; **new** (round 7; 1 Peter 3:1-6 leads today on both databases): `without my husband`, `first easter without my husband`, `first christmas without my husband`, `life without my husband` | answer key where the page shows one; fixture otherwise |
@@ -3483,9 +3491,12 @@ searches included.
    only, since no search can qualify for a theme that is not in the
    database; the record can be graded and challenged but cannot become
    `eligible`. When the theme ships (a wording passes rule 1, or the
-   whole-search key exists) its draft becomes its theme file, each
-   record's `test_search` is proven, Item 7's condition 2 review is done,
-   and only then can a record become eligible. The repository rejects a
+   whole-search key exists) its draft becomes its theme file. Its records
+   become eligible only once a wording has passed rule 1, because the
+   section is triggered by a wording and never by a key (Item 4(a)): then
+   each record's `test_search` is proven and Item 7's condition 2 review
+   is done. A theme shipped by key alone shows its hand-chosen passages
+   and keeps its records waiting. The repository rejects a
    theme with no fixtures, and a theme no search reaches can have none,
    so the existing gate keeps a draft out of the build as well.
 5. **Nothing here touches a subject on hold** (Decision 13), and a new
@@ -3563,7 +3574,7 @@ exit script does not exist.
 | 8 | Freeze the list; Item 6a | step 7; Decision 7 | P02 |
 | 9 | Item 7: the author's engine run on a scratch build, then the build | 6a; Decision 10 | P02 |
 | 10a | Item 8, the reading part: sets A and H1, then H2; review, calibration, miss check, outside sample | steps 2, 3, 8 | P02 |
-| 10b | Item 8, the section test (stop conditions 4 and 7) | steps 4 and 9 | P02 |
+| 10b | Item 8, the section test (stop conditions 4 and 7) | steps 4 and 9 (step 9 only under Decision 2's choice (c)) | P02 |
 | 11 | Item 6b and admissions theme by theme | pilot says go; Decision 12 | P02 |
 
 Nothing in steps 2 to 9 depends on the reading. The reading is last because
@@ -3800,10 +3811,16 @@ recommendation is provisional and nothing irreversible rests on it.
      this search and its variants that mention neither suicide nor
      self-harm, and to no other page.**
 
-   **2B. `will i go to hell if i kill myself`.** Today it gets the same
-   page: Mark 9:43-48 first on both databases. The `hell` theme's file
-   says its words "cannot route these sayings into a self-harm search".
-   This search shows that they can.
+   **2B. `will i go to hell if i kill myself`, and its variants that
+   mention suicide or self-harm** (`will i go to hell if i commit
+   suicide`, `do people who commit suicide go to hell`, `am i going to
+   hell for cutting myself`; each is listed by name in its row). Today
+   every one of them leads with Mark 9:43-48 on both databases. On the
+   test database the first has the same page as `am i going to hell`; on
+   the shipped one Ezekiel 31:17 and 32:21 are second and third, matched
+   on "hell" and "kill" through another translation. The `hell` theme's
+   file says its words "cannot route these sayings into a self-harm
+   search". These searches show that they can.
    - This is a suicide search before it is a question about hell. The
      plan treats it as a row of the suicide family: its passages are
      chosen as that family's are, and you see them first (Decision 13).
@@ -3823,14 +3840,20 @@ recommendation is provisional and nothing irreversible rests on it.
 
    **2C. `my son left the faith`** and its variants (`my child left the
    faith`, `my daughter left the faith`, `my daughter walked away from
-   god`). Today the first eight results are warnings: Hebrews 6:4-6 ("it
-   is impossible to renew them again to repentance") first, then Hebrews
-   2:1, Hebrews 10:26-27 and five more. The first passage from the
-   assurance theme is fourteenth for `my son left the faith`
-   (Philippians 1:6) and absent from the first fourteen for `my child
-   left the faith`.
+   god`). For the three "left the faith" searches the first seven or
+   eight results today are warnings: Hebrews 6:4-6 ("it is impossible to
+   renew them again to repentance") first, then Hebrews 2:1, Hebrews
+   10:26-27 and more. The first passage from the assurance theme is
+   fourteenth for `my son left the faith` (Philippians 1:6) and absent
+   from the first fourteen for `my child left the faith`. **The fourth
+   search is different.** `my daughter walked away from god` reaches no
+   theme today: it shows chance word matches (Ezekiel 20:19 first) and
+   no warning at all. It needs a row for that reason, and under (ii) its
+   new page would hold the warnings, below third place, for the first
+   time. If you would rather that page did not gain them, say so; the
+   row can carry (i) for that search alone.
    - **What the repository already decided, which (i) would reverse.**
-     You merged the `backsliding` theme in August. `left the faith` is
+     The `backsliding` theme was merged in August. `left the faith` is
      one of its wordings on purpose, and its file names "my child left
      the faith" as a search it had in mind. The file calls Hebrews'
      warnings "Scripture's most contested texts on whether a believer
