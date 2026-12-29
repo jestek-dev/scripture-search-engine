@@ -795,3 +795,38 @@ Both critics PASS on the same revision. Status set to AWAITING APPROVAL. Minors 
 - F4-1 to F4-6 minor (as E4-1, E4-2, E4-3; strip-order; `the wicked get away with it` leads with Psalm 139:19; five two-concept phrases make no claim).
 
 Not verified by either: workflow rehearsals, D1 parity, Maskil staging, edition snapshots, figures marked [Dec], the 471 and 21-of-92 totals in round 4.
+
+# Rev 5 (2026-12-29): Release A only
+
+Jesse, 2026-12-29 ("Agree with all" to the coordinator's twelve questions): pilot the review method on about 30 themes, then rewrite the plan; build the safety fixes for harmful results first. The pilot is in `pilot/` (commit 761bcda). Rev 5 is the safety fixes alone, corrected from the Codex and Google audits of rev 4 and from what P02's DESIGN.md Item 4 asks of the harm register. Rev 4 is at `reference/PLAN-rev4.md`; its PASS does not carry over. Overall-only loop, as Jesse asked for rev 2 onward. Critics were told to run the code and real searches, not only read the plan. Full reviews: `reference/reviews/`.
+
+## Rev 5, overall review round 1 (working tree, draft a, base 761bcda)
+
+Both NOT PASS. Fixes are in draft b.
+
+### Critic A (intent, theology, coverage, top-tier) · acec86d9140c57e2d · Opus · NOT PASS · intent/theology 5, code truth 5, no regression 7, executability 5, system strength 7, consistency 5, coverage 7, top-tier 7
+- A1 blocker: the credit rule let a row cite an `editorial` anchor, against standard 6.2(1) and 6.4, and would label it "credited to LH editorial". → rows re-present existing anchors only, under a new clause 6.2c that Jesse must approve; label names the theme, never the church's editorial judgment.
+- A2 blocker: release order written as merge, mint, sign, tag; the mint's first step rejects until G2 and G8 are signed, and the descriptor PR was missing. → order rewritten from the repository's runbook.
+- A3 major: admission test part 3 had lost P02's family limit ("nothing reviewed" is true of 143 of 1,150 audit searches, many leading with the right verse); "barred" undefined. → part (c) crisis families only; "barred" defined and agreed by both readers before a page is written; each record states what the page removes.
+- A4 major: nothing in the release path ran the release-database check. → run in the mint before upload (Item 4).
+- A5 major: the record's field check that standard 6.3 requires was not built. → structured record, lint checks fields and two different readers.
+- A6 major: the `virgin-birth` theme already on main was not in the scope. → named; first changed-results report shows it.
+- A7 major: changed-results compared too little. → ordered page of 25 with reasons, first changed position.
+- A8 major: example credited Luke 6:27-36 to Torrey, unverifiable with the file gone. → outside-source credits removed from Release A.
+- A9 major: version bump side effects (stale block, baselines) unhandled. → Item 3 deliverable 6.
+- A10 to A18 minor (promise true of `research` only; 3.5 contradiction; score and limit; HANDOFF location; quiet weakening of an entry; pairing scan; differences from P02; "1,160 searches" is the audit set; CODEOWNERS absent). → fixed or stated.
+- Suggestions taken: refuse a key that quotes a verse unless declared; recover the Torrey bytes into the source-snapshots release instead of vendoring.
+
+### Critic B (regression, security, release mechanics) · ab43179fa733d91bb · Opus · NOT PASS · intent 7, code truth 5, no regression 7, security 7, executability 5, strength 7, consistency 7, order 5
+- B1 blocker: same as A2.
+- B2 blocker: "no release database can be built from sources here" is false; a full build ran in 51 s and reproduced the v0.14.0 layer fingerprint; only the fetch fails (Torrey 404; WEB content mismatch with the archive never tried). → rehearsal database dropped; source build is the test database; fetch fixed to fall through to the archive.
+- B3 blocker: the fixture corpus is the whole Bible and drops no alias rows, so the "deferred" state was an escape hatch. → removed; every entry checked on every database.
+- B4 major: same as A6 (three searches change between published and tree builds).
+- B5 major: same as A4.
+- B6 major: the lexicon-collision refusal compared two different normal forms and missed `repay evil for evil`. → compares `normalizedPhrase` of the phrase as written and significant-token sets; `replacesTheme` required.
+- B7 major: same as A1.
+- B8 major: the lint could fail open on an unresolvable base. → base must resolve.
+- B9 major: same as A7. B10 major: same as A9.
+- B11 to B17 minor (manifest fingerprint and trains; score and limit; 3.5; `normalizedPhrase` collisions and typographic apostrophes; G13 applicability with an empty register; field boundaries in the fingerprint; CODEOWNERS). → fixed or stated.
+
+Measured by the critics on v0.14.0 and kept as evidence: `how should i treat my enemies` leads with Numbers 25:17-18; `repay evil for evil` and its Romans 12:17 wording lead with Lamentations 3:64-66; `forSong` with that title leads with the same; negatives `love your enemies`, `vengeance is mine`, `turn the other cheek`, `overcome evil with good` lead with the right verse today.

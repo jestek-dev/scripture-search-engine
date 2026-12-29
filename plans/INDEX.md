@@ -5,6 +5,6 @@ Older plans without a code live in `docs/plans/` and keep their names.
 
 | Code | Name | What it is | Type | Status | Rev | Date |
 |---|---|---|---|---|---|---|
-| P01 | a-plus-engine | The A+ programme, rev 4 (care work withdrawn; connections admitted under the written connection standard instead of row-by-row rulings): known-harm fixes, answer eligibility, hijack fixes, data trains on a sealed sample, exact lookup, positive quotation recognition. | implementation | AWAITING APPROVAL | 4 | 2026-12-25 |
+| P01 | a-plus-engine | The A+ programme. Rev 5 is Release A only: the fixes for searches that return a harmful or plainly wrong passage (harm register and gate, answer rows that show only chosen passages, release check on the minted database). The rest of rev 4 is withdrawn until rewritten from the review pilot. | implementation | DRAFT | 5 | 2026-12-29 |
 
 Older, uncoded: `docs/plans/2026-08-14-implementation-plan.md`, `docs/plans/2026-08-22-dashboard-implementation-plan.md`, `docs/plans/2026-08-27-votes-to-engine-plan.md`, `docs/plans/2026-09-04-engine-strengthening-implementation-plan.md`.
