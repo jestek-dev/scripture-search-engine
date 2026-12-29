@@ -26,3 +26,5 @@ export declare function resolveBase(root: string, event: {
 }): string;
 
 export declare function lintRepository(root: string, commit: string, normalize: (text: string) => string): string[];
+
+export declare function parseSpan(ref: string): { book: string; start: number; end: number } | null;

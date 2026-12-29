@@ -42,10 +42,11 @@ import {
   type DistillateFile,
 } from './gates/layerB.js';
 import { ANSWERS_FILE_NAME, parseAnswersFile } from '../../pipeline/src/importers/aliasImporter.js';
-import { compileOntology, parseAnchorRef, type CompiledAnchor } from '../../pipeline/src/importers/ontologyImporter.js';
+import { compileOntology, type CompiledAnchor } from '../../pipeline/src/importers/ontologyImporter.js';
 import {
   doctrinalReviewRecordsCheck,
   flaggedPairingsCheck,
+  guardrailPageRows,
   type GuardrailPageRow,
   DOCTRINAL_REVIEWS_PATH,
   FLAGGED_PAIRINGS_PATH,
@@ -247,11 +248,7 @@ function loadPageRows(): { readonly rows: readonly GuardrailPageRow[]; readonly 
   if (!existsSync(path)) return { rows: [], errors: [] };
   const { entries, errors } = parseAnswersFile(readFileSync(path, 'utf8'));
   return {
-    rows: entries.flatMap((entry) =>
-      [...entry.passages.map((passage) => passage.range), ...entry.follow].flatMap((ref) => {
-        const range = parseAnchorRef(ref);
-        return range === null ? [] : [{ entryId: entry.id, keys: entry.keys, ref, ...range }];
-      })),
+    rows: guardrailPageRows(entries),
     errors,
   };
 }

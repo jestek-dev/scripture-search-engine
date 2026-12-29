@@ -28,7 +28,8 @@ import {
   parseDoctrinalReviews,
   parseFlaggedPairings,
 } from '../../../pipeline/src/importers/doctrinalReviews.js';
-import type { CompiledAnchor } from '../../../pipeline/src/importers/ontologyImporter.js';
+import type { AnswerEntrySource } from '../../../pipeline/src/importers/aliasImporter.js';
+import { parseAnchorRef, type CompiledAnchor } from '../../../pipeline/src/importers/ontologyImporter.js';
 import { notApplicable, pass, warn, type GateFinding, type GateResult } from './types.js';
 
 export const DOCTRINAL_REVIEWS_PATH = 'ontology/doctrinal-reviews.yaml';
@@ -160,6 +161,18 @@ export interface GuardrailPageRow {
   readonly ref: string;
   readonly start: number;
   readonly end: number;
+}
+
+/** Every passage and follower of every page. A reference it cannot read stops the scan: skipping one would hide it. */
+export function guardrailPageRows(
+  entries: readonly Pick<AnswerEntrySource, 'id' | 'keys' | 'passages' | 'follow'>[],
+): readonly GuardrailPageRow[] {
+  return entries.flatMap((entry) =>
+    [...entry.passages.map((passage) => passage.range), ...entry.follow].map((ref) => {
+      const range = parseAnchorRef(ref);
+      if (range === null) throw new Error(`answer page "${entry.id}": "${ref}" is not a passage`);
+      return { entryId: entry.id, keys: entry.keys, ref, ...range };
+    }));
 }
 
 function words(text: string): Set<string> {

@@ -39,3 +39,16 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **Builder's choices the plan left open:** `mustFollowEmpty` holds the reason for an empty `mustFollow`; `changes.what` is a list of the changed fields and the lint checks each one is named; `changes` and `retired` are append only; moving a query between entries counts as a change to `queries`; the register's families must equal the frozen table plus the approved additions exactly; the declarations `replacesTheme`, `quotes` and `notAQuotation` are written per key.
 - **Torrey (from the coordinator, 17:01 Eastern):** no copy exists on Jesse's MacBook Air, the Wayback Machine or Software Heritage. That leaves option (b) of Item 6. A suggestion to re-pin the manifest to the committed dataset is to be weighed there.
 - **P02's follow lists** for the lead pages are drawn up and second-read (`lead-pages/follow-lists.json`, its commit 5bfea6e) and are **not approved yet**. They arrive later as their own frozen file. A follow entry can be a passage.
+
+### 2026-12-29 18:00 Eastern: Item 1, round 1 NOT PASS, fixes ready for round 2
+
+- **Critic:** Opus, agent afda4595c3e891b1d, commit reviewed 962b9ff. No blockers, five majors, five minors. Scores: plan 7, intent 10, correctness 7, security 10, evidence 9, strength 7. Full review: `evidence/build/reviews/item1-round1.md`.
+- **D1 (major, a rename drops the guards): fixed.** The lint also follows each search to the entry that now holds it and needs a changes line on that entry for every guarded field that differs.
+- **D2 (major, a new approved file replaces a page): fixed.** A page name or a search defined twice fails. A later page may take a search over only with `supersedes: "<date> <page>"`. New frozen files are printed by name.
+- **D3 (major, an approved search registered as our own): fixed.** The record must claim the page approved for that search.
+- **D4 (major, a broken base reads as empty): fixed.** The base must have the register's shape, or the lint fails.
+- **D5 (major, conditions compared by text): fixed.** The lint uses verse overlap, as the gate does.
+- **D6 to D10 (minors): fixed.** The approval's sha256 is compared with the file; G13 fails on a reference the database does not hold, and on a result whose printed range is not the verses it carries; each push to main has its own CI group; tests added for `pageQuestion`, `unreadable-result`, `parseAnswersFile` (`pipeline/test/answersFile.test.ts`) and the page row reader, which moved to `eval/src/gates/doctrinalGuardrail.ts`.
+- **Touched outside Item 1's list, not named before:** `pipeline/src/importers/aliasImporter.ts` (the structure reader for `answers.yaml`, needed by the pairing scan; Item 2 builds on it).
+- **Suggestion taken:** the two approved files' hashes are pinned in `eval/test/plan-lints.test.ts`, because the lint cannot protect them until they are on main.
+- **Proof:** eval 768 passed and the standing baseline failure; pipeline 372 passed, 4 skipped; 13 old gates unchanged; the lint passes against 86c59fd.

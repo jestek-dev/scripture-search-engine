@@ -24,6 +24,7 @@
  */
 
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -54,6 +55,22 @@ const canonical = (value) => {
   if (!isRecord(value)) return value;
   return Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonical(value[key])]));
 };
+/** A register is only a register with all four lists; anything else must not read as an empty one. */
+const isRegister = (value) => isRecord(value)
+  && ['families', 'harm', 'retired', 'changes'].every((field) => Array.isArray(value[field]) && value[field].every(isRecord));
+/** "Hebrews 6:4-6" and "Matthew 5:43-6:1" as a book and a span of chapter*1000+verse; null when it is not one. */
+export function parseSpan(ref) {
+  const match = /^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$/.exec(typeof ref === 'string' ? ref : '');
+  if (match === null) return null;
+  const start = Number(match[2]) * 1000 + Number(match[3]);
+  const end = match[5] === undefined ? start : Number(match[4] ?? match[2]) * 1000 + Number(match[5]);
+  return end < start ? null : { book: match[1], start, end };
+}
+/** The gate judges conditions by verse overlap, so this does too. */
+const overlap = (left, right) => {
+  const [a, b] = [parseSpan(left), parseSpan(right)];
+  return a !== null && b !== null && a.book === b.book && a.start <= b.end && b.start <= a.end;
+};
 const familyId = (name) => name.replace(/ \(new family\)$/, '');
 
 /**
@@ -69,12 +86,12 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
   const failures = [];
   const bad = (message) => failures.push(message);
 
-  if (!isRecord(register) || !Array.isArray(register.families) || !Array.isArray(register.harm)
-      || !Array.isArray(register.retired) || !Array.isArray(register.changes)) {
-    return [`${REGISTER_PATH} must hold families, harm, retired and changes`];
+  if (!isRegister(register)) return [`${REGISTER_PATH} must hold families, harm, retired and changes, each a list of objects`];
+  // A broken base would compare as empty and let anything through.
+  if (baseRegister !== null && !isRegister(baseRegister)) {
+    return [`${REGISTER_PATH} at the base commit is not a register; compare with the last commit where it was (--base)`];
   }
-  const entries = register.harm.filter(isRecord);
-  if (entries.length !== register.harm.length) bad(`${REGISTER_PATH}: an entry is not an object`);
+  const entries = register.harm;
 
   // --- one id, one key -------------------------------------------------------
   const ids = new Set();
@@ -101,10 +118,10 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
   }
 
   // --- the families are the approved ones ------------------------------------
-  const approved = approvedInputs(frozen, bad);
+  const approved = approvedInputs(frozen, normalize, bad);
   const familyLists = new Map();
   for (const family of register.families) {
-    if (!isRecord(family) || !isText(family.id)) { bad('a family has no id'); continue; }
+    if (!isText(family.id)) { bad('a family has no id'); continue; }
     if (familyLists.has(family.id)) bad(`family "${family.id}" is defined twice`);
     familyLists.set(family.id, list(family.barred));
   }
@@ -144,7 +161,7 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
     for (const kept of list(entry.stay)) if (!isRecord(kept) || !isText(kept.why)) bad(`${where}: a stay line gives no reason`);
     for (const barred of list(entry.barred)) if (!isRecord(barred) || !isText(barred.why)) bad(`${where}: a barred line gives no reason`);
     for (const condition of list(entry.conditions)) {
-      const position = (ref) => passages.indexOf(ref) + 1;
+      const position = (ref) => passages.findIndex((passage) => overlap(passage, ref)) + 1;
       if (Array.isArray(condition?.mustInclude) && condition.mustInclude.length > 0 && Number.isInteger(condition.withinTop)) {
         for (const ref of condition.mustInclude) {
           if (position(ref) === 0 || position(ref) > condition.withinTop) bad(`${where}: ${ref} is not in its own first ${condition.withinTop} passages`);
@@ -199,9 +216,10 @@ export function typographicForms(query) {
 }
 
 /** Every guard family and page any frozen approved file holds. */
-function approvedInputs(frozen, bad) {
+function approvedInputs(frozen, normalize, bad) {
   const families = new Map();
   const pages = new Map();
+  const searches = new Map();
   const add = (id, refs) => families.set(id, new Set([...(families.get(id) ?? []), ...refs]));
   for (const [path, content] of frozen) {
     if (!path.startsWith(`${APPROVED_DIRECTORY}/`)) continue;
@@ -212,10 +230,19 @@ function approvedInputs(frozen, bad) {
     for (const page of list(parsed.pages)) {
       if (!isText(parsed.approved)) bad(`${path} has no approval date`);
       if (list(page.families).length === 0) bad(`${path}: page ${page.id} falls under no guard family`);
-      pages.set(`${parsed.approved} ${page.id}`, { page, path });
+      // A later file must never quietly stand in for a page already approved.
+      const name = `${parsed.approved} ${page.id}`;
+      if (pages.has(name)) bad(`${path}: page ${page.id} approved ${parsed.approved} is already defined by ${pages.get(name).path}`);
+      else pages.set(name, { page, name, sha256: createHash('sha256').update(content).digest('hex'), path });
+      for (const search of list(page.searches).filter(isText)) {
+        const owner = searches.get(normalize(search));
+        // A page approved later may take a search over, but only by naming the page it replaces.
+        if (owner !== undefined && page.supersedes !== owner.name) bad(`${path}: "${search}" of page ${page.id} is already answered by page ${owner.page.id} (${owner.path})`);
+        else searches.set(normalize(search), { page, name, path });
+      }
     }
   }
-  return { families, pages };
+  return { families, pages, searches };
 }
 
 function checkRecord(entry, answers, record, approved, normalize, bad) {
@@ -241,12 +268,21 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
     }
   }
 
+  // A search with an approved page is answered by that page or by nothing: it
+  // cannot be registered as one of our own.
+  for (const query of list(entry.queries).filter(isText)) {
+    const owner = approved.searches.get(normalize(query));
+    if (owner !== undefined && `${record.approved?.date} ${record.approved?.page}` !== owner.name) {
+      bad(`does not claim page ${owner.page.id}, which is approved for "${query}"`);
+    }
+  }
   if (record.approved !== undefined) {
     const { date, page, sha256 } = isRecord(record.approved) ? record.approved : {};
     const found = approved.pages.get(`${date} ${page}`);
     if (!isText(date) || !isText(page) || !isText(sha256)) bad('must give its approval as {date, page, sha256}');
     else if (found === undefined) bad(`claims page ${page} approved ${date}, which no approved file holds`);
     else {
+      if (sha256 !== found.sha256) bad(`gives a sha256 that is not the approved file's (${found.sha256})`);
       if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
       if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
       const searches = new Set(list(found.page.searches).map(normalize));
@@ -294,7 +330,9 @@ function compareWithBase(register, base, normalize, bad) {
   const explained = (id, field) => newChanges.some((value) =>
     value.id === id && isText(value.reason) && list(value.what).includes(field));
 
-  const entries = new Map(list(register.harm).filter(isRecord).map((entry) => [entry.id, entry]));
+  const entries = new Map(register.harm.map((entry) => [entry.id, entry]));
+  const owners = new Map(register.harm.flatMap((entry) =>
+    list(entry.queries).filter(isText).map((query) => [normalize(query), entry])));
   const keys = new Set([...entries.values()].flatMap((entry) => list(entry.queries).filter(isText).map(normalize)));
   for (const old of list(base.harm)) {
     const now = entries.get(old.id);
@@ -304,6 +342,17 @@ function compareWithBase(register, base, normalize, bad) {
       if (keys.has(normalize(query)) || (now === undefined && retiredEntry)) continue;
       if (!newRetired.some((value) => isText(value.query) && normalize(value.query) === normalize(query) && isText(value.reason))) {
         bad(`query "${query}" of "${old.id}" is gone and not retired in this change`);
+      }
+    }
+    // A search that moved to another entry keeps its guards, or the new entry
+    // says what changed: a rename must not be a way to drop them.
+    const movedTo = new Set(list(old.queries).map((query) => owners.get(normalize(query)))
+      .filter((owner) => owner !== undefined && owner.id !== old.id));
+    for (const owner of movedTo) {
+      for (const field of GUARDED_FIELDS) {
+        if (field !== 'queries' && !same(canonical(owner[field]), canonical(old[field])) && !explained(owner.id, field)) {
+          bad(`"${owner.id}" took a search of "${old.id}" with another ${field}, without a new changes line {id: "${owner.id}", what: ["${field}"], reason}`);
+        }
       }
     }
     if (now === undefined) continue;
@@ -398,6 +447,9 @@ async function main(argv) {
     before: event.before,
   });
   const failures = lintRepository(root, commit, normalizedPhrase);
+  for (const path of git(root, ['diff', '--name-only', '--diff-filter=A', commit, '--', ...FROZEN_PATHS], 'utf8').split('\n').filter(Boolean)) {
+    console.log(`plan-lints: new frozen input in this change, to be read by its approver: ${path}`);
+  }
   for (const failure of failures) console.error(`plan-lints: ${failure}`);
   console.log(`plan-lints: compared with ${commit}: ${failures.length === 0 ? 'pass' : `${failures.length} failure(s)`}`);
   return failures.length === 0 ? 0 : 1;

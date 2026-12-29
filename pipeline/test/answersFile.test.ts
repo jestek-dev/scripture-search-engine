@@ -1,0 +1,58 @@
+/** The structure of `ontology/aliases/answers.yaml`: a malformed page is an error, never a page with less in it. */
+
+import { describe, expect, it } from 'vitest';
+
+import { stringify } from 'yaml';
+
+import { parseAnswersFile } from '../src/importers/aliasImporter.js';
+
+const passage = { range: 'Romans 12:19-21', warrant: { anchor: { concept: 'vengeance', range: 'Romans 12:17-21' } }, theme: 'vengeance' };
+const page = { id: 'a-page', mode: 'only', keys: ['a key', 'another key'], passages: [passage] };
+const parse = (answers: unknown, rest: object = {}) => parseAnswersFile(stringify({ sourceId: 'standard-curation', answers, ...rest }));
+
+describe('parseAnswersFile', () => {
+  it('reads a page and fills in what it leaves out', () => {
+    expect(parse([page])).toEqual({
+      sourceId: 'standard-curation', errors: [],
+      entries: [{ ...page, follow: [], oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {} }],
+    });
+    const full = {
+      ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11'],
+      replacesTheme: { word: ['hope'] }, quotes: { word: 'Acts 4:11' }, notAQuotation: { word: 'why' },
+      passages: [
+        { range: 'John 3:16', warrant: { torrey: { topic: 'Love', point: 'p', range: 'John 3:16' } } },
+        { range: 'John 3:17', warrant: { maintainer: { approved: '2026-12-29', page: 'A' } } },
+      ],
+    };
+    expect(parse([full])).toMatchObject({ errors: [], entries: [full] });
+  });
+
+  it.each<[string, unknown, RegExp]>([
+    ['no id', { ...page, id: undefined }, /entry with an id/],
+    ['an unknown field', { ...page, passage: [] }, /unknown field "passage"/],
+    ['an unknown mode', { ...page, mode: 'first' }, /only or lead/],
+    ['no keys', { ...page, keys: [] }, /has no keys/],
+    ['a blank key', { ...page, keys: [' '] }, /list of text/],
+    ['oneWord: false', { ...page, oneWord: false }, /only be true/],
+    ['no passages', { ...page, passages: [] }, /has no passages/],
+    ['a passage with no range', { ...page, passages: [{ warrant: passage.warrant }] }, /must have a range/],
+    ['an unknown passage field', { ...page, passages: [{ ...passage, note: 'x' }] }, /unknown field "note"/],
+    ['no warrant', { ...page, passages: [{ range: 'John 3:16' }] }, /exactly one warrant/],
+    ['two warrants', { ...page, passages: [{ ...passage, warrant: { ...passage.warrant, maintainer: { approved: 'x', page: 'y' } } }] }, /exactly one warrant/],
+    ['an unknown warrant', { ...page, passages: [{ ...passage, warrant: { crowd: { votes: '9' } } }] }, /exactly one warrant/],
+    ['half a warrant', { ...page, passages: [{ ...passage, warrant: { anchor: { concept: 'vengeance' } } }] }, /exactly one warrant/],
+    ['a declaration for a key it lacks', { ...page, quotes: { 'third key': 'John 3:16' } }, /not one of its keys/],
+    ['a declaration of nothing', { ...page, replacesTheme: { 'a key': [] } }, /is malformed/],
+  ])('refuses %s', (_name, broken, message) => {
+    const { entries, errors } = parse([page, broken]);
+    expect(errors.join('\n')).toMatch(message);
+    expect(entries.map((entry) => entry.id)).toEqual(['a-page']);
+  });
+
+  it('refuses a file that is not YAML, or lacks its lists', () => {
+    expect(parseAnswersFile('a: [').errors).toHaveLength(1);
+    expect(parseAnswersFile('').errors).toHaveLength(1);
+    expect(parse({}).errors).toHaveLength(1);
+    expect(parse([page], { hymns: [] }).errors.join()).toMatch(/unknown field "hymns"/);
+  });
+});

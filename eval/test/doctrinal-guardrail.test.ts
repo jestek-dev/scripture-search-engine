@@ -27,6 +27,7 @@ import {
 import {
   doctrinalReviewRecordsCheck,
   flaggedPairingsCheck,
+  guardrailPageRows,
 } from '../src/gates/doctrinalGuardrail.js';
 import { decideVerdict } from '../src/report.js';
 import { mergeGateResults } from '../src/gates/merge.js';
@@ -259,6 +260,15 @@ describe('flagged pairings check (merged into G4)', () => {
     expect(flagged.findings![0]!.message).toContain('page "a-page"');
     expect(scan('when i am afraid', 'Malachi 3:8-12').status).toBe('pass');
     expect(scan('financial help from god', 'Philippians 4:19').status).toBe('pass');
+  });
+
+  it('reads every passage and follower of a page, and stops at one it cannot read', () => {
+    const page = { id: 'a-page', keys: ['a key'], passages: [{ range: 'Malachi 3:8-12' }], follow: ['John 3:16'] };
+    expect(guardrailPageRows([page])).toEqual([
+      { entryId: 'a-page', keys: ['a key'], ref: 'Malachi 3:8-12', ...parseAnchorRef('Malachi 3:8-12') },
+      { entryId: 'a-page', keys: ['a key'], ref: 'John 3:16', ...parseAnchorRef('John 3:16') },
+    ]);
+    expect(() => guardrailPageRows([{ ...page, follow: ['nowhere 1:1'] }])).toThrow(/is not a passage/);
   });
 
   it('reports not-applicable with the reason when the ontology failed to compile', () => {

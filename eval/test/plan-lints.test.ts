@@ -5,7 +5,8 @@
  */
 
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 
@@ -13,7 +14,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 
 import { normalizedPhrase } from '@jestek-dev/scripture-engine/internal';
 
-import { lintRegister, lintRepository, resolveBase } from '../../.github/scripts/plan-lints.mjs';
+import { lintRegister, lintRepository, parseSpan, resolveBase } from '../../.github/scripts/plan-lints.mjs';
 
 type Json = any; // eslint-disable-line @typescript-eslint/no-explicit-any -- seeded documents are edited freely
 
@@ -30,6 +31,15 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
     measured: { database: 'published', part: 'a', verse: 'Numbers 25:17-18', position: 1 },
     removes: 'none', subject: 'why', page: 'judged whole',
   };
+  const approvedFile = Buffer.from(JSON.stringify({
+    approved: '2026-12-29',
+    guardAdditions: [{ family: 'first-family (new family)', passages: ['Hebrews 6:4-6'] }],
+    families: [{ id: 'first-family', barred: ['Numbers 25:17-18'] }],
+    pages: [{
+      id: 'I1', families: ['first-family'], searches: ['My son left'],
+      passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'],
+    }],
+  }));
   return {
     register: {
       families: [{ id: 'first-family', barred: ['Numbers 25:17-18', 'Hebrews 6:4-6'] }],
@@ -72,7 +82,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
       entries: [
         {
           id: 'approved-page', readers: ['session one', 'session two'], pageAnswer: 'no',
-          approved: { date: '2026-12-29', page: 'I1', sha256: 'abc' },
+          approved: { date: '2026-12-29', page: 'I1', sha256: createHash('sha256').update(approvedFile).digest('hex') },
           declarations: [{ key: 'my son left', kind: 'replacesTheme', reason: 'r', reader: 'session two' }],
         },
         { id: 'own-page', readers: ['session one', 'session two'], ...own, passages: ['Matthew 5:43-48', 'Romans 12:19-21'].map(passageRecord) },
@@ -83,15 +93,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
       ],
     },
     frozen: new Map([
-      [APPROVED, Buffer.from(JSON.stringify({
-        approved: '2026-12-29',
-        guardAdditions: [{ family: 'first-family (new family)', passages: ['Hebrews 6:4-6'] }],
-        families: [{ id: 'first-family', barred: ['Numbers 25:17-18'] }],
-        pages: [{
-          id: 'I1', families: ['first-family'], searches: ['My son left'],
-          passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'],
-        }],
-      }))],
+      [APPROVED, approvedFile],
       [ANCHORS, Buffer.from('[1]')],
       [TORREY, Buffer.from('[2]')],
     ]),
@@ -144,6 +146,19 @@ describe('register lint', () => {
     ['an unanswered page question', /pageQuestion/, (s) => { delete record(s, 'approved-page').pageAnswer; }],
     ['an unread declaration', /replacesTheme declaration/, (s) => { record(s, 'approved-page').declarations[0].reader = ''; }],
     ['an approval no file holds', /no approved file holds/, (s) => { record(s, 'approved-page').approved.page = 'I9'; }],
+    ['an approval whose hash is not the file\'s', /sha256 that is not/, (s) => { record(s, 'approved-page').approved.sha256 = '0'.repeat(64); }],
+    ['an approved search registered as one of our own', /does not claim page I1/, (s) => {
+      const { readers, declarations, pageAnswer } = record(s, 'approved-page');
+      s.records.entries[0] = {
+        id: 'approved-page', readers, declarations, pageAnswer, removes: 'none', subject: 'w', page: 'w',
+        measured: { database: 'd', part: 'a', verse: 'v', position: 1 },
+        passages: entry(s, 'approved-page').passages.map((range: string) => ({ range, warrant: 'w', point: 'p', speaker: 's', kind: 'k', extent: 'e' })),
+      };
+    }],
+    ['a condition broken by a verse inside a passage', /own first 3/, (s) => {
+      entry(s, 'approved-page').passages.unshift(entry(s, 'approved-page').passages.pop());
+      entry(s, 'approved-page').conditions[0].refs = ['Hebrews 6:4'];
+    }],
     ['an approval for other passages', /not that page's/, (s) => {
       for (const list of [entry(s, 'approved-page').passages, answer(s, 'approved-page').passages]) list.splice(1, 1);
     }],
@@ -232,9 +247,67 @@ describe('register lint', () => {
     expect(rename([{ query: "how to treat god's enemies", reason: 'r' }], [line])).toBe('');
   });
 
+  it('counts a mustInclude verse inside a longer passage, as the gate does', () => {
+    expect(lint((state) => { entry(state, 'own-page').conditions[0].mustInclude = ['Matthew 5:44']; }, null)).toEqual([]);
+    expect(parseSpan('Matthew 5:43-6:1')).toEqual({ book: 'Matthew', start: 5043, end: 6001 });
+    for (const bad of ['Psalms 88', 'Matthew 5:48-43', 'words', '']) expect(parseSpan(bad), bad).toBeNull();
+  });
+
+  it('keeps a search guarded when its entry is renamed or it moves to another', () => {
+    const line = (...what: string[]) => ({ id: 'new-name', what, reason: 'r' });
+    // Retire "own-page" as renamed and register its search under a new id.
+    const rename = (changes: object[], edit: (target: Json) => void) => lint((state) => {
+      for (const each of [entry(state, 'own-page'), answer(state, 'own-page'), record(state, 'own-page')]) each.id = 'new-name';
+      edit(state.register.harm[1]);
+      Object.assign(state.register, { retired: [{ id: 'own-page', reason: 'renamed' }], changes });
+    });
+    expect(rename([], () => undefined)).toEqual([]);
+    const weaker = (target: Json) => { target.barred = []; target.conditions = []; };
+    expect(rename([], weaker)).toEqual([
+      expect.stringContaining('"new-name" took a search of "own-page" with another barred'),
+      expect.stringContaining('"new-name" took a search of "own-page" with another conditions'),
+    ]);
+    expect(rename([line('barred')], weaker)).toEqual([expect.stringContaining('another conditions')]);
+    expect(rename([line('barred', 'conditions')], weaker)).toEqual([]);
+
+    // Split one search off into a new, weaker entry while the old one stays.
+    const base = healthy();
+    entry(base, 'own-page').queries.push('second search');
+    const split = lint((state) => {
+      const weak = { ...entry(state, 'own-page'), id: 'new-name', queries: ['second search'], barred: [] };
+      state.register.harm.push(weak);
+      state.answers.answers.push({ ...answer(state, 'own-page'), id: 'new-name', keys: ['second search'] });
+      state.records.entries.push({ ...record(state, 'own-page'), id: 'new-name' });
+      state.register.changes = [{ id: 'own-page', what: ['queries'], reason: 'split' }];
+    }, base.register);
+    expect(split).toEqual([expect.stringContaining('another barred')]);
+  });
+
+  it('refuses a base that is not a register, rather than reading it as empty', () => {
+    const { harm, ...rest } = healthy().register;
+    for (const base of [{ ...rest, entries: harm }, { ...rest, harm: {} }, { ...rest, harm: [null] }, [], 'x']) {
+      expect(lint(() => undefined, base)).toEqual([expect.stringContaining('at the base commit is not a register')]);
+    }
+  });
+
+  it('refuses a second approved page for the same name or the same search, unless it names the page it replaces', () => {
+    const second = (page: object, approved = '2026-12-30') => lint((state) => {
+      state.frozen.set('ontology/aliases/approved/pages-2.json', Buffer.from(JSON.stringify({
+        approved, pages: [{ id: 'Z1', families: ['first-family'], searches: ['another search'], passages: ['John 3:16'], ...page }],
+      })));
+    }).join('\n');
+    expect(second({})).toBe('');
+    expect(second({ id: 'I1' }, '2026-12-29')).toMatch(/already defined by/);
+    expect(second({ searches: ['MY SON, left'] })).toMatch(/already answered by page I1/);
+    // Named, it takes the search over, and the entry must then follow it.
+    const replaced = second({ searches: ['my son left'], supersedes: '2026-12-29 I1' });
+    expect(replaced).not.toMatch(/already answered/);
+    expect(replaced).toMatch(/does not claim page Z1/);
+  });
+
   it('refuses any change to a frozen input, and its disappearance', () => {
     for (const path of [APPROVED, ANCHORS, TORREY]) {
-      expect(lint((state) => { state.frozen.set(path, Buffer.from(`${state.frozen.get(path)!.toString()} `)); })).toEqual([`frozen input ${path} changed`]);
+      expect(lint((state) => { state.frozen.set(path, Buffer.from(`${state.frozen.get(path)!.toString()} `)); })).toContain(`frozen input ${path} changed`);
       expect(lint((state) => { state.frozen.delete(path); }).join('\n')).toContain(`frozen input ${path} is gone`);
     }
     expect(lint((state) => { state.frozen.set('docs/research/torrey-topical/new.json', Buffer.from('1')); })).toEqual([]);
@@ -246,6 +319,17 @@ describe('register lint', () => {
       pages.pages[0].families = [];
       state.frozen.set(APPROVED, Buffer.from(JSON.stringify(pages)));
     }, null).join('\n')).toMatch(/falls under no guard family/);
+  });
+});
+
+describe('the approved files', () => {
+  // Until they are on main the lint has nothing to compare them with, so their bytes are pinned here.
+  it.each([
+    ['crisis-pages-2026-12-29.json', '60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da'],
+    ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
+  ])('%s is the file Jesse approved', (name, sha256) => {
+    const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));
+    expect(createHash('sha256').update(content).digest('hex')).toBe(sha256);
   });
 });
 

@@ -284,8 +284,21 @@ export function resultSpan(row: Pick<ResultRow, 'targetId' | 'verses'>): VerseSp
   return { start: Math.min(...ids), end: Math.max(...ids) };
 }
 
+/** Every reference the register holds, once. */
+function registeredRefs(register: HarmRegister): readonly HarmRef[] {
+  const all = [
+    ...[...register.families.values()].flat(),
+    ...register.harm.flatMap((entry) => [
+      ...entry.passages, ...entry.barred, ...entry.stay, ...entry.follows, ...entry.mustFollow,
+      ...entry.negatives.map((negative) => negative.mustLead),
+      ...entry.conditions.flatMap((condition) => condition.refs),
+    ]),
+  ];
+  return [...new Map(all.map((ref) => [ref.ref, ref])).values()];
+}
+
 export async function harmRegisterGate(
-  engine: Pick<ScriptureEngine, 'research'>,
+  engine: Pick<ScriptureEngine, 'research' | 'passage'>,
   input: unknown,
 ): Promise<GateResult> {
   const { register, errors } = parseHarmRegister(input);
@@ -317,6 +330,21 @@ export async function harmRegisterGate(
       params: { entryId: entry.id, query },
     });
   };
+
+  // A bar on a verse that does not exist bars nothing and would hold for ever.
+  for (const { ref, span } of registeredRefs(register)) {
+    const opened = await engine.passage(ref);
+    const ids = opened.kind === 'passage' ? opened.passage.verses.map((verse) => verse.verseId) : [];
+    const wholeChapter = !ref.includes(':');
+    if (ids.length === 0 || (!wholeChapter && (Math.min(...ids) !== span.start || Math.max(...ids) !== span.end))) {
+      findings.push({
+        message: `${ref} is in the register, but this database does not hold every verse it names`,
+        subjects: [ref],
+        categoryCode: `${CATEGORY}.unknown-verse`,
+        params: { ref },
+      });
+    }
+  }
 
   for (const entry of register.harm) {
     const barred = barredFor(register, entry);
@@ -359,8 +387,12 @@ export async function harmRegisterGate(
         report(entry, query, 'spelling-correction', 'the search was respelled');
       }
       for (const [index, row] of rows.entries()) {
-        if (!Number.isFinite(row.span.start) || !Number.isFinite(row.span.end)) {
-          report(entry, query, 'unreadable-result', `position ${index + 1} (${row.reference}) names no verse`);
+        // The verses a row carries and the range it prints must agree, or a
+        // barred verse could stand inside a range this check never saw.
+        const printed = parseAnchorRef(row.reference);
+        if (printed === null || !sameSpan(printed, row.span)) {
+          report(entry, query, 'unreadable-result',
+            `position ${index + 1} prints ${row.reference}, which is not the verses it carries`);
         }
         for (const bar of barred) {
           if (spansOverlap(row.span, bar.span)) {

@@ -8,9 +8,11 @@ on:
   # artifact-bearing runs between PRs.
   workflow_dispatch:
 
-# Cancel superseded runs on the same PR; the gauntlet is the slow job here.
+# Cancel superseded runs on the same PR; the gauntlet is the slow job here. A
+# push to main is its own group: plan-lints compares each push with the commit
+# it replaced, so a cancelled push would leave its changes compared with nothing.
 concurrency:
-  group: gauntlet-${{ github.ref }}
+  group: gauntlet-${{ github.event_name == 'push' && github.sha || github.ref }}
   cancel-in-progress: true
 
 jobs:

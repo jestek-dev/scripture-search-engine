@@ -24,10 +24,18 @@ function row(ref: string) {
   };
 }
 
+/** Opens any reference that parses, as if the database held it, except the ones named as absent. */
+const opens = (absent: readonly string[] = []) => async (ref: string) => {
+  const span = parseAnchorRef(ref);
+  if (span === null || absent.includes(ref)) return { kind: 'invalid-reference', query: ref };
+  return { kind: 'passage', passage: { reference: ref, verses: [{ verseId: span.start }, { verseId: span.end }] } };
+};
+
 type Page = readonly string[] | { readonly rows: readonly string[]; readonly corrections: true };
 
-function engineOver(pages: Record<string, Page>) {
+function engineOver(pages: Record<string, Page>, absent: readonly string[] = []) {
   return {
+    passage: opens(absent),
     research: async (query: string) => {
       const page = pages[query] ?? [];
       const rows = Array.isArray(page) ? page as readonly string[] : (page as { rows: readonly string[] }).rows;
@@ -146,8 +154,35 @@ describe('G13 harm register', () => {
     expect(await codes(sharedLead, { 'a neighbour search': ['Psalms 42:5', 'John 3:16'] })).toEqual([]);
   });
 
+  it('fails when the register names a verse the database does not hold, wherever it names it', async () => {
+    const entry = { ...LEAD, stay: [{ ref: 'Psalms 139:19', why: 'x' }], conditions: [{ notInFirst: 1, refs: ['Romans 15:13'] }],
+      negatives: [{ query: 'a neighbour search', mustLead: 'Mark 12:31' }] };
+    const named = ['Numbers 25:17-18', 'Psalms 42:5', 'Proverbs 6:12', 'Psalms 139:19', 'Acts 4:11', 'Mark 12:31', 'Romans 15:13'];
+    expect((await harmRegisterGate(engineOver(GOOD_PAGES), register(entry))).status).toBe('pass');
+    for (const ref of named) {
+      const result = await harmRegisterGate(engineOver(GOOD_PAGES, [ref]), register(entry));
+      expect(result.status, ref).toBe('fail');
+      expect(result.findings!.map((finding) => [finding.categoryCode!.split('.').at(-1), finding.subjects])).toEqual([['unknown-verse', [ref]]]);
+    }
+  });
+
+  it('fails a result whose printed range is not the verses it carries', async () => {
+    const [first, ...rest] = ONLY.passages.map(row) as [ReturnType<typeof row>, ...ReturnType<typeof row>[]];
+    const shown = (changed: object) => ({
+      ...engineOver(GOOD_PAGES),
+      research: async (query: string) => ({ kind: 'discovery', query,
+        results: query === 'an only search' ? [{ ...first, ...changed }, ...rest] : GOOD_PAGES[query]!.toString().split(',').map(row) }),
+    }) as unknown as Parameters<typeof harmRegisterGate>[0];
+    const found = async (changed: object) => (await harmRegisterGate(shown(changed), register(ONLY))).findings?.map((finding) => finding.categoryCode!.split('.').at(-1)) ?? [];
+    expect(await found({})).toEqual([]);
+    expect(await found({ verses: undefined })).toContain('unreadable-result');
+    expect(await found({ reference: 'Matthew 5:43-49' })).toContain('unreadable-result');
+    expect(await found({ reference: 'somewhere' })).toContain('unreadable-result');
+    expect(await found({ verses: undefined, targetId: 'nothing' })).toContain('unreadable-result');
+  });
+
   it('fails a registered search the engine reads as a reference', async () => {
-    const engine = { research: async () => ({ kind: 'reference' }) } as unknown as Parameters<typeof harmRegisterGate>[0];
+    const engine = { passage: opens(), research: async () => ({ kind: 'reference' }) } as unknown as Parameters<typeof harmRegisterGate>[0];
     const result = await harmRegisterGate(engine, register({ ...ONLY, negatives: [] }));
     expect(result.status).toBe('fail');
   });
@@ -173,6 +208,7 @@ describe('G13 harm register', () => {
     ['follows on an only entry', register({ ...ONLY, follows: ['John 3:16'] })],
     ['a mustFollow outside follows', register({ ...LEAD, mustFollow: ['John 3:16'] })],
     ['an unexplained empty mustFollow', register({ ...LEAD, mustFollow: [] })],
+    ['a page question that asks nothing', register({ ...ONLY, pageQuestion: ' ' })],
     ['a malformed condition', register({ ...ONLY, conditions: [{ mustInclude: ['Luke 6:35'] }] })],
     ['a repeated id', register(ONLY, ONLY)],
     ['a family that bars nothing', { ...register(ONLY), families: [...FAMILIES, { id: 'hollow', barred: [] }] }],
