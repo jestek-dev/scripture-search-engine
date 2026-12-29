@@ -1,0 +1,435 @@
+===== hopeless: lead page A2 (10 passages); 4 rows follow today in the first 25 of either database
+Psalms 22:15 | {'shipped': 1} | passage_terms
+    My strength is dried up like a potsherd. My tongue sticks to the roof of my mouth. You have brought me into the dust of death.
+Acts 28:21 | {'shipped': 2} | passage_terms
+    They said to him, “We neither received letters from Judea concerning you, nor did any of the brothers come here and report or speak any evil of you.
+Psalms 89:43 | {'shipped': 4} | passage_terms
+    Yes, you turn back the edge of his sword, and haven’t supported him in battle.
+Matthew 8:12 | {'shipped': 5} | passage_terms
+    but the children of the Kingdom will be thrown out into the outer darkness. There will be weeping and gnashing of teeth.”
+===== giving up: lead page A2 (10 passages); 27 rows follow today in the first 25 of either database
+Job 11:20 | {'test': 1, 'shipped': 1} | passage_terms,token_overlap
+    But the eyes of the wicked will fail. They will have no way to flee. Their hope will be the giving up of the spirit.”
+Luke 20:2 | {'test': 2, 'shipped': 3} | token_overlap
+    They asked him, “Tell us: by what authority do you do these things? Or who is giving you this authority?”
+Psalms 111:6 | {'test': 10, 'shipped': 2} | passage_terms,token_overlap
+    He has shown his people the power of his works, in giving them the heritage of the nations.
+Colossians 3:17 | {'test': 3, 'shipped': 23} | passage_terms,token_overlap
+    Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.
+Matthew 6:1 | {'test': 4, 'shipped': 20} | passage_terms,token_overlap
+    “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven.
+Acts 15:8 | {'test': 19, 'shipped': 4} | passage_terms,token_overlap
+    God, who knows the heart, testified about them, giving them the Holy Spirit, just like he did to us.
+Genesis 24:19 | {'test': 5, 'shipped': 6} | token_overlap
+    When she had finished giving him a drink, she said, “I will also draw for your camels, until they have finished drinking.”
+Romans 4:20 | {'shipped': 5} | passage_terms,token_overlap
+    Yet, looking to the promise of God, he didn’t waver through unbelief, but grew strong through faith, giving glory to God,
+Philippians 4:15 | {'test': 6, 'shipped': 7} | passage_terms,token_overlap
+    You yourselves also know, you Philippians, that in the beginning of the Good News, when I departed from Macedonia, no assembly shared with me in the matter of giving and receiving but you only.
+Ephesians 5:20 | {'test': 7, 'shipped': 8} | passage_terms,token_overlap
+    giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father;
+1 Corinthians 15:45 | {'test': 8} | passage_terms,token_overlap
+    So also it is written, “The first man Adam became a living soul.” The last Adam became a life-giving spirit.
+Leviticus 19:24 | {'test': 9, 'shipped': 9} | token_overlap
+    But in the fourth year all its fruit shall be holy, for giving praise to the LORD.
+Luke 17:16 | {'test': 11, 'shipped': 10} | token_overlap
+    He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan.
+Romans 9:4 | {'test': 12, 'shipped': 11} | token_overlap
+    who are Israelites; whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises;
+1 Corinthians 11:17 | {'test': 13, 'shipped': 12} | token_overlap
+    But in giving you this command I don’t praise you, because you come together not for the better but for the worse.
+Ephesians 5:4 | {'test': 14, 'shipped': 13} | token_overlap
+    nor filthiness, nor foolish talking, nor jesting, which are not appropriate, but rather giving of thanks.
+Deuteronomy 10:18 | {'test': 16, 'shipped': 14} | token_overlap
+    He executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing.
+1 Peter 3:7 | {'test': 15} | passage_terms,token_overlap
+    You husbands, in the same way, live with your wives according to knowledge, giving honor to the woman as to the weaker vessel, as also being joint heirs of the grace of life, that your prayers may not be hindered.
+1 Chronicles 23:5 | {'test': 17, 'shipped': 15} | token_overlap
+    four thousand were doorkeepers, and four thousand praised the LORD with the instruments which I made for giving praise.”
+Acts 7:25 | {'test': 18, 'shipped': 16} | token_overlap
+    He supposed that his brothers understood that God, by his hand, was giving them deliverance; but they didn’t understand.
+Colossians 1:12 | {'test': 20, 'shipped': 17} | token_overlap
+    giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light,
+Deuteronomy 21:17 | {'test': 21, 'shipped': 18} | token_overlap
+    but he shall acknowledge the firstborn, the son of the hated, by giving him a double portion of all that he has; for he is the beginning of his strength. The right of the firstborn is his.
+1 Chronicles 16:7 | {'test': 22, 'shipped': 19} | token_overlap
+    Then on that day David first ordained giving of thanks to the LORD by the hand of Asaph and his brothers.
+Mark 12:43 | {'test': 23, 'shipped': 21} | token_overlap
+    He called his disciples to himself and said to them, “Most certainly I tell you, this poor widow gave more than all those who are giving into the treasury,
+2 Corinthians 5:12 | {'test': 24, 'shipped': 22} | token_overlap
+    For we are not commending ourselves to you again, but speak as giving you occasion of boasting on our behalf, that you may have something to answer those who boast in appearance and not in heart.
+1 Timothy 2:1 | {'test': 25, 'shipped': 24} | token_overlap
+    I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,
+Matthew 24:38 | {'shipped': 25} | token_overlap
+    For as in those days which were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noah entered into the ship,
+===== worthless: lead page G1 (8 passages); 26 rows follow today in the first 25 of either database
+1 Corinthians 3:20 | {'test': 1, 'shipped': 1} | token_overlap
+    And again, “The Lord knows the reasoning of the wise, that it is worthless.”
+2 Samuel 6:22 | {'test': 2, 'shipped': 2} | token_overlap
+    I will be yet more undignified than this, and will be worthless in my own sight. But the maids of whom you have spoken will honor me.”
+Proverbs 6:12 | {'test': 3, 'shipped': 4} | token_overlap
+    A worthless person, a man of iniquity, is he who walks with a perverse mouth,
+Zechariah 11:17 | {'test': 14, 'shipped': 3} | passage_terms,token_overlap
+    Woe to the worthless shepherd who leaves the flock! The sword will strike his arm and his right eye. His arm will be completely withered, and his right eye will be totally blinded!”
+Acts 4:11 | {'test': 4, 'shipped': 5} | token_overlap
+    He is ‘the stone which was regarded as worthless by you, the builders, which has become the head of the corner.’
+Psalms 119:37 | {'test': 5, 'shipped': 6} | token_overlap
+    Turn my eyes away from looking at worthless things. Revive me in your ways.
+Proverbs 16:27 | {'test': 6, 'shipped': 7} | token_overlap
+    A worthless man devises mischief. His speech is like a scorching fire.
+Hosea 8:8 | {'test': 7, 'shipped': 8} | token_overlap
+    Israel is swallowed up. Now they are among the nations like a worthless thing.
+1 Samuel 10:27 | {'test': 8, 'shipped': 9} | token_overlap
+    But certain worthless fellows said, “How could this man save us?” They despised him, and brought him no tribute. But he held his peace.
+Jeremiah 2:5 | {'test': 9, 'shipped': 10} | token_overlap
+    The LORD says, “What unrighteousness have your fathers found in me, that they have gone far from me, and have walked after worthless vanity, and have become worthless?
+James 1:26 | {'test': 10, 'shipped': 11} | token_overlap
+    If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless.
+1 Samuel 25:17 | {'test': 11, 'shipped': 12} | token_overlap
+    Now therefore know and consider what you will do; for evil is determined against our master and against all his house, for he is such a worthless fellow that one can’t speak to him.”
+Hosea 12:11 | {'test': 12, 'shipped': 13} | token_overlap
+    If Gilead is wicked, surely they are worthless. In Gilgal they sacrifice bulls. Indeed, their altars are like heaps in the furrows of the field.
+2 Chronicles 13:7 | {'test': 13, 'shipped': 14} | token_overlap
+    Worthless men were gathered to him, wicked fellows who strengthened themselves against Rehoboam the son of Solomon, when Rehoboam was young and tender hearted, and could not withstand them.
+1 Samuel 25:25 | {'test': 15, 'shipped': 23} | token_overlap
+    Please don’t let my lord pay attention to this worthless fellow, Nabal, for as his name is, so is he. Nabal is his name, and folly is with him; but I, your servant, didn’t see my lord’s young men whom you sent.
+Jeremiah 6:30 | {'shipped': 15} | passage_terms
+    Men will call them rejected silver, because the LORD has rejected them.”
+1 Samuel 30:22 | {'test': 16} | token_overlap
+    Then all the wicked men and worthless fellows of those who went with David answered and said, “Because they didn’t go with us, we will not give them anything of the plunder that we have recovered, except to every man his wife and his children, that he may lead them away and depart.”
+Ezekiel 22:18 | {'shipped': 16} | passage_terms
+    “Son of man, the house of Israel has become dross to me. All of them are bronze, tin, iron, and lead in the middle of the furnace. They are the dross of silver.
+Proverbs 17:26 | {'shipped': 17} | passage_terms
+    Also to punish the righteous is not good, nor to flog officials for their integrity.
+Judges 9:4 | {'shipped': 18} | passage_terms
+    They gave him seventy pieces of silver out of the house of Baal Berith, with which Abimelech hired vain and reckless fellows who followed him.
+Psalms 33:5 | {'shipped': 19} | passage_terms
+    He loves righteousness and justice. The earth is full of the loving kindness of the LORD.
+Malachi 1:13 | {'shipped': 20} | passage_terms
+    You say also, ‘Behold, what a weariness it is!’ And you have sniffed at it”, says the LORD of Armies; “and you have brought that which was taken by violence, the lame, and the sick; thus you bring the offering. Should I accept this at your hand?” says the LORD.
+Acts 17:5 | {'shipped': 21} | passage_terms
+    But the unpersuaded Jews took along some wicked men from the marketplace and gathering a crowd, set the city in an uproar. Assaulting the house of Jason, they sought to bring them out to the people.
+Judges 9:8 | {'shipped': 22} | passage_terms
+    The trees set out to anoint a king over themselves. They said to the olive tree, ‘Reign over us.’
+Ezekiel 15:2 | {'shipped': 24} | passage_terms
+    “Son of man, what is the vine tree more than any tree, the vine branch which is among the trees of the forest?
+Matthew 10:41 | {'shipped': 25} | passage_terms
+    He who receives a prophet in the name of a prophet will receive a prophet’s reward. He who receives a righteous man in the name of a righteous man will receive a righteous man’s reward.
+===== not good enough: lead page G1 (8 passages); 32 rows follow today in the first 25 of either database
+Isaiah 30:14 | {'test': 1, 'shipped': 1} | proximity,token_overlap
+    He will break it as a potter’s vessel is broken, breaking it in pieces without sparing, so that there won’t be found among the broken pieces a piece good enough to take fire from the hearth, or to dip up water out of the cistern.”
+Nehemiah 5:5 | {'test': 2, 'shipped': 2} | translation_variant
+    Yet now our flesh is as the flesh of our brothers, our children as their children. Behold, we bring our sons and our daughters into bondage to be servants, and some of our daughters have been brought into bondage. It is also not in our power to help it, because other men have our fields and our vineyards.”
+Mark 3:27 | {'test': 3, 'shipped': 3} | translation_variant
+    But no one can enter into the house of the strong man to plunder unless he first binds the strong man; then he will plunder his house.
+James 2:17 | {'test': 4, 'shipped': 4} | translation_variant
+    Even so faith, if it has no works, is dead in itself.
+2 Corinthians 11:4 | {'test': 5, 'shipped': 5} | proximity,token_overlap
+    For if he who comes preaches another Jesus whom we didn’t preach, or if you receive a different spirit which you didn’t receive, or a different “good news” which you didn’t accept, you put up with that well enough.
+Genesis 33:9 | {'test': 6, 'shipped': 7} | token_overlap
+    Esau said, “I have enough, my brother; let that which you have be yours.”
+Deuteronomy 1:6 | {'test': 17, 'shipped': 6} | passage_terms,token_overlap
+    “The LORD our God spoke to us in Horeb, saying, ‘You have lived long enough at this mountain.
+1 Kings 19:4 | {'test': 7, 'shipped': 10} | passage_terms,token_overlap
+    But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree. Then he requested for himself that he might die, and said, “It is enough. Now, O LORD, take away my life; for I am not better than my fathers.”
+Deuteronomy 2:3 | {'test': 8, 'shipped': 11} | token_overlap
+    “You have encircled this mountain long enough. Turn northward.
+1 Samuel 2:24 | {'shipped': 8} | passage_terms,token_overlap
+    No, my sons; for it is not a good report that I hear! You make the LORD’s people disobey.
+Genesis 24:25 | {'test': 9, 'shipped': 12} | token_overlap
+    She said moreover to him, “We have both straw and feed enough, and room to lodge in.”
+Joshua 17:16 | {'shipped': 9} | passage_terms,token_overlap
+    The children of Joseph said, “The hill country is not enough for us. All the Canaanites who dwell in the land of the valley have chariots of iron, both those who are in Beth Shean and its towns, and those who are in the valley of Jezreel.”
+Deuteronomy 9:20 | {'test': 10, 'shipped': 13} | token_overlap
+    The LORD was angry enough with Aaron to destroy him. I prayed for Aaron also at the same time.
+Ephesians 6:24 | {'test': 11, 'shipped': 17} | passage_terms
+    Grace be with all those who love our Lord Jesus Christ with incorruptible love. Amen.
+Exodus 9:28 | {'test': 12, 'shipped': 18} | token_overlap
+    Pray to the LORD; for there has been enough of mighty thunderings and hail. I will let you go, and you shall stay no longer.”
+Deuteronomy 3:26 | {'test': 13, 'shipped': 19} | token_overlap
+    But the LORD was angry with me because of you, and didn’t listen to me. The LORD said to me, “That is enough! Speak no more to me of this matter.
+Numbers 10:32 | {'test': 14, 'shipped': 20} | token_overlap
+    It shall be, if you go with us—yes, it shall be—that whatever good the LORD does to us, we will do the same to you.”
+Proverbs 13:25 | {'shipped': 14} | passage_terms
+    The righteous one eats to the satisfying of his soul, but the belly of the wicked goes hungry.
+2 Samuel 15:26 | {'test': 15, 'shipped': 21} | token_overlap
+    but if he says, ‘I have no delight in you,’ behold, here I am. Let him do to me as seems good to him.”
+Genesis 45:26 | {'shipped': 15} | passage_terms
+    They told him, saying, “Joseph is still alive, and he is ruler over all the land of Egypt.” His heart fainted, for he didn’t believe them.
+Genesis 45:28 | {'test': 16, 'shipped': 22} | token_overlap
+    Israel said, “It is enough. Joseph my son is still alive. I will go and see him before I die.”
+Ecclesiastes 5:11 | {'shipped': 16} | passage_terms
+    When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes?
+Genesis 33:11 | {'test': 18, 'shipped': 25} | token_overlap
+    Please take the gift that I brought to you, because God has dealt graciously with me, and because I have enough.” He urged him, and he took it.
+Genesis 25:32 | {'test': 19} | token_overlap
+    Esau said, “Behold, I am about to die. What good is the birthright to me?”
+Genesis 41:37 | {'test': 20} | token_overlap
+    The thing was good in the eyes of Pharaoh, and in the eyes of all his servants.
+Deuteronomy 1:14 | {'test': 21} | token_overlap
+    You answered me, and said, “The thing which you have spoken is good to do.”
+Deuteronomy 4:22 | {'test': 22} | token_overlap
+    but I must die in this land. I must not go over the Jordan, but you shall go over and possess that good land.
+Joshua 9:25 | {'test': 23} | token_overlap
+    Now, behold, we are in your hand. Do to us as it seems good and right to you to do.”
+Hosea 4:10 | {'shipped': 23} | passage_terms
+    They will eat, and not have enough. They will play the prostitute, and will not increase; because they have abandoned listening to the LORD.
+Isaiah 40:16 | {'test': 24} | passage_terms
+    Lebanon is not sufficient to burn, nor its animals sufficient for a burnt offering.
+Isaiah 33:10 | {'shipped': 24} | passage_terms
+    “Now I will arise,” says the LORD. “Now I will lift myself up. Now I will be exalted.
+Philippians 4:16 | {'test': 25} | passage_terms
+    For even in Thessalonica you sent once and again to my need.
+===== being hurt: lead page C, D, G2 (passages already on approved pages) (7 passages); 26 rows follow today in the first 25 of either database
+Psalms 69:26 | {'test': 1, 'shipped': 4} | token_overlap
+    For they persecute him whom you have wounded. They tell of the sorrow of those whom you have hurt.
+Job 35:8 | {'test': 2, 'shipped': 1} | passage_terms,token_overlap
+    Your wickedness may hurt a man as you are, and your righteousness may profit a son of man.
+Jeremiah 6:14 | {'test': 3, 'shipped': 2} | passage_terms,token_overlap
+    They have healed also the hurt of my people superficially, saying, ‘Peace, peace!’ when there is no peace.
+Jeremiah 25:7 | {'test': 10, 'shipped': 3} | passage_terms,token_overlap
+    “Yet you have not listened to me,” says the LORD, “that you may provoke me to anger with the work of your hands to your own hurt.”
+Jeremiah 30:12 | {'test': 4, 'shipped': 11} | token_overlap
+    For the LORD says, “Your hurt is incurable. Your wound is grievous.
+Ezra 4:22 | {'test': 5, 'shipped': 14} | token_overlap
+    Be careful that you not be slack doing so. Why should damage grow to the hurt of the kings?
+Ecclesiastes 8:9 | {'test': 14, 'shipped': 5} | passage_terms,token_overlap
+    All this I have seen, and applied my mind to every work that is done under the sun. There is a time in which one man has power over another to his hurt.
+Proverbs 23:35 | {'test': 6, 'shipped': 15} | token_overlap
+    “They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.”
+Luke 10:19 | {'test': 12, 'shipped': 6} | passage_terms,token_overlap
+    Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy. Nothing will in any way hurt you.
+Jeremiah 8:11 | {'test': 7, 'shipped': 16} | token_overlap
+    They have healed the hurt of the daughter of my people slightly, saying, “Peace, peace,” when there is no peace.
+Jeremiah 7:6 | {'test': 19, 'shipped': 7} | passage_terms,token_overlap
+    if you don’t oppress the foreigner, the fatherless, and the widow, and don’t shed innocent blood in this place, and don’t walk after other gods to your own hurt,
+Jeremiah 8:21 | {'test': 8, 'shipped': 17} | token_overlap
+    For the hurt of the daughter of my people, I am hurt. I mourn. Dismay has taken hold of me.
+Mark 16:18 | {'test': 16, 'shipped': 8} | passage_terms,token_overlap
+    they will take up serpents; and if they drink any deadly thing, it will in no way hurt them; they will lay hands on the sick, and they will recover.”
+Proverbs 26:28 | {'test': 9, 'shipped': 19} | token_overlap
+    A lying tongue hates those it hurts; and a flattering mouth works ruin.
+Daniel 6:22 | {'test': 21, 'shipped': 9} | passage_terms,token_overlap
+    My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me, because innocence was found in me before him; and also before you, O king, I have done no harm.”
+Psalms 15:4 | {'test': 22, 'shipped': 10} | passage_terms,token_overlap
+    in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;
+Genesis 31:7 | {'test': 11, 'shipped': 20} | token_overlap
+    Your father has deceived me, and changed my wages ten times, but God didn’t allow him to hurt me.
+Revelation 9:4 | {'test': 23, 'shipped': 12} | passage_terms,token_overlap
+    They were told that they should not hurt the grass of the earth, neither any green thing, neither any tree, but only those people who don’t have God’s seal on their foreheads.
+Numbers 16:15 | {'test': 13, 'shipped': 21} | token_overlap
+    Moses was very angry, and said to the LORD, “Don’t respect their offering. I have not taken one donkey from them, neither have I hurt one of them.”
+Genesis 31:29 | {'test': 24, 'shipped': 13} | passage_terms,token_overlap
+    It is in the power of my hand to hurt you, but the God of your father spoke to me last night, saying, ‘Be careful that you don’t speak to Jacob either good or bad.’
+Isaiah 11:9 | {'test': 15, 'shipped': 22} | token_overlap
+    They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea.
+Psalms 38:12 | {'test': 17, 'shipped': 23} | token_overlap
+    They also who seek after my life lay snares. Those who seek my hurt speak mischievous things, and meditate deceits all day long.
+Psalms 40:14 | {'test': 18, 'shipped': 24} | token_overlap
+    Let them be disappointed and confounded together who seek after my soul to destroy it. Let them be turned backward and brought to dishonor who delight in my hurt.
+Exodus 21:22 | {'shipped': 18} | passage_terms,token_overlap
+    “If men fight and hurt a pregnant woman so that she gives birth prematurely, and yet no harm follows, he shall be surely fined as much as the woman’s husband demands and the judges allow.
+Ezekiel 28:24 | {'test': 20, 'shipped': 25} | token_overlap
+    “‘“There will no longer be a pricking brier to the house of Israel, nor a hurting thorn of any that are around them that scorned them. Then they will know that I am the Lord GOD.”
+Psalms 91:7 | {'test': 25} | passage_terms
+    A thousand may fall at your side, and ten thousand at your right hand; but it will not come near you.
+===== divorced: lead page J5 (9 passages); 28 rows follow today in the first 25 of either database
+Matthew 19:9 | {'test': 1, 'shipped': 3} | passage_terms,token_overlap
+    I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery; and he who marries her when she is divorced commits adultery.”
+Mark 10:12 | {'test': 2, 'shipped': 1} | passage_terms,token_overlap
+    If a woman herself divorces her husband and marries another, she commits adultery.”
+Leviticus 21:7 | {'test': 5, 'shipped': 2} | passage_terms,token_overlap
+    “‘They shall not marry a woman who is a prostitute, or profane. A priest shall not marry a woman divorced from her husband; for he is holy to his God.
+Numbers 30:9 | {'test': 3, 'shipped': 4} | token_overlap
+    “But the vow of a widow, or of her who is divorced, everything with which she has bound her soul shall stand against her.
+Luke 16:18 | {'test': 4, 'shipped': 5} | token_overlap
+    “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery.
+Mark 10:11 | {'test': 6, 'shipped': 6} | token_overlap
+    He said to them, “Whoever divorces his wife and marries another commits adultery against her.
+Leviticus 21:14 | {'test': 7, 'shipped': 7} | token_overlap
+    He shall not marry a widow, or one divorced, or a woman who has been defiled, or a prostitute. He shall take a virgin of his own people as a wife.
+Leviticus 22:13 | {'test': 8, 'shipped': 8} | token_overlap
+    But if a priest’s daughter is a widow, or divorced, and has no child, and has returned to her father’s house as in her youth, she may eat of her father’s bread; but no stranger shall eat any of it.
+Matthew 19:7 | {'test': 9, 'shipped': 9} | passage_terms
+    They asked him, “Why then did Moses command us to give her a certificate of divorce and divorce her?”
+Matthew 19:10 | {'test': 10, 'shipped': 13} | passage_terms
+    His disciples said to him, “If this is the case of the man with his wife, it is not expedient to marry.”
+Deuteronomy 24:1 | {'shipped': 10} | passage_terms
+    When a man takes a wife and marries her, then it shall be, if she finds no favor in his eyes because he has found some unseemly thing in her, that he shall write her a certificate of divorce, put it in her hand, and send her out of his house.
+Malachi 2:10 | {'test': 11, 'shipped': 14} | passage_terms
+    Don’t we all have one father? Hasn’t one God created us? Why do we deal treacherously every man against his brother, profaning the covenant of our fathers?
+Deuteronomy 24:3-4 | {'shipped': 11} | passage_terms
+    If the latter husband hates her, and writes her a certificate of divorce, puts it in her hand, and sends her out of his house; or if the latter husband dies, who took her to be his wife; her former husband, who sent her away, may not take her again to be his wife after she is defiled; for that would be an abomination to the LORD. You shall not cause the land to sin, which the LORD your God gives you for an inheritance.
+Matthew 5:31-32 | {'test': 12} | passage_terms
+    “It was also said, ‘Whoever shall put away his wife, let him give her a writing of divorce,’ but I tell you that whoever puts away his wife, except for the cause of sexual immorality, makes her an adulteress; and whoever marries her when she is put away commits adultery.
+John 4:18 | {'shipped': 12} | passage_terms
+    for you have had five husbands; and he whom you now have is not your husband. This you have said truly.”
+1 Corinthians 7:10 | {'test': 13, 'shipped': 19} | passage_terms
+    But to the married I command—not I, but the Lord—that the wife not leave her husband
+Malachi 2:16 | {'test': 14, 'shipped': 24} | token_overlap
+    One who hates and divorces”, says the LORD, the God of Israel, “covers his garment with violence!” says the LORD of Armies. “Therefore pay attention to your spirit, that you don’t be unfaithful.
+Matthew 19:5 | {'test': 15} | passage_terms
+    and said, ‘For this cause a man shall leave his father and mother, and shall be joined to his wife; and the two shall become one flesh’?
+Matthew 5:32 | {'shipped': 15} | passage_terms
+    but I tell you that whoever puts away his wife, except for the cause of sexual immorality, makes her an adulteress; and whoever marries her when she is put away commits adultery.
+Matthew 19:8 | {'test': 16} | passage_terms
+    He said to them, “Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so.
+Hosea 3:3 | {'shipped': 16} | passage_terms
+    I said to her, “You shall stay with me many days. You shall not play the prostitute, and you shall not be with any other man. I will also be so toward you.”
+1 Chronicles 8:8 | {'shipped': 17} | passage_terms
+    Shaharaim became the father of children in the field of Moab, after he had sent them away. Hushim and Baara were his wives.
+Matthew 5:31 | {'shipped': 18} | passage_terms
+    “It was also said, ‘Whoever shall put away his wife, let him give her a writing of divorce,’
+Daniel 11:6 | {'shipped': 20} | passage_terms
+    At the end of years they will join themselves together; and the daughter of the king of the south will come to the king of the north to make an agreement, but she will not retain the strength of her arm. He will also not stand, nor will his arm; but she will be given up, with those who brought her, and he who became the father of her, and he who strengthened her in those times.
+Leviticus 21:1 | {'shipped': 21} | passage_terms
+    The LORD said to Moses, “Speak to the priests, the sons of Aaron, and say to them, ‘A priest shall not defile himself for the dead among his people,
+Hosea 3:1 | {'shipped': 22} | passage_terms
+    The LORD said to me, “Go again, love a woman loved by another, and an adulteress, even as the LORD loves the children of Israel, though they turn to other gods, and love cakes of raisins.”
+Jeremiah 3:1 | {'shipped': 23} | passage_terms
+    “They say, ‘If a man puts away his wife, and she goes from him, and becomes another man’s, should he return to her again?’ Wouldn’t that land be greatly polluted? But you have played the prostitute with many lovers; yet return again to me,” says the LORD.
+Esther 1:1 | {'shipped': 25} | passage_terms
+    Now in the days of Ahasuerus (this is Ahasuerus who reigned from India even to Ethiopia, over one hundred twenty-seven provinces),
+===== divorce: lead page J6 (6 passages); 21 rows follow today in the first 25 of either database
+Mark 10:2 | {'test': 6, 'shipped': 1} | passage_terms,token_overlap
+    Pharisees came to him testing him, and asked him, “Is it lawful for a man to divorce his wife?”
+Mark 10:4 | {'test': 4, 'shipped': 6} | token_overlap
+    They said, “Moses allowed a certificate of divorce to be written, and to divorce her.”
+Isaiah 50:1 | {'test': 7, 'shipped': 5} | passage_terms,token_overlap
+    The LORD says, “Where is the bill of your mother’s divorce, with which I have put her away? Or to which of my creditors have I sold you? Behold, you were sold for your iniquities, and your mother was put away for your transgressions.
+Jeremiah 3:8 | {'test': 13, 'shipped': 7} | passage_terms,token_overlap
+    I saw when, for this very cause, that backsliding Israel had committed adultery, I had put her away and given her a certificate of divorce, yet treacherous Judah, her sister, had no fear, but she also went and played the prostitute.
+Deuteronomy 24:3 | {'test': 8, 'shipped': 9} | passage_terms,token_overlap
+    If the latter husband hates her, and writes her a certificate of divorce, puts it in her hand, and sends her out of his house; or if the latter husband dies, who took her to be his wife;
+Deuteronomy 24:1 | {'test': 12, 'shipped': 10} | passage_terms,token_overlap
+    When a man takes a wife and marries her, then it shall be, if she finds no favor in his eyes because he has found some unseemly thing in her, that he shall write her a certificate of divorce, put it in her hand, and send her out of his house.
+Mark 10:1 | {'shipped': 11} | passage_terms
+    He arose from there and came into the borders of Judea and beyond the Jordan. Multitudes came together to him again. As he usually did, he was again teaching them.
+John 4:18 | {'shipped': 12} | passage_terms
+    for you have had five husbands; and he whom you now have is not your husband. This you have said truly.”
+Deuteronomy 22:28-29 | {'test': 14, 'shipped': 25} | passage_terms
+    If a man finds a lady who is a virgin, who is not pledged to be married, grabs her and lies with her, and they are found, then the man who lay with her shall give to the lady’s father fifty shekels of silver. She shall be his wife, because he has humbled her. He may not put her away all his days.
+Hosea 2:20 | {'shipped': 14} | passage_terms
+    I will even betroth you to me in faithfulness; and you shall know the LORD.
+Deuteronomy 22:18 | {'test': 15} | passage_terms
+    The elders of that city shall take the man and chastise him.
+Deuteronomy 24:4 | {'shipped': 16} | passage_terms
+    her former husband, who sent her away, may not take her again to be his wife after she is defiled; for that would be an abomination to the LORD. You shall not cause the land to sin, which the LORD your God gives you for an inheritance.
+Luke 16:18 | {'shipped': 17} | passage_terms
+    “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery.
+Matthew 19:1 | {'test': 18} | passage_terms
+    When Jesus had finished these words, he departed from Galilee and came into the borders of Judea beyond the Jordan.
+Matthew 1:19 | {'shipped': 18} | passage_terms
+    Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.
+Deuteronomy 22:19 | {'test': 20} | passage_terms
+    They shall fine him one hundred shekels of silver, and give them to the father of the young lady, because he has given a bad name to a virgin of Israel. She shall be his wife. He may not put her away all his days.
+Matthew 1:18 | {'shipped': 20} | passage_terms
+    Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.
+Hosea 3:1 | {'shipped': 21} | passage_terms
+    The LORD said to me, “Go again, love a woman loved by another, and an adulteress, even as the LORD loves the children of Israel, though they turn to other gods, and love cakes of raisins.”
+Luke 16:1 | {'shipped': 22} | passage_terms
+    He also said to his disciples, “There was a certain rich man who had a manager. An accusation was made to him that this man was wasting his possessions.
+Jeremiah 3:6 | {'shipped': 23} | passage_terms
+    Moreover, the LORD said to me in the days of Josiah the king, “Have you seen that which backsliding Israel has done? She has gone up on every high mountain and under every green tree, and has played the prostitute there.
+1 Timothy 3:2 | {'shipped': 24} | passage_terms
+    The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;
+===== grief: lead page Q1 (9 passages); 24 rows follow today in the first 25 of either database
+1 Corinthians 15:54-57 | {'test': 6, 'shipped': 6} | theme concept_anchor
+    But when this perishable body will have become imperishable, and this mortal will have put on immortality, then what is written will happen: “Death is swallowed up in victory.” “Death, where is your sting? Hades, where is your victory?” The sting of death is sin, and the power of sin is the law. But thanks be to God, who gives us the victory through our Lord Jesus Christ.
+Romans 12:15 | {'test': 7, 'shipped': 9} | theme concept_anchor,passage_terms
+    Rejoice with those who rejoice. Weep with those who weep.
+John 16:22 | {'test': 8, 'shipped': 7} | theme concept_anchor,concept_lexicon
+    Therefore you now have sorrow, but I will see you again, and your heart will rejoice, and no one will take your joy away from you.
+Isaiah 25:8 | {'test': 9, 'shipped': 8} | theme concept_anchor
+    He has swallowed up death forever! The Lord GOD will wipe away tears from off all faces. He will take the reproach of his people away from off all the earth, for the LORD has spoken it.
+Isaiah 61:1 | {'shipped': 11} | concept_lexicon,cross_reference
+    The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,
+Isaiah 61:1-2 | {'test': 12} | concept_lexicon
+    The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn,
+Isaiah 61:2 | {'shipped': 14} | concept_lexicon
+    to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn,
+Romans 8:26 | {'test': 15, 'shipped': 22} | concept_lexicon
+    In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.
+Psalms 23:4 | {'test': 18, 'shipped': 15} | concept_lexicon,cross_reference
+    Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.
+Psalms 139:13-14 | {'test': 16, 'shipped': 24} | concept_lexicon
+    For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+2 Thessalonians 2:16 | {'shipped': 16} | concept_lexicon,cross_reference
+    Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace,
+Isaiah 40:1 | {'test': 17} | concept_lexicon
+    “Comfort, comfort my people,” says your God.
+Romans 8:11 | {'shipped': 17} | cross_reference
+    But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.
+Isaiah 61:3 | {'test': 19} | concept_lexicon
+    to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified.
+Revelation 7:17 | {'shipped': 19} | cross_reference
+    for the Lamb who is in the middle of the throne shepherds them and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.”
+2 Thessalonians 2:16-17 | {'test': 20} | concept_lexicon
+    Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace, comfort your hearts and establish you in every good work and word.
+Hosea 13:14 | {'shipped': 20} | cross_reference
+    I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.
+2 Samuel 12:23 | {'test': 21} | concept_lexicon,passage_terms
+    But now he is dead. Why should I fast? Can I bring him back again? I will go to him, but he will not return to me.”
+1 John 5:11-12 | {'shipped': 21} | cross_reference
+    The testimony is this: that God gave to us eternal life, and this life is in his Son. He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.
+Job 16:6 | {'test': 22} | token_overlap
+    “Though I speak, my grief is not subsided. Though I forbear, what am I eased?
+Romans 15:4 | {'test': 23} | concept_lexicon
+    For whatever things were written before were written for our learning, that through perseverance and through encouragement of the Scriptures we might have hope.
+Ecclesiastes 1:18 | {'test': 25, 'shipped': 23} | passage_terms,token_overlap
+    For in much wisdom is much grief; and he who increases knowledge increases sorrow.
+2 Samuel 12:22 | {'test': 24} | concept_lexicon,passage_terms
+    He said, “While the child was yet alive, I fasted and wept; for I said, ‘Who knows whether the LORD will not be gracious to me, that the child may live?’
+Proverbs 17:25 | {'shipped': 25} | passage_terms,token_overlap
+    A foolish son brings grief to his father, and bitterness to her who bore him.
+===== grieving: lead page Q1 (9 passages); 25 rows follow today in the first 25 of either database
+1 Corinthians 15:54-57 | {'test': 6, 'shipped': 6} | theme concept_anchor
+    But when this perishable body will have become imperishable, and this mortal will have put on immortality, then what is written will happen: “Death is swallowed up in victory.” “Death, where is your sting? Hades, where is your victory?” The sting of death is sin, and the power of sin is the law. But thanks be to God, who gives us the victory through our Lord Jesus Christ.
+John 16:22 | {'test': 7, 'shipped': 7} | theme concept_anchor,concept_lexicon
+    Therefore you now have sorrow, but I will see you again, and your heart will rejoice, and no one will take your joy away from you.
+Isaiah 25:8 | {'test': 8, 'shipped': 8} | theme concept_anchor
+    He has swallowed up death forever! The Lord GOD will wipe away tears from off all faces. He will take the reproach of his people away from off all the earth, for the LORD has spoken it.
+Romans 12:15 | {'test': 9, 'shipped': 9} | theme concept_anchor
+    Rejoice with those who rejoice. Weep with those who weep.
+Isaiah 61:1 | {'shipped': 11} | concept_lexicon,cross_reference
+    The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,
+Isaiah 61:1-2 | {'test': 12} | concept_lexicon
+    The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn,
+Psalms 73:21 | {'test': 13, 'shipped': 17} | passage_terms,token_overlap
+    For my soul was grieved. I was embittered in my heart.
+Isaiah 61:2 | {'shipped': 14} | concept_lexicon
+    to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn,
+Psalms 139:21 | {'test': 15, 'shipped': 24} | passage_terms,token_overlap
+    LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?
+Psalms 23:4 | {'test': 21, 'shipped': 15} | concept_lexicon,cross_reference
+    Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.
+Job 30:25 | {'shipped': 16} | cross_reference,passage_terms,token_overlap
+    Didn’t I weep for him who was in trouble? Wasn’t my soul grieved for the needy?
+Romans 8:26 | {'test': 17} | concept_lexicon
+    In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.
+Psalms 139:13-14 | {'test': 18} | concept_lexicon
+    For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+2 Thessalonians 2:16 | {'shipped': 18} | concept_lexicon,cross_reference
+    Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace,
+Isaiah 40:1 | {'test': 19} | concept_lexicon
+    “Comfort, comfort my people,” says your God.
+Romans 8:11 | {'shipped': 19} | cross_reference
+    But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.
+Genesis 26:35 | {'test': 20} | token_overlap
+    They grieved Isaac’s and Rebekah’s spirits.
+Revelation 7:17 | {'shipped': 21} | cross_reference
+    for the Lamb who is in the middle of the throne shepherds them and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.”
+Isaiah 61:3 | {'test': 22} | concept_lexicon
+    to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified.
+Hosea 13:14 | {'shipped': 22} | cross_reference
+    I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.
+2 Thessalonians 2:16-17 | {'test': 23} | concept_lexicon
+    Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace, comfort your hearts and establish you in every good work and word.
+1 John 5:11-12 | {'shipped': 23} | cross_reference
+    The testimony is this: that God gave to us eternal life, and this life is in his Son. He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.
+Nehemiah 8:11 | {'test': 24} | passage_terms,token_overlap
+    So the Levites calmed all the people, saying, “Hold your peace, for the day is holy. Don’t be grieved.”
+Genesis 49:23 | {'test': 25} | token_overlap
+    The archers have severely grieved him, shot at him, and persecuted him:
+Job 4:2 | {'shipped': 25} | passage_terms,token_overlap
+    “If someone ventures to talk with you, will you be grieved? But who can withhold himself from speaking?

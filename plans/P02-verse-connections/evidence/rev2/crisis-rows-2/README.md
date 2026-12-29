@@ -33,3 +33,6 @@ document: https://claude.ai/artifact/6kv3ACQHT9QJVqmAoJbADy (written
 "Decisions for Jesse", under "The second batch of crisis pages". The guard
 list in that document was compared with `pages.json` by script after it
 was written (all eleven families match).
+
+
+**Superseded in part (2026-12-29, evening).** The `leave` and `stay` lists of the four lead pages (`leadPages` in `pages.json`) are replaced by follow lists in `../lead-pages/` (proposed, with Jesse).

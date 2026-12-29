@@ -27,3 +27,6 @@ The second batch (marriage crisis, addiction, illness and dying, the death of a 
 It uses this folder's scripts: `crisis-rows-today.mts` takes a fourth argument (a candidates file), `summarize.py` two result
 files, `check-pages.mts` a third argument (the folder to check; with it the script also applies the bars approved in this
 batch), and `render-pages.py` a folder.
+
+
+**Superseded in part (2026-12-29, evening).** The `leave` and `stay` lists of the five lead pages (`leadPages` in `pages.json`) are replaced by follow lists in `../lead-pages/` (proposed, with Jesse). `pages.json` itself is frozen and unchanged.

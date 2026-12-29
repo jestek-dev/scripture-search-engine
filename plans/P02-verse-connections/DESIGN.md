@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round. Follow lists for the nine bare-word lead pages (what may show after the encouraging passages, replacing the lists of removals) were drawn up the same evening, second-read in two rounds, and are with him
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3933,6 +3933,41 @@ would have kept the teaching off a page that asks for it.
 **Build requirements the second batch adds for P01's keys.** The four
 lead pages need the ordinary key with a per-search exclusion list. The
 order of every fixed page is part of the page. Nothing here is built.
+
+**Follow lists for the nine bare-word pages (2026-12-29, proposed, with
+Jesse).** P01's review of its Release A plan found that word matches which
+should not follow still stood after the removals listed for the five
+approved lead pages (Psalm 15:4 under `being hurt`, Jeremiah 6:30 under
+`worthless`), and its rev 5 now shows after a lead only verses on a list.
+The exclusion lists are therefore replaced by a follow list per word, an
+allow-list, for all nine lead words of both batches. The rule: a verse may
+follow only if it holds the typed word, and only if, read by someone who
+typed the word in pain, it is not a verdict, blame, a cause laid on God, a
+promise their experience contradicts, or a judgment; a verse that misleads
+alone is shown with its neighbours or left off. Every verse of the World
+English Bible that holds each word was read (181 readings) and is either in
+the lead, on the follow list, or left off with a reason; a script checks
+that, and that nothing which may follow is barred for the search. The
+lists: `hopeless` and `not good enough`, nothing; `giving up`, Luke 18:1;
+`worthless`, Acts 4:11 and Psalm 119:37; `being hurt`, Jeremiah 8:21,
+Isaiah 11:9, Psalm 40:13-14; `divorced`, Leviticus 22:13, Matthew 19:3-9,
+Malachi 2:13-16; `divorce`, Luke 16:18; `grief`, the theme's Romans 12:15,
+Isaiah 25:8 and 1 Corinthians 15:54-57, then Psalm 10:14, Psalm 31:9,
+Job 2:13, Psalm 88:9, Psalm 6:6-9; `grieving`, the same three theme
+passages, then 2 Samuel 19:2 and Zechariah 12:10. A second reader went
+through the nine pages whole twice (round 1: one blocker and eleven majors,
+all accepted; round 2: pass on all nine). Six decisions are with Jesse,
+among them that Proverbs 6:12, Zechariah 11:17 and 1 Corinthians 3:20 now
+leave bare `worthless`, which changes what he approved on 2026-12-29, and
+whether Jeremiah 2:5, Mark 10:11-12, Deuteronomy 24:1-4, Jeremiah 3:8,
+Isaiah 50:1 and Lamentations 3:32-33 stay off. If he agrees, the four bars
+still open from the first batch (Matthew 8:12, Psalm 22:15, 1 Kings 19:4,
+Proverbs 23:35) need no answer, since none is on a list. The frozen
+`crisis-rows/pages.json` is not changed; the follow lists are a separate
+file. Evidence: `evidence/rev2/lead-pages/` (README maps claim to command).
+His document: https://claude.ai/artifact/Krs8SH1Xb5rLrSAdJAiFxu. A build
+requirement this replaces: a lead page takes the ordinary key with a
+per-search follow list (passages, in order), not an exclusion list.
 
 1. **Direction, in four parts.** Earlier drafts asked these as one
    question with two recommendations. Each can be answered alone.

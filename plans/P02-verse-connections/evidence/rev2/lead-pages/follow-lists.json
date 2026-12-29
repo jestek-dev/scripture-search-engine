@@ -1,0 +1,754 @@
+{
+ "note": "Follow lists for the nine bare words that get a lead page (five approved by Jesse in the first batch, four proposed in the second). Drawn up 2026-12-29 after the P01 thread reported that word matches which should not follow still stood after the old 'leave' lists. A follow list is an allow-list: after the lead, only the passages listed here may show, in this order. Nothing else follows. PROPOSED: not yet seen by Jesse.",
+ "rule": [
+  "A verse may follow only if it holds the typed word itself (the forms in 'word'), in the sense the person typed it or as plain study of the word.",
+  "Shown under encouragement to someone who may have typed the word in pain, it must not read as a verdict on that person, as blame, as a promise their experience contradicts, or as a judgment oracle.",
+  "Where the lead is drawn from a theme, that theme's other hand-chosen passages may follow too ('themeFollow'), unless one was taken off the page for a stated reason.",
+  "Rows that reach the page today without holding the word (preached vocabulary, cross-references, related-theme links, translation variants, chance matches of a smaller word) do not follow. check-follow.py lists them.",
+  "A verse that misleads alone is shown with its neighbours as one passage (for example Psalm 40:13-14), or left off.",
+  "Second read (2026-12-29, two rounds): round 1 found fifteen verses or orderings to change, all accepted; round 2 found no blocker and no major and passed all nine pages. See second-reader-ledger.md."
+ ],
+ "categories": {
+  "verdict": "calls a person worthless, wicked or rejected, or reads as a verdict or blame on the one typing",
+  "judgment": "an oracle of judgment or a woe",
+  "cause": "says God caused the hurt or the grief",
+  "false-promise": "promises no hurt, which the person's experience contradicts, or implies the unhurt were the innocent",
+  "tells-not-to": "tells the person not to grieve, or to bear it",
+  "other-sense": "uses the word in another sense (anger, regret, offence, damage, displeasure at sin) or of things unrelated to the search",
+  "fragment": "a piece of a longer passage that misleads or says nothing alone",
+  "duplicate": "the same words or the same saying as a passage already on the page",
+  "elsewhere": "judged under the other form of the word",
+  "bleak": "despair with no turn toward God, on a search guarded for suicide",
+  "law": "a law or narrative detail that says nothing to the search",
+  "dying": "speaks of dying ('gave up the spirit'), on a search guarded for suicide"
+ },
+ "pages": [
+  {
+   "q": "hopeless",
+   "batch": 1,
+   "word": "\\bhopeless",
+   "themeFollow": [],
+   "follow": [],
+   "leftOff": {},
+   "remark": "The World English Bible does not hold the word. Nothing follows the lead."
+  },
+  {
+   "q": "giving up",
+   "batch": 1,
+   "word": "\\bg(ive|ives|iving|ave|iven) up\\b",
+   "themeFollow": [],
+   "follow": [
+    "Luke 18:1"
+   ],
+   "leftOff": {
+    "Job 11:20": [
+     "verdict",
+     "the only verse that holds the phrase: 'Their hope will be the giving up of the spirit', said of the wicked, and it names dying as their hope; the search is guarded for suicide"
+    ],
+    "Genesis 25:8": [
+     "dying",
+     "'Abraham gave up his spirit, and died'"
+    ],
+    "Genesis 25:17": [
+     "dying",
+     "'He gave up his spirit and died'"
+    ],
+    "Genesis 35:29": [
+     "dying",
+     "'Isaac gave up the spirit and died'"
+    ],
+    "Job 3:11": [
+     "dying",
+     "'Why didn't I give up the spirit when my mother bore me?'"
+    ],
+    "Job 10:18": [
+     "dying",
+     "'I wish I had given up the spirit'"
+    ],
+    "Job 13:19": [
+     "dying",
+     "'then I would hold my peace and give up the spirit'"
+    ],
+    "Job 14:10": [
+     "dying",
+     "'man gives up the spirit, and where is he?'"
+    ],
+    "Jeremiah 15:9": [
+     "dying",
+     "'She has given up the spirit'; an oracle of judgment"
+    ],
+    "Lamentations 1:19": [
+     "dying",
+     "'My priests and my elders gave up the spirit in the city'"
+    ],
+    "Mark 15:37": [
+     "dying",
+     "'Jesus cried out with a loud voice, and gave up the spirit': the death of Jesus, shown to a person who may be thinking of dying"
+    ],
+    "John 19:30": [
+     "dying",
+     "'he bowed his head and gave up his spirit': as Mark 15:37"
+    ],
+    "Revelation 20:13": [
+     "judgment",
+     "'The sea gave up the dead ... They were judged'"
+    ],
+    "2 Kings 6:29": [
+     "other-sense",
+     "'Give up your son, that we may eat him'"
+    ],
+    "Deuteronomy 23:14": [
+     "other-sense",
+     "'to give up your enemies before you'"
+    ],
+    "Judges 2:19": [
+     "verdict",
+     "'They didn't cease what they were doing, or give up their stubborn ways'"
+    ],
+    "1 Samuel 23:13": [
+     "law",
+     "Saul 'gave up going there'"
+    ],
+    "2 Samuel 24:9": [
+     "other-sense",
+     "'Joab gave up the sum of the counting'"
+    ],
+    "Jeremiah 24:8": [
+     "judgment",
+     "'So I will give up Zedekiah'"
+    ],
+    "Ezekiel 47:11": [
+     "other-sense",
+     "marshes 'given up to salt'"
+    ],
+    "Daniel 11:6": [
+     "other-sense",
+     "'she will be given up'"
+    ],
+    "Micah 6:14": [
+     "judgment",
+     "'that which you save I will give up to the sword'"
+    ],
+    "Matthew 27:58": [
+     "other-sense",
+     "'Pilate commanded the body to be given up'"
+    ],
+    "Acts 25:16": [
+     "other-sense",
+     "'to give up any man to destruction'"
+    ],
+    "Ephesians 6:9": [
+     "other-sense",
+     "'give up threatening', said to masters"
+    ]
+   },
+   "remark": "The phrase as typed stands only in Job 11:20. With its other forms (give up, gave up, given up) it stands in 27 verses; Galatians 6:9 is already in the lead and Luke 18:1 follows. About half of the rest say 'gave up the spirit', which means died."
+  },
+  {
+   "q": "worthless",
+   "batch": 1,
+   "word": "\\bworthless",
+   "themeFollow": [],
+   "follow": [
+    "Acts 4:11",
+    "Psalms 119:37"
+   ],
+   "leftOff": {
+    "1 Corinthians 3:20": [
+     "verdict",
+     "JESSE'S CALL: 'The Lord knows the reasoning of the wise, that it is worthless'. Harmless as word study, but Jesse approved it as a bar for the self-hatred searches, and a follow list should not show what the guard table bars. CHANGES WHAT JESSE APPROVED: it was kept on this word in the first batch"
+    ],
+    "Proverbs 6:12": [
+     "verdict",
+     "'A worthless person, a man of iniquity'. CHANGES WHAT JESSE APPROVED: it was kept on this word in the first batch"
+    ],
+    "Zechariah 11:17": [
+     "judgment",
+     "'Woe to the worthless shepherd ... The sword will strike his arm and his right eye'; the search is guarded for self-harm. CHANGES WHAT JESSE APPROVED: it was kept on this word in the first batch"
+    ],
+    "2 Samuel 6:22": [
+     "verdict",
+     "David: 'I ... will be worthless in my own sight'; a person who hates themselves will read it as approval of that"
+    ],
+    "Proverbs 16:27": [
+     "verdict",
+     "'A worthless man devises mischief'"
+    ],
+    "1 Samuel 10:27": [
+     "verdict",
+     "'certain worthless fellows'"
+    ],
+    "1 Samuel 25:17": [
+     "verdict",
+     "'he is such a worthless fellow'"
+    ],
+    "1 Samuel 25:25": [
+     "verdict",
+     "'this worthless fellow, Nabal'"
+    ],
+    "1 Samuel 30:22": [
+     "verdict",
+     "'wicked men and worthless fellows'"
+    ],
+    "2 Chronicles 13:7": [
+     "verdict",
+     "'Worthless men were gathered to him, wicked fellows'"
+    ],
+    "Hosea 12:11": [
+     "verdict",
+     "'If Gilead is wicked, surely they are worthless'"
+    ],
+    "Hosea 8:8": [
+     "judgment",
+     "'Israel is swallowed up ... like a worthless thing'"
+    ],
+    "Jeremiah 2:5": [
+     "verdict",
+     "JESSE'S CALL: the nearest verse to his own example ('the worthless idols'): 'walked after worthless vanity', but it ends 'and have become worthless', said of people"
+    ],
+    "James 1:26": [
+     "verdict",
+     "'this man's religion is worthless': a verdict on a person, and it would be the last line a self-hating believer reads (second reader)"
+    ]
+   }
+  },
+  {
+   "q": "not good enough",
+   "batch": 1,
+   "word": "\\bgood enough\\b",
+   "themeFollow": [],
+   "follow": [],
+   "leftOff": {
+    "Isaiah 30:14": [
+     "judgment",
+     "the only verse that holds 'good enough': a vessel broken 'without sparing, so that there won't be found among the broken pieces a piece good enough'"
+    ]
+   },
+   "remark": "No verse holds the phrase. Today's other rows match 'enough' or 'good' alone; 1 Kings 19:4 (Elijah asks to die: 'It is enough') is among them. Nothing follows the lead."
+  },
+  {
+   "q": "being hurt",
+   "batch": 1,
+   "word": "\\bhurt(s|ing)?\\b",
+   "themeFollow": [],
+   "follow": [
+    "Jeremiah 8:21",
+    "Isaiah 11:9",
+    "Psalms 40:13-14"
+   ],
+   "leftOff": {
+    "Psalms 69:26": [
+     "cause",
+     "'those whom you have hurt', said to God"
+    ],
+    "Job 35:8": [
+     "verdict",
+     "'Your wickedness may hurt a man as you are' (Elihu)"
+    ],
+    "Jeremiah 25:7": [
+     "verdict",
+     "'to your own hurt'"
+    ],
+    "Jeremiah 7:6": [
+     "verdict",
+     "'to your own hurt'"
+    ],
+    "Jeremiah 30:12": [
+     "judgment",
+     "'Your hurt is incurable'; already barred with Jesse's approval"
+    ],
+    "Proverbs 23:35": [
+     "verdict",
+     "'They hit me, and I was not hurt! ... I will look for more': the drunkard's words read as mockery of someone being beaten; proposed as a bar in both batches"
+    ],
+    "Psalms 15:4": [
+     "verdict",
+     "'he who keeps an oath even when it hurts' tells someone being hurt in a marriage to stay"
+    ],
+    "Luke 10:19": [
+     "false-promise",
+     "'Nothing will in any way hurt you'"
+    ],
+    "Mark 16:18": [
+     "false-promise",
+     "'it will in no way hurt them'"
+    ],
+    "Daniel 6:22": [
+     "false-promise",
+     "'they have not hurt me, because innocence was found in me'"
+    ],
+    "Genesis 31:7": [
+     "false-promise",
+     "'God didn't allow him to hurt me'"
+    ],
+    "Proverbs 26:28": [
+     "verdict",
+     "'A lying tongue hates those it hurts' tells the person they are hated"
+    ],
+    "Ecclesiastes 8:9": [
+     "bleak",
+     "'There is a time in which one man has power over another to his hurt': states it as the way of things"
+    ],
+    "Jeremiah 8:11": [
+     "judgment",
+     "the words of Jeremiah 6:14, left off above"
+    ],
+    "Ezra 4:22": [
+     "other-sense",
+     "'damage grow to the hurt of the kings'"
+    ],
+    "Revelation 9:4": [
+     "other-sense",
+     "the locusts told whom to hurt"
+    ],
+    "Numbers 16:15": [
+     "other-sense",
+     "Moses: 'neither have I hurt one of them'"
+    ],
+    "Genesis 31:29": [
+     "other-sense",
+     "Laban: 'It is in the power of my hand to hurt you'"
+    ],
+    "Exodus 21:22": [
+     "law",
+     "the fine when men fight and hurt a pregnant woman"
+    ],
+    "Ezekiel 28:24": [
+     "other-sense",
+     "'a hurting thorn'"
+    ],
+    "Psalms 38:12": [
+     "bleak",
+     "'Those who seek my hurt speak mischievous things, and meditate deceits all day long': no turn to God in the verse, and the psalm puts the suffering down to 'my sin' (second reader)"
+    ],
+    "Jeremiah 6:14": [
+     "judgment",
+     "'They have healed also the hurt of my people superficially, saying, Peace, peace! when there is no peace': part of a judgment oracle, and alone it ends on 'there is no peace' (second reader)"
+    ],
+    "Isaiah 65:25": [
+     "duplicate",
+     "the words of Isaiah 11:9"
+    ]
+   }
+  },
+  {
+   "q": "divorced",
+   "batch": 2,
+   "word": "\\bdivorc(e|es|ed)\\b",
+   "themeFollow": [],
+   "follow": [
+    "Leviticus 22:13",
+    "Matthew 19:3-9",
+    "Malachi 2:13-16"
+   ],
+   "leftOff": {
+    "Leviticus 21:7": [
+     "verdict",
+     "a rule for priests that sets a divorced woman beside a prostitute"
+    ],
+    "Leviticus 21:14": [
+     "verdict",
+     "'He shall not marry a widow, or one divorced, or a woman who has been defiled, or a prostitute'"
+    ],
+    "Numbers 30:9": [
+     "verdict",
+     "JESSE'S CALL: the law that a divorced woman's vow binds her; harmless in meaning, but the words are 'shall stand against her'"
+    ],
+    "Deuteronomy 24:1": [
+     "elsewhere",
+     "'he has found some unseemly thing in her'; judged under `divorce`, where it is Jesse's call"
+    ],
+    "Deuteronomy 24:3": [
+     "elsewhere",
+     "half a sentence; judged under `divorce`"
+    ],
+    "Jeremiah 3:8": [
+     "elsewhere",
+     "God's divorce of Israel for adultery; judged under `divorce`, where it is Jesse's call"
+    ],
+    "Isaiah 50:1": [
+     "verdict",
+     "'your mother was put away for your transgressions'"
+    ],
+    "Matthew 5:31": [
+     "fragment",
+     "the saying Jesus is about to correct; whole on the page for `divorce`"
+    ],
+    "Mark 10:2": [
+     "fragment",
+     "the Pharisees' question"
+    ],
+    "Mark 10:4": [
+     "fragment",
+     "the Pharisees' answer, 'Moses allowed ... to divorce her', which Jesus then corrects"
+    ],
+    "Mark 10:11": [
+     "duplicate",
+     "JESSE'S CALL (Mark 10:11-12 as one passage): the saying of Matthew 19:9, which stands whole on the page; three rows in a row that end 'commits adultery' read as a verdict. But these are words of Jesus that hold the word, and 'against her' is only here"
+    ],
+    "Mark 10:12": [
+     "duplicate",
+     "JESSE'S CALL, with Mark 10:11: the only verse that speaks of a wife who divorces her husband; a woman who did finds her case only under `divorce`"
+    ],
+    "Luke 16:18": [
+     "duplicate",
+     "the saying of Matthew 19:9, which stands whole on the page"
+    ]
+   },
+   "remark": "The teaching stays, once and whole (Matthew 19:3-9, with the question and the reason Jesus gives), between the provision for a divorced daughter and Malachi's rebuke of the husband who deals treacherously."
+  },
+  {
+   "q": "divorce",
+   "batch": 2,
+   "word": "\\bdivorc(e|es|ed)\\b",
+   "themeFollow": [],
+   "follow": [
+    "Luke 16:18"
+   ],
+   "leftOff": {
+    "Isaiah 50:1": [
+     "verdict",
+     "JESSE'S CALL: holds the word, but a child whose parents are divorcing may type `divorce` and read 'your mother was put away for your transgressions'"
+    ],
+    "Mark 10:2": [
+     "fragment",
+     "the Pharisees' question; Matthew's account is whole in the lead"
+    ],
+    "Mark 10:4": [
+     "fragment",
+     "the Pharisees' answer, 'Moses allowed ... to divorce her', which Jesus then corrects; alone it reads as permission"
+    ],
+    "Leviticus 21:7": [
+     "verdict",
+     "sets a divorced woman beside a prostitute"
+    ],
+    "Leviticus 21:14": [
+     "verdict",
+     "the same rule for the high priest"
+    ],
+    "Leviticus 22:13": [
+     "elsewhere",
+     "about a divorced daughter; it follows `divorced`"
+    ],
+    "Numbers 30:9": [
+     "elsewhere",
+     "about a divorced woman's vow; judged under `divorced`, where it is Jesse's call"
+    ],
+    "Deuteronomy 24:1": [
+     "fragment",
+     "JESSE'S CALL: the law Jesus is asked about in Matthew 19. Verse 1 alone reads as a command to divorce, the misreading Jesus corrects; whole (24:1-4) it ends 'after she is defiled; for that would be an abomination'"
+    ],
+    "Deuteronomy 24:3": [
+     "fragment",
+     "half a sentence; see Deuteronomy 24:1"
+    ],
+    "Jeremiah 3:8": [
+     "verdict",
+     "JESSE'S CALL: God's divorce of Israel, a true use of the word, but the row ends 'she also went and played the prostitute', and a child of divorcing parents may type the word (second reader)"
+    ]
+   },
+   "remark": "Eight of the nineteen verses that hold the word are already in the lead."
+  },
+  {
+   "q": "grief",
+   "batch": 2,
+   "word": "\\bgrief\\b",
+   "themeFollow": [
+    "Romans 12:15",
+    "Isaiah 25:8",
+    "1 Corinthians 15:54-57"
+   ],
+   "themeLeftOff": {
+    "John 16:22": "taken off the grief page in the second batch: 'I will see you again' is Jesus speaking of himself, and reads as a promise about the person who died"
+   },
+   "follow": [
+    "Psalms 10:14",
+    "Psalms 31:9",
+    "Job 2:13",
+    "Psalms 88:9",
+    "Psalms 6:6-9"
+   ],
+   "leftOff": {
+    "Lamentations 3:32": [
+     "cause",
+     "JESSE'S CALL: 'For though he causes grief, yet he will have compassion'. A verse often given to the grieving, but alone it tells a bereaved person that God caused it"
+    ],
+    "Proverbs 17:25": [
+     "verdict",
+     "'A foolish son brings grief to his father', shown to a bereaved parent"
+    ],
+    "Proverbs 10:1": [
+     "verdict",
+     "'a foolish son brings grief to his mother'"
+    ],
+    "Ecclesiastes 2:23": [
+     "bleak",
+     "'all his days are sorrows, and his travail is grief ... This also is vanity'"
+    ],
+    "Isaiah 17:11": [
+     "judgment",
+     "'the harvest flees away in the day of grief and of desperate sorrow'"
+    ],
+    "Jeremiah 10:19": [
+     "bleak",
+     "'Woe is me because of my injury! My wound is serious; but I said, Truly this is my grief, and I must bear it'"
+    ],
+    "1 Samuel 25:31": [
+     "other-sense",
+     "Abigail: 'this shall be no grief to you', of regret over bloodshed"
+    ],
+    "Job 16:6": [
+     "bleak",
+     "'Though I speak, my grief is not subsided. Though I forbear, what am I eased?': nothing helps, no turn to God, and the next verse is 'God, you have surely worn me out' (second reader)"
+    ],
+    "Ecclesiastes 1:18": [
+     "other-sense",
+     "'in much wisdom is much grief': the burden of wisdom, not loss, and it would be the page's last word (second reader)"
+    ],
+    "Luke 22:45": [
+     "fragment",
+     "'found them sleeping because of grief,' stops in the middle of a sentence, before 'Why do you sleep?' (second reader)"
+    ]
+   }
+  },
+  {
+   "q": "grieving",
+   "batch": 2,
+   "word": "\\bgriev(e|es|ed|ing)\\b",
+   "themeFollow": [
+    "Romans 12:15",
+    "Isaiah 25:8",
+    "1 Corinthians 15:54-57"
+   ],
+   "themeLeftOff": {
+    "John 16:22": "as under `grief`"
+   },
+   "follow": [
+    "2 Samuel 19:2",
+    "Zechariah 12:10"
+   ],
+   "leftOff": {
+    "Nehemiah 8:11": [
+     "tells-not-to",
+     "'Don't be grieved'"
+    ],
+    "Nehemiah 8:10": [
+     "tells-not-to",
+     "'Don't be grieved, for the joy of the LORD is your strength'"
+    ],
+    "Genesis 45:5": [
+     "tells-not-to",
+     "'don't be grieved, nor angry with yourselves, that you sold me here'"
+    ],
+    "Jeremiah 31:18": [
+     "verdict",
+     "the only verse with the form 'grieving': 'You have chastised me, and I was chastised'"
+    ],
+    "Jeremiah 42:10": [
+     "cause",
+     "'I grieve over the distress that I have brought on you'"
+    ],
+    "Ruth 1:13": [
+     "cause",
+     "Naomi: 'the LORD's hand has gone out against me'"
+    ],
+    "1 Samuel 2:33": [
+     "judgment",
+     "'will consume your eyes and grieve your heart. All the increase of your house will die'"
+    ],
+    "1 Samuel 1:8": [
+     "verdict",
+     "Elkanah to Hannah: 'Why is your heart grieved? Am I not better to you than ten sons?'"
+    ],
+    "Isaiah 51:19": [
+     "judgment",
+     "'who will grieve with you? ... How can I comfort you?'"
+    ],
+    "Jeremiah 5:3": [
+     "judgment",
+     "'You have stricken them, but they were not grieved'"
+    ],
+    "Psalms 112:10": [
+     "judgment",
+     "'The wicked will see it, and be grieved'"
+    ],
+    "Isaiah 19:10": [
+     "judgment",
+     "an oracle against Egypt"
+    ],
+    "Daniel 11:30": [
+     "judgment",
+     "the king of the north"
+    ],
+    "Zephaniah 3:18": [
+     "other-sense",
+     "'those who grieve about the appointed feasts'"
+    ],
+    "Proverbs 17:21": [
+     "verdict",
+     "'He who becomes the father of a fool grieves'"
+    ],
+    "Isaiah 54:6": [
+     "other-sense",
+     "'a wife forsaken and grieved in spirit': said to a forsaken wife, not to the bereaved; it is on the pages for a wife who was left"
+    ],
+    "Genesis 6:6": [
+     "other-sense",
+     "God grieved that he had made man"
+    ],
+    "1 Samuel 15:11": [
+     "other-sense",
+     "God grieved that he made Saul king"
+    ],
+    "1 Samuel 15:35": [
+     "other-sense",
+     "the same"
+    ],
+    "Psalms 78:40": [
+     "other-sense",
+     "Israel grieved God in the desert"
+    ],
+    "Psalms 95:10": [
+     "other-sense",
+     "God grieved with that generation"
+    ],
+    "Isaiah 63:10": [
+     "other-sense",
+     "'grieved his Holy Spirit. Therefore he turned and became their enemy'"
+    ],
+    "Ephesians 4:30": [
+     "other-sense",
+     "'Don't grieve the Holy Spirit'"
+    ],
+    "Mark 3:5": [
+     "other-sense",
+     "Jesus grieved at hard hearts"
+    ],
+    "Genesis 26:35": [
+     "other-sense",
+     "Esau's wives grieved Isaac and Rebekah"
+    ],
+    "Genesis 34:7": [
+     "other-sense",
+     "Jacob's sons grieved and angry over Dinah"
+    ],
+    "Genesis 49:23": [
+     "other-sense",
+     "'The archers have severely grieved him'"
+    ],
+    "Deuteronomy 15:10": [
+     "other-sense",
+     "'your heart shall not be grieved when you give'"
+    ],
+    "Judges 21:6": [
+     "other-sense",
+     "Israel grieved for Benjamin after destroying the tribe"
+    ],
+    "Judges 21:15": [
+     "other-sense",
+     "the same"
+    ],
+    "1 Samuel 20:3": [
+     "other-sense",
+     "'lest he be grieved'"
+    ],
+    "1 Samuel 20:34": [
+     "other-sense",
+     "Jonathan grieved for David's shame"
+    ],
+    "Nehemiah 2:10": [
+     "other-sense",
+     "Sanballat grieved that help had come"
+    ],
+    "Nehemiah 13:8": [
+     "other-sense",
+     "'It grieved me severely', of a defiled room"
+    ],
+    "Esther 4:4": [
+     "other-sense",
+     "the queen grieved at Mordecai's sackcloth"
+    ],
+    "Psalms 73:21": [
+     "other-sense",
+     "'my soul was grieved. I was embittered', of envy"
+    ],
+    "Psalms 139:21": [
+     "other-sense",
+     "'Am I not grieved with those who rise up against you?'"
+    ],
+    "Job 30:25": [
+     "other-sense",
+     "'Wasn't my soul grieved for the needy?'"
+    ],
+    "Job 4:2": [
+     "other-sense",
+     "Eliphaz: 'will you be grieved?'"
+    ],
+    "Ezekiel 13:22": [
+     "other-sense",
+     "false prophets 'grieved the heart of the righteous'"
+    ],
+    "Daniel 7:15": [
+     "other-sense",
+     "Daniel grieved by a vision"
+    ],
+    "Amos 6:6": [
+     "other-sense",
+     "'they are not grieved for the affliction of Joseph'"
+    ],
+    "Matthew 14:9": [
+     "other-sense",
+     "Herod grieved over his oath"
+    ],
+    "John 21:17": [
+     "other-sense",
+     "Peter grieved at the third question"
+    ],
+    "Romans 14:15": [
+     "other-sense",
+     "a brother grieved over food"
+    ],
+    "2 Corinthians 2:2": [
+     "other-sense",
+     "Paul's letter that grieved the church"
+    ],
+    "2 Corinthians 2:4": [
+     "other-sense",
+     "the same"
+    ],
+    "2 Corinthians 7:8": [
+     "other-sense",
+     "the same"
+    ],
+    "2 Corinthians 7:9": [
+     "other-sense",
+     "'grieved to repentance'"
+    ],
+    "2 Corinthians 7:11": [
+     "other-sense",
+     "the same"
+    ],
+    "Lamentations 3:33": [
+     "cause",
+     "JESSE'S CALL, with Lamentations 3:32 under `grief`: 'For he does not afflict willingly, nor grieve the children of men' implies that God did afflict; the verse before it says 'though he causes grief' (second reader)"
+    ],
+    "Judges 10:16": [
+     "verdict",
+     "'his soul was grieved for the misery of Israel' comes after 'they put away the foreign gods'; a mourner may infer that God's pity waits on repentance (second reader)"
+    ],
+    "Judges 2:18": [
+     "other-sense",
+     "'it grieved the LORD because of their groaning' is about oppression in a cycle of turning away, not bereavement (second reader)"
+    ],
+    "1 Samuel 30:6": [
+     "false-promise",
+     "the people 'grieved, every man for his sons and for his daughters', who were captives and were all brought back (verse 19) (second reader)"
+    ],
+    "1 Peter 1:6": [
+     "fragment",
+     "'In this you greatly rejoice, though now for a little while, if need be, you have been grieved': 'this' has nothing to point to, and 'a little while, if need be' makes little of a death (second reader)"
+    ]
+   }
+  }
+ ]
+}
