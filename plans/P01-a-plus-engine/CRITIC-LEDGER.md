@@ -885,3 +885,22 @@ Critic B PASS, critic A NOT PASS, so the round does not pass. Every round 3 defe
 - B37 minor: same as 4A-1. B38 minor: three existing test files' expected values must change (schema `'9'`, 23 sources, healthy reports without a G13 row). → named in the plan and put on Jesse's list. B39 minor: undeclared shared inputs between Items 1, 2 and 5; the page-to-family mapping not frozen. → Item 2 depends on Item 1; 2.9 runs with Item 5's script; the mapping is in the frozen file and tested. B40 minor: how a result's range is read. → first to last verse shown. B41 minor: same as 4A-6.
 - Its runs with all 19 pages and five lead pages in place: G3 at pending findings only on the fixture database and a source build; G6 and G12 pass; conformance slice generates; "equals" is the right test for the follow list; all 19 pages pass the full guard lists of all their families once `stay` covers the two Hebrews passages on I1; page rows take about 0.36 MiB of a 1 MiB budget.
 - Strongest remaining shortfall, in its words: on an answer-only page G13 proves the page was not altered, not that it is right; whether a passage is right for a person in distress rests on Jesse's approval and on readers of one model family, so the outside audit (5.5) is the real check and should come before he signs.
+
+## Rev 5, overall review round 5 (commit 81e2d90, draft e): PASS
+
+Both critics PASS on the same revision. Status set to AWAITING APPROVAL. The minors are recorded in the plan's minors table (M1 to M8), binding on the builder, not worked into the passed text and not reviewed.
+
+### Critic A · acec86d9140c57e2d · Opus · PASS · intent/theology 9, code truth 9, no regression 10, executability 9, system strength 10, consistency 9, coverage 10, handoff 9, top-tier 9
+- All seven round 4 defects closed.
+- 5A-1 minor: the theme's line would not come first though Jesse is told it does (the budget step sorts by points). → M1. 5A-2 minor: one label names a theme the readers did not confirm. → M2. 5A-3 minor: stale wording. → M7.
+- Strongest remaining shortfall, in its words: a page is only as right as its readers; the gates prove that what ships is what was chosen, not that it suits the person typing; both readers are of one model family and Jesse's look covers the crisis pages, not the non-crisis rows; the outside audit should be finished before he signs. After that, exact matching: a wording one word off the list still gets today's page. Both limits are disclosed.
+
+### Critic B · ab43179fa733d91bb · Opus · PASS · intent 10, code truth 9, no regression 10, security 9, executability 9, system strength 9, consistency 9, order 10
+- B37, B38, B40, B41 closed; B39 lowered.
+- B42 minor: same as 5A-1, and the token counts passed to the theme's evidence. → M1. B43 minor: the page-to-family mapping source lacks four families. → M4. B44 minor: `warrant_locator` packs two facts. → M3. B45 minor: three lines point at the wrong thing. → M5, M6, M7.
+- Its checks: the budget step is a pure function that runs on a row built outside `discover()`; no gate requires `score` to equal the sum of points; line 2.1 holds with the new columns.
+- Strongest remaining shortfall, in its words: on an answer-only page G13 proves the page was not altered, not that it is right; the outside audit is the real check, and no gate checks that it happened. → M8.
+
+Not verified by either: Torrey in the Actions cache; Maskil's handling of `score` and of two reasons on one row; the workbench suite with G13 in the roster; G13, the lint, the importer and the engine path as they will be written; the theology of each page (the pages were Jesse's to approve and are P02's content); critic A ran no suite or build, critic B's gauntlet runs used its own minimal version of the page path.
+
+Five rounds, same two critics throughout, both of the author's model family. No outside audit of rev 5.

@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 5 (Release A only), draft e, 2026-12-29. In overall review.
+Status: AWAITING APPROVAL, rev 5 (Release A only), 2026-12-29. Overall review passed in round 5 (both critics, commit 81e2d90); the minors from that round are in the table at the end.
 
 Plan type: implementation plan. **Rev 5 covers Release A only: the fixes for searches
 that return a harmful or plainly wrong passage.** Jesse agreed on 2026-12-29 to build
@@ -983,3 +983,20 @@ checker rule in review and running the suites. None weakens a test.
 
 No golden fixture changes. If the readers reject a theme label that a fixture
 requires, the fixture goes to Jesse; the build does not edit it.
+
+## Minors from the passing round (binding on the builder; not reviewed)
+
+Both critics passed commit 81e2d90 with these minors open. They are recorded here
+and not worked into the passed text. The builder follows this table where it and an
+item differ.
+
+| # | Where | What the builder does |
+|---|---|---|
+| M1 | Item 3 deliverable 2; line 3.1; "What needs Jesse" item 2 | The budget step sorts reasons by points, so "Chosen for this search" would come out first. After the budget step the theme's reason is placed first, as Jesse is told, and line 3.1 tests the order. `conceptAnchorEvidence` is called with matched and query token counts equal and at least 2, so an anchor of weight 1 gets its full points; line 3.1 tests one such anchor. |
+| M2 | Item 3 deliverable 2, second `anchor` label; clause 6.2c rule 3 | The source line prints "; includes … from the theme: …" only when both readers have confirmed that theme's subject is the search's (recorded per passage). Otherwise it prints the plain sentence. |
+| M3 | Item 2 deliverable 1 | `warrant_locator` does not pack two facts. Two columns: `warrant_source` (the anchor's source id, or `torrey`, or `standard-curation`) and `warrant_locator` (the anchor's locator, or the Torrey topic, or `approved <date>, page <id>`). The Torrey entry's point is kept in the record, not in the row. Both columns are in the fingerprint. |
+| M4 | Item 1 deliverable 6; line 5.4 | A page's families are each of its search groups' `guards` in P02's `candidates.json` plus every `guardAdditions` family whose `groups` names that group. A test fails if any page or lead word has an empty list. |
+| M5 | Line 3.1 | There is no separate explanation gate, and the budgets-property gate tests only evidence it generates. The proof is: a test that every page reason's points are within its family's maximum, and G3 passing with the pages in. |
+| M6 | Item 3 "Touches" | `source-labels.test.ts` is in `eval/test/` and needs no edit; the new case is in `sourceLabel()` in `engine/src/intents/concept.ts`. |
+| M7 | Line 2.4; release order step 2; Item 1 `changes` | "Without a credit" means "without a warrant". "The two labels" means the labels of "What needs Jesse" item 2. A `changes` line is required for every field the lint compares. The spelling test's `'9'` is on line 92. |
+| M8 | Release order step 2; line 5.5 | Nothing checks by machine that the outside audit happened. The handoff log records it, with where the audit is, before Jesse is asked to sign. |
