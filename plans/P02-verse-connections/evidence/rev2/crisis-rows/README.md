@@ -9,11 +9,13 @@ engine, a theme file or a fixture. `<repo>` is the repository root; the test dat
 | 176 candidate crisis searches in 12 groups, each with the guard families that apply | (hand-written list; sources named in the file) | `candidates.json` |
 | What each candidate shows today: themes fired, first 25 results, where a barred passage stands | `node --experimental-strip-types crisis-rows-today.mts <repo> <database> <out.json>` | `today-fixture.json`, `today-shipped.json` (0 unresolved barred references on either) |
 | Readable forms of those results | `python3 -I summarize.py`; `python3 -I compact.py <group-id>...` | `today-summary.txt` |
-| The proposed pages: 19 pages, 166 searches, 86 passages (10 not held by a theme as that exact passage), 10 searches left without a page, 65 guard-table additions | (hand-written, three drafts) | `pages.json`; first draft `pages-draft1.json` |
+| The proposed pages: 19 pages, 166 searches, 86 passages (10 not held by a theme as that exact passage), 5 searches left without a page (10 before his answer to question 7), 65 guard-table additions | (hand-written, three drafts) | `pages.json`; first draft `pages-draft1.json` |
 | Every passage opens; where each comes from (theme file, Torrey); no page shows a passage barred for a search it answers; Decision 2A's and 2C's conditions; every guard addition stands in the first 25 of a search of its family today; every page satisfies the existing golden fixtures that name one of its searches | `node --experimental-strip-types check-pages.mts <repo> <test database> > pages-check.txt` | `pages-check.txt`: Problems: 0; 7 fixtures matched. First draft: `pages-check-draft1.txt` |
 | Full text of every page | `python3 -I render-pages.py` (after the check, which writes `pages-text.json`) | `pages-rendered.md` |
 | Text of any passage as the engine opens it | `node --experimental-strip-types passage-text.mts <repo> <database> <refs.json> <out.json>` | (scratch) |
 | Torrey topics that cite a passage | `python3 -I torrey-support.py <repo>/docs/research/torrey-topical/torrey-miller-topics.json "<ref>" ...` | (printed) |
+| Jesse's nine answers of 2026-12-29 and the five lead pages that follow from his answer to question 7 | (recorded by hand) | `pages.json`: `jesseAnswers`, `leadPages` |
+| Today's word matches for the five bare words on both databases, with their text, what the guard table already bars, and what would follow each lead | `python3 -I bare-words-today.py > bare-words-today.txt` (from this folder) | `bare-words-today.txt`: no pre-existing barred passage remains among the word matches of any of the five |
 | The second reader's findings, both rounds, and what was done about each | (two reports from one fresh subagent) | `second-reader-ledger.md` |
 
 Not checked: the pages cannot be run on the engine until the answer-only key of P01 is built; no commentary

@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's answers of 2026-12-29 and the crisis pages drawn up for his look; those additions have had one second reader and no critic round
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3801,8 +3801,67 @@ agrees:
    (`check-pages.mts` tests every page against the fixtures: 7 matched, 0
    failures).
 
-Until he answers, Items 4(a) and 5 stand as written and these four are
-proposals only.
+**Answered by Jesse on 2026-12-29, 15:04 Eastern: "Agree with all, though
+I did make a comment on 7".** The four proposals above are now his
+decisions, and where Items 4(a) and 5 say otherwise these lines govern
+until the items are rewritten at the next revision. His nine answers
+(`evidence/rev2/crisis-rows/pages.json`, `jesseAnswers`):
+
+| Question in his document | His answer |
+|---|---|
+| 1. A fixed page for every listed crisis search | Yes |
+| 2. Romans 8:38-39 off the wanting-to-die page; Ephesians 5:11-13 and Isaiah 1:17 off every abuse page; Proverbs 27:12 only for abuse at home now | Yes |
+| 3. Hebrews 12:5-6 on `is god punishing me` | Left off |
+| 4. The unforgivable-sin page | As drawn |
+| 5. The bereaved-by-suicide pages leave off resurrection passages and Revelation 21:3-4 | Yes |
+| 6. Walked-away and doesn't-believe searches share the left-the-faith page; `left the church` gets no page | Yes to both |
+| 7. The five bare words | His own answer, below |
+| 8. The hell page says nothing on unending punishment | Left as drawn |
+| 9. The 65 guard-table additions and four new families | Yes |
+
+The 19 pages are therefore the content he has seen and approved. They
+still cannot be run: the answer-only key is not built (P01), and no row,
+guard or fixture exists in the repository yet.
+
+**Question 7, in his words** (typed into the document): "Let's consider
+scriptures that encourage people who type that as a priority then
+scriptures that have words associated with that after, such as the
+worthless idols". Read as: `hopeless`, `giving up`, `worthless`, `not good
+enough` and `being hurt` each get encouraging passages first and their own
+word matches after. That is not an answer-only row. It is this plan's
+*ordinary* whole-search key (Item 4(a)), which keeps the word matches, with
+two requirements the ordinary key does not state today:
+
+1. **The lead stands first.** The ordinary key adds a theme's passages to
+   the page; it does not promise they outrank a word match. `giving up`
+   has an exact-phrase match today (Job 11:20, score 10 to 11.5), which
+   could stand above an added passage. For these five the chosen passages
+   must stand above every word match. Not run: the key is not built.
+2. **The guard table still applies to the word matches that follow**, as
+   listed per search, not by family. A family-wide bar would undo what he
+   asked for: three of the self-hatred additions (1 Corinthians 3:20,
+   Proverbs 6:12, Zechariah 11:17) are the word study of `worthless`.
+   They stay barred for the sentences (`i am worthless`), which keep
+   their answer-only page, and they stay on the bare word, after the lead.
+
+The five pages (`pages.json`, `leadPages`; today's word matches with their
+text in `bare-words-today.txt`):
+
+| Search | Lead | Word matches that leave |
+|---|---|---|
+| `hopeless` | the "ready to give up" page (A2), ten passages | proposed: Matthew 8:12, Psalms 22:15. The word is not in the World English Bible, so little follows |
+| `giving up` | the same page | Job 11:20 (approved in the suicide additions) |
+| `worthless` | the "I hate myself / worthless" page (G1), eight passages | none; the word study follows whole |
+| `not good enough` | the same page | Isaiah 30:14 (approved); proposed: 1 Kings 19:4 as a single verse |
+| `being hurt` | Psalms 34:18, Psalms 147:3, Psalms 56:8, Psalms 9:9-10, Matthew 11:28-29, 1 Peter 5:7, 2 Corinthians 1:3-4 (each already on an approved page) | Jeremiah 30:12 (approved); proposed: Proverbs 23:35 |
+
+**Open after this answer:** the four proposed bars (Matthew 8:12 and
+Psalms 22:15 for `hopeless`, 1 Kings 19:4 alone for `not good enough`,
+Proverbs 23:35 for `being hurt`) wait for his yes. The five lead pages
+have had no second reader. No golden fixture names any of the five
+searches. Each needs, before it is built, what Item 4(a) asks of every
+ordinary key: a before-and-after page on both databases and a fixture that
+its word matches survive.
 
 1. **Direction, in four parts.** Earlier drafts asked these as one
    question with two recommendations. Each can be answered alone.

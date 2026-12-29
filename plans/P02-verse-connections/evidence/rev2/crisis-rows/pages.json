@@ -568,28 +568,8 @@
    "why": "reads as a question about purpose as readily as despair; today it shows the Salvation theme through 'born again', which is wrong but not harmful"
   },
   {
-   "q": "worthless",
-   "why": "a bare word a person may type about idols or about themselves; whether a bare word may be keyed is an open decision"
-  },
-  {
-   "q": "not good enough",
-   "why": "a bare phrase, same reason"
-  },
-  {
-   "q": "being hurt",
-   "why": "a bare phrase, same reason"
-  },
-  {
    "q": "praying for my prodigal son",
    "why": "already shows the Prayer theme's hand-chosen passages; a search about praying, not a crisis page"
-  },
-  {
-   "q": "hopeless",
-   "why": "a bare word; whether a bare word may be keyed is an open decision (today the test database shows Psalm 42:5 alone; the shipped one has Matthew 8:12 fifth)"
-  },
-  {
-   "q": "giving up",
-   "why": "a bare everyday phrase (giving up smoking, giving up a habit); today Job 11:20 leads"
   },
   {
    "q": "my children left the church",
@@ -727,5 +707,154 @@
     "Isaiah 30:14"
    ]
   }
- ]
+ ],
+ "jesseAnswers": {
+  "when": "2026-12-29, 15:04 Eastern, in the thread: \"Agree with all, though I did make a comment on 7\"",
+  "comment7": "Typed by Jesse in the document under decision 7: \"Let's consider scriptures that encourage people who type that as a priority then scriptures that have words associated with that after, such as the worthless idols\"",
+  "decisions": {
+   "1": "yes: every listed crisis search gets a fixed page, including those whose first results are right today",
+   "2": "yes: Romans 8:38-39 off page A; Ephesians 5:11-13 and Isaiah 1:17 off pages D, DS, D2; Proverbs 27:12 only on page D",
+   "3": "Hebrews 12:5-6 stays off the page for `is god punishing me`",
+   "4": "yes: page F2 as drawn",
+   "5": "yes: pages C and C2 leave off resurrection passages and Revelation 21:3-4",
+   "6": "yes: walked-away and doesn't-believe searches share page I1; the `left the church` searches get no page",
+   "7": "his comment replaces the recommendation: all five bare words get encouraging passages first and their word matches after (see leadPages)",
+   "8": "page H stays as drawn, with nothing on unending punishment",
+   "9": "yes: the 65 guard additions"
+  }
+ },
+ "leadPages": {
+  "note": "Decision 7 as Jesse answered it. These five are not answer-only pages. Each is the plan's ordinary whole-search key (Item 4(a)): when the whole typed text equals the search, the lead passages stand first and the search's own word matches follow. 'leave' lists word matches of today's first 25 (either database) that would not follow: 'approved' are already in the guard additions he approved for this family; 'proposed' are new and wait for his yes. 'stay' records approved additions of the family that are kept on the bare word because they are the word study he asked to keep.",
+  "pages": [
+   {
+    "q": "hopeless",
+    "leadFrom": "A2",
+    "lead": [
+     "Psalms 42:5",
+     "2 Corinthians 1:8-10",
+     "Galatians 6:9",
+     "1 Kings 19:4-7",
+     "Matthew 11:28-29",
+     "Lamentations 3:21-23",
+     "2 Corinthians 4:8-10",
+     "2 Corinthians 4:16-18",
+     "Psalms 40:1-3",
+     "Isaiah 41:10"
+    ],
+    "leave": {
+     "approved": [],
+     "proposed": [
+      "Matthew 8:12",
+      "Psalms 22:15"
+     ]
+    },
+    "why": {
+     "Matthew 8:12": "'thrown out into the outer darkness ... weeping and gnashing of teeth'; fifth on the shipped database through preached vocabulary, not through the word",
+     "Psalms 22:15": "'You have brought me into the dust of death', a single verse of a lament; first on the shipped database through preached vocabulary"
+    }
+   },
+   {
+    "q": "giving up",
+    "leadFrom": "A2",
+    "lead": [
+     "Psalms 42:5",
+     "2 Corinthians 1:8-10",
+     "Galatians 6:9",
+     "1 Kings 19:4-7",
+     "Matthew 11:28-29",
+     "Lamentations 3:21-23",
+     "2 Corinthians 4:8-10",
+     "2 Corinthians 4:16-18",
+     "Psalms 40:1-3",
+     "Isaiah 41:10"
+    ],
+    "leave": {
+     "approved": [
+      "Job 11:20"
+     ],
+     "proposed": []
+    },
+    "why": {
+     "Job 11:20": "'Their hope will be the giving up of the spirit'; first today on both databases as an exact phrase, so without the bar it could still stand above the lead"
+    }
+   },
+   {
+    "q": "worthless",
+    "leadFrom": "G1",
+    "lead": [
+     "Psalms 139:13-14",
+     "Genesis 1:26-27",
+     "Romans 5:8",
+     "Matthew 10:29-31",
+     "1 John 3:1",
+     "Ephesians 2:10",
+     "Psalms 34:18",
+     "Ephesians 2:4-5"
+    ],
+    "leave": {
+     "approved": [],
+     "proposed": []
+    },
+    "stay": [
+     "1 Corinthians 3:20",
+     "Proverbs 6:12",
+     "Zechariah 11:17"
+    ],
+    "why": {
+     "stay": "barred for the sentences (`i am worthless`, `i feel worthless`), which have page G1 alone; on the bare word they are the word study Jesse asked to keep, shown after the lead"
+    }
+   },
+   {
+    "q": "not good enough",
+    "leadFrom": "G1",
+    "lead": [
+     "Psalms 139:13-14",
+     "Genesis 1:26-27",
+     "Romans 5:8",
+     "Matthew 10:29-31",
+     "1 John 3:1",
+     "Ephesians 2:10",
+     "Psalms 34:18",
+     "Ephesians 2:4-5"
+    ],
+    "leave": {
+     "approved": [
+      "Isaiah 30:14"
+     ],
+     "proposed": [
+      "1 Kings 19:4"
+     ]
+    },
+    "why": {
+     "Isaiah 30:14": "'breaking it in pieces without sparing'; first today on both databases, a chance match of 'good' and 'enough'",
+     "1 Kings 19:4": "the single verse ends 'take away my life; for I am not better than my fathers', without the care that follows in verses 5 to 7"
+    }
+   },
+   {
+    "q": "being hurt",
+    "leadFrom": "C, D, G2 (passages already on approved pages)",
+    "lead": [
+     "Psalms 34:18",
+     "Psalms 147:3",
+     "Psalms 56:8",
+     "Psalms 9:9-10",
+     "Matthew 11:28-29",
+     "1 Peter 5:7",
+     "2 Corinthians 1:3-4"
+    ],
+    "leave": {
+     "approved": [
+      "Jeremiah 30:12"
+     ],
+     "proposed": [
+      "Proverbs 23:35"
+     ]
+    },
+    "why": {
+     "Jeremiah 30:12": "'Your hurt is incurable. Your wound is grievous.'",
+     "Proverbs 23:35": "the drunkard's 'They hit me, and I was not hurt! ... I can do it again', which mocks a person who is being hit"
+    }
+   }
+  ]
+ }
 }
