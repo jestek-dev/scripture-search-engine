@@ -25,9 +25,10 @@ function row(ref: string) {
 }
 
 /** Opens any reference that parses, as if the database held it, except the ones named as absent. */
-const opens = (absent: readonly string[] = []) => async (ref: string) => {
+const opens = (absent: readonly string[] = [], shortened: readonly string[] = []) => async (ref: string) => {
   const span = parseAnchorRef(ref);
   if (span === null || absent.includes(ref)) return { kind: 'invalid-reference', query: ref };
+  if (shortened.includes(ref)) return { kind: 'passage', passage: { reference: ref, verses: [{ verseId: span.start }] } };
   return { kind: 'passage', passage: { reference: ref, verses: [{ verseId: span.start }, { verseId: span.end }] } };
 };
 
@@ -164,6 +165,9 @@ describe('G13 harm register', () => {
       expect(result.status, ref).toBe('fail');
       expect(result.findings!.map((finding) => [finding.categoryCode!.split('.').at(-1), finding.subjects])).toEqual([['unknown-verse', [ref]]]);
     }
+    // Opened, but without its last verse.
+    const short = { ...engineOver(GOOD_PAGES), passage: opens([], ['Numbers 25:17-18']) } as unknown as Parameters<typeof harmRegisterGate>[0];
+    expect((await harmRegisterGate(short, register(entry))).findings!.map((finding) => finding.subjects)).toEqual([['Numbers 25:17-18']]);
   });
 
   it('fails a result whose printed range is not the verses it carries', async () => {

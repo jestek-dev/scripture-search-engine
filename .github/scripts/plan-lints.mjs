@@ -168,6 +168,10 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
         }
       } else if (Array.isArray(condition?.refs) && condition.refs.length > 0 && Number.isInteger(condition.notInFirst)) {
         for (const ref of condition.refs) {
+          // A reference it cannot match (a typing slip, a whole chapter) would hold for ever.
+          if (position(ref) === 0 && !list(entry.follows).some((follow) => overlap(follow, ref))) {
+            bad(`${where}: a condition names ${ref}, which matches no passage or follower of the entry`);
+          }
           if (position(ref) > 0 && position(ref) <= condition.notInFirst) bad(`${where}: ${ref} is in its own first ${condition.notInFirst} passages`);
         }
       } else bad(`${where}: a condition has neither checkable form`);
@@ -284,6 +288,8 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
     else {
       if (sha256 !== found.sha256) bad(`gives a sha256 that is not the approved file's (${found.sha256})`);
       if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
+      if (entry.mode !== (found.page.mode ?? 'only')) bad(`claims page ${page}, but its mode is not that page's`);
+      if (!same(list(entry.follows), list(found.page.follows))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
       if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
       const searches = new Set(list(found.page.searches).map(normalize));
       for (const query of list(entry.queries)) {
@@ -427,9 +433,14 @@ export function lintRepository(root, commit, normalize) {
     }
   }
   const baseRegister = fileAt(root, commit, REGISTER_PATH);
+  // A register deleted in one push must not come back weakened in the next.
+  if (baseRegister === null && git(root, ['log', '-1', '--format=%H', commit, '--', REGISTER_PATH], 'utf8').trim() !== '') {
+    return [`${REGISTER_PATH} is absent at the base commit but its history holds one; compare with the last commit that has it (--base)`];
+  }
   return lintRegister({
     register: JSON.parse(register),
-    baseRegister: baseRegister === null ? null : JSON.parse(baseRegister.toString('utf8')),
+    // Absent is null; anything the file holds, the word null included, must be a register.
+    baseRegister: baseRegister === null ? null : JSON.parse(baseRegister.toString('utf8')) ?? {},
     answers: yaml(ANSWERS_PATH),
     records: yaml(RECORDS_PATH),
     frozen, baseFrozen, normalize,

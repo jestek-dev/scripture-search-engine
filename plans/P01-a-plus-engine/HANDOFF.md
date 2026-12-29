@@ -52,3 +52,11 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **Touched outside Item 1's list, not named before:** `pipeline/src/importers/aliasImporter.ts` (the structure reader for `answers.yaml`, needed by the pairing scan; Item 2 builds on it).
 - **Suggestion taken:** the two approved files' hashes are pinned in `eval/test/plan-lints.test.ts`, because the lint cannot protect them until they are on main.
 - **Proof:** eval 768 passed and the standing baseline failure; pipeline 372 passed, 4 skipped; 13 old gates unchanged; the lint passes against 86c59fd.
+
+### 2026-12-29 18:14 Eastern: Item 1, round 2 NOT PASS, fixes ready for round 3
+
+- **Critic:** same agent, commit reviewed aee11df. Closed: D1, D2, D3, D6, D7, D8, D10. Two majors, two minors. Scores: plan 7, intent 10, correctness 9, security 10, evidence 9, strength 7. The review file is now `evidence/build/reviews/item1.md` and holds every round (the round 1 path above moved there).
+- **D4 (major, a base holding the word null): fixed.** Absence is decided by the file, not its value. The critic's suggestion is taken too: a register deleted at the base commit, whose history holds one, fails.
+- **D11 (major, new: a claimed page in another mode or with added followers): fixed.** The entry's mode and follows must be the approved page's (`only` and none where it states none).
+- **D5 (minor): fixed.** A condition whose reference matches no passage or follower fails.
+- **D9 (minor): fixed.** Tests for `pageQuestion` as a guarded field, a wrong `supersedes`, and a range the database holds only in part.

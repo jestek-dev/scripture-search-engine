@@ -96,3 +96,84 @@ D1. The item exists so that a registered search cannot be weakened unseen, and a
 ## 7. Scores
 
 Plan adherence 7. Intent fidelity 10. Correctness and no regression 7. Security 10. Evidence 9. System strength 7. Visual n/a.
+
+---
+
+# Round 2: candidate aee11df
+
+## 1. Verdict: NOT PASS
+
+No blockers, two majors, two minors. Eight of the ten round 1 findings are closed. D4 still has one way through, and I found one new major (D11) that I missed in round 1; the code behind it is unchanged since then.
+
+## 2. Done when
+
+| # | Verdict | Proof, all run by me this round |
+|---|---|---|
+| 1.1 | met | Unit tests. Real engine: correct `lead` page passes, a bar at position 18 fails, the 19 approved pages fail today with the same 1,751 findings as round 1. |
+| 1.2 | met | Fixture gauntlet at aee11df against 962b9ff: 13 of 14 rows identical, only G11 timing differs. G13 not-applicable. |
+| 1.3 | **not met** | D4 (a base holding `null` reads as empty). D5's leftover is minor. |
+| 1.4 | met | Tests pass; G3 row unchanged. `corpusGolden.ts` is untouched this round. |
+| 1.5 | met | All suites. |
+| 1.6 | open | RELEASE. |
+
+Suites: engine 199, artifact-client 10, conformance 9, pipeline 372 (4 skipped), workbench 807 (1 skipped), sweep 169, eval 768 passed and the one standing failure. Typecheck exit 0. These match the builder's report.
+
+Critic focus: "no way to weaken unseen" fails on D11; "cannot fail open" fails on D4; position 18 holds.
+
+## 3. Status of round 1 defects
+
+| ID | Status | Evidence |
+|---|---|---|
+| D1 | fixed | My rename attack is red with 3 failures: the unclaimed page, families, passages. The split case is covered by a test. |
+| D2 | fixed | The override is red with 4 failures. A page that `supersedes` E4 is green, but its file is printed by name; once E4 has landed it also needs `changes` lines. |
+| D3 | fixed | "does not claim page E4". |
+| D4 | **not fully fixed, major** | See below. |
+| D5 | mostly fixed, now **minor** | See below. |
+| D6 | fixed | Zeros are red. |
+| D7 | fixed | `Lamentations 3:640`, `Lamentations 99`, `Lamentations 3:60-70` and `Jude 1:30` all fail; valid references, a cross-chapter one included, pass. |
+| D8 | fixed, by reading | A push groups by `github.sha`. |
+| D9 | partly fixed, minor | See below. |
+| D10 | fixed | The printed range is compared. 0 mismatches in 4,442 real rows, and all 1,189 chapter labels parse. |
+
+## 4. Open and new defects
+
+### D4. A base register that holds `null` still reads as empty
+**Major. System strength.**
+Evidence: `lintRepository` passes `JSON.parse(...)`, so a file containing `null` arrives as `null`, the value that means "absent", and the new shape check is skipped. Sequence in a clone: good page E4 landed; a commit makes `registers.json` the word `null` (lint red); the next restores it with a family bar lifted by `stay`. Run as a push: `pass`. The honest base gives 1 failure. A base of `[]` is now correctly refused.
+Consequence: as in round 1, one red push then one green push weakens anything. The plan counts only an absent file as empty.
+Fix: decide absence from `fileAt` returning null, not from the parsed value. For example, pass a non-register value when the file exists and parses to null, and test it through `lintRepository`.
+
+### D11 (new, missed in round 1). An entry can claim an approved page and still show verses Jesse never saw
+**Major. Plan adherence.**
+Evidence: `checkRecord` compares passages, families, searches and hash with the approved page, but not `mode` or `follows`. I registered E4 with its real passages, families and hash, but as `mode: lead`, with `follows: ["Deuteronomy 16:22"]` (barred by E4's own family) and a `stay` line reading "x". CLI against the item commit: `pass`. G13 on a seeded page showing exactly that also passes.
+Consequence: at first landing, a distress search can show a verse barred for it while the lint says the page is the approved one. After landing it needs `changes` lines, but the claim of approval is still accepted. Line 5.4 would check this once, in Item 5; nothing standing does.
+Fix: compare `mode` with the approved page's (`only` when it states none) and `follows` with its follow list (empty when it states none).
+
+### D5. A condition reference the lint cannot match is ignored
+**Minor (was major). Correctness.**
+Evidence: with `Hebrews 6:4-6` as passage 1, `notInFirst: 3` on `Hebrews 6`, `Hebrews 6:4 - 6` or `Heb 6:4` is lint green and gate red. `Psalm 34:18` against `Psalms 34:18` is the same.
+Consequence: small. G13 fails loudly on the same run, and the approved file writes its references in the standard form. That is why I lowered it.
+Fix: fail when a condition's reference overlaps none of the entry's passages or follows. That covers every spelling and also catches a condition that guards nothing.
+
+### D9. Three new or guarded rules still have no test
+**Minor. Evidence.**
+Evidence: these mutations break no test: removing `pageQuestion` from the guarded fields (the added `pageQuestion` test covers a blank question in the gate, not this); accepting any `supersedes` value, not only the page being replaced; and dropping the first-and-last-verse check in `unknown-verse`, so a range that runs past its chapter would pass.
+Fix: one test for each.
+
+## 5. Final challenge
+
+D11. The item's reader trusts "approved" to mean the page Jesse saw, and the lint does not yet hold it to that.
+
+## 6. Unverified and open release checks
+
+The `plan-lints` job and its concurrency change on GitHub, and the Windows leg: not run. 1.6: open.
+
+## 7. Suggestions (not blocking)
+
+- Deleting `registers.json` in one push (red) lets the next push restore it weakened with a green lint. The plan allows an absent file to read as empty, so this is a gap in the plan, not in the build. Refusing an absent base once any ancestor held the file would close it.
+- A replacing file must sort after the file it replaces, or the lint reports the wrong page as the duplicate. It fails closed.
+- An `unknown-verse` failure reads "0 of 1 registered entries fail (1 finding)". Say it is the register that fails.
+
+## 8. Scores
+
+Plan adherence 7. Intent fidelity 10. Correctness and no regression 9. Security 10. Evidence 9. System strength 7. Visual n/a.

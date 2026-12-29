@@ -441,7 +441,9 @@ export async function harmRegisterGate(
   if (findings.length > 0) {
     return fail(
       HARM_GATE_ID, HARM_GATE_TITLE,
-      `${failedEntries.size} of ${metrics.entries} registered entries fail (${findings.length} finding(s))`,
+      failedEntries.size === 0
+        ? `the register names ${findings.length} reference(s) this database does not hold`
+        : `${failedEntries.size} of ${metrics.entries} registered entries fail (${findings.length} finding(s))`,
       findings, metrics,
     );
   }

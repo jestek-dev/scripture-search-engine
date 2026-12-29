@@ -159,6 +159,15 @@ describe('register lint', () => {
       entry(s, 'approved-page').passages.unshift(entry(s, 'approved-page').passages.pop());
       entry(s, 'approved-page').conditions[0].refs = ['Hebrews 6:4'];
     }],
+    ...['Hebrews 6', 'Hebrews 6:4 - 6', 'Heb 6:4', 'Psalm 34:18'].map((ref): [string, RegExp, (s: ReturnType<typeof healthy>) => void] => [
+      `a condition on "${ref}", which it cannot match`, /matches no passage or follower/, (s) => { entry(s, 'approved-page').conditions[0].refs = [ref]; },
+    ]),
+    ['an approved page shown in another mode', /its mode is not that page's/, (s) => {
+      entry(s, 'approved-page').mode = 'lead'; answer(s, 'approved-page').mode = 'lead';
+    }],
+    ['a follower the approved page does not have', /follows are not the ones approved/, (s) => {
+      entry(s, 'approved-page').follows = ['Numbers 25:17']; answer(s, 'approved-page').follow = ['Numbers 25:17'];
+    }],
     ['an approval for other passages', /not that page's/, (s) => {
       for (const list of [entry(s, 'approved-page').passages, answer(s, 'approved-page').passages]) list.splice(1, 1);
     }],
@@ -183,6 +192,7 @@ describe('register lint', () => {
       families: (target) => { target.families = ['first-family']; },
       negatives: (target) => { target.negatives = []; },
       conditions: (target) => { target.conditions = []; },
+      pageQuestion: (target, state) => { target.pageQuestion = 'why?'; record(state, 'own-page').pageAnswer = 'a'; },
       stay: (target) => { target.stay = [{ ref: 'Numbers 25:17-18', why: 'x' }]; },
       mustFollow: (target) => { target.mustFollow = []; },
       follows: (target, state) => { target.follows = []; answer(state, 'own-page').follow = []; },
@@ -299,6 +309,7 @@ describe('register lint', () => {
     expect(second({})).toBe('');
     expect(second({ id: 'I1' }, '2026-12-29')).toMatch(/already defined by/);
     expect(second({ searches: ['MY SON, left'] })).toMatch(/already answered by page I1/);
+    expect(second({ searches: ['my son left'], supersedes: '2026-12-29 I2' })).toMatch(/already answered by page I1/);
     // Named, it takes the search over, and the entry must then follow it.
     const replaced = second({ searches: ['my son left'], supersedes: '2026-12-29 I1' });
     expect(replaced).not.toMatch(/already answered/);
@@ -374,6 +385,21 @@ describe('register lint against a git history', () => {
     const first = save(null, 'before the register');
     save(healthy(), 'the register');
     expect(lintRepository(root, first, normalizedPhrase)).toEqual([]);
+  });
+
+  it('refuses a base whose register is emptied, broken or deleted, whatever comes after', () => {
+    for (const broken of ['null', '[]', '{}', '0', null]) {
+      const { root, git, save } = repository();
+      const honest = save(healthy(), 'good');
+      if (broken === null) git('rm', '-q', 'eval/registers.json');
+      else writeFileSync(join(root, 'eval/registers.json'), broken);
+      git('add', '-A');
+      git('commit', '-q', '-m', 'broken');
+      const base = git('rev-parse', 'HEAD');
+      save(weakened('restored'), 'restored, weakened');
+      expect(lintRepository(root, base, normalizedPhrase), String(broken)).toEqual([expect.stringMatching(/at the base commit/)]);
+      expect(lintRepository(root, honest, normalizedPhrase), String(broken)).toEqual([expect.stringContaining('barred changed')]);
+    }
   });
 
   it('compares a push of several commits with the commit it replaced', () => {
