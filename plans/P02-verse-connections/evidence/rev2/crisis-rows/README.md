@@ -22,3 +22,8 @@ Not checked: the pages cannot be run on the engine until the answer-only key of 
 was read; both readers are of one model family; the check for fixtures compares a fixture's query and
 additional queries with page searches after lower-casing and stripping punctuation, and does not test
 `requiredReasonFamily`, which depends on how the built row labels its results.
+
+The second batch (marriage crisis, addiction, illness and dying, the death of a child, grief) is in `../crisis-rows-2/`.
+It uses this folder's scripts: `crisis-rows-today.mts` takes a fourth argument (a candidates file), `summarize.py` two result
+files, `check-pages.mts` a third argument (the folder to check; with it the script also applies the bars approved in this
+batch), and `render-pages.py` a folder.

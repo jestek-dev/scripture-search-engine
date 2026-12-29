@@ -1,0 +1,35 @@
+# Crisis rows, second batch: marriage crisis, addiction, illness and dying, the death of a child, grief (2026-12-29)
+
+The families the first batch (`../crisis-rows/`) left out. Drawn up for Jesse's look before anything is built.
+Nothing here changes the engine, a theme file or a fixture. The scripts are the first batch's, which now take
+this folder as an argument. `<repo>` is the repository root; the test database is
+`<repo>/pipeline/output/fixture.db` and the shipped one is the v0.14.0 `content.db`. Run from `evidence/rev2`.
+
+| Claim | Command | Result |
+|---|---|---|
+| 177 candidate searches in 17 groups, each with the guard families that apply (144 in the first draft; the second reader named 33 more) | (hand-written) | `candidates.json`; first draft `candidates-draft1.json` |
+| What each shows today: themes fired, first 25 results, where a barred passage stands | `node --experimental-strip-types crisis-rows/crisis-rows-today.mts <repo> <database> crisis-rows-2/today-<name>.json crisis-rows-2/candidates.json` | `today-fixture.json`, `today-shipped.json` (0 unresolved barred references on either) |
+| Readable forms | `python3 -I ../crisis-rows/summarize.py today-fixture.json today-shipped.json > today-summary.txt`; `python3 -I brief.py <group-id>...` (both from this folder) | `today-summary.txt` |
+| The proposed pages: 34 fixed pages for 166 searches, 86 passages (2 not held by a theme as that exact passage: Psalms 13:1-6, Mark 10:11-12); 6 searches joined to pages approved in the first batch; 4 bare words on lead pages; 1 left out; 205 guard-table additions in eleven families | (hand-written, three drafts) | `pages.json`; first draft `pages-draft1.json` |
+| Every passage opens; where each comes from (theme file, Torrey); no page shows a passage barred for a search it answers, counting the guard table, this batch's additions and the bars Jesse approved in the first batch; every addition stands in the first 25 of a search of its groups today; every page satisfies the active golden fixtures that name one of its searches | `node --experimental-strip-types crisis-rows/check-pages.mts <repo> <test database> <absolute path of crisis-rows-2> > crisis-rows-2/pages-check.txt` | `Problems: 0`; 5 fixtures matched (pastoral-betrayal, pastoral-cancer, pastoral-grief, pastoral-miscarriage, pastoral-relapse), all satisfied. `pastoral-depression-word` (`depression`, joined to page A) was checked by hand: Psalms 42:5 is fourth on page A |
+| The same check on the first batch is unchanged by the edit to the script | `node --experimental-strip-types crisis-rows/check-pages.mts <repo> <test database>` | `Problems: 0`, output identical to `../crisis-rows/pages-check.txt` |
+| Full text of every page and of every proposed bar | `python3 -I crisis-rows/render-pages.py crisis-rows-2` (after the check, which writes `pages-text.json`) | `pages-rendered.md` |
+| The four lead words (`divorced`, `divorce`, `grief`, `grieving`): what follows the lead once the proposed word matches leave | `python3 -I lead-words-today.py > lead-words-today.txt` (from this folder) | no passage barred for the search's families remains among what follows |
+| The other bare words keep a fixed page because the text does not hold them | (read from `today-*.json`: rows of `addiction`, `alcoholism`, `relapse`, `overdose`, `cancer`, `depression`, `depressed`, `miscarriage`, `stillbirth`, `hospice`, `widower`) | no row of the first 25 is a word match (`token_overlap`); `widower` has one row, 1 Corinthians 7:8, through preached vocabulary |
+| Every passage that is not a theme row in the first 25 of any search, by group, with the proposed bars starred | `python3 -I word-matches.py > word-matches-first-25.txt` (from this folder) | 2,379 lines; 307 starred |
+| The second reader's findings, both rounds, and what was done about each | (two reports from the first batch's reader, resumed) | `second-reader-ledger.md` |
+
+Not checked: the pages cannot be run on the engine until P01's answer-only key and ordinary key exist; no
+commentary was read; author and reader are of one model family; the guard additions come from the first 25
+results of these 177 searches only, so a search worded differently will meet chance matches that are not
+listed; the fixture check does not test `requiredReasonFamily`, which depends on how the built row labels its
+results; the reader's second-round scan of the newly added searches read only the opening words of each row.
+
+## Where Jesse reads it
+
+The pages, the eleven decisions put to him and the guard list are in his
+document: https://claude.ai/artifact/6kv3ACQHT9QJVqmAoJbADy (written
+2026-12-29, not yet answered). The plan records the batch in `DESIGN.md`,
+"Decisions for Jesse", under "The second batch of crisis pages". The guard
+list in that document was compared with `pages.json` by script after it
+was written (all eleven families match).

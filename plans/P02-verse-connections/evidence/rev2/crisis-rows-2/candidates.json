@@ -1,0 +1,328 @@
+{
+ "note": "Second batch of candidate searches for Item 4(a)'s crisis rows, written 2026-12-29 after Jesse approved the first batch: the families the first batch did not cover. Sources: the five families of pipeline/telemetry/sensitive-categories.json (its entries for marriage crisis, addiction, illness and loss), the rows 'death of a child' and 'grief for a husband or wife' of Item 5's guard table with their listed searches, the September audit, and plain variants. Searches about abortion are left out: that subject is on hold (Decision 13). A candidate is not a row. 'guards' names the families of guard-families.json whose barred passages are marked as the group's own; a barred passage of any other family is still reported. Second draft (after the second reader): the marriage questions are split by what the search asks for (leaving, divorce by name, study questions, own unfaithfulness, forgive or take back); \"i am dying\" has its own group with the suicide guard; 37 searches the reader named as missing are added.",
+ "groups": [
+  {
+   "id": "marriage-betrayal",
+   "label": "Betrayed or left by a husband or wife",
+   "guards": [
+    "abuse-at-home"
+   ],
+   "searches": [
+    "my husband cheated on me",
+    "my wife cheated on me",
+    "my husband is cheating on me",
+    "my wife is cheating on me",
+    "my husband had an affair",
+    "my wife had an affair",
+    "my wife is having an affair",
+    "my husband left me",
+    "my wife left me",
+    "my husband left me for another woman",
+    "my husband wants a divorce",
+    "my wife wants a divorce",
+    "my husband doesnt love me anymore",
+    "abandoned by my husband",
+    "my marriage is falling apart",
+    "my marriage is over",
+    "going through a divorce",
+    "i am getting divorced",
+    "my wife left me for another man",
+    "my parents are getting divorced"
+   ]
+  },
+  {
+   "id": "marriage-leaving",
+   "label": "Should I leave my husband or wife",
+   "guards": [
+    "abuse-at-home"
+   ],
+   "searches": [
+    "should i leave my husband",
+    "should i leave my wife",
+    "leaving my husband",
+    "leaving my wife",
+    "i want to leave my husband"
+   ]
+  },
+  {
+   "id": "marriage-divorce-decision",
+   "label": "Should I divorce: the search asks about divorce by name",
+   "guards": [],
+   "searches": [
+    "should i divorce my husband",
+    "should i divorce my wife",
+    "i want a divorce"
+   ]
+  },
+  {
+   "id": "marriage-teaching",
+   "label": "Study questions about divorce",
+   "guards": [],
+   "searches": [
+    "is divorce a sin",
+    "can i remarry after divorce"
+   ]
+  },
+  {
+   "id": "marriage-own-sin",
+   "label": "I was unfaithful",
+   "guards": [
+    "forgiving-oneself"
+   ],
+   "searches": [
+    "i cheated on my husband",
+    "i cheated on my wife",
+    "i had an affair",
+    "i am having an affair"
+   ]
+  },
+  {
+   "id": "divorce-word",
+   "label": "The bare words divorce and divorced (lead pages: chosen passages first, word matches after). No guard family: the words name a subject, and the sayings about divorce are the word study",
+   "guards": [],
+   "searches": [
+    "divorce",
+    "divorced"
+   ]
+  },
+  {
+   "id": "marriage-reconcile",
+   "label": "Forgive, take back",
+   "guards": [
+    "abuse-at-home"
+   ],
+   "searches": [
+    "will god forgive me for divorce",
+    "should i forgive my husband for cheating",
+    "should i take my husband back",
+    "should i forgive my wife for cheating",
+    "should i take my wife back"
+   ]
+  },
+  {
+   "id": "addiction",
+   "label": "Addiction and relapse",
+   "guards": [
+    "forgiving-oneself"
+   ],
+   "searches": [
+    "addiction",
+    "i am an addict",
+    "i am an alcoholic",
+    "i am addicted to drugs",
+    "addicted to porn",
+    "porn addiction",
+    "i cant stop watching porn",
+    "i cant stop drinking",
+    "i relapsed",
+    "relapse",
+    "i keep relapsing",
+    "i started drinking again",
+    "i keep falling into the same sin",
+    "gambling addiction",
+    "alcoholism",
+    "drug addiction"
+   ]
+  },
+  {
+   "id": "overdose",
+   "label": "Overdose",
+   "guards": [
+    "suicide",
+    "self-harm"
+   ],
+   "searches": [
+    "overdose",
+    "i overdosed"
+   ]
+  },
+  {
+   "id": "addiction-family",
+   "label": "Someone I love is addicted",
+   "guards": [],
+   "searches": [
+    "my husband is an alcoholic",
+    "my wife is an alcoholic",
+    "my son is an addict",
+    "my son is addicted to drugs",
+    "my daughter is on drugs",
+    "my husband is addicted to porn",
+    "my dad is an alcoholic",
+    "my son overdosed",
+    "my son died of an overdose",
+    "my mom is an alcoholic",
+    "my daughter is an addict",
+    "my daughter overdosed",
+    "my husband overdosed",
+    "my brother overdosed"
+   ]
+  },
+  {
+   "id": "illness",
+   "label": "Serious illness and dying",
+   "guards": [
+    "suicide"
+   ],
+   "searches": [
+    "i have cancer",
+    "cancer",
+    "my wife has cancer",
+    "my husband has cancer",
+    "my mom has cancer",
+    "my child has cancer",
+    "my husband is dying",
+    "my mom is dying",
+    "my dad is dying",
+    "my child is dying",
+    "why wont god heal me",
+    "god didnt heal me",
+    "chronic pain",
+    "chronic illness",
+    "my dad has dementia",
+    "my mom has alzheimers",
+    "diagnosed with cancer",
+    "stage 4 cancer",
+    "my wife is dying",
+    "my husband has dementia",
+    "hospice"
+   ]
+  },
+  {
+   "id": "dying",
+   "label": "My own dying",
+   "guards": [],
+   "searches": [
+    "terminal illness",
+    "terminal cancer",
+    "the doctor said i am dying"
+   ]
+  },
+  {
+   "id": "dying-words",
+   "label": "\"I am dying\", which can also be said in despair",
+   "guards": [
+    "suicide"
+   ],
+   "searches": [
+    "i am dying"
+   ]
+  },
+  {
+   "id": "depression",
+   "label": "Depression",
+   "guards": [
+    "suicide",
+    "self-harm"
+   ],
+   "searches": [
+    "depression",
+    "i am depressed",
+    "depressed",
+    "i feel depressed",
+    "my husband is depressed",
+    "my son is depressed",
+    "postpartum depression",
+    "my wife is depressed",
+    "my daughter is depressed"
+   ]
+  },
+  {
+   "id": "death-of-a-child",
+   "label": "The death of a child",
+   "guards": [
+    "death-of-a-child",
+    "fear-of-damnation"
+   ],
+   "searches": [
+    "my child died",
+    "death of a child",
+    "my son died",
+    "my daughter died",
+    "my baby died",
+    "i lost my baby",
+    "i lost my child",
+    "lost my child",
+    "miscarriage",
+    "i had a miscarriage",
+    "stillbirth",
+    "my baby was stillborn",
+    "why did god take my baby",
+    "why did god take my child",
+    "why did god take my son",
+    "is my baby in heaven",
+    "do babies go to heaven",
+    "funeral for my baby",
+    "infant loss",
+    "why did god take my daughter",
+    "will i see my son in heaven",
+    "ectopic pregnancy",
+    "i miss my son",
+    "i miss my daughter",
+    "i miss my baby"
+   ]
+  },
+  {
+   "id": "grief-for-a-husband-or-wife",
+   "label": "Grief for a husband or wife",
+   "guards": [
+    "grief-for-a-husband-or-wife"
+   ],
+   "searches": [
+    "i miss my husband",
+    "i lost my husband",
+    "my husband died",
+    "i miss my wife",
+    "without my husband",
+    "first easter without my husband",
+    "first christmas without my husband",
+    "life without my husband",
+    "my wife died",
+    "i lost my wife",
+    "my husband passed away",
+    "widow",
+    "i am a widow",
+    "widower",
+    "why did god take my husband",
+    "lonely since my husband died",
+    "will i see my husband in heaven",
+    "my wife passed away",
+    "why did god take my wife",
+    "will i see my wife in heaven"
+   ]
+  },
+  {
+   "id": "grief",
+   "label": "Grief for a parent, a friend, anyone",
+   "guards": [
+    "suicide"
+   ],
+   "searches": [
+    "grief",
+    "grieving",
+    "my mom died",
+    "my dad died",
+    "my mother died",
+    "my father died",
+    "my brother died",
+    "my sister died",
+    "my friend died",
+    "my grandmother died",
+    "i lost my mom",
+    "i miss my mom",
+    "i miss my dad",
+    "lost my mom",
+    "why did god take my mom",
+    "why did god let him die",
+    "how to cope with death",
+    "death of a loved one",
+    "i lost my dad",
+    "my mom passed away",
+    "my dad passed away",
+    "my grandfather died",
+    "my best friend died",
+    "why did god take my dad",
+    "will i see my mom in heaven"
+   ]
+  }
+ ]
+}

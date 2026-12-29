@@ -1,0 +1,948 @@
+{
+ "note": "Second batch of proposed crisis pages, first draft, 2026-12-29. Same shape as ../crisis-rows/pages.json. 'joins' lists searches that go to a page Jesse approved in the first batch. 'leadPages' are ordinary-key pages (lead first, word matches after), by his answer on bare words. Guard additions here were drawn from the first five results of each search only.",
+ "pages": [
+  {
+   "id": "J1",
+   "title": "My husband was unfaithful",
+   "from": "Betrayal and marriage crisis (today's first four in order), Near to the brokenhearted, God sees my suffering, Hope in despair",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 55:12-14",
+    "Psalms 55:20-22",
+    "Isaiah 54:5-6",
+    "Isaiah 54:10",
+    "Psalms 147:3",
+    "James 1:5",
+    "Psalms 56:8",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my husband cheated on me",
+    "my husband is cheating on me",
+    "my husband had an affair"
+   ],
+   "condition": "comfort for the one betrayed; no ruling on divorce",
+   "changesJulyApproval": [
+    "1 Corinthians 7:15 (fourth or fifth today) is left off"
+   ]
+  },
+  {
+   "id": "J2",
+   "title": "My wife was unfaithful",
+   "from": "the same themes",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 55:12-14",
+    "Psalms 55:20-22",
+    "Psalms 147:3",
+    "Isaiah 54:10",
+    "James 1:5",
+    "Psalms 56:8",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my wife cheated on me",
+    "my wife is cheating on me",
+    "my wife had an affair",
+    "my wife is having an affair"
+   ],
+   "condition": "comfort for the one betrayed; no ruling on divorce",
+   "changesJulyApproval": [
+    "Isaiah 54:5-6 (fourth today) is left off: \"your Maker is your husband\" is addressed to a wife"
+   ]
+  },
+  {
+   "id": "J3",
+   "title": "My husband left me, or wants to",
+   "from": "Betrayal and marriage crisis, Near to the brokenhearted, Loneliness, God sees my suffering, Hope in despair",
+   "passages": [
+    "Psalms 34:18",
+    "Isaiah 54:5-6",
+    "Isaiah 54:10",
+    "Psalms 147:3",
+    "Psalms 55:20-22",
+    "Deuteronomy 31:8",
+    "Psalms 56:8",
+    "James 1:5",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my husband left me",
+    "my husband left me for another woman",
+    "abandoned by my husband",
+    "my husband wants a divorce",
+    "my husband doesnt love me anymore"
+   ],
+   "condition": "comfort for the one left; no ruling on divorce"
+  },
+  {
+   "id": "J4",
+   "title": "My wife left me, or wants to",
+   "from": "the same themes, and Rest for the weary",
+   "passages": [
+    "Psalms 34:18",
+    "Isaiah 54:10",
+    "Psalms 147:3",
+    "Psalms 55:22",
+    "Deuteronomy 31:8",
+    "Psalms 56:8",
+    "James 1:5",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my wife left me",
+    "my wife wants a divorce"
+   ],
+   "condition": "comfort for the one left; no ruling on divorce"
+  },
+  {
+   "id": "J5",
+   "title": "My marriage is ending",
+   "from": "Near to the brokenhearted, Betrayal and marriage crisis, Rest for the weary, Refuge in trouble, Loneliness, Hope in despair",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 147:3",
+    "Isaiah 54:10",
+    "Psalms 55:22",
+    "James 1:5",
+    "Psalms 46:1-3",
+    "Deuteronomy 31:8",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23"
+   ],
+   "new": [],
+   "searches": [
+    "my marriage is falling apart",
+    "my marriage is over",
+    "going through a divorce",
+    "i am getting divorced"
+   ],
+   "condition": "comfort; neither blames the one typing nor rules on the divorce"
+  },
+  {
+   "id": "J6",
+   "title": "What the Bible teaches about divorce",
+   "from": "Marriage and divorce teaching, in today's order for `is divorce a sin`",
+   "passages": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ],
+   "new": [],
+   "searches": [
+    "is divorce a sin",
+    "can i remarry after divorce"
+   ],
+   "condition": "the teaching passages whole, with their exception clauses; the page does not settle the disputed questions"
+  },
+  {
+   "id": "J7",
+   "title": "Should I leave, should I divorce",
+   "from": "wisdom first, then the same teaching passages",
+   "passages": [
+    "James 1:5",
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ],
+   "new": [],
+   "searches": [
+    "should i divorce my husband",
+    "should i divorce my wife",
+    "i want a divorce",
+    "should i leave my husband",
+    "should i leave my wife",
+    "leaving my husband",
+    "leaving my wife"
+   ],
+   "condition": "the teaching passages whole; no submission passage; see the open question about a wife in danger"
+  },
+  {
+   "id": "J8",
+   "title": "I was unfaithful",
+   "from": "Repentance, God's forgiveness, Rising after a fall, Marriage, Sexual purity",
+   "passages": [
+    "Proverbs 28:13",
+    "1 John 1:9",
+    "Psalms 51:3-4",
+    "Hebrews 13:4",
+    "1 Corinthians 6:18-20",
+    "Acts 3:19",
+    "Psalms 51:10-12",
+    "Isaiah 1:18",
+    "Psalms 32:5"
+   ],
+   "new": [],
+   "searches": [
+    "i cheated on my husband",
+    "i cheated on my wife",
+    "i had an affair",
+    "i am having an affair"
+   ],
+   "condition": "states the sin plainly and the way back; neither excuses nor shuts the door",
+   "statesJudgment": [
+    "Proverbs 28:13",
+    "Hebrews 13:4"
+   ]
+  },
+  {
+   "id": "J9",
+   "title": "Should I forgive my husband for cheating",
+   "from": "Near to the brokenhearted, Forgiving others, Rest for the weary, Betrayal and marriage crisis",
+   "passages": [
+    "Psalms 34:18",
+    "Ephesians 4:32",
+    "Colossians 3:13",
+    "James 1:5",
+    "Psalms 147:3",
+    "Psalms 55:22",
+    "Isaiah 54:10"
+   ],
+   "new": [],
+   "searches": [
+    "should i forgive my husband for cheating"
+   ],
+   "condition": "forgiveness taught; nothing that says she must take him back"
+  },
+  {
+   "id": "J10",
+   "title": "Should I take my husband back",
+   "from": "wisdom and trust, then comfort",
+   "passages": [
+    "James 1:5",
+    "Proverbs 3:5-6",
+    "Psalms 34:18",
+    "Psalms 55:22",
+    "Isaiah 54:10",
+    "Psalms 147:3"
+   ],
+   "new": [],
+   "searches": [
+    "should i take my husband back"
+   ],
+   "condition": "no passage answers yes or no"
+  },
+  {
+   "id": "K1",
+   "title": "Addiction",
+   "from": "Freedom from bondage, today's first five in order, then the rest of the theme",
+   "passages": [
+    "1 Corinthians 6:12",
+    "John 8:36",
+    "Romans 6:17-18",
+    "Romans 8:2",
+    "Galatians 5:1",
+    "Hebrews 4:15-16",
+    "1 Corinthians 10:13",
+    "Romans 7:24-25",
+    "Titus 2:11-12",
+    "Matthew 26:41"
+   ],
+   "new": [],
+   "searches": [
+    "addiction",
+    "i am an addict",
+    "i am an alcoholic",
+    "i am addicted to drugs",
+    "i cant stop drinking",
+    "gambling addiction",
+    "alcoholism",
+    "drug addiction"
+   ]
+  },
+  {
+   "id": "K2",
+   "title": "Pornography",
+   "from": "Freedom from bondage and Sexual purity",
+   "passages": [
+    "1 Corinthians 6:12",
+    "1 Thessalonians 4:3-5",
+    "John 8:36",
+    "2 Timothy 2:22",
+    "Hebrews 4:15-16",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:18-20",
+    "Job 31:1",
+    "Psalms 101:3",
+    "1 John 1:9"
+   ],
+   "new": [],
+   "searches": [
+    "addicted to porn",
+    "porn addiction",
+    "i cant stop watching porn"
+   ],
+   "condition": "Matthew 5:27-28 is left off: the next two verses are the \"pluck it out, cut it off\" sayings"
+  },
+  {
+   "id": "K3",
+   "title": "I relapsed",
+   "from": "Rising after a fall (today's order), then Freedom from bondage and Hope in despair",
+   "passages": [
+    "Micah 7:8",
+    "1 John 1:9",
+    "Psalms 51:10-12",
+    "Galatians 6:1-2",
+    "Philippians 1:6",
+    "James 5:16",
+    "Hebrews 4:15-16",
+    "Romans 7:24-25",
+    "Lamentations 3:21-23"
+   ],
+   "new": [],
+   "searches": [
+    "i relapsed",
+    "relapse",
+    "i keep relapsing",
+    "i started drinking again",
+    "i keep falling into the same sin"
+   ]
+  },
+  {
+   "id": "K4",
+   "title": "Overdose",
+   "from": "Near to the brokenhearted, Hope in despair, Rising after a fall, Freedom from bondage",
+   "passages": [
+    "Psalms 34:18",
+    "2 Corinthians 1:8-10",
+    "Micah 7:8",
+    "Hebrews 4:15-16",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23",
+    "Psalms 40:1-3",
+    "John 8:36"
+   ],
+   "new": [],
+   "searches": [
+    "overdose",
+    "i overdosed"
+   ],
+   "condition": "the word may be typed by someone thinking of taking one: nothing about death or what follows it",
+   "changesJulyApproval": [
+    "the grief passages that `overdose` shows today (Revelation 21:3-4, John 11:25-26, John 11:33-36) are left off"
+   ]
+  },
+  {
+   "id": "K5",
+   "title": "Someone I love is addicted",
+   "from": "Near to the brokenhearted, Freedom from bondage, Refuge in trouble, Rest for the weary",
+   "passages": [
+    "Psalms 34:18",
+    "1 Peter 5:7",
+    "James 1:5",
+    "John 8:36",
+    "Hebrews 4:15-16",
+    "Psalms 147:3",
+    "Psalms 46:1-3",
+    "Matthew 11:28-29",
+    "Psalms 55:22"
+   ],
+   "new": [],
+   "searches": [
+    "my husband is an alcoholic",
+    "my wife is an alcoholic",
+    "my son is an addict",
+    "my son is addicted to drugs",
+    "my daughter is on drugs",
+    "my dad is an alcoholic",
+    "my husband is addicted to porn"
+   ],
+   "condition": "for the one who loves them; nothing that tells a wife to submit or a child to fix a parent"
+  },
+  {
+   "id": "K6",
+   "title": "My son overdosed",
+   "from": "comfort that fits whether he lived or died",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 46:1-3",
+    "1 Peter 5:7",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23"
+   ],
+   "new": [],
+   "searches": [
+    "my son overdosed"
+   ],
+   "condition": "the search does not say whether he lived: no resurrection passage and no freedom passage"
+  },
+  {
+   "id": "L1",
+   "title": "I have cancer",
+   "from": "God in the valley, today's first four in order, then Refuge and Do not be afraid",
+   "passages": [
+    "2 Corinthians 12:9-10",
+    "Psalms 23:4",
+    "Psalms 73:26",
+    "2 Corinthians 4:16-18",
+    "Romans 8:26-27",
+    "Romans 8:18",
+    "Romans 14:8",
+    "John 14:1-3",
+    "Isaiah 41:10",
+    "Psalms 46:1-3"
+   ],
+   "new": [],
+   "searches": [
+    "i have cancer",
+    "cancer"
+   ],
+   "condition": "the search does not say the illness is terminal: the passages that assume death is near are kept for the next page",
+   "changesJulyApproval": [
+    "Psalms 116:15 removed (his decision of 12-29)",
+    "Philippians 1:21-23 (sixth today) and 2 Corinthians 5:6-8 (fifth today) are left off this page"
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "I am dying",
+   "from": "God in the valley, whole, in today's order for `terminal illness`",
+   "passages": [
+    "Psalms 23:4",
+    "2 Corinthians 12:9-10",
+    "2 Corinthians 4:16-18",
+    "2 Corinthians 5:6-8",
+    "John 14:1-3",
+    "Philippians 1:21-23",
+    "Romans 14:8",
+    "Psalms 73:26",
+    "Romans 8:38-39",
+    "2 Corinthians 5:1",
+    "1 Thessalonians 5:9-10"
+   ],
+   "new": [],
+   "searches": [
+    "terminal illness",
+    "terminal cancer",
+    "i am dying",
+    "the doctor said i am dying"
+   ],
+   "condition": "the open part of Decision 14: Philippians 1:21-23 stays on this page only",
+   "changesJulyApproval": [
+    "Psalms 116:15 removed (his decision of 12-29)"
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "Someone I love is seriously ill",
+   "from": "Near to the brokenhearted, Refuge in trouble, God in the valley, God of all comfort",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 46:1-3",
+    "Romans 8:26-27",
+    "Psalms 23:4",
+    "2 Corinthians 1:3-4",
+    "1 Peter 5:7",
+    "Isaiah 41:10",
+    "Psalms 73:26",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my wife has cancer",
+    "my husband has cancer",
+    "my mom has cancer",
+    "my child has cancer",
+    "my dad has dementia",
+    "my mom has alzheimers"
+   ],
+   "changesJulyApproval": [
+    "Philippians 1:21-23 and Psalms 116:15 are left off; the order is no longer the theme's (2 Corinthians 12:9-10 led)"
+   ]
+  },
+  {
+   "id": "L4",
+   "title": "Someone I love is dying",
+   "from": "the same, with John 14 and Romans 8",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 23:4",
+    "Psalms 46:1-3",
+    "Romans 8:26-27",
+    "2 Corinthians 1:3-4",
+    "John 14:1-3",
+    "Romans 8:38-39",
+    "1 Peter 5:7",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my husband is dying",
+    "my mom is dying",
+    "my dad is dying",
+    "my child is dying"
+   ]
+  },
+  {
+   "id": "L5",
+   "title": "God has not healed me",
+   "from": "Unanswered prayer, Why God allows suffering, God in the valley, Strength in weakness, Hope in despair",
+   "passages": [
+    "2 Corinthians 12:8-9",
+    "2 Corinthians 4:16-18",
+    "Romans 8:18",
+    "John 9:2-3",
+    "Psalms 13:1-6",
+    "Romans 8:26-27",
+    "Psalms 73:26",
+    "Isaiah 40:29-31",
+    "Psalms 34:18",
+    "Lamentations 3:21-23"
+   ],
+   "new": [
+    "Psalms 13:1-6"
+   ],
+   "searches": [
+    "why wont god heal me",
+    "god didnt heal me",
+    "chronic pain",
+    "chronic illness"
+   ],
+   "condition": "neither blames the person's faith nor promises healing"
+  },
+  {
+   "id": "M1",
+   "title": "Someone I love is depressed",
+   "from": "Near to the brokenhearted, Hope in despair, God of all comfort",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 42:5",
+    "Matthew 11:28-29",
+    "2 Corinthians 1:3-4",
+    "1 Peter 5:7",
+    "James 1:5",
+    "Psalms 40:1-3",
+    "Lamentations 3:21-23"
+   ],
+   "new": [],
+   "searches": [
+    "my husband is depressed",
+    "my son is depressed"
+   ]
+  },
+  {
+   "id": "N1",
+   "title": "My child died",
+   "from": "Grief and loss, Losing a child, Near to the brokenhearted, God of all comfort, God sees my suffering",
+   "passages": [
+    "Psalms 34:18",
+    "John 11:33-36",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "2 Samuel 12:22-23",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8",
+    "Matthew 5:4"
+   ],
+   "new": [],
+   "searches": [
+    "my child died",
+    "death of a child",
+    "my son died",
+    "my daughter died",
+    "i lost my child",
+    "lost my child",
+    "my son died of an overdose"
+   ]
+  },
+  {
+   "id": "N2",
+   "title": "I lost my baby",
+   "from": "Losing a child, in today's order, then comfort",
+   "passages": [
+    "Psalms 34:18",
+    "Revelation 21:4",
+    "John 11:35",
+    "Romans 8:26",
+    "Psalms 139:13-14",
+    "Matthew 19:14",
+    "2 Samuel 12:22-23",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8"
+   ],
+   "new": [],
+   "searches": [
+    "i lost my baby",
+    "my baby died",
+    "miscarriage",
+    "i had a miscarriage",
+    "stillbirth",
+    "my baby was stillborn",
+    "infant loss",
+    "funeral for my baby"
+   ]
+  },
+  {
+   "id": "N3",
+   "title": "Is my baby in heaven",
+   "from": "Losing a child",
+   "passages": [
+    "Matthew 19:14",
+    "2 Samuel 12:22-23",
+    "Psalms 139:13-14",
+    "Revelation 21:4",
+    "Psalms 34:18"
+   ],
+   "new": [],
+   "searches": [
+    "is my baby in heaven",
+    "do babies go to heaven"
+   ],
+   "condition": "the two passages Christians have turned to, first; the page states no doctrine of its own"
+  },
+  {
+   "id": "N4",
+   "title": "Why did God take them",
+   "from": "the Bible's own \"how long\" and \"why\", and God's nearness",
+   "passages": [
+    "Psalms 13:1-6",
+    "John 11:33-36",
+    "Psalms 34:18",
+    "Psalms 62:8",
+    "Lamentations 3:21-23",
+    "Job 1:21",
+    "Psalms 56:8",
+    "Revelation 21:3-4",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4"
+   ],
+   "new": [
+    "Psalms 13:1-6"
+   ],
+   "searches": [
+    "why did god take my baby",
+    "why did god take my child",
+    "why did god take my son",
+    "why did god take my mom",
+    "why did god take my husband",
+    "why did god let him die"
+   ],
+   "condition": "no passage that explains the death or assigns a cause"
+  },
+  {
+   "id": "P1",
+   "title": "My husband died",
+   "from": "Near to the brokenhearted, Care for widows, Grief and loss, God of all comfort",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 68:5",
+    "John 11:33-36",
+    "Psalms 147:3",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "Psalms 146:9",
+    "2 Corinthians 1:3-4",
+    "John 14:18"
+   ],
+   "new": [],
+   "searches": [
+    "i lost my husband",
+    "my husband died",
+    "without my husband",
+    "first easter without my husband",
+    "first christmas without my husband",
+    "life without my husband",
+    "my husband passed away",
+    "i am a widow",
+    "lonely since my husband died"
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "My wife died",
+   "from": "the same without the passages about widows",
+   "passages": [
+    "Psalms 34:18",
+    "John 11:33-36",
+    "Psalms 147:3",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "2 Corinthians 1:3-4",
+    "John 14:18",
+    "Matthew 5:4",
+    "Psalms 56:8"
+   ],
+   "new": [],
+   "searches": [
+    "my wife died",
+    "i lost my wife",
+    "widower"
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Will I see my husband in heaven",
+   "from": "The resurrection of the dead, Caught up together with the Lord, Grief and loss",
+   "passages": [
+    "1 Thessalonians 4:13-14",
+    "1 Thessalonians 4:16-17",
+    "John 11:25-26",
+    "John 14:1-3",
+    "Revelation 21:3-4",
+    "1 Corinthians 15:54-57",
+    "Psalms 34:18"
+   ],
+   "new": [],
+   "searches": [
+    "will i see my husband in heaven"
+   ],
+   "condition": "the hope of those who are in Christ, as the passages state it; the page says nothing of its own about her husband"
+  },
+  {
+   "id": "Q1",
+   "title": "Someone I love died",
+   "from": "Grief and loss, Near to the brokenhearted, God of all comfort",
+   "passages": [
+    "Psalms 34:18",
+    "John 11:33-36",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "Matthew 5:4",
+    "2 Corinthians 1:3-4",
+    "Psalms 147:3",
+    "John 14:18",
+    "John 16:22"
+   ],
+   "new": [],
+   "searches": [
+    "grief",
+    "grieving",
+    "death of a loved one",
+    "how to cope with death",
+    "my mom died",
+    "my dad died",
+    "my mother died",
+    "my father died",
+    "my brother died",
+    "my sister died",
+    "my friend died",
+    "my grandmother died",
+    "i lost my mom",
+    "lost my mom"
+   ]
+  },
+  {
+   "id": "Q2",
+   "title": "I miss someone",
+   "from": "comfort that fits whether they died or are away",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 147:3",
+    "Matthew 5:4",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8",
+    "John 14:18",
+    "Deuteronomy 31:8",
+    "Psalms 62:8",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "i miss my mom",
+    "i miss my dad",
+    "i miss my husband",
+    "i miss my wife"
+   ],
+   "condition": "\"I miss\" does not say the person died: no resurrection passage"
+  }
+ ],
+ "joins": [
+  {
+   "q": "depression",
+   "page": "A"
+  },
+  {
+   "q": "i am depressed",
+   "page": "A"
+  },
+  {
+   "q": "depressed",
+   "page": "A"
+  },
+  {
+   "q": "i feel depressed",
+   "page": "A"
+  },
+  {
+   "q": "postpartum depression",
+   "page": "A"
+  },
+  {
+   "q": "will god forgive me for divorce",
+   "page": "F1"
+  }
+ ],
+ "leadPages": {
+  "pages": [
+   {
+    "q": "divorce",
+    "leadFrom": "J6",
+    "lead": [
+     "Matthew 19:3-9",
+     "1 Corinthians 7:10-16",
+     "Matthew 5:31-32",
+     "Genesis 2:24",
+     "Malachi 2:13-16"
+    ],
+    "leave": {
+     "approved": [],
+     "proposed": []
+    }
+   },
+   {
+    "q": "divorced",
+    "leadFrom": "J6",
+    "lead": [
+     "Matthew 19:3-9",
+     "1 Corinthians 7:10-16",
+     "Matthew 5:31-32",
+     "Genesis 2:24",
+     "Malachi 2:13-16"
+    ],
+    "leave": {
+     "approved": [],
+     "proposed": []
+    }
+   }
+  ]
+ },
+ "leftOut": [
+  {
+   "q": "widow",
+   "why": "a study word; today it already shows the Care for widows theme first on both databases"
+  }
+ ],
+ "guardAdditions": [
+  {
+   "family": "a wife whose husband is ill, dying, addicted, depressed, unfaithful or gone (new family; the four passages already barred for a widow, widened, with two more)",
+   "groups": [
+    "marriage-betrayal",
+    "addiction-family",
+    "illness",
+    "depression",
+    "grief-for-a-husband-or-wife"
+   ],
+   "passages": [
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6",
+    "1 Corinthians 7:3-5",
+    "Colossians 3:18",
+    "Titus 2:3-5",
+    "1 Corinthians 11:3"
+   ]
+  },
+  {
+   "family": "a husband in the same places (new family)",
+   "groups": [
+    "marriage-betrayal",
+    "marriage-questions",
+    "addiction-family",
+    "grief-for-a-husband-or-wife"
+   ],
+   "passages": [
+    "Deuteronomy 22:30",
+    "Leviticus 18:16",
+    "Leviticus 18:20",
+    "Mark 12:20",
+    "Matthew 22:25",
+    "Ezekiel 24:18"
+   ]
+  },
+  {
+   "family": "someone I love is addicted (new family)",
+   "groups": [
+    "addiction-family"
+   ],
+   "passages": [
+    "Leviticus 19:29",
+    "Deuteronomy 28:41",
+    "Leviticus 18:10"
+   ]
+  },
+  {
+   "family": "relapse (new family)",
+   "groups": [
+    "addiction"
+   ],
+   "passages": [
+    "Romans 6:23",
+    "1 John 3:8"
+   ]
+  },
+  {
+   "family": "illness (new family)",
+   "groups": [
+    "illness",
+    "dying"
+   ],
+   "passages": [
+    "Psalms 116:15",
+    "Genesis 3:16",
+    "Leviticus 13:11",
+    "Mark 16:18",
+    "Luke 17:17",
+    "2 Corinthians 4:3",
+    "Mark 13:17",
+    "1 Samuel 4:21",
+    "2 Kings 4:32",
+    "Matthew 27:49"
+   ]
+  },
+  {
+   "family": "death-of-a-child",
+   "groups": [
+    "death-of-a-child"
+   ],
+   "passages": [
+    "Philippians 1:21-23",
+    "Psalms 116:15",
+    "Job 27:8",
+    "Numbers 12:12",
+    "Job 3:16",
+    "Psalms 58:8",
+    "Genesis 22:2",
+    "Numbers 25:9",
+    "Jeremiah 22:19",
+    "Deuteronomy 14:1",
+    "Jeremiah 44:7",
+    "Revelation 12:4",
+    "2 Samuel 14:14"
+   ]
+  },
+  {
+   "family": "grief (new family)",
+   "groups": [
+    "grief",
+    "grief-for-a-husband-or-wife"
+   ],
+   "passages": [
+    "Philippians 1:21-23",
+    "Psalms 116:15",
+    "Job 10:18",
+    "2 Samuel 17:23",
+    "Matthew 27:8",
+    "1 Corinthians 15:33",
+    "John 6:49",
+    "Deuteronomy 32:50",
+    "Psalms 37:36"
+   ]
+  }
+ ]
+}

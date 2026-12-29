@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3862,6 +3862,77 @@ have had no second reader. No golden fixture names any of the five
 searches. Each needs, before it is built, what Item 4(a) asks of every
 ordinary key: a before-and-after page on both databases and a fixture that
 its word matches survive.
+
+**The second batch of crisis pages, drawn up for his look (2026-12-29,
+not yet answered).** Evidence: `evidence/rev2/crisis-rows-2/` (its
+`README.md` maps each claim to a command). Families: marriage in crisis,
+addiction and overdose, illness and dying, someone depressed, the death of
+a child, a husband or wife who has died, grief. 177 candidate searches in
+17 groups were run on both databases. Drawn up: **34 fixed pages for 166
+searches** (86 different passages, two of them held by no theme as that
+exact passage: Psalms 13:1-6 and Mark 10:11-12); 6 searches join a page he
+approved in the first batch (five depression searches join page A,
+`will god forgive me for divorce` joins F1); 4 bare words follow his
+"encourage first" rule as ordinary keys (`divorced`, `divorce`, `grief`,
+`grieving`), each with a list of today's word matches proposed to leave;
+`widow` is left alone. **205 passages in eleven families are proposed for
+the guard table.** One second reader went through the pages twice
+(`second-reader-ledger.md`: round 1 not ready, 3 blockers and 8 majors,
+all answered; round 2 ready after five fixes, all made; the fixes had no
+third reading). `pages-check.txt` reports 0 problems. Jesse's document:
+https://claude.ai/artifact/6kv3ACQHT9QJVqmAoJbADy. Eleven decisions are
+put to him there:
+
+1. `should i leave my husband` and its like show wisdom and refuge only,
+   with no teaching on divorce (a wife in danger may type it without the
+   word abuse).
+2. Searches that name divorce (`should i divorce my husband`, `is divorce
+   a sin`, bare `divorce`) show the teaching passages whole, including
+   verses he barred for searches that mention abuse. The abuse-at-home
+   guard therefore applies to the wound, leaving and reconcile groups and
+   not to searches that ask about divorce by name.
+3. Bare `divorce` leads with the teaching; bare `divorced` leads with
+   comfort.
+4. Mark 10:11-12 is added to the teaching page so that it does not show
+   only the sayings with an exception clause.
+5. Philippians 1:21-23 (the open part of Decision 14) stays only on the
+   page for a terminal illness, sixth, and is barred for every bereavement
+   search.
+6. Healing: Jeremiah 17:14 on the cancer page; no healing passage on the
+   pages for someone else's illness (they also answer dementia); James
+   5:13-16 on none of these pages; Matthew 21:22 and Mark 16:18 barred for
+   illness searches.
+7. Bare words: `divorced`, `grief` and `grieving` follow his rule
+   (`divorce` is decision 3); the other bare words of the batch keep fixed
+   pages because the World English Bible does not hold them; Proverbs 17:25 (`grief`) and Nehemiah 8:11 (`grieving`) hold the
+   word and are his call.
+8. The five depression searches keep page A as approved (Matthew 11:28-29
+   could lead for them instead of 2 Corinthians 1:8-10).
+9. `ectopic pregnancy` gets a small comfort page with no passage about the
+   womb or a child who has died, because it borders on a held subject.
+10. Changes to his hand-chosen passages on these pages only (Keep list,
+    so his alone): 1 Corinthians 7:15 off the pages for a husband or wife
+    betrayed or left; Isaiah 54:5-6 off the page for a betrayed husband;
+    the overdose page drops the grief and resurrection passages; the
+    cancer page leaves the passages about dying to the terminal page and
+    shows 2 Corinthians 12:8-9 without verse 10; 2 Samuel 12:22-23 off
+    `my child died` and last on `is my baby in heaven`; John 16:22 off the
+    grief page; `i am a widow` shows comfort, not the instructions about
+    supporting widows.
+11. The 205 guard-table additions.
+
+**What the second batch changed in the method.** `crisis-rows/check-pages.mts`
+now also applies the bars Jesse approved in the first batch to any later
+batch (the second batch's first "0 problems" had missed five of them).
+A lead page needs its leave list read row by row over the first 25
+results on both databases, not only checked against the guard table. A
+guard is assigned by what a search asks for, not by its subject: the
+first draft put the abuse-at-home guard on every marriage search and
+would have kept the teaching off a page that asks for it.
+
+**Build requirements the second batch adds for P01's keys.** The four
+lead pages need the ordinary key with a per-search exclusion list. The
+order of every fixed page is part of the page. Nothing here is built.
 
 1. **Direction, in four parts.** Earlier drafts asked these as one
    question with two recommendations. Each can be answered alone.

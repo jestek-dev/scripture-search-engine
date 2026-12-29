@@ -1,7 +1,8 @@
 # Writes pages-rendered.md: every proposed page with the full World English Bible text of each passage, in order.
 #   python3 -I render-pages.py
-import json, os
-here = os.path.dirname(os.path.abspath(__file__))
+#   python3 -I render-pages.py <folder>   renders another batch (second batch: ../crisis-rows-2)
+import json, os, sys
+here = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
 p = json.load(open(os.path.join(here, 'pages.json'))); t = json.load(open(os.path.join(here, 'pages-text.json')))
 out = ['# Proposed crisis pages (2026-12-29), full text as the World English Bible has it', '']
 for pg in p['pages']:

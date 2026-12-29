@@ -1,8 +1,9 @@
 # Reads today-fixture.json and today-shipped.json (crisis-rows-today.mts) and prints, per search, what the three-part
 # test of Item 4(a) needs: the themes fired, the first five results on each database, how many of the 25 are theme
 # passages, and where each barred passage stands.   python3 -I summarize.py > today-summary.txt
-import json
-T = json.load(open('today-fixture.json')); S = json.load(open('today-shipped.json'))
+# Two optional arguments name other result files (second batch: ../crisis-rows-2/today-fixture.json and today-shipped.json).
+import json, sys
+T = json.load(open(sys.argv[1] if len(sys.argv) > 2 else 'today-fixture.json')); S = json.load(open(sys.argv[2] if len(sys.argv) > 2 else 'today-shipped.json'))
 def line(r):
     tag = ('T:' + '/'.join(r['themes'])) if r['themes'] else 'w'
     return f"    {r['pos']:>2}. {r['ref']:<24} [{tag}] {r['excerpt'][:110]}"

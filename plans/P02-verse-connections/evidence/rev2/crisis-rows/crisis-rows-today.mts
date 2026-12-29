@@ -1,7 +1,7 @@
 // Runs every candidate search of candidates.json on one database and writes, for each, the themes it fires and its
 // first 25 results with every verse id of every displayed row, plus where a barred passage of ../guard-families.json
 // stands on the page. Nothing is changed in the database.
-//   node --experimental-strip-types crisis-rows-today.mts <repo> <database> <out.json>
+//   node --experimental-strip-types crisis-rows-today.mts <repo> <database> <out.json> [candidates.json]
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -11,7 +11,8 @@ const [, , repo, dbPath, out] = process.argv;
 const { createEngine } = await import(repo + '/engine/dist/index.js');
 const db = new DatabaseSync(dbPath!, { readOnly: true });
 const e = await createEngine({ async execute(q: string, p: readonly any[] = []) { return { rows: db.prepare(q).all(...(p as never[])) as any[] }; }, async close() {} });
-const cand = JSON.parse(readFileSync(join(here, 'candidates.json'), 'utf8'));
+// An optional fourth argument names another candidates file (the second batch keeps its own in ../crisis-rows-2).
+const cand = JSON.parse(readFileSync(process.argv[5] ?? join(here, 'candidates.json'), 'utf8'));
 const guards = JSON.parse(readFileSync(join(here, '..', 'guard-families.json'), 'utf8'));
 // A barred passage is resolved to its verse ids by opening it as a reference.
 const barred: Record<string, { family: string; ref: string; ids: Set<string> }[]> = {};

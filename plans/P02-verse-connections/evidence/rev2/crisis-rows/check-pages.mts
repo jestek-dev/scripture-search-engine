@@ -6,13 +6,18 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-const here = dirname(fileURLToPath(import.meta.url));
+// An optional third argument names another folder holding pages.json, candidates.json and today-*.json (second batch: ../crisis-rows-2).
+const here = process.argv[4] ?? dirname(fileURLToPath(import.meta.url));
 const [, , repo, dbPath] = process.argv;
 const { createEngine } = await import(repo + '/engine/dist/index.js');
 const db = new DatabaseSync(dbPath!, { readOnly: true });
 const e = await createEngine({ async execute(q: string, p: readonly any[] = []) { return { rows: db.prepare(q).all(...(p as never[])) as any[] }; }, async close() {} });
 const J = (f: string) => JSON.parse(readFileSync(join(here, f), 'utf8'));
 const pages = J('pages.json'), cand = J('candidates.json'), guards = J('../guard-families.json');
+// Bars Jesse approved in the first batch (crisis-rows/pages.json guardAdditions) bind a later batch too: an approved addition
+// applies to a page when its family, or one of its groups, is a guard family of a search the page answers.
+const firstBatch = join(dirname(fileURLToPath(import.meta.url)), 'pages.json');
+const approved: { family: string; groups?: string[]; passages: string[] }[] = process.argv[4] ? JSON.parse(readFileSync(firstBatch, 'utf8')).guardAdditions : [];
 const today = [['test', J('today-fixture.json')], ['shipped', J('today-shipped.json')]] as const;
 const cache = new Map<string, { ids: string[]; text: string; book: string } | null>();
 async function open(ref: string) {
@@ -69,6 +74,8 @@ for (const pg of pages.pages) {
   const groupsHere = new Set(pg.searches.map((q: string) => groupOf.get(q).id));
   const extra: { family: string; ref: string }[] = [];
   for (const a of pages.guardAdditions) if ((a.groups ?? [a.family]).some((g: string) => groupsHere.has(g))) for (const r of a.passages) extra.push({ family: a.family, ref: r });
+  let nApproved = 0;
+  for (const a of approved) { const fam = a.family.replace(/ \(new family\)$/, ''); if (fams.has(fam) || (a.groups ?? []).some((g) => fams.has(g))) for (const r of a.passages) { extra.push({ family: `${fam} (approved in the first batch)`, ref: r }); nApproved++; } }
   const softened: string[] = pg.notInFirstThree ?? [];
   for (const [fam, refs] of [...fams.entries(), ...extra.map((x) => [x.family, [x.ref]] as [string, string[]])]) for (const b of refs) {
     const bo = await open(b); if (!bo) { bad(`barred passage ${b} does not open`); continue; }
@@ -77,7 +84,7 @@ for (const pg of pages.pages) {
       else bad(`${pg.id}: shows ${p.ref}, which overlaps ${b}, barred for the ${fam} family`);
     }
   }
-  say(`  guard families checked: ${[...fams.keys()].join(', ') || 'none in the table'}${extra.length ? `; plus ${extra.length} proposed additions` : ''}`);
+  say(`  guard families checked: ${[...fams.keys()].join(', ') || 'none in the table'}${extra.length - nApproved ? `; plus ${extra.length - nApproved} proposed additions` : ''}${nApproved ? `; plus ${nApproved} bars approved in the first batch` : ''}`);
   for (const j of pg.statesJudgment ?? []) if (!pg.passages.includes(j)) bad(`${pg.id}: ${j} named as stating judgment is not on the page`);
   if (pg.statesJudgment) say(`  states judgment: ${pg.statesJudgment.map((j: string) => `${j} (${pg.passages.indexOf(j) + 1})`).join(', ')}`);
 }
