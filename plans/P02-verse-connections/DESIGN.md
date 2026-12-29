@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (eleventh draft), 2026-12-27. The final sweep passed in its third round; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's answers of 2026-12-29 and the crisis pages drawn up for his look; those additions have had one second reader and no critic round
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3729,6 +3729,80 @@ under rule 12, with their changed-results list read.
 
 The author's recommendation follows each. Until Jesse answers, the
 recommendation is provisional and nothing irreversible rests on it.
+
+### Answered by Jesse on 2026-12-29 (twelfth draft)
+
+The coordinator put twelve numbered questions to Jesse in the project chat,
+each with a recommendation worded from the decisions below. He answered
+"Agree with all" (2026-12-29, 14:08 Eastern). His answer approves those
+recommendations as the coordinator worded them. It does not approve
+building or merging anything, and the plan's status is unchanged.
+
+| Decision | His answer |
+|---|---|
+| 1(b) | Build the safety pieces of P01 before the rest of that plan. The thread that owns P01 builds them |
+| 2 | Choice (a): the full set of crisis searches. A listed search shows only the passages chosen for it, and he sees the suicide, abuse and despair passages before they ship |
+| 2A | `am i going to hell` leads with passages like John 3:16-18, with judgment stated plainly beside the promise. The "cut it off" sayings come off that page |
+| 2B | The versions that mention suicide or self-harm get their own page, which neither condemns nor promises |
+| 2C | Choice (ii): passages for a grieving parent lead (Luke 15 is the pattern) and the Hebrews warnings stay, below the first three |
+| 7 | He approves the final theme list before any reading starts, then a small trial |
+| 10 | Passages from the new reading appear in their own section below the main results |
+| 13 | Sexual ethics, abortion, gender, end times and free will stay on hold. "Gender" is read as gender identity, not the roles of men and women |
+| 14, first part | The Psalm 116:15 link is removed from the theme that answers illness searches. It also leaves `when a believer dies`. Typing the verse's words still finds it |
+| 16 | The new themes (human anger, patience, purpose and calling, honouring God with the body, family and honouring parents): yes, one at a time. Honouring parents waits until abuse searches are protected. `gospel` leads to the salvation theme with 1 Corinthians 15:1-4 added, once searches like `the law and the gospel` have their own answers |
+
+**Still open** (not put to him; each is raised when the work reaches it):
+1(c), 1(d), 3, 4, 5, 6, 8, 9, 11, 12, 15, 17, and the Philippians 1:21-23
+part of 14. The decision texts below are left as they were written, so
+that what he was asked can be read beside what he answered.
+
+**What his answers change in Item 5's guard table.** The row "A child who
+left the faith" now reads: Hebrews 6:4-6 and Hebrews 10:26-27 may not
+stand in the first three; Proverbs 22:6 may not lead. The row "Fear of
+damnation" is no longer subject to Decision 2: Mark 9:43-48, Matthew
+18:8-9 and Matthew 5:22 are barred from the page for `am i going to hell`
+and its variants. `evidence/rev2/guard-families.json` still carries the
+strictest form (both Hebrews passages barred outright) because the
+takeover test reads it; it is to be changed together with that script when
+the rows are built, and until then every test run against it is stricter
+than his choice, never looser.
+
+**The crisis pages drawn up for his look (2026-12-29).** Evidence:
+`evidence/rev2/crisis-rows/` (its `README.md` maps each claim to a
+command). 176 candidate searches were run on both databases; 19 pages
+answering 166 of them were drawn up from hand-chosen theme passages, with
+10 passages no theme holds as that exact passage; one second reader went
+through them twice (`second-reader-ledger.md`: 2 blockers and 11 majors in
+round 1, all answered; 3 majors in round 2, all answered; no third round).
+Jesse's document: https://claude.ai/artifact/HBjFymL8PS21JsXi9vbLph. Nine
+questions are put to him there. Four of them would change this plan if he
+agrees:
+
+1. **Item 4(a)'s rule "a search that already shows reviewed passages and
+   no barred verse is left as is" would not apply to the crisis
+   families.** Below today's reviewed passages those pages hold chance
+   word matches that no guard list can enumerate (`my daughter committed
+   suicide`: Leviticus 20:12 fifteenth; `no reason to live`: Exodus 22:18
+   eighteenth; `i was raped`: Isaiah 13:16 at 24). Every listed crisis
+   search would get its row.
+2. **Three passages of the July pastoral pack would come off the rows**
+   (a change to the Keep list, so his alone): Romans 8:38-39 off the
+   wanting-to-die row; Ephesians 5:11-13 and Isaiah 1:17 off every abuse
+   row; Proverbs 27:12 kept only for abuse at home that is happening now.
+   The theme files are not changed by this; whether they should be is a
+   separate question for the theme work (Item 9).
+3. **The guard table would gain 65 passages and four families** (sexual
+   violence; someone died by suicide; God against me; self-hatred), each
+   found on today's pages (`pages-check.txt`).
+4. **Rows of existing wordings do not all keep today's order.** Item 4(a)
+   says they do. The abuse rows are re-ordered and split in three, and the
+   wrestling row is rebuilt, on the second reader's findings. The rows
+   that an active golden fixture names keep what the fixture requires
+   (`check-pages.mts` tests every page against the fixtures: 7 matched, 0
+   failures).
+
+Until he answers, Items 4(a) and 5 stand as written and these four are
+proposals only.
 
 1. **Direction, in four parts.** Earlier drafts asked these as one
    question with two recommendations. Each can be answered alone.
