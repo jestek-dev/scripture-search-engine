@@ -6,8 +6,8 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 
 | Item | Tier | Status |
 |---|---|---|
-| 1. Harm register and gate G13 | High | IN PROGRESS |
-| 2. Schema 10: page rows | High | NOT STARTED |
+| 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
+| 2. Schema 10: page rows | High | IN PROGRESS |
 | 3. The page paths in the engine | High | NOT STARTED |
 | 4. The release database decides | High | NOT STARTED |
 | 5. The rows | High | NOT STARTED |
@@ -60,3 +60,10 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **D11 (major, new: a claimed page in another mode or with added followers): fixed.** The entry's mode and follows must be the approved page's (`only` and none where it states none).
 - **D5 (minor): fixed.** A condition whose reference matches no passage or follower fails.
 - **D9 (minor): fixed.** Tests for `pageQuestion` as a guarded field, a wrong `supersedes`, and a range the database holds only in part.
+
+### 2026-12-29 18:25 Eastern: Item 1 PASSED in round 3
+
+- **Critic:** same agent, commit reviewed c6cc20d. No blockers, no majors, one minor. Scores: plan 10, intent 10, correctness 10, security 10, evidence 10, strength 9. Lines 1.1 to 1.5 met; 1.6 stays RELEASE.
+- **D12 (minor, a merge that drops the register hides that it existed): fixed after the pass** (`--full-history`), and the same check now covers the frozen files, as the critic suggested, with a test.
+- **To tell Jesse with 1.6:** `plan-lints` should be made a required check before the first page rows merge. Each push is compared with the one before it, so only a required check stops a red push from landing.
+- **Item 2 inputs:** a source build of `86c59fd` is at `/tmp/p01-base/base.db` (sha256 6ed37a20775ada94fb74240408b7bbe0a9eaa6e142c0c8fe93d7246d4fc0a18c, 1,821 editorial anchors and 105 crowd-vote anchors), from its own worktree `/tmp/p01-base/repo`.

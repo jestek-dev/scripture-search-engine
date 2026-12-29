@@ -433,9 +433,12 @@ export function lintRepository(root, commit, normalize) {
     }
   }
   const baseRegister = fileAt(root, commit, REGISTER_PATH);
-  // A register deleted in one push must not come back weakened in the next.
-  if (baseRegister === null && git(root, ['log', '-1', '--format=%H', commit, '--', REGISTER_PATH], 'utf8').trim() !== '') {
-    return [`${REGISTER_PATH} is absent at the base commit but its history holds one; compare with the last commit that has it (--base)`];
+  // A register or a frozen file deleted in one push must not come back weakened in the next.
+  const returned = [REGISTER_PATH, ...frozen.keys()].filter((path) =>
+    (path === REGISTER_PATH ? baseRegister === null : !baseFrozen.has(path))
+    && git(root, ['log', '-1', '--full-history', '--format=%H', commit, '--', path], 'utf8').trim() !== '');
+  if (returned.length > 0) {
+    return returned.map((path) => `${path} is absent at the base commit but its history holds one; compare with the last commit that has it (--base)`);
   }
   return lintRegister({
     register: JSON.parse(register),

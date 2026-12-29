@@ -402,6 +402,18 @@ describe('register lint against a git history', () => {
     }
   });
 
+  it('refuses a frozen file deleted in one push and changed on its return', () => {
+    const { root, git, save } = repository();
+    save(healthy(), 'good');
+    git('rm', '-q', ANCHORS);
+    git('commit', '-q', '-m', 'deleted');
+    const base = git('rev-parse', 'HEAD');
+    const state = healthy();
+    state.frozen.set(ANCHORS, Buffer.from('[1, 2]'));
+    save(state, 'returned');
+    expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`${ANCHORS} is absent at the base commit`)]);
+  });
+
   it('compares a push of several commits with the commit it replaced', () => {
     const { root, save } = repository();
     const before = save(healthy(), 'good');

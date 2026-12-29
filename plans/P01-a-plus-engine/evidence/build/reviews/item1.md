@@ -177,3 +177,63 @@ The `plan-lints` job and its concurrency change on GitHub, and the Windows leg: 
 ## 8. Scores
 
 Plan adherence 7. Intent fidelity 10. Correctness and no regression 9. Security 10. Evidence 9. System strength 7. Visual n/a.
+
+---
+
+# Round 3: candidate c6cc20d
+
+## 1. Verdict: PASS
+
+No blockers, no majors, one minor (D12). D4, D5, D9 and D11 are closed. I looked again for an older miss and found none that meets the bar for a major.
+
+## 2. Done when
+
+| # | Verdict | Proof |
+|---|---|---|
+| 1.1 | met | Re-run: unit tests, and the real engine on the fixture database (correct `lead` page passes, a bar at position 18 fails, the 19 approved pages fail today with 1,751 findings as before). |
+| 1.2 | met | Re-run: fixture gauntlet rows equal round 2's except G11 timing; G13 not-applicable, "no registered entry". |
+| 1.3 | met | Re-run: every attack from rounds 1 and 2 is red, see below. |
+| 1.4 | met | Eval suite and gauntlet re-run; `corpusGolden.ts` unchanged since round 1. |
+| 1.5 | met | Eval suite re-run. Other suites relied on from round 2: no code of theirs changed. |
+| 1.6 | open | RELEASE. |
+
+Eval: 775 passed and the one standing failure. Typecheck clean. The lint passes on the clean tree against 86c59fd, bf05222 and aee11df, and names the two new approved files.
+
+Critic focus: all three lines hold.
+
+## 3. Status of earlier defects
+
+| ID | Status | Evidence |
+|---|---|---|
+| D1, D2, D3, D6 | still fixed | Rename, override, unclaimed page and false hash are red, at first landing and after it where that applies. |
+| D4 | fixed | A base holding `null`, `[]`, `{}`, `0`, `false` or `""`, or a deleted register, followed by a weakened one, run as a push: all refused. |
+| D5 | fixed | `Hebrews 6`, `Hebrews 6:4 - 6`, `Heb 6:4` and `Psalm 34:18` are red. A `mustInclude` inside a longer passage is still accepted, as in the gate. |
+| D7, D10 | still fixed | Same results as round 2. |
+| D8 | fixed, by reading | Unchanged. |
+| D9 | fixed | The three mutations that broke nothing in round 2 now fail a test. |
+| D11 | fixed | E4 claimed as `lead`, with an added follower, or both: red at first landing. |
+
+## 4. Open defect
+
+### D12 (new, in code added this round). A merge that drops the register can hide that it ever existed
+**Minor. System strength.**
+Evidence: the deleted-register check uses `git log -1 <commit> -- <path>`, which skips the side of a merge that differs. In a clone: good page landed; an older branch without the register merged so that the file is dropped; the next push restores it weakened. Lint: `pass`. The same command with `--full-history` finds the merge.
+Consequence: very small. It needs a red push to main first, and the plan itself lets an absent file read as empty. It is only an exception to what the handoff says.
+Fix: add `--full-history`.
+
+## 5. Final challenge
+
+None that meets the bar. The strongest remaining limit is by design: each push is compared with the one before it, so a red push to main followed by a clean one ends green. Only 1.6, making `plan-lints` required, closes that. It should be set before the first row merges.
+
+## 6. Unverified and open release checks
+
+The `plan-lints` job and its concurrency change on GitHub, and the Windows leg: not run. 1.6: open.
+
+## 7. Suggestions (not blocking)
+
+- By reading, not run: `anchors-base.json` and the Torrey dataset can be deleted in one red push and re-added changed in the next, where they print as new files. The two approved files are covered by the pinned hashes. The same history check would cover the rest.
+- Two rules work but have no test of their own: `unknown-verse` for a condition's references, and that a `changes` line for a moved search must be on the new entry's id.
+
+## 8. Scores
+
+Plan adherence 10. Intent fidelity 10. Correctness and no regression 10. Security 10. Evidence 10. System strength 9. Visual n/a.
