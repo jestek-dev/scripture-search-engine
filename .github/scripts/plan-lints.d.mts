@@ -1,0 +1,28 @@
+/** Hand-written declarations for plan-lints.mjs (plain JS: it runs in CI with no build of its own). */
+
+export declare const REGISTER_PATH: string;
+export declare const ANSWERS_PATH: string;
+export declare const RECORDS_PATH: string;
+export declare const APPROVED_DIRECTORY: string;
+export declare const FROZEN_PATHS: readonly string[];
+
+export declare function lintRegister(input: {
+  register: unknown;
+  baseRegister: unknown;
+  answers: unknown;
+  records: unknown;
+  frozen: ReadonlyMap<string, Buffer>;
+  baseFrozen: ReadonlyMap<string, Buffer>;
+  normalize: (text: string) => string;
+}): string[];
+
+export declare function typographicForms(query: string): string[];
+
+export declare function resolveBase(root: string, event: {
+  base?: string;
+  eventName?: string;
+  baseRef?: string;
+  before?: string;
+}): string;
+
+export declare function lintRepository(root: string, commit: string, normalize: (text: string) => string): string[];

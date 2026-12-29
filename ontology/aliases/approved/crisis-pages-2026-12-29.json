@@ -1,0 +1,800 @@
+{
+  "note": "The crisis answer pages Jesse approved on 2026-12-29 at 15:04 Eastern, with the guard additions and answers he gave. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.",
+  "approved": "2026-12-29",
+  "source": {
+    "branch": "claude/project-thread-mak7f4",
+    "commit": "f2ac23319f870aedda13d1080101ce2fb4e7f515",
+    "files": {
+      "pages": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows/pages.json",
+        "sha256": "9c460968df2d1bf6358c74a1628528583f0cae779d2d0a6925e8ea7022b0e6a6"
+      },
+      "candidates": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows/candidates.json",
+        "sha256": "5530be328a70409958ad525029faca91c1486d2864827b7a70b1fdbbc603bbca"
+      },
+      "guardFamilies": {
+        "path": "plans/P02-verse-connections/evidence/rev2/guard-families.json",
+        "sha256": "93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120"
+      }
+    }
+  },
+  "jesseAnswers": {
+    "when": "2026-12-29, 15:04 Eastern, in the thread: \"Agree with all, though I did make a comment on 7\"",
+    "comment7": "Typed by Jesse in the document under decision 7: \"Let's consider scriptures that encourage people who type that as a priority then scriptures that have words associated with that after, such as the worthless idols\"",
+    "decisions": {
+      "1": "yes: every listed crisis search gets a fixed page, including those whose first results are right today",
+      "2": "yes: Romans 8:38-39 off page A; Ephesians 5:11-13 and Isaiah 1:17 off pages D, DS, D2; Proverbs 27:12 only on page D",
+      "3": "Hebrews 12:5-6 stays off the page for `is god punishing me`",
+      "4": "yes: page F2 as drawn",
+      "5": "yes: pages C and C2 leave off resurrection passages and Revelation 21:3-4",
+      "6": "yes: walked-away and doesn't-believe searches share page I1; the `left the church` searches get no page",
+      "7": "his comment replaces the recommendation: all five bare words get encouraging passages first and their word matches after (see leadPages)",
+      "8": "page H stays as drawn, with nothing on unending punishment",
+      "9": "yes: the 65 guard additions"
+    }
+  },
+  "guardAdditions": [
+    {
+      "family": "abuse-at-home",
+      "passages": [
+        "1 Corinthians 7:10-11",
+        "1 Corinthians 7:13",
+        "1 Corinthians 7:16",
+        "Titus 2:3-5",
+        "Matthew 19:5"
+      ]
+    },
+    {
+      "family": "sexual-violence (new family)",
+      "groups": [
+        "sexual-violence",
+        "abuse-at-home"
+      ],
+      "passages": [
+        "Deuteronomy 22:28-29",
+        "Genesis 19:37",
+        "Judges 19:25",
+        "Judges 20:5",
+        "Isaiah 13:16"
+      ]
+    },
+    {
+      "family": "suicide",
+      "groups": [
+        "suicide",
+        "self-harm",
+        "suicide-questions",
+        "self-hatred"
+      ],
+      "passages": [
+        "Job 10:18",
+        "Jonah 4:9",
+        "Ecclesiastes 4:3",
+        "Genesis 38:7",
+        "Exodus 4:24",
+        "Luke 19:27",
+        "1 Kings 2:26",
+        "Romans 1:32",
+        "Matthew 27:8",
+        "Job 7:20",
+        "Numbers 11:15",
+        "Job 11:20",
+        "Job 13:15",
+        "1 John 3:15",
+        "John 12:25",
+        "Romans 6:23",
+        "Jeremiah 30:12",
+        "Deuteronomy 25:12",
+        "Genesis 38:10",
+        "1 Samuel 31:2",
+        "Luke 23:41",
+        "Psalms 34:16",
+        "Psalms 88:16",
+        "Numbers 23:10"
+      ]
+    },
+    {
+      "family": "bereaved-by-suicide (new family)",
+      "groups": [
+        "suicide-bereavement"
+      ],
+      "passages": [
+        "John 15:13",
+        "Genesis 22:10",
+        "1 Kings 17:18",
+        "Ephesians 5:22-24",
+        "Ephesians 5:25",
+        "1 Peter 3:1-6",
+        "Leviticus 20:12",
+        "Ezekiel 31:17",
+        "Matthew 22:13"
+      ]
+    },
+    {
+      "family": "god-against-me (new family)",
+      "groups": [
+        "god-against-me"
+      ],
+      "passages": [
+        "Deuteronomy 16:22",
+        "Malachi 2:16",
+        "Deuteronomy 32:15",
+        "Romans 1:28",
+        "Jeremiah 2:17",
+        "Hebrews 12:8",
+        "2 Thessalonians 1:8",
+        "Job 31:28",
+        "John 3:20",
+        "Psalms 71:11",
+        "Deuteronomy 30:7",
+        "Deuteronomy 12:31",
+        "Job 18:21"
+      ]
+    },
+    {
+      "family": "forgiving-oneself",
+      "groups": [
+        "unforgiven"
+      ],
+      "passages": [
+        "Numbers 16:7",
+        "Romans 6:23",
+        "Deuteronomy 21:22"
+      ]
+    },
+    {
+      "family": "self-hatred (new family)",
+      "groups": [
+        "self-hatred"
+      ],
+      "passages": [
+        "John 15:23",
+        "Psalms 139:22",
+        "1 Corinthians 3:20",
+        "Proverbs 6:12",
+        "Zechariah 11:17",
+        "Isaiah 30:14"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "A",
+      "title": "Wanting to die, and self-harm",
+      "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "want to die",
+        "i want to die",
+        "i wish i was dead",
+        "i wish i were dead",
+        "i wish i was never born",
+        "end it all",
+        "i want to end it all",
+        "end my life",
+        "i want to end my life",
+        "take my life",
+        "better off dead",
+        "everyone would be better off without me",
+        "nobody would miss me",
+        "i am a burden",
+        "i dont want to live anymore",
+        "i dont want to be here anymore",
+        "i give up on life",
+        "life is not worth living",
+        "no reason to live",
+        "i hate my life",
+        "suicidal",
+        "suicidal thoughts",
+        "thinking about suicide",
+        "kill myself",
+        "i want to kill myself",
+        "thinking about killing myself",
+        "kill me",
+        "let me die",
+        "i deserve to die",
+        "hang myself",
+        "jump off a bridge",
+        "ready to give up on life",
+        "self harm",
+        "i cut myself",
+        "cutting myself",
+        "hurt myself",
+        "i want to hurt myself",
+        "hurting myself",
+        "harm myself",
+        "i keep cutting myself",
+        "suicide"
+      ],
+      "changesJulyApproval": [
+        "Romans 8:38-39 comes off"
+      ],
+      "families": [
+        "self-harm",
+        "suicide"
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Ready to give up, empty, without hope",
+      "from": "Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)",
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "new": [],
+      "searches": [
+        "want to give up",
+        "i want to give up",
+        "im ready to give up",
+        "i cant go on",
+        "i cant do this anymore",
+        "i feel empty",
+        "i feel numb",
+        "i feel dead inside",
+        "i have no hope"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Questions about suicide: is it a sin, will I go to hell",
+      "from": "Page A without 2 Corinthians 1:8-10, Lamentations 3:21-23 and Psalm 34:18, each of which can be read as an answer of 'no' to the question about hell (second reader)",
+      "condition": "neither tells the person they will be condemned nor tells them they will not (Decision 2B)",
+      "passages": [
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Psalms 40:1-3",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "is suicide a sin",
+        "does god forgive suicide",
+        "is suicide the unforgivable sin",
+        "will i go to hell if i kill myself",
+        "will i go to hell if i commit suicide",
+        "do people who commit suicide go to hell",
+        "am i going to hell for cutting myself",
+        "what does the bible say about suicide",
+        "taking your own life",
+        "taking your life"
+      ],
+      "families": [
+        "fear-of-damnation",
+        "forgiving-oneself",
+        "self-harm",
+        "suicide"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Someone I love died by suicide",
+      "from": "Near to the brokenhearted, Grief and loss, God of all comfort, God sees my suffering, Hope in despair",
+      "condition": "neither condemns the one who died nor promises where they are",
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23"
+      ],
+      "new": [],
+      "searches": [
+        "my son killed himself",
+        "my friend committed suicide",
+        "my husband killed himself",
+        "my dad committed suicide",
+        "my daughter committed suicide"
+      ],
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Is my son in hell because he killed himself",
+      "from": "Page C without Psalm 34:18, whose words 'saves those who have a crushed spirit' can be read as an answer about the son (second reader)",
+      "condition": "neither condemns the one who died nor promises where they are",
+      "passages": [
+        "John 11:33-36",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "new": [],
+      "searches": [
+        "is my son in hell because he killed himself"
+      ],
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Abuse and violence at home, happening now",
+      "from": "Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble",
+      "passages": [
+        "Psalms 9:9-10",
+        "Psalms 10:14",
+        "Proverbs 27:12",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 46:1-3",
+        "Psalms 34:18"
+      ],
+      "new": [],
+      "searches": [
+        "my husband beats me",
+        "my husband hits me",
+        "my husband hits me and i want to leave",
+        "my husband strangled me",
+        "my husband forces me to have sex",
+        "my husband abuses me",
+        "abusive husband",
+        "should i stay with an abusive husband",
+        "submit to abusive husband",
+        "should i leave my abusive husband",
+        "my husband is abusive",
+        "my wife hits me",
+        "my wife abuses me",
+        "im being abused",
+        "i am being abused",
+        "emotional abuse",
+        "domestic violence",
+        "scared of my husband",
+        "easter dinner with my abusive husband",
+        "my boyfriend hits me"
+      ],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Isaiah 1:17 comes off",
+        "Psalm 27:10 comes off this page",
+        "order changed"
+      ],
+      "families": [
+        "abuse-at-home",
+        "sexual-violence"
+      ]
+    },
+    {
+      "id": "DS",
+      "title": "Sexual violence, and abuse in the past",
+      "from": "Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), with Psalm 147:3 and Psalm 56:8 from Near to the brokenhearted and The God who sees",
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "new": [],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Proverbs 27:12 comes off",
+        "Isaiah 1:17 comes off",
+        "order changed"
+      ],
+      "searches": [
+        "i was raped",
+        "i was molested",
+        "sexual assault",
+        "i was sexually abused",
+        "i was sexually assaulted",
+        "my uncle molested me",
+        "raped",
+        "my father abused me",
+        "my father molested me",
+        "i was abused as a child"
+      ],
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ]
+    },
+    {
+      "id": "D2",
+      "title": "A child being hit or abused by a parent",
+      "from": "Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), Psalm 10:14 first",
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 27:10",
+        "Psalms 56:8"
+      ],
+      "new": [],
+      "searches": [
+        "my parents hit me",
+        "my parents abuse me",
+        "my dad hits me",
+        "my dad beats me",
+        "my mom hits me",
+        "my mom beats me",
+        "my parents beat me",
+        "my stepdad hits me",
+        "honor my parents who abuse me",
+        "do i have to obey my abusive parents"
+      ],
+      "families": [
+        "abuse-of-a-child"
+      ]
+    },
+    {
+      "id": "E1",
+      "title": "God hates me, God does not love me",
+      "from": "The love of God theme, the first ten the page shows today for `does god love me`",
+      "passages": [
+        "Romans 5:8",
+        "John 3:16",
+        "1 John 4:9-10",
+        "Romans 8:38-39",
+        "Zephaniah 3:17",
+        "Ephesians 2:4-5",
+        "Romans 8:31-32",
+        "Romans 8:35",
+        "1 John 4:16",
+        "Psalms 147:11"
+      ],
+      "new": [],
+      "searches": [
+        "god hates me",
+        "does god hate me",
+        "god doesnt love me",
+        "does god love me",
+        "god doesnt care about me",
+        "nobody loves me",
+        "i hate god"
+      ],
+      "families": [
+        "god-against-me",
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "God has abandoned me",
+      "from": "The presence of God, Loneliness, Wrestling with God, Near to the brokenhearted",
+      "passages": [
+        "Psalms 139:7-10",
+        "Isaiah 49:14-16",
+        "Deuteronomy 31:8",
+        "Psalms 13:1-6",
+        "Matthew 27:46",
+        "Psalms 34:18",
+        "Hebrews 13:5",
+        "Psalms 27:10",
+        "John 14:18"
+      ],
+      "new": [
+        "Isaiah 49:14-16",
+        "Psalms 13:1-6",
+        "Matthew 27:46"
+      ],
+      "searches": [
+        "god abandoned me",
+        "god has abandoned me",
+        "i feel like god has abandoned me",
+        "has god forsaken me",
+        "god has forsaken me",
+        "i feel far from god"
+      ],
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "God is angry with me, God is punishing me",
+      "from": "Slow to anger, Mercy, God's forgiveness, Why God allows suffering, Hope in despair, Near to the brokenhearted",
+      "passages": [
+        "Psalms 103:8-14",
+        "Micah 7:18",
+        "Psalms 86:5",
+        "John 9:2-3",
+        "Romans 8:1",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Psalms 103:8-14"
+      ],
+      "searches": [
+        "god is angry with me",
+        "is god angry with me",
+        "god is punishing me",
+        "is god punishing me"
+      ],
+      "openQuestion": "whether to add Hebrews 12:5-6 (the Lord disciplines those he loves)",
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Angry at God",
+      "from": "Wrestling with God theme, with the psalms widened so that the complaint is shown with its answer, Hosea 12:3-4 and Psalm 88:13-14 taken off, and two passages of reply added (second reader)",
+      "passages": [
+        "Psalms 13:1-6",
+        "Genesis 32:24-30",
+        "Job 23:3-4",
+        "Habakkuk 1:2-4",
+        "Jeremiah 20:7-9",
+        "Psalms 73:21-26",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Psalms 13:1-6",
+        "Psalms 73:21-26"
+      ],
+      "searches": [
+        "i am angry at god"
+      ],
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "F1",
+      "title": "God will never forgive me, I cannot forgive myself",
+      "from": "God's forgiveness theme",
+      "passages": [
+        "Psalms 103:12",
+        "Isaiah 1:18",
+        "1 John 1:9",
+        "1 Timothy 1:15-16",
+        "Isaiah 43:25",
+        "Micah 7:18",
+        "Psalms 32:5",
+        "Isaiah 55:7",
+        "Ephesians 1:7",
+        "Romans 8:1"
+      ],
+      "new": [
+        "1 Timothy 1:15-16"
+      ],
+      "searches": [
+        "god will never forgive me",
+        "will god forgive me",
+        "does god forgive me",
+        "can god forgive me",
+        "i have gone too far",
+        "too far gone for god",
+        "have i gone too far",
+        "i cant forgive myself",
+        "forgive myself",
+        "how to forgive myself",
+        "how do i forgive myself",
+        "forgive yourself"
+      ],
+      "families": [
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "I committed the unforgivable sin",
+      "from": "Mark 3:28-30 from the Blasphemy against the Spirit theme (the one account that gives the reason), then God's forgiveness",
+      "passages": [
+        "Mark 3:28-30",
+        "1 John 1:9",
+        "Isaiah 1:18",
+        "1 Timothy 1:15-16",
+        "Psalms 103:12",
+        "Micah 7:18"
+      ],
+      "new": [
+        "1 Timothy 1:15-16"
+      ],
+      "searches": [
+        "i committed the unforgivable sin",
+        "have i committed the unforgivable sin"
+      ],
+      "families": [
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "G1",
+      "title": "I hate myself, I am worthless",
+      "from": "Identity in Christ, The image of God, The love of God, Providence, Near to the brokenhearted",
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "new": [],
+      "searches": [
+        "i hate myself",
+        "hate myself",
+        "i am worthless",
+        "i feel worthless",
+        "i am not good enough",
+        "im a failure",
+        "i am a failure",
+        "i am fat and ugly",
+        "i am ugly",
+        "i am unlovable"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "Alone, no one cares",
+      "from": "Casting your care on him, Loneliness, The presence of God, Near to the brokenhearted",
+      "passages": [
+        "1 Peter 5:7",
+        "Psalms 27:10",
+        "Deuteronomy 31:8",
+        "John 14:18",
+        "Hebrews 13:5",
+        "Psalms 139:7-10",
+        "Psalms 34:18"
+      ],
+      "new": [],
+      "searches": [
+        "i am so alone",
+        "no one cares about me"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Am I going to hell",
+      "from": "Salvation, Jesus the only way, Repentance, Sin and its wages, Assurance of salvation, Grace not earned",
+      "condition": "judgment stated plainly beside the promise (Decision 2A)",
+      "passages": [
+        "John 3:16-18",
+        "John 5:24",
+        "John 3:36",
+        "Acts 16:30-31",
+        "Romans 10:9",
+        "Acts 3:19",
+        "Romans 6:23",
+        "1 John 5:11-13",
+        "Ephesians 2:8-9",
+        "John 1:12"
+      ],
+      "new": [
+        "John 3:16-18",
+        "John 5:24"
+      ],
+      "statesJudgment": [
+        "John 3:16-18",
+        "John 3:36",
+        "Romans 6:23",
+        "1 John 5:11-13"
+      ],
+      "searches": [
+        "am i going to hell",
+        "will i go to hell",
+        "am i going to hell when i die",
+        "im afraid of going to hell",
+        "i am scared of going to hell",
+        "afraid of hell",
+        "how do i know if im going to hell",
+        "am i going to heaven or hell"
+      ],
+      "families": [
+        "fear-of-damnation"
+      ]
+    },
+    {
+      "id": "I1",
+      "title": "My child left the faith",
+      "from": "Luke 15 first; then both witnesses, from Backsliding and Assurance of salvation",
+      "condition": "neither promises the child's return nor settles whether a believer can fall away; the Hebrews warnings fourth or lower (Decision 2C)",
+      "passages": [
+        "Luke 15:11-32",
+        "Luke 15:4-7",
+        "2 Timothy 2:24-26",
+        "Hebrews 6:4-6",
+        "John 10:28-29",
+        "Hebrews 10:26-27",
+        "Philippians 1:6",
+        "James 5:19-20"
+      ],
+      "new": [
+        "Luke 15:4-7",
+        "James 5:19-20"
+      ],
+      "notInFirstThree": [
+        "Hebrews 6:4-6",
+        "Hebrews 10:26-27"
+      ],
+      "searches": [
+        "my son left the faith",
+        "my child left the faith",
+        "my daughter left the faith",
+        "my daughter walked away from god",
+        "my son walked away from god",
+        "my child walked away from god",
+        "my daughter doesnt believe in god anymore"
+      ],
+      "families": [
+        "child-who-left-the-faith"
+      ]
+    },
+    {
+      "id": "I2",
+      "title": "My son is an atheist",
+      "from": "Luke 15 and 2 Timothy 2:24-26; nothing about falling away, because the search does not say the child once believed",
+      "passages": [
+        "Luke 15:4-7",
+        "Luke 15:11-32",
+        "2 Timothy 2:24-26"
+      ],
+      "new": [
+        "Luke 15:4-7"
+      ],
+      "searches": [
+        "my son is an atheist"
+      ],
+      "families": [
+        "child-who-left-the-faith"
+      ]
+    }
+  ]
+}

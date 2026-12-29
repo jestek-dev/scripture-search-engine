@@ -205,6 +205,24 @@ describe('G3 corpus golden v2 contract', () => {
     ]);
   });
 
+  it('bans a mustNotRank verse past the fixture window only when the ban says so', async () => {
+    const results = Array.from({ length: 25 }, (_, index) => johnVerse(index + 1));
+    const engine = mockEngine({ 'test query': results });
+    const run = (withinTop?: number) => corpusGoldenGate(engine, [fixture({
+      expectedWithinTop: 10,
+      expectedTop: [{ ref: 'John 3:1' }],
+      mustNotRank: [{ ref: 'John 3:18', why: 'wrong here', ...(withinTop === undefined ? {} : { withinTop }) }],
+    })]);
+
+    // The mock's passage() knows no verse, so an unbroken ban warns as vacuous; it never fails.
+    expect((await run()).status).toBe('warn');
+    expect((await run(10)).status).toBe('warn');
+    const wide = await run(25);
+    expect(codes(wide)).toEqual(['G3_MUST_NOT_RANK']);
+    expect(wide.findings![0]!.message).toContain('at position 18');
+    expect(codes(await run(20))).toEqual(['G3_FIXTURE_INVALID_WINDOW']);
+  });
+
   it('rejects self, duplicate, and reversed preferred-order pairs', async () => {
     const result = await corpusGoldenGate(
       mockEngine({ pairs: [] }),

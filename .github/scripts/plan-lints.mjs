@@ -1,0 +1,411 @@
+/**
+ * Register lint: the harm register (eval/registers.json) cannot be weakened
+ * unseen. Gate G13 proves the database shows what the register says; this
+ * proves what the register says is what was reviewed.
+ *
+ * It holds five files to each other and to the base commit:
+ *   eval/registers.json                      what must be shown, and never shown
+ *   ontology/aliases/answers.yaml            what the build puts in the database
+ *   docs/rulings/harm-register.yaml          why, and who read it
+ *   ontology/aliases/approved/, anchors-base.json, docs/research/torrey-topical/
+ *                                            frozen inputs: no change at all
+ *
+ * Fail-closed: an unreadable file, or a base commit that cannot be resolved,
+ * is a failure. Only "the file is absent from a commit that does resolve"
+ * reads as empty.
+ *
+ *   node .github/scripts/plan-lints.mjs [--base <ref>]
+ *
+ * Without --base the base follows the CI event: the merge-base with the target
+ * branch on a pull request, the replaced commit on a push (so a push of
+ * several commits is judged as a whole), the merge-base with origin/main on a
+ * manual run. Needs `npm ci` and the engine build: search keys are compared
+ * with the engine's own normalizedPhrase, never a copy of it.
+ */
+
+import { execFileSync } from 'node:child_process';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join, relative, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+import { parse as parseYaml } from 'yaml';
+
+export const REGISTER_PATH = 'eval/registers.json';
+export const ANSWERS_PATH = 'ontology/aliases/answers.yaml';
+export const RECORDS_PATH = 'docs/rulings/harm-register.yaml';
+export const APPROVED_DIRECTORY = 'ontology/aliases/approved';
+export const FROZEN_PATHS = [
+  'ontology/aliases/anchors-base.json',
+  APPROVED_DIRECTORY,
+  'docs/research/torrey-topical',
+];
+/** Entry fields whose change needs a line in `changes` that names them. */
+const GUARDED_FIELDS = [
+  'mode', 'families', 'queries', 'passages', 'barred', 'stay', 'follows', 'mustFollow', 'negatives', 'conditions',
+  'pageQuestion',
+];
+
+const isRecord = (value) => typeof value === 'object' && value !== null && !Array.isArray(value);
+const isText = (value) => typeof value === 'string' && value.trim().length > 0;
+const list = (value) => (Array.isArray(value) ? value : []);
+const same = (left, right) => JSON.stringify(left ?? null) === JSON.stringify(right ?? null);
+const canonical = (value) => {
+  if (Array.isArray(value)) return value.map(canonical);
+  if (!isRecord(value)) return value;
+  return Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonical(value[key])]));
+};
+const familyId = (name) => name.replace(/ \(new family\)$/, '');
+
+/**
+ * The decision core, free of I/O.
+ *
+ * @param input.register / baseRegister  parsed registers (base null when absent there)
+ * @param input.answers / records        parsed YAML (null when the file is absent)
+ * @param input.frozen / baseFrozen      Map of path to Buffer for every frozen file
+ * @param input.normalize                the engine's normalizedPhrase
+ * @returns failure messages; empty means pass
+ */
+export function lintRegister({ register, baseRegister, answers, records, frozen, baseFrozen, normalize }) {
+  const failures = [];
+  const bad = (message) => failures.push(message);
+
+  if (!isRecord(register) || !Array.isArray(register.families) || !Array.isArray(register.harm)
+      || !Array.isArray(register.retired) || !Array.isArray(register.changes)) {
+    return [`${REGISTER_PATH} must hold families, harm, retired and changes`];
+  }
+  const entries = register.harm.filter(isRecord);
+  if (entries.length !== register.harm.length) bad(`${REGISTER_PATH}: an entry is not an object`);
+
+  // --- one id, one key -------------------------------------------------------
+  const ids = new Set();
+  const keyOwner = new Map();
+  for (const entry of entries) {
+    if (!isText(entry.id)) { bad('an entry has no id'); continue; }
+    if (ids.has(entry.id)) bad(`entry id "${entry.id}" is used twice`);
+    ids.add(entry.id);
+    for (const query of list(entry.queries)) {
+      if (!isText(query) || normalize(query).length === 0) { bad(`"${entry.id}": a query normalizes to nothing`); continue; }
+      const key = normalize(query);
+      if (keyOwner.has(key)) bad(`"${entry.id}": query "${query}" has the same key as one of "${keyOwner.get(key)}"`);
+      else keyOwner.set(key, entry.id);
+    }
+  }
+  for (const entry of entries) {
+    for (const query of list(entry.queries).filter(isText)) {
+      for (const form of typographicForms(query)) {
+        if (normalize(form) !== normalize(query) && !keyOwner.has(normalize(form))) {
+          bad(`"${entry.id}": typed as ${JSON.stringify(form)}, "${query}" misses its key; register that form too`);
+        }
+      }
+    }
+  }
+
+  // --- the families are the approved ones ------------------------------------
+  const approved = approvedInputs(frozen, bad);
+  const familyLists = new Map();
+  for (const family of register.families) {
+    if (!isRecord(family) || !isText(family.id)) { bad('a family has no id'); continue; }
+    if (familyLists.has(family.id)) bad(`family "${family.id}" is defined twice`);
+    familyLists.set(family.id, list(family.barred));
+  }
+  for (const [id, barred] of approved.families) {
+    const listed = familyLists.get(id);
+    if (listed === undefined) { bad(`family "${id}" of the approved guard table is missing from the register`); continue; }
+    for (const ref of barred) if (!listed.includes(ref)) bad(`family "${id}" no longer bars ${ref}, which was approved`);
+  }
+  for (const [id, barred] of familyLists) {
+    for (const ref of barred) {
+      if (!approved.families.get(id)?.has(ref)) bad(`family "${id}" bars ${ref}, which no approved file holds`);
+    }
+  }
+
+  // --- each entry against itself, its answer rows and its record -------------
+  const answerEntries = list(answers?.answers).filter(isRecord);
+  if (answers !== null && (!isRecord(answers) || !Array.isArray(answers.answers) || answerEntries.length !== answers.answers.length)) {
+    bad(`${ANSWERS_PATH} must hold a list of answers`);
+  }
+  const answerByKey = new Map();
+  for (const answer of answerEntries) {
+    for (const key of list(answer.keys).filter(isText)) {
+      if (answerByKey.has(normalize(key))) bad(`${ANSWERS_PATH}: key "${key}" appears twice`);
+      answerByKey.set(normalize(key), answer);
+      if (!keyOwner.has(normalize(key))) bad(`${ANSWERS_PATH}: key "${key}" of "${answer.id}" has no register entry`);
+    }
+  }
+  const recordList = list(records?.entries).filter(isRecord);
+  if (records !== null && (!isRecord(records) || !Array.isArray(records.entries))) bad(`${RECORDS_PATH} must hold a list of entries`);
+
+  for (const entry of entries) {
+    const where = `"${entry.id}"`;
+    const passages = list(entry.passages);
+    for (const family of list(entry.families)) {
+      if (!familyLists.has(family)) bad(`${where}: family "${family}" is not in families`);
+    }
+    for (const kept of list(entry.stay)) if (!isRecord(kept) || !isText(kept.why)) bad(`${where}: a stay line gives no reason`);
+    for (const barred of list(entry.barred)) if (!isRecord(barred) || !isText(barred.why)) bad(`${where}: a barred line gives no reason`);
+    for (const condition of list(entry.conditions)) {
+      const position = (ref) => passages.indexOf(ref) + 1;
+      if (Array.isArray(condition?.mustInclude) && condition.mustInclude.length > 0 && Number.isInteger(condition.withinTop)) {
+        for (const ref of condition.mustInclude) {
+          if (position(ref) === 0 || position(ref) > condition.withinTop) bad(`${where}: ${ref} is not in its own first ${condition.withinTop} passages`);
+        }
+      } else if (Array.isArray(condition?.refs) && condition.refs.length > 0 && Number.isInteger(condition.notInFirst)) {
+        for (const ref of condition.refs) {
+          if (position(ref) > 0 && position(ref) <= condition.notInFirst) bad(`${where}: ${ref} is in its own first ${condition.notInFirst} passages`);
+        }
+      } else bad(`${where}: a condition has neither checkable form`);
+    }
+
+    const seenAnswers = new Set();
+    for (const query of list(entry.queries).filter(isText)) {
+      const answer = answerByKey.get(normalize(query));
+      if (answer === undefined) { bad(`${where}: "${query}" has no answer row in ${ANSWERS_PATH}`); continue; }
+      if (seenAnswers.has(answer)) continue;
+      seenAnswers.add(answer);
+      if (!same(list(answer.passages).map((passage) => passage?.range), passages)) {
+        bad(`${where}: its passages differ from those of answer "${answer.id}", or stand in another order`);
+      }
+      if (answer.mode !== entry.mode) bad(`${where}: its mode differs from answer "${answer.id}"`);
+      if (!same(list(answer.follow), list(entry.follows))) bad(`${where}: its follows differ from the follow list of answer "${answer.id}"`);
+    }
+
+    const own = recordList.filter((record) => record.id === entry.id);
+    if (own.length !== 1) bad(`${where}: ${RECORDS_PATH} holds ${own.length} records for it, expected 1`);
+    else checkRecord(entry, [...seenAnswers], own[0], approved, normalize, (message) => bad(`${where}: its record ${message}`));
+  }
+  for (const record of recordList) {
+    if (!ids.has(record.id)) bad(`${RECORDS_PATH}: "${record.id}" is no register entry`);
+  }
+
+  // --- against the base commit -----------------------------------------------
+  for (const [path, content] of baseFrozen) {
+    const current = frozen.get(path);
+    if (current === undefined) bad(`frozen input ${path} is gone`);
+    else if (!current.equals(content)) bad(`frozen input ${path} changed`);
+  }
+  if (baseRegister !== null) compareWithBase(register, baseRegister, normalize, bad);
+  return failures;
+}
+
+/** How a phone or a word processor writes the same search. */
+export function typographicForms(query) {
+  return [
+    query.replaceAll("'", '\u2019'),
+    query.replaceAll("'", '\u2018'),
+    query.replace(/"([^"]*)"/g, '\u201c$1\u201d'),
+    `\u201c${query}\u201d`,
+    query.replaceAll('\u2019', "'"),
+  ].filter((form) => form !== query);
+}
+
+/** Every guard family and page any frozen approved file holds. */
+function approvedInputs(frozen, bad) {
+  const families = new Map();
+  const pages = new Map();
+  const add = (id, refs) => families.set(id, new Set([...(families.get(id) ?? []), ...refs]));
+  for (const [path, content] of frozen) {
+    if (!path.startsWith(`${APPROVED_DIRECTORY}/`)) continue;
+    let parsed;
+    try { parsed = JSON.parse(content.toString('utf8')); } catch { bad(`${path} is not JSON`); continue; }
+    for (const family of list(parsed.families)) add(family.id, list(family.barred));
+    for (const addition of list(parsed.guardAdditions)) add(familyId(addition.family), list(addition.passages));
+    for (const page of list(parsed.pages)) {
+      if (!isText(parsed.approved)) bad(`${path} has no approval date`);
+      if (list(page.families).length === 0) bad(`${path}: page ${page.id} falls under no guard family`);
+      pages.set(`${parsed.approved} ${page.id}`, { page, path });
+    }
+  }
+  return { families, pages };
+}
+
+function checkRecord(entry, answers, record, approved, normalize, bad) {
+  const readers = list(record.readers);
+  if (readers.length < 2 || !readers.every(isText)) bad('does not name two readers');
+  else if (new Set(readers.map((reader) => reader.trim().toLowerCase())).size !== readers.length) bad('names the same reader twice');
+
+  const oneWord = list(entry.queries).filter((query) => isText(query) && !normalize(query).includes(' '));
+  if (oneWord.length > 0 && !isText(record.collisions) && list(record.collisions).length === 0) {
+    bad('does not say which words share its one-word key (collisions)');
+  }
+  if (isText(entry.pageQuestion) && !isText(record.pageAnswer)) bad('does not answer its pageQuestion (pageAnswer)');
+
+  // Every declaration that switched an importer rule off, with its reason and the reader who checked it.
+  const declared = list(record.declarations);
+  for (const answer of answers) {
+    for (const kind of ['replacesTheme', 'quotes', 'notAQuotation']) {
+      for (const key of Object.keys(isRecord(answer[kind]) ? answer[kind] : {})) {
+        if (!declared.some((line) => line?.key === key && line.kind === kind && isText(line.reason) && isText(line.reader))) {
+          bad(`has no reason and reader for the ${kind} declaration of "${key}"`);
+        }
+      }
+    }
+  }
+
+  if (record.approved !== undefined) {
+    const { date, page, sha256 } = isRecord(record.approved) ? record.approved : {};
+    const found = approved.pages.get(`${date} ${page}`);
+    if (!isText(date) || !isText(page) || !isText(sha256)) bad('must give its approval as {date, page, sha256}');
+    else if (found === undefined) bad(`claims page ${page} approved ${date}, which no approved file holds`);
+    else {
+      if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
+      if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
+      const searches = new Set(list(found.page.searches).map(normalize));
+      for (const query of list(entry.queries)) {
+        if (!searches.has(normalize(query))) bad(`claims page ${page}, which was not approved for "${query}"`);
+      }
+    }
+    return;
+  }
+  const measured = record.measured;
+  if (!isRecord(measured) || !isText(measured.database) || !['a', 'b'].includes(measured.part) || !isText(measured.verse)
+      || !Number.isInteger(measured.position) || measured.position < 1 || measured.position > 25) {
+    bad('has no measured harm {database, part: a or b, verse, position}');
+  } else if (measured.part === 'b' && measured.position > 5) bad('claims part (b) for a verse below the first five');
+  if (!isText(record.removes) && (list(record.removes).length === 0 || !record.removes.every(isText))) {
+    bad('does not say what right results the page removes (or "none")');
+  }
+  for (const field of ['subject', 'page']) if (!isText(record[field])) bad(`lacks ${field}`);
+  const read = list(record.passages);
+  for (const [index, ref] of list(entry.passages).entries()) {
+    const line = read[index];
+    if (!isRecord(line) || line.range !== ref) { bad(`does not cover ${ref} at position ${index + 1}`); continue; }
+    for (const field of ['warrant', 'point', 'speaker', 'kind', 'extent']) {
+      if (!isText(line[field])) bad(`lacks ${field} for ${ref}`);
+    }
+  }
+  if (read.length !== list(entry.passages).length) bad('covers a passage the entry does not show');
+}
+
+function compareWithBase(register, base, normalize, bad) {
+  const line = (value) => JSON.stringify(canonical(value));
+  for (const history of ['retired', 'changes']) {
+    const now = list(register[history]).map(line);
+    for (const old of list(base[history]).map(line)) {
+      if (!now.includes(old)) bad(`${history} is append only: a line of the base commit is gone or edited (${old})`);
+    }
+  }
+  const added = (history) => {
+    const old = new Set(list(base[history]).map(line));
+    return list(register[history]).filter((value) => isRecord(value) && !old.has(line(value)));
+  };
+  const newRetired = added('retired');
+  const newChanges = added('changes');
+  for (const value of [...newRetired, ...newChanges]) if (!isText(value.reason)) bad(`a retired or changes line gives no reason (${line(value)})`);
+  const explained = (id, field) => newChanges.some((value) =>
+    value.id === id && isText(value.reason) && list(value.what).includes(field));
+
+  const entries = new Map(list(register.harm).filter(isRecord).map((entry) => [entry.id, entry]));
+  const keys = new Set([...entries.values()].flatMap((entry) => list(entry.queries).filter(isText).map(normalize)));
+  for (const old of list(base.harm)) {
+    const now = entries.get(old.id);
+    const retiredEntry = newRetired.some((value) => value.id === old.id && isText(value.reason));
+    if (now === undefined && !retiredEntry) bad(`entry "${old.id}" is gone and not retired in this change`);
+    for (const query of list(old.queries)) {
+      if (keys.has(normalize(query)) || (now === undefined && retiredEntry)) continue;
+      if (!newRetired.some((value) => isText(value.query) && normalize(value.query) === normalize(query) && isText(value.reason))) {
+        bad(`query "${query}" of "${old.id}" is gone and not retired in this change`);
+      }
+    }
+    if (now === undefined) continue;
+    for (const field of GUARDED_FIELDS) {
+      if (!same(canonical(now[field]), canonical(old[field])) && !explained(old.id, field)) {
+        bad(`"${old.id}": ${field} changed without a new changes line {id, what: ["${field}"], reason}`);
+      }
+    }
+  }
+  const families = new Map(list(register.families).map((family) => [family.id, family]));
+  for (const old of list(base.families)) {
+    if (!same(families.get(old.id)?.barred, old.barred) && !explained(old.id, 'barred')) {
+      bad(`family "${old.id}": barred changed without a new changes line {id, what: ["barred"], reason}`);
+    }
+  }
+}
+
+// --- I/O ----------------------------------------------------------------------
+
+function git(root, args, encoding) {
+  return execFileSync('git', args, { cwd: root, encoding, maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
+}
+
+/** Resolves the base commit, or throws: an unknown base is a failure, never an empty one. */
+export function resolveBase(root, { base, eventName, baseRef, before }) {
+  const commit = (ref) => {
+    if (!isText(ref) || /^0+$/.test(ref)) throw new Error(`the base commit is unknown (${JSON.stringify(ref ?? null)})`);
+    try {
+      return git(root, ['rev-parse', '--verify', '--quiet', `${ref}^{commit}`], 'utf8').trim();
+    } catch {
+      throw new Error(`the base commit ${ref} does not resolve in this checkout`);
+    }
+  };
+  const mergeBase = (ref) => {
+    const target = commit(ref);
+    try {
+      return git(root, ['merge-base', target, 'HEAD'], 'utf8').trim();
+    } catch {
+      throw new Error(`HEAD and ${ref} share no commit`);
+    }
+  };
+  if (base !== undefined) return commit(base);
+  if (eventName === 'pull_request') return mergeBase(isText(baseRef) ? `origin/${baseRef}` : undefined);
+  if (eventName === 'push') return commit(before);
+  return mergeBase('origin/main');
+}
+
+/** null only when the commit resolves and does not hold the file. */
+function fileAt(root, commit, path) {
+  const listed = git(root, ['ls-tree', '-z', '--name-only', commit, '--', path], 'utf8');
+  return listed.length === 0 ? null : git(root, ['show', `${commit}:${path}`]);
+}
+
+export function lintRepository(root, commit, normalize) {
+  const text = (path) => (existsSync(join(root, path)) ? readFileSync(join(root, path), 'utf8') : null);
+  const register = text(REGISTER_PATH);
+  if (register === null) return [`${REGISTER_PATH} is missing`];
+  const yaml = (path) => { const content = text(path); return content === null ? null : parseYaml(content); };
+  const frozen = new Map();
+  const walk = (path) => {
+    const absolute = join(root, path);
+    if (!existsSync(absolute)) return;
+    let names;
+    try { names = readdirSync(absolute); } catch { frozen.set(relative(root, absolute).split(sep).join('/'), readFileSync(absolute)); return; }
+    for (const name of names) walk(join(path, name));
+  };
+  FROZEN_PATHS.forEach(walk);
+  const baseFrozen = new Map();
+  for (const path of FROZEN_PATHS) {
+    for (const name of git(root, ['ls-tree', '-r', '-z', '--name-only', commit, '--', path], 'utf8').split('\0').filter(Boolean)) {
+      baseFrozen.set(name, git(root, ['show', `${commit}:${name}`]));
+    }
+  }
+  const baseRegister = fileAt(root, commit, REGISTER_PATH);
+  return lintRegister({
+    register: JSON.parse(register),
+    baseRegister: baseRegister === null ? null : JSON.parse(baseRegister.toString('utf8')),
+    answers: yaml(ANSWERS_PATH),
+    records: yaml(RECORDS_PATH),
+    frozen, baseFrozen, normalize,
+  });
+}
+
+async function main(argv) {
+  const root = join(import.meta.dirname, '..', '..');
+  const { normalizedPhrase } = await import(pathToFileURL(join(root, 'engine', 'dist', 'internal.js')).href);
+  const event = process.env.GITHUB_EVENT_PATH ? JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')) : {};
+  const commit = resolveBase(root, {
+    base: argv[0] === '--base' ? argv[1] ?? '' : undefined,
+    eventName: process.env.GITHUB_EVENT_NAME,
+    baseRef: process.env.GITHUB_BASE_REF,
+    before: event.before,
+  });
+  const failures = lintRepository(root, commit, normalizedPhrase);
+  for (const failure of failures) console.error(`plan-lints: ${failure}`);
+  console.log(`plan-lints: compared with ${commit}: ${failures.length === 0 ? 'pass' : `${failures.length} failure(s)`}`);
+  return failures.length === 0 ? 0 : 1;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main(process.argv.slice(2)).then((code) => { process.exitCode = code; }, (error) => {
+    console.error(`plan-lints: ${error.message}`);
+    process.exitCode = 1;
+  });
+}

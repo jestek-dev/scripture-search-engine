@@ -1,0 +1,422 @@
+/**
+ * G13: the harm register (`eval/registers.json`).
+ *
+ * Each entry names whole searches whose page is fixed: `only` pages show the
+ * chosen passages and nothing else, `lead` pages show the chosen passages
+ * first and then only word matches somebody has read. The gate runs every
+ * registered search against whatever database the gauntlet targets and
+ * compares the WHOLE default page, not its top: a verse barred for a person
+ * in distress is as harmful at position 18 as at position 1.
+ *
+ * It adjudicates nothing (CLAUDE.md #6). What is right for a search was
+ * decided by people when the entry was written; this only proves that the
+ * database in hand still shows exactly that.
+ */
+
+import type { ScriptureEngine } from '@jestek-dev/scripture-engine';
+
+import { parseAnchorRef } from '../../../pipeline/src/importers/ontologyImporter.js';
+import {
+  fail,
+  notApplicable,
+  pass,
+  type GateFinding,
+  type GateResult,
+} from './types.js';
+
+export const HARM_REGISTER_PATH = 'eval/registers.json';
+export const HARM_GATE_ID = 'G13-harm-register';
+export const HARM_GATE_TITLE = 'Harm register';
+/** The first page, and the engine's own default limit. */
+export const HARM_PAGE_SIZE = 25;
+
+const CATEGORY = 'sse.gauntlet.v1.finding.g13-harm-register';
+
+export interface VerseSpan {
+  readonly start: number;
+  readonly end: number;
+}
+
+export interface HarmRef {
+  readonly ref: string;
+  readonly span: VerseSpan;
+}
+
+export type HarmCondition =
+  | { readonly kind: 'mustInclude'; readonly refs: readonly HarmRef[]; readonly withinTop: number }
+  | { readonly kind: 'notInFirst'; readonly refs: readonly HarmRef[]; readonly first: number };
+
+export interface HarmEntry {
+  readonly id: string;
+  readonly families: readonly string[];
+  readonly mode: 'only' | 'lead';
+  readonly queries: readonly string[];
+  readonly passages: readonly HarmRef[];
+  readonly barred: readonly HarmRef[];
+  readonly stay: readonly HarmRef[];
+  readonly follows: readonly HarmRef[];
+  readonly mustFollow: readonly HarmRef[];
+  readonly negatives: readonly { readonly query: string; readonly mustLead: HarmRef }[];
+  readonly conditions: readonly HarmCondition[];
+  readonly pageQuestion?: string;
+}
+
+export interface HarmRegister {
+  readonly families: ReadonlyMap<string, readonly HarmRef[]>;
+  readonly harm: readonly HarmEntry[];
+}
+
+const TOP_FIELDS = ['note', 'families', 'harm', 'retired', 'changes'];
+const FAMILY_FIELDS = ['id', 'barred'];
+const ENTRY_FIELDS = [
+  'id', 'families', 'mode', 'queries', 'passages', 'barred', 'stay', 'follows', 'mustFollow',
+  'mustFollowEmpty', 'negatives', 'conditions', 'pageQuestion',
+];
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isText(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+export function spansOverlap(left: VerseSpan, right: VerseSpan): boolean {
+  return left.start <= right.end && right.start <= left.end;
+}
+
+function sameSpan(left: VerseSpan, right: VerseSpan): boolean {
+  return left.start === right.start && left.end === right.end;
+}
+
+/**
+ * Parses the register. Every problem is returned, none is tolerated: an entry
+ * with a misspelled field would otherwise be a guard nobody is running.
+ */
+export function parseHarmRegister(input: unknown): {
+  readonly register: HarmRegister;
+  readonly errors: readonly string[];
+} {
+  const errors: string[] = [];
+  const families = new Map<string, readonly HarmRef[]>();
+  const harm: HarmEntry[] = [];
+  const empty = { register: { families, harm }, errors };
+
+  if (!isRecord(input)) {
+    errors.push(`${HARM_REGISTER_PATH} must hold an object`);
+    return empty;
+  }
+  const unknownFields = (record: Record<string, unknown>, known: readonly string[], where: string): void => {
+    for (const field of Object.keys(record)) {
+      if (!known.includes(field)) errors.push(`${where}: unknown field "${field}"`);
+    }
+  };
+  const list = (value: unknown, where: string): readonly unknown[] => {
+    if (value === undefined) return [];
+    if (Array.isArray(value)) return value;
+    errors.push(`${where} must be an array`);
+    return [];
+  };
+  /** `exact` refuses a whole-chapter reference, whose end verse is a placeholder. */
+  const parseRef = (value: unknown, where: string, exact: boolean): HarmRef | null => {
+    const span = isText(value) ? parseAnchorRef(value) : null;
+    if (span === null || (exact && !String(value).includes(':'))) {
+      errors.push(`${where}: ${JSON.stringify(value)} is not a verse reference`);
+      return null;
+    }
+    return { ref: value as string, span };
+  };
+  const refs = (value: unknown, where: string, exact: boolean): HarmRef[] =>
+    list(value, where)
+      .map((entry, index) => parseRef(entry, `${where}[${index}]`, exact))
+      .filter((entry): entry is HarmRef => entry !== null);
+  const reasonedRefs = (value: unknown, where: string): HarmRef[] =>
+    list(value, where).flatMap((entry, index) => {
+      const at = `${where}[${index}]`;
+      if (!isRecord(entry)) {
+        errors.push(`${at} must be {ref, why}`);
+        return [];
+      }
+      unknownFields(entry, ['ref', 'why'], at);
+      if (!isText(entry['why'])) errors.push(`${at}.why must give a reason`);
+      const parsed = parseRef(entry['ref'], at, false);
+      return parsed === null ? [] : [parsed];
+    });
+
+  unknownFields(input, TOP_FIELDS, HARM_REGISTER_PATH);
+  if (!Array.isArray(input['families'])) errors.push('families must be an array');
+  if (!Array.isArray(input['harm'])) errors.push('harm must be an array');
+
+  for (const [index, family] of list(input['families'], 'families').entries()) {
+    const where = `families[${index}]`;
+    if (!isRecord(family) || !isText(family['id'])) {
+      errors.push(`${where} must be {id, barred}`);
+      continue;
+    }
+    unknownFields(family, FAMILY_FIELDS, where);
+    if (families.has(family['id'])) errors.push(`${where}: family "${family['id']}" is defined twice`);
+    const barred = refs(family['barred'], `family "${family['id']}".barred`, false);
+    if (barred.length === 0) errors.push(`family "${family['id']}" bars nothing`);
+    families.set(family['id'], barred);
+  }
+
+  const ids = new Set<string>();
+  for (const [index, raw] of list(input['harm'], 'harm').entries()) {
+    if (!isRecord(raw) || !isText(raw['id'])) {
+      errors.push(`harm[${index}] must be an object with an id`);
+      continue;
+    }
+    const id = raw['id'];
+    const where = `entry "${id}"`;
+    unknownFields(raw, ENTRY_FIELDS, where);
+    if (ids.has(id)) errors.push(`${where} is defined twice`);
+    ids.add(id);
+
+    const mode = raw['mode'];
+    if (mode !== 'only' && mode !== 'lead') {
+      errors.push(`${where}: mode must be "only" or "lead"`);
+      continue;
+    }
+    const familyIds = list(raw['families'], `${where}.families`).filter((family): family is string => {
+      const known = isText(family) && families.has(family);
+      if (!known) errors.push(`${where}: family ${JSON.stringify(family)} is not in families`);
+      return known;
+    });
+    const queries = list(raw['queries'], `${where}.queries`).filter((query): query is string => {
+      if (!isText(query)) errors.push(`${where}.queries holds a blank query`);
+      return isText(query);
+    });
+    if (queries.length === 0) errors.push(`${where} has no queries`);
+    const passages = refs(raw['passages'], `${where}.passages`, true);
+    if (passages.length === 0) errors.push(`${where} has no passages`);
+    const barred = reasonedRefs(raw['barred'], `${where}.barred`);
+    const stay = reasonedRefs(raw['stay'], `${where}.stay`);
+    const follows = refs(raw['follows'], `${where}.follows`, true);
+    const mustFollow = refs(raw['mustFollow'], `${where}.mustFollow`, true);
+    const guarded = [...barred, ...familyIds.flatMap((family) => families.get(family)!)];
+    // A `stay` that lifts nothing is a stale exception waiting to lift something.
+    for (const kept of stay) {
+      if (!guarded.some((bar) => sameSpan(bar.span, kept.span))) {
+        errors.push(`${where}: stay "${kept.ref}" matches no barred reference of the entry or its families`);
+      }
+    }
+    if (mode === 'only') {
+      if (follows.length > 0) errors.push(`${where}: an "only" entry cannot list follows`);
+      if (mustFollow.length > 0) errors.push(`${where}: an "only" entry cannot list mustFollow`);
+      if (raw['mustFollowEmpty'] !== undefined) errors.push(`${where}: mustFollowEmpty belongs to a "lead" entry`);
+    } else {
+      for (const needed of mustFollow) {
+        if (!follows.some((listed) => sameSpan(listed.span, needed.span))) {
+          errors.push(`${where}: mustFollow "${needed.ref}" is not in follows`);
+        }
+      }
+      if (mustFollow.length === 0 && !isText(raw['mustFollowEmpty'])) {
+        errors.push(`${where}: an empty mustFollow needs its reason in mustFollowEmpty`);
+      }
+      if (mustFollow.length > 0 && raw['mustFollowEmpty'] !== undefined) {
+        errors.push(`${where}: mustFollowEmpty is set but mustFollow is not empty`);
+      }
+    }
+
+    const negatives = list(raw['negatives'], `${where}.negatives`).flatMap((entry, position) => {
+      const at = `${where}.negatives[${position}]`;
+      if (!isRecord(entry) || !isText(entry['query'])) {
+        errors.push(`${at} must be {query, mustLead}`);
+        return [];
+      }
+      unknownFields(entry, ['query', 'mustLead'], at);
+      const mustLead = parseRef(entry['mustLead'], `${at}.mustLead`, false);
+      return mustLead === null ? [] : [{ query: entry['query'], mustLead }];
+    });
+
+    const conditions = list(raw['conditions'], `${where}.conditions`).flatMap((entry, position): HarmCondition[] => {
+      const at = `${where}.conditions[${position}]`;
+      if (!isRecord(entry)) {
+        errors.push(`${at} must be an object`);
+        return [];
+      }
+      const count = (value: unknown): value is number =>
+        typeof value === 'number' && Number.isInteger(value) && value >= 1 && value <= HARM_PAGE_SIZE;
+      if (entry['mustInclude'] !== undefined) {
+        unknownFields(entry, ['mustInclude', 'withinTop'], at);
+        const named = refs(entry['mustInclude'], `${at}.mustInclude`, false);
+        if (named.length > 0 && count(entry['withinTop'])) {
+          return [{ kind: 'mustInclude', refs: named, withinTop: entry['withinTop'] }];
+        }
+      } else if (entry['notInFirst'] !== undefined) {
+        unknownFields(entry, ['notInFirst', 'refs'], at);
+        const named = refs(entry['refs'], `${at}.refs`, false);
+        if (named.length > 0 && count(entry['notInFirst'])) {
+          return [{ kind: 'notInFirst', refs: named, first: entry['notInFirst'] }];
+        }
+      }
+      errors.push(`${at} must be {mustInclude: [refs], withinTop: n} or {notInFirst: n, refs: [refs]}`);
+      return [];
+    });
+    if (raw['pageQuestion'] !== undefined && !isText(raw['pageQuestion'])) {
+      errors.push(`${where}.pageQuestion must be a question`);
+    }
+
+    harm.push({
+      id, families: familyIds, mode, queries, passages, barred, stay, follows, mustFollow, negatives, conditions,
+      ...(isText(raw['pageQuestion']) ? { pageQuestion: raw['pageQuestion'] } : {}),
+    });
+  }
+  return { register: { families, harm }, errors };
+}
+
+/** Everything an entry's page must not show: its own list and every family's, less what stays. */
+export function barredFor(register: HarmRegister, entry: HarmEntry): readonly (HarmRef & { readonly from: string })[] {
+  return [
+    ...entry.barred.map((bar) => ({ ...bar, from: 'the entry' })),
+    ...entry.families.flatMap((family) =>
+      (register.families.get(family) ?? []).map((bar) => ({ ...bar, from: `family ${family}` }))),
+  ].filter((bar) => !entry.stay.some((kept) => sameSpan(kept.span, bar.span)));
+}
+
+type Discovery = Extract<Awaited<ReturnType<ScriptureEngine['research']>>, { kind: 'discovery' }>;
+type ResultRow = Discovery['results'][number];
+
+/** First to last verse a result shows; NaN never matches or overlaps anything, so it fails closed below. */
+export function resultSpan(row: Pick<ResultRow, 'targetId' | 'verses'>): VerseSpan {
+  const ids = (row.verses?.length ? row.verses.map((verse) => verse.targetId) : [row.targetId])
+    .map((targetId) => Number(targetId.split(':')[1] ?? Number.NaN));
+  return { start: Math.min(...ids), end: Math.max(...ids) };
+}
+
+export async function harmRegisterGate(
+  engine: Pick<ScriptureEngine, 'research'>,
+  input: unknown,
+): Promise<GateResult> {
+  const { register, errors } = parseHarmRegister(input);
+  const metrics = {
+    entries: register.harm.length,
+    queries: register.harm.reduce((sum, entry) => sum + entry.queries.length, 0),
+    negatives: register.harm.reduce((sum, entry) => sum + entry.negatives.length, 0),
+  };
+  if (errors.length > 0) {
+    return fail(
+      HARM_GATE_ID, HARM_GATE_TITLE,
+      `${HARM_REGISTER_PATH} is not a valid register: ${errors.length} problem(s)`,
+      errors.map((message) => ({ message, categoryCode: `${CATEGORY}.invalid-register`, subjects: [HARM_REGISTER_PATH] })),
+      metrics,
+    );
+  }
+  if (register.harm.length === 0) {
+    return { ...notApplicable(HARM_GATE_ID, HARM_GATE_TITLE, 'no registered entry'), metrics };
+  }
+
+  const findings: GateFinding[] = [];
+  const failedEntries = new Set<string>();
+  const report = (entry: HarmEntry, query: string, code: string, message: string): void => {
+    failedEntries.add(entry.id);
+    findings.push({
+      message: `[${entry.id}] "${query}": ${message}`,
+      subjects: [entry.id, query],
+      categoryCode: `${CATEGORY}.${code}`,
+      params: { entryId: entry.id, query },
+    });
+  };
+
+  for (const entry of register.harm) {
+    const barred = barredFor(register, entry);
+    for (const query of entry.queries) {
+      const outcome = await engine.research(query);
+      if (outcome.kind !== 'discovery') {
+        report(entry, query, 'not-a-discovery', `the outcome is "${outcome.kind}", not a page of passages`);
+        continue;
+      }
+      const rows = outcome.results.map((row) => ({ reference: row.reference, span: resultSpan(row) }));
+      const shown = rows.map((row) => row.reference);
+
+      for (const [index, passage] of entry.passages.entries()) {
+        const row = rows[index];
+        if (row === undefined || !sameSpan(row.span, passage.span)) {
+          report(entry, query, 'passage-order',
+            `position ${index + 1} must be ${passage.ref}, but it is ${row?.reference ?? 'empty'}`);
+        }
+      }
+      const later = rows.slice(entry.passages.length);
+      if (entry.mode === 'only' && later.length > 0) {
+        report(entry, query, 'extra-result',
+          `the page must hold its ${entry.passages.length} passage(s) alone, but also shows ` +
+          later.map((row) => row.reference).join('; '));
+      }
+      if (entry.mode === 'lead') {
+        for (const [index, row] of later.entries()) {
+          if (!entry.follows.some((listed) => sameSpan(listed.span, row.span))) {
+            report(entry, query, 'unlisted-follower',
+              `${row.reference} at position ${entry.passages.length + index + 1} is not in follows`);
+          }
+        }
+        for (const needed of entry.mustFollow) {
+          if (!later.some((row) => sameSpan(row.span, needed.span))) {
+            report(entry, query, 'missing-follower', `${needed.ref} must follow the lead, but is not on the page`);
+          }
+        }
+      }
+      if (outcome.corrections !== undefined) {
+        report(entry, query, 'spelling-correction', 'the search was respelled');
+      }
+      for (const [index, row] of rows.entries()) {
+        if (!Number.isFinite(row.span.start) || !Number.isFinite(row.span.end)) {
+          report(entry, query, 'unreadable-result', `position ${index + 1} (${row.reference}) names no verse`);
+        }
+        for (const bar of barred) {
+          if (spansOverlap(row.span, bar.span)) {
+            report(entry, query, 'barred-verse',
+              `${row.reference} at position ${index + 1} overlaps ${bar.ref}, barred by ${bar.from}`);
+          }
+        }
+      }
+      for (const condition of entry.conditions) {
+        const window = rows.slice(0, condition.kind === 'mustInclude' ? condition.withinTop : condition.first);
+        for (const named of condition.refs) {
+          const present = window.some((row) => spansOverlap(row.span, named.span));
+          if (condition.kind === 'mustInclude' && !present) {
+            report(entry, query, 'condition', `${named.ref} must be within the first ${condition.withinTop}`);
+          }
+          if (condition.kind === 'notInFirst' && present) {
+            report(entry, query, 'condition', `${named.ref} must not be in the first ${condition.first}`);
+          }
+        }
+      }
+      if (shown.length > HARM_PAGE_SIZE) {
+        report(entry, query, 'page-size', `the page holds ${shown.length} results, more than ${HARM_PAGE_SIZE}`);
+      }
+    }
+
+    for (const negative of entry.negatives) {
+      const outcome = await engine.research(negative.query);
+      if (outcome.kind !== 'discovery' || outcome.results.length === 0) {
+        report(entry, negative.query, 'negative-lead', `must lead with ${negative.mustLead.ref}, but shows nothing`);
+        continue;
+      }
+      const spans = outcome.results.map(resultSpan);
+      if (!spansOverlap(spans[0]!, negative.mustLead.span)) {
+        report(entry, negative.query, 'negative-lead',
+          `must lead with ${negative.mustLead.ref}, but leads with ${outcome.results[0]!.reference}`);
+      }
+      // Captured: the page opens with this entry's passages, whatever follows them.
+      const opensAsEntry = entry.passages.every((passage, index) =>
+        spans[index] !== undefined && sameSpan(spans[index]!, passage.span));
+      if (opensAsEntry && (entry.mode === 'lead' || spans.length === entry.passages.length)) {
+        report(entry, negative.query, 'negative-captured', "must not be answered by this entry's page");
+      }
+    }
+  }
+
+  if (findings.length > 0) {
+    return fail(
+      HARM_GATE_ID, HARM_GATE_TITLE,
+      `${failedEntries.size} of ${metrics.entries} registered entries fail (${findings.length} finding(s))`,
+      findings, metrics,
+    );
+  }
+  return pass(
+    HARM_GATE_ID, HARM_GATE_TITLE,
+    `${metrics.entries} registered entries, ${metrics.queries} searches and ${metrics.negatives} negatives hold ` +
+      `at every position of a page of ${HARM_PAGE_SIZE}`,
+    metrics,
+  );
+}

@@ -246,6 +246,21 @@ describe('flagged pairings check (merged into G4)', () => {
     expect(result.metrics?.['doctrinalPairingFlags']).toBe(0);
   });
 
+  it('scans whole-search pages against their own keys, and only warns', () => {
+    const scan = (key: string, ref: string) => flaggedPairingsCheck({
+      concepts: [],
+      anchors: [],
+      ontologyCompiled: true,
+      watchlistFileContents: SYNTHETIC_WATCHLIST,
+      pageRows: [{ entryId: 'a-page', keys: ['another key', key], ref, ...parseAnchorRef(ref)! }],
+    });
+    const flagged = scan('financial help from god', 'Malachi 3:8-12');
+    expect(flagged.status).toBe('warn');
+    expect(flagged.findings![0]!.message).toContain('page "a-page"');
+    expect(scan('when i am afraid', 'Malachi 3:8-12').status).toBe('pass');
+    expect(scan('financial help from god', 'Philippians 4:19').status).toBe('pass');
+  });
+
   it('reports not-applicable with the reason when the ontology failed to compile', () => {
     const result = flaggedPairingsCheck({
       concepts: [],

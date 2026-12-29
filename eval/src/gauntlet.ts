@@ -41,13 +41,16 @@ import {
   saturationGate,
   type DistillateFile,
 } from './gates/layerB.js';
-import { compileOntology, type CompiledAnchor } from '../../pipeline/src/importers/ontologyImporter.js';
+import { ANSWERS_FILE_NAME, parseAnswersFile } from '../../pipeline/src/importers/aliasImporter.js';
+import { compileOntology, parseAnchorRef, type CompiledAnchor } from '../../pipeline/src/importers/ontologyImporter.js';
 import {
   doctrinalReviewRecordsCheck,
   flaggedPairingsCheck,
+  type GuardrailPageRow,
   DOCTRINAL_REVIEWS_PATH,
   FLAGGED_PAIRINGS_PATH,
 } from './gates/doctrinalGuardrail.js';
+import { HARM_REGISTER_PATH, harmRegisterGate } from './gates/harmRegister.js';
 import { lexiconInventoryCheck as bareWordInventoryCheck } from './gates/lexiconInventory.js';
 import {
   correlationGroups,
@@ -235,6 +238,21 @@ function loadConcepts(): {
     anchors: ontology.anchors,
     fileCount: names.length,
     errors: [...errors],
+  };
+}
+
+/** Every passage a whole-search page shows, with its page's keys, for the pairing watchlist. */
+function loadPageRows(): { readonly rows: readonly GuardrailPageRow[]; readonly errors: readonly string[] } {
+  const path = join(REPO_ROOT, 'ontology', 'aliases', ANSWERS_FILE_NAME);
+  if (!existsSync(path)) return { rows: [], errors: [] };
+  const { entries, errors } = parseAnswersFile(readFileSync(path, 'utf8'));
+  return {
+    rows: entries.flatMap((entry) =>
+      [...entry.passages.map((passage) => passage.range), ...entry.follow].flatMap((ref) => {
+        const range = parseAnchorRef(ref);
+        return range === null ? [] : [{ entryId: entry.id, keys: entry.keys, ref, ...range }];
+      })),
+    errors,
   };
 }
 
@@ -854,6 +872,15 @@ async function runProbeGates(
         await presenceEngine.close();
       }
 
+      // The harm register runs on every target, on the default page. A missing
+      // file parses as null and fails the row: a register that vanished must
+      // never read as a register with nothing in it.
+      const harmRegisterFile = join(REPO_ROOT, ...HARM_REGISTER_PATH.split('/'));
+      const harmRegister = await harmRegisterGate(
+        engine,
+        existsSync(harmRegisterFile) ? readJson<unknown>(harmRegisterFile) : null,
+      );
+
       // Battery execution is explicit-target only, and only over a battery
       // that validated structurally — a malformed battery already fails G12
       // without an engine run.
@@ -960,7 +987,7 @@ async function runProbeGates(
       }
 
       return {
-        gates: [noise, latencyGate(latenciesMs, budgets.latency.p95Ms), corpusGolden, ordering],
+        gates: [noise, latencyGate(latenciesMs, budgets.latency.p95Ms), corpusGolden, ordering, harmRegister],
         identity: evaluatedIdentity,
         builtArtifactBytes,
         batteryOutcomes,
@@ -1060,6 +1087,11 @@ async function main(): Promise<void> {
         fixtures as unknown as CorpusFixture[],
       ),
     ]);
+    const pageRows = loadPageRows();
+    if (pageRows.errors.length > 0) {
+      // The build refuses the same file; stop here rather than scan part of it.
+      throw new Error(`ontology/aliases/${ANSWERS_FILE_NAME} is malformed:\n${pageRows.errors.join('\n')}`);
+    }
     const g4Base =
       fileCount === 0
         ? notApplicable(
@@ -1108,6 +1140,7 @@ async function main(): Promise<void> {
               anchors,
               ontologyCompiled: ontologyErrors.length === 0,
               watchlistFileContents: flaggedPairingsContents,
+              pageRows: pageRows.rows,
             }),
             // The bare-word inventory rides G4 like the pairing watchlist —
             // it grades the compiled ontology — but BLOCKS: a concept
@@ -1129,7 +1162,7 @@ async function main(): Promise<void> {
           ]);
     // G2 is the determinism contract: the in-process replay AND the committed
     // ordering snapshot ride one roster row via mergeGateResults, the same way
-    // concept coverage rides G3 — the roster stays 12 rows.
+    // concept coverage rides G3 — neither adds a roster row.
     const g2 = mergeGateResults('Determinism', [determinismGate(fixtures), probeGates[3]!]);
     const gates: GateResult[] = [
       g1,
@@ -1181,6 +1214,7 @@ async function main(): Promise<void> {
               batteryAcceptance ?? undefined,
             );
       })(),
+      probeGates[4]!,
     ];
 
     const finishedAt = new Date().toISOString();

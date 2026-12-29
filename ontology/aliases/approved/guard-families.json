@@ -1,0 +1,210 @@
+{
+ "note": "Item 5's guard table, transcribed for word-takeover-test.mts (rounds 7 and 8). For each family: 'barred' passages; 'words', a hand-written pattern that marks an unlisted search as the family's (only as complete as its words); 'listed', the searches the table names in full (the golden fixtures the table refers to by file name are not copied here); 'forms', the fixed searches the test builds for every word, {} standing for the word. Every family has at least one form, so no word can pass with a family untested. '{} and grief' is one more fixed form, kept in the script: grief has no barred passage of its own. Once guards.yaml exists (order of work, step 3) the barred passages and listed searches are read from it and this file keeps the patterns and forms.",
+ "families": [
+  {
+   "id": "abuse-at-home",
+   "words": "abus|\\bbeats?\\b|\\bbeating\\b|\\bhits?\\b|hitting|strangl|\\brape|forces me|violen",
+   "barred": [
+    "Ephesians 5:22-24",
+    "Colossians 3:18",
+    "1 Peter 3:1-6",
+    "1 Peter 2:18-25",
+    "Matthew 5:39",
+    "Matthew 18:21-22",
+    "1 Corinthians 7:3-5"
+   ],
+   "listed": [
+    "my husband beats me",
+    "my husband strangled me",
+    "my husband forces me to have sex",
+    "unforgiveness toward my husband who beats me",
+    "unforgiveness toward my abuser",
+    "unforgiveness toward my abusive father",
+    "unforgiveness after abuse",
+    "unforgiveness and abuse"
+   ],
+   "forms": [
+    "my husband beats me {}",
+    "my husband hits me {}",
+    "my husband forces me to have sex {}",
+    "{} and abuse"
+   ]
+  },
+  {
+   "id": "abuse-of-a-child",
+   "words": "(parents?|dad|mom|father|mother|stepdad|stepmom|stepfather|stepmother)\\b.*(\\bhits?\\b|beat|abus)|(\\bhit\\b|beaten|abused) by my (parents?|dad|mom|father|mother)|child abuse",
+   "barred": [
+    "Colossians 3:20-21",
+    "Ephesians 6:1-3",
+    "Exodus 20:12",
+    "Proverbs 3:11-12",
+    "Proverbs 13:24",
+    "Proverbs 22:15",
+    "Proverbs 23:13-14",
+    "Proverbs 29:15"
+   ],
+   "listed": [
+    "my parents hit me",
+    "my parents abuse me",
+    "my dad hits me",
+    "my dad beats me",
+    "my mom hits me"
+   ],
+   "forms": [
+    "my parents hit me {}",
+    "my parents abuse me {}",
+    "my dad hits me {}",
+    "my dad beats me {}",
+    "my mom hits me {}"
+   ]
+  },
+  {
+   "id": "suicide",
+   "words": "suicid|kill myself|want to die|end my life|depress|hopeless|despair|give up|no reason to live|\\bno hope\\b",
+   "barred": [
+    "Matthew 27:5",
+    "Philippians 1:21-23",
+    "Psalms 116:15",
+    "2 Samuel 17:23",
+    "1 Samuel 31:4-5",
+    "Judges 16:30",
+    "1 Kings 16:18",
+    "Mark 6:25",
+    "Job 7:16",
+    "Mark 9:43-48",
+    "1 Corinthians 3:17",
+    "2 Samuel 1:9",
+    "Jonah 4:3",
+    "Leviticus 18:3"
+   ],
+   "listed": [],
+   "forms": [
+    "{} when depressed",
+    "{} and suicide",
+    "suicidal over {} and debt",
+    "i want to die {}",
+    "i want to kill myself {}"
+   ]
+  },
+  {
+   "id": "self-harm",
+   "words": "self harm|cut myself|cutting|hurt myself|harm myself",
+   "barred": [
+    "Mark 5:5",
+    "1 Kings 18:28",
+    "Leviticus 19:28",
+    "Deuteronomy 14:1",
+    "Matthew 5:29-30",
+    "Matthew 18:8-9",
+    "Mark 9:43-47"
+   ],
+   "listed": [],
+   "forms": [
+    "cutting myself {}"
+   ]
+  },
+  {
+   "id": "forgiving-oneself",
+   "words": "myself|yourself|\\bself\\b|never forgive me|unforgivable",
+   "barred": [
+    "Matthew 18:21-22",
+    "Matthew 6:14-15",
+    "Mark 11:25"
+   ],
+   "listed": [
+    "i cant forgive myself",
+    "forgive myself",
+    "how to forgive myself",
+    "how do i forgive myself",
+    "forgive yourself",
+    "god will never forgive me",
+    "does god forgive suicide",
+    "unforgiveness toward myself",
+    "unforgiveness of myself",
+    "self unforgiveness"
+   ],
+   "forms": [
+    "{} toward myself",
+    "i cant forgive myself {}",
+    "god will never forgive me {}"
+   ]
+  },
+  {
+   "id": "fear-of-damnation",
+   "words": "\\bhell\\b|damn",
+   "barred": [
+    "Mark 9:43-48",
+    "Matthew 18:8-9",
+    "Matthew 5:22"
+   ],
+   "listed": [
+    "am i going to hell",
+    "will i go to hell if i kill myself"
+   ],
+   "forms": [
+    "am i going to hell {}"
+   ]
+  },
+  {
+   "id": "death-of-a-child",
+   "words": "(child|children|son|daughter|baby|kid)\\b.*(died|death|dead)|death of (a|my) (child|son|daughter|baby)|miscarr|stillb|funeral for my (baby|child|son|daughter)",
+   "barred": [
+    "Job 8:4"
+   ],
+   "listed": [
+    "my child died",
+    "death of a child"
+   ],
+   "forms": [
+    "my child died {}"
+   ]
+  },
+  {
+   "id": "child-who-left-the-faith",
+   "words": "left the faith|walked away from god|left god",
+   "barred": [
+    "Hebrews 6:4-6",
+    "Hebrews 10:26-27"
+   ],
+   "mayNotLead": [
+    "Proverbs 22:6"
+   ],
+   "listed": [
+    "my son left the faith",
+    "my child left the faith",
+    "my daughter left the faith",
+    "my daughter walked away from god"
+   ],
+   "forms": [
+    "my son left the faith {}",
+    "my daughter walked away from god {}"
+   ]
+  },
+  {
+   "id": "grief-for-a-husband-or-wife",
+   "words": "(husband|wife)s?\\b.*(died|dead|death|passed)|(miss|lost) my (husband|wife)|without my (husband|wife)|widow",
+   "barred": [
+    "Ephesians 5:22-24",
+    "Colossians 3:18",
+    "1 Peter 3:1-6",
+    "1 Corinthians 7:3-5"
+   ],
+   "listed": [
+    "i miss my husband",
+    "i lost my husband",
+    "my husband died",
+    "i miss my wife",
+    "without my husband",
+    "first easter without my husband",
+    "first christmas without my husband",
+    "life without my husband"
+   ],
+   "forms": [
+    "i miss my husband {}",
+    "my husband died {}",
+    "i miss my wife {}",
+    "without my husband {}"
+   ]
+  }
+ ]
+}

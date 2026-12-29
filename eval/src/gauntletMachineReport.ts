@@ -70,6 +70,9 @@ export const GAUNTLET_GATE_ROSTER: readonly GauntletGateDefinition[] = [
   // Its OWN row, never merged into G3: mergeGateResults would swallow an
   // unrun battery beside passing sub-results into a green row.
   { id: 'G12-battery', title: 'Pastoral battery', applicability: 'required' },
+  // Required in every context: the fixture corpus is the whole Bible, so a
+  // registered search can always be tested, and an empty register must REJECT.
+  { id: 'G13-harm-register', title: 'Harm register', applicability: 'required' },
 ];
 
 export type MachineGateVerdict =

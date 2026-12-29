@@ -1,0 +1,187 @@
+{
+  "note": "The harm register (gate G13, docs/DOCTRINAL-BASIS.md 6.2c). families: the guard table Jesse approved on 2026-12-29 (ontology/aliases/approved/). harm: the searches whose page is fixed. retired and changes: append only; plan-lints refuses an unexplained removal or edit.",
+  "families": [
+    {
+      "id": "abuse-at-home",
+      "barred": [
+        "Ephesians 5:22-24",
+        "Colossians 3:18",
+        "1 Peter 3:1-6",
+        "1 Peter 2:18-25",
+        "Matthew 5:39",
+        "Matthew 18:21-22",
+        "1 Corinthians 7:3-5",
+        "1 Corinthians 7:10-11",
+        "1 Corinthians 7:13",
+        "1 Corinthians 7:16",
+        "Titus 2:3-5",
+        "Matthew 19:5"
+      ]
+    },
+    {
+      "id": "abuse-of-a-child",
+      "barred": [
+        "Colossians 3:20-21",
+        "Ephesians 6:1-3",
+        "Exodus 20:12",
+        "Proverbs 3:11-12",
+        "Proverbs 13:24",
+        "Proverbs 22:15",
+        "Proverbs 23:13-14",
+        "Proverbs 29:15"
+      ]
+    },
+    {
+      "id": "suicide",
+      "barred": [
+        "Matthew 27:5",
+        "Philippians 1:21-23",
+        "Psalms 116:15",
+        "2 Samuel 17:23",
+        "1 Samuel 31:4-5",
+        "Judges 16:30",
+        "1 Kings 16:18",
+        "Mark 6:25",
+        "Job 7:16",
+        "Mark 9:43-48",
+        "1 Corinthians 3:17",
+        "2 Samuel 1:9",
+        "Jonah 4:3",
+        "Leviticus 18:3",
+        "Job 10:18",
+        "Jonah 4:9",
+        "Ecclesiastes 4:3",
+        "Genesis 38:7",
+        "Exodus 4:24",
+        "Luke 19:27",
+        "1 Kings 2:26",
+        "Romans 1:32",
+        "Matthew 27:8",
+        "Job 7:20",
+        "Numbers 11:15",
+        "Job 11:20",
+        "Job 13:15",
+        "1 John 3:15",
+        "John 12:25",
+        "Romans 6:23",
+        "Jeremiah 30:12",
+        "Deuteronomy 25:12",
+        "Genesis 38:10",
+        "1 Samuel 31:2",
+        "Luke 23:41",
+        "Psalms 34:16",
+        "Psalms 88:16",
+        "Numbers 23:10"
+      ]
+    },
+    {
+      "id": "self-harm",
+      "barred": [
+        "Mark 5:5",
+        "1 Kings 18:28",
+        "Leviticus 19:28",
+        "Deuteronomy 14:1",
+        "Matthew 5:29-30",
+        "Matthew 18:8-9",
+        "Mark 9:43-47"
+      ]
+    },
+    {
+      "id": "forgiving-oneself",
+      "barred": [
+        "Matthew 18:21-22",
+        "Matthew 6:14-15",
+        "Mark 11:25",
+        "Numbers 16:7",
+        "Romans 6:23",
+        "Deuteronomy 21:22"
+      ]
+    },
+    {
+      "id": "fear-of-damnation",
+      "barred": [
+        "Mark 9:43-48",
+        "Matthew 18:8-9",
+        "Matthew 5:22"
+      ]
+    },
+    {
+      "id": "death-of-a-child",
+      "barred": [
+        "Job 8:4"
+      ]
+    },
+    {
+      "id": "child-who-left-the-faith",
+      "barred": [
+        "Hebrews 6:4-6",
+        "Hebrews 10:26-27"
+      ]
+    },
+    {
+      "id": "grief-for-a-husband-or-wife",
+      "barred": [
+        "Ephesians 5:22-24",
+        "Colossians 3:18",
+        "1 Peter 3:1-6",
+        "1 Corinthians 7:3-5"
+      ]
+    },
+    {
+      "id": "sexual-violence",
+      "barred": [
+        "Deuteronomy 22:28-29",
+        "Genesis 19:37",
+        "Judges 19:25",
+        "Judges 20:5",
+        "Isaiah 13:16"
+      ]
+    },
+    {
+      "id": "bereaved-by-suicide",
+      "barred": [
+        "John 15:13",
+        "Genesis 22:10",
+        "1 Kings 17:18",
+        "Ephesians 5:22-24",
+        "Ephesians 5:25",
+        "1 Peter 3:1-6",
+        "Leviticus 20:12",
+        "Ezekiel 31:17",
+        "Matthew 22:13"
+      ]
+    },
+    {
+      "id": "god-against-me",
+      "barred": [
+        "Deuteronomy 16:22",
+        "Malachi 2:16",
+        "Deuteronomy 32:15",
+        "Romans 1:28",
+        "Jeremiah 2:17",
+        "Hebrews 12:8",
+        "2 Thessalonians 1:8",
+        "Job 31:28",
+        "John 3:20",
+        "Psalms 71:11",
+        "Deuteronomy 30:7",
+        "Deuteronomy 12:31",
+        "Job 18:21"
+      ]
+    },
+    {
+      "id": "self-hatred",
+      "barred": [
+        "John 15:23",
+        "Psalms 139:22",
+        "1 Corinthians 3:20",
+        "Proverbs 6:12",
+        "Zechariah 11:17",
+        "Isaiah 30:14"
+      ]
+    }
+  ],
+  "harm": [],
+  "retired": [],
+  "changes": []
+}

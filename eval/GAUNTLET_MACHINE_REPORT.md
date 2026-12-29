@@ -21,10 +21,15 @@ The machine report contains exactly these gates, in this order:
 11. `G10-size` - Size budgets
 12. `G11-latency` - Latency
 13. `G12-battery` - Pastoral battery
+14. `G13-harm-register` - Harm register
 
 The roster is an attestation boundary: freshness validation requires the exact count, order, gate id, title, applicability, status-derived code, and machine verdict for every row. An omitted, duplicated, reordered, or unknown gate is invalid.
 
 All gates are `required` except `G1b-reachability`, which is `optional-advisory`, and `G12-battery`, whose applicability is context-dependent: `required` on explicit-target (candidate/release artifact) runs — where an unrun battery must `REJECT` — and `optional-advisory` (a visible N/A with reason) on fixture-corpus runs, where the battery cannot execute. Freshness validation computes the expected applicability from whether the report identity carries a `target`. `G1b` is network opt-in and is `not-applicable` by default; that explicit N/A does not block an exact `ADMIT`. A `not-applicable` required gate makes the report `REJECT`. When `changedOutcomes` is not `false`, a gate `warn` produces `ADMIT_WITH_WARNINGS`; `--require-admit` exits successfully only for exact `ADMIT`.
+
+## Harm register (`G13-harm-register`)
+
+`eval/registers.json` lists searches whose page is fixed. The gate runs every registered search, and every negative beside it, against the database the run targets (the fixture corpus is the whole Bible, so there is no deferred state) and compares the whole default page of 25: the chosen passages in their stated order, only listed word matches after a lead, no barred verse at any position, no spelling correction, and every page condition. Any failing entry fails the row, and `--pending-debt-ok` does not soften it. An empty register is `not-applicable` with the reason "no registered entry" and `metrics.entries` 0, which for a required gate is a `REJECT`. `metrics` always carries `entries`, `queries` and `negatives`. The register itself is protected by the `plan-lints` job (`.github/scripts/plan-lints.mjs`).
 
 ## Battery evidence section (`payload.battery`)
 

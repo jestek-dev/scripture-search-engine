@@ -132,6 +132,31 @@ jobs:
           path: eval/baselines/ordering.snapshot.json
           if-no-files-found: error
 
+  plan-lints:
+    # The harm register, its answer rows, its records and the frozen inputs,
+    # held to each other and to the base commit. No `needs:`: a red gauntlet
+    # must not hide a weakened register. Full history, because an unresolvable
+    # base commit is a failure, never an empty register.
+    name: plan-lints
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build engine
+        run: npm run build --workspace engine
+
+      - name: Register lint
+        run: node .github/scripts/plan-lints.mjs
+
   cross-platform-ordering:
     name: cross-platform ordering (G2)
     needs: verify

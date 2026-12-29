@@ -266,3 +266,139 @@ export function compileHymnAliases(
     errors,
   };
 }
+
+/** The file of whole-search pages, beside the hymn packs but never one of them. */
+export const ANSWERS_FILE_NAME = 'answers.yaml';
+
+/** One passage's warrant, exactly one of the three (DOCTRINAL-BASIS 6.2c rule 2). */
+export type AnswerWarrantSource =
+  | { readonly anchor: { readonly concept: string; readonly range: string } }
+  | { readonly torrey: { readonly topic: string; readonly point: string; readonly range: string } }
+  | { readonly maintainer: { readonly approved: string; readonly page: string } };
+
+export interface AnswerPassageSource {
+  readonly range: string;
+  readonly warrant?: AnswerWarrantSource;
+  readonly theme?: string;
+}
+
+/** One whole-search page as written in `ontology/aliases/answers.yaml`. */
+export interface AnswerEntrySource {
+  readonly id: string;
+  readonly mode: 'only' | 'lead';
+  readonly keys: readonly string[];
+  readonly passages: readonly AnswerPassageSource[];
+  readonly follow: readonly string[];
+  readonly oneWord: boolean;
+  /** Declarations, by key: which themes a key replaces, or how it relates to a verse holding its words. */
+  readonly replacesTheme: Readonly<Record<string, readonly string[]>>;
+  readonly quotes: Readonly<Record<string, string>>;
+  readonly notAQuotation: Readonly<Record<string, string>>;
+}
+
+const ANSWER_ENTRY_FIELDS = new Set([
+  'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'replacesTheme', 'quotes', 'notAQuotation',
+]);
+
+function isPlainRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+/**
+ * Reads the structure of `answers.yaml`: shapes only, no corpus, ontology or
+ * dataset. The build's admission rules sit on top of it; the gauntlet's
+ * pairing scan needs nothing more.
+ */
+export function parseAnswersFile(contents: string): {
+  readonly sourceId: string | null;
+  readonly entries: readonly AnswerEntrySource[];
+  readonly errors: readonly string[];
+} {
+  const errors: string[] = [];
+  const entries: AnswerEntrySource[] = [];
+  let parsed: unknown;
+  try {
+    parsed = parseYaml(contents);
+  } catch (error) {
+    return { sourceId: null, entries, errors: [`${ANSWERS_FILE_NAME}: YAML parse failed — ${(error as Error).message}`] };
+  }
+  if (!isPlainRecord(parsed) || typeof parsed['sourceId'] !== 'string' || !Array.isArray(parsed['answers'])) {
+    return { sourceId: null, entries, errors: [`${ANSWERS_FILE_NAME}: must hold a sourceId and an answers list`] };
+  }
+  for (const field of Object.keys(parsed)) {
+    if (field !== 'sourceId' && field !== 'answers') errors.push(`${ANSWERS_FILE_NAME}: unknown field "${field}"`);
+  }
+  const isText = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
+  for (const [index, raw] of (parsed['answers'] as unknown[]).entries()) {
+    if (!isPlainRecord(raw) || !isText(raw['id'])) {
+      errors.push(`${ANSWERS_FILE_NAME}: answers[${index}] must be an entry with an id`);
+      continue;
+    }
+    const where = `${ANSWERS_FILE_NAME}: "${raw['id']}"`;
+    const before = errors.length;
+    for (const field of Object.keys(raw)) {
+      if (!ANSWER_ENTRY_FIELDS.has(field)) errors.push(`${where}: unknown field "${field}"`);
+    }
+    if (raw['mode'] !== 'only' && raw['mode'] !== 'lead') errors.push(`${where}: mode must be only or lead`);
+    const texts = (field: string): string[] => {
+      const value = raw[field] ?? [];
+      if (Array.isArray(value) && value.every(isText)) return value as string[];
+      errors.push(`${where}: ${field} must be a list of text`);
+      return [];
+    };
+    const keys = texts('keys');
+    const follow = texts('follow');
+    if (keys.length === 0) errors.push(`${where}: has no keys`);
+    if (raw['oneWord'] !== undefined && raw['oneWord'] !== true) errors.push(`${where}: oneWord can only be true`);
+    const byKey = <T>(field: string, valid: (value: unknown) => value is T): Record<string, T> => {
+      const value = raw[field] ?? {};
+      if (!isPlainRecord(value)) {
+        errors.push(`${where}: ${field} must map a key to its declaration`);
+        return {};
+      }
+      for (const [key, declared] of Object.entries(value)) {
+        if (!keys.includes(key)) errors.push(`${where}: ${field} names "${key}", which is not one of its keys`);
+        if (!valid(declared)) errors.push(`${where}: ${field} for "${key}" is malformed`);
+      }
+      return value as Record<string, T>;
+    };
+    const replacesTheme = byKey('replacesTheme', (value): value is string[] =>
+      Array.isArray(value) && value.length > 0 && value.every(isText));
+    const quotes = byKey('quotes', isText);
+    const notAQuotation = byKey('notAQuotation', isText);
+
+    const passages: AnswerPassageSource[] = [];
+    for (const [position, passage] of (Array.isArray(raw['passages']) ? raw['passages'] as unknown[] : []).entries()) {
+      const at = `${where}: passages[${position}]`;
+      if (!isPlainRecord(passage) || !isText(passage['range'])) {
+        errors.push(`${at} must have a range`);
+        continue;
+      }
+      for (const field of Object.keys(passage)) {
+        if (!['range', 'warrant', 'theme'].includes(field)) errors.push(`${at}: unknown field "${field}"`);
+      }
+      if (passage['theme'] !== undefined && !isText(passage['theme'])) errors.push(`${at}: theme must be a concept id`);
+      const warrant = passage['warrant'];
+      const shapes: Record<string, readonly string[]> = {
+        anchor: ['concept', 'range'], torrey: ['topic', 'point', 'range'], maintainer: ['approved', 'page'],
+      };
+      const kind = isPlainRecord(warrant) ? Object.keys(warrant)[0] : undefined;
+      const body = isPlainRecord(warrant) && kind !== undefined ? warrant[kind] : undefined;
+      const fields = kind === undefined ? undefined : shapes[kind];
+      if (!isPlainRecord(warrant) || Object.keys(warrant).length !== 1 || fields === undefined || !isPlainRecord(body)
+          || Object.keys(body).length !== fields.length || !fields.every((field) => isText(body[field]))) {
+        errors.push(`${at} (${passage['range']}): needs exactly one warrant: anchor {concept, range}, ` +
+          'torrey {topic, point, range} or maintainer {approved, page}');
+        continue;
+      }
+      passages.push(passage as unknown as AnswerPassageSource);
+    }
+    if (!Array.isArray(raw['passages']) || raw['passages'].length === 0) errors.push(`${where}: has no passages`);
+    if (errors.length > before) continue;
+    entries.push({
+      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow,
+      oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation,
+    });
+  }
+  return { sourceId: parsed['sourceId'], entries, errors };
+}

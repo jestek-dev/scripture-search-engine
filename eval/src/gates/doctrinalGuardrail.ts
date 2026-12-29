@@ -11,7 +11,8 @@
  *     to checksums and archives.
  *  2. Pairing watchlist — no curated concept that speaks material-frame
  *     vocabulary anchors a §3 proof-text from
- *     `ontology/flagged-pairings.yaml`. Merged into G4-collision, the gate
+ *     `ontology/flagged-pairings.yaml`, and no whole-search page whose keys
+ *     speak it shows one. Merged into G4-collision, the gate
  *     that already grades the compiled ontology's shape.
  *
  * Both RAISE FLAGS and never flip the verdict: like G1b-reachability, a
@@ -153,6 +154,14 @@ export interface GuardrailConcept {
   readonly lexicon: readonly string[];
 }
 
+export interface GuardrailPageRow {
+  readonly entryId: string;
+  readonly keys: readonly string[];
+  readonly ref: string;
+  readonly start: number;
+  readonly end: number;
+}
+
 function words(text: string): Set<string> {
   return new Set(text.toLowerCase().split(/[^a-z0-9]+/).filter((word) => word.length > 0));
 }
@@ -187,6 +196,12 @@ export function flaggedPairingsCheck(input: {
   /** False when compileOntology reported errors; anchors are then untrustworthy. */
   readonly ontologyCompiled: boolean;
   readonly watchlistFileContents: string | null;
+  /**
+   * Whole-search pages (`ontology/aliases/answers.yaml`). A page pairs a
+   * typed search with a passage exactly as a concept pairs its lexicon with
+   * an anchor, so the same scan covers it, over the page's own keys.
+   */
+  readonly pageRows?: readonly GuardrailPageRow[];
 }): GateResult {
   if (!input.ontologyCompiled) {
     return notApplicable(
@@ -245,10 +260,32 @@ export function flaggedPairingsCheck(input: {
     }
   }
 
+  const pageRows = input.pageRows ?? [];
+  for (const row of pageRows) {
+    const spoken = new Set(row.keys.flatMap((key) => [...words(key)]));
+    const vocabulary = pairings.materialFrameKeywords.filter((keyword) => spoken.has(keyword));
+    if (vocabulary.length === 0) continue;
+    for (const entry of pairings.watchlist) {
+      if (!overlaps(entry.range, row)) continue;
+      findings.push({
+        message:
+          `DOCTRINAL RED FLAG: page "${row.entryId}" answers a search that speaks material-frame ` +
+          `vocabulary (${vocabulary.join(', ')}) and shows ${row.ref}, which overlaps watchlist ` +
+          `reference ${entry.ref}. Watchlist concern: ${entry.concern} Criterion: ` +
+          'docs/DOCTRINAL-BASIS.md §3 — the verse is not the problem; pairing it with a ' +
+          'material-return frame is. This flag is information for the human merge — it does not block.',
+        subjects: [row.entryId, entry.ref],
+        categoryCode: 'sse.gauntlet.v1.finding.g4-collision.doctrinal-pairing-flag',
+        params: { pageId: row.entryId, ref: entry.ref, keywords: vocabulary },
+      });
+    }
+  }
+
   const metrics = {
     doctrinalPairingFlags: findings.length,
     doctrinalWatchlistReferences: pairings.watchlist.length,
     doctrinalScannedAnchors: input.anchors.length,
+    ...(pageRows.length > 0 ? { doctrinalScannedPageRows: pageRows.length } : {}),
   };
   if (findings.length > 0) {
     return {
@@ -265,6 +302,7 @@ export function flaggedPairingsCheck(input: {
     'G4-collision',
     PAIRING_TITLE,
     `doctrinal pairing watchlist: 0 flags — scanned ${input.anchors.length} anchor(s) ` +
+      (pageRows.length > 0 ? `and ${pageRows.length} page row(s) ` : '') +
       `against ${pairings.watchlist.length} watchlist reference(s) and ` +
       `${pairings.materialFrameKeywords.length} material-frame keyword(s)`,
     metrics,
