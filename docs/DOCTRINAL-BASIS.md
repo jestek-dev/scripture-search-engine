@@ -298,6 +298,40 @@ either reader rejects is fixed before release: by a direct passage under 6.2, by
 re-ordering, or by removing the wording from the theme, which is always possible. A
 new anchor's weight and the reason for it are part of its record.
 
+**6.2c A whole-search page.** A page is a set of rows keyed to one exact
+search that fixes what that search shows: the chosen passages alone, or the
+chosen passages first followed only by word matches of that search that both
+readers have read and listed. Because it replaces or outranks every other
+result, it is admitted only under these rules, which stand in place of 6.2
+point 1 for it.
+1. The search has a measured harm (a hostile or wrongly commanding verse
+   anywhere on its first page, or a plainly wrong verse among its first five
+   with no reviewed passage on the page), or it is on a list of crisis
+   searches that the maintainer has approved.
+2. Every passage has one of three warrants, named in its record. It contains,
+   whole, a passage that a curated theme held at the base recorded in
+   `ontology/aliases/anchors-base.json`, from a source other than crowd
+   votes. Or a closed-list source names it for the subject (6.2 point 1). Or
+   the maintainer has himself seen that passage on that page and approved
+   it; this warrant is claimed only for a passage the approved page shows.
+   Verses added around an anchor or a named passage are only the context
+   needed to read it, and the record gives the misreading each prevents.
+3. Both readers read each passage in context (6.2 point 2) and judge the
+   page as a whole in its order: what it says first, what it leaves out, and
+   what a person in that situation would take from it. Where a result names
+   a theme, both confirm that the theme's subject is the search's subject.
+   The second reader is told to refute, and reads the page as it finally
+   stands.
+   On a lead page both readers read every word match that will follow.
+4. Points 3 to 6 of 6.2 apply. A page either reader doubts is not shipped; a
+   doubt about a page the maintainer approved goes to him.
+5. The record states what right results the page removes.
+
+A page is not a curated wording of a theme, so 6.2b does not send it through
+6.2a; any change to a page's passages, order or following matches is read
+again under this clause. 6.2 point 1's sentence that a new row cannot cite
+"editorial" remains true of every other kind of row.
+
 **6.3 The record.** Each admitted row carries, in `docs/rulings/`: its source id from
 the closed list and exact locator (6.2) or the passages shown (6.2a); the point,
 speaker, polarity and extent; and the two readers' session references, which must
@@ -306,12 +340,21 @@ source it did not have before, so that a doubtful row cannot be retried until a 
 agrees. A check confirms every field is present for every new row. It never scores the
 theology (`CLAUDE.md` non-negotiable 6).
 
+For a page (6.2c) the record carries, in place of a closed-list source id, the warrant
+of each passage: the anchor and its theme, a closed-list source and locator, or the date
+and place of the maintainer's approval.
+
 **6.4 What a result may say about itself.** Rows added under this standard are stored
 under a source id of their own whose manifest states the process truthfully (named by
 the outside source it credits, read by two independent AI sessions, merged by the
 maintainer). They are never stored or shown as the church's own editorial judgment or
 as reviewed by a person, and each new source id gets its own row in
 `ontology/doctrinal-reviews.yaml`.
+
+The manifest of the source id under which pages are stored says: chosen for one exact
+search; each passage already held by a curated theme, named by a closed-list source, or
+approved on that page by the maintainer; read by two independent AI sessions; merged by
+the maintainer.
 
 **6.5 Said plainly.** This standard lowers the chance of a wrong connection; it cannot
 remove it. Both readers are AI sessions, and separate sessions can share the same

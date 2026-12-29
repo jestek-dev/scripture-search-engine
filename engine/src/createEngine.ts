@@ -136,7 +136,8 @@ export interface ScriptureEngine {
 // (named-phrase labels, off-phrase discount) lands with the Phase B
 // ENGINE_VERSION bump behind J26/J55. Rebuilding without phrase rows (or
 // dropping the table) IS the rollback, same presence-and-rows probe story.
-const SUPPORTED_SCHEMA_VERSIONS = new Set(['1', '2', '3', '4', '5', '6', '7', '8', '9']);
+// '10' (P01 Release A): whole-search pages in curated_aliases.
+const SUPPORTED_SCHEMA_VERSIONS = new Set(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
 
 /**
  * Lyric tokens admitted to forSong(). A full lyric sheet is hundreds of

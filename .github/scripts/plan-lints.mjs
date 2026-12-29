@@ -272,6 +272,18 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
     }
   }
 
+  // A result names a theme only when both readers said its subject is the search's (6.2c rule 3).
+  for (const answer of answers) {
+    for (const passage of list(answer.passages).filter(isRecord)) {
+      const themes = [passage.theme, passage.sameSubject === true ? passage.warrant?.anchor?.concept : undefined].filter(isText);
+      for (const concept of new Set(themes)) {
+        const confirmed = list(record.themes).some((line) => line?.range === passage.range && line.concept === concept
+          && new Set(list(line.readers).filter((reader) => readers.includes(reader))).size >= 2);
+        if (!confirmed) bad(`does not show two of its readers confirming theme "${concept}" for ${passage.range} (themes)`);
+      }
+    }
+  }
+
   // A search with an approved page is answered by that page or by nothing: it
   // cannot be registered as one of our own.
   for (const query of list(entry.queries).filter(isText)) {

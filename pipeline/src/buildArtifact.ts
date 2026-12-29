@@ -54,7 +54,8 @@ import { buildConceptLayer, type ConceptLayerInput } from './buildConceptLayer.j
 import { buildCorpus, type SqliteDatabase } from './buildCorpus.js';
 import { buildSpellingIndex, type SqliteReadWriteDatabase } from './buildSpellingIndex.js';
 import { EXPOSITION_SOURCES } from './expositionSources.js';
-import { compileHymnAliases } from './importers/aliasImporter.js';
+import { compileHymnAliases, isHymnPackName } from './importers/aliasImporter.js';
+import { loadAnswerPages } from './loadAnswerPages.js';
 import { compileOntology } from './importers/ontologyImporter.js';
 import { loadExposition, readTestament } from './loadExpositions.js';
 import { fingerprintDirectory } from './provenance/contentFingerprint.js';
@@ -522,7 +523,7 @@ export function buildArtifact(options: BuildArtifactOptions = {}): ArtifactDescr
     // fingerprint per-record. An empty pack set is a byte-level no-op.
     const aliasFiles = existsSync(ALIASES_DIR)
       ? readdirSync(ALIASES_DIR)
-          .filter((name) => name.endsWith('.yaml'))
+          .filter(isHymnPackName)
           .sort()
           .map((name) => ({ name, contents: readFileSync(join(ALIASES_DIR, name), 'utf8') }))
       : [];
@@ -536,12 +537,14 @@ export function buildArtifact(options: BuildArtifactOptions = {}): ArtifactDescr
     if (compiledAliases.errors.length > 0) {
       throw new Error(`buildArtifact: alias pack errors:\n  ${compiledAliases.errors.join('\n  ')}`);
     }
+    const pages = loadAnswerPages({ ontology, hymnRows: compiledAliases.rows, verses });
     const aliases = buildAliasLayer(
       database as unknown as SqliteReadWriteDatabase,
-      compiledAliases.rows,
+      [...compiledAliases.rows, ...pages],
       manifests,
     );
-    process.stdout.write(`aliases  : ${aliases.aliasCount} curated phrase/hymn aliases\n`);
+    process.stdout.write(`aliases  : ${compiledAliases.rows.length} curated phrase/hymn aliases, ` +
+      `${pages.length} page rows for ${new Set(pages.map((row) => row.normalizedRaw)).size} searches\n`);
 
     database.exec('VACUUM');
     const perTableBytes = measurePerTableBytes(database as unknown as SqliteReadable);

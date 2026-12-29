@@ -38,13 +38,14 @@ import {
   type ReviewedSourceSnapshot,
 } from '../src/buildCandidate.js';
 import { buildFixtureDatabase } from '../src/buildFixtureDb.js';
-import { aliasLayerFingerprint, readCuratedAliasRows } from '../src/buildAliasLayer.js';
+import { aliasLayerFingerprint, buildAliasLayer, readCuratedAliasRows } from '../src/buildAliasLayer.js';
 import {
   assembleSpellingVocabulary,
   readSpellingVocabularySources,
   spellingLayerFingerprint,
   type SqliteReadWriteDatabase,
 } from '../src/buildSpellingIndex.js';
+import type { CompiledAliasRow } from '../src/importers/aliasImporter.js';
 import { compileOntology, type CompiledOntology } from '../src/importers/ontologyImporter.js';
 import { manifestFingerprint, type ManifestSet, type SourceManifest } from '../src/provenance/manifest.js';
 
@@ -815,6 +816,84 @@ describe('isolated candidate builder', () => {
     });
     expect(built.status).toBe('BUILT');
     expect(sha256(readFileSync(baseDatabasePath))).toBe(baseSha);
+  }, 120_000);
+
+  it('reproduces the identity of a schema-10 base that holds whole-search pages, and carries the pages over unchanged', async () => {
+    const pagesBasePath = join(sandbox, 'v10-pages-base.db');
+    copyFileSync(baseDatabasePath, pagesBasePath);
+    const database = new DatabaseSync(pagesBasePath);
+    const readWrite = database as unknown as SqliteReadWriteDatabase;
+    const count = (table: string, where = ''): number =>
+      Number((database.prepare(`SELECT COUNT(*) AS count FROM ${table} ${where}`).get() as { count: number }).count);
+    const compiled = compileOntology(reviewedSources.files
+      .filter((file) => file.path.startsWith('ontology/concepts/'))
+      .map((file) => ({ name: file.path.split('/').pop()!, contents: file.contents })));
+    // The chain as it stood before any alias row, computed apart from the mirror.
+    const beforeAliases = spellingLayerFingerprint(
+      v9ConceptFingerprint(compiled.ontology, {
+        topicAnchors: count('concept_anchors', "WHERE source_id = 'openbible-topics'"),
+        crossReferences: count('cross_references'),
+        verseTerms: count('verse_terms'),
+        translationTokens: count('verse_translation_tokens'),
+        pericopes: count('pericopes'),
+        crossReferencePhrases: count('cross_reference_phrases'),
+      }, database.prepare('SELECT start_verse_id AS startVerseId, end_verse_id AS endVerseId, boundary_votes AS boundaryVotes FROM pericopes')
+        .all() as { startVerseId: number; endVerseId: number; boundaryVotes: number }[],
+      database.prepare(`SELECT from_verse_id AS fromVerseId, normalized_phrase AS normalizedPhrase,
+        to_start_verse_id AS toStartVerseId, to_end_verse_id AS toEndVerseId FROM cross_reference_phrases`)
+        .all() as { fromVerseId: number; normalizedPhrase: string; toStartVerseId: number; toEndVerseId: number }[]),
+      assembleSpellingVocabulary(readSpellingVocabularySources(readWrite)),
+    );
+    const hymns = readCuratedAliasRows(readWrite);
+    expect(hymns.length).toBeGreaterThan(0);
+    expect(hymns.every((row) => row.page === undefined)).toBe(true);
+    const row = (ordinal: number, start: number, end: number, page: object): CompiledAliasRow => ({
+      normalizedRaw: 'a whole search', title: 'a-page', conceptId: null, startVerseId: start, endVerseId: end,
+      sourceId: 'standard-curation', weight: 1, locator: '',
+      page: {
+        kind: 'answer', mode: 'lead', ordinal, warrant: 'anchor', warrantConcept: 'hope-in-god', warrantStartVerseId: start,
+        warrantEndVerseId: end, warrantSource: 'editorial', warrantLocator: 'Psalms 42:5', sameSubject: false, themeConcept: null, ...page,
+      },
+    });
+    const pages = [
+      row(1, 19042005, 19042005, { sameSubject: true }),
+      row(2, 19042011, 19042011, {}),
+      row(1, 44004011, 44004011, {
+        kind: 'follow', warrant: null, warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: null, warrantLocator: null,
+      }),
+    ];
+    database.prepare("UPDATE meta SET value = ? WHERE key = 'layer_fingerprint'").run(beforeAliases);
+    const written = buildAliasLayer(readWrite, [...hymns, ...pages], manifests());
+    const shipped = readCuratedAliasRows(readWrite);
+    database.close();
+    const describeBase = (path: string, name: string): string => {
+      const descriptorPath = join(sandbox, name);
+      writeFileSync(descriptorPath, `${JSON.stringify({
+        ...baseDescriptor, layerFingerprint: written.layerFingerprint,
+        databaseSha256: sha256(readFileSync(path)), databaseBytes: statSync(path).size,
+      })}\n`);
+      return descriptorPath;
+    };
+
+    const built = await buildCandidate({
+      ...request(lexiconProposal('pages mirror phrase'), 'v10-pages-mirror'),
+      baseDatabasePath: pagesBasePath, baseDescriptorPath: describeBase(pagesBasePath, 'v10-pages-base.json'),
+    });
+    expect(built.status).toBe('BUILT');
+    const candidate = new DatabaseSync(built.databasePath, { readOnly: true });
+    expect(readCuratedAliasRows(candidate as unknown as SqliteReadWriteDatabase)).toEqual(shipped);
+    candidate.close();
+
+    // One value of one page column, changed under the same advertised identity, is refused.
+    const changedPath = join(sandbox, 'v10-pages-changed.db');
+    copyFileSync(pagesBasePath, changedPath);
+    const changed = new DatabaseSync(changedPath);
+    changed.exec("UPDATE curated_aliases SET warrant_locator = 'Psalms 42:6' WHERE kind = 'answer' AND ordinal = 2");
+    changed.close();
+    await expect(buildCandidate({
+      ...request(lexiconProposal('pages mirror phrase'), 'v10-pages-changed'),
+      baseDatabasePath: changedPath, baseDescriptorPath: describeBase(changedPath, 'v10-pages-changed.json'),
+    })).rejects.toMatchObject({ code: 'SOURCE_SNAPSHOT_MISMATCH' });
   }, 120_000);
 
   // 120s, not 60s: two candidate builds over the full-Bible fixture corpus

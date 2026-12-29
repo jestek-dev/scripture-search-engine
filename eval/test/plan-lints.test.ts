@@ -180,6 +180,23 @@ describe('register lint', () => {
     expect(lint(edit, null).join('\n')).toMatch(message);
   });
 
+  it('wants two readers behind every theme a result names', () => {
+    const named = (themes: unknown, passage: object = { theme: 'vengeance' }) => lint((state) => {
+      Object.assign(answer(state, 'own-page').passages[1], passage);
+      record(state, 'own-page').themes = themes;
+    }).join('\n');
+    const line = { range: 'Romans 12:19-21', concept: 'vengeance', readers: ['session one', 'session two'] };
+    const widened = { sameSubject: true, warrant: { anchor: { concept: 'vengeance', range: 'Romans 12:19' } } };
+    for (const passage of [{ theme: 'vengeance' }, widened]) {
+      expect(named([line], passage)).toBe('');
+      expect(named(undefined, passage)).toMatch(/confirming theme "vengeance"/);
+      expect(named([{ ...line, readers: ['session one', 'session one'] }], passage)).toMatch(/confirming theme/);
+      expect(named([{ ...line, readers: ['session one', 'a passer-by'] }], passage)).toMatch(/confirming theme/);
+      expect(named([{ ...line, range: 'Matthew 5:43-48' }], passage)).toMatch(/confirming theme/);
+      expect(named([{ ...line, concept: 'enemies' }], passage)).toMatch(/confirming theme/);
+    }
+  });
+
   it('fails when the curly-apostrophe form of a search misses its key', () => {
     const straightOnly = (text: string) => text.toLowerCase().replaceAll("'", '').replace(/[^a-z ]/g, ' ').split(/ +/).filter(Boolean).join(' ');
     expect(lint(() => undefined, null, straightOnly).join('\n')).toMatch(/misses its key/);

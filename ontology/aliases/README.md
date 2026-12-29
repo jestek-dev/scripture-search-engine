@@ -1,4 +1,10 @@
-# Curated phrase/hymn aliases (QR-6)
+# Curated aliases: hymns, and whole-search pages
+
+Two kinds of row share one table. Hymn and phrase aliases are the first part of
+this page. [Whole-search pages](#whole-search-pages) (`answers.yaml`) are the
+second, with rules of their own.
+
+## Hymn and phrase aliases (QR-6)
 
 Reviewed data, compiled into the artifact's `curated_aliases` table by
 `pipeline/src/importers/aliasImporter.ts` + `pipeline/src/buildAliasLayer.ts`.
@@ -43,3 +49,62 @@ Hymnary.org's index is not openly licensed and is not used (J38).
 
 Every row feeds the layer fingerprint per-record; changing any row moves the
 artifact's layer identity (covenant 2).
+
+## Whole-search pages
+
+`answers.yaml` fixes what **one exact search** shows. A page exists because the
+search has a measured harm, or is on a list of crisis searches the maintainer
+approved. It is not a way to improve a page that is merely thin. The standard is
+`docs/DOCTRINAL-BASIS.md` 6.2c; read it before writing one.
+
+```yaml
+sourceId: standard-curation
+answers:
+  - id: treating-an-enemy
+    mode: only                 # these passages alone; "lead": these first, then `follow`
+    keys: ["how should i treat my enemies"]
+    passages:                  # in the order they show, at most ten
+      - range: Matthew 5:43-48
+        warrant: { anchor: { concept: loving-others, range: "Matthew 5:44-45" } }
+      - range: Romans 12:19-21
+        warrant: { anchor: { concept: vengeance, range: "Romans 12:19-21" } }
+        theme: vengeance       # the result names this theme
+```
+
+**Every passage has one warrant**, and it is what the result says about itself:
+
+| Warrant | Means | Checked against |
+|---|---|---|
+| `anchor: {concept, range}` | a theme already held this passage, whole, at the base | `anchors-base.json` |
+| `torrey: {topic, point, range}` | Torrey names it for that point | `docs/research/torrey-topical/` (an entry listed there as a discrepancy or for review does not count) |
+| `maintainer: {approved, page}` | the maintainer approved this passage on this page for this search | `approved/*.json` |
+
+- `theme: <concept>` makes the result name that theme. Only where the passage
+  **equals** an anchor of it, and only when both readers confirm that the theme's
+  subject is the search's.
+- `sameSubject: true` records the same confirmation for a theme that only warrants
+  a wider passage.
+- The record carries both confirmations (`themes`), and the lint looks for them.
+
+**A key** is matched whole, as `normalizedPhrase` writes it. The build refuses it
+until the entry says, where it applies:
+
+- `oneWord: true`: the key is a single word;
+- `replacesTheme: {<key>: [<concept>, ...]}`: the key is a wording of those themes,
+  and the page takes their place;
+- `quotes: {<key>: <reference>}`: the person is typing that verse, and the first
+  passage holds it; or `notAQuotation: {<key>: <reason>}`: a verse happens to hold
+  those everyday words.
+
+It also refuses a key with a digit, a hymn's key, a passage longer than twelve
+verses that no theme holds, overlapping passages, a verse the corpus lacks, and a
+key with no entry in `eval/registers.json`.
+
+**`follow`** (lead pages only) lists the word matches both readers have read and let
+stand below the passages. Nothing else may follow.
+
+**What goes with a page, in the same change:** its entry in `eval/registers.json`
+(what it must and must not show, for ever), its record in
+`docs/rulings/harm-register.yaml` (the readings), and nothing in `approved/` or
+`anchors-base.json`, which are frozen. `.github/scripts/plan-lints.mjs` checks that
+they agree.

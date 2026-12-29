@@ -1,0 +1,68 @@
+Item 2, lines 2.1, 2.5 and 2.8: identity of three source builds (2026-12-29).
+base.db: code and data of 86c59fd. new.db: this branch's code and data, no page rows. v014.db: this branch's code with the ontology, hymn aliases and manifests of tag v0.14.0.
+Published v0.14.0 layer fingerprint: 21fb9767f0aab406be5c8806356999bee50e58c503e122988444d2739e64da1f
+
+base.db schema 9 layer 25f8ce454acb3c9c8bf6899da9e2b550fe74b590c0ebaad8bec35f3918119c4a corpus 6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33
+new.db schema 10 layer 25f8ce454acb3c9c8bf6899da9e2b550fe74b590c0ebaad8bec35f3918119c4a corpus 6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33
+v014.db schema 10 layer 21fb9767f0aab406be5c8806356999bee50e58c503e122988444d2739e64da1f corpus 6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33
+book_aliases: 270 rows, base columns equal in new.db: True
+books: 66 rows, base columns equal in new.db: True
+concept_anchors: 1926 rows, base columns equal in new.db: True
+concept_lexicon: 1654 rows, base columns equal in new.db: True
+concept_related: 787 rows, base columns equal in new.db: True
+concepts: 289 rows, base columns equal in new.db: True
+cross_reference_phrases: 381261 rows, base columns equal in new.db: True
+cross_references: 341095 rows, base columns equal in new.db: True
+curated_aliases: 15 rows, base columns equal in new.db: True
+meta: 8 rows, base columns equal in new.db: False
+pericopes: 2325 rows, base columns equal in new.db: True
+spelling_deletes: 400336 rows, base columns equal in new.db: True
+spelling_terms: 22771 rows, base columns equal in new.db: True
+token_stats: 9570 rows, base columns equal in new.db: True
+translations: 1 rows, base columns equal in new.db: False
+verse_terms: 876763 rows, base columns equal in new.db: True
+verse_tokens: 318012 rows, base columns equal in new.db: True
+verse_translation_tokens: 307923 rows, base columns equal in new.db: True
+verses: 31098 rows, base columns equal in new.db: True
+verses_fts: 31098 rows, base columns equal in new.db: True
+verses_fts_config: 1 rows, base columns equal in new.db: True
+verses_fts_data: 566 rows, base columns equal in new.db: True
+verses_fts_docsize: 31098 rows, base columns equal in new.db: True
+verses_fts_idx: 463 rows, base columns equal in new.db: True
+
+anchors-base.json generator, --check against base.db:
+ontology/aliases/anchors-base.json: equal to the database, 1821 anchors
+(node:4706) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+--- log of the v0.14.0 data build
+      note: printed verse number disagrees with index: John 12:23 — entry's own numbering does not cover it: Verse 21. The hour is come . The time is come. The word hour
+      note: printed verse number disagrees with index: John 15:7 — entry's own numbering does not cover it: Verse 15. My words . My doctrine; my commandments. Abide in 
+      note: printed verse number disagrees with index: Acts 5:4 — entry's own numbering does not cover it: Verse 9. Whiles it remained . As long as it remained unsold.
+      note: printed verse number disagrees with index: Acts 13:43 — entry's own numbering does not cover it: Verse 42. And when the Jews , etc. There is a great variety 
+      note: printed verse number disagrees with index: Romans 16:22 — entry's own numbering does not cover it: Verse 23. I Tertius . Of Tertius nothing more is known than 
+      note: printed verse number disagrees with index: 1 Corinthians 1:2 — entry's own numbering does not cover it: Introductory Notes Continued from Verse 1...... (At end of I
+      note: printed verse number disagrees with index: Ephesians 1:2 — entry's own numbering does not cover it: Continuation of Notes for Verse 1. Note 2 Verse at end of th
+      note: printed verse number disagrees with index: 1 Peter 1:2 — entry's own numbering does not cover it: Remainder of Introductory Notes and Notes on 1 Peter Verses 
+      note: printed verse number disagrees with index: 1 John 1:2 — entry's own numbering does not cover it: Verses 1 and 2 of 1st John Chapter 1 Verse 1. That which was
+      note: 7437 index entries -> 7431 documents (mean span 1.00 verses)
+  jfb                     16882 expositions
+      note: 24813 index entries -> 16882 documents (mean span 1.47 verses)
+  maclaren-psalms            73 expositions (6 rejected)
+  treasury-of-david-01     1183 expositions (364 rejected)
+  treasury-of-david-02     1433 expositions (503 rejected)
+  treasury-of-david-03     1452 expositions (370 rejected)
+  treasury-of-david-04     1411 expositions (294 rejected)
+  treasury-of-david-06     1498 expositions (339 rejected)
+   65468 documents, 5806463 candidate terms, 876953 admitted (84.9% rejected)
+cross-tr : 30817 verses carry alternate wording
+versification guard (stepbible-tvtms): 400 English loci, 294 matched (1 via reviewed exception: Rom.14:22), 106 skipped as non-evaluable; zero-row guard source: NO MEASURABLE EFFECT expected and accepted
+layer    : 288 concepts, 1815 editorial anchors, 105 topic anchors, 341095 xrefs, 2325 pericopes, 381261 tsk phrase triples, 876763 verse terms (680 dropped out of corpus)
+spelling : 22771 vocabulary terms, 400336 delete rows
+aliases  : 15 curated phrase/hymn aliases, 0 page rows for 0 searches
+artifact : /tmp/p01-base/v014.db
+           167.93 MiB
+           sha256 19bb6180939be88ff67a27b47748346ca4dbdebe12d79823df93caa2aee3ca52
+descriptor: /tmp/p01-base/work/artifacts/content-artifact.json
+(node:30604) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

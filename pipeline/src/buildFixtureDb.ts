@@ -28,7 +28,8 @@ import { buildAliasLayer, type AliasLayerResult } from './buildAliasLayer.js';
 import { derivePericopes } from './buildPericopes.js';
 import type { SectionSpanRow } from './importers/openbibleImporter.js';
 import type { CrossReferencePhraseRow } from './importers/tskImporter.js';
-import { compileHymnAliases } from './importers/aliasImporter.js';
+import { compileHymnAliases, isHymnPackName } from './importers/aliasImporter.js';
+import { loadAnswerPages } from './loadAnswerPages.js';
 import { compileOntology } from './importers/ontologyImporter.js';
 import type {
   CrossReferenceRow,
@@ -74,7 +75,7 @@ function loadOntologyFiles(): { name: string; contents: string }[] {
 function loadAliasFiles(): { name: string; contents: string }[] {
   if (!existsSync(ALIASES_DIR)) return [];
   return readdirSync(ALIASES_DIR)
-    .filter((name) => name.endsWith('.yaml'))
+    .filter(isHymnPackName)
     .sort()
     .map((name) => ({ name, contents: readFileSync(join(ALIASES_DIR, name), 'utf8') }));
 }
@@ -258,8 +259,8 @@ export function buildFixtureDatabase(targetPath: string = FIXTURE_DB_PATH): {
     // does.
     const spelling = buildSpellingIndex(database as unknown as SqliteReadWriteDatabase);
 
-    // Curated aliases LAST (QR-6, 0.13.0 — no schema bump): reviewed pack
-    // rows compiled against the ontology just written, chained onto the
+    // Curated aliases LAST (QR-6, 0.13.0; whole-search pages since schema
+    // v10): reviewed rows compiled against the ontology just written, chained onto the
     // spelling fingerprint. An empty pack set is a byte-level no-op.
     const aliasFiles = loadAliasFiles();
     const compiledAliases = compileHymnAliases(
@@ -274,9 +275,10 @@ export function buildFixtureDatabase(targetPath: string = FIXTURE_DB_PATH): {
         `buildFixtureDb: alias pack errors:\n  ${compiledAliases.errors.join('\n  ')}`,
       );
     }
+    const pages = loadAnswerPages({ ontology, hymnRows: compiledAliases.rows, verses: translation.verses });
     const aliases = buildAliasLayer(
       database as unknown as SqliteReadWriteDatabase,
-      compiledAliases.rows,
+      [...compiledAliases.rows, ...pages],
       loadManifests(),
     );
 

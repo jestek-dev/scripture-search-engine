@@ -25,7 +25,7 @@
 
 import { createHash } from 'node:crypto';
 
-import type { CompiledAliasRow } from './importers/aliasImporter.js';
+import { compareAliasRows, type AliasPageFields, type CompiledAliasRow } from './importers/aliasImporter.js';
 import { checkProvenance, type ManifestSet } from './provenance/manifest.js';
 import type { SqliteReadWriteDatabase } from './buildSpellingIndex.js';
 
@@ -37,8 +37,12 @@ export interface AliasLayerResult {
 
 /**
  * Chains the layer fingerprint over the alias rows: previous identity, then
- * one length-delimited record per row in normalizedRaw order. Pure; callers
+ * one length-delimited record per row in compareAliasRows order. Pure; callers
  * pass rows already sorted (the importer and the reader both sort).
+ *
+ * A hymn record joins its fields with spaces and stays as it was, so a layer
+ * of hymns alone hashes as it did at schema 9. A page record length-prefixes
+ * every field, so no character can move across a field boundary unseen.
  */
 export function aliasLayerFingerprint(
   previousLayerFingerprint: string,
@@ -53,6 +57,18 @@ export function aliasLayerFingerprint(
   };
   feed(['alias-base', previousLayerFingerprint]);
   for (const row of rows) {
+    if (row.page !== undefined) {
+      const { page } = row;
+      const fields = [
+        'page-row', page.kind, row.normalizedRaw, page.mode, page.ordinal, row.title,
+        row.startVerseId, row.endVerseId, row.sourceId, row.weight, row.locator,
+        page.warrant, page.warrantConcept, page.warrantStartVerseId, page.warrantEndVerseId,
+        page.warrantSource, page.warrantLocator, page.sameSubject ? 1 : 0, page.themeConcept,
+      ];
+      // An absent field is "-", which no length prefix can spell.
+      feed([fields.map((field) => (field === null ? '-' : `${String(field).length}:${field}`)).join('')]);
+      continue;
+    }
     feed([
       'h',
       row.normalizedRaw,
@@ -67,21 +83,30 @@ export function aliasLayerFingerprint(
 }
 
 /**
- * Reads the shipped alias rows back out of a database, in the same
- * normalizedRaw order the writer inserted them — the candidate builder's
- * input for reproducing the fingerprint chain over a verified base copy.
+ * Reads the shipped alias rows back out of a database, in the same order the
+ * writer inserted them — the candidate builder's input for reproducing the
+ * fingerprint chain over a verified base copy. A base older than schema 10
+ * has no page columns, and every row it holds is a hymn row.
  */
 export function readCuratedAliasRows(
   database: SqliteReadWriteDatabase,
 ): readonly CompiledAliasRow[] {
+  const hasPages = (database.prepare('PRAGMA table_info(curated_aliases)').all() as { name: string }[])
+    .some((column) => column.name === 'kind');
   const rows = database
     .prepare(
       `SELECT normalized_raw AS normalizedRaw, title, concept_id AS conceptId,
               start_verse_id AS startVerseId, end_verse_id AS endVerseId,
-              source_id AS sourceId, weight, locator
-       FROM curated_aliases ORDER BY normalized_raw`,
+              source_id AS sourceId, weight, locator${hasPages ? `,
+              kind, answer_mode AS mode, ordinal, warrant, warrant_concept AS warrantConcept,
+              warrant_start_verse_id AS warrantStartVerseId, warrant_end_verse_id AS warrantEndVerseId,
+              warrant_source AS warrantSource, warrant_locator AS warrantLocator,
+              same_subject AS sameSubject, theme_concept AS themeConcept` : ''}
+       FROM curated_aliases`,
     )
-    .all() as {
+    .all() as (Omit<AliasPageFields, 'kind' | 'sameSubject'> & {
+    kind?: 'hymn' | AliasPageFields['kind'];
+    sameSubject: number;
     normalizedRaw: string;
     title: string;
     conceptId: string | null;
@@ -90,8 +115,8 @@ export function readCuratedAliasRows(
     sourceId: string;
     weight: number;
     locator: string | null;
-  }[];
-  return rows.map((row) => ({
+  })[];
+  return rows.map((row): CompiledAliasRow => ({
     normalizedRaw: row.normalizedRaw,
     title: row.title,
     conceptId: row.conceptId,
@@ -100,7 +125,16 @@ export function readCuratedAliasRows(
     sourceId: row.sourceId,
     weight: row.weight,
     locator: row.locator ?? '',
-  }));
+    ...(row.kind === undefined || row.kind === 'hymn' ? {} : {
+      page: {
+        kind: row.kind, mode: row.mode, ordinal: row.ordinal,
+        warrant: row.warrant, warrantConcept: row.warrantConcept,
+        warrantStartVerseId: row.warrantStartVerseId, warrantEndVerseId: row.warrantEndVerseId,
+        warrantSource: row.warrantSource, warrantLocator: row.warrantLocator,
+        sameSubject: row.sameSubject === 1, themeConcept: row.themeConcept,
+      },
+    }),
+  })).sort(compareAliasRows);
 }
 
 /**
@@ -124,10 +158,48 @@ export function chainAliasLayerFingerprint(database: SqliteReadWriteDatabase): A
 }
 
 /**
+ * What no single row can show: the rows of one key are one page (one mode,
+ * passages numbered from 1 without a gap, no hymn beside them), and a theme a
+ * result will name holds that exact passage in the layer being shipped.
+ */
+function assertCoherentPages(
+  database: SqliteReadWriteDatabase,
+  rows: readonly CompiledAliasRow[],
+): void {
+  const byKey = new Map<string, CompiledAliasRow[]>();
+  for (const row of rows) byKey.set(row.normalizedRaw, [...(byKey.get(row.normalizedRaw) ?? []), row]);
+  const anchor = database.prepare(
+    `SELECT 1 AS held FROM concept_anchors
+     WHERE concept_id = ? AND start_verse_id = ? AND end_verse_id = ? LIMIT 1`,
+  );
+  for (const [key, all] of byKey) {
+    const pages = all.filter((row) => row.page !== undefined);
+    if (pages.length === 0) continue;
+    if (pages.length !== all.length) throw new Error(`buildAliasLayer: "${key}" is both a hymn key and a page`);
+    if (new Set(pages.map((row) => row.page!.mode)).size !== 1) {
+      throw new Error(`buildAliasLayer: the rows of "${key}" do not share one mode`);
+    }
+    for (const kind of ['answer', 'follow'] as const) {
+      const places = pages.filter((row) => row.page!.kind === kind).map((row) => row.page!.ordinal);
+      if ((kind === 'answer' && places.length === 0) || places.some((place, index) => place !== index + 1)) {
+        throw new Error(`buildAliasLayer: the ${kind} rows of "${key}" are not numbered 1 to ${Math.max(places.length, 1)}`);
+      }
+    }
+    for (const row of pages) {
+      const theme = row.page!.themeConcept;
+      if (theme !== null && anchor.all(theme, row.startVerseId, row.endVerseId).length === 0) {
+        throw new Error(`buildAliasLayer: "${key}" names theme '${theme}' for ${row.startVerseId}-${row.endVerseId}, which it does not hold`);
+      }
+    }
+  }
+}
+
+/**
  * Builds (or rebuilds) the curated_aliases table from compiled pack rows and
  * chains the fingerprint. G1 runs BEFORE a single row is written, exactly as
  * buildConceptLayer does: an alias pack citing an unadmitted source fails
- * the build, never ships an unattributable row.
+ * the build, never ships an unattributable row. A page's warrant is a claim
+ * about another source, so that source is checked too.
  */
 export function buildAliasLayer(
   database: SqliteReadWriteDatabase,
@@ -143,18 +215,23 @@ export function buildAliasLayer(
 
   const failures = checkProvenance({
     manifests,
-    citedSourceIds: [...new Set(rows.map((row) => row.sourceId))].sort(),
+    citedSourceIds: [...new Set(rows.flatMap((row) =>
+      [row.sourceId, ...(row.page?.warrantSource ? [row.page.warrantSource] : [])]))].sort(),
     tier: 'public_distribution',
   });
   if (failures.length > 0) {
     throw new Error(`buildAliasLayer: provenance check failed:\n  ${failures.join('\n  ')}`);
   }
 
-  const sorted = [...rows].sort((a, b) => (a.normalizedRaw < b.normalizedRaw ? -1 : 1));
+  const sorted = [...rows].sort(compareAliasRows);
+  assertCoherentPages(database, sorted);
   const insert = database.prepare(
     `INSERT INTO curated_aliases(title, normalized_raw, concept_id, start_verse_id,
-                                 end_verse_id, source_id, weight, locator)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+                                 end_verse_id, source_id, weight, locator,
+                                 kind, answer_mode, ordinal, warrant, warrant_concept,
+                                 warrant_start_verse_id, warrant_end_verse_id,
+                                 warrant_source, warrant_locator, same_subject, theme_concept)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   );
   database.exec('BEGIN');
   try {
@@ -169,6 +246,17 @@ export function buildAliasLayer(
         row.sourceId,
         row.weight,
         row.locator,
+        row.page?.kind ?? 'hymn',
+        row.page?.mode ?? null,
+        row.page?.ordinal ?? 0,
+        row.page?.warrant ?? null,
+        row.page?.warrantConcept ?? null,
+        row.page?.warrantStartVerseId ?? null,
+        row.page?.warrantEndVerseId ?? null,
+        row.page?.warrantSource ?? null,
+        row.page?.warrantLocator ?? null,
+        row.page?.sameSubject ? 1 : 0,
+        row.page?.themeConcept ?? null,
       );
     }
     database.exec('COMMIT');

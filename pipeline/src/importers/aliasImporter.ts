@@ -15,6 +15,8 @@
 import { parse as parseYaml } from 'yaml';
 
 import { normalizedPhrase, significantWords } from '@jestek-dev/scripture-engine/internal';
+import { findBook } from '../books.js';
+import { makeVerseId } from '../verseId.js';
 import { parseAnchorRef } from './ontologyImporter.js';
 
 export interface HymnAliasPackSource {
@@ -43,6 +45,35 @@ export interface CompiledAliasRow {
   readonly weight: number;
   /** Attribution surfaced in the chip: `Author, "Title" (year)`. */
   readonly locator: string;
+  /** Present on the rows of a whole-search page, absent on a hymn row. */
+  readonly page?: AliasPageFields;
+}
+
+/** The columns only a page row uses (schema v10). A `follow` row has no warrant. */
+export interface AliasPageFields {
+  readonly kind: 'answer' | 'follow';
+  readonly mode: 'only' | 'lead';
+  /** 1 to n in file order, counted apart for passages and followers. */
+  readonly ordinal: number;
+  readonly warrant: 'anchor' | 'torrey' | 'maintainer' | null;
+  readonly warrantConcept: string | null;
+  readonly warrantStartVerseId: number | null;
+  readonly warrantEndVerseId: number | null;
+  readonly warrantSource: string | null;
+  readonly warrantLocator: string | null;
+  /** Both readers confirmed that the warranting theme's subject is the search's. */
+  readonly sameSubject: boolean;
+  readonly themeConcept: string | null;
+}
+
+/** The one order rows are written, read and hashed in: key, kind, place, range. Never rowid. */
+export function compareAliasRows(a: CompiledAliasRow, b: CompiledAliasRow): number {
+  const text = (left: string, right: string): number => (left < right ? -1 : left > right ? 1 : 0);
+  return text(a.normalizedRaw, b.normalizedRaw)
+    || text(a.page?.kind ?? 'hymn', b.page?.kind ?? 'hymn')
+    || (a.page?.ordinal ?? 0) - (b.page?.ordinal ?? 0)
+    || (a.startVerseId ?? 0) - (b.startVerseId ?? 0)
+    || (a.endVerseId ?? 0) - (b.endVerseId ?? 0);
 }
 
 export interface CompiledAliases {
@@ -270,6 +301,9 @@ export function compileHymnAliases(
 /** The file of whole-search pages, beside the hymn packs but never one of them. */
 export const ANSWERS_FILE_NAME = 'answers.yaml';
 
+/** The hymn packs of `ontology/aliases`: every YAML file but the pages'. */
+export const isHymnPackName = (name: string): boolean => name.endsWith('.yaml') && name !== ANSWERS_FILE_NAME;
+
 /** One passage's warrant, exactly one of the three (DOCTRINAL-BASIS 6.2c rule 2). */
 export type AnswerWarrantSource =
   | { readonly anchor: { readonly concept: string; readonly range: string } }
@@ -278,7 +312,10 @@ export type AnswerWarrantSource =
 
 export interface AnswerPassageSource {
   readonly range: string;
-  readonly warrant?: AnswerWarrantSource;
+  readonly warrant: AnswerWarrantSource;
+  /** Both readers confirmed that the `anchor` warrant's theme is about what this search is about. */
+  readonly sameSubject?: true;
+  /** The theme the result names; only where the passage equals an anchor of it. */
   readonly theme?: string;
 }
 
@@ -375,7 +412,11 @@ export function parseAnswersFile(contents: string): {
         continue;
       }
       for (const field of Object.keys(passage)) {
-        if (!['range', 'warrant', 'theme'].includes(field)) errors.push(`${at}: unknown field "${field}"`);
+        if (!['range', 'warrant', 'sameSubject', 'theme'].includes(field)) errors.push(`${at}: unknown field "${field}"`);
+      }
+      if (passage['sameSubject'] !== undefined
+          && (passage['sameSubject'] !== true || !isPlainRecord(passage['warrant']) || passage['warrant']['anchor'] === undefined)) {
+        errors.push(`${at}: sameSubject can only be true, and only beside an anchor warrant`);
       }
       if (passage['theme'] !== undefined && !isText(passage['theme'])) errors.push(`${at}: theme must be a concept id`);
       const warrant = passage['warrant'];
@@ -401,4 +442,283 @@ export function parseAnswersFile(contents: string): {
     });
   }
   return { sourceId: parsed['sourceId'], entries, errors };
+}
+
+/** The source id every page row is stored under; its manifest says how a page is made. */
+export const PAGE_SOURCE_ID = 'standard-curation';
+/** More than this many chosen passages is a list, not an answer. */
+const MAX_PAGE_PASSAGES = 10;
+/** A longer passage is allowed only as a theme already holds it. */
+const MAX_PASSAGE_VERSES = 12;
+
+/** One line of `ontology/aliases/anchors-base.json`. */
+export interface BaseAnchor {
+  readonly concept: string;
+  readonly range: string;
+  readonly source: string;
+  readonly locator: string;
+}
+
+export interface TorreyTopic {
+  readonly torreyTopic: string;
+  readonly points: readonly {
+    readonly text: string;
+    readonly refs: readonly { readonly book: string; readonly chapter: number; readonly verseStart: number; readonly verseEnd: number }[];
+  }[];
+}
+
+/** Everything a page is checked against. Nothing here is optional: a missing input must stop the build. */
+export interface AnswerPageInputs {
+  /** `ontology/aliases/answers.yaml`. */
+  readonly contents: string;
+  readonly hymnKeys: ReadonlySet<string>;
+  readonly knownConceptIds: ReadonlySet<string>;
+  /** Lexicon phrases as written and as stored. */
+  readonly lexicon: readonly { readonly conceptId: string; readonly phrase: string; readonly normalized: string }[];
+  /** The corpus being built. */
+  readonly verses: readonly { readonly verseId: number; readonly text: string }[];
+  /** The closed set of theme anchors a page may rest on. */
+  readonly baseAnchors: readonly BaseAnchor[];
+  readonly torrey: {
+    readonly topics: readonly TorreyTopic[];
+    /** `discrepancies.json` and `review-queue.json`: entries whose references are in doubt. */
+    readonly doubted: readonly { readonly topic: string; readonly point: string }[];
+  };
+  /** The frozen files under `ontology/aliases/approved/`, parsed. */
+  readonly approved: readonly {
+    readonly approved?: string;
+    readonly pages?: readonly { readonly id: string; readonly searches: readonly string[]; readonly passages: readonly string[] }[];
+  }[];
+  /** `eval/registers.json`, parsed: what a page must never show. */
+  readonly register: {
+    readonly families: readonly { readonly id: string; readonly barred: readonly string[] }[];
+    readonly harm: readonly {
+      readonly queries: readonly string[];
+      readonly families: readonly string[];
+      readonly barred: readonly { readonly ref: string }[];
+      readonly stay?: readonly { readonly ref: string }[];
+    }[];
+  };
+}
+
+type Range = { readonly start: number; readonly end: number };
+const sameRange = (a: Range | null, b: Range | null): boolean => a !== null && b !== null && a.start === b.start && a.end === b.end;
+const within = (inner: Range, outer: Range): boolean => inner.start >= outer.start && inner.end <= outer.end;
+const overlaps = (a: Range, b: Range): boolean => a.start <= b.end && b.start <= a.end;
+
+/** The verses of a range, or the first one the corpus does not hold. */
+function versesOf(range: Range, present: ReadonlySet<number>, lastVerse: ReadonlyMap<number, number>): number[] | { missing: number } {
+  const verses: number[] = [];
+  for (let id = range.start; id <= range.end;) {
+    const chapter = Math.floor(id / 1000);
+    if (!present.has(id)) return { missing: id };
+    verses.push(id);
+    // Past a chapter's last verse the range goes on in the next one.
+    id = id % 1000 >= lastVerse.get(chapter)! && chapter < Math.floor(range.end / 1000) ? (chapter + 1) * 1000 + 1 : id + 1;
+  }
+  return verses;
+}
+
+/**
+ * Compiles `answers.yaml` into page rows under DOCTRINAL-BASIS 6.2c. Every
+ * rule below is a build error with no warning level: a page replaces or
+ * outranks everything else a search returns, so one that is wrong by any of
+ * them must not exist. It is separate from the hymn path, which it never
+ * touches.
+ */
+export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
+  const { sourceId, entries, errors: shapeErrors } = parseAnswersFile(input.contents);
+  const errors: string[] = [...shapeErrors];
+  const rows: CompiledAliasRow[] = [];
+  if (sourceId !== null && sourceId !== PAGE_SOURCE_ID) errors.push(`${ANSWERS_FILE_NAME}: sourceId must be ${PAGE_SOURCE_ID}`);
+
+  if (entries.length === 0) return { rows, citedSourceIds: [], errors };
+
+  const present = new Set(input.verses.map((verse) => verse.verseId));
+  const lastVerse = new Map<number, number>();
+  for (const id of present) {
+    const chapter = Math.floor(id / 1000);
+    lastVerse.set(chapter, Math.max(lastVerse.get(chapter) ?? 0, id % 1000));
+  }
+  const spoken = input.verses.map((verse) => ({ verseId: verse.verseId, words: ` ${normalizedPhrase(verse.text)} ` }));
+  const anchors = input.baseAnchors.map((anchor) => ({ ...anchor, span: parseAnchorRef(anchor.range) }));
+  const wordings = input.lexicon.map((entry) => ({
+    conceptId: entry.conceptId, asWritten: normalizedPhrase(entry.phrase), tokens: tokenSetKey(entry.normalized.split(' ').filter(Boolean)),
+  }));
+  const seenKeys = new Map<string, string>();
+  const seenIds = new Set<string>();
+
+  for (const entry of entries) {
+    const where = `${ANSWERS_FILE_NAME}: "${entry.id}"`;
+    const bad = (message: string): void => { errors.push(`${where}: ${message}`); };
+    if (seenIds.has(entry.id)) bad('is used twice');
+    seenIds.add(entry.id);
+
+    // The passages, in the order the page shows them.
+    if (entry.passages.length > MAX_PAGE_PASSAGES) bad(`has ${entry.passages.length} passages; a page holds at most ${MAX_PAGE_PASSAGES}`);
+    const read = (ref: string): Range | null => {
+      const span = parseAnchorRef(ref);
+      if (span === null || !ref.includes(':')) { bad(`"${ref}" is not a passage this build can read`); return null; }
+      const verses = versesOf(span, present, lastVerse);
+      if (!Array.isArray(verses)) { bad(`"${ref}" names verse ${verses.missing}, which the corpus does not hold`); return null; }
+      return span;
+    };
+    const spans = entry.passages.map((passage) => read(passage.range));
+    const follows = entry.follow.map(read);
+    for (const [index, span] of spans.entries()) {
+      if (span === null) continue;
+      const twin = spans.findIndex((other, position) => position < index && other !== null && overlaps(other, span));
+      if (twin >= 0) bad(`${entry.passages[index]!.range} overlaps ${entry.passages[twin]!.range}`);
+      const length = (versesOf(span, present, lastVerse) as number[]).length;
+      if (length > MAX_PASSAGE_VERSES && !anchors.some((anchor) => sameRange(anchor.span, span))) {
+        bad(`${entry.passages[index]!.range} is ${length} verses; more than ${MAX_PASSAGE_VERSES} only where a base anchor is exactly that passage`);
+      }
+    }
+    if (entry.mode === 'only' && entry.follow.length > 0) bad('an "only" page has nothing that follows');
+
+    // Each passage's warrant (6.2c rule 2).
+    const page = entry.passages.map((passage, index) => {
+      const span = spans[index]!;
+      const at = passage.range;
+      const none = { warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null };
+      if (passage.theme !== undefined && !anchors.some((anchor) => anchor.concept === passage.theme && sameRange(anchor.span, span))) {
+        bad(`${at}: theme '${passage.theme}' holds no base anchor equal to it`);
+      }
+      const { warrant } = passage;
+      if ('anchor' in warrant) {
+        const claimed = parseAnchorRef(warrant.anchor.range);
+        const held = anchors.find((anchor) => anchor.concept === warrant.anchor.concept && sameRange(anchor.span, claimed));
+        if (held === undefined) bad(`${at}: no base anchor of '${warrant.anchor.concept}' is ${warrant.anchor.range}`);
+        else if (!input.knownConceptIds.has(held.concept)) bad(`${at}: theme '${held.concept}' no longer exists`);
+        else if (span !== null && !within(held.span!, span)) bad(`${at} does not contain the whole of ${warrant.anchor.range}, which warrants it`);
+        return {
+          warrant: 'anchor' as const, warrantConcept: warrant.anchor.concept,
+          warrantStartVerseId: claimed?.start ?? null, warrantEndVerseId: claimed?.end ?? null,
+          warrantSource: held?.source ?? '', warrantLocator: held?.locator ?? '',
+        };
+      }
+      if ('torrey' in warrant) {
+        const { topic, point, range } = warrant.torrey;
+        const cited = parseAnchorRef(range);
+        const named = input.torrey.topics.some((each) => each.torreyTopic === topic && each.points.some((line) =>
+          line.text === point && line.refs.some((ref) => {
+            const book = findBook(ref.book);
+            return book !== undefined && sameRange(cited, {
+              start: makeVerseId(book.id, ref.chapter, ref.verseStart), end: makeVerseId(book.id, ref.chapter, ref.verseEnd),
+            });
+          })));
+        if (!named) bad(`${at}: Torrey's "${topic}" does not cite ${range} for "${point}"`);
+        else if (input.torrey.doubted.some((each) => each.topic === topic && each.point === point)) {
+          bad(`${at}: the dataset lists Torrey's "${topic}", "${point}" as a discrepancy or for review`);
+        } else if (span !== null && !within(cited!, span)) bad(`${at} does not contain the whole of ${range}, which warrants it`);
+        return {
+          ...none, warrant: 'torrey' as const, warrantStartVerseId: cited?.start ?? null, warrantEndVerseId: cited?.end ?? null,
+          warrantSource: 'torrey', warrantLocator: topic,
+        };
+      }
+      const { approved: date, page: pageId } = warrant.maintainer;
+      const shown = input.approved.filter((file) => file.approved === date).flatMap((file) => file.pages ?? []).find((each) => each.id === pageId);
+      if (shown === undefined) bad(`${at}: no page ${pageId} was approved on ${date}`);
+      else {
+        if (!shown.passages.some((ref) => sameRange(parseAnchorRef(ref), span))) bad(`${at} is not on page ${pageId}, approved ${date}`);
+        const searches = new Set(shown.searches.map(normalizedPhrase));
+        for (const key of entry.keys) {
+          if (!searches.has(normalizedPhrase(key))) bad(`${at}: page ${pageId} was not approved for "${key}"`);
+        }
+      }
+      return { ...none, warrant: 'maintainer' as const, warrantSource: PAGE_SOURCE_ID, warrantLocator: `approved ${date}, page ${pageId}` };
+    });
+
+    for (const key of entry.keys) {
+      const normalizedRaw = normalizedPhrase(key);
+      const words = normalizedRaw.split(' ').filter(Boolean);
+      if (words.length === 0) { bad(`key "${key}" normalizes to nothing`); continue; }
+      const previous = seenKeys.get(normalizedRaw);
+      if (previous !== undefined) bad(`key "${key}" is already a key of "${previous}"`);
+      seenKeys.set(normalizedRaw, entry.id);
+      if (input.hymnKeys.has(normalizedRaw)) bad(`key "${key}" is also a hymn key`);
+      if (words.length === 1 && !entry.oneWord) bad(`key "${key}" is one word; the entry must say oneWord: true`);
+      // The reference parser reads nothing without a digit, and a search it reads never reaches a page.
+      if (/[0-9]/.test(key)) bad(`key "${key}" holds a digit and could be read as a Bible reference`);
+
+      // A key that is a theme's own wording takes that theme's page away, so every such theme is named.
+      const tokens = tokenSetKey(significantWords(key));
+      const themes = new Set(wordings
+        .filter((wording) => wording.asWritten === normalizedRaw || (tokens !== '' && wording.tokens === tokens))
+        .map((wording) => wording.conceptId));
+      const replaced = new Set(entry.replacesTheme[key] ?? []);
+      for (const theme of [...themes].sort()) {
+        if (!replaced.has(theme)) bad(`key "${key}" is a wording of theme '${theme}'; replacesTheme must list it`);
+      }
+      for (const theme of replaced) if (!themes.has(theme)) bad(`replacesTheme lists '${theme}' for "${key}", which is not a wording of it`);
+
+      const entryInRegister = input.register.harm.find((each) => each.queries.some((query) => normalizedPhrase(query) === normalizedRaw));
+      if (entryInRegister === undefined) bad(`key "${key}" has no entry in the harm register, so what it must not show is unknown`);
+      const stays = (entryInRegister?.stay ?? []).map((kept) => parseAnchorRef(kept.ref));
+      const barred = [
+        ...(entryInRegister?.barred ?? []).map((bar) => bar.ref),
+        ...(entryInRegister?.families ?? []).flatMap((family) => {
+          const held = input.register.families.find((each) => each.id === family);
+          if (held === undefined) bad(`key "${key}": the harm register has no family "${family}"`);
+          return held?.barred ?? [];
+        }),
+      ].flatMap((ref) => {
+        const span = parseAnchorRef(ref);
+        if (span === null) bad(`key "${key}": the harm register bars "${ref}", which is not a passage`);
+        return span === null || stays.some((kept) => sameRange(kept, span)) ? [] : [span];
+      });
+
+      // A search that is a verse's own words belongs to that verse, unless the entry says how it does not.
+      const holders = words.length < 2 ? [] : spoken.filter((verse) => verse.words.includes(` ${normalizedRaw} `));
+      const quoted = entry.quotes[key];
+      const denied = entry.notAQuotation[key];
+      if (quoted !== undefined && denied !== undefined) bad(`key "${key}" declares both quotes and notAQuotation`);
+      else if (holders.length === 0 && (quoted ?? denied) !== undefined) bad(`key "${key}" declares a quotation, but no verse holds its words`);
+      else if (holders.length > 0 && quoted === undefined && denied === undefined) {
+        bad(`key "${key}" is a run of words in ${holders.length} verse(s), the first ${holders[0]!.verseId}; declare quotes or notAQuotation`);
+      } else if (quoted !== undefined) {
+        const span = parseAnchorRef(quoted);
+        if (span === null || !holders.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end)) {
+          bad(`key "${key}" does not quote ${quoted}`);
+        } else {
+          if (!spans[0] || !within(span, spans[0])) bad(`key "${key}" quotes ${quoted}, which the first passage does not contain`);
+          if (barred.some((bar) => overlaps(bar, span))) bad(`key "${key}" quotes ${quoted}, which is barred for it`);
+        }
+      }
+
+      for (const [index, span] of follows.entries()) {
+        if (span === null) continue;
+        const ref = entry.follow[index]!;
+        if (spans.some((passage) => passage !== null && overlaps(passage, span))) bad(`${ref} follows, but overlaps a passage of the page`);
+        if (follows.some((other, position) => position < index && other !== null && overlaps(other, span))) bad(`${ref} overlaps another follower`);
+        if (barred.some((bar) => overlaps(bar, span))) bad(`${ref} follows, but is barred for "${key}"`);
+      }
+
+      const base = { normalizedRaw, title: entry.id, conceptId: null, sourceId: PAGE_SOURCE_ID, weight: 1, locator: '' };
+      for (const [index, passage] of entry.passages.entries()) {
+        rows.push({
+          ...base, startVerseId: spans[index]?.start ?? null, endVerseId: spans[index]?.end ?? null,
+          page: {
+            kind: 'answer', mode: entry.mode, ordinal: index + 1, ...page[index]!,
+            sameSubject: passage.sameSubject === true, themeConcept: passage.theme ?? null,
+          },
+        });
+      }
+      for (const [index, span] of follows.entries()) {
+        rows.push({
+          ...base, startVerseId: span?.start ?? null, endVerseId: span?.end ?? null,
+          page: {
+            kind: 'follow', mode: entry.mode, ordinal: index + 1, warrant: null, warrantConcept: null, warrantStartVerseId: null,
+            warrantEndVerseId: null, warrantSource: null, warrantLocator: null, sameSubject: false, themeConcept: null,
+          },
+        });
+      }
+    }
+  }
+  return {
+    // A page with an error is never half a page: the build throws on any of them.
+    rows: errors.length > 0 ? [] : rows.sort(compareAliasRows),
+    citedSourceIds: [...new Set(rows.flatMap((row) => [row.sourceId, ...(row.page?.warrantSource ? [row.page.warrantSource] : [])]))].sort(),
+    errors,
+  };
 }

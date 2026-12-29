@@ -7,7 +7,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | IN PROGRESS |
+| 2. Schema 10: page rows | High | IN PROGRESS (candidate with its critic) |
 | 3. The page paths in the engine | High | NOT STARTED |
 | 4. The release database decides | High | NOT STARTED |
 | 5. The rows | High | NOT STARTED |
@@ -67,3 +67,12 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **D12 (minor, a merge that drops the register hides that it existed): fixed after the pass** (`--full-history`), and the same check now covers the frozen files, as the critic suggested, with a test.
 - **To tell Jesse with 1.6:** `plan-lints` should be made a required check before the first page rows merge. Each push is compared with the one before it, so only a required check stops a red push from landing.
 - **Item 2 inputs:** a source build of `86c59fd` is at `/tmp/p01-base/base.db` (sha256 6ed37a20775ada94fb74240408b7bbe0a9eaa6e142c0c8fe93d7246d4fc0a18c, 1,821 editorial anchors and 105 crowd-vote anchors), from its own worktree `/tmp/p01-base/repo`.
+
+### 2026-12-29 18:58 Eastern: Item 2 candidate, with the critic
+
+- **Built:** schema 10 and its checks (`pipeline/src/schema.ts`), the page compiler and its refusals (`pipeline/src/importers/aliasImporter.ts`), the loader both builds share (`pipeline/src/loadAnswerPages.ts`), the fingerprint and coherence checks (`pipeline/src/buildAliasLayer.ts`), `ontology/aliases/answers.yaml` (no pages yet), `ontology/aliases/anchors-base.json` with its generator, clause 6.2c with the 6.3 and 6.4 sentences word for word, the `standard-curation` source and its review row, the three guides.
+- **Proof:** pipeline 423 passed (4 skipped); eval passes except the standing baseline failure (775 passed in the full run; the two source-label tests that failed there pass after the label was added, 83 of 83 in the three files re-run); engine 199; workbench 807 (1 skipped); type check exit 0; the lint passes. Fixture gates: `evidence/build/item2-gates.txt` (only G1's count moves, 23 to 24 sources). Source builds: `evidence/build/item2-identity.txt` (same layer fingerprint as 86c59fd; the v0.14.0 data still gives 21fb9767; every earlier column of every table equal except the schema number and two build times).
+- **Trial of line 2.9 on the 19 approved pages:** nothing refused once declared; 166 searches, 1,471 rows; `replacesTheme` on 37 keys of 9 pages, `notAQuotation` on 5 keys, `oneWord` on pages A and DS. The committed run comes with Item 5's script. The plan's counts of 6 and 5 include the lead pages.
+- **Brought forward from Item 3, because the evaluation cannot open the fixture database without them:** `'10'` in `SUPPORTED_SCHEMA_VERSIONS` (`engine/src/createEngine.ts`) and the bare source label in `sourceLabel()` (`engine/src/intents/concept.ts`), in the wording Jesse approved. No result changes, so `ENGINE_VERSION` waits for Item 3.
+- **Builder's choices the plan left open:** a `same_subject` column (written `sameSubject: true`, anchor warrants only) carries M2's condition to the engine; the record must then hold two readers for that theme, and the lint checks it.
+- **Known until Item 3:** the engine still reads every alias row, so no page row may be in a build before Item 3 makes the other callers ignore them.

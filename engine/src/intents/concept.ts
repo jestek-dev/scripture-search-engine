@@ -468,6 +468,9 @@ function sourceLabel(sourceId: string): string {
       // says both halves — whose judgment (ours) and what class of source
       // (a public-domain hymn index) — so a reader can weigh it.
       return 'LH editorial (public-domain hymn index)';
+    case 'standard-curation':
+      // Whole-search pages (P01 Release A): DOCTRINAL-BASIS clause 6.2c.
+      return 'Project curation under the connection standard';
     case 'openbible-topics':
       return 'OpenBible topical votes (CC BY)';
     case 'openbible-xrefs':

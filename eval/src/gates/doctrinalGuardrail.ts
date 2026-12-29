@@ -165,7 +165,9 @@ export interface GuardrailPageRow {
 
 /** Every passage and follower of every page. A reference it cannot read stops the scan: skipping one would hide it. */
 export function guardrailPageRows(
-  entries: readonly Pick<AnswerEntrySource, 'id' | 'keys' | 'passages' | 'follow'>[],
+  entries: readonly (Pick<AnswerEntrySource, 'id' | 'keys' | 'follow'> & {
+    readonly passages: readonly { readonly range: string }[];
+  })[],
 ): readonly GuardrailPageRow[] {
   return entries.flatMap((entry) =>
     [...entry.passages.map((passage) => passage.range), ...entry.follow].map((ref) => {

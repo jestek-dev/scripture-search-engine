@@ -120,6 +120,22 @@ Tell the user:
 - anything you were unsure about theologically — you are drafting, they are
   admitting
 
+## When one search returns something harmful
+
+A search that leads with a hostile verse, or with a command that would be wrong for
+the person typing it, is not always a missing concept. If it needs a page of its own,
+follow `docs/DOCTRINAL-BASIS.md` 6.2c and the "Whole-search pages" part of
+`ontology/aliases/README.md`:
+
+- Measure the harm first and write down the verse and its position. A page is never
+  added because a search is merely thin.
+- Every passage needs a warrant: a theme anchor held at the recorded base, a Torrey
+  entry, or the maintainer's own approval. You cannot warrant one yourself.
+- Two readers in separate sessions, the second told to refute. If either doubts the
+  page, it does not ship.
+- Never change a page the maintainer approved, and never write one for a search made
+  in distress: those are chosen with the maintainer. Bring the doubt to them.
+
 ## Ingesting a new exposition source
 
 For public-domain commentaries and sermons (alignment tier 1 — works that
