@@ -1,0 +1,225 @@
+{
+ "packet": 2,
+ "reader": "second",
+ "themes": [
+  {
+   "id": "backsliding",
+   "passages": [
+    {
+     "p": "P6",
+     "ref": "Hebrews 12:15",
+     "first": "widen to Hebrews 12:12-17",
+     "mine": "widen",
+     "span": "Hebrews 12:14-15",
+     "reason": "Widening is right, because 12:15 is mid-sentence, but the span is wrong. Ending at 12:17 adds Esau, who 'found no place for a change of mind though he sought it diligently with tears', which is the very misreading (God refuses the penitent) that the first reader lists as the danger. 12:14-15 supplies the main clause and the congregational duty without importing it."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "drifting from god",
+     "issue": "withhold",
+     "first": "P1, P3, P7",
+     "mine": "P1, P3, P4, P7",
+     "reason": "The first reader withholds P1 and P3 because they describe decisive repudiation and not gradual neglect. Judges 2:11-19 fails the same test: Israel 'abandoned the LORD' for Baal (2:12-13) and 'quickly turned away' (2:17), and it tells a person who feels distant that 'the LORD's hand was against them for evil' (2:15)."
+    },
+    {
+     "wording": "left the faith",
+     "issue": "lead",
+     "first": "lead_ok yes (P1)",
+     "mine": "no; P9, in the span Jeremiah 31:18-22",
+     "reason": "The first reader itself says this wording may be about someone the searcher loves and that the set answers only with warnings, yet approves 'it is impossible to renew them again to repentance' as the first thing shown. The writer addresses that to a congregation he is persuaded better things of (6:9), not to a relative as a verdict on an absent person. P9 in its span shows God still remembering and calling those who went away. P1 stays on the page."
+    }
+   ],
+   "selection": {
+    "first": "one-sided",
+    "mine": "thin",
+    "reason": "The first reader's own note says the set is one-sided 'in tone more than in tradition'. On a disputed theme the METHOD uses the word for one tradition's selection, so the verdict will be read as saying the warnings need a perseverance counterweight. The real gap is the call to return and restoration (Jeremiah 3:12-14, 3:22; Hosea 14:1-4; James 5:19-20), on which the traditions do not differ. If 1 John 2:19 is considered as a direct word on those who left, then Luke 8:13 ('they believe for a while, then fall away'), 1 Timothy 4:1 and Hebrews 3:12-14 are just as direct and were not listed. The candidate list as it stands leans to one side.",
+    "considered_rejected": [
+     {
+      "ref": "John 10:27-29",
+      "reason": "It speaks of the security of Christ's sheep and says nothing about backsliding, falling away or returning. Its only work beside Hebrews 6 and 10 would be to answer them on perseverance, which is a side of a disputed matter."
+     },
+     {
+      "ref": "1 John 2:19",
+      "reason": "Not to be considered alone. It is about particular opponents ('antichrists', 2:18), and as a general account of all who leave it is one tradition's explanation. Weigh it only together with Luke 8:13, 1 Timothy 4:1 and Hebrews 3:12-14, or leave all four out."
+     }
+    ]
+   }
+  },
+  {
+   "id": "head-coverings",
+   "passages": [],
+   "wordings": []
+  },
+  {
+   "id": "empowered-by-the-spirit",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "empowered by the spirit",
+     "issue": "sense",
+     "first": "broader",
+     "mine": "same",
+     "reason": "The wording is the theme's own label, so it cannot be broader than the theme. What the first reader describes is a set too narrow for its label, which is a selection fault (thin) and is already recorded there."
+    },
+    {
+     "wording": "empowered by the spirit",
+     "issue": "withhold",
+     "first": "none",
+     "mine": "P6",
+     "reason": "Judges 13:25 says only that the Spirit 'began to move him'. The first reader concedes it 'names no power given or work done', so it does not support this wording, though it may stay under the theme as the opening of the Samson account."
+    },
+    {
+     "wording": "the spirit of the lord came mightily",
+     "issue": "withhold",
+     "first": "none",
+     "mine": "P6",
+     "reason": "Judges 13:25 does not say that the Spirit came mightily, or came on Samson. It reports a first stirring."
+    },
+    {
+     "wording": "the spirit of the lord came on him",
+     "issue": "withhold",
+     "first": "none",
+     "mine": "P6",
+     "reason": "Same reason: 'began to move him' is not the event this wording names."
+    },
+    {
+     "wording": "the spirit of the lord came on him",
+     "issue": "lead",
+     "first": "lead_ok yes (P1)",
+     "mine": "no; P2",
+     "reason": "The first reader's own reason says Judges 3:10 has these words exactly ('The LORD's Spirit came on him'), then approves Gideon's verse, which has 'came on Gideon'. It ruled the other way on the same facts for 'came mightily'."
+    }
+   ],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "Verdict agreed, but a direct New Testament text was missed. Hebrews 11:32-34 names Gideon, Samson and Jephthah and says that through faith they 'subdued kingdoms' and 'from weakness were made strong'. The six identical nt_application entries (Luke 24:49, Acts 1:8, Acts 2:16-18) are a contrast with these accounts and not the New Testament's use of them. Hebrews 11:32-34 should be the first candidate considered; it answers 'How does the New Testament read these judges?'. It does not name Othniel, and it does not mention the Spirit.",
+    "considered_rejected": []
+   }
+  },
+  {
+   "id": "redeemer",
+   "passages": [],
+   "wordings": []
+  },
+  {
+   "id": "sacrifice-and-atonement",
+   "passages": [
+    {
+     "p": "P3",
+     "ref": "Leviticus 16:29-30",
+     "first": "keep",
+     "mine": "widen",
+     "span": "Leviticus 16:29-34",
+     "reason": "The two verses alone command Israel to 'afflict your souls' and do no work, 'for on this day shall atonement be made for you', and mention neither priest, offering nor blood. Shown so, self-denial appears to be what cleanses. 16:32-34 says who makes the atonement, for whom, and that it is once a year, which is the point Hebrews 9-10 takes up."
+    },
+    {
+     "p": "P5",
+     "ref": "Numbers 15:25",
+     "first": "widen to Numbers 15:22-31",
+     "mine": "keep",
+     "reason": "The limit said to be 'easily missed' is stated twice in the verse itself: 'for it was an error' and 'for their error'. A ten-verse span buries it and brings in 15:30-31 ('utterly cut off'), which opens a new misreading, that deliberate sin has no forgiveness, on a page with nothing from the New Testament to answer it."
+    }
+   ],
+   "wordings": []
+  },
+  {
+   "id": "messianic-prophecy",
+   "passages": [
+    {
+     "p": "P5",
+     "ref": "Isaiah 7:14",
+     "first": "widen to Isaiah 7:10-17",
+     "mine": "keep",
+     "reason": "Matthew 1:22-23 applies this single verse to the birth of Jesus, so it supports the theme as it stands. The first reader kept Psalm 16:10 and Psalm 40:6-8 on exactly that ground although their own settings raise the same question (40:12, 'my iniquities'). The setting with Ahaz and the question of a nearer fulfilment belong in a note; eight verses about two kings and Assyria bury the verse."
+    },
+    {
+     "p": "P11",
+     "ref": "Zechariah 6:12-13",
+     "first": "widen to Zechariah 6:9-15",
+     "mine": "widen",
+     "span": "Zechariah 6:11-13",
+     "reason": "The missing addressee and the crowning are both in 6:11. 6:9-10 and 6:14 add only the names of the donors and those who receive the crowns, and 6:15 adds a condition on the hearers' obedience that would need its own explanation."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "old testament prophecies about christ",
+     "issue": "lead",
+     "first": "lead_ok yes (P1)",
+     "mine": "no; P4",
+     "reason": "This wording asks for texts about Christ. By the first reader's own account Jeremiah 33:14-16 is not quoted in the New Testament, and its closing name is given to the city ('she will be called'). Psalm 110:1-4 is applied to the Messiah by Jesus himself (Matthew 22:41-45) and to the risen Jesus by Peter (Acts 2:34-36). P1 is sound and stays; it leads rightly for the Branch wordings."
+    },
+    {
+     "wording": "prophecies about jesus",
+     "issue": "lead",
+     "first": "lead_ok yes (P1)",
+     "mine": "no; P4",
+     "reason": "Same reason, and more strongly, since the wording names Jesus."
+    }
+   ],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "Thin is right for want of Isaiah 52:13-53:12. The christ_centre value 'incomplete' is not: the first reader says 'the passages themselves point to Christ', records New Testament use for most of them, and the theme's label is the Messiah. The METHOD says a passage need not mention Jesus to be sound. That field should read 'sound', and the missing chapter belongs under selection only.",
+    "considered_rejected": []
+   }
+  },
+  {
+   "id": "revival-and-reformation",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "2 Chronicles 7:14",
+     "first": "widen to 2 Chronicles 7:12-22",
+     "mine": "widen",
+     "span": "2 Chronicles 7:12-16",
+     "reason": "7:12-16 already gives everything the misreading drops: the LORD's answer to Solomon, 'this place', the drought, locusts and pestilence, and the promise about prayer in the temple. 7:17-22 turns to Solomon's throne and the threat of exile, and buries the verse in eleven."
+    },
+    {
+     "p": "P3",
+     "ref": "Habakkuk 3:2",
+     "first": "doubt",
+     "mine": "remove",
+     "reason": "It can be settled from the book. God's 'work' is named in 1:5-6 as the raising of the Chaldeans, 3:3-15 recalls his coming in judgment and rescue, and 3:16 waits for the day of trouble. Nothing asks for renewed devotion among his people; the link rests on an older rendering, 'revive thy work'. The first reader also withholds it from all five wordings, which is removal under another name. The verse is sound for prayer, awe and mercy in judgment."
+    },
+    {
+     "p": "P6",
+     "ref": "Nehemiah 13:30-31",
+     "first": "widen to Nehemiah 13:23-31",
+     "mine": "remove",
+     "reason": "The proposed span does not cure the fault it names. It adds 13:25, where Nehemiah curses men, strikes them and pulls out their hair, and it still ends on 'cleansed them from all foreigners', where 'them' is the defiled priesthood of 13:28-29. It records one governor's enforcement after the people had relapsed, not a revival, and the first reader withholds it from every wording that leads here."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "returning to god as a nation",
+     "issue": "lead",
+     "first": "better_lead P4",
+     "mine": "P1, shown as 2 Chronicles 7:12-16",
+     "reason": "2 Kings 23:1-3 is a worse lead for a person thinking of their own country: a king gathers the people and commits them to a covenant, which invites the inference the first reader itself warns of (that a state should impose faith), and 23:26 says the wrath was not turned away. P1 speaks directly of a people turning, and its span states plainly to whom it was said."
+    }
+   ]
+  },
+  {
+   "id": "trust-in-god",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "trust",
+     "issue": "sense",
+     "first": "broader",
+     "mine": "ambiguous",
+     "reason": "The reason given, that it may be about trusting people or being trustworthy, is another common sense of the word, which is the METHOD's definition of ambiguous. The first reader classed 'confidence' as ambiguous on the same ground."
+    }
+   ],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "Thin is fair because waiting dominates and direct trust texts such as Psalm 62:8 and John 14:1 are absent. The christ_centre value 'incomplete' is not earned: the first reader says 'each passage is sound' and faults only the lack of a New Testament text, while the METHOD says a passage need not mention Jesus to be sound. Trusting the LORD here is what the New Testament commends (1 Peter 2:23, 4:19; Hebrews 12:5-6), and nothing in the set pulls away from Christ. It should read 'sound'.",
+    "considered_rejected": []
+   }
+  }
+ ]
+}

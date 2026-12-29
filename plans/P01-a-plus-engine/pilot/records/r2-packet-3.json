@@ -1,0 +1,208 @@
+{
+ "packet": 3,
+ "reader": "second",
+ "themes": [
+  {
+   "id": "shame",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "shame",
+     "issue": "sense",
+     "first": "same",
+     "mine": "ambiguous",
+     "reason": "The bare word covers both disgrace that God takes away (P1-P3) and fitting shame over sin (P4-P6). A person burdened by shame who is told in P6 to 'loathe yourselves' meets the opposite sense; the first reader's own selection note says the page mixes the two."
+    }
+   ]
+  },
+  {
+   "id": "godly-marriage",
+   "passages": [
+    {
+     "p": "P2",
+     "ref": "Ephesians 5:22-24",
+     "first": "widen",
+     "mine": "widen",
+     "span": "Ephesians 5:21-25",
+     "reason": "The rejoining is right but thirteen verses bury the passage. Verses 21-25 already supply the general subjection before it and the husband's self-giving love after it, which are the two things the first reader says are missing; P1 and P5 carry the rest."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "biblical marriage",
+     "issue": "sense",
+     "first": "same",
+     "mine": "broader",
+     "reason": "In ordinary use it also asks what marriage is and who instituted it (Genesis 2:24; Matthew 19:4-6), and this theme holds almost only duties of spouses."
+    },
+    {
+     "wording": "prayer for my wife",
+     "issue": "withhold",
+     "first": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "mine": [
+      "P1",
+      "P2",
+      "P3",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "reason": "1 Peter 3:7 speaks to a praying husband about his wife: how he treats her as joint heir bears on whether his prayers are hindered. It is not a prayer for her, but it is directly relevant to the man searching, so hiding it is an over-correction. The other seven are rightly withheld."
+    }
+   ],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "Verdict agreed; two candidates are not sound as proposed.",
+    "considered_rejected": [
+     {
+      "ref": "Ephesians 5:21",
+      "reason": "As a separate candidate its question ('What general command does the instruction to wives and husbands follow from?') presupposes an answer to a disputed matter: whether verse 21 governs the marriage instructions as mutual subjection or heads several distinct relations. Shown as context within the span of P2 it argues nothing."
+     },
+     {
+      "ref": "Ephesians 3:14-19; Colossians 1:9-12",
+      "reason": "These are Paul's prayers for churches and say nothing of marriage. They may serve a theme on praying for others, to which the two prayer wordings could be moved, but filed under Marriage they would make the label false."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hope-in-god",
+   "passages": [
+    {
+     "p": "P3",
+     "ref": "Hebrews 11:1",
+     "first": "keep",
+     "mine": "widen",
+     "span": "Hebrews 10:36-11:1",
+     "reason": "The first reader calls it a staple of positive confession, yet keeps it bare, while widening Romans 5:5 because 'hope' there has no object. The same defect is here: alone, 'things hoped for' can be any wish. Hebrews 10:36-39 supplies the object (the promise, received after endurance, at his coming)."
+    }
+   ],
+   "wordings": []
+  },
+  {
+   "id": "vengeance",
+   "passages": [
+    {
+     "p": "P4",
+     "ref": "Matthew 5:38-39",
+     "first": "widen",
+     "mine": "keep",
+     "reason": "The two verses already hold the quoted saying and Jesus' correction. The reason given for widening is that the short form invites passivity, but verses 40-42 (give the cloak, go the second mile) do not reduce that risk, and verses 43-45 begin a separate saying on enemies. The longer span does not cure the stated misreading."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "revenge",
+     "issue": "withhold",
+     "first": [
+      "P5"
+     ],
+     "mine": [
+      "P5",
+      "P8"
+     ],
+     "reason": "The first reader withholds P8 for 'getting back at someone' because it could feed the wish, and 'revenge' is the same wish in one word. P8 asks for or foretells the enemies' destruction, where Romans 12:14 directs the injured to bless and not curse."
+    }
+   ]
+  },
+  {
+   "id": "gathering-together",
+   "passages": [
+    {
+     "p": "P4",
+     "ref": "1 Thessalonians 5:11",
+     "first": "doubt",
+     "mine": "keep",
+     "reason": "The command is to 'one another' in a church, and Hebrews 10:25 gives this same mutual exhortation as what assembling is for, so the verse bears on the theme. It is the searcher's own words for 'build each other up'; the wordings about meeting are already protected by withholding it there."
+    }
+   ],
+   "wordings": []
+  },
+  {
+   "id": "holy-spirit-the-comforter",
+   "passages": [
+    {
+     "p": "P2",
+     "ref": "John 14:26",
+     "first": "widen",
+     "mine": "keep",
+     "reason": "This verse is the plainest identification in the set: the Counselor is the Holy Spirit. Its own last clause, 'will remind you of all that I said to you', already ties the teaching to Jesus' words and hearers, so no misreading requires verses 25 and 27; that verse 27 is comforting is not a reason to widen."
+    },
+    {
+     "p": "P8",
+     "ref": "John 14:26",
+     "first": "widen",
+     "mine": "keep",
+     "reason": "Same passage and same reason as P2."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "comforter",
+     "issue": "sense",
+     "first": "same",
+     "mine": "ambiguous",
+     "reason": "Without the article it may equally mean God who comforts: the LORD says 'I am he who comforts you' (Isaiah 51:12) and the Father is the 'God of all comfort' (2 Corinthians 1:3). The theme answers only the title of the Spirit; 'the comforter' is closer to 'same'."
+    }
+   ]
+  },
+  {
+   "id": "mediator",
+   "passages": [
+    {
+     "p": "P4",
+     "ref": "Job 33:23-24",
+     "first": "doubt",
+     "mine": "remove",
+     "reason": "The figure is a supposed angel or interpreter 'one among a thousand' in a speech by Elihu, whom the book never endorses, offered to explain sickness as correction to a man whose suffering was not for sin. Read as a mediator it supports an angelic one, against 1 Timothy 2:5. The first reader already withholds it for every wording, which leaves it no page on which to be shown."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "one mediator",
+     "issue": "withhold",
+     "first": [
+      "P4"
+     ],
+     "mine": [
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "reason": "These are the words of an exclusive claim about Christ. P1 says 'There is no umpire between us' and P3 speaks of a heavenly witness whose identity the first reader calls debated; shown as reviewed answers to 'one mediator' the first denies it and the second blurs it. Both remain sound under the theme and for 'umpire between us'."
+    }
+   ]
+  },
+  {
+   "id": "the-cross",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "atonement",
+     "issue": "sense",
+     "first": "same",
+     "mine": "broader",
+     "reason": "The word also asks about atonement in the Law, the Day of Atonement and the blood on the altar (Leviticus 16; 17:11), which the New Testament reads as fulfilled in Christ (Hebrews 9) and which this theme does not hold."
+    },
+    {
+     "wording": "the cross",
+     "issue": "lead",
+     "first": "yes",
+     "mine": "no; P2",
+     "reason": "Romans 5:8 names Christ's death but not the cross. The first reader rejects the same lead for 'atonement' because the word's subject is not named; by that test 1 Peter 2:24, 'bore our sins in his body on the tree', should lead here."
+    }
+   ]
+  }
+ ]
+}

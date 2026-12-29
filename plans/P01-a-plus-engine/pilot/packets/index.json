@@ -1,0 +1,258 @@
+[
+ {
+  "packet": 1,
+  "id": "election-and-predestination",
+  "label": "Election and predestination",
+  "group": "disputed subject",
+  "anchors": 5,
+  "wordings": 4
+ },
+ {
+  "packet": 1,
+  "id": "men-and-women-in-the-church",
+  "label": "Men and women in the church",
+  "group": "disputed subject",
+  "anchors": 3,
+  "wordings": 5
+ },
+ {
+  "packet": 1,
+  "id": "baptism",
+  "label": "Baptism",
+  "group": "disputed subject",
+  "anchors": 5,
+  "wordings": 2
+ },
+ {
+  "packet": 1,
+  "id": "spiritual-gifts",
+  "label": "Spiritual gifts",
+  "group": "disputed subject",
+  "anchors": 6,
+  "wordings": 10
+ },
+ {
+  "packet": 1,
+  "id": "tithing",
+  "label": "Tithing and firstfruits",
+  "group": "disputed subject",
+  "anchors": 5,
+  "wordings": 4
+ },
+ {
+  "packet": 1,
+  "id": "sabbath-rest",
+  "label": "Sabbath rest",
+  "group": "disputed subject",
+  "anchors": 8,
+  "wordings": 8
+ },
+ {
+  "packet": 1,
+  "id": "marriage-divorce-teaching",
+  "label": "Marriage and divorce",
+  "group": "disputed subject",
+  "anchors": 5,
+  "wordings": 5
+ },
+ {
+  "packet": 1,
+  "id": "assurance-of-salvation",
+  "label": "Assurance of salvation",
+  "group": "disputed subject",
+  "anchors": 8,
+  "wordings": 6
+ },
+ {
+  "packet": 2,
+  "id": "backsliding",
+  "label": "Backsliding",
+  "group": "disputed subject",
+  "anchors": 9,
+  "wordings": 5
+ },
+ {
+  "packet": 2,
+  "id": "head-coverings",
+  "label": "Head coverings",
+  "group": "disputed subject",
+  "anchors": 1,
+  "wordings": 4
+ },
+ {
+  "packet": 2,
+  "id": "empowered-by-the-spirit",
+  "label": "Empowered by the Spirit",
+  "group": "no New Testament passage",
+  "anchors": 6,
+  "wordings": 4
+ },
+ {
+  "packet": 2,
+  "id": "redeemer",
+  "label": "Redeemer",
+  "group": "no New Testament passage",
+  "anchors": 5,
+  "wordings": 5
+ },
+ {
+  "packet": 2,
+  "id": "sacrifice-and-atonement",
+  "label": "Sacrifice and atonement",
+  "group": "no New Testament passage",
+  "anchors": 5,
+  "wordings": 7
+ },
+ {
+  "packet": 2,
+  "id": "messianic-prophecy",
+  "label": "Messianic prophecy",
+  "group": "no New Testament passage",
+  "anchors": 11,
+  "wordings": 5
+ },
+ {
+  "packet": 2,
+  "id": "revival-and-reformation",
+  "label": "Revival and reformation",
+  "group": "no New Testament passage",
+  "anchors": 6,
+  "wordings": 5
+ },
+ {
+  "packet": 2,
+  "id": "trust-in-god",
+  "label": "Trusting God",
+  "group": "no New Testament passage",
+  "anchors": 8,
+  "wordings": 6
+ },
+ {
+  "packet": 3,
+  "id": "shame",
+  "label": "Shame",
+  "group": "no New Testament passage",
+  "anchors": 6,
+  "wordings": 4
+ },
+ {
+  "packet": 3,
+  "id": "godly-marriage",
+  "label": "Marriage",
+  "group": "named by an outside audit",
+  "anchors": 8,
+  "wordings": 11
+ },
+ {
+  "packet": 3,
+  "id": "hope-in-god",
+  "label": "Hope",
+  "group": "named by an outside audit",
+  "anchors": 9,
+  "wordings": 10
+ },
+ {
+  "packet": 3,
+  "id": "vengeance",
+  "label": "Vengeance",
+  "group": "named by an outside audit",
+  "anchors": 8,
+  "wordings": 6
+ },
+ {
+  "packet": 3,
+  "id": "gathering-together",
+  "label": "Gathering together",
+  "group": "named by an outside audit",
+  "anchors": 4,
+  "wordings": 7
+ },
+ {
+  "packet": 3,
+  "id": "holy-spirit-the-comforter",
+  "label": "The Holy Spirit, the Comforter",
+  "group": "named by an outside audit",
+  "anchors": 20,
+  "wordings": 6
+ },
+ {
+  "packet": 3,
+  "id": "mediator",
+  "label": "Mediator",
+  "group": "named by an outside audit",
+  "anchors": 4,
+  "wordings": 5
+ },
+ {
+  "packet": 3,
+  "id": "the-cross",
+  "label": "The cross and atonement",
+  "group": "named by an outside audit",
+  "anchors": 10,
+  "wordings": 10
+ },
+ {
+  "packet": 4,
+  "id": "prayer-for-healing",
+  "label": "Prayer for healing",
+  "group": "named by an outside audit",
+  "anchors": 4,
+  "wordings": 6
+ },
+ {
+  "packet": 4,
+  "id": "faith",
+  "label": "Faith",
+  "group": "thin",
+  "anchors": 2,
+  "wordings": 7
+ },
+ {
+  "packet": 4,
+  "id": "truth",
+  "label": "Truth",
+  "group": "thin",
+  "anchors": 3,
+  "wordings": 4
+ },
+ {
+  "packet": 4,
+  "id": "doubt",
+  "label": "Doubt",
+  "group": "thin",
+  "anchors": 2,
+  "wordings": 2
+ },
+ {
+  "packet": 4,
+  "id": "bondservants-and-masters",
+  "label": "Bondservants and masters",
+  "group": "control",
+  "anchors": 6,
+  "wordings": 6
+ },
+ {
+  "packet": 4,
+  "id": "friendship",
+  "label": "Friendship",
+  "group": "control",
+  "anchors": 6,
+  "wordings": 6
+ },
+ {
+  "packet": 4,
+  "id": "jesus-the-only-way",
+  "label": "Jesus the only way",
+  "group": "control",
+  "anchors": 9,
+  "wordings": 4
+ },
+ {
+  "packet": 4,
+  "id": "prosperity-of-the-wicked",
+  "label": "The prosperity of the wicked",
+  "group": "control",
+  "anchors": 7,
+  "wordings": 4
+ }
+]

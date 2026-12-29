@@ -1,0 +1,291 @@
+{
+ "packet": 1,
+ "reader": "second",
+ "themes": [
+  {
+   "id": "election-and-predestination",
+   "passages": [
+    {
+     "p": "P3",
+     "ref": "Ephesians 1:11",
+     "first": "widen (Ephesians 1:11-14)",
+     "mine": "keep",
+     "reason": "The verse is not misread alone: it says 'in him', 'foreordained' and 'according to the purpose of him', and speaks directly to the theme. The stated ground for widening, that foreordaining must be shown with the hearing and believing of verse 13, adds a counterweight on the very point faithful traditions dispute, and it was not asked of P1 or P2."
+    }
+   ],
+   "wordings": [],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "The verdict is right, but three candidates do not speak of God's choosing by name and are the standard proof texts of the two sides. The method allows no passage added to argue a side; Romans 9-11, 1 Peter 1:1-2 and 2 Peter 1:10 name election themselves.",
+    "considered_rejected": [
+     {
+      "ref": "1 Timothy 2:3-6",
+      "reason": "It concerns prayer for all people and God's desire that all be saved. It does not mention choosing, and under this theme it would work as one side's reply."
+     },
+     {
+      "ref": "2 Peter 3:9",
+      "reason": "It explains why the Lord's coming seems slow. It does not mention choosing, and under this theme it would work as one side's reply."
+     },
+     {
+      "ref": "John 6:37-40",
+      "reason": "It speaks of the Father's giving and of coming to the Son, not of election by name. The question set for it, how giving and believing stand together, is the disputed question itself; it is used as the other side's proof text."
+     }
+    ]
+   }
+  },
+  {
+   "id": "men-and-women-in-the-church",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "1 Timothy 2:11-12",
+     "first": "widen (1 Timothy 2:8-15)",
+     "mine": "widen",
+     "span": "1 Timothy 2:11-15",
+     "reason": "The instruction and its reasons ('For Adam was formed first') are verses 11-15. Verses 8-10, on prayer and adornment, do not alter the sense of verses 11-12, and adding them puts in front of the searcher the very verses the first reader withholds as P2 for four wordings."
+    },
+    {
+     "p": "P3",
+     "ref": "1 Timothy 2:13-15",
+     "first": "widen (1 Timothy 2:8-15)",
+     "mine": "widen",
+     "span": "1 Timothy 2:11-15",
+     "reason": "The reason needs its instruction, which begins at verse 11. Verses 8-10 are not needed and bring back the withheld P2."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "women teaching in the bible",
+     "issue": "lead",
+     "first": "no; better lead 'none of them'",
+     "mine": "yes",
+     "reason": "The wording has two ordinary senses, women who teach and what is said about women teaching. Verse 12 speaks directly to the second, so its lead suits one real sense of the search; what is missing is a selection fault, not a fault in this passage."
+    }
+   ],
+   "selection": {
+    "first": "one-sided",
+    "mine": "thin",
+    "reason": "The set is one paragraph cut in three, not one tradition's choice among the texts. What is missing falls on every side of the dispute: 1 Corinthians 14:34 and 1 Timothy 3 as well as Acts 2, Acts 18 and Romans 16. To call the paragraph 'one-sided' treats a text every tradition must receive as the property of one of them.",
+    "considered_rejected": [
+     {
+      "ref": "Acts 18:24-26",
+      "reason": "The text is a fair candidate, but the question is not: 'Did a woman take part in explaining the way of God to a man?' is framed as a reply to 1 Timothy 2:12. The text says Priscilla and Aquila took Apollos aside and explained the way more accurately; ask who instructed him, and in what setting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "baptism",
+   "passages": [
+    {
+     "p": "P2",
+     "ref": "Matthew 28:19",
+     "first": "widen (Matthew 28:18-20)",
+     "mine": "keep",
+     "reason": "The verse is a complete and plain command from the risen Jesus, already joined to making disciples, and no one is misled about baptism by reading it alone. Verses 18 and 20 are helpful, not required, which is the standard the first reader itself applied to Mark 2:27-28."
+    },
+    {
+     "p": "P3",
+     "ref": "Acts 2:38",
+     "first": "widen (Acts 2:36-41)",
+     "mine": "widen",
+     "span": "Acts 2:36-38",
+     "reason": "The verse needs the question it answers and the Christ it names, which are verses 36-37. Running on to verse 41 brings in 'your children' (v. 39) and 'those who gladly received his word were baptized' (v. 41), the two lines argued over in the dispute about who is baptized. The reason given, that those who received the word are omitted, is one side's point in it."
+    },
+    {
+     "p": "P4",
+     "ref": "Galatians 3:27",
+     "first": "widen (Galatians 3:26-29)",
+     "mine": "widen",
+     "span": "Galatians 3:26-27",
+     "reason": "The needed correction is 'through faith in Christ Jesus' in verse 26. Verses 28-29 turn to unity and Abraham's heirs and only bury the verse on baptism."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "baptized into christ",
+     "issue": "withhold",
+     "first": "P2, P3, P5",
+     "mine": [],
+     "reason": "Baptism in the name of Jesus Christ (Acts 2:38), into the discipleship he commands (Matthew 28:19) and saving through his resurrection (1 Peter 3:21) is the same subject. Hiding them separates union with Christ from water baptism, itself a disputed reading of Romans 6 and Galatians 3. The lead is already right, and no such withholding was made for the quoted wording 'what God has joined together'."
+    }
+   ],
+   "selection": {
+    "first": "fair",
+    "mine": "fair",
+    "reason": "The verdict stands; one candidate is misframed.",
+    "considered_rejected": [
+     {
+      "ref": "1 Corinthians 1:13-17",
+      "reason": "Paul's subject is division over leaders ('Were you baptized into the name of Paul?'), not the place of baptism beside the cross. The question set for it makes verse 17 argue the dispute over how necessary baptism is."
+     }
+    ]
+   }
+  },
+  {
+   "id": "spiritual-gifts",
+   "passages": [
+    {
+     "p": "P4",
+     "ref": "Acts 2:1-4",
+     "first": "widen (Acts 2:1-11)",
+     "mine": "widen",
+     "span": "Acts 2:1-6",
+     "reason": "Verse 6 already says that everyone heard them in his own language, which is all the widening is for. Verses 7-11 are mainly the crowd's amazement and a list of nations, and bury the event."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "speaking in tongues",
+     "issue": "lead",
+     "first": "no; better lead P4",
+     "mine": "no; better lead P6",
+     "reason": "1 Corinthians 14:1-5 is the set's only teaching on speaking in another language, and names it repeatedly; Acts 2 narrates one event. The first reader chose P6 for 'gift of tongues' and P4 for this near-synonym without giving a reason."
+    },
+    {
+     "wording": "what are my gifts",
+     "issue": "withhold",
+     "first": "P4, P5",
+     "mine": [
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "reason": "In Ephesians 4:11-12 the gifts are persons Christ gave to the church. The first reader names 'abilities to discover in oneself' as its wrong inference, and this wording invites exactly that."
+    }
+   ],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "The verdict is right, and 1 Corinthians 12 is the missing chapter; one candidate argues the disputed matter.",
+    "considered_rejected": [
+     {
+      "ref": "1 Corinthians 13:8-12",
+      "reason": "The question 'When will prophecies and languages cease?' is the section 4 dispute itself. Paul's point in context is that love never fails; as a candidate it would be there to settle continuation or cessation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "tithing",
+   "passages": [
+    {
+     "p": "P4",
+     "ref": "Leviticus 27:30",
+     "first": "keep",
+     "mine": "widen",
+     "span": "Leviticus 27:30-34",
+     "reason": "The first reader says the verse does not state its addressee by itself and must be labelled as Israel's law, but a note changes nothing the searcher sees. Verse 34 supplies it in the text ('for the children of Israel on Mount Sinai'), and an unmarked 'All the tithe of the land... is the LORD's' invites the wrong inference the first reader names. Malachi was widened for the same reason."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "firstfruits",
+     "issue": "sense",
+     "first": "narrower",
+     "mine": "ambiguous",
+     "reason": "The first reader's own reason says the word also names the risen Christ (1 Corinthians 15:20). A searcher may well mean that, and no passage here answers it; the withhold list and lead P2 stand."
+    },
+    {
+     "wording": "tithe",
+     "issue": "lead",
+     "first": "yes",
+     "mine": "no; better lead P4",
+     "reason": "The plain meaning is what the tithe is, which Leviticus 27:30-34 states with its addressee. Leading with 'test me now... I will pour you out a blessing' puts first the promise the first reader calls the leading proof text of the seed-faith distortion; it should follow, in its span."
+    },
+    {
+     "wording": "tithing",
+     "issue": "lead",
+     "first": "no; better lead P1",
+     "mine": "no; better lead P4",
+     "reason": "P3 and P1 are both widened to Malachi 3:6-12, so changing P3 for P1 changes nothing: the charge of robbery and the promise of plenty still come first. Leviticus 27:30-34 says what the tithe was and to whom it was commanded."
+    }
+   ],
+   "selection": {
+    "first": "one-sided",
+    "mine": "one-sided",
+    "reason": "The verdict stands, because the set gives Israel's law, charge and promise and nothing from after the cross. The candidates need correcting: they omit Abram's tenth before the law (Genesis 14:18-20), on which Hebrews 7 depends and which one side of the dispute cites. It should be considered with the question 'What did Abram give Melchizedek, and on what occasion?'",
+    "considered_rejected": [
+     {
+      "ref": "1 Corinthians 16:1-2",
+      "reason": "It is a collection for the saints at Jerusalem and names no tenth. Under this theme it is used either to replace the tithe or to support it; it belongs, if named by a source, under giving."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sabbath-rest",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "day of rest",
+     "issue": "sense",
+     "first": "same",
+     "mine": "ambiguous",
+     "reason": "Many Christians use the phrase for Sunday, which no passage here mentions, and how that day relates to the Sabbath is disputed. 'Same' hides that the searcher may meet the seventh-day command as an answer about Sunday."
+    }
+   ],
+   "selection": {
+    "first": "one-sided",
+    "mine": "thin",
+    "reason": "The set includes Jesus' lordship over the Sabbath and the rest that remains in Hebrews 4, so it is not one tradition's selection. Counting five commands against two others is a quota, which the method forbids. What is missing is a directly relevant text, Colossians 2:16-17, which names Sabbaths to a church.",
+    "considered_rejected": [
+     {
+      "ref": "Acts 20:7",
+      "reason": "It reports a gathering on the first day and says nothing of Sabbath or rest. Its only use here is to argue that Sunday replaced the Sabbath."
+     },
+     {
+      "ref": "Romans 14:5-6",
+      "reason": "It does not name the Sabbath, and whether 'one day as more important' includes it is itself disputed. Listing it as an answer on the Sabbath decides that point."
+     }
+    ]
+   }
+  },
+  {
+   "id": "marriage-divorce-teaching",
+   "passages": [],
+   "wordings": [],
+   "selection": {
+    "first": "one-sided",
+    "mine": "thin",
+    "reason": "The claim that the set holds only the exception side overlooks P2. 1 Corinthians 7:10-11 gives the Lord's command with no exception stated ('let her remain unmarried, or else be reconciled'). Mark 10:2-12 and Luke 16:18 are real gaps, but the charge of slant is one side's complaint and the set does not bear it out.",
+    "considered_rejected": [
+     {
+      "ref": "Romans 7:2-3",
+      "reason": "Paul uses marriage to illustrate release from the law through Christ's death (vv. 1, 4-6); he is not teaching on divorce. Under this theme it is used to argue one side on remarriage."
+     }
+    ]
+   }
+  },
+  {
+   "id": "assurance-of-salvation",
+   "passages": [
+    {
+     "p": "P6",
+     "ref": "1 John 2:1",
+     "first": "widen (1 John 2:1-6)",
+     "mine": "widen",
+     "span": "1 John 2:1-2",
+     "reason": "The advocate is completed by the atoning sacrifice of verse 2. Verses 3-6 begin a separate point, the marks of knowing him, so a believer troubled by sin would meet 'is a liar' within the same comfort. The first reader also lists 2:3-6 as an unsourced candidate, so this span would admit it without a source."
+    }
+   ],
+   "wordings": [],
+   "selection": {
+    "first": "one-sided",
+    "mine": "one-sided",
+    "reason": "The verdict stands for the reason given about John's own marks of knowing. But the note says no candidate is offered to decide whether a believer can fall away, while two of them are warnings whose stated questions are about falling away.",
+    "considered_rejected": [
+     {
+      "ref": "Hebrews 3:12-14",
+      "reason": "Its subject is a warning against unbelief and 'falling away from the living God', not how one knows one is saved; here it argues the perseverance dispute."
+     },
+     {
+      "ref": "Hebrews 6:4-12",
+      "reason": "Verses 4-8 are the central disputed text on falling away. Verses 9-12 speak of confidence and hope but cannot honestly be cut from the warning, so the range brings the dispute with it."
+     }
+    ]
+   }
+  }
+ ]
+}

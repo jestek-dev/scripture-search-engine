@@ -1,0 +1,1320 @@
+{
+ "packet": 2,
+ "reader": "first",
+ "themes": [
+  {
+   "id": "backsliding",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Hebrews 6:4-6",
+     "affirms": "Those who shared richly in the gospel's benefits and then fell away, publicly shaming the Son of God, cannot be renewed again to repentance.",
+     "wrong_inference": "That any believer who has sinned or grown cold is past forgiveness and may not return.",
+     "speaker_setting": "The writer of Hebrews warns professing Christians under pressure to abandon Christ, then at once says he is persuaded of better things for them (6:9-12).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It concerns a decisive repudiation of Christ, not the ordinary lapse most people mean by backsliding, and shown alone it can drive a repentant person to despair.",
+     "verdict": "widen",
+     "span": "Hebrews 6:4-12",
+     "note": "Whether the people described were truly saved is disputed among faithful traditions; the span shows both warning and assurance and settles nothing."
+    },
+    {
+     "p": "P2",
+     "ref": "Hebrews 2:1",
+     "affirms": "Believers must pay closer attention to the message they heard so that they do not drift from it.",
+     "wrong_inference": "That drifting is harmless because it is gradual, when 2:2-3 goes on to speak of neglecting so great a salvation.",
+     "speaker_setting": "The writer includes himself ('we') in exhorting the congregation, drawing the conclusion from the Son's supremacy in chapter 1.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It is a preventive warning and says nothing about how someone who has already drifted comes back.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Hebrews 10:26-27",
+     "affirms": "Deliberate, continued rejection of Christ after knowing the truth leaves no other sacrifice, only judgment to expect.",
+     "wrong_inference": "That one knowing sin after conversion cancels Christ's sacrifice for that person.",
+     "speaker_setting": "The writer warns a congregation in which some were abandoning the assembly; 10:29 defines the sin as trampling the Son of God, and 10:39 expresses confidence in the readers.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Without 10:29 the phrase 'sin willfully' is readily taken as any conscious sin, which is not the argument.",
+     "verdict": "widen",
+     "span": "Hebrews 10:26-39"
+    },
+    {
+     "p": "P4",
+     "ref": "Judges 2:11-19",
+     "affirms": "Israel repeatedly abandoned the LORD for other gods, was handed to enemies, was rescued in mercy, and turned back to worse.",
+     "wrong_inference": "That every hardship is God's penalty for backsliding, or that rescue shows real repentance.",
+     "speaker_setting": "The narrator summarises the whole period of the judges, about Israel under the Sinai covenant.",
+     "kind": "narrative",
+     "nt_application": "1 Corinthians 10:6-12 uses Israel's idolatry in the wilderness, a like pattern, as a warning to the church.",
+     "reject_reason": "It describes a nation across generations under covenant sanctions, not an individual believer's decline.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Hebrews 12:25",
+     "affirms": "Those addressed by God from heaven must not refuse or turn away from him.",
+     "wrong_inference": "That a believer stands again before Sinai's terror, when 12:22-24 says they have come to Zion and to Jesus.",
+     "speaker_setting": "The writer exhorts the congregation, reasoning from those who refused God's voice at Sinai to the greater voice now.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It speaks of refusing God's voice in general and does not itself describe someone who has lapsed.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P6",
+     "ref": "Hebrews 12:15",
+     "affirms": "The congregation must watch over one another so that no one falls short of God's grace or spreads defilement.",
+     "wrong_inference": "That the 'root of bitterness' is simply hurt feelings, or that Esau's tears prove God refuses the penitent.",
+     "speaker_setting": "The writer tells the whole church to strengthen the weak and guard its members, giving Esau as the warning case.",
+     "kind": "command",
+     "nt_application": "The phrase echoes Deuteronomy 29:18, about one who turns from the LORD to idols, and Hebrews applies it to the church.",
+     "reject_reason": "The curated verse is mid-sentence, and by itself is usually read as advice about resentment instead of falling away.",
+     "verdict": "widen",
+     "span": "Hebrews 12:12-17"
+    },
+    {
+     "p": "P7",
+     "ref": "2 Timothy 2:17-18",
+     "affirms": "False teaching about the resurrection had led teachers away from the truth and upset the faith of some.",
+     "wrong_inference": "That doubt or a mistaken belief is the same as falling away, or that God's own foundation has been shaken.",
+     "speaker_setting": "Paul warns Timothy about Hymenaeus and Philetus, then affirms that God's foundation stands (2:19).",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "Its subject is destructive teachers and their effect, with falling away as the result, not backsliding itself.",
+     "verdict": "widen",
+     "span": "2 Timothy 2:16-19",
+     "note": "The curated range opens mid-sentence; 2:19 is the balancing half of the argument."
+    },
+    {
+     "p": "P8",
+     "ref": "2 Timothy 4:10",
+     "affirms": "Demas, a co-worker, deserted Paul because he loved the present world.",
+     "wrong_inference": "That Demas certainly lost or renounced the faith, or that Crescens and Titus also deserted.",
+     "speaker_setting": "Paul, in prison and near death, reports to Timothy who has left him and why.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "The text says Demas left Paul, not that he left Christ, so it shows worldliness and desertion but not proven apostasy.",
+     "verdict": "keep",
+     "note": "Love of the world is a fair instance of backsliding; it should not be claimed as apostasy."
+    },
+    {
+     "p": "P9",
+     "ref": "Jeremiah 31:22",
+     "affirms": "God calls his wandering people, whom he names a backsliding daughter, to stop wavering and come home.",
+     "wrong_inference": "That the verse is only a rebuke, or that its last clause gives a clear teaching about men and women.",
+     "speaker_setting": "The LORD speaks through Jeremiah to exiled Israel, straight after hearing Ephraim's repentance and declaring his mercy (31:18-20).",
+     "kind": "prophecy",
+     "nt_application": "The chapter's restoration rests on the new covenant (31:31-34), which Hebrews 8:8-12 and 10:15-18 apply in Christ.",
+     "reject_reason": "The curated verse omits the mercy that gives the call its meaning and includes an obscure clause that distracts from it.",
+     "verdict": "widen",
+     "span": "Jeremiah 31:18-22",
+     "note": "This is the only call to return in the set, and it carries the lowest weight."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "apostasy",
+     "sense": "narrower",
+     "why": "Apostasy is abandoning Christ or the faith, while backsliding also covers coldness and lapse.",
+     "withhold": [
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "backsliding",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P9"
+    },
+    {
+     "wording": "drifting from god",
+     "sense": "narrower",
+     "why": "Drifting is gradual neglect, not the decisive repudiation described in Hebrews 6 and 10.",
+     "withhold": [
+      "P1",
+      "P3",
+      "P7"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2"
+    },
+    {
+     "wording": "falling away from the faith",
+     "sense": "narrower",
+     "why": "It names defection from the faith itself; Hebrews 6:6 uses these words, but should be shown with 6:9-12.",
+     "withhold": [
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "left the faith",
+     "sense": "ambiguous",
+     "why": "It may be about the searcher or about someone they love who has left, and the set answers only with warnings.",
+     "withhold": [
+      "P8"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "Hosea 14:1-4",
+      "question": "Does God receive and heal his people when they return?"
+     },
+     {
+      "ref": "Jeremiah 3:12-14",
+      "question": "What does God say to those he calls backsliding?"
+     },
+     {
+      "ref": "Luke 15:11-24",
+      "question": "How does the Father receive one who comes back?"
+     },
+     {
+      "ref": "Luke 22:31-34, 54-62",
+      "question": "What did Jesus say to and pray for a disciple who would deny him?"
+     },
+     {
+      "ref": "James 5:19-20",
+      "question": "What should be done for one who wanders from the truth?"
+     },
+     {
+      "ref": "Galatians 6:1",
+      "question": "How is a believer caught in sin to be treated?"
+     },
+     {
+      "ref": "1 John 1:8-2:2",
+      "question": "What is there for a believer who sins?"
+     },
+     {
+      "ref": "1 John 2:19",
+      "question": "What does John say about those who left the church?"
+     },
+     {
+      "ref": "John 10:27-29",
+      "question": "What does Jesus promise about his sheep being kept?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The set is one-sided in tone more than in tradition: eight warnings or examples of decline and one call to return, with Hebrews 6:4-6 first on every wording; perseverance is disputed, so the last two candidates should be weighed together with the warnings, not as a rebuttal to them."
+   }
+  },
+  {
+   "id": "head-coverings",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "1 Corinthians 11:2-16",
+     "affirms": "Paul instructs the Corinthians about covered and uncovered heads for men and women who pray or prophesy, arguing from headship, creation, nature and church practice.",
+     "wrong_inference": "That the passage makes women lesser, when 11:11-12 says man and woman depend on each other in the Lord, or that its application today is beyond dispute.",
+     "speaker_setting": "Paul writes to the church at Corinth about conduct when praying and prophesying.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "There is no honest reason to reject the connection; only its application is disputed, whether the covering is cloth or hair, and whether the practice binds now or belonged to that setting.",
+     "verdict": "keep",
+     "note": "The whole unit is shown, including 11:11-12 and 11:15-16, which every reading must account for."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "head coverings",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "head coverings in the bible",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "praying with head covered",
+     "sense": "narrower",
+     "why": "It asks about the act of prayer, and may be asked by a man or about a prayer shawl or hat; 11:4-5 and 11:13 speak to it directly.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "should women cover their heads",
+     "sense": "narrower",
+     "why": "It asks for a ruling on which faithful traditions differ, so the passage must be shown without any implied answer.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "fair",
+    "considered": [],
+    "christ_centre": "not applicable",
+    "note": "This is the one New Testament passage that treats the subject, shown whole, so one passage is fair and not thin; the Exodus, Leviticus, Jeremiah and Isaiah verses ranked below it for these wordings are not part of the theme and concern priestly garments, grief or judgment."
+   }
+  },
+  {
+   "id": "empowered-by-the-spirit",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Judges 6:34",
+     "affirms": "The LORD's Spirit came on fearful Gideon and enabled him to rally Israel for deliverance.",
+     "wrong_inference": "That being empowered removes all doubt, when Gideon asks for the fleece at once, or that a sign should be demanded.",
+     "speaker_setting": "The narrator describes God equipping a called judge as Midian's coalition gathers.",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "It is a particular equipping of a deliverer for war, not a statement about how believers are empowered.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Judges 3:10",
+     "affirms": "The LORD's Spirit came on Othniel, who then judged Israel and was given victory by the LORD.",
+     "wrong_inference": "That the Spirit's power guarantees success over one's own opponents.",
+     "speaker_setting": "The narrator tells how God raised a deliverer after Israel cried out.",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "It is a judge's commission for government and war, with no promise to the reader.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Judges 14:6",
+     "affirms": "The LORD's Spirit came powerfully on Samson and he killed a lion bare-handed.",
+     "wrong_inference": "That the Spirit's power means bodily strength, or shows God's approval of the person's conduct.",
+     "speaker_setting": "The narrator tells of Samson on his way to seek a Philistine wife, a pursuit God was using against the Philistines (14:4).",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "The physical feat of a morally wayward man is a poor picture of what a searcher means by empowerment.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Judges 15:14",
+     "affirms": "The LORD's Spirit came powerfully on the bound Samson, and his ropes fell away before his enemies.",
+     "wrong_inference": "That the Spirit will break any personal bondage or empower personal revenge.",
+     "speaker_setting": "The narrator describes Samson handed over by Judah to the Philistines at Lehi.",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "The empowering is for killing Philistines in a cycle of retaliation and does not transfer directly to Christian life.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Judges 11:29",
+     "affirms": "The LORD's Spirit came on Jephthah as he advanced against Ammon, and the LORD gave the victory (11:32).",
+     "wrong_inference": "That the Spirit prompted or approved the vow that follows in 11:30-31.",
+     "speaker_setting": "The narrator describes Jephthah after his appeal to the Ammonite king failed.",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "The verse is bound up with a disastrous vow, and the text does not say how the two relate.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P6",
+     "ref": "Judges 13:25",
+     "affirms": "The LORD's Spirit began to stir the young Samson before his work started.",
+     "wrong_inference": "That any inner restlessness is the Spirit's leading.",
+     "speaker_setting": "The narrator closes the account of Samson's birth and dedication.",
+     "kind": "narrative",
+     "nt_application": "Luke 24:49 and Acts 1:8 promise power from the Spirit for witness to Christ, given to all his people from Pentecost (Acts 2:16-18).",
+     "reject_reason": "It reports a first stirring and names no power given or work done.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "empowered by the spirit",
+     "sense": "broader",
+     "why": "A Christian typing this normally means the Spirit's power for life and witness, which is wider than six episodes from Judges.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    },
+    {
+     "wording": "spirit of the lord in the old testament",
+     "sense": "broader",
+     "why": "The Old Testament speaks of the Spirit in creation, prophets, kings, the promised Messiah and a future outpouring, not only the judges.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the spirit of the lord came mightily",
+     "sense": "narrower",
+     "why": "These are the words of the Samson accounts, not of the Gideon verse shown first.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P3"
+    },
+    {
+     "wording": "the spirit of the lord came on him",
+     "sense": "narrower",
+     "why": "These are the words of particular narratives, and Judges 3:10 has them exactly.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Acts 1:8",
+      "question": "For what does the risen Christ promise the Spirit's power?"
+     },
+     {
+      "ref": "Luke 4:14-21",
+      "question": "How was Jesus himself anointed and empowered by the Spirit?"
+     },
+     {
+      "ref": "Ephesians 3:14-19",
+      "question": "What does Paul ask the Spirit's power to do in believers?"
+     },
+     {
+      "ref": "Romans 8:9-14",
+      "question": "How does the Spirit give life and enable obedience?"
+     },
+     {
+      "ref": "1 Corinthians 12:4-11",
+      "question": "For whose good are the Spirit's workings given?"
+     },
+     {
+      "ref": "Zechariah 4:6",
+      "question": "By what means is God's work accomplished?"
+     },
+     {
+      "ref": "Micah 3:8",
+      "question": "For what was a prophet filled with power by the Spirit?"
+     },
+     {
+      "ref": "1 Samuel 16:13-14",
+      "question": "How did the Spirit come on David and depart from Saul?"
+     }
+    ],
+    "christ_centre": "incomplete: every passage is a judge equipped for a task, mostly battle, so nothing shows the Spirit given through the risen Christ to all his people.",
+    "note": "No single passage is unsound, but a general Christian label over a set drawn wholly from Judges is the defect; the continuation of gifts is disputed and must not guide additions."
+   }
+  },
+  {
+   "id": "redeemer",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Job 19:25-27",
+     "affirms": "Job, abandoned and near death, is certain that his Redeemer lives and that he himself will see God.",
+     "wrong_inference": "That Job sets out a full doctrine of Christ's resurrection, or that faith spares a person from suffering.",
+     "speaker_setting": "Job answers his friends' accusations in the depth of his affliction.",
+     "kind": "lament",
+     "nt_application": "No direct New Testament quotation; the hope is met in the risen Christ (1 Corinthians 15:20-23, Revelation 1:18).",
+     "reject_reason": "The Hebrew of 19:26 is difficult and some read the Redeemer as a vindicator only, but on any reading this is confident hope in a living Redeemer.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Job 33:24",
+     "affirms": "God is gracious to a dying man and orders his release because a ransom has been found.",
+     "wrong_inference": "That this directly names Christ, or that Job is ill because of a sin he has not confessed.",
+     "speaker_setting": "Elihu describes to Job how God may rescue a sick man through a messenger who intercedes; The passage is Elihu's speech to Job; Elihu is not among those rebuked in 42:7, but his words are not expressly approved either.",
+     "kind": "wisdom",
+     "nt_application": "None quotes it; ransom is applied to Christ in Mark 10:45 and 1 Timothy 2:5-6.",
+     "reject_reason": "It is Elihu's general case about recovery from illness, and the text does not say what the ransom is or call anyone Redeemer.",
+     "verdict": "widen",
+     "span": "Job 33:23-28",
+     "note": "Show as one unit with P3, with Elihu named as speaker."
+    },
+    {
+     "p": "P3",
+     "ref": "Job 33:28",
+     "affirms": "A restored sufferer testifies that God redeemed him from going down to the pit.",
+     "wrong_inference": "That these are Job's own words, or that recovery always follows confession.",
+     "speaker_setting": "Elihu puts the words in the mouth of the man restored in his illustration.",
+     "kind": "quotation",
+     "nt_application": "None quotes it; Colossians 1:13-14 speaks of redemption in Christ as forgiveness of sins.",
+     "reject_reason": "The redemption is rescue from early death, spoken by an imagined person within Elihu's speech.",
+     "verdict": "widen",
+     "span": "Job 33:23-28",
+     "note": "Same unit as P2, so the two should not appear as separate witnesses."
+    },
+    {
+     "p": "P4",
+     "ref": "Psalms 49:15",
+     "affirms": "God will do what no wealth can do: redeem the psalmist's life from the power of Sheol and receive him.",
+     "wrong_inference": "That God promises escape from physical death or from hardship.",
+     "speaker_setting": "A psalm of the sons of Korah teaches all peoples not to fear the rich, who cannot ransom anyone (49:7-9).",
+     "kind": "wisdom",
+     "nt_application": "None quotes it; 1 Peter 1:18-19 says likewise that redemption is not by silver or gold but by Christ's blood.",
+     "reject_reason": "It speaks of God redeeming without using the title Redeemer, which is a small objection.",
+     "verdict": "keep",
+     "note": "49:7-9 would strengthen the point but is not needed to prevent a misreading."
+    },
+    {
+     "p": "P5",
+     "ref": "Psalms 130:7-8",
+     "affirms": "The LORD has abundant redemption and will himself redeem Israel from all their sins.",
+     "wrong_inference": "That redemption is earned by waiting or hoping well enough.",
+     "speaker_setting": "A penitent who has cried from the depths urges Israel to share his hope.",
+     "kind": "prayer",
+     "nt_application": "Titus 2:14 says Christ gave himself to redeem us from all iniquity, and Matthew 1:21 says he saves his people from their sins.",
+     "reject_reason": "It describes the LORD's redeeming work, not the title, but it is the set's clearest word on redemption from sin.",
+     "verdict": "keep",
+     "note": "It carries the lowest weight although it is closest to the New Testament's use."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "god will redeem my soul",
+     "sense": "narrower",
+     "why": "It is the wording of Psalm 49:15.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "i have found a ransom",
+     "sense": "narrower",
+     "why": "It is Job 33:24's own wording, to be shown with Elihu named and 33:23-28 together.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "my redeemer",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "my redeemer lives",
+     "sense": "narrower",
+     "why": "It is Job's own confession, and Elihu's illustration of recovery from sickness says nothing about a living Redeemer.",
+     "withhold": [
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "redeemer of israel",
+     "sense": "narrower",
+     "why": "It is a title of the LORD for his covenant people, while the Job passages and Psalm 49 concern individuals.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P5"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Isaiah 44:21-24",
+      "question": "What does the LORD mean by calling himself Israel's Redeemer?"
+     },
+     {
+      "ref": "Isaiah 43:1-3",
+      "question": "On what ground does God tell Israel not to fear?"
+     },
+     {
+      "ref": "Exodus 6:6-7",
+      "question": "What was God's redemption of Israel from Egypt?"
+     },
+     {
+      "ref": "Ruth 4:1-14",
+      "question": "What did a kinsman-redeemer do?"
+     },
+     {
+      "ref": "Psalms 19:14",
+      "question": "How does a worshipper address God as Redeemer?"
+     },
+     {
+      "ref": "Galatians 3:13; 4:4-5",
+      "question": "From what, and how, did Christ redeem?"
+     },
+     {
+      "ref": "Ephesians 1:7",
+      "question": "What is redemption in Christ?"
+     },
+     {
+      "ref": "1 Peter 1:18-19",
+      "question": "At what price were believers redeemed?"
+     },
+     {
+      "ref": "Titus 2:14",
+      "question": "For what purpose did Christ redeem a people?"
+     }
+    ],
+    "christ_centre": "incomplete: the set never says who redeems by his blood, the centre of the New Testament's use of the word.",
+    "note": "Three of five passages are from Job and two are fragments of one Elihu speech, while Isaiah's many uses of the title and every New Testament text are absent."
+   }
+  },
+  {
+   "id": "sacrifice-and-atonement",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Leviticus 17:11",
+     "affirms": "God himself gave blood on the altar to make atonement, because the life is in the blood.",
+     "wrong_inference": "That animal blood had power in itself to remove sin, or that such sacrifice is still required.",
+     "speaker_setting": "The LORD speaks through Moses to Israel, giving the reason for the ban on eating blood.",
+     "kind": "doctrine",
+     "nt_application": "Hebrews 9:12-14, 9:22 and 10:4 apply it: blood was required, animal blood could not take away sins, and Christ's own blood does.",
+     "reject_reason": "The immediate subject is not eating blood, though the reason given is the law's clearest statement about atonement.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Leviticus 16:20-22",
+     "affirms": "Israel's sins are confessed over the live goat, which carries them away to a solitary place.",
+     "wrong_inference": "That the goat itself saved Israel, or that sins can be shifted to a substitute by ritual.",
+     "speaker_setting": "The LORD instructs Aaron through Moses for the Day of Atonement, after the slain goat's blood has been applied.",
+     "kind": "command",
+     "nt_application": "Hebrews 9:7-14 and 9:28 apply the day to Christ, who bears the sins of many; the live goat itself is not named there.",
+     "reject_reason": "It is only half of a two-goat rite, but 16:20 itself refers to the completed atonement.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Leviticus 16:29-30",
+     "affirms": "On one appointed day each year atonement was made to cleanse Israel from all their sins before the LORD.",
+     "wrong_inference": "That Christians must keep the day because it is a 'statute forever', or that the cleansing was final.",
+     "speaker_setting": "The LORD gives Israel and its resident foreigners a yearly ordinance through Moses.",
+     "kind": "command",
+     "nt_application": "Hebrews 10:1-14 says the yearly sacrifices could not perfect the worshippers and that Christ's one offering does.",
+     "reject_reason": "Alone it promises complete cleansing by a rite which Hebrews says could not take away sins, though that is a matter for the page, not a fault in the connection.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Exodus 30:10",
+     "affirms": "Once a year the high priest made atonement on the horns of the incense altar with the blood of the sin offering.",
+     "wrong_inference": "That the altar had sinned, or that the verse explains how a person is forgiven.",
+     "speaker_setting": "The LORD instructs Moses on the incense altar in the tabernacle.",
+     "kind": "command",
+     "nt_application": "Hebrews 9:7 and 9:11-12 set the once-a-year entry with blood beside Christ's once-for-all entry.",
+     "reject_reason": "It concerns cleansing a piece of tabernacle furniture and adds little to a general reader's understanding.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Numbers 15:25",
+     "affirms": "When Israel sinned unknowingly, the priest made atonement with the offerings and the congregation was forgiven.",
+     "wrong_inference": "That sacrifice automatically covered every sin, when 15:30-31 excludes defiant sin.",
+     "speaker_setting": "The LORD gives Israel, through Moses, the law for unintended failures by the whole congregation.",
+     "kind": "command",
+     "nt_application": "Hebrews 9:7 notes that such blood was offered for sins of ignorance, and Acts 13:38-39 says Christ frees from what the law could not.",
+     "reject_reason": "Its promise is limited to unwitting sin, a limit that is easily missed without the surrounding law.",
+     "verdict": "widen",
+     "span": "Numbers 15:22-31"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "atonement in the old testament",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "blood makes atonement",
+     "sense": "narrower",
+     "why": "It is Leviticus 17:11's own claim, and the live goat rite involves no shedding of that goat's blood.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "day of atonement",
+     "sense": "narrower",
+     "why": "It names one yearly day, which Leviticus 17:11 and Numbers 15:25 are not about.",
+     "withhold": [
+      "P1",
+      "P5"
+     ],
+     "lead_ok": "n/a"
+    },
+    {
+     "wording": "guilt offering",
+     "sense": "narrower",
+     "why": "The guilt (trespass) offering is a distinct offering with restitution, and none of these passages is about it.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    },
+    {
+     "wording": "sin offering",
+     "sense": "narrower",
+     "why": "It names one kind of offering; Exodus 30:10 mentions it only in connection with cleansing the incense altar.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P5"
+    },
+    {
+     "wording": "the scapegoat",
+     "sense": "narrower",
+     "why": "It names the live goat of Leviticus 16 alone.",
+     "withhold": [
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "why did god require sacrifices",
+     "sense": "narrower",
+     "why": "It asks for the reason; Leviticus 17:11 gives the law's reason, but the incense-altar rule gives none, and the full answer needs Hebrews 10.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Hebrews 10:1-14",
+      "question": "Could the sacrifices take away sins, and what did they point to?"
+     },
+     {
+      "ref": "Hebrews 9:11-14, 22-28",
+      "question": "How does Christ's blood compare with that of the Day of Atonement?"
+     },
+     {
+      "ref": "Romans 3:23-26",
+      "question": "How does God deal justly with sin through Christ's blood?"
+     },
+     {
+      "ref": "Isaiah 53:4-12",
+      "question": "Who bears the sins of others as an offering for guilt?"
+     },
+     {
+      "ref": "John 1:29",
+      "question": "Whom does John the Baptist call the Lamb of God?"
+     },
+     {
+      "ref": "1 John 2:1-2",
+      "question": "Who is the atoning sacrifice for sins?"
+     },
+     {
+      "ref": "Leviticus 5:14-19",
+      "question": "What was the guilt (trespass) offering for?"
+     },
+     {
+      "ref": "Leviticus 4:27-31",
+      "question": "How was the ordinary person's sin offering made?"
+     }
+    ],
+    "christ_centre": "incomplete: a searcher is told that these rites cleanse from all sin and is never shown Hebrews 10:4 or Christ's once-for-all offering.",
+    "note": "Every passage is sound for the law's own system, but the general label promises the Bible's teaching on atonement and the page stops before the cross."
+   }
+  },
+  {
+   "id": "messianic-prophecy",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Jeremiah 33:14-16",
+     "affirms": "God promises a righteous Branch from David who will do justice and bring safety and righteousness to his people.",
+     "wrong_inference": "That the promise was exhausted in the return from exile, or that it gives a timetable.",
+     "speaker_setting": "The LORD speaks through the imprisoned Jeremiah as Jerusalem faces destruction.",
+     "kind": "prophecy",
+     "nt_application": "Luke 1:32-33 gives David's throne to Jesus, and 1 Corinthians 1:30 calls him our righteousness.",
+     "reject_reason": "The New Testament does not quote it, and here the name is given to the city, but the Davidic promise is plain.",
+     "verdict": "keep",
+     "note": "How 33:17-26 is fulfilled is read differently by faithful traditions and is not needed here."
+    },
+    {
+     "p": "P2",
+     "ref": "Psalms 16:10",
+     "affirms": "The psalmist trusts that God will not abandon him to Sheol or let his holy one see corruption.",
+     "wrong_inference": "That David meant only himself, or that believers will not see bodily decay.",
+     "speaker_setting": "David prays in confidence for refuge and life in God's presence.",
+     "kind": "prayer",
+     "nt_application": "Acts 2:25-31 and 13:34-37 say David spoke of Christ's resurrection.",
+     "reject_reason": "In the psalm alone it reads as David's personal trust, but the apostles state the messianic sense expressly.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Psalms 22:1-18",
+     "affirms": "A righteous sufferer is forsaken, mocked and pierced, and his clothing is divided by lot.",
+     "wrong_inference": "That the Father's love for the Son ended, or that David was not speaking of real suffering of his own.",
+     "speaker_setting": "David laments to God amid enemies; the psalm later turns to praise (22:22-31).",
+     "kind": "lament",
+     "nt_application": "Matthew 27:35-46, John 19:23-24 and Hebrews 2:11-12 apply the psalm to Jesus.",
+     "reject_reason": "It is a lament and not framed as prediction, and 'pierced' in 22:16 has a textual question, but the Gospels' use does not depend on that word.",
+     "verdict": "keep",
+     "note": "The movement to praise and the nations in 22:22-31 is worth offering beside it."
+    },
+    {
+     "p": "P4",
+     "ref": "Psalms 110:1-4",
+     "affirms": "The LORD seats David's Lord at his right hand and swears that he is a priest forever.",
+     "wrong_inference": "That believers may claim the footstool promise against their personal enemies.",
+     "speaker_setting": "David reports the LORD's oracle to one he calls 'my Lord'.",
+     "kind": "prophecy",
+     "nt_application": "Matthew 22:41-45, Acts 2:34-36 and Hebrews 5:6 and 7:17-28 apply it to Jesus.",
+     "reject_reason": "There is no serious ground for rejection; Jesus himself treats it as speaking of the Messiah.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Isaiah 7:14",
+     "affirms": "The Lord gives the house of David a sign: a virgin will bear a son called Immanuel.",
+     "wrong_inference": "That the sign had no bearing on Ahaz's own crisis, or that its first setting weakens Matthew's reading.",
+     "speaker_setting": "Isaiah speaks to King Ahaz, who has refused a sign while two kings threaten Judah.",
+     "kind": "prophecy",
+     "nt_application": "Matthew 1:22-23 says the birth of Jesus to the virgin Mary fulfilled it.",
+     "reject_reason": "The next verses tie the child to events in Ahaz's day, so a careful reader may think the verse was lifted from context unless that context is shown.",
+     "verdict": "widen",
+     "span": "Isaiah 7:10-17",
+     "note": "Faithful readers differ on whether there was also a nearer fulfilment; the span leaves that open."
+    },
+    {
+     "p": "P6",
+     "ref": "Isaiah 9:6-7",
+     "affirms": "A child is born who bears divine names and rules on David's throne forever in peace and justice.",
+     "wrong_inference": "That 'Everlasting Father' confuses the Son with the Father, or that the promise is of political power for believers.",
+     "speaker_setting": "Isaiah announces light and deliverance to a land darkened by Assyria.",
+     "kind": "prophecy",
+     "nt_application": "Matthew 4:13-16 applies the opening of the oracle to Jesus, and Luke 1:32-33 echoes the endless throne.",
+     "reject_reason": "9:6-7 itself is not quoted in the New Testament, though the surrounding oracle is.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P7",
+     "ref": "Psalms 40:6-8",
+     "affirms": "The speaker comes to do God's will, which God desires more than sacrifices.",
+     "wrong_inference": "That the whole psalm is Christ's voice, including 'my iniquities' in 40:12, or that God never commanded sacrifice.",
+     "speaker_setting": "David gives thanks for deliverance and offers himself in obedience.",
+     "kind": "prayer",
+     "nt_application": "Hebrews 10:5-10 places these words on Christ's lips as he comes to offer his body once for all.",
+     "reject_reason": "The psalmist later confesses his own sins, so the connection rests on Hebrews' use of these verses.",
+     "verdict": "keep",
+     "note": "Hebrews quotes the wording 'a body you prepared for me', so readers will notice a difference from the psalm's 'opened my ears'."
+    },
+    {
+     "p": "P8",
+     "ref": "Daniel 7:13-14",
+     "affirms": "One like a son of man comes with the clouds and receives everlasting dominion over all peoples.",
+     "wrong_inference": "That 'son of man' here means merely a human being, or that the vision supplies a calendar.",
+     "speaker_setting": "Daniel reports a night vision given in Babylon after the beasts are judged.",
+     "kind": "prophecy",
+     "nt_application": "Jesus applies it to himself in Mark 14:61-62, and Revelation 1:7 and 1:13 echo it.",
+     "reject_reason": "In 7:18 the saints receive the kingdom, so some take the figure as collective, but Jesus' own use settles the connection.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P9",
+     "ref": "Zechariah 9:9",
+     "affirms": "Zion's righteous and lowly king comes bringing salvation, riding on a donkey.",
+     "wrong_inference": "That his lowliness means weakness, when 9:10 gives him rule to the ends of the earth.",
+     "speaker_setting": "The LORD speaks through Zechariah to the restored but vulnerable community in Jerusalem.",
+     "kind": "prophecy",
+     "nt_application": "Matthew 21:4-5 and John 12:14-15 say Jesus' entry into Jerusalem fulfilled it.",
+     "reject_reason": "There is no serious ground for rejection.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P10",
+     "ref": "Isaiah 11:1-10",
+     "affirms": "A Spirit-endowed shoot from Jesse will judge justly, bring peace and draw the nations.",
+     "wrong_inference": "That the peace is already complete, or that its timing is agreed.",
+     "speaker_setting": "Isaiah speaks to Judah after announcing the felling of Assyria's pride.",
+     "kind": "prophecy",
+     "nt_application": "Romans 15:12 applies 11:10 to Christ, and Revelation 5:5 calls him the Root of David.",
+     "reject_reason": "How and when 11:6-9 is fulfilled differs between millennial views, but the person described is not in doubt.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P11",
+     "ref": "Zechariah 6:12-13",
+     "affirms": "The man called the Branch will build the LORD's temple and rule as priest on his throne.",
+     "wrong_inference": "That Joshua the high priest is himself the Branch, because the words are spoken to him.",
+     "speaker_setting": "Zechariah crowns Joshua in a sign-act and speaks the LORD's oracle to him after the exile.",
+     "kind": "prophecy",
+     "nt_application": "No direct quotation; Hebrews 7-8 presents Jesus as reigning priest, and John 2:19-21 speaks of the temple he raises.",
+     "reject_reason": "Without 6:9-11 the addressee is lost and the symbolic crowning is easily misread.",
+     "verdict": "widen",
+     "span": "Zechariah 6:9-15"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "messianic prophecy",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "old testament prophecies about christ",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "prophecies about jesus",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the branch prophecy",
+     "sense": "narrower",
+     "why": "It asks for the Branch texts only, which here are Jeremiah 33, Isaiah 11 and Zechariah 6.",
+     "withhold": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "who is the branch in the bible",
+     "sense": "narrower",
+     "why": "It asks who one titled figure is, and only P1, P10 and P11 use the image.",
+     "withhold": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Isaiah 52:13-53:12",
+      "question": "Who is the servant who suffers for the sins of others?"
+     },
+     {
+      "ref": "Micah 5:2",
+      "question": "Where would Israel's ruler come from?"
+     },
+     {
+      "ref": "2 Samuel 7:12-16",
+      "question": "What did God promise about David's son and throne?"
+     },
+     {
+      "ref": "Deuteronomy 18:15-19",
+      "question": "What prophet did Moses say would come?"
+     },
+     {
+      "ref": "Isaiah 61:1-2",
+      "question": "What anointed mission did Jesus say was fulfilled in him?"
+     },
+     {
+      "ref": "Zechariah 12:10",
+      "question": "Who is the pierced one who is mourned?"
+     },
+     {
+      "ref": "Jeremiah 23:5-6",
+      "question": "What is said of the righteous Branch and his name?"
+     },
+     {
+      "ref": "Zechariah 3:8",
+      "question": "Whom does God call his servant the Branch?"
+     },
+     {
+      "ref": "Luke 24:25-27, 44-47",
+      "question": "How did the risen Jesus say the Scriptures spoke of him?"
+     }
+    ],
+    "christ_centre": "incomplete: the passages themselves point to Christ, but the set lacks Isaiah 53 and shows no New Testament text saying they are fulfilled in Jesus.",
+    "note": "All eleven belong; the omission of Isaiah 52:13-53:12 and Micah 5:2 is the most serious gap in the packet's selections."
+   }
+  },
+  {
+   "id": "revival-and-reformation",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "2 Chronicles 7:14",
+     "affirms": "God promises forgiveness and healing of the land when his own people humble themselves, pray and turn from their sin.",
+     "wrong_inference": "That it is a direct promise to any modern nation, or a technique that obliges God to give revival or prosperity.",
+     "speaker_setting": "The LORD answers Solomon by night after the temple's dedication, about Israel, its land and drought, locusts or plague there.",
+     "kind": "promise",
+     "nt_application": "No direct quotation; Acts 3:19 and James 4:6-10 call hearers to repentance and humility, and 1 Peter 2:9-10 names those in Christ as God's people, with no land promise attached.",
+     "reject_reason": "The verse begins mid-sentence, and its addressee, place and covenant sanctions are routinely dropped to make it a national promise.",
+     "verdict": "widen",
+     "span": "2 Chronicles 7:12-22"
+    },
+    {
+     "p": "P2",
+     "ref": "Nehemiah 8:1-8",
+     "affirms": "The returned people gather to hear God's law read and explained, and respond with reverence and worship.",
+     "wrong_inference": "That reading the law in public is a formula that produces revival, or that posture and length are prescribed.",
+     "speaker_setting": "The narrator describes Ezra and the Levites teaching the assembly in Jerusalem after the exile.",
+     "kind": "narrative",
+     "nt_application": "No direct citation; the public reading and teaching of Scripture continues in 1 Timothy 4:13.",
+     "reject_reason": "The range stops before the people's weeping and joy in 8:9-12, so the response to the word is only partly seen.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Habakkuk 3:2",
+     "affirms": "The prophet asks God to renew his mighty work in their own time and to remember mercy in wrath.",
+     "wrong_inference": "That Habakkuk prays for a spiritual awakening, when he is praying as a Babylonian invasion approaches.",
+     "speaker_setting": "Habakkuk prays after being told God is raising up the Chaldeans to judge Judah; the hymn recalls God's past acts of power.",
+     "kind": "prayer",
+     "nt_application": "None found for this verse; Acts 13:40-41 quotes Habakkuk 1:5 about God's work as a warning to believe the gospel.",
+     "reject_reason": "'Your work' in the book is God's acting in judgment and deliverance (1:5, 3:3-15), not the renewal of his people's devotion.",
+     "verdict": "doubt",
+     "note": "I lean to removal: the link rests on the familiar 'revive thy work', but a prayer for God to renew his saving acts among his people is not wholly foreign to the theme."
+    },
+    {
+     "p": "P4",
+     "ref": "2 Kings 23:1-3",
+     "affirms": "King Josiah reads the rediscovered covenant book to all the people and they commit themselves to obey it.",
+     "wrong_inference": "That reform by a ruler averts all judgment, when 23:26-27 says it did not, or that a state should impose faith.",
+     "speaker_setting": "The narrator describes Josiah acting after the book was found and Huldah had confirmed coming judgment.",
+     "kind": "narrative",
+     "nt_application": "No direct citation; the lasting change of heart comes with the new covenant (Hebrews 8:8-12).",
+     "reject_reason": "It shows a king's covenant ceremony and does not claim the people's hearts were changed.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Psalms 85:6",
+     "affirms": "God's people, once restored, ask him to give them life again so that they may rejoice in him.",
+     "wrong_inference": "That revival is a feeling or an event people can produce, when the psalm asks God for it.",
+     "speaker_setting": "The sons of Korah lead the community in a plea under God's displeasure.",
+     "kind": "prayer",
+     "nt_application": "No direct quotation; new life and joy are given by God in Christ (Ephesians 2:4-5).",
+     "reject_reason": "The restoration sought includes the nation's welfare in its land, but the plea for renewed life and joy in God is plain.",
+     "verdict": "keep",
+     "note": "It is the set's most direct prayer for revival, yet it is weighted fifth of six."
+    },
+    {
+     "p": "P6",
+     "ref": "Nehemiah 13:30-31",
+     "affirms": "Nehemiah reports that he removed foreign influence and restored the priests' duties and the offerings.",
+     "wrong_inference": "That spiritual renewal means expelling foreigners or ethnic purity.",
+     "speaker_setting": "Nehemiah closes his memoir with a prayer, after confronting marriages which he compares with those that led Solomon to sin (13:26).",
+     "kind": "narrative",
+     "nt_application": "Ephesians 2:11-22 declares that in Christ people of every nation are one household, so it cannot be applied as exclusion by origin.",
+     "reject_reason": "Shown alone, 'I cleansed them from all foreigners' under a heading of revival commends what the New Testament does not carry into the church.",
+     "verdict": "widen",
+     "span": "Nehemiah 13:23-31",
+     "note": "It fits only 'reformation', and no wording today asks for that; if the span cannot be shown, removal is safer."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "if my people humble themselves and pray",
+     "sense": "narrower",
+     "why": "It is 2 Chronicles 7:14's own wording, to be shown with 7:12-22.",
+     "withhold": [
+      "P3",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "returning to god as a nation",
+     "sense": "ambiguous",
+     "why": "It usually means the searcher's own country, while these passages concern Israel as God's covenant nation.",
+     "withhold": [
+      "P3",
+      "P6"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P4"
+    },
+    {
+     "wording": "revival",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P3",
+      "P6"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P5"
+    },
+    {
+     "wording": "revival in the bible",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P3",
+      "P6"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P5"
+    },
+    {
+     "wording": "spiritual awakening",
+     "sense": "ambiguous",
+     "why": "It can mean a church revival, personal conversion or a non-Christian mystical experience.",
+     "withhold": [
+      "P3",
+      "P6"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P5"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Acts 2:37-47",
+      "question": "What happened when many repented at the preaching of Christ?"
+     },
+     {
+      "ref": "Acts 3:19-21",
+      "question": "What does Peter say follows repentance and turning?"
+     },
+     {
+      "ref": "Acts 19:17-20",
+      "question": "What did turning to the Lord look like in Ephesus?"
+     },
+     {
+      "ref": "Revelation 2:4-5; 3:1-3",
+      "question": "What does Christ say to churches that have grown cold?"
+     },
+     {
+      "ref": "Ezekiel 37:1-14",
+      "question": "Who gives life to a people that is dead?"
+     },
+     {
+      "ref": "Ephesians 5:14",
+      "question": "What call to awake is addressed to the sleeper?"
+     },
+     {
+      "ref": "Jonah 3:4-10",
+      "question": "What happened when a foreign city turned from evil?"
+     },
+     {
+      "ref": "Nehemiah 8:9-12",
+      "question": "How did the people respond to the word?"
+     }
+    ],
+    "christ_centre": "incomplete: renewal appears only as Israel's return to law, temple and land, with nothing on repentance and new life through Christ and the Spirit.",
+    "note": "The dispute is how far promises to Israel, above all 2 Chronicles 7:14, apply to the church or to nations today; the span states the addressee without ruling on that."
+   }
+  },
+  {
+   "id": "trust-in-god",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Proverbs 3:5-6",
+     "affirms": "Trust the LORD wholly, not one's own understanding, and he will direct one's paths.",
+     "wrong_inference": "That thinking and counsel are unspiritual, or that a straight path means an easy or successful life.",
+     "speaker_setting": "A father instructs his son in wisdom.",
+     "kind": "wisdom",
+     "nt_application": "These verses are not quoted; Hebrews 12:5-6 quotes 3:11-12 to teach trust under God's discipline.",
+     "reject_reason": "It is a proverb and not an unconditional guarantee, but it is the plainest statement of the theme.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Psalms 37:5",
+     "affirms": "Entrust one's way to the LORD, and he will act.",
+     "wrong_inference": "That God will bring about whatever plan is committed to him, when 'this' is the vindication described in 37:6.",
+     "speaker_setting": "David counsels the righteous who are troubled by the success of evildoers.",
+     "kind": "wisdom",
+     "nt_application": "1 Peter 2:23 and 4:19 show Christ, and those who suffer, entrusting themselves to the God who judges justly; Matthew 5:5 takes up 37:11.",
+     "reject_reason": "The verse ends on 'he will do this:' and leaves the promise blank for the reader to fill.",
+     "verdict": "widen",
+     "span": "Psalms 37:5-6"
+    },
+    {
+     "p": "P3",
+     "ref": "Isaiah 40:31",
+     "affirms": "Those who wait in hope for the LORD receive renewed strength from him.",
+     "wrong_inference": "That faith guarantees physical vigour or quick relief, or that tiredness shows weak faith.",
+     "speaker_setting": "Isaiah comforts Israel, who say God has overlooked their cause (40:27).",
+     "kind": "promise",
+     "nt_application": "This verse is not quoted; 2 Corinthians 4:16 and 12:9-10 speak of inward renewal and Christ's power in weakness.",
+     "reject_reason": "It speaks of waiting, not of trust by name, but waiting for the LORD here is trusting him.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Psalms 27:14",
+     "affirms": "Wait for the LORD with courage.",
+     "wrong_inference": "That waiting means doing nothing, or that the outcome will be what one wants.",
+     "speaker_setting": "David, facing enemies and false witnesses, exhorts himself or his hearers.",
+     "kind": "command",
+     "nt_application": "None found for this verse; Hebrews 10:35-37 calls believers to endure confidently for what God has promised.",
+     "reject_reason": "It commands waiting and does not use the word trust, though 27:13 supplies the confidence behind it.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Psalms 62:5",
+     "affirms": "The psalmist tells his soul to rest silently in God alone, the source of his hope.",
+     "wrong_inference": "That one may not lament or speak to God, when 62:8 says to pour out the heart before him.",
+     "speaker_setting": "David speaks to himself while under attack.",
+     "kind": "prayer",
+     "nt_application": "None found for this verse; 1 Peter 5:7 likewise tells believers to cast their anxieties on God.",
+     "reject_reason": "The objection is slight; 62:8 names trust more directly.",
+     "verdict": "keep",
+     "note": "62:8 is a stronger verse for the theme and could be offered as a candidate."
+    },
+    {
+     "p": "P6",
+     "ref": "Proverbs 3:26",
+     "affirms": "The LORD himself is the confidence that keeps the wise from being snared.",
+     "wrong_inference": "That believers will never meet disaster.",
+     "speaker_setting": "A father continues his instruction to his son, promising security to one who holds to wisdom (3:21-25).",
+     "kind": "wisdom",
+     "nt_application": "This verse is not quoted; Romans 8:35-39 places security in God's love in Christ through suffering, not in exemption from it.",
+     "reject_reason": "It is the second half of a sentence, and without 3:25 the reader does not know what fear it answers.",
+     "verdict": "widen",
+     "span": "Proverbs 3:25-26"
+    },
+    {
+     "p": "P7",
+     "ref": "Lamentations 3:25-26",
+     "affirms": "The LORD is good to those who seek him, and it is good to wait quietly for his salvation.",
+     "wrong_inference": "That quiet acceptance forbids grief, when the whole book is grief.",
+     "speaker_setting": "A sufferer amid Jerusalem's ruin recalls God's mercy after describing his affliction.",
+     "kind": "lament",
+     "nt_application": "None found for this verse; Romans 8:24-25 speaks of waiting patiently in hope.",
+     "reject_reason": "It speaks of hoping and waiting more than of trusting, but in this setting they are the same act.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P8",
+     "ref": "Micah 7:7",
+     "affirms": "When no one else can be relied on, the prophet looks to God and waits for him, sure of being heard.",
+     "wrong_inference": "That believers should distrust everyone, or that God always answers as asked.",
+     "speaker_setting": "Micah, or Zion through him, speaks amid corruption and betrayal while acknowledging sin (7:9).",
+     "kind": "lament",
+     "nt_application": "This verse is not quoted; Matthew 10:35-36 uses 7:6 about division over Christ.",
+     "reject_reason": "The objection is slight; the contrast with 7:5-6 makes trust in God the point.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "commit your way to the lord",
+     "sense": "narrower",
+     "why": "It is Psalm 37:5's own wording, to be shown with 37:6.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "confidence",
+     "sense": "ambiguous",
+     "why": "It may mean self-confidence, boldness before God or trust in God, and the theme answers only the last.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P6"
+    },
+    {
+     "wording": "lean not on your own understanding",
+     "sense": "narrower",
+     "why": "It is Proverbs 3:5's own wording.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "trust",
+     "sense": "broader",
+     "why": "It may also be about trusting other people or being trustworthy.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "trust gods plan",
+     "sense": "narrower",
+     "why": "It is a modern phrase about God's purposes, and the passages promise his guidance and care, not a disclosed personal plan.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "trust in the lord",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "John 14:1",
+      "question": "Whom does Jesus tell troubled disciples to trust?"
+     },
+     {
+      "ref": "Romans 8:28-32",
+      "question": "On what ground may believers trust God's purpose?"
+     },
+     {
+      "ref": "2 Corinthians 1:8-10",
+      "question": "Why did Paul learn to rely on God and not himself?"
+     },
+     {
+      "ref": "Matthew 6:25-34",
+      "question": "Why does Jesus say not to be anxious?"
+     },
+     {
+      "ref": "1 Peter 4:19",
+      "question": "How should those who suffer entrust themselves to God?"
+     },
+     {
+      "ref": "Romans 4:18-25",
+      "question": "How is Abraham's trust related to faith in the God who raised Jesus?"
+     },
+     {
+      "ref": "Psalms 56:3-4",
+      "question": "What does one do when afraid?"
+     },
+     {
+      "ref": "Hebrews 4:14-16",
+      "question": "On what ground may believers approach God with confidence?"
+     }
+    ],
+    "christ_centre": "incomplete: each passage is sound, but none shows trust in God grounded in what he has done in Christ.",
+    "note": "The set leans heavily on waiting, with five of eight passages about it, and has nothing from the New Testament."
+   }
+  }
+ ]
+}

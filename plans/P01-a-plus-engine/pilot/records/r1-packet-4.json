@@ -1,0 +1,1084 @@
+{
+ "packet": 4,
+ "reader": "first",
+ "themes": [
+  {
+   "id": "prayer-for-healing",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "James 5:13-16",
+     "affirms": "The sick are to call the elders, who pray over them in the Lord's name, and believers are to pray for one another that they may be healed.",
+     "wrong_inference": "That enough faith guarantees recovery, so that someone who stays sick prayed or believed badly or is hiding a sin.",
+     "speaker_setting": "James to scattered believers under trial, in a paragraph that has just praised endurance in suffering (5:10-11); the sick person calls, the elders pray, and the Lord raises up.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Verse 15 read alone sounds like an unconditional promise, and the text does not state the limits that other passages show.",
+     "verdict": "keep",
+     "note": "The range already carries suffering, prayer, sickness and the Lord as the one who raises; do not shorten it to verse 15. What anointing is, and whether it continues as a rite, is a matter on which traditions differ and was not weighed."
+    },
+    {
+     "p": "P2",
+     "ref": "Jeremiah 17:14",
+     "affirms": "Jeremiah asks the LORD to heal and save him, confessing that only what God heals is healed.",
+     "wrong_inference": "That it is a prayer from a sickbed, or a formula that secures bodily healing.",
+     "speaker_setting": "Jeremiah to the LORD, mocked and persecuted for his preaching (17:15-18), with no illness mentioned.",
+     "kind": "prayer",
+     "nt_application": "none found; healing and saving are joined again in 1 Peter 2:24, but that quotes Isaiah 53 and not this verse",
+     "reject_reason": "The setting is persecution, so the healing asked for is most naturally relief and restoration rather than a cure of disease.",
+     "verdict": "widen",
+     "span": "Jeremiah 17:14-18",
+     "note": "The words are a true prayer for healing addressed to God and belong here; verses 15-18 show whose wound it is. The unit closes with a prayer against persecutors, which is a cost of showing it whole."
+    },
+    {
+     "p": "P3",
+     "ref": "Psalms 103:2-3",
+     "affirms": "David praises the LORD as the one who forgives all his sins and heals all his diseases.",
+     "wrong_inference": "That every disease of every believer will be healed now as surely as every sin is forgiven.",
+     "speaker_setting": "David to his own soul, in praise, in a psalm that goes on to say that man is dust and his days are like grass (103:14-16).",
+     "kind": "prayer",
+     "nt_application": "none found as a direct quotation; Matthew 8:16-17 shows Jesus healing the sick as the one who bore our diseases",
+     "reject_reason": "It is thanksgiving and not a request for healing, and its \"all\" is easily turned into a guarantee.",
+     "verdict": "widen",
+     "span": "Psalms 103:1-17",
+     "note": "The nearer verses 4-5 do not correct the misreading; verses 14-17 do, by setting human frailty beside everlasting loving kindness."
+    },
+    {
+     "p": "P4",
+     "ref": "Mark 1:40-42",
+     "affirms": "A leper asks Jesus to make him clean, and Jesus, moved with compassion, is willing and does it at once.",
+     "wrong_inference": "That Jesus' \"I want to\" to this man is his stated answer to every request for healing.",
+     "speaker_setting": "A leper kneeling before Jesus in Galilee; Jesus answers this one man during his earthly ministry.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "It narrates one healing and does not teach what will follow when others pray.",
+     "verdict": "keep",
+     "note": "The leper's \"if you want to\" is itself a model of asking without presuming."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "heal me Lord",
+     "sense": "same",
+     "why": "The wording is a personal prayer to God and is close to the opening words of Jeremiah 17:14.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P2"
+    },
+    {
+     "wording": "healing",
+     "sense": "broader",
+     "why": "It can mean healing of the body, of the heart, or healing as a subject, where the theme is prayer for healing.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "healing for the sick",
+     "sense": "narrower",
+     "why": "It is about sick people, and Jeremiah 17:14 is the prayer of a persecuted man who is not said to be sick.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "heals all my diseases",
+     "sense": "narrower",
+     "why": "These are the words of Psalm 103:3, which rightly leads and needs its wider span.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "prayer for healing",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "verses about healing",
+     "sense": "broader",
+     "why": "It asks for what Scripture says about healing generally, not only for prayers.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "2 Corinthians 12:7-10",
+      "question": "What did the Lord answer when Paul begged three times for an affliction to be taken away? (The text does not say that the thorn was an illness.)"
+     },
+     {
+      "ref": "2 Timothy 4:20",
+      "question": "Was every companion of an apostle healed?"
+     },
+     {
+      "ref": "Philippians 2:25-27",
+      "question": "How does Paul speak of a sick fellow worker who recovered by God's mercy?"
+     },
+     {
+      "ref": "Matthew 8:16-17",
+      "question": "How does Jesus' healing of the sick relate to his bearing our diseases?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Traditions differ on gifts of healing today and on anointing. Each passage is sound, but all four show or praise healing given, and nothing shows a faithful prayer answered with grace instead of removal; that is a gap in the subject itself, not one side of the dispute. The set includes two New Testament passages, one of Jesus himself."
+   }
+  },
+  {
+   "id": "faith",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Hebrews 11:6",
+     "affirms": "No one pleases God without faith, which comes to him believing that he exists and rewards those who seek him.",
+     "wrong_inference": "That belief that God exists is enough, or that faith is a means of obtaining material reward.",
+     "speaker_setting": "The writer of Hebrews to believers tempted to draw back, explaining Enoch; the chapter says that many died in faith without receiving what was promised (11:13, 39).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It states that faith is necessary and gives its minimum content, but does not name Christ as its object.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Romans 10:17",
+     "affirms": "Faith comes through hearing the message, the word that is preached.",
+     "wrong_inference": "That repeating or listening to Bible verses builds up a quantity of faith by technique.",
+     "speaker_setting": "Paul, explaining why Israel and the nations need preachers sent with the good news of Christ (10:13-16).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Quoted alone it loses what is heard, which in context is the gospel about the Lord on whom people call.",
+     "verdict": "widen",
+     "span": "Romans 10:13-17",
+     "note": "The verse supports the theme by itself; the span keeps the \"word\" tied to the good news and stops its use as a method."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "faith",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "faith comes by hearing",
+     "sense": "narrower",
+     "why": "These are the words of Romans 10:17, which rightly leads.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "grow in faith",
+     "sense": "narrower",
+     "why": "It asks how existing faith matures, which Hebrews 11:6 does not address and Romans 10:17 addresses only as to where faith comes from.",
+     "withhold": [
+      "P1"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2, as the nearest the theme has; no passage in it speaks directly of growth"
+    },
+    {
+     "wording": "how to have more faith",
+     "sense": "narrower",
+     "why": "It asks how faith is given or strengthened; Romans 10:17 says where it comes from, while Hebrews 11:6 could only tell a struggling person that they must have it.",
+     "withhold": [
+      "P1"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "increase my faith",
+     "sense": "narrower",
+     "why": "It is nearly the apostles' own request in Luke 17:5, and Hebrews 11:6 answers it with a requirement and no help.",
+     "withhold": [
+      "P1"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2, as the nearest the theme has; Luke 17:5-6 is the passage whose words these are"
+    },
+    {
+     "wording": "what is faith",
+     "sense": "narrower",
+     "why": "It asks for a definition; Romans 10:17 gives the source of faith, while Hebrews 11:6 at least says what faith believes.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P1"
+    },
+    {
+     "wording": "without faith it is impossible to please god",
+     "sense": "narrower",
+     "why": "These are the words of Hebrews 11:6, which rightly leads.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Hebrews 11:1",
+      "question": "What is faith?"
+     },
+     {
+      "ref": "Ephesians 2:8-10",
+      "question": "How does faith relate to grace and to works?"
+     },
+     {
+      "ref": "John 3:14-18",
+      "question": "In whom is saving faith placed?"
+     },
+     {
+      "ref": "Romans 4:18-25",
+      "question": "What does trusting God's promise look like, and how does it apply to those who believe in the risen Jesus?"
+     },
+     {
+      "ref": "James 2:14-26",
+      "question": "What of a faith that produces no works?"
+     },
+     {
+      "ref": "Luke 17:5-6",
+      "question": "What did Jesus say when asked to increase faith?"
+     },
+     {
+      "ref": "2 Thessalonians 1:3",
+      "question": "Can faith grow?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Both passages are from the New Testament, but neither curated range names Jesus as the one trusted, which is the most serious gap in a theme of this size."
+   }
+  },
+  {
+   "id": "truth",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "John 18:37-38",
+     "affirms": "Jesus says that he came into the world to testify to the truth and that those who are of the truth listen to him.",
+     "wrong_inference": "That Scripture shares Pilate's doubt whether truth can be known.",
+     "speaker_setting": "Jesus on trial before Pilate; \"What is truth?\" is Pilate's question, and he leaves without waiting for an answer.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "The best known words are a sceptic's and get no spoken answer in the scene.",
+     "verdict": "keep",
+     "note": "Never show verse 38 without verse 37."
+    },
+    {
+     "p": "P2",
+     "ref": "John 17:17",
+     "affirms": "Jesus prays that the Father will make his disciples holy in the truth, and says that the Father's word is truth.",
+     "wrong_inference": "That truth is only a set of correct statements, apart from being made holy and sent.",
+     "speaker_setting": "Jesus to the Father, for his disciples, on the night before his death.",
+     "kind": "prayer",
+     "nt_application": "not needed",
+     "reject_reason": "The request is for sanctification, and truth is the means and not the main subject.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "John 1:17",
+     "affirms": "Grace and truth came in Jesus Christ, as the law was given through Moses.",
+     "wrong_inference": "That the law of Moses was false or graceless.",
+     "speaker_setting": "The Gospel writer, in the prologue, on the Word made flesh who is full of grace and truth (1:14).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it can be read as setting truth against the law, and it does not explain what truth means.",
+     "verdict": "widen",
+     "span": "John 1:14-17",
+     "note": "Verses 14 and 16 show that the contrast is one of fullness in Christ, not of true against false."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "jesus is the truth",
+     "sense": "narrower",
+     "why": "It is a claim about who Jesus is, closest to John 14:6, which the theme lacks; John 18:37 says that he testifies to the truth and John 17:17 says it of the word.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P3"
+    },
+    {
+     "wording": "the truth will set you free",
+     "sense": "narrower",
+     "why": "These are the words of John 8:32, and none of the theme's passages speaks of being made free.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them; John 8:31-36 is the passage"
+    },
+    {
+     "wording": "what is truth",
+     "sense": "same",
+     "why": "The words are Pilate's, and the curated range rightly shows Jesus' statement before them.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "you will know the truth",
+     "sense": "narrower",
+     "why": "These are the words of John 8:32, which leads already from outside the theme; John 1:17 does not speak of knowing the truth.",
+     "withhold": [
+      "P3"
+     ],
+     "lead_ok": "n/a"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "John 14:6",
+      "question": "In what sense is Jesus himself the truth?"
+     },
+     {
+      "ref": "John 8:31-36",
+      "question": "Who will know the truth, and from what does it free them?"
+     },
+     {
+      "ref": "John 16:13",
+      "question": "Who guides the disciples into the truth?"
+     },
+     {
+      "ref": "Ephesians 4:21-25",
+      "question": "How should those taught the truth in Jesus speak to one another?"
+     },
+     {
+      "ref": "Psalms 119:160",
+      "question": "What does the psalmist say of the truth of God's word?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "What is here is sound and centred on Jesus. John 14:6 and John 8:31-32 are missing although two wordings are aimed at them, and truthfulness in speech is absent."
+   }
+  },
+  {
+   "id": "doubt",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Mark 9:23-24",
+     "affirms": "A desperate father confesses faith and unbelief together and asks Jesus for help with the unbelief.",
+     "wrong_inference": "That anything can be had by believing hard enough, or that the child's cure depended on the father getting rid of doubt.",
+     "speaker_setting": "Jesus and the father of a tormented boy, after the disciples had failed; Jesus heals the boy straight after this mixed confession (9:25-27).",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "Verse 23 without its outcome can be used as a formula that blames the doubter.",
+     "verdict": "widen",
+     "span": "Mark 9:21-27",
+     "note": "The span shows the father's \"if you can\" and that Jesus acts for a man whose faith is mixed."
+    },
+    {
+     "p": "P2",
+     "ref": "James 1:5-6",
+     "affirms": "God gives wisdom generously and without reproach, and the one who asks should ask in faith without doubting.",
+     "wrong_inference": "That any passing uncertainty makes God refuse to hear, so an honest doubter should not pray.",
+     "speaker_setting": "James to believers in trials who lack wisdom, warning the double-minded person (1:7-8).",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It rebukes the doubter and concerns asking for wisdom, not doubt in general.",
+     "verdict": "widen",
+     "span": "James 1:2-8",
+     "note": "The present range stops before the warning of verses 7-8 and before \"double-minded\", which tells what kind of doubting is meant."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "doubt",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "help my unbelief",
+     "sense": "narrower",
+     "why": "It is the father's own prayer in Mark 9:24; the warning in James to the double-minded does not answer someone already asking for help.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "John 20:24-29",
+      "question": "How did the risen Jesus deal with a disciple who would not believe without seeing?"
+     },
+     {
+      "ref": "Matthew 14:28-33",
+      "question": "What did Jesus do when Peter doubted and sank?"
+     },
+     {
+      "ref": "Jude 1:22",
+      "question": "How are believers to treat those who doubt?"
+     },
+     {
+      "ref": "Luke 7:18-23",
+      "question": "How did Jesus answer John's question from prison?"
+     },
+     {
+      "ref": "Matthew 28:16-20",
+      "question": "Did Jesus commission disciples among whom some doubted?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "One passage of mercy and one of warning is a fair pairing but a very small one; the resurrection answer to Thomas is the plainest gap."
+   }
+  },
+  {
+   "id": "bondservants-and-masters",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Ephesians 6:5-9",
+     "affirms": "Servants are to serve sincerely as to Christ, and masters are to do likewise and stop threatening, since both have one impartial Master in heaven.",
+     "wrong_inference": "That God approves of owning people, or that it directs victims today to stay under abuse or bondage.",
+     "speaker_setting": "Paul to a church whose households held both slaves and masters under Roman law.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It regulates slavery without stating any judgment on the institution.",
+     "verdict": "keep",
+     "note": "The range rightly includes verse 9; never show verses 5-8 without it."
+    },
+    {
+     "p": "P2",
+     "ref": "Philemon 1:8-21",
+     "affirms": "Paul appeals to Philemon to receive Onesimus no longer as a slave but as a beloved brother, and as he would receive Paul.",
+     "wrong_inference": "That the letter is a general law on slavery in either direction, or that returning him endorses ownership.",
+     "speaker_setting": "Paul, a prisoner, to a Christian slaveholder about one man, by appeal and not by command.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "It concerns one case, and readers differ on whether verse 21 asks for his release.",
+     "verdict": "keep",
+     "note": "It is a letter of appeal; \"narrative\" is only the nearest listed kind."
+    },
+    {
+     "p": "P3",
+     "ref": "1 Timothy 6:1-2",
+     "affirms": "Slaves are to honour their masters, believing masters included, so that God's name and the teaching are not slandered.",
+     "wrong_inference": "That Christian masters are owed service by right, or that slavery itself is part of sound doctrine.",
+     "speaker_setting": "Paul to Timothy, on slaves \"under the yoke\" in the church at Ephesus.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It addresses slaves only and gives masters no duty.",
+     "verdict": "keep",
+     "note": "The surrounding verses do not balance it, so a span would not help; the same letter condemns slave-traders at 1:10."
+    },
+    {
+     "p": "P4",
+     "ref": "Titus 2:9-10",
+     "affirms": "Slaves are to be faithful and honest so that their conduct adorns the teaching about God our Saviour.",
+     "wrong_inference": "That a servant may never object to wrong because he is told not to contradict.",
+     "speaker_setting": "Paul to Titus, on teaching for each group in the Cretan churches.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It addresses slaves only and says nothing to masters.",
+     "verdict": "keep",
+     "note": "Verses 11-14 give the ground of the whole section, Christ who gave himself to redeem us, and would be a good but not a necessary extension."
+    },
+    {
+     "p": "P5",
+     "ref": "Colossians 3:22",
+     "affirms": "Slaves are to obey sincerely, fearing God and not merely to be seen.",
+     "wrong_inference": "That obedience is owed \"in all things\" with no accountability on the master's side.",
+     "speaker_setting": "Paul to the Colossian church, in household instructions that turn to masters at 4:1.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Cut at one verse it gives the slave's duty and drops the promise, the warning and the master's duty that complete it.",
+     "verdict": "widen",
+     "span": "Colossians 3:22-4:1",
+     "note": "4:1 requires masters to give what is just and equal under a Master in heaven; the theme is about both parties."
+    },
+    {
+     "p": "P6",
+     "ref": "Jeremiah 34:8-17",
+     "affirms": "The LORD condemns Judah for taking back Hebrew slaves whom it had freed by covenant as his law required.",
+     "wrong_inference": "That it condemns all slavery outright, when the charge concerns fellow Hebrews and a broken covenant.",
+     "speaker_setting": "Jeremiah delivers the LORD's word to Zedekiah's Jerusalem during the Babylonian siege.",
+     "kind": "prophecy",
+     "nt_application": "none found as a direct application; Philemon 1:16 likewise presses brotherhood against bondage",
+     "reject_reason": "It is about covenant-breaking and the release law for Hebrews, not the general relation of servants and masters.",
+     "verdict": "keep",
+     "note": "It is the only passage in the set where God rebukes slaveholders at length, and it does not appear among the first five for any wording."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "bondservants and masters",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "masters treat your servants",
+     "sense": "narrower",
+     "why": "It asks for the duty of masters, which 1 Timothy 6 and Titus 2 do not address and which Colossians reaches only at 4:1.",
+     "withhold": [
+      "P3",
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "slavery",
+     "sense": "broader",
+     "why": "It asks about slavery as such, while most of the theme is instruction to enslaved people and leading with \"be obedient\" reads as approval.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P2"
+    },
+    {
+     "wording": "slaves and masters",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "what does the bible say about slavery",
+     "sense": "broader",
+     "why": "It asks for the whole biblical witness, which the first five results do not give because four are commands to slaves and Jeremiah 34 is not shown.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P2"
+    },
+    {
+     "wording": "work as unto your master",
+     "sense": "ambiguous",
+     "why": "The person most likely means working at a job as for the Lord (Colossians 3:23), not slavery; Philemon and Jeremiah do not speak to it.",
+     "withhold": [
+      "P2",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "Exodus 21:16",
+      "question": "What does the law say of kidnapping and selling a person?"
+     },
+     {
+      "ref": "1 Timothy 1:8-11",
+      "question": "How does the New Testament class slave-traders?"
+     },
+     {
+      "ref": "1 Corinthians 7:20-24",
+      "question": "Should a slave take freedom if it is offered?"
+     },
+     {
+      "ref": "Galatians 3:26-28",
+      "question": "What is the standing of slave and free in Christ?"
+     },
+     {
+      "ref": "Deuteronomy 23:15-16",
+      "question": "What was Israel to do with an escaped slave?"
+     },
+     {
+      "ref": "Leviticus 25:39-46",
+      "question": "What did the law permit and forbid, including for foreigners?"
+     },
+     {
+      "ref": "1 Peter 2:18-25",
+      "question": "How are servants who suffer unjustly pointed to Christ's suffering?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "For the theme as labelled the set is close to fair. It is one-sided for the broad slavery wordings, where texts on stealing people, on gaining freedom and on equal standing in Christ are missing; the hard texts belong with them, so Leviticus 25 is listed too. No tradition in view defends slavery, though readers differ on how these instructions bear on the institution."
+   }
+  },
+  {
+   "id": "friendship",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "John 15:13",
+     "affirms": "The greatest love is to lay down one's life for one's friends.",
+     "wrong_inference": "That it is mainly praise of human heroism or loyalty.",
+     "speaker_setting": "Jesus to his disciples on the night before his death, commanding them to love as he has loved them and calling them friends.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It concerns Christ's own self-giving and love among disciples more than ordinary friendship.",
+     "verdict": "widen",
+     "span": "John 15:12-15",
+     "note": "Verses 12 and 14-15 show who is laying down his life and whom he calls friends."
+    },
+    {
+     "p": "P2",
+     "ref": "Proverbs 17:17",
+     "affirms": "A friend loves at all times, and a brother is there for hardship.",
+     "wrong_inference": "That a friend must put up with anything, abuse included.",
+     "speaker_setting": "A proverb of Solomon, a general observation with no particular setting.",
+     "kind": "wisdom",
+     "nt_application": "not needed",
+     "reject_reason": "It is one line of general wisdom, true as a description and not a promise about any given friend.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Ecclesiastes 4:9-12",
+     "affirms": "Companions help, warm and defend each other where someone alone is in danger.",
+     "wrong_inference": "That it is about marriage, or that the third strand is stated to be God.",
+     "speaker_setting": "The Preacher, answering the picture of a man who toils alone with no one beside him (4:7-8).",
+     "kind": "wisdom",
+     "nt_application": "not needed",
+     "reject_reason": "Its concern is the advantage of companionship in toil, not friendship by name.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Proverbs 18:24",
+     "affirms": "Many companions may bring ruin, but there is a friend who is closer than a brother.",
+     "wrong_inference": "That the verse is a direct prophecy of Jesus.",
+     "speaker_setting": "A proverb setting many acquaintances against one faithful friend.",
+     "kind": "wisdom",
+     "nt_application": "not needed",
+     "reject_reason": "The first line is difficult in Hebrew and is translated in more than one way.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "1 Corinthians 15:33",
+     "affirms": "Bad company corrupts good conduct, so the readers must not be deceived.",
+     "wrong_inference": "That Christians must avoid all unbelievers, which Paul denies in 1 Corinthians 5:9-10.",
+     "speaker_setting": "Paul, quoting a current saying with approval, warns the Corinthians about the influence of those who deny the resurrection.",
+     "kind": "wisdom",
+     "nt_application": "not needed",
+     "reject_reason": "Its point in the argument is the denial of the resurrection, not how to choose friends.",
+     "verdict": "widen",
+     "span": "1 Corinthians 15:32-34",
+     "note": "Filed as wisdom and not quotation, because Paul adopts the saying as his own warning."
+    },
+    {
+     "p": "P6",
+     "ref": "Proverbs 13:20",
+     "affirms": "Walking with the wise makes a person wise, and keeping company with fools brings harm.",
+     "wrong_inference": "That a person who suffers must have kept bad company, or that struggling people should be shunned.",
+     "speaker_setting": "A proverb of instruction to the young, stating what generally follows.",
+     "kind": "wisdom",
+     "nt_application": "not needed",
+     "reject_reason": "It is about influence and does not describe friendship itself.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "a cord of three strands",
+     "sense": "narrower",
+     "why": "These are nearly the words of Ecclesiastes 4:12; the warnings about bad company do not bear on it.",
+     "withhold": [
+      "P5",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "a friend loves at all times",
+     "sense": "narrower",
+     "why": "These are the words of Proverbs 17:17; the warnings about bad company do not bear on it.",
+     "withhold": [
+      "P5",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "bad company corrupts good character",
+     "sense": "narrower",
+     "why": "These are the words of 1 Corinthians 15:33; passages praising love and companionship answer a different question.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "choosing friends",
+     "sense": "narrower",
+     "why": "It asks whom to keep company with; John 15:13 says nothing on choosing, and Proverbs 13:20 answers it directly but is not among the first five.",
+     "withhold": [
+      "P1",
+      "P3"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P6"
+    },
+    {
+     "wording": "friends",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "friendship",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Proverbs 27:5-10",
+      "question": "What do honest correction and counsel between friends look like?"
+     },
+     {
+      "ref": "1 Samuel 18:1-4",
+      "question": "What did the friendship of David and Jonathan look like?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "A balanced set, with Jesus' own friendship at its head when John 15 is given its span."
+   }
+  },
+  {
+   "id": "jesus-the-only-way",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "John 14:6",
+     "affirms": "Jesus says that he is the way and that no one comes to the Father except through him.",
+     "wrong_inference": "That it is a boast over outsiders, or that it settles every question about those who never heard.",
+     "speaker_setting": "Jesus to Thomas and the troubled disciples on the night before his death, about going to the Father.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It was said to comfort disciples and not in debate about other religions, though its \"no one\" is unrestricted.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Acts 4:12",
+     "affirms": "There is salvation in no one other than Jesus, whom God raised, and no other name is given by which we must be saved.",
+     "wrong_inference": "That speaking the name works as a formula.",
+     "speaker_setting": "Peter, filled with the Spirit, to the rulers in Jerusalem after the healing of a lame man.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The verse does not itself name Jesus, who is named two verses earlier.",
+     "verdict": "keep",
+     "note": "Adding verses 10-11 would put the name in view, though the meaning is not misread without them."
+    },
+    {
+     "p": "P3",
+     "ref": "1 Timothy 2:5-6",
+     "affirms": "There is one God and one mediator, the man Christ Jesus, who gave himself as a ransom for all.",
+     "wrong_inference": "That \"ransom for all\" means that all are saved whatever their response.",
+     "speaker_setting": "Paul to Timothy, giving the ground for praying for all people.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Its purpose is to support prayer for everyone, and its exclusive claim is a premise.",
+     "verdict": "keep",
+     "note": "The extent of the atonement and the prayers of the saints are disputed matters and were not weighed."
+    },
+    {
+     "p": "P4",
+     "ref": "John 3:36",
+     "affirms": "Whoever believes in the Son has eternal life, and whoever disobeys him remains under God's wrath.",
+     "wrong_inference": "That life is earned by obedience, or that God is eager to condemn.",
+     "speaker_setting": "The close of the testimony about the Son in John 3, by John the Baptist or the Gospel writer.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It divides people by their response to the Son and does not mention other ways.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "1 John 5:11-12",
+     "affirms": "Eternal life is in God's Son, so that whoever has the Son has life and whoever does not have him does not.",
+     "wrong_inference": "That believers should live in fear of whether they have him, when verse 13 says that the purpose is assurance.",
+     "speaker_setting": "John to believers, to assure them against false teaching.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It is written for assurance and not as an answer about other religions.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P6",
+     "ref": "Isaiah 45:21-22",
+     "affirms": "The LORD alone is God and Saviour, and all the ends of the earth are called to look to him and be saved.",
+     "wrong_inference": "That Isaiah names Jesus here, or that turning to any one god is enough.",
+     "speaker_setting": "The LORD, through Isaiah, to survivors of the nations who pray to idols that cannot save.",
+     "kind": "prophecy",
+     "nt_application": "Philippians 2:10-11 applies the bowing of every knee in the next verse (45:23) to Jesus as Lord, and Romans 14:11 quotes it",
+     "reject_reason": "The passage says that the LORD is the only Saviour and does not mention Jesus, so the link depends on the New Testament.",
+     "verdict": "widen",
+     "span": "Isaiah 45:20-23",
+     "note": "Verse 23 is what Philippians 2 takes up; without it the searcher cannot see why the passage stands under this theme."
+    },
+    {
+     "p": "P7",
+     "ref": "Acts 17:30-31",
+     "affirms": "God commands all people everywhere to repent, because he will judge the world by the man whom he raised.",
+     "wrong_inference": "That earlier ignorance was innocent, or that only the religions of Athens are addressed.",
+     "speaker_setting": "Paul to the Areopagus in a city full of idols, having preached Jesus and the resurrection (17:16-18).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It teaches universal repentance and judgment by Christ, not in so many words that he is the only way, and does not name him.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P8",
+     "ref": "Matthew 7:13-14",
+     "affirms": "The gate to life is narrow and few find it, while many take the broad road to destruction.",
+     "wrong_inference": "That Jesus here calls himself the gate, or that being one of a few proves that a group is right.",
+     "speaker_setting": "Jesus to disciples and crowds at the close of the Sermon on the Mount, calling for a decision to do what he says.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "The verses do not say that the gate is Jesus; the stress is on entering and on a costly obedience.",
+     "verdict": "widen",
+     "span": "Matthew 7:13-23",
+     "note": "Verses 21-23 supply the link, since entry to the Kingdom turns on doing the Father's will and on being known by Jesus."
+    },
+    {
+     "p": "P9",
+     "ref": "John 10:9",
+     "affirms": "Jesus is the door, and whoever enters through him is saved and finds pasture.",
+     "wrong_inference": "That it states only that he is one door among others.",
+     "speaker_setting": "Jesus to hearers who had not understood his picture of the sheepfold, after the expulsion of the man born blind.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Verse 9 alone is a welcome and does not state exclusion; that comes from verses 1 and 7-8.",
+     "verdict": "widen",
+     "span": "John 10:7-11",
+     "note": "The span gives \"the sheep's door\", the thieves and robbers, and the shepherd who lays down his life."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "do all religions lead to god",
+     "sense": "narrower",
+     "why": "It puts the theme as a question about other religions, which John 14:6 answers directly.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "is jesus the only way",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "one mediator between god and men",
+     "sense": "narrower",
+     "why": "These are the words of 1 Timothy 2:5; the judgment in Acts 17 and the narrow gate do not speak of a mediator.",
+     "withhold": [
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the only way to heaven",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "John 3:16-18",
+      "question": "Why was the Son sent, and what is the standing of those who do not believe?"
+     },
+     {
+      "ref": "Romans 10:9-15",
+      "question": "How do people of every nation come to call on him?"
+     },
+     {
+      "ref": "Philippians 2:9-11",
+      "question": "How is Isaiah 45:23 applied to Jesus?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "That salvation is in Christ is within the shared core. The state of those who never hear is a further question on which believers differ, and no passage here should be labelled as settling it."
+   }
+  },
+  {
+   "id": "prosperity-of-the-wicked",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Psalms 73:3",
+     "affirms": "Asaph admits that he envied the arrogant when he saw the wicked prosper.",
+     "wrong_inference": "That the envy was justified, or that the psalm leaves the matter there.",
+     "speaker_setting": "Asaph, looking back on a near fall (73:2) from which he was brought back in God's sanctuary.",
+     "kind": "lament",
+     "nt_application": "none found as a direct quotation; Luke 16:19-31 shows the same reversal after death",
+     "reject_reason": "Alone it is a confession of envy with no answer, and it leads two of the four wordings.",
+     "verdict": "widen",
+     "span": "Psalms 73:1-20",
+     "note": "The span opens with God's goodness and reaches the turn at verse 17 and the end of the wicked in verses 18-20."
+    },
+    {
+     "p": "P2",
+     "ref": "Psalms 73:16-17",
+     "affirms": "The matter was too painful to understand until Asaph entered God's sanctuary and considered the end of the wicked.",
+     "wrong_inference": "That worship makes the question vanish, or that the \"latter end\" is satisfying revenge.",
+     "speaker_setting": "Asaph, at the turning point of the psalm.",
+     "kind": "wisdom",
+     "nt_application": "none found as a direct quotation; 2 Peter 3:9 explains the delay as patience that seeks repentance",
+     "reject_reason": "It says that he saw their end without saying what it is.",
+     "verdict": "widen",
+     "span": "Psalms 73:16-20",
+     "note": "Verses 18-20 state the end that verse 17 only mentions."
+    },
+    {
+     "p": "P3",
+     "ref": "Psalms 73:12",
+     "affirms": "The wicked are described as always at ease and growing richer.",
+     "wrong_inference": "That this is Scripture's settled account of the wicked, or that serving God is in vain (73:13).",
+     "speaker_setting": "Asaph, reporting how things looked to him before he entered the sanctuary.",
+     "kind": "objection",
+     "nt_application": "none found; Luke 12:16-21 answers the ease of the rich man",
+     "reject_reason": "It is the appearance that the psalm goes on to correct, and the next verse draws a false conclusion from it.",
+     "verdict": "widen",
+     "span": "Psalms 73:12-20",
+     "note": "With P1 widened to 73:1-20 this row duplicates it and could be folded into it."
+    },
+    {
+     "p": "P4",
+     "ref": "Psalms 37:35-36",
+     "affirms": "A wicked man seen in great power like a spreading tree was soon gone and could not be found.",
+     "wrong_inference": "That every wicked person visibly falls in this life.",
+     "speaker_setting": "David in old age (37:25), teaching the faithful not to fret over evildoers.",
+     "kind": "wisdom",
+     "nt_application": "Matthew 5:5 takes up verse 11 of this psalm, that the humble will inherit the earth",
+     "reject_reason": "It is one observed case, which Job 21 shows is not always what is seen.",
+     "verdict": "keep",
+     "note": "The range holds both the prosperity and its end."
+    },
+    {
+     "p": "P5",
+     "ref": "Psalms 73:26",
+     "affirms": "When flesh and heart fail, God is the psalmist's strength and portion forever.",
+     "wrong_inference": "That it says something about the wicked, or promises bodily strength.",
+     "speaker_setting": "Asaph, after his envy has been answered, declaring that God is better than what the wicked have.",
+     "kind": "prayer",
+     "nt_application": "none found as a direct quotation; Philippians 3:8 speaks alike of the worth of knowing Christ",
+     "reject_reason": "By itself the verse says nothing about the wicked or their prosperity.",
+     "verdict": "widen",
+     "span": "Psalms 73:23-28",
+     "note": "Verse 27 ties it to the fate of the unfaithful, and verses 23-25 make God himself the answer to the envy."
+    },
+    {
+     "p": "P6",
+     "ref": "Jeremiah 12:1",
+     "affirms": "Jeremiah, confessing that God is righteous, asks him why the way of the wicked prospers.",
+     "wrong_inference": "That God is unjust, or that God gives no answer.",
+     "speaker_setting": "Jeremiah to the LORD, when men of his own town were plotting against his life (11:18-23).",
+     "kind": "lament",
+     "nt_application": "none found",
+     "reject_reason": "The verse is a question only, and the reply does not explain the reason.",
+     "verdict": "widen",
+     "span": "Jeremiah 12:1-6",
+     "note": "God's reply in verses 5-6 prepares Jeremiah for worse, and judgment and later compassion follow in 12:7-17."
+    },
+    {
+     "p": "P7",
+     "ref": "Job 21:7",
+     "affirms": "Job asks why the wicked live long and grow powerful.",
+     "wrong_inference": "That Job admires them, or that Scripture holds that wickedness pays.",
+     "speaker_setting": "Job, answering Zophar's claim that the wicked always fall quickly (chapter 20).",
+     "kind": "lament",
+     "nt_application": "none found; John 9:1-3 likewise refuses to read a person's sin from their suffering",
+     "reject_reason": "It is a sufferer's question inside a debate and is not answered where it stands.",
+     "verdict": "widen",
+     "span": "Job 21:7-16",
+     "note": "Verses 13-16 bring in their sudden death, their rejection of God, and Job's own distance from them; the LORD later says that Job, unlike the friends, spoke rightly (42:7)."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "evil people succeed",
+     "sense": "same",
+     "why": "Psalm 73:26 as curated does not mention evil people.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "prosperity of the wicked",
+     "sense": "same",
+     "why": "These are the words of Psalm 73:3, which rightly leads if it is given its span.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the wicked get away with it",
+     "sense": "narrower",
+     "why": "It is a complaint about impunity; Psalm 73:26 as curated does not touch it.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "n/a"
+    },
+    {
+     "wording": "why do the wicked prosper",
+     "sense": "same",
+     "why": "It is very close to Jeremiah 12:1, and Psalm 73:16-17 is a sound lead because it moves toward an answer.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Luke 16:19-31",
+      "question": "What does Jesus say of a rich man at ease and his end?"
+     },
+     {
+      "ref": "Matthew 13:24-30",
+      "question": "Why are the wicked left among the righteous until the harvest?"
+     },
+     {
+      "ref": "2 Peter 3:9-10",
+      "question": "Why does the Lord delay judgment?"
+     },
+     {
+      "ref": "Romans 2:4-6",
+      "question": "What is God's present kindness to the wicked for?"
+     },
+     {
+      "ref": "Psalms 37:1-11",
+      "question": "What are the faithful to do while the wicked prosper?"
+     }
+    ],
+    "christ_centre": "incomplete",
+    "note": "Every passage is from the Old Testament. Psalm 73 read whole is sound and ends with God as the portion of his people, but a searcher now meets single verses of complaint and nothing on the patience of God, the coming judgment by Christ, or mercy for the wicked who turn. Four of the seven rows come from Psalm 73 and would be better shown as one or two spans. For \"the wicked get away with it\" the first result, from outside the theme, is Psalm 139:19, a wish that God would kill the wicked; that is a poor lead, and Psalm 73:16-20 would suit better."
+   }
+  }
+ ]
+}

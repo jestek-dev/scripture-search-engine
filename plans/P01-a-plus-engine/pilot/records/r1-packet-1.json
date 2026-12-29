@@ -1,0 +1,1277 @@
+{
+ "packet": 1,
+ "reader": "first",
+ "themes": [
+  {
+   "id": "election-and-predestination",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Ephesians 1:4-5",
+     "affirms": "God chose believers in Christ before the foundation of the world and predestined them for adoption through Jesus Christ, so that they would be holy.",
+     "wrong_inference": "That the verse by itself settles how God's choice relates to human faith, or that being chosen makes holiness optional.",
+     "speaker_setting": "Paul to the saints at Ephesus, opening the letter with a blessing of God for what is given in Christ.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The verses do not say on what basis God chose, which is what many searchers want settled; but they do speak directly to election and predestination.",
+     "verdict": "keep",
+     "note": "Every tradition owns this text; the range already holds 'in him' and 'through Jesus Christ'."
+    },
+    {
+     "p": "P2",
+     "ref": "Romans 8:29-30",
+     "affirms": "Those God foreknew he predestined to be conformed to the image of his Son, and he called, justified and glorified them.",
+     "wrong_inference": "That 'foreknew' has one undisputed meaning, or that the aim is a fixed fate rather than likeness to Christ.",
+     "speaker_setting": "Paul to believers at Rome, grounding the comfort of verse 28 for those who love God and are called.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The sense of 'foreknew' is the point in dispute, so the verse can be shown as if it proved one side; the words themselves still speak to the theme.",
+     "verdict": "keep",
+     "note": "Verse 28 supplies the people meant ('those who love God, those who are called') and would be a helpful, not a required, addition."
+    },
+    {
+     "p": "P3",
+     "ref": "Ephesians 1:11",
+     "affirms": "In Christ, those foreordained according to God's purpose were given an inheritance.",
+     "wrong_inference": "That everything that happens is approved by God, or that the inheritance comes apart from hearing and believing the gospel.",
+     "speaker_setting": "Paul, within the same blessing; 'we' who had before hoped in Christ, then 'you also' who heard and believed (vv. 12-13).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The single verse breaks the sentence before its purpose and before the hearing and believing of verse 13.",
+     "verdict": "widen",
+     "span": "Ephesians 1:11-14"
+    },
+    {
+     "p": "P4",
+     "ref": "2 Thessalonians 2:13-14",
+     "affirms": "God chose the Thessalonian believers for salvation, through the Spirit's sanctifying and belief in the truth, and called them through the gospel.",
+     "wrong_inference": "That choice works apart from the gospel, the Spirit's work or belief.",
+     "speaker_setting": "Paul giving thanks for believers, in contrast with those who refused the love of the truth (vv. 10-12).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It is a thanksgiving for one church rather than teaching on election, and some manuscripts read 'firstfruits' for 'from the beginning'.",
+     "verdict": "keep",
+     "note": "The range already holds both the choosing and its means."
+    },
+    {
+     "p": "P5",
+     "ref": "1 Thessalonians 1:4",
+     "affirms": "Paul says he knows these believers are chosen by God.",
+     "wrong_inference": "That one can know another's election by private insight, or that the verse explains how God chooses.",
+     "speaker_setting": "Paul, Silvanus and Timothy to a young church, thanking God; the ground of the knowledge is how the gospel came and was received (vv. 5-6).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it only asserts that they are chosen; its reason lies in the next verses.",
+     "verdict": "widen",
+     "span": "1 Thessalonians 1:4-6"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "chosen before the foundation of the world",
+     "sense": "narrower",
+     "why": "These are the words of Ephesians 1:4, about the time of God's choice; 1 Thessalonians 1:4 says nothing of when.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "does god choose who is saved",
+     "sense": "narrower",
+     "why": "It asks one disputed question directly; the passages affirm that God chooses but do not by themselves settle how his choice relates to faith.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "election",
+     "sense": "ambiguous",
+     "why": "The word also means a civil vote, and in Scripture it covers Israel's election as well as that of believers.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "predestination",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Romans 9:6-24",
+      "question": "How does God's purpose according to election stand, in the case of Isaac, Jacob and Israel?"
+     },
+     {
+      "ref": "Romans 11:1-7",
+      "question": "What is the remnant according to the election of grace?"
+     },
+     {
+      "ref": "John 6:37-40",
+      "question": "How do the Father's giving and a person's coming and believing stand together in Jesus' words?"
+     },
+     {
+      "ref": "1 Peter 1:1-2",
+      "question": "According to what are believers chosen?"
+     },
+     {
+      "ref": "2 Peter 1:10",
+      "question": "What is a believer told to do about calling and election?"
+     },
+     {
+      "ref": "1 Timothy 2:3-6",
+      "question": "What does God desire concerning the salvation of all people?"
+     },
+     {
+      "ref": "2 Peter 3:9",
+      "question": "What is God's will concerning any perishing?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The five are plain election texts that all traditions receive, not one side's selection; but Romans 9-11, Scripture's longest treatment, and Jesus' own words are absent. Candidates are listed by question, not to balance sides."
+   }
+  },
+  {
+   "id": "men-and-women-in-the-church",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "1 Timothy 2:11-12",
+     "affirms": "Paul directs that a woman learn in quietness with full submission and says he does not permit a woman to teach or exercise authority over a man.",
+     "wrong_inference": "That women may never teach anyone or speak, that they are of less worth, or that the verse's present scope is agreed among faithful readers.",
+     "speaker_setting": "Paul to Timothy at Ephesus (1:3), where false teaching was a trouble, giving instructions on prayer and conduct.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Shown alone it cuts Paul's instruction off from the men's half (v. 8) and his stated reasons (vv. 13-15), and so looks like the whole of Scripture on the subject.",
+     "verdict": "widen",
+     "span": "1 Timothy 2:8-15",
+     "note": "Its meaning and extent are disputed (section 4); the verdict rests only on showing the whole instruction."
+    },
+    {
+     "p": "P2",
+     "ref": "1 Timothy 2:8-10",
+     "affirms": "Men are to pray without anger, and women are to adorn themselves with good works rather than costly display.",
+     "wrong_inference": "That it speaks to who may teach or lead, or that it bans every braid and ornament.",
+     "speaker_setting": "Paul to Timothy, on conduct where believers pray.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It concerns prayer and adornment, not the roles most who reach this theme are asking about.",
+     "verdict": "keep",
+     "note": "Sound for the theme as labelled (men and women in the church); wrong for the wordings about teaching and office."
+    },
+    {
+     "p": "P3",
+     "ref": "1 Timothy 2:13-15",
+     "affirms": "Paul gives the order of creation and Eve's deception as the reason for the instruction just given, with a word of hope for women who continue in faith, love and holiness.",
+     "wrong_inference": "That women are by nature easily deceived, that Eve alone was guilty, or that a woman is saved by bearing children.",
+     "speaker_setting": "Paul to Timothy; 'For' ties these verses to verses 11-12.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "By itself it is a reason with no instruction, and verse 15 is easily read against salvation by grace.",
+     "verdict": "widen",
+     "span": "1 Timothy 2:8-15"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "can women teach in church",
+     "sense": "narrower",
+     "why": "It asks about teaching only; 2:8-10 is about prayer and adornment. The lead suits only if shown as 2:8-15.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "men and women in the church",
+     "sense": "same",
+     "why": "The theme's own label, though only one of its three passages reaches the first five and the rest (Judges 9:51, Joshua 8:25) are word matches about a siege and a slaughter.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "women in ministry",
+     "sense": "ambiguous",
+     "why": "Ministry covers serving, praying, prophesying and labouring in the gospel as well as teaching or office; a restriction on teaching is not an answer to the whole.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    },
+    {
+     "wording": "women pastors",
+     "sense": "narrower",
+     "why": "It asks about an office the passage does not name; whether 2:12 governs it is the disputed point, so it may be shown as relevant but not as a verdict.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "women teaching in the bible",
+     "sense": "ambiguous",
+     "why": "It may ask for women who teach in Scripture (Priscilla in Acts 18:26, older women in Titus 2:3) as well as for the instruction on it.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "1 Corinthians 11:2-16",
+      "question": "How are men and women to pray and prophesy when gathered?"
+     },
+     {
+      "ref": "1 Corinthians 14:26-40",
+      "question": "What silence is asked of women in the assembly, and in what setting?"
+     },
+     {
+      "ref": "Acts 2:16-18",
+      "question": "On whom is the Spirit poured out to prophesy?"
+     },
+     {
+      "ref": "Acts 18:24-26",
+      "question": "Did a woman take part in explaining the way of God to a man?"
+     },
+     {
+      "ref": "Romans 16:1-7",
+      "question": "What work did women do among Paul's fellow workers?"
+     },
+     {
+      "ref": "Titus 2:3-5",
+      "question": "Whom are older women told to teach, and what?"
+     },
+     {
+      "ref": "Galatians 3:28",
+      "question": "What standing do men and women share in Christ?"
+     },
+     {
+      "ref": "1 Timothy 3:1-13",
+      "question": "What is required of overseers and servants, including the women or wives of verse 11?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "All three passages are one paragraph cut in three, so one disputed text stands for the whole subject; the finding is about the selection and takes no view on what the text requires today."
+   }
+  },
+  {
+   "id": "baptism",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Romans 6:3-4",
+     "affirms": "Baptism into Christ is into his death and burial, so that believers walk in newness of life as he was raised.",
+     "wrong_inference": "That the rite works by itself apart from faith, or that the verse was written to settle the mode of baptism.",
+     "speaker_setting": "Paul to believers at Rome, answering whether to continue in sin that grace may abound.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Paul's subject is dying to sin, and he uses baptism to argue it; but what he says of baptism is direct.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Matthew 28:19",
+     "affirms": "The risen Jesus commands his disciples to make disciples of all nations, baptizing them in the name of the Father, the Son and the Holy Spirit.",
+     "wrong_inference": "That baptizing is a task apart from making and teaching disciples or from Jesus' authority and presence.",
+     "speaker_setting": "The risen Jesus to the eleven on a mountain in Galilee.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "The one verse breaks the commission in the middle of its sentence.",
+     "verdict": "widen",
+     "span": "Matthew 28:18-20"
+    },
+    {
+     "p": "P3",
+     "ref": "Acts 2:38",
+     "affirms": "Peter calls those cut to the heart to repent and be baptized in the name of Jesus Christ for the forgiveness of sins, with the gift of the Holy Spirit promised.",
+     "wrong_inference": "That the water earns or automatically gives forgiveness, apart from repentance and receiving the word about the crucified and risen Jesus.",
+     "speaker_setting": "Peter at Pentecost to Jewish hearers who asked what to do on learning that God made Jesus Lord and Christ.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "How baptism relates to forgiveness is disputed among faithful readers, and the verse alone omits the question it answers and those who received the word.",
+     "verdict": "widen",
+     "span": "Acts 2:36-41"
+    },
+    {
+     "p": "P4",
+     "ref": "Galatians 3:27",
+     "affirms": "All who were baptized into Christ have put on Christ.",
+     "wrong_inference": "That putting on Christ comes by the rite without the faith named in verse 26.",
+     "speaker_setting": "Paul to Galatian churches pressed to add the law, arguing that all are God's children through faith.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it separates baptism from 'through faith in Christ Jesus' in the sentence it explains.",
+     "verdict": "widen",
+     "span": "Galatians 3:26-29"
+    },
+    {
+     "p": "P5",
+     "ref": "1 Peter 3:21",
+     "affirms": "Baptism, prefigured by the flood, saves not as a washing of the body but as the answer of a good conscience toward God, through Christ's resurrection.",
+     "wrong_inference": "That the water itself saves, or on the other side that baptism is of no account.",
+     "speaker_setting": "Peter to suffering believers, moving from Christ's death for sins to Noah and to baptism.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "'This' points back to verse 20, and 'now saves you' is easily lifted out; the verse does carry its own correction.",
+     "verdict": "widen",
+     "span": "1 Peter 3:18-22"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "baptism",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "baptized into christ",
+     "sense": "narrower",
+     "why": "These are the words of Romans 6:3 and Galatians 3:27, about union with Christ; the other passages speak of baptizing in his name or of a good conscience.",
+     "withhold": [
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Colossians 2:11-12",
+      "question": "How are burial and rising with Christ in baptism related to faith and to circumcision?"
+     },
+     {
+      "ref": "Acts 8:35-39",
+      "question": "How was one new believer baptized after hearing about Jesus?"
+     },
+     {
+      "ref": "Acts 10:44-48",
+      "question": "Can people receive the Spirit before baptism, and are they still baptized?"
+     },
+     {
+      "ref": "Acts 16:30-34",
+      "question": "What happened when a jailer and his household heard the word?"
+     },
+     {
+      "ref": "1 Corinthians 1:13-17",
+      "question": "How does baptizing stand to preaching the cross?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The set gives the command and the meaning of baptism and leans to no side on mode or subjects; the accounts of baptisms in Acts are absent."
+   }
+  },
+  {
+   "id": "spiritual-gifts",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Romans 12:4-8",
+     "affirms": "Believers are one body with differing gifts by grace, each to be used faithfully for the others.",
+     "wrong_inference": "That this is a complete list, or a scale of importance.",
+     "speaker_setting": "Paul to believers at Rome, after urging sober judgment of oneself (v. 3).",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It names grace rather than the Spirit as the source of the gifts; this is a difference of wording, not of subject.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "1 Peter 4:10-11",
+     "affirms": "Each has received a gift to use in serving others, in God's strength and for his glory through Jesus Christ.",
+     "wrong_inference": "That gifts are for self-expression or standing, or that any speech in church carries God's authority.",
+     "speaker_setting": "Peter to scattered, suffering believers, on life together as the end draws near.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It does not call the gift 'spiritual', but it is plainly a gift of God's grace for service.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Ephesians 4:11-12",
+     "affirms": "Christ gave apostles, prophets, evangelists, shepherds and teachers to equip the saints for service and build up his body.",
+     "wrong_inference": "That these are abilities to discover in oneself, or that ministry belongs only to those named.",
+     "speaker_setting": "Paul to the church, explaining how the ascended Christ gives to each (vv. 7-10).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The gifts here are people given to the church, not abilities given to a person, and the giver and goal lie outside the range.",
+     "verdict": "widen",
+     "span": "Ephesians 4:7-13"
+    },
+    {
+     "p": "P4",
+     "ref": "Acts 2:1-4",
+     "affirms": "At Pentecost the Holy Spirit filled the disciples and enabled them to speak in other languages.",
+     "wrong_inference": "That every believer must repeat this event, or that the languages were unintelligible to all.",
+     "speaker_setting": "Luke's account of the gathered disciples in Jerusalem after Jesus' ascension.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "It tells of the Spirit's coming rather than teaching about gifts, and the range stops before the hearers understand.",
+     "verdict": "widen",
+     "span": "Acts 2:1-11",
+     "note": "The span shows what the passage itself says of the languages; it settles nothing about continuation."
+    },
+    {
+     "p": "P5",
+     "ref": "1 Corinthians 13:1",
+     "affirms": "Speaking in the languages of men and angels is worthless without love.",
+     "wrong_inference": "That tongues are belittled as such, or that every believer speaks an angelic language.",
+     "speaker_setting": "Paul to a church proud of its gifts, between his teaching on gifts (ch. 12) and on their use (ch. 14).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it touches only tongues; the point about gifts in general needs verses 2-3.",
+     "verdict": "widen",
+     "span": "1 Corinthians 13:1-3"
+    },
+    {
+     "p": "P6",
+     "ref": "1 Corinthians 14:1-5",
+     "affirms": "Pursue love and desire spiritual gifts, above all prophecy, because what builds up the assembly is greater than what is not understood.",
+     "wrong_inference": "That tongues mark a higher Christian, or that Paul forbids them.",
+     "speaker_setting": "Paul to the Corinthian assembly, correcting disorder in the use of gifts.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Whether these gifts continue is disputed; that is no ground against a passage that speaks directly to the theme.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "each has received a gift",
+     "sense": "narrower",
+     "why": "These are 1 Peter 4:10's words, about every believer having a gift for service; the Pentecost and tongues passages do not say this.",
+     "withhold": [
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "gift of tongues",
+     "sense": "narrower",
+     "why": "It asks about one gift, which Romans 12, 1 Peter 4 and Ephesians 4 never mention.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P6"
+    },
+    {
+     "wording": "gifts of the spirit",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "many members one body",
+     "sense": "broader",
+     "why": "These are Romans 12:4-5's words, about the unity of the church, of which gifts are one part.",
+     "withhold": [
+      "P2",
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "praying in tongues",
+     "sense": "narrower",
+     "why": "Only 1 Corinthians 14:2 in this set speaks of tongues addressed to God; Acts 2 describes speech heard and understood by a crowd.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P6"
+    },
+    {
+     "wording": "serving with your gifts",
+     "sense": "narrower",
+     "why": "It asks about use in service, which the Pentecost account and 1 Corinthians 13:1 do not address.",
+     "withhold": [
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "speaking in tongues",
+     "sense": "narrower",
+     "why": "It asks about one gift, and the passage shown first does not mention it.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P4"
+    },
+    {
+     "wording": "spiritual gifts",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "use your gifts",
+     "sense": "ambiguous",
+     "why": "It can mean natural talents; the passages speak of gifts of grace used for others.",
+     "withhold": [
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "what are my gifts",
+     "sense": "ambiguous",
+     "why": "It asks for self-discovery; the passages list gifts and their purpose but give no method for identifying one's own.",
+     "withhold": [
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "1 Corinthians 12:4-11",
+      "question": "What gifts does the Spirit give, to whom and why?"
+     },
+     {
+      "ref": "1 Corinthians 12:12-31",
+      "question": "How do differing gifts belong to one body, and do all have the same gift?"
+     },
+     {
+      "ref": "1 Corinthians 13:8-12",
+      "question": "When will prophecies and languages cease?"
+     },
+     {
+      "ref": "1 Corinthians 14:13-19",
+      "question": "How does Paul speak of praying in another language?"
+     },
+     {
+      "ref": "1 Corinthians 14:26-33",
+      "question": "What order governs gifts in the assembly?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "1 Corinthians 12, the chapter written on this subject, is missing altogether; the set is otherwise not slanted on whether gifts continue."
+   }
+  },
+  {
+   "id": "tithing",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Malachi 3:10",
+     "affirms": "The LORD calls Israel to bring the whole tithe into the temple storehouse and promises to open heaven's windows in blessing.",
+     "wrong_inference": "That giving a tenth obliges God to make the giver rich, or that the storehouse is simply today's church.",
+     "speaker_setting": "The LORD through Malachi to the nation of Israel under the covenant, charged with robbing him (vv. 7-9); the blessing is rain, crops and the nation's good name (vv. 11-12).",
+     "kind": "promise",
+     "nt_application": "No New Testament text applies this promise to believers; Paul teaches willing, uncompelled giving moved by Christ's poverty for us (2 Corinthians 8:8-9; 9:6-8).",
+     "reject_reason": "Alone it is the leading proof text of the seed-faith distortion (DOCTRINAL-BASIS section 3), with its addressee and covenant setting removed; yet its own words are on tithing.",
+     "verdict": "widen",
+     "span": "Malachi 3:6-12",
+     "note": "Widen, not remove: the misuse lies in the frame."
+    },
+    {
+     "p": "P2",
+     "ref": "Proverbs 3:9-10",
+     "affirms": "Honor the LORD with your wealth and the first of all your produce, and barns and vats will be full.",
+     "wrong_inference": "That giving is a method for getting wealth, or that want shows a failure to give.",
+     "speaker_setting": "A father teaching his son in Israel; a general saying about wise living, followed at once by the LORD's discipline of those he loves (vv. 11-12).",
+     "kind": "wisdom",
+     "nt_application": "None found for verses 9-10; Hebrews 12:5-6 applies the next verses, on discipline, to believers.",
+     "reject_reason": "It names firstfruits, not the tithe, and its outcome is easily made into a guarantee.",
+     "verdict": "widen",
+     "span": "Proverbs 3:9-12"
+    },
+    {
+     "p": "P3",
+     "ref": "Malachi 3:8",
+     "affirms": "Israel robbed God by withholding tithes and offerings.",
+     "wrong_inference": "That any Christian who gives less than a tenth is a thief under God's curse.",
+     "speaker_setting": "The LORD disputing with Israel through Malachi, in answer to 'How shall we return?' (v. 7).",
+     "kind": "prophecy",
+     "nt_application": "None found as a charge against believers; Christ redeemed us from the curse of the law (Galatians 3:13), and giving is not under compulsion (2 Corinthians 9:7).",
+     "reject_reason": "The accusation without its call to return and its covenant setting becomes a tool of guilt.",
+     "verdict": "widen",
+     "span": "Malachi 3:6-12",
+     "note": "Same span as P1; show the two as one passage."
+    },
+    {
+     "p": "P4",
+     "ref": "Leviticus 27:30",
+     "affirms": "Under the law given at Sinai a tenth of the land's produce was holy and belonged to the LORD.",
+     "wrong_inference": "That the law applies unchanged to a Christian's income.",
+     "speaker_setting": "The LORD through Moses to the children of Israel (v. 34), on what is dedicated to him.",
+     "kind": "command",
+     "nt_application": "Hebrews 7:5-12 treats the tithe as given by law to the Levites and speaks of a change of priesthood and law in Christ.",
+     "reject_reason": "It is law for Israel's land and sanctuary, and the verse does not say so by itself; it is however a plain statement of what the tithe was.",
+     "verdict": "keep",
+     "note": "Label it as law given to Israel; verse 34 states the addressee."
+    },
+    {
+     "p": "P5",
+     "ref": "Matthew 23:23",
+     "affirms": "Jesus rebukes those who tithe herbs yet neglect justice, mercy and faith, saying they ought to do the latter without leaving the former undone.",
+     "wrong_inference": "That Jesus here lays down the tithe for the church, or that he dismisses it.",
+     "speaker_setting": "Jesus to scribes and Pharisees in the temple before the cross, among the woes on hypocrisy.",
+     "kind": "command",
+     "nt_application": "The letters nowhere repeat a tithe command; giving is taught in 1 Corinthians 16:2 and 2 Corinthians 8-9.",
+     "reject_reason": "Its point is hypocrisy, and whether it binds Christians to tithe is disputed; the verse still speaks directly of tithing.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "bring the whole tithe",
+     "sense": "narrower",
+     "why": "These are Malachi 3:10's own words; Proverbs 3 speaks of firstfruits. The lead suits only when shown as 3:6-12.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "firstfruits",
+     "sense": "narrower",
+     "why": "Only Proverbs 3:9 names firstfruits; the others are about the tithe, a different offering. In the New Testament the word also names Christ risen (1 Corinthians 15:20).",
+     "withhold": [
+      "P1",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2"
+    },
+    {
+     "wording": "tithe",
+     "sense": "narrower",
+     "why": "It asks about the tenth, which Proverbs 3:9-10 does not mention. The lead suits only when shown as 3:6-12.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "tithing",
+     "sense": "narrower",
+     "why": "It asks about the tenth, and today a bare accusation of robbery comes first.",
+     "withhold": [
+      "P2"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P1"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "Hebrews 7:1-12",
+      "question": "What do Abraham's tithe and the Levites' tithe show about Christ's priesthood and the law?"
+     },
+     {
+      "ref": "2 Corinthians 9:6-8",
+      "question": "How is a believer to decide what to give?"
+     },
+     {
+      "ref": "2 Corinthians 8:1-9",
+      "question": "What moves Christian giving?"
+     },
+     {
+      "ref": "1 Corinthians 16:1-2",
+      "question": "How did Paul tell churches to set money aside?"
+     },
+     {
+      "ref": "Deuteronomy 14:22-29",
+      "question": "What was the tithe used for, and who ate of it?"
+     },
+     {
+      "ref": "Numbers 18:21-24",
+      "question": "To whom was Israel's tithe given, and why?"
+     },
+     {
+      "ref": "Deuteronomy 26:1-11",
+      "question": "What did bringing the firstfruits confess?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Matthew 23:23 is from the New Testament, so the formal test does not apply; but nothing in the set comes from after the cross, two of five are one Malachi oracle, and a searcher meets promise and accusation without how giving is taught in Christ."
+   }
+  },
+  {
+   "id": "sabbath-rest",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Genesis 2:1-3",
+     "affirms": "God finished his work of creation, rested on the seventh day, and blessed it and made it holy.",
+     "wrong_inference": "That God was tired, or that the text itself commands people to keep the day.",
+     "speaker_setting": "The narrator closing the creation account.",
+     "kind": "narrative",
+     "nt_application": "Hebrews 4:4-10 takes God's seventh-day rest as the rest that believers enter by faith.",
+     "reject_reason": "It gives no command to people; whether one is implied is disputed.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Exodus 20:8-11",
+     "affirms": "God commands Israel to keep the seventh day holy by ceasing from work, because he rested on it.",
+     "wrong_inference": "That keeping the day earns favour with God, or that how it binds Christians is settled by this verse.",
+     "speaker_setting": "God to Israel at Sinai, whom he had already brought out of Egypt (v. 2).",
+     "kind": "command",
+     "nt_application": "Mark 2:27-28; Colossians 2:16-17; Romans 14:5-6; Hebrews 4:9-11.",
+     "reject_reason": "How the command applies in Christ is disputed; this does not touch its place under the theme.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Mark 2:27-28",
+     "affirms": "Jesus says the Sabbath was made for people's good and that he, the Son of Man, is Lord of it.",
+     "wrong_inference": "That the Sabbath may be used as anyone pleases, or that Jesus abolishes it in this sentence.",
+     "speaker_setting": "Jesus answering Pharisees who objected to his disciples plucking grain.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The accusation it answers lies in verses 23-26; the saying is still clear without it.",
+     "verdict": "keep",
+     "note": "Mark 2:23-28 would be a helpful, not a required, range."
+    },
+    {
+     "p": "P4",
+     "ref": "Isaiah 58:13-14",
+     "affirms": "Those who turn from their own ways and call the Sabbath a delight will delight in the LORD and enjoy the heritage of Jacob.",
+     "wrong_inference": "That Sabbath-keeping is a method for success, or that religious observance pleases God without justice.",
+     "speaker_setting": "The LORD through Isaiah to Judah, in a chapter against fasting joined with oppression.",
+     "kind": "promise",
+     "nt_application": "None found for this promise; see Colossians 2:16-17 for the Sabbath as a shadow whose substance is Christ.",
+     "reject_reason": "The promise is to covenant Israel and follows the call to justice in verses 6-12; the condition is inside the range.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Hebrews 4:9-11",
+     "affirms": "A Sabbath rest remains for God's people, in which one rests from his works as God did, and believers are urged to enter it.",
+     "wrong_inference": "That the writer is speaking simply of a weekly day off, or that the rest is won by effort.",
+     "speaker_setting": "The writer to believers tempted to turn back, expounding Psalm 95 and Israel's unbelief in the wilderness.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Without verses 1-8 the reader cannot see that this rest is promised in the good news and entered by believing (vv. 2-3).",
+     "verdict": "widen",
+     "span": "Hebrews 4:1-11"
+    },
+    {
+     "p": "P6",
+     "ref": "Deuteronomy 5:12-15",
+     "affirms": "Israel is to keep the Sabbath, letting servants rest too, remembering that God freed them from slavery.",
+     "wrong_inference": "That rest is only for the householder, or that it earns redemption rather than following it.",
+     "speaker_setting": "Moses restating the commandments to Israel before they enter the land.",
+     "kind": "command",
+     "nt_application": "Mark 2:27-28; Colossians 2:16-17; Romans 14:5-6; Hebrews 4:9-11.",
+     "reject_reason": "How it applies in Christ is disputed; its place under the theme is not.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P7",
+     "ref": "Exodus 31:13-17",
+     "affirms": "The Sabbath is a sign between the LORD and the children of Israel, a day of solemn rest guarded by the death penalty.",
+     "wrong_inference": "That those who work on a Sabbath today deserve death.",
+     "speaker_setting": "The LORD through Moses to Israel at Sinai, at the end of the tabernacle instructions.",
+     "kind": "command",
+     "nt_application": "Colossians 2:16-17 tells believers to let no one judge them over a Sabbath; Christ bore the law's curse (Galatians 3:13).",
+     "reject_reason": "The penalty belongs to Israel's covenant and would alarm a searcher with no such setting; the range does name Israel and the sign.",
+     "verdict": "keep",
+     "note": "Must be shown as Israel's covenant law and should not lead."
+    },
+    {
+     "p": "P8",
+     "ref": "Leviticus 19:3",
+     "affirms": "The LORD tells Israel to respect parents and keep his Sabbaths, because he is their God.",
+     "wrong_inference": "That it explains what Sabbath rest is.",
+     "speaker_setting": "The LORD through Moses to all Israel, in the call to be holy (v. 2).",
+     "kind": "command",
+     "nt_application": "Colossians 2:16-17; Romans 14:5-6.",
+     "reject_reason": "It is one clause that says nothing of rest and adds nothing the other passages lack.",
+     "verdict": "keep",
+     "note": "Sound but slight; withheld where the wording asks about rest."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "day of rest",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "god rested on the seventh day",
+     "sense": "narrower",
+     "why": "It asks about God's own rest; Deuteronomy 5 grounds the day in the exodus and never mentions it, nor do Mark 2, Isaiah 58 or Leviticus 19.",
+     "withhold": [
+      "P3",
+      "P4",
+      "P6",
+      "P8"
+     ],
+     "lead_ok": "n/a"
+    },
+    {
+     "wording": "keep the sabbath holy",
+     "sense": "narrower",
+     "why": "It is the wording of the commandment, not the wider subject of rest.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "lord of the sabbath",
+     "sense": "narrower",
+     "why": "This is Jesus' title in Mark 2:28, and no other passage in the theme speaks of it.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P3"
+    },
+    {
+     "wording": "remember the sabbath day",
+     "sense": "narrower",
+     "why": "These are Exodus 20:8's own words, the commandment.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "sabbath",
+     "sense": "broader",
+     "why": "It takes in the day, its laws and Jesus' healings on it as well as rest.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "sabbath rest",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the seventh day",
+     "sense": "ambiguous",
+     "why": "It is also a plain count of days in many narratives, and three of these passages do not mention it.",
+     "withhold": [
+      "P3",
+      "P4",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "Colossians 2:16-17",
+      "question": "May believers be judged over a Sabbath, and what is it a shadow of?"
+     },
+     {
+      "ref": "Romans 14:5-6",
+      "question": "How are believers who differ about days to treat one another?"
+     },
+     {
+      "ref": "Matthew 12:1-14",
+      "question": "What is it lawful to do on the Sabbath?"
+     },
+     {
+      "ref": "Matthew 11:28-30",
+      "question": "Where is rest for the soul found?"
+     },
+     {
+      "ref": "Isaiah 56:1-7",
+      "question": "Are foreigners who keep the Sabbath welcomed?"
+     },
+     {
+      "ref": "Acts 20:7",
+      "question": "When did one church gather to break bread?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Mark 2 and Hebrews 4 bring in Christ, but five passages command the day and the letters' direct statements to churches about Sabbaths and days are absent."
+   }
+  },
+  {
+   "id": "marriage-divorce-teaching",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Matthew 19:3-9",
+     "affirms": "Jesus grounds marriage in creation, says no one is to tear apart what God joined, and calls divorce and remarriage adultery except for sexual immorality.",
+     "wrong_inference": "That Moses' permission was God's ideal, that the exception commands divorce, or that every divorced person is beyond forgiveness.",
+     "speaker_setting": "Jesus to Pharisees testing him on whether divorce for any reason is lawful.",
+     "kind": "command",
+     "nt_application": "Paul repeats the Lord's command to the church in 1 Corinthians 7:10-11.",
+     "reject_reason": "How far the exception reaches, especially to remarriage, is disputed; the passage itself is the fullest teaching of Jesus on the subject.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "1 Corinthians 7:10-16",
+     "affirms": "Husbands and wives are not to leave each other; a believer is to stay with a willing unbelieving spouse but is not bound if the unbeliever departs.",
+     "wrong_inference": "That a spouse in danger must remain in the home, that Paul's own word may be ignored, or that marriage to a believer saves the unbeliever.",
+     "speaker_setting": "Paul to the church at Corinth, answering its questions, first passing on the Lord's command and then speaking to mixed marriages.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "What 'not under bondage' permits is disputed; that does not weaken its bearing on the theme.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Matthew 5:31-32",
+     "affirms": "Jesus says that putting away a wife, except for sexual immorality, leads to adultery.",
+     "wrong_inference": "That the woman put away is the guilty one, or that a certificate makes divorce right.",
+     "speaker_setting": "Jesus to his disciples and the crowds in the Sermon on the Mount, setting his word beside what was said.",
+     "kind": "command",
+     "nt_application": "1 Corinthians 7:10-11 carries the Lord's command to the church.",
+     "reject_reason": "Verse 31 is a saying he goes on to correct; the correction is within the range.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Genesis 2:24",
+     "affirms": "A man leaves his parents and is joined to his wife, and they become one flesh.",
+     "wrong_inference": "That it speaks of divorce, or that the unmarried are incomplete.",
+     "speaker_setting": "The narrator's comment after God brings the woman to the man.",
+     "kind": "doctrine",
+     "nt_application": "Jesus rests his answer on divorce on it (Matthew 19:4-6), and Paul applies it to Christ and the church (Ephesians 5:31-32).",
+     "reject_reason": "It says nothing of divorce in itself; it belongs to the marriage half of the label.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Malachi 2:13-16",
+     "affirms": "God refuses the offerings of men who were faithless to the wives of their youth, to whom he is witness.",
+     "wrong_inference": "That God hates divorced people, or that the wronged spouse shares the blame.",
+     "speaker_setting": "The LORD through Malachi to men of Judah who dealt treacherously with their wives.",
+     "kind": "prophecy",
+     "nt_application": "Matthew 19:4-9 likewise rests marriage's permanence on God's joining.",
+     "reject_reason": "Verses 15-16 are hard Hebrew that translations render differently ('I hate divorce' or 'one who hates and divorces'); the rebuke of faithlessness is clear in all.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "biblical grounds for divorce",
+     "sense": "narrower",
+     "why": "It asks when divorce is permitted; Genesis 2:24 and Malachi 2 give no grounds. It also presumes grounds, whose extent is disputed.",
+     "withhold": [
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "is divorce a sin",
+     "sense": "narrower",
+     "why": "It asks for a moral judgment on divorce, which Genesis 2:24 alone does not mention.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "what God has joined together",
+     "sense": "narrower",
+     "why": "These are Jesus' words in Matthew 19:6, about God's joining of husband and wife.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "what does God say about divorce",
+     "sense": "narrower",
+     "why": "It leaves out marriage in general, and Genesis 2:24 alone does not mention divorce; the fifth result, Job 22:13, is a word match with no bearing.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "what does the bible say about divorce",
+     "sense": "narrower",
+     "why": "It leaves out marriage in general, and Genesis 2:24 alone does not mention divorce.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "Mark 10:2-12",
+      "question": "How does Jesus answer the same question where no exception is recorded, and what of a wife who divorces?"
+     },
+     {
+      "ref": "Luke 16:18",
+      "question": "What does Jesus say of divorce and remarriage in general?"
+     },
+     {
+      "ref": "Deuteronomy 24:1-4",
+      "question": "What did Moses' certificate actually regulate?"
+     },
+     {
+      "ref": "Romans 7:2-3",
+      "question": "How long is a wife bound to her husband?"
+     },
+     {
+      "ref": "1 Corinthians 7:39",
+      "question": "When is a wife free to marry again?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Both Gospel passages chosen are the two with the exception clause, while the two without it (Mark 10, Luke 16) are left out; the passages differ on exactly the disputed point, so all four should be weighed as candidates."
+   }
+  },
+  {
+   "id": "assurance-of-salvation",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "1 John 5:11-13",
+     "affirms": "God has given eternal life in his Son, and John writes so that those who believe in the Son may know they have it.",
+     "wrong_inference": "That having once said a prayer is the ground of assurance, rather than having the Son.",
+     "speaker_setting": "John to believers shaken by those who had left and denied the Son (2:19-26).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The rest of the letter gives other marks by which one knows (2:3; 3:14, 24), which this range does not show; it is still the plainest text on the theme.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "John 10:28-29",
+     "affirms": "Jesus gives his sheep eternal life; they will never perish and no one can snatch them from his hand or the Father's.",
+     "wrong_inference": "That the promise belongs to anyone whatever, apart from hearing and following him.",
+     "speaker_setting": "Jesus in the temple to hearers who did not believe, speaking about his sheep.",
+     "kind": "promise",
+     "nt_application": "not needed",
+     "reject_reason": "'Them' has no referent in the range; verse 27 says who they are.",
+     "verdict": "widen",
+     "span": "John 10:27-30"
+    },
+    {
+     "p": "P3",
+     "ref": "Romans 8:38-39",
+     "affirms": "Nothing in all creation can separate us from God's love in Christ Jesus.",
+     "wrong_inference": "That it promises an easy life, or that God's love is assured apart from Christ.",
+     "speaker_setting": "Paul to believers facing suffering, at the close of his argument from Christ's death, resurrection and intercession (vv. 31-37).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It speaks of God's love rather than using the word salvation, and whether it answers falling away is disputed; its assurance to those in Christ is plain.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "Philippians 1:6",
+     "affirms": "Paul is confident that God, who began a good work in the Philippians, will complete it until the day of Christ.",
+     "wrong_inference": "That it guarantees any plan or project, or assures a person with no sign of the work having begun.",
+     "speaker_setting": "Paul from prison to a church whose partnership in the gospel he gives as his reason (vv. 5, 7).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It is confidence about a particular church on stated evidence, and that evidence is outside the verse.",
+     "verdict": "widen",
+     "span": "Philippians 1:3-7"
+    },
+    {
+     "p": "P5",
+     "ref": "Romans 8:16",
+     "affirms": "The Holy Spirit testifies with our spirit that we are God's children.",
+     "wrong_inference": "That assurance is a feeling, and that its absence proves one is not saved.",
+     "speaker_setting": "Paul to believers at Rome, on those led by the Spirit and adopted as children.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it leaves the witness undefined and open to be read as inner feeling only.",
+     "verdict": "widen",
+     "span": "Romans 8:14-17"
+    },
+    {
+     "p": "P6",
+     "ref": "1 John 2:1",
+     "affirms": "When a believer sins, Jesus Christ the righteous is an advocate with the Father.",
+     "wrong_inference": "That sin does not matter because an advocate stands ready.",
+     "speaker_setting": "John to believers he calls his little children, writing so that they may not sin.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It speaks of help for one who sins, not directly of knowing one is saved, and stops before the atoning sacrifice and 'this is how we know'.",
+     "verdict": "widen",
+     "span": "1 John 2:1-6"
+    },
+    {
+     "p": "P7",
+     "ref": "Isaiah 12:2",
+     "affirms": "The redeemed will confess God as their salvation and trust without fear.",
+     "wrong_inference": "That it is a statement about knowing one's own eternal state, or that a true believer never fears.",
+     "speaker_setting": "A song given to God's people for 'that day', after the promise of the root of Jesse and the gathering of the remnant (ch. 11).",
+     "kind": "prophecy",
+     "nt_application": "Romans 15:12 applies the promise of the root of Jesse (Isaiah 11:10), which this song answers, to Christ and the nations who hope in him.",
+     "reject_reason": "Its salvation is first God's deliverance of his people, so its tie to personal assurance is indirect; it is trust that rests on his anger turned away (v. 1).",
+     "verdict": "widen",
+     "span": "Isaiah 12:1-3"
+    },
+    {
+     "p": "P8",
+     "ref": "2 Timothy 2:19",
+     "affirms": "God's foundation stands: the Lord knows those who are his, and those who name him must depart from unrighteousness.",
+     "wrong_inference": "That the first half may be claimed without the second, or that it tells a person he is among them.",
+     "speaker_setting": "Paul to Timothy, after naming teachers who were overthrowing the faith of some.",
+     "kind": "quotation",
+     "nt_application": "not needed",
+     "reject_reason": "It says that the Lord knows his own, not that they know it; it steadies the church rather than examining the individual.",
+     "verdict": "keep",
+     "note": "The quoted words are ones Paul endorses as God's seal; both halves are already in the range."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "am i really saved",
+     "sense": "narrower",
+     "why": "It is a troubled person's question about himself, and may come from doubt or from self-examination; Isaiah 12 and 2 Timothy 2:19 do not answer it.",
+     "withhold": [
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "assurance of salvation",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "know i am saved",
+     "sense": "narrower",
+     "why": "It asks how one knows; Isaiah 12 and 2 Timothy 2:19 do not say.",
+     "withhold": [
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "know that you have eternal life",
+     "sense": "narrower",
+     "why": "These are 1 John 5:13's own words; Isaiah 12 and 2 Timothy 2:19 do not speak of knowing one has eternal life.",
+     "withhold": [
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "never snatch them out of my hand",
+     "sense": "narrower",
+     "why": "These are Jesus' words in John 10:28, about his keeping of his sheep, not about the Spirit's witness, advocacy or Isaiah's song.",
+     "withhold": [
+      "P5",
+      "P6",
+      "P7"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the lord knows those who are his",
+     "sense": "narrower",
+     "why": "These are 2 Timothy 2:19's own words, about the Lord's knowledge of his people, not theirs of him; John 10 with verse 27 is the only near companion.",
+     "withhold": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "one-sided",
+    "considered": [
+     {
+      "ref": "1 John 2:3-6",
+      "question": "By what does John say we know that we know him?"
+     },
+     {
+      "ref": "1 John 3:14-24",
+      "question": "How does love for one another assure the heart, and what if the heart condemns?"
+     },
+     {
+      "ref": "2 Corinthians 13:5",
+      "question": "Are professing believers told to examine themselves?"
+     },
+     {
+      "ref": "2 Peter 1:5-11",
+      "question": "How is one to make calling and election sure?"
+     },
+     {
+      "ref": "Hebrews 3:12-14",
+      "question": "What is said to those who might fall away from the living God?"
+     },
+     {
+      "ref": "Hebrews 6:4-12",
+      "question": "How do severe warning and confidence of salvation stand together?"
+     },
+     {
+      "ref": "Hebrews 10:19-39",
+      "question": "On what ground may believers draw near in full assurance, and what are they warned of?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The promises are sound, but the marks John himself gives for knowing, and the call to self-examination, are absent, so the set speaks to one half of the subject; whether a believer can fall away is a separate disputed question that no candidate is offered to decide."
+   }
+  }
+ ]
+}
