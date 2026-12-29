@@ -830,3 +830,25 @@ Both NOT PASS. Fixes are in draft b.
 - B11 to B17 minor (manifest fingerprint and trains; score and limit; 3.5; `normalizedPhrase` collisions and typographic apostrophes; G13 applicability with an empty register; field boundaries in the fingerprint; CODEOWNERS). → fixed or stated.
 
 Measured by the critics on v0.14.0 and kept as evidence: `how should i treat my enemies` leads with Numbers 25:17-18; `repay evil for evil` and its Romans 12:17 wording lead with Lamentations 3:64-66; `forSong` with that title leads with the same; negatives `love your enemies`, `vengeance is mine`, `turn the other cheek`, `overcome evil with good` lead with the right verse today.
+
+## Rev 5, overall review round 2 (commit d384fd6, draft b)
+
+Both NOT PASS. All five round 1 blockers closed. Fixes are in draft c. Between the rounds Jesse approved the 19 crisis pages and the 65 guard additions in the P02 thread (2026-12-29, 15:04 Eastern) and answered that five bare words get encouraging passages first and their word matches after; draft c is fitted to both.
+
+### Critic A · acec86d9140c57e2d · Opus · NOT PASS · intent/theology 5, code truth 7, no regression 9, executability 5, system strength 7, consistency 9, coverage 7, top-tier 7
+- Round 1: A2, A4 to A15, A17, A18 closed; A1 and A16 lowered to minor; A3 open, narrower.
+- 2A-1 blocker: the quotation rule and the twelve-verse cap refuse crisis pages the release must carry (one required wording occurs word for word in a psalm; another in the hostile verse that leads it today; Luke 15:11-32 is a 22-verse anchor). → `quotes` or `notAQuotation` with a reason, `quotes` never on a barred verse, one-word keys under `oneWord`; a passage over twelve verses allowed when it equals a base anchor; accepted cases tested (2.3); the approved file run through the importer (2.9).
+- 2A-2 major: "barred" still did not decide who gets a page (`vengeance is mine` has an imprecation eighth and would be admitted). → hostile or wrongly commanding anywhere in 25; plainly another subject only in the first five with nothing reviewed; when the first result is right the readers record why replacing the page is worth it; crisis searches admitted by Jesse's approved list.
+- 2A-3 major: the mint step could not succeed (path rule; the gauntlet exits 1 on a release database). → one script: copy, ignore the gauntlet's exit code, checker judges, sha256 matches the upload.
+- 2A-4 to 2A-9 minor (Jesse's words cut; 6.2c against 6.3, 6.4, 6.2b and no clause text; `conditions` forms; 21 golden queries outside the audit set; an old `changes` line covering a later weakening; "and nothing else"). → fixed: full quotation; clause text in the plan with the 6.3 and 6.4 sentences; `notInFirst` form and `pageQuestion`; golden queries added to 3.3; the line must be new against the base.
+- Its check: existing anchors can make a sound page for all four known non-crisis candidates.
+
+### Critic B · ab43179fa733d91bb · Opus · NOT PASS · intent 7, code truth 9, no regression 9, security 9, executability 7, system strength 9, consistency 7, order 9
+- Round 1: B1 to B6, B9 to B12, B14, B16, B17 closed; B7, B8, B13, B15 lowered to minor.
+- B18 major: same as 2A-3 (ran the sequence; G8 differs on five probes on a release database even when signed).
+- B19 major: same as 2A-1 (six approved keys occur as a run of words in a verse; 20 base anchors exceed twelve verses; six passage uses on approved pages hold no whole base anchor). → as above, plus the `maintainer` warrant: Jesse's approval of a passage on a page.
+- B20 major: line 3.3's schema-10 half needed engine 0.14.0 to open a file it must refuse. → 0.14.0 on the schema-9 base build against 0.15.0 on the schema-10 build of the same inputs.
+- B21 to B28 minor (fetch fall-through spoiled by a leftover file; nothing guards the anchor list; lint base on manual runs and several-commit pushes; `replacesTheme` takes one theme; invalid references would read aliases once more; G13's moving applicability breaks report consumers; G11 would block on wall-clock time; 2.5's v0.14.0 half inside a unit test). → fixed: empty the unpack directory; the list moved to `ontology/aliases/` and frozen by the lint; three base rules; a list; the read sits where `discover()` is called; static required gate with an entry count; G11 advisory; one-time script.
+- Its runs: line 3.6 is achievable (only G2 and G8 approval findings red after the bump, the stale block and regenerated baselines); the base build is well defined (1,821 non-vote anchors); Torrey options (a) and (b) both work.
+
+New in draft c beyond the fixes: lead pages (mode `lead`, `withhold` rows, `withheld`, `mustFollow` and `stay` in the register, line 3.8); three warrants for a passage (base anchor, Torrey by the committed dataset, Jesse's approval); the crisis pages imported by script from the approved file (lines 2.9, 5.4).

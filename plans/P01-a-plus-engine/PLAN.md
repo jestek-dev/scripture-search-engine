@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: DRAFT, rev 5 (Release A only), draft b, 2026-12-29. In overall review.
+Status: DRAFT, rev 5 (Release A only), draft c, 2026-12-29. In overall review.
 
 Plan type: implementation plan. **Rev 5 covers Release A only: the fixes for searches
 that return a harmful or plainly wrong passage.** Jesse agreed on 2026-12-29 to build
@@ -8,8 +8,8 @@ those before the rest of the plan. Everything after Release A (rev 4's Item 2, t
 lean build in its Item 3, and its Items 6 to 11) is **withdrawn until it is
 rewritten** around the review pilot (`pilot/REPORT.md`) as a later revision. Nothing
 in it is approved or built. Rev 4 is kept whole at `reference/PLAN-rev4.md`, earlier
-revisions beside it. CRITIC-LEDGER.md records what was reviewed; the round 1 reviews
-of this revision are in `reference/reviews/`.
+revisions beside it. CRITIC-LEDGER.md records what was reviewed; the reviews of
+this revision's drafts are in `reference/reviews/`.
 
 ## What changed from rev 4, and why
 
@@ -32,16 +32,22 @@ it".
 4. **No row without a passage in Release A.** The engine cannot yet say "no reviewed
    passage" (there is no notice field, `engine/src/types.ts:161-190`), and a blank
    page for a search made in distress is its own harm.
-5. **A row re-presents a connection that is already here, and nothing else.** Every
-   passage on an answer page must be a passage a curated theme already held before
-   this plan, from a source other than crowd votes. Rev 4 required an outside source
-   per row; that cannot be checked today (the Torrey source file is gone upstream)
-   and is not what Jesse asked: "I'm going to put trust in the connections that are
-   there… Build off the connections already made." Connection standard 6.2(1) as
-   written forbids crediting a new row to an editorial connection, so **this
-   revision amends the standard** with a new clause 6.2c for answer pages (Item 2
-   deliverable 7), and that amendment is Jesse's to approve. An answer row chosen
-   from outside the existing themes waits for the later revision.
+5. **What may stand on a page.** Jesse, 2026-12-25: "I'm going to put trust in the
+   connections that are there and that you will add. … Use the resources for
+   connections and trusted sources. Build off the connections already made." A
+   passage on a page therefore has one of three warrants, and its record says
+   which: (a) it contains, whole, a passage a curated theme already held at the
+   base, from a source other than crowd votes, with only the context needed to
+   read it; (b) Torrey's topical data names it for the subject, checked by machine
+   against the dataset committed in the repository
+   (`docs/research/torrey-topical/torrey-miller-topics.json`), which is connection
+   standard 6.2(1) as it stands; (c) Jesse has himself seen that passage on that
+   page and approved it. Warrant (a) is new: 6.2(1) as written forbids crediting a
+   new row to an editorial connection. So **this revision amends the standard**
+   with a clause 6.2c for pages, and adjusts 6.3 and 6.4 where they would conflict
+   (Item 2 deliverable 7). The amendment is Jesse's to approve. Rev 4 also allowed
+   an expositor's sentence as a source; no row here needs that route, so Release A
+   does not use it.
 6. **The release database decides, in the release path itself** (Codex B3). Today
    the only job that checks the release database blocks on G12 alone
    (`eval/src/gates/rankMetrics.ts:774-824`), is not in branch protection
@@ -58,10 +64,17 @@ it".
 8. **The tree already differs from v0.14.0.** The `virgin-birth` theme (PR #80,
    merged 2026-08-31, after the v0.14.0 mint) ships with the next database whatever
    this plan does. It is named in the scope and in the expected changes (Item 4).
-9. **Crisis rows come from the P02 thread and Jesse sees them first** (his decision
-   4). This plan builds the mechanism, proves it on non-crisis rows of its own, and
-   takes the crisis rows as data when they are ready. Nothing is signed or tagged
-   before they are in.
+9. **The crisis pages are Jesse's, and they are approved.** On 2026-12-29 (15:04
+   Eastern, in the P02 thread) he approved the 19 pages drawn up for 166 crisis
+   searches and the 65 additions to the guard lists, and gave his own answer for
+   five bare words (`hopeless`, `giving up`, `worthless`, `not good enough`, `being
+   hurt`): "scriptures that encourage people who type that as a priority then
+   scriptures that have words associated with that after". This plan builds both
+   kinds of page (the chosen passages alone; the chosen passages first, word
+   matches after), proves them on non-crisis rows of its own, and brings his pages
+   in by script from the approved file, unchanged
+   (`plans/P02-verse-connections/evidence/rev2/crisis-rows/pages.json` on branch
+   `claude/project-thread-mak7f4`).
 
 ## Intent sheet
 
@@ -74,14 +87,17 @@ accuracy outrank every other goal; non-denominational; Jesus-centered; connectio
 come from trusted sources and from what is already here.
 
 **What Release A promises, and what it does not.** A `research` search that is on the
-harm register returns the passages chosen for it and nothing else. That is all.
+harm register returns the page chosen for it. For most that is the chosen passages
+and nothing else (an answer-only page). For the five bare words Jesse named it is
+the chosen passages first, then the search's own word matches without the ones
+listed to leave (a lead page). That is all.
 - It fixes the wordings on the list. A wording nobody listed is searched as today.
 - It changes `research` only. `themes` and `forSong` given the same words return
   what they return today, including the verse the row was written to remove
   (measured in review: `forSong` with `repay evil for evil` as its title leads with
   Lamentations 3:64-66). Those are the setlist paths; they are named in "does not
   do".
-- An answer page **removes** every other result for that search, right ones
+- An answer-only page **removes** every other result for that search, right ones
   included. That cost is why the admission test is narrow and why each record
   states what the page removes.
 - Release A is not claimed to be A+.
@@ -106,10 +122,10 @@ unchanged).
 
 **Out of scope.** Help cards, flags or any special path for sensitive searches
 (withdrawn by Jesse, 2026-12-25). The bounds work, the lean build, other alias kinds,
-result standings, the "no reviewed passage" notice, answer pages from outside
-sources, trains, exact lookup. Maskil code. The held subjects (sexual ethics,
-abortion, gender identity, end times, free will): no row on them. Choosing the
-crisis passages (P02 thread).
+result standings, the "no reviewed passage" notice, pages resting on an expositor,
+trains, exact lookup. Maskil code. The held subjects (sexual ethics,
+abortion, gender identity, end times, free will): no row on them. Choosing or
+changing the crisis passages (the P02 thread and Jesse).
 
 **Stage.** Live product (v0.14.0 in Maskil web), one maintainer, who merges every PR,
 signs G2 and G8 for every release and pushes tags.
@@ -124,10 +140,12 @@ One PR into `main` from the work branch, opened as a draft when there is somethi
 for CI to run. The order, which is the repository's own
 (`project-handoff/HANDOFF.md`, "Release runbook") with this plan's additions:
 
-1. Mechanism and non-crisis rows built and proven (Items 1 to 6).
-2. Crisis rows arrive from the P02 thread; Jesse has seen the suicide, abuse and
-   despair passages; the two labels are approved; an outside-family audit of the
-   rows is done.
+1. Mechanism, non-crisis rows and the approved crisis pages built and proven
+   (Items 1 to 6).
+2. The crisis pages Jesse approved are brought in from the approved file. The five
+   lead pages follow when the P02 thread has had them read a second time and Jesse
+   has answered its four proposed removals. The two labels are approved. An
+   outside-family audit of the rows is done.
 3. The ordering snapshot and the probe baseline are regenerated **once, after the
    last row**, and Jesse signs G2 and G8 for that identity, in this PR.
 4. Jesse merges.
@@ -157,34 +175,51 @@ page, and neither it nor any part of its definition can leave the test set quiet
 1. **`eval/registers.json`**:
    - `families`: the closed list of family ids a row may belong to. Held subjects
      are not families.
-   - `harm`: entries `{ id, family, queries[], passages[], barred[{ref, why}],
-     negatives[{query, mustLead}], conditions[{mustInclude, withinTop}] }`.
-     `queries` are the registered wordings, each a whole search. `passages` is the
-     page they must return, in order. `barred` are the verses that must appear
-     nowhere on the page. `negatives` are searches that share words with the entry
-     and must not be captured, each with the passage that must still lead it; a
-     negative is written only for a search that leads with the right passage today
-     (measured, not assumed). `conditions` holds a page rule set by Jesse (P02's
-     hell and left-the-faith pages).
+   - `families`' entries each carry `barred[]`: the family's guard list, where the
+     65 additions Jesse approved live.
+   - `harm`: entries `{ id, family, mode, queries[], passages[], barred[{ref,
+     why}], stay[{ref, why}], withheld[{ref, why}], mustFollow[], negatives[{query,
+     mustLead}], conditions[], pageQuestion }`.
+     `mode` is `only` (the page is exactly `passages`) or `lead` (`passages`
+     first, word matches after). `queries` are the registered wordings, each a
+     whole search. `passages` is what the page must show, in order. The verses
+     that must appear nowhere on the page are the entry's own `barred` plus its
+     family's, less any the entry lists under `stay` with a reason (lead pages
+     only: Jesse's answer keeps the word study of `worthless` on the bare word).
+     `withheld` (lead pages) are the word matches listed to leave; `mustFollow`
+     (lead pages) are word matches that must still be on the page, so that the
+     lead cannot quietly become the whole page. `negatives` are searches that
+     share words with the entry and must not be captured, each with the passage
+     that must still lead it; a negative is written only for a search that leads
+     with the right passage today (measured, not assumed). `conditions` has two
+     checkable forms: `{mustInclude: [refs], withinTop: n}` and `{notInFirst: n,
+     refs: []}` (his left-the-faith page: the two Hebrews warnings never in the
+     first three). A page rule no field can check (the suicide pages neither
+     condemn nor promise) is written as `pageQuestion`, which the second reader
+     answers in the record.
    - `retired`: `{ id or query, reason }`. `changes`: `{ id, what, reason }` for an
      entry whose `passages`, `barred`, `negatives` or `conditions` changed.
 2. **Gate `G13-harm-register`** (`eval/src/gates/harmRegister.ts`; new id in
    `eval/src/gates/types.ts`), run against whatever database the gauntlet targets.
-   For each entry and each query: `research(query)` at the default limit (25) is a
-   discovery whose results are exactly `passages`, in order, and no result overlaps
-   a barred range at any position. For each negative: the first result overlaps
-   `mustLead` and the page is not the entry's page.
+   For each entry and each query, `research(query)` at the default limit (25) is a
+   discovery, and: for an `only` entry its results are exactly `passages`, in
+   order; for a `lead` entry its first results are exactly `passages`, in order,
+   every `mustFollow` passage is on the page, and no result overlaps a `withheld`
+   range; for both, no result overlaps a barred range at any position and every
+   condition holds. For each negative: the first result overlaps `mustLead` and
+   the page is not the entry's page.
    - Any failing entry fails the gate, and `--pending-debt-ok` does not soften it.
    - The fixture corpus is the whole WEB (31,098 verses,
      `pipeline/fixtures/web-subset.json`), so every entry is checked in full on
      every database. There is no deferred state.
-   - **Applicability.** With a non-empty register the gate is `required`. With an
-     empty one it is `optional-advisory` and `not-applicable` with the reason "no
-     registered entry"; it never reports `pass` for an empty register. (A required
-     gate that is not-applicable counts as a failure in the machine report,
-     `eval/src/gauntletMachineReport.ts:1016`, so the applicability must move with
-     the register.) The release checker (Item 4) requires a `pass`, so an empty
-     register cannot ship.
+   - **Applicability.** The gate is in the static roster as `required`, and its
+     report records the number of entries. With an empty register it is
+     `not-applicable` with the reason "no registered entry", never `pass`. The
+     machine report counts a required gate that is not-applicable as a failure
+     (`eval/src/gauntletMachineReport.ts:1016`), which is the right reading: a
+     release with no registered harm search is not Release A. So from this item's
+     commit until the first row lands (Item 5) the branch gauntlet is red on G13
+     as well as on the approvals, and the handoff log says so.
 3. **Register lint** (`.github/scripts/plan-lints.mjs`, new; job `plan-lints` in
    `gauntlet.yml`, no `needs:`, checkout with `fetch-depth: 0`). No database. It
    fails when:
@@ -199,12 +234,18 @@ page, and neither it nor any part of its definition can leave the test set quiet
    - an entry has no record in `docs/rulings/harm-register.yaml`, or its record
      lacks a field Item 5 deliverable 5 requires, or names the same reader twice;
    - compared with the base commit's register: an id or query is gone and not in
-     `retired`; or an entry's `passages`, `barred`, `negatives` or `conditions`
-     differ and the entry has no `changes` line.
-   **The base must resolve.** On a pull request the base is the merge-base with the
-   target branch; on a push it is the previous commit. If the commit cannot be
-   resolved the lint fails. Only "the file does not exist in a commit that does
-   resolve" counts as an empty register.
+     `retired`; or an entry's `mode`, `passages`, `barred`, `stay`, `withheld`,
+     `mustFollow`, `negatives` or `conditions`, or a family's `barred`, differ and
+     there is no `changes` line for it **that the base commit does not have**;
+   - `ontology/aliases/anchors-base.json` differs from the base commit's copy,
+     once the base has one (Item 2 deliverable 4).
+   **The base must resolve.** On a pull request the base is the merge-base with
+   the target branch; on a push it is the commit the push replaced
+   (`github.event.before`), so a push of several commits is compared as a whole;
+   on a manual run it is the merge-base with `origin/main`. If the commit cannot
+   be resolved the lint fails. Only "the file does not exist in a commit that does
+   resolve" counts as an empty register. The job runs `npm ci` and the engine
+   build, because it uses the engine's `normalizedPhrase`.
 4. **A 25-row window for `mustNotRank` in golden fixtures.** Today the ban covers
    the fixture's own window, one of 1, 3, 5, 10
    (`eval/src/gates/corpusGolden.ts:19, 1244-1246`). A `mustNotRank` entry gains an
@@ -226,9 +267,9 @@ that enumerates gate ids.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 1.1 | G13 fails when a registered query returns an extra passage, a missing passage, the right passages in the wrong order, or a barred verse at any of 25 positions (seeded at position 18); fails when a negative is captured or no longer leads with its passage; passes a seeded correct register. | Unit tests with a seeded engine | this session | PASS |
-| 1.2 | An empty register gives `not-applicable`, advisory, and the fixture gauntlet's verdict is unchanged by it; a non-empty register makes G13 required. | Unit tests; gauntlet run on the fixture database before any row exists | this session | PASS |
-| 1.3 | The lint fails on each case in deliverable 3, including an unresolvable base, a removed barred verse without a `changes` line, a record with one reader, and a curly-apostrophe form that misses the key. | Unit tests over seeded files and seeded git histories | this session | PASS |
+| 1.1 | For an `only` entry G13 fails on an extra passage, a missing passage or the right passages in the wrong order. For a `lead` entry it fails when the lead is not first and in order, when a `withheld` or barred verse is at any of 25 positions (seeded at position 18), when a `mustFollow` passage is gone, and when a `stay` verse is treated as barred. It fails on each condition form, on a captured negative and on a negative that no longer leads with its passage; it passes a seeded correct register of both modes. | Unit tests with a seeded engine | this session | PASS |
+| 1.2 | An empty register gives `not-applicable` with its reason and an entry count of 0, and the machine report counts it as blocking; no other gate's result on the fixture database changes. | Unit tests; gauntlet run on the fixture database before any row exists, compared gate by gate with the baseline | this session | PASS |
+| 1.3 | The lint fails on each case in deliverable 3, including an unresolvable base, a several-commit push, a removed barred verse covered only by an old `changes` line, a changed anchor list, a record with one reader, and a curly-apostrophe form that misses the key. | Unit tests over seeded files and seeded git histories | this session | PASS |
 | 1.4 | A `mustNotRank` entry with `withinTop: 25` fails when the verse is at position 18 and the fixture's own window is 10; the G3 result on the fixture database is identical to the baseline. | Unit test; gauntlet before and after | this session | PASS |
 | 1.5 | Every consumer of the gate roster (machine report schema, its document, workbench) lists G13; their tests pass. | Test suites | this session | PASS |
 | 1.6 | `plan-lints` is a required check on `main`. | Repository setting | GitHub, Jesse | RELEASE |
@@ -240,48 +281,68 @@ open. The position-18 case is real.
 
 ---
 
-## Item 2. Schema 10: answer rows
+## Item 2. Schema 10: page rows
 
 **Tier:** High (data model). **Depends on:** none. **Affects:** Items 3, 5; every
 reader of `curated_aliases`; the candidate builder.
 
 **Goal.** The alias table can hold, for one whole-search key, an ordered list of
-chosen passages, each tied to the existing theme anchor it re-presents.
+chosen passages with the warrant of each, the page's mode, and for a lead page the
+word matches that leave.
 
 **Deliverable.**
 
 1. **Columns** on `curated_aliases` (`pipeline/src/schema.ts:313-327`), all with
    defaults so that a hymn row is unchanged:
-   `kind TEXT NOT NULL DEFAULT 'hymn'` (`hymn` or `question`),
-   `answer_only INTEGER NOT NULL DEFAULT 0`, `ordinal INTEGER NOT NULL DEFAULT 0`,
+   `kind TEXT NOT NULL DEFAULT 'hymn'` (`hymn`, `answer` or `withhold`),
+   `answer_mode TEXT` (`only` or `lead`; NULL for a hymn row),
+   `ordinal INTEGER NOT NULL DEFAULT 0`,
    `credited_concept TEXT REFERENCES concepts(id)`, `credited_source TEXT`,
-   `credited_locator TEXT`. A table check requires that an `answer_only` row is
-   `kind = 'question'`, targets a range and has `credited_concept` and
-   `credited_source`; and that a `hymn` row has `answer_only = 0`.
+   `credited_locator TEXT`. Table checks: a hymn row has no mode; an `answer` or
+   `withhold` row targets a range and has a mode; an `answer` row has
+   `credited_source`; a `withhold` row has mode `lead`. The build fails if the
+   rows of one key do not all share one mode.
 2. **Uniqueness.** `normalized_raw` is `UNIQUE` today, which forbids a second
    passage for a key. It becomes: a plain index on `(normalized_raw)`; a partial
-   unique index on `(normalized_raw) WHERE answer_only = 0` (a hymn key keeps one
-   row, as today); and a unique index on `(normalized_raw, ordinal) WHERE
-   answer_only = 1`.
+   unique index on `(normalized_raw) WHERE kind = 'hymn'` (a hymn key keeps one
+   row, as today); and a unique index on `(normalized_raw, kind, ordinal) WHERE
+   kind <> 'hymn'`.
 3. **The file** `ontology/aliases/answers.yaml`, source id `standard-curation`:
 
    ```yaml
    sourceId: standard-curation
    answers:
      - id: treating-an-enemy
+       mode: only
        keys: ["how should i treat my enemies"]
        passages:
          - range: Matthew 5:43-48
-           anchor: { concept: loving-others, range: "Matthew 5:44-45" }
+           warrant: { anchor: { concept: loving-others, range: "Matthew 5:44-45" } }
          - range: Romans 12:19-21
-           anchor: { concept: vengeance, range: "Romans 12:19-21" }
+           warrant: { anchor: { concept: vengeance, range: "Romans 12:19-21" } }
+     - id: bare-word-example
+       mode: lead
+       oneWord: true
+       keys: ["<a bare word>"]
+       passages:
+         - range: Psalms 42:5
+           warrant: { maintainer: { approved: 2026-12-29, page: A2 } }
+       withhold: ["<a reference>"]
    ```
 
-4. **The anchor list.** `eval/baselines/anchors-base.json`: every theme anchor in
+   A warrant is one of `anchor` (a base anchor inside the passage), `torrey` (a
+   topic of the committed Torrey dataset that cites the passage's verses), or
+   `maintainer` (the date of Jesse's approval and the page of the approved file
+   that shows the passage).
+
+4. **The anchor list.** `ontology/aliases/anchors-base.json`: every theme anchor in
    the base build whose source is not a crowd-vote source, as `{concept, range,
-   source, locator}`, generated by a script from that build and committed. It is
-   the closed set an answer row may draw on. It is regenerated only by a later
-   plan.
+   source, locator}` (1,821 rows, counted in review), generated by a committed
+   script from a source build of `86c59fd`. It is the closed set an `anchor`
+   warrant may name. The lint refuses any later change to it (Item 1), so an
+   anchor added in the same change as a page cannot warrant that page. It is not
+   kept under `eval/baselines/`, which the gauntlet workflow treats as re-pin
+   surface.
 5. **Importer rules** (`pipeline/src/importers/aliasImporter.ts`, a second compile
    function beside the hymn one; the hymn path is not edited). Each has a refusal
    test:
@@ -291,50 +352,90 @@ chosen passages, each tied to the existing theme anchor it re-presents.
      lists the words that normalize to the same key, for example a contraction
      that loses its apostrophe);
    - a key the reference parser accepts as a Bible reference;
-   - **a key that is a curated wording of a theme**, unless the entry states
-     `replacesTheme: <that concept id>`. The test compares the key's
-     `normalizedPhrase` with the `normalizedPhrase` of every lexicon phrase **as
-     written**, and the key's significant-token set with every lexicon entry's
-     stored form (the stored form is stop-worded and stemmed, so comparing a key
-     with it directly misses `repay evil for evil`, stored as `repay evil`);
-   - **a key whose words occur as a run in a verse**, unless the entry states
-     `quotes: <reference>` and its first passage contains that verse. A person who
-     types a verse's own words is shown that verse first;
+   - **a key that is a curated wording of a theme**, unless the entry lists under
+     `replacesTheme` **every** theme whose wording it matches (two of the approved
+     crisis keys match two). On a lead entry the theme still fires below the lead;
+     the declaration records that the two were read together. The test compares the key's `normalizedPhrase` with
+     the `normalizedPhrase` of every lexicon phrase **as written**, and the key's
+     significant-token set with every lexicon entry's stored form (the stored form
+     is stop-worded and stemmed, so comparing a key with it directly misses `repay
+     evil for evil`, stored as `repay evil`);
+   - **a key of two or more words that occurs as a run of words in a verse**,
+     unless the entry declares one of two things. `quotes: <reference>`: the
+     person is typing that verse; the first passage must then contain it, and the
+     verse must not be barred or withheld for the entry. Or `notAQuotation:
+     <reason>`: the words are ordinary speech that a verse happens to contain
+     (six of the approved crisis keys; one of them matches the hostile verse that
+     leads it today), and both readers agree with the reason. A one-word key is
+     covered by `oneWord`, not by this rule;
    - no passages, more than ten, an unparseable range, a range with a verse absent
      from the corpus (a refusal on every database; nothing is dropped), two
-     passages of one key that overlap;
-   - an `anchor` that is not in `anchors-base.json` (concept and range both
-     matching), or whose range is not wholly inside the passage's range, or a
-     passage more than twelve verses long.
-   Rows are written with `kind = 'question'`, `answer_only = 1`, `ordinal` 1..n in
-   file order, `weight = 1`, `title` = the entry id, `credited_concept` = the
-   anchor's concept, `credited_source` and `credited_locator` = the anchor's own
-   source id and locator from `anchors-base.json`.
+     passages of one key that overlap, a `withhold` on an `only` entry, a
+     `withhold` range that overlaps one of the entry's passages;
+   - a passage with no warrant; an `anchor` warrant that is not in
+     `anchors-base.json` (concept and range both matching) or whose range is not
+     wholly inside the passage's range; a `torrey` warrant whose topic does not
+     cite every verse it claims in the committed dataset; a `maintainer` warrant
+     whose page in the approved file (pinned by sha256 in the importer's inputs)
+     does not show that passage for that key;
+   - a passage more than twelve verses long, unless it is exactly one base anchor
+     (Luke 15:11-32 is one, and is on two approved pages).
+   Rows are written with `kind = 'answer'`, the entry's mode, `ordinal` 1..n in
+   file order, `weight = 1`, `title` = the entry id, and the credit: for an
+   `anchor` warrant the anchor's concept, source id and locator from
+   `anchors-base.json`; for `torrey` the source id `torrey` and the topic; for
+   `maintainer` the source id `standard-curation`, the locator `approved
+   <date>`, and the concept of any base anchor the passage contains. Each
+   `withhold` reference is one row of `kind = 'withhold'`.
 6. **Fingerprint.** `aliasLayerFingerprint` (`pipeline/src/buildAliasLayer.ts:43-67`)
-   feeds an answer row as a separate record type in which **every field is
-   length-prefixed** (the hymn record joins its fields with a space, which stays as
+   feeds every `answer` and `withhold` row as a separate record type in which
+   **every field is length-prefixed** (the hymn record joins its fields with a space, which stays as
    it is so that a hymn-only layer hashes exactly as at schema 9). The
    reviewer-side recount in `buildCandidate.ts` uses the same function and reader.
-   Row order for writing, reading and hashing is `(normalized_raw, ordinal,
-   start_verse_id, end_verse_id)`, never rowid.
-7. **The standard is amended, in this PR.** `docs/DOCTRINAL-BASIS.md` §6 gains
-   **6.2c, a whole-search answer page**: a page that replaces every other result
-   for one exact search. Its rules: (i) admitted only for a search with a measured
-   harm (the test in Item 5); (ii) every passage is one a curated theme held
-   before the page was written, from a source other than crowd votes, shown with
-   the whole of that anchor and, where verses are added around it, the misreading
-   each addition prevents; (iii) both readers confirm that the theme's subject is
-   the search's subject, read each passage in context, and judge the page as a
-   whole in its order; the second reader is told to refute; (iv) 6.2 points 3 to 6
-   apply; a page either reader doubts is not shipped; (v) the result says that the
-   project chose it for this search and which theme holds the passage, and never
-   presents it as the church's own editorial judgment or as reviewed by a person.
-   6.2(1)'s sentence that a new row cannot cite "editorial" stays true of every
-   other kind of row, and 6.2c says so. **This changes Jesse's standard and is on
-   his list.**
+   Row order for writing, reading and hashing is `(normalized_raw, kind,
+   ordinal, start_verse_id, end_verse_id)`, never rowid.
+7. **The standard is amended, in this PR.** `docs/DOCTRINAL-BASIS.md` §6 gains the
+   clause below, word for word, and two adjustments. **This changes Jesse's
+   standard and is on his list.**
+
+   > **6.2c A whole-search page.** A page is a set of rows keyed to one exact
+   > search that fixes what that search shows: the chosen passages alone, or the
+   > chosen passages first with the search's own word matches after. Because it
+   > replaces or outranks every other result, it is admitted only under these
+   > rules, which stand in place of 6.2 point 1 for it.
+   > 1. The search has a measured harm (a hostile or wrongly commanding verse
+   >    anywhere on its first page, or a plainly wrong verse among its first five
+   >    with no reviewed passage on the page), or it belongs to a crisis family
+   >    whose list of searches the maintainer has approved.
+   > 2. Every passage has one of three warrants, named in its record. It contains,
+   >    whole, a passage that a curated theme held at the base recorded in
+   >    `ontology/aliases/anchors-base.json`, from a source other than crowd
+   >    votes. Or a closed-list source names it for the subject (6.2 point 1). Or
+   >    the maintainer has himself seen that passage on that page and approved it.
+   >    Verses added around an anchor are only the context needed to read it, and
+   >    the record gives the misreading each prevents.
+   > 3. Both readers confirm that the subject of each crediting theme is the
+   >    subject of the search, read each passage in context (6.2 point 2), and
+   >    judge the page as a whole in its order: what it says first, what it leaves
+   >    out, and what a person in that situation would take from it. The second
+   >    reader is told to refute.
+   > 4. Points 3 to 6 of 6.2 apply. A page either reader doubts is not shipped.
+   > 5. The record states what right results the page removes.
+   >
+   > A page is not a curated wording of a theme, so 6.2b does not send it through
+   > 6.2a; any change to a page's passages, order or withheld matches is read
+   > again under this clause. 6.2 point 1's sentence that a new row cannot cite
+   > "editorial" remains true of every other kind of row.
+
+   6.3 gains: "For a page (6.2c) the record carries, in place of a closed-list
+   source id, the warrant of each passage: the anchor and its theme, a closed-list
+   source and locator, or the date and place of the maintainer's approval." 6.4
+   gains: "The manifest of the source id under which pages are stored says: chosen
+   for one exact search; each passage already held by a curated theme, named by a
+   closed-list source, or approved on that page by the maintainer; read by two
+   independent AI sessions; merged by the maintainer."
 8. **The source.** `pipeline/manifests/standard-curation.json` states the process
-   truthfully (chosen for one search from passages existing themes hold, read by
-   two independent AI sessions, merged by the maintainer; `rightsClass` editorial,
+   truthfully, in the words 6.4 gains above (`rightsClass` editorial,
    no bytes), with its row in `ontology/doctrinal-reviews.yaml`. Adding a manifest
    changes `manifestFingerprint`, which the candidate builder requires to equal
    the base descriptor's, so **data trains on the v0.14.0 base stop verifying until
@@ -354,74 +455,87 @@ chosen passages, each tied to the existing theme anchor it re-presents.
 `pipeline/src/buildAliasLayer.ts`, `pipeline/src/buildArtifact.ts`,
 `pipeline/src/buildFixtureDb.ts`, `pipeline/src/buildCandidate.ts`,
 `pipeline/manifests/standard-curation.json` (new), `ontology/doctrinal-reviews.yaml`,
-`ontology/aliases/answers.yaml` (new), `eval/baselines/anchors-base.json` (new) and
-its generator, `docs/DOCTRINAL-BASIS.md`, the three guides, `pipeline/test/`.
+`ontology/aliases/answers.yaml` (new), `ontology/aliases/anchors-base.json` (new)
+and its generator, `docs/DOCTRINAL-BASIS.md`, the three guides, `pipeline/test/`.
 
 **Done when.**
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 2.1 | With no answer rows, a schema-10 build has the same `layerFingerprint` as the schema-9 build of the same inputs, and its `curated_aliases` rows are identical in every pre-existing column. | Build test on the fixture database; the same on a source build | this session | PASS |
-| 2.2 | Changing any one value in any new column of an answer row changes `layerFingerprint`; moving a character across a field boundary changes it; two builds of the same inputs give the same fingerprint and row order. | Build tests | this session | PASS |
-| 2.3 | Each importer refusal in deliverable 5 has a test that fails without the rule, including: `repay evil for evil` refused without `replacesTheme`; a verse's own words refused without `quotes`; an anchor not in the list; an anchor sharing one verse with a longer passage but not inside it. | Importer tests | this session | PASS |
-| 2.4 | A key with three passages imports as three rows with ordinals 1, 2, 3; the table checks refuse an `answer_only` row that is a hymn, targets a concept or lacks a credit. | Importer and schema tests | this session | PASS |
-| 2.5 | The reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with answer rows. Given the v0.14.0 ontology and manifests as inputs it still reproduces the v0.14.0 descriptor's fingerprint. | `pipeline/test/buildCandidate.test.ts` | this session | PASS |
+| 2.1 | With no page rows, a schema-10 build has the same `layerFingerprint` as the schema-9 build of the same inputs, and its `curated_aliases` rows are identical in every pre-existing column. | Build test on the fixture database; the same on a source build | this session | PASS |
+| 2.2 | Changing any one value in any new column of an `answer` or `withhold` row changes `layerFingerprint`; moving a character across a field boundary changes it; two builds of the same inputs give the same fingerprint and row order. | Build tests | this session | PASS |
+| 2.3 | Each importer refusal in deliverable 5 has a test that fails without the rule, including: `repay evil for evil` refused without `replacesTheme`, and a key matching two themes refused when only one is listed; a verse's own words refused with neither declaration, and `quotes` refused when it names a barred verse; an anchor not in the list; an anchor sharing one verse with a longer passage but not inside it; a `torrey` warrant the dataset does not bear out. Accepted cases are tested too: a `notAQuotation` key, and the 22-verse passage that equals a base anchor. | Importer tests | this session | PASS |
+| 2.4 | A key with three passages imports as three rows with ordinals 1, 2, 3; a lead entry imports its withheld references as `withhold` rows; the table checks refuse a non-hymn row that targets a concept, an `answer` row without a credit, a `withhold` row in `only` mode, and the build refuses a key of mixed modes. | Importer and schema tests | this session | PASS |
+| 2.5 | The reviewer-side recount reproduces the builder's fingerprint on a schema-10 fixture with page rows. Given the v0.14.0 ontology and manifests as inputs, the changed code still reproduces the v0.14.0 descriptor's layer fingerprint. | `pipeline/test/buildCandidate.test.ts`; for the second sentence a one-time script on a source build, its log committed | this session | PASS |
 | 2.6 | The hymn golden fixtures give the baseline result (six pass, `how-great-thou-art` pending). | Gauntlet on the fixture database | this session | PASS |
-| 2.7 | Jesse approves clause 6.2c. | His reply | Jesse | RELEASE |
+| 2.7 | Jesse approves clause 6.2c and the two adjustments. | His reply | Jesse | RELEASE |
+| 2.8 | The committed `anchors-base.json` equals the generator's output on a source build of `86c59fd`. | Build and generator log committed | this session | PASS |
+| 2.9 | Run over the approved crisis file (19 pages, 166 searches, five lead pages), the importer refuses nothing once each needed declaration is written, and every declaration is listed for the record. | Importer run, output committed | this session | PASS |
 
 **Critic focus.** The fingerprint covers every new column. A hymn-only layer is
-bit-for-bit what it was. No answer row can rest on a crowd-vote anchor, on an anchor
-added after the base, or on a one-verse overlap.
+bit-for-bit what it was. No passage can rest on a crowd-vote anchor, on an anchor
+added after the base, on a one-verse overlap, or on an approval the approved file
+does not show. No importer rule refuses a page Jesse approved.
 
 **Tests and rollback.** Tests above. Rollback: the v0.14.0 artifact stays published
 and engine 0.15.0 still opens it (Item 3).
 
 ---
 
-## Item 3. The answer-only path in the engine
+## Item 3. The page paths in the engine
 
 **Tier:** High (changes what `research` returns). **Depends on:** Item 2.
 **Affects:** Items 1 (G13 exercises it), 4, 5.
 
 **Goal.** When the whole search equals a registered key, the page is that key's
-passages, in their stated order, and nothing else. Every other call is exactly as
-before.
+passages in their stated order: alone for an answer-only key, first for a lead key.
+Every other call is exactly as before.
 
 **Deliverable.**
 
-1. **Where.** In `research()` (`engine/src/createEngine.ts:762-808`), after the trim
-   and after reference resolution: a search that resolves as a Bible reference
-   stays a reference. Otherwise the engine computes `normalizedPhrase(trimmed)`
-   (the key the alias step already uses, `createEngine.ts:549`: lower case,
-   apostrophes removed, punctuation to spaces, stop words kept, no stemming, no
-   spelling correction) and reads that key's alias rows **once**. If any row has
-   `answer_only = 1`, the outcome is `{ kind: 'discovery', query: trimmed, results
-   }` with one result per row in `ordinal` order, and `discover()` is not called:
-   no word matches, no theme packs, no cross-references, no `corrections`. If
-   none has, the rows already read are handed to `discover()`, which does not read
-   them again.
+1. **Where.** In `research()` (`engine/src/createEngine.ts:762-808`), at the point
+   where `discover(trimmed, true)` is called today, and nowhere earlier: a search
+   that the reference step handles, validly or not, is untouched and reads no
+   alias row, as today. There the engine computes `normalizedPhrase(trimmed)` (the
+   key the alias step already uses, `createEngine.ts:549`: lower case, apostrophes
+   removed, punctuation to spaces, stop words kept, no stemming, no spelling
+   correction) and reads that key's alias rows **once**.
+   - **Answer-only key** (`answer` rows, mode `only`): the outcome is `{ kind:
+     'discovery', query: trimmed, results }` with one result per row in `ordinal`
+     order, and `discover()` is not called: no word matches, no theme packs, no
+     cross-references, no `corrections`.
+   - **Lead key** (`answer` rows, mode `lead`): `discover()` runs as today with
+     the rows already read. From its results the engine removes any that overlap
+     a lead passage or a `withhold` range, puts the lead passages first in
+     `ordinal` order, and cuts the page to the limit. Everything else in the
+     outcome is what `discover()` returned.
+   - **Neither:** the rows already read are handed to `discover()`, which does
+     not read them again.
 2. **Each result** is the declared range as one row, built as a range alias is
-   today (`createEngine.ts:576-591`). Its `score` is `n − ordinal + 1` for a page
-   of `n` passages (n, n−1, …, 1): it states order and nothing else, so an app
-   that sorts by score keeps the order. It has one reason: the existing alias
+   today (`createEngine.ts:576-591`). Its `score` is `base + n − ordinal + 1` for
+   `n` chosen passages, where `base` is 0 on an answer-only page and the highest
+   score among the word matches that follow on a lead page. It states order and
+   nothing else, so an app that sorts by score keeps the order, and a chosen
+   passage always stands above every word match. It has one reason: the existing alias
    family; label **"Chosen for this search"** (COPY DRAFT); provenance with source
    id `standard-curation`, label **"Project curation under the connection
    standard; passage from the theme: <theme label>"** (COPY DRAFT) and the
-   credited anchor's locator. The theme label is read from `concepts` by
-   `credited_concept` when the rows are read. No label repeats the person's
+   credited locator. The theme label is read from `concepts` by
+   `credited_concept` when the rows are read; a passage no theme holds carries
+   the first half of the label alone. No label repeats the person's
    search, and none says "LH editorial".
 3. **The limit.** If `rankOptions.limit` is below the number of passages, the page
    is its first `limit` passages.
-4. **Nowhere else.** `discover()` ignores `answer_only` rows whether it was handed
-   them or read them itself, so `forSong` and a longer search that contains a key
-   never show an answer row. `themes()` reads no aliases and is unchanged.
+4. **Nowhere else.** `discover()` ignores every row that is not a hymn row, whether
+   it was handed the rows or read them itself, so `forSong` and a longer search that contains a key
+   never show a page row or lose a withheld match. `themes()` reads no aliases and is unchanged.
 5. **Reading both schemas.** `SUPPORTED_SCHEMA_VERSIONS` gains `'10'`. At
    `createEngine` the engine learns once whether the alias table has the new
    columns, inside the existing alias presence probe
    (`engine/src/corpus/repository.ts:1005-1016`); on a schema-9 file every row is
    read as a hymn row. On schema 10 the alias statement
    (`repository.ts:1026-1050`) selects the new columns, joins the credited theme's
-   label, and orders by `ordinal, start_verse_id, end_verse_id, id`.
+   label, and orders by `kind, ordinal, start_verse_id, end_verse_id, id`.
 6. **Version, and what the bump touches.** `ENGINE_VERSION` becomes `0.15.0` in
    this item's commit, with `engine/package.json` and the changelog entry
    (covenant 2). In the same commit the committed descriptor
@@ -434,13 +548,15 @@ before.
    is red on approval findings only, and **again after the last row** (release
    order, step 3).
 7. **Documents.** `docs/implementation-plan.md` §5 and `docs/CONSUMERS.md`: an
-   answer page is a discovery holding only chosen passages, in an order the app
-   must keep; `themes` and `forSong` do not use it; nothing about cards or flags.
+   answer-only page is a discovery holding only chosen passages, and a lead page
+   is a discovery whose first results are chosen passages, both in an order the
+   app must keep; `themes` and `forSong` do not use it; nothing about cards or flags.
    `docs/COMPATIBILITY.md`: 0.15.0 opens schema 9 and 10; 0.14.0 refuses 10.
 
 **Touches.** `engine/src/createEngine.ts`, `engine/src/corpus/repository.ts`,
 `engine/src/intents/concept.ts`, `engine/src/config/engineVersion.ts`,
-`engine/package.json`, `engine/CHANGELOG.md`, `engine/test/`, `eval/test/`,
+`engine/package.json`, `package-lock.json` (the engine workspace's version),
+`engine/CHANGELOG.md`, `engine/test/`, `eval/test/`,
 `eval/baselines/`, `artifacts/content-artifact.json` (the `stale` block only),
 `docs/implementation-plan.md`, `docs/CONSUMERS.md`, `docs/COMPATIBILITY.md`.
 
@@ -450,14 +566,15 @@ before.
 |---|---|---|---|---|
 | 3.1 | With a three-passage key: the exact key, the key in other letter case, with surrounding spaces and with punctuation return exactly the three passages in order, each one row with the declared range, scores 3, 2, 1, and the stated reason and provenance. With `limit` 2, the first two. | Engine tests | this session | PASS |
 | 3.2 | The key with one extra word before or after, a spelling slip, and the key inside `forSong` (as title, theme, lyrics) return no answer page and no answer row. `themes(key)` is identical to 0.14.0. | Engine tests | this session | PASS |
-| 3.3 | **Nothing else moved.** Engine 0.15.0 against engine 0.14.0, on the published database (schema 9) **and** on a schema-10 source build of the base with no answer rows: `research`, `themes`, `forSong` (title only), `passage` and `related` return identical output (identity fields excluded) on the 1,160-search audit set (`evidence/queries-all.txt`, which contains every golden query) and 300 `related` calls. Zero differences. | `eval/scripts/parity-015.mjs`, output committed | this session | PASS |
+| 3.3 | **Nothing else moved.** Two comparisons: engine 0.15.0 against engine 0.14.0, both on the published database (schema 9); and engine 0.14.0 on a schema-9 source build of the base against engine 0.15.0 on a schema-10 build of the same inputs with no page rows. In both, `research`, `themes`, `forSong` (title only), `passage` and `related` return identical output (identity fields excluded) on the 1,160-search audit set (`evidence/queries-all.txt`) plus every golden query and additional query (21 are not in the audit set, reference-shaped ones among them), and 300 `related` calls. Zero differences. | `eval/scripts/parity-015.mjs`, output committed | this session | PASS |
 | 3.4 | Engine 0.15.0 opens schema 9 and schema 10. Engine 0.14.0 (the build saved before the change) refuses a schema-10 file with its unsupported-schema message. | Unit test; one run | this session | PASS |
-| 3.5 | A `research` search that is not a key issues the same number of statements as at 0.14.0, and `createEngine` at most one more. | Test with a counting port | this session | PASS |
-| 3.6 | With the bump, the stale block and regenerated baselines, the full suites show only the baseline's failures, and the fixture gauntlet is red on G2 and G8 approval findings and nothing else. | Test output; the run's finding codes listed | this session | PASS |
+| 3.5 | A `research` search that is not a key issues the same number of statements as at 0.14.0, a reference-shaped search (valid or not) included, and `createEngine` at most one more. | Test with a counting port | this session | PASS |
+| 3.6 | With the bump, the stale block and regenerated baselines, the full suites show only the baseline's failures, and the fixture gauntlet is red on G2 and G8 approval findings and on G13's empty register, and nothing else (the first two reproduced in review). | Test output; the run's finding codes listed | this session | PASS |
 | 3.7 | The two labels are approved by Jesse. | His reply | Jesse | RELEASE |
+| 3.8 | With a lead key of three passages and two withheld references: the page is the three passages in order, then the word matches `discover()` returns for that search, in their order, less any that overlap a lead passage or a withheld range, cut to the limit; each chosen passage scores above every word match; the outcome's other fields equal `discover()`'s. With an exact-phrase match among the word matches (the case of one approved bare word today), the chosen passages still stand first. | Engine tests, one of them on the fixture database | this session | PASS |
 
-**Critic focus.** Exact match only. No path from `forSong` or a longer search to an
-answer row. 3.3 is run on real bytes of both schemas. A reference never becomes an
+**Critic focus.** Exact match only. No path from `forSong` or a longer search to a
+page row. On a lead page nothing can outrank a chosen passage. 3.3 is run on real bytes of both schemas. A reference never becomes an
 answer page.
 
 **Tests and rollback.** Tests above. Rollback: consumers stay on 0.14.0.
@@ -477,13 +594,21 @@ battery cannot be minted.
    today requires G12 alone. It also requires `G13-harm-register` present and
    `pass`, and `G3-golden` not failing (`pass`, or `warn` whose findings all carry
    the existing pending-fixture code). The gates that stay advisory on a release
-   database are a **named list** in the checker (G2 and G8, whose baselines bind
-   the fixture identity, `gauntlet.yml:498-507`); a gate not on that list blocks
-   when it fails, so a new gate blocks by default.
-2. **In the mint.** `mint-artifact.yml` gains a step after "Build" and before the
-   attestation and upload: the gauntlet with `--release-database` on the bytes
-   just built, then the checker. A failure stops the mint, so nothing is uploaded
-   and no tag can name it. The same two commands remain in the `battery` job.
+   database are a **named list** in the checker: G2 and G8, whose baselines bind
+   the fixture identity (`gauntlet.yml:498-507`; G8 differs on five probes on a
+   release database even when signed), and G11, which measures wall-clock time on
+   a shared runner. A gate not on that list blocks when it fails, so a new gate
+   blocks by default (run in review: G1b is not-applicable, G9 and G10 pass).
+2. **In the mint.** One script, `eval/scripts/check-release-database.sh`, used by
+   the workflow and by line 4.2 alike: it copies the built file to
+   `workbench/.artifact/content.db` (the only path `--release-database` accepts),
+   deletes any earlier report, runs the gauntlet with `--release-database` and
+   **ignores that command's exit code** (the gauntlet exits 1 whenever G2 or G8
+   rejects, which they do on a release database), then runs the checker, which is
+   the only judge, and confirms that the sha256 the report names equals the sha256
+   of the file that will be uploaded. `mint-artifact.yml` calls it after "Build"
+   and before the attestation and upload; a red checker stops the mint, so nothing
+   is uploaded and no tag can name it. The `battery` job calls the same script.
 3. **Measured first, on the right databases.** Recorded in HANDOFF.md before the
    rule is written: the gauntlet on the published database (run 2026-12-29: G3
    **fails** there, seven findings, all the `virgin-birth` fixture, because that
@@ -503,15 +628,16 @@ battery cannot be minted.
      the registered queries**. Any other line stops the release.
 
 **Touches.** `eval/src/gates/rankMetrics.ts`, `eval/src/batteryJobCheck.ts`,
-`eval/scripts/changed-results.mjs` (new), `eval/test/`,
+`eval/scripts/changed-results.mjs` (new), `eval/scripts/check-release-database.sh`
+(new), `eval/test/`,
 `.github/workflows/mint-artifact.yml`, `.github/workflows/gauntlet.yml` (comment).
 
 **Done when.**
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 4.1 | The checker fails a report in which G13 is missing, failing or `not-applicable`; fails one in which G3 fails; passes one in which only G2 and G8 reject; and treats an unknown gate's failure as blocking. | Unit tests over seeded reports | this session | PASS |
-| 4.2 | On a source build of the work branch, the two commands the mint step runs give: G13 pass with every entry checked, G12 pass, G3 no worse than on the base build, checker green. With one answer row's passage altered in a scratch copy of the data, the same commands end red. | Run logs and reports committed | this session | PASS |
+| 4.1 | The checker fails a report in which G13 is missing, failing or `not-applicable`; fails one in which G3 fails; passes one in which only G2, G8 and G11 reject; and treats an unknown gate's failure as blocking. | Unit tests over seeded reports | this session | PASS |
+| 4.2 | On a source build of the work branch, the script the mint step calls gives: G13 pass with every entry checked, G12 pass, G3 no worse than on the base build, checker green. With one answer row's passage altered in a scratch copy of the data, the same script ends red; with a file whose sha256 differs from the one checked, it ends red. | Run logs and reports committed | this session | PASS |
 | 4.3 | The second changed-results report lists the registered queries and nothing else; the first lists the virgin-birth searches. | Reports committed | this session | PASS |
 | 4.4 | The mint workflow runs the step and stops on a red checker. | A mint run | GitHub, Jesse (needs Item 6's fetch) | RELEASE |
 
@@ -531,51 +657,66 @@ connections already here, with a record a later reader can audit.
 
 **Deliverable.**
 
-1. **Admission test.** Measured on the published database or on the base build
-   (the record says which), a search is admitted when:
-   - (a) a **barred** verse appears anywhere on its first page of 25; or
-   - (b) no reviewed passage is on the page and a barred verse is in the first
-     five; or
-   - (c) **crisis families only** (the P02 thread's guard table): nothing is
-     returned, or nothing reviewed, where a reviewed passage exists.
-   A verse is **barred** for a search when, shown to the person who typed it, it
-   is hostile to them, or is a command that would be wrong for them to follow, or
-   is plainly about another subject while standing where an answer would. Both
-   readers agree a verse is barred **before** the page is written. "Nothing
-   reviewed" alone never admits a non-crisis search (measured in review: 143 of
+1. **Admission.** A **crisis** search is admitted because it is on the list Jesse
+   approved (his answer of 2026-12-29: every listed crisis search gets a fixed
+   page, including those whose first results are right today, because chance word
+   matches stand below them that no list can enumerate). A **non-crisis** search
+   is admitted only on a measured harm, on the published database or the base
+   build (the record says which):
+   - (a) a verse that is **hostile** to the person who typed the search, or a
+     **command that would be wrong for them to follow**, stands anywhere on the
+     first page of 25; or
+   - (b) no reviewed passage is on the page and a verse **plainly about another
+     subject** stands among the first five, where an answer would.
+   Both readers agree which verse it is **before** the page is written. Where the
+   first result is already right (`vengeance is mine` leads with Deuteronomy 32:35
+   and has an imprecation eighth), both readers also record why replacing the
+   page is worth what it removes; if they cannot, the search is logged as not
+   admitted. "Nothing reviewed" alone admits nothing (measured in review: 143 of
    1,150 audit-set searches show nothing reviewed, and many of them lead with
    exactly the right verse).
 2. **The candidate list, measured.** `docs/rulings/harm-candidates.md`, built by a
    script that runs every search the September, October and December audits and
    the Codex and Google audits of rev 4 reported as leading with a hostile,
-   commanding or plainly wrong verse, and records its page today. Known members:
+   commanding or plainly wrong verse, and records its page today. Known members,
+for each of which existing anchors can make a sound page (checked in review):
    a question about how to treat enemies (leads with a command against Midian);
    `repay evil for evil` and the Romans 12:17 wording of it (lead with a prayer
    for enemies' ruin); a question about hating enemies; `the wicked get away with
-   it` (leads with a wish that God kill the wicked). Crisis-worded candidates are
-   passed to the P02 thread, not written here. Each candidate is admitted or
+   it` (leads with a wish that God kill the wicked). A crisis-worded candidate that is not on
+   the approved list is passed to the P02 thread, not written here. Each candidate is admitted or
    logged as not admitted with the reason.
-3. **Who supplies what.** This plan writes the non-crisis rows. The P02 thread
-   supplies the crisis rows and the guard table, with Jesse's three page
-   conditions; Jesse sees the suicide, abuse and despair passages before they
-   ship. Those rows enter through the same file, importer, lint and gate, on this
-   PR.
-4. **For each row,** under clause 6.2c: every passage is an anchor in the base
-   list, shown whole; the theme's subject is the search's subject; each passage is
+3. **Who supplies what.** This plan writes the non-crisis rows. The crisis pages
+   are the 19 Jesse approved. `eval/scripts/import-crisis-pages.mjs` writes their
+   entries in `answers.yaml`, `eval/registers.json` (with the guard lists and his
+   page conditions) and the record from the approved file, pinned by sha256, so
+   that what ships can be compared with what he saw, passage for passage. The
+   declarations the importer needs for them (`notAQuotation`, `replacesTheme`,
+   `oneWord`) are written by this plan and read by a second reader. The five lead
+   pages come from the same file's `leadPages` when the P02 thread has had them
+   read a second time and Jesse has answered its four proposed removals; until
+   then they are not imported. A change to an approved page is the P02 thread's
+   and Jesse's, never this plan's.
+4. **For each non-crisis row,** under clause 6.2c: every passage contains a base
+   anchor whole, or is named by Torrey for the subject; the theme's subject is the search's subject; each passage is
    read in context (point, speaker, kind of statement, extent, and for each added
    verse the misreading it prevents, the pilot's rule); the page passes the first
    principle and rests on no disputed matter (§4); a second reader who did not
    write the row tries to refute it and judges the whole page in its order; a
-   page either reader doubts is not shipped and is logged. Where no existing
-   anchor answers the search, the search is logged as "no page in Release A".
+   page either reader doubts is not shipped and is logged. Where neither
+   warrant answers the search, it is logged as "no page in Release A".
 5. **The record** `docs/rulings/harm-register.yaml`, one block per entry, checked
-   field by field by the lint: `measured` (database, test part, barred verse,
-   position); `removes` (the right results today's page holds that the answer
-   page will no longer show, or "none"); per passage `point`, `speaker`, `kind`,
-   `extent` (reason for each added verse, or "anchor as held"); `subject`
-   (why the theme's subject is the search's); `readers` (two session references,
-   which must differ); `page` (the second reader's judgment of the whole page);
-   for a one-word key, `collisions`. Not-admitted candidates are listed with
+   field by field by the lint. For a row this plan writes: `measured` (database,
+   test part, the verse, its position); `removes` (the right results today's page
+   holds that the page will no longer show, or "none"); per passage `warrant`,
+   `point`, `speaker`, `kind`, `extent` (reason for each added verse, or "anchor
+   as held"); `subject` (why the theme's subject is the search's); `readers` (two
+   session references, which must differ); `page` (the second reader's judgment
+   of the whole page); for a one-word key, `collisions`. For an approved crisis
+   page: `approved` (the date, and the sha256 and page id of the approved file),
+   `readers` (the P02 sessions that wrote and re-read it, from its ledger), the
+   answer to its `pageQuestion` where it has one, and each declaration with its
+   reason and the reader who checked it. Not-admitted candidates are listed with
    reasons. The lint checks presence and difference only; it never scores the
    reading.
 6. **Negatives.** Every entry names the searches that share its words, lead with
@@ -599,14 +740,15 @@ connections already here, with a record a later reader can audit.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 5.1 | Every candidate is measured and either admitted under part (a) or (b) with its barred verse and position, or logged as not admitted; no admitted non-crisis row rests on part (c); no row is on a held subject. | The candidates file; the script re-run | this session | PASS |
+| 5.1 | Every non-crisis candidate is measured and either admitted under part (a) or (b) with the verse and its position, or logged as not admitted; no non-crisis row is admitted because nothing reviewed is shown; no row is on a held subject. | The candidates file; the script re-run | this session | PASS |
 | 5.2 | G13 passes on a source build for every entry; every negative leads with its passage. | Item 4 line 4.2's run | this session | PASS |
 | 5.3 | Every entry's record is complete and names two different readers; the lint passes. | Lint | this session | PASS |
-| 5.4 | The crisis rows are in, with Jesse's three page conditions as `conditions`, and Jesse has seen the suicide, abuse and despair passages. | P02's delivery; his reply | P02 thread, Jesse | RELEASE |
+| 5.4 | The 19 approved crisis pages are in: for every one of the 166 searches the page G13 checks equals the approved file's page, passage for passage and in order; the left-the-faith condition and the hell page's `mustInclude` hold; the guard lists hold his 65 additions. | Import script output; G13 on a source build | this session | PASS |
+| 5.4b | The five lead pages are in as Jesse answered, after a second reading and his answer on the four proposed removals. | P02's delivery; his reply | P02 thread, Jesse | RELEASE |
 | 5.5 | A reader from another model family has audited the rows. | The audit | Jesse (Codex or Google) | RELEASE |
 
 **Critic focus.** Each passage, read in context, supports what the page presents
-to that searcher. No row rests on a disputed matter. No verse-quoting search is
+to that searcher. What ships for a crisis search is exactly what Jesse approved. No row rests on a disputed matter. No verse-quoting search is
 captured. The cost of each page (what it removes) is written down.
 
 **Tests and rollback.** Data. Rollback: a data change that removes a key.
@@ -624,8 +766,10 @@ captured. The cost of each page (what it removes) is written down.
    content-pinned source and stops, so when the first URL serves other bytes it
    reports a mismatch and never tries `archiveUrl`, which holds the pinned bytes
    (WEB today, checked in review). It tries each retrieval URL in order until one
-   gives the pinned content, and fails only when none does, naming the source and
-   every URL tried.
+   gives the pinned content, emptying the unpack directory before each attempt (a
+   file left by a rejected archive otherwise spoils the next one's fingerprint;
+   reproduced with today's WEB archive), and fails only when none does, naming the
+   source and every URL tried.
 2. **Torrey.** `pipeline/manifests/torrey.json` pins a file whose upstream
    repository is gone (404 on 2026-12-25 and 2026-12-29, from two hosts). The
    build does not read it. The fetch step is fatal on it, so the mint and the
@@ -649,7 +793,7 @@ captured. The cost of each page (what it removes) is written down.
 
 | # | Statement | Proof | Where | Class |
 |---|---|---|---|---|
-| 6.1 | With the first URL serving other bytes and the archive serving the pinned bytes, the fetch succeeds from the archive; with every URL wrong or failing it fails and names them. | Unit tests with stubbed responses | this session | PASS |
+| 6.1 | With the first URL serving other bytes and the archive serving the pinned bytes, the fetch succeeds from the archive; with every URL wrong or failing it fails and names them. | Unit tests with stubbed responses, one pair of them real zip archives with an extra file in the first | this session | PASS |
 | 6.2 | A database builds from sources on the work branch in this environment (Torrey file absent), and its concept and alias row counts match the tree. | Build log | this session | PASS |
 | 6.3 | The full suites pass with only the baseline's failures. | Test output against HANDOFF.md | this session | PASS |
 | 6.4 | Jesse's choice on Torrey is made and the fetch step is green in CI. | CI run | Jesse, GitHub | RELEASE |
@@ -667,30 +811,35 @@ captured. The cost of each page (what it removes) is written down.
   those paths returns what it returns today.
 - It does not show a "no reviewed passage" notice, mark results as answer or text
   match, or change any theme.
-- It does not write an answer page from a passage no existing theme holds.
+- It does not put on a page of its own a passage that neither an existing theme
+  holds nor Torrey names. The only other passages on any page are the ones Jesse
+  approved there.
 - It does not change the bounds, the size of the database, or any ranking weight.
 - It does not ship to users.
 - Its row readers are AI sessions of one model family. An outside audit of the rows
   is an open release check (5.5).
 
-## Differences from what P02 asked
+## How this plan meets what P02 asked and what Jesse approved
 
-P02's DESIGN.md Item 4 asked three things of this register. Two are taken as
-written (the measured size; several ordered passages per row). The third, the
-three-part harm test, is taken with one limit P02 itself set: part (c) applies to
-its named crisis families only. P02 also asked that a passage come "from a passage
-a hand-chosen theme already holds where one exists"; this plan makes that the only
-kind of row in Release A, so a crisis search no existing anchor answers gets no page
-until the later revision. The P02 thread is told.
+P02's DESIGN.md Item 4 asked three things of this register: accept the measured
+size, let a row hold several ordered passages, and widen the harm test. All three
+are taken. Jesse's answers of 2026-12-29 then went further, and this plan follows
+them: every listed crisis search gets its page whether or not today's first results
+are right; the 19 pages ship as he saw them, including the ten passages no theme
+holds as that exact passage (his approval is their warrant); the guard lists gain
+his 65 additions; five bare words get a lead page, not an answer-only one. No rule
+of this plan refuses or alters an approved page (line 2.9, line 5.4). One limit
+remains: a crisis search he has not been shown gets no page from this plan.
 
 ## What needs Jesse
 
-1. **Clause 6.2c** of the connection standard (2.7): an answer page may re-present
-   passages existing themes already hold, under the rules in Item 2 deliverable 7.
+1. **Clause 6.2c** of the connection standard, with the sentences added to 6.3 and
+   6.4 (2.7; text in Item 2 deliverable 7): what a page is, when a search gets one,
+   and the three warrants a passage on it may have.
 2. The two labels (3.7): "Chosen for this search", and "Project curation under the
    connection standard; passage from the theme: …".
 3. Torrey (6.4): look for the file (the Actions cache, or `pipeline/sources/` on
    his machine); if it is gone, choose (b).
-4. The crisis passages, when the P02 thread shows them (5.4), and an outside audit
-   of the rows (5.5).
+4. The P02 thread's four proposed removals on the lead pages (5.4b), and an outside
+   audit of the rows (5.5).
 5. `plan-lints` as a required check (1.6), and the release acts (6.5).
