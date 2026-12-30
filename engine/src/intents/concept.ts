@@ -277,6 +277,48 @@ export function aliasPassageEvidence(alias: CuratedAliasRow, _verse: ScriptureVe
 }
 
 /**
+ * Why a passage stands on a whole-search page (0.15.0): somebody chose it for
+ * this exact search. The source line names the record the choice rests on and
+ * never says that a person reviewed it. `heldAnchor` is the reference of the
+ * theme passage a wider choice contains, given only when the theme's own reason
+ * is not on the row and both readers confirmed the theme is the search's subject.
+ */
+export function pageChoiceEvidence(alias: CuratedAliasRow, heldAnchor: string | null): Evidence {
+  const { warrant, warrantConceptLabel, warrantLocator } = alias.page!;
+  const detail =
+    warrant === 'torrey'
+      ? `; named in Torrey's topical textbook under: ${warrantLocator}`
+      : warrant === 'anchor' && heldAnchor !== null
+        ? `; includes ${heldAnchor} from the theme: ${warrantConceptLabel}`
+        : '';
+  return {
+    family: 'concept_anchor',
+    label: PAGE_CHOICE_LABEL,
+    strength: 1,
+    provenance: {
+      sourceId: alias.sourceId,
+      label: `${sourceLabel(alias.sourceId)}${detail}`,
+      weight: alias.weight,
+    },
+  };
+}
+
+/**
+ * Why a verse stands below the chosen passages on a word's page (0.15.0): it
+ * holds the word, in the form shown. Weak, as every shared word is.
+ */
+export function pageWordEvidence(forms: readonly string[]): Evidence {
+  const several = forms.length > 1 || forms[0]!.includes(' ');
+  return {
+    family: 'token_overlap',
+    label: `Shared word${several ? 's' : ''}: ${forms.join(', ')}`,
+    strength: 1,
+  };
+}
+
+export const PAGE_CHOICE_LABEL = 'Chosen for this search';
+
+/**
  * Evidence for a concept reached one hop away in the curated graph.
  *
  * Deliberately filed under the WEAK `concept_lexicon` family rather than

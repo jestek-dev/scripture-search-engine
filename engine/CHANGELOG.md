@@ -26,6 +26,33 @@ The release workflow refuses to publish a version that has no entry under
 this format (`.github/scripts/changelog-guard.mjs`) — an unchangelogged
 version cannot ship.
 
+## 0.15.0 — 2026-12-29 — unreleased
+
+- **Ordering: whole-search pages.** When the whole of a `research()` search
+  equals a page's key (`normalizedPhrase` equality, as for hymn aliases: letter
+  case, spacing, punctuation and apostrophes aside, and nothing else), the
+  results are that page's rows in the order the page states, and the discovery
+  ladder is not run. A page is either the passages chosen for that search alone,
+  or, for a word, those passages followed by the verses that hold the word. It
+  is cut to `rankOptions.limit` from the end, and it never carries
+  `corrections`.
+- **On a page, `score` restates the order**: 1 for the last row, one more for
+  each row before it. It is not the sum of the reasons' points, and a merged
+  row's score is not the maximum of its members'. Everywhere else `score` is as
+  it was.
+- **New reason label `Chosen for this search`** (family `concept_anchor`,
+  source `standard-curation`), beside the theme's own reason where the page
+  names a theme. A verse that follows on a word's page carries the existing
+  `Shared word: …` label, or its theme's. In a merged row that follows, a verse
+  shown only as context has an empty `reasons` list in `verses[]`.
+- `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
+  search with no page returns what 0.14.0 returned.
+- **Schema acceptance is now v1–v10.** v10 adds the page columns to
+  `curated_aliases`. Over v9 and older every alias row is a hymn. An error while
+  reading a v10 alias table is thrown by `createEngine` rather than read as "no
+  aliases": an engine that opened without its pages would answer those searches
+  with word matches and say nothing.
+
 ## 0.14.0 — 2026-08-22 — unreleased
 
 - **Ordering + result shape: passage-level pericope grouping.** Consecutive

@@ -670,6 +670,48 @@ export interface CuratedAliasRow {
   readonly sourceId: string;
   readonly weight: number;
   readonly locator: string | null;
+  /** Set exactly on the rows of a whole-search page (schema 10); a hymn alias has none. */
+  readonly page?: AliasPageRow;
+}
+
+/**
+ * What a whole-search page row adds to an alias row (0.15.0). An `answer` row is
+ * a passage chosen for that exact search. A `follow` row stands below them on
+ * the page of a word: a passage that holds the word (its `locator` says in what
+ * form), or one of a theme's own passages (`themeConcept`).
+ */
+export interface AliasPageRow {
+  readonly kind: 'answer' | 'follow';
+  /** 1 to n within its kind: the order the page states. */
+  readonly ordinal: number;
+  readonly warrant: 'anchor' | 'torrey' | 'maintainer' | null;
+  readonly warrantConceptLabel: string | null;
+  readonly warrantStartVerseId: number | null;
+  readonly warrantEndVerseId: number | null;
+  readonly warrantLocator: string | null;
+  /** Both readers confirmed that the warrant's theme is the search's own subject. */
+  readonly sameSubject: boolean;
+  /** The theme whose reason the result also carries. */
+  readonly themeConcept: string | null;
+}
+
+/** What the artifact's alias table holds: nothing, hymn rows only, or the page columns too. */
+export type CuratedAliasShape = 'none' | 'hymns' | 'pages';
+
+function mapAliasPage(row: Readonly<Record<string, unknown>>): AliasPageRow {
+  const text = (key: string): string | null => (typeof row[key] === 'string' ? row[key] : null);
+  const id = (key: string): number | null => (typeof row[key] === 'number' ? row[key] : null);
+  return {
+    kind: row['kind'] === 'answer' ? 'answer' : 'follow',
+    ordinal: id('ordinal') ?? 0,
+    warrant: text('warrant') as AliasPageRow['warrant'],
+    warrantConceptLabel: text('warrantConceptLabel'),
+    warrantStartVerseId: id('warrantStartVerseId'),
+    warrantEndVerseId: id('warrantEndVerseId'),
+    warrantLocator: text('warrantLocator'),
+    sameSubject: row['sameSubject'] === 1,
+    themeConcept: text('themeConcept'),
+  };
 }
 
 /**
@@ -1001,17 +1043,27 @@ export class ConceptRepository {
    * story is "rebuild without alias rows", which must restore pre-QR-6
    * behavior exactly. No table, or an empty one, and 0.13.0 behaves as
    * 0.12.0 did.
+   *
+   * The table's own definition says whether it has the page columns (0.15.0),
+   * so the probe costs no further statement. A table that has them is never
+   * given up on: an error there is thrown, because an engine that opened
+   * without its pages would answer those searches with word matches and say
+   * nothing about it.
    */
-  async hasCuratedAliases(): Promise<boolean> {
+  async curatedAliasShape(): Promise<CuratedAliasShape> {
+    let pages = false;
     try {
       const table = await this.database.execute(
-        "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'curated_aliases'",
+        "SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'curated_aliases'",
       );
-      if (table.rows.length === 0) return false;
+      if (table.rows.length === 0) return 'none';
+      pages = /\banswer_mode\b/.test(str(table.rows[0]!, 'sql'));
       const rows = await this.database.execute('SELECT 1 AS present FROM curated_aliases LIMIT 1');
-      return rows.rows.length > 0;
-    } catch {
-      return false;
+      if (rows.rows.length === 0) return 'none';
+      return pages ? 'pages' : 'hymns';
+    } catch (error) {
+      if (pages) throw error;
+      return 'none';
     }
   }
 
@@ -1019,21 +1071,39 @@ export class ConceptRepository {
    * The curated aliases whose whole-query key equals the given normalized
    * phrase. EQUALITY, never containment — the line that keeps a curated
    * phrase table from becoming a hidden second ranking system; brittleness
-   * to extra words is accepted BY DESIGN. `normalized_raw` is UNIQUE, so
-   * this returns at most one row; it is typed as a list so the caller does
-   * not encode that schema fact.
+   * to extra words is accepted BY DESIGN. A key holds one hymn row or the
+   * rows of one page, never both; a page's rows come in the order it states.
    */
-  async matchAliases(normalizedQuery: string): Promise<readonly CuratedAliasRow[]> {
-    if (!normalizedQuery) return [];
+  async matchAliases(
+    normalizedQuery: string,
+    shape: CuratedAliasShape,
+  ): Promise<readonly CuratedAliasRow[]> {
+    if (!normalizedQuery || shape === 'none') return [];
+    const pages = shape === 'pages';
     const result = await this.database.execute(
       `SELECT a.id AS id, a.title AS title, a.concept_id AS conceptId,
               c.label AS conceptLabel,
               a.start_verse_id AS startVerseId, a.end_verse_id AS endVerseId,
-              a.source_id AS sourceId, a.weight AS weight, a.locator AS locator
+              a.source_id AS sourceId, a.weight AS weight, a.locator AS locator${
+                pages
+                  ? `,
+              a.kind AS kind, a.ordinal AS ordinal,
+              a.warrant AS warrant, w.label AS warrantConceptLabel,
+              a.warrant_start_verse_id AS warrantStartVerseId,
+              a.warrant_end_verse_id AS warrantEndVerseId,
+              a.warrant_locator AS warrantLocator,
+              a.same_subject AS sameSubject, a.theme_concept AS themeConcept`
+                  : ''
+              }
        FROM curated_aliases a
-       LEFT JOIN concepts c ON c.id = a.concept_id
+       LEFT JOIN concepts c ON c.id = a.concept_id${
+         pages
+           ? `
+       LEFT JOIN concepts w ON w.id = a.warrant_concept`
+           : ''
+       }
        WHERE a.normalized_raw = ?
-       ORDER BY a.id`,
+       ORDER BY ${pages ? 'a.kind, a.ordinal, a.start_verse_id, a.end_verse_id, ' : ''}a.id`,
       [normalizedQuery],
     );
     return result.rows.map((row) => ({
@@ -1046,6 +1116,7 @@ export class ConceptRepository {
       sourceId: str(row, 'sourceId'),
       weight: num(row, 'weight'),
       locator: typeof row['locator'] === 'string' ? row['locator'] : null,
+      ...(pages && row['kind'] !== 'hymn' ? { page: mapAliasPage(row) } : {}),
     }));
   }
 

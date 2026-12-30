@@ -61,7 +61,8 @@ import outside the tier above must move to `/internal` or be dropped.
   on a presence-and-rows probe of its own table: over a v6 artifact, 0.12.0+
   simply never corrects spelling; over a pre-v8 artifact (or an emptied
   `pericopes` table) the pericope grouping arm never fires; v9's
-  `cross_reference_phrases` is read by no code path yet. Rebuilding without
+  `cross_reference_phrases` is read by no code path yet; over a pre-v10
+  artifact no search has a whole-search page. Rebuilding without
   a feature's rows IS that feature's rollback.
 - **Older engine over a newer schema refuses** via the supported-set check
   above — by design. A pinned `(engine, descriptor)` pair keeps working;
@@ -85,7 +86,8 @@ version.
 | 0.11.0 | v1–v6 | never | Reference grammar + `suggestion?`; book-alias rows are corpus data, not a schema change. |
 | 0.12.0 | v1–v7 | never | Schema v7 adds `spelling_terms`/`spelling_deletes` (+ empty `curated_aliases`). Over v6: never corrects, byte-identical to 0.11.0 behavior. |
 | 0.13.0 | v1–v7, then v1–v8 late in its window | never | Hymn aliases fill v7's `curated_aliases` (no schema bump; rowless = 0.12.0 behavior). v8 acceptance (`pericopes`) landed mid-window with zero ordering change. |
-| 0.14.0 | v1–v9 | terminus candidate | Pericope grouping consumes v8. **v9 is capability-only**: `cross_reference_phrases` (TSK-derived) is accepted and read by no code path — a v9 artifact ranks byte-identically to a v8 one; the consuming behavior is gated behind a future `ENGINE_VERSION` bump. |
+| 0.14.0 | v1–v9 | yes | Pericope grouping consumes v8. **v9 is capability-only**: `cross_reference_phrases` (TSK-derived) is accepted and read by no code path — a v9 artifact ranks byte-identically to a v8 one; the consuming behavior is gated behind a future `ENGINE_VERSION` bump. Refuses v10 by design. |
+| 0.15.0 | v1–v10 | not yet | Whole-search pages consume v10's page columns in `curated_aliases`. Over v9 (or a v10 artifact with no page rows) every search is answered as 0.14.0 answered it. |
 
 The authoritative supported set is `SUPPORTED_SCHEMA_VERSIONS` in
 `engine/src/createEngine.ts`; this table restates it per version and CI keeps

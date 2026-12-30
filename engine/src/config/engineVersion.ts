@@ -54,7 +54,16 @@
 // bumps in the same commit as the behavior. Rollback: rebuild the artifact
 // without pericope rows (the presence-and-rows probe reverts the pericope
 // path); an engine revert is a new version.
-export const ENGINE_VERSION = '0.14.0';
+// 0.15.0 (P01 Release A): whole-search pages over schema v10. When research()'s
+// whole normalized query equals a page's key, the outcome is that page's rows
+// in the order they state: the passages chosen for the search and, for a word,
+// the verses that hold it below them. discover() is not run for such a search.
+// The match is EQUALITY, as for a hymn alias, and it is research()'s alone:
+// themes(), forSong(), a longer search and a reference never reach a page, and
+// a search with no page is answered exactly as 0.14.0 answered it. `score` on a
+// page restates the order and is not the sum of the reasons' points. Rollback:
+// rebuild the artifact without page rows; a schema-9 artifact has none.
+export const ENGINE_VERSION = '0.15.0';
 
 /**
  * Bumped independently of ENGINE_VERSION when the tokenizer changes, because

@@ -65,10 +65,10 @@ He has not been asked these yet. They go to him together with the finished word 
 
 1. **Crisis words he approved as chosen-passages-only, before this rule.** Page A has two
    single words, but no verse holds either, so nothing would follow them under any rule.
-   Page DS has one, a victim's word, which stands in two verses (Isaiah 13:16 and Zechariah
-   14:2), both announcing it as part of a coming judgement. Recommended: keep it as he
+   Page DS has one, a victim's word, which stands in two verses (Judges 20:5, a man telling of
+   the crime, and Isaiah 13:16, an oracle that announces it). Recommended: keep it as he
    approved it, a stated exception. P02's second batch has nine more single words on such
-   pages; each goes to him from that thread as an exception or as a word's page.
+   pages, none printed by any verse in that spelling. The P02 thread asks him about these.
 2. **Sentences with no page** keep today's results until they get one. Recommended: yes, one
    page at a time, the most harmful first.
 3. **What counts as a word.** He excepted a phrase with "a direct correlation". Read here as:

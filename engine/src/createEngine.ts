@@ -15,6 +15,8 @@ import {
   ConceptRepository,
   CorpusRepository,
   searchLongestFragment,
+  type ConceptAnchorRow,
+  type CuratedAliasRow,
   type PericopeRow,
 } from './corpus/repository.js';
 import { parseVerseId } from './reference/verseId.js';
@@ -38,6 +40,9 @@ import {
   crossReferenceEvidence,
   dedupeConceptAnchors,
   isThinBareWordConceptCue,
+  PAGE_CHOICE_LABEL,
+  pageChoiceEvidence,
+  pageWordEvidence,
   passageTermEvidence,
   relatedConceptEvidence,
   sourceLabel,
@@ -49,6 +54,7 @@ import {
   spellingEditBudget,
 } from './intents/spelling.js';
 import { normalizedPhrase, significantWordsWithSurface } from './tokenizer/index.js';
+import { applyBudgets } from './ranking/budgets.js';
 import { DEFAULT_LIMIT, rank, type RankOptions } from './ranking/rank.js';
 import { pinCorrectionCitations, polishChipsForDisplay } from './reasons/display.js';
 
@@ -59,7 +65,7 @@ import { pinCorrectionCitations, polishChipsForDisplay } from './reasons/display
  * many verses is a passage, not a page of results.
  */
 const COLLAPSE_HEADROOM = 25;
-import type { Reason } from './reasons/types.js';
+import type { Evidence, Reason } from './reasons/types.js';
 import type {
   ConceptMatch,
   ContentQueryPort,
@@ -180,7 +186,7 @@ export async function createEngine(
   // Presence-AND-ROWS probed (0.13.0/QR-6): schema v7 ships curated_aliases
   // EMPTY, and 0.13.0 over such an artifact must behave exactly as 0.12.0
   // did. Rebuilding without alias rows IS the rollback.
-  const hasCuratedAliases = await conceptRepository.hasCuratedAliases();
+  const aliasShape = await conceptRepository.curatedAliasShape();
   // Presence-AND-ROWS probed (0.14.0/CO-3 PR 2): a v7-shaped artifact has no
   // pericopes table and 0.14.0 over it must behave exactly as 0.13.0 did —
   // the probe IS the rollback story, mirroring the alias precedent.
@@ -192,6 +198,81 @@ export async function createEngine(
     layerFingerprint: meta.layerFingerprint,
   };
 
+  async function aliasRowsFor(query: string): Promise<readonly CuratedAliasRow[]> {
+    return conceptRepository.matchAliases(normalizedPhrase(query), aliasShape);
+  }
+
+  /**
+   * A whole-search page (0.15.0): its passages in the order it states, one row
+   * each, and nothing else. Nothing is searched and nothing is weighed, so what
+   * was read when the page was made is what is shown. `score` restates the
+   * order (1 for the last passage, one more for each before it) and is not the
+   * sum of the reasons' points.
+   */
+  async function pageResults(
+    rows: readonly CuratedAliasRow[],
+  ): Promise<readonly DiscoveryResult[]> {
+    const shown = rows.slice(0, options.rankOptions?.limit ?? DEFAULT_LIMIT);
+    const themeAnchors = await conceptRepository.anchorVerses(
+      shown.flatMap((alias) => alias.page!.themeConcept ?? []),
+    );
+    const output: DiscoveryResult[] = [];
+    for (const [index, alias] of shown.entries()) {
+      const [start, end] = [alias.startVerseId!, alias.endVerseId!];
+      const verses = new Map<string, ScriptureVerse>();
+      for (const verse of await conceptRepository.aliasRangeVerses(start, end)) {
+        verses.set(targetIdFor(verse), verse);
+      }
+      // The theme's own passage for exactly this range, and nothing near it.
+      const held = new Map(
+        dedupeConceptAnchors(
+          themeAnchors.filter(
+            (anchor) =>
+              anchor.conceptId === alias.page!.themeConcept &&
+              anchor.anchorStartVerseId === start &&
+              anchor.anchorEndVerseId === end,
+          ),
+        ).map((anchor) => [targetIdFor(anchor), anchor]),
+      );
+      const members = [...verses].map(
+        ([targetId, verse]): DiscoveryResult => ({
+          targetId,
+          reference: referenceLabel(verse),
+          excerpt: verse.text,
+          score: rows.length - index,
+          reasons: applyBudgets(
+            pageEvidence(alias, verse, held.get(targetId)),
+            options.rankOptions?.budgets,
+          ).reasons,
+        }),
+      );
+      const span = `page:${alias.id}`;
+      output.push(
+        ...collapseRuns(
+          members,
+          verses,
+          new Map(members.map((member) => [member.targetId, new Set([span])])),
+          new Map([
+            [span, { startVerseId: start, endVerseId: end, sourceIds: new Set([alias.sourceId]) }],
+          ]),
+          new Map(),
+        ).map(themeReasonFirst),
+      );
+    }
+    return output;
+  }
+
+  /** research()'s discovery step: the page curated for this whole search, or else the ladder. */
+  async function discoverOrPage(query: string): Promise<{
+    readonly results: readonly DiscoveryResult[];
+    readonly corrections: readonly SpellingCorrection[];
+  }> {
+    const rows = await aliasRowsFor(query);
+    return rows.some((row) => row.page !== undefined)
+      ? { results: await pageResults(rows), corrections: [] }
+      : discover(query, true, rows);
+  }
+
   /**
    * The discovery ladder. `correctSpelling` is true ONLY on the `research()`
    * path (0.12.0/QR-5): themes() stays exact-curated, forSong() lyrics are
@@ -202,6 +283,8 @@ export async function createEngine(
   async function discover(
     query: string,
     correctSpelling = false,
+    /** This query's alias rows, when the caller has read them already. */
+    aliasRows?: readonly CuratedAliasRow[],
   ): Promise<{
     readonly results: readonly DiscoveryResult[];
     readonly corrections: readonly SpellingCorrection[];
@@ -546,51 +629,50 @@ export async function createEngine(
     // the existing concept_anchor family (no new SignalFamily; the budgets
     // roster is untouched); a verse-range alias surfaces the named passage.
     // Every chip names the hymn and the source; nothing is adjudicated.
-    if (hasCuratedAliases) {
-      const aliasKey = normalizedPhrase(query);
-      if (aliasKey.length > 0) {
-        for (const alias of await conceptRepository.matchAliases(aliasKey)) {
-          if (alias.conceptId !== null) {
-            const anchors = dedupeConceptAnchors(
-              await conceptRepository.anchorVerses([alias.conceptId]),
-            );
-            for (const anchor of anchors) {
-              verses.set(targetIdFor(anchor), anchor);
-              // Same span key the concept step uses, so a verse surfaced by
-              // both merges into one governing span and the run collapse
-              // still presents the passage a human named.
-              const spans = anchorSpans.get(targetIdFor(anchor)) ?? new Set<string>();
-              const spanKey = `${anchor.conceptId}:${anchor.anchorStartVerseId}-${anchor.anchorEndVerseId}`;
-              spans.add(spanKey);
-              anchorSpans.set(targetIdFor(anchor), spans);
-              recordSpan(
-                spanKey,
-                anchor.anchorStartVerseId,
-                anchor.anchorEndVerseId,
-                anchor.sourceId,
-              );
-              contributions.push({
-                verse: anchor,
-                evidence: [aliasConceptEvidence(alias, anchor)],
-              });
-            }
-          } else if (alias.startVerseId !== null && alias.endVerseId !== null) {
-            for (const verse of await conceptRepository.aliasRangeVerses(
-              alias.startVerseId,
-              alias.endVerseId,
-            )) {
-              verses.set(targetIdFor(verse), verse);
-              const spans = anchorSpans.get(targetIdFor(verse)) ?? new Set<string>();
-              const spanKey = `alias:${alias.id}:${alias.startVerseId}-${alias.endVerseId}`;
-              spans.add(spanKey);
-              anchorSpans.set(targetIdFor(verse), spans);
-              recordSpan(spanKey, alias.startVerseId, alias.endVerseId, alias.sourceId);
-              contributions.push({
-                verse,
-                evidence: [aliasPassageEvidence(alias, verse)],
-              });
-            }
-          }
+    //
+    // The rows of a whole-search page (0.15.0) are research()'s alone: here
+    // they are passed over, so forSong() can never show one.
+    for (const alias of aliasRows ?? (await aliasRowsFor(query))) {
+      if (alias.page !== undefined) continue;
+      if (alias.conceptId !== null) {
+        const anchors = dedupeConceptAnchors(
+          await conceptRepository.anchorVerses([alias.conceptId]),
+        );
+        for (const anchor of anchors) {
+          verses.set(targetIdFor(anchor), anchor);
+          // Same span key the concept step uses, so a verse surfaced by
+          // both merges into one governing span and the run collapse
+          // still presents the passage a human named.
+          const spans = anchorSpans.get(targetIdFor(anchor)) ?? new Set<string>();
+          const spanKey = `${anchor.conceptId}:${anchor.anchorStartVerseId}-${anchor.anchorEndVerseId}`;
+          spans.add(spanKey);
+          anchorSpans.set(targetIdFor(anchor), spans);
+          recordSpan(
+            spanKey,
+            anchor.anchorStartVerseId,
+            anchor.anchorEndVerseId,
+            anchor.sourceId,
+          );
+          contributions.push({
+            verse: anchor,
+            evidence: [aliasConceptEvidence(alias, anchor)],
+          });
+        }
+      } else if (alias.startVerseId !== null && alias.endVerseId !== null) {
+        for (const verse of await conceptRepository.aliasRangeVerses(
+          alias.startVerseId,
+          alias.endVerseId,
+        )) {
+          verses.set(targetIdFor(verse), verse);
+          const spans = anchorSpans.get(targetIdFor(verse)) ?? new Set<string>();
+          const spanKey = `alias:${alias.id}:${alias.startVerseId}-${alias.endVerseId}`;
+          spans.add(spanKey);
+          anchorSpans.set(targetIdFor(verse), spans);
+          recordSpan(spanKey, alias.startVerseId, alias.endVerseId, alias.sourceId);
+          contributions.push({
+            verse,
+            evidence: [aliasPassageEvidence(alias, verse)],
+          });
         }
       }
     }
@@ -782,7 +864,7 @@ export async function createEngine(
         // and stay typed invalid, carrying the did-you-mean when one
         // validated (suggestion only — never a silently opened guess, J35).
         if (attempt.fallthroughToDiscovery) {
-          const discovered = await discover(trimmed, true);
+          const discovered = await discoverOrPage(trimmed);
           return {
             kind: 'discovery',
             query: trimmed,
@@ -798,7 +880,7 @@ export async function createEngine(
           : { kind: 'invalid-reference', query: trimmed, ...identity };
       }
 
-      const discovered = await discover(trimmed, true);
+      const discovered = await discoverOrPage(trimmed);
       return {
         kind: 'discovery',
         query: trimmed,
@@ -917,6 +999,49 @@ export interface GroupingSpanInfo {
   readonly startVerseId: number;
   readonly endVerseId: number;
   readonly sourceIds: ReadonlySet<string>;
+}
+
+/**
+ * What the page's own columns say about one verse of one of its passages. A
+ * verse shown only so that its neighbor can be read rightly has nothing of its
+ * own to say, and says nothing.
+ */
+function pageEvidence(
+  alias: CuratedAliasRow,
+  verse: ScriptureVerse,
+  held: ConceptAnchorRow | undefined,
+): Evidence[] {
+  const page = alias.page!;
+  // Equal counts of two: the whole search is what was matched, so the anchor
+  // speaks at its curated weight and no less.
+  const theme = held ? [conceptAnchorEvidence(held, 2, 2)] : [];
+  if (page.kind === 'answer') {
+    const wider =
+      !held && page.sameSubject
+        ? sectionLabel(verse.bookName, page.warrantStartVerseId!, page.warrantEndVerseId!)
+        : null;
+    return [...theme, pageChoiceEvidence(alias, wider)];
+  }
+  const text = ` ${normalizedPhrase(verse.text)} `;
+  const forms = (alias.locator ?? '')
+    .split(', ')
+    .filter((form) => form !== '' && text.includes(` ${form} `));
+  return [...theme, ...(forms.length > 0 ? [pageWordEvidence(forms)] : [])];
+}
+
+/** On a page the theme is what a reader learns from; that somebody chose it comes second. */
+function themeReasonFirst(result: DiscoveryResult): DiscoveryResult {
+  const order = (reasons: readonly Reason[]): readonly Reason[] => [
+    ...reasons.filter((reason) => reason.label !== PAGE_CHOICE_LABEL),
+    ...reasons.filter((reason) => reason.label === PAGE_CHOICE_LABEL),
+  ];
+  return {
+    ...result,
+    reasons: order(result.reasons),
+    ...(result.verses
+      ? { verses: result.verses.map((verse) => ({ ...verse, reasons: order(verse.reasons) })) }
+      : {}),
+  };
 }
 
 /**

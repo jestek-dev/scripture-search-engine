@@ -139,6 +139,22 @@ catch it:
   vote) — display it as provenance, not as score; the merge contributes zero
   points and the row's `reference` spans the hits, never the whole section.
   `verses` carries per-member evidence for drill-down.
+- **Whole-search pages** (0.15.0+): for some exact searches `research()` returns
+  passages chosen for that search instead of a ranked list. It is an ordinary
+  `discovery` outcome and needs no special case, but three things follow:
+  - **Keep the order.** The first rows are the chosen passages, in the order
+    they are meant to be read. On a single word's page the verses that hold the
+    word come after them.
+  - **`score` states that order and nothing else** (…3, 2, 1). Do not compare it
+    with another search's scores, set a minimum score, or show it as a strength.
+  - **A page can be short, and that is the answer.** Do not pad it with results
+    from another call. It can also be longer than the default 25 rows: raise
+    `rankOptions.limit` to show all of it.
+
+  Such a row's reason reads `Chosen for this search`; show its source line as you
+  do for any reason. In a merged row, a verse shown only so that its neighbor
+  can be read rightly has an empty `reasons` list. `themes()` and `forSong()`
+  never return a page.
 - **Explanations are contract.** Every result's `reasons` chips are the
   engine's stated grounds. Render them (or a summary of them); an app that
   hides all reasons turns a citing engine back into an oracle.
