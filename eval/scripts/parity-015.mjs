@@ -46,7 +46,8 @@ const same = (value) => JSON.stringify(value, (key, each) =>
   (['engineVersion', 'corpusFingerprint', 'layerFingerprint'].includes(key) ? undefined : each));
 
 const golden = readdirSync('eval/golden').filter((name) => name.endsWith('.json')).sort()
-  .flatMap((name) => { const fixture = JSON.parse(readFileSync(join('eval/golden', name), 'utf8')); return [fixture.query, ...(fixture.additionalQueries ?? [])]; });
+  .flatMap((name) => { const fixture = JSON.parse(readFileSync(join('eval/golden', name), 'utf8')); return [fixture.query, ...(fixture.additionalQueries ?? []), ...(fixture.referenceExpectations ?? []).map((each) => each.query)]; })
+  .filter((query) => query !== undefined);
 const queries = [...new Set([...readFileSync(need('--queries'), 'utf8').split('\n').filter(Boolean), ...golden])];
 const names = new DatabaseSync(need('--new-db'), { readOnly: true });
 const total = names.prepare('SELECT COUNT(*) AS n FROM verses').get().n;

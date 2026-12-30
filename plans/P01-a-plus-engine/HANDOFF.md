@@ -7,8 +7,8 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | IN PROGRESS (candidate with its critic) |
-| 3. The page paths in the engine | High | NOT STARTED |
+| 2. Schema 10: page rows | High | IN PROGRESS (round 3 with its critic, 0f4b469) |
+| 3. The page paths in the engine | High | IN PROGRESS (round 1 with its critic) |
 | 4. The release database decides | High | NOT STARTED |
 | 5. The rows | High | NOT STARTED |
 | 6. The fetch, and release preparation | High | NOT STARTED |
@@ -101,3 +101,12 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **For Item 5:** page DS needs an `asSentence` line for its single word (or becomes a word's page, as Jesse answers), page I1 needs its two `stay` lines, `giving up` needs `notAQuotation`.
 - **P02's five verses** (its card, answered by Jesse at 19:54 Eastern): Job 3:11, 10:18 and 11:20 stay off `giving up`; Jeremiah 30:12 and Proverbs 23:35 stay off `being hurt`. Current file: `word-pages.json` at its commit ef0cdd6, sha256 153610da…, not frozen. The leads and the order are not approved in words yet. All nine pages compile; verses holding the word, shown, left off: hopeless 0/0/0, giving up 27/24/3, worthless 16/16/0, not good enough 1/0/1, being hurt 26/24/2, divorced 19/19/0, divorce 19/19/0, grief 15/15/0, grieving 58/58/0.
 - **Proof:** pipeline 468 passed, 4 skipped; eval 783 passed and the standing failure; engine 199; type checks clean; `plan-lints` passes.
+
+### 2026-12-29 20:50 Eastern: Item 3 candidate, with its critic; Item 2 round 3 out at the same time
+
+- **Built to `AMENDMENT-A.md`,** which rewrites the lead page and line 3.8. A search with a page is answered by the page's rows in their stated order and `discover()` is not run; `discover()` passes over page rows, so `forSong` and a longer search never show one. Engine 0.15.0, changelog, stale block on the descriptor, baselines regenerated (only their engine version changed: the ordering is the same), consumer documents.
+- **Proof:** 24 tests on the whole-Bible fixture database (`eval/test/whole-search-pages.test.ts`, lines 3.1, 3.2, 3.4, 3.5, 3.8). Lines 3.3 and 3.5 against the real 0.14.0: 1,182 searches and 300 references, five methods, two database pairs, no difference in any answer or in the number of statements, opening included (`evidence/build/item3-parity.txt`). 0.14.0 refuses the schema-10 build. The fixture gauntlet is red on G2 and G8 approvals only (`item3-gates.txt`).
+- **Measured for the amendment:** of 226 one-word theme wordings with no page, 215 already show every theme passage above every plain word match, and in the other 11 a theme passage still leads (`item3-one-word.txt`).
+- **Builder's choices:** the page's reason has no `locator`, because it would print "approved <date>, page <id>" to people; the page columns are detected from the table's own definition, so opening costs no further statement; an error on a schema-10 alias table is thrown, because an engine without its pages would answer those searches with word matches and say nothing; a theme's reason shows on a follower too.
+- **Correction to the entry above and to the plan's count:** the single word on page DS stands in Judges 20:5 and Isaiah 13:16, not Zechariah 14:2 (found by the P02 thread, checked here). The golden searches missing from the audit set are 21 once the reference fixtures are read, as the plan says.
+- **P02 asks Jesse** about the single crisis words, sentences with no page and what counts as a word, together with its pages. Not to be asked again from here.
