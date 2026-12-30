@@ -366,13 +366,13 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 **Next step:** CI on both systems, every suite here, then sweep round 3.
 
-### 2026-12-30 07:20 Eastern: the first repair of SB6 did not work; the second
+### 2026-12-30 07:05 Eastern: the first repair of SB6 did not work; the second
 
 **A correction to SB6 in the entry above.** CI at a9ad039 stopped at the new check on Windows: Git's folder was on the path all along, and the Git of the newest image (2.56.1) no longer has `unzip`. The step now takes it from the image's MSYS2, and installs it there when it is missing. That run also showed the byte comparison green with nothing regenerated, because the job had stopped before it built anything. The steps that run after a red one now need a built engine.
 
 **Every suite here at a9ad039:** engine 199, artifact-client 10, conformance 9, pipeline 540, eval 908 passed and 1 failed, sweep 168 passed and 1 failed; type check exit 0; browser tests 156. The two failures are the known ones.
 
-### 2026-12-30 08:35 Eastern: final sweep round 3: both critics pass, but for Jesse's two cards
+### 2026-12-30 07:40 Eastern: final sweep round 3: both critics pass, but for Jesse's two cards
 
 **Sweep round 3** on f7df854, the same two critics. No blocker, no major.
 - Coverage, consistency, top-tier result (`ae1d7c92549ffab2b`): **PASS but for F1 and Torrey.** 10, 9, 9. All 498 pages read back the same from the new build. `reviews/sweep-round3-coverage.md`.
