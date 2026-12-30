@@ -157,6 +157,10 @@ describe('G13 harm register', () => {
     expect(await codes({ ...kept, stay: [] }, { 'an only search': kept.passages })).toEqual(['barred-verse']);
     const { register: parsed } = parseHarmRegister(register(kept));
     expect(barredFor(parsed, parsed.harm[0]!).map((bar) => bar.ref)).toEqual(['Lamentations 3:64-66', 'Numbers 25:17-18']);
+    // One verse kept out of a longer barred passage does not free the rest of it.
+    const wide = { ...ONLY, barred: [...ONLY.barred, { ref: 'Lamentations 3:65', why: 'x' }], stay: [{ ref: 'Lamentations 3:65', why: 'x' }] };
+    const { register: inside } = parseHarmRegister(register(wide));
+    expect(barredFor(inside, inside.harm[0]!).map((bar) => bar.ref)).toContain('Lamentations 3:64-66');
   });
 
   it('holds both forms of page condition', async () => {

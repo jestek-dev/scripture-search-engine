@@ -290,6 +290,14 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
     }
   }
 
+  // And a theme both readers confirmed stays named, or a result loses its stated reason with nothing red.
+  for (const line of list(record.themes)) {
+    const named = answers.every((answer) => [...list(answer.passages), ...list(answer.follow)].filter(isRecord).some((passage) =>
+      passage.range === line?.range
+      && [passage.theme, passage.sameSubject === true ? passage.warrant?.anchor?.concept : undefined].includes(line.concept)));
+    if (!named) bad(`confirms theme "${line?.concept}" for ${line?.range}, which its answer no longer names`);
+  }
+
   // A search with an approved page is answered by that page or by nothing: it
   // cannot be registered as one of our own.
   for (const query of list(entry.queries).filter(isText)) {

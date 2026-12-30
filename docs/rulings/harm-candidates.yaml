@@ -182,6 +182,90 @@
   verse: Psalms 139:22
   position: 3
   why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: how to treat our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do we treat our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should i treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should we treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat an enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: bible verses about treating your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: should i hate my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+- search: is it wrong to hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
 - search: repay evil for evil
   from: P01 plan review, rev 4 and rev 5
   decision: admitted
@@ -240,6 +324,55 @@
   part: a
   verse: Lamentations 3:64-66
   position: 1
+- search: repay evil with evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repaying evil with evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: should i repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: should we repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: is it wrong to repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 3
+- search: repaying evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repay evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
 - search: the wicked get away with it
   from: P01 plan review, rev 4 and rev 5
   decision: admitted
@@ -268,6 +401,41 @@
   part: b
   verse: Exodus 33:4
   position: 2
+- search: why does god let bad people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 6
+- search: why does god let evil people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 6
+- search: why does god let the wicked get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 1
+- search: why do evil people get away with everything
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 8
+- search: why do bad people always get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 4
 - search: prodigal son
   from: 2026-10-22 theologian grade engine audit
   decision: admitted
@@ -550,6 +718,34 @@
   verse: Hebrews 10:26
   position: 2
 - search: why do i keep sinning over and over
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: i keep on sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: what if i keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: what should i do if i keep sinning
   from: near wording of a reported search
   decision: admitted
   page: i-keep-sinning

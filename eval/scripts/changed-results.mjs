@@ -87,7 +87,7 @@ async function main() {
     lines.push(`| ${text(search)} | ${registered.has(key) ? 'yes' : 'no'} | ${what} | ${place ?? '-'} | ${left.length} to ${right.length} | ${names(left)} | ${names(right)} |`);
   }
   const about = ({ engine }) => `engine ${engine.engineVersion}, layer ${engine.layerFingerprint.slice(0, 8)}`;
-  console.log(`# Changed results\n\nBefore: ${about(old)}. After: ${about(now)}. ${searches.size} searches compared, ${lines.length} changed; ${registered.size} keys registered, ${pages.length} with a page in the new database.\n`);
+  console.log(`# Changed results\n\nBefore: ${about(old)}. After: ${about(now)}. ${searches.size} searches compared, ${lines.length} changed; ${registered.size} keys registered, ${pages.length} with a page in the new database. The audit set: ${need('--queries')}, ${readFileSync(need('--queries'), 'utf8').split('\n').filter((line) => line.trim() !== '').length} lines.\n`);
   if (lines.length > 0) {
     console.log('| Search | Registered | What changed | First row that changed | Rows | First three before | First three after |\n|---|---|---|---|---|---|---|');
     console.log(lines.join('\n'));

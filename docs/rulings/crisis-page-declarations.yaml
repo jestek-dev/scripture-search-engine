@@ -393,7 +393,7 @@ pages:
     stay:
       Job 13:15: It prints "no hope", of a man who still argues his case before God. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     themes: [do-not-lose-heart, hope-in-despair]
-    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason.
+    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason. Two are neither, because they are not about a person without hope. Acts 16:19 tells of masters whose hope of gain was gone. Job 11:20, Zophar's word that the hope of the wicked will be the giving up of the spirit, is false counsel to Job and prints none of those forms.
     negatives:
       - { query: set their hope in god, mustLead: "Psalms 78:7" }
   W-giving-up:

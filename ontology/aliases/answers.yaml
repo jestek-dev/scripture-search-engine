@@ -30,6 +30,18 @@ answers:
       - what does the bible say about hating your enemies
       - i hate my enemies
       - can i hate my enemies
+      - how to treat our enemies
+      - how do we treat our enemies
+      - how to treat enemies
+      - how should i treat enemies
+      - how should we treat enemies
+      - treating enemies
+      - treating our enemies
+      - how to treat an enemy
+      - how to treat my enemy
+      - bible verses about treating your enemies
+      - should i hate my enemy
+      - is it wrong to hate my enemies
     quotes:
       hate your enemy: Matthew 5:43
     passages:
@@ -64,6 +76,13 @@ answers:
       - dont repay evil for evil
       - never repay evil for evil
       - what does the bible say about repaying evil for evil
+      - repay evil with evil
+      - repaying evil with evil
+      - should i repay evil for evil
+      - should we repay evil for evil
+      - is it wrong to repay evil for evil
+      - repaying evil
+      - repay evil
     replacesTheme:
       repay evil for evil:
         - vengeance
@@ -111,6 +130,11 @@ answers:
       - why do bad people get away with everything
       - why do bad people get away with it
       - why do evil people get away with it
+      - why does god let bad people get away with it
+      - why does god let evil people get away with it
+      - why does god let the wicked get away with it
+      - why do evil people get away with everything
+      - why do bad people always get away with it
     replacesTheme:
       the wicked get away with it:
         - prosperity-of-the-wicked
@@ -372,6 +396,10 @@ answers:
       - why do i keep on sinning
       - i keep sinning over and over
       - why do i keep sinning over and over
+      - i keep on sinning
+      - keep sinning
+      - what if i keep sinning
+      - what should i do if i keep sinning
     passages:
       - range: 1 John 1:8-9
         warrant:
