@@ -17,7 +17,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
 **Waiting on Jesse. Items 1 and 2 are decision cards; the rest is asked in the closing report:**
-1. A fourth test change (F1, asked 2026-12-29, 21:21 Eastern). Until he answers, `sweep/test/megaSweepWorkflow.test.ts` "reports the terminus precondition met and J43 numbers unmet" fails on this branch, and nothing about it is changed.
+1. ~~A fourth test change (F1).~~ **Answered yes** on 2026-12-30, 10:02 Eastern, and made.
 2. Torrey (asked 2026-12-30, 01:58 Eastern): record the file as lost and let the fetch report it instead of stopping on it.
 3. Who signs (release step 3).
 4. E26: the label `Similar words` on two verses of `hopeless` that hold "hope will not be cut off" (Proverbs 23:17-18 and 24:13-14). They say the reverse. A label of their own needs his yes.
@@ -37,9 +37,9 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
-   - `verify`, on both systems: the suites, and only by two tests (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
+   - `verify`, on both systems: the suites, and only by one test (`gauntlet-machine-report`, which waits for the signatures). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
-   - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his second card). After that it is red because the committed descriptor is stale, until step 6.
+   - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his open card). After that it is red because the committed descriptor is stale, until step 6.
    - `plan-lints` must be green, and is.
    Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
    Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
@@ -394,3 +394,11 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Next step:** Jesse's answers. F1, if yes: the test follows the descriptor and its `stale` block; run sweep; the critics of Items 3 and 6 check that one change. Torrey, if yes: Item 6 deliverable 2, option (b), with tests, and its critic. Then the outside audit, release step 1.
 
 **The closing report** went to Jesse on 2026-12-30, with the outside-audit prompt: https://claude.ai/artifact/Gxyjmy5hRKrFZ1bCSrCLWR. It names what points 3 to 9 of "Waiting on Jesse" ask him to know or decide.
+
+### 2026-12-30 10:10 Eastern: F1 answered and made
+
+**Jesse, 2026-12-30, 10:02 Eastern,** by decision card: "Yes, update that test" ("The test accepts 'the database is behind the engine' while the database file is marked out of date, and still demands a match once the new one is built").
+
+**Made** in `sweep/test/megaSweepWorkflow.test.ts`, one test and its title, nothing else. While the committed descriptor has its `stale` block, the precondition must be unmet, for the reason of the version, and the block must hold back a release. Without the block it must be met, as before. Tried on five descriptors: as committed, passes; minted (0.15.0, no block), passes; block removed too early, fails; block left on after the mint, fails; a block that does not hold back a release, fails. The check itself (`sweep/src/preconditions.ts`) is untouched.
+
+**Proof:** sweep 169 passed, type check exit 0. The only red test left on the branch is `gauntlet-machine-report`, which waits for the signatures.
