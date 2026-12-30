@@ -844,9 +844,9 @@ describe('isolated candidate builder', () => {
         .all() as { fromVerseId: number; normalizedPhrase: string; toStartVerseId: number; toEndVerseId: number }[]),
       assembleSpellingVocabulary(readSpellingVocabularySources(readWrite)),
     );
-    const hymns = readCuratedAliasRows(readWrite);
+    // The repository's own pages are left out, so that the pages here are the only ones.
+    const hymns = readCuratedAliasRows(readWrite).filter((row) => row.page === undefined);
     expect(hymns.length).toBeGreaterThan(0);
-    expect(hymns.every((row) => row.page === undefined)).toBe(true);
     const row = (ordinal: number, start: number, end: number, page: object, locator = ''): CompiledAliasRow => ({
       normalizedRaw: 'a whole search', title: 'a-page', conceptId: null, startVerseId: start, endVerseId: end,
       sourceId: 'standard-curation', weight: 1, locator,

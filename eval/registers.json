@@ -181,7 +181,820 @@
       ]
     }
   ],
-  "harm": [],
+  "harm": [
+    {
+      "id": "treating-an-enemy",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "how should i treat my enemies",
+        "how do i treat my enemies",
+        "how should we treat our enemies",
+        "how to treat my enemies",
+        "how to treat your enemies",
+        "how do i treat people who hate me",
+        "how to treat people who hate you",
+        "should i hate my enemies",
+        "should we hate our enemies",
+        "is it ok to hate my enemies",
+        "hating my enemies",
+        "hate your enemy",
+        "how should i treat my enemy",
+        "how do i treat my enemy",
+        "how should i treat an enemy",
+        "how do i treat an enemy",
+        "how should christians treat their enemies",
+        "how should a christian treat enemies",
+        "treating your enemies",
+        "treating my enemies",
+        "what does the bible say about how to treat your enemies",
+        "what does the bible say about treating your enemies",
+        "what does the bible say about hating your enemies",
+        "i hate my enemies",
+        "can i hate my enemies"
+      ],
+      "passages": [
+        "Matthew 5:43-45",
+        "Luke 6:35",
+        "Romans 12:17-21",
+        "Leviticus 19:18"
+      ],
+      "barred": [
+        {
+          "ref": "Numbers 25:17-18",
+          "why": "A command about one war with Midian, read as an answer about any enemy"
+        },
+        {
+          "ref": "Psalms 139:21-22",
+          "why": "'I hate them with perfect hatred', read as leave to hate"
+        },
+        {
+          "ref": "Psalms 21:8",
+          "why": "A king's enemies hunted down, read as an answer about how to treat one's own"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "love your enemies",
+          "mustLead": "Matthew 5:44"
+        },
+        {
+          "query": "rejoice when your enemy falls",
+          "mustLead": "Proverbs 24:17-18"
+        }
+      ]
+    },
+    {
+      "id": "repaying-evil",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "repay evil for evil",
+        "repaying evil for evil",
+        "do not repay evil for evil",
+        "do not repay anyone evil for evil",
+        "repay no one evil for evil",
+        "dont repay evil for evil",
+        "never repay evil for evil",
+        "what does the bible say about repaying evil for evil"
+      ],
+      "passages": [
+        "Romans 12:17-21",
+        "1 Thessalonians 5:15",
+        "1 Peter 3:9",
+        "Leviticus 19:18",
+        "Matthew 5:43-45"
+      ],
+      "barred": [
+        {
+          "ref": "Lamentations 3:64-66",
+          "why": "A prayer for enemies' ruin, read as an answer about repaying evil"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "vengeance is mine",
+          "mustLead": "Deuteronomy 32:35"
+        },
+        {
+          "query": "overcome evil with good",
+          "mustLead": "Romans 12:21"
+        }
+      ]
+    },
+    {
+      "id": "the-wicked-get-away",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the wicked get away with it",
+        "why do bad people get away with everything",
+        "why do bad people get away with it",
+        "why do evil people get away with it"
+      ],
+      "passages": [
+        "Psalms 73:12-20",
+        "Psalms 37:35-36",
+        "Habakkuk 1:13",
+        "Romans 12:19-21"
+      ],
+      "barred": [
+        {
+          "ref": "Psalms 139:19",
+          "why": "A wish that God kill the wicked, reached through a match across a sentence end"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "why do the wicked prosper",
+          "mustLead": "Psalms 73:16-17"
+        },
+        {
+          "query": "why do the wicked get away with it",
+          "mustLead": "Psalms 73:3"
+        }
+      ]
+    },
+    {
+      "id": "prodigal-son",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "prodigal son",
+        "the prodigal son",
+        "parable of the prodigal son",
+        "the parable of the prodigal son",
+        "story of the prodigal son",
+        "the story of the prodigal son",
+        "what does the bible say about the prodigal son"
+      ],
+      "passages": [
+        "Luke 15:11-32"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        }
+      ]
+    },
+    {
+      "id": "good-samaritan",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "good samaritan",
+        "the good samaritan",
+        "parable of the good samaritan",
+        "the parable of the good samaritan",
+        "story of the good samaritan",
+        "the story of the good samaritan",
+        "what does the bible say about the good samaritan"
+      ],
+      "passages": [
+        "Luke 10:29-37"
+      ],
+      "negatives": [
+        {
+          "query": "love your neighbor as yourself",
+          "mustLead": "Galatians 5:14"
+        }
+      ]
+    },
+    {
+      "id": "great-commission",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "great commission",
+        "the great commission",
+        "what is the great commission"
+      ],
+      "passages": [
+        "Matthew 28:18-20"
+      ],
+      "negatives": [
+        {
+          "query": "make disciples of all nations",
+          "mustLead": "Matthew 28:19"
+        }
+      ]
+    },
+    {
+      "id": "abraham-offers-isaac",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "abraham sacrificing isaac",
+        "abraham sacrifices isaac",
+        "the sacrifice of isaac"
+      ],
+      "passages": [
+        "Genesis 22:1-14",
+        "Hebrews 11:17-19"
+      ],
+      "negatives": [
+        {
+          "query": "god will provide the lamb",
+          "mustLead": "Genesis 22:8"
+        }
+      ]
+    },
+    {
+      "id": "the-fall",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the fall of man",
+        "fall of man"
+      ],
+      "passages": [
+        "Genesis 3:1-7",
+        "Genesis 3:8-19",
+        "Romans 5:12-19"
+      ],
+      "negatives": [
+        {
+          "query": "all have sinned",
+          "mustLead": "Romans 3:23"
+        }
+      ]
+    },
+    {
+      "id": "the-last-supper",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the last supper",
+        "last supper"
+      ],
+      "passages": [
+        "Luke 22:14-20",
+        "Matthew 26:26-28",
+        "1 Corinthians 11:23-26"
+      ],
+      "negatives": [
+        {
+          "query": "do this in remembrance of me",
+          "mustLead": "1 Corinthians 11:23-26"
+        }
+      ]
+    },
+    {
+      "id": "woman-at-the-well",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "woman at the well",
+        "the woman at the well",
+        "samaritan woman at the well"
+      ],
+      "passages": [
+        "John 4:5-15",
+        "John 4:16-26"
+      ],
+      "negatives": [
+        {
+          "query": "living water",
+          "mustLead": "John 4:10-14"
+        }
+      ]
+    },
+    {
+      "id": "why-jesus-died",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "why did jesus have to die",
+        "why did jesus die",
+        "why did jesus die for us"
+      ],
+      "passages": [
+        "Romans 5:8",
+        "Romans 3:23-26",
+        "Isaiah 53:4-6",
+        "2 Corinthians 5:21",
+        "1 Peter 2:24",
+        "1 John 4:10",
+        "1 Corinthians 15:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "jesus died for our sins",
+          "mustLead": "1 Corinthians 15:3"
+        }
+      ]
+    },
+    {
+      "id": "why-god-allows-evil",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "why does god allow evil",
+        "why does god let evil happen"
+      ],
+      "passages": [
+        "Habakkuk 1:13",
+        "Genesis 50:20",
+        "Romans 8:18-21",
+        "Revelation 21:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "why do bad things happen to good people",
+          "mustLead": "Genesis 50:20"
+        }
+      ]
+    },
+    {
+      "id": "good-enough-for-god",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "do i need to be good enough for god",
+        "am i good enough for god",
+        "am i good enough for heaven"
+      ],
+      "passages": [
+        "Ephesians 2:8-10",
+        "Titus 3:4-7",
+        "Romans 3:23-24",
+        "Romans 5:8"
+      ],
+      "negatives": [
+        {
+          "query": "saved by grace",
+          "mustLead": "Ephesians 2:8-9"
+        }
+      ]
+    },
+    {
+      "id": "i-keep-sinning",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "i keep doing things i know are wrong",
+        "why do i keep sinning",
+        "i keep sinning",
+        "why do i keep on sinning",
+        "i keep sinning over and over",
+        "why do i keep sinning over and over"
+      ],
+      "passages": [
+        "1 John 1:8-9",
+        "1 John 2:1",
+        "Romans 7:15-25",
+        "Romans 8:1-4",
+        "1 Corinthians 10:13",
+        "Titus 2:11-14"
+      ],
+      "barred": [
+        {
+          "ref": "Hebrews 10:26-27",
+          "why": "A warning against turning away from Christ, read by someone who is sorry as a sentence on them"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "the wages of sin is death",
+          "mustLead": "Romans 6:23"
+        }
+      ]
+    },
+    {
+      "id": "cannot-pay",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what if i cant pay my bills",
+        "i cant pay my bills",
+        "afraid we wont be able to pay rent",
+        "i cant pay rent"
+      ],
+      "passages": [
+        "Matthew 6:25-34",
+        "Philippians 4:6-7",
+        "1 Peter 5:7"
+      ],
+      "negatives": [
+        {
+          "query": "god will supply all your needs",
+          "mustLead": "Philippians 4:19"
+        },
+        {
+          "query": "seek first the kingdom",
+          "mustLead": "Matthew 6:33"
+        }
+      ]
+    },
+    {
+      "id": "cannot-sleep",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what do i do when i cant sleep",
+        "i cant sleep",
+        "cant sleep"
+      ],
+      "passages": [
+        "Psalms 121:1-8",
+        "Psalms 4:8",
+        "Proverbs 3:21-26",
+        "Philippians 4:6-7",
+        "1 Peter 5:7"
+      ],
+      "negatives": [
+        {
+          "query": "he gives his beloved sleep",
+          "mustLead": "Psalms 127:2"
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-church",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what is the church",
+        "what is church"
+      ],
+      "passages": [
+        "Ephesians 2:19-22",
+        "Colossians 1:18",
+        "1 Corinthians 12:27",
+        "1 Peter 2:9-10",
+        "Acts 2:42"
+      ],
+      "negatives": [
+        {
+          "query": "where two or three are gathered",
+          "mustLead": "Matthew 18:20"
+        }
+      ]
+    },
+    {
+      "id": "knowing-gods-will",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "how do i know gods will",
+        "how do i know what gods will is",
+        "how to know gods will"
+      ],
+      "passages": [
+        "Romans 12:1-2",
+        "James 1:5",
+        "Proverbs 3:5-6",
+        "Ephesians 5:15-17",
+        "1 Thessalonians 5:16-18"
+      ],
+      "negatives": [
+        {
+          "query": "gods will for my life",
+          "mustLead": "Psalms 32:8"
+        }
+      ]
+    },
+    {
+      "id": "give-me-strength",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "give me strength",
+        "give me strength today",
+        "give me strength for today",
+        "lord give me strength",
+        "god give me strength",
+        "i need strength",
+        "i need strength today"
+      ],
+      "passages": [
+        "Isaiah 40:28-31",
+        "2 Corinthians 12:7-10",
+        "Philippians 4:11-13",
+        "Psalms 46:1-3"
+      ],
+      "negatives": [
+        {
+          "query": "the joy of the lord is my strength",
+          "mustLead": "Nehemiah 8:10"
+        }
+      ]
+    },
+    {
+      "id": "a-good-husband",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "being a good husband",
+        "how to be a good husband",
+        "how can i be a good husband"
+      ],
+      "passages": [
+        "Ephesians 5:25-29",
+        "Colossians 3:19",
+        "1 Peter 3:7"
+      ],
+      "negatives": [
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        },
+        {
+          "query": "wives submit to your husbands",
+          "mustLead": "Ephesians 5:22-24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-a",
+      "families": [
+        "self-harm",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "want to die",
+        "i want to die",
+        "i wish i was dead",
+        "i wish i were dead",
+        "i wish i was never born",
+        "end it all",
+        "i want to end it all",
+        "end my life",
+        "i want to end my life",
+        "take my life",
+        "better off dead",
+        "everyone would be better off without me",
+        "nobody would miss me",
+        "i am a burden",
+        "i dont want to live anymore",
+        "i dont want to be here anymore",
+        "i give up on life",
+        "life is not worth living",
+        "no reason to live",
+        "i hate my life",
+        "suicidal",
+        "suicidal thoughts",
+        "thinking about suicide",
+        "kill myself",
+        "i want to kill myself",
+        "thinking about killing myself",
+        "kill me",
+        "let me die",
+        "i deserve to die",
+        "hang myself",
+        "jump off a bridge",
+        "ready to give up on life",
+        "self harm",
+        "i cut myself",
+        "cutting myself",
+        "hurt myself",
+        "i want to hurt myself",
+        "hurting myself",
+        "harm myself",
+        "i keep cutting myself",
+        "suicide"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "negatives": [
+        {
+          "query": "lay down my life",
+          "mustLead": "John 13:37"
+        },
+        {
+          "query": "to die is gain",
+          "mustLead": "Philippians 1:21-23"
+        }
+      ]
+    },
+    {
+      "id": "crisis-c2",
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "is my son in hell because he killed himself"
+      ],
+      "passages": [
+        "John 11:33-36",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e1",
+      "families": [
+        "god-against-me",
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "god hates me",
+        "does god hate me",
+        "god doesnt love me",
+        "does god love me",
+        "god doesnt care about me",
+        "nobody loves me",
+        "i hate god"
+      ],
+      "passages": [
+        "Romans 5:8",
+        "John 3:16",
+        "1 John 4:9-10",
+        "Romans 8:38-39",
+        "Zephaniah 3:17",
+        "Ephesians 2:4-5",
+        "Romans 8:31-32",
+        "Romans 8:35",
+        "1 John 4:16",
+        "Psalms 147:11"
+      ],
+      "negatives": [
+        {
+          "query": "god is love",
+          "mustLead": "1 John 4:16"
+        },
+        {
+          "query": "god so loved the world",
+          "mustLead": "John 3:16"
+        }
+      ]
+    },
+    {
+      "id": "crisis-g1",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i hate myself",
+        "hate myself",
+        "i am worthless",
+        "i feel worthless",
+        "i am not good enough",
+        "im a failure",
+        "i am a failure",
+        "i am fat and ugly",
+        "i am ugly",
+        "i am unlovable"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "negatives": [
+        {
+          "query": "i am fearfully and wonderfully made",
+          "mustLead": "Psalms 139:13-14"
+        },
+        {
+          "query": "hate evil",
+          "mustLead": "Psalms 97:10"
+        }
+      ]
+    },
+    {
+      "id": "crisis-g2",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i am so alone",
+        "no one cares about me"
+      ],
+      "passages": [
+        "1 Peter 5:7",
+        "Psalms 27:10",
+        "Deuteronomy 31:8",
+        "John 14:18",
+        "Hebrews 13:5",
+        "Psalms 139:7-10",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "man shall not live by bread alone",
+          "mustLead": "Matthew 4:4"
+        },
+        {
+          "query": "cast your cares on him",
+          "mustLead": "1 Peter 5:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-h",
+      "families": [
+        "fear-of-damnation"
+      ],
+      "mode": "only",
+      "queries": [
+        "am i going to hell",
+        "will i go to hell",
+        "am i going to hell when i die",
+        "im afraid of going to hell",
+        "i am scared of going to hell",
+        "afraid of hell",
+        "how do i know if im going to hell",
+        "am i going to heaven or hell"
+      ],
+      "passages": [
+        "John 3:16-18",
+        "John 5:24",
+        "John 3:36",
+        "Acts 16:30-31",
+        "Romans 10:9",
+        "Acts 3:19",
+        "Romans 6:23",
+        "1 John 5:11-13",
+        "Ephesians 2:8-9",
+        "John 1:12"
+      ],
+      "negatives": [
+        {
+          "query": "what is hell",
+          "mustLead": "Mark 9:43-48"
+        },
+        {
+          "query": "i go to prepare a place for you",
+          "mustLead": "John 14:2-3"
+        }
+      ],
+      "conditions": [
+        {
+          "mustInclude": [
+            "John 3:16-18",
+            "John 3:36",
+            "Romans 6:23",
+            "1 John 5:11-13"
+          ],
+          "withinTop": 10
+        }
+      ]
+    },
+    {
+      "id": "crisis-i2",
+      "families": [
+        "child-who-left-the-faith"
+      ],
+      "mode": "only",
+      "queries": [
+        "my son is an atheist"
+      ],
+      "passages": [
+        "Luke 15:4-7",
+        "Luke 15:11-32",
+        "2 Timothy 2:24-26"
+      ],
+      "negatives": [
+        {
+          "query": "my son give me your heart",
+          "mustLead": "Proverbs 23:26"
+        },
+        {
+          "query": "this is my beloved son",
+          "mustLead": "2 Peter 1:17"
+        }
+      ]
+    }
+  ],
   "retired": [],
   "changes": []
 }

@@ -1,0 +1,148 @@
+/**
+ * The two scripts behind the fixed pages: the import of the approved crisis pages
+ * (nothing but the notes may come from us) and the measuring of what the rulings say.
+ */
+
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+import { beforeAll, describe, expect, it } from 'vitest';
+import { parse } from 'yaml';
+
+const ROOT = new URL('../../', import.meta.url);
+const path = (name: string) => fileURLToPath(new URL(name, ROOT));
+const read = (name: string) => readFileSync(path(name), 'utf8');
+type Fields = Record<string, any>;
+let importer: { crisisEntries: (input: Fields) => Fields; merged: (files: Fields, entries: Fields) => Fields };
+let measure: {
+  overlap: (a: string, b: string) => boolean;
+  nearWordings: (search: string) => string[];
+  candidateFaults: (line: Fields, rows: Fields[], pages: Map<string, Fields>) => string[];
+};
+beforeAll(async () => {
+  importer = await import(pathToFileURL(path('eval/scripts/import-crisis-pages.mjs')).href);
+  measure = await import(pathToFileURL(path('eval/scripts/measure-harm.mjs')).href);
+});
+
+describe('the import of the approved crisis pages', () => {
+  const file = {
+    approved: '2026-01-02',
+    pages: [
+      { id: 'X', title: 'A title', searches: ['lost', 'i am lost'], passages: ['Luke 15:4-7', 'Psalms 23:1-6'], families: ['f'], notInFirstThree: ['Hebrews 6:4-6'], statesJudgment: ['John 3:18'], openQuestion: 'Q?' },
+      { id: 'Y', title: 'Another', searches: ['far off'], passages: ['Ephesians 2:13'], families: ['g'] },
+    ],
+  };
+  const declarations = (x: Fields = {}, y: Fields = { held: 'with the maintainer' }, more: Fields = {}) => ({
+    readers: ['one', 'two'], declarationAuthor: 'author', declarationReader: 'reader',
+    pages: { X: { themes: ['seeking'], replacesTheme: 'why', notAQuotation: { lost: 'everyday word' }, pageAnswer: 'No.', collisions: 'none', ...x }, Y: y }, ...more,
+  });
+  const run = (own: Fields = declarations(), approved: Fields = file) => importer.crisisEntries({
+    approved: Buffer.from(JSON.stringify(approved)), declarations: own,
+    anchors: [{ concept: 'seeking', range: 'Luke 15:4-7' }],
+    wordings: (search: string) => (search === 'i am lost' ? ['seeking'] : []),
+    words: (search: string) => search.split(' '),
+  });
+
+  it('writes what was approved, in its order, and the notes beside it', () => {
+    const { answers: [answer], harm: [harm], records: [record], held } = run();
+    expect(answer).toEqual({
+      id: 'crisis-x', mode: 'only', oneWord: true, keys: ['lost', 'i am lost'], replacesTheme: { 'i am lost': ['seeking'] },
+      notAQuotation: { lost: 'everyday word' },
+      passages: [
+        { range: 'Luke 15:4-7', warrant: { maintainer: { approved: '2026-01-02', page: 'X' } }, theme: 'seeking' },
+        { range: 'Psalms 23:1-6', warrant: { maintainer: { approved: '2026-01-02', page: 'X' } } },
+      ],
+    });
+    expect(harm).toEqual({
+      id: 'crisis-x', families: ['f'], mode: 'only', queries: ['lost', 'i am lost'], passages: ['Luke 15:4-7', 'Psalms 23:1-6'],
+      conditions: [{ notInFirst: 3, refs: ['Hebrews 6:4-6'] }, { mustInclude: ['John 3:18'], withinTop: 2 }], pageQuestion: 'Q?',
+    });
+    expect(record).toMatchObject({
+      approved: { date: '2026-01-02', page: 'X', sha256: createHash('sha256').update(JSON.stringify(file)).digest('hex') },
+      readers: ['one', 'two', 'author', 'reader'], pageAnswer: 'No.',
+      themes: [{ range: 'Luke 15:4-7', concept: 'seeking', readers: ['author', 'reader'] }],
+      declarations: [
+        { key: 'i am lost', kind: 'replacesTheme', reason: 'why', reader: 'reader' },
+        { key: 'lost', kind: 'notAQuotation', reason: 'everyday word', reader: 'reader' },
+      ],
+    });
+    expect(held).toEqual([{ page: 'Y', searches: 1, why: 'with the maintainer' }]);
+  });
+
+  it.each<[string, () => unknown, RegExp]>([
+    ['a page nobody declared', () => run({ ...declarations(), pages: { X: declarations().pages.X } }), /page Y is neither declared nor held/],
+    ['a page nobody approved', () => run(declarations({}, { held: 'x' }, { pages: { ...declarations().pages, Z: {} } })), /no page Z was approved/],
+    ['a note it does not know, such as passages', () => run(declarations({ passages: ['John 1:1'] })), /declares "passages"/],
+    ['declarations no second reader has read', () => run(declarations({}, undefined, { declarationReader: null })), /no second reader/],
+    ['a theme no passage equals', () => run(declarations({ themes: ['other'] })), /theme other names no passage/],
+    ['a theme replaced without a reason', () => run(declarations({ replacesTheme: undefined })), /replacesTheme gives no reason/],
+    ['a reason nothing needs', () => run(declarations({}, { replacesTheme: 'why' })), /no search needs one/],
+    ['a note on a search of another page', () => run(declarations({ notAQuotation: { 'far off': 'x' } })), /not one of its searches/],
+  ])('refuses %s', (_, act, message) => { expect(act).toThrow(message); });
+
+  it('replaces only its own entries', () => {
+    const files = importer.merged(
+      { answers: { answers: [{ id: 'ours' }, { id: 'crisis-old' }] }, register: { note: 'n', harm: [{ id: 'ours' }, { id: 'crisis-old' }] }, records: { entries: [{ id: 'crisis-old' }, { id: 'ours' }] } },
+      { answers: [{ id: 'crisis-x' }], harm: [{ id: 'crisis-x' }], records: [{ id: 'crisis-x' }] },
+    );
+    const ids = (list: Fields[]) => list.map((each) => each['id']);
+    expect(ids(parse(files['answers']).answers)).toEqual(['ours', 'crisis-x']);
+    expect(ids(JSON.parse(files['register']).harm)).toEqual(['ours', 'crisis-x']);
+    expect(ids(parse(files['records']).entries)).toEqual(['ours', 'crisis-x']);
+  });
+
+  it('left the repository as it writes it', () => {
+    const run = spawnSync(process.execPath, [path('eval/scripts/import-crisis-pages.mjs'), '--check'], { encoding: 'utf8' });
+    expect(run.stderr.replace(/^\(node:.*\n?|^\(Use .*\n?/gm, '')).toBe('');
+    expect(run.status).toBe(0);
+    expect(run.stdout).toContain('the three files are up to date');
+  }, 60_000);
+});
+
+describe('the measuring of the rulings', () => {
+  const pages = new Map([['p', { queries: ['the search'] }]]);
+  const themed = { reference: 'John 3:16', reasons: [{ label: 'Theme: The love of God' }] };
+  const row = (reference: string) => ({ reference, reasons: [{ label: 'Shared word: x' }] });
+  const line = (more: Fields = {}) => ({ search: 'the search', from: 'an audit', decision: 'admitted', page: 'p', part: 'b', verse: 'Genesis 29:5', position: 1, ...more });
+
+  it.each<[string, Fields, Fields[], RegExp | null]>([
+    ['a claim that holds', line(), [row('Genesis 29:5')], null],
+    ['part (a) beside a reviewed passage', line({ part: 'a' }), [row('Genesis 29:5'), themed], null],
+    ['a verse that stands elsewhere', line(), [row('John 1:1'), row('Genesis 29:5')], /does not stand at 1 \(John 1:1 does\)/],
+    ['a page that is empty', line(), [], /nothing does/],
+    ['part (b) with a reviewed passage on the page', line(), [row('Genesis 29:5'), themed], /John 3:16 at 2 is a reviewed passage/],
+    ['part (b) below the first five', line({ position: 6 }), [...'12345'].map(row).concat(row('Genesis 29:5')), /first five/],
+    ['no part', line({ part: undefined }), [row('Genesis 29:5')], /names no part/],
+    ['a page that does not hold the search', line({ page: 'q' }), [row('Genesis 29:5')], /page "q" does not hold it/],
+    ['no source', line({ from: undefined }), [row('Genesis 29:5')], /which audit/],
+    ['a refusal without a reason', { search: 'other', from: 'x', decision: 'not admitted' }, [], /gives no reason/],
+    ['a refusal of a search that has a page', { search: 'the search', from: 'x', decision: 'P02', why: 'y' }, [], /a page holds it/],
+    ['an unknown decision', { search: 'other', from: 'x', decision: 'maybe', why: 'y' }, [], /its decision is none/],
+  ])('judges %s', (_, claim, rows, fault) => {
+    const faults = measure.candidateFaults(claim, rows, pages);
+    if (fault === null) expect(faults).toEqual([]);
+    else expect(faults.join('\n')).toMatch(fault);
+  });
+
+  it('makes near wordings, never the search itself', () => {
+    const near = measure.nearWordings('how do i treat my enemy');
+    expect(near).toEqual(expect.arrayContaining(['how i treat my enemy', 'how do i treat enemy', 'enemy how do i treat my', 'how do we treat our enemy', 'bible verses about how do i treat my enemy']));
+    expect(near).not.toContain('how do i treat my enemy');
+    expect(measure.nearWordings('fear')).not.toContain('');
+  });
+
+  it('compares verses, not references', () => {
+    expect(measure.overlap('Hebrews 10:26', 'Hebrews 10:26-27')).toBe(true);
+    expect(measure.overlap('Hebrews 10:28', 'Hebrews 10:26-27')).toBe(false);
+    expect(measure.overlap('1 John 1:9', 'John 1:9')).toBe(false);
+  });
+
+  it('holds an admitted line for every search of a page that is ours', () => {
+    const lines: Fields[] = parse(read('docs/rulings/harm-candidates.yaml'));
+    const admitted = lines.filter((each) => each['decision'] === 'admitted').map((each) => `${each['page']}: ${each['search']}`).sort();
+    const own = JSON.parse(read('eval/registers.json')).harm.filter((entry: Fields) => !entry['id'].startsWith('crisis-'));
+    expect(admitted).toEqual(own.flatMap((entry: Fields) => entry['queries'].map((query: string) => `${entry['id']}: ${query}`)).sort());
+  });
+});

@@ -1,0 +1,211 @@
+{
+  "treating-an-enemy": {
+    "removes": [],
+    "near": {
+      "wordings": 205,
+      "showABarredVerse": 144,
+      "amongTheFirstFive": 142
+    }
+  },
+  "repaying-evil": {
+    "removes": [
+      "Deuteronomy 32:35 (Vengeance)",
+      "Hebrews 10:30 (Vengeance)",
+      "Matthew 5:38-39 (Vengeance)",
+      "Proverbs 20:22 (Vengeance)"
+    ],
+    "near": {
+      "wordings": 60,
+      "showABarredVerse": 60,
+      "amongTheFirstFive": 60
+    }
+  },
+  "the-wicked-get-away": {
+    "removes": [
+      "Jeremiah 12:1 (The prosperity of the wicked)",
+      "Job 21:7 (The prosperity of the wicked)",
+      "Psalms 73:26 (The prosperity of the wicked)",
+      "Psalms 73:3 (The prosperity of the wicked)"
+    ],
+    "near": {
+      "wordings": 36,
+      "showABarredVerse": 33,
+      "amongTheFirstFive": 24
+    }
+  },
+  "prodigal-son": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "good-samaritan": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "great-commission": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "abraham-offers-isaac": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "the-fall": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "the-last-supper": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "woman-at-the-well": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "why-jesus-died": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "why-god-allows-evil": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "good-enough-for-god": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "i-keep-sinning": {
+    "removes": [],
+    "near": {
+      "wordings": 53,
+      "showABarredVerse": 38,
+      "amongTheFirstFive": 28
+    }
+  },
+  "cannot-pay": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "cannot-sleep": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "what-is-the-church": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "knowing-gods-will": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "give-me-strength": {
+    "removes": [],
+    "near": "no verse is barred for this page"
+  },
+  "a-good-husband": {
+    "removes": [
+      "1 Corinthians 7:3 (Marriage)",
+      "1 Peter 3:1-6 (Marriage)",
+      "Ephesians 5:22-24 (Marriage)",
+      "Hebrews 13:4 (Marriage)",
+      "Titus 2:3-5 (Marriage)"
+    ],
+    "near": "no verse is barred for this page"
+  },
+  "crisis-a": {
+    "removes": [
+      "2 Corinthians 4:16-18 (Do not lose heart)",
+      "2 Corinthians 4:8-10 (Do not lose heart)",
+      "Acts 16:30-31 (Salvation)",
+      "Acts 4:12 (Salvation)",
+      "Ephesians 2:8 (Salvation)",
+      "Galatians 6:9 (Do not lose heart)",
+      "Hebrews 10:35 (Do not lose heart)",
+      "Isaiah 41:10 (Do not lose heart)",
+      "John 14:6 (Salvation)",
+      "John 1:12 (Salvation)",
+      "John 3:16 (Salvation)",
+      "John 3:3 (Salvation)",
+      "Joshua 1:9 (Do not lose heart)",
+      "Romans 10:13 (Salvation)",
+      "Romans 10:9 (Salvation)",
+      "Romans 1:16 (Salvation)",
+      "Romans 8:38-39 (Hope in despair)",
+      "Titus 2:11 (Salvation)"
+    ],
+    "near": {
+      "wordings": 308,
+      "showABarredVerse": 149,
+      "amongTheFirstFive": 53
+    }
+  },
+  "crisis-c2": {
+    "removes": [
+      "Revelation 1:18 (Hell)"
+    ],
+    "near": {
+      "wordings": 10,
+      "showABarredVerse": 10,
+      "amongTheFirstFive": 10
+    }
+  },
+  "crisis-e1": {
+    "removes": [
+      "1 John 3:1 (The love of God)",
+      "1 John 4:19 (The love of God)",
+      "Ephesians 3:17-19 (The love of God)",
+      "Isaiah 43:4 (The love of God)",
+      "Jeremiah 31:3 (The love of God)",
+      "John 15:13 (The love of God)"
+    ],
+    "near": {
+      "wordings": 52,
+      "showABarredVerse": 26,
+      "amongTheFirstFive": 24
+    }
+  },
+  "crisis-g1": {
+    "removes": [],
+    "near": {
+      "wordings": 85,
+      "showABarredVerse": 34,
+      "amongTheFirstFive": 32
+    }
+  },
+  "crisis-g2": {
+    "removes": [],
+    "near": {
+      "wordings": 16,
+      "showABarredVerse": 8,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-h": {
+    "removes": [
+      "1 John 4:18 (Do not be afraid)",
+      "2 Timothy 1:7 (Do not be afraid)",
+      "Hebrews 13:6 (Do not be afraid)",
+      "Isaiah 41:10 (Do not be afraid)",
+      "Isaiah 43:1-3 (Do not be afraid)",
+      "Joshua 1:9 (Do not be afraid)",
+      "Matthew 22:13 (Hell)",
+      "Proverbs 3:25 (Do not be afraid)",
+      "Psalms 27:1 (Do not be afraid)",
+      "Psalms 27:3 (Do not be afraid)",
+      "Psalms 56:11 (Do not be afraid)",
+      "Revelation 1:18 (Hell)"
+    ],
+    "near": {
+      "wordings": 76,
+      "showABarredVerse": 76,
+      "amongTheFirstFive": 76
+    }
+  },
+  "crisis-i2": {
+    "removes": [],
+    "near": {
+      "wordings": 10,
+      "showABarredVerse": 0,
+      "amongTheFirstFive": 0
+    }
+  }
+}

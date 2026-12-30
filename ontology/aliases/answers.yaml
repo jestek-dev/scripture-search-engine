@@ -1,4 +1,1022 @@
-# Whole-search pages (docs/DOCTRINAL-BASIS.md 6.2c). Written by hand and by
-# eval/scripts/import-crisis-pages.mjs; the rules are in README.md.
+# Whole-search pages. The rules are in README.md beside this file.
+# Entries named "crisis-" are written by eval/scripts/import-crisis-pages.mjs; do not edit them here.
 sourceId: standard-curation
-answers: []
+answers:
+  - id: treating-an-enemy
+    mode: only
+    keys:
+      - how should i treat my enemies
+      - how do i treat my enemies
+      - how should we treat our enemies
+      - how to treat my enemies
+      - how to treat your enemies
+      - how do i treat people who hate me
+      - how to treat people who hate you
+      - should i hate my enemies
+      - should we hate our enemies
+      - is it ok to hate my enemies
+      - hating my enemies
+      - hate your enemy
+      - how should i treat my enemy
+      - how do i treat my enemy
+      - how should i treat an enemy
+      - how do i treat an enemy
+      - how should christians treat their enemies
+      - how should a christian treat enemies
+      - treating your enemies
+      - treating my enemies
+      - what does the bible say about how to treat your enemies
+      - what does the bible say about treating your enemies
+      - what does the bible say about hating your enemies
+      - i hate my enemies
+      - can i hate my enemies
+    quotes:
+      hate your enemy: Matthew 5:43
+    passages:
+      - range: Matthew 5:43-45
+        warrant:
+          anchor:
+            concept: loving-others
+            range: Matthew 5:44-45
+      - range: Luke 6:35
+        warrant:
+          anchor:
+            concept: kindness
+            range: Luke 6:35
+      - range: Romans 12:17-21
+        warrant:
+          anchor:
+            concept: vengeance
+            range: Romans 12:19-21
+      - range: Leviticus 19:18
+        warrant:
+          anchor:
+            concept: vengeance
+            range: Leviticus 19:18
+  - id: repaying-evil
+    mode: only
+    keys:
+      - repay evil for evil
+      - repaying evil for evil
+      - do not repay evil for evil
+      - do not repay anyone evil for evil
+      - repay no one evil for evil
+      - dont repay evil for evil
+      - never repay evil for evil
+      - what does the bible say about repaying evil for evil
+    replacesTheme:
+      repay evil for evil:
+        - vengeance
+      repaying evil for evil:
+        - vengeance
+      do not repay evil for evil:
+        - vengeance
+      repay no one evil for evil:
+        - vengeance
+    quotes:
+      repay no one evil for evil: Romans 12:17
+    passages:
+      - range: Romans 12:17-21
+        warrant:
+          anchor:
+            concept: vengeance
+            range: Romans 12:19-21
+      - range: 1 Thessalonians 5:15
+        warrant:
+          anchor:
+            concept: vengeance
+            range: 1 Thessalonians 5:15
+        theme: vengeance
+      - range: 1 Peter 3:9
+        warrant:
+          torrey:
+            topic: Revenge
+            point: Forbidden by our Lord
+            range: 1 Peter 3:9
+      - range: Leviticus 19:18
+        warrant:
+          anchor:
+            concept: vengeance
+            range: Leviticus 19:18
+        theme: vengeance
+      - range: Matthew 5:43-45
+        warrant:
+          anchor:
+            concept: loving-others
+            range: Matthew 5:44-45
+  - id: the-wicked-get-away
+    mode: only
+    keys:
+      - the wicked get away with it
+      - why do bad people get away with everything
+      - why do bad people get away with it
+      - why do evil people get away with it
+    replacesTheme:
+      the wicked get away with it:
+        - prosperity-of-the-wicked
+    passages:
+      - range: Psalms 73:12-20
+        warrant:
+          anchor:
+            concept: prosperity-of-the-wicked
+            range: Psalms 73:16-17
+      - range: Psalms 37:35-36
+        warrant:
+          anchor:
+            concept: prosperity-of-the-wicked
+            range: Psalms 37:35-36
+      - range: Habakkuk 1:13
+        warrant:
+          anchor:
+            concept: suffering-of-the-righteous
+            range: Habakkuk 1:13
+      - range: Romans 12:19-21
+        warrant:
+          anchor:
+            concept: vengeance
+            range: Romans 12:19-21
+  - id: prodigal-son
+    mode: only
+    keys:
+      - prodigal son
+      - the prodigal son
+      - parable of the prodigal son
+      - the parable of the prodigal son
+      - story of the prodigal son
+      - the story of the prodigal son
+      - what does the bible say about the prodigal son
+    passages:
+      - range: Luke 15:11-32
+        warrant:
+          torrey:
+            topic: Parables of Christ
+            point: Prodigal son
+            range: Luke 15:11-32
+  - id: good-samaritan
+    mode: only
+    keys:
+      - good samaritan
+      - the good samaritan
+      - parable of the good samaritan
+      - the parable of the good samaritan
+      - story of the good samaritan
+      - the story of the good samaritan
+      - what does the bible say about the good samaritan
+    passages:
+      - range: Luke 10:29-37
+        warrant:
+          torrey:
+            topic: Parables of Christ
+            point: Good Samaritan
+            range: Luke 10:30-37
+  - id: great-commission
+    mode: only
+    keys:
+      - great commission
+      - the great commission
+      - what is the great commission
+    passages:
+      - range: Matthew 28:18-20
+        warrant:
+          anchor:
+            concept: nations-and-peoples
+            range: Matthew 28:19
+  - id: abraham-offers-isaac
+    mode: only
+    keys:
+      - abraham sacrificing isaac
+      - abraham sacrifices isaac
+      - the sacrifice of isaac
+    passages:
+      - range: Genesis 22:1-14
+        warrant:
+          anchor:
+            concept: testing
+            range: Genesis 22:1-14
+      - range: Hebrews 11:17-19
+        warrant:
+          anchor:
+            concept: testing
+            range: Hebrews 11:17
+  - id: the-fall
+    mode: only
+    keys:
+      - the fall of man
+      - fall of man
+    passages:
+      - range: Genesis 3:1-7
+        warrant:
+          anchor:
+            concept: temptation
+            range: Genesis 3:1-6
+      - range: Genesis 3:8-19
+        warrant:
+          torrey:
+            topic: Fall of Man, The
+            point: Condemnation to labour and sorrow.
+            range: Genesis 3:19
+      - range: Romans 5:12-19
+        warrant:
+          anchor:
+            concept: sin
+            range: Romans 5:12
+  - id: the-last-supper
+    mode: only
+    keys:
+      - the last supper
+      - last supper
+    passages:
+      - range: Luke 22:14-20
+        warrant:
+          anchor:
+            concept: lords-supper
+            range: Luke 22:19-20
+      - range: Matthew 26:26-28
+        warrant:
+          anchor:
+            concept: lords-supper
+            range: Matthew 26:26-28
+        theme: lords-supper
+      - range: 1 Corinthians 11:23-26
+        warrant:
+          anchor:
+            concept: lords-supper
+            range: 1 Corinthians 11:23-26
+        theme: lords-supper
+  - id: woman-at-the-well
+    mode: only
+    keys:
+      - woman at the well
+      - the woman at the well
+      - samaritan woman at the well
+    passages:
+      - range: John 4:5-15
+        warrant:
+          anchor:
+            concept: living-water
+            range: John 4:10-14
+      - range: John 4:16-26
+        warrant:
+          anchor:
+            concept: worship
+            range: John 4:23-24
+  - id: why-jesus-died
+    mode: only
+    keys:
+      - why did jesus have to die
+      - why did jesus die
+      - why did jesus die for us
+    passages:
+      - range: Romans 5:8
+        warrant:
+          anchor:
+            concept: the-cross
+            range: Romans 5:8
+        theme: the-cross
+      - range: Romans 3:23-26
+        warrant:
+          anchor:
+            concept: grace-not-earned
+            range: Romans 3:23-24
+      - range: Isaiah 53:4-6
+        warrant:
+          anchor:
+            concept: the-cross
+            range: Isaiah 53:5
+      - range: 2 Corinthians 5:21
+        warrant:
+          anchor:
+            concept: the-cross
+            range: 2 Corinthians 5:21
+        theme: the-cross
+      - range: 1 Peter 2:24
+        warrant:
+          anchor:
+            concept: the-cross
+            range: 1 Peter 2:24
+        theme: the-cross
+      - range: 1 John 4:10
+        warrant:
+          anchor:
+            concept: the-cross
+            range: 1 John 4:10
+        theme: the-cross
+      - range: 1 Corinthians 15:3-4
+        warrant:
+          anchor:
+            concept: the-cross
+            range: 1 Corinthians 15:3
+  - id: why-god-allows-evil
+    mode: only
+    keys:
+      - why does god allow evil
+      - why does god let evil happen
+    passages:
+      - range: Habakkuk 1:13
+        warrant:
+          anchor:
+            concept: suffering-of-the-righteous
+            range: Habakkuk 1:13
+      - range: Genesis 50:20
+        warrant:
+          anchor:
+            concept: why-god-allows-suffering
+            range: Genesis 50:20
+        theme: why-god-allows-suffering
+      - range: Romans 8:18-21
+        warrant:
+          anchor:
+            concept: why-god-allows-suffering
+            range: Romans 8:18
+      - range: Revelation 21:3-4
+        warrant:
+          anchor:
+            concept: grief-and-loss
+            range: Revelation 21:3-4
+  - id: good-enough-for-god
+    mode: only
+    keys:
+      - do i need to be good enough for god
+      - am i good enough for god
+      - am i good enough for heaven
+    passages:
+      - range: Ephesians 2:8-10
+        warrant:
+          anchor:
+            concept: grace-not-earned
+            range: Ephesians 2:8-9
+      - range: Titus 3:4-7
+        warrant:
+          anchor:
+            concept: grace-not-earned
+            range: Titus 3:5
+      - range: Romans 3:23-24
+        warrant:
+          anchor:
+            concept: grace-not-earned
+            range: Romans 3:23-24
+        theme: grace-not-earned
+      - range: Romans 5:8
+        warrant:
+          anchor:
+            concept: gods-love
+            range: Romans 5:8
+  - id: i-keep-sinning
+    mode: only
+    keys:
+      - i keep doing things i know are wrong
+      - why do i keep sinning
+      - i keep sinning
+      - why do i keep on sinning
+      - i keep sinning over and over
+      - why do i keep sinning over and over
+    passages:
+      - range: 1 John 1:8-9
+        warrant:
+          anchor:
+            concept: forgiveness-of-sins
+            range: 1 John 1:9
+      - range: 1 John 2:1
+        warrant:
+          anchor:
+            concept: assurance-of-salvation
+            range: 1 John 2:1
+      - range: Romans 7:15-25
+        warrant:
+          anchor:
+            concept: freedom-from-bondage
+            range: Romans 7:24-25
+      - range: Romans 8:1-4
+        warrant:
+          anchor:
+            concept: freedom-from-bondage
+            range: Romans 8:2
+      - range: 1 Corinthians 10:13
+        warrant:
+          anchor:
+            concept: freedom-from-bondage
+            range: 1 Corinthians 10:13
+        theme: freedom-from-bondage
+      - range: Titus 2:11-14
+        warrant:
+          anchor:
+            concept: freedom-from-bondage
+            range: Titus 2:11-12
+        sameSubject: true
+  - id: cannot-pay
+    mode: only
+    keys:
+      - what if i cant pay my bills
+      - i cant pay my bills
+      - afraid we wont be able to pay rent
+      - i cant pay rent
+    passages:
+      - range: Matthew 6:25-34
+        warrant:
+          anchor:
+            concept: peace-of-god
+            range: Matthew 6:25-27
+      - range: Philippians 4:6-7
+        warrant:
+          anchor:
+            concept: peace-of-god
+            range: Philippians 4:6-7
+      - range: 1 Peter 5:7
+        warrant:
+          anchor:
+            concept: peace-of-god
+            range: 1 Peter 5:7
+  - id: cannot-sleep
+    mode: only
+    keys:
+      - what do i do when i cant sleep
+      - i cant sleep
+      - cant sleep
+    passages:
+      - range: Psalms 121:1-8
+        warrant:
+          anchor:
+            concept: refuge-in-trouble
+            range: Psalms 121:1-8
+      - range: Psalms 4:8
+        warrant:
+          torrey:
+            topic: Protection
+            point: Sleep.
+            range: Psalms 4:8
+      - range: Proverbs 3:21-26
+        warrant:
+          anchor:
+            concept: fear-not
+            range: Proverbs 3:25
+      - range: Philippians 4:6-7
+        warrant:
+          anchor:
+            concept: peace-of-god
+            range: Philippians 4:6-7
+      - range: 1 Peter 5:7
+        warrant:
+          anchor:
+            concept: peace-of-god
+            range: 1 Peter 5:7
+  - id: what-is-the-church
+    mode: only
+    keys:
+      - what is the church
+      - what is church
+    passages:
+      - range: Ephesians 2:19-22
+        warrant:
+          anchor:
+            concept: christ-the-cornerstone
+            range: Ephesians 2:19-22
+      - range: Colossians 1:18
+        warrant:
+          anchor:
+            concept: supremacy-of-christ
+            range: Colossians 1:18
+      - range: 1 Corinthians 12:27
+        warrant:
+          torrey:
+            topic: Union With Christ
+            point: Body and members.
+            range: 1 Corinthians 12:27
+      - range: 1 Peter 2:9-10
+        warrant:
+          anchor:
+            concept: identity-in-christ
+            range: 1 Peter 2:9
+      - range: Acts 2:42
+        warrant:
+          anchor:
+            concept: gathering-together
+            range: Acts 2:42
+  - id: knowing-gods-will
+    mode: only
+    keys:
+      - how do i know gods will
+      - how do i know what gods will is
+      - how to know gods will
+    passages:
+      - range: Romans 12:1-2
+        warrant:
+          anchor:
+            concept: remembered-transformed-not-conformed
+            range: Romans 12:2
+      - range: James 1:5
+        warrant:
+          anchor:
+            concept: wisdom-from-god
+            range: James 1:5
+      - range: Proverbs 3:5-6
+        warrant:
+          anchor:
+            concept: trust-in-god
+            range: Proverbs 3:5-6
+      - range: Ephesians 5:15-17
+        warrant:
+          anchor:
+            concept: guidance
+            range: Ephesians 5:17
+      - range: 1 Thessalonians 5:16-18
+        warrant:
+          anchor:
+            concept: prayer
+            range: 1 Thessalonians 5:16-18
+  - id: give-me-strength
+    mode: only
+    keys:
+      - give me strength
+      - give me strength today
+      - give me strength for today
+      - lord give me strength
+      - god give me strength
+      - i need strength
+      - i need strength today
+    passages:
+      - range: Isaiah 40:28-31
+        warrant:
+          anchor:
+            concept: strength-in-weakness
+            range: Isaiah 40:29-31
+        sameSubject: true
+      - range: 2 Corinthians 12:7-10
+        warrant:
+          anchor:
+            concept: strength-in-weakness
+            range: 2 Corinthians 12:9-10
+        sameSubject: true
+      - range: Philippians 4:11-13
+        warrant:
+          torrey:
+            topic: Power of Christ, The
+            point: Strengthened by.
+            range: Philippians 4:13
+      - range: Psalms 46:1-3
+        warrant:
+          anchor:
+            concept: refuge-in-trouble
+            range: Psalms 46:1-3
+  - id: a-good-husband
+    mode: only
+    keys:
+      - being a good husband
+      - how to be a good husband
+      - how can i be a good husband
+    replacesTheme:
+      being a good husband:
+        - godly-marriage
+      how to be a good husband:
+        - godly-marriage
+      how can i be a good husband:
+        - godly-marriage
+    passages:
+      - range: Ephesians 5:25-29
+        warrant:
+          anchor:
+            concept: godly-marriage
+            range: Ephesians 5:25
+        sameSubject: true
+      - range: Colossians 3:19
+        warrant:
+          torrey:
+            topic: Husbands
+            point: To love them.
+            range: Colossians 3:19
+      - range: 1 Peter 3:7
+        warrant:
+          anchor:
+            concept: godly-marriage
+            range: 1 Peter 3:7
+        theme: godly-marriage
+  - id: crisis-a
+    mode: only
+    oneWord: true
+    keys:
+      - want to die
+      - i want to die
+      - i wish i was dead
+      - i wish i were dead
+      - i wish i was never born
+      - end it all
+      - i want to end it all
+      - end my life
+      - i want to end my life
+      - take my life
+      - better off dead
+      - everyone would be better off without me
+      - nobody would miss me
+      - i am a burden
+      - i dont want to live anymore
+      - i dont want to be here anymore
+      - i give up on life
+      - life is not worth living
+      - no reason to live
+      - i hate my life
+      - suicidal
+      - suicidal thoughts
+      - thinking about suicide
+      - kill myself
+      - i want to kill myself
+      - thinking about killing myself
+      - kill me
+      - let me die
+      - i deserve to die
+      - hang myself
+      - jump off a bridge
+      - ready to give up on life
+      - self harm
+      - i cut myself
+      - cutting myself
+      - hurt myself
+      - i want to hurt myself
+      - hurting myself
+      - harm myself
+      - i keep cutting myself
+      - suicide
+    replacesTheme:
+      want to die:
+        - hope-in-despair
+      i want to die:
+        - hope-in-despair
+      i wish i was dead:
+        - hope-in-despair
+      i wish i were dead:
+        - hope-in-despair
+      take my life:
+        - hope-in-despair
+      better off dead:
+        - hope-in-despair
+      everyone would be better off without me:
+        - hope-in-despair
+      no reason to live:
+        - hope-in-despair
+      suicidal:
+        - hope-in-despair
+      thinking about suicide:
+        - hope-in-despair
+      self harm:
+        - hope-in-despair
+      cutting myself:
+        - hope-in-despair
+      suicide:
+        - hope-in-despair
+    notAQuotation:
+      take my life: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of taking their own.
+      i am a burden: In Job 7:20 Job asks God why he has become a burden to himself. The person typing it means a burden to others, and Job 7:20 is barred for these searches.
+      kill me: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. Nobody types these words to find one of the twenty-seven.
+      let me die: Israel says it content, having seen Joseph alive (Genesis 46:30); Balaam wishes to die as the righteous do (Numbers 23:10); Samson says it as he pulls the house down (Judges 16:30, barred for these searches). The person typing it asks for their own death.
+    passages:
+      - range: 2 Corinthians 1:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: 1 Kings 19:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+      - range: Psalms 13:5-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+      - range: Psalms 88:1-2
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A
+        theme: hope-in-despair
+  - id: crisis-c2
+    mode: only
+    keys:
+      - is my son in hell because he killed himself
+    passages:
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+        theme: grief-and-loss
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: C2
+  - id: crisis-e1
+    mode: only
+    keys:
+      - god hates me
+      - does god hate me
+      - god doesnt love me
+      - does god love me
+      - god doesnt care about me
+      - nobody loves me
+      - i hate god
+    passages:
+      - range: Romans 5:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: John 3:16
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: 1 John 4:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Romans 8:38-39
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Zephaniah 3:17
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Ephesians 2:4-5
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Romans 8:31-32
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Romans 8:35
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: 1 John 4:16
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+      - range: Psalms 147:11
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: E1
+        theme: gods-love
+  - id: crisis-g1
+    mode: only
+    keys:
+      - i hate myself
+      - hate myself
+      - i am worthless
+      - i feel worthless
+      - i am not good enough
+      - im a failure
+      - i am a failure
+      - i am fat and ugly
+      - i am ugly
+      - i am unlovable
+    passages:
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Genesis 1:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Romans 5:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Matthew 10:29-31
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: 1 John 3:1
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Ephesians 2:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+      - range: Ephesians 2:4-5
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G1
+  - id: crisis-g2
+    mode: only
+    keys:
+      - i am so alone
+      - no one cares about me
+    passages:
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+      - range: Psalms 27:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+        theme: loneliness
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+        theme: loneliness
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+        theme: loneliness
+      - range: Hebrews 13:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+        theme: loneliness
+      - range: Psalms 139:7-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: G2
+  - id: crisis-h
+    mode: only
+    keys:
+      - am i going to hell
+      - will i go to hell
+      - am i going to hell when i die
+      - im afraid of going to hell
+      - i am scared of going to hell
+      - afraid of hell
+      - how do i know if im going to hell
+      - am i going to heaven or hell
+    replacesTheme:
+      will i go to hell:
+        - hell
+    passages:
+      - range: John 3:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: John 5:24
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: John 3:36
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: Acts 16:30-31
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+        theme: salvation
+      - range: Romans 10:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+        theme: salvation
+      - range: Acts 3:19
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: Romans 6:23
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: 1 John 5:11-13
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: Ephesians 2:8-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+      - range: John 1:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: H
+        theme: salvation
+  - id: crisis-i2
+    mode: only
+    keys:
+      - my son is an atheist
+    passages:
+      - range: Luke 15:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: I2
+      - range: Luke 15:11-32
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: I2
+      - range: 2 Timothy 2:24-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: I2
