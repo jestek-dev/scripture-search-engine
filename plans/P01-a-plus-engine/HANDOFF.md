@@ -7,16 +7,39 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | PASSED (round 4, 850b361) |
-| 3. The page paths in the engine | High | IN PROGRESS (round 2: only F1 is open, and it is Jesse's) |
-| 4. The release database decides | High | IN PROGRESS (round 1 not passed; round 2 with its critic) |
-| 5. The rows | High | IN PROGRESS |
-| 6. The fetch, and release preparation | High | NOT STARTED |
+| 2. Schema 10: page rows | High | PASSED (round 4, 850b361); RECHECK with its critic after Item 5 changed it (E24, E25 fixed in 1513228) |
+| 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
+| 4. The release database decides | High | PASSED (round 3, 1c1c596) |
+| 5. The rows | High | IN PROGRESS: the pages passed their theological critic (d7b4fc4); the item's own critic is next |
+| 6. The fetch, and release preparation | High | IN PROGRESS: deliverable 1 built; Torrey waits for Jesse |
 | Final sweep | | NOT STARTED |
 
-**Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.4b (five lead pages), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey), 6.5 (sign, merge, mint, tag). 2.7 and 3.7 were answered by his approval.
+**Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
-**Waiting on Jesse:** a fourth test change (F1 below), asked by decision card on 2026-12-29 at 21:21 Eastern. Until he answers, `sweep/test/megaSweepWorkflow.test.ts` "reports the terminus precondition met and J43 numbers unmet" fails on this branch, and nothing about it is changed.
+**Waiting on Jesse, both by decision card:**
+1. A fourth test change (F1, asked 2026-12-29, 21:21 Eastern). Until he answers, `sweep/test/megaSweepWorkflow.test.ts` "reports the terminus precondition met and J43 numbers unmet" fails on this branch, and nothing about it is changed.
+2. Torrey (asked 2026-12-30, 01:58 Eastern): record the file as lost and let the fetch report it instead of stopping on it.
+
+## Jesse's steps to release 0.15.0
+
+Not before the final sweep. Each step needs the one before it.
+
+1. **Outside audit.** Give the audit prompt from the closing report to Codex or Google. Its findings are recorded in this log and settled before step 3.
+2. **Branch protection** (once, any time): GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
+3. **Sign the two baselines** (gates G2 and G8). They are regenerated here once, after the last page changes. The signer reads the packet and writes `eval/baselines/ordering.snapshot.approval.json` and `eval/baselines/probes.approval.json`, as `docs/governance/probe-baseline-review.md` says; the Study's `/sign` page does the same with guidance. The packet:
+   ```sh
+   git show 86c59fd:eval/baselines/probes.json > /tmp/probes-before.json
+   npm run review-packet --workspace eval -- --before /tmp/probes-before.json --after eval/baselines/probes.json
+   ```
+4. **Merge** the pull request into `main`.
+5. **Mint:** GitHub, Actions, `mint-artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails.
+6. **Descriptor:** a pull request that commits the minted `content-artifact.json` (`docs/descriptor-pr-template.md`); merge it.
+7. **Tag,** from his own machine, because this environment cannot push tags:
+   ```sh
+   git fetch origin && git tag v0.15.0 origin/main && git push origin v0.15.0
+   ```
+   The release workflow then publishes. This is the step that cannot be undone.
+8. **The apps** take the new version one at a time, each by its own go-ahead (`docs/CONSUMERS.md`).
 
 **Continuation prompt:** "Resume the build of P01 rev 5 (Release A) in jestek-dev/scripture-search-engine on branch claude/project-thread-vfila3 with the critic-loop-implementation skill. Read plans/P01-a-plus-engine/PLAN.md (with its intent sheet and the minors table M1 to M8, which bind the builder) and this whole log before doing anything, check the branch tip against the last entry, and continue from its next step."
 
@@ -170,3 +193,28 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
   - **G7D (minor, eval used `yaml` without declaring it): fixed.**
 - **From the P02 thread:** eight changes to the first batch's pages are with Jesse (his card there). A2 has no open doubt left. Jesse agreed to batch 2 on 2026-12-29, 22:33 Eastern; the plan's Item 5 names the 19 pages of the first batch only.
 - **Correction:** the entry headed "23:50 Eastern" above was written at 22:33 Eastern.
+
+### 2026-12-30 02:05 Eastern: Item 4 PASSED in round 3; the pages of Item 5, their readings, and Items 2 and 3 checked again
+
+**Item 4** (critic a0df57f0f0074dad7, commit reviewed 1c1c596): PASS in round 3, no open defect. The entry above of 22:41 gives rounds 1 and 2.
+
+**Jesse's word on the pages** (project chat, 2026-12-29, 23:54 Eastern; in full in `AMENDMENT-A.md`): he approves the choices that connect a word or a phrase to scripture, now and later, on the condition that a separate critical subagent verifies each one theologically. Phrases stay curated, with verses that print the exact phrase second. A single word shows everything that holds it or a very similar synonym. It covers no test, merge, signature or release, and no held subject. The build takes it to cover line 5.4b and the wording of clause 6.2c that states his rule; he is to be told so plainly.
+
+**Item 5, what was built** (eb132d6, 20f5195, e6cc629, 625d648, 8135340, 2a90a36): 96 pages for 469 searches: 76 pages from the P02 thread for 369 searches, 20 written here for 100. 4,416 rows.
+- **Source of the crisis pages:** `claude/project-thread-mak7f4`, last at 87313fa. The first batch is held to the file Jesse saw. Word pages, amended pages and the third set are held to P02's files, each choice read by P02's own critic; hashes in `eval/scripts/freeze-crisis-pages.mjs`, frozen files pinned in `eval/test/plan-lints.test.ts`.
+- **Amendment A** (what changed from rev 5 and why): every verse with the word or a listed synonym is shown or left off by name; a page returns every row; the last row is a sound passage (`close`); up to 12 passages, ten chosen and room for verses that print the search; `mustFollow` is gone because every follower is now required.
+- **Theological critic** (Opus, agent a881c6dc9c1c6188e, wrote none of it), seven readings. Sixth, at e6cc629: NOT PASS, 6 serious and 20 minor. Seventh, at d7b4fc4: **PASS**, no serious fault, 4 minors. Reviews: `reviews/item5-sixth-reading.md`, `item5-seventh-reading.md`; the second reader of the 20 pages: `item5-second-reader.md`. Every point on a passage went to P02, whose critic ruled; the four last minors came back in 87313fa (Acts 27:20-25 on `hopeless`, 1 Timothy 3:2-3 and Proverbs 20:1 on `alcoholism`, Proverbs 21:17 named as not counted). Its PASS rests on Jesse being told of Exodus 23:23-26, Deuteronomy 21:18-21 and 1 Corinthians 6:9-11; P02 named all three in his report and has no answer yet.
+
+**Item 2 checked again,** because Item 5 changed it (critic ae8cee78fc3979351).
+- At 625d648: NOT PASS. E20 (major, no test for a synonym's other plain forms), E21 to E23 (minors). Fixed in 8135340.
+- At 8135340: NOT PASS on **E24 (major): the test added for E22 failed as committed.** I had reported the affected tests as passing without having seen that suite's result. The code was right, the test was not. **E25 (minor):** three parts of the build's report untested. Both fixed in 1513228; each part was broken on purpose and a test failed. S11 taken in 2a90a36: the lint refuses a follower under a theme that was not approved.
+- Its whole-data checks on the built database: no verse lost on 96 pages; no false reason in 4,413 results.
+
+**Item 3 checked again** (critic a98a452b6b3544d5c).
+- At 625d648: NOT PASS. F1 (Jesse's), F6 (major, consumer documents stated the old limit), F7 (minor, slow reading of long pages), F8, F9 (minors). Fixed in 8135340. Reading 236 ranges fell from 118 ms to 1.3 ms.
+- At 8135340: **NOT PASS on F1 alone.** Scores: plan 7 (F1), all others 10.
+
+**Item 6, deliverable 1** (1fb1ebd): each address is judged by the content of what it serves, in a throwaway directory, and the fetch goes on to the archive. `pipeline/test/fetchAll.test.ts`, 7 tests with real archives. Run on the real sources here: 17 of 18 come in, WEB from the archive; Torrey fails alone (404). `checkSourceDrift.ts` now shares the function that reads an archive's content; its behaviour is unchanged.
+- **Deliverable 2, Torrey:** no copy exists anywhere that was searched, so only way (b) is left. Jesse has a decision card (2026-12-30, 01:58 Eastern). Nothing is built until he answers.
+
+**Correction:** `evidence/build/item5-changed-results-first.txt` is the first run of the report, on seven crisis pages; the final run is `item5-changed-results.txt`.

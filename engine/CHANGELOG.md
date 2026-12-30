@@ -54,6 +54,15 @@ version cannot ship.
   opening a v10 artifact's alias table is thrown by `createEngine` rather than read as "no
   aliases": an engine that opened without its pages would answer those searches
   with word matches and say nothing.
+- **What the database that goes with it adds.** 96 pages for 469
+  searches: 76 on despair, abuse, grief, marriage, addiction and illness and on
+  three hard sayings, and 20 on common questions and well-known passages (how to
+  treat an enemy, why Jesus died, the prodigal son, the Great Commission). The `virgin-birth` theme, merged
+  after the 0.14.0 database was built, ships for the first time: `virgin birth`,
+  `born of a virgin` and `conceived by the holy spirit` lead with Matthew 1 and
+  Luke 1.
+- **What did not change.** No weight, cap, tie-break or tokenizer rule. Every
+  outcome kind and result field of 0.14.0 is as it was.
 
 ## 0.14.0 — 2026-08-22 — unreleased
 
