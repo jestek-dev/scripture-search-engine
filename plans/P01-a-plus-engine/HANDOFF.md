@@ -28,16 +28,20 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 1. **Outside audit.** Give the audit prompt from the closing report to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **Branch protection** (once, any time): GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
-3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. Jesse names the signer, who must be a second person and must not have written this change (`docs/governance/probe-baseline-review.md`, "Who can sign"). The baselines are regenerated here once, after the last page changes. Then:
+3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. **Who signs is Jesse's to decide, because the documents disagree:** `docs/governance/probe-baseline-review.md` ("Who can sign") asks for a second person who did not write the change; this plan says that he signs; and he signed the last release himself, on 2026-08-29. The baselines are regenerated here once, after the last page changes. Then:
    ```sh
    git fetch origin claude/project-thread-vfila3 && git checkout claude/project-thread-vfila3 && git pull
    npm run serve --workspace workbench
    ```
    Open the page it prints and go to `/sign`. It shows the packet, takes the signer's own words, and writes three files: the review record `docs/reviews/<date>-j39-baseline-signing.md`, `eval/baselines/probes.approval.json` and `eval/baselines/ordering.snapshot.approval.json`. **Do not copy the commands on its last screen:** they start a branch `sign-baselines`, which exists already from the last release. Use these:
    ```sh
+   node plans/P01-a-plus-engine/prior-provenance.mjs
+   npm run gauntlet
    git add docs/reviews eval/baselines && git commit -m "P01: sign the 0.15.0 baselines"
    git push origin claude/project-thread-vfila3
    ```
+   The first line corrects one field that the page fills in wrongly this time: which baselines these replace. The page names the last ones that were signed, but `main` has moved since, and the check `ordering snapshot provenance` compares with `main`. The second must end in ADMIT WITH WARNINGS.
+
    What the signer will see: the packet lists the probes whose results changed. At the last measurement that was 0 of 25, because no page answers a probe. The changes of this release are in `evidence/build/item5-changed-results.txt`.
 
    The packet without the page (the `eval` commands run inside `eval/`, so the paths start there):

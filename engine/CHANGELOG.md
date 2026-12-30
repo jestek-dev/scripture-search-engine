@@ -58,10 +58,10 @@ version cannot ship.
   with word matches and say nothing.
 - **What the database that goes with it adds.** 96 pages for 469
   searches: 76 on what people search in distress (despair,
-  guilt, abuse, grief, marriage, addiction, illness and more) and on three hard
+  guilt, God's anger, hell, abuse, grief, marriage, addiction, illness, a child who
+  left the faith and more) and on three hard
   sayings, and 20 on common questions and well-known passages (among others how to
-  treat an enemy, why Jesus died, God's anger, hell, a child who left the faith,
-  the prodigal son, the Great Commission). The `virgin-birth` theme, merged
+  treat an enemy, why Jesus died, the prodigal son, the Great Commission). The `virgin-birth` theme, merged
   after the 0.14.0 database was built, ships for the first time: `virgin birth`,
   `born of a virgin` and `conceived by the holy spirit` lead with Matthew 1 and
   Luke 1.

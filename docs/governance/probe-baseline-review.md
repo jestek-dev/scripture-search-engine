@@ -29,8 +29,10 @@ rubber stamp is at least a visible lie rather than a default.
 The reviewer works from the generated review packet, not from raw diffs:
 
 ```
-npm run review-packet --workspace eval -- --before <old-baseline.json> --after eval/baselines/probes.json
+npm run review-packet --workspace eval -- --before .runs/<old-baseline.json> --after baselines/probes.json --out .runs/review-packet.md
 ```
+
+(The command runs inside `eval/`, so its paths start there.)
 
 The packet renders, for every changed probe: the query and its intent, the
 before/after top-10 with each verse id decoded to a human-readable reference
