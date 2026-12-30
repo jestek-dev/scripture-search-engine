@@ -38,7 +38,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
    - `verify`, on both systems: the suites (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card) and the gauntlet (G2 and G8, the signatures). **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
-   - `cross-platform ordering (G2)` does not run until `verify` is green, and `ordering snapshot provenance` says that the approval is not of these bytes: both the signatures.
+   - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
    - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his second card). After that it is red because the committed descriptor is stale, until step 6.
    - `plan-lints` must be green, and is.
    Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
