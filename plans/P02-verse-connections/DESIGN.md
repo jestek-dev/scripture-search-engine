@@ -3560,6 +3560,25 @@ touched?
 (`honoring parents`, which fails). No new theme has been drafted, and the
 exit script does not exist.
 
+**State on 2026-12-30: drawn up and put to Jesse; nothing built.** Under his
+standing approval of 2026-12-29 the theme list work was drawn up in
+`evidence/rev2/theme-list/` (its README maps each claim to a command) and
+verified by the separate critic in four readings (`second-reader-ledger.md`
+there; the first reading found two blockers, the later three none; every
+change applied). It holds: cards and pages for the five themes Jesse agreed
+to, each "listed, not shipped by wording"; a page for `what is the gospel`
+under the existing salvation theme; single-word pages for 22 words
+(`parents` and `wrath` among them); a recorded state for each of the 132
+everyday words (`word-states.txt`, change 2 above: only `teenagers` and
+`youth` lack a home, so a sixth theme, `youth`, is proposed to Jesse as a
+candidate); and 238 proposed names with 15 more held (`names.txt`, change
+4). The three checks there report Problems: 0. Still not done, and still
+required by this item: the takeover test of every new wording on both
+databases, the fixtures, and the exit script. The states in
+`word-states.txt` are a record in this plan's folder, not yet entries in
+`ontology/lexicon-inventory.yaml`. Jesse's approval of the list as a
+whole was asked on 2026-12-30 and is not yet given.
+
 ## Order of work
 
 | Step | Work | Needs first | Owner |
