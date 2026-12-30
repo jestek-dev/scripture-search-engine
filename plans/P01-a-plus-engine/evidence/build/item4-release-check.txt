@@ -60,3 +60,7 @@ file changed meanwhile: exit 1
 build with the altered passage: exit 0
 altered passage: exit 1
 done
+
+## Second run of the seeded build, after review round 1: exit 0
+G12-battery: pass (required), G13-harm-register: pass — checker green
+release database accepted: 5b16fd195e63f758fe548cfe6e63f3206243cae8a8c33939e6cb362556b5841d

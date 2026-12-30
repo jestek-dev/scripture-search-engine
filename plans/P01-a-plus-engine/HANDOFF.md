@@ -9,8 +9,8 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
 | 2. Schema 10: page rows | High | PASSED (round 4, 850b361) |
 | 3. The page paths in the engine | High | IN PROGRESS (round 2: only F1 is open, and it is Jesse's) |
-| 4. The release database decides | High | IN PROGRESS (round 1 with its critic) |
-| 5. The rows | High | NOT STARTED |
+| 4. The release database decides | High | IN PROGRESS (round 1 not passed; round 2 with its critic) |
+| 5. The rows | High | IN PROGRESS |
 | 6. The fetch, and release preparation | High | NOT STARTED |
 | Final sweep | | NOT STARTED |
 
@@ -152,3 +152,13 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **Proof of 4.1:** `eval/test/release-report.test.ts`, 19 tests. **Proof of 4.2:** `evidence/build/item4-release-check.txt`: a source build with one seeded page is accepted; the page's passage altered in the data, one byte added while the file was judged, and another build's descriptor are each refused. **Deliverable 4:** `evidence/build/item4-changed-results.txt`: PR #80 changed three searches, all on the virgin birth; the seeded build changed exactly its registered search; a key registered without a page and a page without a key each stop it.
 - **Until Item 5** the harm register is empty, so this check refuses every release database, as it should: no release can be minted before the pages are in.
 - **Suites:** eval 834 passed and the standing failure. No other package changed.
+
+### 2026-12-29 23:50 Eastern: Item 4 round 1 NOT PASS, fixes ready for round 2; line 5.4a read
+
+- **Item 4's critic:** Opus, agent a0df57f0f0074dad7, commit reviewed 43b397a. One major, five minors; both lines of the critic focus hold ("No red database reaches an upload", "The comparison is the whole page"). Scores: plan 9, intent 10, correctness 9, security 10, evidence 7, strength 9. Review: `evidence/build/reviews/item4.md`.
+  - **G1D (major, the check could be switched off with every test green): fixed.** The script's judgment is a function with 12 tests around a stand-in gauntlet (red checker, killed run, older report, other bytes, changed file, link); the workflow tests read the parsed steps and allow no `if`, no `continue-on-error` and only the exact command.
+  - **G2D (minor, a required gate that did not run was accepted): fixed,** and the script now asks for a row of every gate in the gauntlet's roster (`battery:check -- release`).
+  - **G3D (minor, a link at the target was written through): fixed.** **G4D (minor, `--expect registered` could be satisfied wrongly): fixed;** the report also reads the new database's own pages. **G5D, G6D (minors): fixed.**
+  - **Its suggestions, not taken, for Jesse:** run the same check in `release.yml` on the draft before it is published (about 75 seconds), because a mint started from an old copy of the workflow has no check. It is outside the plan's files.
+- **Line 5.4a:** a fresh Opus reader (agent aa7a25ea3e7377979) read the 19 final pages against the text. **No serious doubt.** No doubt at all: A, C2, E1, G1, G2, H, I2. A minor doubt: A2, B, C, D, DS, D2, E2, E3, E4, F1, F2, I1. Full read: `evidence/build/reviews/crisis-pages-refuting-read.md`. Sent to the P02 thread, which owns the pages and puts the changes it supports to Jesse with its second batch. By the plan, a page with an open doubt is not imported until he answers, so seven come in now.
+- **Proof:** the four affected test files 206 passed; type check clean; the seeded source build accepted again; the report run again.

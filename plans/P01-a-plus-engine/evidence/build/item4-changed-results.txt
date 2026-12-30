@@ -11,42 +11,33 @@ Before: engine 0.14.0, layer 21fb9767. After: engine 0.14.0, layer 25f8ce45. 118
 | conceived by the holy spirit | **no** | 1 | 25 to 25 | Titus 3:5; Luke 2:26; Matthew 1:18 | Matthew 1:18; Matthew 1:20; Luke 1:34-35 |
 | born of a virgin | **no** | 1 | 25 to 25 | Ephesians 2:8; Acts 16:30-31; John 3:3 | Matthew 1:18; Luke 1:34-35; Matthew 1:22-23 |
 
-## The base with 0.14.0 against the seeded build with 0.15.0, its key registered
+## Second version of the report, after review round 1: the base with 0.14.0 against the seeded build with 0.15.0, its key registered
 # Changed results
 
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 71ea94a5. 1183 searches compared, 2 changed, 1 keys registered.
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 71ea94a5. 1184 searches compared, 3 changed; 1 keys registered, 1 with a page in the new database.
 
-| Search | Registered | First place that changed | Rows | First three before | First three after |
-|---|---|---|---|---|---|
-| how should I treat my enemies | yes | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
-| How should I treat my enemies? | yes | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
+| Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
+|---|---|---|---|---|---|---|
+| how should I treat my enemies | yes | passages | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
+| How should I treat my enemies? | yes | passages | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
+| how should i treat my enemies | yes | passages | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
 
 Exactly the registered searches changed.
-one exit 0
+exit 0
 
 ## The same, nothing registered
 # Changed results
 
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 71ea94a5. 1182 searches compared, 1 changed, 0 keys registered.
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 71ea94a5. 1183 searches compared, 2 changed; 0 keys registered, 1 with a page in the new database.
 
-| Search | Registered | First place that changed | Rows | First three before | First three after |
-|---|---|---|---|---|---|
-| how should I treat my enemies | **no** | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
+| Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
+|---|---|---|---|---|---|---|
+| how should I treat my enemies | no | passages | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
+| how should i treat my enemies | no | passages | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
 
-STOP. 1 not as expected:
+STOP. 4 not as expected:
+- nothing is registered, so there is nothing to compare with
 - changed, but not registered: how should I treat my enemies
-none exit 1
-
-## The same, a key registered that has no page
-# Changed results
-
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 71ea94a5. 1183 searches compared, 2 changed, 2 keys registered.
-
-| Search | Registered | First place that changed | Rows | First three before | First three after |
-|---|---|---|---|---|---|
-| how should I treat my enemies | yes | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
-| how should i treat my enemies | yes | 1 | 25 to 2 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-48; Romans 12:19-21 |
-
-STOP. 1 not as expected:
-- registered, but its page did not change: hearing and doing
-extra exit 1
+- changed, but not registered: how should i treat my enemies
+- the new database has a page for it, but it is not registered: how should i treat my enemies
+exit 1
