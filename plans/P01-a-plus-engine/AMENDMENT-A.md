@@ -105,8 +105,8 @@ among them.** His rule is carried out for sentences one page at a time, not by a
    (`giving up`, `being hurt`), with the reason stated. Any other phrase is a sentence.
 
 The wording of `docs/DOCTRINAL-BASIS.md` 6.2c and 6.3 was changed to match, in the same
-commit as this file's status. **He has not been told yet.** The closing report says it in one
-plain sentence, and he can have the old wording back.
+commit as this file's status. The closing report of 2026-12-30 tells him so in plain
+words, and he can have the old wording back.
 
 ## What the build cannot see
 

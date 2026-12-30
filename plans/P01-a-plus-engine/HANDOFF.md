@@ -392,3 +392,5 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Status: BUILD UNVERIFIED,** because Items 3 and 6 wait for Jesse's two cards. Everything else that a session can do before the outside audit is done.
 
 **Next step:** Jesse's answers. F1, if yes: the test follows the descriptor and its `stale` block; run sweep; the critics of Items 3 and 6 check that one change. Torrey, if yes: Item 6 deliverable 2, option (b), with tests, and its critic. Then the outside audit, release step 1.
+
+**The closing report** went to Jesse on 2026-12-30, with the outside-audit prompt: https://claude.ai/artifact/Gxyjmy5hRKrFZ1bCSrCLWR. It names what points 3 to 9 of "Waiting on Jesse" ask him to know or decide.
