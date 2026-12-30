@@ -1,6 +1,6 @@
 {
  "note": "PROPOSED changes to the 19 approved first-batch pages, from the build thread's extra refuting read (2026-12-29; report: plans/P01-a-plus-engine/evidence/build/crisis-pages-refuting-read.md on branch claude/project-thread-vfila3). pages.json is frozen and is NOT changed; a page changes only when Jesse says yes to its line. Tested by applying all of these to a copy of pages.json and running check-pages.mts on it: amendments-check.txt (all seven matched golden fixtures satisfied; no passage barred; Problems: 1, the source of Psalm 22:24, stated below).",
- "status": "proposed, put to Jesse 2026-12-29 late evening, not answered",
+ "status": "APPROVED by Jesse 2026-12-29 23:27 ET: he chose \"Accept all eight\" on the decision card. The amended pages are pages-amended.json; pages.json stays as frozen.",
  "changes": [
   {
    "n": 1,

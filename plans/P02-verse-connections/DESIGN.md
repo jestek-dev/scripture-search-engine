@@ -3950,6 +3950,23 @@ eight proposed amendments to first-batch pages
 (`evidence/rev2/crisis-rows/amendments-proposed.json`). Recorded in
 `crisis-rows-2/pages.json` under `jesseAnswers`. Nothing is built.
 
+**Eight amendments to the first batch, approved by Jesse (2026-12-29,
+23:27 ET: "Accept all eight").** P01 had a fresh reader try to refute the 19
+approved pages before importing them: nothing serious, twelve minor
+doubts. This plan supported eight changes and left four doubts as they
+are (Galatians 6:9 third on A2; `am i going to hell for cutting myself`
+on B; Psalm 11:5 on D and D2; the extent of Hebrews 6:4-6). The eight:
+B, Matthew 11:28-29 from second to fourth; C, John 11:33-36 leads and
+Lamentations 3:21-23 comes off; D, DS, D2, Luke 4:18-19 added fourth; E2,
+Psalm 22:24 after Matthew 27:46; E3 and F1, Romans 8:1-2 for Romans 8:1;
+E4, Habakkuk 3:17-19 added, Jeremiah 20:7-9 off, Hebrews 4:15-16 added;
+F2, Mark 3:22-30 for Mark 3:28-30; I1, John 10:27-29 for John 10:28-29
+and James 5:19-20 moved to fourth. Psalm 22:24 has no topical source; it
+rests on the cross-reference set, and he was told so. The frozen
+`pages.json` is unchanged; the amended pages are
+`evidence/rev2/crisis-rows/pages-amended.json`, checked in
+`amendments-check.txt`.
+
 **Page L2 cut to ten passages (2026-12-29, evening).** P01's build refuses a
 page of more than ten passages, and L2 (a terminal illness) had eleven.
 2 Corinthians 5:1 came off; the same chapter's hope stays in 2 Corinthians
