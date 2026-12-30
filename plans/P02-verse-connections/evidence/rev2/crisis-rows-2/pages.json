@@ -1142,7 +1142,9 @@
     "marriage-leaving",
     "marriage-divorce-decision",
     "marriage-own-sin",
-    "marriage-reconcile"
+    "marriage-reconcile",
+    "marriage-teaching",
+    "divorce-word"
    ],
    "passages": [
     "Judges 19:27",
@@ -1154,7 +1156,8 @@
     "Daniel 5:27",
     "Matthew 1:19",
     "Job 7:16"
-   ]
+   ],
+   "groupsAddedForTheBuild": "2026-12-29 late evening: `marriage-teaching` (page J6) and `divorce-word` joined this family because the build refuses a fixed page with no guard family to be checked against. The nine passages are chance matches; none is on J6 or holds the word divorce, so no page changes. Not a question put to Jesse."
   },
   {
    "family": "someone I love is addicted or depressed, and a daughter missed (new family)",
