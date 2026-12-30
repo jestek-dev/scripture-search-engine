@@ -3,7 +3,9 @@
  * word and of the words P02 counts as very similar to it. P02 names those by a
  * pattern or a list of verses; the build finds verses by printed forms, so that none
  * can be forgotten. `otherSense` names each verse that prints a similar word
- * and means something else by it; the page leaves it off for that reason.
+ * and means something else by it; the page leaves it off for that reason. `keptOff`
+ * names a verse P02's critic ruled harmful there, with the reason, where P02's own list
+ * cannot hold it.
  * `close` is the theme that holds the page's last row, a chosen passage kept for the end
  * so that no page ends on a hard verse.
  * freeze-crisis-pages.mjs reads this file; the frozen page holds the result.
@@ -64,22 +66,22 @@ export const WORDS = {
       ...each('the same words, with the person between them', 'give israel up', 'gave them up', 'gave himself up', 'gave themselves up'),
     ],
     synonyms: [
-      ...each('to stop because the heart fails', 'lose heart', 'faint', 'faints', 'fainted', 'fainting', 'faint hearted', 'discourage', 'discouraged'),
+      ...each('to stop because the heart fails', 'lose heart', 'faint', 'faints', 'fainted', 'fainting', 'faintness', 'faint hearted', 'discourage', 'discouraged'),
       ...each('to grow tired of going on', 'weary in doing'),
     ],
     otherSense: inSense({
-      'the body failing from hunger, thirst, heat, a wound or a long march': [
+      'the body failing from hunger, thirst, heat, a blow, battle or a long march': [
         'Genesis 47:13', 'Deuteronomy 25:18', 'Judges 4:21', 'Judges 8:4', 'Judges 8:5', '1 Samuel 14:28', '1 Samuel 14:31', '1 Samuel 30:10', '1 Samuel 30:21',
-        '2 Samuel 16:2', '2 Samuel 21:15', 'Psalms 107:5', 'Isaiah 29:8', 'Isaiah 44:12', 'Isaiah 51:20', 'Lamentations 2:19', 'Amos 8:13', 'Jonah 4:8', 'Matthew 15:32', 'Mark 8:3',
+        '2 Samuel 16:2', '2 Samuel 21:15', 'Isaiah 29:8', 'Isaiah 44:12', 'Isaiah 51:20', 'Lamentations 2:19', 'Amos 8:13', 'Matthew 15:32', 'Mark 8:3',
       ],
-      'a nation pictured as a sick and beaten body': ['Isaiah 1:5'],
-      'the body failing in sickness': ['Psalms 6:2', 'Psalms 38:8', 'Isaiah 10:18', 'Daniel 8:27'],
-      'the heart failing from shock, dread or grief, which is not giving up': [
-        'Genesis 45:26', 'Job 23:16', 'Jeremiah 4:31', 'Jeremiah 8:18', 'Lamentations 1:13', 'Lamentations 1:22', 'Lamentations 5:17', 'Ezekiel 21:7', 'Ezekiel 31:15', 'Luke 21:26',
-      ],
-      'longing for God': ['Psalms 84:2'],
-      'love': ['Song of Solomon 2:5', 'Song of Solomon 5:8'],
+      'the body failing in sickness or from wounds': ['Psalms 6:2', 'Psalms 38:8'],
+      'a prophet fainting at a vision': ['Daniel 8:27'],
+      'a picture (a standard bearer, trees), not a heart that gives up': ['Isaiah 10:18', 'Ezekiel 31:15'],
+      'no heart, soul or spirit is named: Zion says that she faints all day; her faint heart is shown at 1:22': ['Lamentations 1:13'],
+      'people collapsing in terror': ['Luke 21:26'],
+      'love-sickness': ['Song of Solomon 2:5', 'Song of Solomon 5:8'],
     }),
+    keptOff: { 'Jonah 4:8': "kept off by the critic (round 10), told to the maintainer: the body faint in the sun, and then 'It is better for me to die than to live', a wish for death of the kind he keeps off this page" },
   },
   worthless: {
     wordForms: ['worthless'],
@@ -108,9 +110,9 @@ export const WORDS = {
       ...each('the person held by it, in this text\'s word', 'drunkard', 'drunkards'),
       ...each('the habit the word names', 'drunkenness', 'drunken with wine', 'drunken binges'),
       ...each('the same habit, in a fuller phrase', 'stay long at the wine', 'follow strong drink', 'mighty to drink wine', 'reel with wine', 'fill ourselves with strong drink', 'drunk in the night', 'drink and to be drunken', 'led astray by them'),
-      ...each('held by drink, as this text says it', 'addicted to much wine', 'given to wine', 'enslaved to much wine', 'not a drinker'),
+      ...each('held by drink, as this text says it', 'addicted to much wine', 'given to wine', 'enslaved to much wine', 'drinker'),
     ],
-    otherSense: inSense({ 'the cup of God\'s judgment, a picture': ['Jeremiah 13:13', 'Ezekiel 23:33'] }),
+    otherSense: inSense({ 'a drinker of water, and a little wine for a sick stomach': ['1 Timothy 5:23'], 'the cup of God\'s judgment, a picture': ['Jeremiah 13:13', 'Ezekiel 23:33'] }),
     close: 'freedom-from-bondage',
   },
   raped: {

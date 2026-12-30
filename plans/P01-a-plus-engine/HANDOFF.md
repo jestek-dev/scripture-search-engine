@@ -7,11 +7,11 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | PASSED (round 4, 850b361); RECHECK with its critic after Item 5 changed it (E24, E25 fixed in 1513228) |
+| 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again after Item 5 changed it (7151a93); its two whole-data checks to be run on the final words |
 | 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
-| 5. The rows | High | IN PROGRESS: the pages passed their theological critic (d7b4fc4); the item's own critic is next |
-| 6. The fetch, and release preparation | High | IN PROGRESS: deliverable 1 built; Torrey waits for Jesse |
+| 5. The rows | High | IN PROGRESS: round 1 NOT PASS (7151a93), fixes with the critic; the pages passed their eighth reading |
+| 6. The fetch, and release preparation | High | IN PROGRESS: round 1 NOT PASS (7151a93), fixes with the critic; Torrey waits for Jesse |
 | Final sweep | | NOT STARTED |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
@@ -234,3 +234,21 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **Deliverable 2, Torrey:** no copy exists anywhere that was searched, so only way (b) is left. Jesse has a decision card (2026-12-30, 01:58 Eastern). Nothing is built until he answers.
 
 **Correction:** `evidence/build/item5-changed-results-first.txt` is the first run of the report, on seven crisis pages; the final run is `item5-changed-results.txt`.
+
+### 2026-12-30 03:20 Eastern: Item 2 PASSED again; Items 5 and 6, round 1 NOT PASS, fixes ready for round 2
+
+**Item 2** (critic ae8cee78fc3979351, commit reviewed 7151a93): PASS. One minor, **E26:** three listed words say the opposite of the search and the result calls them similar. `not a drinker` is now `drinker`. The other two stay and are contested: `unharmed` (the word harm itself, with its "un") and `hope will not be cut off` (a whole clause, with its "not") quote what the verse prints, and P02's critic confirmed both verses. Review: `reviews/item2-recheck-3.md`.
+
+**Item 5** (critic a7a8dbb1219a8bc55, Opus, commit reviewed 7151a93): NOT PASS. Scores: plan 5, intent 7, correctness 5, theology 7, security 10, evidence 5, strength 9. The 20 pages written here are sound; lines 5.1, 5.3, 5.4, 5.4a met. Review: `reviews/item5.md`.
+- **H1 (blocker): gate G13 failed on the small test database that CI builds,** in 12 entries, and I had filed the gate list with a sentence that said only G2 and G8 failed. That sentence was false. The pages were right on both databases. Eleven of the harmless searches kept as a check (the "negatives") led with another verse on the small one. Each now has a wording that leads with a right verse on both. No page and no search changed. G13 passes on both.
+- **H2 (major, Mark 16:18 alone on `being hurt`): off.** **H3 (major, Romans 1:24-28 on `giving up`, a held subject): 1:28 alone stays.** **H8 (minor, Jeremiah 30:14): stays,** ruled by P02's critic and then by ours, against two readers; Jesse is told.
+- **H4 (major): Amendment A said that five verses are left off the first batch's word pages. It was untrue once synonyms were counted.** Corrected with the count and the grounds. The heart, soul or spirit that is "faint" is now counted (11 new rows).
+- **H5, H6, H7, H9 (minors): fixed** (what he has not been told, a dropped rule cited in the candidates file, two passages named on `raped`, notes that his "Agree to all" answered four conditions). S1 to S3 taken: a speaker recorded, Proverbs 27:5-6, and passages that stopped mid-sentence (Ephesians 5:25-30, Habakkuk 1:13-14). S4, promoting a pending fixture that now passes, changes an existing test's status, so it is left for Jesse.
+- **P02's round 10** is in, commit 8c3e214, hashes re-pinned. **The theological critic's eighth reading: PASS,** three minors; two applied (reasons for Isaiah 51:20 and Lamentations 1:13), one is Jesse's (Isaiah 54:4-6 in place of 54:5-6 on J1 and J3, passages he approved). It lists by name what he must be told: `reviews/item5-eighth-reading.md`.
+
+**Item 6** (critic aaf042d368c4e5cbc, Opus, commit reviewed 7151a93): NOT PASS. Line 6.2 met. Review: `reviews/item6.md`.
+- **J1 is H1.** **J3 (major, a connection that breaks off midway stopped the fetch): fixed.** **J4, J5 (majors, three behaviours without a test): tests added,** and each of six deliberate breaks fails one. The archives are built inside the test, so nothing is skipped on Windows.
+- **J2, J6, J7 (majors), J8 (minor): the release steps above and `docs/descriptor-pr-template.md` are rewritten.** The signer must be a second person whom Jesse names.
+- **J9 to J12 (minors): fixed.** J12, a correction to the entry of 02:05: that file had six tests with real archives and one with a plain file.
+
+**Test runs:** at 7151a93 three suites ran beside three critics and two of them timed out. Run alone at db53a3f: conformance 9 passed, `empty-translation-tokens` passed, workbench 807 passed and 1 skipped (as at the baseline). `gauntlet-machine-report` has two failures: the standing one, and one that compares the data with the stored baselines, which are regenerated after the last page change.

@@ -125,11 +125,12 @@ answers:
           anchor:
             concept: prosperity-of-the-wicked
             range: Psalms 37:35-36
-      - range: Habakkuk 1:13
+      - range: Habakkuk 1:13-14
         warrant:
           anchor:
             concept: suffering-of-the-righteous
             range: Habakkuk 1:13
+        sameSubject: true
       - range: Romans 12:19-21
         warrant:
           anchor:
@@ -312,11 +313,12 @@ answers:
       - why does god allow evil
       - why does god let evil happen
     passages:
-      - range: Habakkuk 1:13
+      - range: Habakkuk 1:13-14
         warrant:
           anchor:
             concept: suffering-of-the-righteous
             range: Habakkuk 1:13
+        sameSubject: true
       - range: Genesis 50:20
         warrant:
           anchor:
@@ -571,7 +573,7 @@ answers:
       how can i be a good husband:
         - godly-marriage
     passages:
-      - range: Ephesians 5:25-29
+      - range: Ephesians 5:25-30
         warrant:
           anchor:
             concept: godly-marriage
@@ -4221,12 +4223,17 @@ answers:
       - Matthew 27:58
       - Acts 25:16
       - Ephesians 6:9
-      - Ephesians 5:25
+      - Ephesians 5:25-27
+      - Genesis 45:26-27
       - Numbers 21:4
       - Numbers 32:7-9
       - Deuteronomy 20:8
+      - Psalms 84:1-2
+      - Psalms 107:4-6
       - Isaiah 7:4
+      - Jeremiah 8:18
       - Jeremiah 51:46
+      - Lamentations 5:15-21
       - Ephesians 3:13
       - Colossians 3:21
       - Genesis 25:8
@@ -4244,7 +4251,13 @@ answers:
       - Lamentations 1:19
       - Micah 6:14
       - Revelation 20:13
+      - Leviticus 26:36
       - Job 4:5
+      - Job 23:16
+      - Isaiah 1:4-6
+      - Jeremiah 4:31
+      - Lamentations 1:22
+      - Ezekiel 21:6-7
       - Hebrews 12:5-6
       - Acts 25:11
       - 1 Kings 14:16
@@ -4253,7 +4266,7 @@ answers:
       - Nehemiah 4:4
       - Jeremiah 24:9
       - Acts 7:42
-      - Romans 1:24-28
+      - Romans 1:28
       - Galatians 2:20
     wordForms:
       - giving up
@@ -4285,6 +4298,8 @@ answers:
         why: to stop because the heart fails
       - form: fainting
         why: to stop because the heart fails
+      - form: faintness
+        why: to stop because the heart fails
       - form: faint hearted
         why: to stop because the heart fails
       - form: discourage
@@ -4297,44 +4312,36 @@ answers:
       Job 3:11: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'"
       Job 10:18: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'"
       Job 11:20: "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"
-      Genesis 47:13: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Deuteronomy 25:18: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Judges 4:21: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Judges 8:4: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Judges 8:5: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      1 Samuel 14:28: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      1 Samuel 14:31: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      1 Samuel 30:10: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      1 Samuel 30:21: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      2 Samuel 16:2: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      2 Samuel 21:15: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Psalms 107:5: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Isaiah 29:8: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Isaiah 44:12: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Isaiah 51:20: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Lamentations 2:19: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Amos 8:13: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Jonah 4:8: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Matthew 15:32: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Mark 8:3: "another sense: the body failing from hunger, thirst, heat, a wound or a long march"
-      Isaiah 1:5: "another sense: a nation pictured as a sick and beaten body"
-      Psalms 6:2: "another sense: the body failing in sickness"
-      Psalms 38:8: "another sense: the body failing in sickness"
-      Isaiah 10:18: "another sense: the body failing in sickness"
-      Daniel 8:27: "another sense: the body failing in sickness"
-      Genesis 45:26: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Job 23:16: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Jeremiah 4:31: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Jeremiah 8:18: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Lamentations 1:13: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Lamentations 1:22: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Lamentations 5:17: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Ezekiel 21:7: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Ezekiel 31:15: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Luke 21:26: "another sense: the heart failing from shock, dread or grief, which is not giving up"
-      Psalms 84:2: "another sense: longing for God"
-      Song of Solomon 2:5: "another sense: love"
-      Song of Solomon 5:8: "another sense: love"
+      Romans 1:24: left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10). The row Romans 1:24-28 was shown until round 10 without his being told. 1:28 stays
+      Romans 1:26: left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10)
+      Genesis 47:13: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Deuteronomy 25:18: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Judges 4:21: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Judges 8:4: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Judges 8:5: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      1 Samuel 14:28: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      1 Samuel 14:31: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      1 Samuel 30:10: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      1 Samuel 30:21: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      2 Samuel 16:2: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      2 Samuel 21:15: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Isaiah 29:8: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Isaiah 44:12: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Isaiah 51:20: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Lamentations 2:19: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Amos 8:13: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Matthew 15:32: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Mark 8:3: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Psalms 6:2: "another sense: the body failing in sickness or from wounds"
+      Psalms 38:8: "another sense: the body failing in sickness or from wounds"
+      Daniel 8:27: "another sense: a prophet fainting at a vision"
+      Isaiah 10:18: "another sense: a picture (a standard bearer, trees), not a heart that gives up"
+      Ezekiel 31:15: "another sense: a picture (a standard bearer, trees), not a heart that gives up"
+      Lamentations 1:13: "another sense: no heart, soul or spirit is named: Zion says that she faints all day; her faint heart is shown at 1:22"
+      Luke 21:26: "another sense: people collapsing in terror"
+      Song of Solomon 2:5: "another sense: love-sickness"
+      Song of Solomon 5:8: "another sense: love-sickness"
+      Jonah 4:8: "kept off by the critic (round 10), told to the maintainer: the body faint in the sun, and then 'It is better for me to die than to live', a wish for death of the kind he keeps off this page"
   - id: crisis-w-worthless
     mode: lead
     oneWord: true
@@ -4618,7 +4625,6 @@ answers:
       - Jeremiah 7:6
       - Jeremiah 8:11
       - Jeremiah 25:7
-      - Mark 16:18
       - Revelation 9:4
       - Genesis 4:23
       - Exodus 21:22-25
@@ -4642,7 +4648,7 @@ answers:
       - Proverbs 7:26
       - Proverbs 13:20
       - Proverbs 23:29-30
-      - Proverbs 27:6
+      - Proverbs 27:5-6
       - Proverbs 31:12
       - Ecclesiastes 8:5
       - Song of Solomon 5:7
@@ -4719,6 +4725,7 @@ answers:
       Nahum 3:19: "the same kind as Jeremiah 30:12: 'There is no healing your wound' (critic, round 6)"
       Job 34:6: "the same kind as Jeremiah 30:12: 'My wound is incurable', and Elihu's hostile report of Job (critic, round 7)"
       Proverbs 20:30: "kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good"
+      Mark 16:18: "kept off by the critic (round 10), told to Jesse openly as a NEW ground, not one of his five kinds: alone it says a deadly drink does no hurt ('if they drink any deadly thing, it will in no way hurt them'), on a page a suicidal person may reach. Already barred for the illness-and-dying family. If he wants it back: Mark 16:15-20 as one row, lowest of the hard rows, noted 'signs told of those who believe; not a promise that poison is safe, and not a test to try'"
       Exodus 21:35: "another sense: an animal"
       Exodus 22:10: "another sense: an animal"
       Exodus 22:14: "another sense: a borrowed thing or animal"
@@ -6300,9 +6307,10 @@ answers:
         why: held by drink, as this text says it
       - form: enslaved to much wine
         why: held by drink, as this text says it
-      - form: not a drinker
+      - form: drinker
         why: held by drink, as this text says it
     leftOff:
+      1 Timothy 5:23: "another sense: a drinker of water, and a little wine for a sick stomach"
       Jeremiah 13:13: "another sense: the cup of God's judgment, a picture"
       Ezekiel 23:33: "another sense: the cup of God's judgment, a picture"
   - id: crisis-w-suicide

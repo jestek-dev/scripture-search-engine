@@ -64,9 +64,9 @@ intended meaning. So "it does not fit the meaning" is no reason in `leftOff`. Th
 he kept the verse off himself; the verse is not about the thing at all, because the word or its
 synonym is used there **in another sense** (a body that faints from hunger is not giving up); or
 P02's critic ruled that the verse, read by a person in that distress, does harm, and gave the
-reason. On the four word pages of the first batch 62 verses are left off: 41 on `giving up`, 18 on `being hurt`, two on
-`worthless` and one on `hopeless`.
-He chose five of them himself (card of 19:54 Eastern). The rest rest on his message of 23:54
+reason. On the four word pages of the first batch 55 verses are left off: 33 on `giving up`, 19 on `being hurt`, two on
+`worthless` and one on `hopeless`; 40 are in another sense, ten are the critic's.
+He chose the other five himself (card of 19:54 Eastern). The rest rest on his message of 23:54
 Eastern, which leaves such choices to the critic. **An earlier version of this paragraph said
 that only his five were left off. That was untrue once synonyms were counted.** He is to be told
 the number in the closing report. The batch's fifth page, `not good enough`, is a sentence (question 3 below).

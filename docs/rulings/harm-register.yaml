@@ -151,18 +151,24 @@ entries:
         speaker: David
         kind: testimony
         extent: anchor as held
-      - range: Habakkuk 1:13
+      - range: Habakkuk 1:13-14
         warrant: theme suffering-of-the-righteous holds Habakkuk 1:13
         point: "A prophet asks God the same question: why do you keep silent?"
         speaker: Habakkuk, to God
         kind: complaint, in prayer
-        extent: anchor as held
+        extent: "Verse 14 is added: it finishes the prophet's question"
       - range: Romans 12:19-21
         warrant: theme vengeance holds Romans 12:19-21
         point: Leave justice to God; feed the enemy who is hungry
         speaker: Paul
         kind: command
         extent: anchor as held
+    themes:
+      - range: Habakkuk 1:13-14
+        concept: suffering-of-the-righteous
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
     declarations:
       - key: the wicked get away with it
         kind: replacesTheme
@@ -455,12 +461,12 @@ entries:
       - P01 second reader (agent a881c6dc9c1c6188e)
     page: "It does not pretend to a full explanation: a prophet asks the same question, one man's story shows God turning evil to good, and the end is release and wiped tears. It is honest and gentle, and blames no sufferer."
     passages:
-      - range: Habakkuk 1:13
+      - range: Habakkuk 1:13-14
         warrant: theme suffering-of-the-righteous holds Habakkuk 1:13
         point: A prophet asks God why he looks on evil and keeps silent
         speaker: Habakkuk, to God
         kind: complaint, in prayer
-        extent: anchor as held
+        extent: "Verse 14 is added: it finishes the prophet's question"
       - range: Genesis 50:20
         warrant: theme why-god-allows-suffering holds Genesis 50:20
         point: What his brothers meant for evil God meant for good, to save lives
@@ -480,6 +486,11 @@ entries:
         kind: promise
         extent: anchor as held
     themes:
+      - range: Habakkuk 1:13-14
+        concept: suffering-of-the-righteous
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Genesis 50:20
         concept: why-god-allows-suffering
         readers:
@@ -825,12 +836,12 @@ entries:
       - P01 second reader (agent a881c6dc9c1c6188e)
     page: It speaks to the husband about his own duty and measures it by Christ, who gave himself up for the church; then no bitterness, then honor for a wife who is a joint heir of grace. It gives him no word to use against her and rests on no view of authority in marriage.
     passages:
-      - range: Ephesians 5:25-29
+      - range: Ephesians 5:25-30
         warrant: theme godly-marriage holds Ephesians 5:25
         point: Love your wife as Christ loved the church and gave himself up for her
         speaker: Paul
         kind: command, with its ground
-        extent: "Verses 26-29 are added: they say what Christ's love did for the church, and that a husband's love nourishes and cherishes"
+        extent: "Verses 26-30 are added: they say what Christ's love did for the church, that a husband's love nourishes and cherishes, and why Christ cares for the church: we are his body"
       - range: Colossians 3:19
         warrant: 'Torrey, Husbands, "To love them.": Colossians 3:19'
         point: Love your wives, and do not be bitter against them
@@ -844,7 +855,7 @@ entries:
         kind: command
         extent: anchor as held
     themes:
-      - range: Ephesians 5:25-29
+      - range: Ephesians 5:25-30
         concept: godly-marriage
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -872,7 +883,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: A
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -987,7 +998,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: A2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -1201,7 +1212,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: DS
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), with Psalm 147:3 and Psalm 56:8 from Near to the brokenhearted and The God who sees
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -1567,7 +1578,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: G1
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Identity in Christ, The image of God, The love of God, Providence, Near to the brokenhearted
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -1951,7 +1962,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: J11
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order
     condition: "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages; no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse."
     note: Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
@@ -2100,7 +2111,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: K1
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Freedom from bondage, today's first five in order, then the rest of the theme
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -2162,7 +2173,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: K2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Freedom from bondage and Sexual purity
     condition: 'Matthew 5:27-28 is left off: the next two verses are the "pluck it out, cut it off" sayings'
     readers:
@@ -2216,7 +2227,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: K3
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Rising after a fall (today's order), then Freedom from bondage and Hope in despair
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -2357,7 +2368,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: K6
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: comfort that fits whether he lived or died
     condition: "most of these searches do not say whether the person lived, and where he died his faith is unknown and the death may have been meant: no resurrection passage and no freedom passage, as on the page Jesse approved for a death by suicide"
     readers:
@@ -2439,7 +2450,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: L2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: God in the valley, whole, in today's order for `terminal illness`
     condition: "the open part of Decision 14: Philippians 1:21-23 stays on this page only"
     readers:
@@ -2497,7 +2508,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: L6
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: God in the valley, Near to the brokenhearted, Hope in despair
     condition: "the words can be said by someone whose body is dying or by someone in despair: nothing that calls death gain or better (Philippians 1:21-23 and 2 Corinthians 5:6-8 are left off); John 14:1-3 last"
     readers:
@@ -2709,7 +2720,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: N2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Losing a child, in today's order, then comfort
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -2805,7 +2816,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: N4
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: the Bible's own "how long" and "why", and God's nearness
     condition: no passage that explains the death or assigns a cause
     readers:
@@ -2860,7 +2871,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: P1
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Near to the brokenhearted, Care for widows, Grief and loss, God of all comfort
     note: Two of its searches say "without", which does not state a death. In both the likeliest sense is a first year of widowhood.
     readers:
@@ -2923,7 +2934,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: P2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: the same without the passages about widows
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3095,7 +3106,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: A-take-my-life
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3162,7 +3173,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: A2-i-have-no-hope
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3234,7 +3245,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: T1
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: the saying shown inside its own passage, with the answer Jesus gives
     condition: "Matthew 4:6 and Luke 4:9 are never shown alone: today each stands first as a single verse, the devil's words with no answer. Deuteronomy 6:16 is the verse Jesus quotes. Psalm 91:11-12, the promise the devil misuses, is left off on purpose: beside this search it reads as the devil used it. Psalm 34:18 closes the page, as on T2, so that it does not end on Massah (second reader)."
     readers:
@@ -3256,7 +3267,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: T2
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: the saying shown inside its own passage, with Job's answer, and how scripture itself sums up Job
     condition: "Job 2:9 is never shown alone: today it stands first as a single verse. Our text prints 'Renounce God, and die'; no verse prints 'curse God and die', so that search is a sentence and shows the chosen passages only. Psalm 34:18 stands second, straight after Job's reply, for the reader who typed the words in pain; the page ends on 'the Lord is full of compassion and mercy' (order changed on the second reader's finding)."
     readers:
@@ -3274,7 +3285,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: T3
-      sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
+      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
     from: the saying as Jesus quotes and answers it, then the three places in the law that print it, each in its own passage
     condition: "A word page under Jesse's word rule: the phrase is printed in four verses (Matthew 5:38; Exodus 21:24, Leviticus 24:20, Deuteronomy 19:21 as 'eye for eye'). Chosen first: Matthew 5:38-42 whole (today verse 38 stands first alone, cut off before 'But I tell you') and Romans 12:17-21. Then every verse that prints it, each inside its passage, in Bible order. The page orders passages; it does not rule on how the law and the saying of Jesus relate. Leviticus 19:18 ('you shall not take vengeance') is the law's own voice beside the three statutes (second reader). Exodus 21:22-25 is a disputed text in another debate and is shown without comment because it prints the phrase."
     readers:
@@ -3306,7 +3317,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-hopeless
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3370,7 +3381,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-giving-up
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3438,7 +3449,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-worthless
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of G1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3451,7 +3462,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-not-good-enough
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of G1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3463,7 +3474,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-being-hurt
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of C, D, G2 (passages already on approved pages)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3480,7 +3491,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-divorced
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of J5
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3499,7 +3510,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-divorce
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of J6
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3512,7 +3523,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-grief
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3576,7 +3587,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-grieving
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3640,7 +3651,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-addiction
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3699,7 +3710,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-raped
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of DS
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3753,7 +3764,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-miscarriage
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3807,7 +3818,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-stillbirth
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3861,7 +3872,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-depression
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3920,7 +3931,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-depressed
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3979,7 +3990,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-alcoholism
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -4038,7 +4049,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-suicide
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -4102,7 +4113,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-suicidal
-      sha256: 9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0
+      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)

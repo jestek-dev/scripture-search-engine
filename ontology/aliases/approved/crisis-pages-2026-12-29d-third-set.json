@@ -3,7 +3,7 @@
   "approved": "2026-12-29 23:54",
   "source": {
     "branch": "claude/project-thread-mak7f4",
-    "commit": "87313fa7cb4eacc023a909b4137d573c151b71e0",
+    "commit": "8c3e214f184c5d7276582236d12488ace7e154a0",
     "files": {
       "pages": {
         "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-3/pages.json",
@@ -23,7 +23,7 @@
       },
       "words": {
         "path": "plans/P02-verse-connections/evidence/rev2/lead-pages/word-pages.json",
-        "sha256": "277d04099a4de94527a89ac9d73a9ba7f5450b42b05c883828413e8a5c1ee364"
+        "sha256": "995aea2eafd552d9f45c5c78a5414197d5ae4264e0156a0d8d6aac756a8d005f"
       }
     }
   },
