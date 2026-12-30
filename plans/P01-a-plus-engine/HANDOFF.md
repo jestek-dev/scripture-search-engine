@@ -10,9 +10,9 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again on the final words (8894ed9) |
 | 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
-| 5. The rows | High | PASSED (round 2, 912dde3); the pages passed their eighth reading |
+| 5. The rows | High | PASSED (round 2, 912dde3); 29 searches and Romans 6:1-2 added since (3c7844e), and the pages passed their ninth and tenth readings |
 | 6. The fetch, and release preparation | High | IN PROGRESS: what is built passes (round 4, 45d35fb); Torrey and F1 wait for Jesse |
-| Final sweep | | Round 1 NOT PASS (45d35fb, both critics); its findings are fixed, round 2 next |
+| Final sweep | | Round 2 (a88235e): coverage passes but for Jesse's two cards; regression NOT PASS on two faults of the first CI run, fixed, round 3 next |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
@@ -37,7 +37,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
-   - `verify`, on both systems: the suites (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card) and the gauntlet (G2 and G8, the signatures). **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
+   - `verify`, on both systems: the suites, and only by two tests (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card). The step `Gauntlet` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
    - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his second card). After that it is red because the committed descriptor is stale, until step 6.
    - `plan-lints` must be green, and is.
@@ -345,3 +345,23 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Not taken:** a length limit for searches, `permissions: contents: read` in `gauntlet.yml`, and the release check inside `release.yml`: suggestions outside the plan, kept for a later release.
 
 **Next step:** sweep round 2, the same two critics, on one commit.
+
+### 2026-12-30 07:00 Eastern: final sweep round 2, and its two faults fixed
+
+**Sweep round 2** on a88235e, the same two critics.
+- Coverage, consistency, top-tier result (`ae1d7c92549ffab2b`): **PASS but for F1 and Torrey**, Jesse's two cards. 9, 9, 9. `reviews/sweep-round2-coverage.md`.
+- Regression and security (`a6d11e8786bfe89d3`): **NOT PASS.** Plan 7, intent 10, correctness 7, security 10, evidence 8, strength 9. No search regressed, no security fault. Both majors came from the first full CI run. `reviews/sweep-round2-regression.md`.
+
+| Id | Severity | What | Outcome |
+|---|---|---|---|
+| SB6 | major | Ten tests red on Windows: the image has no `unzip` on its path. Nine are this branch's fetch tests | **Fixed** in `gauntlet.yml`: Git's own `unzip`, its folder last on the path, checked before anything else runs. CI proves it |
+| SB7 | major | The pages made each build of the fixture database about six times slower: one 60 s limit was hit on Windows, one 30 s limit nearly | **Fixed** in `aliasImporter.ts`: the text is indexed once. Reading the pages 20.5 s to 2.8 s, a fixture build 26.6 s to 9.2 s, a gauntlet run 54 s to 34 s. No limit was touched |
+| SA1 | minor | The changelog said the natural near wordings "were added"; ordinary ones remain, and the reason given was not the main one | **Corrected** there, and here: the entry above calls the refused ones ungrammatical, which most are and some are not (`how should we treat our enemy`). The reasons are the size of the table and that exact matching has no end. The next page change should take the ordinary ones |
+| SA8 | minor | The ninth and tenth readings were not filed | **Filed** by their reader: `reviews/item5-ninth-reading.md`, `item5-tenth-reading.md` |
+| SA9 | minor | The browser tests were skipped by a red suite, and release step 2 misread the gauntlet step | **Fixed**, both. Run here: 156 passed |
+| SA10 | minor | Item 5's line above did not name the last data commit | **Fixed** |
+| suggestion | | No test for a declaration with the wrong range | **Added** to `plan-lints.test.ts` |
+
+**The speed fix changes no result.** The old and the new importer were run side by side on the real pages and on four damaged copies of them: the same 4,567 rows, and the same 2,525, 2,531, 2,338 and 2,295 refusals in the same order. The fixture database is byte for byte the same (`d9e33f94…`). A full build is the same in every table but the time of the build, which is in the file: so two builds never have the same sha256, and `bd799862…` names one build, not the data. The new one is `86b72116…`, layer `181157a2…`, release check exit 0. The data are named by the layer's fingerprint.
+
+**Next step:** CI on both systems, every suite here, then sweep round 3.

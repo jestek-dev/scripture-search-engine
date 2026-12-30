@@ -679,7 +679,31 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     lastVerse.set(chapter, Math.max(lastVerse.get(chapter) ?? 0, id % 1000));
   }
   const spoken = input.verses.map((verse) => ({ verseId: verse.verseId, words: ` ${normalizedPhrase(verse.text)} ` }));
-  const vocabulary = [...new Set(spoken.flatMap((verse) => verse.words.split(' ')))].filter(Boolean);
+  // Which verses print each word: a page asks this of every verse for each of its forms, so the text is read once.
+  const printing = new Map<string, number[]>();
+  for (const [at, { words }] of spoken.entries()) {
+    for (const word of new Set(words.trim().split(' '))) {
+      const verses = printing.get(word);
+      if (verses === undefined) printing.set(word, [at]);
+      else verses.push(at);
+    }
+  }
+  printing.delete('');
+  const families = new Map<string, string[]>();
+  for (const word of printing.keys()) {
+    for (const name of new Set(wordFamily(word))) families.set(name, [...(families.get(name) ?? []), word]);
+  }
+  /** The words of the text that are the same word as this one, by `sameWord`. */
+  const formsLike = (word: string): ReadonlySet<string> => new Set(wordFamily(word).flatMap((name) => families.get(name) ?? []));
+  /** The verses that print any of these words, in the order of the text. */
+  const versesPrinting = (some: Iterable<string>) =>
+    [...new Set([...some].flatMap((word) => printing.get(word) ?? []))].sort((left, right) => left - right).map((at) => spoken[at]!);
+  /** The verses that print any of these runs of words, in the order of the text. */
+  const versesHolding = (forms: readonly string[]) => {
+    const count = (word: string): number => printing.get(word)?.length ?? 0;
+    const rarest = forms.map((form) => form.split(' ').reduce((least, word) => (count(word) < count(least) ? word : least)));
+    return versesPrinting(rarest).filter((verse) => forms.some((form) => verse.words.includes(` ${form} `)));
+  };
   const anchors = input.baseAnchors.map((anchor) => ({ ...anchor, span: parseAnchorRef(anchor.range) }));
   const wordings = input.lexicon.map((entry) => ({
     conceptId: entry.conceptId, asWritten: normalizedPhrase(entry.phrase), tokens: tokenSetKey(entry.normalized.split(' ').filter(Boolean)),
@@ -724,8 +748,8 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     const forms = entry.wordForms.map((each) => normalizedPhrase(each.form));
     const synonyms = entry.synonyms.map((each) => normalizedPhrase(each.form));
     const printed = [...forms, ...synonyms];
-    const holds = (form: string): boolean => spoken.some((verse) => verse.words.includes(` ${form} `));
-    const holding = spoken.filter((verse) => printed.some((form) => verse.words.includes(` ${form} `)));
+    const holds = (form: string): boolean => versesHolding([form]).length > 0;
+    const holding = versesHolding(printed);
     const printedIn = (span: Range, some: readonly string[]): string[] => some.filter((form) =>
       holding.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end && verse.words.includes(` ${form} `)));
     const excuse = (search: string, by: ExcusedVerses['by'], some: readonly { readonly verseId: number }[]): void => {
@@ -740,20 +764,20 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       for (const key of entry.keys) {
         const word = normalizedPhrase(key);
         if (!word.includes(' ') && entry.asSentence[key] === undefined) {
-          const held = vocabulary.some((other) => sameWord(word, other));
+          const held = formsLike(word).size > 0;
           bad(`key "${key}" is a word that ${held ? 'verses hold; asSentence must say why they do not follow' : 'no verse holds; asSentence must say why none with a very similar word follows'}`);
         }
         if (word.includes(' ') && entry.asSentence[key] !== undefined) bad(`asSentence names "${key}", which is not a single word`);
-        const alike = new Set(vocabulary.filter((other) => sameWord(word, other)));
-        if (entry.asSentence[key] !== undefined) excuse(key, 'asSentence', spoken.filter((verse) => verse.words.split(' ').some((each) => alike.has(each))));
+        if (entry.asSentence[key] !== undefined) excuse(key, 'asSentence', versesPrinting(formsLike(word)));
       }
       // What a page leaves out of the verses that print a search's own words, it says verse by verse.
       const typed = entry.keys.map(normalizedPhrase).filter((key) => key !== '');
+      const quoting = Object.keys(entry.leftOff).length > 0 ? versesHolding(typed) : [];
       for (const ref of Object.keys(entry.leftOff)) {
         const span = read(ref);
         if (span === null) continue;
         if (span.start !== span.end) bad(`leftOff names ${ref}; each verse is left off by itself, for its own reason`);
-        if (!spoken.some((verse) => verse.verseId === span.start && typed.some((key) => verse.words.includes(` ${key} `)))) bad(`leftOff names ${ref}, which prints none of the page's searches`);
+        if (!quoting.some((verse) => verse.verseId === span.start)) bad(`leftOff names ${ref}, which prints none of the page's searches`);
         if (spans.some((shown) => shown !== null && overlaps(shown, span))) bad(`leftOff names ${ref}, which the page shows`);
       }
     } else {
@@ -788,14 +812,14 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       }
       // A form nobody listed is a verse nobody accounted for.
       const alike = new Map([...new Set(printed.join(' ').split(' '))].map((word) =>
-        [word, new Set(vocabulary.filter((other) => sameWord(word, other)))]));
+        [word, formsLike(word)]));
       const others = new Map(Object.keys(entry.notForms).map((word) => [normalizedPhrase(word), new Set<number>()]));
-      for (const { verseId, words } of spoken) {
+      const shapes = printed.map((form) => ({ form, parts: form.split(' ').map((part) => alike.get(part)!) }));
+      for (const { verseId, words } of versesPrinting(shapes.flatMap(({ parts }) => [...parts[0]!]))) {
         const text = words.trim().split(' ');
-        for (const form of printed) {
-          const parts = form.split(' ');
+        for (const { form, parts } of shapes) {
           for (let from = 0; from + parts.length <= text.length; from += 1) {
-            if (!parts.every((part, offset) => alike.get(part)!.has(text[from + offset]!))) continue;
+            if (!parts.every((part, offset) => part.has(text[from + offset]!))) continue;
             const found = text.slice(from, from + parts.length).join(' ');
             if (printed.includes(found)) continue;
             if (others.has(found)) others.get(found)!.add(verseId);
@@ -924,7 +948,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
 
       // A search that is a verse's own words belongs to that verse, unless the entry says how it does not.
       // A word's page has accounted for every verse that prints its key already.
-      const holders = words.length < 2 || entry.mode === 'lead' ? [] : spoken.filter((verse) => verse.words.includes(` ${normalizedRaw} `));
+      const holders = words.length < 2 || entry.mode === 'lead' ? [] : versesHolding([normalizedRaw]);
       const quoted = entry.quotes[key];
       const denied = entry.notAQuotation[key];
       if (quoted !== undefined && denied !== undefined) bad(`key "${key}" declares both quotes and notAQuotation`);

@@ -39,6 +39,19 @@ jobs:
           node-version: '24'
           cache: npm
 
+      - name: Put unzip on the Windows path
+        # The source fetch and its tests open archives with `unzip`, which the
+        # Windows image no longer has on its path. Git for Windows brings one.
+        # Its folder goes last, so no other program of Git's hides a Windows one.
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $path = "$env:Path;C:\Program Files\Git\usr\bin"
+          "Path=$path" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          $env:Path = $path
+          unzip -v
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
       - run: npm ci
 
       - name: Install curation dev deps
@@ -63,6 +76,8 @@ jobs:
         run: npm test
 
       - name: Workbench browser workflow
+        # After a red suite too, for the reason given at the ordering snapshot.
+        if: ${{ !cancelled() }}
         run: npm run test:browser --workspace workbench
 
       - name: Derive --expect-no-effect from the re-pin diff shape

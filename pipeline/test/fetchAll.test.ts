@@ -26,8 +26,8 @@ beforeEach(() => { scratch = mkdtempSync(join(tmpdir(), 'fetch-')); sources = jo
 afterEach(() => rmSync(scratch, { recursive: true, force: true }));
 
 /**
- * A real archive holding these files, stored and not compressed, built here because a Windows
- * runner has `unzip` but no `zip` (APPNOTE.TXT 4.3). `packed` is a date in it: the same files,
+ * A real archive holding these files, stored and not compressed, built here because our Windows
+ * job has `unzip` but no `zip` (APPNOTE.TXT 4.3). `packed` is a date in it: the same files,
  * other bytes, as when a publisher packs them anew.
  */
 function zip(files: Record<string, string>, packed = 0): Buffer {

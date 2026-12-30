@@ -215,6 +215,7 @@ describe('register lint', () => {
     // The other way round: a reason taken off a result is as visible as one put on it.
     expect(named([line], {})).toMatch(/confirms theme "vengeance" for Romans 12:19-21, which its answer no longer names/);
     expect(named([line], { ...widened, sameSubject: undefined })).toMatch(/no longer names/);
+    expect(named([line, { ...line, range: 'Matthew 5:43-48' }])).toMatch(/confirms theme "vengeance" for Matthew 5:43-48/);
   });
 
   it('fails when the curly-apostrophe form of a search misses its key', () => {
