@@ -80,3 +80,58 @@ Plan adherence 9; intent fidelity 10; correctness 9; security 10; evidence 7; sy
 
 ## Restored
 My copy is back at 43b397a with a clean tree. Nothing was written to the protected folders.
+
+---
+
+# Round 2 (43b397a..4b4c93b, code in 79460d4)
+
+**Verdict: NOT PASS.** G1D is still open in one place, and it is still a major. G2D to G6D are fixed. One new minor (G7D).
+
+## Earlier defects
+| ID | Status | Checked by |
+|---|---|---|
+| G1D major | **Not fixed in full; the fix opened a new gap of the same kind** | All nine round-1 changes that survived are now killed, and so are the earlier checker ones. But see below. |
+| G2D | Fixed | Real report, each of seven required gates set to not-applicable: refused. A missing G2 or G3 row: refused, through the real `release` command. |
+| G3D | Fixed | Ran the script with a link at the target: accepted the build, the file behind the link untouched, a regular file now in place. |
+| G4D | Fixed | `--expects`: refused. Empty register with a page in the database: exit 1, three reasons. Seeded and registered: exit 0. |
+| G5D | Fixed | Read; `check` and `release` are described apart, and the script uses `release`. |
+| G6D | Fixed | Tests name each kind of change; `\|` is escaped in the search cell. |
+
+### G1D, what remains. Major. Evidence
+The script now calls a NEW command, `batteryJobCheck.ts release` (lines 104-105). No test runs it. The round-1 command, `check`, had a real command-line test in `battery.test.ts`; the test of the script puts a stand-in in place of `release` and calls `checkReleaseReport` itself (`release-report.test.ts:101-120`), so it checks only that the word `release` is passed.
+- I removed `process.exitCode =` from the `release` branch. Type check clean, 206 of 206 tests in the four files pass. No other test file mentions the command (grep).
+- With that change, the real script function and the real command, over the real report with G13 set to fail: **ACCEPTED**. The same with G3 absent. As committed, both are refused.
+- Dropping the roster argument from that branch also survives.
+- Smaller, same root: `continue-on-error: true` on the battery JOB survives. Round 1's whole-file assertion caught it; the new one reads only the step. That job uploads no release, so alone this would be a minor.
+
+Consequence: the one command that decides a mint can stop deciding with every test green, which is what G1D was about.
+Fix: run `batteryJobCheck.ts release <file>` as a process in one test with three reports: healthy with every roster gate (0), G13 fail (1), one roster gate missing (1). Assert the battery job has no `continue-on-error` or `if`.
+
+### G7D. New, minor. Maintainability. `yaml` is not declared in eval
+`release-report.test.ts:14` imports `yaml`; `eval/package.json` does not list it. It resolves only because pipeline, sweep and workbench declare 2.8.1 and npm hoists it.
+Consequence: a change in those packages can break eval's test with an unrelated error.
+Fix: add `yaml` 2.8.1 to eval's devDependencies, and the lock file.
+
+## Done when
+| Line | Verdict | Proof |
+|---|---|---|
+| 4.1 | met | unit tests, run by me |
+| 4.2 | met | seeded build accepted (run again); red G13 and missing rows refused through the real command. File changed in the run: unit test now, real run in round 1. Data altered and rebuilt: the builder's log |
+| 4.3 | open RELEASE check | a mint run on GitHub |
+
+Critic focus: both lines hold in the code as committed.
+
+## Ran
+Four test files, 206 passed; eval type check clean; 27 changes to the code (22 killed, 5 survived: the three above and the two in suggestion 1); the script on the seeded build; changed-results three ways; parity part 2 of 8, no differences.
+Relied on: the published-database report (its log is the round-1 form of the table), full eval suite not run, Windows not run.
+
+## Final challenge
+G1D's remainder.
+
+## Suggestions (not blocking)
+1. changed-results: its rules are tested, its `main` is not. Dropping the exit code, or not reading the database's pages, survives. It is run by hand and prints STOP, so not raised as a defect.
+2. If the folder `workbench/.artifact` itself is a link, the file inside the linked folder is still replaced (read, not run).
+3. From round 1, still open for Jesse: the same check in `release.yml`.
+
+## Scores
+Plan adherence 10; intent fidelity 10; correctness 10; security 10; evidence 7; system strength 10; maintainability 9.

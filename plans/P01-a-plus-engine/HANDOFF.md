@@ -162,3 +162,11 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
   - **Its suggestions, not taken, for Jesse:** run the same check in `release.yml` on the draft before it is published (about 75 seconds), because a mint started from an old copy of the workflow has no check. It is outside the plan's files.
 - **Line 5.4a:** a fresh Opus reader (agent aa7a25ea3e7377979) read the 19 final pages against the text. **No serious doubt.** No doubt at all: A, C2, E1, G1, G2, H, I2. A minor doubt: A2, B, C, D, DS, D2, E2, E3, E4, F1, F2, I1. Full read: `evidence/build/reviews/crisis-pages-refuting-read.md`. Sent to the P02 thread, which owns the pages and puts the changes it supports to Jesse with its second batch. By the plan, a page with an open doubt is not imported until he answers, so seven come in now.
 - **Proof:** the four affected test files 206 passed; type check clean; the seeded source build accepted again; the report run again.
+
+### 2026-12-29 22:41 Eastern: Item 4 round 2 NOT PASS on one missing test, fixed for round 3
+
+- **Critic** a0df57f0f0074dad7, commit reviewed 4b4c93b. G2D to G6D closed. Scores: plan 10, intent 10, correctness 10, security 10, evidence 7, strength 10, maintainability 9.
+  - **G1D, what remained (major):** the new `release` command that decides a mint had no test of its own. **Fixed:** it is run as a process on three reports (well, G13 failing, a roster gate missing), and neither workflow job may carry `if` or `continue-on-error`. The three changes the critic found surviving now fail the tests.
+  - **G7D (minor, eval used `yaml` without declaring it): fixed.**
+- **From the P02 thread:** eight changes to the first batch's pages are with Jesse (his card there). A2 has no open doubt left. Jesse agreed to batch 2 on 2026-12-29, 22:33 Eastern; the plan's Item 5 names the 19 pages of the first batch only.
+- **Correction:** the entry headed "23:50 Eastern" above was written at 22:33 Eastern.

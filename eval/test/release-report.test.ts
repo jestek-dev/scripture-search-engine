@@ -14,6 +14,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { parse as parseYaml } from 'yaml';
 
 import { PENDING_STILL_FAILING_CATEGORY } from '../src/gates/corpusGolden.js';
+import { GAUNTLET_GATE_ROSTER } from '../src/gauntletMachineReport.js';
 import { ADVISORY_ON_RELEASE, checkReleaseReport } from '../src/gates/releaseReport.js';
 
 type Row = Record<string, unknown>;
@@ -79,6 +80,29 @@ describe('checkReleaseReport with a roster', () => {
     const report = { payload: { verdict: 'REJECT', gates: healthy(), battery: {} } };
     expect(checkReleaseReport(report, healthy().map((row) => String(row['gate']))).ok).toBe(true);
     expect(checkReleaseReport(report, ['G3-golden', 'G7-correlation']).problems).toEqual(['report holds no G7-correlation row']);
+  });
+});
+
+describe('batteryJobCheck.ts release, the command that decides a mint', () => {
+  const every = (): Row[] => {
+    const known = new Map(healthy().map((row) => [row['gate'], row]));
+    return GAUNTLET_GATE_ROSTER.map(({ id }) => known.get(id) ?? { gate: id, status: 'pass', applicability: 'required' });
+  };
+  it.each<[string, (gates: Row[]) => Row[] | void, number, RegExp]>([
+    ['every gate is there and well', () => {}, 0, /checker green/],
+    ['the harm register fails', set('G13-harm-register', { status: 'fail' }), 1, /G13-harm-register is "fail"/],
+    ['a gate of the roster has no row', (gates) => gates.filter((row) => row['gate'] !== 'G7-correlation'), 1, /report holds no G7-correlation row/],
+  ])('when %s', (_, change, status, says) => {
+    const folder = mkdtempSync(join(tmpdir(), 'release-command-'));
+    try {
+      const gates = every();
+      writeFileSync(join(folder, 'report.json'), JSON.stringify({ payload: { verdict: 'REJECT', gates: change(gates) ?? gates, battery: {} } }));
+      const run = spawnSync(process.execPath, [join(ROOT, 'node_modules/tsx/dist/cli.mjs'), 'src/batteryJobCheck.ts', 'release', join(folder, 'report.json')], { cwd: join(ROOT, 'eval'), encoding: 'utf8' });
+      expect(run.stdout + run.stderr).toMatch(says);
+      expect(run.status).toBe(status);
+    } finally {
+      rmSync(folder, { force: true, recursive: true, maxRetries: 3, retryDelay: 100 });
+    }
   });
 });
 
@@ -169,7 +193,12 @@ describe('checkReleaseDatabase.mjs', () => {
 
 describe('the workflows', () => {
   type Step = Record<string, unknown>;
-  const steps = (file: string, job: string): Step[] => parseYaml(readFileSync(join(ROOT, '.github', 'workflows', file), 'utf8')).jobs[job].steps;
+  /** The steps of a job that nothing on the job itself can skip or excuse. */
+  const steps = (file: string, name: string): Step[] => {
+    const job = parseYaml(readFileSync(join(ROOT, '.github', 'workflows', file), 'utf8')).jobs[name];
+    for (const key of ['if', 'continue-on-error']) expect(Object.keys(job)).not.toContain(key);
+    return job.steps;
+  };
 
   it('mint: judges the very file it uploads, after the build and before anything leaves', () => {
     const mint = steps('mint-artifact.yml', 'mint');
