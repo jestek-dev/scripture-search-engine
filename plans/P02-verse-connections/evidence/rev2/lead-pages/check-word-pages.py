@@ -64,7 +64,7 @@ print('\nHow each page ends (a word page returns every row; an app that names no
 for pg in wp['pages']:
     rows = pg['themeFollow'] + pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']
     if 'close' in pg and pg['close'] not in pg['lead']: problems.append(f"{pg['q']}: the close {pg['close']} is not one of the chosen passages")
-    allrows = pg['lead'] + rows
+    allrows = [r for r in pg['lead'] if r != pg.get('close')] + rows + ([pg['close']] if 'close' in pg else [])  # as the build shows it: the close is moved, not repeated
     end = f"{pg['close']} (a chosen passage, moved to the last row)" if 'close' in pg else allrows[-1]
     print(f"  {pg['q']} ({len(allrows)} rows): ends on {end}" + (f"; row 25 is {allrows[24]}; hard rows in the first 25: {[r for r in allrows[:25] if r in pg['lowerHard']]}" if len(allrows) > 25 else ''))
 print(f'\nVerses holding a word, all word pages: {total}\nProblems: {len(problems)}')

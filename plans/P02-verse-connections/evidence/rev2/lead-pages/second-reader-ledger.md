@@ -205,3 +205,47 @@ Material: `critic-round7d-material.md`. The build thread corrected the fact behi
 | Hosea 9:13-14 and Psalms 58:6-8 stay off; John 19:30 and Mark 15:37 stay hard; Deuteronomy 22:28-29 shown near last on both divorce pages | stand | |
 
 The reader read the material file only in this round.
+
+## Round 8 (2026-12-30): the build thread's reader on all 27 pages, put to the critic
+
+The build thread's own critic read all 27 pages as built from commit 63dafd2, to the last row, and returned NOT PASS on six serious points and fourteen smaller ones (`/mnt/project-files/plans/P01-a-plus-engine/reviews/final-pages-sixth-reading.md`). All of them are passage choices. Each point was put to the theological critic (agent `ac453865f56181835`, Opus, separate context, changes no file) with my own answer; it read every disputed verse in its chapter and ruled. Verdict on the pages as they stood: NOT PASS. Verdict on "apply these rulings": PASS. Four rulings correct its own earlier ones (items 3, 4, 9b, 15).
+
+| # | Point | Ruling | Done |
+|---|---|---|---|
+| 1 | `hopeless` ends on two Job rows | Psalms 43:5 becomes the last row; Ezekiel 37:11-14 stays first | yes |
+| 2 | `divorced` ends on Leviticus 21:14, Deuteronomy 22:28-29, Numbers 30:9 | Deuteronomy 22:28-29 goes straight after 22:13-19 on both divorce pages. Numbers 30:9 stays the lowest word match (Jesse's words). The page closes on the chosen passage Lamentations 3:21-23, moved to the last row; not Isaiah 54:10, which stands third. Faithful to his instruction, to be told to him plainly | yes |
+| 3 | `alcoholism`: Jeremiah 13:13, Ezekiel 23:33 | set aside: God's cup of judgment, not drinking. Ezekiel 23:33 stays on `grief` | yes |
+| 4 | `alcoholism` lacks "drunkard" and the habit in other words | counted. First: Matthew 11:18-19, Luke 7:33-35. Plain: Proverbs 23:29-32, 23:19-21, 1 Thessalonians 5:6-8 (missed), Psalms 69:12-13, Proverbs 26:9, Joel 1:5. Hard: Isaiah 5:11-12, 5:22-23, 56:12 (missed), 28:1-7, Matthew 24:48-51, Luke 12:45-46 (missed), Ezekiel 23:42, 1 Corinthians 5:9-11, Deuteronomy 21:18-21 (whole, named to Jesse), 1 Corinthians 6:9-11 (whole, for "drunkards"; opens on a held subject and takes no side, as Romans 1:24-28; named to Jesse). Bare "strong drink" is not counted (Proverbs 31:6-7). "Drunk" of one occasion or as a figure stays uncounted | yes |
+| 5 | 1 Samuel 27:1 on `depression`, `depressed`, `hopeless` | set aside: Saul stops a search | yes |
+| 6 | `giving up`: Isaiah 57:16 | Isaiah 57:15-16 in the first group beside Jonah 2:7; stop before verse 17 | yes |
+| 7 | Isaiah 54:5-8 | CHANGED by the critic: Isaiah 54:4-6 on four pages. Verses 7 and 8, read alone by someone left or abused, put God in the place of the husband who hurt them | yes |
+| 8 | Ezekiel 19:5 on `hopeless` | kept, last of the plain rows | yes |
+| 9b | "hope perishes" wordings | counted; the good verses come with it. First: Psalms 9:18, Proverbs 23:17-18, 24:13-14. Plain: Proverbs 10:28. Hard: Proverbs 11:7, Job 8:13, 27:8, 14:19, 19:10. Job 11:20 prints no counted wording and stays uncounted | yes |
+| 10 | `giving up`: Psalms 119:81, Isaiah 57:10 | Psalms 119:81-82 at the end of the first group; Isaiah 57:10-11 hard, beside Judges 2:19 | yes |
+| 11 | Mark 15:37, John 19:30 | stay hard, straight after the three quiet deaths of Genesis | yes |
+| 12 | rescues on `being hurt` | head of the hard rows, not the first group: Daniel 3:25, Daniel 6:22-23, 1 Peter 3:13-14, 2 Corinthians 12:9-10, Luke 10:19-20, Proverbs 1:33 | yes |
+| 13 | "bruise" on `being hurt` | counted. First: Isaiah 42:1-4, Matthew 12:15-21. Plain: Psalms 38:8-9, 105:17-20, Luke 9:38-42, Genesis 3:14-15 (low). Hard: Song of Solomon 5:7, Isaiah 53:10-11, Proverbs 23:29-30. Set aside: Leviticus 22:24, 2 Kings 18:21, Isaiah 36:6 | yes |
+| 14 | "bowed down" on `depression`, `depressed` | counted. First: Psalms 145:14, 146:8. Plain: Psalms 38:6-9, 44:23-26, 57:6-7, 107:39-41, 35:14. Lamentations 3:19-20 must not be cut from its answer: the chosen passage is widened to 3:19-23 on these two word pages; tell Jesse | yes |
+| 15 | Psalms 69:15; Psalms 55:5 | Psalms 69:14-17 in the first group. Psalms 55:5 stays uncounted, with the true reason (fear and horror, and its answer stands too far off); not recorded as barred | yes |
+| 16 | "profitable for nothing" on `worthless` | Jeremiah 13:7-11 hard, one row; Isaiah 44:10 plain | yes |
+| 17 | Exodus 23:23-26 on `miscarriage` | stays shown in its passage, hard; it wishes no one's death, so it is not Jesse's kind; named to Jesse | yes |
+| 18 | 1 Corinthians 15:8-10 first of the plain rows on `miscarriage` | agreed | yes |
+| 19 | `addiction` ends on Titus 2:3 | closes on the chosen passage Titus 2:11-12 | yes |
+| 20 | `alcoholism` ending | closes on Titus 2:11-12; Ephesians 5:18-20 stays first of the word rows; 1 Corinthians 6:9-11 is not the last row | yes |
+| 21 | lift three rows on `grief` | 1 Samuel 30:4-6 to the first group. Philippians 2:25-28 and Luke 8:52-55 stay hard | yes |
+
+Points 9 (wording) and 21 to 26 of the other reader's report are declarations the build thread fixes itself.
+
+## Round 8b: the built pages
+
+The critic read the row lists of the thirteen changed pages in the built file, to the last row. PASS, with two changes of order, both applied:
+- `hopeless`: Ecclesiastes 2:20 moves to fifth of the hard rows, so that row 25 (where an app that names no number stops) is the least bad of them.
+- `alcoholism`: Galatians 5:19-23 moves to the head of the hard rows, row 25, so that a short list stops on "self-control"; the last four rows are 1 Corinthians 5:9-11, Deuteronomy 21:18-21, 1 Corinthians 6:9-11, Titus 2:11-12.
+
+Confirmed as I built them: Isaiah 56:11-12 for 56:12 (alone it reads as an invitation); Lamentations 3:19-23 on the two word pages only; the places on `being hurt`; the `hopeless` notes (Acts 16:19 another sense, Job 11:20 and 17:15 not counted); the plain rows on `depression`. Row 25 accepted on `divorced` (Ezekiel 44:22) and `worthless` (1 Samuel 30:22-24).
+
+Final file: `word-pages.json` sha256 4f076c1bfdeb8070cccc54f7efd45e77be28a4d7b96c413acd7d99b725404e1d; `check-word-pages.txt` Problems: 0.
+
+To tell Jesse (no question, he can reverse any): the closing passages moved on `divorced`, `addiction`, `alcoholism`; Lamentations 3:19-23 on `depression` and `depressed`; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown.
+
+Not read by the critic in rounds 8 and 8b: the full text of every unchanged row; `raped`, `stillbirth`, `suicide`, `suicidal`, `not good enough`; what the build itself returns. Its search for missed verses was by word pattern.

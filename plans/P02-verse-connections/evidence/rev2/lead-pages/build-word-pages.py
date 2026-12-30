@@ -244,6 +244,11 @@ for q in ('suicide', 'suicidal'):
          synonyms={'kill himself': ['John 8:22', 'Acts 16:27'], 'hanged himself; fell on his sword; burned the house over himself (the deaths that were carried out)': DONE},
          notForms={'asked another to kill him (Judges 9:54, 1 Samuel 31:4a)': 'a different act', 'Samson (Judges 16:30)': 'a death in battle against enemies; left off `let me die` already'},
          notes={'Acts 16:27-31': "the one place where a man about to kill himself is stopped: 'Don't harm yourself, for we are all here!', and then 'Believe in the Lord Jesus Christ, and you will be saved'. Verse 27 names a sword; told to Jesse"})
+# Round 8 (2026-12-30): the build thread's reader read all 27 pages to the last row (final-pages-sixth-reading.md); every point was put to
+# the theological critic, who ruled on each (second-reader-ledger.md, round 8). `bruise` is counted on `being hurt`.
+SYN['being hurt']['synRegexes']['bruise'] = r"\bbruis(e|es|ed|ing)\b"
+SYN['being hurt']['notFormVerses'].update({'Leviticus 22:24': 'an animal for offering', '2 Kings 18:21': "the 'bruised reed' is Egypt, a staff that fails", 'Isaiah 36:6': "the 'bruised reed' is Egypt, a staff that fails"})
+SYN['being hurt']['notForms'].pop('bruise, strike, beat, afflict, oppress'); SYN['being hurt']['notForms']['strike, beat, afflict, oppress'] = 'near, but each is its own word'
 allv = db.execute("select k.name,v.chapter,v.verse,v.text from verses v join books k on k.id=v.book_id where v.translation_id=1 order by k.id,v.chapter,v.verse").fetchall()
 base = {p['q']: {k: list(p[k]) for k in ('first', 'lowerPlain', 'lowerHard')} for p in out['pages']}
 for pg in out['pages']:
@@ -304,5 +309,140 @@ for pg in out['pages']:
     if pg['q'] in CLOSE:
         assert CLOSE[pg['q']] in pg['lead']; pg['close'] = CLOSE[pg['q']]
         pg['closeWhy'] = "No verse that prints the word makes a sound ending, so this chosen passage is the page's last row (critic, round 7b). The build cannot show a passage twice (apps key results by reference), so it shows it once, as the last row, and takes it out of its place among the chosen passages (build thread, 2026-12-30). Told to Jesse."
+# ---- Round 8 placements (critic's rulings, 2026-12-30) ----
+import copy
+for p in out['pages']:  # pages built from one shared reading (grief and grieving, depression and depressed) get their own copies before round 8 edits them
+    for k in ('synonyms', 'notForms', 'notes', 'off'):
+        if k in p: p[k] = copy.deepcopy(p[k])
+PG = {p['q']: p for p in out['pages']}
+GROUPS = ('first', 'lowerPlain', 'lowerHard', 'last')
+def rm(q, *refs):
+    for r in refs:
+        assert any(r in PG[q][k] for k in GROUPS), (q, r, 'not on the page')
+        for k in GROUPS: PG[q][k] = [x for x in PG[q][k] if x != r]
+def put(q, group, refs, after=None, before=None, start=False):
+    L = PG[q][group]
+    for r in refs: assert not any(r in PG[q][k] for k in GROUPS), (q, r, 'already on the page')
+    i = 0 if start else L.index(after) + 1 if after else L.index(before) if before else len(L)
+    L[i:i] = list(refs)
+def swap(q, old, new):
+    for k in GROUPS:
+        if old in PG[q][k]: PG[q][k][PG[q][k].index(old)] = new; return
+    raise AssertionError((q, old))
+def note(q, **kv): PG[q].setdefault('notes', {}).update({k.replace('_', ' '): v for k, v in kv.items()})
+def notes(q, d): PG[q].setdefault('notes', {}).update(d)
+def syn(q, label, verses): PG[q]['synonyms'].setdefault(label, []).extend(verses)
+def unsyn(q, verse):
+    for vs in PG[q]['synonyms'].values():
+        if verse in vs: vs.remove(verse)
+def close(q, ref, why):
+    assert ref in PG[q]['lead']; PG[q]['close'] = ref; PG[q]['closeWhy'] = why
+CLOSEWHY = "This chosen passage is the page's last row (critic, round 8). The build cannot show a passage twice, so it shows it once, as the last row, and takes it from its place among the chosen passages. "
+# hopeless: ends on Psalm 43:5; 'hope perishes / is destroyed / plucked up / cut off' is counted (the good verses come with it); 1 Samuel 27:1 is another sense.
+q = 'hopeless'
+rm(q, '1 Samuel 27:1', 'Ezekiel 19:5', 'Psalms 43:5'); unsyn(q, '1 Samuel 27:1')
+syn(q, 'hope perishes, is destroyed, is plucked up, is cut off (and: will not perish, will not be cut off)', ['Job 8:13', 'Job 14:19', 'Job 19:10', 'Job 27:8', 'Psalms 9:18', 'Proverbs 10:28', 'Proverbs 11:7', 'Proverbs 23:18', 'Proverbs 24:14'])
+put(q, 'first', ['Psalms 9:18', 'Proverbs 23:17-18', 'Proverbs 24:13-14'])
+put(q, 'lowerPlain', ['Proverbs 10:28', 'Ezekiel 19:5'])
+put(q, 'lowerHard', ['Proverbs 11:7', 'Job 8:13', 'Job 27:8', 'Job 14:19', 'Job 19:10'], before='Job 7:6')
+put(q, 'last', ['Psalms 43:5'])
+PG[q]['notForms'] = {"Saul will despair of me, to seek me any more (1 Samuel 27:1)": 'Saul giving up a search, another sense (round 8)',
+    'where then is my hope (Job 17:15)': 'a question, not one of the counted wordings; found by its own words',
+    'the hope of their gain was gone (Acts 16:19)': 'a profit lost, another sense',
+    'their hope will be the giving up of the spirit (Job 11:20)': 'prints no counted wording; Jesse keeps this verse off `giving up`, and here it would say the same thing'}
+notes(q, {'Psalms 43:5': "the page's last row (critic, round 8): 'Hope in God! For I shall still praise him'; the two Job rows stand directly above it",
+    'Ezekiel 19:5': "last of the plain rows: a lioness whose 'hope was lost'; it harms no one (round 8)", 'Psalms 9:18': "'nor the hope of the poor perish forever'",
+    'Proverbs 23:17-18': "'your hope will not be cut off'", 'Proverbs 24:13-14': "'Your hope will not be cut off'", 'Job 14:19': "hard: 'you destroy the hope of man', said to God", 'Job 19:10': "hard: 'He has plucked my hope up like a tree'"})
+# divorced, divorce: Deuteronomy 22:28-29 leaves the end; Isaiah 54:4-6; `divorced` closes on a chosen passage after Numbers 30:9.
+for q in ('divorced', 'divorce'):
+    rm(q, 'Deuteronomy 22:28-29'); put(q, 'lowerHard', ['Deuteronomy 22:28-29'], after='Deuteronomy 22:13-19'); swap(q, 'Isaiah 54:5-6', 'Isaiah 54:4-6')
+    notes(q, {'Deuteronomy 22:28-29': "hard, straight after Deuteronomy 22:13-19, away from the page's end (round 8): the two laws share 'He may not put her away'; it limits the man and does not praise what he did; it stays barred on abuse and rape searches",
+        'Isaiah 54:4-6': "from verse 4 ('you will not be ashamed ... the reproach of your widowhood no more') and not on to verses 7 and 8, which are true of Zion but, read alone by someone left or abused, put God in the place of the husband who hurt them (round 8)"})
+close('divorced', 'Lamentations 3:21-23', CLOSEWHY + "Numbers 30:9 stays the lowest of the word matches, as Jesse asked ('lowest priority on Numbers but still include'); the close is a chosen passage, not a match. It is the ninth and last of his chosen passages, so the top of his order changes least. Told to Jesse plainly; he can reverse it.")
+note('divorced', **{'Numbers 30:9': "the lowest word match, as Jesse asked ('lowest priority on Numbers but still include'). The chosen passage Lamentations 3:21-23 closes the page after it (round 8)"})
+# grief, grieving: Isaiah 54:4-6; 1 Samuel 30:4-6 rises to the first group.
+for q in ('grief', 'grieving'):
+    swap(q, 'Isaiah 54:5-6', 'Isaiah 54:4-6'); rm(q, '1 Samuel 30:6'); put(q, 'first', ['1 Samuel 30:4-6'])
+    notes(q, {'1 Samuel 30:4-6': "first group (round 8): shown from verse 4, so that the weeping comes first; 'David strengthened himself in the LORD his God'", 'Isaiah 54:4-6': 'from verse 4, and not on to verses 7 and 8 (round 8)',
+        'Philippians 2:25-28': 'stays hard (round 8): his friend was spared and theirs was not', 'Luke 8:52-55': "stays hard (round 8): 'Don't weep. She isn't dead, but sleeping', to a parent whose child was not raised; shown to verse 55 so that it does not deny a death"})
+# alcoholism: the cup of judgment is another sense; 'drunkard' and the habit in other words are counted; closes on Titus 2:11-12.
+q = 'alcoholism'
+rm(q, 'Jeremiah 13:13', 'Ezekiel 23:33'); unsyn(q, 'Jeremiah 13:13'); unsyn(q, 'Ezekiel 23:33')
+syn(q, 'drunkard, drunkards', ['Deuteronomy 21:20', 'Psalms 69:12', 'Proverbs 23:21', 'Proverbs 26:9', 'Isaiah 28:1', 'Isaiah 28:3', 'Ezekiel 23:42', 'Joel 1:5', 'Matthew 11:19', 'Matthew 24:49', 'Luke 7:34', '1 Corinthians 5:11', '1 Corinthians 6:10'])
+syn(q, "the habit in other words (stay long at the wine; follow strong drink; mighty to drink wine; reel with wine; fill ourselves with strong drink; 'those who are drunk are drunk in the night'; 'to eat and drink and to be drunken')",
+    ['Proverbs 23:30', 'Isaiah 5:11', 'Isaiah 5:22', 'Isaiah 28:7', 'Isaiah 56:12', 'Luke 12:45', '1 Thessalonians 5:7'])
+put(q, 'first', ['Matthew 11:18-19', 'Luke 7:33-35'])
+PG[q]['lowerPlain'] = []
+put(q, 'lowerPlain', ['Luke 21:34-36', '1 Thessalonians 5:6-8', '1 Peter 4:3', 'Proverbs 23:29-32', 'Proverbs 23:19-21', 'Ecclesiastes 10:17', 'Psalms 69:12-13', 'Proverbs 26:9', 'Joel 1:5', '1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3'])
+put(q, 'lowerHard', ['Isaiah 5:11-12', 'Isaiah 5:22-23', 'Isaiah 56:11-12', 'Isaiah 28:1-7', 'Matthew 24:48-51', 'Luke 12:45-46', 'Ezekiel 23:42', '1 Corinthians 5:9-11', 'Deuteronomy 21:18-21'], start=True)
+put(q, 'lowerHard', ['1 Corinthians 6:9-11'])
+close(q, 'Titus 2:11-12', CLOSEWHY + "'the grace of God has appeared ... instructing us' to live self-controlled. Ephesians 5:18-20 keeps its place at the head of the word rows. 1 Corinthians 6:9-11 is not the last row: its end is right, but it opens on a held subject.")
+PG[q]['notForms'] = {'drunk or drunken of one occasion, or as a picture (Genesis 9:21, 1 Kings 16:9, Job 12:25, Isaiah 29:9, 51:21, 63:6, Jeremiah 25:27, 51:7, Acts 2:15, Revelation 17:2, 17:6 and the like)': 'one occasion or a figure of judgment, not the condition',
+    "the cup of judgment (Jeremiah 13:13, Ezekiel 23:33: 'filled with drunkenness')": "God's cup of judgment, a figure, not drinking (round 8); Ezekiel 23:33 stays on `grief` for 'sorrow'",
+    'strong drink, alone': "not counted (round 8): it would bring in Proverbs 31:6-7 ('Give strong drink to him who is ready to perish'), which is dangerous for this reader",
+    'Proverbs 23:33-35': 'the passage is shown to verse 32 and stops before the verse Jesse keeps off `being hurt` (23:35)'}
+notes(q, {'Matthew 11:18-19': "first group (round 8): a slander, 'a gluttonous man and a drunkard', and it shows Jesus as the friend of sinners", 'Luke 7:33-35': 'as Matthew 11:18-19',
+    'Proverbs 23:29-32': 'plain: a true warning, not comfort; stops before 23:35', 'Proverbs 23:19-21': 'plain: a true warning', '1 Thessalonians 5:6-8': "plain: 'those who are drunk are drunk in the night ... let's be sober': a way of living, not one occasion",
+    'Psalms 69:12-13': "plain: 'I am the song of the drunkards', shown with his prayer", 'Isaiah 5:11-12': "hard: a 'Woe'", 'Isaiah 5:22-23': "hard: a 'Woe'",
+    'Isaiah 56:11-12': "hard: the habit in words, 'tomorrow will be as today'; shown from verse 11 so that it is plain the speakers are the shepherds who 'can't understand', not an invitation",
+    'Isaiah 28:1-7': 'hard, one row: holds 28:1, 28:3 and 28:7 with the hope of 28:5-6', 'Matthew 24:48-51': "hard: 'cut him in pieces'", 'Luke 12:45-46': 'hard: as Matthew 24:48-51',
+    'Ezekiel 23:42': 'hard, that verse alone: the people named are drunkards', '1 Corinthians 5:9-11': "hard: shows it is about someone 'called a brother'; stops before 'Put away the wicked man'",
+    'Deuteronomy 21:18-21': 'hard and low, whole, never verse 20 alone: a court law on a rebel son that ends in a stoning. It wishes no one dead, so it is not of the kind Jesse keeps off. Named to Jesse',
+    '1 Corinthians 6:9-11': "hard, whole, the last word row: shown for 'drunkards', with its answer in verse 11 ('Some of you were such, but you were washed'). Verse 9 names a held subject; the row takes no side on it, as Romans 1:24-28 does not on `giving up`. Named to Jesse: if he says the subject must stay off, the row comes off",
+    'Galatians 5:19-23': "hard: 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, 'self-control'"})
+close('addiction', 'Titus 2:11-12', CLOSEWHY + 'It follows Titus 2:3 directly: the grace that teaches us to say no.')
+# depression, depressed: 1 Samuel 27:1 is another sense; 'bowed down' of a soul or person is counted; Psalm 69:14-17; the chosen Lamentations passage is widened to hold 3:19-20.
+for q in ('depression', 'depressed'):
+    rm(q, '1 Samuel 27:1'); unsyn(q, '1 Samuel 27:1')
+    syn(q, 'bowed down, of a soul or a person in trouble', ['Psalms 35:14', 'Psalms 38:6', 'Psalms 44:25', 'Psalms 57:6', 'Psalms 107:39', 'Psalms 145:14', 'Psalms 146:8', 'Lamentations 3:20'])
+    syn(q, 'overwhelmed, of a person, the spirit or the heart', ['Psalms 69:15'])
+    put(q, 'first', ['Psalms 69:14-17'], after='Psalms 102:1-2'); put(q, 'first', ['Psalms 145:14', 'Psalms 146:8'])
+    put(q, 'lowerPlain', ['Psalms 38:6-9', 'Psalms 44:23-26', 'Psalms 57:6-7', 'Psalms 107:39-41', 'Psalms 35:14'], start=True)
+    i = PG[q]['lead'].index('Lamentations 3:21-23'); PG[q]['lead'] = PG[q]['lead'][:i] + ['Lamentations 3:19-23'] + PG[q]['lead'][i + 1:]
+    PG[q]['leadWidened'] = {'Lamentations 3:21-23': 'Lamentations 3:19-23', 'why': "on this word page only (critic, round 8): 3:20 prints 'bowed down within me' and must not stand cut off from its answer, 'This I recall to my mind; therefore I have hope'. The sentence searches of page A keep 3:21-23. Told to Jesse"}
+    nf = PG[q]['notForms']; nf.pop('downcast, cast down, low, bowed down (Lamentations 3:20)'); nf.pop('overwhelmed by horror, sins, waters or enemies (Psalm 55:5, 65:3, 124:4 and the like)')
+    nf.update({'downcast, cast down, low': 'near, not counted: this text does not use them as names for the condition', 'bowed down, of enemies fallen (Psalm 20:8), of pride brought low (Isaiah 2:11, 2:17) or in homage': 'another sense',
+        "Saul will despair of me, to seek me any more (1 Samuel 27:1)": 'Saul giving up a search, another sense (round 8)',
+        'overwhelmed by sins, waters as enemies, or a covering (Psalm 65:3, 124:4, 139:11, Ezekiel 3:15 and the like)': 'not the spirit or heart sinking',
+        "horror has overwhelmed me (Psalm 55:5)": "not counted, and not barred: it names fear and horror, not a sunken spirit; and its answer (55:22, 'he will sustain you') stands too far off to be shown with it (round 8)"})
+    notes(q, {'Psalms 69:14-17': "first group (round 8): a prayer that says 'I am in distress'; the waters are his picture of it", 'Psalms 145:14': "'raises up all those who are bowed down'", 'Psalms 146:8': "'The LORD raises up those who are bowed down'",
+        'Psalms 38:6-9': "ends 'Lord, all my desire is before you'", 'Psalms 44:23-26': "'our soul is bowed down to the dust ... Rise up to help us'", 'Psalms 57:6-7': "'My soul is bowed down ... My heart is steadfast, God'", 'Psalms 107:39-41': "ends 'he lifts the needy out of their affliction'"})
+# giving up: Isaiah 57:15-16 and Psalm 119:81-82 are counted and shown; Isaiah 57:10-11 low; Jesus 'gave up his spirit' follows the three quiet deaths.
+q = 'giving up'
+syn(q, 'faint, of the heart or courage', ['Isaiah 57:10', 'Isaiah 57:16', 'Psalms 119:81'])
+put(q, 'first', ['Isaiah 57:15-16'], after='Jonah 2:7'); put(q, 'first', ['Psalms 119:81-82'])
+rm(q, 'Mark 15:37', 'John 19:30'); put(q, 'lowerHard', ['Mark 15:37', 'John 19:30'], after='Genesis 35:29'); put(q, 'lowerHard', ['Isaiah 57:10-11'], after='Judges 2:19')
+nf = PG[q]['notForms']; nf.pop('the soul faints for God (Psalm 84:2, 119:81)'); nf.pop('the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Isaiah 1:5, Ezekiel 21:7)')
+nf.update({'the soul faints for God (Psalm 84:2)': 'longing', 'the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Ezekiel 21:7)': 'grief or fear, not giving up',
+    'the whole heart faint (Isaiah 1:5)': 'a nation pictured as a beaten, sick body: the body failing, as a picture'})
+notes(q, {'Isaiah 57:15-16': "first group, beside Jonah 2:7 (round 8): 'to revive the spirit of the humble ... for the spirit would faint before me'; stops before verse 17", 'Psalms 119:81-82': "end of the first group (round 8): worn out with waiting, 'When will you comfort me?', and 'I hope in your word'",
+    'Isaiah 57:10-11': "hard, beside Judges 2:19 (round 8): a rebuke for not giving up idolatry; alone, 'you weren't faint' sounds like praise", 'Mark 15:37': "hard, straight after the three quiet deaths of Genesis, which show what the phrase means (round 8)", 'John 19:30': 'as Mark 15:37'})
+# being hurt: rescues rise to the head of the hard rows; 'bruise' rows.
+q = 'being hurt'
+rm(q, 'Daniel 3:25', 'Daniel 6:22', 'Daniel 6:23', '1 Peter 3:13-14', '2 Corinthians 12:9-10', 'Luke 10:19', 'Proverbs 1:33')
+put(q, 'lowerHard', ['Daniel 3:25', 'Daniel 6:22-23', '1 Peter 3:13-14', '2 Corinthians 12:9-10', 'Luke 10:19-20', 'Proverbs 1:33'], start=True)
+put(q, 'first', ['Isaiah 42:1-4', 'Matthew 12:15-21'], after='1 Peter 2:24')
+put(q, 'lowerPlain', ['Psalms 38:8-9', 'Psalms 105:17-20', 'Luke 9:38-42'], after='Luke 6:9'); put(q, 'lowerPlain', ['Genesis 3:14-15'], before='Judges 9:40')
+put(q, 'lowerHard', ['Proverbs 23:29-30'], after='Proverbs 13:20'); put(q, 'lowerHard', ['Song of Solomon 5:7'], after='Ecclesiastes 8:5'); put(q, 'lowerHard', ['Isaiah 53:10-11'], after='Isaiah 1:6')
+notes(q, {'Daniel 3:25': 'head of the hard rows (round 8), with Daniel 6:22-23, 1 Peter 3:13-14, 2 Corinthians 12:9-10, Luke 10:19-20 and Proverbs 1:33: each tells of a rescue or a promise this reader may not have had, so they are not in the first group',
+    'Luke 10:19-20': "hard: 'Nothing will in any way hurt you' was said to the seventy; verse 20 gives the better joy", 'Isaiah 42:1-4': "first group: 'He won't break a bruised reed'", 'Matthew 12:15-21': "first group: from verse 15 it is plainly Jesus, and 'he healed them all'",
+    'Psalms 38:8-9': "'I am faint and severely bruised ... Lord, all my desire is before you'", 'Psalms 105:17-20': 'Joseph, his feet bruised with shackles, and set free', 'Luke 9:38-42': 'the boy whom the spirit bruises, healed',
+    'Genesis 3:14-15': 'plain and low: from verse 14 it is plain that God speaks to the serpent; never on to verse 16', 'Song of Solomon 5:7': 'hard: a woman beaten by the watchmen',
+    'Isaiah 53:10-11': "hard: alone, 'it pleased the LORD to bruise him' can wound an abused reader", 'Proverbs 23:29-30': 'hard: it ties the bruises to drink, and it stands next to the verse Jesse keeps off'})
+# worthless: 'profitable for nothing' is counted.
+q = 'worthless'
+syn(q, 'good for nothing / of no value / worth nothing / of little value / of little worth', ['Jeremiah 13:7', 'Jeremiah 13:10', 'Isaiah 44:10'])
+put(q, 'lowerPlain', ['Isaiah 44:10']); put(q, 'lowerHard', ['Jeremiah 13:7-11'])
+notes(q, {'Isaiah 44:10': "plain: an image 'profitable for nothing' (round 8)", 'Jeremiah 13:7-11': "hard, one row: the ruined belt, 'profitable for nothing', is the people; shown to verse 11, 'that they may be to me for a people' (round 8)"})
+# miscarriage: the child 'born at the wrong time' first of the plain rows; Exodus 23:23-26 stays, in its passage.
+q = 'miscarriage'
+rm(q, '1 Corinthians 15:8-10'); put(q, 'lowerPlain', ['1 Corinthians 15:8-10'], start=True)
+note(q, **{'Exodus 23:23-26': "hard, in its passage (critic, round 8): a covenant promise to Israel entering the land, which a grieving mother could read as blame if it stood alone. It wishes no one's death, so it is not of the kind Jesse keeps off. Named to Jesse"})
+# Round 8b (critic, on the built pages): what stands at row 25, where an app that names no number stops.
+rm('hopeless', 'Ecclesiastes 2:20'); put('hopeless', 'lowerHard', ['Ecclesiastes 2:20'], after='Job 14:19')
+note('hopeless', **{'Ecclesiastes 2:20': "row 25 (critic, round 8b): he despairs over his labour, not over God or himself, so it is the least bad place for a short list to stop"})
+rm('alcoholism', 'Galatians 5:19-23'); put('alcoholism', 'lowerHard', ['Galatians 5:19-23'], start=True)
+note('alcoholism', **{'Galatians 5:19-23': "head of the hard rows, row 25 (critic, round 8b): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, so that a short list stops on the fruit of the Spirit, 'self-control'"})
+out['round8'] = "2026-12-30: the build thread's reader read all 27 pages to the last row and asked for changes; each point was put to the theological critic, who ruled (second-reader-ledger.md, round 8). Endings changed: hopeless (Psalms 43:5), divorced (closes on Lamentations 3:21-23 after Numbers 30:9), addiction and alcoholism (close on Titus 2:11-12). Told to Jesse: those closes; Lamentations 3:19-23 widened on depression and depressed; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown."
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))
