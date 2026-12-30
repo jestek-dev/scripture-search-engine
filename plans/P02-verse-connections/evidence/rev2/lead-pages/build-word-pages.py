@@ -60,16 +60,47 @@ for pg in v1['pages']:
         'lowerPlain': plain, 'lowerHard': hard, 'last': last, 'off': off,
         'reasons': {r: w for r, w in pg['leftOff'].items()}})
 # `addiction` (batch 2, page K1): a word page by Jesse's yes of 2026-12-29 23:28 ET. No verse prints 'addiction';
-# 'addicted' stands in 1 Timothy 3:8 alone.
-k1 = [x for x in json.load(open('../crisis-rows-2/pages.json'))['pages'] if x['id'] == 'K1'][0]
-out['pages'].append({'q': 'addiction', 'batch': 2, 'word': r'\baddict(ed|ion|ions|s)?\b', 'leadFrom': 'K1', 'lead': k1['passages'],
-    'themeFollow': [], 'themeLeftOff': {}, 'first': ['1 Timothy 3:8'], 'lowerPlain': [], 'lowerHard': [], 'last': [], 'off': {},
-    'reasons': {}})
-out['approvals'] = {'rule': "Jesse, 2026-12-29 19:16 ET (his notes and message)", 'off': "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
+# 'addicted' stands in 1 Timothy 3:8 alone. The lead is K1 as amended (../crisis-rows-2/pages-amended.json).
+b2 = {x['id']: x for x in json.load(open('../crisis-rows-2/pages-amended.json'))['pages']}
+b1 = {x['id']: x for x in json.load(open('../crisis-rows/pages-amended.json'))['pages']}
+def page(q, batch, word, leadFrom, lead, first=(), plain=(), hard=(), last=(), off=None, **more):
+    out['pages'].append(dict({'q': q, 'batch': batch, 'word': word, 'leadFrom': leadFrom, 'lead': lead, 'themeFollow': [], 'themeLeftOff': {},
+        'first': list(first), 'lowerPlain': list(plain), 'lowerHard': list(hard), 'last': list(last), 'off': off or {}, 'reasons': {}}, **more))
+page('addiction', 2, r'\baddict(ed|ion|ions|s)?\b', 'K1', b2['K1']['passages'], first=['1 Timothy 3:8'])
+# Three more single words, by Jesse's rule restated 2026-12-29 23:54 ET ("include everything that contains that word or a very
+# similar synonym"), decided under his standing approval and verified by the theological critic (round 5).
+page('raped', 1, r"\brap(e|ed|es|ing)\b|\bravished\b(?! my heart)|forces her and lies|forced her and lay|forced his sister", 'DS', b1['DS']['passages'],
+    first=['Deuteronomy 22:25-26', 'Lamentations 5:11'], hard=['2 Samuel 13:11-22', '2 Samuel 13:32', 'Judges 20:4-5'], last=['Isaiah 13:16', 'Zechariah 14:1-3'],
+    synonyms={'ravished': 'Lamentations 5:11, Zechariah 14:2: the same act, in this text\'s older word', 'forces her / forced her / forced his sister': 'Deuteronomy 22:25, 2 Samuel 13:14, 13:22, 13:32: the same act, named by its force'},
+    notForms={'ravished my heart (Song of Solomon 4:9)': 'a lover\'s praise, a different sense of the word', 'forced (labour, tribute)': 'a different sense; only the four verses named count',
+        'humbled her (Genesis 34:2, Deuteronomy 21:14, 22:24, 22:29, Ezekiel 22:10)': 'considered and not counted: this text uses the phrase for several different acts, in Deuteronomy 22:24 of a woman the law treats as consenting; Genesis 34:2 is widely read as rape and is found by its own words',
+        'abused her (Judges 19:25)': 'belongs to the word abused'},
+    notes={'Deuteronomy 22:25-26': 'first: the law holds her guiltless and likens the act to murder. Stops before verse 27, which rests her innocence on her having cried out; many victims could not',
+        '2 Samuel 13:11-22': 'the wrong told whole, with her protest, her grief, and David\'s anger; ends on the verse that names what was done',
+        'Judges 20:4-5': 'stops before the dismemberment, told by the man who himself put her out',
+        'Zechariah 14:1-3': 'last: the page closes on the LORD going out to fight those nations',
+        'bars': 'Judges 20:5 and Isaiah 13:16 are barred for the sentences of this family (first batch); on the single word they show, low, by his word rule, as 1 Corinthians 3:20 does on `worthless`'})
+N2 = b2['N2']['passages']
+JOB316 = {'Job 3:16': "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"}
+page('miscarriage', 2, r"\bmiscarr|cast their young|born at the wrong time|untimely birth", 'N2', N2,
+    plain=['Genesis 31:38', 'Job 21:10', '1 Corinthians 15:8-10'], hard=['Exodus 23:23-26'], last=['Hosea 9:13-14'], off=dict(JOB316),
+    synonyms={'cast their young': 'Genesis 31:38: the same Hebrew verb as miscarry, of flocks', 'born at the wrong time / untimely birth': '1 Corinthians 15:8, Job 3:16: the word for a birth out of time'},
+    notForms={'barren': 'a different thing', 'gives birth prematurely (Exodus 21:22)': 'its meaning is disputed; counting it would take a side'},
+    notes={'Exodus 23:23-26': 'shown from verse 23 so that it is plainly a promise to Israel entering Canaan, not a verdict on the reader',
+        'Hosea 9:13-14': 'last: it names Ephraim, a judgment on a nation; the cut leaves out "I will bereave them"',
+        'bars': 'Hosea 9:11 is barred for the sentences of this family (second batch); the single word shows 9:13-14, last, by his word rule'})
+page('stillbirth', 2, r"\bstillb|untimely birth|born at the wrong time", 'N2', N2,
+    plain=['1 Corinthians 15:8-10'], hard=['Ecclesiastes 6:3-5'], last=['Psalms 58:6-8'], off=dict(JOB316),
+    synonyms={'stillborn': 'Psalm 58:8, Ecclesiastes 6:3: the form this text prints', 'untimely birth / born at the wrong time': 'Job 3:16, 1 Corinthians 15:8: the same Hebrew word as stillborn, and its Greek counterpart'},
+    notForms={'Numbers 12:12': 'a description, no such word', 'gives birth prematurely (Exodus 21:22)': 'its meaning is disputed; counting it would take a side'},
+    notes={'Ecclesiastes 6:3-5': 'the cut keeps "this one has rest"; a comparison, not a wish for death', 'Psalms 58:6-8': 'last: the curse is on violent rulers, not on the child',
+        'bars': 'Ecclesiastes 6:3 and Psalm 58:8 are barred for the sentences of this family (second batch); the single word shows them, low, by his word rule'})
+out['approvals'] = {'rule': "Jesse, 2026-12-29 19:16 ET (his notes and message); restated 23:54 ET with 'or a very similar synonym'", 'off': "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
     'order': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
     'addiction': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
-    'leads': "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1) 2026-12-29 22:33 ET 'Agree to all'",
-    'open': "whether `raped`, `miscarriage`, `stillbirth` stay chosen-passages-only (card)"}
+    'leads': "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1, N2) 2026-12-29 22:33 ET 'Agree to all'; K1 and N2 as amended, approved 23:54 ET",
+    'raped, miscarriage, stillbirth': "decided under Jesse's standing approval of 2026-12-29 23:54 ET; verified by the theological critic, round 5. The card that asked whether they stay chosen-passages-only was withdrawn: his restated rule names no exception. Job 3:16 is the one verse kept off, for the reason he gave for Job 3:11.",
+    'synonymsOnTheFirstTenPages': "NOT YET DONE: his 23:54 ET rule adds 'a very similar synonym'; the ten earlier pages still count the word's own forms only"}
 out['note'] = out['note'].replace('PROPOSED order; the rule is his.', 'The rule, the verses kept off, and the order are all approved by him: see approvals.')
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

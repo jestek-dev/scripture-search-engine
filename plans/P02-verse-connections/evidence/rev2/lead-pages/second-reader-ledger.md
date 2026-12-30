@@ -81,3 +81,33 @@ Not reviewed by the reader: the pages after the round-3 moves.
 
 Jesse's answer on the card (2026-12-29, 19:54 ET): "Keep these five off". Job 3:11, Job 10:18, Job 11:20 stay off
 `giving up`; Jeremiah 30:12 and Proverbs 23:35 stay off `being hurt`. Every other verse that holds a word shows.
+
+## Round 5 (2026-12-30): the reader as the theological critic Jesse asked for
+
+Jesse, 2026-12-29 23:54 ET: "have a separate critical subagent theologically verify every choice you're making." Same
+reader (fresh context at its start, Opus, changes no file), now with that brief. Material: `critic-round5-material.md`
+(drafts as they stood before this round) and `../crisis-rows-3/pages-rendered.md`.
+
+| Item | Finding | Severity | Outcome |
+|---|---|---|---|
+| `stillbirth` | Job 3:16-19: the same speech as Job 3:11, which Jesse keeps off; praises death as rest to a grieving parent | blocker | Taken: Job 3:16 kept off `stillbirth` and `miscarriage` |
+| `raped` | Deuteronomy 22:25-27 should stop at 26 (27 rests her innocence on her cry) | change | Taken |
+| `raped` | 2 Samuel 13:11-20 should run to 22 (David's anger; names the act) | change | Taken |
+| `raped` | 2 Samuel 13:32 also prints "forced his sister Tamar" (missed) | change | Taken, hard row |
+| `raped` | Judges 20:4-7 should stop at 5 | change | Taken |
+| `raped` | Lamentations 5:11 directly after Deuteronomy; Zechariah 14:1-3 last, after Isaiah 13:16 | change | Taken |
+| `raped` | Synonyms "ravished", "forces/forced her" count; Song of Solomon 4:9 and forced labour do not; "humbled her" rightly not counted, record that Genesis 34:2 was considered | verified | Recorded in `notForms` |
+| all three | Verses barred for the family's sentences show on the single word: say so openly | record | Recorded in each page's `notes` |
+| `miscarriage` | Genesis 31:38 "cast their young" (missed) | change | Taken, plain |
+| `miscarriage` | Exodus 23:25-26 should be 23:23-26; Hosea 9:11-14 should be 9:13-14, last | change | Taken |
+| both | 1 Corinthians 15:8 "the child born at the wrong time" (missed); show 15:8-10 | change | Taken, plain on both |
+| `stillbirth` | "untimely birth" is a very similar synonym; Ecclesiastes 6:3-5 and Psalm 58:6-8 right | verified | |
+| K1 | Galatians 5:1 is about the yoke of the law, not addiction: off; Romans 7:24-25 before 8:2; 1 Corinthians 6:12 below 10:13 | change | Taken |
+| K2 | End on 1 Corinthians 10:13 | optional | Taken |
+| K3 | End on Philippians 1:6 | change | Taken |
+| J11 | Stopping at 1 Corinthians 7:15 does not distort; drop Genesis 2:24 | verified; optional | Not taken (Genesis 2:24 stays) |
+| L2 | Philippians 1:21-24 restores Paul's balance; do not add 25 | verified | |
+| K6, N4, N2 | Removals right | verified | |
+| T1, T2, T3, G1 join, bars | Final forms | verified | |
+
+The reader has not re-read the three word pages or K1, K2, K3 after these changes were applied.

@@ -262,12 +262,11 @@
    "passages": [
     "Hebrews 4:15-16",
     "John 8:36",
-    "1 Corinthians 6:12",
     "Romans 6:17-18",
-    "Romans 8:2",
-    "Galatians 5:1",
-    "1 Corinthians 10:13",
     "Romans 7:24-25",
+    "Romans 8:2",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:12",
     "Titus 2:11-12",
     "Matthew 26:41"
    ],
@@ -294,10 +293,10 @@
     "1 Corinthians 6:12",
     "1 Thessalonians 4:3-5",
     "2 Timothy 2:22",
-    "1 Corinthians 10:13",
     "1 Corinthians 6:18-20",
     "Job 31:1",
-    "Psalms 101:3"
+    "Psalms 101:3",
+    "1 Corinthians 10:13"
    ],
    "new": [],
    "searches": [
@@ -318,9 +317,9 @@
     "1 John 1:9",
     "Psalms 51:10-12",
     "Galatians 6:1-2",
-    "Philippians 1:6",
     "James 5:16",
-    "Romans 7:24-25"
+    "Romans 7:24-25",
+    "Philippians 1:6"
    ],
    "new": [],
    "searches": [
@@ -1381,7 +1380,7 @@
   }
  },
  "amended": {
-  "status": "PROPOSED 2026-12-30, not approved",
+  "status": "APPROVED by Jesse 2026-12-29 23:54 ET ('I approve these and all future decisions that you are going to make on scripture - word/phrase connections', with a separate critical subagent verifying every choice). Final forms verified by the theological critic, round 5, 2026-12-30; its three further changes (K1, K2, K3) were taken under that standing approval.",
   "source": "the build thread's second refuting read (/mnt/project-files/plans/P01-a-plus-engine/evidence/build/crisis-pages-refuting-read-2.md)",
   "before": {
    "J11": [
@@ -1478,9 +1477,9 @@
   "why": {
    "J11": "1 Corinthians 7 stops at verse 15 ('God has called us in peace'): verse 16 is read in opposite ways and is the line used to keep a spouse in danger. Matthew 5:31-32 comes off: it is mostly the remarriage saying, which this page's own rule keeps to the study page, and Matthew 19:3-9 already gives the teaching and the exception. NOT taken: Proverbs 27:12 fourth. Jesse limited it to abuse happening now, and his doc for J7 says that beside a leave search it would answer 'go'; the same holds here. The main doubt (a wife in danger reads the teaching) was put to Jesse as decision 2 in those words and he answered yes.",
    "L2": "Philippians 1:21-24: the cut stopped one verse before 'Yet to remain in the flesh is more needful for your sake'. Paul weighs both; the page showed only the half that calls death better.",
-   "K1": "order only: mercy and freedom first (Hebrews 4:15-16, John 8:36). 1 Corinthians 6:12 opened the page with a slogan Paul is answering and a resolve the reader has already failed.",
-   "K2": "order only: Hebrews 4:15-16, John 8:36, 1 John 1:9 first. Forgiveness stood tenth of ten, after five commands or vows.",
-   "K3": "order only: Micah 7:8, Lamentations 3:21-23, Hebrews 4:15-16 first. `relapse` and `i relapsed` are also said of a cancer or a depression that returns; 'if we confess our sins' stood second.",
+   "K1": "order only: mercy and freedom first (Hebrews 4:15-16, John 8:36). 1 Corinthians 6:12 opened the page with a slogan Paul is answering and a resolve the reader has already failed. Round 5 (theological critic): Galatians 5:1 comes off, because in its place it speaks of the yoke of the law, not of addiction; Romans 7:24-25 stands directly before its answer, Romans 8:2; 1 Corinthians 6:12 moves below 10:13.",
+   "K2": "order only: Hebrews 4:15-16, John 8:36, 1 John 1:9 first. Forgiveness stood tenth of ten, after five commands or vows. Round 5: the page ends on 1 Corinthians 10:13 (the way of escape), not on a vow.",
+   "K3": "order only: Micah 7:8, Lamentations 3:21-23, Hebrews 4:15-16 first. `relapse` and `i relapsed` are also said of a cancer or a depression that returns; 'if we confess our sins' stood second. Round 5: Philippians 1:6 closes the page, which had ended on 'with the flesh, sin's law'.",
    "K6": "Lamentations 3:21-23 off: 'we are not consumed' beside a death reads as mercy kept us and not him. It was taken off page C for this, and K6 follows page C.",
    "N4": "Lamentations 3:21-23 off, for the same reason, under 'why did God take'.",
    "N2": "2 Samuel 12:22-23 off: nobody on this page asks where the child is; they would read a father who stops mourning, in a chapter where the child dies for the father's sin. It stays last on N3, where the question calls for it."

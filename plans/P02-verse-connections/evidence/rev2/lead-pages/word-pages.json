@@ -1040,14 +1040,13 @@
    "word": "\\baddict(ed|ion|ions|s)?\\b",
    "leadFrom": "K1",
    "lead": [
-    "1 Corinthians 6:12",
     "Hebrews 4:15-16",
     "John 8:36",
     "Romans 6:17-18",
-    "Romans 8:2",
-    "Galatians 5:1",
-    "1 Corinthians 10:13",
     "Romans 7:24-25",
+    "Romans 8:2",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:12",
     "Titus 2:11-12",
     "Matthew 26:41"
    ],
@@ -1061,14 +1060,162 @@
    "last": [],
    "off": {},
    "reasons": {}
+  },
+  {
+   "q": "raped",
+   "batch": 1,
+   "word": "\\brap(e|ed|es|ing)\\b|\\bravished\\b(?! my heart)|forces her and lies|forced her and lay|forced his sister",
+   "leadFrom": "DS",
+   "lead": [
+    "Psalms 10:14",
+    "Psalms 9:9-10",
+    "Psalms 34:18",
+    "Luke 4:18-19",
+    "Psalms 147:3",
+    "Psalms 10:17-18",
+    "Psalms 11:5",
+    "Psalms 56:8",
+    "Psalms 82:3-4",
+    "Psalms 27:10"
+   ],
+   "themeFollow": [],
+   "themeLeftOff": {},
+   "first": [
+    "Deuteronomy 22:25-26",
+    "Lamentations 5:11"
+   ],
+   "lowerPlain": [],
+   "lowerHard": [
+    "2 Samuel 13:11-22",
+    "2 Samuel 13:32",
+    "Judges 20:4-5"
+   ],
+   "last": [
+    "Isaiah 13:16",
+    "Zechariah 14:1-3"
+   ],
+   "off": {},
+   "reasons": {},
+   "synonyms": {
+    "ravished": "Lamentations 5:11, Zechariah 14:2: the same act, in this text's older word",
+    "forces her / forced her / forced his sister": "Deuteronomy 22:25, 2 Samuel 13:14, 13:22, 13:32: the same act, named by its force"
+   },
+   "notForms": {
+    "ravished my heart (Song of Solomon 4:9)": "a lover's praise, a different sense of the word",
+    "forced (labour, tribute)": "a different sense; only the four verses named count",
+    "humbled her (Genesis 34:2, Deuteronomy 21:14, 22:24, 22:29, Ezekiel 22:10)": "considered and not counted: this text uses the phrase for several different acts, in Deuteronomy 22:24 of a woman the law treats as consenting; Genesis 34:2 is widely read as rape and is found by its own words",
+    "abused her (Judges 19:25)": "belongs to the word abused"
+   },
+   "notes": {
+    "Deuteronomy 22:25-26": "first: the law holds her guiltless and likens the act to murder. Stops before verse 27, which rests her innocence on her having cried out; many victims could not",
+    "2 Samuel 13:11-22": "the wrong told whole, with her protest, her grief, and David's anger; ends on the verse that names what was done",
+    "Judges 20:4-5": "stops before the dismemberment, told by the man who himself put her out",
+    "Zechariah 14:1-3": "last: the page closes on the LORD going out to fight those nations",
+    "bars": "Judges 20:5 and Isaiah 13:16 are barred for the sentences of this family (first batch); on the single word they show, low, by his word rule, as 1 Corinthians 3:20 does on `worthless`"
+   }
+  },
+  {
+   "q": "miscarriage",
+   "batch": 2,
+   "word": "\\bmiscarr|cast their young|born at the wrong time|untimely birth",
+   "leadFrom": "N2",
+   "lead": [
+    "Psalms 34:18",
+    "Revelation 21:4",
+    "John 11:35",
+    "Romans 8:26",
+    "Psalms 139:13-14",
+    "Matthew 19:14",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8"
+   ],
+   "themeFollow": [],
+   "themeLeftOff": {},
+   "first": [],
+   "lowerPlain": [
+    "Genesis 31:38",
+    "Job 21:10",
+    "1 Corinthians 15:8-10"
+   ],
+   "lowerHard": [
+    "Exodus 23:23-26"
+   ],
+   "last": [
+    "Hosea 9:13-14"
+   ],
+   "off": {
+    "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
+   },
+   "reasons": {},
+   "synonyms": {
+    "cast their young": "Genesis 31:38: the same Hebrew verb as miscarry, of flocks",
+    "born at the wrong time / untimely birth": "1 Corinthians 15:8, Job 3:16: the word for a birth out of time"
+   },
+   "notForms": {
+    "barren": "a different thing",
+    "gives birth prematurely (Exodus 21:22)": "its meaning is disputed; counting it would take a side"
+   },
+   "notes": {
+    "Exodus 23:23-26": "shown from verse 23 so that it is plainly a promise to Israel entering Canaan, not a verdict on the reader",
+    "Hosea 9:13-14": "last: it names Ephraim, a judgment on a nation; the cut leaves out \"I will bereave them\"",
+    "bars": "Hosea 9:11 is barred for the sentences of this family (second batch); the single word shows 9:13-14, last, by his word rule"
+   }
+  },
+  {
+   "q": "stillbirth",
+   "batch": 2,
+   "word": "\\bstillb|untimely birth|born at the wrong time",
+   "leadFrom": "N2",
+   "lead": [
+    "Psalms 34:18",
+    "Revelation 21:4",
+    "John 11:35",
+    "Romans 8:26",
+    "Psalms 139:13-14",
+    "Matthew 19:14",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8"
+   ],
+   "themeFollow": [],
+   "themeLeftOff": {},
+   "first": [],
+   "lowerPlain": [
+    "1 Corinthians 15:8-10"
+   ],
+   "lowerHard": [
+    "Ecclesiastes 6:3-5"
+   ],
+   "last": [
+    "Psalms 58:6-8"
+   ],
+   "off": {
+    "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
+   },
+   "reasons": {},
+   "synonyms": {
+    "stillborn": "Psalm 58:8, Ecclesiastes 6:3: the form this text prints",
+    "untimely birth / born at the wrong time": "Job 3:16, 1 Corinthians 15:8: the same Hebrew word as stillborn, and its Greek counterpart"
+   },
+   "notForms": {
+    "Numbers 12:12": "a description, no such word",
+    "gives birth prematurely (Exodus 21:22)": "its meaning is disputed; counting it would take a side"
+   },
+   "notes": {
+    "Ecclesiastes 6:3-5": "the cut keeps \"this one has rest\"; a comparison, not a wish for death",
+    "Psalms 58:6-8": "last: the curse is on violent rulers, not on the child",
+    "bars": "Ecclesiastes 6:3 and Psalm 58:8 are barred for the sentences of this family (second batch); the single word shows them, low, by his word rule"
+   }
   }
  ],
  "approvals": {
-  "rule": "Jesse, 2026-12-29 19:16 ET (his notes and message)",
+  "rule": "Jesse, 2026-12-29 19:16 ET (his notes and message); restated 23:54 ET with 'or a very similar synonym'",
   "off": "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
   "order": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
   "addiction": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
-  "leads": "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1) 2026-12-29 22:33 ET 'Agree to all'",
-  "open": "whether `raped`, `miscarriage`, `stillbirth` stay chosen-passages-only (card)"
+  "leads": "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1, N2) 2026-12-29 22:33 ET 'Agree to all'; K1 and N2 as amended, approved 23:54 ET",
+  "raped, miscarriage, stillbirth": "decided under Jesse's standing approval of 2026-12-29 23:54 ET; verified by the theological critic, round 5. The card that asked whether they stay chosen-passages-only was withdrawn: his restated rule names no exception. Job 3:16 is the one verse kept off, for the reason he gave for Job 3:11.",
+  "synonymsOnTheFirstTenPages": "NOT YET DONE: his 23:54 ET rule adds 'a very similar synonym'; the ten earlier pages still count the word's own forms only"
  }
 }

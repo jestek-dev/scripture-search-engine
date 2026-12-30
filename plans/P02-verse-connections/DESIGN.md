@@ -3987,7 +3987,7 @@ page of more than ten passages, and L2 (a terminal illness) had eleven.
 decision 10 of this batch, and his document says so on the page. The check
 was re-run after the change (Problems: 0).
 
-**A third, small batch, proposed and not yet answered (2026-12-30).** The build thread handed over four kinds of
+**A third, small batch, proposed 2026-12-30, approved the same night (next paragraph) (2026-12-30).** The build thread handed over four kinds of
 search that are crisis worded or touch the approved pages. Drawn up in `evidence/rev2/crisis-rows-3/` (its README maps
 each claim to its command): page T1 for `throw yourself down` (Matthew 4:5-7, Luke 4:9-12, Deuteronomy 6:16,
 Psalm 34:18; Psalm 91:11-12 barred), page T2 for `curse god and die` (Job 2:7-10, Psalm 34:18, Job 1:20-22,
@@ -4000,6 +4000,29 @@ Exodus 21:22-25 touches a held subject and stays because it prints the phrase; `
 Nothing in this batch is approved. Also that night: page J6 and the words `divorce`, `divorced` joined the guard family
 of chance matches for questions about leaving and divorce, because the build refuses a fixed page with no guard family;
 no page changed.
+
+**Answered by Jesse, 2026-12-29 23:54 ET, and a standing approval.** His words: "I approve these and all future
+decisions that you are going to make on scripture - word/phrase connections. Please, as you're doing this have a
+separate critical subagent theologically verify every choice you're making. The goal is to always connect the proper
+word/phrase with the best theological fit(s). Scriptural integrity and theological soundness is absolute priority but
+also consider the state of the person potentially searching that and what God would say to them through His word.
+Proper interpretation is key. Once again, keep phrases curated and include very similar verses containing exact
+phrasing if it's in the Bible as secondary choices. For single words, do the proper prioritization but include
+everything that contains that word or a very similar synonym for it." What this settles: the third batch above and the
+eight changes to second-set pages (`evidence/rev2/crisis-rows-2/pages-amended.json`) are approved. From here word,
+phrase and passage choices are decided in this plan without a question to him, and each is verified by a separate
+critical reader whose rounds are kept in the ledgers; results are reported to him. Single-word pages now also count a
+very similar synonym. Not changed by this: the subjects on hold, his approval of the final theme list before the
+reading, merging and releasing.
+
+**First use of it, the same night.** The theological critic (round 5, `evidence/rev2/lead-pages/second-reader-ledger.md`)
+verified the third batch and the eight changed pages in final form and asked for three more changes, taken: on K1
+Galatians 5:1 comes off (in its place it speaks of the yoke of the law, not of addiction) and the order is mended; K2
+ends on 1 Corinthians 10:13; K3 ends on Philippians 1:6. `raped`, `miscarriage` and `stillbirth` became word pages
+(`evidence/rev2/lead-pages/word-pages.json`): the approved comfort page first, then every verse that prints the word or
+a very similar synonym, each in the extent the critic verified; the card that asked whether they should stay
+chosen-passages-only was withdrawn. One verse is kept off, Job 3:16, on the critic's blocker: it is the same speech as
+Job 3:11, which he keeps off. Still to do: very similar synonyms for the ten earlier word pages.
 
 **Follow lists for the nine bare-word pages (2026-12-29, proposed, with
 Jesse).** P01's review of its Release A plan found that word matches which
