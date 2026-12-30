@@ -149,7 +149,8 @@ tag. Record the merge commit SHA — it is the commit being tagged.
       asset, downloaded with a token), `SMOKE_DESCRIPTOR_PATH` (the minted
       descriptor), `SMOKE_ENGINE_SPEC` (an `npm pack` tarball of the merge
       commit), and `SMOKE_COMMITTED_DESCRIPTOR_PATH`
-      (`artifacts/content-artifact.json` from the merged checkout). It must
+      (`artifacts/content-artifact.json` from the merged checkout). The whole
+      command is in `plans/P01-a-plus-engine/HANDOFF.md`, release step 7. It must
       print `SMOKE PASS` including the committed-descriptor cross-check line.
 - [ ] Contract tests green on the merge commit:
       `eval/test/release-contract.test.ts`, `eval/test/consumer-api.test.ts`,

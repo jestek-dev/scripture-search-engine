@@ -11,23 +11,35 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); the pages passed their eighth reading |
-| 6. The fetch, and release preparation | High | IN PROGRESS: round 3 NOT PASS on one test (J16), fixed; Torrey and F1 wait for Jesse |
-| Final sweep | | NOT STARTED |
+| 6. The fetch, and release preparation | High | IN PROGRESS: what is built passes (round 4, 45d35fb); Torrey and F1 wait for Jesse |
+| Final sweep | | Round 1 NOT PASS (45d35fb, both critics); its findings are fixed, round 2 next |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
-**Waiting on Jesse, both by decision card:**
+**Waiting on Jesse. Items 1 and 2 are decision cards; the rest is asked in the closing report:**
 1. A fourth test change (F1, asked 2026-12-29, 21:21 Eastern). Until he answers, `sweep/test/megaSweepWorkflow.test.ts` "reports the terminus precondition met and J43 numbers unmet" fails on this branch, and nothing about it is changed.
 2. Torrey (asked 2026-12-30, 01:58 Eastern): record the file as lost and let the fetch report it instead of stopping on it.
+3. Who signs (release step 3).
+4. E26: the label `Similar words` on two verses of `hopeless` that hold "hope will not be cut off" (Proverbs 23:17-18 and 24:13-14). They say the reverse. A label of their own needs his yes.
+5. S4: the pending fixture `assurance-forgiveness-query` now passes. Counting it as active changes a test's expectation, so it is his.
+6. Isaiah 54:4-6 instead of 54:5-6 on `crisis-j1` and `crisis-j3`, as on the word pages.
+7. What he must be told by name: the thirteen points at the end of `evidence/build/reviews/item5-eighth-reading.md`; Luke 10:19-20 on `crisis-w-being-hurt`; that `crisis-k2` and `crisis-j8` rest partly on the theme Sexual purity, and take no side on what is held; the 55 verses left off and who chose them; and that his rule was written into `docs/DOCTRINAL-BASIS.md` 6.2c and 6.3 (`AMENDMENT-A.md`).
+8. How often a near wording still misses its page (`engine/CHANGELOG.md`, 0.15.0). The crisis ones are with the P02 thread.
+9. The page table holds 1,040,384 of its 1,048,576 bytes (`eval/budgets.json`). The next page needs a larger limit.
 
 ## Jesse's steps to release 0.15.0
 
 Not before the final sweep. Each step needs the one before it. All commands run at the top of the repository, after `npm ci && npm ci --prefix curation --ignore-scripts`.
 
+**What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the last, read the results back to him.
+
 **Before step 3, both open cards must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost. The test of the other card is red until it is answered.
 
-1. **Outside audit.** Give the audit prompt from the closing report to Codex or Google. Its findings are recorded in this log and settled before step 3.
-2. **Branch protection** (once, any time): GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
+1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
+2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: PR_LINK. Red there until step 3, and why:
+   PR_REDS
+   Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
+   Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
 3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. **Who signs is Jesse's to decide, because the documents disagree:** `docs/governance/probe-baseline-review.md` ("Who can sign") asks for a second person who did not write the change; this plan says that he signs; and he signed the last release himself, on 2026-08-29. The baselines are regenerated here once, after the last page changes. Then:
    ```sh
    git fetch origin claude/project-thread-vfila3 && git checkout claude/project-thread-vfila3 && git pull
@@ -54,7 +66,18 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected. The descriptor may say so for 90 days, until 2027-03-29; after that the tests fail until a release is minted.
 5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails. It publishes nothing: the release is a draft.
 6. **Descriptor:** a pull request that replaces `artifacts/content-artifact.json` with the file of that run (artifact `content-artifact-descriptor`), byte for byte. Its text is `docs/descriptor-pr-template.md`, filled in. Merge it and note the merge commit.
-7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes.
+7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes. With the merge commit checked out:
+   ```sh
+   rm -rf /tmp/smoke && mkdir /tmp/smoke &&
+   gh release download v0.15.0 --pattern content.db --dir /tmp/smoke &&
+   gh run download <number of the mint run> --name content-artifact-descriptor --dir /tmp/smoke &&
+   npm pack --workspace engine --pack-destination /tmp/smoke &&
+   SMOKE_DB_PATH=/tmp/smoke/content.db SMOKE_DESCRIPTOR_PATH=/tmp/smoke/content-artifact.json \
+   SMOKE_ENGINE_SPEC=/tmp/smoke/jestek-dev-scripture-engine-0.15.0.tgz \
+   SMOKE_COMMITTED_DESCRIPTOR_PATH=artifacts/content-artifact.json \
+   node .github/scripts/release-smoke.mjs
+   ```
+   It must end in `SMOKE PASS`. All but the two downloads was tried here on 2026-12-30 with the built database; those need the draft.
 8. **Tag that commit,** by its number and not by `origin/main`, which may have moved. From his own machine, because this environment cannot push tags:
    ```sh
    git fetch origin && git tag v0.15.0 <merge commit of step 6> && git push origin v0.15.0

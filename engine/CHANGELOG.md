@@ -56,7 +56,7 @@ version cannot ship.
   opening a v10 artifact's alias table is thrown by `createEngine` rather than read as "no
   aliases": an engine that opened without its pages would answer those searches
   with word matches and say nothing.
-- **What the database that goes with it adds.** 96 pages for 469
+- **What the database that goes with it adds.** 96 pages for 498
   searches: 76 on what people search in distress (despair,
   guilt, God's anger, hell, abuse, grief, marriage, addiction, illness, a child who
   left the faith and more) and on three hard
@@ -65,6 +65,13 @@ version cannot ship.
   after the 0.14.0 database was built, ships for the first time: `virgin birth`,
   `born of a virgin` and `conceived by the holy spirit` lead with Matthew 1 and
   Luke 1.
+- **What a page does not cover.** A page opens for its registered searches and
+  for no other wording, however near. Near wordings made from the registered ones
+  by small changes, many of them ungrammatical, were run on 0.14.0, whose answer
+  they keep: of 3,470, 2,290 show a verse that is barred from the page beside
+  them, 1,693 of those among the first five. On the pages for sentences typed in distress it is
+  1,798 of 2,809, and 1,276 (`docs/rulings/harm-measurements.json`). The natural
+  wordings we found were added; the rest stay as they were.
 - **What did not change.** No weight, cap, tie-break or tokenizer rule. Every
   outcome kind and result field of 0.14.0 is as it was.
 

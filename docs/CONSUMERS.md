@@ -154,6 +154,11 @@ catch it:
     the reader scrolls, or set `rankOptions.limit`, which cuts from the end:
     the first rows are the ones that matter most, and hard verses stand low.
 
+  A page opens only for the exact searches it is registered for. A near wording
+  still gets the ranked list, and on a subject like abuse or despair that list
+  can hold a verse that wounds (counts in `engine/CHANGELOG.md`, 0.15.0). So a
+  page does not lift the display requirements for crisis searches below.
+
   Such a row's reason reads `Chosen for this search`; show its source line as you
   do for any reason. In a merged row, a verse shown only so that its neighbor
   can be read rightly has an empty `reasons` list. `themes()` and `forSong()`

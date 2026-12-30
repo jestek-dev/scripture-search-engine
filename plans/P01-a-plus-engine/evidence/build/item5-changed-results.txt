@@ -1,6 +1,6 @@
 # Changed results
 
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 1695 searches compared, 471 changed; 469 keys registered, 469 with a page in the new database.
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 181157a2. 1741 searches compared, 510 changed; 498 keys registered, 498 with a page in the new database. The audit set: plans/P01-a-plus-engine/evidence/queries-all.txt, 1160 lines.
 
 | Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,25 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | relapse | yes | passages | 1 | 25 to 9 | Micah 7:8; 1 John 1:9; Psalms 51:10-12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
 | cutting myself | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
 | suicide | yes | passages | 1 | 25 to 11 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| grief | yes | passages | 1 | 25 to 236 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| I keep falling into the same sin | yes | passages | 1 | 25 to 9 | Romans 6:23; 1 John 3:8; Romans 5:12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; John 4:10-11; John 4:39 | Luke 10:29-37 |
+| the fall of man | yes | passages | 1 | 25 to 3 | Proverbs 24:16; Proverbs 28:14; Isaiah 31:8 | Genesis 3:1-7; Genesis 3:8-19; Romans 5:12-19 |
+| Abraham sacrificing Isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
+| woman at the well | yes | passages | 1 | 25 to 2 | Genesis 24:43; Genesis 24:16; Judges 14:7 | John 4:5-15; John 4:16-26 |
+| the Last Supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
+| great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
+| I want to kill myself | yes | passages | 1 | 25 to 10 | Acts 7:28; Exodus 4:24; Luke 13:31 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| God hates me | yes | passages | 1 | 25 to 10 | Deuteronomy 16:22; Deuteronomy 30:7; Deuteronomy 12:31 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| my mom died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| why does God allow evil | yes | passages | 1 | 25 to 4 | 2 Timothy 2:9; 1 Samuel 12:25; Exodus 21:13 | Habakkuk 1:13-14; Genesis 50:20; Romans 8:18-21 |
+| how do I know God's will | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
+| how should I treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| why did Jesus have to die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
+| what is the church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
+| divorce | yes | passages | 1 | 25 to 23 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
+| I feel worthless | yes | passages | 1 | 25 to 8 | Psalms 58:9; Zechariah 11:17; Job 15:4 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
 | how should i treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
 | how do i treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
 | how should we treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
@@ -42,6 +61,18 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | what does the bible say about hating your enemies | yes | passages | 1 | 25 to 4 | Matthew 13:28; Exodus 15:9; 1 Samuel 18:23 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
 | i hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
 | can i hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do we treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should i treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should we treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat an enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat my enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| bible verses about treating your enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Psalms 41:5; Job 27:7 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| should i hate my enemy | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| is it wrong to hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
 | repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | repaying evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | do not repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
@@ -50,35 +81,43 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | dont repay evil for evil | yes | passages | 1 | 25 to 5 | Romans 12:19-21; Matthew 5:38-39; Lamentations 3:64-66 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | never repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | what does the bible say about repaying evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repay evil with evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repaying evil with evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| should i repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| should we repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| is it wrong to repay evil for evil | yes | passages | 1 | 25 to 5 | Proverbs 20:22; 1 Thessalonians 5:15; Lamentations 3:64-66 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repaying evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repay evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | the wicked get away with it | yes | passages | 1 | 25 to 4 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
 | why do bad people get away with everything | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
 | why do bad people get away with it | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
 | why do evil people get away with it | yes | passages | 1 | 25 to 4 | Proverbs 20:30; Exodus 33:4; Jeremiah 48:9 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
-| prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| why does god let bad people get away with it | yes | passages | 1 | 25 to 4 | Exodus 32:21; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why does god let evil people get away with it | yes | passages | 1 | 25 to 4 | Exodus 33:4; Exodus 32:7; Exodus 5:19 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why does god let the wicked get away with it | yes | passages | 1 | 25 to 4 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why do evil people get away with everything | yes | passages | 1 | 25 to 4 | Proverbs 20:30; Jeremiah 48:9; Exodus 33:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why do bad people always get away with it | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why does god let bad people get away with everything | yes | passages | 1 | 25 to 4 | Exodus 32:21; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
 | the prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
 | parable of the prodigal son | yes | passages | 1 | 25 to 1 | Numbers 24:15; Numbers 24:3; Ezekiel 17:2 | Luke 15:11-32 |
 | the parable of the prodigal son | yes | passages | 1 | 25 to 1 | Numbers 24:15; Numbers 24:3; Ezekiel 17:2 | Luke 15:11-32 |
 | story of the prodigal son | yes | passages | 1 | 25 to 1 | Mark 13:34; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
 | the story of the prodigal son | yes | passages | 1 | 25 to 1 | Mark 13:34; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
 | what does the bible say about the prodigal son | yes | passages | 1 | 25 to 1 | 2 Kings 4:28; Genesis 9:24; Genesis 30:23 | Luke 15:11-32 |
-| good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; John 4:10-11; John 4:39 | Luke 10:29-37 |
 | the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; John 4:10-11; John 4:39 | Luke 10:29-37 |
 | parable of the good samaritan | yes | passages | 1 | 25 to 1 | Matthew 13:24; Acts 8:25; Numbers 24:15 | Luke 10:29-37 |
 | the parable of the good samaritan | yes | passages | 1 | 25 to 1 | Matthew 13:24; Acts 8:25; Numbers 24:15 | Luke 10:29-37 |
 | story of the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; Luke 16:1; John 4:10-11 | Luke 10:29-37 |
 | the story of the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; Luke 16:1; John 4:10-11 | Luke 10:29-37 |
 | what does the bible say about the good samaritan | yes | passages | 1 | 25 to 1 | Numbers 10:32; 2 Samuel 18:31; Joshua 24:20 | Luke 10:29-37 |
-| great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
 | the great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
 | what is the great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
 | abraham sacrificing isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
 | abraham sacrifices isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
 | the sacrifice of isaac | yes | passages | 1 | 25 to 2 | Genesis 25:5; Genesis 46:1; Genesis 25:19 | Genesis 22:1-14; Hebrews 11:17-19 |
-| the fall of man | yes | passages | 1 | 25 to 3 | Proverbs 24:16; Proverbs 28:14; Isaiah 31:8 | Genesis 3:1-7; Genesis 3:8-19; Romans 5:12-19 |
 | fall of man | yes | passages | 1 | 25 to 3 | Proverbs 24:16; Proverbs 28:14; Isaiah 31:8 | Genesis 3:1-7; Genesis 3:8-19; Romans 5:12-19 |
 | the last supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
 | last supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
-| woman at the well | yes | passages | 1 | 25 to 2 | Genesis 24:43; Genesis 24:16; Judges 14:7 | John 4:5-15; John 4:16-26 |
 | the woman at the well | yes | passages | 1 | 25 to 2 | Genesis 24:43; Genesis 24:16; Judges 14:7 | John 4:5-15; John 4:16-26 |
 | samaritan woman at the well | yes | passages | 1 | 25 to 2 | John 8:48; Genesis 24:43; John 4:39 | John 4:5-15; John 4:16-26 |
 | why did jesus have to die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
@@ -89,12 +128,16 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | do i need to be good enough for god | yes | passages | 1 | 25 to 4 | 1 John 3:17; Philippians 4:18; Isaiah 40:16 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
 | am i good enough for god | yes | passages | 1 | 25 to 4 | Isaiah 40:16; Nehemiah 5:19; 1 Timothy 4:4 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
 | am i good enough for heaven | yes | passages | 1 | 25 to 4 | Matthew 13:24; Isaiah 30:14; Galatians 1:8 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
-| i keep doing things i know are wrong | yes | passages | 1 | 25 to 6 | Psalms 126:3; Job 42:2; Psalms 59:4 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
-| why do i keep sinning | yes | passages | 1 | 25 to 6 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
-| i keep sinning | yes | passages | 1 | 25 to 6 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
-| why do i keep on sinning | yes | passages | 1 | 25 to 6 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
-| i keep sinning over and over | yes | passages | 1 | 25 to 6 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
-| why do i keep sinning over and over | yes | passages | 1 | 25 to 6 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep doing things i know are wrong | yes | passages | 1 | 25 to 7 | Psalms 126:3; Job 42:2; Psalms 59:4 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep on sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep sinning over and over | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep sinning over and over | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep on sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| what if i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| what should i do if i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
 | what if i cant pay my bills | yes | passages | 1 | 25 to 3 | Luke 10:35; Isaiah 50:1; Job 22:27 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
 | i cant pay my bills | yes | passages | 1 | 25 to 3 | Luke 10:35; Isaiah 50:1; Job 22:27 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
 | afraid we wont be able to pay rent | yes | passages | 1 | 25 to 3 | Job 13:11; Psalms 46:2; Exodus 10:5 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
@@ -102,7 +145,6 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | what do i do when i cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
 | i cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
 | cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
-| what is the church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
 | what is church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
 | how do i know gods will | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
 | how do i know what gods will is | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
@@ -427,7 +469,6 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | will i see my mom in heaven | yes | passages | 1 | 25 to 7 | Psalms 113:6; Job 22:12; Psalms 80:14 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
 | will i see my son in heaven | yes | passages | 1 | 25 to 7 | Psalms 113:6; Mark 13:26; John 6:62 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
 | how to cope with death | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
-| my mom died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
 | my dad died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
 | my mother died | yes | passages | 1 | 25 to 9 | 2 Kings 4:20; Job 10:18; Numbers 25:9 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
 | my father died | yes | passages | 1 | 25 to 9 | John 8:53; John 6:49; 1 Chronicles 24:2 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
@@ -466,8 +507,6 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 169
 | not good enough | yes | passages | 1 | 25 to 8 | Isaiah 30:14; Nehemiah 5:5; Mark 3:27 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
 | being hurt | yes | passages | 1 | 25 to 147 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | Psalms 34:18; Psalms 147:3; Psalms 56:8 |
 | divorced | yes | passages | 1 | 25 to 29 | Mark 10:12; Leviticus 21:7; Matthew 19:9 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
-| divorce | yes | passages | 1 | 25 to 23 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
-| grief | yes | passages | 1 | 25 to 236 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
 | grieving | yes | passages | 1 | 25 to 236 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
 | addiction | yes | passages | 1 | 25 to 12 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
 | raped | yes | passages | 1 | 25 to 17 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
