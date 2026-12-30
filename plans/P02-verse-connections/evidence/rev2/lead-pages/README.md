@@ -1,27 +1,32 @@
 # Follow lists for the nine bare-word lead pages (2026-12-29)
 
-Status: PROPOSED. Second-read (two rounds, PASS). Not yet seen by Jesse. Nothing built.
+Status: the RULE is Jesse's (2026-12-29, 19:16 ET); the ORDER below it is proposed. One question is open with him
+(five held verses). Nothing built.
 
 Why this folder exists. Jesse's rule for a bare word a person may type in pain is: encouraging passages first, then
-scriptures that hold the word. The first drafts listed only what to take off ("leave" lists in `../crisis-rows/pages.json`
-and `../crisis-rows-2/pages.json`, key `leadPages`). The build plan's review (P01, rev 5) found word matches that should
-not follow still standing after those removals, and now shows after a lead only verses on a list (a follow list per
-word). This folder holds those lists. They replace the `leave` and `stay` lists; the leads are unchanged.
+scriptures that hold the word. The first drafts listed only what to take off (`leadPages` in `../crisis-rows/pages.json`
+and `../crisis-rows-2/pages.json`). The build plan's review (P01, rev 5) found word matches that should not follow still
+standing, and proposed showing only listed verses. An allow-list was drawn up here and second-read
+(`follow-lists-v1-allowlist.json`, commit 5bfea6e). Jesse then read it and decided against removing word associations:
+"I don't want to remove word associations. They are just low priority. If someone searches just the word, these are
+included." His rule, across the board: a sentence or question ("I feel worthless") shows the chosen passages only, with
+potentially harmful verses left off; a single word shows the chosen passages first and then every verse that holds the
+word, at lower priority. `word-pages.json` is the nine pages on that rule. It replaces the `leave` and `stay` lists and
+the allow-list; the leads are unchanged.
 
 | Claim | File | Command (from this folder) |
 |---|---|---|
 | What follows each word today, first 25 on both databases, with text | `follow-candidates.txt`, `.json` | `python3 -I follow-candidates.py <repo> > follow-candidates.txt` |
-| The lists: what may follow, in order, and every verse left off with a reason | `follow-lists.json` | hand-written data |
-| Every verse of the World English Bible that holds each word is in the lead, on the follow list or left off; nothing that may follow is barred for the search; every row of today's first 25 is accounted for | `check-follow.txt` (Problems: 0) | `python3 -I check-follow.py <repo> > check-follow.txt` |
-| The nine pages whole, with full text | `pages-rendered.md` | `python3 -I render-pages.py <repo> > pages-rendered.md` |
+| The nine pages: lead, then `themeFollow`, `first`, `lowerPlain`, `lowerHard`, `last`; `off` (held for Jesse, or the phrase rule); the reading note on every verse | `word-pages.json` | `python3 -I build-word-pages.py <repo>` (from `follow-lists-v1-allowlist.json` and the overrides in the script) |
+| Every verse of the World English Bible that holds each word (181) lies inside a shown passage or is in `off`; every following passage holds the word; nothing is shown twice | `check-word-pages.txt` (Problems: 0) | `python3 -I check-word-pages.py <repo> > check-word-pages.txt` |
+| The nine pages whole, with full text | `pages-rendered.md` | `python3 -I render-word-pages.py <repo> > pages-rendered.md` |
 | The second read | `second-reader-ledger.md` | |
 
-What the lists come to: `hopeless` and `not good enough`: nothing follows. `giving up`: Luke 18:1. `worthless`: Acts 4:11,
-Psalm 119:37. `being hurt`: Jeremiah 8:21, Isaiah 11:9, Psalm 40:13-14. `divorced`: Leviticus 22:13, Matthew 19:3-9,
-Malachi 2:13-16. `divorce`: Luke 16:18. `grief`: Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57, Psalm 10:14, Psalm 31:9,
-Job 2:13, Psalm 88:9, Psalm 6:6-9. `grieving`: Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57, 2 Samuel 19:2,
-Zechariah 12:10.
+Held off pending Jesse's answer (card of 2026-12-29): Job 3:11, Job 10:18, Job 11:20 on `giving up`; Jeremiah 30:12 and
+Proverbs 23:35 on `being hurt`. `not good enough` is a phrase that no verse holds and shows the chosen passages only.
+Three passages are shown though the guard table bars them for the family's sentence searches (1 Corinthians 3:20,
+Proverbs 6:12, Zechariah 11:17 on `worthless`): that is his rule.
 
-Not checked: the pages are not built, so nothing here was run through the engine; the "holds the word" patterns are
+Not checked: the reader has not re-read the pages after the round-3 moves; the pages are not built, so nothing here was run through the engine; the "holds the word" patterns are
 regular expressions; they find the same verses in the test and the shipped database (compared 2026-12-29); the
 five batch-1 leads and four batch-2 leads were taken as they stand and not re-read here.

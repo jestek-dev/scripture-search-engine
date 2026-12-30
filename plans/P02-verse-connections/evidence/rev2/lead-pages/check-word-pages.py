@@ -1,0 +1,50 @@
+"""Checks word-pages.json (Jesse's rule: a single word shows every verse that holds it, after the chosen passages).
+ 1. every verse of the World English Bible that holds the word lies inside a passage the page shows, or is in 'off';
+ 2. every passage after the lead holds the word (themeFollow excepted: hand-chosen theme passages);
+ 3. no passage is shown twice and no two shown passages overlap;
+ 4. lists, without failing, the shown passages that the guard table bars for the sentence searches of the same family
+    (shown here by his word rule), and the rows of today's first 25 that do not hold the word and so do not follow.
+Usage (from this folder): python3 -I check-word-pages.py <repo> > check-word-pages.txt"""
+import json, re, sqlite3, sys
+repo = sys.argv[1]
+db = sqlite3.connect(f'file:{repo}/pipeline/output/fixture.db?mode=ro', uri=True)
+verses = db.execute("select k.name,v.chapter,v.verse,v.text from verses v join books k on k.id=v.book_id where v.translation_id=1 order by k.id,v.chapter,v.verse").fetchall()
+def norm(r):
+    m = re.match(r'(.+) (\d+):(\d+)(?:-(\d+))?$', r); return m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))
+def ov(x, y):
+    a, b = norm(x), norm(y); return a[0] == b[0] and a[1] == b[1] and a[2] <= b[3] and b[2] <= a[3]
+def text(ref):
+    b, c, v1, v2 = norm(ref); return ' '.join(t for bb, cc, vv, t in verses if bb == b and cc == c and v1 <= vv <= v2)
+wp = json.load(open('word-pages.json')); cand = json.load(open('follow-candidates.json'))
+gf = {f['id']: f['barred'] for f in json.load(open('../guard-families.json'))['families']}
+first = json.load(open('../crisis-rows/pages.json')); second = json.load(open('../crisis-rows-2/pages.json'))
+groups = {}
+for folder in ('../crisis-rows', '../crisis-rows-2'):
+    for g in json.load(open(folder + '/candidates.json'))['groups']:
+        for q in g['searches']: groups[q] = g
+problems = []; total = 0
+for pg in wp['pages']:
+    q = pg['q']; g = groups[q]; pat = re.compile(pg['word'], re.I)
+    after = pg['themeFollow'] + pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']
+    shown = pg['lead'] + after
+    holders = [f'{b} {ch}:{v}' for b, ch, v, t in verses if pat.search(t)]; total += len(holders)
+    for r in holders:
+        if not any(ov(r, s) for s in shown) and r not in pg['off']: problems.append(f'{q}: {r} holds the word and is neither shown nor in off')
+        if r in pg['off'] and any(ov(r, s) for s in shown): problems.append(f'{q}: {r} is in off but lies inside a shown passage')
+    for r in pg['off']:
+        if r not in holders: problems.append(f'{q}: {r} is in off but does not hold the word')
+    for r in pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']:
+        if not pat.search(text(r)): problems.append(f'{q}: {r} follows but does not hold the word')
+    for i, a in enumerate(shown):
+        for b in shown[i + 1:]:
+            if ov(a, b): problems.append(f'{q}: {a} and {b} overlap')
+    barred = [b for fam in g['guards'] for b in gf.get(fam, [])]
+    barred += [b for a in first['guardAdditions'] if a['family'].replace(' (new family)', '') in g['guards'] or g['id'] in a.get('groups', [a['family']]) or set(a.get('groups', [])) & set(g['guards']) for b in a['passages']]
+    barred += [b for a in second['guardAdditions'] if g['id'] in a['groups'] for b in a['passages']]
+    hit = sorted({r for r in after for b in barred if ov(r, b)})
+    notword = [r['ref'] for r in cand[q]['rows'] if not pat.search(r['text']) and not any(ov(r['ref'], s) for s in shown)]
+    print(f"===== {q}: {len(holders)} verses hold the word; lead {len(pg['lead'])} passages; after the lead {len(after)} passages (theme {len(pg['themeFollow'])}, first {len(pg['first'])}, lower {len(pg['lowerPlain']) + len(pg['lowerHard'])}, last {len(pg['last'])}); off {len(pg['off'])}")
+    print(f"  shown by the word rule though barred for the family's sentence searches ({len(hit)}): {', '.join(hit) or 'none'}")
+    print(f"  today's rows that do not hold the word and do not follow ({len(notword)}): {', '.join(notword) or 'none'}")
+print(f'\nVerses holding a word, all nine pages: {total}\nProblems: {len(problems)}')
+for p in problems: print('  ' + p)

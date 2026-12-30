@@ -45,3 +45,36 @@ abuse and nothing on the page says it does), Malachi 2:13-16 (sides with the wif
 
 Not reviewed by the reader: the five round-2 corrections above (wording and labels only; no verse moved between follow
 and left off after round 2).
+
+## Jesse's answer (2026-12-29, 19:16 ET) and round 3
+
+Jesse read the pages and decided against the allow-list: "I don't want to remove word associations. They are just low
+priority. If someone searches just the word, these are included." His rule: a sentence or question shows the chosen
+passages only; a single word shows them first and then every verse that holds the word, at lower priority. The pages were
+rebuilt on that rule (`word-pages.json`; the allow-list is kept as `follow-lists-v1-allowlist.json`). Inclusion is his
+decision and was not put to the reader again.
+
+Round 3 (same reader, narrow: the order of the lower groups, and whether any shown verse belongs with the verses held
+for Jesse): NOT PASS on the order of five pages; no duplicate, no misstated reference, all six widened passages sound.
+
+| # | Severity | Page | Finding | Outcome |
+|---|---|---|---|---|
+| 1 | MAJOR | `grieving` | Genesis 6:6, Zephaniah 3:18, Isaiah 63:10 sit among plain uses | moved to hard |
+| 2 | MAJOR | `grieving` | 1 Peter 1:3-7 is comforting and sits at row 52 | moved to first |
+| 3 | MAJOR | `being hurt` | Genesis 31:29 (a threat) opens the plain group | moved to hard |
+| 4 | MAJOR | `giving up` | 2 Kings 6:29 | moved to hard |
+| 5 | MAJOR | `divorced` | Jeremiah 3:8 | moved to hard |
+| 6 | MAJOR | `divorce` | Numbers 30:9 third after the lead; Jesse said lowest | moved to last |
+| 7 | MINOR | `being hurt` | Revelation 9:4 to hard; Isaiah 65:25 to the head of plain | done |
+| 8 | MINOR | `divorced` | Mark 10:2-12 as one row in first; Matthew 5:31-32 before Deuteronomy 24:1-4, which is hard | done (Deuteronomy 24:1-4 moved to hard on `divorce` too) |
+| 9 | MINOR | `divorce` | Mark 10:2-9 straight after Luke 16:18 | done |
+| 10 | MINOR | `grieving` | 1 Samuel 20:3, Psalm 95:10 to hard; end on Lamentations 3:31-33 | done |
+| 11 | MINOR | `worthless` | 1 Corinthians 3:20 could be plain | done |
+| 12 | MINOR | `grief` | Ecclesiastes 1:18 to hard | done |
+
+Held for Jesse: the reader named two more verses of the kind already held. Proverbs 23:35 under `being hurt` ("They beat
+me ... I will look for more") was added to the held verses (five in all). Job 13:19 under `giving up` ("then I would hold
+my peace and give up the spirit") was the reader's weaker case, a condition and not a wish; the author left it shown,
+among the hard ones.
+
+Not reviewed by the reader: the pages after the round-3 moves.
