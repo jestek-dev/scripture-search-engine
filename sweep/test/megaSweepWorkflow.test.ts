@@ -1,9 +1,9 @@
 /**
  * MS-6 verification: the workflow is workflow_dispatch-only, fails closed
- * on unmet preconditions (2026-08-30 honest state: the v0.14.0 descriptor
- * is committed so the terminus mint exists, but J43 has still signed
- * nothing), keeps AI grading out of CI, and the precondition CLI exits
- * non-zero with the not-applicable reasons.
+ * on unmet preconditions (the terminus mint exists only while the committed
+ * descriptor is not marked stale, and J43 has still signed nothing), keeps
+ * AI grading out of CI, and the precondition CLI exits non-zero with the
+ * not-applicable reasons.
  */
 import { spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';

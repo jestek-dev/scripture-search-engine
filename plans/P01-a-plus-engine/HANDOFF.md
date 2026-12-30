@@ -8,11 +8,11 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
 | 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again on the final words (8894ed9) |
-| 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
+| 3. The page paths in the engine | High | PASSED (round of 32a9fad, after Jesse's yes to F1) |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); 29 searches and Romans 6:1-2 added since (3c7844e), and the pages passed their ninth and tenth readings |
-| 6. The fetch, and release preparation | High | IN PROGRESS: what is built passes (round 4, 45d35fb); Torrey and F1 wait for Jesse |
-| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey, Jesse's two cards. No blocker or major is open |
+| 6. The fetch, and release preparation | High | PASSED (round 5, 32a9fad); Torrey (6.4, RELEASE) waits for Jesse |
+| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey. F1 is closed since; both confirm on one commit once Torrey is settled |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
@@ -33,7 +33,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 **What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the last, read the results back to him.
 
-**Before step 3, both open cards must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost. The test of the other card is red until it is answered.
+**Before step 3, the open card (Torrey) must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost.
 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
@@ -402,3 +402,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Made** in `sweep/test/megaSweepWorkflow.test.ts`, one test and its title, nothing else. While the committed descriptor has its `stale` block, the precondition must be unmet, for the reason of the version, and the block must hold back a release. Without the block it must be met, as before. Tried on five descriptors: as committed, passes; minted (0.15.0, no block), passes; block removed too early, fails; block left on after the mint, fails; a block that does not hold back a release, fails. The check itself (`sweep/src/preconditions.ts`) is untouched.
 
 **Proof:** sweep 169 passed, type check exit 0. The only red test left on the branch is `gauntlet-machine-report`, which waits for the signatures.
+
+**Reviews of 32a9fad:** Item 3 (`a98a452b6b3544d5c`) **PASS**, all lenses 10, `reviews/item3-recheck-3.md`. Item 6 (`aaf042d368c4e5cbc`), round 5, **PASS**, plan, intent, correctness, security and strength 10, evidence 9, `reviews/item6-round5.md`; Torrey stays open as the RELEASE line 6.4, and its code gets its own review if Jesse says yes. J19 (minor, two sentences from before the answer): **fixed**, one of them the comment at the head of the same test file.
+
+**Next step:** Jesse's answer on Torrey. Then the two sweep critics on that commit, and the outside audit.
