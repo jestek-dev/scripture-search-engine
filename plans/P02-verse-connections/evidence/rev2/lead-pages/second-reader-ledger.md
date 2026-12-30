@@ -78,3 +78,6 @@ my peace and give up the spirit") was the reader's weaker case, a condition and 
 among the hard ones.
 
 Not reviewed by the reader: the pages after the round-3 moves.
+
+Jesse's answer on the card (2026-12-29, 19:54 ET): "Keep these five off". Job 3:11, Job 10:18, Job 11:20 stay off
+`giving up`; Jeremiah 30:12 and Proverbs 23:35 stay off `being hurt`. Every other verse that holds a word shows.

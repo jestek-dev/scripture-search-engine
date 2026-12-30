@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round. Follow lists for the nine bare-word lead pages (what may show after the encouraging passages, replacing the lists of removals) were drawn up the same evening and second-read; he answered that word associations stay at lower priority on single-word searches, the nine pages were rebuilt on his rule, and one question (five held verses) is open with him
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round. Follow lists for the nine bare-word lead pages (what may show after the encouraging passages, replacing the lists of removals) were drawn up the same evening and second-read; he answered that word associations stay at lower priority on single-word searches, the nine pages were rebuilt on his rule, and he chose to keep five verses about wanting to die or being beaten off those pages; the order below the lead is still a proposal
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3996,10 +3996,9 @@ proposed, not his: the verses read and found safe first, then plain uses,
 then hard ones, then any verse he named for the lowest place, with a verse
 that misleads alone shown inside its passage. All 181 verses that hold the
 nine words are shown, except `not good enough`'s Isaiah 30:14 (the phrase
-rule) and five verses held for his answer on a card: Job 3:11, Job 10:18
-and Job 11:20 on `giving up`, Jeremiah 30:12 and Proverbs 23:35 on `being
-hurt` (he approved two of those bars earlier the same day; recommendation:
-keep all five off). Three passages the guard table bars for the self-hatred
+rule) and five verses he chose to keep off on a decision card at 19:54 ET
+("Keep these five off"): Job 3:11, Job 10:18 and Job 11:20 on `giving up`,
+Jeremiah 30:12 and Proverbs 23:35 on `being hurt`. Three passages the guard table bars for the self-hatred
 sentences (1 Corinthians 3:20, Proverbs 6:12, Zechariah 11:17) show on bare
 `worthless` under his rule, so a guard on a word page applies per search,
 not per family. The second reader's third round covered only the order

@@ -1,7 +1,7 @@
 # Follow lists for the nine bare-word lead pages (2026-12-29)
 
-Status: the RULE is Jesse's (2026-12-29, 19:16 ET); the ORDER below it is proposed. One question is open with him
-(five held verses). Nothing built.
+Status: the RULE is Jesse's (2026-12-29, 19:16 ET); the ORDER below it is proposed. He answered the one open question
+the same evening (19:54 ET): the five verses stay off. Nothing built.
 
 Why this folder exists. Jesse's rule for a bare word a person may type in pain is: encouraging passages first, then
 scriptures that hold the word. The first drafts listed only what to take off (`leadPages` in `../crisis-rows/pages.json`
@@ -22,7 +22,7 @@ the allow-list; the leads are unchanged.
 | The nine pages whole, with full text | `pages-rendered.md` | `python3 -I render-word-pages.py <repo> > pages-rendered.md` |
 | The second read | `second-reader-ledger.md` | |
 
-Held off pending Jesse's answer (card of 2026-12-29): Job 3:11, Job 10:18, Job 11:20 on `giving up`; Jeremiah 30:12 and
+Kept off by Jesse's answer on the card of 2026-12-29, 19:54 ET ("Keep these five off"): Job 3:11, Job 10:18, Job 11:20 on `giving up`; Jeremiah 30:12 and
 Proverbs 23:35 on `being hurt`. `not good enough` is a phrase that no verse holds and shows the chosen passages only.
 Three passages are shown though the guard table bars them for the family's sentence searches (1 Corinthians 3:20,
 Proverbs 6:12, Zechariah 11:17 on `worthless`): that is his rule.

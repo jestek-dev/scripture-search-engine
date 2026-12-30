@@ -2,7 +2,7 @@
 a single word shows the chosen passages first and then EVERY verse that holds the word, at lower priority.
 Order after the lead: (1) 'first' = the verses read and chosen as safe (the old follow list, with his additions);
 (2) 'lower' = every other verse that holds the word: plain uses first, hard ones after, each group in Bible order;
-(3) 'last' = verses he named for the lowest place. 'off' = held for his answer, or a phrase with no verse of its own.
+(3) 'last' = verses he named for the lowest place. 'off' = kept off by his answer of 2026-12-29 19:54 ET (five verses), or a phrase with no verse of its own.
 A verse that misleads alone is shown inside its passage ('showAs').
 Usage (from this folder): python3 -I build-word-pages.py <repo>"""
 import json, re, sqlite3, sys
@@ -31,10 +31,10 @@ TO_HARD = {'grieving': ['Genesis 6:6', 'Zephaniah 3:18', 'Isaiah 63:10', '1 Samu
 TO_PLAIN = {'worthless': ['1 Corinthians 3:20']}
 HEAD_PLAIN = {'being hurt': ['Isaiah 65:25'], 'divorce': ['Mark 10:2-9'], 'divorced': ['Matthew 5:31-32']}
 END_HARD = {'grieving': ['Lamentations 3:31-33']}
-OFF = {  # held for his answer on the card of 2026-12-29
- 'giving up': {'Job 3:11': "held for Jesse: 'Why didn't I give up the spirit when my mother bore me?'", 'Job 10:18': "held for Jesse: 'I wish I had given up the spirit'", 'Job 11:20': "held for Jesse: he approved this bar on 2026-12-29; 'Their hope will be the giving up of the spirit'"},
- 'being hurt': {'Jeremiah 30:12': "held for Jesse: he approved this bar on 2026-12-29; 'Your hurt is incurable'",
-                'Proverbs 23:35': "held for Jesse (second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows"},
+OFF = {  # kept off by Jesse's answer on the card of 2026-12-29, 19:54 ET ('Keep these five off')
+ 'giving up': {'Job 3:11': "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'", 'Job 10:18': "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'", 'Job 11:20': "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"},
+ 'being hurt': {'Jeremiah 30:12': "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'",
+                'Proverbs 23:35': "kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows"},
  'not good enough': {'Isaiah 30:14': "a phrase, and no verse holds it; the one verse with 'good enough' is a bar he approved on 2026-12-29"}}
 out = {'note': "Word pages under Jesse's rule of 2026-12-29: a single word (or a phrase that scripture itself holds) shows the chosen passages first, then every verse that holds the word, at lower priority. A sentence or question shows the chosen passages only. PROPOSED order; the rule is his.",
        'order': "lead, then themeFollow, then first, then lower, then last. Nothing that does not hold the word follows.", 'pages': []}

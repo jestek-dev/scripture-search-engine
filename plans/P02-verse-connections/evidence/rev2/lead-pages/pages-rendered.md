@@ -69,9 +69,9 @@ No verse that holds the word follows.
 
 **Not shown**
 
-- **Job 3:11** “Why didn’t I die from the womb? Why didn’t I give up the spirit when my mother bore me? — *held for Jesse: 'Why didn't I give up the spirit when my mother bore me?'*
-- **Job 10:18** “‘Why, then, have you brought me out of the womb? I wish I had given up the spirit, and no eye had seen me. — *held for Jesse: 'I wish I had given up the spirit'*
-- **Job 11:20** But the eyes of the wicked will fail. They will have no way to flee. Their hope will be the giving up of the spirit.” — *held for Jesse: he approved this bar on 2026-12-29; 'Their hope will be the giving up of the spirit'*
+- **Job 3:11** “Why didn’t I die from the womb? Why didn’t I give up the spirit when my mother bore me? — *kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'*
+- **Job 10:18** “‘Why, then, have you brought me out of the womb? I wish I had given up the spirit, and no eye had seen me. — *kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'*
+- **Job 11:20** But the eyes of the wicked will fail. They will have no way to flee. Their hope will be the giving up of the spirit.” — *kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'*
 
 ## `worthless`
 
@@ -177,8 +177,8 @@ No verse that holds the word follows.
 
 **Not shown**
 
-- **Jeremiah 30:12** For the LORD says, “Your hurt is incurable. Your wound is grievous. — *held for Jesse: he approved this bar on 2026-12-29; 'Your hurt is incurable'*
-- **Proverbs 23:35** “They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.” — *held for Jesse (second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows*
+- **Jeremiah 30:12** For the LORD says, “Your hurt is incurable. Your wound is grievous. — *kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'*
+- **Proverbs 23:35** “They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.” — *kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows*
 
 ## `divorced`
 
