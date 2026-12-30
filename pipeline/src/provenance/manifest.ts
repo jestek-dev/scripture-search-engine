@@ -73,6 +73,19 @@ export interface SourceManifest {
    * it must live somewhere that does not roll.
    */
   readonly archiveUrl?: string;
+  /**
+   * Present once upstream has removed the pinned file and no copy was found
+   * where `record` says one was looked for. The checksum stays: it is still
+   * the identity of what we admitted, and a copy that turns up is checked
+   * against it. The fetch reports such a source and goes on, unless the build
+   * reads it (`buildReads`), because a build cannot do without its inputs.
+   */
+  readonly upstreamRemoved?: {
+    /** The day the file was last looked for and not found, YYYY-MM-DD. */
+    readonly lastChecked: string;
+    /** What answered, where else was looked, and what we still hold. */
+    readonly record: string;
+  };
   /** SHA-256 of the exact acquired artifact. */
   readonly sha256: string;
   /**

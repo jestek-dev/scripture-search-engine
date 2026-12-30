@@ -436,6 +436,7 @@ function provenanceGate(budgets: Budgets): GateResult {
   }
 
   const findings: string[] = [];
+  const removed: string[] = [];
   for (const file of files) {
     // listJson returns full paths already.
     const manifest = JSON.parse(readFileSync(file, 'utf8')) as SourceManifest;
@@ -443,6 +444,7 @@ function provenanceGate(budgets: Budgets): GateResult {
     // A manifest with no checksum is declarative — it exists so other sources
     // can express lineage against it (G7), and pins no bytes of its own.
     if (!manifest.sha256) continue;
+    if (manifest.upstreamRemoved) removed.push(manifest.id);
 
     if (!manifest.sourceUrl) {
       findings.push(`${manifest.id}: pins a checksum but records no sourceUrl`);
@@ -536,8 +538,10 @@ function provenanceGate(budgets: Budgets): GateResult {
   return pass(
     'G1-provenance',
     'Provenance',
-    `${files.length} source manifest(s); every checksum names a retrievable file${debt}`,
-    { manifests: files.length, acknowledgedUnarchived: acknowledged.length },
+    `${files.length} source manifest(s); every checksum names a file` +
+      (removed.length > 0 ? `; recorded as removed upstream, no copy held: ${removed.join(', ')}` : ', none recorded as removed') +
+      debt,
+    { manifests: files.length, acknowledgedUnarchived: acknowledged.length, removedUpstream: removed.length },
   );
 }
 

@@ -12,6 +12,10 @@
  * is not the source that record describes, and re-admitting it is a reviewed
  * decision rather than something a build script gets to make.
  *
+ * One kind of source does not stop the run: one whose manifest records that
+ * upstream removed it, and that the build does not read. It is still tried, and
+ * reported when it is not there.
+ *
  * Usage:
  *   npx tsx scripts/fetchSources.ts           # fetch what is missing
  *   npx tsx scripts/fetchSources.ts --force   # re-fetch everything
@@ -26,6 +30,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { buildReads } from '../src/buildInputs.js';
 import { EXPOSITION_SOURCES } from '../src/expositionSources.js';
 import { fingerprintDirectory } from '../src/provenance/contentFingerprint.js';
 import { retrievalUrls, type SourceManifest } from '../src/provenance/manifest.js';
@@ -281,6 +286,8 @@ export interface FetchReport {
    * fallback turns a loud break into a slow drift nobody notices.
    */
   readonly drift: readonly string[];
+  /** Sources recorded as removed upstream, still not found, that the build does not read. */
+  readonly lost: readonly string[];
 }
 
 /** Puts every pinned source into `sources`, from the first address that serves what its manifest pins. */
@@ -298,6 +305,7 @@ export async function fetchAll(
   let cached = 0;
   const failures: string[] = [];
   const drift: string[] = [];
+  const lost: string[] = [];
 
   for (const manifest of manifests) {
     const path = join(sources, fileNameFor(manifest));
@@ -328,6 +336,14 @@ export async function fetchAll(
 
     const selection = await selectCandidate(manifest, fetcher, fingerprintArchiveBytes);
     if (!selection.bytes) {
+      if (manifest.upstreamRemoved && !buildReads(manifest.id)) {
+        say(' not found (recorded as removed upstream; the build does not read it)\n');
+        lost.push(
+          `${manifest.id}: last checked ${manifest.upstreamRemoved.lastChecked}. ${manifest.upstreamRemoved.record}\n` +
+            selection.attempts.map((line) => `      ${line}`).join('\n'),
+        );
+        continue;
+      }
       say(' FAILED\n');
       failures.push(
         `${manifest.id}: no retrieval candidate produced the pinned bytes.\n` +
@@ -361,7 +377,7 @@ export async function fetchAll(
         `${sha256 === manifest.sha256 ? '' : ' — archive repacked upstream, content identical'}\n`,
     );
   }
-  return { fetched, cached, failures, drift };
+  return { fetched, cached, failures, drift, lost };
 }
 
 async function main(): Promise<void> {
@@ -373,7 +389,7 @@ async function main(): Promise<void> {
     // can declare lineage against it (G7).
     .filter((manifest) => manifest.sha256 && manifest.sourceUrl);
 
-  const { fetched, cached, failures, drift } = await fetchAll(manifests, {
+  const { fetched, cached, failures, drift, lost } = await fetchAll(manifests, {
     sources: SOURCES,
     force: process.argv.includes('--force'),
     say: (text) => void process.stdout.write(text),
@@ -387,6 +403,13 @@ async function main(): Promise<void> {
         `${drift.join('\n  ')}\n` +
         'The build is reproducible, but upstream has moved. Re-admitting the current ' +
         'upstream file is a reviewed decision worth making deliberately.\n',
+    );
+  }
+
+  if (lost.length > 0) {
+    process.stdout.write(
+      `\n${lost.length} source(s) are recorded as removed upstream and were not found. ` +
+        `The build does not read them:\n  ${lost.join('\n  ')}\n`,
     );
   }
 

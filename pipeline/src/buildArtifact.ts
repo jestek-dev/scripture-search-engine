@@ -53,6 +53,7 @@ import { buildAliasLayer } from './buildAliasLayer.js';
 import { buildConceptLayer, type ConceptLayerInput } from './buildConceptLayer.js';
 import { buildCorpus, type SqliteDatabase } from './buildCorpus.js';
 import { buildSpellingIndex, type SqliteReadWriteDatabase } from './buildSpellingIndex.js';
+import { buildReads } from './buildInputs.js';
 import { EXPOSITION_SOURCES } from './expositionSources.js';
 import { compileHymnAliases, isHymnPackName } from './importers/aliasImporter.js';
 import { loadAnswerPages } from './loadAnswerPages.js';
@@ -103,7 +104,10 @@ function manifestFor(manifests: ManifestSet, id: string): SourceManifest {
  * parsed rows are in the database, nothing downstream can tell whether they
  * came from the file the licence record describes.
  */
-function readVerified(manifests: ManifestSet, id: string, fileName: string): Buffer {
+export function readVerified(manifests: ManifestSet, id: string, fileName: string): Buffer {
+  if (!buildReads(id)) {
+    throw new Error(`buildArtifact: "${id}" is read here but is not listed in buildInputs.ts`);
+  }
   const manifest = manifestFor(manifests, id);
   const path = join(SOURCES, fileName);
   if (!existsSync(path)) {

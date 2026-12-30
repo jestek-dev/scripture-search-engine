@@ -14,6 +14,9 @@ import { crc32 } from 'node:zlib';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 import { fetchAll, fingerprintArchiveBytes } from '../scripts/fetchSources.js';
+import { readVerified } from '../src/buildArtifact.js';
+import { buildReads } from '../src/buildInputs.js';
+import { EXPOSITION_SOURCES } from '../src/expositionSources.js';
 import type { SourceManifest } from '../src/provenance/manifest.js';
 
 const LIVE = 'https://example.invalid/engwebp_vpl.zip';
@@ -113,7 +116,7 @@ describe('fetching a source pinned by its content', () => {
     expect(sha(repacked)).not.toBe(sha(pinned));
     const said: string[] = [];
     const report = await fetchAll([pinnedAs(pinned)], { sources, fetcher: served({ [LIVE]: repacked, [ARCHIVE]: 500 }), say: (text) => said.push(text) });
-    expect(report).toEqual({ fetched: 1, cached: 0, failures: [], drift: [] });
+    expect(report).toEqual({ fetched: 1, cached: 0, failures: [], lost: [], drift: [] });
     expect(said.join('')).toContain('repacked upstream');
   });
 
@@ -214,4 +217,57 @@ it('goes on to the next source after one that nothing can supply', async () => {
   expect(report.failures).toHaveLength(1);
   expect(existsSync(join(sources, 'gone.txt'))).toBe(false);
   expect(readFileSync(join(sources, 'here.txt'), 'utf8')).toBe('plain text');
+});
+
+describe('a source its manifest records as removed upstream', () => {
+  const GONE = 'https://example.invalid/gone.txt';
+  const text = Buffer.from('plain text');
+  const removed = { lastChecked: '2026-12-29', record: 'The repository is gone.' };
+  const source = (over: Partial<SourceManifest> = {}): SourceManifest => ({
+    id: 'gone', label: 'gone', rightsClass: 'public_domain', licenseRecord: 'x', sourceUrl: GONE,
+    sha256: sha(text), bytes: text.length, maxTier: 'public_distribution', upstreamRemoved: removed, ...over,
+  });
+
+  it('is reported and does not fail the fetch when the build does not read it', async () => {
+    const report = await fetchAll([source()], { sources, fetcher: served({ [GONE]: 404 }) });
+    expect(report.failures).toEqual([]);
+    expect(report.lost).toHaveLength(1);
+    for (const part of ['gone', '2026-12-29', 'The repository is gone.', `${GONE}: HTTP 404`]) expect(report.lost[0]).toContain(part);
+    expect(existsSync(join(sources, 'gone.txt'))).toBe(false);
+  });
+
+  it('still fails the fetch when the build reads it', async () => {
+    const report = await fetchAll([source({ id: 'openbible-sections' })], { sources, fetcher: served({ [GONE]: 404 }) });
+    expect(report.lost).toEqual([]);
+    expect(report.failures).toHaveLength(1);
+  });
+
+  it('is taken when it is there again, and only as the bytes that were pinned', async () => {
+    const other = await fetchAll([source()], { sources, fetcher: served({ [GONE]: Buffer.from('other text') }) });
+    expect(other).toMatchObject({ fetched: 0, failures: [] });
+    expect(other.lost).toHaveLength(1);
+    expect(existsSync(join(sources, 'gone.txt'))).toBe(false);
+    const back = await fetchAll([source()], { sources, fetcher: served({ [GONE]: text }) });
+    expect(back).toMatchObject({ fetched: 1, failures: [], lost: [] });
+  });
+
+  it('is Torrey alone today, and the build reads no such source', () => {
+    const directory = fileURLToPath(new URL('../manifests/', import.meta.url));
+    const marked = readdirSync(directory).filter((name) => name.endsWith('.json'))
+      .map((name) => JSON.parse(readFileSync(join(directory, name), 'utf8')) as SourceManifest)
+      .filter((manifest) => manifest.upstreamRemoved);
+    expect(marked.map((manifest) => manifest.id)).toEqual(['torrey']);
+    expect(marked.filter((manifest) => buildReads(manifest.id))).toEqual([]);
+  });
+  it('cannot be a source the build opens: each of those is listed as a build input, and an unlisted one is refused', () => {
+    const build = readFileSync(fileURLToPath(new URL('../src/buildArtifact.ts', import.meta.url)), 'utf8');
+    const opened = [...build.matchAll(/readVerified\(manifests, (?:'([^']+)'|(spec\.id))/g)];
+    // Every call is one of the two forms, or this test no longer sees them all.
+    expect(opened).toHaveLength(build.match(/readVerified\(/g)!.length - 1);
+    expect(opened.filter((call) => call[2])).toHaveLength(1);
+    const ids = [...opened.flatMap((call) => call[1] ?? []), ...EXPOSITION_SOURCES.map((spec) => spec.id)];
+    expect(ids).toEqual(expect.arrayContaining(['web', 'tsk-text']));
+    expect(ids.filter((id) => !buildReads(id))).toEqual([]);
+    expect(() => readVerified({ sources: [source({ id: 'torrey' })] }, 'torrey', 'topics.jsonl')).toThrow('not listed in buildInputs.ts');
+  });
 });
