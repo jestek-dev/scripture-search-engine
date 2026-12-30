@@ -1,0 +1,138 @@
+{
+ "note": "PROPOSED changes to the 19 approved first-batch pages, from the build thread's extra refuting read (2026-12-29; report: plans/P01-a-plus-engine/evidence/build/crisis-pages-refuting-read.md on branch claude/project-thread-vfila3). pages.json is frozen and is NOT changed; a page changes only when Jesse says yes to its line. Tested by applying all of these to a copy of pages.json and running check-pages.mts on it: amendments-check.txt (all seven matched golden fixtures satisfied; no passage barred; Problems: 1, the source of Psalm 22:24, stated below).",
+ "status": "proposed, put to Jesse 2026-12-29 late evening, not answered",
+ "changes": [
+  {
+   "n": 1,
+   "page": "B",
+   "change": "Matthew 11:28-29 moves from second to fourth",
+   "passages": [
+    "1 Kings 19:4-7",
+    "Psalms 42:5",
+    "Psalms 40:1-3",
+    "Matthew 11:28-29",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "why": "'I will give you rest' read second by someone asking whether suicide sends them to hell can be heard as rest in death; three passages left this page for that reason. It stays, as the only word of Christ on the page."
+  },
+  {
+   "n": 2,
+   "page": "C",
+   "change": "John 11:33-36 leads instead of Psalm 34:18; Lamentations 3:21-23 comes off",
+   "passages": [
+    "John 11:33-36",
+    "Psalms 34:18",
+    "Psalms 147:3",
+    "Matthew 5:4",
+    "2 Corinthians 1:3-4",
+    "Psalms 56:8",
+    "Matthew 11:28-29"
+   ],
+   "why": "Psalm 34:18 ('saves those who have a crushed spirit') first can be read about the one who died; it left page C2 for that reason. 'We are not consumed' (Lamentations 3:22) turns the wrong way for someone whose child or husband did die; it is already absent from C2."
+  },
+  {
+   "n": 3,
+   "page": "D, DS, D2",
+   "change": "Luke 4:18-19 added, fourth on each",
+   "new": [
+    "Luke 4:18-19"
+   ],
+   "why": "The three abuse pages hold no New Testament passage and none that names Christ. Jesus at Nazareth: 'He has sent me to heal the broken hearted ... to deliver those who are crushed'. Hand-chosen already in 'Good news for the poor' (Luke 4:18); Torrey cites it under consolation in affliction."
+  },
+  {
+   "n": 4,
+   "page": "E2",
+   "change": "Psalm 22:24 added directly after Matthew 27:46",
+   "new": [
+    "Psalms 22:24"
+   ],
+   "why": "Matthew 27:46 alone ('why have you forsaken me?') can say God forsook even his Son. Jesus is praying Psalm 22, which answers: 'neither has he hidden his face from him; but when he cried to him, he heard'.",
+   "source": "Torrey does not cite Psalm 22:24 and no theme holds it. The connection rests on the cross-reference set in the shipped database: Matthew 27:46 to Psalm 22:1 (83 votes) and to Hebrews 5:7 (53); Psalm 22:24 to Hebrews 5:7 (25). check-pages.mts reports this as its one problem."
+  },
+  {
+   "n": 5,
+   "page": "E3, F1",
+   "change": "Romans 8:1 becomes Romans 8:1-2",
+   "new": [
+    "Romans 8:1-2"
+   ],
+   "why": "As the World English Bible prints verse 1 it ends 'who don't walk according to the flesh, but according to the Spirit', which a person sure God is punishing them hears as a test they failed. Verse 2 gives the ground: 'the law of the Spirit of life in Christ Jesus made me free'."
+  },
+  {
+   "n": 6,
+   "page": "E4",
+   "change": "Habakkuk 3:17-19 added after Habakkuk 1:2-4; Jeremiah 20:7-9 comes off; Hebrews 4:15-16 added after Psalm 73:21-26",
+   "new": [
+    "Habakkuk 3:17-19"
+   ],
+   "passages": [
+    "Psalms 13:1-6",
+    "Genesis 32:24-30",
+    "Job 23:3-4",
+    "Habakkuk 1:2-4",
+    "Habakkuk 3:17-19",
+    "Psalms 73:21-26",
+    "Hebrews 4:15-16",
+    "Lamentations 3:21-23",
+    "Psalms 34:18"
+   ],
+   "why": "The record says the complaints are shown with their answers; Habakkuk's and Jeremiah's were not. Jeremiah 20:7-9 stops before 'But the LORD is with me' and sits just above his curse on the day he was born (20:14-18). Hebrews 4:15-16 gives the page a word of Christ: a high priest touched with our weaknesses, so we may come boldly."
+  },
+  {
+   "n": 7,
+   "page": "F2",
+   "change": "Mark 3:28-30 becomes Mark 3:22-30",
+   "new": [
+    "Mark 3:22-30"
+   ],
+   "why": "Verse 30 gives the reason ('because they said, He has an unclean spirit') but nothing shown says who 'they' are: the scribes who watched Jesus cast out demons and called it the devil's work (3:22). A frightened reader needs that to see the warning is not about them."
+  },
+  {
+   "n": 8,
+   "page": "I1",
+   "change": "John 10:28-29 becomes John 10:27-29; James 5:19-20 moves from last to fourth, before the first Hebrews warning",
+   "new": [
+    "John 10:27-29"
+   ],
+   "passages": [
+    "Luke 15:11-32",
+    "Luke 15:4-7",
+    "2 Timothy 2:24-26",
+    "James 5:19-20",
+    "Hebrews 6:4-6",
+    "John 10:27-29",
+    "Hebrews 10:26-27",
+    "Philippians 1:6"
+   ],
+   "why": "'They will never perish' had no sign of who 'they' are; verse 27 says: 'My sheep hear my voice'. James 5:19-20 says a wanderer can be turned back and was read only after both warnings. The warnings stay fourth or lower, as he decided."
+  }
+ ],
+ "notSupported": [
+  {
+   "page": "A2",
+   "doubt": "Galatians 6:9 third",
+   "why": "left as it is: his own active fixtures (do-not-lose-heart-give-up-phrasings, pastoral-despair-give-up) expect it in the first results for 'want to give up'"
+  },
+  {
+   "page": "B",
+   "doubt": "`am i going to hell for cutting myself` should move to page A or F1",
+   "why": "left as it is: his answer of 2026-12-29 (question 5, Decision 2B) put the suicide and self-harm versions on their own page that neither condemns nor promises"
+  },
+  {
+   "page": "D, D2",
+   "doubt": "Psalm 11:5: the psalm opens by refusing advice to flee",
+   "why": "left as it is: the verse shown does not mislead, and it says God hates violence"
+  },
+  {
+   "page": "I1",
+   "doubt": "widen Hebrews 6:4-6 to 6:4-9",
+   "why": "left as it is: 6:7-8 is severe, and he decided the extent with open eyes"
+  }
+ ],
+ "recordOnly": [
+  "C2: the 'from' line should also say that Lamentations 3:21-23 is absent and the order differs from page C",
+  "E3: the 'openQuestion' on Hebrews 12:5-6 is answered (it stays off)"
+ ]
+}

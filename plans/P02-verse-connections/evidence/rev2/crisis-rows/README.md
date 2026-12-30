@@ -30,3 +30,5 @@ batch), and `render-pages.py` a folder.
 
 
 **Superseded in part (2026-12-29, evening).** The `leave` and `stay` lists of the five lead pages (`leadPages` in `pages.json`) are replaced by follow lists in `../lead-pages/` (proposed, with Jesse). `pages.json` itself is frozen and unchanged.
+
+**Amendments proposed (2026-12-29, late evening).** The build thread had a fresh reader try to refute the 19 approved pages: nothing serious, twelve minor doubts. `amendments-proposed.json` lists the eight changes this plan supports, the doubts it does not, and the test (`amendments-check.txt`, from a copy of `pages.json` with all eight applied). `pages.json` is frozen and unchanged. With Jesse; not answered.
