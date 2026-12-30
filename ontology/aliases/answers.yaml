@@ -92,6 +92,18 @@ answers:
         - vengeance
       repay no one evil for evil:
         - vengeance
+      repay evil with evil:
+        - vengeance
+      repaying evil with evil:
+        - vengeance
+      should i repay evil for evil:
+        - vengeance
+      should we repay evil for evil:
+        - vengeance
+      repaying evil:
+        - vengeance
+      repay evil:
+        - vengeance
     quotes:
       repay no one evil for evil: Romans 12:17
     passages:
@@ -135,6 +147,7 @@ answers:
       - why does god let the wicked get away with it
       - why do evil people get away with everything
       - why do bad people always get away with it
+      - why does god let bad people get away with everything
     replacesTheme:
       the wicked get away with it:
         - prosperity-of-the-wicked
@@ -421,6 +434,12 @@ answers:
           anchor:
             concept: freedom-from-bondage
             range: Romans 8:2
+      - range: Romans 6:1-2
+        warrant:
+          torrey:
+            topic: Grace
+            point: Not to be abused
+            range: Romans 6:1
       - range: 1 Corinthians 10:13
         warrant:
           anchor:

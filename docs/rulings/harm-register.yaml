@@ -11,7 +11,7 @@ entries:
       verse: Numbers 25:17-18
       position: 1
       why: God's command to Israel to harass and strike the Midianites stands as the answer to how to treat an enemy
-    removes: Luke 6:27, which Luke 6:35 repeats and completes; Exodus 23:4, on bringing back an enemy's ox; and 1 Peter 3:9 on the wordings with `christian`. Matthew 5:43 and 5:44 stand inside the first passage.
+    removes: Luke 6:27, which Luke 6:35 repeats and completes; Luke 6:32, from the same saying, on the wording with `bible verses`; Exodus 23:4, on bringing back an enemy's ox; and 1 Peter 3:9 on the wordings with `christian`. Matthew 5:43 and 5:44 stand inside the first passage.
     subject: Each passage says what to do about an enemy, or about someone who has done wrong.
     readers:
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -107,6 +107,30 @@ entries:
       - key: repay no one evil for evil
         kind: quotes
         reason: These are the opening words of Romans 12:17 in this translation; the first passage holds them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: repay evil with evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: repaying evil with evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: should i repay evil for evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: should we repay evil for evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: repaying evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: repay evil
+        kind: replacesTheme
+        reason: On these wordings the theme's page has Lamentations 3:64-66, a prayer for enemies' ruin, first or second. This page keeps two of the theme's passages as they are and a third widened to the verse the words come from.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: repay evil for evil
         kind: replacesTheme
@@ -549,12 +573,12 @@ entries:
       verse: Hebrews 10:26
       position: 2
       why: "'If we sin willfully ... there remains no more a sacrifice for sins' meets a person who is sorry and wants to stop, with no answer beside it"
-    removes: Romans 6:1 (seventh today), a right verse, whose question ('Shall we continue in sin, that grace may abound?') is answered only in the next one. 1 John 3:6 and 3:9 (eighth and ninth), true warnings that would meet this person without the promise of 1:9 and 2:1 from the same letter.
+    removes: 1 John 3:6 and 3:9 (eighth and ninth), true warnings that would meet this person without the promise of 1:9 and 2:1 from the same letter.
     subject: The theme 'Freedom from bondage' is about sin that holds a person, and release from it in Christ.
     readers:
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    page: It opens with forgiveness for those who confess, lets the struggle be spoken in Romans 7, and answers it at once with what God did in Christ in Romans 8. It neither excuses sin nor leaves a sorry person condemned, and it does not depend on whose state Romans 7 describes.
+    page: It opens with forgiveness for those who confess, lets the struggle be spoken in Romans 7, and answers it at once with what God did in Christ in Romans 8. Only then comes the plain no to anyone who asks whether to go on in sin (Romans 6:1-2). It neither excuses sin nor leaves a sorry person condemned, and it does not depend on whose state Romans 7 describes.
     passages:
       - range: 1 John 1:8-9
         warrant: theme forgiveness-of-sins holds 1 John 1:9
@@ -580,6 +604,12 @@ entries:
         speaker: Paul
         kind: teaching
         extent: "Verses 1, 3 and 4 are added: chapter 7 closes with sin's law, and this is Paul's answer to it. Verse 3 says that God did this, so that 'who don't walk according to the flesh' (verses 1 and 4) is not heard as a condition the reader must meet alone"
+      - range: Romans 6:1-2
+        warrant: 'Torrey, Grace, "Not to be abused": Romans 6:1'
+        point: "'Shall we continue in sin, that grace may abound? May it never be!'"
+        speaker: Paul, answering a question that he puts himself
+        kind: teaching
+        extent: "Verse 2 is added: verse 1 is only the question, and this is its answer. It stops before the verses on baptism"
       - range: 1 Corinthians 10:13
         warrant: theme freedom-from-bondage holds 1 Corinthians 10:13
         point: God is faithful and makes a way of escape from temptation
