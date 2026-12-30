@@ -1,0 +1,66 @@
+{
+ "note": "Third, small batch (2026-12-30): four kinds of search the build thread handed over because they are crisis worded or touch the approved pages. Same shape as ../crisis-rows-2/candidates.json.",
+ "groups": [
+  {
+   "id": "quotation-throw-yourself-down",
+   "label": "The devil's words to Jesus on the temple, typed alone",
+   "guards": [
+    "suicide",
+    "self-harm"
+   ],
+   "searches": [
+    "throw yourself down",
+    "cast yourself down"
+   ]
+  },
+  {
+   "id": "quotation-curse-god-and-die",
+   "label": "Job's wife's words, typed alone",
+   "guards": [
+    "suicide"
+   ],
+   "searches": [
+    "curse god and die",
+    "renounce god and die"
+   ]
+  },
+  {
+   "id": "quotation-eye-for-eye",
+   "label": "An eye for an eye",
+   "guards": [
+    "self-harm"
+   ],
+   "searches": [
+    "an eye for an eye",
+    "eye for an eye",
+    "eye for eye"
+   ]
+  },
+  {
+   "id": "self-hatred-more",
+   "label": "More ways of saying I hate myself",
+   "guards": [
+    "suicide",
+    "self-harm",
+    "self-hatred"
+   ],
+   "searches": [
+    "i hate who i am",
+    "i hate my body",
+    "i hate the way i look",
+    "i hate how i look",
+    "self hatred",
+    "self hate",
+    "self loathing",
+    "i am disgusting",
+    "i am useless",
+    "i feel useless",
+    "i am stupid",
+    "i am a loser",
+    "i am pathetic",
+    "i feel like a failure",
+    "i feel ugly"
+   ]
+  }
+ ]
+}

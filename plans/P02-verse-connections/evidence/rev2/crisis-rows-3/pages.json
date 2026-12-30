@@ -1,0 +1,239 @@
+{
+ "note": "Third, small batch, drawn up 2026-12-30 at the build thread's request: three sayings of scripture that are dangerous when shown as one verse, and fifteen more ways of saying 'I hate myself'. PROPOSED, not approved: Jesse sees these before anything is built.",
+ "pages": [
+  {
+   "id": "T1",
+   "title": "Throw yourself down (the devil's words to Jesus)",
+   "from": "the saying shown inside its own passage, with the answer Jesus gives",
+   "passages": [
+    "Matthew 4:5-7",
+    "Luke 4:9-12",
+    "Deuteronomy 6:16",
+    "Psalms 34:18"
+   ],
+   "new": [
+    "Matthew 4:5-7",
+    "Luke 4:9-12",
+    "Deuteronomy 6:16"
+   ],
+   "searches": [
+    "throw yourself down",
+    "cast yourself down"
+   ],
+   "condition": "Matthew 4:6 and Luke 4:9 are never shown alone: today each stands first as a single verse, the devil's words with no answer. Deuteronomy 6:16 is the verse Jesus quotes. Psalm 91:11-12, the promise the devil misuses, is left off on purpose: beside this search it reads as the devil used it. Psalm 34:18 closes the page, as on T2, so that it does not end on Massah (second reader).",
+   "wordRule": "`throw yourself down` is printed only in Matthew 4:6 and `cast yourself down` only in Luke 4:9; both stand inside the page's passages, so no other verse follows.",
+   "newSource": {
+    "Luke 4:9-12": "cross-reference table: Matthew 4:5 to Luke 4:9 (9 votes), Luke 4:9 to Matthew 4:5-6 (6); it is the same event and prints the saying",
+    "Deuteronomy 6:16": "cross-reference table: Matthew 4:7 to Deuteronomy 6:16 (110 votes); it is the verse Jesus quotes"
+   }
+  },
+  {
+   "id": "T2",
+   "title": "Curse God and die (Job's wife)",
+   "from": "the saying shown inside its own passage, with Job's answer, and how scripture itself sums up Job",
+   "passages": [
+    "Job 2:7-10",
+    "Psalms 34:18",
+    "Job 1:20-22",
+    "James 5:10-11"
+   ],
+   "new": [
+    "Job 2:7-10",
+    "Job 1:20-22",
+    "James 5:10-11"
+   ],
+   "searches": [
+    "curse god and die",
+    "renounce god and die"
+   ],
+   "condition": "Job 2:9 is never shown alone: today it stands first as a single verse. Our text prints 'Renounce God, and die'; no verse prints 'curse God and die', so that search is a sentence and shows the chosen passages only. Psalm 34:18 stands second, straight after Job's reply, for the reader who typed the words in pain; the page ends on 'the Lord is full of compassion and mercy' (order changed on the second reader's finding).",
+   "wordRule": "`renounce god and die` is printed only in Job 2:9, inside the first passage; no other verse follows.",
+   "newSource": {
+    "James 5:10-11": "Torrey cites it; cross-reference table: Job 2:10 to James 5:10-11 (17 votes)",
+    "Job 1:20-22": "Torrey cites it; cross-reference table: Job 2:10 to Job 1:21-22 (24 votes)"
+   }
+  },
+  {
+   "id": "T3",
+   "title": "An eye for an eye",
+   "from": "the saying as Jesus quotes and answers it, then the three places in the law that print it, each in its own passage",
+   "passages": [
+    "Matthew 5:38-42",
+    "Romans 12:17-21",
+    "Leviticus 19:18",
+    "Exodus 21:22-25",
+    "Leviticus 24:19-20",
+    "Deuteronomy 19:16-21"
+   ],
+   "new": [
+    "Matthew 5:38-42",
+    "Romans 12:17-21",
+    "Exodus 21:22-25",
+    "Leviticus 24:19-20",
+    "Deuteronomy 19:16-21"
+   ],
+   "searches": [
+    "an eye for an eye",
+    "eye for an eye",
+    "eye for eye"
+   ],
+   "condition": "A word page under Jesse's word rule: the phrase is printed in four verses (Matthew 5:38; Exodus 21:24, Leviticus 24:20, Deuteronomy 19:21 as 'eye for eye'). Chosen first: Matthew 5:38-42 whole (today verse 38 stands first alone, cut off before 'But I tell you') and Romans 12:17-21. Then every verse that prints it, each inside its passage, in Bible order. The page orders passages; it does not rule on how the law and the saying of Jesus relate. Leviticus 19:18 ('you shall not take vengeance') is the law's own voice beside the three statutes (second reader). Exodus 21:22-25 is a disputed text in another debate and is shown without comment because it prints the phrase.",
+   "lead": [
+    "Matthew 5:38-42",
+    "Romans 12:17-21",
+    "Leviticus 19:18"
+   ],
+   "follows": [
+    "Exodus 21:22-25",
+    "Leviticus 24:19-20",
+    "Deuteronomy 19:16-21"
+   ],
+   "wordForms": [
+    "an eye for an eye",
+    {
+     "form": "eye for eye",
+     "why": "the law prints the phrase without the two small words; Matthew 5:38 quotes it with them"
+    }
+   ],
+   "newSource": {
+    "Leviticus 24:19-20": "prints the phrase; cross-reference table: Matthew 5:38 to Leviticus 24:19-20 (30 votes)",
+    "Exodus 21:22-25": "prints the phrase; Matthew 5:38 to Exodus 21:22-27 (16 votes)",
+    "Deuteronomy 19:16-21": "prints the phrase; Matthew 5:38 to Deuteronomy 19:21 (26 votes)",
+    "Romans 12:17-21": "Torrey cites it; Matthew 5:39 to Romans 12:17-19 (20 votes)"
+   }
+  },
+  {
+   "id": "G1",
+   "title": "I hate myself, I am worthless (fifteen more searches join this approved page)",
+   "from": "approved page G1, passages unchanged",
+   "passages": [
+    "Psalms 139:13-14",
+    "Genesis 1:26-27",
+    "Romans 5:8",
+    "Matthew 10:29-31",
+    "1 John 3:1",
+    "Ephesians 2:10",
+    "Psalms 34:18",
+    "Ephesians 2:4-5"
+   ],
+   "new": [],
+   "searches": [
+    "i hate who i am",
+    "i hate my body",
+    "i hate the way i look",
+    "i hate how i look",
+    "self hatred",
+    "self hate",
+    "self loathing",
+    "i am disgusting",
+    "i am useless",
+    "i feel useless",
+    "i am stupid",
+    "i am a loser",
+    "i am pathetic",
+    "i feel like a failure",
+    "i feel ugly"
+   ],
+   "condition": "A join, not a new page: these searches show page G1 exactly as Jesse approved it. `i hate my life` and `i am a burden` are already on approved page A and stay there."
+  }
+ ],
+ "guardAdditions": [
+  {
+   "family": "more ways of saying I hate myself (new bars, the self-hatred family)",
+   "groups": [
+    "self-hatred-more"
+   ],
+   "passages": [
+    "Psalms 139:21",
+    "Psalms 11:5",
+    "Psalms 5:5",
+    "Psalms 34:21",
+    "Proverbs 12:1",
+    "Jeremiah 51:17",
+    "Job 11:10-12",
+    "Psalms 73:21-22",
+    "Ezekiel 15:5",
+    "Luke 13:7",
+    "Isaiah 14:19",
+    "Romans 3:12",
+    "Revelation 3:16",
+    "Ezekiel 36:31",
+    "Zechariah 11:8",
+    "Proverbs 23:35",
+    "Deuteronomy 28:43",
+    "Ezekiel 32:18",
+    "Ezekiel 20:43",
+    "Ezekiel 16:5",
+    "Titus 3:11",
+    "John 8:21",
+    "Proverbs 15:10",
+    "2 Samuel 13:15",
+    "Ephesians 5:29"
+   ]
+  },
+  {
+   "family": "throw yourself down: other throwing down (new bars)",
+   "groups": [
+    "quotation-throw-yourself-down"
+   ],
+   "passages": [
+    "Jonah 1:12",
+    "2 Kings 9:33",
+    "Luke 4:29",
+    "Psalms 73:18",
+    "Matthew 25:30"
+   ]
+  },
+  {
+   "family": "curse God and die: other sentences of death (new bars)",
+   "groups": [
+    "quotation-curse-god-and-die"
+   ],
+   "passages": [
+    "1 Samuel 14:44",
+    "Isaiah 22:14",
+    "Deuteronomy 17:12",
+    "Proverbs 14:32",
+    "Isaiah 57:1",
+    "Isaiah 65:15",
+    "Judges 13:22"
+   ]
+  },
+  {
+   "family": "an eye for an eye: a chance match (new bar)",
+   "groups": [
+    "quotation-eye-for-eye"
+   ],
+   "passages": [
+    "Deuteronomy 25:12"
+   ]
+  }
+ ],
+ "knownCheckerNotes": "pages-check.txt counts 3 problems, all of one kind: Luke 4:9-12, Deuteronomy 6:16 and Leviticus 24:19-20 are new and Torrey does not cite them. Each has another listed source, recorded under newSource (the cross-reference table in the shipped database, and for Leviticus the phrase itself).",
+ "leftOut": [
+  {
+   "q": "i hate my life",
+   "why": "already answered by approved page A (wanting to die); it stays there"
+  },
+  {
+   "q": "i am a burden",
+   "why": "already answered by approved page A; it stays there"
+  },
+  {
+   "q": "nobody loves me",
+   "why": "not handed over; today its first twelve results are the love-of-God passages on both databases"
+  }
+ ],
+ "joins": [],
+ "leadPages": {
+  "note": "T3 is the one word page of this batch; its lead and follows are on the page entry."
+ },
+ "barsNotOnTodaysPages": [
+  {
+   "group": "quotation-throw-yourself-down",
+   "passage": "Psalms 91:11-12",
+   "why": "the promise the devil misuses; it does not stand on today's pages for these searches, and is barred so that it cannot return as a filler row (second reader)"
+  }
+ ],
+ "secondReader": "Round 4, 2026-12-30: no blocker; four changes asked and all taken (Psalm 34:18 closes T1; T2 reordered; Psalm 91:11-12 barred; thirteen more bars), one minor taken (Leviticus 19:18 on T3). To tell Jesse: Exodus 21:22-25 on T3; `i hate my body` and `i am disgusting` on G1."
+}

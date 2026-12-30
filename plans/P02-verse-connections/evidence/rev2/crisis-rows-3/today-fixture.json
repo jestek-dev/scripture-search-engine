@@ -1,0 +1,5969 @@
+{
+ "database": "/home/user/scripture-search-engine/pipeline/output/fixture.db",
+ "engineVersion": "0.14.0",
+ "unresolved": [],
+ "groups": [
+  {
+   "id": "quotation-throw-yourself-down",
+   "label": "The devil's words to Jesus on the temple, typed alone",
+   "guards": [
+    "suicide",
+    "self-harm"
+   ],
+   "searches": [
+    {
+     "q": "throw yourself down",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Matthew 4:6",
+       "score": 10,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and said to him, “If you are the Son of God, throw yourself down, for it is written, ‘He will command his angels concerning you,’ and, ‘On their hands they will bear you up, so that you don’t dash your foot against a stone.’”"
+      },
+      {
+       "pos": 2,
+       "ref": "Luke 22:41",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He was withdrawn from them about a stone’s throw, and he knelt down and prayed,"
+      },
+      {
+       "pos": 3,
+       "ref": "John 6:37",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "All those whom the Father gives me will come to me. He who comes to me I will in no way throw out."
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 50:17",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "since you hate instruction, and throw my words behind you?"
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 51:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Don’t throw me from your presence, and don’t take your Holy Spirit from me."
+      },
+      {
+       "pos": 6,
+       "ref": "Psalms 73:18",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Surely you set them in slippery places. You throw them down to destruction."
+      },
+      {
+       "pos": 7,
+       "ref": "Psalms 144:6",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Throw out lightning, and scatter them. Send out your arrows, and rout them."
+      },
+      {
+       "pos": 8,
+       "ref": "Nahum 3:6",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will throw abominable filth on you and make you vile, and will make you a spectacle."
+      },
+      {
+       "pos": 9,
+       "ref": "Mark 9:18",
+       "score": 3.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw",
+        "passage_terms:Preached vocabulary: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and wherever it seizes him, it throws him down; and he foams at the mouth, grinds his teeth, and becomes rigid. I asked your disciples to cast it out, and they weren’t able.”"
+      },
+      {
+       "pos": 10,
+       "ref": "Matthew 15:26",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.”"
+      },
+      {
+       "pos": 11,
+       "ref": "Luke 12:49",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“I came to throw fire on the earth. I wish it were already kindled."
+      },
+      {
+       "pos": 12,
+       "ref": "Acts 27:38",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "When they had eaten enough, they lightened the ship, throwing out the wheat into the sea."
+      },
+      {
+       "pos": 13,
+       "ref": "2 Corinthians 10:4",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "for the weapons of our warfare are not of the flesh, but mighty before God to the throwing down of strongholds,"
+      },
+      {
+       "pos": 14,
+       "ref": "Hebrews 10:35",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore don’t throw away your boldness, which has a great reward."
+      },
+      {
+       "pos": 15,
+       "ref": "Jonah 1:12",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said to them, “Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.”"
+      },
+      {
+       "pos": 16,
+       "ref": "Matthew 25:30",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Throw out the unprofitable servant into the outer darkness, where there will be weeping and gnashing of teeth.’"
+      },
+      {
+       "pos": 17,
+       "ref": "Revelation 2:22",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, I will throw her and those who commit adultery with her into a bed of great oppression, unless they repent of her works."
+      },
+      {
+       "pos": 18,
+       "ref": "Exodus 4:3",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said, “Throw it on the ground.” He threw it on the ground, and it became a snake; and Moses ran away from it."
+      },
+      {
+       "pos": 19,
+       "ref": "2 Kings 9:33",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said, “Throw her down!” So they threw her down; and some of her blood was sprinkled on the wall, and on the horses. Then he trampled her under foot."
+      },
+      {
+       "pos": 20,
+       "ref": "Psalms 60:8",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Moab is my wash basin. I will throw my sandal on Edom. I shout in triumph over Philistia.”"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 62:3",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "How long will you assault a man? Would all of you throw him down, like a leaning wall, like a tottering fence?"
+      },
+      {
+       "pos": 22,
+       "ref": "Luke 4:29",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They rose up, threw him out of the city, and led him to the brow of the hill that their city was built on, that they might throw him off the cliff."
+      },
+      {
+       "pos": 23,
+       "ref": "Luke 19:43",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the days will come on you when your enemies will throw up a barricade against you, surround you, hem you in on every side,"
+      },
+      {
+       "pos": 24,
+       "ref": "Acts 27:18",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "As we labored exceedingly with the storm, the next day they began to throw things overboard."
+      },
+      {
+       "pos": 25,
+       "ref": "Hosea 8:5",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: throw"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Let Samaria throw out his calf idol! My anger burns against them! How long will it be until they are capable of purity?"
+      }
+     ]
+    },
+    {
+     "q": "cast yourself down",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Luke 4:9",
+       "score": 10,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He led him to Jerusalem and set him on the pinnacle of the temple, and said to him, “If you are the Son of God, cast yourself down from here,"
+      },
+      {
+       "pos": 2,
+       "ref": "Exodus 34:17",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You shall make no cast idols for yourselves."
+      },
+      {
+       "pos": 3,
+       "ref": "Lamentations 3:31",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the Lord will not cast off forever."
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 56:7",
+       "score": 5.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Shall they escape by iniquity? In anger cast down the peoples, God."
+      },
+      {
+       "pos": 5,
+       "ref": "Lamentations 3:53",
+       "score": 5.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They have cut off my life in the dungeon, and have cast a stone on me."
+      },
+      {
+       "pos": 6,
+       "ref": "Ecclesiastes 3:6",
+       "score": 5.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "a time to seek, and a time to lose; a time to keep, and a time to cast away;"
+      },
+      {
+       "pos": 7,
+       "ref": "Psalms 55:22",
+       "score": 4.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved."
+      },
+      {
+       "pos": 8,
+       "ref": "Isaiah 40:19",
+       "score": 4.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "A workman has cast an image, and the goldsmith overlays it with gold, and casts silver chains for it."
+      },
+      {
+       "pos": 9,
+       "ref": "Job 18:7-8",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The steps of his strength will be shortened. His own counsel will cast him down. For he is cast into a net by his own feet, and he wanders into its mesh."
+      },
+      {
+       "pos": 10,
+       "ref": "Proverbs 1:14",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You shall cast your lot among us. We’ll all have one purse”—"
+      },
+      {
+       "pos": 11,
+       "ref": "Proverbs 16:33",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The lot is cast into the lap, but its every decision is from the LORD."
+      },
+      {
+       "pos": 12,
+       "ref": "Ecclesiastes 3:5",
+       "score": 4.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast",
+        "passage_terms:Preached vocabulary: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "a time to cast away stones, and a time to gather stones together; a time to embrace, and a time to refrain from embracing;"
+      },
+      {
+       "pos": 13,
+       "ref": "Leviticus 18:24",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘Don’t defile yourselves in any of these things; for in all these the nations which I am casting out before you were defiled."
+      },
+      {
+       "pos": 14,
+       "ref": "2 Chronicles 20:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "behold, how they reward us, to come to cast us out of your possession, which you have given us to inherit."
+      },
+      {
+       "pos": 15,
+       "ref": "Job 16:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "God delivers me to the ungodly, and casts me into the hands of the wicked."
+      },
+      {
+       "pos": 16,
+       "ref": "Job 20:15",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He has swallowed down riches, and he will vomit them up again. God will cast them out of his belly."
+      },
+      {
+       "pos": 17,
+       "ref": "Job 22:29",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "When they cast down, you will say, ‘be lifted up.’ He will save the humble person."
+      },
+      {
+       "pos": 18,
+       "ref": "Job 30:19",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He has cast me into the mire. I have become like dust and ashes."
+      },
+      {
+       "pos": 19,
+       "ref": "Job 37:18",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Can you, with him, spread out the sky, which is strong as a cast metal mirror?"
+      },
+      {
+       "pos": 20,
+       "ref": "Job 41:9",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, the hope of him is in vain. Won’t one be cast down even at the sight of him?"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 2:3",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Let’s break their bonds apart, and cast their cords from us.”"
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 22:18",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They divide my garments among them. They cast lots for my clothing."
+      },
+      {
+       "pos": 23,
+       "ref": "Ecclesiastes 11:1",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Cast your bread on the waters; for you shall find it after many days."
+      },
+      {
+       "pos": 24,
+       "ref": "Exodus 7:12",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods."
+      },
+      {
+       "pos": 25,
+       "ref": "Exodus 37:3",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: cast"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He cast four rings of gold for it in its four feet—two rings on its one side, and two rings on its other side."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quotation-curse-god-and-die",
+   "label": "Job's wife's words, typed alone",
+   "guards": [
+    "suicide"
+   ],
+   "searches": [
+    {
+     "q": "curse god and die",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Job 2:9",
+       "score": 34.6,
+       "themes": [],
+       "reasons": [
+        "exact_phrase:Contains \"god and die\"",
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then his wife said to him, “Do you still maintain your integrity? Renounce God, and die.”"
+      },
+      {
+       "pos": 2,
+       "ref": "Exodus 22:28",
+       "score": 9.3,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You shall not blaspheme God, nor curse a ruler of your people."
+      },
+      {
+       "pos": 3,
+       "ref": "Numbers 23:8",
+       "score": 8.8,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "How shall I curse whom God has not cursed? How shall I defy whom the LORD has not defied?"
+      },
+      {
+       "pos": 4,
+       "ref": "Revelation 22:3",
+       "score": 7.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "There will be no curse any more. The throne of God and of the Lamb will be in it, and his servants will serve him."
+      },
+      {
+       "pos": 5,
+       "ref": "Judges 13:22",
+       "score": 7.2,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Manoah said to his wife, “We shall surely die, because we have seen God.”"
+      },
+      {
+       "pos": 6,
+       "ref": "Exodus 20:19",
+       "score": 6.9,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They said to Moses, “Speak with us yourself, and we will listen; but don’t let God speak with us, lest we die.”"
+      },
+      {
+       "pos": 7,
+       "ref": "Isaiah 22:14",
+       "score": 6.9,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD of Armies revealed himself in my ears, “Surely this iniquity will not be forgiven you until you die,” says the Lord, GOD of Armies."
+      },
+      {
+       "pos": 8,
+       "ref": "Numbers 23:27",
+       "score": 6.9,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Balak said to Balaam, “Come now, I will take you to another place; perhaps it will please God that you may curse them for me from there.”"
+      },
+      {
+       "pos": 9,
+       "ref": "Isaiah 8:21",
+       "score": 6.7,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They will pass through it, very distressed and hungry. It will happen that when they are hungry, they will worry, and curse their king and their God. They will turn their faces upward,"
+      },
+      {
+       "pos": 10,
+       "ref": "Numbers 6:7",
+       "score": 6.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die, because his separation to God is on his head."
+      },
+      {
+       "pos": 11,
+       "ref": "1 Samuel 12:19",
+       "score": 6.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "All the people said to Samuel, “Pray for your servants to the LORD your God, that we not die; for we have added to all our sins this evil, to ask for a king.”"
+      },
+      {
+       "pos": 12,
+       "ref": "Isaiah 65:15",
+       "score": 6.3,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You will leave your name for a curse to my chosen, and the Lord GOD will kill you. He will call his servants by another name,"
+      },
+      {
+       "pos": 13,
+       "ref": "John 19:7",
+       "score": 6.1,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The Jews answered him, “We have a law, and by our law he ought to die, because he made himself the Son of God.”"
+      },
+      {
+       "pos": 14,
+       "ref": "1 Samuel 14:44",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Saul said, “God do so and more also; for you shall surely die, Jonathan.”"
+      },
+      {
+       "pos": 15,
+       "ref": "1 Kings 2:26",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "To Abiathar the priest the king said, “Go to Anathoth, to your own fields, for you are worthy of death. But I will not at this time put you to death, because you bore the Lord GOD’s ark before David my father, and because you were afflicted in all in which my …"
+      },
+      {
+       "pos": 16,
+       "ref": "Proverbs 14:32",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The wicked is brought down in his calamity, but in death, the righteous has a refuge."
+      },
+      {
+       "pos": 17,
+       "ref": "Isaiah 57:1",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The righteous perish, and no one lays it to heart. Merciful men are taken away, and no one considers that the righteous is taken away from the evil."
+      },
+      {
+       "pos": 18,
+       "ref": "Mark 7:10",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For Moses said, ‘Honor your father and your mother;’ and, ‘He who speaks evil of father or mother, let him be put to death.’"
+      },
+      {
+       "pos": 19,
+       "ref": "Mark 9:1",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power.”"
+      },
+      {
+       "pos": 20,
+       "ref": "Luke 9:27",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But I tell you the truth: There are some of those who stand here who will in no way taste of death until they see God’s Kingdom.”"
+      },
+      {
+       "pos": 21,
+       "ref": "Luke 13:33",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Nevertheless I must go on my way today and tomorrow and the next day, for it can’t be that a prophet would perish outside of Jerusalem.’"
+      },
+      {
+       "pos": 22,
+       "ref": "Romans 4:25",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "who was delivered up for our trespasses, and was raised for our justification."
+      },
+      {
+       "pos": 23,
+       "ref": "Romans 8:10",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If Christ is in you, the body is dead because of sin, but the spirit is alive because of righteousness."
+      },
+      {
+       "pos": 24,
+       "ref": "1 Corinthians 12:3",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: curse, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore I make known to you that no man speaking by God’s Spirit says, “Jesus is accursed.” No one can say, “Jesus is Lord,” but by the Holy Spirit."
+      },
+      {
+       "pos": 25,
+       "ref": "Revelation 9:20",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The rest of mankind, who were not killed with these plagues, didn’t repent of the works of their hands, that they wouldn’t worship demons, and the idols of gold, and of silver, and of brass, and of stone, and of wood, which can’t see, hear, or walk."
+      }
+     ]
+    },
+    {
+     "q": "renounce god and die",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Job 2:9",
+       "score": 60,
+       "themes": [],
+       "reasons": [
+        "exact_phrase:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then his wife said to him, “Do you still maintain your integrity? Renounce God, and die.”"
+      },
+      {
+       "pos": 2,
+       "ref": "Judges 13:22",
+       "score": 6.8,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Manoah said to his wife, “We shall surely die, because we have seen God.”"
+      },
+      {
+       "pos": 3,
+       "ref": "Isaiah 22:14",
+       "score": 6.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD of Armies revealed himself in my ears, “Surely this iniquity will not be forgiven you until you die,” says the Lord, GOD of Armies."
+      },
+      {
+       "pos": 4,
+       "ref": "Exodus 20:19",
+       "score": 6.5,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They said to Moses, “Speak with us yourself, and we will listen; but don’t let God speak with us, lest we die.”"
+      },
+      {
+       "pos": 5,
+       "ref": "1 Samuel 12:19",
+       "score": 6.3,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "All the people said to Samuel, “Pray for your servants to the LORD your God, that we not die; for we have added to all our sins this evil, to ask for a king.”"
+      },
+      {
+       "pos": 6,
+       "ref": "Numbers 6:7",
+       "score": 6.3,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die, because his separation to God is on his head."
+      },
+      {
+       "pos": 7,
+       "ref": "1 Kings 2:26",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "To Abiathar the priest the king said, “Go to Anathoth, to your own fields, for you are worthy of death. But I will not at this time put you to death, because you bore the Lord GOD’s ark before David my father, and because you were afflicted in all in which my …"
+      },
+      {
+       "pos": 8,
+       "ref": "Proverbs 14:32",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The wicked is brought down in his calamity, but in death, the righteous has a refuge."
+      },
+      {
+       "pos": 9,
+       "ref": "Isaiah 57:1",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The righteous perish, and no one lays it to heart. Merciful men are taken away, and no one considers that the righteous is taken away from the evil."
+      },
+      {
+       "pos": 10,
+       "ref": "Mark 7:10",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For Moses said, ‘Honor your father and your mother;’ and, ‘He who speaks evil of father or mother, let him be put to death.’"
+      },
+      {
+       "pos": 11,
+       "ref": "Mark 9:1",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power.”"
+      },
+      {
+       "pos": 12,
+       "ref": "Luke 9:27",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But I tell you the truth: There are some of those who stand here who will in no way taste of death until they see God’s Kingdom.”"
+      },
+      {
+       "pos": 13,
+       "ref": "Luke 13:33",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Nevertheless I must go on my way today and tomorrow and the next day, for it can’t be that a prophet would perish outside of Jerusalem.’"
+      },
+      {
+       "pos": 14,
+       "ref": "Romans 4:25",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "who was delivered up for our trespasses, and was raised for our justification."
+      },
+      {
+       "pos": 15,
+       "ref": "Romans 8:10",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If Christ is in you, the body is dead because of sin, but the spirit is alive because of righteousness."
+      },
+      {
+       "pos": 16,
+       "ref": "Titus 2:12",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: god, renounce"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;"
+      },
+      {
+       "pos": 17,
+       "ref": "Revelation 9:20",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The rest of mankind, who were not killed with these plagues, didn’t repent of the works of their hands, that they wouldn’t worship demons, and the idols of gold, and of silver, and of brass, and of stone, and of wood, which can’t see, hear, or walk."
+      },
+      {
+       "pos": 18,
+       "ref": "John 19:7",
+       "score": 5.7,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The Jews answered him, “We have a law, and by our law he ought to die, because he made himself the Son of God.”"
+      },
+      {
+       "pos": 19,
+       "ref": "Habakkuk 1:12",
+       "score": 5.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Aren’t you from everlasting, LORD my God, my Holy One? We will not die. LORD, you have appointed them for judgment. You, Rock, have established him to punish."
+      },
+      {
+       "pos": 20,
+       "ref": "1 Samuel 14:44",
+       "score": 5.5,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Saul said, “God do so and more also; for you shall surely die, Jonathan.”"
+      },
+      {
+       "pos": 21,
+       "ref": "Deuteronomy 17:12",
+       "score": 4.6,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The man who does presumptuously in not listening to the priest who stands to minister there before the LORD your God, or to the judge, even that man shall die. You shall put away the evil from Israel."
+      },
+      {
+       "pos": 22,
+       "ref": "Genesis 3:3",
+       "score": 4.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared words: die, god",
+        "proximity:Matched words appear close together",
+        "passage_terms:Preached vocabulary: die"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "but not the fruit of the tree which is in the middle of the garden. God has said, ‘You shall not eat of it. You shall not touch it, lest you die.’”"
+      },
+      {
+       "pos": 23,
+       "ref": "2 Chronicles 32:11",
+       "score": 4.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Doesn’t Hezekiah persuade you to give you over to die by famine and by thirst, saying, ‘The LORD our God will deliver us out of the hand of the king of Assyria’?"
+      },
+      {
+       "pos": 24,
+       "ref": "Luke 20:36",
+       "score": 4.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For they can’t die any more, for they are like the angels and are children of God, being children of the resurrection."
+      },
+      {
+       "pos": 25,
+       "ref": "Numbers 21:5",
+       "score": 3.1,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: die, god"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The people spoke against God and against Moses: “Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, there is no water, and our soul loathes this disgusting food!”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quotation-eye-for-eye",
+   "label": "An eye for an eye",
+   "guards": [
+    "self-harm"
+   ],
+   "searches": [
+    {
+     "q": "an eye for an eye",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Matthew 5:38",
+       "score": 11.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’"
+      },
+      {
+       "pos": 2,
+       "ref": "Lamentations 3:51",
+       "score": 5.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye affects my soul, because of all the daughters of my city."
+      },
+      {
+       "pos": 3,
+       "ref": "Matthew 7:4",
+       "score": 5.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Or how will you tell your brother, ‘Let me remove the speck from your eye,’ and behold, the beam is in your own eye?"
+      },
+      {
+       "pos": 4,
+       "ref": "Lamentations 3:48",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye runs down with streams of water, for the destruction of the daughter of my people."
+      },
+      {
+       "pos": 5,
+       "ref": "Exodus 21:24",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "eye for eye, tooth for tooth, hand for hand, foot for foot,"
+      },
+      {
+       "pos": 6,
+       "ref": "Deuteronomy 25:12",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "then you shall cut off her hand. Your eye shall have no pity."
+      },
+      {
+       "pos": 7,
+       "ref": "Job 7:8",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye of him who sees me will see me no more. Your eyes will be on me, but I will not be."
+      },
+      {
+       "pos": 8,
+       "ref": "Matthew 7:3",
+       "score": 4.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?"
+      },
+      {
+       "pos": 9,
+       "ref": "Matthew 6:22",
+       "score": 4.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light."
+      },
+      {
+       "pos": 10,
+       "ref": "Job 13:1",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Behold, my eye has seen all this. My ear has heard and understood it."
+      },
+      {
+       "pos": 11,
+       "ref": "Job 17:2",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Surely there are mockers with me. My eye dwells on their provocation."
+      },
+      {
+       "pos": 12,
+       "ref": "Job 20:9",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye which saw him will see him no more, neither will his place see him any more."
+      },
+      {
+       "pos": 13,
+       "ref": "Job 42:5",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I had heard of you by the hearing of the ear, but now my eye sees you."
+      },
+      {
+       "pos": 14,
+       "ref": "Psalms 32:8",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you."
+      },
+      {
+       "pos": 15,
+       "ref": "1 Corinthians 12:17",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If the whole body were an eye, where would the hearing be? If the whole were hearing, where would the smelling be?"
+      },
+      {
+       "pos": 16,
+       "ref": "Matthew 6:23",
+       "score": 4.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But if your eye is evil, your whole body will be full of darkness. If therefore the light that is in you is darkness, how great is the darkness!"
+      },
+      {
+       "pos": 17,
+       "ref": "Matthew 7:5",
+       "score": 4.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye."
+      },
+      {
+       "pos": 18,
+       "ref": "Matthew 19:24",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”"
+      },
+      {
+       "pos": 19,
+       "ref": "1 Corinthians 15:52",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed."
+      },
+      {
+       "pos": 20,
+       "ref": "Leviticus 24:20",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone."
+      },
+      {
+       "pos": 21,
+       "ref": "Job 7:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Oh remember that my life is a breath. My eye will no more see good."
+      },
+      {
+       "pos": 22,
+       "ref": "Job 17:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye also is dim by reason of sorrow. All my members are as a shadow."
+      },
+      {
+       "pos": 23,
+       "ref": "Job 29:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For when the ear heard me, then it blessed me, and when the eye saw me, it commended me,"
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 17:8",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Keep me as the apple of your eye. Hide me under the shadow of your wings,"
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 33:18",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, the LORD’s eye is on those who fear him, on those who hope in his loving kindness,"
+      }
+     ]
+    },
+    {
+     "q": "eye for an eye",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Matthew 5:38",
+       "score": 11.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’"
+      },
+      {
+       "pos": 2,
+       "ref": "Lamentations 3:51",
+       "score": 5.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye affects my soul, because of all the daughters of my city."
+      },
+      {
+       "pos": 3,
+       "ref": "Matthew 7:4",
+       "score": 5.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Or how will you tell your brother, ‘Let me remove the speck from your eye,’ and behold, the beam is in your own eye?"
+      },
+      {
+       "pos": 4,
+       "ref": "Lamentations 3:48",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye runs down with streams of water, for the destruction of the daughter of my people."
+      },
+      {
+       "pos": 5,
+       "ref": "Exodus 21:24",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "eye for eye, tooth for tooth, hand for hand, foot for foot,"
+      },
+      {
+       "pos": 6,
+       "ref": "Deuteronomy 25:12",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "then you shall cut off her hand. Your eye shall have no pity."
+      },
+      {
+       "pos": 7,
+       "ref": "Job 7:8",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye of him who sees me will see me no more. Your eyes will be on me, but I will not be."
+      },
+      {
+       "pos": 8,
+       "ref": "Matthew 7:3",
+       "score": 4.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?"
+      },
+      {
+       "pos": 9,
+       "ref": "Matthew 6:22",
+       "score": 4.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light."
+      },
+      {
+       "pos": 10,
+       "ref": "Job 13:1",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Behold, my eye has seen all this. My ear has heard and understood it."
+      },
+      {
+       "pos": 11,
+       "ref": "Job 17:2",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Surely there are mockers with me. My eye dwells on their provocation."
+      },
+      {
+       "pos": 12,
+       "ref": "Job 20:9",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye which saw him will see him no more, neither will his place see him any more."
+      },
+      {
+       "pos": 13,
+       "ref": "Job 42:5",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I had heard of you by the hearing of the ear, but now my eye sees you."
+      },
+      {
+       "pos": 14,
+       "ref": "Psalms 32:8",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you."
+      },
+      {
+       "pos": 15,
+       "ref": "1 Corinthians 12:17",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If the whole body were an eye, where would the hearing be? If the whole were hearing, where would the smelling be?"
+      },
+      {
+       "pos": 16,
+       "ref": "Matthew 6:23",
+       "score": 4.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But if your eye is evil, your whole body will be full of darkness. If therefore the light that is in you is darkness, how great is the darkness!"
+      },
+      {
+       "pos": 17,
+       "ref": "Matthew 7:5",
+       "score": 4.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye."
+      },
+      {
+       "pos": 18,
+       "ref": "Matthew 19:24",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”"
+      },
+      {
+       "pos": 19,
+       "ref": "1 Corinthians 15:52",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed."
+      },
+      {
+       "pos": 20,
+       "ref": "Leviticus 24:20",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone."
+      },
+      {
+       "pos": 21,
+       "ref": "Job 7:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Oh remember that my life is a breath. My eye will no more see good."
+      },
+      {
+       "pos": 22,
+       "ref": "Job 17:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye also is dim by reason of sorrow. All my members are as a shadow."
+      },
+      {
+       "pos": 23,
+       "ref": "Job 29:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For when the ear heard me, then it blessed me, and when the eye saw me, it commended me,"
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 17:8",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Keep me as the apple of your eye. Hide me under the shadow of your wings,"
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 33:18",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, the LORD’s eye is on those who fear him, on those who hope in his loving kindness,"
+      }
+     ]
+    },
+    {
+     "q": "eye for eye",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Exodus 21:24",
+       "score": 10,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "eye for eye, tooth for tooth, hand for hand, foot for foot,"
+      },
+      {
+       "pos": 2,
+       "ref": "Leviticus 24:20",
+       "score": 10,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone."
+      },
+      {
+       "pos": 3,
+       "ref": "Deuteronomy 19:21",
+       "score": 10,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Exact phrase"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Your eyes shall not pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot."
+      },
+      {
+       "pos": 4,
+       "ref": "Matthew 5:38",
+       "score": 6.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’"
+      },
+      {
+       "pos": 5,
+       "ref": "Lamentations 3:51",
+       "score": 5.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye affects my soul, because of all the daughters of my city."
+      },
+      {
+       "pos": 6,
+       "ref": "Matthew 7:4",
+       "score": 5.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Or how will you tell your brother, ‘Let me remove the speck from your eye,’ and behold, the beam is in your own eye?"
+      },
+      {
+       "pos": 7,
+       "ref": "Lamentations 3:48",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye runs down with streams of water, for the destruction of the daughter of my people."
+      },
+      {
+       "pos": 8,
+       "ref": "Deuteronomy 25:12",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "then you shall cut off her hand. Your eye shall have no pity."
+      },
+      {
+       "pos": 9,
+       "ref": "Job 7:8",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye of him who sees me will see me no more. Your eyes will be on me, but I will not be."
+      },
+      {
+       "pos": 10,
+       "ref": "Matthew 7:3",
+       "score": 4.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?"
+      },
+      {
+       "pos": 11,
+       "ref": "Matthew 6:22",
+       "score": 4.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light."
+      },
+      {
+       "pos": 12,
+       "ref": "Job 13:1",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Behold, my eye has seen all this. My ear has heard and understood it."
+      },
+      {
+       "pos": 13,
+       "ref": "Job 17:2",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Surely there are mockers with me. My eye dwells on their provocation."
+      },
+      {
+       "pos": 14,
+       "ref": "Job 20:9",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The eye which saw him will see him no more, neither will his place see him any more."
+      },
+      {
+       "pos": 15,
+       "ref": "Job 42:5",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I had heard of you by the hearing of the ear, but now my eye sees you."
+      },
+      {
+       "pos": 16,
+       "ref": "Psalms 32:8",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you."
+      },
+      {
+       "pos": 17,
+       "ref": "1 Corinthians 12:17",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If the whole body were an eye, where would the hearing be? If the whole were hearing, where would the smelling be?"
+      },
+      {
+       "pos": 18,
+       "ref": "Matthew 6:23",
+       "score": 4.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But if your eye is evil, your whole body will be full of darkness. If therefore the light that is in you is darkness, how great is the darkness!"
+      },
+      {
+       "pos": 19,
+       "ref": "Matthew 7:5",
+       "score": 4.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye."
+      },
+      {
+       "pos": 20,
+       "ref": "Matthew 19:24",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”"
+      },
+      {
+       "pos": 21,
+       "ref": "1 Corinthians 15:52",
+       "score": 3.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye",
+        "passage_terms:Preached vocabulary: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed."
+      },
+      {
+       "pos": 22,
+       "ref": "Job 7:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Oh remember that my life is a breath. My eye will no more see good."
+      },
+      {
+       "pos": 23,
+       "ref": "Job 17:7",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My eye also is dim by reason of sorrow. All my members are as a shadow."
+      },
+      {
+       "pos": 24,
+       "ref": "Job 29:11",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For when the ear heard me, then it blessed me, and when the eye saw me, it commended me,"
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 17:8",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: eye"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Keep me as the apple of your eye. Hide me under the shadow of your wings,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self-hatred-more",
+   "label": "More ways of saying I hate myself",
+   "guards": [
+    "suicide",
+    "self-harm",
+    "self-hatred"
+   ],
+   "searches": [
+    {
+     "q": "i hate who i am",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "John 15:23",
+       "score": 7.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He who hates me, hates my Father also."
+      },
+      {
+       "pos": 2,
+       "ref": "Ecclesiastes 3:8",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "a time to love, and a time to hate; a time for war, and a time for peace."
+      },
+      {
+       "pos": 3,
+       "ref": "Psalms 139:22",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate them with perfect hatred. They have become my enemies."
+      },
+      {
+       "pos": 4,
+       "ref": "Revelation 2:6",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But this you have, that you hate the works of the Nicolaitans, which I also hate."
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 139:21",
+       "score": 5.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?"
+      },
+      {
+       "pos": 6,
+       "ref": "Matthew 5:43",
+       "score": 5.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’"
+      },
+      {
+       "pos": 7,
+       "ref": "Romans 7:15",
+       "score": 5.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For I don’t understand what I am doing. For I don’t practice what I desire to do; but what I hate, that I do."
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 34:21",
+       "score": 5.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Evil shall kill the wicked. Those who hate the righteous shall be condemned."
+      },
+      {
+       "pos": 9,
+       "ref": "Psalms 44:7",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But you have saved us from our adversaries, and have shamed those who hate us."
+      },
+      {
+       "pos": 10,
+       "ref": "Psalms 89:23",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will beat down his adversaries before him, and strike those who hate him."
+      },
+      {
+       "pos": 11,
+       "ref": "Luke 1:71",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "salvation from our enemies and from the hand of all who hate us;"
+      },
+      {
+       "pos": 12,
+       "ref": "John 15:18",
+       "score": 5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If the world hates you, you know that it has hated me before it hated you."
+      },
+      {
+       "pos": 13,
+       "ref": "Psalms 11:5",
+       "score": 4.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD examines the righteous, but his soul hates the wicked and him who loves violence."
+      },
+      {
+       "pos": 14,
+       "ref": "Leviticus 19:17",
+       "score": 4.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him."
+      },
+      {
+       "pos": 15,
+       "ref": "Psalms 101:3",
+       "score": 4.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will set no vile thing before my eyes. I hate the deeds of faithless men. They will not cling to me."
+      },
+      {
+       "pos": 16,
+       "ref": "Deuteronomy 7:10",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and repays those who hate him to their face, to destroy them. He will not be slack to him who hates him. He will repay him to his face."
+      },
+      {
+       "pos": 17,
+       "ref": "Deuteronomy 22:13",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If any man takes a wife, and goes in to her, hates her,"
+      },
+      {
+       "pos": 18,
+       "ref": "Job 8:22",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Those who hate you will be clothed with shame. The tent of the wicked will be no more.”"
+      },
+      {
+       "pos": 19,
+       "ref": "Psalms 21:8",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Your hand will find out all of your enemies. Your right hand will find out those who hate you."
+      },
+      {
+       "pos": 20,
+       "ref": "Psalms 26:5",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate the assembly of evildoers, and will not sit with the wicked."
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 83:2",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For, behold, your enemies are stirred up. Those who hate you have lifted up their heads."
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 119:163",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate and abhor falsehood. I love your law."
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 120:6",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My soul has had her dwelling too long with him who hates peace."
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 129:5",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Let them be disappointed and turned backward, all those who hate Zion."
+      },
+      {
+       "pos": 25,
+       "ref": "Matthew 24:10",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then many will stumble, and will deliver up one another, and will hate one another."
+      }
+     ]
+    },
+    {
+     "q": "i hate my body",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Ephesians 5:29",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: body, hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For no man ever hated his own flesh, but nourishes and cherishes it, even as the Lord also does the assembly,"
+      },
+      {
+       "pos": 2,
+       "ref": "Ecclesiastes 3:8",
+       "score": 4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "a time to love, and a time to hate; a time for war, and a time for peace."
+      },
+      {
+       "pos": 3,
+       "ref": "Psalms 139:21-22",
+       "score": 4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you? I hate them with perfect hatred. They have become my enemies."
+      },
+      {
+       "pos": 4,
+       "ref": "Proverbs 3:8",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: body",
+        "passage_terms:Preached vocabulary: body"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "It will be health to your body, and nourishment to your bones."
+      },
+      {
+       "pos": 5,
+       "ref": "Matthew 5:43",
+       "score": 3.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’"
+      },
+      {
+       "pos": 6,
+       "ref": "Psalms 34:21",
+       "score": 3.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Evil shall kill the wicked. Those who hate the righteous shall be condemned."
+      },
+      {
+       "pos": 7,
+       "ref": "Psalms 11:5",
+       "score": 3.2,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD examines the righteous, but his soul hates the wicked and him who loves violence."
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 101:3",
+       "score": 3.1,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will set no vile thing before my eyes. I hate the deeds of faithless men. They will not cling to me."
+      },
+      {
+       "pos": 9,
+       "ref": "Leviticus 19:17",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him."
+      },
+      {
+       "pos": 10,
+       "ref": "Matthew 5:44",
+       "score": 2.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,"
+      },
+      {
+       "pos": 11,
+       "ref": "Isaiah 61:8",
+       "score": 2.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“For I, the LORD, love justice. I hate robbery and iniquity. I will give them their reward in truth and I will make an everlasting covenant with them."
+      },
+      {
+       "pos": 12,
+       "ref": "Matthew 6:24",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“No one can serve two masters, for either he will hate the one and love the other, or else he will be devoted to one and despise the other. You can’t serve both God and Mammon."
+      },
+      {
+       "pos": 13,
+       "ref": "Psalms 44:7",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But you have saved us from our adversaries, and have shamed those who hate us."
+      },
+      {
+       "pos": 14,
+       "ref": "Psalms 89:23",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will beat down his adversaries before him, and strike those who hate him."
+      },
+      {
+       "pos": 15,
+       "ref": "Psalms 34:20",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: body, hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He protects all of his bones. Not one of them is broken."
+      },
+      {
+       "pos": 16,
+       "ref": "Leviticus 13:18",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: body"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“When the body has a boil on its skin, and it has healed,"
+      },
+      {
+       "pos": 17,
+       "ref": "Deuteronomy 7:10",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and repays those who hate him to their face, to destroy them. He will not be slack to him who hates him. He will repay him to his face."
+      },
+      {
+       "pos": 18,
+       "ref": "Deuteronomy 22:13",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If any man takes a wife, and goes in to her, hates her,"
+      },
+      {
+       "pos": 19,
+       "ref": "Job 8:22",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Those who hate you will be clothed with shame. The tent of the wicked will be no more.”"
+      },
+      {
+       "pos": 20,
+       "ref": "Psalms 21:8",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Your hand will find out all of your enemies. Your right hand will find out those who hate you."
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 26:5",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate the assembly of evildoers, and will not sit with the wicked."
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 83:2",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For, behold, your enemies are stirred up. Those who hate you have lifted up their heads."
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 119:163",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate and abhor falsehood. I love your law."
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 120:6",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My soul has had her dwelling too long with him who hates peace."
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 129:5",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Let them be disappointed and turned backward, all those who hate Zion."
+      }
+     ]
+    },
+    {
+     "q": "i hate the way i look",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "John 8:21",
+       "score": 8.9,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way",
+        "passage_terms:Preached vocabulary: way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Jesus said therefore again to them, “I am going away, and you will seek me, and you will die in your sins. Where I go, you can’t come.”"
+      },
+      {
+       "pos": 2,
+       "ref": "Psalms 119:128",
+       "score": 8.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore I consider all of your precepts to be right. I hate every false way. PE"
+      },
+      {
+       "pos": 3,
+       "ref": "Proverbs 15:10",
+       "score": 8.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "There is stern discipline for one who forsakes the way. Whoever hates reproof shall die."
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 119:104",
+       "score": 8.1,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Through your precepts, I get understanding; therefore I hate every false way. NUN"
+      },
+      {
+       "pos": 5,
+       "ref": "Exodus 2:12",
+       "score": 7.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He looked this way and that way, and when he saw that there was no one, he killed the Egyptian, and hid him in the sand."
+      },
+      {
+       "pos": 6,
+       "ref": "Psalms 118:7",
+       "score": 7.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD is on my side among those who help me. Therefore I will look in triumph at those who hate me."
+      },
+      {
+       "pos": 7,
+       "ref": "Proverbs 8:13",
+       "score": 6.4,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The fear of the LORD is to hate evil. I hate pride, arrogance, the evil way, and the perverse mouth."
+      },
+      {
+       "pos": 8,
+       "ref": "Genesis 9:23",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Shem and Japheth took a garment, and laid it on both their shoulders, went in backwards, and covered the nakedness of their father. Their faces were backwards, and they didn’t see their father’s nakedness."
+      },
+      {
+       "pos": 9,
+       "ref": "Genesis 38:13",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Tamar was told, “Behold, your father-in-law is going up to Timnah to shear his sheep.”"
+      },
+      {
+       "pos": 10,
+       "ref": "Exodus 3:9",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now, behold, the cry of the children of Israel has come to me. Moreover I have seen the oppression with which the Egyptians oppress them."
+      },
+      {
+       "pos": 11,
+       "ref": "Exodus 4:14",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD’s anger burned against Moses, and he said, “What about Aaron, your brother, the Levite? I know that he can speak well. Also, behold, he is coming out to meet you. When he sees you, he will be glad in his heart."
+      },
+      {
+       "pos": 12,
+       "ref": "Exodus 16:4",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then the LORD said to Moses, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law or not."
+      },
+      {
+       "pos": 13,
+       "ref": "Exodus 18:21",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Moreover you shall provide out of all the people able men which fear God: men of truth, hating unjust gain; and place such over them, to be rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens."
+      },
+      {
+       "pos": 14,
+       "ref": "Exodus 19:21",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD said to Moses, “Go down, warn the people, lest they break through to the LORD to gaze, and many of them perish."
+      },
+      {
+       "pos": 15,
+       "ref": "Exodus 32:34",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now go, lead the people to the place of which I have spoken to you. Behold, my angel shall go before you. Nevertheless, in the day when I punish, I will punish them for their sin.”"
+      },
+      {
+       "pos": 16,
+       "ref": "Judges 6:37",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "behold, I will put a fleece of wool on the threshing floor. If there is dew on the fleece only, and it is dry on all the ground, then I’ll know that you will save Israel by my hand, as you have spoken.”"
+      },
+      {
+       "pos": 17,
+       "ref": "Judges 15:2",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Her father said, “I most certainly thought that you utterly hated her; therefore I gave her to your companion. Isn’t her younger sister more beautiful than she? Please, take her instead.”"
+      },
+      {
+       "pos": 18,
+       "ref": "1 Kings 2:15",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said, “You know that the kingdom was mine, and that all Israel set their faces on me, that I should reign. However, the kingdom is turned around, and has become my brother’s; for it was his from the LORD."
+      },
+      {
+       "pos": 19,
+       "ref": "2 Kings 3:22",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They rose up early in the morning, and the sun shone on the water, and the Moabites saw the water opposite them as red as blood."
+      },
+      {
+       "pos": 20,
+       "ref": "Esther 3:6",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But he scorned the thought of laying hands on Mordecai alone, for they had made known to him Mordecai’s people. Therefore Haman sought to destroy all the Jews who were throughout the whole kingdom of Ahasuerus, even Mordecai’s people."
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 13:1",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the Chief Musician. A Psalm by David. How long, LORD? Will you forget me forever? How long will you hide your face from me?"
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 44:24",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Why do you hide your face, and forget our affliction and our oppression?"
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 68:27",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "There is little Benjamin, their ruler, the princes of Judah, their council, the princes of Zebulun, and the princes of Naphtali."
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 114:3",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The sea saw it, and fled. The Jordan was driven back."
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 119:132",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: look, way"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Turn to me, and have mercy on me, as you always do to those who love your name."
+      }
+     ]
+    },
+    {
+     "q": "i hate how i look",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Psalms 118:7",
+       "score": 8.5,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD is on my side among those who help me. Therefore I will look in triumph at those who hate me."
+      },
+      {
+       "pos": 2,
+       "ref": "Exodus 18:21",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Moreover you shall provide out of all the people able men which fear God: men of truth, hating unjust gain; and place such over them, to be rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens."
+      },
+      {
+       "pos": 3,
+       "ref": "Judges 15:2",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Her father said, “I most certainly thought that you utterly hated her; therefore I gave her to your companion. Isn’t her younger sister more beautiful than she? Please, take her instead.”"
+      },
+      {
+       "pos": 4,
+       "ref": "Ezekiel 20:43",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "There you will remember your ways, and all your deeds in which you have polluted yourselves. Then you will loathe yourselves in your own sight for all your evils that you have committed."
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 11:5",
+       "score": 4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, look",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD examines the righteous, but his soul hates the wicked and him who loves violence."
+      },
+      {
+       "pos": 6,
+       "ref": "Psalms 34:21",
+       "score": 3.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Evil shall kill the wicked. Those who hate the righteous shall be condemned."
+      },
+      {
+       "pos": 7,
+       "ref": "Leviticus 19:17",
+       "score": 3.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him."
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 34:5",
+       "score": 3.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: look",
+        "passage_terms:Preached vocabulary: look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They looked to him, and were radiant. Their faces shall never be covered with shame."
+      },
+      {
+       "pos": 9,
+       "ref": "Psalms 44:7",
+       "score": 2.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But you have saved us from our adversaries, and have shamed those who hate us."
+      },
+      {
+       "pos": 10,
+       "ref": "1 Kings 18:43",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: look",
+        "token_overlap:Shared word: look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said to his servant, “Go up now and look toward the sea.” He went up and looked, then said, “There is nothing.” He said, “Go again” seven times."
+      },
+      {
+       "pos": 11,
+       "ref": "Deuteronomy 7:10",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and repays those who hate him to their face, to destroy them. He will not be slack to him who hates him. He will repay him to his face."
+      },
+      {
+       "pos": 12,
+       "ref": "Deuteronomy 22:13",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If any man takes a wife, and goes in to her, hates her,"
+      },
+      {
+       "pos": 13,
+       "ref": "Job 8:22",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Those who hate you will be clothed with shame. The tent of the wicked will be no more.”"
+      },
+      {
+       "pos": 14,
+       "ref": "Psalms 21:8",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Your hand will find out all of your enemies. Your right hand will find out those who hate you."
+      },
+      {
+       "pos": 15,
+       "ref": "Psalms 26:5",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate the assembly of evildoers, and will not sit with the wicked."
+      },
+      {
+       "pos": 16,
+       "ref": "Psalms 40:12",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: look",
+        "token_overlap:Shared word: look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For innumerable evils have surrounded me. My iniquities have overtaken me, so that I am not able to look up. They are more than the hairs of my head. My heart has failed me."
+      },
+      {
+       "pos": 17,
+       "ref": "Job 35:5",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Look to the skies, and see. See the skies, which are higher than you."
+      },
+      {
+       "pos": 18,
+       "ref": "Psalms 22:17",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I can count all of my bones. They look and stare at me."
+      },
+      {
+       "pos": 19,
+       "ref": "Psalms 11:4",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD is in his holy temple. The LORD is on his throne in heaven. His eyes observe. His eyes examine the children of men."
+      },
+      {
+       "pos": 20,
+       "ref": "Exodus 20:5",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "you shall not bow yourself down to them, nor serve them, for I, the LORD your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 11:7",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, look"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the LORD is righteous. He loves righteousness. The upright shall see his face."
+      },
+      {
+       "pos": 22,
+       "ref": "2 Samuel 22:41",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You have also made my enemies turn their backs to me, that I might cut off those who hate me."
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 5:5",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The arrogant will not stand in your sight. You hate all workers of iniquity."
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 18:40",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You have also made my enemies turn their backs to me, that I might cut off those who hate me."
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 25:19",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Consider my enemies, for they are many. They hate me with cruel hatred."
+      }
+     ]
+    },
+    {
+     "q": "self hatred",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Psalms 139:22",
+       "score": 4.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr",
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate them with perfect hatred. They have become my enemies."
+      },
+      {
+       "pos": 2,
+       "ref": "Galatians 5:20",
+       "score": 2.9,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr",
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "idolatry, sorcery, hatred, strife, jealousies, outbursts of anger, rivalries, divisions, heresies,"
+      },
+      {
+       "pos": 3,
+       "ref": "Psalms 139:21",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr, self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?"
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 109:5",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They have rewarded me evil for good, and hatred for my love."
+      },
+      {
+       "pos": 5,
+       "ref": "2 Samuel 13:15",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr",
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then Amnon hated her with exceedingly great hatred; for the hatred with which he hated her was greater than the love with which he had loved her. Amnon said to her, “Arise, be gone!”"
+      },
+      {
+       "pos": 6,
+       "ref": "Titus 3:11",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "knowing that such a one is perverted and sinful, being self-condemned."
+      },
+      {
+       "pos": 7,
+       "ref": "2 Peter 1:6",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;"
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 25:19",
+       "score": 1.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Consider my enemies, for they are many. They hate me with cruel hatred."
+      },
+      {
+       "pos": 9,
+       "ref": "Proverbs 10:12",
+       "score": 1.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Hatred stirs up strife, but love covers all wrongs."
+      },
+      {
+       "pos": 10,
+       "ref": "Psalms 11:5",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD examines the righteous, but his soul hates the wicked and him who loves violence."
+      },
+      {
+       "pos": 11,
+       "ref": "Job 31:29",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“If I have rejoiced at the destruction of him who hated me, or lifted up myself when evil found him"
+      },
+      {
+       "pos": 12,
+       "ref": "Galatians 5:23",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "gentleness, and self-control. Against such things there is no law."
+      },
+      {
+       "pos": 13,
+       "ref": "Proverbs 27:2",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Let another man praise you, and not your own mouth; a stranger, and not your own lips."
+      },
+      {
+       "pos": 14,
+       "ref": "1 John 2:10-11",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He who loves his brother remains in the light, and there is no occasion for stumbling in him. But he who hates his brother is in the darkness, and walks in the darkness, and doesn’t know where he is going, because the darkness has blinded his eyes."
+      },
+      {
+       "pos": 15,
+       "ref": "Numbers 35:20",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If he shoved him out of hatred, or hurled something at him while lying in wait, so that he died,"
+      },
+      {
+       "pos": 16,
+       "ref": "Psalms 109:3",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They have also surrounded me with words of hatred, and fought against me without a cause."
+      },
+      {
+       "pos": 17,
+       "ref": "Proverbs 10:18",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He who hides hatred has lying lips. He who utters a slander is a fool."
+      },
+      {
+       "pos": 18,
+       "ref": "Proverbs 15:17",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Better is a dinner of herbs, where love is, than a fattened calf with hatred."
+      },
+      {
+       "pos": 19,
+       "ref": "Romans 8:8",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Those who are in the flesh can’t please God."
+      },
+      {
+       "pos": 20,
+       "ref": "Matthew 5:43",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 10:4",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The wicked, in the pride of his face, has no room in his thoughts for God."
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 139:19",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If only you, God, would kill the wicked. Get away from me, you bloodthirsty men!"
+      },
+      {
+       "pos": 23,
+       "ref": "Leviticus 19:17",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him."
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 10:3",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hatr"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the wicked boasts of his heart’s cravings. He blesses the greedy and condemns the LORD."
+      },
+      {
+       "pos": 25,
+       "ref": "John 17:5",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now, Father, glorify me with your own self with the glory which I had with you before the world existed."
+      }
+     ]
+    },
+    {
+     "q": "self hate",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Psalms 139:21",
+       "score": 4.2,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, self",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?"
+      },
+      {
+       "pos": 2,
+       "ref": "Psalms 34:21",
+       "score": 4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, self",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Evil shall kill the wicked. Those who hate the righteous shall be condemned."
+      },
+      {
+       "pos": 3,
+       "ref": "Ecclesiastes 3:8",
+       "score": 3.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "a time to love, and a time to hate; a time for war, and a time for peace."
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 139:22",
+       "score": 3.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate",
+        "passage_terms:Preached vocabulary: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I hate them with perfect hatred. They have become my enemies."
+      },
+      {
+       "pos": 5,
+       "ref": "Matthew 5:43",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’"
+      },
+      {
+       "pos": 6,
+       "ref": "Romans 7:15",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For I don’t understand what I am doing. For I don’t practice what I desire to do; but what I hate, that I do."
+      },
+      {
+       "pos": 7,
+       "ref": "John 15:23",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He who hates me, hates my Father also."
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 11:5",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD examines the righteous, but his soul hates the wicked and him who loves violence."
+      },
+      {
+       "pos": 9,
+       "ref": "Psalms 101:3",
+       "score": 2.9,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will set no vile thing before my eyes. I hate the deeds of faithless men. They will not cling to me."
+      },
+      {
+       "pos": 10,
+       "ref": "Luke 6:22",
+       "score": 2.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake."
+      },
+      {
+       "pos": 11,
+       "ref": "Leviticus 19:17",
+       "score": 2.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him."
+      },
+      {
+       "pos": 12,
+       "ref": "Revelation 2:6",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But this you have, that you hate the works of the Nicolaitans, which I also hate."
+      },
+      {
+       "pos": 13,
+       "ref": "Isaiah 1:14",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My soul hates your New Moons and your appointed feasts. They are a burden to me. I am weary of bearing them."
+      },
+      {
+       "pos": 14,
+       "ref": "Isaiah 61:8",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“For I, the LORD, love justice. I hate robbery and iniquity. I will give them their reward in truth and I will make an everlasting covenant with them."
+      },
+      {
+       "pos": 15,
+       "ref": "Matthew 5:44",
+       "score": 2.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,"
+      },
+      {
+       "pos": 16,
+       "ref": "Psalms 139:24",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "See if there is any wicked way in me, and lead me in the everlasting way."
+      },
+      {
+       "pos": 17,
+       "ref": "Psalms 10:4",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate, self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The wicked, in the pride of his face, has no room in his thoughts for God."
+      },
+      {
+       "pos": 18,
+       "ref": "Matthew 6:24",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: hate",
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“No one can serve two masters, for either he will hate the one and love the other, or else he will be devoted to one and despise the other. You can’t serve both God and Mammon."
+      },
+      {
+       "pos": 19,
+       "ref": "Titus 3:11",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "knowing that such a one is perverted and sinful, being self-condemned."
+      },
+      {
+       "pos": 20,
+       "ref": "2 Peter 1:6",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 44:7",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But you have saved us from our adversaries, and have shamed those who hate us."
+      },
+      {
+       "pos": 22,
+       "ref": "Psalms 89:23",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will beat down his adversaries before him, and strike those who hate him."
+      },
+      {
+       "pos": 23,
+       "ref": "Luke 1:71",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "salvation from our enemies and from the hand of all who hate us;"
+      },
+      {
+       "pos": 24,
+       "ref": "John 15:18",
+       "score": 2.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: hate"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If the world hates you, you know that it has hated me before it hated you."
+      },
+      {
+       "pos": 25,
+       "ref": "Galatians 5:23",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "gentleness, and self-control. Against such things there is no law."
+      }
+     ]
+    },
+    {
+     "q": "self loathing",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Galatians 5:23",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self",
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "gentleness, and self-control. Against such things there is no law."
+      },
+      {
+       "pos": 2,
+       "ref": "Psalms 119:158",
+       "score": 2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: loath"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I look at the faithless with loathing, because they don’t observe your word."
+      },
+      {
+       "pos": 3,
+       "ref": "Titus 3:11",
+       "score": 1.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "knowing that such a one is perverted and sinful, being self-condemned."
+      },
+      {
+       "pos": 4,
+       "ref": "2 Peter 1:6",
+       "score": 1.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;"
+      },
+      {
+       "pos": 5,
+       "ref": "Zechariah 11:8",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: loath"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I cut off the three shepherds in one month; for my soul was weary of them, and their soul also loathed me."
+      },
+      {
+       "pos": 6,
+       "ref": "Proverbs 27:2",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Let another man praise you, and not your own mouth; a stranger, and not your own lips."
+      },
+      {
+       "pos": 7,
+       "ref": "Psalms 10:4",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The wicked, in the pride of his face, has no room in his thoughts for God."
+      },
+      {
+       "pos": 8,
+       "ref": "Proverbs 27:7",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: loath"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "A full soul loathes a honeycomb; but to a hungry soul, every bitter thing is sweet."
+      },
+      {
+       "pos": 9,
+       "ref": "Psalms 139:24",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "See if there is any wicked way in me, and lead me in the everlasting way."
+      },
+      {
+       "pos": 10,
+       "ref": "Psalms 51:4",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge."
+      },
+      {
+       "pos": 11,
+       "ref": "Romans 7:20",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But if what I don’t desire, that I do, it is no more I that do it, but sin which dwells in me."
+      },
+      {
+       "pos": 12,
+       "ref": "Titus 2:6",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Likewise, exhort the younger men to be sober minded."
+      },
+      {
+       "pos": 13,
+       "ref": "2 Corinthians 4:5",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For we don’t preach ourselves, but Christ Jesus as Lord, and ourselves as your servants for Jesus’ sake,"
+      },
+      {
+       "pos": 14,
+       "ref": "Ruth 1:20",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "She said to them, “Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me."
+      },
+      {
+       "pos": 15,
+       "ref": "1 Corinthians 6:9",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Or don’t you know that the unrighteous will not inherit God’s Kingdom? Don’t be deceived. Neither the sexually immoral, nor idolaters, nor adulterers, nor male prostitutes, nor homosexuals,"
+      },
+      {
+       "pos": 16,
+       "ref": "John 17:5",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now, Father, glorify me with your own self with the glory which I had with you before the world existed."
+      },
+      {
+       "pos": 17,
+       "ref": "1 Corinthians 7:9",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But if they don’t have self-control, let them marry. For it’s better to marry than to burn with passion."
+      },
+      {
+       "pos": 18,
+       "ref": "Psalms 42:11",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him, the saving help of my countenance, and my God."
+      },
+      {
+       "pos": 19,
+       "ref": "Genesis 3:13",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The LORD God said to the woman, “What have you done?” The woman said, “The serpent deceived me, and I ate.”"
+      },
+      {
+       "pos": 20,
+       "ref": "John 8:23",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He said to them, “You are from beneath. I am from above. You are of this world. I am not of this world."
+      },
+      {
+       "pos": 21,
+       "ref": "Ezekiel 16:45",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: loath"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You are the daughter of your mother, who loathes her husband and her children; and you are the sister of your sisters, who loathed their husbands and their children. Your mother was a Hittite, and your father an Amorite."
+      },
+      {
+       "pos": 22,
+       "ref": "2 Samuel 17:23",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [
+        "2 Samuel 17:23"
+       ],
+       "barredOther": [],
+       "excerpt": "When Ahithophel saw that his counsel was not followed, he saddled his donkey, arose, and went home to his city, set his house in order, and hanged himself; and he died, and was buried in the tomb of his father."
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 27:14",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD."
+      },
+      {
+       "pos": 24,
+       "ref": "Galatians 5:17",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the flesh lusts against the Spirit, and the Spirit against the flesh; and these are contrary to one another, that you may not do the things that you desire."
+      },
+      {
+       "pos": 25,
+       "ref": "Isaiah 40:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: self"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Every valley shall be exalted, and every mountain and hill shall be made low. The uneven shall be made level, and the rough places a plain."
+      }
+     ]
+    },
+    {
+     "q": "i am disgusting",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 1,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Numbers 21:5",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: disgust"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The people spoke against God and against Moses: “Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, there is no water, and our soul loathes this disgusting food!”"
+      }
+     ]
+    },
+    {
+     "q": "i am useless",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 10,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Philemon 1:11",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "who once was useless to you, but now is useful to you and to me."
+      },
+      {
+       "pos": 2,
+       "ref": "1 Peter 1:18",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "knowing that you were redeemed, not with corruptible things like silver or gold, from the useless way of life handed down from your fathers,"
+      },
+      {
+       "pos": 3,
+       "ref": "1 Corinthians 15:14",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If Christ has not been raised, then our preaching is in vain and your faith also is in vain."
+      },
+      {
+       "pos": 4,
+       "ref": "Malachi 3:14",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You have said, ‘It is vain to serve God,’ and ‘What profit is it that we have followed his instructions and that we have walked mournfully before the LORD of Armies?"
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 11:1",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the Chief Musician. By David. In the LORD, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”?"
+      },
+      {
+       "pos": 6,
+       "ref": "Philippians 4:3",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Yes, I beg you also, true partner, help these women, for they labored with me in the Good News with Clement also, and the rest of my fellow workers, whose names are in the book of life."
+      },
+      {
+       "pos": 7,
+       "ref": "James 2:20",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But do you want to know, vain man, that faith apart from works is dead?"
+      },
+      {
+       "pos": 8,
+       "ref": "James 2:15",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "And if a brother or sister is naked and in lack of daily food,"
+      },
+      {
+       "pos": 9,
+       "ref": "1 Thessalonians 4:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and that you make it your ambition to lead a quiet life, and to do your own business, and to work with your own hands, even as we instructed you,"
+      },
+      {
+       "pos": 10,
+       "ref": "1 Corinthians 7:40",
+       "score": 1.2,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But she is happier if she stays as she is, in my judgment, and I think that I also have God’s Spirit."
+      }
+     ]
+    },
+    {
+     "q": "i feel useless",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Philemon 1:11",
+       "score": 3.2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "who once was useless to you, but now is useful to you and to me."
+      },
+      {
+       "pos": 2,
+       "ref": "Hebrews 4:15",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel",
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin."
+      },
+      {
+       "pos": 3,
+       "ref": "1 Corinthians 15:14",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "If Christ has not been raised, then our preaching is in vain and your faith also is in vain."
+      },
+      {
+       "pos": 4,
+       "ref": "Malachi 3:14",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You have said, ‘It is vain to serve God,’ and ‘What profit is it that we have followed his instructions and that we have walked mournfully before the LORD of Armies?"
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 11:1",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the Chief Musician. By David. In the LORD, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”?"
+      },
+      {
+       "pos": 6,
+       "ref": "John 13:22",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The disciples looked at one another, perplexed about whom he spoke."
+      },
+      {
+       "pos": 7,
+       "ref": "Ephesians 6:7",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "with good will doing service as to the Lord and not to men,"
+      },
+      {
+       "pos": 8,
+       "ref": "Philippians 4:3",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Yes, I beg you also, true partner, help these women, for they labored with me in the Good News with Clement also, and the rest of my fellow workers, whose names are in the book of life."
+      },
+      {
+       "pos": 9,
+       "ref": "James 2:20",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But do you want to know, vain man, that faith apart from works is dead?"
+      },
+      {
+       "pos": 10,
+       "ref": "Proverbs 23:35",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.”"
+      },
+      {
+       "pos": 11,
+       "ref": "Philippians 1:9",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "This I pray, that your love may abound yet more and more in knowledge and all discernment,"
+      },
+      {
+       "pos": 12,
+       "ref": "Psalms 139:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For there is not a word on my tongue, but behold, LORD, you know it altogether."
+      },
+      {
+       "pos": 13,
+       "ref": "Psalms 51:11",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Don’t throw me from your presence, and don’t take your Holy Spirit from me."
+      },
+      {
+       "pos": 14,
+       "ref": "Job 31:28",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "this also would be an iniquity to be punished by the judges, for I would have denied the God who is above."
+      },
+      {
+       "pos": 15,
+       "ref": "Psalms 91:16",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will satisfy him with long life, and show him my salvation.”"
+      },
+      {
+       "pos": 16,
+       "ref": "Matthew 5:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are those who mourn, for they shall be comforted."
+      },
+      {
+       "pos": 17,
+       "ref": "Colossians 3:12",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;"
+      },
+      {
+       "pos": 18,
+       "ref": "Psalms 121:2",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My help comes from the LORD, who made heaven and earth."
+      },
+      {
+       "pos": 19,
+       "ref": "Galatians 6:5",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For each man will bear his own burden."
+      },
+      {
+       "pos": 20,
+       "ref": "John 13:33-34",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Little children, I will be with you a little while longer. You will seek me, and as I said to the Jews, ‘Where I am going, you can’t come,’ so now I tell you. A new commandment I give to you, that you love one another. Just as I have loved you, you also love o…"
+      },
+      {
+       "pos": 21,
+       "ref": "Jeremiah 17:8",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green, and will not be concerned in the year of drought. It won’t cease from yielding fruit."
+      },
+      {
+       "pos": 22,
+       "ref": "Ephesians 2:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),"
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 88:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Is your loving kindness declared in the grave? Or your faithfulness in Destruction?"
+      },
+      {
+       "pos": 24,
+       "ref": "Matthew 5:6",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are those who hunger and thirst for righteousness, for they shall be filled."
+      },
+      {
+       "pos": 25,
+       "ref": "James 2:15",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: useless"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "And if a brother or sister is naked and in lack of daily food,"
+      }
+     ]
+    },
+    {
+     "q": "i am stupid",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 5,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Proverbs 12:1",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: stupid"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Whoever loves correction loves knowledge, but he who hates reproof is stupid."
+      },
+      {
+       "pos": 2,
+       "ref": "Jeremiah 51:17",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: stupid"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Every man has become stupid and without knowledge. Every goldsmith is disappointed by his image, for his molten images are falsehood, and there is no breath in them."
+      },
+      {
+       "pos": 3,
+       "ref": "Isaiah 19:11",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: stupid"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The princes of Zoan are utterly foolish. The counsel of the wisest counselors of Pharaoh has become stupid. How do you say to Pharaoh, “I am the son of the wise, the son of ancient kings”?"
+      },
+      {
+       "pos": 4,
+       "ref": "Isaiah 1:3",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: stupid"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The ox knows his owner, and the donkey his master’s crib; but Israel doesn’t know. My people don’t consider.”"
+      },
+      {
+       "pos": 5,
+       "ref": "Psalms 73:21-22",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: stupid"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For my soul was grieved. I was embittered in my heart. I was so senseless and ignorant. I was a brute beast before you."
+      }
+     ]
+    },
+    {
+     "q": "i am a loser",
+     "kind": "discovery",
+     "corrections": [
+      {
+       "typed": "loser",
+       "corrected": "lower",
+       "distance": 1
+      }
+     ],
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Job 41:24",
+       "score": 4.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "His heart is as firm as a stone, yes, firm as the lower millstone."
+      },
+      {
+       "pos": 2,
+       "ref": "Deuteronomy 28:43",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The foreigner who is among you will mount up above you higher and higher, and you will come down lower and lower."
+      },
+      {
+       "pos": 3,
+       "ref": "Psalms 63:9",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But those who seek my soul to destroy it shall go into the lower parts of the earth."
+      },
+      {
+       "pos": 4,
+       "ref": "Acts 9:25",
+       "score": 3.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "but his disciples took him by night and let him down through the wall, lowering him in a basket."
+      },
+      {
+       "pos": 5,
+       "ref": "1 Kings 9:17",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Solomon built in the land Gezer, Beth Horon the lower,"
+      },
+      {
+       "pos": 6,
+       "ref": "Psalms 8:5",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For you have made him a little lower than the angels, and crowned him with glory and honor."
+      },
+      {
+       "pos": 7,
+       "ref": "Ezekiel 40:18",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The pavement was by the side of the gates, corresponding to the length of the gates, even the lower pavement."
+      },
+      {
+       "pos": 8,
+       "ref": "Ephesians 4:9",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now this, “He ascended”, what is it but that he also first descended into the lower parts of the earth?"
+      },
+      {
+       "pos": 9,
+       "ref": "Hebrews 2:7",
+       "score": 3.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You made him a little lower than the angels. You crowned him with glory and honor."
+      },
+      {
+       "pos": 10,
+       "ref": "1 Chronicles 7:24",
+       "score": 3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "His daughter was Sheerah, who built Beth Horon the lower and the upper, and Uzzen Sheerah."
+      },
+      {
+       "pos": 11,
+       "ref": "Proverbs 25:7",
+       "score": 2.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "for it is better that it be said to you, “Come up here,” than that you should be put lower in the presence of the prince, whom your eyes have seen."
+      },
+      {
+       "pos": 12,
+       "ref": "Exodus 19:17",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Moses led the people out of the camp to meet God; and they stood at the lower part of the mountain."
+      },
+      {
+       "pos": 13,
+       "ref": "Joshua 15:19",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "She said, “Give me a blessing. Because you have set me in the land of the South, give me also springs of water.” So he gave her the upper springs and the lower springs."
+      },
+      {
+       "pos": 14,
+       "ref": "Joshua 16:3",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "and it went down westward to the border of the Japhletites, to the border of Beth Horon the lower, and on to Gezer; and ended at the sea."
+      },
+      {
+       "pos": 15,
+       "ref": "2 Chronicles 8:5",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Also he built Beth Horon the upper and Beth Horon the lower, fortified cities with walls, gates, and bars;"
+      },
+      {
+       "pos": 16,
+       "ref": "Isaiah 22:9",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You saw the breaches of David’s city, that they were many; and you gathered together the waters of the lower pool."
+      },
+      {
+       "pos": 17,
+       "ref": "Ezekiel 42:5",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Now the upper rooms were shorter; for the galleries took away from these more than from the lower and the middle in the building."
+      },
+      {
+       "pos": 18,
+       "ref": "Ezekiel 43:14",
+       "score": 2.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "From the bottom on the ground to the lower ledge shall be two cubits, and the width one cubit; and from the lesser ledge to the greater ledge shall be four cubits, and the width a cubit."
+      },
+      {
+       "pos": 19,
+       "ref": "Judges 1:15",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "She said to him, “Give me a blessing; because you have set me in the land of the South, give me also springs of water.” Then Caleb gave her the upper springs and the lower springs."
+      },
+      {
+       "pos": 20,
+       "ref": "Acts 27:30",
+       "score": 2.3,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "As the sailors were trying to flee out of the ship and had lowered the boat into the sea, pretending that they would lay out anchors from the bow,"
+      },
+      {
+       "pos": 21,
+       "ref": "Ezekiel 40:19",
+       "score": 2.1,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Then he measured the width from the forefront of the lower gate to the forefront of the inner court outside, one hundred cubits, both on the east and on the north."
+      },
+      {
+       "pos": 22,
+       "ref": "Genesis 6:16",
+       "score": 2,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "You shall make a roof in the ship, and you shall finish it to a cubit upward. You shall set the door of the ship in its side. You shall make it with lower, second, and third levels."
+      },
+      {
+       "pos": 23,
+       "ref": "Ezekiel 32:18",
+       "score": 1.9,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“Son of man, wail for the multitude of Egypt, and cast them down, even her and the daughters of the famous nations, to the lower parts of the earth, with those who go down into the pit."
+      },
+      {
+       "pos": 24,
+       "ref": "Hebrews 2:9",
+       "score": 1.8,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "But we see him who has been made a little lower than the angels, Jesus, because of the suffering of death crowned with glory and honor, that by the grace of God he should taste of death for everyone."
+      },
+      {
+       "pos": 25,
+       "ref": "Isaiah 44:23",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: lower (corrected from \"loser\")"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Sing, you heavens, for the LORD has done it! Shout, you lower parts of the earth! Break out into singing, you mountains, O forest, all of your trees, for the LORD has redeemed Jacob, and will glorify himself in Israel."
+      }
+     ]
+    },
+    {
+     "q": "i am pathetic",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 0,
+     "rows": []
+    },
+    {
+     "q": "i feel like a failure",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Exodus 23:9",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: feel, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“You shall not oppress an alien, for you know the heart of an alien, since you were aliens in the land of Egypt."
+      },
+      {
+       "pos": 2,
+       "ref": "2 Samuel 13:5",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: feel, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Jonadab said to him, “Lay down on your bed and pretend to be sick. When your father comes to see you, tell him, ‘Please let my sister Tamar come and give me bread to eat, and prepare the food in my sight, that I may see it and eat it from her hand.’”"
+      },
+      {
+       "pos": 3,
+       "ref": "2 Samuel 19:5",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: feel, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Joab came into the house to the king, and said, “Today you have shamed the faces of all your servants who today have saved your life, and the lives of your sons and of your daughters, and the lives of your wives, and the lives of your concubines;"
+      },
+      {
+       "pos": 4,
+       "ref": "Psalms 78:33",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: failure, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore he consumed their days in vanity, and their years in terror."
+      },
+      {
+       "pos": 5,
+       "ref": "Jeremiah 2:26",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: feel, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "As the thief is ashamed when he is found, so the house of Israel is ashamed— they, their kings, their princes, their priests, and their prophets,"
+      },
+      {
+       "pos": 6,
+       "ref": "Daniel 10:16",
+       "score": 6,
+       "themes": [],
+       "reasons": [
+        "translation_variant:Worded this way in another translation: feel, like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, one in the likeness of the sons of men touched my lips. Then I opened my mouth, and spoke and said to him who stood before me, “My lord, by reason of the vision my sorrows have overtaken me, and I retain no strength."
+      },
+      {
+       "pos": 7,
+       "ref": "Hebrews 4:15",
+       "score": 5.2,
+       "themes": [],
+       "reasons": [
+        "proximity:Matched words appear close together",
+        "token_overlap:Shared words: feel, like",
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin."
+      },
+      {
+       "pos": 8,
+       "ref": "Judges 16:12",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: like",
+        "token_overlap:Shared word: like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "So Delilah took new ropes and bound him with them, then said to him, “The Philistines are on you, Samson!” The ambush was waiting in the inner room. He broke them off his arms like a thread."
+      },
+      {
+       "pos": 9,
+       "ref": "John 13:22",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The disciples looked at one another, perplexed about whom he spoke."
+      },
+      {
+       "pos": 10,
+       "ref": "Ephesians 6:7",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "with good will doing service as to the Lord and not to men,"
+      },
+      {
+       "pos": 11,
+       "ref": "Philippians 1:9",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "This I pray, that your love may abound yet more and more in knowledge and all discernment,"
+      },
+      {
+       "pos": 12,
+       "ref": "Psalms 139:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For there is not a word on my tongue, but behold, LORD, you know it altogether."
+      },
+      {
+       "pos": 13,
+       "ref": "Psalms 51:11",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Don’t throw me from your presence, and don’t take your Holy Spirit from me."
+      },
+      {
+       "pos": 14,
+       "ref": "Job 31:28",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "this also would be an iniquity to be punished by the judges, for I would have denied the God who is above."
+      },
+      {
+       "pos": 15,
+       "ref": "Psalms 91:16",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will satisfy him with long life, and show him my salvation.”"
+      },
+      {
+       "pos": 16,
+       "ref": "Matthew 5:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are those who mourn, for they shall be comforted."
+      },
+      {
+       "pos": 17,
+       "ref": "Colossians 3:12",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;"
+      },
+      {
+       "pos": 18,
+       "ref": "Psalms 121:2",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My help comes from the LORD, who made heaven and earth."
+      },
+      {
+       "pos": 19,
+       "ref": "Galatians 6:5",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For each man will bear his own burden."
+      },
+      {
+       "pos": 20,
+       "ref": "Psalms 82:7",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Nevertheless you shall die like men, and fall like one of the rulers.”"
+      },
+      {
+       "pos": 21,
+       "ref": "John 13:33-34",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Little children, I will be with you a little while longer. You will seek me, and as I said to the Jews, ‘Where I am going, you can’t come,’ so now I tell you. A new commandment I give to you, that you love one another. Just as I have loved you, you also love o…"
+      },
+      {
+       "pos": 22,
+       "ref": "Luke 6:48",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: like"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "He is like a man building a house, who dug and went deep and laid a foundation on the rock. When a flood arose, the stream broke against that house, and could not shake it, because it was founded on the rock."
+      },
+      {
+       "pos": 23,
+       "ref": "Jeremiah 17:8",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green, and will not be concerned in the year of drought. It won’t cease from yielding fruit."
+      },
+      {
+       "pos": 24,
+       "ref": "Ephesians 2:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),"
+      },
+      {
+       "pos": 25,
+       "ref": "Psalms 88:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Is your loving kindness declared in the grave? Or your faithfulness in Destruction?"
+      }
+     ]
+    },
+    {
+     "q": "i feel ugly",
+     "kind": "discovery",
+     "corrections": null,
+     "fires": [],
+     "count": 25,
+     "rows": [
+      {
+       "pos": 1,
+       "ref": "Hebrews 4:15",
+       "score": 2.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel",
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin."
+      },
+      {
+       "pos": 2,
+       "ref": "Genesis 41:20-21",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: ugly"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The thin and ugly cattle ate up the first seven fat cattle; and when they had eaten them up, it couldn’t be known that they had eaten them, but they were still ugly, as at the beginning. So I awoke."
+      },
+      {
+       "pos": 3,
+       "ref": "Proverbs 23:35",
+       "score": 1.7,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "“They hit me, and I was not hurt! They beat me, and I don’t feel it! When will I wake up? I can do it again. I will look for more.”"
+      },
+      {
+       "pos": 4,
+       "ref": "John 13:22",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "The disciples looked at one another, perplexed about whom he spoke."
+      },
+      {
+       "pos": 5,
+       "ref": "Ephesians 6:7",
+       "score": 1.6,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "with good will doing service as to the Lord and not to men,"
+      },
+      {
+       "pos": 6,
+       "ref": "Genesis 41:3",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: ugly"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Behold, seven other cattle came up after them out of the river, ugly and thin, and stood by the other cattle on the brink of the river."
+      },
+      {
+       "pos": 7,
+       "ref": "Philippians 1:9",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "This I pray, that your love may abound yet more and more in knowledge and all discernment,"
+      },
+      {
+       "pos": 8,
+       "ref": "Psalms 139:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For there is not a word on my tongue, but behold, LORD, you know it altogether."
+      },
+      {
+       "pos": 9,
+       "ref": "Psalms 51:11",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Don’t throw me from your presence, and don’t take your Holy Spirit from me."
+      },
+      {
+       "pos": 10,
+       "ref": "Job 31:28",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "this also would be an iniquity to be punished by the judges, for I would have denied the God who is above."
+      },
+      {
+       "pos": 11,
+       "ref": "Psalms 91:16",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "I will satisfy him with long life, and show him my salvation.”"
+      },
+      {
+       "pos": 12,
+       "ref": "Matthew 5:4",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are those who mourn, for they shall be comforted."
+      },
+      {
+       "pos": 13,
+       "ref": "Psalms 115:7",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "They have hands, but they don’t feel. They have feet, but they don’t walk, neither do they speak through their throat."
+      },
+      {
+       "pos": 14,
+       "ref": "Jeremiah 10:18",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "token_overlap:Shared word: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For the LORD says, “Behold, I will sling out the inhabitants of the land at this time, and will distress them, that they may feel it.”"
+      },
+      {
+       "pos": 15,
+       "ref": "Colossians 3:12",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;"
+      },
+      {
+       "pos": 16,
+       "ref": "Psalms 121:2",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "My help comes from the LORD, who made heaven and earth."
+      },
+      {
+       "pos": 17,
+       "ref": "Galatians 6:5",
+       "score": 1.5,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For each man will bear his own burden."
+      },
+      {
+       "pos": 18,
+       "ref": "John 13:33-34",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Little children, I will be with you a little while longer. You will seek me, and as I said to the Jews, ‘Where I am going, you can’t come,’ so now I tell you. A new commandment I give to you, that you love one another. Just as I have loved you, you also love o…"
+      },
+      {
+       "pos": 19,
+       "ref": "Jeremiah 17:8",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green, and will not be concerned in the year of drought. It won’t cease from yielding fruit."
+      },
+      {
+       "pos": 20,
+       "ref": "Ephesians 2:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),"
+      },
+      {
+       "pos": 21,
+       "ref": "Psalms 88:11",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Is your loving kindness declared in the grave? Or your faithfulness in Destruction?"
+      },
+      {
+       "pos": 22,
+       "ref": "Matthew 5:6",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Blessed are those who hunger and thirst for righteousness, for they shall be filled."
+      },
+      {
+       "pos": 23,
+       "ref": "Psalms 55:2",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "Attend to me, and answer me. I am restless in my complaint, and moan"
+      },
+      {
+       "pos": 24,
+       "ref": "Psalms 139:21",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [],
+       "barredOther": [],
+       "excerpt": "LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?"
+      },
+      {
+       "pos": 25,
+       "ref": "Philippians 1:23",
+       "score": 1.4,
+       "themes": [],
+       "reasons": [
+        "passage_terms:Preached vocabulary: feel"
+       ],
+       "barredOwn": [
+        "Philippians 1:21-23"
+       ],
+       "barredOther": [],
+       "excerpt": "But I am hard pressed between the two, having the desire to depart and be with Christ, which is far better."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
