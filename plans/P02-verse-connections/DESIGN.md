@@ -3987,6 +3987,20 @@ page of more than ten passages, and L2 (a terminal illness) had eleven.
 decision 10 of this batch, and his document says so on the page. The check
 was re-run after the change (Problems: 0).
 
+**A third, small batch, proposed and not yet answered (2026-12-30).** The build thread handed over four kinds of
+search that are crisis worded or touch the approved pages. Drawn up in `evidence/rev2/crisis-rows-3/` (its README maps
+each claim to its command): page T1 for `throw yourself down` (Matthew 4:5-7, Luke 4:9-12, Deuteronomy 6:16,
+Psalm 34:18; Psalm 91:11-12 barred), page T2 for `curse god and die` (Job 2:7-10, Psalm 34:18, Job 1:20-22,
+James 5:10-11), page T3, a word page, for `an eye for an eye` (Matthew 5:38-42, Romans 12:17-21, Leviticus 19:18,
+then the three statutes that print the phrase, each in its passage), and fifteen more wordings of self-hatred joined
+to approved page G1 unchanged. 38 bars from today's pages. Today each saying shows its one verse first with no answer.
+The second reader found no blocker; its four changes and one minor were taken, and it has not re-read since. Put to
+Jesse in https://claude.ai/artifact/J26qHMUP3Es2ZMe5FM7S2o with three things to know (Job 2:10 may sting;
+Exodus 21:22-25 touches a held subject and stays because it prints the phrase; `i hate my body` and `i am disgusting`).
+Nothing in this batch is approved. Also that night: page J6 and the words `divorce`, `divorced` joined the guard family
+of chance matches for questions about leaving and divorce, because the build refuses a fixed page with no guard family;
+no page changed.
+
 **Follow lists for the nine bare-word pages (2026-12-29, proposed, with
 Jesse).** P01's review of its Release A plan found that word matches which
 should not follow still stood after the removals listed for the five
