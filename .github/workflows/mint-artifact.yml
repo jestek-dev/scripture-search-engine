@@ -87,6 +87,12 @@ jobs:
           RELEASE_TAG: ${{ inputs.release_tag }}
         run: npm run build:artifact --workspace pipeline -- --release-tag "$RELEASE_TAG"
 
+      - name: Check these exact bytes
+        # The gauntlet above judged the fixture database. This judges the file
+        # that will be uploaded: harm register, golden fixtures and battery
+        # must hold on it, or the mint stops with nothing attested or uploaded.
+        run: node eval/scripts/checkReleaseDatabase.mjs pipeline/output/content.db
+
       - name: Attest build provenance
         # Binds the exact bytes to this workflow run and commit. release.yml
         # refuses to promote an asset that fails `gh attestation verify`.

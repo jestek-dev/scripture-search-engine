@@ -414,8 +414,8 @@ jobs:
           EOF
 
   # ---------------------------------------------------------------------------
-  # battery (full artifact) — the enforcement point for G12 on the release
-  # corpus. Two-phase activation: this job lands red-but-honest (the pinned
+  # battery (full artifact) — the enforcement point for G12, G13 and G3 on the
+  # release corpus. Two-phase activation: this job lands red-but-honest (the pinned
   # openbible source has drifted upstream and the committed descriptor is
   # 0.7.1-era) and is NOT in branch protection. After release-housekeeping's
   # re-pins + fresh mint, its first checker-green run on both OS legs is
@@ -521,27 +521,18 @@ jobs:
           name: battery-content-db
           path: workbench/.artifact
 
-      - name: Release-database gauntlet
-        # continue-on-error on this ONE step is load-bearing, not decoration:
-        # gauntletExitCode returns 1 on any REJECT even without
-        # --require-admit, and a Phase-2 release run's verdict IS expected to
-        # REJECT (the committed G8/G2 baselines bind the FIXTURE identity;
-        # those same rows are merge-enforced by the verify job in their own
-        # identity). The machine report is written before the exit code is
-        # applied, so a REJECTing run still yields the full --json report;
-        # an early-abort run writes no report, which the checker treats as
-        # red. Phase 3 retires this tolerance with target-flavored baselines
-        # and --require-admit.
-        continue-on-error: true
-        run: npm run gauntlet -- --json eval/.runs/battery-report.json --release-database workbench/.artifact/content.db
-
-      - name: G12 checker — the job's sole success criterion
-        # Fails unless the report exists and parses, its G12-battery row is
-        # pass AND required, and the battery evidence section exists. It also
-        # prints the run verdict and every non-G12 row under an advisory
-        # banner, so the tolerated REJECT stays visible, never hidden.
-        if: always()
-        run: npm run battery:check --workspace eval -- check eval/.runs/battery-report.json
+      - name: Release-database check — the job's sole success criterion
+        # The same script the mint runs before it uploads anything. A release
+        # run's verdict IS expected to REJECT (the committed G8/G2 baselines
+        # bind the FIXTURE identity; those same rows are merge-enforced by the
+        # verify job in their own identity), so the script ignores the
+        # gauntlet's exit code and lets its checker decide: battery and harm
+        # register pass, golden fixtures hold but for pending ones, and no gate
+        # fails outside the checker's named advisory list
+        # (eval/src/gates/releaseReport.ts). An early-abort run writes no
+        # report, which is red. Every row is printed, so the tolerated REJECT
+        # stays visible.
+        run: node eval/scripts/checkReleaseDatabase.mjs workbench/.artifact/content.db
 
       - name: Upload battery machine report
         if: always()
