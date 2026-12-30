@@ -35,9 +35,10 @@ Not before the final sweep. Each step needs the one before it. All commands run 
    ```
    Open the page it prints and go to `/sign`. It shows the packet, takes the signer's own words, and writes three files: the review record `docs/reviews/<date>-j39-baseline-signing.md`, `eval/baselines/probes.approval.json` and `eval/baselines/ordering.snapshot.approval.json`. **Do not copy the commands on its last screen:** they start a branch `sign-baselines`, which exists already from the last release. Use these:
    ```sh
-   node plans/P01-a-plus-engine/prior-provenance.mjs
-   npm run gauntlet
-   git add docs/reviews eval/baselines && git commit -m "P01: sign the 0.15.0 baselines"
+   node plans/P01-a-plus-engine/prior-provenance.mjs &&
+   npm run gauntlet &&
+   git add docs/reviews eval/baselines &&
+   git commit -m "P01: sign the 0.15.0 baselines" &&
    git push origin claude/project-thread-vfila3
    ```
    The first line corrects one field that the page fills in wrongly this time: which baselines these replace. The page names the last ones that were signed, but `main` has moved since, and the check `ordering snapshot provenance` compares with `main`. The second must end in ADMIT WITH WARNINGS.

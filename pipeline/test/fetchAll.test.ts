@@ -5,10 +5,10 @@
 
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 import { crc32 } from 'node:zlib';
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -189,7 +189,8 @@ it('ends the command with an error, naming the source, when one is missing, and 
   mkdirSync(join(scratch, 'manifests'));
   const text = Buffer.from('plain text');
   writeFileSync(join(scratch, 'manifests', 'here.json'), JSON.stringify({ id: 'here', sourceUrl: 'http://127.0.0.1:1/here.txt', sha256: sha(text) }));
-  const run = () => spawnSync(process.execPath, ['--import', pathToFileURL(fileURLToPath(import.meta.resolve('tsx'))).href, join(scratch, 'scripts', 'fetchSources.ts')], { encoding: 'utf8' });
+  symlinkSync(fileURLToPath(new URL('../../node_modules', import.meta.url)), join(scratch, 'node_modules'), 'junction');
+  const run = () => spawnSync('node', ['--import', 'tsx', 'scripts/fetchSources.ts'], { cwd: scratch, encoding: 'utf8' });
   const missing = run();
   expect(missing.stderr).toContain('1 source(s) failed:\n  here: no retrieval candidate');
   expect(missing.stderr).toContain('http://127.0.0.1:1/here.txt: unreachable');
