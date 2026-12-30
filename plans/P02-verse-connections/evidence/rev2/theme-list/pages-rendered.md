@@ -1,0 +1,797 @@
+# New themes and their pages (not built)
+
+## Themes
+
+### Anger (`human-anger`)
+
+- **covers:** a person's own anger: being slow to it, what to do with it, putting it away, whether being angry is itself a sin
+- **doesNotCover:** God's anger and judgment (divine-judgment, slow-to-anger); anger at God (wrestling-with-god, approved page E4); 'God is angry with me' (approved page E3); revenge (vengeance)
+- **rulesOut:** a verse on God's wrath given to a person asking about their temper; a narrative of someone's rage given as a model; Jesus' anger used as a licence; 'a gentle answer turns away wrath' (Proverbs 15:1) handed to someone who fears another person's anger
+- **neighbours:** self-control, forgiving-others, vengeance, taming-the-tongue, harmony-with-others, slow-to-anger
+- **crisis:** False
+- **pages:** AN1, AN2
+- **status:** listed, not shipped by wording; its searches are answered by the pages below (Item 9, rule 4)
+
+### Patience (`patience`)
+
+- **covers:** patience as the Spirit's fruit: with people, in trouble, and in waiting for the Lord; God's patience with us
+- **doesNotCover:** joy in trials as such (remembered-joy-in-trials keeps James 1:2-4); waiting for the Lord as a remembered phrase (remembered-wait-for-the-lord); not losing heart (do-not-lose-heart)
+- **rulesOut:** 'endure it patiently' given to a person who is being harmed (1 Peter 2:20 is barred from abuse searches); patience preached as putting up with sin; patience preached as putting up with abuse or injustice, or as a rebuke to the ill or the depressed
+- **neighbours:** remembered-fruit-of-the-spirit, remembered-wait-for-the-lord, remembered-joy-in-trials, do-not-lose-heart, slow-to-anger, loving-others
+- **crisis:** False
+- **pages:** PA1
+- **status:** listed, not shipped by wording
+
+### Purpose and calling (`purpose-and-calling`)
+
+- **covers:** what a life is for; being made and saved for God's purpose; God's call to belong to Christ and to live worthily of it
+- **doesNotCover:** guidance for a particular decision (guidance keeps 'God's will for my life'); who is chosen and how (election-and-predestination, and free will, which is on hold); spiritual gifts (spiritual-gifts); daily work (work-and-diligence)
+- **rulesOut:** a promise to the exiles in Babylon (Jeremiah 29:11) read as a promise of personal success; 'calling' narrowed to church office; a verse on election used to settle a disputed question; taking a side on election. Note: `i have no purpose` and `why am i here` may be typed by a suicidal person, so page PC1 carries the guards of the suicide family
+- **neighbours:** guidance, providence, remembered-all-things-for-good, identity-in-christ, good-works, spiritual-gifts, vanity-of-life
+- **crisis:** False
+- **pages:** PC1, PC2
+- **status:** listed, not shipped by wording
+
+### Honouring God with the body (`honoring-god-with-the-body`)
+
+- **covers:** the body as God's, bought with a price; caring for it; health, exercise and food held in their place; gluttony and self-control
+- **doesNotCover:** sexual ethics as a subject (on hold; pastoral-sexual-purity exists); drunkenness and addiction (drunkenness, approved pages K1 to K6); prayer for healing (pastoral-prayer-for-healing); the body of Christ, meaning the church (unity-of-the-church); tattoos and piercings (left to word search)
+- **rulesOut:** 1 Corinthians 3:16-17 ('If anyone destroys God's temple, God will destroy him'), which is about the church, used on a person's body or against a person who harms themselves; health promised as the reward of faith; a verse on gluttons given to a person with an eating disorder or to one ashamed of their weight; illness or disability read as punishment or weak faith; shame about size
+- **neighbours:** self-control, image-of-god, drunkenness, disputable-matters, enjoying-gods-gifts, pastoral-sexual-purity
+- **crisis:** False
+- **pages:** BD1, BD2, BD3
+- **status:** listed, not shipped by wording
+
+### Family and honouring parents (`family-and-honoring-parents`)
+
+- **covers:** honouring father and mother, as a child and as an adult; the household that serves the Lord; God as the one who sets the lonely in families; the family of those who do God's will
+- **doesNotCover:** raising children (parenting); caring for parents who are old (caring-for-aging-parents); mending a family quarrel (family-reconciliation); marriage (godly-marriage); a child being harmed by a parent (approved page D2)
+- **rulesOut:** 'Children, obey your parents' given to a child who is being harmed (barred for the abuse family); the penalties for cursing a parent (Exodus 21:17, Proverbs 20:20, Proverbs 30:17) given as counsel; 'honour' taken to mean obeying a parent into sin; shaming the childless, the single or the estranged; 1 Timothy 5:8 used against the poor
+- **neighbours:** parenting, caring-for-aging-parents, family-reconciliation, the-ten-commandments, godly-marriage, adoption-as-gods-children
+- **crisis:** True
+- **pages:** FP1, FP2, FP3
+- **status:** listed, not shipped by wording. Crisis is true because a harmed child may type its words; those searches stay on page D2
+
+## Pages (a listed search shows these passages)
+
+### AN1. My anger: what to do with it
+
+Theme: human-anger
+
+Searches: `being angry`; `being mad`; `i am angry`; `i am so angry`; `controlling anger`; `controlling your anger`; `how to control my anger`; `how to control anger`; `how to deal with anger`; `dealing with anger`; `anger management`; `anger self control`; `harboring anger`; `lashing out in anger`; `quick temper`; `bad temper`; `losing my temper`; `fits of anger`; `anger and forgiveness`; `anger issues`; `i have anger issues`; `overcoming anger`
+
+1. **James 1:19-20** (the plainest counsel, and it says why: a man's anger does not produce God's righteousness) So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God.
+2. **Ephesians 4:26-27** (anger is not itself the sin; it is not to be kept overnight) “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and don’t give place to the devil.
+3. **Proverbs 15:1** (what to do in the moment) A gentle answer turns away wrath, but a harsh word stirs up anger.
+4. **Galatians 5:22-23** (help, not only command: self-control is the Spirit's fruit (critic, round 1)) But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.
+5. **Psalms 37:8** (a direct word to an angry person, and where anger leads) Cease from anger, and forsake wrath. Don’t fret; it leads only to evildoing.
+6. **Proverbs 16:32** (ruling the spirit as strength) One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.
+7. **Genesis 4:6-7** (God's question to an angry man, before the harm is done) The LORD said to Cain, “Why are you angry? Why has the expression of your face fallen? If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.”
+8. **Matthew 5:21-24** (Jesus' own word on anger, kept whole and low, never last (critic, round 1)) “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’ But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna. “If therefore yo …
+9. **Romans 12:17-21** (for anger at a real wrong: the wrong is left with God, and evil is overcome with good) Repay no one evil for evil. Respect what is honorable in the sight of all men. If it is possible, as much as it is up to you, be at peace with all men. Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.” Therefore “If your enemy is hungry, feed him. If he is thirsty, give him a drink; for in doing so, you …
+10. **Ephesians 4:31-32** (the page ends on 'God also in Christ forgave you' (critic, round 1)) Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice. And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.
+
+### AN2. Is it a sin to be angry?
+
+Theme: human-anger
+
+Searches: `is it ok to be angry`; `is it a sin to be angry`; `is anger a sin`; `is it wrong to be angry`; `be angry and sin not`; `be angry and do not sin`; `righteous anger`
+
+1. **Ephesians 4:26-27** (the direct answer: be angry, and do not sin) “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and don’t give place to the devil.
+2. **Mark 3:1-5** (Jesus himself was angry, grieved at hard hearts, and healed) He entered again into the synagogue, and there was a man there whose hand was withered. They watched him, whether he would heal him on the Sabbath day, that they might accuse him. He said to the man whose hand was withered, “Stand up.” He said to them, “Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?” But they were silent. When he had looked around at them with …
+3. **James 1:19-20** (why slow) So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God.
+4. **Matthew 5:21-24** (the anger Jesus warns about) “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’ But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna. “If therefore yo …
+5. **Genesis 4:6-7** (anger as the door sin crouches at) The LORD said to Cain, “Why are you angry? Why has the expression of your face fallen? If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.”
+6. **Psalms 37:8** (where it leads) Cease from anger, and forsake wrath. Don’t fret; it leads only to evildoing.
+7. **Ephesians 4:31-32** (what is to be put away, and what put on) Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice. And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.
+
+### PA1. Patience
+
+Theme: patience
+
+Searches: `being patient`; `impatience`; `being impatient`; `how to be patient`; `how to be more patient`; `i need patience`; `patience with others`; `patience with people`; `learning patience`; `having patience`
+
+1. **Galatians 5:22-23** (patience is the Spirit's fruit, not grit) But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.
+2. **James 5:7-8** (the direct command, with the farmer as the picture) Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain. You also be patient. Establish your hearts, for the coming of the Lord is at hand.
+3. **Psalms 37:7** (waiting patiently for the Lord) Rest in the LORD, and wait patiently for him. Don’t fret because of him who prospers in his way, because of the man who makes wicked plots happen.
+4. **Romans 8:24-25** (patience as hope for what is not yet seen) For we were saved in hope, but hope that is seen is not hope. For who hopes for that which he sees? But if we hope for that which we don’t see, we wait for it with patience.
+5. **Ephesians 4:1-3** (patience with people) I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called, with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.
+6. **1 Corinthians 13:4-7** (love is patient) Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things.
+7. **Colossians 3:12-13** (bearing with one another, forgiving) Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance; bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do.
+8. **2 Peter 3:8-9** (the Lord's own patience with us) But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day. The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.
+9. **Lamentations 3:25-26** (it is good to wait quietly) The LORD is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of the LORD.
+10. **Psalms 40:1-3** (one who waited, and was heard) For the Chief Musician. A Psalm by David. I waited patiently for the LORD. He turned to me, and heard my cry. He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand. He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.
+
+### PC1. What is my purpose? The meaning of life
+
+Theme: purpose-and-calling
+
+Searches: `my purpose`; `my purpose in life`; `purpose in life`; `what is my purpose`; `what is my purpose in life`; `gods purpose`; `gods purpose for me`; `gods purpose for my life`; `the purpose of life`; `the purpose for our lives`; `our purpose`; `purpose of man`; `the meaning of life`; `what is the meaning of life`; `meaning of life`; `why am i here`; `why did god make me`; `knowing your destiny`; `finding your purpose`; `i have no purpose`
+
+1. **Ephesians 2:8-10** (saved by grace, and made in Christ for good works God prepared) for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.
+2. **Psalms 139:13-14** (answers `why did god make me`: made by God, with care (critic, round 1)) For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+3. **Romans 8:28** (the verse that prints the word: called according to his purpose) We know that all things work together for good for those who love God, for those who are called according to his purpose.
+4. **Matthew 22:36-40** (Jesus' own summary of what a life is for) “Teacher, which is the greatest commandment in the law?” Jesus said to him, “‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’ This is the first and great commandment. A second likewise is this, ‘You shall love your neighbor as yourself.’ The whole law and the prophets depend on these two commandments.”
+5. **Micah 6:8** (what the Lord requires) He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?
+6. **Colossians 1:16** (all things were made through Christ and for him) For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him.
+7. **Ecclesiastes 12:13** ('the whole duty of man'; verse 14, on judgment, is not shown (critic, round 1)) This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.
+8. **John 17:3** (eternal life is to know God and Jesus Christ) This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.
+9. **Philippians 1:6** (he who began the work will finish it) being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.
+10. **Psalms 138:8** (the Lord will fulfil what concerns me) The LORD will fulfill that which concerns me. Your loving kindness, LORD, endures forever. Don’t forsake the works of your own hands.
+
+### PC2. God's call
+
+Theme: purpose-and-calling
+
+Searches: `called by god`; `god calling people`; `gods calling`; `gods call`; `what is my calling`; `my calling`; `finding your calling`; `the call of god`; `vocation`; `gods calling on my life`
+
+1. **1 Corinthians 1:9** (the first call: into the fellowship of his Son) God is faithful, through whom you were called into the fellowship of his Son, Jesus Christ our Lord.
+2. **2 Timothy 1:9** (a holy calling, not by our works, by his purpose and grace) who saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal,
+3. **Romans 8:28** (called according to his purpose) We know that all things work together for good for those who love God, for those who are called according to his purpose.
+4. **Ephesians 4:1-3** (walking worthily of the calling) I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called, with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.
+5. **1 Peter 2:9-10** (called out of darkness, to proclaim him) But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light. In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.
+6. **1 Corinthians 1:26-29** (whom God calls: not many wise or mighty) For you see your calling, brothers, that not many are wise according to the flesh, not many mighty, and not many noble; but God chose the foolish things of the world that he might put to shame those who are wise. God chose the weak things of the world that he might put to shame the things that are strong. God chose the lowly things of the world, and the things that are despised, and the things tha …
+7. **1 Thessalonians 4:7** (called to holiness) For God called us not for uncleanness, but in sanctification.
+8. **1 Corinthians 7:17** (living the call in the place one is) Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.
+9. **Philippians 3:13-14** (pressing on toward the high calling) Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus.
+10. **2 Thessalonians 1:11-12** (a prayer to be made worthy of the calling) To this end we also pray always for you that our God may count you worthy of your calling, and fulfill every desire of goodness and work of faith with power, that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ.
+
+### BD1. Your body is a temple; caring for your body
+
+Theme: honoring-god-with-the-body
+
+Searches: `body is a temple`; `your body is a temple`; `my body is a temple`; `the body is a temple`; `temple of the holy spirit`; `taking care of your body`; `taking care of our body`; `care for your body`; `taking care of gods temple`; `honoring your body`; `honoring god with your body`; `your body`; `our body`; `the human body`; `loving your body`
+
+1. **1 Corinthians 6:19-20** (the saying itself, with its reason: bought with a price) Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought with a price. Therefore glorify God in your body and in your spirit, which are God’s.
+2. **Romans 12:1** (the body offered to God) Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.
+3. **1 Corinthians 10:31** (eating and drinking to his glory) Whether therefore you eat or drink, or whatever you do, do all to the glory of God.
+4. **Psalms 139:13-14** (the body as his careful work) For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+5. **1 Thessalonians 5:23** (spirit, soul and body kept by God) May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.
+6. **Ephesians 5:29-30** ('no man ever hated his own flesh; but nourishes and cherishes it, even as the Lord also does the assembly' (critic, round 1, in place of Philippians 1:20, whose 'whether by life or by death' is a poor thing to hand someone at war with their body)) For no man ever hated his own flesh, but nourishes and cherishes it, even as the Lord also does the assembly, because we are members of his body, of his flesh and bones.
+7. **Romans 6:12-13** (the body not handed to sin) Therefore don’t let sin reign in your mortal body, that you should obey it in its lusts. Also, do not present your members to sin as instruments of unrighteousness, but present yourselves to God as alive from the dead, and your members as instruments of righteousness to God.
+8. **1 Timothy 4:7-8** (bodily exercise in its place) But refuse profane and old wives’ fables. Exercise yourself toward godliness. For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now and of that which is to come.
+9. **Romans 8:11** (the hope for this mortal body) But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.
+
+### BD2. Health, exercise and eating well
+
+Theme: honoring-god-with-the-body
+
+Searches: `being healthy`; `healthy living`; `healthy lifestyle`; `good health`; `physical health`; `staying healthy`; `keeping healthy`; `living healthy`; `your health`; `physical exercise`; `fitness`; `physical fitness`; `health and fitness`; `bodybuilding`; `working out`; `eating healthy`; `healthy eating`; `diet`; `dieting`; `diet and nutrition`; `losing weight`; `weight loss`; `being overweight`; `obesity`; `gaining weight`
+
+1. **1 Timothy 4:7-8** (the one verse on exercise, with its measure: some value, godliness more) But refuse profane and old wives’ fables. Exercise yourself toward godliness. For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now and of that which is to come.
+2. **Psalms 139:13-14** (the body as his work) For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+3. **1 Corinthians 6:19-20** (why the body matters) Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought with a price. Therefore glorify God in your body and in your spirit, which are God’s.
+4. **1 Corinthians 10:31** (food and drink to his glory) Whether therefore you eat or drink, or whatever you do, do all to the glory of God.
+5. **Matthew 6:25-26** ('Is not life more than food, and the body more than clothing? ... Aren't you of much more value than they?' (critic, round 1)) Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear. Isn’t life more than food, and the body more than clothing? See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?
+6. **Mark 6:31** (Jesus tells tired people to rest) He said to them, “Come away into a deserted place, and rest awhile.” For there were many coming and going, and they had no leisure so much as to eat.
+7. **Proverbs 17:22** (a cheerful heart as medicine) A cheerful heart makes good medicine, but a crushed spirit dries up the bones.
+8. **2 Corinthians 4:16** (for the body that is failing: the inward person renewed) Therefore we don’t faint, but though our outward person is decaying, yet our inward person is renewed day by day.
+9. **3 John 1:2** (a prayer for a friend's health, which is a prayer and not a promise) Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.
+
+### BD3. Gluttony and overeating
+
+Theme: honoring-god-with-the-body
+
+Searches: `overeating`; `eating too much`; `eating too much food`; `overcoming gluttony`; `is gluttony a sin`; `food addiction`
+
+1. **1 Corinthians 10:31** (eating to the glory of God) Whether therefore you eat or drink, or whatever you do, do all to the glory of God.
+2. **Proverbs 23:20-21** (the verse that names the glutton) Don’t be among ones drinking too much wine, or those who gorge themselves on meat; for the drunkard and the glutton shall become poor; and drowsiness clothes them in rags.
+3. **1 Corinthians 6:12** ('I will not be brought under the power of anything'; verse 13 turns to a held subject and is not shown (critic, round 1)) “All things are lawful for me,” but not all things are expedient. “All things are lawful for me,” but I will not be brought under the power of anything.
+4. **Galatians 5:22-23** (self-control as the Spirit's fruit) But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.
+5. **1 Corinthians 9:24-25** ('exercises self-control in all things'; stops before 'I beat my body' (critic, round 1)) Don’t you know that those who run in a race all run, but one receives the prize? Run like that, so that you may win. Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible.
+6. **1 Corinthians 10:13** (a way of escape in temptation) No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.
+7. **Titus 2:11-12** (grace teaches self-control) For the grace of God has appeared, bringing salvation to all men, instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;
+
+### FP1. Honouring your father and mother
+
+Theme: family-and-honoring-parents
+
+Searches: `honor your parents`; `honoring parents`; `honoring your parents`; `honouring your parents`; `honor your father and mother`; `honor thy father and mother`; `honor your mother and father`; `obey your parents`; `obeying parents`; `obeying your parents`; `children obeying their parents`; `disobeying parents`; `disobeying your parents`; `disobedient to parents`; `dishonor parents`; `dishonoring parents`; `respecting parents`; `respecting your parents`; `respect your parents`; `children and parents`
+
+1. **Exodus 20:12** (the commandment) “Honor your father and your mother, that your days may be long in the land which the LORD your God gives you.
+2. **Ephesians 6:1-4** (the commandment taken up in Christ, with the word to fathers beside it) Children, obey your parents in the Lord, for this is right. “Honor your father and mother,” which is the first commandment with a promise: “that it may be well with you, and you may live long on the earth.” You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+3. **Colossians 3:20-21** (the same, and fathers are not to provoke) Children, obey your parents in all things, for this pleases the Lord. Fathers, don’t provoke your children, so that they won’t be discouraged.
+4. **Proverbs 1:8-9** (a father's and mother's teaching as an ornament) My son, listen to your father’s instruction, and don’t forsake your mother’s teaching; for they will be a garland to grace your head, and chains around your neck.
+5. **Proverbs 23:22-25** (not despising a mother when she is old) Listen to your father who gave you life, and don’t despise your mother when she is old. Buy the truth, and don’t sell it. Get wisdom, discipline, and understanding. The father of the righteous has great joy. Whoever fathers a wise child delights in him. Let your father and your mother be glad! Let her who bore you rejoice!
+6. **Luke 2:51-52** (Jesus was subject to his parents) And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart. And Jesus increased in wisdom and stature, and in favor with God and men.
+7. **John 19:25-27** (Jesus cared for his mother from the cross) But standing by Jesus’ cross were his mother, his mother’s sister, Mary the wife of Clopas, and Mary Magdalene. Therefore when Jesus saw his mother, and the disciple whom he loved standing there, he said to his mother, “Woman, behold, your son!” Then he said to the disciple, “Behold, your mother!” From that hour, the disciple took her to his own home.
+8. **Mark 7:9-13** (Jesus on really caring for parents; eighth, because it quotes 'let him be put to death' (critic, round 1)) He said to them, “Full well do you reject the commandment of God, that you may keep your tradition. For Moses said, ‘Honor your father and your mother;’ and, ‘He who speaks evil of father or mother, let him be put to death.’ But you say, ‘If a man tells his father or his mother, “Whatever profit you might have received from me is Corban,”’” that is to say, given to God, “then you no longer allow h …
+9. **1 Timothy 5:3-4** (repaying parents is pleasing to God) Honor widows who are widows indeed. But if any widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God.
+10. **Proverbs 6:20-22** (keeping their teaching) My son, keep your father’s commandment, and don’t forsake your mother’s teaching. Bind them continually on your heart. Tie them around your neck. When you walk, it will lead you. When you sleep, it will watch over you. When you awake, it will talk with you.
+
+### FP2. Family
+
+Theme: family-and-honoring-parents
+
+Searches: `christian families`; `christian family`; `family love`; `family unity`; `family relationships`; `family relationship`; `caring for your family`; `family matters`; `importance of family`; `family values`; `loving your family`; `family and friends`
+
+1. **Psalms 68:5-6** (God is father of the fatherless and sets the lonely in families) A father of the fatherless, and a defender of the widows, is God in his holy habitation. God sets the lonely in families. He brings out the prisoners with singing, but the rebellious dwell in a sun-scorched land.
+2. **Joshua 24:15** (a household that serves the Lord) If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”
+3. **Deuteronomy 6:5-7** (loving God, and teaching it at home) You shall love the LORD your God with all your heart, with all your soul, and with all your might. These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.
+4. **Ephesians 6:1-4** (children and fathers) Children, obey your parents in the Lord, for this is right. “Honor your father and mother,” which is the first commandment with a promise: “that it may be well with you, and you may live long on the earth.” You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+5. **Colossians 3:12-14** (how people who live together are to treat one another) Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance; bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do. Above all these things, walk in love, which is the bond of perfection.
+6. **1 Timothy 5:8** (providing for one's own) But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith and is worse than an unbeliever.
+7. **Psalms 127:3** ('children are a heritage of the LORD'; the verses on the full quiver are not shown, because they hurt the childless (critic, round 1)) Behold, children are a heritage of the LORD. The fruit of the womb is his reward.
+8. **Psalms 133:1** (living together in unity) A Song of Ascents. By David. See how good and how pleasant it is for brothers to live together in unity!
+9. **Mark 3:33-35** (Jesus' family: whoever does the will of God) He answered them, “Who are my mother and my brothers?” Looking around at those who sat around him, he said, “Behold, my mother and my brothers! For whoever does the will of God is my brother, my sister, and mother.”
+10. **Ephesians 3:14-15** (the Father from whom every family is named) For this cause, I bow my knees to the Father of our Lord Jesus Christ, from whom every family in heaven and on earth is named,
+
+### FP3. When a parent is hard to honour
+
+Theme: family-and-honoring-parents
+
+Searches: `controlling parents`; `hateful parents`; `bad parents`; `toxic parents`; `difficult parents`; `my parents hate me`; `my parents dont love me`; `my mom hates me`; `my dad hates me`; `unloving parents`; `narcissistic parents`
+
+1. **Psalms 27:10** (when father and mother forsake, the Lord takes up) When my father and my mother forsake me, then the LORD will take me up.
+2. **Isaiah 49:15-16** (even if a mother forgets, God does not) “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.
+3. **Psalms 34:18** (near to the brokenhearted) The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.
+4. **Ephesians 6:4** (the father's duty, as a single verse: it puts the duty on the parent; never widened back to 'obey' (critic, round 1)) You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+5. **Colossians 3:21** (as Ephesians 6:4) Fathers, don’t provoke your children, so that they won’t be discouraged.
+6. **Psalms 68:5** ('A father of the fatherless'; verse 6 ('the rebellious dwell in a sun-scorched land') is not shown, because it hits a child who is called rebellious at home (critic, round 1)) A father of the fatherless, and a defender of the widows, is God in his holy habitation.
+7. **1 John 3:1** (called children of God) See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.
+
+### GO1. What is the gospel?
+
+Theme: salvation (existing theme; no new theme)
+
+Searches: `the gospel`; `what is the gospel`; `the gospel of jesus christ`; `the gospel of christ`; `gospel of jesus`; `what is the good news`; `the good news`; `the gospel message`; `the gospel explained`
+
+1. **1 Corinthians 15:1-4** (the gospel stated: Christ died for our sins, was buried, was raised (Jesse's Decision 16)) Now I declare to you, brothers, the Good News which I preached to you, which also you received, in which you also stand, by which also you are saved, if you hold firmly the word which I preached to you—unless you believed in vain. For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the  …
+2. **Romans 1:16-17** (the power of God for salvation to everyone who believes) For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek. For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”
+3. **Mark 1:14-15** (Jesus' own preaching of it) Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom, and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”
+4. **John 3:16-17** (God's love, the Son given) For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life. For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.
+5. **Romans 3:23-24** (all have sinned; justified freely by grace) for all have sinned, and fall short of the glory of God; being justified freely by his grace through the redemption that is in Christ Jesus,
+6. **Romans 5:8** (while we were yet sinners) But God commends his own love toward us, in that while we were yet sinners, Christ died for us.
+7. **2 Corinthians 5:21** (he was made sin for us) For him who knew no sin he made to be sin on our behalf, so that in him we might become the righteousness of God.
+8. **Ephesians 2:8-9** (by grace, through faith, not of works) for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.
+9. **Romans 10:9-10** (the response: confess and believe) that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.
+10. **Luke 24:46-47** (the risen Jesus' own summary, to be preached to all nations) He said to them, “Thus it is written, and thus it was necessary for the Christ to suffer and to rise from the dead the third day, and that repentance and remission of sins should be preached in his name to all the nations, beginning at Jerusalem.
+
+## Single-word pages (chosen passages, then every verse that prints the word)
+
+### `anger`, `angry`, `rage`, `temper`
+
+Chosen passages: page AN1. Counted: anger, angry, angered, wrath, wrathful, fury, furious, rage, enraged, indignation, indignant, temper, tempered. Rows: 563.
+
+- A person who types `anger` is most likely asking about their own. So the chosen passages lead, then the proverbs and letters on a person's anger, then the verses where God is slow to anger or turns from it.
+- About 300 of the verses are God's anger in judgment. They are word matches and are kept, in Bible order, in the lowest group.
+- The page ends on Romans 5:8-9: 'we will be saved from God's wrath through him'. It answers the long list above it.
+- Critic, round 1: Jonah 4:3 ('take, I beg you, my life from me') is not shown on this page; Jonah 4:1-2 and 4:4 are two plain rows, and Jonah 4:9-11 ('angry, even to death') is hard. Isaiah 54:7-10 is one row, so that 'in overflowing wrath I hid my face' is never read without 'my loving kindness will not depart from you'. Job 14:13 ('hide me in Sheol'), 2 Samuel 13:21 (David angry over Tamar and doing nothing), Genesis 34:7, Genesis 30:2 and Numbers 14:18 are hard. The imprecations are hard and none is kept off: the critic scanned every hard row and found no wish for death. Galatians 5:19-21 is hard; 5:22-23 is among the chosen passages. Psalm 103:8-9 stands at row 25.
+- Critic, round 2 (after reading all 350 hard rows in full): nothing goes off. Job 14:13-15 is one hard row in Bible order, never near the page's end: whole, it is a hope of being remembered by God ('You would call, and I would answer you'). Zechariah 8:14-15 and Jeremiah 32:37-38 are plain, each shown with the promise that follows; Lamentations 5:21-22 and Nahum 1:6-7 are hard, each with the verse that answers it. Revelation 6:16, 2 Chronicles 36:16 and Lamentations 3:1 come near the kinds Jesse keeps off and stay, hard.
+
+**First (sound when read alone), 39:**
+
+- Proverbs 14:29: He who is slow to anger has great understanding, but he who has a quick temper displays folly.
+- Proverbs 19:11: The discretion of a man makes him slow to anger. It is his glory to overlook an offense.
+- Proverbs 29:11: A fool vents all of his anger, but a wise man brings himself under control.
+- Ecclesiastes 7:9: Don’t be hasty in your spirit to be angry, for anger rests in the bosom of fools.
+- Colossians 3:8: but now you must put them all away: anger, wrath, malice, slander, and shameful speaking out of your mouth.
+- Proverbs 15:18: A wrathful man stirs up contention, but one who is slow to anger appeases strife.
+- Proverbs 29:22: An angry man stirs up strife, and a wrathful man abounds in sin.
+- Proverbs 14:17: He who is quick to become angry will commit folly, and a crafty man is hated.
+- Proverbs 17:27: He who spares his words has knowledge. He who is even tempered is a man of understanding.
+- Proverbs 29:8: Mockers stir up a city, but wise men turn away anger.
+- Proverbs 30:33: For as the churning of milk produces butter, and the wringing of the nose produces blood, so the forcing of wrath produces strife.”
+- 1 Timothy 2:8: I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.
+- Ephesians 6:4: You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+- Genesis 45:4-5: Joseph said to his brothers, “Come near to me, please.” They came near. He said, “I am Joseph, your brother, whom you sold into Egypt. Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.
+- Psalms 103:8-9: The LORD is merciful and gracious, slow to anger, and abundant in loving kindness. He will not always accuse; neither will he stay angry forever.
+- Mark 3:4-5: He said to them, “Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?” But they were silent. When he had looked around at them with anger, being grieved at the hardening of their hearts, he said to the man, “Stretch out your ha …
+- Mark 10:13-16: They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them. But when Jesus saw it, he was moved with indignation and said to them, “Allow the little children to come to me! Don’t forbid them, fo …
+- Luke 15:28-32: But he was angry and would not go in. Therefore his father came out and begged him. But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with …
+- Psalms 138:7: Though I walk in the middle of trouble, you will revive me. You will stretch out your hand against the wrath of my enemies. Your right hand will save me.
+- Psalms 30:5: For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning.
+- Psalms 145:8: The LORD is gracious, merciful, slow to anger, and of great loving kindness.
+- Psalms 86:15: But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.
+- Exodus 34:6: The LORD passed by before him, and proclaimed, “The LORD! The LORD, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth,
+- Micah 7:18: Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness.
+- Isaiah 54:7-10: “For a small moment I have forsaken you, but I will gather you with great mercies. In overflowing wrath I hid my face from you for a moment, but with everlasting loving kindness I will have mercy on you,” says the LORD your Redeemer. “For this is like the wate …
+- Isaiah 57:15-19: For the high and lofty One who inhabits eternity, whose name is Holy, says: “I dwell in the high and holy place, with him also who is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite. For I will not c …
+- Isaiah 12:1: In that day you will say, “I will give thanks to you, the LORD; for though you were angry with me, your anger has turned away and you comfort me.
+- Hosea 14:4: “I will heal their waywardness. I will love them freely; for my anger is turned away from them.
+- Hosea 11:8-9: “How can I give you up, Ephraim? How can I hand you over, Israel? How can I make you like Admah? How can I make you like Zeboiim? My heart is turned within me, my compassion is aroused. I will not execute the fierceness of my anger. I will not return to destro …
+- Joel 2:13: Tear your heart and not your garments, and turn to the LORD, your God; for he is gracious and merciful, slow to anger, and abundant in loving kindness, and relents from sending calamity.
+- Nehemiah 9:17: and refused to obey. They weren’t mindful of your wonders that you did among them, but hardened their neck, and in their rebellion appointed a captain to return to their bondage. But you are a God ready to pardon, gracious and merciful, slow to anger, and abun …
+- Jeremiah 3:12: Go, and proclaim these words toward the north, and say, ‘Return, you backsliding Israel,’ says the LORD; ‘I will not look in anger on you, for I am merciful,’ says the LORD. ‘I will not keep anger forever.
+- Psalms 78:38: But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.
+- Psalms 85:2-3: You have forgiven the iniquity of your people. You have covered all their sin. Selah. You have taken away all your wrath. You have turned from the fierceness of your anger.
+- 1 Thessalonians 5:9: For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ,
+- 1 Thessalonians 1:10: and to wait for his Son from heaven, whom he raised from the dead: Jesus, who delivers us from the wrath to come.
+- Ephesians 2:3-5: We also all once lived among them in the lusts of our flesh, doing the desires of the flesh and of the mind, and were by nature children of wrath, even as the rest. But God, being rich in mercy, for his great love with which he loved us, even when we were dead …
+- Habakkuk 3:2: LORD, I have heard of your fame. I stand in awe of your deeds, LORD. Renew your work in the middle of the years. In the middle of the years make it known. In wrath, you remember mercy.
+- Isaiah 48:9: For my name’s sake, I will defer my anger, and for my praise, I hold it back for you so that I don’t cut you off.
+
+**Plain uses, 164:**
+
+Nehemiah 5:6-7; Judges 8:3; Proverbs 24:17-18; Genesis 27:44-45; Genesis 4:5; Genesis 18:30; Genesis 18:32; Genesis 31:35; Genesis 31:36; Genesis 39:19; Genesis 40:2; Genesis 41:10; Genesis 44:18; Exodus 11:8; Exodus 16:20; Exodus 32:11-12; Exodus 32:19; Exodus 32:22; Leviticus 10:16; Numbers 16:15; Numbers 16:22; Numbers 22:27; Numbers 24:10; Numbers 31:14; Deuteronomy 13:17; Deuteronomy 19:6; Judges 6:39; Judges 9:30; 1 Samuel 11:6; 1 Samuel 15:11; 1 Samuel 17:28; 1 Samuel 18:8; 1 Samuel 20:7; 1 Samuel 20:34; 1 Samuel 29:4; 2 Samuel 3:8; 2 Samuel 11:20; 2 Samuel 12:5; 2 Samuel 19:42; 1 Kings 8:46; 1 Kings 20:43; 1 Kings 21:4; 2 Kings 5:11; 2 Kings 5:12; 2 Kings 13:19; 2 Kings 19:27; 2 Kings 19:28; 2 Chronicles 6:36; 2 Chronicles 12:7; 2 Chronicles 12:12; 2 Chronicles 16:10; 2 Chronicles 25:10; 2 Chronicles 26:19; 2 Chronicles 29:10; 2 Chronicles 30:8; 2 Chronicles 32:26; Ezra 7:23; Ezra 9:14; Nehemiah 4:1; Nehemiah 4:7; Esther 1:12; Esther 1:18; Esther 2:1; Esther 2:21; Esther 3:5; Esther 5:9; Esther 7:7; Esther 7:10; Job 18:4; Job 32:2; Job 32:3; Job 32:5; Job 36:18; Psalms 2:1; Psalms 6:1; Psalms 7:6; Psalms 27:9; Psalms 38:1; Psalms 46:6; Psalms 55:3; Psalms 60:1; Psalms 74:1; Psalms 76:10; Psalms 77:9; Psalms 79:5; Psalms 80:4; Psalms 85:4-5; Psalms 89:46; Psalms 106:23; Psalms 119:53; Psalms 124:3; Proverbs 11:4; Proverbs 14:35; Proverbs 16:14; Proverbs 19:3; Proverbs 19:12; Proverbs 19:19; Proverbs 20:2; Proverbs 21:14; Proverbs 22:8; Proverbs 22:24-25; Proverbs 25:23; Proverbs 27:4; Proverbs 29:9; Ecclesiastes 5:17; Song of Solomon 1:6; Isaiah 7:4; Isaiah 10:25; Isaiah 16:6; Isaiah 26:20; Isaiah 27:4; Isaiah 37:28; Isaiah 37:29; Isaiah 45:24; Isaiah 51:13; Isaiah 51:22; Isaiah 60:10; Isaiah 64:5; Isaiah 64:9; Jeremiah 10:24; Jeremiah 15:17; Jeremiah 18:20; Jeremiah 32:37-38; Jeremiah 37:15; Jeremiah 48:30; Daniel 9:16; Daniel 11:11; Daniel 11:20; Daniel 11:30; Daniel 11:44; Hosea 7:6; Hosea 7:16; Jonah 3:9; Jonah 4:1-2; Jonah 4:4; Micah 2:7; Micah 7:9; Nahum 1:3; Habakkuk 3:8; Zephaniah 2:3; Zechariah 1:12; Zechariah 8:2; Zechariah 8:14-15; Matthew 20:24; Matthew 21:15; Matthew 26:8; Mark 10:41; Mark 14:4; Luke 4:28; Luke 6:11; Luke 11:53; Luke 13:14; Luke 14:21; John 7:23; Acts 4:25; Acts 12:20; Acts 19:28; Acts 26:11; Romans 10:19; 2 Corinthians 7:11; 2 Corinthians 11:29; 2 Corinthians 12:20; Titus 1:7; Hebrews 11:27
+
+**Hard (lowest), 349:**
+
+Genesis 30:2; Genesis 34:7; Genesis 49:6-7; Exodus 4:14; Exodus 15:7; Exodus 22:24; Exodus 32:10; Leviticus 10:6; Leviticus 26:28; Numbers 1:53; Numbers 11:1; Numbers 11:10; Numbers 11:33; Numbers 12:9; Numbers 14:18; Numbers 16:46; Numbers 18:5; Numbers 22:22; Numbers 25:3; Numbers 25:4; Numbers 25:11; Numbers 32:10; Numbers 32:13; Numbers 32:14; Deuteronomy 1:34; Deuteronomy 1:37; Deuteronomy 3:26; Deuteronomy 4:21; Deuteronomy 4:25; Deuteronomy 6:15; Deuteronomy 7:4; Deuteronomy 9:7; Deuteronomy 9:8; Deuteronomy 9:18; Deuteronomy 9:19; Deuteronomy 9:20; Deuteronomy 9:22; Deuteronomy 11:17; Deuteronomy 29:20; Deuteronomy 29:23; Deuteronomy 29:24; Deuteronomy 29:27; Deuteronomy 29:28; Deuteronomy 31:17; Deuteronomy 31:29; Deuteronomy 32:16; Deuteronomy 32:21; Deuteronomy 32:22; Joshua 7:1; Joshua 7:26; Joshua 9:20; Joshua 22:18; Joshua 22:20; Joshua 23:16; Judges 2:12; Judges 2:14; Judges 2:20; Judges 3:8; Judges 10:7; Judges 14:19; Judges 18:25; 1 Samuel 20:30; 1 Samuel 28:18; 2 Samuel 6:7; 2 Samuel 13:21; 2 Samuel 22:8; 2 Samuel 24:1; 1 Kings 11:9; 1 Kings 14:9; 1 Kings 14:15; 1 Kings 15:30; 1 Kings 16:2; 1 Kings 16:7; 1 Kings 16:13; 1 Kings 16:26; 1 Kings 16:33; 1 Kings 21:22; 1 Kings 22:53; 2 Kings 3:27; 2 Kings 13:3; 2 Kings 17:11; 2 Kings 17:17; 2 Kings 17:18; 2 Kings 21:6; 2 Kings 21:15; 2 Kings 22:13; 2 Kings 22:17; 2 Kings 23:19; 2 Kings 23:26; 2 Kings 24:20; 1 Chronicles 13:10; 1 Chronicles 15:13; 1 Chronicles 27:24; 2 Chronicles 19:2; 2 Chronicles 19:10; 2 Chronicles 24:18; 2 Chronicles 25:15; 2 Chronicles 28:9; 2 Chronicles 28:11; 2 Chronicles 28:13; 2 Chronicles 28:25; 2 Chronicles 29:8; 2 Chronicles 32:25; 2 Chronicles 33:6; 2 Chronicles 34:21; 2 Chronicles 34:25; 2 Chronicles 36:16; Ezra 5:12; Ezra 8:22; Ezra 10:14; Nehemiah 13:18; Job 4:9; Job 9:5; Job 9:13; Job 10:17; Job 14:13-15; Job 16:9; Job 19:11; Job 19:29; Job 20:23; Job 20:28; Job 21:17; Job 21:20; Job 21:30; Job 35:15; Job 36:13; Job 40:11; Job 42:7; Psalms 2:5; Psalms 2:12; Psalms 7:11; Psalms 18:7; Psalms 21:9; Psalms 38:3; Psalms 56:7; Psalms 59:13; Psalms 69:24; Psalms 76:7; Psalms 78:21; Psalms 78:31; Psalms 78:49; Psalms 78:50; Psalms 78:58; Psalms 78:59; Psalms 78:62; Psalms 79:6; Psalms 88:7; Psalms 88:16; Psalms 89:38; Psalms 90:7; Psalms 90:9; Psalms 90:11; Psalms 95:11; Psalms 102:10; Psalms 106:29; Psalms 106:32; Psalms 106:40; Psalms 110:5; Proverbs 6:34; Proverbs 11:23; Proverbs 22:14; Ecclesiastes 5:6; Isaiah 5:25; Isaiah 9:12; Isaiah 9:17; Isaiah 9:19; Isaiah 9:21; Isaiah 10:4; Isaiah 10:5; Isaiah 10:6; Isaiah 13:3; Isaiah 13:5; Isaiah 13:9; Isaiah 13:13; Isaiah 14:6; Isaiah 28:21; Isaiah 30:27; Isaiah 30:30; Isaiah 34:2; Isaiah 42:25; Isaiah 47:6; Isaiah 51:17; Isaiah 51:20; Isaiah 59:18; Isaiah 63:3; Isaiah 63:5; Isaiah 63:6; Isaiah 66:14; Isaiah 66:15; Jeremiah 2:35; Jeremiah 3:5; Jeremiah 4:4; Jeremiah 4:8; Jeremiah 4:26; Jeremiah 6:11; Jeremiah 7:18; Jeremiah 7:19; Jeremiah 7:20; Jeremiah 7:29; Jeremiah 8:19; Jeremiah 10:10; Jeremiah 10:25; Jeremiah 11:17; Jeremiah 12:13; Jeremiah 15:14; Jeremiah 17:4; Jeremiah 18:23; Jeremiah 21:5; Jeremiah 21:12; Jeremiah 23:19; Jeremiah 23:20; Jeremiah 25:6; Jeremiah 25:7; Jeremiah 25:15; Jeremiah 25:37; Jeremiah 25:38; Jeremiah 30:23; Jeremiah 30:24; Jeremiah 32:29; Jeremiah 32:30; Jeremiah 32:31; Jeremiah 32:32; Jeremiah 33:5; Jeremiah 36:7; Jeremiah 42:18; Jeremiah 44:3; Jeremiah 44:6; Jeremiah 44:8; Jeremiah 49:37; Jeremiah 50:13; Jeremiah 50:25; Jeremiah 51:45; Jeremiah 52:3; Lamentations 1:12; Lamentations 2:1; Lamentations 2:2; Lamentations 2:3; Lamentations 2:4; Lamentations 2:6; Lamentations 2:21; Lamentations 2:22; Lamentations 3:1; Lamentations 3:43; Lamentations 3:66; Lamentations 4:11; Lamentations 4:16; Lamentations 5:21-22; Ezekiel 5:13; Ezekiel 5:15; Ezekiel 6:12; Ezekiel 7:3; Ezekiel 7:8; Ezekiel 7:12; Ezekiel 7:14; Ezekiel 7:19; Ezekiel 8:17; Ezekiel 8:18; Ezekiel 9:8; Ezekiel 13:13; Ezekiel 13:15; Ezekiel 14:19; Ezekiel 16:26; Ezekiel 16:38; Ezekiel 16:42; Ezekiel 16:43; Ezekiel 19:12; Ezekiel 20:8; Ezekiel 20:13; Ezekiel 20:21; Ezekiel 20:33; Ezekiel 20:34; Ezekiel 21:17; Ezekiel 21:31; Ezekiel 22:20; Ezekiel 22:21; Ezekiel 22:22; Ezekiel 22:24; Ezekiel 22:31; Ezekiel 23:25; Ezekiel 24:8; Ezekiel 24:13; Ezekiel 25:14; Ezekiel 25:17; Ezekiel 30:15; Ezekiel 35:11; Ezekiel 36:6; Ezekiel 36:18; Ezekiel 38:18; Ezekiel 38:19; Ezekiel 43:8; Daniel 2:12; Daniel 3:13; Daniel 3:19; Daniel 8:19; Daniel 9:27; Daniel 11:36; Hosea 5:10; Hosea 8:5; Hosea 12:14; Hosea 13:11; Amos 1:11; Jonah 4:9-11; Micah 5:15; Nahum 1:2; Nahum 1:6-7; Habakkuk 3:12; Zephaniah 1:15; Zephaniah 1:18; Zephaniah 2:2; Zephaniah 3:8; Zechariah 1:15; Zechariah 7:12; Zechariah 10:3; Malachi 1:4; Matthew 2:16; Matthew 3:7; Matthew 18:34; Matthew 22:7; Luke 3:7; Luke 21:23; John 3:36; Romans 1:18; Romans 2:5; Romans 2:8; Romans 3:5; Romans 4:15; Romans 9:22; Romans 13:4; Romans 13:5; Galatians 5:19-21; Ephesians 5:6; Colossians 3:6; 1 Thessalonians 2:16; Hebrews 3:11; Hebrews 4:3; Revelation 6:16; Revelation 6:17; Revelation 11:18; Revelation 12:12; Revelation 12:17; Revelation 14:8; Revelation 14:10; Revelation 14:19; Revelation 15:1; Revelation 15:7; Revelation 16:1; Revelation 16:19; Revelation 18:3; Revelation 19:15
+
+**Last row, 1:**
+
+- Romans 5:8-9: But God commends his own love toward us, in that while we were yet sinners, Christ died for us. Much more then, being now justified by his blood, we will be saved from God’s wrath through him.
+
+**Set aside (the word in another sense):** 2 Kings 9:20 (driving a chariot furiously); Job 39:24 (a war horse); Jeremiah 46:9 (chariots raging); Daniel 8:6 (a ram in a vision); Daniel 8:7 (a ram in a vision); Jonah 1:15 (the sea raging); Nahum 2:4 (chariots raging in the streets); Luke 8:24 (the water raging)
+
+### `patience`, `patient`, `longsuffering`
+
+Chosen passages: page PA1. Counted: patience, patient, patiently, impatient, longsuffering, forbearance, and the words this translation prints where older ones say patience: endurance, perseverance. Rows: 59.
+
+- This translation prints 'endurance' or 'perseverance' in most places where older Bibles say 'patience' (James 1:3, Romans 5:3, Hebrews 10:36), so those words are counted.
+- 1 Peter 2:20 ('you patiently endure beating') is in the lowest group. It is barred from every abuse search already.
+- The page ends on 2 Peter 3:15: 'Regard the patience of our Lord as salvation'.
+- Critic, round 1: 1 Peter 2:20-23 is one hard row: alone, verse 20 praises enduring a beating; whole, it leads to Christ. Romans 2:4 is plain.
+
+**First (sound when read alone), 19:**
+
+- 1 Thessalonians 5:14: We exhort you, brothers: Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all.
+- Ecclesiastes 7:8: Better is the end of a thing than its beginning. The patient in spirit is better than the proud in spirit.
+- Proverbs 25:15: By patience a ruler is persuaded. A soft tongue breaks the bone.
+- 2 Timothy 2:24-25: The Lord’s servant must not quarrel, but be gentle toward all, able to teach, patient, in gentleness correcting those who oppose him. Perhaps God may give them repentance leading to a full knowledge of the truth,
+- 1 Timothy 1:16: However, for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life.
+- Romans 15:4-5: For whatever things were written before were written for our learning, that through perseverance and through encouragement of the Scriptures we might have hope. Now the God of perseverance and of encouragement grant you to be of the same mind with one another  …
+- James 5:10-11: Take, brothers, for an example of suffering and of perseverance, the prophets who spoke in the name of the Lord. Behold, we call them blessed who endured. You have heard of the perseverance of Job and have seen the Lord in the outcome, and how the Lord is full …
+- James 1:2-4: Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance. Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.
+- Romans 5:3-5: Not only this, but we also rejoice in our sufferings, knowing that suffering produces perseverance; and perseverance, proven character; and proven character, hope; and hope doesn’t disappoint us, because God’s love has been poured into our hearts through the H …
+- Hebrews 10:36: For you need endurance so that, having done the will of God, you may receive the promise.
+- Hebrews 6:11-12: We desire that each one of you may show the same diligence to the fullness of hope even to the end, that you won’t be sluggish, but imitators of those who through faith and perseverance inherited the promises.
+- Hebrews 12:1-2: Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of fait …
+- Colossians 1:11: strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,
+- 2 Thessalonians 3:5: May the Lord direct your hearts into God’s love and into the perseverance of Christ.
+- Luke 8:15: Those in the good ground, these are those who with an honest and good heart, having heard the word, hold it tightly, and produce fruit with perseverance.
+- 2 Timothy 4:2: preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.
+- 1 Timothy 6:11: But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.
+- 2 Peter 1:5-7: Yes, and for this very cause adding on your part all diligence, in your faith supply moral excellence; and in moral excellence, knowledge; and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness; and in godliness, brot …
+- Hebrews 6:13-15: For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself, saying, “Surely blessing I will bless you, and multiplying I will multiply you.” Thus, having patiently endured, he obtained the promise.
+
+**Plain uses, 22:**
+
+- Isaiah 7:13: He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?
+- Jeremiah 15:15: LORD, you know. Remember me, visit me, and avenge me of my persecutors. You are patient, so don’t take me away. Know that for your sake I have suffered reproach.
+- Matthew 18:26-27: The servant therefore fell down and knelt before him, saying, ‘Lord, have patience with me, and I will repay you all!’ The lord of that servant, being moved with compassion, released him and forgave him the debt.
+- Luke 18:7-8: Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them? I tell you that he will avenge them quickly. Nevertheless, when the Son of Man comes, will he find faith on the earth?”
+- Luke 21:19: “By your endurance you will win your lives.
+- Acts 26:3: especially because you are expert in all customs and questions which are among the Jews. Therefore I beg you to hear me patiently.
+- Romans 2:4: Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?
+- Romans 2:7: to those who by perseverance in well-doing seek for glory, honor, and incorruptibility, eternal life;
+- Romans 3:25: whom God sent to be an atoning sacrifice through faith in his blood, for a demonstration of his righteousness through the passing over of prior sins, in God’s forbearance;
+- 2 Corinthians 1:6-7: But if we are afflicted, it is for your comfort and salvation. If we are comforted, it is for your comfort, which produces in you the patient enduring of the same sufferings which we also suffer. Our hope for you is steadfast, knowing that, since you are parta …
+- 2 Corinthians 6:4-6: but in everything commending ourselves as servants of God: in great endurance, in afflictions, in hardships, in distresses, in beatings, in imprisonments, in riots, in labors, in watchings, in fastings, in pureness, in knowledge, in perseverance, in kindness,  …
+- 2 Corinthians 12:12: Truly the signs of an apostle were worked among you in all perseverance, in signs and wonders and mighty works.
+- Ephesians 6:18: with all prayer and requests, praying at all times in the Spirit, and being watchful to this end in all perseverance and requests for all the saints.
+- 1 Thessalonians 1:3: remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.
+- 2 Thessalonians 1:4: so that we ourselves boast about you in the assemblies of God for your perseverance and faith in all your persecutions and in the afflictions which you endure.
+- 2 Timothy 3:10: But you followed my teaching, conduct, purpose, faith, patience, love, steadfastness,
+- Titus 2:2: that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance,
+- 1 Peter 3:20: who before were disobedient when God waited patiently in the days of Noah while the ship was being built. In it, few, that is, eight souls, were saved through water.
+- Revelation 1:9: I John, your brother and partner with you in the oppression, Kingdom, and perseverance in Christ Jesus, was on the isle that is called Patmos because of God’s Word and the testimony of Jesus Christ.
+- Revelation 2:2-3: “I know your works, and your toil and perseverance, and that you can’t tolerate evil men, and have tested those who call themselves apostles, and they are not, and found them false. You have perseverance and have endured for my name’s sake, and have not grown  …
+- Revelation 2:19: “I know your works, your love, faith, service, patient endurance, and that your last works are more than the first.
+- Revelation 14:12: Here is the perseverance of the saints, those who keep the commandments of God and the faith of Jesus.”
+
+**Hard (lowest), 7:**
+
+- Job 6:11: What is my strength, that I should wait? What is my end, that I should be patient?
+- Job 21:4: As for me, is my complaint to man? Why shouldn’t I be impatient?
+- Isaiah 38:13: I waited patiently until morning. He breaks all my bones like a lion. From day even to night you will make an end of me.
+- Matthew 18:29-30: “So his fellow servant fell down at his feet and begged him, saying, ‘Have patience with me, and I will repay you!’ He would not, but went and cast him into prison until he should pay back that which was due.
+- Romans 9:22: What if God, willing to show his wrath and to make his power known, endured with much patience vessels of wrath prepared for destruction,
+- 1 Peter 2:20-23: For what glory is it if, when you sin, you patiently endure beating? But if when you do well, you patiently endure suffering, this is commendable with God. For you were called to this, because Christ also suffered for us, leaving you an example, that you shoul …
+- Revelation 13:10: If anyone is to go into captivity, he will go into captivity. If anyone is to be killed with the sword, he must be killed. Here is the endurance and the faith of the saints.
+
+**Last row, 1:**
+
+- 2 Peter 3:15: Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you,
+
+### `purpose`
+
+Chosen passages: page PC1. Counted: purpose, purposes, purposed. Rows: 42.
+
+- Romans 9:11 and 9:17 print the word in the passage on election. That subject is on hold, so they are word matches in the lowest group and lead nothing.
+- The page ends on Job 42:2: 'no purpose of yours can be restrained'.
+- Critic, round 1: Ephesians 1:11-12 ('foreordained') is plain, not first: a held subject. Ephesians 6:22 ('that he may comfort your hearts') stands at row 25.
+
+**First (sound when read alone), 8:**
+
+- 2 Timothy 1:9: who saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal,
+- Ephesians 3:10-12: to the intent that now through the assembly the manifold wisdom of God might be made known to the principalities and the powers in the heavenly places, according to the eternal purpose which he accomplished in Christ Jesus our Lord. In him we have boldness and …
+- Ephesians 1:9-10: making known to us the mystery of his will, according to his good pleasure which he purposed in him to an administration of the fullness of the times, to sum up all things in Christ, the things in the heavens and the things on the earth, in him.
+- Acts 11:23: who, when he had come, and had seen the grace of God, was glad. He exhorted them all, that with purpose of heart they should remain near to the Lord.
+- Ecclesiastes 3:1: For everything there is a season, and a time for every purpose under heaven:
+- Daniel 1:8: But Daniel purposed in his heart that he would not defile himself with the king’s delicacies, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.
+- Isaiah 14:24: The LORD of Armies has sworn, saying, “Surely, as I have thought, so shall it happen; and as I have purposed, so shall it stand:
+- Acts 26:16: But arise, and stand on your feet, for I have appeared to you for this purpose: to appoint you a servant and a witness both of the things which you have seen and of the things which I will reveal to you;
+
+**Plain uses, 14:**
+
+- Ezra 4:5: They hired counselors against them to frustrate their purpose all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.
+- Nehemiah 8:4: Ezra the scribe stood on a pulpit of wood, which they had made for the purpose; and beside him stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah, on his right hand; and on his left hand, Pedaiah, Mishael, Malchijah, Hashum, Hashbaddanah, Zechariah, …
+- Job 33:17: that he may withdraw man from his purpose, and hide pride from man.
+- Ecclesiastes 3:17: I said in my heart, “God will judge the righteous and the wicked; for there is a time there for every purpose and for every work.”
+- Ecclesiastes 8:6: For there is a time and procedure for every purpose, although the misery of man is heavy on him.
+- Isaiah 30:7: For Egypt helps in vain, and to no purpose; therefore I have called her Rahab who sits still.
+- Ephesians 6:22: I have sent him to you for this very purpose, that you may know our state and that he may comfort your hearts.
+- Jeremiah 6:20: To what purpose does frankincense from Sheba come to me, and the sweet cane from a far country? Your burnt offerings are not acceptable, and your sacrifices are not pleasing to me.”
+- Acts 27:13: When the south wind blew softly, supposing that they had obtained their purpose, they weighed anchor and sailed along Crete, close to shore.
+- Acts 27:43: But the centurion, desiring to save Paul, stopped them from their purpose, and commanded that those who could swim should throw themselves overboard first to go toward the land;
+- 1 Corinthians 15:32: If I fought with animals at Ephesus for human purposes, what does it profit me? If the dead are not raised, then “let’s eat and drink, for tomorrow we die.”
+- Ephesians 1:11-12: We were also assigned an inheritance in him, having been foreordained according to the purpose of him who does all things after the counsel of his will, to the end that we should be to the praise of his glory, we who had before hoped in Christ.
+- Colossians 4:8: I am sending him to you for this very purpose, that he may know your circumstances and comfort your hearts,
+- 2 Timothy 3:10: But you followed my teaching, conduct, purpose, faith, patience, love, steadfastness,
+
+**Hard (lowest), 9:**
+
+- Isaiah 19:12: Where then are your wise men? Let them tell you now; and let them know what the LORD of Armies has purposed concerning Egypt.
+- Jeremiah 49:20: Therefore hear the counsel of the LORD, that he has taken against Edom, and his purposes that he has purposed against the inhabitants of Teman: Surely they will drag them away, the little ones of the flock. Surely he will make their habitation desolate over th …
+- Jeremiah 49:30: Flee! Wander far off! Dwell in the depths, you inhabitants of Hazor,” says the LORD; “for Nebuchadnezzar king of Babylon has taken counsel against you, and has conceived a purpose against you.
+- Jeremiah 50:45: Therefore hear the counsel of the LORD that he has taken against Babylon; and his purposes that he has purposed against the land of the Chaldeans: Surely they will drag them away, even the little ones of the flock. Surely he will make their habitation desolate …
+- Jeremiah 51:11-12: “Make the arrows sharp! Hold the shields firmly! The LORD has stirred up the spirit of the kings of the Medes, because his purpose is against Babylon, to destroy it; for it is the vengeance of the LORD, the vengeance of his temple. Set up a standard against th …
+- Jeremiah 51:29: The land trembles and is in pain; for the purposes of the LORD against Babylon stand, to make the land of Babylon a desolation, without inhabitant.
+- Lamentations 2:8: The LORD has purposed to destroy the wall of the daughter of Zion. He has stretched out the line. He has not withdrawn his hand from destroying; He has made the rampart and wall lament. They languish together.
+- Romans 9:11: For being not yet born, neither having done anything good or bad, that the purpose of God according to election might stand, not of works, but of him who calls,
+- Romans 9:17: For the Scripture says to Pharaoh, “For this very purpose I caused you to be raised up, that I might show in you my power, and that my name might be proclaimed in all the earth.”
+
+**Last row, 1:**
+
+- Job 42:2: “I know that you can do all things, and that no purpose of yours can be restrained.
+
+### `calling`
+
+Chosen passages: page PC2. Counted: calling; and 'called' or 'calls' where it is God's call to a person (a chosen list, not every verse: 'called' is printed in about 700 verses, nearly all of them naming a place or summoning someone). Rows: 73.
+
+- The page ends on 1 Thessalonians 5:24: 'He who calls you is faithful, who will also do it.'
+- 1 Peter 3:6 ('Sarah obeyed Abraham, calling him lord') prints the word in another sense and is barred from abuse searches; it is in the lowest group.
+- Critic, round 1: verses that speak of election (2 Peter 1:10-11, 2 Thessalonians 2:13-14, Romans 8:30, Revelation 17:14, Matthew 22:14, Romans 9:24) are out of the first group: a held subject, and the page takes no side. 1 Corinthians 7:20-22 is one row: alone, verse 20 tells a slave to stay one; verse 21 says to take freedom. The chosen list of God's-call verses is a chosen list, found by pattern, not a proof that every such verse is here.
+
+**First (sound when read alone), 29:**
+
+- Mark 10:49-52: Jesus stood still and said, “Call him.” They called the blind man, saying to him, “Cheer up! Get up. He is calling you!” He, casting away his cloak, sprang up, and came to Jesus. Jesus asked him, “What do you want me to do for you?” The blind man said to him,  …
+- John 11:28: When she had said this, she went away and called Mary, her sister, secretly, saying, “The Teacher is here and is calling you.”
+- Ephesians 1:17-19: that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and revelation in the knowledge of him, having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the …
+- Hebrews 3:1: Therefore, holy brothers, partakers of a heavenly calling, consider the Apostle and High Priest of our confession: Jesus,
+- Romans 11:29: For the gifts and the calling of God are irrevocable.
+- Ephesians 4:4-6: There is one body and one Spirit, even as you also were called in one hope of your calling, one Lord, one faith, one baptism, one God and Father of all, who is over all and through all and in us all.
+- 1 Peter 5:10: But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you.
+- 2 Peter 1:3: seeing that his divine power has granted to us all things that pertain to life and godliness, through the knowledge of him who called us by his own glory and virtue,
+- 1 Thessalonians 2:12: to the end that you should walk worthily of God, who calls you into his own Kingdom and glory.
+- Galatians 5:13: For you, brothers, were called for freedom. Only don’t use your freedom as an opportunity for the flesh, but through love be servants to one another.
+- Colossians 3:15: And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.
+- Romans 1:6-7: among whom you are also called to belong to Jesus Christ; to all who are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ.
+- 1 Peter 1:15-16: but just as he who called you is holy, you yourselves also be holy in all of your behavior, because it is written, “You shall be holy, for I am holy.”
+- John 10:3-4: The gatekeeper opens the gate for him, and the sheep listen to his voice. He calls his own sheep by name and leads them out. Whenever he brings out his own sheep, he goes before them; and the sheep follow him, for they know his voice.
+- Isaiah 43:1: But now the LORD who created you, Jacob, and he who formed you, Israel, says: “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine.
+- Galatians 1:15-16: But when it was the good pleasure of God, who separated me from my mother’s womb and called me through his grace, to reveal his Son in me, that I might preach him among the Gentiles, I didn’t immediately confer with flesh and blood,
+- Acts 2:39: For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”
+- Jude 1:1-2: Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ: May mercy, peace, and love be multiplied to you.
+- 1 Timothy 6:12: Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses.
+- Hebrews 9:15: For this reason he is the mediator of a new covenant, since a death has occurred for the redemption of the transgressions that were under the first covenant, that those who have been called may receive the promise of the eternal inheritance.
+- Isaiah 42:6: “I, the LORD, have called you in righteousness. I will hold your hand. I will keep you, and make you a covenant for the people, as a light for the nations,
+- 1 Samuel 3:10: The LORD came, and stood, and called as at other times, “Samuel! Samuel!” Then Samuel said, “Speak; for your servant hears.”
+- Exodus 31:2-3: “Behold, I have called by name Bezalel the son of Uri, the son of Hur, of the tribe of Judah. I have filled him with the Spirit of God, in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship,
+- Matthew 4:21-22: Going on from there, he saw two other brothers, James the son of Zebedee, and John his brother, in the boat with Zebedee their father, mending their nets. He called them. They immediately left the boat and their father, and followed him.
+- Mark 1:20: Immediately he called them, and they left their father, Zebedee, in the boat with the hired servants, and went after him.
+- Mark 3:13: He went up into the mountain and called to himself those whom he wanted, and they went to him.
+- Hebrews 11:8: By faith Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went.
+- Acts 13:2: As they served the Lord and fasted, the Holy Spirit said, “Separate Barnabas and Saul for me, for the work to which I have called them.”
+- Isaiah 49:1: Listen, islands, to me. Listen, you peoples, from afar: the LORD has called me from the womb; from the inside of my mother, he has mentioned my name.
+
+**Plain uses, 25:**
+
+- 1 Corinthians 7:20-22: Let each man stay in that calling in which he was called. Were you called being a bondservant? Don’t let that bother you, but if you get an opportunity to become free, use it. For he who was called in the Lord being a bondservant is the Lord’s free man. Likewi …
+- Acts 22:16: Now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the Lord.’
+- Exodus 3:4: When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”
+- Numbers 10:2: “Make two trumpets of silver. You shall make them of beaten work. You shall use them for the calling of the congregation and for the journeying of the camps.
+- 1 Samuel 3:4: The LORD called Samuel. He said, “Here I am.”
+- Isaiah 41:4: Who has worked and done it, calling the generations from the beginning? I, the LORD, the first, and with the last, I am he.”
+- Isaiah 45:3-4: I will give you the treasures of darkness and hidden riches of secret places, that you may know that it is I, the LORD, who calls you by your name, even the God of Israel. For Jacob my servant’s sake, and Israel my chosen, I have called you by your name. I hav …
+- Matthew 9:27: As Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!”
+- Matthew 27:47: Some of them who stood there, when they heard it, said, “This man is calling Elijah.”
+- Mark 3:31: His mother and his brothers came, and standing outside, they sent to him, calling him.
+- Mark 15:35: Some of those who stood by, when they heard it, said, “Behold, he is calling Elijah.”
+- Luke 7:19: John, calling to himself two of his disciples, sent them to Jesus, saying, “Are you the one who is coming, or should we look for another?”
+- Luke 16:5: Calling each one of his lord’s debtors to him, he said to the first, ‘How much do you owe to my lord?’
+- Acts 9:41: He gave her his hand and raised her up. Calling the saints and widows, he presented her alive.
+- Acts 16:10: When he had seen the vision, immediately we sought to go out to Macedonia, concluding that the Lord had called us to preach the Good News to them.
+- Romans 1:1: Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God,
+- 1 Corinthians 1:1-2: Paul, called to be an apostle of Jesus Christ through the will of God, and our brother Sosthenes, to the assembly of God which is at Corinth—those who are sanctified in Christ Jesus, called saints, with all who call on the name of our Lord Jesus Christ in ever …
+- 1 Corinthians 1:24: but to those who are called, both Jews and Greeks, Christ is the power of God and the wisdom of God;
+- 1 Corinthians 7:15: Yet if the unbeliever departs, let there be separation. The brother or the sister is not under bondage in such cases, but God has called us in peace.
+- 1 Corinthians 7:18: Was anyone called having been circumcised? Let him not become uncircumcised. Has anyone been called in uncircumcision? Let him not be circumcised.
+- 1 Corinthians 7:24: Brothers, let each man, in whatever condition he was called, stay in that condition with God.
+- 2 Thessalonians 2:13-14: But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth, to which he called you through our Good News, for the obtain …
+- Hebrews 5:4: Nobody takes this honor on himself, but he is called by God, just like Aaron was.
+- 1 Peter 3:9: not rendering evil for evil or insult for insult; but instead blessing, knowing that you were called to this, that you may inherit a blessing.
+- 2 Peter 1:10-11: Therefore, brothers, be more diligent to make your calling and election sure. For if you do these things, you will never stumble. For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior, Jesus Christ.
+
+**Hard (lowest), 8:**
+
+- Matthew 22:14: For many are called, but few chosen.”
+- Romans 8:30: Whom he predestined, those he also called. Whom he called, those he also justified. Whom he justified, those he also glorified.
+- Romans 9:24: us, whom he also called, not from the Jews only, but also from the Gentiles?
+- Galatians 1:6: I marvel that you are so quickly deserting him who called you in the grace of Christ to a different “good news”,
+- Galatians 5:8: This persuasion is not from him who calls you.
+- 1 Peter 2:21: For you were called to this, because Christ also suffered for us, leaving you an example, that you should follow his steps,
+- 1 Peter 3:6: So Sarah obeyed Abraham, calling him lord, whose children you now are if you do well and are not put in fear by any terror.
+- Revelation 17:14: These will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords and King of kings; and those who are with him are called, chosen, and faithful.”
+
+**Last row, 1:**
+
+- 1 Thessalonians 5:24: He who calls you is faithful, who will also do it.
+
+### `destiny`
+
+Chosen passages: page PC1 (with Philippians 1:6 moved to the last row). Counted: destiny, destine. Rows: 12.
+
+- The only three verses that print the word are a verdict on the foolish and a judgment on people who worshipped a god called Destiny. So the page closes on a chosen passage, moved to the end: 'he who began a good work in you will complete it'.
+
+**Hard (lowest), 2:**
+
+- Psalms 49:13: This is the destiny of those who are foolish, and of those who approve their sayings. Selah.
+- Isaiah 65:11-12: “But you who forsake the LORD, who forget my holy mountain, who prepare a table for Fortune, and who fill up mixed wine to Destiny; I will destine you to the sword, and you will all bow down to the slaughter; because when I called, you didn’t answer. When I sp …
+
+**Last row (a chosen passage moved here):** Philippians 1:6: being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.
+
+### `family`, `families`
+
+Chosen passages: page FP2. Counted: family, families, household, households. Rows: 353.
+
+- Most of the verses are lists of the clans and households of Israel. They are word matches, kept in Bible order.
+- The page ends on Acts 3:25: 'All the families of the earth will be blessed through your offspring'.
+- Critic, round 1: `household` is counted as a very similar word; `house` is not, because it far more often means a building or a dynasty ('the house of David') and would bring in about two thousand verses of another sense. Leviticus 25:45 (buying people as slaves) and Judges 1:25 are hard.
+- Critic, round 2 (after reading all 298 plain rows in full): there is no second Jeremiah 8:3. Numbers 11:10, Numbers 31:26 and 2 Kings 15:5 are hard. Judges 13:2-3 is one row, so that a childless reader is not left at verse 2.
+
+**First (sound when read alone), 19:**
+
+- Genesis 12:1-3: Now the LORD said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you. I will make of you a great nation. I will bless you and make your name great. You will be a blessing. I will bless those who  …
+- Genesis 28:14: Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed.
+- Jeremiah 31:1: “At that time,” says the LORD, “I will be the God of all the families of Israel, and they will be my people.”
+- 1 Timothy 5:3-4: Honor widows who are widows indeed. But if any widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God.
+- Acts 16:31-34: They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.” They spoke the word of the Lord to him, and to all who were in his house. He took them the same hour of the night and washed their stripes, and was immediately baptiz …
+- Ephesians 2:19-20: So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone;
+- Galatians 6:10: So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith.
+- Genesis 18:19: For I have known him, to the end that he may command his children and his household after him, that they may keep the way of the LORD, to do righteousness and justice; to the end that the LORD may bring on Abraham that which he has spoken of him.”
+- Exodus 1:20-21: God dealt well with the midwives, and the people multiplied, and grew very mighty. Because the midwives feared God, he gave them families.
+- Psalms 107:41: Yet he lifts the needy out of their affliction, and increases their families like a flock.
+- Psalms 96:7: Ascribe to the LORD, you families of nations, ascribe to the LORD glory and strength.
+- Acts 16:14-15: A certain woman named Lydia, a seller of purple, of the city of Thyatira, one who worshiped God, heard us. The Lord opened her heart to listen to the things which were spoken by Paul. When she and her household were baptized, she begged us, saying, “If you hav …
+- Proverbs 31:15: She rises also while it is yet night, gives food to her household, and portions for her servant girls.
+- Proverbs 31:20-21: She opens her arms to the poor; yes, she extends her hands to the needy. She is not afraid of the snow for her household, for all her household are clothed with scarlet.
+- Proverbs 31:27: She looks well to the ways of her household, and doesn’t eat the bread of idleness.
+- Genesis 7:1: The LORD said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation.
+- Joshua 6:25: But Rahab the prostitute, her father’s household, and all that she had, Joshua saved alive. She lives in the middle of Israel to this day, because she hid the messengers whom Joshua sent to spy out Jericho.
+- Leviticus 25:10: You shall make the fiftieth year holy, and proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee to you; and each of you shall return to his own property, and each of you shall return to his family.
+- 1 Kings 17:15: She went and did according to the saying of Elijah; and she, he, and her household ate many days.
+
+**Plain uses, 295:**
+
+Genesis 8:19; Genesis 10:5; Genesis 10:18; Genesis 10:20; Genesis 10:31; Genesis 10:32; Genesis 26:14; Genesis 31:37; Genesis 35:2; Genesis 36:6; Genesis 36:40; Genesis 45:11; Genesis 45:18; Genesis 47:12; Genesis 47:24; Exodus 1:1; Exodus 6:14; Exodus 6:15; Exodus 6:17; Exodus 6:19; Exodus 6:24; Exodus 6:25; Exodus 12:3; Exodus 12:4; Exodus 12:21; Leviticus 16:17; Leviticus 25:41; Leviticus 25:47; Leviticus 25:49; Numbers 1:2; Numbers 1:18; Numbers 1:20; Numbers 1:22; Numbers 1:24; Numbers 1:26; Numbers 1:28; Numbers 1:30; Numbers 1:32; Numbers 1:34; Numbers 1:36; Numbers 1:38; Numbers 1:40; Numbers 1:42; Numbers 2:34; Numbers 3:15; Numbers 3:18; Numbers 3:19; Numbers 3:20; Numbers 3:21; Numbers 3:23; Numbers 3:27; Numbers 3:29; Numbers 3:30; Numbers 3:33; Numbers 3:35; Numbers 3:39; Numbers 4:2; Numbers 4:18; Numbers 4:22; Numbers 4:24; Numbers 4:28; Numbers 4:29; Numbers 4:33; Numbers 4:34; Numbers 4:36; Numbers 4:37; Numbers 4:38; Numbers 4:40; Numbers 4:41; Numbers 4:42; Numbers 4:44; Numbers 4:45; Numbers 4:46; Numbers 18:31; Numbers 26:5; Numbers 26:6; Numbers 26:7; Numbers 26:12; Numbers 26:13; Numbers 26:14; Numbers 26:15; Numbers 26:16; Numbers 26:17; Numbers 26:18; Numbers 26:20; Numbers 26:21; Numbers 26:22; Numbers 26:23; Numbers 26:24; Numbers 26:25; Numbers 26:26; Numbers 26:27; Numbers 26:28; Numbers 26:29; Numbers 26:30; Numbers 26:31; Numbers 26:32; Numbers 26:34; Numbers 26:35; Numbers 26:36; Numbers 26:37; Numbers 26:38; Numbers 26:39; Numbers 26:40; Numbers 26:41; Numbers 26:42; Numbers 26:43; Numbers 26:44; Numbers 26:45; Numbers 26:47; Numbers 26:48; Numbers 26:49; Numbers 26:50; Numbers 26:57; Numbers 26:58; Numbers 27:1; Numbers 27:4; Numbers 27:11; Numbers 32:28; Numbers 33:54; Numbers 36:1; Numbers 36:6; Numbers 36:8; Numbers 36:12; Deuteronomy 12:7; Deuteronomy 14:26; Deuteronomy 15:20; Deuteronomy 18:8; Joshua 2:18; Joshua 13:15; Joshua 13:23; Joshua 13:24; Joshua 13:28; Joshua 13:29; Joshua 13:31; Joshua 15:1; Joshua 15:12; Joshua 15:20; Joshua 16:5; Joshua 16:8; Joshua 17:2; Joshua 18:11; Joshua 18:20; Joshua 18:21; Joshua 18:28; Joshua 19:1; Joshua 19:8; Joshua 19:10; Joshua 19:16; Joshua 19:17; Joshua 19:23; Joshua 19:24; Joshua 19:31; Joshua 19:32; Joshua 19:39; Joshua 19:40; Joshua 19:48; Joshua 21:4; Joshua 21:5; Joshua 21:6; Joshua 21:7; Joshua 21:10; Joshua 21:20; Joshua 21:26; Joshua 21:27; Joshua 21:33; Joshua 21:34; Joshua 21:40; Judges 6:15; Judges 6:27; Judges 9:1; Judges 13:2-3; Judges 17:7; Judges 18:2; Judges 18:11; Judges 18:19; Judges 21:24; Ruth 2:1; Ruth 2:3; 1 Samuel 9:21; 1 Samuel 10:21; 1 Samuel 18:18; 1 Samuel 20:6; 1 Samuel 20:29; 1 Samuel 27:3; 2 Samuel 2:3; 2 Samuel 6:20; 2 Samuel 15:16; 2 Samuel 16:2; 2 Samuel 16:5; 2 Samuel 19:18; 2 Samuel 19:41; 1 Kings 4:6; 1 Kings 4:7; 1 Kings 5:9; 1 Kings 5:11; 1 Kings 8:1; 1 Kings 16:9; 1 Kings 18:3; 2 Kings 7:9; 2 Kings 7:11; 2 Kings 8:1; 2 Kings 8:2; 2 Kings 10:5; 2 Kings 18:18; 2 Kings 18:37; 2 Kings 19:2; 1 Chronicles 2:53; 1 Chronicles 2:55; 1 Chronicles 4:2; 1 Chronicles 4:8; 1 Chronicles 4:21; 1 Chronicles 4:27; 1 Chronicles 4:38; 1 Chronicles 5:7; 1 Chronicles 6:19; 1 Chronicles 6:54; 1 Chronicles 6:60; 1 Chronicles 6:61; 1 Chronicles 6:62; 1 Chronicles 6:63; 1 Chronicles 6:66; 1 Chronicles 6:70; 1 Chronicles 6:71; 1 Chronicles 7:5; 1 Chronicles 7:11; 1 Chronicles 8:6; 1 Chronicles 8:10; 1 Chronicles 8:13; 1 Chronicles 8:28; 1 Chronicles 8:32; 1 Chronicles 9:9; 1 Chronicles 9:33; 1 Chronicles 9:34; 1 Chronicles 12:27; 1 Chronicles 13:14; 1 Chronicles 15:12; 1 Chronicles 16:28; 1 Chronicles 23:9; 1 Chronicles 24:6; 1 Chronicles 24:31; 1 Chronicles 26:21; 1 Chronicles 26:26; 1 Chronicles 26:31; 1 Chronicles 26:32; 1 Chronicles 27:1; 1 Chronicles 29:6; 2 Chronicles 1:2; 2 Chronicles 5:2; 2 Chronicles 19:8; 2 Chronicles 23:2; 2 Chronicles 26:12; Ezra 1:5; Ezra 2:68; Ezra 3:12; Ezra 4:2; Ezra 4:3; Ezra 8:1; Ezra 8:29; Ezra 10:16; Nehemiah 4:13; Nehemiah 7:70; Nehemiah 7:71; Nehemiah 8:13; Nehemiah 11:13; Nehemiah 12:12; Nehemiah 12:22; Nehemiah 12:23; Nehemiah 13:8; Esther 9:28; Job 1:3; Job 31:34; Job 32:2; Proverbs 27:27; Isaiah 36:3; Isaiah 36:22; Isaiah 37:2; Jeremiah 2:4; Jeremiah 3:14; Jeremiah 33:24-26; Zechariah 12:12-14; Matthew 10:12-13; Matthew 20:1; Matthew 20:11; Matthew 21:33; Matthew 24:45; Luke 2:4; Luke 12:42; Acts 7:13; Acts 10:7; Romans 16:10; Romans 16:11; 1 Corinthians 1:11; 1 Corinthians 1:16; Philippians 4:22
+
+**Hard (lowest), 28:**
+
+- Genesis 19:32: Come, let’s make our father drink wine, and we will lie with him, that we may preserve our father’s family line.”
+- Genesis 19:34: It came to pass on the next day, that the firstborn said to the younger, “Behold, I lay last night with my father. Let’s make him drink wine again tonight. You go in, and lie with him, that we may preserve our father’s family line.”
+- Leviticus 20:5: then I will set my face against that man and against his family, and will cut him off, and all who play the prostitute after him to play the prostitute with Molech, from among their people.
+- Leviticus 25:45: Moreover, of the children of the aliens who live among you, of them you may buy, and of their families who are with you, which they have conceived in your land; and they will be your property.
+- Numbers 11:10: Moses heard the people weeping throughout their families, every man at the door of his tent; and the LORD’s anger burned greatly; and Moses was displeased.
+- Numbers 16:32: The earth opened its mouth and swallowed them up with their households, all of Korah’s men, and all their goods.
+- Numbers 31:26: “Count the plunder that was taken, both of man and of animal, you, and Eleazar the priest, and the heads of the fathers’ households of the congregation;
+- Deuteronomy 11:6: and what he did to Dathan and Abiram, the sons of Eliab, the son of Reuben—how the earth opened its mouth and swallowed them up, with their households, their tents, and every living thing that followed them, in the middle of all Israel;
+- Deuteronomy 29:18: lest there should be among you man, woman, family, or tribe whose heart turns away today from the LORD our God, to go to serve the gods of those nations; lest there should be among you a root that produces bitter poison;
+- Joshua 7:14: In the morning therefore you shall be brought near by your tribes. It shall be that the tribe which the LORD selects shall come near by families. The family which the LORD selects shall come near by households. The household which the LORD selects shall come n …
+- Joshua 7:17: He brought near the family of Judah, and he selected the family of the Zerahites. He brought near the family of the Zerahites man by man, and Zabdi was selected.
+- Joshua 7:18: He brought near his household man by man, and Achan, the son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, was selected.
+- Judges 1:25: He showed them the entrance into the city, and they struck the city with the edge of the sword; but they let the man and all his family go.
+- Judges 18:25: The children of Dan said to him, “Don’t let your voice be heard among us, lest angry fellows fall on you, and you lose your life, with the lives of your household.”
+- 2 Samuel 14:7: Behold, the whole family has risen against your servant, and they say, ‘Deliver him who struck his brother, that we may kill him for the life of his brother whom he killed, and so destroy the heir also.’ Thus they would quench my coal which is left, and would  …
+- 2 Kings 15:5: The LORD struck the king, so that he was a leper to the day of his death, and lived in a separate house. Jotham, the king’s son, was over the household, judging the people of the land.
+- Jeremiah 1:15: For behold, I will call all the families of the kingdoms of the north,” says the LORD. “They will come, and they will each set his throne at the entrance of the gates of Jerusalem, and against all its walls all around, and against all the cities of Judah.
+- Jeremiah 10:25: Pour out your wrath on the nations that don’t know you, and on the families that don’t call on your name; for they have devoured Jacob. Yes, they have devoured him, consumed him, and have laid waste his habitation.
+- Jeremiah 23:34: As for the prophet, the priest, and the people, who say, ‘The message from the LORD,’ I will even punish that man and his household.
+- Jeremiah 25:9: behold, I will send and take all the families of the north,” says the LORD, “and I will send to Nebuchadnezzar the king of Babylon, my servant, and will bring them against this land, and against its inhabitants, and against all these nations around. I will utt …
+- Ezekiel 20:32: “‘“That which comes into your mind will not be at all, in that you say, ‘We will be as the nations, as the families of the countries, to serve wood and stone.’
+- Amos 3:1-2: Hear this word that the LORD has spoken against you, children of Israel, against the whole family which I brought up out of the land of Egypt, saying: “I have chosen only you of all the families of the earth. Therefore I will punish you for all of your sins.”
+- Nahum 3:4: because of the multitude of the prostitution of the alluring prostitute, the mistress of witchcraft, who sells nations through her prostitution, and families through her witchcraft.
+- Zechariah 14:17-18: It will be that whoever of all the families of the earth doesn’t go up to Jerusalem to worship the King, the LORD of Armies, on them there will be no rain. If the family of Egypt doesn’t go up and doesn’t come, neither will it rain on them. This will be the pl …
+- Matthew 10:25: It is enough for the disciple that he be like his teacher, and the servant like his lord. If they have called the master of the house Beelzebul, how much more those of his household!
+- Matthew 10:36: A man’s foes will be those of his own household.
+- 1 Timothy 5:14: I desire therefore that the younger widows marry, bear children, rule the household, and give no occasion to the adversary for insulting.
+- 1 Peter 4:17: For the time has come for judgment to begin with the household of God. If it begins first with us, what will happen to those who don’t obey the Good News of God?
+
+**Last row, 1:**
+
+- Acts 3:25: You are the children of the prophets, and of the covenant which God made with our fathers, saying to Abraham, ‘All the families of the earth will be blessed through your offspring.’
+
+**Left off:** Jeremiah 8:3 (kept off by the critic (round 1), named to Jesse: 'Death will be chosen rather than life by all the residue that remain of this evil family'. A judgment oracle, but read alone it is the same kind as the Job verses he keeps off `giving up`)
+
+### `health`, `healthy`
+
+Chosen passages: page BD2. Counted: health, healthy. Rows: 25.
+
+- Psalm 38:3 ('neither is there any health in my bones because of my sin') is in the lowest group: read alone by a sick person it says the illness is a punishment.
+- Jeremiah 30:17 and 33:6 are promises to Zion, kept as plain word matches, not as a promise of healing to the reader.
+- The page ends on Mark 2:17: Jesus, the physician, came for the sick.
+- Critic, round 1: Proverbs 3:7-8 leaves the chosen passages (it reads as health for reward) and stands last of the first group, because it prints the word. Genesis 41:5 and 41:7 (healthy ears of grain) are the lowest plain rows.
+
+**First (sound when read alone), 4:**
+
+- Proverbs 4:20-22: My son, attend to my words. Turn your ear to my sayings. Let them not depart from your eyes. Keep them in the center of your heart. For they are life to those who find them, and health to their whole body.
+- Proverbs 16:24: Pleasant words are a honeycomb, sweet to the soul, and health to the bones.
+- Proverbs 15:30: The light of the eyes rejoices the heart. Good news gives health to the bones.
+- Proverbs 3:7-8: Don’t be wise in your own eyes. Fear the LORD, and depart from evil. It will be health to your body, and nourishment to your bones.
+
+**Plain uses, 9:**
+
+- Jeremiah 30:17: For I will restore health to you, and I will heal you of your wounds,” says the LORD, “because they have called you an outcast, saying, ‘It is Zion, whom no man seeks after.’”
+- Jeremiah 33:6: behold, I will bring it health and healing, and I will cure them; and I will reveal to them abundance of peace and truth.
+- Matthew 9:12: When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do.
+- Mark 3:5: When he had looked around at them with anger, being grieved at the hardening of their hearts, he said to the man, “Stretch out your hand.” He stretched it out, and his hand was restored as healthy as the other.
+- Mark 5:23: and begged him much, saying, “My little daughter is at the point of death. Please come and lay your hands on her, that she may be made healthy, and live.”
+- Luke 5:31: Jesus answered them, “Those who are healthy have no need for a physician, but those who are sick do.
+- Luke 15:27: He said to him, ‘Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.’
+- John 7:23: If a boy receives circumcision on the Sabbath, that the law of Moses may not be broken, are you angry with me because I made a man completely healthy on the Sabbath?
+- Genesis 41:5-7: He slept and dreamed a second time; and behold, seven heads of grain came up on one stalk, healthy and good. Behold, seven heads of grain, thin and blasted with the east wind, sprung up after them. The thin heads of grain swallowed up the seven healthy and ful …
+
+**Hard (lowest), 2:**
+
+- Psalms 38:3: There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.
+- Jeremiah 8:22: Is there no balm in Gilead? Is there no physician there? Why then isn’t the health of the daughter of my people recovered?
+
+**Last row, 1:**
+
+- Mark 2:17: When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick. I came not to call the righteous, but sinners to repentance.”
+
+### `exercise`, `exercising`
+
+Chosen passages: page BD2. Counted: exercise, exercises, exercised, exercising. Rows: 19.
+
+- Only 1 Timothy 4:7-8 and 1 Corinthians 9:25 are about exercise; both are in the chosen passages. The rest print the word in another sense ('exercise authority').
+- 1 Timothy 2:12 prints the word in a verse on women teaching, a question this engine does not settle; it is in the lowest group.
+- The page ends on Jeremiah 9:24: the Lord 'who exercises loving kindness, justice, and righteousness'.
+- Critic, round 1: 1 Corinthians 9:24-25 ('exercises self-control in all things') is the first row after the chosen passages. 1 Timothy 2:12 ('exercise authority') is hard, not off; named to Jesse, since churches differ on it. The page ends on Jeremiah 9:23-24.
+
+**First (sound when read alone), 1:**
+
+- 1 Corinthians 9:24-25: Don’t you know that those who run in a race all run, but one receives the prize? Run like that, so that you may win. Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible …
+
+**Plain uses, 5:**
+
+- Matthew 20:25: But Jesus summoned them, and said, “You know that the rulers of the nations lord it over them, and their great ones exercise authority over them.
+- Mark 10:42: Jesus summoned them and said to them, “You know that they who are recognized as rulers over the nations lord it over them, and their great ones exercise authority over them.
+- Luke 18:7: Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them?
+- Hebrews 5:14: But solid food is for those who are full grown, who by reason of use have their senses exercised to discern good and evil.
+- 1 Peter 5:2: shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily; not for dishonest gain, but willingly;
+
+**Hard (lowest), 3:**
+
+- Ezekiel 22:29: The people of the land have used oppression and exercised robbery. Yes, they have troubled the poor and needy, and have oppressed the foreigner wrongfully.
+- 1 Timothy 2:12: But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.
+- Revelation 13:12: He exercises all the authority of the first beast in his presence. He makes the earth and those who dwell in it to worship the first beast, whose fatal wound was healed.
+
+**Last row, 1:**
+
+- Jeremiah 9:23-24: The LORD says, “Don’t let the wise man glory in his wisdom. Don’t let the mighty man glory in his might. Don’t let the rich man glory in his riches. But let him who glories glory in this, that he has understanding, and knows me, that I am the LORD who exercise …
+
+### `gluttony`, `glutton`
+
+Chosen passages: page BD3 (with Titus 2:11-12 moved to the last row). Counted: glutton, gluttons, gluttonous, and 'gorge themselves'. Rows: 12.
+
+- Matthew 11:19 and Luke 7:34 are shown in their passages: 'a gluttonous man' is what Jesus' enemies called him.
+- Critic, round 1: Matthew 11:18-19 and Luke 7:33-35 are first: there it is Jesus who is called a glutton. Deuteronomy 21:18-21 is shown whole, hard and lowest, never verse 20 alone, as on `alcoholism`. Titus 1:12-13 is hard: it quotes an insult to a whole people.
+- The word matches end on a rebellious son accused before the elders. So the page closes on a chosen passage, moved to the end: the grace of God teaches us to live with self-control.
+
+**First (sound when read alone), 2:**
+
+- Matthew 11:18-19: For John came neither eating nor drinking, and they say, ‘He has a demon.’ The Son of Man came eating and drinking, and they say, ‘Behold, a gluttonous man and a drunkard, a friend of tax collectors and sinners!’ But wisdom is justified by her children.”
+- Luke 7:33-35: For John the Baptizer came neither eating bread nor drinking wine, and you say, ‘He has a demon.’ The Son of Man has come eating and drinking, and you say, ‘Behold, a glutton and a drunkard, a friend of tax collectors and sinners!’ Wisdom is justified by all h …
+
+**Plain uses, 1:**
+
+- Proverbs 28:7: Whoever keeps the law is a wise son; but he who is a companion of gluttons shames his father.
+
+**Hard (lowest), 2:**
+
+- Titus 1:12-13: One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, and idle gluttons.” This testimony is true. For this cause, reprove them sharply, that they may be sound in the faith,
+- Deuteronomy 21:18-21: If a man has a stubborn and rebellious son who will not obey the voice of his father or the voice of his mother, and though they chasten him, will not listen to them, then his father and his mother shall take hold of him and bring him out to the elders of his  …
+
+**Last row (a chosen passage moved here):** Titus 2:11-12: For the grace of God has appeared, bringing salvation to all men, instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;
+
+### `gospel`, `good news`
+
+Chosen passages: page GO1. Counted: Good News (this translation's word for gospel; it does not print 'gospel'). Rows: 123.
+
+- This translation says 'Good News' wherever older Bibles say 'gospel', so every verse that prints 'Good News' follows.
+- Galatians 1:6-9 (no other gospel) is shown whole, at the head of the lowest group: it belongs to the subject, and it ends in a curse.
+- The page ends on Acts 20:24: 'the Good News of the grace of God'.
+- Critic, round 1: Matthew 24:14 (end times) and 2 Thessalonians 2:13-14 (election) are plain, not first; Revelation 14:6-7 and Romans 11:28 are hard. Held subjects: the page takes no side.
+
+**First (sound when read alone), 35:**
+
+- Luke 2:10-11: The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.
+- Isaiah 52:7: How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”
+- Isaiah 61:1-3: The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, to proclaim the year of the LORD’s favor a …
+- Luke 4:18-19: “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, and to proclaim th …
+- Mark 1:1: The beginning of the Good News of Jesus Christ, the Son of God.
+- Acts 13:32-33: We bring you good news of the promise made to the fathers, that God has fulfilled this to us, their children, in that he raised up Jesus. As it is also written in the second psalm, ‘You are my Son. Today I have become your father.’
+- Ephesians 1:13-14: In him you also, having heard the word of the truth, the Good News of your salvation—in whom, having also believed, you were sealed with the promised Holy Spirit, who is a pledge of our inheritance, to the redemption of God’s own possession, to the praise of h …
+- 2 Timothy 1:9-10: who saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal, but has now been revealed by the appearing of our Savior, Christ Jesus, who abol …
+- Romans 1:1-4: Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God, which he promised before through his prophets in the holy Scriptures, concerning his Son, who was born of the offspring of David according to the flesh, who was decla …
+- 2 Timothy 2:8: Remember Jesus Christ, risen from the dead, of the offspring of David, according to my Good News,
+- Colossians 1:21-23: You, being in past times alienated and enemies in your mind in your evil deeds, yet now he has reconciled in the body of his flesh through death, to present you holy and without defect and blameless before him, if it is so that you continue in the faith, groun …
+- Colossians 1:5-6: because of the hope which is laid up for you in the heavens, of which you heard before in the word of the truth of the Good News which has come to you, even as it is in all the world and is bearing fruit and growing, as it does in you also, since the day you h …
+- 1 Peter 1:23-25: having been born again, not of corruptible seed, but of incorruptible, through the word of God, which lives and remains forever. For, “All flesh is like grass, and all of man’s glory like the flower in the grass. The grass withers, and its flower falls; but th …
+- Acts 10:36-43: The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all— you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached; how G …
+- Galatians 3:8: The Scripture, foreseeing that God would justify the Gentiles by faith, preached the Good News beforehand to Abraham, saying, “In you all the nations will be blessed.”
+- Ephesians 3:6: that the Gentiles are fellow heirs and fellow members of the body, and fellow partakers of his promise in Christ Jesus through the Good News,
+- Acts 15:7: When there had been much discussion, Peter rose up and said to them, “Brothers, you know that a good while ago God made a choice among you that by my mouth the nations should hear the word of the Good News and believe.
+- Mark 16:15: He said to them, “Go into all the world and preach the Good News to the whole creation.
+- Romans 10:14-15: How then will they call on him in whom they have not believed? How will they believe in him whom they have not heard? How will they hear without a preacher? And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those w …
+- Matthew 11:4-5: Jesus answered them, “Go and tell John the things which you hear and see: the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.
+- Luke 7:22: Jesus answered them, “Go and tell John the things which you have seen and heard: that the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.
+- Isaiah 40:9: You who tell good news to Zion, go up on a high mountain. You who tell good news to Jerusalem, lift up your voice with strength! Lift it up! Don’t be afraid! Say to the cities of Judah, “Behold, your God!”
+- 1 Thessalonians 1:5: and that our Good News came to you not in word only, but also in power, and in the Holy Spirit and with much assurance. You know what kind of men we showed ourselves to be among you for your sake.
+- Philippians 1:27: Only let your way of life be worthy of the Good News of Christ, that whether I come and see you or am absent, I may hear of your state, that you stand firm in one spirit, with one soul striving for the faith of the Good News;
+- Matthew 4:23: Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.
+- Acts 14:15: “Men, why are you doing these things? We also are men of the same nature as you, and bring you good news, that you should turn from these vain things to the living God, who made the sky, the earth, the sea, and all that is in them;
+- Luke 4:43: But he said to them, “I must preach the good news of God’s Kingdom to the other cities also. For this reason I have been sent.”
+- Mark 8:34-35: He called the multitude to himself with his disciples and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me. For whoever wants to save his life will lose it; and whoever will lose his life for my sake and …
+- Mark 10:29-30: Jesus said, “Most certainly I tell you, there is no one who has left house, or brothers, or sisters, or father, or mother, or wife, or children, or land, for my sake, and for the sake of the Good News, but he will receive one hundred times more now in this tim …
+- 2 Corinthians 4:4-6: in whom the god of this world has blinded the minds of the unbelieving, that the light of the Good News of the glory of Christ, who is the image of God, should not dawn on them. For we don’t preach ourselves, but Christ Jesus as Lord, and ourselves as your ser …
+- 1 Timothy 1:11: according to the Good News of the glory of the blessed God, which was committed to my trust.
+- Ephesians 6:15: and having fitted your feet with the preparation of the Good News of peace,
+- 1 Corinthians 9:23: Now I do this for the sake of the Good News, that I may be a joint partaker of it.
+- Galatians 1:11-12: But I make known to you, brothers, concerning the Good News which was preached by me, that it is not according to man. For I didn’t receive it from man, nor was I taught it, but it came to me through revelation of Jesus Christ.
+- Galatians 2:5: to whom we gave no place in the way of subjection, not for an hour, that the truth of the Good News might continue with you.
+
+**Plain uses, 66:**
+
+2 Samuel 18:27; 2 Samuel 18:31; 1 Kings 1:42; 2 Kings 7:9; Proverbs 15:30; Proverbs 25:25; Isaiah 41:27; Nahum 1:15; Matthew 9:35; Matthew 24:14; Matthew 26:13; Mark 13:10; Mark 14:9; Luke 1:19; Luke 3:18; Luke 8:1; Luke 9:6; Luke 16:16; Luke 20:1; Acts 8:12; Acts 8:25; Acts 8:40; Acts 14:7; Acts 14:21; Acts 16:10; Romans 1:9; Romans 1:15; Romans 14:24; Romans 15:16; Romans 15:19; Romans 15:20; Romans 15:29; 1 Corinthians 1:17; 1 Corinthians 4:15; 1 Corinthians 9:12; 1 Corinthians 9:14; 1 Corinthians 9:16; 1 Corinthians 9:18; 2 Corinthians 2:12; 2 Corinthians 8:18; 2 Corinthians 9:13; 2 Corinthians 10:14; 2 Corinthians 10:16; 2 Corinthians 11:7; Galatians 2:2; Galatians 2:7; Galatians 2:14; Galatians 4:13; Ephesians 6:19; Philippians 1:5; Philippians 1:7; Philippians 1:12; Philippians 1:17; Philippians 2:22; Philippians 4:3; Philippians 4:15; 1 Thessalonians 2:2; 1 Thessalonians 2:4; 1 Thessalonians 2:8; 1 Thessalonians 2:9; 1 Thessalonians 3:2; 2 Thessalonians 2:13-14; 2 Timothy 1:8; Philemon 1:13; 1 Peter 1:12; 1 Peter 4:6
+
+**Hard (lowest), 11:**
+
+- Galatians 1:6-9: I marvel that you are so quickly deserting him who called you in the grace of Christ to a different “good news”, but there isn’t another “good news.” Only there are some who trouble you and want to pervert the Good News of Christ. But even though we, or an ang …
+- 2 Samuel 4:10: when someone told me, ‘Behold, Saul is dead,’ thinking that he brought good news, I seized him and killed him in Ziklag, which was the reward I gave him for his news.
+- Romans 2:16: in the day when God will judge the secrets of men, according to my Good News, by Jesus Christ.
+- Romans 11:28: Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.
+- 2 Corinthians 4:3: Even if our Good News is veiled, it is veiled in those who are dying,
+- 2 Corinthians 11:4: For if he who comes preaches another Jesus whom we didn’t preach, or if you receive a different spirit which you didn’t receive, or a different “good news” which you didn’t accept, you put up with that well enough.
+- 2 Thessalonians 1:8: punishing those who don’t know God, and to those who don’t obey the Good News of our Lord Jesus,
+- Hebrews 4:2: For indeed we have had good news preached to us, even as they also did, but the word they heard didn’t profit them, because it wasn’t mixed with faith by those who heard.
+- Hebrews 4:6: Seeing therefore it remains that some should enter into it, and they to whom the good news was preached before failed to enter in because of disobedience,
+- 1 Peter 4:17: For the time has come for judgment to begin with the household of God. If it begins first with us, what will happen to those who don’t obey the Good News of God?
+- Revelation 14:6-7: I saw an angel flying in mid heaven, having an eternal Good News to proclaim to those who dwell on the earth—to every nation, tribe, language, and people. He said with a loud voice, “Fear the Lord, and give him glory, for the hour of his judgment has come. Wor …
+
+**Last row, 1:**
+
+- Acts 20:24: But these things don’t count; nor do I hold my life dear to myself, so that I may finish my race with joy, and the ministry which I received from the Lord Jesus, to fully testify to the Good News of the grace of God.
+
+## Searches joined to a page Jesse already approved
+
+- `abusive parents` joins page D2: today it leads with 'Children, obey your parents' (Colossians 3:20-21); page D2 is the approved page for a child harmed by a parent
+- `my parents are abusive` joins page D2: the same search in a sentence
+- `eating disorder` joins page G1: today it leads with Matthew 11:18-19 ('a gluttonous man') by chance; page G1 (made by God, loved by God) is the approved page for `i hate my body`
+- `eating disorders` joins page G1: as above
+- `anorexia` joins page G1: as above; the Bible text does not print the word
+- `bulimia` joins page G1: as above
+- `body image` joins page G1: today it shows verses on idols ('image'); G1 already answers `i hate my body`
+- `binge eating` joins page G1: critic, round 1 (blocker): gluttony verses must not answer it; G1 (made by God, loved by God) is the approved page for a person at war with their body
+- `emotional eating` joins page G1: critic, round 1: as `binge eating`
+- `harming your body` joins page A: critic, round 1 (blocker): it may be a search about self-harm, and it had no page; page A is 'Wanting to die, and self-harm'
+
+## Left alone
+
+- `parents`: left as it is for now; to get its own word page. it fires the Raising children theme today and leads with reviewed passages (Colossians 3:20-21, Deuteronomy 6:6-7). The critic (round 1) notes that a harmed child may type it and it leads with 'Children, obey your parents': it is taken up with the everyday words, opening on Psalm 27:10 or Ephesians 6:4
+- `gods will for my life; what is gods will for my life; gods plan for my life`: left as it is. they fire the God's guidance theme and lead with reviewed passages (Psalm 32:8, Isaiah 30:21)
+- `i am angry at god; is it wrong to be angry at god`: already answered. approved page E4
+- `god is angry with me`: already answered. approved page E3
+- `gods wrath; wrath of god`: left as it is. they are about God's wrath, not a person's anger; not this theme
+- `slow to anger abounding in love`: left as it is. the Slow to anger theme answers it
+- `love is patient`: left as it is. it finds 1 Corinthians 13:4 as an exact phrase today
+- `waiting; waiting on god; waiting on the lord`: left as it is. a different subject with its own remembered theme (Wait for the Lord); `waiting` alone has several senses
+- `body; temple`: left to word search. several senses each (the body of Christ, the Jerusalem temple); no one page fits the bare word
+- `tattoos; piercings; smoking`: left to word search. `tattoos` finds Leviticus 19:28 by its word today; the Bible does not name the others, and no page is chosen for them here. Leviticus 19:28 begins with cutting the flesh for the dead; the guard table already bars it for self-harm searches
+- `the gospel of john; gospel of thomas; prosperity gospel; gospel music; the law and the gospel; preaching the gospel; spreading the gospel; women preaching the gospel`: not captured. the page answers only the exact searches listed on it, so these longer searches keep what they show today. That was Jesse's condition for teaching `gospel`
+- `family problems; family conflict; families fighting; broken family`: not this page. a quarrel or a break in a family belongs to the Family reconciliation theme; put to the critical reader with the everyday words. The critic (round 1): that page must not tell an abused person to reconcile; to check when the everyday words are settled
+- `wrath`: left to word search for now; to get its own word page. a single printed word, so the word rule applies; the anger pages count it among their rows. A page for the bare word should end on Romans 5:8-9 (critic, round 1); taken up with the everyday words
+- `weight`: none: left to word search. the Bible prints it for shekels, burdens and glory; no page answers the bare word (critic, round 1). The weight searches in sentences (`losing weight`, `being overweight`) are on page BD2
