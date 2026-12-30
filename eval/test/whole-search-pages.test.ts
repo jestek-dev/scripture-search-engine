@@ -257,6 +257,18 @@ describe('nothing else reaches a page', () => {
     await other.close();
   });
 
+  it('is not broken by a hymn of the same key', async () => {
+    const path = join(directory, 'both.db');
+    copyFileSync(pagesPath, path);
+    const db = new DatabaseSync(path);
+    db.exec(`INSERT INTO curated_aliases(title, normalized_raw, concept_id, start_verse_id, end_verse_id, source_id, weight, locator)
+      SELECT title, '${NUMBER}', concept_id, start_verse_id, end_verse_id, source_id, weight, locator FROM curated_aliases WHERE kind = 'hymn' LIMIT 1`);
+    db.close();
+    const both = await createEngine(openCorpus(path));
+    expect((await search(NUMBER, both)).results).toEqual((await search(NUMBER)).results);
+    await both.close();
+  });
+
   it('leaves a hymn beside the pages as it was', async () => {
     const hymns = await createEngine(openCorpus(hymnsPath));
     const line = 'it is well with my soul';

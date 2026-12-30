@@ -1050,7 +1050,7 @@ export class ConceptRepository {
    * so is a table that cannot hold them, because an engine that opened without
    * its pages would answer those searches with word matches and say nothing
    * about it. Only a database with no alias table at all still opens, as it
-   * always has; the release check refuses to publish one.
+   * always has; gate G13 fails it once a page is registered.
    */
   async curatedAliasShape(mayHoldPages: boolean): Promise<CuratedAliasShape> {
     try {

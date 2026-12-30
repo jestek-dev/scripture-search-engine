@@ -70,3 +70,42 @@ F2 is the strongest remaining shortfall. After it, F1.
 ## 7. Scores
 
 Plan adherence 7, intent fidelity 10, correctness and no regression 7, security 10, evidence 7, system strength 7. Visual: n/a.
+
+---
+
+# Round 2 (commit 850b361; fixes in 08e82c5)
+
+## 1. Verdict: NOT PASS, on F1 alone, and F1 is a decision waiting on Jesse
+
+F2, F3 and F4 are fixed. Nothing new above a minor. No building work is left in Item 3 except the one test, which the builder may not touch without his yes.
+
+## 2. Earlier defects
+
+- **F1, major, open.** Re-run: sweep 168 passed, 1 failed, the same assertion. Line 3.6 is a PASS line and is not met, so the gate cannot give a PASS. It is no longer an evidence fault: the log states the failure openly. The builder is right not to edit the test, and right that the coordinator's suggestion does not override the plan. The fault is the plan's list of tests that change, which missed this one. It is the maintainer's decision, not more work. If he says yes: change only that expectation, so that it follows the descriptor and its `stale` block; run sweep; the item then passes on a check of that one change. If he prefers it red until the mint, he must accept line 3.6 as open until then, in words.
+- **F2, fixed.** Repeated: one failed statement at opening, either of the two, now makes createEngine refuse; healthy database, 10 of 10 chosen rows. A schema-10 table without the page columns is refused. Removing the rethrow, removing the column check, and moving the version threshold each fail a test.
+  - **Contested part: withdrawn.** My defect was a passing error that hides pages the file holds. A file with no alias table holds none, always gives the same answer, and cannot arise from a failed read. That is a wrong build, and belongs to the check before publishing. The existing test forbids refusing it, and weakening that test is not open to the builder. I confirmed that G13 fails such a file once the register has an entry. Today the register is empty and G13 says not-applicable, so Item 4 must do what the log says; see F5.
+- **F3, fixed.** The same changes made again: number-ended key, theme of any concept, range not exact, no default limit, app budgets ignored. Each now fails a test.
+- **F4, fixed** in both documents.
+- S2 taken, and true (a 30-row page shows 25, first score 30). S3 taken. S4 taken. S1 stays with Jesse.
+
+## 3. New
+
+**F5, minor (documents).** engine/src/corpus/repository.ts, comment on curatedAliasShape: "the release check refuses to publish one". No such check exists yet: Item 4 is not built, and G13 is not-applicable while the register is empty. Consequence: a maintainer would think the gap is closed. Fix: say that gate G13 fails such a file and that Item 4 makes G13 block a release (its line 4.1 already plans this).
+
+## 4. "Done when"
+
+3.1, 3.2, 3.3, 3.4, 3.5, 3.8 met, re-run: trial of 175 keys and 1,709 rows, 0 faults; 1,258 near misses and the other calls identical; parity on both pairs, 0 differences in answers or statements, opening 10 and 10. 3.4's refusal by 0.14.0 relied on round 1 (neither side changed). **3.6 not met (F1);** its gauntlet half relied on round 1, since no ranking or data changed. 3.7 release. 3.9 after Item 5.
+
+Run this round: type check exit 0; engine 199; the five eval files the change touches, 74 passed; sweep as above. Not re-run: the whole eval, pipeline and workbench suites (Item 2's files, or untouched); the builder reports them.
+
+## 5. Final challenge
+
+F1. Nothing else rises above a minor.
+
+## 6. Suggestions
+
+- S5. The guard for a hymn row beside page rows (S3) has no test: undoing it passes all 60. The importer already prevents the case, so it does not block.
+
+## 7. Scores
+
+Plan adherence 7, intent 10, correctness 10, security 10, evidence 10, system strength 9. Visual n/a.
