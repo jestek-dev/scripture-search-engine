@@ -102,8 +102,7 @@
     "Job 6:14",
     "Isaiah 43:5-7",
     "Hosea 11:8-9",
-    "Ephesians 5:2",
-    "Galatians 2:20"
+    "Ephesians 5:2"
    ],
    "lowerPlain": [
     "Deuteronomy 23:14",
@@ -149,7 +148,9 @@
     "Acts 7:42",
     "Romans 1:24-28"
    ],
-   "last": [],
+   "last": [
+    "Galatians 2:20"
+   ],
    "off": {
     "Job 3:11": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'",
     "Job 10:18": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'",
@@ -265,13 +266,13 @@
    "notes": {
     "Hosea 11:8-9": "God's own 'How can I give you up, Ephraim?' (named by the build thread's reader)",
     "Romans 1:24-28": "hard and low, never in the first 25: 'God gave them up'; one row",
-    "Galatians 2:20": "row 25, the last one seen (critic, round 7c): 'who loved me and gave himself up for me'",
     "Ephesians 5:2": "'loved us and gave himself up for us'",
     "Acts 25:11": "hard: 'I don't refuse to die' reads badly alone",
     "John 19:30": "stays hard, past row 25 (critic, round 7c; the build thread's reader wanted it in view): 'gave up his spirit' means he died, the wording of Job 3:11 and 10:18; Galatians 2:20 and Ephesians 5:2 bring the cross into view and say what it means",
     "Mark 15:37": "as John 19:30",
     "Isaiah 42:3-4": "shown with 'He won't break a bruised reed', which says who 'He' is",
-    "Hebrews 12:5-6": "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"
+    "Hebrews 12:5-6": "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened",
+    "Galatians 2:20": "the page's last row: 'who loved me and gave himself up for me' (the critic's choice of last row seen, round 7c; Isaiah 40:28-31 keeps its high place)"
    },
    "synonyms": {
     "lose heart": [
@@ -345,8 +346,7 @@
    "first": [
     "Acts 4:11",
     "Psalms 119:37",
-    "Philemon 1:10-11",
-    "1 Peter 1:18-19"
+    "Philemon 1:10-11"
    ],
    "lowerPlain": [
     "1 Corinthians 3:20",
@@ -361,10 +361,10 @@
    ],
    "lowerHard": [
     "1 Samuel 10:27",
+    "1 Samuel 25:17",
     "James 1:26-27",
     "1 Samuel 30:22-24",
     "2 Samuel 6:21-22",
-    "1 Samuel 25:17",
     "1 Samuel 25:25",
     "2 Chronicles 13:7",
     "Proverbs 6:12",
@@ -378,7 +378,8 @@
     "Romans 3:12"
    ],
    "last": [
-    "Matthew 25:24-30"
+    "Matthew 25:24-30",
+    "1 Peter 1:18-19"
    ],
    "off": {},
    "reasons": {
@@ -450,7 +451,8 @@
     "Matthew 25:24-30": "last, and whole, so that it is plainly about a servant who buried what he was given",
     "Isaiah 30:6-7": "names Egypt as the 'unprofitable people'",
     "1 Samuel 30:22-24": "David overrules the 'worthless fellows': all share alike",
-    "2 Samuel 6:21-22": "row 25, the last one seen: 'the LORD, who chose me'"
+    "2 Samuel 6:21-22": "row 25: 'the LORD, who chose me'",
+    "1 Peter 1:18-19": "the page's last row: redeemed 'with precious blood' (round 7b)"
    },
    "synonyms": {
     "useless": [
@@ -982,16 +984,16 @@
     "Isaiah 50:1",
     "Deuteronomy 22:13-19",
     "Jeremiah 3:1",
+    "Jeremiah 3:8",
     "Ezra 10:2-3",
     "Ezra 10:18-19",
     "Ezekiel 44:22",
-    "Numbers 30:9",
-    "Jeremiah 3:8",
     "Leviticus 21:7",
     "Leviticus 21:14"
    ],
    "last": [
-    "Deuteronomy 22:28-29"
+    "Deuteronomy 22:28-29",
+    "Numbers 30:9"
    ],
    "off": {},
    "reasons": {
@@ -1058,9 +1060,9 @@
     "Ezra 10:2-3": "the speaker is Shecaniah, not God, and the matter is foreign wives",
     "Ezra 10:18-19": "so that 'guilty' refers to those marriages",
     "Deuteronomy 22:28-29": "near last, seen on this page; Leviticus 22:13 follows as the final row; named to Jesse",
-    "Numbers 30:9": "row 25, the last one seen, and the lowest row in view: neutral, her word stands. Jesse's note was 'lowest priority on Numbers but still include'; with 25 rows shown, the rows below it (Jeremiah 3:8, Leviticus 21:7, 21:14, Deuteronomy 22:28-29) are out of sight (critic, round 7c)",
+    "Numbers 30:9": "the page's last row, as Jesse asked ('lowest priority on Numbers but still include'); the critic calls it neutral: her word stands (round 7c). Leviticus 22:13, his own addition, keeps its high place on this page",
     "Leviticus 21:7": "last of the hard rows: it sets a divorced woman beside a prostitute",
-    "Leviticus 22:13": "the page's last row (critic, round 7b): the divorced daughter is received home and fed"
+    "Leviticus 22:13": "the page's last row: the divorced daughter is received home and fed (round 7b)"
    },
    "synonyms": {
     "put away (a wife)": [
@@ -1170,9 +1172,9 @@
     "Ezra 10:2-3": "the speaker is Shecaniah, not God, and the matter is foreign wives",
     "Ezra 10:18-19": "so that 'guilty' refers to those marriages",
     "Deuteronomy 22:28-29": "near last, seen on this page; Leviticus 22:13 follows as the final row; named to Jesse",
-    "Numbers 30:9": "row 25, the last one seen, and the lowest row in view: neutral, her word stands. Jesse's note was 'lowest priority on Numbers but still include'; with 25 rows shown, the rows below it (Jeremiah 3:8, Leviticus 21:7, 21:14, Deuteronomy 22:28-29) are out of sight (critic, round 7c)",
+    "Numbers 30:9": "the page's last row, as Jesse asked ('lowest priority on Numbers but still include'); the critic calls it neutral: her word stands (round 7c). Leviticus 22:13, his own addition, keeps its high place on this page",
     "Leviticus 21:7": "last of the hard rows: it sets a divorced woman beside a prostitute",
-    "Leviticus 22:13": "the page's last row (critic, round 7b): the divorced daughter is received home and fed"
+    "Leviticus 22:13": "the page's last row: the divorced daughter is received home and fed (round 7b)"
    },
    "synonyms": {
     "put away (a wife)": [
@@ -2620,7 +2622,7 @@
     "bars": "Judges 20:5 and Isaiah 13:16 are barred for the sentences of this family (first batch); on the single word they show, low, by his word rule, as 1 Corinthians 3:20 does on `worthless`"
    },
    "close": "Psalms 10:17-18",
-   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is shown a second time as the page's close (critic, round 7b). It keeps its place among the chosen passages too."
+   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is the page's last row (critic, round 7b). The build cannot show a passage twice (apps key results by reference), so it shows it once, as the last row, and takes it out of its place among the chosen passages (build thread, 2026-12-30). Told to Jesse."
   },
   {
    "q": "miscarriage",
@@ -2668,7 +2670,7 @@
     "bars": "Hosea 9:11 is barred for the sentences of this family (second batch); the single word shows 9:13-14, last, by his word rule"
    },
    "close": "Psalms 56:8",
-   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is shown a second time as the page's close (critic, round 7b). It keeps its place among the chosen passages too."
+   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is the page's last row (critic, round 7b). The build cannot show a passage twice (apps key results by reference), so it shows it once, as the last row, and takes it out of its place among the chosen passages (build thread, 2026-12-30). Told to Jesse."
   },
   {
    "q": "stillbirth",
@@ -2714,7 +2716,7 @@
     "bars": "Ecclesiastes 6:3 and Psalm 58:8 are barred for the sentences of this family (second batch); the single word shows them, low, by his word rule"
    },
    "close": "Psalms 56:8",
-   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is shown a second time as the page's close (critic, round 7b). It keeps its place among the chosen passages too."
+   "closeWhy": "No verse that prints the word makes a sound ending, so this chosen passage is the page's last row (critic, round 7b). The build cannot show a passage twice (apps key results by reference), so it shows it once, as the last row, and takes it out of its place among the chosen passages (build thread, 2026-12-30). Told to Jesse."
   },
   {
    "q": "depression",
@@ -2744,8 +2746,7 @@
     "Psalms 102:1-2",
     "Psalms 142:3-7",
     "Psalms 143:4-8",
-    "Proverbs 12:25",
-    "Psalms 43:5"
+    "Proverbs 12:25"
    ],
    "lowerPlain": [
     "1 Samuel 27:1",
@@ -2755,13 +2756,15 @@
     "Proverbs 25:20"
    ],
    "lowerHard": [
-    "Psalms 69:20",
     "Psalms 77:3",
     "Proverbs 17:22",
+    "Psalms 69:20",
     "Proverbs 18:14",
     "Ecclesiastes 2:20"
    ],
-   "last": [],
+   "last": [
+    "Psalms 43:5"
+   ],
    "off": {},
    "reasons": {},
    "synonyms": {
@@ -2804,14 +2807,14 @@
     "sorrow, grief, anguish, darkness": "broader or different; found by their own words"
    },
    "notes": {
-    "Psalms 69:20": "first of the hard, never the page's end: 'for comforters, but I found none'",
+    "Psalms 69:20": "never the page's end nor row 25: 'for comforters, but I found none'",
     "Proverbs 18:14": "hard: 'a crushed spirit, who can bear?'",
     "Proverbs 17:22": "hard: to a depressed person it reads as 'cheer up'",
-    "Psalms 43:5": "closes `first`, row 20: 'Hope in God! For I shall still praise him'",
-    "Proverbs 25:20": "row 25, the last one seen (critic, round 7c): it rebukes forced cheer; every hard row falls past 25",
+    "Proverbs 25:20": "rebukes forced cheer",
     "Psalms 142:3-7": "ends 'you will be good to me'",
     "Psalms 102:1-2": "the prayer 'of the afflicted, when he is overwhelmed'; not further: verse 10 says 'you have ... thrown me away'",
-    "Psalms 143:4-8": "ends in trust"
+    "Psalms 143:4-8": "ends in trust",
+    "Psalms 43:5": "the page's last row: 'Hope in God! For I shall still praise him' (round 7)"
    }
   },
   {
@@ -2842,8 +2845,7 @@
     "Psalms 102:1-2",
     "Psalms 142:3-7",
     "Psalms 143:4-8",
-    "Proverbs 12:25",
-    "Psalms 43:5"
+    "Proverbs 12:25"
    ],
    "lowerPlain": [
     "1 Samuel 27:1",
@@ -2853,13 +2855,15 @@
     "Proverbs 25:20"
    ],
    "lowerHard": [
-    "Psalms 69:20",
     "Psalms 77:3",
     "Proverbs 17:22",
+    "Psalms 69:20",
     "Proverbs 18:14",
     "Ecclesiastes 2:20"
    ],
-   "last": [],
+   "last": [
+    "Psalms 43:5"
+   ],
    "off": {},
    "reasons": {},
    "synonyms": {
@@ -2902,14 +2906,14 @@
     "sorrow, grief, anguish, darkness": "broader or different; found by their own words"
    },
    "notes": {
-    "Psalms 69:20": "first of the hard, never the page's end: 'for comforters, but I found none'",
+    "Psalms 69:20": "never the page's end nor row 25: 'for comforters, but I found none'",
     "Proverbs 18:14": "hard: 'a crushed spirit, who can bear?'",
     "Proverbs 17:22": "hard: to a depressed person it reads as 'cheer up'",
-    "Psalms 43:5": "closes `first`, row 20: 'Hope in God! For I shall still praise him'",
-    "Proverbs 25:20": "row 25, the last one seen (critic, round 7c): it rebukes forced cheer; every hard row falls past 25",
+    "Proverbs 25:20": "rebukes forced cheer",
     "Psalms 142:3-7": "ends 'you will be good to me'",
     "Psalms 102:1-2": "the prayer 'of the afflicted, when he is overwhelmed'; not further: verse 10 says 'you have ... thrown me away'",
-    "Psalms 143:4-8": "ends in trust"
+    "Psalms 143:4-8": "ends in trust",
+    "Psalms 43:5": "the page's last row: 'Hope in God! For I shall still praise him' (round 7)"
    }
   },
   {

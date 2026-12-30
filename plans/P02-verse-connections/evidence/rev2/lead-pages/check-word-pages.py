@@ -60,11 +60,12 @@ for pg in wp['pages']:
     print(f"===== {q}: {len(holders)} verses hold the word; lead {len(pg['lead'])} passages; after the lead {len(after)} passages (theme {len(pg['themeFollow'])}, first {len(pg['first'])}, lower {len(pg['lowerPlain']) + len(pg['lowerHard'])}, last {len(pg['last'])}); off {len(pg['off'])}")
     print(f"  shown by the word rule though barred for the family's sentence searches ({len(hit)}): {', '.join(hit) or 'none'}")
     print(f"  today's rows that do not hold the word and do not follow ({len(notword)}): {', '.join(notword) or 'none'}")
-print('\nHow each page ends (the build shows the first 25 rows; on a shorter page the last row is the end):')
+print('\nHow each page ends (a word page returns every row; an app that names no number gets the first 25):')
 for pg in wp['pages']:
     rows = pg['themeFollow'] + pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']
     if 'close' in pg and pg['close'] not in pg['lead']: problems.append(f"{pg['q']}: the close {pg['close']} is not one of the chosen passages")
     allrows = pg['lead'] + rows
-    print(f"  {pg['q']} ({len(allrows)} rows): " + (f"row 25 is {allrows[24]}; hard rows in view: {[r for r in allrows[:25] if r in pg['lowerHard']]}" if len(allrows) > 25 else f"{pg['close']} (a chosen passage, shown again as the close)" if 'close' in pg else allrows[-1]))
+    end = f"{pg['close']} (a chosen passage, moved to the last row)" if 'close' in pg else allrows[-1]
+    print(f"  {pg['q']} ({len(allrows)} rows): ends on {end}" + (f"; row 25 is {allrows[24]}; hard rows in the first 25: {[r for r in allrows[:25] if r in pg['lowerHard']]}" if len(allrows) > 25 else ''))
 print(f'\nVerses holding a word, all word pages: {total}\nProblems: {len(problems)}')
 for p in problems: print('  ' + p)

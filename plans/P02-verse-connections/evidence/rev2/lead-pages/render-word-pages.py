@@ -22,7 +22,7 @@ for pg in wp['pages']:
     rows('Then, the other verses that hold the word: plain uses', pg['lowerPlain'])
     rows('Then, the other verses that hold the word: hard ones', pg['lowerHard'])
     rows('Last', pg['last'])
-    if 'close' in pg: rows('Close (a chosen passage, shown a second time)', [pg['close']])
+    if 'close' in pg: rows('Close (a chosen passage, moved to the last row)', [pg['close']])
     if not (pg['first'] or pg['lowerPlain'] or pg['lowerHard']): print('\nNo verse that holds the word follows.')
     if pg['off']:
         print('\n**Not shown**\n')

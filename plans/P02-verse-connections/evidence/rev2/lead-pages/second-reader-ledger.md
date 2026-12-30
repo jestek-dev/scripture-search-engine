@@ -188,3 +188,20 @@ Material: `critic-round7c-material.md`. New fact from the build thread: a page s
 | `relapse` | nothing follows | verified | |
 
 The reader has not seen the pages after the 7c changes were applied. Each change is his own prescription; `check-word-pages.txt` (Problems: 0) lists what stands at row 25 of each page.
+
+## Round 7d: every row is returned after all
+
+Material: `critic-round7d-material.md`. The build thread corrected the fact behind 7c: a word page returns every row; 25 is only the engine's default when an app names no number. The build cannot show a passage twice. No blocker, no required change.
+
+| Item | Ruling | Severity |
+|---|---|---|
+| `giving up` ends on Galatians 2:20, straight after Romans 1:24-28 (do not separate the two); Isaiah 40:28-31 and Ephesians 5:2 stay high | verified | |
+| `worthless` ends on 1 Peter 1:18-19; rows 21 to 25 sound | verified | |
+| `divorced` ends on Numbers 30:9 (the owner asked for it lowest; Leviticus 22:13 and Isaiah 54:5-6 stay high). A warmer close would need Jesse's yes | verified; optional not taken | |
+| `divorce` ends on Leviticus 22:13 | verified | |
+| `depression` ends on Psalms 43:5; hard order Psalms 77:3, Proverbs 17:22, Psalms 69:20, Proverbs 18:14, Ecclesiastes 2:20 | verified | |
+| `raped`, `miscarriage`, `stillbirth`: the closing chosen passage is MOVED to the last row, not repeated | verified; tell Jesse | |
+| Withdrawn by the reader: "most rows are never seen". One caution stays: an app that names no number still shows 25 | | |
+| Hosea 9:13-14 and Psalms 58:6-8 stay off; John 19:30 and Mark 15:37 stay hard; Deuteronomy 22:28-29 shown near last on both divorce pages | stand | |
+
+The reader read the material file only in this round.

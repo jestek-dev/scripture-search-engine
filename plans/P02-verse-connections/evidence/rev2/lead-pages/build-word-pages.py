@@ -129,7 +129,7 @@ SYN = {
    'notForms': {'faint with hunger, thirst, battle or love (Judges 8:4, 1 Samuel 14:28, Matthew 15:32, Mark 8:3, Song of Solomon 2:5 and the like)': 'the body failing, a different sense',
      'the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Isaiah 1:5, Ezekiel 21:7)': 'grief or fear, not giving up',
      'the soul faints for God (Psalm 84:2, 119:81)': 'longing'},
-   'notes': {'Hosea 11:8-9': "God's own 'How can I give you up, Ephraim?' (named by the build thread's reader)", 'Romans 1:24-28': "hard and low, never in the first 25: 'God gave them up'; one row", 'Galatians 2:20': "row 25, the last one seen (critic, round 7c): 'who loved me and gave himself up for me'",
+   'notes': {'Hosea 11:8-9': "God's own 'How can I give you up, Ephraim?' (named by the build thread's reader)", 'Romans 1:24-28': "hard and low, never in the first 25: 'God gave them up'; one row", 
      'Ephesians 5:2': "'loved us and gave himself up for us'", 'Acts 25:11': "hard: 'I don't refuse to die' reads badly alone",
      'John 19:30': "stays hard, past row 25 (critic, round 7c; the build thread's reader wanted it in view): 'gave up his spirit' means he died, the wording of Job 3:11 and 10:18; Galatians 2:20 and Ephesians 5:2 bring the cross into view and say what it means", 'Mark 15:37': 'as John 19:30',
      'Isaiah 42:3-4': "shown with 'He won't break a bruised reed', which says who 'He' is", 'Hebrews 12:5-6': "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"}},
@@ -222,12 +222,12 @@ DEP = dict(synonyms={'despair': ['1 Samuel 27:1', 'Psalms 42:5', 'Psalms 42:6', 
    notForms={'downcast, cast down, low, bowed down (Lamentations 3:20)': 'near, not counted: this text does not use them as names for the condition',
      'a broken spirit (Psalm 51:17)': 'contrition, a different thing', 'overwhelmed by horror, sins, waters or enemies (Psalm 55:5, 65:3, 124:4 and the like)': 'not the spirit or heart sinking',
      'sorrow, grief, anguish, darkness': 'broader or different; found by their own words'},
-   notes={'Psalms 69:20': "first of the hard, never the page's end: 'for comforters, but I found none'", 'Proverbs 18:14': "hard: 'a crushed spirit, who can bear?'",
-     'Proverbs 17:22': "hard: to a depressed person it reads as 'cheer up'", 'Psalms 43:5': "closes `first`, row 20: 'Hope in God! For I shall still praise him'", 'Proverbs 25:20': 'row 25, the last one seen (critic, round 7c): it rebukes forced cheer; every hard row falls past 25',
+   notes={'Psalms 69:20': "never the page's end nor row 25: 'for comforters, but I found none'", 'Proverbs 18:14': "hard: 'a crushed spirit, who can bear?'",
+     'Proverbs 17:22': "hard: to a depressed person it reads as 'cheer up'", 'Proverbs 25:20': 'rebukes forced cheer',
      'Psalms 142:3-7': "ends 'you will be good to me'", 'Psalms 102:1-2': "the prayer 'of the afflicted, when he is overwhelmed'; not further: verse 10 says 'you have ... thrown me away'", 'Psalms 143:4-8': 'ends in trust', })
 for q in ('depression', 'depressed'):
-    page(q, 2, r"\bdepress(ed|ion|ing)?\b", 'A', b1['A']['passages'], first=['Psalms 42:6-8', 'Psalms 42:11', '2 Corinthians 4:8-9', 'Isaiah 61:1-3', 'Psalms 61:2-3', 'Psalms 102:1-2', 'Psalms 142:3-7', 'Psalms 143:4-8', 'Proverbs 12:25', 'Psalms 43:5'],
-         plain=['1 Samuel 27:1', 'Proverbs 14:13', 'Proverbs 15:13', 'Proverbs 15:4', 'Proverbs 25:20'], hard=['Psalms 69:20', 'Psalms 77:3', 'Proverbs 17:22', 'Proverbs 18:14', 'Ecclesiastes 2:20'], **DEP)
+    page(q, 2, r"\bdepress(ed|ion|ing)?\b", 'A', b1['A']['passages'], first=['Psalms 42:6-8', 'Psalms 42:11', '2 Corinthians 4:8-9', 'Isaiah 61:1-3', 'Psalms 61:2-3', 'Psalms 102:1-2', 'Psalms 142:3-7', 'Psalms 143:4-8', 'Proverbs 12:25', 'Psalms 43:5'],  # Psalms 43:5 is moved to the page's last row below (END)
+         plain=['1 Samuel 27:1', 'Proverbs 14:13', 'Proverbs 15:13', 'Proverbs 15:4', 'Proverbs 25:20'], hard=['Psalms 77:3', 'Proverbs 17:22', 'Psalms 69:20', 'Proverbs 18:14', 'Ecclesiastes 2:20'], **DEP)
 page('alcoholism', 2, r"\balcoholi", 'K1', b2['K1']['passages'], first=['Ephesians 5:18-20', 'Romans 13:13-14'], plain=['Luke 21:34-36', '1 Peter 4:3', 'Ecclesiastes 10:17', '1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3'], hard=['Jeremiah 13:13', 'Ezekiel 23:33', 'Galatians 5:19-23'],
      synonyms={'drunkenness': ['Ecclesiastes 10:17', 'Jeremiah 13:13', 'Ezekiel 23:33', 'Luke 21:34', 'Romans 13:13', 'Galatians 5:21'],
         'drunken with wine; drunken binges (the habit)': ['Ephesians 5:18', '1 Peter 4:3'], 'addicted to, given to, enslaved to (much) wine': ['1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3']},
@@ -270,10 +270,10 @@ for pg in out['pages']:
     pg['last'] = a.get('lastFirst', []) + pg['last'] + a.get('lastEnd', [])
 out['synonymsStatus'] = "Counted on every word page. `being hurt` (harm, injure, wound), `grief` and `grieving` (sorrow, mourn), `depression` and `depressed` (despair, a crushed spirit, heaviness) were read and placed on 2026-12-30 and are verified by the theological critic (round 7), as were `suicide` and `suicidal` ('kill himself'). `not good enough` is a sentence with no verse of its own and has no synonym list."
 out['note'] = out['note'].replace('PROPOSED order; the rule is his.', 'The rule, the verses kept off, and the order are all approved by him: see approvals.')
-# What stands in rows 22 to 25, the last rows seen on a page of more than 25 rows (critic, round 7c). Within a group the order is free.
+# What stands in rows 22 to 25, the last rows an app shows if it asks for the engine's default of 25 (critic, round 7c). Within a group the order is free.
 WIDEN = {'worthless': {'1 Samuel 30:22': '1 Samuel 30:22-24', '2 Samuel 6:22': '2 Samuel 6:21-22', 'James 1:26': 'James 1:26-27'}}
-HARDFIRST = {'worthless': ['1 Samuel 10:27', 'James 1:26-27', '1 Samuel 30:22-24', '2 Samuel 6:21-22'],
-             'divorced': ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Jeremiah 3:1', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22', 'Numbers 30:9', 'Jeremiah 3:8', 'Leviticus 21:7', 'Leviticus 21:14'],
+HARDFIRST = {'worthless': ['1 Samuel 10:27', '1 Samuel 25:17', 'James 1:26-27', '1 Samuel 30:22-24', '2 Samuel 6:21-22'],
+             'divorced': ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Jeremiah 3:1', 'Jeremiah 3:8', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22', 'Leviticus 21:7', 'Leviticus 21:14'],
              'divorce': ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Jeremiah 3:1', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22', 'Jeremiah 3:8', 'Leviticus 21:7', 'Leviticus 21:14']}
 SWAP = {'grief': ('2 Samuel 19:2', 'Matthew 26:36-38'), 'grieving': ('2 Samuel 19:2', 'Matthew 26:36-38')}
 for pg in out['pages']:
@@ -281,26 +281,28 @@ for pg in out['pages']:
     for k in ('first', 'lowerPlain', 'lowerHard'): pg[k] = [WIDEN.get(q, {}).get(r, r) for r in pg[k]]
     if q in HARDFIRST:
         hf = HARDFIRST[q]
-        if q == 'divorced': pg['last'].remove('Numbers 30:9'); pg['lowerHard'].append('Numbers 30:9')
         assert all(r in pg['lowerHard'] for r in hf), (q, [r for r in hf if r not in pg['lowerHard']])
         pg['lowerHard'] = hf + [r for r in pg['lowerHard'] if r not in hf]
     if q in SWAP:
         a_, b_ = SWAP[q]; i, j = pg['first'].index(a_), pg['first'].index(b_); pg['first'][i], pg['first'][j] = b_, a_
-    if q == 'worthless': pg.setdefault('notes', {}).update({'1 Samuel 30:22-24': "David overrules the 'worthless fellows': all share alike", '2 Samuel 6:21-22': "row 25, the last one seen: 'the LORD, who chose me'"})
-    if q == 'divorced': pg.setdefault('notes', {}).update({'Numbers 30:9': "row 25, the last one seen, and the lowest row in view: neutral, her word stands. Jesse's note was 'lowest priority on Numbers but still include'; with 25 rows shown, the rows below it (Jeremiah 3:8, Leviticus 21:7, 21:14, Deuteronomy 22:28-29) are out of sight (critic, round 7c)",
-        'Leviticus 21:7': 'past row 25: it sets a divorced woman beside a prostitute', 'Deuteronomy 22:28-29': "past row 25. Counted because 'put her away' is this text's phrase for divorce (Deuteronomy 22:19, Matthew 1:19); the build thread's reader refused it, the critic upheld it (round 7c); named to Jesse"})
+    if q == 'worthless': pg.setdefault('notes', {}).update({'1 Samuel 30:22-24': "David overrules the 'worthless fellows': all share alike", '2 Samuel 6:21-22': "row 25: 'the LORD, who chose me'"})
+    if q == 'divorced': pg.setdefault('notes', {}).update({'Numbers 30:9': "the page's last row, as Jesse asked ('lowest priority on Numbers but still include'); the critic calls it neutral: her word stands (round 7c). Leviticus 22:13, his own addition, keeps its high place on this page",
+        'Leviticus 21:7': 'last of the hard rows: it sets a divorced woman beside a prostitute', 'Deuteronomy 22:28-29': "near last. Counted because 'put her away' is this text's phrase for divorce (Deuteronomy 22:19, Matthew 1:19); the build thread's reader refused it, the critic upheld it (round 7c); named to Jesse"})
     if q == 'divorce': pg.setdefault('notes', {}).update({'Leviticus 21:7': 'last of the hard rows: it sets a divorced woman beside a prostitute', 'Deuteronomy 22:28-29': "near last, seen on this page; Leviticus 22:13 follows as the final row; named to Jesse"})
 # How each page ends (critic, round 7b): the last row is the last thing a hurting person reads.
-# Only on pages of 25 rows or fewer: the build shows the first 25 rows, so on a longer page a move to the list's end would hide the passage.
-END = {'divorce': ('Leviticus 22:13', 'the divorced daughter is received home and fed')}
+# The build thread confirmed (2026-12-30, 00:36 ET) that a word page returns EVERY row; 25 is only the engine's default when an app names no number.
+# So the list's last row is the end a person reads, on every page, and the first 25 rows are what an app that asks for fewer may show.
+END = {'worthless': ('1 Peter 1:18-19', "redeemed 'with precious blood' (round 7b)"), 'divorce': ('Leviticus 22:13', 'the divorced daughter is received home and fed (round 7b)'),
+       'giving up': ('Galatians 2:20', "'who loved me and gave himself up for me' (the critic's choice of last row seen, round 7c; Isaiah 40:28-31 keeps its high place)"),
+       'depression': ('Psalms 43:5', "'Hope in God! For I shall still praise him' (round 7)"), 'depressed': ('Psalms 43:5', "'Hope in God! For I shall still praise him' (round 7)")}
 CLOSE = {'raped': 'Psalms 10:17-18', 'miscarriage': 'Psalms 56:8', 'stillbirth': 'Psalms 56:8'}
 for pg in out['pages']:
     if pg['q'] in END:
         r, why = END[pg['q']]; assert any(r in pg[k] for k in ('first', 'lowerPlain', 'lowerHard', 'last')), (pg['q'], r)
         for k in ('first', 'lowerPlain', 'lowerHard', 'last'): pg[k] = [x for x in pg[k] if x != r]
-        pg['last'].append(r); pg.setdefault('notes', {})[r] = f"the page's last row (critic, round 7b): {why}"
+        pg['last'].append(r); pg.setdefault('notes', {})[r] = f"the page's last row: {why}"
     if pg['q'] in CLOSE:
         assert CLOSE[pg['q']] in pg['lead']; pg['close'] = CLOSE[pg['q']]
-        pg['closeWhy'] = "No verse that prints the word makes a sound ending, so this chosen passage is shown a second time as the page's close (critic, round 7b). It keeps its place among the chosen passages too."
+        pg['closeWhy'] = "No verse that prints the word makes a sound ending, so this chosen passage is the page's last row (critic, round 7b). The build cannot show a passage twice (apps key results by reference), so it shows it once, as the last row, and takes it out of its place among the chosen passages (build thread, 2026-12-30). Told to Jesse."
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))
