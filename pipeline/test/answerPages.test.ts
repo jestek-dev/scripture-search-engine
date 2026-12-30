@@ -80,7 +80,16 @@ const only = (change: object = {}) => ({ id: 'a-page', mode: 'only', keys: ['how
 const lead = (change: object = {}) => ({
   id: 'lead-page', mode: 'lead', oneWord: true, keys: ['hopeless'], replacesTheme: { hopeless: ['hope-in-despair'] },
   passages: [{ ...PSALM, theme: 'hope-in-despair' }], follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'hope-in-despair' }],
-  wordForms: ['hopeless', 'Hopelessness'], leftOff: { 'Isaiah 41:29': 'why' }, ...change,
+  wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }], leftOff: { 'Isaiah 41:29': 'why' }, ...change,
+});
+/** A phrase people search as a word; the text prints it another way. */
+const phrase = (change: object = {}) => lead({
+  id: 'phrase-page', oneWord: undefined, keys: ['being wicked'], replacesTheme: undefined, asWord: { 'being wicked': 'the name of a state' },
+  follow: ['Psalms 139:19'], wordForms: ['being wicked', 'wicked'], leftOff: {}, ...change,
+});
+/** A key the text prints only in another plain form. */
+const respects = (change: object = {}) => lead({
+  keys: ['respects'], replacesTheme: undefined, wordForms: ['respects', 'respect'], follow: ['Romans 12:17'], leftOff: {}, ...change,
 });
 const refused = (answer: object, change: Partial<AnswerPageInputs> = {}): string => {
   const { rows, errors } = compileAnswerPages(inputs([answer], change));
@@ -138,6 +147,24 @@ describe('compileAnswerPages', () => {
     expect(refused(lead({ follow: ['Acts 4:11', 'Romans 12:12', 'Isaiah 41:28-29'], leftOff: {} }))).toBe('');
   });
 
+  it('gives a phrase searched as a word its page, and counts where the verses of a word went', () => {
+    const allowed = (answer: object) => {
+      const base = inputs([answer]);
+      return { ...base, register: { ...base.register, harm: [{ ...base.register.harm[0]!, families: [] }] } };
+    };
+    const { errors, wordPages, rows } = compileAnswerPages(allowed(phrase()));
+    expect(errors).toEqual([]);
+    expect(rows.at(-1)).toMatchObject({ normalizedRaw: 'being wicked', locator: 'wicked', page: { kind: 'follow' } });
+    expect(wordPages).toEqual([{ id: 'phrase-page', holding: 1, shown: 1, leftOff: 0 }]);
+    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', holding: 4, shown: 3, leftOff: 1 }]);
+  });
+
+  it('answers a word by its chosen passages alone where the entry says why', () => {
+    const word = { keys: ['hopeless'], oneWord: true, replacesTheme: { hopeless: ['hope-in-despair'] } };
+    expect(refused(only({ ...word, asSentence: { hopeless: 'the maintainer kept it so' } }))).toBe('');
+    expect(refused(only({ keys: ['enemy'], oneWord: true }))).toBe('');
+  });
+
   it('accepts everyday words a verse happens to hold, and a verse typed out, once declared', () => {
     const everyday = only({ keys: ['the wicked'], notAQuotation: { 'the wicked': 'ordinary words' } });
     expect(refused(everyday)).toBe('');
@@ -174,14 +201,31 @@ describe('compileAnswerPages', () => {
     ['followers on an only page', only({ follow: ['Acts 4:11'] }), /nothing that follows/],
     ['a follower inside a passage', lead({ follow: ['Psalms 42:5', 'Acts 4:11', 'Romans 12:12'] }), /overlaps a passage of the page/],
     ['a follower twice', lead({ follow: ['Acts 4:11', 'Acts 4:11-12', 'Romans 12:12'] }), /overlaps another follower/],
-    ['a barred follower', lead({ wordForms: ['hopeless', 'hopelessness', 'wicked'], follow: ['Acts 4:11', 'Romans 12:12', 'Psalms 139:19'] }), /is barred for "hopeless"/],
+    ['a barred follower', lead({ wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }, { form: 'wicked', why: 'x' }], follow: ['Acts 4:11', 'Romans 12:12', 'Psalms 139:19'] }), /is barred for "hopeless"/],
     ['a barred passage', only({ passages: [{ ...ROMANS, range: 'Romans 12:17-21' }] }), /Romans 12:17-21 is barred/],
     ['a verse of the word that is not accounted for', lead({ follow: ['Acts 4:11'] }), /verse 45012012 holds the word, but is neither/],
     ['a follower that does not hold the word', lead({ follow: ['Acts 4:11', 'Romans 12:12', 'John 3:16'] }), /John 3:16 follows, but does not hold the word/],
     ['a follower of a theme that lacks it', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'vengeance' }] }), /follows for theme 'vengeance'/],
     ['a follower wider than its theme holds', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:10-11', theme: 'hope-in-despair' }] }), /follows for theme 'hope-in-despair'/],
     ['a word page with no forms', lead({ wordForms: [], follow: [], leftOff: {} }), /must give the wordForms/],
-    ['a form given twice', lead({ wordForms: ['hopeless', 'hopelessness', 'Hopeless'] }), /given twice/],
+    ['an empty form', lead({ wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }, '?!'] }), /is empty or given twice/],
+    ['a misspelt form', lead({ wordForms: ['hopeles', 'hopeless', { form: 'Hopelessness', why: 'the state of it' }] }), /no verse holds the word form "hopeles"/],
+    ['a word page whose key is not among its forms', lead({ wordForms: [{ form: 'Hopelessness', why: 'the state of it' }], follow: ['Romans 12:12'] }), /"hopeless" is not one of its own wordForms/],
+    ['a plain form of the word left out', respects({ wordForms: ['respects'], follow: [] }), /verse 45012017 holds "respect", a form of "respects" that wordForms does not list/],
+    ['another word, undeclared', lead({ wordForms: ['hopeless', 'wicked'], follow: ['Acts 4:11', 'Psalms 139:19'] }), /"wicked" is not plainly the key's own word/],
+    ['a reason for a form that needs none', respects({ wordForms: ['respects', { form: 'respect', why: 'x' }] }), /needs no why/],
+    ['a sentence with the verses of a word', lead({ keys: ['i am hopeless'], replacesTheme: { 'i am hopeless': ['hope-in-despair'] } }), /only a word is followed/],
+    ['a sentence beside its word', lead({ keys: ['hopeless', 'i am hopeless'], replacesTheme: { hopeless: ['hope-in-despair'], 'i am hopeless': ['hope-in-despair'] } }), /"i am hopeless" is not one of its own/],
+    ['a phrase as a word, undeclared', phrase({ asWord: {} }), /asWord must say why/],
+    ['asWord for one word', lead({ asWord: { hopeless: 'x' } }), /asWord names "hopeless", which is one word/],
+    ['asWord on an only page', only({ asWord: { 'how to treat my enemy': 'x' } }), /asWord is for a "lead" page/],
+    ['a word answered like a sentence, undeclared', only({ keys: ['hopeless'], oneWord: true, replacesTheme: { hopeless: ['hope-in-despair'] } }), /"hopeless" is a word that verses hold; asSentence must say why/],
+    ['asSentence for a sentence', only({ asSentence: { 'how to treat my enemy': 'x' } }), /not a single word that verses hold/],
+    ['asSentence for a word no verse holds', only({ keys: ['enemy'], oneWord: true, asSentence: { enemy: 'x' } }), /not a single word that verses hold/],
+    ['asSentence on a word page', lead({ asSentence: { hopeless: 'x' } }), /asSentence is for an "only" page/],
+    ['a range left off under one reason', lead({ leftOff: { 'Isaiah 41:28-29': 'why' } }), /each verse is left off by itself/],
+    ['a follower of thirteen verses', lead({ follow: ['Acts 4:1-13', 'Romans 12:12'] }), /Acts 4:1-13 is 13 verses/],
+    ['a form given twice', lead({ wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }, 'Hopeless'] }), /given twice/],
     ['a verse left off that lacks the word', lead({ leftOff: { 'Isaiah 41:29': 'why', 'John 3:16': 'why' } }), /John 3:16, which does not hold the word/],
     ['a verse both shown and left off', lead({ leftOff: { 'Isaiah 41:29': 'why', 'Acts 4:11': 'why' } }), /Acts 4:11, which the page shows/],
     ['word forms on an only page', only({ wordForms: ['enemy'] }), /nothing that follows/],
@@ -261,7 +305,7 @@ describe('compileAnswerPages', () => {
       const attempt = await resolveReferenceAttempt(text, resolver);
       return attempt.kind === 'resolved' || (attempt.kind === 'invalid-reference' && !attempt.fallthroughToDiscovery);
     };
-    for (const text of ['romans 12 19', 'Psalm 23', 'ps 23:4', '1 john 3 16', 'romans 99', 'phillipians 4 13', 'call 24:7']) {
+    for (const text of ['romans 12 19', 'Psalm 23', 'ps 23:4', '1 john 3 16', 'romans 99', 'phillipians 4 13', 'galatains 6 9', 'call 24:7']) {
       expect([text, await kept(text), readsAsReference(text)]).toEqual([text, true, true]);
     }
     for (const text of ['my 3 year old is ill', 'call 911', 'i am 16', '3 16', 'plans 29 11', 'step 4', ...BOOKS.map(({ name }) => `${name} chapter`)]) {
@@ -358,6 +402,18 @@ describe('page rows in the database', () => {
     const withdrawn = database();
     withdrawn.exec("DELETE FROM concept_anchors WHERE concept_id = 'loving-others'");
     expect(() => build(answers, withdrawn)).toThrow(/theme 'loving-others', which no longer holds it/);
+    // Crowd votes for the same passages do not take a removed anchor's place, for a warrant or for a named theme.
+    for (const concept of ['loving-others', 'vengeance']) {
+      const crowd = database();
+      crowd.exec(`UPDATE concept_anchors SET source_id = 'openbible-topics' WHERE concept_id = '${concept}'`);
+      expect(() => build(answers, crowd), concept).toThrow(/no longer holds it|which it does not hold/);
+      crowd.exec(`INSERT INTO concept_anchors SELECT concept_id, start_verse_id, end_verse_id, 'editorial', 1, locator FROM concept_anchors WHERE concept_id = '${concept}'`);
+      expect(() => build(answers, crowd), concept).not.toThrow();
+    }
+    // Another reviewed source holding it does not either: the row names the source it rests on.
+    const moved = database();
+    moved.exec("UPDATE concept_anchors SET source_id = 'torrey' WHERE concept_id = 'loving-others'");
+    expect(() => build(answers, moved)).toThrow(/no longer holds it/);
     expect(() => build(PAGE_ROWS, database(), { sources: MANIFESTS.sources.filter((each) => each.id !== 'editorial') })).toThrow(/editorial/);
   });
 

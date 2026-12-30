@@ -266,7 +266,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
   // Every declaration that switched an importer rule off, with its reason and the reader who checked it.
   const declared = list(record.declarations);
   for (const answer of answers) {
-    for (const kind of ['replacesTheme', 'quotes', 'notAQuotation']) {
+    for (const kind of ['replacesTheme', 'quotes', 'notAQuotation', 'asWord', 'asSentence']) {
       for (const key of Object.keys(isRecord(answer[kind]) ? answer[kind] : {})) {
         if (!declared.some((line) => line?.key === key && line.kind === kind && isText(line.reason) && isText(line.reader))) {
           bad(`has no reason and reader for the ${kind} declaration of "${key}"`);
@@ -295,6 +295,8 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       bad(`does not claim page ${owner.page.id}, which is approved for "${query}"`);
     }
   }
+  // The maintainer sees a word's page whole, what it leaves off included, before anyone else does.
+  if (entry.mode === 'lead' && record.approved === undefined) bad('is a word\'s page ("lead"), which must claim a page the maintainer approved');
   if (record.approved !== undefined) {
     const { date, page, sha256 } = isRecord(record.approved) ? record.approved : {};
     const found = approved.pages.get(`${date} ${page}`);
@@ -308,7 +310,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       // What a word's page leaves off is approved with it, and so is how its verses were found.
       for (const answer of answers) {
         if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
-        if (!same(Object.keys(answer.leftOff ?? {}), Object.keys(found.page.leftOff ?? {}))) bad(`claims page ${page}, but what it leaves off is not what was approved`);
+        if (!same(answer.leftOff ?? {}, found.page.leftOff ?? {})) bad(`claims page ${page}, but what it leaves off is not what was approved`);
       }
       if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
       const searches = new Set(list(found.page.searches).map(normalize));

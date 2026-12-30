@@ -38,6 +38,9 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
     pages: [{
       id: 'I1', families: ['first-family'], searches: ['My son left'],
       passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'],
+    }, {
+      id: 'W1', mode: 'lead', families: ['first-family'], searches: ['worthless'], passages: ['Psalms 139:13-14'], follows: ['Acts 4:11'],
+      wordForms: ['worthless', { form: 'useless', why: 'the same word' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
     }],
   }));
   return {
@@ -75,7 +78,10 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
           id: 'own-page', mode: 'only', keys: ["how to treat god's enemies"],
           passages: [{ range: 'Matthew 5:43-48' }, { range: 'Romans 12:19-21' }],
         },
-        { id: 'lead-page', mode: 'lead', keys: ['worthless'], passages: [{ range: 'Psalms 139:13-14' }], follow: ['Acts 4:11'] },
+        {
+          id: 'lead-page', mode: 'lead', keys: ['worthless'], passages: [{ range: 'Psalms 139:13-14' }], follow: ['Acts 4:11'],
+          wordForms: ['worthless', { form: 'useless', why: 'the same word' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
+        },
       ],
     },
     records: {
@@ -87,8 +93,8 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
         },
         { id: 'own-page', readers: ['session one', 'session two'], ...own, passages: ['Matthew 5:43-48', 'Romans 12:19-21'].map(passageRecord) },
         {
-          id: 'lead-page', readers: ['session one', 'session two'], ...own, removes: ['Psalms 119:37'],
-          collisions: 'none', passages: [passageRecord('Psalms 139:13-14')],
+          id: 'lead-page', readers: ['session one', 'session two'], collisions: 'none',
+          approved: { date: '2026-12-29', page: 'W1', sha256: createHash('sha256').update(approvedFile).digest('hex') },
         },
       ],
     },
@@ -126,8 +132,11 @@ describe('register lint', () => {
     ['a mode that differs', /mode differs/, (s) => { answer(s, 'lead-page').mode = 'only'; }],
     ['follows that differ', /follows differ/, (s) => { answer(s, 'lead-page').follow.push('James 2:17'); }],
     ['a theme follower nobody confirmed', /confirming theme "grief" for Acts 4:11/, (s) => { answer(s, 'lead-page').follow = [{ range: 'Acts 4:11', theme: 'grief' }]; }],
-    ['word forms the approved page does not have', /wordForms are not the ones approved/, (s) => { answer(s, 'approved-page').wordForms = ['son']; }],
-    ['a verse left off that was not approved', /leaves off is not what was approved/, (s) => { answer(s, 'approved-page').leftOff = { 'Acts 4:11': 'why' }; }],
+    ['word forms the approved page does not have', /wordForms are not the ones approved/, (s) => { answer(s, 'lead-page').wordForms.pop(); }],
+    ['a verse left off that was not approved', /leaves off is not what was approved/, (s) => { answer(s, 'lead-page').leftOff['Zechariah 11:17'] = 'why'; }],
+    ['a verse left off for another reason than the approved one', /leaves off is not what was approved/, (s) => { answer(s, 'lead-page').leftOff['Proverbs 6:12'] = 'another'; }],
+    ["a word's page nobody approved", /must claim a page the maintainer approved/, (s) => { delete record(s, 'lead-page').approved; }],
+    ['a phrase searched as a word with no reader', /asWord declaration/, (s) => { answer(s, 'lead-page').asWord = { worthless: 'why' }; }],
     ['an unknown family', /not in families/, (s) => { entry(s, 'own-page').families = ['nobody']; }],
     ['a family short of an approved verse', /no longer bars Hebrews 6:4-6/, (s) => { s.register.families[0].barred.pop(); }],
     ['an approved family gone', /missing from the register/, (s) => { s.register.families = []; }],
@@ -221,12 +230,13 @@ describe('register lint', () => {
         answer(state, 'own-page').passages.pop();
         record(state, 'own-page').passages.pop();
       },
-      mode: (target, state) => { target.mode = 'lead'; answer(state, 'own-page').mode = 'lead'; },
+      mode: () => undefined, // The base's own mode is the other one, below: a new word's page needs an approval of its own.
     };
     const base = healthy().register;
     base.harm[1].follows = ['Acts 4:11'];
     base.harm[1].mustFollow = ['Acts 4:11'];
     for (const [field, edit] of Object.entries(edits)) {
+      base.harm[1].mode = field === 'mode' ? 'lead' : 'only';
       const change = (line?: object) => lint((state) => {
         const target = entry(state, 'own-page');
         target.follows = ['Acts 4:11'];

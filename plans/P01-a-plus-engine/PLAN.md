@@ -1,6 +1,6 @@
 # P01: A+ engine implementation plan
 
-Status: IN BUILD, rev 5 (Release A only). APPROVED by Jesse, rev 5, 2026-12-29 16:52 Eastern, plan folder at commit 898df29. Overall review passed in round 5 (both critics, commit 81e2d90); the minors from that round are in the table at the end.
+Status: IN BUILD, rev 5 (Release A only). APPROVED by Jesse, rev 5, 2026-12-29 16:52 Eastern, plan folder at commit 898df29. Overall review passed in round 5 (both critics, commit 81e2d90); the minors from that round are in the table at the end. Read with `AMENDMENT-A.md` (Jesse's rule for a single word, 2026-12-29), which replaces what Items 2, 3 and 5 say about lead pages.
 
 Plan type: implementation plan. **Rev 5 covers Release A only: the fixes for searches
 that return a harmful or plainly wrong passage.** Jesse agreed on 2026-12-29 to build

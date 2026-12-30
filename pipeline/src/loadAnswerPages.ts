@@ -51,7 +51,7 @@ export function loadAnswerPages(options: {
   const root = options.root ?? REPO_ROOT;
   const path = join(root, 'ontology', 'aliases', ANSWERS_FILE_NAME);
   if (!existsSync(path)) return [];
-  const { rows, errors } = compileAnswerPages({
+  const { rows, errors, wordPages } = compileAnswerPages({
     contents: readFileSync(path, 'utf8'),
     hymnKeys: new Set(options.hymnRows.map((row) => row.normalizedRaw)),
     knownConceptIds: new Set(options.ontology.concepts.map((concept) => concept.id)),
@@ -60,5 +60,8 @@ export function loadAnswerPages(options: {
     ...readPageReferences(root),
   });
   if (errors.length > 0) throw new Error(`whole-search pages refused:\n  ${errors.join('\n  ')}`);
+  for (const page of wordPages) {
+    process.stdout.write(`word page: ${page.id}: ${page.holding} verses hold the word, ${page.shown} shown, ${page.leftOff} left off\n`);
+  }
   return rows;
 }

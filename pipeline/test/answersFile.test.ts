@@ -14,7 +14,7 @@ describe('parseAnswersFile', () => {
   it('reads a page and fills in what it leaves out', () => {
     expect(parse([page])).toEqual({
       sourceId: 'standard-curation', errors: [],
-      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {} }],
+      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {}, asWord: {}, asSentence: {} }],
     });
     const full = {
       ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11', { range: 'Isaiah 25:8', theme: 'grief' }], wordForms: ['word', 'words'], leftOff: { 'Job 3:11': 'why' },
@@ -25,7 +25,7 @@ describe('parseAnswersFile', () => {
       ],
     };
     expect(parse([full])).toMatchObject({
-      errors: [], entries: [{ ...full, follow: [{ range: 'Acts 4:11' }, { range: 'Isaiah 25:8', theme: 'grief' }] }],
+      errors: [], entries: [{ ...full, wordForms: [{ form: 'word' }, { form: 'words' }], follow: [{ range: 'Acts 4:11' }, { range: 'Isaiah 25:8', theme: 'grief' }] }],
     });
   });
 
@@ -45,6 +45,11 @@ describe('parseAnswersFile', () => {
     ['half a warrant', { ...page, passages: [{ ...passage, warrant: { anchor: { concept: 'vengeance' } } }] }, /exactly one warrant/],
     ['a follower with no range', { ...page, follow: [{ theme: 'grief' }] }, /follow must be a list/],
     ['followers that are not a list', { ...page, follow: 'Acts 4:11' }, /follow must be a list/],
+    ['a word form with no word', { ...page, wordForms: [''] }, /wordForms must be a list/],
+    ['a word form with an empty reason', { ...page, wordForms: [{ form: 'grieve', why: '' }] }, /wordForms must be a list/],
+    ['a word form with a stray field', { ...page, wordForms: [{ form: 'grieve', why: 'x', by: 'y' }] }, /wordForms must be a list/],
+    ['asWord for a key it does not have', { ...page, asWord: { other: 'x' } }, /asWord names "other"/],
+    ['asWord with no reason', { ...page, asWord: { [page.keys[0]!]: '' } }, /asWord for .* is malformed/],
     ['a verse left off for no reason', { ...page, leftOff: { 'Acts 4:11': '' } }, /leftOff must map/],
     ['sameSubject beside a warrant with no theme', { ...page, passages: [{ range: 'John 3:16', sameSubject: true, warrant: { maintainer: { approved: 'x', page: 'y' } } }] }, /only beside an anchor/],
     ['a theme that is no id', { ...page, passages: [{ ...passage, theme: 3 }] }, /must be a concept id/],

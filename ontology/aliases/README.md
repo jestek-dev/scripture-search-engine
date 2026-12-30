@@ -105,13 +105,24 @@ nothing calls for, and a key with no entry in `eval/registers.json`.
 that holds the word, at lower priority: a word search is also a word study. A
 sentence or a question gets an `only` page.
 
-- `wordForms: [worthless, worthlessness]`: every form of the word. The build finds
-  each verse that holds one, and refuses the page until each is accounted for.
+- **Only a word has such a page.** Every key must be one of the page's own
+  `wordForms`. A key of two or more words also needs
+  `asWord: {<key>: <reason>}`: why `giving up` is searched as a word and not said
+  as a sentence. The other way round, a single word that verses hold may have an
+  `only` page just where `asSentence: {<key>: <reason>}` says why they do not follow.
+- `wordForms: [hurt, hurts, {form: grieve, why: <reason>}]`: every form of the word
+  as the text prints it, with a reason where the spelling does not show it is one.
+  The build finds each verse that holds one and refuses the page until each is
+  accounted for. It also refuses a form no verse holds, and a plain form (`hurts`,
+  `divorced`) that a verse holds and the list lacks. It cannot know that `grief` and
+  `grieve` belong together: the readers look for those.
 - `follow`: those verses in the order they show, each alone or inside the passage
-  needed to read it rightly. `{range, theme}` is a theme's own passage that does
+  needed to read it rightly, and at most twelve verses long. `{range, theme}` is a theme's own passage that does
   not hold the word.
-- `leftOff: {<reference>: <reason>}`: a verse that holds the word and is not shown.
-  The maintainer sees each one.
+- `leftOff: {<reference>: <reason>}`: a single verse that holds the word and is not
+  shown.
+- The maintainer sees the whole page first. The lint refuses one that does not claim
+  an approved page, and compares its forms, its followers, what it leaves off and why.
 
 **What goes with a page, in the same change:** its entry in `eval/registers.json`
 (what it must and must not show, for ever), its record in

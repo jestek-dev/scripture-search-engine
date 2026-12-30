@@ -168,9 +168,11 @@ function assertCoherentPages(
 ): void {
   const byKey = new Map<string, CompiledAliasRow[]>();
   for (const row of rows) byKey.set(row.normalizedRaw, [...(byKey.get(row.normalizedRaw) ?? []), row]);
+  // Crowd votes can agree with a passage, but never vouch for one (6.2c rule 2).
   const anchor = database.prepare(
     `SELECT 1 AS held FROM concept_anchors
-     WHERE concept_id = ? AND start_verse_id = ? AND end_verse_id = ? LIMIT 1`,
+     WHERE concept_id = ? AND start_verse_id = ? AND end_verse_id = ? AND source_id = COALESCE(?, source_id)
+       AND source_id <> 'openbible-topics' LIMIT 1`,
   );
   for (const [key, all] of byKey) {
     const pages = all.filter((row) => row.page !== undefined);
@@ -187,12 +189,12 @@ function assertCoherentPages(
     }
     for (const row of pages) {
       const theme = row.page!.themeConcept;
-      if (theme !== null && anchor.all(theme, row.startVerseId, row.endVerseId).length === 0) {
+      if (theme !== null && anchor.all(theme, row.startVerseId, row.endVerseId, null).length === 0) {
         throw new Error(`buildAliasLayer: "${key}" names theme '${theme}' for ${row.startVerseId}-${row.endVerseId}, which it does not hold`);
       }
       // A theme that has let a passage go no longer vouches for a page that rests on it.
-      const { warrant, warrantConcept, warrantStartVerseId: from, warrantEndVerseId: to } = row.page!;
-      if (warrant === 'anchor' && anchor.all(warrantConcept, from, to).length === 0) {
+      const { warrant, warrantConcept, warrantSource, warrantStartVerseId: from, warrantEndVerseId: to } = row.page!;
+      if (warrant === 'anchor' && anchor.all(warrantConcept, from, to, warrantSource).length === 0) {
         throw new Error(`buildAliasLayer: "${key}" rests on ${from}-${to} of theme '${warrantConcept}', which no longer holds it; the page is read again`);
       }
     }
