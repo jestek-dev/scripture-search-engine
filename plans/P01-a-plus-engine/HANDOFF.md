@@ -406,3 +406,11 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Reviews of 32a9fad:** Item 3 (`a98a452b6b3544d5c`) **PASS**, all lenses 10, `reviews/item3-recheck-3.md`. Item 6 (`aaf042d368c4e5cbc`), round 5, **PASS**, plan, intent, correctness, security and strength 10, evidence 9, `reviews/item6-round5.md`; Torrey stays open as the RELEASE line 6.4, and its code gets its own review if Jesse says yes. J19 (minor, two sentences from before the answer): **fixed**, one of them the comment at the head of the same test file.
 
 **Next step:** Jesse's answer on Torrey. Then the two sweep critics on that commit, and the outside audit.
+
+### 2026-12-30 10:40 Eastern: CI after F1, and one line of the attributions
+
+- **CI on 403b3a4:** on Windows and on Linux `gauntlet-machine-report` is the only failing test (it waits for the G2 and G8 signatures), and the ordering snapshot comes out byte for byte as committed. `battery` still stops at Torrey.
+- **J23 (Item 6 critic, minor), fixed:** `docs/ATTRIBUTIONS.md` had not been regenerated since the page manifest was added. It gains that one line.
+- **Torrey, option (b):** prepared and read by the Item 6 critic (round 6, PASS), but not on this branch and not pushed. It goes in only if Jesse says yes.
+
+**Next step:** unchanged: Jesse's answer on Torrey, then the outside audit.
