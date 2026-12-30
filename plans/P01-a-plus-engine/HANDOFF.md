@@ -10,8 +10,8 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again after Item 5 changed it (7151a93); its two whole-data checks to be run on the final words |
 | 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
-| 5. The rows | High | IN PROGRESS: round 1 NOT PASS (7151a93), fixes with the critic; the pages passed their eighth reading |
-| 6. The fetch, and release preparation | High | IN PROGRESS: round 1 NOT PASS (7151a93), fixes with the critic; Torrey waits for Jesse |
+| 5. The rows | High | PASSED (round 2, 912dde3); the pages passed their eighth reading |
+| 6. The fetch, and release preparation | High | IN PROGRESS: round 2 NOT PASS on one release step, fixed for round 3; Torrey waits for Jesse |
 | Final sweep | | NOT STARTED |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
@@ -256,3 +256,18 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **J9 to J12 (minors): fixed.** J12, a correction to the entry of 02:05: that file had six tests with real archives and one with a plain file.
 
 **Test runs:** at 7151a93 three suites ran beside three critics and two of them timed out. Run alone at db53a3f: conformance 9 passed, `empty-translation-tokens` passed, workbench 807 passed and 1 skipped (as at the baseline). `gauntlet-machine-report` has two failures: the standing one, and one that compares the data with the stored baselines, which are regenerated after the last page change.
+
+### 2026-12-30 04:15 Eastern: Item 5 PASSED in round 2; Item 6, round 2 NOT PASS on one step, fixed for round 3; the baselines regenerated
+
+**Item 5** (critic a7a8dbb1219a8bc55, commit reviewed 912dde3): **PASS.** H1 to H9 closed, three new minors. Scores: plan 10, intent 9, correctness 10, theology 10, security 10, evidence 9, strength 10. Lines 5.4b and 5.5 stay RELEASE.
+- **H8 (Jeremiah 30:14 on `being hurt`):** closed on the ruling of the passages critic, on condition that Jesse is told by name.
+- **H10 (a record says Jesse was told of Mark 16:18 and Jonah 4:8):** true since 02:32 Eastern, when the P02 thread told him.
+- **H11: fixed.** Amendment A names four grounds; Romans 1:24 and 1:26 are held, not ruled harmful.
+- **H12, a correction to the entry of 03:20:** fourteen negatives changed, for eight different searches, not eleven.
+- **S5:** Isaiah 1:4-6 on `giving up` is named to Jesse for what it says.
+
+**Item 6** (critic aaf042d368c4e5cbc, commit reviewed 912dde3): NOT PASS. All of round 1 closed but J10. Scores: plan 9, intent 10, correctness 7, security 10, evidence 9, strength 10. The fetch passes. Torrey alone does not hold the item back; F1 does, through line 6.3. Review: `reviews/item6-round2.md`.
+- **J13 (major): signing on the page I recommended would end in a red check.** The page names the baselines that were last signed as the ones being replaced, and CI compares with those of `main`, which the virgin-birth pack changed without a signature. **Fixed** by a command in step 3 (`prior-provenance.mjs`), which corrects that field alone.
+- **J14 (minor): fixed.** Who signs is put to Jesse as an open question. **J10, J15 (minors): fixed.** The packet command in the governance document is corrected.
+
+**The two baselines** are regenerated on the final pages (`eval/baselines/probes.json`, `ordering.snapshot.json`): the layer's fingerprint changed and no list did. If the final sweep changes a page, they are regenerated again.
