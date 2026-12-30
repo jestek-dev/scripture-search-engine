@@ -9,7 +9,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
 | 2. Schema 10: page rows | High | PASSED (round 4, 850b361) |
 | 3. The page paths in the engine | High | IN PROGRESS (round 2: only F1 is open, and it is Jesse's) |
-| 4. The release database decides | High | IN PROGRESS |
+| 4. The release database decides | High | IN PROGRESS (round 1 with its critic) |
 | 5. The rows | High | NOT STARTED |
 | 6. The fetch, and release preparation | High | NOT STARTED |
 | Final sweep | | NOT STARTED |
@@ -143,3 +143,12 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
   - **F5 (minor, a comment named a check not built yet): fixed.** S5 taken: a test for a hymn and a page with the same key.
 - **Builder's choice:** Item 4 starts now. It depends on the engine paths, which are closed, and not on the test F1 concerns.
 - **Proof:** the two page test files 155 passed; `whole-search-pages.test.ts` 31 passed; pipeline type check clean.
+
+### 2026-12-29 22:35 Eastern: Item 4 candidate, with its critic
+
+- **Built:** the judge of a release report (`eval/src/gates/releaseReport.ts`, used by `battery:check ... check`), `eval/scripts/checkReleaseDatabase.mjs`, its step in the mint (after the build, before the attestation) and in the `battery` job (in place of its two steps, so `continue-on-error` is gone), and `eval/scripts/changed-results.mjs`. `parity-015.mjs` now shares its helpers with that script (`two-engines.mjs`).
+- **Measured before the rule was written (deliverable 3):** the source build of main gives what the plan expected: G3 warns of 14 pending fixtures and nothing else, G12 passes, only G2 and G8 fail. On the published database G3 fails on the `virgin-birth` fixture alone (2026-12-29, in review).
+- **Builder's choice, to keep the tests as they are:** the plan puts the new conditions into `checkBatteryJobReport`. `eval/test/gate-mutation.test.ts` has two healthy reports without a G13 row, and the plan's list of tests that may change does not name that file. So that function is unchanged and the new `checkReleaseReport` calls it and adds the rest; the command line and both workflows use only the new one. **One existing test changed, in one line:** the healthy report of the command-line case in `eval/test/battery.test.ts` gains a passing G13 row, one of the five changes Jesse approved. The other four are not needed. For the same reason a report with no G3 row at all is refused by the script and not by the checker.
+- **Proof of 4.1:** `eval/test/release-report.test.ts`, 19 tests. **Proof of 4.2:** `evidence/build/item4-release-check.txt`: a source build with one seeded page is accepted; the page's passage altered in the data, one byte added while the file was judged, and another build's descriptor are each refused. **Deliverable 4:** `evidence/build/item4-changed-results.txt`: PR #80 changed three searches, all on the virgin birth; the seeded build changed exactly its registered search; a key registered without a page and a page without a key each stop it.
+- **Until Item 5** the harm register is empty, so this check refuses every release database, as it should: no release can be minted before the pages are in.
+- **Suites:** eval 834 passed and the standing failure. No other package changed.

@@ -7,48 +7,15 @@
  *   node eval/scripts/parity-015.mjs --old <engine dist> --old-db <file> \
  *     --new <engine dist> --new-db <file> --queries <file> [--part i/n]
  */
-import { readdirSync, readFileSync } from 'node:fs';
-import { join, resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { pathToFileURL } from 'node:url';
 
-const args = new Map();
-for (let index = 2; index < process.argv.length; index += 2) args.set(process.argv[index], process.argv[index + 1]);
-const need = (name) => { if (!args.has(name)) throw new Error(`missing ${name}`); return args.get(name); };
+import { auditSearches, open, readArgs, same } from './two-engines.mjs';
+
+const { args, need } = readArgs();
 const [part, parts] = (args.get('--part') ?? '1/1').split('/').map(Number);
-
-function port(path) {
-  const database = new DatabaseSync(path, { readOnly: true });
-  const prepared = new Map();
-  const self = {
-    count: 0,
-    async execute(query, params = []) {
-      self.count += 1;
-      if (!prepared.has(query)) prepared.set(query, database.prepare(query));
-      return { rows: prepared.get(query).all(...params) };
-    },
-    async close() { database.close(); },
-  };
-  return self;
-}
-
-async function open(dist, path) {
-  const { createEngine } = await import(pathToFileURL(resolve(dist, 'index.js')).href);
-  const database = port(path);
-  const engine = await createEngine(database);
-  const opening = database.count;
-  return { engine, database, opening };
-}
-
 const old = await open(need('--old'), need('--old-db'));
 const now = await open(need('--new'), need('--new-db'));
-const same = (value) => JSON.stringify(value, (key, each) =>
-  (['engineVersion', 'corpusFingerprint', 'layerFingerprint'].includes(key) ? undefined : each));
-
-const golden = readdirSync('eval/golden').filter((name) => name.endsWith('.json')).sort()
-  .flatMap((name) => { const fixture = JSON.parse(readFileSync(join('eval/golden', name), 'utf8')); return [fixture.query, ...(fixture.additionalQueries ?? []), ...(fixture.referenceExpectations ?? []).map((each) => each.query)]; })
-  .filter((query) => query !== undefined);
-const queries = [...new Set([...readFileSync(need('--queries'), 'utf8').split('\n').filter(Boolean), ...golden])];
+const queries = auditSearches(need('--queries'));
 const names = new DatabaseSync(need('--new-db'), { readOnly: true });
 const total = names.prepare('SELECT COUNT(*) AS n FROM verses').get().n;
 const references = names.prepare(`SELECT b.name || ' ' || (v.verse_id / 1000 % 1000) || ':' || (v.verse_id % 1000) AS ref

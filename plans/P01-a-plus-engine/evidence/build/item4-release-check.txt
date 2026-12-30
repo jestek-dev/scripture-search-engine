@@ -1,0 +1,62 @@
+# Item 4, line 4.2 and deliverable 3 (2026-12-29). Source builds from the pinned sources; the seeded page is the example of ontology/aliases/README.md, never committed.
+
+## The gauntlet on a source build of main (86c59fd, sha256 6ed37a20…), its own code: the state the rule is judged against
+G1-provenance: pass 
+G1b-reachability: not-applicable 
+G2-determinism: fail ['ordering-approval-engine-mismatch', 'ordering-approval-snapshot-mismatch']
+G3-golden: warn ['pending-still-failing']
+G4-collision: pass ['lexicon-collapse-acknowledged']
+G5-distinctiveness: pass 
+G6-signal-budgets: pass 
+G7-correlation: pass 
+G8-noise-probes: fail ['baseline-approval-baseline-mismatch', 'baseline-approval-engine-mismatch', 'top-results-churn', 'weak-signal-rise']
+G9-saturation: pass 
+G10-size: pass 
+G11-latency: pass 
+G12-battery: pass ['no-effect-skipped']
+
+## d1afa9a on a source build with the seeded page and its register entry
+## Release database checker — eval/.runs/battery-report.json
+reading eval/.runs/battery-report.json
+
+### every other gate; only G2-determinism, G8-noise-probes, G11-latency may fail here
+run verdict: REJECT
+G1-provenance: pass — 24 source manifest(s); every checksum names a retrievable file; 1 acknowledged unarchived rolling source(s): openbible-sections (NEEDS-JESSE §1.8) | doctrinal review record present for all 24 source(s), no orphans (0 flags)
+G1b-reachability: not-applicable — network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+G2-determinism: fail — 6 case(s) replayed identically | ordering snapshot or its approval is not consistent with this run
+G3-golden: warn — 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, fa
+G4-collision: pass — 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 2 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 
+G5-distinctiveness: pass — 95651 term(s) across 3275 verse(s); 84.9% of candidate terms rejected as insufficiently distinctive (PMI < 2)
+G6-signal-budgets: pass — reviewed-constants mirror matches the engine: chipDisplayMinPoints, exactPhraseFullAuthorityWords, passageTermChipDisplayFloor, passageTermPmiHalfSaturation, soleEvidenceMaxPoints | caps + ordering + tokenizer proven on arbitrary inputs: 8 properties x 150 runs, seed 2026
+G7-correlation: pass — 2 lineage group(s) declared and budgeted together: nave+torrey; openbible-xrefs+tsk+tsk-text
+G8-noise-probes: fail — 5 probe(s) degraded versus baseline (5 finding(s)); 3 baseline approval issue(s)
+G9-saturation: pass — Profiles moved 0.2833 when the corpus doubled (threshold 0.02) — this source is still paying for itself
+G10-size: pass — 1 descriptor(s) within budget: 167.9 MiB of 176 MiB total, and every table within its own
+G11-latency: pass — p95 53.4ms within 150ms
+G13-harm-register: pass — 1 registered entries, 1 searches and 0 negatives hold at every position of a page of 25
+
+G12-battery: pass (required), G13-harm-register: pass — checker green
+release database accepted: 5b16fd195e63f758fe548cfe6e63f3206243cae8a8c33939e6cb362556b5841d
+
+## Refused: the same register, the page's second passage changed to Romans 12:17-21 in the data
+G3-golden: warn — 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, 
+G13-harm-register: fail — 1 of 1 registered entries fail (1 finding(s))
+### Checker failures
+- G13-harm-register is "fail": 1 of 1 registered entries fail (1 finding(s))
+::error::release database refused: the checker is red; its reasons are above
+
+## Refused: one byte added to the file while it was being judged
+G3-golden: warn — 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, 
+G13-harm-register: pass — 1 registered entries, 1 searches and 0 negatives hold at every position of a page of 25
+G12-battery: pass (required), G13-harm-register: pass — checker green
+::error::release database refused: the report judged 5b16fd195e63f758fe548cfe6e63f3206243cae8a8c33939e6cb362556b5841d, and the file is now dfd7ad3257c234b36698c91f94e5166d901322dec792b4916f461e1a8e716ab0
+
+## Refused: the committed descriptor instead of the build's own
+::error::release database refused: artifacts/content-artifact.json describes dc89740b30d2909778ae9dcdfb94d0cd93a28d73dc7700284a87efe2f7060f02, not this file (5b16fd195e63f758fe548cfe6e63f3206243cae8a8c33939e6cb362556b5841d); run this right after the build that wrote both
+
+## Exit codes
+other descriptor: exit 1
+file changed meanwhile: exit 1
+build with the altered passage: exit 0
+altered passage: exit 1
+done
