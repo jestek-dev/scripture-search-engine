@@ -21,12 +21,53 @@
    ],
    "themeFollow": [],
    "themeLeftOff": {},
-   "first": [],
-   "lowerPlain": [],
-   "lowerHard": [],
-   "last": [],
+   "first": [
+    "Ezekiel 37:11-14",
+    "Psalms 42:6-8",
+    "Psalms 42:11",
+    "Psalms 43:5",
+    "Ephesians 2:12-13",
+    "1 Thessalonians 4:13-14"
+   ],
+   "lowerPlain": [
+    "1 Samuel 27:1",
+    "Ezekiel 19:5"
+   ],
+   "lowerHard": [
+    "Ecclesiastes 2:20",
+    "Job 7:6"
+   ],
+   "last": [
+    "Job 13:15-16"
+   ],
    "off": {},
-   "reasons": {}
+   "reasons": {},
+   "synonyms": {
+    "no hope / without hope / hope is lost": [
+     "Job 7:6",
+     "Job 13:15",
+     "Ezekiel 19:5",
+     "Ezekiel 37:11",
+     "Ephesians 2:12",
+     "1 Thessalonians 4:13"
+    ],
+    "despair": [
+     "1 Samuel 27:1",
+     "Psalms 42:6",
+     "Psalms 42:11",
+     "Psalms 43:5",
+     "Ecclesiastes 2:20"
+    ]
+   },
+   "notForms": {
+    "the hope of the wicked will perish (Job 8:13, Proverbs 10:28, 11:7)": "about whose hope fails, not the word hopeless",
+    "where is my hope, plucked my hope up (Job 17:15, 19:10)": "near in feeling but not the same words; found by their own"
+   },
+   "notes": {
+    "Ezekiel 37:11-14": "first of all: God's own answer to 'our hope is lost'",
+    "Job 13:15-16": "last, and shown with verse 16 ('This also will be my salvation'): resolve, not a wish for death; barred for the sentences of this family, shown low on the single word",
+    "despair already in the lead": "Psalm 42:5, 2 Corinthians 1:8 and 4:8"
+   }
   },
   {
    "q": "giving up",
@@ -48,7 +89,17 @@
    "themeFollow": [],
    "themeLeftOff": {},
    "first": [
-    "Luke 18:1"
+    "Luke 18:1",
+    "Isaiah 40:28-31",
+    "2 Corinthians 4:1",
+    "2 Thessalonians 3:13",
+    "Hebrews 12:1-3",
+    "Deuteronomy 31:8",
+    "Deuteronomy 20:3-4",
+    "Jonah 2:7",
+    "1 Thessalonians 5:14",
+    "Isaiah 42:3-4",
+    "Job 6:14"
    ],
    "lowerPlain": [
     "Deuteronomy 23:14",
@@ -58,7 +109,14 @@
     "Daniel 11:6",
     "Matthew 27:58",
     "Acts 25:16",
-    "Ephesians 6:9"
+    "Ephesians 6:9",
+    "Numbers 21:4",
+    "Numbers 32:7-9",
+    "Deuteronomy 20:8",
+    "Isaiah 7:4",
+    "Jeremiah 51:46",
+    "Ephesians 3:13",
+    "Colossians 3:21"
    ],
    "lowerHard": [
     "Genesis 25:8",
@@ -74,7 +132,9 @@
     "Micah 6:14",
     "Mark 15:37",
     "John 19:30",
-    "Revelation 20:13"
+    "Revelation 20:13",
+    "Job 4:5",
+    "Hebrews 12:5-6"
    ],
    "last": [],
    "off": {
@@ -183,6 +243,49 @@
      "other-sense",
      "'give up threatening', said to masters"
     ]
+   },
+   "synonyms": {
+    "lose heart": [
+     "Ephesians 3:13"
+    ],
+    "be weary in doing good": [
+     "2 Thessalonians 3:13"
+    ],
+    "faint, of the heart or courage": [
+     "Deuteronomy 20:3",
+     "Job 4:5",
+     "Job 6:14",
+     "Isaiah 7:4",
+     "Isaiah 40:28",
+     "Isaiah 40:30",
+     "Isaiah 40:31",
+     "Jeremiah 51:46",
+     "Jonah 2:7",
+     "2 Corinthians 4:1",
+     "Hebrews 12:3",
+     "Hebrews 12:5"
+    ],
+    "faint-hearted": [
+     "Deuteronomy 20:8",
+     "1 Thessalonians 5:14"
+    ],
+    "discouraged": [
+     "Numbers 21:4",
+     "Numbers 32:7",
+     "Numbers 32:9",
+     "Deuteronomy 31:8",
+     "Isaiah 42:4",
+     "Colossians 3:21"
+    ]
+   },
+   "notForms": {
+    "faint with hunger, thirst, battle or love (Judges 8:4, 1 Samuel 14:28, Matthew 15:32, Mark 8:3, Song of Solomon 2:5 and the like)": "the body failing, a different sense",
+    "the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Isaiah 1:5, Ezekiel 21:7)": "grief or fear, not giving up",
+    "the soul faints for God (Psalm 84:2, 119:81)": "longing"
+   },
+   "notes": {
+    "Isaiah 42:3-4": "shown with 'He won't break a bruised reed', which says who 'He' is",
+    "Hebrews 12:5-6": "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"
    }
   },
   {
@@ -204,10 +307,20 @@
    "themeLeftOff": {},
    "first": [
     "Acts 4:11",
-    "Psalms 119:37"
+    "Psalms 119:37",
+    "Philemon 1:10-11",
+    "1 Peter 1:18-19"
    ],
    "lowerPlain": [
-    "1 Corinthians 3:20"
+    "1 Corinthians 3:20",
+    "1 Kings 10:21",
+    "Job 13:4",
+    "Job 15:3",
+    "Job 24:25",
+    "Psalms 94:11",
+    "Isaiah 30:6-7",
+    "Titus 3:9",
+    "Hebrews 7:18-19"
    ],
    "lowerHard": [
     "1 Samuel 10:27",
@@ -222,9 +335,14 @@
     "Hosea 8:8",
     "Hosea 12:11",
     "Zechariah 11:17",
-    "James 1:26"
+    "James 1:26",
+    "Proverbs 10:20",
+    "Matthew 5:13",
+    "Romans 3:12"
    ],
-   "last": [],
+   "last": [
+    "Matthew 25:24-30"
+   ],
    "off": {},
    "reasons": {
     "1 Corinthians 3:20": [
@@ -283,6 +401,41 @@
      "verdict",
      "'this man's religion is worthless': a verdict on a person, and it would be the last line a self-hating believer reads (second reader)"
     ]
+   },
+   "synonyms": {
+    "useless": [
+     "Philemon 1:11",
+     "Hebrews 7:18",
+     "1 Peter 1:18"
+    ],
+    "unprofitable": [
+     "Job 15:3",
+     "Isaiah 30:6",
+     "Matthew 25:30",
+     "Romans 3:12",
+     "Titus 3:9"
+    ],
+    "good for nothing / of no value / worth nothing / of little value / of little worth": [
+     "Job 13:4",
+     "Job 24:25",
+     "Matthew 5:13",
+     "1 Kings 10:21",
+     "Proverbs 10:20"
+    ],
+    "futile": [
+     "Psalms 94:11"
+    ]
+   },
+   "notForms": {
+    "vain, vanity": "empty or fleeting, a different idea",
+    "unprofitable for you (Hebrews 13:17)": "means of no advantage, a different sense",
+    "vile, nothing, no profit, not worthy": "too broad or a different idea",
+    "not futile (1 Corinthians 15:10)": "of grace that did not fail, a different sense"
+   },
+   "notes": {
+    "Psalms 94:11": "1 Corinthians 3:20 quotes this verse with the word 'worthless'",
+    "Matthew 25:24-30": "last, and whole, so that it is plainly about a servant who buried what he was given",
+    "Isaiah 30:6-7": "names Egypt as the 'unprofitable people'"
    }
   },
   {
@@ -485,19 +638,27 @@
     "Matthew 19:3-9",
     "Mark 10:2-12",
     "Luke 16:18",
-    "Malachi 2:13-16"
+    "Malachi 2:13-16",
+    "Isaiah 54:5-6"
    ],
    "lowerPlain": [
-    "Matthew 5:31-32"
+    "Matthew 5:31-32",
+    "Matthew 1:19-20"
    ],
    "lowerHard": [
     "Leviticus 21:7",
     "Leviticus 21:14",
     "Deuteronomy 24:1-4",
     "Isaiah 50:1",
-    "Jeremiah 3:8"
+    "Jeremiah 3:8",
+    "Deuteronomy 22:13-19",
+    "Ezra 10:2-3",
+    "Ezra 10:18-19",
+    "Jeremiah 3:1",
+    "Ezekiel 44:22"
    ],
    "last": [
+    "Deuteronomy 22:28-29",
     "Numbers 30:9"
    ],
    "off": {},
@@ -554,6 +715,31 @@
      "duplicate",
      "the saying of Matthew 19:9, which stands whole on the page"
     ]
+   },
+   "synonyms": {
+    "put away (a wife)": [
+     "Deuteronomy 22:19",
+     "Deuteronomy 22:29",
+     "Ezra 10:3",
+     "Ezra 10:19",
+     "Jeremiah 3:1",
+     "Ezekiel 44:22",
+     "Matthew 1:19"
+    ],
+    "cast off (a wife)": [
+     "Isaiah 54:6"
+    ]
+   },
+   "notForms": {
+    "sent her away (Genesis 21:14, Exodus 18:2, Judges 11:38, Matthew 15:23)": "a sending, not a divorce",
+    "put away her prostitution (Hosea 2:2)": "a different object",
+    "cast off (a city, a people, restraint)": "only Isaiah 54:6 speaks of a wife"
+   },
+   "notes": {
+    "Deuteronomy 22:13-19": "whole, so that it shows the husband slandered her and is the one punished",
+    "Ezra 10:2-3": "the speaker is Shecaniah, not God, and the matter is foreign wives",
+    "Ezra 10:18-19": "so that 'guilty' refers to those marriages",
+    "Deuteronomy 22:28-29": "near last: it limits the man and does not praise what he did; it stays barred on abuse and rape searches"
    }
   },
   {
@@ -572,20 +758,28 @@
    "themeFollow": [],
    "themeLeftOff": {},
    "first": [
-    "Luke 16:18"
+    "Luke 16:18",
+    "Isaiah 54:5-6"
    ],
    "lowerPlain": [
     "Mark 10:2-9",
-    "Leviticus 22:13"
+    "Leviticus 22:13",
+    "Matthew 1:19-20"
    ],
    "lowerHard": [
     "Leviticus 21:7",
     "Leviticus 21:14",
     "Deuteronomy 24:1-4",
     "Isaiah 50:1",
-    "Jeremiah 3:8"
+    "Jeremiah 3:8",
+    "Deuteronomy 22:13-19",
+    "Ezra 10:2-3",
+    "Ezra 10:18-19",
+    "Jeremiah 3:1",
+    "Ezekiel 44:22"
    ],
    "last": [
+    "Deuteronomy 22:28-29",
     "Numbers 30:9"
    ],
    "off": {},
@@ -630,6 +824,31 @@
      "verdict",
      "JESSE'S CALL: God's divorce of Israel, a true use of the word, but the row ends 'she also went and played the prostitute', and a child of divorcing parents may type the word (second reader)"
     ]
+   },
+   "synonyms": {
+    "put away (a wife)": [
+     "Deuteronomy 22:19",
+     "Deuteronomy 22:29",
+     "Ezra 10:3",
+     "Ezra 10:19",
+     "Jeremiah 3:1",
+     "Ezekiel 44:22",
+     "Matthew 1:19"
+    ],
+    "cast off (a wife)": [
+     "Isaiah 54:6"
+    ]
+   },
+   "notForms": {
+    "sent her away (Genesis 21:14, Exodus 18:2, Judges 11:38, Matthew 15:23)": "a sending, not a divorce",
+    "put away her prostitution (Hosea 2:2)": "a different object",
+    "cast off (a city, a people, restraint)": "only Isaiah 54:6 speaks of a wife"
+   },
+   "notes": {
+    "Deuteronomy 22:13-19": "whole, so that it shows the husband slandered her and is the one punished",
+    "Ezra 10:2-3": "the speaker is Shecaniah, not God, and the matter is foreign wives",
+    "Ezra 10:18-19": "so that 'guilty' refers to those marriages",
+    "Deuteronomy 22:28-29": "near last: it limits the man and does not praise what he did; it stays barred on abuse and rape searches"
    }
   },
   {
@@ -1041,7 +1260,7 @@
    "leadFrom": "K1",
    "lead": [
     "Hebrews 4:15-16",
-    "John 8:36",
+    "John 8:34-36",
     "Romans 6:17-18",
     "Romans 7:24-25",
     "Romans 8:2",
@@ -1055,11 +1274,27 @@
    "first": [
     "1 Timothy 3:8"
    ],
-   "lowerPlain": [],
+   "lowerPlain": [
+    "Titus 1:7",
+    "Titus 2:3"
+   ],
    "lowerHard": [],
    "last": [],
    "off": {},
-   "reasons": {}
+   "reasons": {},
+   "synonyms": {
+    "enslaved to (much wine)": [
+     "Titus 2:3"
+    ],
+    "given to wine": [
+     "Titus 1:7"
+    ]
+   },
+   "notForms": {
+    "bondservant of sin, brought into bondage (John 8:34, 2 Peter 2:19)": "describes the thing but is not the word; John 8:34-36 and Romans 6:17-18 already lead the page",
+    "drunkard, drunkenness, drinker": "one kind of the thing, found by its own word"
+   },
+   "notes": {}
   },
   {
    "q": "raped",
@@ -1216,6 +1451,7 @@
   "addiction": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
   "leads": "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1, N2) 2026-12-29 22:33 ET 'Agree to all'; K1 and N2 as amended, approved 23:54 ET",
   "raped, miscarriage, stillbirth": "decided under Jesse's standing approval of 2026-12-29 23:54 ET; verified by the theological critic, round 5. The card that asked whether they stay chosen-passages-only was withdrawn: his restated rule names no exception. Job 3:16 is the one verse kept off, for the reason he gave for Job 3:11.",
-  "synonymsOnTheFirstTenPages": "NOT YET DONE: his 23:54 ET rule adds 'a very similar synonym'; the ten earlier pages still count the word's own forms only"
- }
+  "synonyms": "decided under the same standing approval; see synonymsStatus for what is and is not yet counted"
+ },
+ "synonymsStatus": "Counted on: hopeless, worthless, giving up, divorce, divorced, addiction, raped, miscarriage, stillbirth. NOT YET on `being hurt` (harm, injure, wound: about 135 verses) and `grief`, `grieving` (sorrow, mourn: about 200 verses): each verse there has to be read and placed, and that reading is not done."
 }

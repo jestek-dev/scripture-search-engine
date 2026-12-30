@@ -33,8 +33,12 @@ for pg in wp['pages']:
         if r in pg['off'] and any(ov(r, s) for s in shown): problems.append(f'{q}: {r} is in off but lies inside a shown passage')
     for r in pg['off']:
         if r not in holders: problems.append(f'{q}: {r} is in off but does not hold the word')
+    syn = [v for vs in pg.get('synonyms', {}).values() if isinstance(vs, list) for v in vs]
+    for v in syn:
+        if not text(v): problems.append(f'{q}: synonym verse {v} does not open')
+        if not any(ov(v, s) for s in shown) and v not in pg['off']: problems.append(f'{q}: synonym verse {v} is neither shown nor in off')
     for r in pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']:
-        if not pat.search(text(r)): problems.append(f'{q}: {r} follows but does not hold the word')
+        if not pat.search(text(r)) and not any(ov(v, r) for v in syn): problems.append(f'{q}: {r} follows but holds neither the word nor a counted synonym')
     for i, a in enumerate(shown):
         for b in shown[i + 1:]:
             if ov(a, b): problems.append(f'{q}: {a} and {b} overlap')

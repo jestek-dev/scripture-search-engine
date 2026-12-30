@@ -1,0 +1,43 @@
+{
+ "note": "Single words that sit on a fixed page and that no verse prints. Jesse's rule for a single word includes a very similar synonym, so each has either a word page or one sentence saying why nothing follows. Decided under his standing approval of 2026-12-29 23:54 ET.",
+ "words": {
+  "suicide": {
+   "page": "A",
+   "follows": "nothing",
+   "why": "No verse prints the word. The only near wording is the accounts of men who killed themselves (Saul, Ahithophel, Zimri, Judas), which are barred for this family as harm of the kind Jesse keeps off."
+  },
+  "suicidal": {
+   "page": "A",
+   "follows": "nothing",
+   "why": "As for `suicide`."
+  },
+  "overdose": {
+   "page": "K4",
+   "follows": "nothing",
+   "why": "No verse prints the word and this text has no word for it."
+  },
+  "cancer": {
+   "page": "L1",
+   "follows": "nothing",
+   "why": "No verse prints the word. 2 Timothy 2:17 has 'gangrene' as a picture of false teaching, which is not the illness."
+  },
+  "hospice": {
+   "page": "L4",
+   "follows": "nothing",
+   "why": "No verse prints the word and this text has no word for it."
+  },
+  "widower": {
+   "page": "P2",
+   "follows": "nothing",
+   "why": "No verse prints the word. 'Widow' is a different person and has its own word study."
+  },
+  "depression": {
+   "page": "A",
+   "follows": "PENDING the critic: 'despair' proposed as the very similar synonym (Psalm 42:6-8, 42:11, 43:5; 2 Corinthians 4:8-9; 1 Samuel 27:1; Ecclesiastes 2:20)"
+  },
+  "depressed": {
+   "page": "A",
+   "follows": "PENDING the critic, as for `depression`"
+  }
+ }
+}

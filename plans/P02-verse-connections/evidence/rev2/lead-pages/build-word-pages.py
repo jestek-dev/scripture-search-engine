@@ -100,7 +100,54 @@ out['approvals'] = {'rule': "Jesse, 2026-12-29 19:16 ET (his notes and message);
     'addiction': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
     'leads': "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1, N2) 2026-12-29 22:33 ET 'Agree to all'; K1 and N2 as amended, approved 23:54 ET",
     'raped, miscarriage, stillbirth': "decided under Jesse's standing approval of 2026-12-29 23:54 ET; verified by the theological critic, round 5. The card that asked whether they stay chosen-passages-only was withdrawn: his restated rule names no exception. Job 3:16 is the one verse kept off, for the reason he gave for Job 3:11.",
-    'synonymsOnTheFirstTenPages': "NOT YET DONE: his 23:54 ET rule adds 'a very similar synonym'; the ten earlier pages still count the word's own forms only"}
+    'synonyms': "decided under the same standing approval; see synonymsStatus for what is and is not yet counted"}
+# Very similar synonyms for the ten earlier pages (Jesse, 2026-12-29 23:54 ET: "include everything that contains that word or
+# a very similar synonym for it"). A synonym here is another word or short phrase of this text that means the same thing as
+# the word typed. Each counted verse is named; each new row was placed by the same order (first, plain, hard, last).
+SYN = {
+ 'hopeless': {'synonyms': {'no hope / without hope / hope is lost': ['Job 7:6', 'Job 13:15', 'Ezekiel 19:5', 'Ezekiel 37:11', 'Ephesians 2:12', '1 Thessalonians 4:13'],
+     'despair': ['1 Samuel 27:1', 'Psalms 42:6', 'Psalms 42:11', 'Psalms 43:5', 'Ecclesiastes 2:20']},
+   'first': ['Ezekiel 37:11-14', 'Psalms 42:6-8', 'Psalms 42:11', 'Psalms 43:5', 'Ephesians 2:12-13', '1 Thessalonians 4:13-14'], 'plain': ['1 Samuel 27:1', 'Ezekiel 19:5'],
+   'hard': ['Ecclesiastes 2:20', 'Job 7:6'], 'lastFirst': ['Job 13:15-16'],
+   'notForms': {'the hope of the wicked will perish (Job 8:13, Proverbs 10:28, 11:7)': 'about whose hope fails, not the word hopeless',
+     'where is my hope, plucked my hope up (Job 17:15, 19:10)': 'near in feeling but not the same words; found by their own'},
+   'notes': {'Ezekiel 37:11-14': "first of all: God's own answer to 'our hope is lost'", 'Job 13:15-16': "last, and shown with verse 16 ('This also will be my salvation'): resolve, not a wish for death; barred for the sentences of this family, shown low on the single word",
+     'despair already in the lead': 'Psalm 42:5, 2 Corinthians 1:8 and 4:8'}},
+ 'worthless': {'synonyms': {'useless': ['Philemon 1:11', 'Hebrews 7:18', '1 Peter 1:18'], 'unprofitable': ['Job 15:3', 'Isaiah 30:6', 'Matthew 25:30', 'Romans 3:12', 'Titus 3:9'],
+     'good for nothing / of no value / worth nothing / of little value / of little worth': ['Job 13:4', 'Job 24:25', 'Matthew 5:13', '1 Kings 10:21', 'Proverbs 10:20'], 'futile': ['Psalms 94:11']},
+   'first': ['Philemon 1:10-11', '1 Peter 1:18-19'], 'plain': ['1 Kings 10:21', 'Job 13:4', 'Job 15:3', 'Job 24:25', 'Psalms 94:11', 'Isaiah 30:6-7', 'Titus 3:9', 'Hebrews 7:18-19'],
+   'hard': ['Proverbs 10:20', 'Matthew 5:13', 'Romans 3:12'], 'lastFirst': ['Matthew 25:24-30'],
+   'notForms': {'vain, vanity': 'empty or fleeting, a different idea', 'unprofitable for you (Hebrews 13:17)': 'means of no advantage, a different sense',
+     'vile, nothing, no profit, not worthy': 'too broad or a different idea', 'not futile (1 Corinthians 15:10)': 'of grace that did not fail, a different sense'},
+   'notes': {'Psalms 94:11': "1 Corinthians 3:20 quotes this verse with the word 'worthless'", 'Matthew 25:24-30': 'last, and whole, so that it is plainly about a servant who buried what he was given',
+     'Isaiah 30:6-7': "names Egypt as the 'unprofitable people'"}},
+ 'giving up': {'synonyms': {'lose heart': ['Ephesians 3:13'], 'be weary in doing good': ['2 Thessalonians 3:13'],
+     'faint, of the heart or courage': ['Deuteronomy 20:3', 'Job 4:5', 'Job 6:14', 'Isaiah 7:4', 'Isaiah 40:28', 'Isaiah 40:30', 'Isaiah 40:31', 'Jeremiah 51:46', 'Jonah 2:7', '2 Corinthians 4:1', 'Hebrews 12:3', 'Hebrews 12:5'],
+     'faint-hearted': ['Deuteronomy 20:8', '1 Thessalonians 5:14'], 'discouraged': ['Numbers 21:4', 'Numbers 32:7', 'Numbers 32:9', 'Deuteronomy 31:8', 'Isaiah 42:4', 'Colossians 3:21']},
+   'first': ['Isaiah 40:28-31', '2 Corinthians 4:1', '2 Thessalonians 3:13', 'Hebrews 12:1-3', 'Deuteronomy 31:8', 'Deuteronomy 20:3-4', 'Jonah 2:7', '1 Thessalonians 5:14', 'Isaiah 42:3-4', 'Job 6:14'],
+   'plain': ['Numbers 21:4', 'Numbers 32:7-9', 'Deuteronomy 20:8', 'Isaiah 7:4', 'Jeremiah 51:46', 'Ephesians 3:13', 'Colossians 3:21'], 'hard': ['Job 4:5', 'Hebrews 12:5-6'],
+   'notForms': {'faint with hunger, thirst, battle or love (Judges 8:4, 1 Samuel 14:28, Matthew 15:32, Mark 8:3, Song of Solomon 2:5 and the like)': 'the body failing, a different sense',
+     'the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Isaiah 1:5, Ezekiel 21:7)': 'grief or fear, not giving up',
+     'the soul faints for God (Psalm 84:2, 119:81)': 'longing'},
+   'notes': {'Isaiah 42:3-4': "shown with 'He won't break a bruised reed', which says who 'He' is", 'Hebrews 12:5-6': "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"}},
+ 'divorce': {'synonyms': {'put away (a wife)': ['Deuteronomy 22:19', 'Deuteronomy 22:29', 'Ezra 10:3', 'Ezra 10:19', 'Jeremiah 3:1', 'Ezekiel 44:22', 'Matthew 1:19'], 'cast off (a wife)': ['Isaiah 54:6']},
+   'first': ['Isaiah 54:5-6'], 'plain': ['Matthew 1:19-20'], 'hard': ['Deuteronomy 22:13-19', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Jeremiah 3:1', 'Ezekiel 44:22'], 'lastFirst': ['Deuteronomy 22:28-29'],
+   'notForms': {'sent her away (Genesis 21:14, Exodus 18:2, Judges 11:38, Matthew 15:23)': 'a sending, not a divorce', 'put away her prostitution (Hosea 2:2)': 'a different object',
+     'cast off (a city, a people, restraint)': 'only Isaiah 54:6 speaks of a wife'},
+   'notes': {'Deuteronomy 22:13-19': 'whole, so that it shows the husband slandered her and is the one punished', 'Ezra 10:2-3': 'the speaker is Shecaniah, not God, and the matter is foreign wives',
+     'Ezra 10:18-19': "so that 'guilty' refers to those marriages", 'Deuteronomy 22:28-29': 'near last: it limits the man and does not praise what he did; it stays barred on abuse and rape searches'}},
+ 'addiction': {'synonyms': {'enslaved to (much wine)': ['Titus 2:3'], 'given to wine': ['Titus 1:7']}, 'plain': ['Titus 1:7', 'Titus 2:3'],
+   'notForms': {'bondservant of sin, brought into bondage (John 8:34, 2 Peter 2:19)': 'describes the thing but is not the word; John 8:34-36 and Romans 6:17-18 already lead the page',
+     'drunkard, drunkenness, drinker': 'one kind of the thing, found by its own word'}},
+}
+SYN['divorced'] = SYN['divorce']
+for pg in out['pages']:
+    a = SYN.get(pg['q'])
+    if not a: continue
+    pg['synonyms'] = a['synonyms']; pg['notForms'] = a.get('notForms', {}); pg['notes'] = a.get('notes', {})
+    pg['first'] += a.get('first', []); pg['lowerPlain'] += a.get('plain', []); pg['lowerHard'] += a.get('hard', [])
+    pg['last'] = a.get('lastFirst', []) + pg['last']
+out['synonymsStatus'] = "Counted on: hopeless, worthless, giving up, divorce, divorced, addiction, raped, miscarriage, stillbirth. NOT YET on `being hurt` (harm, injure, wound: about 135 verses) and `grief`, `grieving` (sorrow, mourn: about 200 verses): each verse there has to be read and placed, and that reading is not done."
 out['note'] = out['note'].replace('PROPOSED order; the rule is his.', 'The rule, the verses kept off, and the order are all approved by him: see approvals.')
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

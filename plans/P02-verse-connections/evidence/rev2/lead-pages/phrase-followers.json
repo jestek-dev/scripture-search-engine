@@ -1,0 +1,104 @@
+{
+ "note": "Verses that print the exact words of a curated phrase or sentence search, as secondary choices below the page's chosen passages. Jesse, 2026-12-29 23:54 ET: 'keep phrases curated and include very similar verses containing exact phrasing if it's in the Bible as secondary choices.' Decided under his standing approval; verified by the theological critic (see second-reader-ledger.md). check-phrase-followers.py proves that every verse printing the exact words of any search on a fixed page is on the page, listed here as a follower, or listed here as left off with a reason.",
+ "searches": {
+  "take my life": {
+   "page": "A",
+   "follows": [
+    "Psalms 56:5-9"
+   ],
+   "leftOff": {},
+   "why": "the one verse that prints the words is a hunted man crying to God; shown to verse 9, 'God is for me'"
+  },
+  "i am a burden": {
+   "page": "A",
+   "follows": [],
+   "leftOff": {
+    "Job 7:20": "Job's complaint that God has made him a target; barred for this family (first batch)"
+   }
+  },
+  "kill me": {
+   "page": "A",
+   "follows": [],
+   "leftOff": {
+    "Numbers 11:15": "a request to be killed; barred for this family",
+    "Judges 9:54": "a request to be killed, and it is done",
+    "1 Samuel 20:8": "'kill me yourself'",
+    "2 Samuel 1:9": "a request to be killed; barred for this family",
+    "2 Samuel 14:32": "'let him kill me'",
+    "Job 13:15": "'he will kill me. I have no hope'; barred for this family",
+    "Jeremiah 20:17": "a wish to have died in the womb",
+    "Genesis 12:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 20:11": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 26:7": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Exodus 2:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 16:2": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 17:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 24:18": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 30:15": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 12:27": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 7:19": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 8:37": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 8:40": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Acts 7:28": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Acts 26:21": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 4:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Judges 20:5": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Jeremiah 18:23": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)"
+   },
+   "why": "nothing follows: the verses that mean what this reader means are requests for death, left off as he left off Job 3:11; the others only share the words"
+  },
+  "let me die": {
+   "page": "A",
+   "follows": [],
+   "leftOff": {
+    "Numbers 23:10": "a wish for a good death; barred for this family",
+    "Judges 16:30": "Samson's death by his own act; barred for this family",
+    "Genesis 46:30": "Jacob is content, not despairing, but 'Now let me die' still voices readiness to die (critic's blocker)"
+   },
+   "why": "nothing follows"
+  },
+  "i have no hope": {
+   "page": "A2",
+   "follows": [
+    "1 Thessalonians 4:13-14",
+    "Ephesians 2:12-13"
+   ],
+   "leftOff": {
+    "Job 13:15": "'he will kill me. I have no hope'; barred for this family. It shows, low, on the single word `hopeless`"
+   },
+   "near": {
+    "1 Thessalonians 4:13-14": "who have no hope",
+    "Ephesians 2:12-13": "having no hope"
+   },
+   "why": "two passages print these words but for the 'I', and answer them: hope in the risen Jesus, and those far off brought near"
+  },
+  "i am dying": {
+   "page": "L6",
+   "follows": [
+    "Genesis 48:21",
+    "Genesis 50:24"
+   ],
+   "leftOff": {
+    "Genesis 50:5": "burial instructions quoted second-hand; the two that speak of God follow"
+   },
+   "why": "Jacob and Joseph, dying, speak of God staying with those they leave"
+  },
+  "i am a widow": {
+   "page": "P1",
+   "follows": [],
+   "leftOff": {
+    "2 Samuel 14:5": "spoken inside a story Joab scripted (verses 2-3): the words are a pretence"
+   }
+  },
+  "my wife died": {
+   "page": "P2",
+   "follows": [],
+   "leftOff": {
+    "Ezekiel 24:18": "God takes the prophet's wife as a sign and forbids him to mourn; barred for this family (second batch)"
+   }
+  }
+ }
+}

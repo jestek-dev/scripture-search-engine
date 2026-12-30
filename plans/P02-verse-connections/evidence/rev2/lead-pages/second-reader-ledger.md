@@ -111,3 +111,25 @@ reader (fresh context at its start, Opus, changes no file), now with that brief.
 | T1, T2, T3, G1 join, bars | Final forms | verified | |
 
 The reader has not re-read the three word pages or K1, K2, K3 after these changes were applied.
+
+## Round 6 (2026-12-30): very similar synonyms on six word pages; exact-phrase followers
+
+Material: `critic-round6-material.md` (the drafts as they stood before this round). Two blockers, both taken.
+
+| Item | Finding | Severity | Outcome |
+|---|---|---|---|
+| `kill me` (page A) | Twenty followers that only share the words; a suicidal reader would get a run of killing. His rule needs "very similar" AND "exact phrasing" | blocker | Taken: nothing follows; all 27 left off with reasons |
+| `let me die` (page A) | Genesis 46:29-30 still voices readiness to die | blocker | Taken: left off |
+| `take my life` | Psalm 56 may follow; extend to 56:5-9 | change | Taken |
+| `i have no hope` | Add 1 Thessalonians 4:13-14, Ephesians 2:12-13 ("who have no hope", "having no hope") | change | Taken, marked as near wording |
+| `i am a widow` | 2 Samuel 14:5 is a pretence scripted by Joab | change | Taken: left off |
+| `i am dying` | Verified; Genesis 50:5 weakest | optional | Taken: left off |
+| `hopeless` | Missed "despair" (Psalm 42:6-8, 42:11, 43:5; 1 Samuel 27:1; Ecclesiastes 2:20) and Ezekiel 19:5; Ezekiel 37:11-14 first; Job 13:15-16 last | change | Taken |
+| `giving up` | Missed 2 Thessalonians 3:13, Job 6:14, Deuteronomy 20:8; Numbers 32:7-9; Isaiah 42:3-4; Hebrews 12:5-6 to hard | change | Taken |
+| `worthless` | Hebrews 13:17 is a different sense: remove; Matthew 25:24-30 last; Isaiah 30:6-7; missed Psalm 94:11, 1 Kings 10:21, Proverbs 10:20 | change | Taken |
+| `divorce`, `divorced` | Deuteronomy 22:13-19, Ezra 10:2-3, Ezra 10:18-19 in fuller extent; missed Isaiah 54:5-6 (first); Deuteronomy 22:28-29 verified near last | change | Taken (Isaiah 54:5-6 on both pages) |
+| `addiction` | Titus 1:7 "not given to wine"; John 8:34 rightly not counted; widen the lead's John 8:36 to 8:34-36 | change; optional | Taken, also on K2 |
+| `miscarriage`, `stillbirth` | Job 3:16 off both; 1 Corinthians 15:8-10 plain on both | verified | |
+| still to come | harm, injure, wound and sorrow, mourn ARE very similar synonyms his rule requires; keep off with Jeremiah 30:12: Jeremiah 30:15, 15:18, Micah 1:9, Nahum 3:19; John 16:20-22 for "sorrow" | advice | For the next pass |
+
+The reader has not re-read these pages after the changes were applied.
