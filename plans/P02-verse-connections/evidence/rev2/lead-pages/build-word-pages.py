@@ -468,6 +468,72 @@ notes(q, {'1 Timothy 3:2-3': "plain, before 1 Timothy 3:8 (round 9): 'not a drin
     'Galatians 5:19-23': "head of the hard rows, now row 27 (round 9 replaces the round 8b ruling that put it at row 25): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, 'self-control'"})
 PG['addiction']['notForms'].pop('drunkard, drunkenness, drinker')
 PG['addiction']['notForms']["drunkard, drunkenness, drinker ('not a drinker', 1 Timothy 3:3)"] = "one kind of the thing, found by its own word; this page counts 'addicted', 'enslaved' and 'given to', which is why Titus 1:7 is here and 1 Timothy 3:3 is not (round 9)"
+# Round 10 (2026-12-30): six points from the build thread's fresh reader (item5-critic-round1.md H2, H3, H4, H7, H8, S1-S3), each ruled by the theological critic (second-reader-ledger.md, round 10).
+def relabel(q, olds, new, rx=None):
+    vs = []
+    for o in olds: vs += PG[q]['synonyms'].pop(o)
+    PG[q]['synonyms'][new] = sorted(set(vs), key=key)
+    if PG[q].get('synRegexes'):
+        for o in olds: PG[q]['synRegexes'].pop(o, None)
+        PG[q]['synRegexes'][new] = rx
+q = 'being hurt'
+rm(q, 'Mark 16:18')
+PG[q]['off']['Mark 16:18'] = "kept off by the critic (round 10), told to Jesse openly as a NEW ground, not one of his five kinds: alone it says a deadly drink does no hurt ('if they drink any deadly thing, it will in no way hurt them'), on a page a suicidal person may reach. Already barred for the illness-and-dying family. If he wants it back: Mark 16:15-20 as one row, lowest of the hard rows, noted 'signs told of those who believe; not a promise that poison is safe, and not a test to try'"
+swap(q, 'Proverbs 27:6', 'Proverbs 27:5-6'); PG[q]['notes'].pop('Proverbs 27:6', None)
+notes(q, {'Proverbs 27:5-6': "hard: 'The wounds of a friend are faithful' is about honest rebuke, not about blows or cruelty; alone it excuses the one who wounds, so verse 5 ('Better is open rebuke than hidden love') is shown with it (round 10)",
+    'Job 5:18': "hard: Eliphaz speaking of God, telling Job that his suffering is God's correction. In 42:7 God says that Eliphaz and his friends did not speak rightly of him. Verse 17 is left out openly for the reader's sake (round 10)",
+    'Jeremiah 30:14': "hard and low. Spoken to the nation of Israel in exile about its sins, not to a person hurt by another. Its answer, 30:17, is in the first group. 30:12 and 30:15 are off because they say 'incurable'; this verse does not (critic, round 10; the build thread's reader advised taking it off, and Jesse may rule). Treated as Micah 6:13"})
+relabel(q, ['harm', 'unharmed'], 'harm, harmed, unharmed', r'\b(un)?harm(s|ed|ing)?\b')
+q = 'hopeless'
+relabel(q, ['hope perishes, is destroyed, is plucked up, is cut off (and: will not perish, will not be cut off)', 'hope taken away'], 'hope, with perish, cut off, destroyed, plucked up or taken away')
+q = 'alcoholism'
+unsyn(q, '1 Timothy 3:3'); syn(q, 'drinker', ['1 Timothy 3:3'])
+PG[q]['notForms']["a drinker of water (1 Timothy 5:23)"] = "not counted (round 10): a drinker of water, another sense; and 'use a little wine' is advice to Timothy about his stomach, which must not meet this reader as leave to drink"
+q = 'raped'
+nf = PG[q]['notForms']
+nf['abused her (Judges 19:25)'] += "; the same act as Judges 20:5, which the page shows as 20:4-5, told here in more brutal detail and in other words than those counted (round 10)"
+k_ = 'humbled her (Genesis 34:2, Deuteronomy 21:14, 22:24, 22:29, Ezekiel 22:10)'
+nf[k_] += ". Deuteronomy 22:28-29, 'grabs her and lies with her': read by some as rape and by others not; the text does not use here the 'forces her' of verse 25, and verse 29 has the man marry her, which must not meet this reader unexplained (round 10)"
+q = 'giving up'
+rm(q, 'Romans 1:24-28'); put(q, 'lowerHard', ['Romans 1:28'], after='Acts 7:42')
+PG[q]['notes'].pop('Romans 1:24-28', None)
+PG[q]['off'].update({'Romans 1:24': "left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10). The row Romans 1:24-28 was shown until round 10 without his being told. 1:28 stays",
+    'Romans 1:26': "left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10)"})
+swap(q, 'Ephesians 5:25', 'Ephesians 5:25-27')
+put(q, 'lowerPlain', ['Genesis 45:26-27'], after='Ephesians 5:25-27')
+put(q, 'lowerPlain', ['Psalms 84:1-2', 'Psalms 107:4-6'], after='Deuteronomy 20:8')
+put(q, 'lowerPlain', ['Jeremiah 8:18'], after='Isaiah 7:4')
+put(q, 'lowerPlain', ['Lamentations 5:15-21'], after='Jeremiah 51:46')
+put(q, 'lowerHard', ['Leviticus 26:36'], after='Revelation 20:13')
+put(q, 'lowerHard', ['Job 23:16', 'Isaiah 1:4-6', 'Jeremiah 4:31', 'Lamentations 1:22', 'Ezekiel 21:6-7'], after='Job 4:5')
+relabel(q, ['faint, of the heart or courage'], 'faint, of the heart, soul, spirit or courage')
+syn(q, 'faint, of the heart, soul, spirit or courage', ['Genesis 45:26', 'Leviticus 26:36', 'Job 23:16', 'Psalms 84:2', 'Psalms 107:5', 'Isaiah 1:5', 'Jeremiah 4:31', 'Jeremiah 8:18', 'Lamentations 1:22', 'Lamentations 5:17', 'Ezekiel 21:7'])
+PG[q]['synonyms']['faint, of the heart, soul, spirit or courage'].sort(key=key)
+nf = PG[q]['notForms']
+for k_ in list(nf):
+    if 'faint' in k_: nf.pop(k_)
+nf.update({"faint: the test (round 10)": "counted where the text names the heart, soul or spirit as faint, or where faint means losing courage; not counted where the body fails from hunger, thirst, battle, wounds, illness, heat, love-sickness or a vision, or where it is a picture of bodies or trees",
+    "faint with hunger, thirst or heat (Genesis 47:13, 1 Samuel 14:28, 14:31, 2 Samuel 16:2, Isaiah 29:8, 44:12, Lamentations 2:19, Amos 8:13, Matthew 15:32, Mark 8:3)": "the body failing, another sense",
+    "faint from battle, the march or a blow (Deuteronomy 25:18, Judges 4:21, 8:4, 8:5, 1 Samuel 30:10, 30:21, 2 Samuel 21:15)": "the body failing, another sense",
+    "faint from illness or wounds (Psalms 6:2, 38:8)": "the body failing: in Psalm 6 the bones, and verse 3 then says 'my soul is also in great anguish', so the text itself separates them; Psalm 38:8 is on `being hurt`",
+    "faint with love (Song of Solomon 2:5, 5:8)": "love-sickness, another sense",
+    "fainted at a vision (Daniel 8:27)": "the body failing, another sense",
+    "faint as a picture (Isaiah 10:18, 51:20, Lamentations 1:13, Ezekiel 31:15)": "a standard bearer, bodies in the streets, fire in the bones and a net for the feet, trees: pictures, not the heart giving up",
+    "faint in the sun, with a wish for death (Jonah 4:8)": "KEPT OFF, not only another sense (critic, round 10; named to Jesse): the body faint in the sun, and 'It is better for me to die than to live', the same kind as Job 3:11, which he keeps off this page. It is listed here and not under `off` only because the check allows `off` to hold the word or a counted wording, and this is neither",
+    "men fainting for fear (Luke 21:26)": "people collapsing in terror, the body; it also stands in an end-times saying, a held subject"})
+notes(q, {'Romans 1:28': "hard and low, never in the first 25. Said of people who refused to have God in their knowledge, not of a person in despair. The row after it is Galatians 2:20, 'gave himself up for me'. Shown alone since round 10: verses 24-27 wait for Jesse's ruling on a held subject, and the row never runs on to verses 29-32",
+    'Ephesians 5:25-27': "plain: widened from 5:25 so that the row ends on a full stop (round 10); never start at verse 22 or 24 here",
+    'Genesis 45:26-27': "plain (round 10): 'his heart fainted' at news he could not believe; shown to 'the spirit of Jacob ... revived'",
+    'Psalms 84:1-2': "plain (round 10): the soul faints with longing for God; treated as Psalms 119:81",
+    'Psalms 107:4-6': "plain (round 10): 'their soul fainted in them. Then they cried to the LORD ... and he delivered them'",
+    'Jeremiah 8:18': "plain (round 10): the prophet's own grief for his people",
+    'Lamentations 5:15-21': "plain (round 10): the people's lament. Ends on the prayer 'Turn us to yourself'. Verse 22 ('you have utterly rejected us') is left out openly: alone at a row's end it reads as God's verdict",
+    'Leviticus 26:36': "hard (round 10): a covenant warning to Israel",
+    'Job 23:16': "hard (round 10): Job's own lament, not God's verdict on the reader. Never on to verse 17",
+    'Isaiah 1:4-6': "hard (round 10): shown from verse 4 so that it is plainly a 'sinful nation', not the reader",
+    'Jeremiah 4:31': "hard (round 10): Zion pictured as a woman before murderers",
+    'Lamentations 1:22': "hard (round 10): asks God to repay enemies, 'as you have done to me for all my transgressions'",
+    'Ezekiel 21:6-7': "hard (round 10): news of judgment; verse 6 shows who is spoken to"})
 out['round8'] = "2026-12-30: the build thread's reader read all 27 pages to the last row and asked for changes; each point was put to the theological critic, who ruled (second-reader-ledger.md, round 8). Endings changed: hopeless (Psalms 43:5), divorced (closes on Lamentations 3:21-23 after Numbers 30:9), addiction and alcoholism (close on Titus 2:11-12). Told to Jesse: those closes; Lamentations 3:19-23 widened on depression and depressed; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown."
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

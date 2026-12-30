@@ -94,52 +94,65 @@ A single word shows the chosen passages first, then every verse that holds the w
 32. **Matthew 27:58** This man went to Pilate and asked for Jesus’ body. Then Pilate commanded the body to be given up.
 33. **Acts 25:16** I answered them that it is not the custom of the Romans to give up any man to destruction before the accused has met the accusers face to face and has had opportunity to make his defense concerning the matter laid against him.
 34. **Ephesians 6:9** You masters, do the same things to them, and give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him.
-35. **Ephesians 5:25** Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her,
-36. **Numbers 21:4** They traveled from Mount Hor by the way to the Red Sea, to go around the land of Edom. The soul of the people was very discouraged because of the journey.
-37. **Numbers 32:7-9** Why do you discourage the heart of the children of Israel from going over into the land which the LORD has given them? Your fathers did so when I sent them from Kadesh Barnea to see the land. For when they went up to the valley of Eshcol, and saw the land, they discouraged the heart of the children of Israel, that they should not go into the land which the LORD had given them.
-38. **Deuteronomy 20:8** The officers shall speak further to the people, and they shall say, “What man is there who is fearful and faint-hearted? Let him go and return to his house, lest his brother’s heart melt as his heart.”
-39. **Isaiah 7:4** Tell him, ‘Be careful, and keep calm. Don’t be afraid, neither let your heart be faint because of these two tails of smoking torches, for the fierce anger of Rezin and Syria, and of the son of Remaliah.
-40. **Jeremiah 51:46** Don’t let your heart faint. Don’t fear for the news that will be heard in the land. For news will come one year, and after that in another year news will come, and violence in the land, ruler against ruler.
-41. **Ephesians 3:13** Therefore I ask that you may not lose heart at my troubles for you, which are your glory.
-42. **Colossians 3:21** Fathers, don’t provoke your children, so that they won’t be discouraged.
+35. **Ephesians 5:25-27** Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her, that he might sanctify her, having cleansed her by the washing of water with the word, that he might present the assembly to himself gloriously, not having spot or wrinkle or any such thing, but that she should be holy and without defect.
+36. **Genesis 45:26-27** They told him, saying, “Joseph is still alive, and he is ruler over all the land of Egypt.” His heart fainted, for he didn’t believe them. They told him all the words of Joseph, which he had said to them. When he saw the wagons which Joseph had sent to carry him, the spirit of Jacob, their father, revived.
+37. **Numbers 21:4** They traveled from Mount Hor by the way to the Red Sea, to go around the land of Edom. The soul of the people was very discouraged because of the journey.
+38. **Numbers 32:7-9** Why do you discourage the heart of the children of Israel from going over into the land which the LORD has given them? Your fathers did so when I sent them from Kadesh Barnea to see the land. For when they went up to the valley of Eshcol, and saw the land, they discouraged the heart of the children of Israel, that they should not go into the land which the LORD had given them.
+39. **Deuteronomy 20:8** The officers shall speak further to the people, and they shall say, “What man is there who is fearful and faint-hearted? Let him go and return to his house, lest his brother’s heart melt as his heart.”
+40. **Psalms 84:1-2** For the Chief Musician. On an instrument of Gath. A Psalm by the sons of Korah. How lovely are your dwellings, LORD of Armies! My soul longs, and even faints for the courts of the LORD. My heart and my flesh cry out for the living God.
+41. **Psalms 107:4-6** They wandered in the wilderness in a desert way. They found no city to live in. Hungry and thirsty, their soul fainted in them. Then they cried to the LORD in their trouble, and he delivered them out of their distresses.
+42. **Isaiah 7:4** Tell him, ‘Be careful, and keep calm. Don’t be afraid, neither let your heart be faint because of these two tails of smoking torches, for the fierce anger of Rezin and Syria, and of the son of Remaliah.
+43. **Jeremiah 8:18** Oh that I could comfort myself against sorrow! My heart is faint within me.
+44. **Jeremiah 51:46** Don’t let your heart faint. Don’t fear for the news that will be heard in the land. For news will come one year, and after that in another year news will come, and violence in the land, ruler against ruler.
+45. **Lamentations 5:15-21** The joy of our heart has ceased. Our dance is turned into mourning. The crown has fallen from our head. Woe to us, for we have sinned! For this our heart is faint. For these things our eyes are dim: for the mountain of Zion, which is desolate. The foxes walk on it. You, LORD, remain forever. Your throne is from generation to generation. Why do you forget us forever, and forsake us for so long a time? Turn us to yourself, LORD, and we will be turned. Renew our days as of old.
+46. **Ephesians 3:13** Therefore I ask that you may not lose heart at my troubles for you, which are your glory.
+47. **Colossians 3:21** Fathers, don’t provoke your children, so that they won’t be discouraged.
 
 **Then, the other verses that hold the word: hard ones**
 
-43. **Genesis 25:8** Abraham gave up his spirit, and died at a good old age, an old man, and full of years, and was gathered to his people.
-44. **Genesis 25:17** These are the years of the life of Ishmael: one hundred thirty-seven years. He gave up his spirit and died, and was gathered to his people.
-45. **Genesis 35:29** Isaac gave up the spirit and died, and was gathered to his people, old and full of days. Esau and Jacob, his sons, buried him.
-46. **Mark 15:37** Jesus cried out with a loud voice, and gave up the spirit.
-47. **John 19:30** When Jesus therefore had received the vinegar, he said, “It is finished!” Then he bowed his head and gave up his spirit.
-48. **Judges 2:19** But when the judge was dead, they turned back, and dealt more corruptly than their fathers in following other gods to serve them and to bow down to them. They didn’t cease what they were doing, or give up their stubborn ways.
-49. **Isaiah 57:10-11** You were wearied with the length of your ways; yet you didn’t say, ‘It is in vain.’ You found a reviving of your strength; therefore you weren’t faint. “Whom have you dreaded and feared, so that you lie, and have not remembered me, nor laid it to your heart? Haven’t I held my peace for a long time, and you don’t fear me?
-50. **2 Kings 6:29** So we boiled my son and ate him; and I said to her on the next day, ‘Give up your son, that we may eat him;’ and she has hidden her son.”
-51. **Job 13:19** Who is he who will contend with me? For then I would hold my peace and give up the spirit.
-52. **Job 14:10** But man dies, and is laid low. Yes, man gives up the spirit, and where is he?
-53. **Jeremiah 15:9** She who has borne seven languishes. She has given up the spirit. Her sun has gone down while it was yet day. She has been disappointed and confounded. I will deliver their residue to the sword before their enemies,” says the LORD.
-54. **Jeremiah 24:8** “‘As the bad figs, which can’t be eaten, they are so bad,’ surely the LORD says, ‘So I will give up Zedekiah the king of Judah, and his princes, and the remnant of Jerusalem who remain in this land, and those who dwell in the land of Egypt.
-55. **Lamentations 1:19** “I called for my lovers, but they deceived me. My priests and my elders gave up the spirit in the city, while they sought food for themselves to refresh their souls.
-56. **Micah 6:14** You shall eat, but not be satisfied. Your hunger will be within you. You will store up, but not save, and that which you save I will give up to the sword.
-57. **Revelation 20:13** The sea gave up the dead who were in it. Death and Hades gave up the dead who were in them. They were judged, each one according to his works.
-58. **Job 4:5** But now it has come to you, and you faint. It touches you, and you are troubled.
-59. **Hebrews 12:5-6** You have forgotten the exhortation which reasons with you as with children, “My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him; for whom the Lord loves, he disciplines, and chastises every son whom he receives.”
-60. **Acts 25:11** For if I have done wrong and have committed anything worthy of death, I don’t refuse to die; but if none of those things is true that they accuse me of, no one can give me up to them. I appeal to Caesar!”
-61. **1 Kings 14:16** He will give Israel up because of the sins of Jeroboam, which he has sinned, and with which he has made Israel to sin.”
-62. **Ephesians 4:19** They, having become callous, gave themselves up to lust, to work all uncleanness with greediness.
-63. **2 Chronicles 30:7** Don’t be like your fathers and like your brothers, who trespassed against the LORD, the God of their fathers, so that he gave them up to desolation, as you see.
-64. **Nehemiah 4:4** “Hear, our God, for we are despised. Turn back their reproach on their own head. Give them up for a plunder in a land of captivity.
-65. **Jeremiah 24:9** I will even give them up to be tossed back and forth among all the kingdoms of the earth for evil, to be a reproach and a proverb, a taunt and a curse, in all places where I will drive them.
-66. **Acts 7:42** But God turned away and gave them up to serve the army of the sky, as it is written in the book of the prophets, ‘Did you offer to me slain animals and sacrifices forty years in the wilderness, O house of Israel?
-67. **Romans 1:24-28** Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves; who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen. For this reason, God gave them up to vile passions. For their women changed the natural function into that which is against nature. Likewise also the men, leaving the natural function of the woman, burned in their lust toward one another, men doing what is inappropriate with men, and receiving in themselves the due penalty of their error. Even as they refused to have God in their knowledge, God gave them up to a reprobate mind, to do those things which are not fitting;
+48. **Genesis 25:8** Abraham gave up his spirit, and died at a good old age, an old man, and full of years, and was gathered to his people.
+49. **Genesis 25:17** These are the years of the life of Ishmael: one hundred thirty-seven years. He gave up his spirit and died, and was gathered to his people.
+50. **Genesis 35:29** Isaac gave up the spirit and died, and was gathered to his people, old and full of days. Esau and Jacob, his sons, buried him.
+51. **Mark 15:37** Jesus cried out with a loud voice, and gave up the spirit.
+52. **John 19:30** When Jesus therefore had received the vinegar, he said, “It is finished!” Then he bowed his head and gave up his spirit.
+53. **Judges 2:19** But when the judge was dead, they turned back, and dealt more corruptly than their fathers in following other gods to serve them and to bow down to them. They didn’t cease what they were doing, or give up their stubborn ways.
+54. **Isaiah 57:10-11** You were wearied with the length of your ways; yet you didn’t say, ‘It is in vain.’ You found a reviving of your strength; therefore you weren’t faint. “Whom have you dreaded and feared, so that you lie, and have not remembered me, nor laid it to your heart? Haven’t I held my peace for a long time, and you don’t fear me?
+55. **2 Kings 6:29** So we boiled my son and ate him; and I said to her on the next day, ‘Give up your son, that we may eat him;’ and she has hidden her son.”
+56. **Job 13:19** Who is he who will contend with me? For then I would hold my peace and give up the spirit.
+57. **Job 14:10** But man dies, and is laid low. Yes, man gives up the spirit, and where is he?
+58. **Jeremiah 15:9** She who has borne seven languishes. She has given up the spirit. Her sun has gone down while it was yet day. She has been disappointed and confounded. I will deliver their residue to the sword before their enemies,” says the LORD.
+59. **Jeremiah 24:8** “‘As the bad figs, which can’t be eaten, they are so bad,’ surely the LORD says, ‘So I will give up Zedekiah the king of Judah, and his princes, and the remnant of Jerusalem who remain in this land, and those who dwell in the land of Egypt.
+60. **Lamentations 1:19** “I called for my lovers, but they deceived me. My priests and my elders gave up the spirit in the city, while they sought food for themselves to refresh their souls.
+61. **Micah 6:14** You shall eat, but not be satisfied. Your hunger will be within you. You will store up, but not save, and that which you save I will give up to the sword.
+62. **Revelation 20:13** The sea gave up the dead who were in it. Death and Hades gave up the dead who were in them. They were judged, each one according to his works.
+63. **Leviticus 26:36** “‘As for those of you who are left, I will send a faintness into their hearts in the lands of their enemies. The sound of a driven leaf will put them to flight; and they shall flee, as one flees from the sword. They will fall when no one pursues.
+64. **Job 4:5** But now it has come to you, and you faint. It touches you, and you are troubled.
+65. **Job 23:16** For God has made my heart faint. The Almighty has terrified me.
+66. **Isaiah 1:4-6** Ah sinful nation, a people loaded with iniquity, offspring of evildoers, children who deal corruptly! They have forsaken the LORD. They have despised the Holy One of Israel. They are estranged and backward. Why should you be beaten more, that you revolt more and more? The whole head is sick, and the whole heart faint. From the sole of the foot even to the head there is no soundness in it, but wounds, welts, and open sores. They haven’t been closed, bandaged, or soothed with oil.
+67. **Jeremiah 4:31** For I have heard a voice as of a woman in travail, the anguish as of her who gives birth to her first child, the voice of the daughter of Zion, who gasps for breath, who spreads her hands, saying, “Woe is me now! For my soul faints before the murderers.”
+68. **Lamentations 1:22** “Let all their wickedness come before you. Do to them as you have done to me for all my transgressions. For my sighs are many, and my heart is faint.
+69. **Ezekiel 21:6-7** “Therefore sigh, you son of man. You shall sigh before their eyes with a broken heart and with bitterness. It shall be, when they ask you, ‘Why do you sigh?’ that you shall say, ‘Because of the news, for it comes! Every heart will melt, all hands will be feeble, every spirit will faint, and all knees will be weak as water. Behold, it comes, and it shall be done, says the Lord GOD.’”
+70. **Hebrews 12:5-6** You have forgotten the exhortation which reasons with you as with children, “My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him; for whom the Lord loves, he disciplines, and chastises every son whom he receives.”
+71. **Acts 25:11** For if I have done wrong and have committed anything worthy of death, I don’t refuse to die; but if none of those things is true that they accuse me of, no one can give me up to them. I appeal to Caesar!”
+72. **1 Kings 14:16** He will give Israel up because of the sins of Jeroboam, which he has sinned, and with which he has made Israel to sin.”
+73. **Ephesians 4:19** They, having become callous, gave themselves up to lust, to work all uncleanness with greediness.
+74. **2 Chronicles 30:7** Don’t be like your fathers and like your brothers, who trespassed against the LORD, the God of their fathers, so that he gave them up to desolation, as you see.
+75. **Nehemiah 4:4** “Hear, our God, for we are despised. Turn back their reproach on their own head. Give them up for a plunder in a land of captivity.
+76. **Jeremiah 24:9** I will even give them up to be tossed back and forth among all the kingdoms of the earth for evil, to be a reproach and a proverb, a taunt and a curse, in all places where I will drive them.
+77. **Acts 7:42** But God turned away and gave them up to serve the army of the sky, as it is written in the book of the prophets, ‘Did you offer to me slain animals and sacrifices forty years in the wilderness, O house of Israel?
+78. **Romans 1:28** Even as they refused to have God in their knowledge, God gave them up to a reprobate mind, to do those things which are not fitting;
 
 **Last**
 
-68. **Galatians 2:20** I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.
+79. **Galatians 2:20** I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.
 
 **Not shown**
 
 - **Job 3:11** “Why didn’t I die from the womb? Why didn’t I give up the spirit when my mother bore me? — *kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'*
 - **Job 10:18** “‘Why, then, have you brought me out of the womb? I wish I had given up the spirit, and no eye had seen me. — *kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'*
 - **Job 11:20** But the eyes of the wicked will fail. They will have no way to flee. Their hope will be the giving up of the spirit.” — *kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'*
+- **Romans 1:24** Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves; — *left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10). The row Romans 1:24-28 was shown until round 10 without his being told. 1:28 stays*
+- **Romans 1:26** For this reason, God gave them up to vile passions. For their women changed the natural function into that which is against nature. — *left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10)*
 
 ## `worthless`
 
@@ -327,60 +340,59 @@ No verse that holds the word follows.
 95. **Jeremiah 7:6** if you don’t oppress the foreigner, the fatherless, and the widow, and don’t shed innocent blood in this place, and don’t walk after other gods to your own hurt,
 96. **Jeremiah 8:11** They have healed the hurt of the daughter of my people slightly, saying, “Peace, peace,” when there is no peace.
 97. **Jeremiah 25:7** “Yet you have not listened to me,” says the LORD, “that you may provoke me to anger with the work of your hands to your own hurt.”
-98. **Mark 16:18** they will take up serpents; and if they drink any deadly thing, it will in no way hurt them; they will lay hands on the sick, and they will recover.”
-99. **Revelation 9:4** They were told that they should not hurt the grass of the earth, neither any green thing, neither any tree, but only those people who don’t have God’s seal on their foreheads.
-100. **Genesis 4:23** Lamech said to his wives, “Adah and Zillah, hear my voice. You wives of Lamech, listen to my speech, for I have slain a man for wounding me, a young man for bruising me.
-101. **Exodus 21:22-25** “If men fight and hurt a pregnant woman so that she gives birth prematurely, and yet no harm follows, he shall be surely fined as much as the woman’s husband demands and the judges allow. But if any harm follows, then you must take life for life, eye for eye, tooth for tooth, hand for hand, foot for foot, burning for burning, wound for wound, and bruise for bruise.
-102. **Leviticus 21:19** or a man who has an injured foot, or an injured hand,
-103. **Leviticus 24:19-20** If anyone injures his neighbor, it shall be done to him as he has done: fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.
-104. **Deuteronomy 32:39** “See now that I myself am he. There is no god with me. I kill and I make alive. I wound and I heal. There is no one who can deliver out of my hand.
-105. **Judges 15:3** Samson said to them, “This time I will be blameless in the case of the Philistines when I harm them.”
-106. **1 Samuel 25:34** For indeed, as the LORD the God of Israel lives, who has withheld me from harming you, unless you had hurried and come to meet me, surely there wouldn’t have been left to Nabal by the morning light so much as one who urinates on a wall.”
-107. **1 Samuel 26:21** Then Saul said, “I have sinned. Return, my son David; for I will no more do you harm, because my life was precious in your eyes today. Behold, I have played the fool, and have erred exceedingly.”
-108. **2 Samuel 12:18** On the seventh day, the child died. David’s servants were afraid to tell him that the child was dead, for they said, “Behold, while the child was yet alive, we spoke to him and he didn’t listen to our voice. How will he then harm himself if we tell him that the child is dead?”
-109. **2 Samuel 18:32** The king said to the Cushite, “Is it well with the young man Absalom?” The Cushite answered, “May the enemies of my lord the king, and all who rise up against you to do you harm, be as that young man is.”
-110. **1 Kings 20:37** Then he found another man, and said, “Please strike me.” The man struck him and wounded him.
-111. **2 Kings 14:10** You have indeed struck Edom, and your heart has lifted you up. Enjoy the glory of it, and stay at home; for why should you meddle to your harm, that you fall, even you, and Judah with you?”
-112. **1 Chronicles 16:19-22** when you were but a few men in number, yes, very few, and foreigners in it. They went about from nation to nation, from one kingdom to another people. He allowed no man to do them wrong. Yes, he reproved kings for their sakes, “Don’t touch my anointed ones! Do my prophets no harm!”
-113. **Job 5:18** For he wounds and binds up. He injures and his hands make whole.
-114. **Job 9:17** For he breaks me with a storm, and multiplies my wounds without cause.
-115. **Job 24:12** From out of the populous city, men groan. The soul of the wounded cries out, yet God doesn’t regard the folly.
-116. **Psalms 38:5** My wounds are loathsome and corrupt because of my foolishness.
-117. **Psalms 105:12-15** when they were but a few men in number, yes, very few, and foreigners in it. They went about from nation to nation, from one kingdom to another people. He allowed no one to do them wrong. Yes, he reproved kings for their sakes, “Don’t touch my anointed ones! Do my prophets no harm!”
-118. **Proverbs 6:33** He will get wounds and dishonor. His reproach will not be wiped away.
-119. **Proverbs 7:26** for she has thrown down many wounded. Yes, all her slain are a mighty army.
-120. **Proverbs 13:20** One who walks with wise men grows wise, but a companion of fools suffers harm.
-121. **Proverbs 23:29-30** Who has woe? Who has sorrow? Who has strife? Who has complaints? Who has needless bruises? Who has bloodshot eyes? Those who stay long at the wine; those who go to seek out mixed wine.
-122. **Proverbs 27:6** The wounds of a friend are faithful, although the kisses of an enemy are profuse.
-123. **Proverbs 31:12** She does him good, and not harm, all the days of her life.
-124. **Ecclesiastes 8:5** Whoever keeps the commandment shall not come to harm, and his wise heart will know the time and procedure.
-125. **Song of Solomon 5:7** The watchmen who go about the city found me. They beat me. They bruised me. The keepers of the walls took my cloak away from me.
-126. **Isaiah 1:6** From the sole of the foot even to the head there is no soundness in it, but wounds, welts, and open sores. They haven’t been closed, bandaged, or soothed with oil.
-127. **Isaiah 53:10-11** Yet it pleased the LORD to bruise him. He has caused him to suffer. When you make his soul an offering for sin, he will see his offspring. He will prolong his days and the LORD’s pleasure will prosper in his hand. After the suffering of his soul, he will see the light and be satisfied. My righteous servant will justify many by the knowledge of himself; and he will bear their iniquities.
-128. **Jeremiah 6:7** As a well produces its waters, so she produces her wickedness. Violence and destruction is heard in her. Sickness and wounds are continually before me.
-129. **Jeremiah 10:19** Woe is me because of my injury! My wound is serious; but I said, “Truly this is my grief, and I must bear it.”
-130. **Jeremiah 25:6** Don’t go after other gods to serve them or worship them, and don’t provoke me to anger with the work of your hands; then I will do you no harm.”
-131. **Jeremiah 30:14** All your lovers have forgotten you. They don’t seek you. For I have wounded you with the wound of an enemy, with the chastisement of a cruel one, for the greatness of your iniquity, because your sins were increased.
-132. **Jeremiah 51:52** “Therefore behold, the days come,” says the LORD, “that I will execute judgment on her engraved images; and through all her land the wounded will groan.
-133. **Lamentations 2:12** They ask their mothers, “Where is grain and wine?” when they swoon as the wounded in the streets of the city, when their soul is poured out into their mothers’ bosom.
-134. **Ezekiel 21:14** “You therefore, son of man, prophesy, and strike your hands together. Let the sword be doubled the third time, the sword of the fatally wounded. It is the sword of the great one who is fatally wounded, which enters into their rooms.
-135. **Ezekiel 21:25** “‘You, deadly wounded wicked one, the prince of Israel, whose day has come, in the time of the iniquity of the end,
-136. **Ezekiel 21:29** while they see for you false visions, while they divine lies to you, to lay you on the necks of the wicked who are deadly wounded, whose day has come in the time of the iniquity of the end.
-137. **Ezekiel 26:15** “The Lord GOD says to Tyre: ‘Won’t the islands shake at the sound of your fall, when the wounded groan, when the slaughter is made within you?
-138. **Ezekiel 28:9** Will you yet say before him who kills you, ‘I am God’? But you are man, and not God, in the hand of him who wounds you.
-139. **Ezekiel 28:23** For I will send pestilence into her, and blood into her streets. The wounded will fall within her, with the sword on her on every side. Then they will know that I am the LORD.
-140. **Ezekiel 30:24** I will strengthen the arms of the king of Babylon, and put my sword in his hand; but I will break the arms of Pharaoh, and he will groan before the king of Babylon with the groaning of a mortally wounded man.
-141. **Hosea 5:13** “When Ephraim saw his sickness, and Judah his wound, then Ephraim went to Assyria, and sent to King Jareb: but he is not able to heal you, neither will he cure you of your wound.
-142. **Hosea 6:1** “Come! Let’s return to the LORD; for he has torn us to pieces, and he will heal us; he has injured us, and he will bind up our wounds.
-143. **Micah 6:13** Therefore I also have struck you with a grievous wound. I have made you desolate because of your sins.
-144. **Zechariah 12:3** It will happen in that day that I will make Jerusalem a burdensome stone for all the peoples. All who burden themselves with it will be severely wounded, and all the nations of the earth will be gathered together against it.
-145. **Revelation 9:10** They have tails like those of scorpions, with stingers. In their tails they have power to harm men for five months.
-146. **Revelation 9:19** For the power of the horses is in their mouths and in their tails. For their tails are like serpents, and have heads; and with them they harm.
-147. **Revelation 11:5** If anyone desires to harm them, fire proceeds out of their mouth and devours their enemies. If anyone desires to harm them, he must be killed in this way.
+98. **Revelation 9:4** They were told that they should not hurt the grass of the earth, neither any green thing, neither any tree, but only those people who don’t have God’s seal on their foreheads.
+99. **Genesis 4:23** Lamech said to his wives, “Adah and Zillah, hear my voice. You wives of Lamech, listen to my speech, for I have slain a man for wounding me, a young man for bruising me.
+100. **Exodus 21:22-25** “If men fight and hurt a pregnant woman so that she gives birth prematurely, and yet no harm follows, he shall be surely fined as much as the woman’s husband demands and the judges allow. But if any harm follows, then you must take life for life, eye for eye, tooth for tooth, hand for hand, foot for foot, burning for burning, wound for wound, and bruise for bruise.
+101. **Leviticus 21:19** or a man who has an injured foot, or an injured hand,
+102. **Leviticus 24:19-20** If anyone injures his neighbor, it shall be done to him as he has done: fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.
+103. **Deuteronomy 32:39** “See now that I myself am he. There is no god with me. I kill and I make alive. I wound and I heal. There is no one who can deliver out of my hand.
+104. **Judges 15:3** Samson said to them, “This time I will be blameless in the case of the Philistines when I harm them.”
+105. **1 Samuel 25:34** For indeed, as the LORD the God of Israel lives, who has withheld me from harming you, unless you had hurried and come to meet me, surely there wouldn’t have been left to Nabal by the morning light so much as one who urinates on a wall.”
+106. **1 Samuel 26:21** Then Saul said, “I have sinned. Return, my son David; for I will no more do you harm, because my life was precious in your eyes today. Behold, I have played the fool, and have erred exceedingly.”
+107. **2 Samuel 12:18** On the seventh day, the child died. David’s servants were afraid to tell him that the child was dead, for they said, “Behold, while the child was yet alive, we spoke to him and he didn’t listen to our voice. How will he then harm himself if we tell him that the child is dead?”
+108. **2 Samuel 18:32** The king said to the Cushite, “Is it well with the young man Absalom?” The Cushite answered, “May the enemies of my lord the king, and all who rise up against you to do you harm, be as that young man is.”
+109. **1 Kings 20:37** Then he found another man, and said, “Please strike me.” The man struck him and wounded him.
+110. **2 Kings 14:10** You have indeed struck Edom, and your heart has lifted you up. Enjoy the glory of it, and stay at home; for why should you meddle to your harm, that you fall, even you, and Judah with you?”
+111. **1 Chronicles 16:19-22** when you were but a few men in number, yes, very few, and foreigners in it. They went about from nation to nation, from one kingdom to another people. He allowed no man to do them wrong. Yes, he reproved kings for their sakes, “Don’t touch my anointed ones! Do my prophets no harm!”
+112. **Job 5:18** For he wounds and binds up. He injures and his hands make whole.
+113. **Job 9:17** For he breaks me with a storm, and multiplies my wounds without cause.
+114. **Job 24:12** From out of the populous city, men groan. The soul of the wounded cries out, yet God doesn’t regard the folly.
+115. **Psalms 38:5** My wounds are loathsome and corrupt because of my foolishness.
+116. **Psalms 105:12-15** when they were but a few men in number, yes, very few, and foreigners in it. They went about from nation to nation, from one kingdom to another people. He allowed no one to do them wrong. Yes, he reproved kings for their sakes, “Don’t touch my anointed ones! Do my prophets no harm!”
+117. **Proverbs 6:33** He will get wounds and dishonor. His reproach will not be wiped away.
+118. **Proverbs 7:26** for she has thrown down many wounded. Yes, all her slain are a mighty army.
+119. **Proverbs 13:20** One who walks with wise men grows wise, but a companion of fools suffers harm.
+120. **Proverbs 23:29-30** Who has woe? Who has sorrow? Who has strife? Who has complaints? Who has needless bruises? Who has bloodshot eyes? Those who stay long at the wine; those who go to seek out mixed wine.
+121. **Proverbs 27:5-6** Better is open rebuke than hidden love. The wounds of a friend are faithful, although the kisses of an enemy are profuse.
+122. **Proverbs 31:12** She does him good, and not harm, all the days of her life.
+123. **Ecclesiastes 8:5** Whoever keeps the commandment shall not come to harm, and his wise heart will know the time and procedure.
+124. **Song of Solomon 5:7** The watchmen who go about the city found me. They beat me. They bruised me. The keepers of the walls took my cloak away from me.
+125. **Isaiah 1:6** From the sole of the foot even to the head there is no soundness in it, but wounds, welts, and open sores. They haven’t been closed, bandaged, or soothed with oil.
+126. **Isaiah 53:10-11** Yet it pleased the LORD to bruise him. He has caused him to suffer. When you make his soul an offering for sin, he will see his offspring. He will prolong his days and the LORD’s pleasure will prosper in his hand. After the suffering of his soul, he will see the light and be satisfied. My righteous servant will justify many by the knowledge of himself; and he will bear their iniquities.
+127. **Jeremiah 6:7** As a well produces its waters, so she produces her wickedness. Violence and destruction is heard in her. Sickness and wounds are continually before me.
+128. **Jeremiah 10:19** Woe is me because of my injury! My wound is serious; but I said, “Truly this is my grief, and I must bear it.”
+129. **Jeremiah 25:6** Don’t go after other gods to serve them or worship them, and don’t provoke me to anger with the work of your hands; then I will do you no harm.”
+130. **Jeremiah 30:14** All your lovers have forgotten you. They don’t seek you. For I have wounded you with the wound of an enemy, with the chastisement of a cruel one, for the greatness of your iniquity, because your sins were increased.
+131. **Jeremiah 51:52** “Therefore behold, the days come,” says the LORD, “that I will execute judgment on her engraved images; and through all her land the wounded will groan.
+132. **Lamentations 2:12** They ask their mothers, “Where is grain and wine?” when they swoon as the wounded in the streets of the city, when their soul is poured out into their mothers’ bosom.
+133. **Ezekiel 21:14** “You therefore, son of man, prophesy, and strike your hands together. Let the sword be doubled the third time, the sword of the fatally wounded. It is the sword of the great one who is fatally wounded, which enters into their rooms.
+134. **Ezekiel 21:25** “‘You, deadly wounded wicked one, the prince of Israel, whose day has come, in the time of the iniquity of the end,
+135. **Ezekiel 21:29** while they see for you false visions, while they divine lies to you, to lay you on the necks of the wicked who are deadly wounded, whose day has come in the time of the iniquity of the end.
+136. **Ezekiel 26:15** “The Lord GOD says to Tyre: ‘Won’t the islands shake at the sound of your fall, when the wounded groan, when the slaughter is made within you?
+137. **Ezekiel 28:9** Will you yet say before him who kills you, ‘I am God’? But you are man, and not God, in the hand of him who wounds you.
+138. **Ezekiel 28:23** For I will send pestilence into her, and blood into her streets. The wounded will fall within her, with the sword on her on every side. Then they will know that I am the LORD.
+139. **Ezekiel 30:24** I will strengthen the arms of the king of Babylon, and put my sword in his hand; but I will break the arms of Pharaoh, and he will groan before the king of Babylon with the groaning of a mortally wounded man.
+140. **Hosea 5:13** “When Ephraim saw his sickness, and Judah his wound, then Ephraim went to Assyria, and sent to King Jareb: but he is not able to heal you, neither will he cure you of your wound.
+141. **Hosea 6:1** “Come! Let’s return to the LORD; for he has torn us to pieces, and he will heal us; he has injured us, and he will bind up our wounds.
+142. **Micah 6:13** Therefore I also have struck you with a grievous wound. I have made you desolate because of your sins.
+143. **Zechariah 12:3** It will happen in that day that I will make Jerusalem a burdensome stone for all the peoples. All who burden themselves with it will be severely wounded, and all the nations of the earth will be gathered together against it.
+144. **Revelation 9:10** They have tails like those of scorpions, with stingers. In their tails they have power to harm men for five months.
+145. **Revelation 9:19** For the power of the horses is in their mouths and in their tails. For their tails are like serpents, and have heads; and with them they harm.
+146. **Revelation 11:5** If anyone desires to harm them, fire proceeds out of their mouth and devours their enemies. If anyone desires to harm them, he must be killed in this way.
 
 **Last**
 
-148. **Acts 18:9-10** The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent; for I am with you, and no one will attack you to harm you, for I have many people in this city.”
+147. **Acts 18:9-10** The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent; for I am with you, and no one will attack you to harm you, for I have many people in this city.”
 
 **Not shown**
 
@@ -392,6 +404,7 @@ No verse that holds the word follows.
 - **Nahum 3:19** There is no healing your wound, for your injury is fatal. All who hear the report of you clap their hands over you, for who hasn’t felt your endless cruelty? — *the same kind as Jeremiah 30:12: 'There is no healing your wound' (critic, round 6)*
 - **Job 34:6** Notwithstanding my right I am considered a liar. My wound is incurable, though I am without disobedience.’ — *the same kind as Jeremiah 30:12: 'My wound is incurable', and Elihu's hostile report of Job (critic, round 7)*
 - **Proverbs 20:30** Wounding blows cleanse away evil, and beatings purge the innermost parts. — *kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good*
+- **Mark 16:18** they will take up serpents; and if they drink any deadly thing, it will in no way hurt them; they will lay hands on the sick, and they will recover.” — *kept off by the critic (round 10), told to Jesse openly as a NEW ground, not one of his five kinds: alone it says a deadly drink does no hurt ('if they drink any deadly thing, it will in no way hurt them'), on a page a suicidal person may reach. Already barred for the illness-and-dying family. If he wants it back: Mark 16:15-20 as one row, lowest of the hard rows, noted 'signs told of those who believe; not a promise that poison is safe, and not a test to try'*
 
 ## `divorced`
 

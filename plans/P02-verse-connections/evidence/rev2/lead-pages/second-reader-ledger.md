@@ -263,3 +263,33 @@ critic with my answer.
 | `depression`, `depressed`: name Psalm 51:17 as left off | already named under the not-counted wordings; nothing to change | none |
 
 Not read by the critic in this round: the other single-word pages; the check script.
+
+## Round 10 (2026-12-30): six points from the build thread's fresh reader. All ruled by the critic; applied; Problems: 0.
+
+Source: `/mnt/project-files/plans/P01-a-plus-engine/reviews/item5-critic-round1.md` (H2, H3, H4, H7, H8, S1 to S3), a critic
+who had seen none of the earlier rounds. Each point was put to the theological critic with my answer.
+
+| Point | My answer | Critic's ruling | Done |
+|---|---|---|---|
+| `being hurt`, Mark 16:18 alone | off | OFF, as a NEW ground (not one of Jesse's five kinds), named to him as such; fallback Mark 16:15-20 lowest | off, with the fallback recorded |
+| `giving up`, Romans 1:24-28 | show 24-25 and 28, leave 26 off | show 1:28 only; 1:24 and 1:26 (the passage 1:24-27) wait for Jesse's ruling on the held subject | applied; 1:28 after Acts 7:42 |
+| `being hurt`, Jeremiah 30:14 beside 30:15 | take 30:14 off | NO: 30:15 stays off ("incurable"), 30:14 stays shown hard and low, as Micah 6:13; new note; the fresh reader advised otherwise and Jesse may rule | note replaced, no row moved |
+| `giving up`, "faint" | show the heart-faint verses low | test stated (heart, soul or spirit faint is counted; the body failing is not); 11 new rows; Jonah 4:8 kept off (a wish for death) | applied; 79 rows; row 25 Ephesians 5:2; ends Galatians 2:20 |
+| labels that say the opposite | label by the printed word | confirmed, with a neutral label for the hope verses; 1 Timothy 5:23 not counted | three labels changed, no row moved |
+| Proverbs 27:6 | show 27:5-6 | agreed | applied |
+| Job 5:18 | note the speaker | agreed; stays alone, verse 17 left out openly | applied |
+| Ephesians 5:25 ends on a comma | widen to 5:25-27 | agreed | applied |
+| `raped`: Judges 19:25, Deuteronomy 22:28-29 | name, do not show | agreed, with wording | applied |
+
+My own disagreement overruled: I proposed taking Jeremiah 30:14 off; the critic held that this would remove a word match
+because it is hard, which is what Jesse objected to.
+
+Jonah 4:8 is recorded under the not-counted wordings with the words "KEPT OFF", because `check-word-pages.py` lets `off`
+hold only verses that print the word or a counted wording.
+
+To be named to Jesse (critic's list): Mark 16:18 off (new ground); Romans 1:24-27 off until he rules, shown until now without
+his being told; Jonah 4:8 off; Jeremiah 30:14 stays; `giving up` gains 11 rows; Judges 19:25, Deuteronomy 22:28-29 and
+Genesis 34:2 not shown on `raped`; 1 Corinthians 6:9-11 on `alcoholism` touches the same held subject.
+
+Not checked by the critic: the check script; the 11 new rows against the guard table for the page's families; the other
+findings of the build thread's review (H1, H5, H6, H9), which are that thread's own.

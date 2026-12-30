@@ -1,7 +1,7 @@
 ===== hopeless: 0 verses hold the word; lead 10 passages; after the lead 20 passages (theme 0, first 9, lower 9, last 2); off 0
   shown by the word rule though barred for the family's sentence searches (1): Job 13:15-16
   today's rows that do not hold the word and do not follow (4): Psalms 22:15, Acts 28:21, Psalms 89:43, Matthew 8:12
-===== giving up: 27 verses hold the word; lead 10 passages; after the lead 58 passages (theme 0, first 16, lower 41, last 1); off 3
+===== giving up: 27 verses hold the word; lead 10 passages; after the lead 69 passages (theme 0, first 16, lower 52, last 1); off 5
   shown by the word rule though barred for the family's sentence searches (0): none
   today's rows that do not hold the word and do not follow (26): Luke 20:2, Psalms 111:6, Colossians 3:17, Matthew 6:1, Acts 15:8, Genesis 24:19, Romans 4:20, Philippians 4:15, Ephesians 5:20, 1 Corinthians 15:45, Leviticus 19:24, Luke 17:16, Romans 9:4, 1 Corinthians 11:17, Ephesians 5:4, Deuteronomy 10:18, 1 Peter 3:7, 1 Chronicles 23:5, Acts 7:25, Colossians 1:12, Deuteronomy 21:17, 1 Chronicles 16:7, Mark 12:43, 2 Corinthians 5:12, 1 Timothy 2:1, Matthew 24:38
 ===== worthless: 16 verses hold the word; lead 8 passages; after the lead 32 passages (theme 0, first 3, lower 27, last 2); off 0
@@ -10,7 +10,7 @@
 ===== not good enough: 1 verses hold the word; lead 8 passages; after the lead 0 passages (theme 0, first 0, lower 0, last 0); off 1
   shown by the word rule though barred for the family's sentence searches (0): none
   today's rows that do not hold the word and do not follow (31): Nehemiah 5:5, Mark 3:27, James 2:17, 2 Corinthians 11:4, Genesis 33:9, Deuteronomy 1:6, 1 Kings 19:4, Deuteronomy 2:3, 1 Samuel 2:24, Genesis 24:25, Joshua 17:16, Deuteronomy 9:20, Ephesians 6:24, Exodus 9:28, Deuteronomy 3:26, Numbers 10:32, Proverbs 13:25, 2 Samuel 15:26, Genesis 45:26, Genesis 45:28, Ecclesiastes 5:11, Genesis 33:11, Genesis 25:32, Genesis 41:37, Deuteronomy 1:14, Deuteronomy 4:22, Joshua 9:25, Hosea 4:10, Isaiah 40:16, Isaiah 33:10, Philippians 4:16
-===== being hurt: 26 verses hold the word; lead 7 passages; after the lead 141 passages (theme 0, first 15, lower 125, last 1); off 8
+===== being hurt: 26 verses hold the word; lead 7 passages; after the lead 140 passages (theme 0, first 15, lower 124, last 1); off 9
   shown by the word rule though barred for the family's sentence searches (0): none
   today's rows that do not hold the word and do not follow (1): Psalms 91:7
 ===== divorced: 19 verses hold the word; lead 9 passages; after the lead 20 passages (theme 0, first 6, lower 13, last 1); off 0
@@ -55,10 +55,10 @@
 
 How each page ends (a word page returns every row; an app that names no number gets the first 25):
   hopeless (30 rows): ends on Psalms 43:5; row 25 is Ecclesiastes 2:20; hard rows in the first 25: ['Proverbs 11:7', 'Job 8:13', 'Job 27:8', 'Ecclesiastes 2:20']
-  giving up (68 rows): ends on Galatians 2:20; row 25 is Ephesians 5:2; hard rows in the first 25: []
+  giving up (79 rows): ends on Galatians 2:20; row 25 is Ephesians 5:2; hard rows in the first 25: []
   worthless (40 rows): ends on 1 Peter 1:18-19; row 25 is 1 Samuel 30:22-24; hard rows in the first 25: ['1 Samuel 10:27', '1 Samuel 25:17', 'James 1:26-27', '1 Samuel 30:22-24']
   not good enough (8 rows): ends on Ephesians 2:4-5
-  being hurt (148 rows): ends on Acts 18:9-10; row 25 is Isaiah 65:25; hard rows in the first 25: []
+  being hurt (147 rows): ends on Acts 18:9-10; row 25 is Isaiah 65:25; hard rows in the first 25: []
   divorced (29 rows): ends on Lamentations 3:21-23 (a chosen passage, moved to the last row); row 25 is Ezekiel 44:22; hard rows in the first 25: ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Deuteronomy 22:28-29', 'Jeremiah 3:1', 'Jeremiah 3:8', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22']
   divorce (23 rows): ends on Leviticus 22:13
   grief (236 rows): ends on Lamentations 3:31-33; row 25 is Jeremiah 31:25; hard rows in the first 25: []

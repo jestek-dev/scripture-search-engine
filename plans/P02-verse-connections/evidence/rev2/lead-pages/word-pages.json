@@ -91,7 +91,7 @@
      "Psalms 43:5",
      "Ecclesiastes 2:20"
     ],
-    "hope perishes, is destroyed, is plucked up, is cut off (and: will not perish, will not be cut off)": [
+    "hope, with perish, cut off, destroyed, plucked up or taken away": [
      "Job 8:13",
      "Job 14:19",
      "Job 19:10",
@@ -100,9 +100,7 @@
      "Proverbs 10:28",
      "Proverbs 11:7",
      "Proverbs 23:18",
-     "Proverbs 24:14"
-    ],
-    "hope taken away": [
+     "Proverbs 24:14",
      "Acts 27:20"
     ]
    }
@@ -153,12 +151,17 @@
     "Matthew 27:58",
     "Acts 25:16",
     "Ephesians 6:9",
-    "Ephesians 5:25",
+    "Ephesians 5:25-27",
+    "Genesis 45:26-27",
     "Numbers 21:4",
     "Numbers 32:7-9",
     "Deuteronomy 20:8",
+    "Psalms 84:1-2",
+    "Psalms 107:4-6",
     "Isaiah 7:4",
+    "Jeremiah 8:18",
     "Jeremiah 51:46",
+    "Lamentations 5:15-21",
     "Ephesians 3:13",
     "Colossians 3:21"
    ],
@@ -178,7 +181,13 @@
     "Lamentations 1:19",
     "Micah 6:14",
     "Revelation 20:13",
+    "Leviticus 26:36",
     "Job 4:5",
+    "Job 23:16",
+    "Isaiah 1:4-6",
+    "Jeremiah 4:31",
+    "Lamentations 1:22",
+    "Ezekiel 21:6-7",
     "Hebrews 12:5-6",
     "Acts 25:11",
     "1 Kings 14:16",
@@ -187,7 +196,7 @@
     "Nehemiah 4:4",
     "Jeremiah 24:9",
     "Acts 7:42",
-    "Romans 1:24-28"
+    "Romans 1:28"
    ],
    "last": [
     "Galatians 2:20"
@@ -195,7 +204,9 @@
    "off": {
     "Job 3:11": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'",
     "Job 10:18": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'",
-    "Job 11:20": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"
+    "Job 11:20": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'",
+    "Romans 1:24": "left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10). The row Romans 1:24-28 was shown until round 10 without his being told. 1:28 stays",
+    "Romans 1:26": "left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10)"
    },
    "reasons": {
     "Job 11:20": [
@@ -300,14 +311,18 @@
     ]
    },
    "notForms": {
-    "faint with hunger, thirst, battle or love (Judges 8:4, 1 Samuel 14:28, Matthew 15:32, Mark 8:3, Song of Solomon 2:5 and the like)": "the body failing, a different sense",
-    "the soul faints for God (Psalm 84:2)": "longing",
-    "the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Ezekiel 21:7)": "grief or fear, not giving up",
-    "the whole heart faint (Isaiah 1:5)": "a nation pictured as a beaten, sick body: the body failing, as a picture"
+    "faint: the test (round 10)": "counted where the text names the heart, soul or spirit as faint, or where faint means losing courage; not counted where the body fails from hunger, thirst, battle, wounds, illness, heat, love-sickness or a vision, or where it is a picture of bodies or trees",
+    "faint with hunger, thirst or heat (Genesis 47:13, 1 Samuel 14:28, 14:31, 2 Samuel 16:2, Isaiah 29:8, 44:12, Lamentations 2:19, Amos 8:13, Matthew 15:32, Mark 8:3)": "the body failing, another sense",
+    "faint from battle, the march or a blow (Deuteronomy 25:18, Judges 4:21, 8:4, 8:5, 1 Samuel 30:10, 30:21, 2 Samuel 21:15)": "the body failing, another sense",
+    "faint from illness or wounds (Psalms 6:2, 38:8)": "the body failing: in Psalm 6 the bones, and verse 3 then says 'my soul is also in great anguish', so the text itself separates them; Psalm 38:8 is on `being hurt`",
+    "faint with love (Song of Solomon 2:5, 5:8)": "love-sickness, another sense",
+    "fainted at a vision (Daniel 8:27)": "the body failing, another sense",
+    "faint as a picture (Isaiah 10:18, 51:20, Lamentations 1:13, Ezekiel 31:15)": "a standard bearer, bodies in the streets, fire in the bones and a net for the feet, trees: pictures, not the heart giving up",
+    "faint in the sun, with a wish for death (Jonah 4:8)": "KEPT OFF, not only another sense (critic, round 10; named to Jesse): the body faint in the sun, and 'It is better for me to die than to live', the same kind as Job 3:11, which he keeps off this page. It is listed here and not under `off` only because the check allows `off` to hold the word or a counted wording, and this is neither",
+    "men fainting for fear (Luke 21:26)": "people collapsing in terror, the body; it also stands in an end-times saying, a held subject"
    },
    "notes": {
     "Hosea 11:8-9": "God's own 'How can I give you up, Ephraim?' (named by the build thread's reader)",
-    "Romans 1:24-28": "hard and low, never in the first 25: 'God gave them up'; one row",
     "Ephesians 5:2": "'loved us and gave himself up for us'",
     "Acts 25:11": "hard: 'I don't refuse to die' reads badly alone",
     "John 19:30": "as Mark 15:37",
@@ -317,7 +332,20 @@
     "Galatians 2:20": "the page's last row: 'who loved me and gave himself up for me' (the critic's choice of last row seen, round 7c; Isaiah 40:28-31 keeps its high place)",
     "Isaiah 57:15-16": "first group, beside Jonah 2:7 (round 8): 'to revive the spirit of the humble ... for the spirit would faint before me'; stops before verse 17",
     "Psalms 119:81-82": "end of the first group (round 8): worn out with waiting, 'When will you comfort me?', and 'I hope in your word'",
-    "Isaiah 57:10-11": "hard, beside Judges 2:19 (round 8): a rebuke for not giving up idolatry; alone, 'you weren't faint' sounds like praise"
+    "Isaiah 57:10-11": "hard, beside Judges 2:19 (round 8): a rebuke for not giving up idolatry; alone, 'you weren't faint' sounds like praise",
+    "Romans 1:28": "hard and low, never in the first 25. Said of people who refused to have God in their knowledge, not of a person in despair. The row after it is Galatians 2:20, 'gave himself up for me'. Shown alone since round 10: verses 24-27 wait for Jesse's ruling on a held subject, and the row never runs on to verses 29-32",
+    "Ephesians 5:25-27": "plain: widened from 5:25 so that the row ends on a full stop (round 10); never start at verse 22 or 24 here",
+    "Genesis 45:26-27": "plain (round 10): 'his heart fainted' at news he could not believe; shown to 'the spirit of Jacob ... revived'",
+    "Psalms 84:1-2": "plain (round 10): the soul faints with longing for God; treated as Psalms 119:81",
+    "Psalms 107:4-6": "plain (round 10): 'their soul fainted in them. Then they cried to the LORD ... and he delivered them'",
+    "Jeremiah 8:18": "plain (round 10): the prophet's own grief for his people",
+    "Lamentations 5:15-21": "plain (round 10): the people's lament. Ends on the prayer 'Turn us to yourself'. Verse 22 ('you have utterly rejected us') is left out openly: alone at a row's end it reads as God's verdict",
+    "Leviticus 26:36": "hard (round 10): a covenant warning to Israel",
+    "Job 23:16": "hard (round 10): Job's own lament, not God's verdict on the reader. Never on to verse 17",
+    "Isaiah 1:4-6": "hard (round 10): shown from verse 4 so that it is plainly a 'sinful nation', not the reader",
+    "Jeremiah 4:31": "hard (round 10): Zion pictured as a woman before murderers",
+    "Lamentations 1:22": "hard (round 10): asks God to repay enemies, 'as you have done to me for all my transgressions'",
+    "Ezekiel 21:6-7": "hard (round 10): news of judgment; verse 6 shows who is spoken to"
    },
    "synonyms": {
     "lose heart": [
@@ -325,23 +353,6 @@
     ],
     "be weary in doing good": [
      "2 Thessalonians 3:13"
-    ],
-    "faint, of the heart or courage": [
-     "Deuteronomy 20:3",
-     "Job 4:5",
-     "Job 6:14",
-     "Isaiah 7:4",
-     "Isaiah 40:28",
-     "Isaiah 40:30",
-     "Isaiah 40:31",
-     "Jeremiah 51:46",
-     "Jonah 2:7",
-     "2 Corinthians 4:1",
-     "Hebrews 12:3",
-     "Hebrews 12:5",
-     "Isaiah 57:10",
-     "Isaiah 57:16",
-     "Psalms 119:81"
     ],
     "faint-hearted": [
      "Deuteronomy 20:8",
@@ -371,6 +382,34 @@
      "Deuteronomy 31:8",
      "Isaiah 42:4",
      "Colossians 3:21"
+    ],
+    "faint, of the heart, soul, spirit or courage": [
+     "Genesis 45:26",
+     "Leviticus 26:36",
+     "Deuteronomy 20:3",
+     "Job 4:5",
+     "Job 6:14",
+     "Job 23:16",
+     "Psalms 84:2",
+     "Psalms 107:5",
+     "Psalms 119:81",
+     "Isaiah 1:5",
+     "Isaiah 7:4",
+     "Isaiah 40:28",
+     "Isaiah 40:30",
+     "Isaiah 40:31",
+     "Isaiah 57:10",
+     "Isaiah 57:16",
+     "Jeremiah 4:31",
+     "Jeremiah 8:18",
+     "Jeremiah 51:46",
+     "Lamentations 1:22",
+     "Lamentations 5:17",
+     "Ezekiel 21:7",
+     "Jonah 2:7",
+     "2 Corinthians 4:1",
+     "Hebrews 12:3",
+     "Hebrews 12:5"
     ]
    }
   },
@@ -676,7 +715,6 @@
     "Jeremiah 7:6",
     "Jeremiah 8:11",
     "Jeremiah 25:7",
-    "Mark 16:18",
     "Revelation 9:4",
     "Genesis 4:23",
     "Exodus 21:22-25",
@@ -700,7 +738,7 @@
     "Proverbs 7:26",
     "Proverbs 13:20",
     "Proverbs 23:29-30",
-    "Proverbs 27:6",
+    "Proverbs 27:5-6",
     "Proverbs 31:12",
     "Ecclesiastes 8:5",
     "Song of Solomon 5:7",
@@ -738,7 +776,8 @@
     "Micah 1:9": "the same kind as Jeremiah 30:12: 'her wounds are incurable' (critic, round 6)",
     "Nahum 3:19": "the same kind as Jeremiah 30:12: 'There is no healing your wound' (critic, round 6)",
     "Job 34:6": "the same kind as Jeremiah 30:12: 'My wound is incurable', and Elihu's hostile report of Job (critic, round 7)",
-    "Proverbs 20:30": "kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good"
+    "Proverbs 20:30": "kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good",
+    "Mark 16:18": "kept off by the critic (round 10), told to Jesse openly as a NEW ground, not one of his five kinds: alone it says a deadly drink does no hurt ('if they drink any deadly thing, it will in no way hurt them'), on a page a suicidal person may reach. Already barred for the illness-and-dying family. If he wants it back: Mark 16:15-20 as one row, lowest of the hard rows, noted 'signs told of those who believe; not a promise that poison is safe, and not a test to try'"
    },
    "reasons": {
     "Psalms 69:26": [
@@ -847,10 +886,9 @@
     "1 Samuel 26:21": "hard: Saul's promise 'I will no more do you harm'. David did not go back (27:1). Alone it reads as an abuser's promise to be trusted",
     "Psalms 105:12-15": "hard: 'Do my prophets no harm' is used to silence people harmed by leaders; shown from verse 12 so that it is plainly about the patriarchs",
     "1 Chronicles 16:19-22": "as Psalm 105:12-15",
-    "Proverbs 27:6": "hard: 'The wounds of a friend are faithful' is about honest rebuke; alone it excuses the one who wounds",
     "2 Corinthians 12:9-10": "hard: 'I take pleasure ... in injuries'; shown with 'My grace is sufficient for you'",
     "1 Peter 3:13-14": "hard: 'who will harm you if you ... good' reads as a verdict; shown with 'even if you should suffer ... you are blessed'",
-    "Jeremiah 30:14": "hard and low: 'I have wounded you ... for the greatness of your iniquity'; the same oracle as 30:12",
+    "Jeremiah 30:14": "hard and low. Spoken to the nation of Israel in exile about its sins, not to a person hurt by another. Its answer, 30:17, is in the first group. 30:12 and 30:15 are off because they say 'incurable'; this verse does not (critic, round 10; the build thread's reader advised taking it off, and Jesse may rule). Treated as Micah 6:13",
     "Exodus 21:22-25": "hard (critic, round 7): 'eye for eye' alone reads as leave to retaliate, which Jesus answers in Matthew 5:38-39; one row; it touches the held subject of abortion and takes no side",
     "Leviticus 24:19-20": "hard, as Exodus 21:22-25",
     "Acts 18:9-10": "the page's last row (critic, round 7): shown from verse 9, so that it is plainly said to Paul; it opens 'Don't be afraid'",
@@ -868,14 +906,15 @@
     "Genesis 3:14-15": "plain and low: from verse 14 it is plain that God speaks to the serpent; never on to verse 16",
     "Song of Solomon 5:7": "hard: a woman beaten by the watchmen",
     "Isaiah 53:10-11": "hard: alone, 'it pleased the LORD to bruise him' can wound an abused reader",
-    "Proverbs 23:29-30": "hard: it ties the bruises to drink, and it stands next to the verse Jesse keeps off"
+    "Proverbs 23:29-30": "hard: it ties the bruises to drink, and it stands next to the verse Jesse keeps off",
+    "Proverbs 27:5-6": "hard: 'The wounds of a friend are faithful' is about honest rebuke, not about blows or cruelty; alone it excuses the one who wounds, so verse 5 ('Better is open rebuke than hidden love') is shown with it (round 10)",
+    "Job 5:18": "hard: Eliphaz speaking of God, telling Job that his suffering is God's correction. In 42:7 God says that Eliphaz and his friends did not speak rightly of him. Verse 17 is left out openly for the reader's sake (round 10)"
    },
    "synRegexes": {
-    "harm": "\\bharm(s|ed|ing)?\\b",
     "injure, injury": "\\binjur(e|es|ed|ing|y|ies)\\b",
     "wound": "\\bwound(s|ed|ing)?\\b",
-    "unharmed": "\\bunharmed\\b",
-    "bruise": "\\bbruis(e|es|ed|ing)\\b"
+    "bruise": "\\bbruis(e|es|ed|ing)\\b",
+    "harm, harmed, unharmed": "\\b(un)?harm(s|ed|ing)?\\b"
    },
    "notFormVerses": {
     "Exodus 21:35": "an animal",
@@ -890,56 +929,6 @@
     "Isaiah 36:6": "the 'bruised reed' is Egypt, a staff that fails"
    },
    "synonyms": {
-    "harm": [
-     "Genesis 26:29",
-     "Genesis 31:52",
-     "Genesis 42:4",
-     "Genesis 42:38",
-     "Genesis 44:29",
-     "Exodus 21:23",
-     "Numbers 35:23",
-     "Judges 15:3",
-     "Ruth 2:22",
-     "1 Samuel 24:9",
-     "1 Samuel 25:7",
-     "1 Samuel 25:15",
-     "1 Samuel 25:34",
-     "1 Samuel 26:21",
-     "2 Samuel 12:18",
-     "2 Samuel 18:32",
-     "2 Samuel 20:6",
-     "2 Kings 14:10",
-     "1 Chronicles 16:22",
-     "Nehemiah 6:2",
-     "Esther 9:2",
-     "Psalms 71:13",
-     "Psalms 71:24",
-     "Psalms 105:15",
-     "Psalms 121:6",
-     "Proverbs 1:33",
-     "Proverbs 3:30",
-     "Proverbs 13:20",
-     "Proverbs 31:12",
-     "Ecclesiastes 5:13",
-     "Ecclesiastes 8:5",
-     "Jeremiah 25:6",
-     "Jeremiah 38:4",
-     "Jeremiah 39:12",
-     "Daniel 6:23",
-     "Jonah 4:2",
-     "Mark 3:4",
-     "Luke 4:35",
-     "Luke 6:9",
-     "Acts 16:28",
-     "Acts 18:10",
-     "Acts 28:5",
-     "Romans 13:10",
-     "1 Peter 3:13",
-     "Revelation 2:11",
-     "Revelation 9:10",
-     "Revelation 9:19",
-     "Revelation 11:5"
-    ],
     "injure, injury": [
      "Leviticus 21:19",
      "Leviticus 24:19",
@@ -1020,10 +1009,6 @@
      "Revelation 13:12",
      "Revelation 13:14"
     ],
-    "unharmed": [
-     "1 Samuel 24:19",
-     "Daniel 3:25"
-    ],
     "bruise": [
      "Genesis 3:15",
      "Genesis 4:23",
@@ -1036,6 +1021,58 @@
      "Isaiah 53:10",
      "Matthew 12:20",
      "Luke 9:39"
+    ],
+    "harm, harmed, unharmed": [
+     "Genesis 26:29",
+     "Genesis 31:52",
+     "Genesis 42:4",
+     "Genesis 42:38",
+     "Genesis 44:29",
+     "Exodus 21:23",
+     "Numbers 35:23",
+     "Judges 15:3",
+     "Ruth 2:22",
+     "1 Samuel 24:9",
+     "1 Samuel 24:19",
+     "1 Samuel 25:7",
+     "1 Samuel 25:15",
+     "1 Samuel 25:34",
+     "1 Samuel 26:21",
+     "2 Samuel 12:18",
+     "2 Samuel 18:32",
+     "2 Samuel 20:6",
+     "2 Kings 14:10",
+     "1 Chronicles 16:22",
+     "Nehemiah 6:2",
+     "Esther 9:2",
+     "Psalms 71:13",
+     "Psalms 71:24",
+     "Psalms 105:15",
+     "Psalms 121:6",
+     "Proverbs 1:33",
+     "Proverbs 3:30",
+     "Proverbs 13:20",
+     "Proverbs 31:12",
+     "Ecclesiastes 5:13",
+     "Ecclesiastes 8:5",
+     "Jeremiah 25:6",
+     "Jeremiah 38:4",
+     "Jeremiah 39:12",
+     "Daniel 3:25",
+     "Daniel 6:23",
+     "Jonah 4:2",
+     "Mark 3:4",
+     "Luke 4:35",
+     "Luke 6:9",
+     "Acts 16:28",
+     "Acts 18:10",
+     "Acts 28:5",
+     "Romans 13:10",
+     "1 Peter 3:13",
+     "Revelation 2:11",
+     "Revelation 9:10",
+     "Revelation 9:19",
+     "Revelation 11:5"
     ]
    }
   },
@@ -2711,8 +2748,8 @@
    "notForms": {
     "ravished my heart (Song of Solomon 4:9)": "a lover's praise, a different sense of the word",
     "forced (labour, tribute)": "a different sense; only the four verses named count",
-    "humbled her (Genesis 34:2, Deuteronomy 21:14, 22:24, 22:29, Ezekiel 22:10)": "considered and not counted: this text uses the phrase for several different acts, in Deuteronomy 22:24 of a woman the law treats as consenting; Genesis 34:2 is widely read as rape and is found by its own words",
-    "abused her (Judges 19:25)": "belongs to the word abused"
+    "humbled her (Genesis 34:2, Deuteronomy 21:14, 22:24, 22:29, Ezekiel 22:10)": "considered and not counted: this text uses the phrase for several different acts, in Deuteronomy 22:24 of a woman the law treats as consenting; Genesis 34:2 is widely read as rape and is found by its own words. Deuteronomy 22:28-29, 'grabs her and lies with her': read by some as rape and by others not; the text does not use here the 'forces her' of verse 25, and verse 29 has the man marry her, which must not meet this reader unexplained (round 10)",
+    "abused her (Judges 19:25)": "belongs to the word abused; the same act as Judges 20:5, which the page shows as 20:4-5, told here in more brutal detail and in other words than those counted (round 10)"
    },
    "notes": {
     "Deuteronomy 22:25-26": "first: the law holds her guiltless and likens the act to murder. Stops before verse 27, which rests her innocence on her having cried out; many victims could not",
@@ -3148,8 +3185,7 @@
     "addicted to, given to, enslaved to (much) wine": [
      "1 Timothy 3:8",
      "Titus 1:7",
-     "Titus 2:3",
-     "1 Timothy 3:3"
+     "Titus 2:3"
     ],
     "drunkard, drunkards": [
      "Deuteronomy 21:20",
@@ -3175,6 +3211,9 @@
      "Luke 12:45",
      "1 Thessalonians 5:7",
      "Proverbs 20:1"
+    ],
+    "drinker": [
+     "1 Timothy 3:3"
     ]
    },
    "notForms": {
@@ -3182,7 +3221,8 @@
     "the cup of judgment (Jeremiah 13:13, Ezekiel 23:33: 'filled with drunkenness')": "God's cup of judgment, a figure, not drinking (round 8); Ezekiel 23:33 stays on `grief` for 'sorrow'",
     "strong drink, alone": "not counted (round 8): it would bring in Proverbs 31:6-7 ('Give strong drink to him who is ready to perish'), which is dangerous for this reader",
     "Proverbs 23:33-35": "the passage is shown to verse 32 and stops before the verse Jesse keeps off `being hurt` (23:35)",
-    "He who loves wine and oil won't be rich (Proverbs 21:17)": "not counted (round 9): 'wine and oil' beside 'loves pleasure' is costly living, and its end is poverty, not drunkenness"
+    "He who loves wine and oil won't be rich (Proverbs 21:17)": "not counted (round 9): 'wine and oil' beside 'loves pleasure' is costly living, and its end is poverty, not drunkenness",
+    "a drinker of water (1 Timothy 5:23)": "not counted (round 10): a drinker of water, another sense; and 'use a little wine' is advice to Timothy about his stomach, which must not meet this reader as leave to drink"
    },
    "notes": {
     "Galatians 5:19-23": "head of the hard rows, now row 27 (round 9 replaces the round 8b ruling that put it at row 25): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, 'self-control'",
