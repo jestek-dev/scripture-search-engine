@@ -3,10 +3,13 @@
  * refuses, what it writes, and that every value it writes is in the identity.
  */
 
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { stringify } from 'yaml';
 
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 
 import { normalizedPhrase, resolveReferenceAttempt, significantWords } from '@jestek-dev/scripture-engine/internal';
 
@@ -17,7 +20,7 @@ import {
   compareAliasRows, compileAnswerPages, isHymnPackName, plainBases, readsAsReference, type AnswerPageInputs, type CompiledAliasRow,
 } from '../src/importers/aliasImporter.js';
 import { parseAnchorRef } from '../src/importers/ontologyImporter.js';
-import { pageReport } from '../src/loadAnswerPages.js';
+import { loadAnswerPages, pageReport } from '../src/loadAnswerPages.js';
 import type { ManifestSet } from '../src/provenance/manifest.js';
 import { SCHEMA_SQL } from '../src/schema.js';
 
@@ -159,8 +162,37 @@ describe('compileAnswerPages', () => {
     const over = (page: Json) => { const { errors, excused } = compileAnswerPages(inputs([page])); expect(errors).toEqual([]); return excused; };
     expect(over(printed({ quotes: undefined, leftOff: undefined, notAQuotation: { 'ran to meet him': 'why neither is meant' } })))
       .toEqual([{ id: 'a-page', search: 'ran to meet him', by: 'notAQuotation', verses: 1 }]);
-    expect(over(only({ keys: ['hopeless'], replacesTheme: undefined, asSentence: { hopeless: 'x' } }))).toEqual([{ id: 'a-page', search: 'hopeless', by: 'asSentence', verses: 4 }]);
+    const sentence = (key: string, change: Json = {}) => over(only({ keys: [key], oneWord: true, asSentence: { [key]: 'x' }, replacesTheme: undefined, ...change }));
+    const theme = { replacesTheme: { hopeless: ['hope-in-despair'] } };
+    expect(sentence('hopeless', theme)).toEqual([{ id: 'a-page', search: 'hopeless', by: 'asSentence', verses: 3 }]);
+    // A verse the page names for itself is not one the reason speaks for.
+    expect(sentence('hopeless', { ...theme, leftOff: { 'Acts 4:11': 'y' } })).toEqual([{ id: 'a-page', search: 'hopeless', by: 'asSentence', verses: 2 }]);
+    // Only "works" is printed: a word's other plain forms count as the word.
+    expect(sentence('work')).toEqual([{ id: 'a-page', search: 'work', by: 'asSentence', verses: 1 }]);
     expect(pageReport({ wordPages: [], excused: [{ id: 'a-page', search: 'made', by: 'asSentence', verses: 2 }] })).toEqual(['one reason for 2 verses: a-page: asSentence "made"']);
+  });
+
+  it('prints the report in the build', () => {
+    const given = inputs([printed({ quotes: undefined, leftOff: undefined, notAQuotation: { 'ran to meet him': 'why neither is meant' } })]);
+    const root = mkdtempSync(join(tmpdir(), 'pages-'));
+    const file = (path: string, contents: string) => { mkdirSync(dirname(join(root, path)), { recursive: true }); writeFileSync(join(root, path), contents); };
+    file('ontology/aliases/answers.yaml', given.contents);
+    file('ontology/aliases/anchors-base.json', JSON.stringify(given.baseAnchors));
+    file('ontology/aliases/approved/one.json', JSON.stringify(given.approved[0]));
+    file('docs/research/torrey-topical/torrey-miller-topics.json', JSON.stringify(given.torrey.topics));
+    file('docs/research/torrey-topical/discrepancies.json', JSON.stringify(given.torrey.doubted));
+    file('docs/research/torrey-topical/review-queue.json', '[]');
+    file('eval/registers.json', JSON.stringify(given.register));
+    const said: string[] = [];
+    const write = vi.spyOn(process.stdout, 'write').mockImplementation((line) => { said.push(String(line)); return true; });
+    try {
+      const ontology = { concepts: [...given.knownConceptIds].map((id) => ({ id })), lexicon: given.lexicon } as Json;
+      expect(loadAnswerPages({ ontology, hymnRows: [], verses: given.verses, root }).length).toBeGreaterThan(0);
+    } finally {
+      write.mockRestore();
+      rmSync(root, { recursive: true });
+    }
+    expect(said).toEqual(['one reason for 1 verses: a-page: notAQuotation "ran to meet him"\n']);
   });
 
   it('writes the other two warrants, and a lead page with what may follow it', () => {

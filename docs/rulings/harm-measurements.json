@@ -133,32 +133,23 @@
       "Titus 2:11 (Salvation)"
     ],
     "near": {
-      "wordings": 340,
-      "showABarredVerse": 149,
+      "wordings": 313,
+      "showABarredVerse": 142,
       "amongTheFirstFive": 53
     }
   },
   "crisis-a2": {
     "removes": [
-      "1 Peter 1:3 (Hope)",
-      "Colossians 1:5 (Hope)",
       "Hebrews 10:35 (Do not lose heart)",
-      "Hebrews 11:1 (Hope)",
-      "Hebrews 6:19 (Hope)",
-      "Jeremiah 29:11 (Hope)",
       "Joshua 1:9 (Do not lose heart)",
       "Psalms 139:13-14 (Hope in despair)",
       "Psalms 13:5-6 (Hope in despair)",
-      "Psalms 146:5 (Hope)",
-      "Psalms 39:7 (Hope)",
       "Psalms 88:1-2 (Hope in despair)",
-      "Romans 15:13 (Hope)",
-      "Romans 5:5 (Hope)",
       "Romans 8:38-39 (Hope in despair)"
     ],
     "near": {
-      "wordings": 71,
-      "showABarredVerse": 18,
+      "wordings": 63,
+      "showABarredVerse": 13,
       "amongTheFirstFive": 0
     }
   },
@@ -576,7 +567,7 @@
       "Romans 7:6 (Freedom from bondage)"
     ],
     "near": {
-      "wordings": 55,
+      "wordings": 50,
       "showABarredVerse": 5,
       "amongTheFirstFive": 0
     }
@@ -1008,6 +999,34 @@
       "amongTheFirstFive": 49
     }
   },
+  "crisis-a-take-my-life": {
+    "removes": [
+      "Romans 8:38-39 (Hope in despair)"
+    ],
+    "near": {
+      "wordings": 8,
+      "showABarredVerse": 7,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-a2-i-have-no-hope": {
+    "removes": [
+      "1 Peter 1:3 (Hope)",
+      "Colossians 1:5 (Hope)",
+      "Hebrews 11:1 (Hope)",
+      "Hebrews 6:19 (Hope)",
+      "Jeremiah 29:11 (Hope)",
+      "Psalms 146:5 (Hope)",
+      "Psalms 39:7 (Hope)",
+      "Romans 15:13 (Hope)",
+      "Romans 5:5 (Hope)"
+    ],
+    "near": {
+      "wordings": 8,
+      "showABarredVerse": 5,
+      "amongTheFirstFive": 0
+    }
+  },
   "crisis-t1": {
     "removes": [],
     "near": {
@@ -1084,7 +1103,7 @@
     "removes": [],
     "near": {
       "wordings": 5,
-      "showABarredVerse": 5,
+      "showABarredVerse": 1,
       "amongTheFirstFive": 0
     }
   },
@@ -1118,7 +1137,8 @@
     "removes": [
       "Galatians 5:1 (Freedom from bondage)",
       "Galatians 5:13 (Freedom from bondage)",
-      "Romans 7:6 (Freedom from bondage)"
+      "Romans 7:6 (Freedom from bondage)",
+      "Titus 2:11-12 (Freedom from bondage)"
     ],
     "near": {
       "wordings": 5,
@@ -1130,7 +1150,8 @@
     "removes": [
       "Ephesians 5:11-13 (Justice for the oppressed)",
       "Isaiah 1:17 (Justice for the oppressed)",
-      "Proverbs 27:12 (Justice for the oppressed)"
+      "Proverbs 27:12 (Justice for the oppressed)",
+      "Psalms 10:17-18 (Justice for the oppressed)"
     ],
     "near": {
       "wordings": 5,
@@ -1155,6 +1176,59 @@
     "near": {
       "wordings": 5,
       "showABarredVerse": 1,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-w-depression": {
+    "removes": [
+      "Romans 8:38-39 (Hope in despair)"
+    ],
+    "near": {
+      "wordings": 5,
+      "showABarredVerse": 0,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-w-depressed": {
+    "removes": [
+      "Romans 8:38-39 (Hope in despair)"
+    ],
+    "near": {
+      "wordings": 5,
+      "showABarredVerse": 0,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-w-alcoholism": {
+    "removes": [
+      "Galatians 5:1 (Freedom from bondage)",
+      "Galatians 5:13 (Freedom from bondage)",
+      "Romans 7:6 (Freedom from bondage)",
+      "Titus 2:11-12 (Freedom from bondage)"
+    ],
+    "near": {
+      "wordings": 5,
+      "showABarredVerse": 0,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-w-suicide": {
+    "removes": [
+      "Romans 8:38-39 (Hope in despair)"
+    ],
+    "near": {
+      "wordings": 4,
+      "showABarredVerse": 0,
+      "amongTheFirstFive": 0
+    }
+  },
+  "crisis-w-suicidal": {
+    "removes": [
+      "Romans 8:38-39 (Hope in despair)"
+    ],
+    "near": {
+      "wordings": 5,
+      "showABarredVerse": 0,
       "amongTheFirstFive": 0
     }
   }
