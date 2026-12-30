@@ -83,17 +83,16 @@ page('raped', 1, r"\brap(e|ed|es|ing)\b|\bravished\b(?! my heart)|forces her and
 N2 = b2['N2']['passages']
 JOB316 = {'Job 3:16': "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"}
 page('miscarriage', 2, r"\bmiscarr|cast their young|born at the wrong time|untimely birth", 'N2', N2,
-    plain=['Genesis 31:38', 'Job 21:10', '1 Corinthians 15:8-10'], hard=['Exodus 23:23-26'], last=['Hosea 9:13-14'], off=dict(JOB316),
+    plain=['Genesis 31:38', 'Job 21:10', '1 Corinthians 15:8-10'], hard=['Exodus 23:23-26'], off=dict(JOB316, **{'Hosea 9:14': "kept off by the critic (round 7c, reversing round 5; the build thread's reader asked the same), told to Jesse openly: a prayer asking God for miscarriages, 'Give them a miscarrying womb'. A wish for death is his own ground, and this one asks for this reader's exact loss. On a page this short nothing placed last is hidden"}),
     synonyms={'cast their young': 'Genesis 31:38: the same Hebrew verb as miscarry, of flocks', 'born at the wrong time / untimely birth': '1 Corinthians 15:8, Job 3:16: the word for a birth out of time'},
     notForms={'barren': 'a different thing', 'gives birth prematurely (Exodus 21:22)': 'its meaning is disputed; counting it would take a side'},
     notes={'Exodus 23:23-26': 'shown from verse 23 so that it is plainly a promise to Israel entering Canaan, not a verdict on the reader',
-        'Hosea 9:13-14': 'last: it names Ephraim, a judgment on a nation; the cut leaves out "I will bereave them"',
         'bars': 'Hosea 9:11 is barred for the sentences of this family (second batch); the single word shows 9:13-14, last, by his word rule'})
 page('stillbirth', 2, r"\bstillb|untimely birth|born at the wrong time", 'N2', N2,
-    plain=['1 Corinthians 15:8-10'], hard=['Ecclesiastes 6:3-5'], last=['Psalms 58:6-8'], off=dict(JOB316),
+    plain=['1 Corinthians 15:8-10'], hard=['Ecclesiastes 6:3-5'], off=dict(JOB316, **{'Psalms 58:8': "kept off by the critic (round 7c, reversing round 5), told to Jesse openly: a curse wishing men dead, with a stillborn child as the picture"}),
     synonyms={'stillborn': 'Psalm 58:8, Ecclesiastes 6:3: the form this text prints', 'untimely birth / born at the wrong time': 'Job 3:16, 1 Corinthians 15:8: the same Hebrew word as stillborn, and its Greek counterpart'},
     notForms={'Numbers 12:12': 'a description, no such word', 'gives birth prematurely (Exodus 21:22)': 'its meaning is disputed; counting it would take a side'},
-    notes={'Ecclesiastes 6:3-5': 'the cut keeps "this one has rest"; a comparison, not a wish for death', 'Psalms 58:6-8': 'last: the curse is on violent rulers, not on the child',
+    notes={'Ecclesiastes 6:3-5': 'the cut keeps "this one has rest"; a comparison, not a wish for death', 
         'bars': 'Ecclesiastes 6:3 and Psalm 58:8 are barred for the sentences of this family (second batch); the single word shows them, low, by his word rule'})
 out['approvals'] = {'rule': "Jesse, 2026-12-29 19:16 ET (his notes and message); restated 23:54 ET with 'or a very similar synonym'", 'off': "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
     'order': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
@@ -123,13 +122,17 @@ SYN = {
      'Isaiah 30:6-7': "names Egypt as the 'unprofitable people'"}},
  'giving up': {'synonyms': {'lose heart': ['Ephesians 3:13'], 'be weary in doing good': ['2 Thessalonians 3:13'],
      'faint, of the heart or courage': ['Deuteronomy 20:3', 'Job 4:5', 'Job 6:14', 'Isaiah 7:4', 'Isaiah 40:28', 'Isaiah 40:30', 'Isaiah 40:31', 'Jeremiah 51:46', 'Jonah 2:7', '2 Corinthians 4:1', 'Hebrews 12:3', 'Hebrews 12:5'],
-     'faint-hearted': ['Deuteronomy 20:8', '1 Thessalonians 5:14'], 'discouraged': ['Numbers 21:4', 'Numbers 32:7', 'Numbers 32:9', 'Deuteronomy 31:8', 'Isaiah 42:4', 'Colossians 3:21']},
-   'first': ['Isaiah 40:28-31', '2 Corinthians 4:1', '2 Thessalonians 3:13', 'Hebrews 12:1-3', 'Deuteronomy 31:8', 'Deuteronomy 20:3-4', 'Jonah 2:7', '1 Thessalonians 5:14', 'Isaiah 42:3-4', 'Job 6:14'],
-   'plain': ['Numbers 21:4', 'Numbers 32:7-9', 'Deuteronomy 20:8', 'Isaiah 7:4', 'Jeremiah 51:46', 'Ephesians 3:13', 'Colossians 3:21'], 'hard': ['Job 4:5', 'Hebrews 12:5-6'],
+     'faint-hearted': ['Deuteronomy 20:8', '1 Thessalonians 5:14'],
+     'give (someone) up: the word itself, with its object between': ['1 Kings 14:16', '2 Chronicles 30:7', 'Nehemiah 4:4', 'Isaiah 43:6', 'Jeremiah 24:9', 'Hosea 11:8', 'Acts 7:42', 'Acts 25:11', 'Romans 1:24', 'Romans 1:26', 'Romans 1:28', 'Galatians 2:20', 'Ephesians 4:19', 'Ephesians 5:2', 'Ephesians 5:25'], 'discouraged': ['Numbers 21:4', 'Numbers 32:7', 'Numbers 32:9', 'Deuteronomy 31:8', 'Isaiah 42:4', 'Colossians 3:21']},
+   'first': ['Isaiah 40:28-31', '2 Corinthians 4:1', '2 Thessalonians 3:13', 'Hebrews 12:1-3', 'Deuteronomy 31:8', 'Deuteronomy 20:3-4', 'Jonah 2:7', '1 Thessalonians 5:14', 'Isaiah 42:3-4', 'Job 6:14', 'Isaiah 43:5-7', 'Hosea 11:8-9', 'Ephesians 5:2', 'Galatians 2:20'],
+   'plain': ['Ephesians 5:25', 'Numbers 21:4', 'Numbers 32:7-9', 'Deuteronomy 20:8', 'Isaiah 7:4', 'Jeremiah 51:46', 'Ephesians 3:13', 'Colossians 3:21'], 'hard': ['Job 4:5', 'Hebrews 12:5-6', 'Acts 25:11', '1 Kings 14:16', 'Ephesians 4:19', '2 Chronicles 30:7', 'Nehemiah 4:4', 'Jeremiah 24:9', 'Acts 7:42', 'Romans 1:24-28'],
    'notForms': {'faint with hunger, thirst, battle or love (Judges 8:4, 1 Samuel 14:28, Matthew 15:32, Mark 8:3, Song of Solomon 2:5 and the like)': 'the body failing, a different sense',
      'the heart faint with sorrow or dread (Jeremiah 8:18, Lamentations 5:17, Job 23:16, Isaiah 1:5, Ezekiel 21:7)': 'grief or fear, not giving up',
      'the soul faints for God (Psalm 84:2, 119:81)': 'longing'},
-   'notes': {'Isaiah 42:3-4': "shown with 'He won't break a bruised reed', which says who 'He' is", 'Hebrews 12:5-6': "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"}},
+   'notes': {'Hosea 11:8-9': "God's own 'How can I give you up, Ephraim?' (named by the build thread's reader)", 'Romans 1:24-28': "hard and low, never in the first 25: 'God gave them up'; one row", 'Galatians 2:20': "row 25, the last one seen (critic, round 7c): 'who loved me and gave himself up for me'",
+     'Ephesians 5:2': "'loved us and gave himself up for us'", 'Acts 25:11': "hard: 'I don't refuse to die' reads badly alone",
+     'John 19:30': "stays hard, past row 25 (critic, round 7c; the build thread's reader wanted it in view): 'gave up his spirit' means he died, the wording of Job 3:11 and 10:18; Galatians 2:20 and Ephesians 5:2 bring the cross into view and say what it means", 'Mark 15:37': 'as John 19:30',
+     'Isaiah 42:3-4': "shown with 'He won't break a bruised reed', which says who 'He' is", 'Hebrews 12:5-6': "hard, and shown to 'whom the Lord loves': it tells a sufferer they are being chastened"}},
  'divorce': {'synonyms': {'put away (a wife)': ['Deuteronomy 22:19', 'Deuteronomy 22:29', 'Ezra 10:3', 'Ezra 10:19', 'Jeremiah 3:1', 'Ezekiel 44:22', 'Matthew 1:19'], 'cast off (a wife)': ['Isaiah 54:6']},
    'first': ['Isaiah 54:5-6'], 'plain': ['Matthew 1:19-20'], 'hard': ['Deuteronomy 22:13-19', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Jeremiah 3:1', 'Ezekiel 44:22'], 'lastFirst': ['Deuteronomy 22:28-29'],
    'notForms': {'sent her away (Genesis 21:14, Exodus 18:2, Judges 11:38, Matthew 15:23)': 'a sending, not a divorce', 'put away her prostitution (Hosea 2:2)': 'a different object',
@@ -140,14 +143,164 @@ SYN = {
    'notForms': {'bondservant of sin, brought into bondage (John 8:34, 2 Peter 2:19)': 'describes the thing but is not the word; John 8:34-36 and Romans 6:17-18 already lead the page',
      'drunkard, drunkenness, drinker': 'one kind of the thing, found by its own word'}},
 }
-SYN['divorced'] = SYN['divorce']
+SYN['divorced'] = dict(SYN['divorce'], first=[], firstTop=['Isaiah 54:5-6'])  # ahead of the adultery sayings (critic, round 7)
+# `being hurt`: harm, injure, wound, where a person is the one hurt (critic, round 6). Every such verse is read and placed.
+SYN['being hurt'] = {
+ 'synRegexes': {'harm': r"\bharm(s|ed|ing)?\b", 'injure, injury': r"\binjur(e|es|ed|ing|y|ies)\b", 'wound': r"\bwound(s|ed|ing)?\b", 'unharmed': r"\bunharmed\b"},
+ 'notFormVerses': {'Exodus 21:35': 'an animal', 'Exodus 22:10': 'an animal', 'Exodus 22:14': 'a borrowed thing or animal', 'Leviticus 22:22': 'an animal for offering',
+   'Mark 15:46': "'wound him in the linen cloth': the verb to wind",
+   'Revelation 7:2': 'the earth and the sea', 'Revelation 7:3': 'the earth, the sea, the trees'},
+ 'notForms': {'harmful (2 Kings 4:41, 1 Timothy 6:9, Revelation 16:2)': 'describes a thing, not a person being harmed', 'bruise, strike, beat, afflict, oppress': 'near, but each is its own word'},
+ 'remove': ['Exodus 21:22'], 'plainTop': ['Ruth 2:22', 'Acts 16:28', 'Isaiah 65:25', 'Numbers 16:15', 'Luke 6:9'], 'lastEnd': ['Acts 18:9-10'],
+ 'first': ['Jeremiah 30:17', 'Isaiah 53:4-5', '1 Peter 2:24', 'Isaiah 30:26', 'Luke 10:33-34', 'Psalms 109:21-22', 'Psalms 71:12-14', 'Jeremiah 14:17', 'Romans 13:10', 'Matthew 15:30-31'],
+ 'plain': ['Psalms 71:23-24', 'Nehemiah 6:2', '1 Samuel 24:19', 'Acts 27:10', 'Acts 27:21', 'Psalms 121:6', 'Jonah 4:2', 'Luke 4:35', 'Acts 28:5', 'Revelation 2:11', 'Proverbs 3:30', 'Mark 3:4',
+   'Genesis 26:29', 'Genesis 31:52', 'Genesis 42:4', 'Genesis 42:38', 'Genesis 44:29', 'Numbers 35:23', '1 Samuel 24:9', '1 Samuel 25:7', '1 Samuel 25:15',
+   '2 Samuel 20:6', 'Esther 9:2', 'Proverbs 26:10', 'Ecclesiastes 5:13', 'Ecclesiastes 10:9', 'Jeremiah 38:4', 'Jeremiah 39:12', 'Zechariah 13:4-6', 'Mark 12:4', 'Luke 20:12', 'Acts 19:16', '1 Corinthians 8:12'],
+ 'plainLow': ['Judges 9:40', '1 Samuel 17:52', '1 Kings 22:34-35', '2 Kings 8:28-29', '2 Kings 9:15', '2 Chronicles 18:33', '2 Chronicles 22:5-6', '2 Chronicles 24:25', '2 Chronicles 35:23', 'Jeremiah 37:10',
+   'Revelation 13:3', 'Revelation 13:12', 'Revelation 13:14'],
+ 'hard': ['Genesis 4:23', 'Exodus 21:22-25', 'Leviticus 24:19-20', 'Judges 15:3', '1 Samuel 25:34', 'Daniel 3:25', 'Proverbs 31:12', 'Leviticus 21:19', 'Deuteronomy 32:39', '1 Samuel 26:21', '2 Samuel 12:18', '2 Samuel 18:32', '1 Kings 20:37', '2 Kings 14:10', '1 Chronicles 16:19-22', 'Job 5:18', 'Job 9:17', 'Job 24:12',
+   'Psalms 38:5', 'Psalms 105:12-15', 'Proverbs 1:33', 'Proverbs 6:33', 'Proverbs 7:26', 'Proverbs 13:20', 'Proverbs 27:6', 'Ecclesiastes 8:5', 'Isaiah 1:6', 'Jeremiah 6:7', 'Jeremiah 10:19', 'Jeremiah 25:6',
+   'Jeremiah 30:14', 'Jeremiah 51:52', 'Lamentations 2:12', 'Ezekiel 21:14', 'Ezekiel 21:25', 'Ezekiel 21:29', 'Ezekiel 26:15', 'Ezekiel 28:9', 'Ezekiel 28:23', 'Ezekiel 30:24', 'Daniel 6:23', 'Hosea 5:13',
+   'Hosea 6:1', 'Micah 6:13', 'Zechariah 12:3', '2 Corinthians 12:9-10', '1 Peter 3:13-14', 'Revelation 9:10', 'Revelation 9:19', 'Revelation 11:5'],
+ 'off': {'Jeremiah 15:18': "the same kind as Jeremiah 30:12, which Jesse keeps off: 'my wound incurable' (critic, round 6)",
+   'Jeremiah 30:15': "the same oracle and the same kind as Jeremiah 30:12: 'Your pain is incurable' (critic, round 6)",
+   'Micah 1:9': "the same kind as Jeremiah 30:12: 'her wounds are incurable' (critic, round 6)", 'Nahum 3:19': "the same kind as Jeremiah 30:12: 'There is no healing your wound' (critic, round 6)",
+   'Job 34:6': "the same kind as Jeremiah 30:12: 'My wound is incurable', and Elihu's hostile report of Job (critic, round 7)",
+   'Proverbs 20:30': "kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good"},
+ 'notes': {'Jeremiah 30:17': "first: the LORD's own answer in the oracle whose verse 12 Jesse keeps off", 'Isaiah 53:4-5': "shown from verse 4, so that 'his wounds' has its subject",
+   'Luke 10:33-34': 'the Samaritan who bound up the wounds', 'Psalms 109:21-22': "a prayer: 'deliver me; for I am poor and needy. My heart is wounded within me'", 'Romans 13:10': "'Love doesn't harm a neighbor'",
+   '1 Samuel 26:21': "hard: Saul's promise 'I will no more do you harm'. David did not go back (27:1). Alone it reads as an abuser's promise to be trusted",
+   'Psalms 105:12-15': "hard: 'Do my prophets no harm' is used to silence people harmed by leaders; shown from verse 12 so that it is plainly about the patriarchs", '1 Chronicles 16:19-22': 'as Psalm 105:12-15',
+   'Proverbs 27:6': "hard: 'The wounds of a friend are faithful' is about honest rebuke; alone it excuses the one who wounds", '2 Corinthians 12:9-10': "hard: 'I take pleasure ... in injuries'; shown with 'My grace is sufficient for you'",
+   '1 Peter 3:13-14': "hard: 'who will harm you if you ... good' reads as a verdict; shown with 'even if you should suffer ... you are blessed'", 'Jeremiah 30:14': "hard and low: 'I have wounded you ... for the greatness of your iniquity'; the same oracle as 30:12",
+   'Exodus 21:22-25': "hard (critic, round 7): 'eye for eye' alone reads as leave to retaliate, which Jesus answers in Matthew 5:38-39; one row; it touches the held subject of abortion and takes no side",
+   'Leviticus 24:19-20': 'hard, as Exodus 21:22-25', 'Acts 18:9-10': "the page's last row (critic, round 7): shown from verse 9, so that it is plainly said to Paul; it opens 'Don't be afraid'",
+   'Daniel 3:25': 'hard, beside Daniel 6:22-23: a rescue that others did not get', 'Zechariah 13:4-6': 'shown from verse 4: in context a false prophet explains his scars',
+   'Proverbs 31:12': 'hard: to a wife being hurt it can read as her duty to him', '1 Peter 2:24': 'kept to one verse: verses 18 to 20 commend enduring a beating', 'plainLow': 'wounds in battle and the wound of the beast in Revelation, plain and lowest of the plain'}}
+# `grief`, `grieving`: sorrow and mourn (critic, round 6). One reading for both pages.
+GS = {
+ 'synRegexes': {'sorrow': r"\bsorrow(s|ed|ing|ful|fully)?\b", 'mourn': r"\bmourn(s|ed|ing|er|ers|ful|fully)?\b", "grief, grieve (the other page's word)": r"\bgrief\b|\bgriev(e|es|ed|ing)\b"},
+ 'notFormVerses': dict({v: 'the pains of labour' for v in ['Isaiah 13:8', 'Jeremiah 13:21', 'Jeremiah 49:24', 'Hosea 13:13']},
+   **{v: 'a land, a gate, a road, wine, pastures or the sea that mourns' for v in ['Isaiah 3:26', 'Isaiah 24:4', 'Isaiah 24:7', 'Isaiah 33:9', 'Jeremiah 4:28', 'Jeremiah 12:4', 'Jeremiah 12:11', 'Jeremiah 23:10',
+     'Jeremiah 49:23', 'Lamentations 1:4', 'Hosea 4:3', 'Joel 1:10', 'Amos 1:2']}),
+ 'notForms': {'weep, lament, wail, anguish, sad': 'too broad, or each its own word (critic, round 6)'},
+ 'first': ['Isaiah 61:1-3', 'Exodus 3:7', 'Psalms 119:28', 'Jeremiah 31:12-13', 'Jeremiah 31:25', 'Isaiah 35:10', 'Isaiah 51:11', 'Isaiah 60:20', 'Isaiah 57:18-19', 'Psalms 30:10-12', 'Psalms 13:1-6', 'Psalms 42:9-11', 'Psalms 43:2-5',
+   'Matthew 26:36-38', 'Mark 14:33-34', 'Acts 20:37-38', 'Genesis 23:2', '1 Chronicles 7:22', '1 Samuel 1:15', 'Ecclesiastes 3:4', 'Jeremiah 8:21'],
+ 'plainTop': ['John 16:20-22'],
+ 'plain': ['John 16:6', 'Isaiah 14:3', 'Isaiah 66:10', 'Isaiah 54:5-6', '1 Chronicles 4:9-10', 'Psalms 116:3-5', 'Psalms 38:6', 'Psalms 35:14', 'Psalms 39:2', 'Psalms 107:39', 'Job 5:11', 'Job 29:25', 'Job 30:28', 'Job 30:31', 'Job 17:7',
+   'Genesis 50:10-11', 'Exodus 33:4', 'Numbers 14:39', 'Deuteronomy 26:14', 'Deuteronomy 34:8', '1 Samuel 25:1', '1 Samuel 28:3', '2 Samuel 1:12', '2 Samuel 3:31',
+   '2 Samuel 13:37', '2 Samuel 14:2', '2 Samuel 19:1', '1 Kings 13:29-30', '2 Chronicles 6:29-30', '2 Chronicles 35:24', 'Ezra 10:6', 'Nehemiah 1:4', 'Nehemiah 2:2', 'Esther 4:3', 'Esther 6:12', 'Esther 9:22',
+   'Esther 9:31', 'Proverbs 10:10', 'Proverbs 14:13', 'Jeremiah 8:18', 'Lamentations 5:15', 'Ezekiel 2:10', 'Daniel 10:2', 'Daniel 10:16', 'Joel 2:12-13', 'Zechariah 12:11-12', 'Matthew 9:15',
+   'Matthew 11:17', 'Luke 7:32', 'Matthew 26:22', 'Mark 14:19', 'Mark 10:22', 'Mark 16:9-10', 'Luke 23:27', 'Romans 9:2', '2 Corinthians 2:1', '2 Corinthians 2:3',
+   '2 Corinthians 2:5', '2 Corinthians 2:7', '2 Corinthians 6:10', '2 Corinthians 7:7'],
+ 'hardTop': ['Ecclesiastes 7:2-4'], 'remove': ['2 Corinthians 7:8', '2 Corinthians 7:9', '2 Corinthians 7:11', 'Nehemiah 8:10', 'Nehemiah 8:11', 'Isaiah 54:6', 'Lamentations 3:31-33'],
+ 'hard': ['Genesis 27:41', 'Genesis 42:38', 'Genesis 44:29', 'Genesis 44:31', '1 Corinthians 5:2', '2 Corinthians 12:21', '2 Corinthians 7:8-11', 'Genesis 37:34-35', 'Judges 11:38', '1 Samuel 6:19', '1 Samuel 16:1', '2 Samuel 11:26-27', '1 Kings 14:13', '1 Kings 14:18', 'Nehemiah 8:9-11', 'Job 9:28', 'Job 14:22', 'Job 21:17', 'Psalms 16:4',
+   'Psalms 31:10', 'Psalms 32:10', 'Psalms 69:26', 'Psalms 90:10', 'Proverbs 23:29', 'Ecclesiastes 11:10', 'Ecclesiastes 12:5', 'Isaiah 16:7', 'Isaiah 19:8', 'Isaiah 22:12', 'Isaiah 29:2', 'Isaiah 50:11', 'Isaiah 65:14',
+   'Jeremiah 6:26', 'Jeremiah 9:17', 'Jeremiah 14:2', 'Jeremiah 15:5', 'Jeremiah 16:5', 'Jeremiah 16:7', 'Jeremiah 45:3', 'Jeremiah 48:31', 'Lamentations 1:12', 'Lamentations 1:18', 'Lamentations 2:5', 'Ezekiel 7:12',
+   'Ezekiel 7:27', 'Ezekiel 23:33', 'Ezekiel 27:31', 'Ezekiel 31:15', 'Hosea 9:4', 'Hosea 10:5', 'Joel 1:8', 'Joel 1:9', 'Joel 1:13', 'Amos 5:16', 'Amos 8:8', 'Amos 8:10', 'Amos 9:5', 'Micah 1:8', 'Nahum 3:7',
+   'Zechariah 7:5', 'Malachi 3:14', 'Matthew 2:18', 'Matthew 24:30', 'Luke 6:25', 'Luke 8:52-55', 'Philippians 2:25-28', '1 Timothy 6:10', 'James 4:9', 'Revelation 1:7', 'Revelation 18:7',
+   'Revelation 18:8', 'Revelation 18:11', 'Revelation 18:15', 'Revelation 18:19'],
+ 'lastFirst': ['Ezekiel 24:15-24', 'Lamentations 3:31-33'],
+ 'off': {'Jeremiah 20:18': "kept off by the critic (round 7): it closes a curse on the day of his birth (20:14-18); the same kind as Job 3:11 and 10:18, which Jesse keeps off `giving up`: 'Why did I come out of the womb to see labor and sorrow'"},
+ 'notes': {'Isaiah 61:1-3': "first: 'to comfort all who mourn'", 'Exodus 3:7': "'I know their sorrows'", 'Matthew 26:36-38': "Jesus himself: 'My soul is exceedingly sorrowful, even to death. Stay here and watch with me'",
+   'Genesis 23:2': 'Abraham mourning and weeping for Sarah', '1 Chronicles 7:22': 'a father mourning many days, and his brothers coming to comfort him',
+   'John 16:20-22': "shown whole (critic, round 6): in the passage 'I will see you again' is plainly Jesus speaking of himself; it stays off the chosen passages",
+   'John 16:6': "alone: verse 7, 'It is to your advantage that I go away', would misread beside a death", 'Ecclesiastes 7:2-4': "top of hard (critic, round 7): true for the visitor to the house of mourning, cold to the one living in it",
+   'Genesis 37:34-35': "hard: a father who refuses comfort, 'I will go down to Sheol to my son, mourning'", '1 Samuel 16:1': "hard: 'How long will you mourn for Saul' reads as God putting a limit on mourning",
+   '1 Kings 14:13': "hard: a child's death decreed as judgment on his father's house", 'Luke 8:52-55': "hard: 'Don't weep. She isn't dead, but sleeping', to a parent whose child was not raised; shown to verse 55 so that it does not deny a death",
+   'Lamentations 3:31-33': "the page's last row (critic, round 7): 'the Lord will not cast off forever ... he does not afflict willingly'", '2 Corinthians 7:8-11': 'hard, one row: sorrow over sin that leads to repentance, not bereavement',
+   'Genesis 42:38': 'hard, with 44:29 and 44:31: the same father as Genesis 37:34-35', 'Nehemiah 8:9-11': "hard, one speech: 'Don't mourn, nor weep'", '1 Chronicles 4:9-10': "a mother's sorrow, with Jabez's prayer",
+   'Philippians 2:25-28': 'hard: the friend who was spared', 'Matthew 2:18': "hard: 'she wouldn't be comforted, because they are no more'",
+   'Ezekiel 24:15-24': "last of all, and whole: a sign commanded to one prophet, 'you shall neither mourn nor weep' for his wife. Ezekiel 24:18 stays off the sentence searches of a spouse's death"}}
+SYN['grief'] = GS; SYN['grieving'] = GS
+CROSS = {'grief': 'grieving', 'grieving': 'grief'}  # each page also holds the other's verses, in the group they already have (critic, round 7)
+# `depression`, `depressed` (searches on approved page A): no verse prints either. PROPOSED for the critic: despair, a crushed spirit, heaviness (of spirit or heart).
+DEP = dict(synonyms={'despair': ['1 Samuel 27:1', 'Psalms 42:5', 'Psalms 42:6', 'Psalms 42:11', 'Psalms 43:5', 'Ecclesiastes 2:20', '2 Corinthians 1:8', '2 Corinthians 4:8'],
+     'a crushed spirit; crushes, breaks the spirit': ['Psalms 34:18', 'Proverbs 15:4', 'Proverbs 15:13', 'Proverbs 17:22', 'Proverbs 18:14'],
+     'heaviness; a heavy heart; a heart weighed down': ['Psalms 69:20', 'Proverbs 12:25', 'Proverbs 14:13', 'Proverbs 25:20', 'Isaiah 61:3'],
+     'overwhelmed, of a person, the spirit or the heart': ['Psalms 61:2', 'Psalms 77:3', 'Psalms 102:1', 'Psalms 142:3', 'Psalms 143:4']},
+   notForms={'downcast, cast down, low, bowed down (Lamentations 3:20)': 'near, not counted: this text does not use them as names for the condition',
+     'a broken spirit (Psalm 51:17)': 'contrition, a different thing', 'overwhelmed by horror, sins, waters or enemies (Psalm 55:5, 65:3, 124:4 and the like)': 'not the spirit or heart sinking',
+     'sorrow, grief, anguish, darkness': 'broader or different; found by their own words'},
+   notes={'Psalms 69:20': "first of the hard, never the page's end: 'for comforters, but I found none'", 'Proverbs 18:14': "hard: 'a crushed spirit, who can bear?'",
+     'Proverbs 17:22': "hard: to a depressed person it reads as 'cheer up'", 'Psalms 43:5': "closes `first`, row 20: 'Hope in God! For I shall still praise him'", 'Proverbs 25:20': 'row 25, the last one seen (critic, round 7c): it rebukes forced cheer; every hard row falls past 25',
+     'Psalms 142:3-7': "ends 'you will be good to me'", 'Psalms 102:1-2': "the prayer 'of the afflicted, when he is overwhelmed'; not further: verse 10 says 'you have ... thrown me away'", 'Psalms 143:4-8': 'ends in trust', })
+for q in ('depression', 'depressed'):
+    page(q, 2, r"\bdepress(ed|ion|ing)?\b", 'A', b1['A']['passages'], first=['Psalms 42:6-8', 'Psalms 42:11', '2 Corinthians 4:8-9', 'Isaiah 61:1-3', 'Psalms 61:2-3', 'Psalms 102:1-2', 'Psalms 142:3-7', 'Psalms 143:4-8', 'Proverbs 12:25', 'Psalms 43:5'],
+         plain=['1 Samuel 27:1', 'Proverbs 14:13', 'Proverbs 15:13', 'Proverbs 15:4', 'Proverbs 25:20'], hard=['Psalms 69:20', 'Psalms 77:3', 'Proverbs 17:22', 'Proverbs 18:14', 'Ecclesiastes 2:20'], **DEP)
+page('alcoholism', 2, r"\balcoholi", 'K1', b2['K1']['passages'], first=['Ephesians 5:18-20', 'Romans 13:13-14'], plain=['Luke 21:34-36', '1 Peter 4:3', 'Ecclesiastes 10:17', '1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3'], hard=['Jeremiah 13:13', 'Ezekiel 23:33', 'Galatians 5:19-23'],
+     synonyms={'drunkenness': ['Ecclesiastes 10:17', 'Jeremiah 13:13', 'Ezekiel 23:33', 'Luke 21:34', 'Romans 13:13', 'Galatians 5:21'],
+        'drunken with wine; drunken binges (the habit)': ['Ephesians 5:18', '1 Peter 4:3'], 'addicted to, given to, enslaved to (much) wine': ['1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3']},
+     notForms={'drunkard': 'names the person; it would belong to a page for `alcoholic`', 'drunk or drunken of one occasion, or as a picture (Job 12:25, Isaiah 29:9, Acts 2:15, Revelation 17:6 and the like)': 'not the condition',
+        'Proverbs 23:29-35': 'holds the verse Jesse keeps off `being hurt`, and does not name the condition'},
+     notes={'Galatians 5:19-23': "hard: 'those who practice such things will not inherit God's Kingdom'; shown to verse 23 so that the page ends on the fruit of the Spirit, 'self-control'",
+        'Romans 13:13-14': "ends 'put on the Lord Jesus Christ'", 'Ephesians 5:18-20': "the command with its remedy: 'be filled with the Spirit'", 'Luke 21:34-36': "Jesus: 'be careful, or your hearts will be loaded down with ... drunkenness'; ends 'praying that you may be counted worthy'"})
+# `suicide`, `suicidal` (page A): no verse prints either; 'kill himself' is the plain equivalent (critic, round 7).
+DONE = ['1 Samuel 31:4', '1 Samuel 31:5', '2 Samuel 17:23', '1 Kings 16:18', '1 Chronicles 10:4', '1 Chronicles 10:5', 'Matthew 27:5']
+for q in ('suicide', 'suicidal'):
+    page(q, 1, r"\bsuicid", 'A', b1['A']['passages'], first=['Acts 16:27-31'],
+         off=dict({'John 8:22': "kept off by the critic (round 7): a taunt aimed at Jesus, 'Will he kill himself', which says nothing to this reader; the verses after it speak of dying in sin"},
+             **{v: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger" for v in DONE}),
+         synonyms={'kill himself': ['John 8:22', 'Acts 16:27'], 'hanged himself; fell on his sword; burned the house over himself (the deaths that were carried out)': DONE},
+         notForms={'asked another to kill him (Judges 9:54, 1 Samuel 31:4a)': 'a different act', 'Samson (Judges 16:30)': 'a death in battle against enemies; left off `let me die` already'},
+         notes={'Acts 16:27-31': "the one place where a man about to kill himself is stopped: 'Don't harm yourself, for we are all here!', and then 'Believe in the Lord Jesus Christ, and you will be saved'. Verse 27 names a sword; told to Jesse"})
+allv = db.execute("select k.name,v.chapter,v.verse,v.text from verses v join books k on k.id=v.book_id where v.translation_id=1 order by k.id,v.chapter,v.verse").fetchall()
+base = {p['q']: {k: list(p[k]) for k in ('first', 'lowerPlain', 'lowerHard')} for p in out['pages']}
 for pg in out['pages']:
     a = SYN.get(pg['q'])
     if not a: continue
-    pg['synonyms'] = a['synonyms']; pg['notForms'] = a.get('notForms', {}); pg['notes'] = a.get('notes', {})
-    pg['first'] += a.get('first', []); pg['lowerPlain'] += a.get('plain', []); pg['lowerHard'] += a.get('hard', [])
-    pg['last'] = a.get('lastFirst', []) + pg['last']
-out['synonymsStatus'] = "Counted on: hopeless, worthless, giving up, divorce, divorced, addiction, raped, miscarriage, stillbirth. NOT YET on `being hurt` (harm, injure, wound: about 135 verses) and `grief`, `grieving` (sorrow, mourn: about 200 verses): each verse there has to be read and placed, and that reading is not done."
+    pg['notForms'] = a.get('notForms', {}); pg['notes'] = a.get('notes', {})
+    if pg['q'] in CROSS:
+        for k in ('first', 'lowerPlain', 'lowerHard'): pg[k] += [r for r in base[CROSS[pg['q']]][k] if not any(ov(r, x) for kk in ('first', 'lowerPlain', 'lowerHard') for x in pg[kk])]
+    for k in ('first', 'lowerPlain', 'lowerHard'): pg[k] = [r for r in pg[k] if r not in a.get('remove', [])]
+    if 'synRegexes' in a:
+        pat = re.compile(pg['word'], re.I); nf = a.get('notFormVerses', {})
+        pg['synRegexes'] = a['synRegexes']; pg['notFormVerses'] = nf
+        pg['synonyms'] = {lab: [f'{b} {c}:{v}' for b, c, v, t in allv if re.search(rx, t, re.I) and not pat.search(t) and f'{b} {c}:{v}' not in nf] for lab, rx in a['synRegexes'].items()}
+        srt = lambda rows: sorted(rows, key=key)
+        pg['first'] += a.get('first', [])
+        if pg['q'] in CROSS:
+            pg['lowerPlain'] = a.get('plainTop', []) + srt(pg['lowerPlain'] + a.get('plain', [])); pg['lowerHard'] = a.get('hardTop', []) + srt(pg['lowerHard'] + a.get('hard', []))
+        else:
+            pg['lowerPlain'] = a.get('plainTop', []) + [r for r in pg['lowerPlain'] if r not in a.get('plainTop', [])] + srt(a.get('plain', [])) + a.get('plainLow', []); pg['lowerHard'] += srt(a.get('hard', []))
+    else:
+        pg['synonyms'] = a['synonyms']
+        pg['first'] = a.get('firstTop', []) + pg['first'] + a.get('first', []); pg['lowerPlain'] += a.get('plain', []); pg['lowerHard'] += a.get('hard', [])
+    pg['off'].update(a.get('off', {}))
+    pg['last'] = a.get('lastFirst', []) + pg['last'] + a.get('lastEnd', [])
+out['synonymsStatus'] = "Counted on every word page. `being hurt` (harm, injure, wound), `grief` and `grieving` (sorrow, mourn), `depression` and `depressed` (despair, a crushed spirit, heaviness) were read and placed on 2026-12-30 and are verified by the theological critic (round 7), as were `suicide` and `suicidal` ('kill himself'). `not good enough` is a sentence with no verse of its own and has no synonym list."
 out['note'] = out['note'].replace('PROPOSED order; the rule is his.', 'The rule, the verses kept off, and the order are all approved by him: see approvals.')
+# What stands in rows 22 to 25, the last rows seen on a page of more than 25 rows (critic, round 7c). Within a group the order is free.
+WIDEN = {'worthless': {'1 Samuel 30:22': '1 Samuel 30:22-24', '2 Samuel 6:22': '2 Samuel 6:21-22', 'James 1:26': 'James 1:26-27'}}
+HARDFIRST = {'worthless': ['1 Samuel 10:27', 'James 1:26-27', '1 Samuel 30:22-24', '2 Samuel 6:21-22'],
+             'divorced': ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Jeremiah 3:1', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22', 'Numbers 30:9', 'Jeremiah 3:8', 'Leviticus 21:7', 'Leviticus 21:14'],
+             'divorce': ['Deuteronomy 24:1-4', 'Isaiah 50:1', 'Deuteronomy 22:13-19', 'Jeremiah 3:1', 'Ezra 10:2-3', 'Ezra 10:18-19', 'Ezekiel 44:22', 'Jeremiah 3:8', 'Leviticus 21:7', 'Leviticus 21:14']}
+SWAP = {'grief': ('2 Samuel 19:2', 'Matthew 26:36-38'), 'grieving': ('2 Samuel 19:2', 'Matthew 26:36-38')}
+for pg in out['pages']:
+    q = pg['q']
+    for k in ('first', 'lowerPlain', 'lowerHard'): pg[k] = [WIDEN.get(q, {}).get(r, r) for r in pg[k]]
+    if q in HARDFIRST:
+        hf = HARDFIRST[q]
+        if q == 'divorced': pg['last'].remove('Numbers 30:9'); pg['lowerHard'].append('Numbers 30:9')
+        assert all(r in pg['lowerHard'] for r in hf), (q, [r for r in hf if r not in pg['lowerHard']])
+        pg['lowerHard'] = hf + [r for r in pg['lowerHard'] if r not in hf]
+    if q in SWAP:
+        a_, b_ = SWAP[q]; i, j = pg['first'].index(a_), pg['first'].index(b_); pg['first'][i], pg['first'][j] = b_, a_
+    if q == 'worthless': pg.setdefault('notes', {}).update({'1 Samuel 30:22-24': "David overrules the 'worthless fellows': all share alike", '2 Samuel 6:21-22': "row 25, the last one seen: 'the LORD, who chose me'"})
+    if q == 'divorced': pg.setdefault('notes', {}).update({'Numbers 30:9': "row 25, the last one seen, and the lowest row in view: neutral, her word stands. Jesse's note was 'lowest priority on Numbers but still include'; with 25 rows shown, the rows below it (Jeremiah 3:8, Leviticus 21:7, 21:14, Deuteronomy 22:28-29) are out of sight (critic, round 7c)",
+        'Leviticus 21:7': 'past row 25: it sets a divorced woman beside a prostitute', 'Deuteronomy 22:28-29': "past row 25. Counted because 'put her away' is this text's phrase for divorce (Deuteronomy 22:19, Matthew 1:19); the build thread's reader refused it, the critic upheld it (round 7c); named to Jesse"})
+    if q == 'divorce': pg.setdefault('notes', {}).update({'Leviticus 21:7': 'last of the hard rows: it sets a divorced woman beside a prostitute', 'Deuteronomy 22:28-29': "near last, seen on this page; Leviticus 22:13 follows as the final row; named to Jesse"})
+# How each page ends (critic, round 7b): the last row is the last thing a hurting person reads.
+# Only on pages of 25 rows or fewer: the build shows the first 25 rows, so on a longer page a move to the list's end would hide the passage.
+END = {'divorce': ('Leviticus 22:13', 'the divorced daughter is received home and fed')}
+CLOSE = {'raped': 'Psalms 10:17-18', 'miscarriage': 'Psalms 56:8', 'stillbirth': 'Psalms 56:8'}
+for pg in out['pages']:
+    if pg['q'] in END:
+        r, why = END[pg['q']]; assert any(r in pg[k] for k in ('first', 'lowerPlain', 'lowerHard', 'last')), (pg['q'], r)
+        for k in ('first', 'lowerPlain', 'lowerHard', 'last'): pg[k] = [x for x in pg[k] if x != r]
+        pg['last'].append(r); pg.setdefault('notes', {})[r] = f"the page's last row (critic, round 7b): {why}"
+    if pg['q'] in CLOSE:
+        assert CLOSE[pg['q']] in pg['lead']; pg['close'] = CLOSE[pg['q']]
+        pg['closeWhy'] = "No verse that prints the word makes a sound ending, so this chosen passage is shown a second time as the page's close (critic, round 7b). It keeps its place among the chosen passages too."
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

@@ -31,9 +31,19 @@ for pg in wp['pages']:
     for r in holders:
         if not any(ov(r, s) for s in shown) and r not in pg['off']: problems.append(f'{q}: {r} holds the word and is neither shown nor in off')
         if r in pg['off'] and any(ov(r, s) for s in shown): problems.append(f'{q}: {r} is in off but lies inside a shown passage')
-    for r in pg['off']:
-        if r not in holders: problems.append(f'{q}: {r} is in off but does not hold the word')
     syn = [v for vs in pg.get('synonyms', {}).values() if isinstance(vs, list) for v in vs]
+    for r in pg['off']:
+        if r not in holders and r not in syn: problems.append(f'{q}: {r} is in off but holds neither the word nor a counted synonym')
+        if any(ov(r, s) for s in shown): problems.append(f'{q}: {r} is in off but lies inside a shown passage')
+    if 'synRegexes' in pg:  # the synonym list must be every verse that prints a counted form
+        nf = pg.get('notFormVerses', {}); rx = re.compile('|'.join(pg['synRegexes'].values()), re.I)
+        want = [f'{b} {ch}:{v}' for b, ch, v, t in verses if rx.search(t) and not pat.search(t)]
+        for r in want:
+            if r not in syn and r not in nf: problems.append(f'{q}: {r} prints a counted synonym and is neither listed nor set aside with a reason')
+        for r in nf:
+            if r not in want: problems.append(f'{q}: {r} is set aside but prints no counted synonym')
+        for r in syn:
+            if r not in want: problems.append(f'{q}: {r} is listed as a synonym verse but prints none')
     for v in syn:
         if not text(v): problems.append(f'{q}: synonym verse {v} does not open')
         if not any(ov(v, s) for s in shown) and v not in pg['off']: problems.append(f'{q}: synonym verse {v} is neither shown nor in off')
@@ -50,5 +60,11 @@ for pg in wp['pages']:
     print(f"===== {q}: {len(holders)} verses hold the word; lead {len(pg['lead'])} passages; after the lead {len(after)} passages (theme {len(pg['themeFollow'])}, first {len(pg['first'])}, lower {len(pg['lowerPlain']) + len(pg['lowerHard'])}, last {len(pg['last'])}); off {len(pg['off'])}")
     print(f"  shown by the word rule though barred for the family's sentence searches ({len(hit)}): {', '.join(hit) or 'none'}")
     print(f"  today's rows that do not hold the word and do not follow ({len(notword)}): {', '.join(notword) or 'none'}")
+print('\nHow each page ends (the build shows the first 25 rows; on a shorter page the last row is the end):')
+for pg in wp['pages']:
+    rows = pg['themeFollow'] + pg['first'] + pg['lowerPlain'] + pg['lowerHard'] + pg['last']
+    if 'close' in pg and pg['close'] not in pg['lead']: problems.append(f"{pg['q']}: the close {pg['close']} is not one of the chosen passages")
+    allrows = pg['lead'] + rows
+    print(f"  {pg['q']} ({len(allrows)} rows): " + (f"row 25 is {allrows[24]}; hard rows in view: {[r for r in allrows[:25] if r in pg['lowerHard']]}" if len(allrows) > 25 else f"{pg['close']} (a chosen passage, shown again as the close)" if 'close' in pg else allrows[-1]))
 print(f'\nVerses holding a word, all word pages: {total}\nProblems: {len(problems)}')
 for p in problems: print('  ' + p)

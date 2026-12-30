@@ -3,41 +3,59 @@
  "words": {
   "suicide": {
    "page": "A",
-   "follows": "nothing",
-   "why": "No verse prints the word. The only near wording is the accounts of men who killed themselves (Saul, Ahithophel, Zimri, Judas), which are barred for this family as harm of the kind Jesse keeps off."
+   "follows": "a word page (word-pages.json): the chosen passages of page A, then Acts 16:27-31",
+   "why": "No verse prints the word; 'kill himself' is the plain equivalent (critic, round 7). John 8:22 is kept off; the completed deaths stay barred."
   },
   "suicidal": {
    "page": "A",
-   "follows": "nothing",
-   "why": "As for `suicide`."
+   "follows": "a word page (word-pages.json): the chosen passages of page A, then Acts 16:27-31",
+   "why": "No verse prints the word; 'kill himself' is the plain equivalent (critic, round 7). John 8:22 is kept off; the completed deaths stay barred."
   },
   "overdose": {
    "page": "K4",
    "follows": "nothing",
-   "why": "No verse prints the word and this text has no word for it."
+   "why": "No verse prints the word and this text has no word for it.",
+   "verified": "theological critic, round 7"
   },
   "cancer": {
    "page": "L1",
    "follows": "nothing",
-   "why": "No verse prints the word. 2 Timothy 2:17 has 'gangrene' as a picture of false teaching, which is not the illness."
+   "why": "No verse prints the word. 2 Timothy 2:17 has 'gangrene' as a picture of false teaching, which is not the illness.",
+   "verified": "theological critic, round 7"
   },
   "hospice": {
    "page": "L4",
    "follows": "nothing",
-   "why": "No verse prints the word and this text has no word for it."
+   "why": "No verse prints the word and this text has no word for it.",
+   "verified": "theological critic, round 7"
   },
   "widower": {
    "page": "P2",
    "follows": "nothing",
-   "why": "No verse prints the word. 'Widow' is a different person and has its own word study."
+   "why": "No verse prints the word. 'Widow' is a different person and has its own word study.",
+   "verified": "theological critic, round 7"
   },
   "depression": {
    "page": "A",
-   "follows": "PENDING the critic: 'despair' proposed as the very similar synonym (Psalm 42:6-8, 42:11, 43:5; 2 Corinthians 4:8-9; 1 Samuel 27:1; Ecclesiastes 2:20)"
+   "follows": "a word page (word-pages.json): the chosen passages of page A, then every verse that prints 'despair', 'a crushed spirit' or 'heaviness' of spirit or heart",
+   "why": "No verse prints the word; these are the forms this text uses for the condition. With the theological critic, round 7."
   },
   "depressed": {
    "page": "A",
-   "follows": "PENDING the critic, as for `depression`"
+   "follows": "a word page (word-pages.json): the chosen passages of page A, then every verse that prints 'despair', 'a crushed spirit' or 'heaviness' of spirit or heart",
+   "why": "No verse prints the word; these are the forms this text uses for the condition. With the theological critic, round 7."
+  },
+  "relapse": {
+   "page": "K3",
+   "follows": "nothing",
+   "why": "No verse prints the word. 'Backsliding' in this text is a nation turning from God, and 'returns to his vomit' (Proverbs 26:11, 2 Peter 2:22) is an insult, not a name for the thing.",
+   "verified": "theological critic, round 7c"
+  },
+  "alcoholism": {
+   "page": "K1",
+   "follows": "a word page (word-pages.json): the chosen passages of K1, then the verses that print drunkenness, drunken with wine or binges, and addicted, given or enslaved to wine",
+   "why": "No verse prints the word; these are this text's words for the condition.",
+   "verified": "theological critic, round 7c"
   }
  }
 }

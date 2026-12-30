@@ -133,3 +133,58 @@ Material: `critic-round6-material.md` (the drafts as they stood before this roun
 | still to come | harm, injure, wound and sorrow, mourn ARE very similar synonyms his rule requires; keep off with Jeremiah 30:12: Jeremiah 30:15, 15:18, Micah 1:9, Nahum 3:19; John 16:20-22 for "sorrow" | advice | For the next pass |
 
 The reader has not re-read these pages after the changes were applied.
+
+The round-6 changes were seen in built form in round 7 (item 6 there): confirmed.
+
+## Round 7 (2026-12-30): similar words on `being hurt`, `grief`, `grieving`; `depression`; six words no verse prints
+
+Material: `critic-round7-material.md`. One blocker (how `depression` ended), taken.
+
+| Item | Finding | Severity | Outcome |
+|---|---|---|---|
+| How pages end | `being hurt` ended on a killing, `grief` on "pine away in your iniquities", `depression` on "comforters, but I found none" | blocker (`depression`), change | Taken, then revised in 7c when the 25-row view became known |
+| `grief` / `grieving` | each must count the other's word | change | Taken: the two pages hold the same rows |
+| `being hurt` | "unharmed" missed (Daniel 3:25, 1 Samuel 24:19); Acts 27:10, 27:21 count; Exodus 21:22-25, Leviticus 24:19-20, Judges 15:3, 1 Samuel 25:34 to hard; Acts 18:9-10; Zechariah 13:4-6; Psalms 71:12-14; Proverbs 31:12 hard | change, optional | All taken |
+| Job 34:6, Proverbs 20:30 | off, confirmed (the second is a proverb of the kind "being beaten"; to be told to Jesse) | ruling | Off |
+| Jeremiah 30:14, 1 Samuel 26:21, 1 Kings 20:37 | hard, not off; 1 Peter 2:24 stays one verse | ruling | As placed |
+| `grief` rows | Genesis 42:38, 44:29, 44:31 hard; Ecclesiastes 7:2-4 top of hard; 2 Corinthians 7:8-11 one row hard; Luke 8:52-55; 1 Chronicles 4:9-10 counted; Philippians 2:25-28; Psalms 30:10-12; Nehemiah 8:9-11; Isaiah 54:5-6; three rows to `first` | change, optional | All taken |
+| Jeremiah 20:18 | off, confirmed (closes a curse on the day of his birth) | ruling | Off |
+| `depression` | forms too narrow: add overwhelmed (spirit, heart), a heart weighed down, a heavy heart, crushes or breaks the spirit; Proverbs 17:22 hard | change | Taken |
+| `suicide`, `suicidal` | "kill himself" is the plain equivalent: Acts 16:27-31 follows; John 8:22 off | change | Taken: two new word pages |
+| `overdose`, `cancer`, `hospice`, `widower` | nothing follows | verified | |
+| `divorced` | Isaiah 54:5-6 first row of `first`; `i have no hope`: Ephesians before 1 Thessalonians | change | Taken |
+
+## Round 7b: the built forms
+
+Material: `critic-round7b-material.md`. No blocker on the rebuilt pages; four blockers on OLDER pages' endings, which the reader had not judged before (his miss, his words).
+
+| Item | Finding | Severity | Outcome |
+|---|---|---|---|
+| `worthless`, `giving up`, `divorced` endings | move a sound passage to the final row | blocker / change | Reversed in 7c: these pages are longer than 25 rows |
+| `raped`, `miscarriage`, `stillbirth` | no follower makes a sound ending: show one chosen passage a second time as the close (Psalms 10:17-18; Psalms 56:8) | blocker | Taken: `close` key |
+| `divorce` | Leviticus 22:13 as the final row | change | Taken |
+| Completed suicides | must be in `off` with the true reason (harm), not "does not print the words" | change (record) | Taken: seven verses in `off` on `suicide`, to be told to Jesse |
+| Psalms 102:1 | count it: 102:1-2 in `first` | change | Taken |
+| Psalms 142:3-7, 61:2-3 | wider | optional | Taken |
+| Nine widened or merged rows | | verified | |
+
+## Round 7c: the first 25 rows, and the build thread's reader
+
+Material: `critic-round7c-material.md`. New fact from the build thread: a page shows its first 25 rows. Two blockers, both taken.
+
+| Item | Finding | Severity | Outcome |
+|---|---|---|---|
+| End-moves on pages over 25 rows | undoing them was right | verified | |
+| The 25-row limit itself | Jesse asked for every verse; most rows of the long pages are never seen. His decision, or the build needs a "show more" | change | Put to the build thread and named to Jesse |
+| Rows 22 to 25 | `giving up`: Isaiah 43:5-7, Hosea 11:8-9, Ephesians 5:2, Galatians 2:20. `worthless`: 1 Samuel 10:27, James 1:26-27, 1 Samuel 30:22-24, 2 Samuel 6:21-22. `divorced`: order given, row 25 Numbers 30:9. `depression`: Psalms 43:5 closes `first`, row 25 Proverbs 25:20. `being hurt`: Luke 6:9. `grief`: Matthew 26:36-38 in view | change, optional | All taken |
+| `giving up` | "gave himself up" missed: Galatians 2:20, Ephesians 5:2 (`first`), 5:25 (plain), 4:19, 1 Kings 14:16 (hard); Acts 25:11 to hard | change | Taken |
+| John 19:30, Mark 15:37 | the build reader wanted them in view: refused; hard, past 25 | ruling | As placed |
+| `miscarriage`: Hosea 9:13-14; `stillbirth`: Psalms 58:6-8 | OFF, reversing round 5 (the build reader asked the same): a prayer for miscarriages; a curse with a stillborn child as its picture. Stretches Jesse's ground; name them to him | blocker | Taken: off |
+| Exodus 23:23-26; Ecclesiastes 6:3-5 | shown, hard | verified | |
+| `raped`: Isaiah 13:16, Zechariah 14:1-3 | stay, with the close | verified | |
+| Leviticus 21:7, 21:14 | past 25 on `divorced`; last of the hard on `divorce` | change | Taken |
+| Deuteronomy 22:28-29 | the build reader's refusal not upheld: counted, near last; name it to Jesse | ruling | As placed |
+| `alcoholism` | add Ephesians 5:18-20 (top of `first`), 1 Peter 4:3, 1 Timothy 3:8, Titus 1:7, 2:3; Luke 21:34-36 top of plain | change | Taken: new word page |
+| `relapse` | nothing follows | verified | |
+
+The reader has not seen the pages after the 7c changes were applied. Each change is his own prescription; `check-word-pages.txt` (Problems: 0) lists what stands at row 25 of each page.
