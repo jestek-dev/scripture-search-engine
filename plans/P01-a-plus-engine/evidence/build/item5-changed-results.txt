@@ -1,6 +1,6 @@
 # Changed results
 
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 1da81399. 1696 searches compared, 471 changed; 469 keys registered, 469 with a page in the new database.
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 017b2b74. 1695 searches compared, 471 changed; 469 keys registered, 469 with a page in the new database.
 
 | Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
 |---|---|---|---|---|---|---|
@@ -50,10 +50,10 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 1da81399. 169
 | dont repay evil for evil | yes | passages | 1 | 25 to 5 | Romans 12:19-21; Matthew 5:38-39; Lamentations 3:64-66 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | never repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
 | what does the bible say about repaying evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
-| the wicked get away with it | yes | passages | 1 | 25 to 4 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13 |
-| why do bad people get away with everything | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13 |
-| why do bad people get away with it | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13 |
-| why do evil people get away with it | yes | passages | 1 | 25 to 4 | Proverbs 20:30; Exodus 33:4; Jeremiah 48:9 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13 |
+| the wicked get away with it | yes | passages | 1 | 25 to 4 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why do bad people get away with everything | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why do bad people get away with it | yes | passages | 1 | 25 to 4 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
+| why do evil people get away with it | yes | passages | 1 | 25 to 4 | Proverbs 20:30; Exodus 33:4; Jeremiah 48:9 | Psalms 73:12-20; Psalms 37:35-36; Habakkuk 1:13-14 |
 | prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
 | the prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
 | parable of the prodigal son | yes | passages | 1 | 25 to 1 | Numbers 24:15; Numbers 24:3; Ezekiel 17:2 | Luke 15:11-32 |
@@ -84,8 +84,8 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 1da81399. 169
 | why did jesus have to die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
 | why did jesus die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
 | why did jesus die for us | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
-| why does god allow evil | yes | passages | 1 | 25 to 4 | 2 Timothy 2:9; 1 Samuel 12:25; Exodus 21:13 | Habakkuk 1:13; Genesis 50:20; Romans 8:18-21 |
-| why does god let evil happen | yes | passages | 1 | 25 to 4 | Ecclesiastes 9:2; 2 Timothy 2:9; 1 Samuel 12:25 | Habakkuk 1:13; Genesis 50:20; Romans 8:18-21 |
+| why does god allow evil | yes | passages | 1 | 25 to 4 | 2 Timothy 2:9; 1 Samuel 12:25; Exodus 21:13 | Habakkuk 1:13-14; Genesis 50:20; Romans 8:18-21 |
+| why does god let evil happen | yes | passages | 1 | 25 to 4 | Ecclesiastes 9:2; 2 Timothy 2:9; 1 Samuel 12:25 | Habakkuk 1:13-14; Genesis 50:20; Romans 8:18-21 |
 | do i need to be good enough for god | yes | passages | 1 | 25 to 4 | 1 John 3:17; Philippians 4:18; Isaiah 40:16 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
 | am i good enough for god | yes | passages | 1 | 25 to 4 | Isaiah 40:16; Nehemiah 5:19; 1 Timothy 4:4 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
 | am i good enough for heaven | yes | passages | 1 | 25 to 4 | Matthew 13:24; Isaiah 30:14; Galatians 1:8 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
@@ -114,9 +114,9 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 1da81399. 169
 | god give me strength | yes | passages | 1 | 25 to 4 | Psalms 43:2; Psalms 59:9; Psalms 29:11 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
 | i need strength | yes | passages | 1 | 25 to 4 | Isaiah 58:11; Acts 27:34; 2 Corinthians 12:9 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
 | i need strength today | yes | passages | 1 | 25 to 4 | Isaiah 58:11; Acts 27:34; 2 Corinthians 12:9 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
-| being a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-29; Colossians 3:19; 1 Peter 3:7 |
-| how to be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-29; Colossians 3:19; 1 Peter 3:7 |
-| how can i be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-29; Colossians 3:19; 1 Peter 3:7 |
+| being a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
+| how to be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
+| how can i be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
 | want to die | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
 | i want to die | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
 | i wish i was dead | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
@@ -461,10 +461,10 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer 1da81399. 169
 | eye for an eye | yes | passages | 1 | 25 to 6 | Matthew 5:38; Exodus 21:24; Job 7:8 | Matthew 5:38-42; Romans 12:17-21; Leviticus 19:18 |
 | eye for eye | yes | passages | 1 | 25 to 6 | Exodus 21:24; Leviticus 24:20; Deuteronomy 19:21 | Matthew 5:38-42; Romans 12:17-21; Leviticus 19:18 |
 | hopeless | yes | passages | 1 | 5 to 30 | Psalms 22:15; Acts 28:21; Psalms 42:5 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
-| giving up | yes | passages | 1 | 25 to 68 | Job 11:20; Psalms 111:6; Luke 20:2 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| giving up | yes | passages | 1 | 25 to 79 | Job 11:20; Psalms 111:6; Luke 20:2 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
 | worthless | yes | passages | 1 | 25 to 40 | 1 Corinthians 3:20; 2 Samuel 6:22; Zechariah 11:17 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
 | not good enough | yes | passages | 1 | 25 to 8 | Isaiah 30:14; Nehemiah 5:5; Mark 3:27 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
-| being hurt | yes | passages | 1 | 25 to 148 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | Psalms 34:18; Psalms 147:3; Psalms 56:8 |
+| being hurt | yes | passages | 1 | 25 to 147 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | Psalms 34:18; Psalms 147:3; Psalms 56:8 |
 | divorced | yes | passages | 1 | 25 to 29 | Mark 10:12; Leviticus 21:7; Matthew 19:9 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
 | divorce | yes | passages | 1 | 25 to 23 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
 | grief | yes | passages | 1 | 25 to 236 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |

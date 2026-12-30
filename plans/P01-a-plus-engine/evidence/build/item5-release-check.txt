@@ -1,6 +1,6 @@
 # Item 5: the release check on a full source build (line 5.2)
 
-Work branch at 2a90a36 (data) with engine 0.15.0. `node eval/scripts/checkReleaseDatabase.mjs pipeline/output/content.db`, exit 0. sha256 4702564f0633f07e0ca7483afea42b1781a6b35ce8e52bd3dbfd1a3b6a50e660.
+Work branch at 43f37db (data) with engine 0.15.0. `node eval/scripts/checkReleaseDatabase.mjs pipeline/output/content.db`, exit 0. sha256 f5741e28e98474aab7a252271cf11a3d8e1515567b8a6a50397192a09bc219dd.
 
 # Admission Report
 
@@ -13,15 +13,15 @@ Rejected by 2 required gate(s): G2-determinism, G8-noise-probes
 | G1-provenance - Provenance | PASS pass | 24 source manifest(s); every checksum names a retrievable file; 1 acknowledged unarchived rolling source(s): openbible-sections (NEEDS-JESSE §1.8) | doctrinal review record present for all 24 source(s), no orphans (0 flags) |
 | G1b-reachability - Source reachability | N/A not-applicable | network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves |
 | G2-determinism - Determinism | FAIL fail | 6 case(s) replayed identically | ordering snapshot or its approval is not consistent with this run |
-| G3-golden - Golden regression | WARN warn | 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, resurrection-bodily-john, supremacy-of-christ-hebrews1, tsk-named-phrase-label) | 532 corpus fixture(s) hold; 14 pending — PENDING FIXTURES NOW PASSING, promote to active
-| G4-collision - Concept collision | PASS pass | 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 1548 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 concept(s) carry an explicit bare-word decision (285 admitted, 241 skipped) |
+| G3-golden - Golden regression | WARN warn | 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, resurrection-bodily-john, supremacy-of-christ-hebrews1, tsk-named-phrase-label) | 532 corpus fixture(s) hold; 14 pending — PENDING FIXTURES NOW PASSING, promote to active: assurance-forgiveness-query | Pending fixture status: 13 of 14 still failing | all 289 concept(s) are demonstrated by an active anchor assertion |
+| G4-collision - Concept collision | PASS pass | 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 1558 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 concept(s) carry an explicit bare-word decision (285 admitted, 241 skipped) |
 | G5-distinctiveness - Distinctiveness floor | PASS pass | 95651 term(s) across 3275 verse(s); 84.9% of candidate terms rejected as insufficiently distinctive (PMI < 2) |
 | G6-signal-budgets - Signal budgets | PASS pass | reviewed-constants mirror matches the engine: chipDisplayMinPoints, exactPhraseFullAuthorityWords, passageTermChipDisplayFloor, passageTermPmiHalfSaturation, soleEvidenceMaxPoints | caps + ordering + tokenizer proven on arbitrary inputs: 8 properties x 150 runs, seed 20260820; weak cap stays below one exact phrase |
 | G7-correlation - Source correlation | PASS pass | 2 lineage group(s) declared and budgeted together: nave+torrey; openbible-xrefs+tsk+tsk-text |
 | G8-noise-probes - Noise probes | FAIL fail | 5 probe(s) degraded versus baseline (5 finding(s)); 3 baseline approval issue(s) |
 | G9-saturation - Saturation | PASS pass | Profiles moved 0.2833 when the corpus doubled (threshold 0.02) — this source is still paying for itself |
 | G10-size - Size budgets | PASS pass | 1 descriptor(s) within budget: 168.9 MiB of 176 MiB total, and every table within its own |
-| G11-latency - Latency | PASS pass | p95 56.2ms within 150ms |
+| G11-latency - Latency | PASS pass | p95 55.4ms within 150ms |
 | G12-battery - Pastoral battery | PASS pass | 84 active, 268 judged row(s), 271 provisional (judged + harmful) | rank metrics: nDCG@10 0.888636, MRR@10 0.849146, good-or-better@3 0.926877, recall@50 0.990947 over 506 scoreable quer(ies) (84 excluded, IDCG=0); thresholds: none set, 12 null (measured and reported — no threshold — baseline not yet established); acceptance: spelling.noSilentEmpty not-applicable — thresholds unset (6 misspelling quer(ies), 0 bare-empty); references.grammarCoverage not-applicable — thresholds unset (8/8 ref row(s) resolve, 4/4 pinned label(s) match) |
 | G13-harm-register - Harm register | PASS pass | 96 registered entries, 469 searches and 150 negatives hold at every position of each page |
 
@@ -176,7 +176,7 @@ Graded gains (linear 0-1-2-3, human judgments only) over the battery plus the go
 Required gates make the run reject; optional advisory gates are explicitly allowed to be unavailable and never count as a pass.
 - **G1b-reachability** - network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
 
-(node:27522) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:31170) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 gauntlet exit code 1, not used; the checker decides
 ## Release database checker — eval/.runs/battery-report.json
@@ -187,37 +187,16 @@ run verdict: REJECT
 G1-provenance: pass — 24 source manifest(s); every checksum names a retrievable file; 1 acknowledged unarchived rolling source(s): openbible-sections (NEEDS-JESSE §1.8) | doctrinal review record present for all 24 source(s), no orphans (0 flags)
 G1b-reachability: not-applicable — network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
 G2-determinism: fail — 6 case(s) replayed identically | ordering snapshot or its approval is not consistent with this run
-G3-golden: warn — 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, resurrection-bodily-john, supremacy-of-christ-hebrews1, tsk-named-phrase-label) | 532 corpus fixture(s) hold; 14 pending — PENDING FIXTURES NOW PASSING, promote to active: assurance-forgiveness-qu
-G4-collision: pass — 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 1548 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 concept(s) carry an explicit bare-word decision (285 admitted, 241 skipped)
+G3-golden: warn — 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, resurrection-bodily-john, supremacy-of-christ-hebrews1, tsk-named-phrase-label) | 532 corpus fixture(s) hold; 14 pending — PENDING FIXTURES NOW PASSING, promote to active: assurance-forgiveness-query | Pending fixture status: 13 of 14 still failing | all 289 concept(s) are demonstrated by an active anchor assertion
+G4-collision: pass — 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 1558 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 concept(s) carry an explicit bare-word decision (285 admitted, 241 skipped)
 G5-distinctiveness: pass — 95651 term(s) across 3275 verse(s); 84.9% of candidate terms rejected as insufficiently distinctive (PMI < 2)
 G6-signal-budgets: pass — reviewed-constants mirror matches the engine: chipDisplayMinPoints, exactPhraseFullAuthorityWords, passageTermChipDisplayFloor, passageTermPmiHalfSaturation, soleEvidenceMaxPoints | caps + ordering + tokenizer proven on arbitrary inputs: 8 properties x 150 runs, seed 20260820; weak cap stays below one exact phrase
 G7-correlation: pass — 2 lineage group(s) declared and budgeted together: nave+torrey; openbible-xrefs+tsk+tsk-text
 G8-noise-probes: fail — 5 probe(s) degraded versus baseline (5 finding(s)); 3 baseline approval issue(s)
 G9-saturation: pass — Profiles moved 0.2833 when the corpus doubled (threshold 0.02) — this source is still paying for itself
 G10-size: pass — 1 descriptor(s) within budget: 168.9 MiB of 176 MiB total, and every table within its own
-G11-latency: pass — p95 56.2ms within 150ms
+G11-latency: pass — p95 55.4ms within 150ms
 G13-harm-register: pass — 96 registered entries, 469 searches and 150 negatives hold at every position of each page
 
 G12-battery: pass (required), G13-harm-register: pass — checker green
-release database accepted: 4702564f0633f07e0ca7483afea42b1781a6b35ce8e52bd3dbfd1a3b6a50e660
-
-## What the build says of the pages (line 2.9: the importer refused nothing)
-
-word page: crisis-t3: 4 verses hold the word (an eye for an eye, eye for an eye, eye for eye); 4 shown, 0 left off
-word page: crisis-w-hopeless: 0 verses hold the word (hopeless), 24 more hold a similar word (no hope, without hope, hope is lost, hope was lost, despair, despaired, hope of the poor perish, hope of the wicked will perish, hope of the godless man will perish, hope perishes, destroy the hope, plucked my hope up, hope will not be cut off, hope of the godless when he is cut off, hope that we would be saved was now taken away); 23 shown, 1 left off
-word page: crisis-w-giving-up: 42 verses hold the word (giving up, give up, gives up, give them up, can i give you up, give me up, gave up, given up, give israel up, gave them up, gave himself up, gave themselves up), 64 more hold a similar word (lose heart, faint, faints, fainted, fainting, faint hearted, discourage, discouraged, weary in doing); 65 shown, 41 left off
-word page: crisis-w-worthless: 16 verses hold the word (worthless), 19 more hold a similar word (useless, uselessness, unprofitable, profitable for nothing, good for nothing, of no value, of little value, of little worth, worth nothing, futile); 33 shown, 2 left off
-word page: crisis-w-being-hurt: 26 verses hold the word (being hurt, hurt, hurts, hurting), 141 more hold a similar word (bruise, bruises, bruised, bruising, harm, harmed, harming, unharmed, injures, injured, injury, injuries, wound, wounds, wounded, wounding); 149 shown, 18 left off
-word page: crisis-w-divorced: 19 verses hold the word (divorced, divorce, divorces), 9 more hold a similar word (put her away, puts away his wife, put away all the wives, put away their wives, her who is put away, she is cast off); 28 shown, 0 left off
-word page: crisis-w-divorce: 19 verses hold the word (divorce, divorced, divorces), 9 more hold a similar word (put her away, puts away his wife, put away all the wives, put away their wives, her who is put away, she is cast off); 28 shown, 0 left off
-word page: crisis-w-grief: 73 verses hold the word (grief, grieve, grieves, grieved, grieving), 194 more hold a similar word (sorrow, sorrows, sorrowful, sorrowing, mourn, mourns, mourned, mourning, mourner, mourners, mournfully); 249 shown, 18 left off
-word page: crisis-w-grieving: 73 verses hold the word (grieving, grieve, grieves, grieved, grief), 194 more hold a similar word (sorrow, sorrows, sorrowful, sorrowing, mourn, mourns, mourned, mourning, mourner, mourners, mournfully); 249 shown, 18 left off
-word page: crisis-w-addiction: 1 verses hold the word (addiction, addicted), 2 more hold a similar word (enslaved to much wine, given to wine); 3 shown, 0 left off
-word page: crisis-w-raped: 2 verses hold the word (raped), 7 more hold a similar word (ravished, forces her, forced her, forced his sister); 8 shown, 1 left off
-word page: crisis-w-miscarriage: 3 verses hold the word (miscarriage, miscarry, miscarrying), 3 more hold a similar word (cast their young, untimely birth, born at the wrong time); 4 shown, 2 left off
-word page: crisis-w-stillbirth: 2 verses hold the word (stillbirth, stillborn), 2 more hold a similar word (untimely birth, born at the wrong time); 2 shown, 2 left off
-word page: crisis-w-depression: 0 verses hold the word (depression), 57 more hold a similar word (despair, despaired, crushed spirit, crushes the spirit, breaks the spirit, heaviness, heavy heart, mans heart weighs it down, overwhelm, overwhelmed, overwhelming, bowed down); 31 shown, 26 left off; set aside as another word: bow down in 25 verses; set aside as another word: bows down in 3 verses
-word page: crisis-w-depressed: 0 verses hold the word (depressed), 57 more hold a similar word (despair, despaired, crushed spirit, crushes the spirit, breaks the spirit, heaviness, heavy heart, mans heart weighs it down, overwhelm, overwhelmed, overwhelming, bowed down); 31 shown, 26 left off; set aside as another word: bow down in 25 verses; set aside as another word: bows down in 3 verses
-word page: crisis-w-alcoholism: 0 verses hold the word (alcoholism), 33 more hold a similar word (drunkard, drunkards, drunkenness, drunken with wine, drunken binges, stay long at the wine, follow strong drink, mighty to drink wine, reel with wine, fill ourselves with strong drink, drunk in the night, drink and to be drunken, led astray by them, addicted to much wine, given to wine, enslaved to much wine, not a drinker); 31 shown, 2 left off
-word page: crisis-w-suicide: 0 verses hold the word (suicide), 9 more hold a similar word (kill himself, hanged himself, fell on his sword, took his sword and fell on it, burned the kings house over him); 1 shown, 8 left off
-word page: crisis-w-suicidal: 0 verses hold the word (suicidal), 9 more hold a similar word (kill himself, hanged himself, fell on his sword, took his sword and fell on it, burned the kings house over him); 1 shown, 8 left off
+release database accepted: f5741e28e98474aab7a252271cf11a3d8e1515567b8a6a50397192a09bc219dd
