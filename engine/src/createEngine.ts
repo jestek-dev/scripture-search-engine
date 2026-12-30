@@ -186,7 +186,7 @@ export async function createEngine(
   // Presence-AND-ROWS probed (0.13.0/QR-6): schema v7 ships curated_aliases
   // EMPTY, and 0.13.0 over such an artifact must behave exactly as 0.12.0
   // did. Rebuilding without alias rows IS the rollback.
-  const aliasShape = await conceptRepository.curatedAliasShape();
+  const aliasShape = await conceptRepository.curatedAliasShape(Number(meta.schemaVersion) >= 10);
   // Presence-AND-ROWS probed (0.14.0/CO-3 PR 2): a v7-shaped artifact has no
   // pericopes table and 0.14.0 over it must behave exactly as 0.13.0 did —
   // the probe IS the rollback story, mirroring the alias precedent.
@@ -268,8 +268,9 @@ export async function createEngine(
     readonly corrections: readonly SpellingCorrection[];
   }> {
     const rows = await aliasRowsFor(query);
-    return rows.some((row) => row.page !== undefined)
-      ? { results: await pageResults(rows), corrections: [] }
+    const page = rows.filter((row) => row.page !== undefined);
+    return page.length > 0
+      ? { results: await pageResults(page), corrections: [] }
       : discover(query, true, rows);
   }
 

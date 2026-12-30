@@ -148,8 +148,9 @@ catch it:
   - **`score` states that order and nothing else** (…3, 2, 1). Do not compare it
     with another search's scores, set a minimum score, or show it as a strength.
   - **A page can be short, and that is the answer.** Do not pad it with results
-    from another call. It can also be longer than the default 25 rows: raise
-    `rankOptions.limit` to show all of it.
+    from another call. It can also be longer than the default 25 rows: the first
+    row's `score` is the page's full length, and a higher `rankOptions.limit`
+    shows all of it.
 
   Such a row's reason reads `Chosen for this search`; show its source line as you
   do for any reason. In a merged row, a verse shown only so that its neighbor

@@ -1045,24 +1045,28 @@ export class ConceptRepository {
    * 0.12.0 did.
    *
    * The table's own definition says whether it has the page columns (0.15.0),
-   * so the probe costs no further statement. A table that has them is never
-   * given up on: an error there is thrown, because an engine that opened
-   * without its pages would answer those searches with word matches and say
-   * nothing about it.
+   * so the probe costs no further statement. An artifact whose schema has
+   * pages (`mayHoldPages`) is never given up on: an error here is thrown, and
+   * so is a table that cannot hold them, because an engine that opened without
+   * its pages would answer those searches with word matches and say nothing
+   * about it. Only a database with no alias table at all still opens, as it
+   * always has; the release check refuses to publish one.
    */
-  async curatedAliasShape(): Promise<CuratedAliasShape> {
-    let pages = false;
+  async curatedAliasShape(mayHoldPages: boolean): Promise<CuratedAliasShape> {
     try {
       const table = await this.database.execute(
         "SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'curated_aliases'",
       );
       if (table.rows.length === 0) return 'none';
-      pages = /\banswer_mode\b/.test(str(table.rows[0]!, 'sql'));
+      const pages = /\banswer_mode\b/.test(str(table.rows[0]!, 'sql'));
+      if (mayHoldPages && !pages) {
+        throw new Error('content.db states a schema with whole-search pages, but curated_aliases cannot hold them. Rebuild the artifact.');
+      }
       const rows = await this.database.execute('SELECT 1 AS present FROM curated_aliases LIMIT 1');
       if (rows.rows.length === 0) return 'none';
       return pages ? 'pages' : 'hymns';
     } catch (error) {
-      if (pages) throw error;
+      if (mayHoldPages) throw error;
       return 'none';
     }
   }

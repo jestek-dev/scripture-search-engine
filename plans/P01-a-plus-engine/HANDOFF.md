@@ -7,14 +7,16 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | IN PROGRESS (round 3 with its critic, 0f4b469) |
-| 3. The page paths in the engine | High | IN PROGRESS (round 1 with its critic) |
+| 2. Schema 10: page rows | High | IN PROGRESS (round 3 not passed; round 4 with its critic) |
+| 3. The page paths in the engine | High | IN PROGRESS (round 1 not passed; round 2 with its critic) |
 | 4. The release database decides | High | NOT STARTED |
 | 5. The rows | High | NOT STARTED |
 | 6. The fetch, and release preparation | High | NOT STARTED |
 | Final sweep | | NOT STARTED |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.4b (five lead pages), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey), 6.5 (sign, merge, mint, tag). 2.7 and 3.7 were answered by his approval.
+
+**Waiting on Jesse:** a fourth test change (F1 below), asked by decision card on 2026-12-29 at 21:21 Eastern. Until he answers, `sweep/test/megaSweepWorkflow.test.ts` "reports the terminus precondition met and J43 numbers unmet" fails on this branch, and nothing about it is changed.
 
 **Continuation prompt:** "Resume the build of P01 rev 5 (Release A) in jestek-dev/scripture-search-engine on branch claude/project-thread-vfila3 with the critic-loop-implementation skill. Read plans/P01-a-plus-engine/PLAN.md (with its intent sheet and the minors table M1 to M8, which bind the builder) and this whole log before doing anything, check the branch tip against the last entry, and continue from its next step."
 
@@ -110,3 +112,21 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **Builder's choices:** the page's reason has no `locator`, because it would print "approved <date>, page <id>" to people; the page columns are detected from the table's own definition, so opening costs no further statement; an error on a schema-10 alias table is thrown, because an engine without its pages would answer those searches with word matches and say nothing; a theme's reason shows on a follower too.
 - **Correction to the entry above and to the plan's count:** the single word on page DS stands in Judges 20:5 and Isaiah 13:16, not Zechariah 14:2 (found by the P02 thread, checked here). The golden searches missing from the audit set are 21 once the reference fixtures are read, as the plan says.
 - **P02 asks Jesse** about the single crisis words, sentences with no page and what counts as a word, together with its pages. Not to be asked again from here.
+
+### 2026-12-29 22:45 Eastern: Item 2 round 3 and Item 3 round 1, both NOT PASS; fixes ready for Item 2 round 4 and Item 3 round 2
+
+**Item 2** (critic ae8cee78fc3979351, Opus, commit reviewed 6c68307; scores: plan 10, intent 9, correctness 7, security 10, evidence 9, strength 10; E5 to E12 closed). Review: `evidence/build/reviews/item2.md`.
+- **E13 (major, regular forms such as `cried` or `sinning` were missed in silence): fixed.** `plainBases` undoes a regular ending by the spelling rules (doubled letter, `y` to `i`, `ie` to `y`, a dropped `e`). On the real text: `cry` finds cries, cried, crying; `die` finds died, dying, dies; `marry` finds married, marries, marrying. An irregular form (`wept`, `lost`, `children`) is still for the readers, and the guide names some. The build now prints the forms each word page used.
+- **E14 (minor, unrelated words joined): fixed.** The rules no longer join `mad` and `made`, `wine` and `win`, `fire` and `firs`. Where the search's own stem joins two words (`scar`, `scared`), `notForms: {word: reason}` says so; the lint compares it with the approved page.
+- **E15 (minor, five weakenings no test noticed): fixed.** Each weakening was made on purpose and a test failed.
+- **E16 (minor, a form with only part of the phrase): fixed.** A form must carry every significant word of a key, or give a reason.
+- **S8: taken.** `not good enough` is a sentence, so the first batch has four word pages and five verses left off, all five Jesse's own choice.
+- **P02's nine drafts, tried again on the real text:** no form missing on any of them.
+
+**Item 3** (critic a98a452b6b3544d5c, Opus, commit reviewed b9d92f8; scores: plan 7, intent 10, correctness 7, security 10, evidence 7, strength 7). No wrong page, lost row, leak or false reason found. Review: `evidence/build/reviews/item3.md`.
+- **F1 (major, the new version turns a sweep test red): OPEN, Jesse's.** The test expects the committed database descriptor to have the engine's version. It cannot between this change and the release, which the descriptor's dated `stale` block says. The plan allows three named test changes "and no other change to a test", so the test is untouched and Jesse has a card. The coordinator suggested going ahead unless a rule forbids it; this one does.
+- **F2 (major, one failed statement at opening switched every page off in silence): fixed.** On schema 10 an error in either opening statement is thrown, and so is an alias table that cannot hold pages. **One part contested:** a schema-10 database with no alias table at all still opens, because the existing test `eval/test/hymn-aliases.test.ts` "a DROPPED table" requires it. Gate G13 fails such a database, and Item 4's release check will refuse to publish it.
+- **F3 (major, two paths and a rule with no test): fixed.** Tests for a key that ends in a number, a theme held but not named for that passage, a theme's passage of another range, a page longer than 25 rows, an app's own budgets. Each was confirmed by breaking the code.
+- **F4 (minor): fixed** in the changelog and the plan of record.
+- **S2 and S3: taken** (the consumer guide says the first score is the page's full length; a hymn row beside page rows cannot break a page). **S1** is Jesse's wording and stays.
+- **For P02:** page L2 of its second batch has 11 passages and the limit is 10.

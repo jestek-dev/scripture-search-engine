@@ -37,8 +37,8 @@ version cannot ship.
   is cut to `rankOptions.limit` from the end, and it never carries
   `corrections`.
 - **On a page, `score` restates the order**: 1 for the last row, one more for
-  each row before it. It is not the sum of the reasons' points, and a merged
-  row's score is not the maximum of its members'. Everywhere else `score` is as
+  each row before it. It is not the sum of the reasons' points. Each
+  verse of a merged row carries its row's number. Everywhere else `score` is as
   it was.
 - **New reason label `Chosen for this search`** (family `concept_anchor`,
   source `standard-curation`), beside the theme's own reason where the page
@@ -49,7 +49,7 @@ version cannot ship.
   search with no page returns what 0.14.0 returned.
 - **Schema acceptance is now v1–v10.** v10 adds the page columns to
   `curated_aliases`. Over v9 and older every alias row is a hymn. An error while
-  reading a v10 alias table is thrown by `createEngine` rather than read as "no
+  opening a v10 artifact's alias table is thrown by `createEngine` rather than read as "no
   aliases": an engine that opened without its pages would answer those searches
   with word matches and say nothing.
 

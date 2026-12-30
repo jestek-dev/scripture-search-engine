@@ -23,6 +23,9 @@ import { openCorpus } from '../src/nodeSqlitePort.js';
 const ONLY = "how should i treat my neighbor's dog";
 const MIXED = 'a page of the other cases';
 const WORD = 'worthless';
+const NUMBER = 'no hope at 45';
+const THEMES = 'a page of two themes';
+const LONG = 'a page longer than the limit';
 const CURATED = 'Project curation under the connection standard';
 
 let directory: string;
@@ -84,6 +87,17 @@ beforeAll(async () => {
     ['Psalms 34:18', { theme_concept: 'god-of-all-comfort' }],
     ['Psalms 119:36-37', { locator: 'worthless' }],
   ]);
+  writePage(db, NUMBER, 'only', [['Psalms 34:18', maintainer()]]);
+  // Two themes named on one page, and the first passage held by both of them.
+  writePage(db, THEMES, 'only', [
+    ['2 Corinthians 1:3-4', maintainer({ theme_concept: 'god-of-all-comfort' })],
+    ['Romans 12:19-21', maintainer({ theme_concept: 'vengeance' })],
+    // Wider than the theme's own passage, so the theme does not vouch for it.
+    ['Romans 12:17-21', maintainer({ theme_concept: 'vengeance' })],
+  ]);
+  db.prepare("INSERT INTO concept_anchors(concept_id, start_verse_id, end_verse_id, source_id, weight, locator) VALUES ('vengeance', ?, ?, 'editorial', 1, NULL)")
+    .run(comfort.start_verse_id, comfort.end_verse_id);
+  writePage(db, LONG, 'only', Array.from({ length: 30 }, (_, index): [string, Row] => [`Psalms 119:${index * 2 + 1}`, maintainer()]));
   const { start_verse_id: s, end_verse_id: e } = at('Psalms 34:18');
   db.exec("DELETE FROM concept_anchors WHERE concept_id = 'god-of-all-comfort' AND start_verse_id = " + s);
   db.prepare("INSERT INTO concept_anchors(concept_id, start_verse_id, end_verse_id, source_id, weight, locator) VALUES ('god-of-all-comfort', ?, ?, 'editorial', 0.5, NULL)").run(s, e);
@@ -148,6 +162,31 @@ describe('a page of chosen passages', () => {
         }
       }
     }
+  });
+
+  it('answers a key that ends in a number, which is no reference', async () => {
+    expect(order((await search(NUMBER)).results)).toEqual([['Psalms 34:18', 1]]);
+  });
+
+  it('names for a passage only the theme named with it, and only for that very passage', async () => {
+    const labels = (await search(THEMES)).results.map((row) => row.reasons.map((reason) => reason.label));
+    expect(labels).toEqual([
+      ['Theme: God of all comfort', 'Chosen for this search'], ['Theme: Vengeance', 'Chosen for this search'], ['Chosen for this search'],
+    ]);
+  });
+
+  it('is kept to the budgets the app set', async () => {
+    const { families } = DEFAULT_BUDGETS;
+    const low = await createEngine(openCorpus(pagesPath), {
+      rankOptions: { budgets: { ...DEFAULT_BUDGETS, families: { ...families, concept_anchor: { ...families.concept_anchor, maxPoints: 7 } } } },
+    });
+    expect((await search(NUMBER, low)).results.map((row) => row.reasons.map((reason) => reason.points))).toEqual([[7]]);
+    await low.close();
+  });
+
+  it('is 25 rows long at most by default, and its first score says how long it is', async () => {
+    const { results } = await search(LONG);
+    expect(order(results)).toEqual(Array.from({ length: 25 }, (_, index) => [`Psalms 119:${index * 2 + 1}`, 30 - index]));
   });
 
   it('is cut to the limit from the end', async () => {
@@ -261,11 +300,22 @@ describe('the database underneath', () => {
     await nine.close(); await ten.close();
   });
 
-  it('is refused, not half used, when its page rows cannot be read', async () => {
+  it('is refused when it states schema 10 and its alias table cannot hold a page', async () => {
+    const path = join(directory, 'damaged.db');
+    copyFileSync(pagesPath, path);
+    const db = new DatabaseSync(path);
+    db.exec('ALTER TABLE curated_aliases RENAME COLUMN answer_mode TO other');
+    db.close();
+    const port = openCorpus(path);
+    await expect(createEngine(port)).rejects.toThrow(/cannot hold them\. Rebuild/);
+    await port.close();
+  });
+
+  it.each([/FROM curated_aliases/, /name = 'curated_aliases'/])('is refused, not half used, when %s cannot be read at opening', async (statement) => {
     const inner = openCorpus(pagesPath);
     const broken: ContentQueryPort = {
       execute: async (query, params) => {
-        if (/FROM curated_aliases/.test(query)) throw new Error('disk I/O error');
+        if (statement.test(query)) throw new Error('disk I/O error');
         return inner.execute(query, params);
       },
       close: () => inner.close(),
