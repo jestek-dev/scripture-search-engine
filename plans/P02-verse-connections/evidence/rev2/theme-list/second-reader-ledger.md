@@ -42,3 +42,47 @@ Final file after round 2: `theme-pages.json` sha256 efea40535a3c730e16aef9604b26
 To name to Jesse: Jeremiah 8:3 off `family`; 1 Timothy 2:12 shown, hard, on `exercise`; Deuteronomy 21:18-21 shown on `gluttony`.
 
 Not read by the critic: all 700 or so verses printing "called" (the `calling` list is a chosen list found by pattern); the build and the guard check themselves; what the left-alone searches show today.
+
+## Round 3 (2026-12-30): `parents`, `wrath`, the candidate `youth`, the word states, the names. No blocker; 17 majors; all applied.
+
+New since round 2: the single-word pages `parents` (PR1) and `wrath` (WR1), which the critic had asked for; a sixth theme
+candidate `youth` with page YT1 (not agreed by Jesse; his ruling); `word-states.txt` (a state for each of the 132 everyday
+words); `names.txt` (names people know passages by, proposed for P01's alias layer).
+
+| Part | Verdict as drafted | Majors | Done |
+|---|---|---|---|
+| `parents` | pass once changed | "Children, obey your parents" must not be the first row after the lead; the count missed verses naming one person's father and mother | Ephesians 6:1-3 then Colossians 3:20-21 are the last two rows of the first group; thirteen verses added (Proverbs 4:3-5 first; six plain; six hard, 1 Timothy 1:9 alone) |
+| `wrath` | pass once changed | do not open on 1 Thessalonians 5:9-10 (alone it tells every reader they are safe; it stands in a held subject) | opens on Ephesians 2:3-5; 1 Thessalonians 5:9-10 fourth, after John 3:36 |
+| `youth` | recommend to Jesse; page not pass | Titus 2:6-8 misread (7-8 are to Titus); Ecclesiastes 12:1 second | Titus off; Ecclesiastes 12:1 seventh; Matthew 11:28-30 and Proverbs 3:5-6 added; 1 John 2:14 |
+| word states | pass once changed | `bullying` (Matthew 5:10-12, Romans 12:17-21 off), `sickness` (John 11:3-4 off), `dying` (2 Corinthians 5:6-8 off; L6's passages), `bitterness` (Job 10:1 off; 1 Samuel 1:10-18), `gods plan` (Ephesians 1:11 off; Jeremiah 29:10-14 whole, last), `war` (Matthew 24:6 off), `teenagers` (Lamentations 3:27 off), `dating` (2 Corinthians 6:14-15 fourth; Psalm 37:4-5 off), `pastors` (1 Timothy 5:17-20; Hebrews 13:17 after 1 Peter 5:1-4) | all applied, with the 22 minors |
+| names | pass once changed | `light of the world` is Jesus' own words (John 8:12); names that are also subjects (`creation`, `passover`, `born again`) must not replace a theme; accounts that need a guard note | applied; twenty missing names added; eight more end-times names held; Judas and the two Tamars left out on purpose |
+
+Minors on `parents`: Proverbs 22:6 leaves the lead (a proverb, not a promise); Psalm 27:10 before the commandment. The critic
+confirmed the written guard exception for Exodus 20:12 ("a page on parents without the fifth commandment would be false by
+silence") and that nothing on the page goes off (Zechariah 13:3 hard).
+
+The critic confirmed my nine judgement calls: no new theme for racism, dating, gentleness, modesty, homeless; `inspiration`;
+`drugs` joins K1 and is never answered through "sorcery"; remarriage joins J6; `adultery` is not a held subject; the anchor
+for `hearing gods voice`; `wine` with no side taken; Jeremiah 29:11, Philippians 4:12-13, Mark 16:15. It reordered the queue
+of fixed pages to draw up when the reading starts: `bullying`, `church hurt`, `enemies`, `am i cursed`, `sickness`.
+
+## Round 3b (2026-12-30): what I added while applying. Round 3 PASSES once two one-line fixes are made; both made.
+
+| Finding | Severity | Done |
+|---|---|---|
+| `dying`: the passage column still held the old set (Romans 14:8 must not reach someone who may be suicidal) | major | replaced by page L6's own list, read from `crisis-rows-2/pages-amended.json` |
+| `raising of lazarus`: Luke 16:19-31 is not a parallel; a grieving person would meet the rich man in torment | major | parallel removed; note rewritten |
+| `bitterness` ends on Ruth 1:20-21; `heaven` ends on 2 Corinthians 5:6-8 | minor | list ends on 1 Samuel 1:10-18; 2 Corinthians 5:6-8 not chosen for `heaven` |
+| `lots wife` parallel Luke 17:32-33; `miraculous catch of fish` note; guard note on `absalom`, `still small voice`, `sodom and gomorrah` | minor | applied |
+
+`parents` (92 rows, read through once), `wrath` and YT1: PASS as built. The critic allowed the fixes and minors to be applied
+without another round provided the three checks pass; after applying: build Problems: 0, check-word-states Problems: 0,
+check-names Problems: 0.
+
+To name to Jesse: the `youth` candidate (his ruling); on `parents`, "Children, obey your parents" is shown after the other
+safe rows and the death-penalty laws are shown low, with Isaiah 49:15-16 as the last row.
+
+Not read by the critic: the 561 `wrath` rows again (it relied on round 2 for the rows shared with `anger`); each named account
+through (ranges were checked by first words, last words and the next verse); about half of the starting passages in the
+database (judged from knowledge of the passage); which passages each existing theme file holds; what any search shows today;
+the three check scripts.

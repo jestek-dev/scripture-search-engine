@@ -52,6 +52,16 @@
 - **pages:** FP1, FP2, FP3
 - **status:** listed, not shipped by wording. Crisis is true because a harmed child may type its words; those searches stay on page D2
 
+### Youth (`youth`)
+
+- **covers:** what the Bible says to the young themselves: remembering God while young, an example in spite of youth, keeping one's way pure, God's call and presence for a young person, mercy for the sins of youth
+- **doesNotCover:** raising children (parenting keeps that); a child's duty to parents (family-and-honoring-parents); a young person in crisis (the crisis pages answer those searches and are not changed)
+- **rulesOut:** 'bear the yoke in his youth' (Lamentations 3:27) or 'be subject to the elder' (1 Peter 5:5) handed alone to a young person who is being harmed; youth treated as a fault; Ecclesiastes 12:1 or 11:9 given alone to a depressed young person; the 'rod' proverbs
+- **neighbours:** parenting, family-and-honoring-parents, wisdom-from-god, pastoral-sexual-purity, discipleship
+- **crisis:** True
+- **pages:** YT1
+- **status:** CANDIDATE, not agreed. If agreed: listed, not shipped by wording, like the five. Crisis is true because a young person in trouble may type its words; the page carries the guards. The critical reader (round 3): recommend it; a small theme and not urgent
+
 ## Pages (a listed search shows these passages)
 
 ### AN1. My anger: what to do with it
@@ -246,6 +256,55 @@ Searches: `the gospel`; `what is the gospel`; `the gospel of jesus christ`; `the
 8. **Ephesians 2:8-9** (by grace, through faith, not of works) for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.
 9. **Romans 10:9-10** (the response: confess and believe) that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.
 10. **Luke 24:46-47** (the risen Jesus' own summary, to be preached to all nations) He said to them, “Thus it is written, and thus it was necessary for the Christ to suffer and to rise from the dead the third day, and that repentance and remission of sins should be preached in his name to all the nations, beginning at Jerusalem.
+
+### PR1. Parents (the single word)
+
+Theme: family-and-honoring-parents
+
+Searches: `parents`
+
+1. **Ephesians 6:4** (opens on the parent's duty, as a single verse: the most likely reader is a parent, and a harmed child who types the word does not meet 'obey' first (critic, round 1 and 2)) You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+2. **Deuteronomy 6:5-7** (what parents are to pass on) You shall love the LORD your God with all your heart, with all your soul, and with all your might. These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.
+3. **Psalms 103:13** ('Like a father has compassion on his children, so the LORD has compassion on those who fear him') Like a father has compassion on his children, so the LORD has compassion on those who fear him.
+4. **Psalms 127:3** (children as a gift) Behold, children are a heritage of the LORD. The fruit of the womb is his reward.
+5. **Psalms 27:10** (for the one whose parents have failed them: 'When my father and my mother forsake me, then the LORD will take me up') When my father and my mother forsake me, then the LORD will take me up.
+6. **Exodus 20:12** (the commandment, for the son or daughter; sixth, after the parent's duty and after Psalm 27:10 (critic, round 3: a page on parents without the fifth commandment would be false by silence)) “Honor your father and your mother, that your days may be long in the land which the LORD your God gives you.
+7. **Proverbs 23:22-25** (honour for a father and a mother when they are old) Listen to your father who gave you life, and don’t despise your mother when she is old. Buy the truth, and don’t sell it. Get wisdom, discipline, and understanding. The father of the righteous has great joy. Whoever fathers a wise child delights in him. Let your father and your mother be glad! Let her who bore you rejoice!
+8. **Isaiah 49:15-16** ('these may forget, yet I will not forget you'; moved to the page's last row) “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.
+
+### WR1. Wrath (the single word)
+
+Theme: divine-judgment and slow-to-anger (existing themes; no new theme)
+
+Searches: `wrath`
+
+1. **Ephesians 2:3-5** (opens the page: one row names wrath honestly ('children of wrath') and answers it ('But God, being rich in mercy')) We also all once lived among them in the lusts of our flesh, doing the desires of the flesh and of the mind, and were by nature children of wrath, even as the rest. But God, being rich in mercy, for his great love with which he loved us, even when we were dead through our trespasses, made us alive together with Christ—by grace you have been saved—
+2. **Romans 1:18** (God's wrath is real and is against sin) For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men who suppress the truth in unrighteousness,
+3. **John 3:36** (the Son, and the wrath that remains without him; the promise comes first in the verse itself) One who believes in the Son has eternal life, but one who disobeys the Son won’t see life, but the wrath of God remains on him.”
+4. **1 Thessalonians 5:9-10** (fourth, straight after John 3:36, so a fearful reader gets the answer at once. Not first (critic, round 3): alone it tells every reader they are safe, Paul's 'us' is believers, and it stands in a passage on the day of the Lord, a subject on hold) For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
+5. **Psalms 103:8-9** ('slow to anger ... neither will he stay angry forever') The LORD is merciful and gracious, slow to anger, and abundant in loving kindness. He will not always accuse; neither will he stay angry forever.
+6. **Nahum 1:2-3** ('The LORD is slow to anger, and great in power, and will by no means leave the guilty unpunished') The LORD is a jealous God and avenges. The LORD avenges and is full of wrath. The LORD takes vengeance on his adversaries, and he maintains wrath against his enemies. The LORD is slow to anger, and great in power, and will by no means leave the guilty unpunished. The LORD has his way in the whirlwind and in the storm, and the clouds are the dust of his feet.
+7. **Romans 12:17-21** ('give place to God's wrath': vengeance is not ours) Repay no one evil for evil. Respect what is honorable in the sight of all men. If it is possible, as much as it is up to you, be at peace with all men. Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.” Therefore “If your enemy is hungry, feed him. If he is thirsty, give him a drink; for in doing so, you …
+8. **James 1:19-20** (a person's wrath: 'the anger of man doesn't produce the righteousness of God') So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God.
+9. **Proverbs 15:1** ('A gentle answer turns away wrath') A gentle answer turns away wrath, but a harsh word stirs up anger.
+10. **Romans 5:8-9** (the page's last row: 'we will be saved from God's wrath through him') But God commends his own love toward us, in that while we were yet sinners, Christ died for us. Much more then, being now justified by his blood, we will be saved from God’s wrath through him.
+
+### YT1. For young people (candidate theme)
+
+Theme: youth
+
+Searches: `teenagers`; `teenager`; `teens`; `verses for teens`; `verses for teenagers`; `young people`; `verses for young people`
+
+1. **1 Timothy 4:12** ('Let no man despise your youth; but be an example to those who believe') Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.
+2. **Jeremiah 1:6-8** ('Don't say, I am a child ... for I am with you') Then I said, “Ah, Lord GOD! Behold, I don’t know how to speak; for I am a child.” But the LORD said to me, “Don’t say, ‘I am a child;’ for you must go to whomever I send you, and you must say whatever I command you. Don’t be afraid because of them, for I am with you to rescue you,” says the LORD.
+3. **Psalms 71:5** ('you are my hope, Lord GOD, my confidence from my youth') For you are my hope, Lord GOD, my confidence from my youth.
+4. **Matthew 11:28-30** (for a young person in trouble: 'Come to me, all you who labor and are heavily burdened') “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+5. **Proverbs 3:5-6** (spoken to a son: 'Trust in the LORD with all your heart') Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.
+6. **Psalms 119:9-11** ('How can a young man keep his way pure? By living according to your word') How can a young man keep his way pure? By living according to your word. With my whole heart I have sought you. Don’t let me wander from your commandments. I have hidden your word in my heart, that I might not sin against you.
+7. **Ecclesiastes 12:1** ('Remember also your Creator in the days of your youth'; seventh, not second: it ends 'I have no pleasure in them', which lands as despair on a depressed teenager (critic, round 3)) Remember also your Creator in the days of your youth, before the evil days come, and the years draw near, when you will say, “I have no pleasure in them;”
+8. **2 Timothy 2:22** ('Flee from youthful lusts; but pursue righteousness, faith, love, and peace') Flee from youthful lusts; but pursue righteousness, faith, love, and peace with those who call on the Lord out of a pure heart.
+9. **1 John 2:14** ('young men, because you are strong, and the word of God remains in you') I have written to you, fathers, because you know him who is from the beginning. I have written to you, young men, because you are strong, and the word of God remains in you, and you have overcome the evil one.
+10. **Psalms 25:7** (mercy: 'Don't remember the sins of my youth ... Remember me according to your loving kindness') Don’t remember the sins of my youth, nor my transgressions. Remember me according to your loving kindness, for your goodness’ sake, LORD.
 
 ## Single-word pages (chosen passages, then every verse that prints the word)
 
@@ -766,6 +825,114 @@ Chosen passages: page GO1. Counted: Good News (this translation's word for gospe
 
 - Acts 20:24: But these things don’t count; nor do I hold my life dear to myself, so that I may finish my race with joy, and the ministry which I received from the Lord Jesus, to fully testify to the Good News of the grace of God.
 
+### `parents`
+
+Chosen passages: page PR1 (with Isaiah 49:15-16 moved to the last row). Counted: parents; and one person's father and mother named together (the Bible's own way of saying parents), by a pattern and by a hand-read list for the verses the pattern does not catch. Bare `father` and `mother` alone are not counted (about 1,500 verses, mostly other senses). Left out on purpose: the half-sister laws, 'mother's father', Job 17:14, Isaiah 49:23, Matthew 12:50, Ezekiel 16:45. Rows: 92.
+
+- Drawn up because the critic (theme list, rounds 1 and 2) asked for `parents` first among the everyday words: a harmed child may type it, and today it leads with 'Children, obey your parents'.
+- 'Children, obey your parents' is shown, by the word rule, as the last two rows of the first group: Ephesians 6:1-3, then Colossians 3:20-21, so that the pair ends on the father's half (critic, round 3: the child-abuse guard bars this teaching from guarded searches, and a harmed child who types the bare word should not meet it as the first row after the lead; it is sound teaching, so it is not put among the hard rows).
+- The laws that put a child to death for striking or cursing a parent, and the proverbs of the same kind, are hard; Deuteronomy 21:18-21 is whole and lowest. Mark 7:9-13 and Matthew 15:3-6 head the hard rows: Jesus on caring for parents, quoting 'let him be put to death'.
+- Matthew 10:21, Mark 13:12 and Luke 21:16 (parents and children betraying one another) are hard; they belong to passages on the end times, a held subject, and the page takes no side.
+- 1 Timothy 1:9 is shown as the single verse: verse 10 opens on a subject on hold (critic, round 3). Genesis 28:7 ('Jacob obeyed his father and his mother') must not stand at row 25. The close on Isaiah 49:15-16 is needed: without it the page ends on Deuteronomy 21:18-21.
+- The hard rows of this page are laws that put a child to death. So the chosen passage Isaiah 49:15-16 ('these may forget, yet I will not forget you') is moved from its place to be the page's last row.
+
+**First (sound when read alone), 15:**
+
+- John 9:1-3: As he passed by, he saw a man blind from birth. His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents, but that the works of God might be revealed in him.
+- 2 Corinthians 12:14: Behold, this is the third time I am ready to come to you, and I will not be a burden to you; for I seek not your possessions, but you. For the children ought not to save up for the parents, but the parents for the children.
+- Proverbs 17:6: Children’s children are the crown of old men; the glory of children is their parents.
+- Proverbs 1:8-9: My son, listen to your father’s instruction, and don’t forsake your mother’s teaching; for they will be a garland to grace your head, and chains around your neck.
+- Proverbs 4:3-5: For I was a son to my father, tender and an only child in the sight of my mother. He taught me, and said to me: “Let your heart retain my words. Keep my commandments, and live. Get wisdom. Get understanding. Don’t forget, and don’t deviate from the words of my …
+- Proverbs 6:20-22: My son, keep your father’s commandment, and don’t forsake your mother’s teaching. Bind them continually on your heart. Tie them around your neck. When you walk, it will lead you. When you sleep, it will watch over you. When you awake, it will talk with you.
+- Leviticus 19:3: “‘Each one of you shall respect his mother and his father. You shall keep my Sabbaths. I am the LORD your God.
+- Deuteronomy 5:16: “Honor your father and your mother, as the LORD your God commanded you, that your days may be long and that it may go well with you in the land which the LORD your God gives you.
+- 1 Timothy 5:3-4: Honor widows who are widows indeed. But if any widow has children or grandchildren, let them learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God.
+- Hebrews 11:23: By faith Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child; and they were not afraid of the king’s commandment.
+- Ruth 2:11-12: Boaz answered her, “I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father, your mother, and the land of your birth, and have come to a people that you didn’t know before. May the …
+- Esther 2:7: He brought up Hadassah, that is, Esther, his uncle’s daughter; for she had neither father nor mother. The maiden was fair and beautiful; and when her father and mother were dead, Mordecai took her for his own daughter.
+- 1 Samuel 22:3: David went from there to Mizpeh of Moab; and he said to the king of Moab, “Please let my father and my mother come out to you, until I know what God will do for me.”
+- Ephesians 6:1-3: Children, obey your parents in the Lord, for this is right. “Honor your father and mother,” which is the first commandment with a promise: “that it may be well with you, and you may live long on the earth.”
+- Colossians 3:20-21: Children, obey your parents in all things, for this pleases the Lord. Fathers, don’t provoke your children, so that they won’t be discouraged.
+
+**Plain uses, 37:**
+
+Genesis 2:24; Luke 2:27; Luke 2:41; Genesis 28:7; Genesis 37:10; Leviticus 21:2; Leviticus 21:11; Numbers 6:7; Joshua 2:12-13; Joshua 2:18; Joshua 6:23; Judges 14:2-6; Judges 14:9; Judges 14:16; 2 Samuel 19:37; 1 Kings 19:20; 1 Kings 22:52; 2 Kings 3:2; Proverbs 10:1; Proverbs 15:20; Isaiah 8:4; Ezekiel 44:25; Matthew 19:5; Matthew 19:19; Matthew 19:29; Mark 5:40; Mark 10:7; Mark 10:19; Mark 10:29-30; Luke 2:48-49; Luke 8:51; Luke 8:56; Luke 18:20; Luke 18:29-30; John 6:42; John 9:18-23; Ephesians 5:31
+
+**Hard (lowest), 32:**
+
+Mark 7:9-13; Matthew 15:3-6; Exodus 21:15; Exodus 21:17; Leviticus 18:7; Leviticus 20:9; Deuteronomy 21:13; Deuteronomy 22:15; Deuteronomy 27:16; Deuteronomy 33:9; Psalms 109:14; Proverbs 19:26; Proverbs 20:20; Proverbs 28:24; Proverbs 30:11; Proverbs 30:17; Isaiah 45:10; Jeremiah 16:3; Jeremiah 16:7; Ezekiel 22:7; Micah 7:6; Zechariah 13:3; Matthew 10:21; Matthew 10:34-37; Mark 13:12; Luke 12:51-53; Luke 14:26-27; Luke 21:16; Romans 1:30; 1 Timothy 1:9; 2 Timothy 3:2; Deuteronomy 21:18-21
+
+**Last row (a chosen passage moved here):** Isaiah 49:15-16: “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.
+
+**Set aside (the word in another sense):** Ezekiel 16:3 (Jerusalem's parentage, a figure); Hebrews 7:3 (Melchizedek 'without father, without mother': a figure of his priesthood, not about parents)
+
+### `wrath`
+
+Chosen passages: page WR1 (with Romans 5:8-9 moved to the last row). Counted: anger, angry, angered, wrath, wrathful, fury, furious, rage, enraged, indignation, indignant, temper, tempered. Rows: 561.
+
+- About 300 of the verses are God's anger in judgment. They are word matches and are kept, in Bible order, in the lowest group.
+- The page ends on Romans 5:8-9: 'we will be saved from God's wrath through him'. It answers the long list above it.
+- Critic, round 1: Jonah 4:3 ('take, I beg you, my life from me') is not shown on this page; Jonah 4:1-2 and 4:4 are two plain rows, and Jonah 4:9-11 ('angry, even to death') is hard. Isaiah 54:7-10 is one row, so that 'in overflowing wrath I hid my face' is never read without 'my loving kindness will not depart from you'. Job 14:13 ('hide me in Sheol'), 2 Samuel 13:21 (David angry over Tamar and doing nothing), Genesis 34:7, Genesis 30:2 and Numbers 14:18 are hard. The imprecations are hard and none is kept off: the critic scanned every hard row and found no wish for death. Galatians 5:19-21 is hard; 5:22-23 is among the chosen passages. Psalm 103:8-9 stands at row 25.
+- Critic, round 2 (after reading all 350 hard rows in full): nothing goes off. Job 14:13-15 is one hard row in Bible order, never near the page's end: whole, it is a hope of being remembered by God ('You would call, and I would answer you'). Zechariah 8:14-15 and Jeremiah 32:37-38 are plain, each shown with the promise that follows; Lamentations 5:21-22 and Nahum 1:6-7 are hard, each with the verse that answers it. Revelation 6:16, 2 Chronicles 36:16 and Lamentations 3:1 come near the kinds Jesse keeps off and stay, hard.
+- The single word `wrath`: its own chosen passages (God's wrath and its answer in Christ, then a person's wrath), followed by the rows of the anger word pages, which count wrath, anger, fury, indignation and rage. Rows that are among this page's chosen passages are not repeated; the chosen passages of the anger page that print a counted word stand at the head of the first group.
+- The chosen passage Romans 5:8-9 ('we will be saved from God's wrath through him') is the page's last row, as it is the last row of the anger pages.
+
+**First (sound when read alone), 41:**
+
+- Ephesians 4:26-27: “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and don’t give place to the devil.
+- Psalms 37:8: Cease from anger, and forsake wrath. Don’t fret; it leads only to evildoing.
+- Proverbs 16:32: One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.
+- Genesis 4:6-7: The LORD said to Cain, “Why are you angry? Why has the expression of your face fallen? If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.”
+- Ephesians 4:31-32: Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice. And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.
+- Proverbs 14:29: He who is slow to anger has great understanding, but he who has a quick temper displays folly.
+- Proverbs 19:11: The discretion of a man makes him slow to anger. It is his glory to overlook an offense.
+- Proverbs 29:11: A fool vents all of his anger, but a wise man brings himself under control.
+- Ecclesiastes 7:9: Don’t be hasty in your spirit to be angry, for anger rests in the bosom of fools.
+- Colossians 3:8: but now you must put them all away: anger, wrath, malice, slander, and shameful speaking out of your mouth.
+- Proverbs 15:18: A wrathful man stirs up contention, but one who is slow to anger appeases strife.
+- Proverbs 29:22: An angry man stirs up strife, and a wrathful man abounds in sin.
+- Proverbs 14:17: He who is quick to become angry will commit folly, and a crafty man is hated.
+- Proverbs 17:27: He who spares his words has knowledge. He who is even tempered is a man of understanding.
+- Proverbs 29:8: Mockers stir up a city, but wise men turn away anger.
+- Psalms 30:5: For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning.
+- Proverbs 30:33: For as the churning of milk produces butter, and the wringing of the nose produces blood, so the forcing of wrath produces strife.”
+- 1 Timothy 2:8: I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.
+- Ephesians 6:4: You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord.
+- Genesis 45:4-5: Joseph said to his brothers, “Come near to me, please.” They came near. He said, “I am Joseph, your brother, whom you sold into Egypt. Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.
+- Mark 3:4-5: He said to them, “Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?” But they were silent. When he had looked around at them with anger, being grieved at the hardening of their hearts, he said to the man, “Stretch out your ha …
+- Mark 10:13-16: They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them. But when Jesus saw it, he was moved with indignation and said to them, “Allow the little children to come to me! Don’t forbid them, fo …
+- Luke 15:28-32: But he was angry and would not go in. Therefore his father came out and begged him. But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with …
+- Psalms 138:7: Though I walk in the middle of trouble, you will revive me. You will stretch out your hand against the wrath of my enemies. Your right hand will save me.
+- Psalms 145:8: The LORD is gracious, merciful, slow to anger, and of great loving kindness.
+- Psalms 86:15: But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.
+- Exodus 34:6: The LORD passed by before him, and proclaimed, “The LORD! The LORD, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth,
+- Micah 7:18: Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness.
+- Isaiah 54:7-10: “For a small moment I have forsaken you, but I will gather you with great mercies. In overflowing wrath I hid my face from you for a moment, but with everlasting loving kindness I will have mercy on you,” says the LORD your Redeemer. “For this is like the wate …
+- Isaiah 57:15-19: For the high and lofty One who inhabits eternity, whose name is Holy, says: “I dwell in the high and holy place, with him also who is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite. For I will not c …
+- Isaiah 12:1: In that day you will say, “I will give thanks to you, the LORD; for though you were angry with me, your anger has turned away and you comfort me.
+- Hosea 14:4: “I will heal their waywardness. I will love them freely; for my anger is turned away from them.
+- Hosea 11:8-9: “How can I give you up, Ephraim? How can I hand you over, Israel? How can I make you like Admah? How can I make you like Zeboiim? My heart is turned within me, my compassion is aroused. I will not execute the fierceness of my anger. I will not return to destro …
+- Joel 2:13: Tear your heart and not your garments, and turn to the LORD, your God; for he is gracious and merciful, slow to anger, and abundant in loving kindness, and relents from sending calamity.
+- Nehemiah 9:17: and refused to obey. They weren’t mindful of your wonders that you did among them, but hardened their neck, and in their rebellion appointed a captain to return to their bondage. But you are a God ready to pardon, gracious and merciful, slow to anger, and abun …
+- Jeremiah 3:12: Go, and proclaim these words toward the north, and say, ‘Return, you backsliding Israel,’ says the LORD; ‘I will not look in anger on you, for I am merciful,’ says the LORD. ‘I will not keep anger forever.
+- Psalms 78:38: But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.
+- Psalms 85:2-3: You have forgiven the iniquity of your people. You have covered all their sin. Selah. You have taken away all your wrath. You have turned from the fierceness of your anger.
+- 1 Thessalonians 1:10: and to wait for his Son from heaven, whom he raised from the dead: Jesus, who delivers us from the wrath to come.
+- Habakkuk 3:2: LORD, I have heard of your fame. I stand in awe of your deeds, LORD. Renew your work in the middle of the years. In the middle of the years make it known. In wrath, you remember mercy.
+- Isaiah 48:9: For my name’s sake, I will defer my anger, and for my praise, I hold it back for you so that I don’t cut you off.
+
+**Plain uses, 164:**
+
+Nehemiah 5:6-7; Judges 8:3; Proverbs 24:17-18; Genesis 27:44-45; Genesis 4:5; Genesis 18:30; Genesis 18:32; Genesis 31:35; Genesis 31:36; Genesis 39:19; Genesis 40:2; Genesis 41:10; Genesis 44:18; Exodus 11:8; Exodus 16:20; Exodus 32:11-12; Exodus 32:19; Exodus 32:22; Leviticus 10:16; Numbers 16:15; Numbers 16:22; Numbers 22:27; Numbers 24:10; Numbers 31:14; Deuteronomy 13:17; Deuteronomy 19:6; Judges 6:39; Judges 9:30; 1 Samuel 11:6; 1 Samuel 15:11; 1 Samuel 17:28; 1 Samuel 18:8; 1 Samuel 20:7; 1 Samuel 20:34; 1 Samuel 29:4; 2 Samuel 3:8; 2 Samuel 11:20; 2 Samuel 12:5; 2 Samuel 19:42; 1 Kings 8:46; 1 Kings 20:43; 1 Kings 21:4; 2 Kings 5:11; 2 Kings 5:12; 2 Kings 13:19; 2 Kings 19:27; 2 Kings 19:28; 2 Chronicles 6:36; 2 Chronicles 12:7; 2 Chronicles 12:12; 2 Chronicles 16:10; 2 Chronicles 25:10; 2 Chronicles 26:19; 2 Chronicles 29:10; 2 Chronicles 30:8; 2 Chronicles 32:26; Ezra 7:23; Ezra 9:14; Nehemiah 4:1; Nehemiah 4:7; Esther 1:12; Esther 1:18; Esther 2:1; Esther 2:21; Esther 3:5; Esther 5:9; Esther 7:7; Esther 7:10; Job 18:4; Job 32:2; Job 32:3; Job 32:5; Job 36:18; Psalms 2:1; Psalms 6:1; Psalms 7:6; Psalms 27:9; Psalms 38:1; Psalms 46:6; Psalms 55:3; Psalms 60:1; Psalms 74:1; Psalms 76:10; Psalms 77:9; Psalms 79:5; Psalms 80:4; Psalms 85:4-5; Psalms 89:46; Psalms 106:23; Psalms 119:53; Psalms 124:3; Proverbs 11:4; Proverbs 14:35; Proverbs 16:14; Proverbs 19:3; Proverbs 19:12; Proverbs 19:19; Proverbs 20:2; Proverbs 21:14; Proverbs 22:8; Proverbs 22:24-25; Proverbs 25:23; Proverbs 27:4; Proverbs 29:9; Ecclesiastes 5:17; Song of Solomon 1:6; Isaiah 7:4; Isaiah 10:25; Isaiah 16:6; Isaiah 26:20; Isaiah 27:4; Isaiah 37:28; Isaiah 37:29; Isaiah 45:24; Isaiah 51:13; Isaiah 51:22; Isaiah 60:10; Isaiah 64:5; Isaiah 64:9; Jeremiah 10:24; Jeremiah 15:17; Jeremiah 18:20; Jeremiah 32:37-38; Jeremiah 37:15; Jeremiah 48:30; Daniel 9:16; Daniel 11:11; Daniel 11:20; Daniel 11:30; Daniel 11:44; Hosea 7:6; Hosea 7:16; Jonah 3:9; Jonah 4:1-2; Jonah 4:4; Micah 2:7; Micah 7:9; Habakkuk 3:8; Zephaniah 2:3; Zechariah 1:12; Zechariah 8:2; Zechariah 8:14-15; Matthew 5:21-24; Matthew 20:24; Matthew 21:15; Matthew 26:8; Mark 10:41; Mark 14:4; Luke 4:28; Luke 6:11; Luke 11:53; Luke 13:14; Luke 14:21; John 7:23; Acts 4:25; Acts 12:20; Acts 19:28; Acts 26:11; Romans 10:19; 2 Corinthians 7:11; 2 Corinthians 11:29; 2 Corinthians 12:20; Titus 1:7; Hebrews 11:27
+
+**Hard (lowest), 346:**
+
+Genesis 30:2; Genesis 34:7; Genesis 49:6-7; Exodus 4:14; Exodus 15:7; Exodus 22:24; Exodus 32:10; Leviticus 10:6; Leviticus 26:28; Numbers 1:53; Numbers 11:1; Numbers 11:10; Numbers 11:33; Numbers 12:9; Numbers 14:18; Numbers 16:46; Numbers 18:5; Numbers 22:22; Numbers 25:3; Numbers 25:4; Numbers 25:11; Numbers 32:10; Numbers 32:13; Numbers 32:14; Deuteronomy 1:34; Deuteronomy 1:37; Deuteronomy 3:26; Deuteronomy 4:21; Deuteronomy 4:25; Deuteronomy 6:15; Deuteronomy 7:4; Deuteronomy 9:7; Deuteronomy 9:8; Deuteronomy 9:18; Deuteronomy 9:19; Deuteronomy 9:20; Deuteronomy 9:22; Deuteronomy 11:17; Deuteronomy 29:20; Deuteronomy 29:23; Deuteronomy 29:24; Deuteronomy 29:27; Deuteronomy 29:28; Deuteronomy 31:17; Deuteronomy 31:29; Deuteronomy 32:16; Deuteronomy 32:21; Deuteronomy 32:22; Joshua 7:1; Joshua 7:26; Joshua 9:20; Joshua 22:18; Joshua 22:20; Joshua 23:16; Judges 2:12; Judges 2:14; Judges 2:20; Judges 3:8; Judges 10:7; Judges 14:19; Judges 18:25; 1 Samuel 20:30; 1 Samuel 28:18; 2 Samuel 6:7; 2 Samuel 13:21; 2 Samuel 22:8; 2 Samuel 24:1; 1 Kings 11:9; 1 Kings 14:9; 1 Kings 14:15; 1 Kings 15:30; 1 Kings 16:2; 1 Kings 16:7; 1 Kings 16:13; 1 Kings 16:26; 1 Kings 16:33; 1 Kings 21:22; 1 Kings 22:53; 2 Kings 3:27; 2 Kings 13:3; 2 Kings 17:11; 2 Kings 17:17; 2 Kings 17:18; 2 Kings 21:6; 2 Kings 21:15; 2 Kings 22:13; 2 Kings 22:17; 2 Kings 23:19; 2 Kings 23:26; 2 Kings 24:20; 1 Chronicles 13:10; 1 Chronicles 15:13; 1 Chronicles 27:24; 2 Chronicles 19:2; 2 Chronicles 19:10; 2 Chronicles 24:18; 2 Chronicles 25:15; 2 Chronicles 28:9; 2 Chronicles 28:11; 2 Chronicles 28:13; 2 Chronicles 28:25; 2 Chronicles 29:8; 2 Chronicles 32:25; 2 Chronicles 33:6; 2 Chronicles 34:21; 2 Chronicles 34:25; 2 Chronicles 36:16; Ezra 5:12; Ezra 8:22; Ezra 10:14; Nehemiah 13:18; Job 4:9; Job 9:5; Job 9:13; Job 10:17; Job 14:13-15; Job 16:9; Job 19:11; Job 19:29; Job 20:23; Job 20:28; Job 21:17; Job 21:20; Job 21:30; Job 35:15; Job 36:13; Job 40:11; Job 42:7; Psalms 2:5; Psalms 2:12; Psalms 7:11; Psalms 18:7; Psalms 21:9; Psalms 38:3; Psalms 56:7; Psalms 59:13; Psalms 69:24; Psalms 76:7; Psalms 78:21; Psalms 78:31; Psalms 78:49; Psalms 78:50; Psalms 78:58; Psalms 78:59; Psalms 78:62; Psalms 79:6; Psalms 88:7; Psalms 88:16; Psalms 89:38; Psalms 90:7; Psalms 90:9; Psalms 90:11; Psalms 95:11; Psalms 102:10; Psalms 106:29; Psalms 106:32; Psalms 106:40; Psalms 110:5; Proverbs 6:34; Proverbs 11:23; Proverbs 22:14; Ecclesiastes 5:6; Isaiah 5:25; Isaiah 9:12; Isaiah 9:17; Isaiah 9:19; Isaiah 9:21; Isaiah 10:4; Isaiah 10:5; Isaiah 10:6; Isaiah 13:3; Isaiah 13:5; Isaiah 13:9; Isaiah 13:13; Isaiah 14:6; Isaiah 28:21; Isaiah 30:27; Isaiah 30:30; Isaiah 34:2; Isaiah 42:25; Isaiah 47:6; Isaiah 51:17; Isaiah 51:20; Isaiah 59:18; Isaiah 63:3; Isaiah 63:5; Isaiah 63:6; Isaiah 66:14; Isaiah 66:15; Jeremiah 2:35; Jeremiah 3:5; Jeremiah 4:4; Jeremiah 4:8; Jeremiah 4:26; Jeremiah 6:11; Jeremiah 7:18; Jeremiah 7:19; Jeremiah 7:20; Jeremiah 7:29; Jeremiah 8:19; Jeremiah 10:10; Jeremiah 10:25; Jeremiah 11:17; Jeremiah 12:13; Jeremiah 15:14; Jeremiah 17:4; Jeremiah 18:23; Jeremiah 21:5; Jeremiah 21:12; Jeremiah 23:19; Jeremiah 23:20; Jeremiah 25:6; Jeremiah 25:7; Jeremiah 25:15; Jeremiah 25:37; Jeremiah 25:38; Jeremiah 30:23; Jeremiah 30:24; Jeremiah 32:29; Jeremiah 32:30; Jeremiah 32:31; Jeremiah 32:32; Jeremiah 33:5; Jeremiah 36:7; Jeremiah 42:18; Jeremiah 44:3; Jeremiah 44:6; Jeremiah 44:8; Jeremiah 49:37; Jeremiah 50:13; Jeremiah 50:25; Jeremiah 51:45; Jeremiah 52:3; Lamentations 1:12; Lamentations 2:1; Lamentations 2:2; Lamentations 2:3; Lamentations 2:4; Lamentations 2:6; Lamentations 2:21; Lamentations 2:22; Lamentations 3:1; Lamentations 3:43; Lamentations 3:66; Lamentations 4:11; Lamentations 4:16; Lamentations 5:21-22; Ezekiel 5:13; Ezekiel 5:15; Ezekiel 6:12; Ezekiel 7:3; Ezekiel 7:8; Ezekiel 7:12; Ezekiel 7:14; Ezekiel 7:19; Ezekiel 8:17; Ezekiel 8:18; Ezekiel 9:8; Ezekiel 13:13; Ezekiel 13:15; Ezekiel 14:19; Ezekiel 16:26; Ezekiel 16:38; Ezekiel 16:42; Ezekiel 16:43; Ezekiel 19:12; Ezekiel 20:8; Ezekiel 20:13; Ezekiel 20:21; Ezekiel 20:33; Ezekiel 20:34; Ezekiel 21:17; Ezekiel 21:31; Ezekiel 22:20; Ezekiel 22:21; Ezekiel 22:22; Ezekiel 22:24; Ezekiel 22:31; Ezekiel 23:25; Ezekiel 24:8; Ezekiel 24:13; Ezekiel 25:14; Ezekiel 25:17; Ezekiel 30:15; Ezekiel 35:11; Ezekiel 36:6; Ezekiel 36:18; Ezekiel 38:18; Ezekiel 38:19; Ezekiel 43:8; Daniel 2:12; Daniel 3:13; Daniel 3:19; Daniel 8:19; Daniel 9:27; Daniel 11:36; Hosea 5:10; Hosea 8:5; Hosea 12:14; Hosea 13:11; Amos 1:11; Jonah 4:9-11; Micah 5:15; Nahum 1:6-7; Habakkuk 3:12; Zephaniah 1:15; Zephaniah 1:18; Zephaniah 2:2; Zephaniah 3:8; Zechariah 1:15; Zechariah 7:12; Zechariah 10:3; Malachi 1:4; Matthew 2:16; Matthew 3:7; Matthew 18:34; Matthew 22:7; Luke 3:7; Luke 21:23; Romans 2:5; Romans 2:8; Romans 3:5; Romans 4:15; Romans 9:22; Romans 13:4; Romans 13:5; Galatians 5:19-21; Ephesians 5:6; Colossians 3:6; 1 Thessalonians 2:16; Hebrews 3:11; Hebrews 4:3; Revelation 6:16; Revelation 6:17; Revelation 11:18; Revelation 12:12; Revelation 12:17; Revelation 14:8; Revelation 14:10; Revelation 14:19; Revelation 15:1; Revelation 15:7; Revelation 16:1; Revelation 16:19; Revelation 18:3; Revelation 19:15
+
+**Last row (a chosen passage moved here):** Romans 5:8-9: But God commends his own love toward us, in that while we were yet sinners, Christ died for us. Much more then, being now justified by his blood, we will be saved from God’s wrath through him.
+
+**Set aside (the word in another sense):** 2 Kings 9:20 (driving a chariot furiously); Job 39:24 (a war horse); Jeremiah 46:9 (chariots raging); Daniel 8:6 (a ram in a vision); Daniel 8:7 (a ram in a vision); Jonah 1:15 (the sea raging); Nahum 2:4 (chariots raging in the streets); Luke 8:24 (the water raging)
+
 ## Searches joined to a page Jesse already approved
 
 - `abusive parents` joins page D2: today it leads with 'Children, obey your parents' (Colossians 3:20-21); page D2 is the approved page for a child harmed by a parent
@@ -781,7 +948,6 @@ Chosen passages: page GO1. Counted: Good News (this translation's word for gospe
 
 ## Left alone
 
-- `parents`: left as it is for now; to get its own word page. it fires the Raising children theme today and leads with reviewed passages (Colossians 3:20-21, Deuteronomy 6:6-7). The critic (round 1) notes that a harmed child may type it and it leads with 'Children, obey your parents': it is taken up with the everyday words, opening on Psalm 27:10 or Ephesians 6:4
 - `gods will for my life; what is gods will for my life; gods plan for my life`: left as it is. they fire the God's guidance theme and lead with reviewed passages (Psalm 32:8, Isaiah 30:21)
 - `i am angry at god; is it wrong to be angry at god`: already answered. approved page E4
 - `god is angry with me`: already answered. approved page E3
@@ -793,5 +959,4 @@ Chosen passages: page GO1. Counted: Good News (this translation's word for gospe
 - `tattoos; piercings; smoking`: left to word search. `tattoos` finds Leviticus 19:28 by its word today; the Bible does not name the others, and no page is chosen for them here. Leviticus 19:28 begins with cutting the flesh for the dead; the guard table already bars it for self-harm searches
 - `the gospel of john; gospel of thomas; prosperity gospel; gospel music; the law and the gospel; preaching the gospel; spreading the gospel; women preaching the gospel`: not captured. the page answers only the exact searches listed on it, so these longer searches keep what they show today. That was Jesse's condition for teaching `gospel`
 - `family problems; family conflict; families fighting; broken family`: not this page. a quarrel or a break in a family belongs to the Family reconciliation theme; put to the critical reader with the everyday words. The critic (round 1): that page must not tell an abused person to reconcile; to check when the everyday words are settled
-- `wrath`: left to word search for now; to get its own word page. a single printed word, so the word rule applies; the anger pages count it among their rows. A page for the bare word should end on Romans 5:8-9 (critic, round 1); taken up with the everyday words
 - `weight`: none: left to word search. the Bible prints it for shekels, burdens and glory; no page answers the bare word (critic, round 1). The weight searches in sentences (`losing weight`, `being overweight`) are on page BD2

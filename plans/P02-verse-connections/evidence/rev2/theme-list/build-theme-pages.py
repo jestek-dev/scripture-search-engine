@@ -53,6 +53,19 @@ for pid, p in PAGES.items():
                 problems.append('%s: %s is barred for the %s family' % (pid, r, fam))
     out['pages'].append(dict(id=pid, **p))
 
+import copy
+def _overlaps(r, refs): return any(set(covers(r)) & set(covers(x)) for x in refs)
+for i_, w_ in enumerate(WORDS):  # a page that takes another word page's rows under its own chosen passages
+    if 'like' in w_:
+        base = copy.deepcopy(next(x for x in WORDS if x['qs'][0] == w_['like']))
+        newLead = PAGES[w_['page']]['passages']
+        for k_ in ('first', 'plainTop', 'plain', 'plainEnd', 'hardTop', 'hard', 'hardEnd', 'last'):
+            if k_ in base: base[k_] = [r for r in base[k_] if not _overlaps(r, newLead)]
+        base['first'] = w_.get('firstTop', []) + base.get('first', [])
+        base['plain'] = base.get('plain', []) + w_.get('plainAdd', [])
+        base['notes'] = [n_ for n_ in base.get('notes', []) if not any(d_ in n_ for d_ in w_.get('notesDrop', []))] + w_.get('notesAdd', [])
+        base.update({k_: v_ for k_, v_ in w_.items() if k_ not in ('like', 'firstTop', 'plainAdd', 'notesAdd', 'notesDrop')})
+        WORDS[i_] = base
 for w in WORDS:
     rx = re.compile(w['forms'], re.I)
     extra = set()

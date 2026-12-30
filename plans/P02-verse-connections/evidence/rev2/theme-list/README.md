@@ -13,10 +13,15 @@ requires (`second-reader-ledger.md`). The Bible reading does not start until he 
 | Every page with the text of every chosen passage, and every word page's rows in order | `python3 -I render-theme-pages.py <repo> > pages-rendered.md` (`FULL=1` prints the text of every row) |
 | Any passage or word list | `W=200 python3 -I passage.py <repo> "James 1:19-20"`; `W=60 python3 -I dump.py <repo> '<regex>'` |
 | What the critic ruled, round by round, and what it did not read | `second-reader-ledger.md` |
+| A recorded state for each of the 132 everyday words that fire no theme: every word once, every theme id and page id exists, every passage is in the database | `python3 -I check-word-states.py <repo>` reads `word-states.txt` |
+| 238 proposed names people know passages by (15 more held): every passage exists, no name twice | `python3 -I check-names.py <repo>` reads `names.txt`, writes `names-proposed.yaml` |
 
 Themes and pages: human-anger (AN1, AN2), patience (PA1), purpose-and-calling (PC1, PC2),
 honoring-god-with-the-body (BD1, BD2, BD3), family-and-honoring-parents (FP1, FP2, FP3); GO1 "what is the
 gospel" belongs to the existing salvation theme and answers only the exact searches listed on it.
+
+Added after round 2: the single-word pages `parents` (PR1) and `wrath` (WR1); a sixth theme CANDIDATE `youth` (YT1), not
+agreed by Jesse; the word states; the names. Critic rounds 3 and 3b.
 
 Not yet done: the takeover test of each new wording on both databases (Item 4(c)); fixtures; the hand-over
 to the build thread; Jesse's approval of the final theme list.
