@@ -31,7 +31,7 @@ SERIOUS = a wrong sense shown, a fitting verse or plain synonym lost, or a page 
 | 21 | MINOR | raped, record | Genesis 34:2 | Dinah's rape is told as "humbled her". It is neither shown nor named as left off. | Name it in the record. |
 | 22 | MINOR | K1, addiction, alcoholism, `replacesTheme` | John 8:34-36 | "This theme's own passages": the page now shows 8:34-36, which no longer carries the theme's label. | Add "with John 8:36 read from verse 34". |
 | 23 | MINOR | depression, depressed, suicide, suicidal, `replacesTheme` | Psalms 34:18 | "Which are this theme's own" is false of Psalms 34:18. Block A itself says it was put in place of Romans 8:38-39. | Copy block A's wording. |
-| 24 | MINOR | A, `kill me` | Numbers 11:15 | "None of those verses holds God's answer" is true of the verse alone, but 11:16-17 is God's answer to it. | Add "Numbers 11:16-17 answers the first". |
+| 24 | MINOR | A, its own two words | Numbers 11:15 | "None of those verses holds God's answer" is true of the verse alone, but 11:16-17 is God's answer to it. | Add "Numbers 11:16-17 answers the first". |
 | 25 | MINOR | K3, `relapse` | Proverbs 1:32 | "Backsliding in this text is a nation turning away" is false here: "the backsliding of the simple". | Say "mostly a nation". |
 | 26 | MINOR | divorced, divorce, `collisions` | 1 Chronicles 8:8 | "Every verse that says a wife is put away" is shown, but this one ("sent them away ... his wives") is not. | Say "put away or cast off, in those words". |
 
@@ -87,7 +87,7 @@ On grief and grieving these gentler rows could rise, as a suggestion only: Luke 
 All three are right, last rows included. On crisis-a-take-my-life, Psalms 56:5-9 ends "God is for me". On crisis-a2-i-have-no-hope, both passages answer the words in Christ, and leaving off Job 13:15 is right. On crisis-l6, Genesis 48:21 and 50:24 both say God stays with those left behind.
 
 ## F. The declarations
-False or overstated: 4, 9, 16, 22, 23, 24, 25, 26. The reasons on A2, A2-i-have-no-hope, A-take-my-life and L6 are true. Every `stay` line is true. I recounted "kill me" (27 verses), "let me die" (3) and "addicted" (1), and they are right.
+False or overstated: 4, 9, 16, 22, 23, 24, 25, 26. The reasons on A2, A2-i-have-no-hope, A-take-my-life and L6 are true. Every `stay` line is true. I recounted a search of page A (27 verses), a second search of page A (3) and "addicted" (1), and they are right.
 
 ## Not checked
 I did not rebuild, run the gates or run neighbour searches this round. I did not re-check the claims about which passages the maintainer approved or took off against his own cards. The search for missing synonyms was by word pattern, so a rarer wording could still be missed.

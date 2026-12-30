@@ -135,3 +135,40 @@ G1D's remainder.
 
 ## Scores
 Plan adherence 10; intent fidelity 10; correctness 10; security 10; evidence 7; system strength 10; maintainability 9.
+
+---
+
+# Round 3 (4b4c93b..1c1c596)
+
+**Verdict: PASS.** No blocker, major or minor is open. Line 4.3 stays an open RELEASE check.
+
+## Defects
+| ID | Status | Checked by |
+|---|---|---|
+| G1D major | Fixed | The `release` command is run as a process on three reports. The three changes that survived round 2 (exit code dropped, roster dropped, `continue-on-error` on the battery job) now fail the tests. Four new ones also fail them: `release` calls any report good; job-level `if` on each job; job-level `continue-on-error` on the mint. |
+| G2D to G6D | Fixed in round 2 | `eval/src`, `eval/scripts` and `.github` are unchanged since. |
+| G7D minor | Fixed | `yaml` 2.8.1 in `eval/package.json` and the lock file; `npm ci --dry-run --offline` exits 0. The lock file also gains sweep's `scripture-artifact-client`, which `sweep/package.json:21` already declared: npm catching up, harmless. |
+
+## Done when
+| Line | Verdict | Proof |
+|---|---|---|
+| 4.1 | met | unit tests, run by me this round |
+| 4.2 | met | my real runs of rounds 1 and 2 (code unchanged since); the builder's log for "data altered and rebuilt" |
+| 4.3 | open RELEASE check | a mint run on GitHub |
+
+Critic focus: both lines hold.
+
+## Ran
+Four test files, 209 passed; eval type check clean; 31 changes to the code, 29 caught. The two that survive are in `changed-results.mjs`'s `main` (exit code, reading the database's pages), kept as a suggestion since round 2.
+Not run: full eval suite, Windows, the slow script again.
+
+## Final challenge
+None.
+
+## Suggestions, still open (not blocking)
+1. Run the same check in `release.yml` (for Jesse).
+2. A test for `changed-results.mjs`'s `main`.
+3. A linked `workbench/.artifact` folder.
+
+## Scores
+Plan adherence 10; intent fidelity 10; correctness 10; security 10; evidence 10; system strength 10; maintainability 10.

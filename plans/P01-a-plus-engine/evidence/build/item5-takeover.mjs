@@ -33,7 +33,7 @@ for (const { query, entry } of keys.filter((_, index) => index % Number(parts) =
     if (same(await before.engine.research(search)) !== same(await after.engine.research(search))) { changed += 1; console.log(`CHANGED ${entry.id}: form "${form}"`); }
   }
   const rows = (await after.engine.research(query)).results.map((row) => row.reference);
-  if (same(rows) !== same([...entry.passages, ...(entry.follows ?? [])].slice(0, 25))) { changed += 1; console.log(`NOT ITS PAGE ${entry.id}`); }
+  if (same(rows) !== same([...entry.passages, ...(entry.follows ?? [])])) { changed += 1; console.log(`NOT ITS PAGE ${entry.id}`); }
   for (const family of families.filter((each) => (each.listed ?? []).includes(query) || new RegExp(each.words).test(query))) {
     guarded += 1;
     for (const ref of family.barred) if (!(entry.stay ?? []).some((each) => overlap(each.ref, ref)) && rows.some((row) => overlap(row, ref))) { barred += 1; console.log(`BARRED ${entry.id}: ${ref} (${family.id})`); }
