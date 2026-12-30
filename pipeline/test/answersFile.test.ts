@@ -14,7 +14,7 @@ describe('parseAnswersFile', () => {
   it('reads a page and fills in what it leaves out', () => {
     expect(parse([page])).toEqual({
       sourceId: 'standard-curation', errors: [],
-      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {}, asWord: {}, asSentence: {} }],
+      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {}, asWord: {}, asSentence: {}, notForms: {} }],
     });
     const full = {
       ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11', { range: 'Isaiah 25:8', theme: 'grief' }], wordForms: ['word', 'words'], leftOff: { 'Job 3:11': 'why' },
@@ -45,6 +45,7 @@ describe('parseAnswersFile', () => {
     ['half a warrant', { ...page, passages: [{ ...passage, warrant: { anchor: { concept: 'vengeance' } } }] }, /exactly one warrant/],
     ['a follower with no range', { ...page, follow: [{ theme: 'grief' }] }, /follow must be a list/],
     ['followers that are not a list', { ...page, follow: 'Acts 4:11' }, /follow must be a list/],
+    ['a word that is no form, for no reason', { ...page, notForms: { made: '' } }, /notForms must map/],
     ['a word form with no word', { ...page, wordForms: [''] }, /wordForms must be a list/],
     ['a word form with an empty reason', { ...page, wordForms: [{ form: 'grieve', why: '' }] }, /wordForms must be a list/],
     ['a word form with a stray field', { ...page, wordForms: [{ form: 'grieve', why: 'x', by: 'y' }] }, /wordForms must be a list/],

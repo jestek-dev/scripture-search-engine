@@ -61,7 +61,7 @@ export function loadAnswerPages(options: {
   });
   if (errors.length > 0) throw new Error(`whole-search pages refused:\n  ${errors.join('\n  ')}`);
   for (const page of wordPages) {
-    process.stdout.write(`word page: ${page.id}: ${page.holding} verses hold the word, ${page.shown} shown, ${page.leftOff} left off\n`);
+    process.stdout.write(`word page: ${page.id}: ${page.holding} verses hold the word (${page.forms.join(', ')}), ${page.shown} shown, ${page.leftOff} left off\n`);
   }
   return rows;
 }

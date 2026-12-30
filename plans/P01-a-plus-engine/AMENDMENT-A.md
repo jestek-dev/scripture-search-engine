@@ -38,9 +38,9 @@ are forms of its word, and a key of several words must say why it is searched as
 must say why (`asSentence`).
 
 **What he objected to.** His first sentence is about verses left off for not fitting the
-intended meaning. So "it does not fit the meaning" is no reason in `leftOff`. On the five
-word pages of the first batch six verses are left off: five he chose himself (card of 19:54
-Eastern) and one, Isaiah 30:14, that he had barred earlier the same day.
+intended meaning. So "it does not fit the meaning" is no reason in `leftOff`. On the four
+word pages of the first batch five verses are left off, and he chose all five himself (card of
+19:54 Eastern). The batch's fifth page, `not good enough`, is a sentence (question 3 below).
 
 **A bar on a word's page.** Three verses barred for the sentences of a family (1 Corinthians
 3:20, Proverbs 6:12, Zechariah 11:17) hold the bare word. Under his rule they show for the

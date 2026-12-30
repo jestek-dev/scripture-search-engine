@@ -14,7 +14,7 @@ import { bookAliasRows, BOOKS } from '../src/books.js';
 import { aliasLayerFingerprint, buildAliasLayer, readCuratedAliasRows } from '../src/buildAliasLayer.js';
 import type { SqliteReadWriteDatabase } from '../src/buildSpellingIndex.js';
 import {
-  compareAliasRows, compileAnswerPages, isHymnPackName, readsAsReference, type AnswerPageInputs, type CompiledAliasRow,
+  compareAliasRows, compileAnswerPages, isHymnPackName, plainBases, readsAsReference, type AnswerPageInputs, type CompiledAliasRow,
 } from '../src/importers/aliasImporter.js';
 import { parseAnchorRef } from '../src/importers/ontologyImporter.js';
 import type { ManifestSet } from '../src/provenance/manifest.js';
@@ -155,8 +155,67 @@ describe('compileAnswerPages', () => {
     const { errors, wordPages, rows } = compileAnswerPages(allowed(phrase()));
     expect(errors).toEqual([]);
     expect(rows.at(-1)).toMatchObject({ normalizedRaw: 'being wicked', locator: 'wicked', page: { kind: 'follow' } });
-    expect(wordPages).toEqual([{ id: 'phrase-page', holding: 1, shown: 1, leftOff: 0 }]);
-    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', holding: 4, shown: 3, leftOff: 1 }]);
+    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], holding: 1, shown: 1, leftOff: 0 }]);
+    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], holding: 4, shown: 3, leftOff: 1 }]);
+  });
+
+  /** A page for `key` over a corpus that prints `text` in one verse; what the build says of it. */
+  const over = (key: string, text: string, change: object = {}) => {
+    const page = lead({
+      keys: [key], replacesTheme: undefined, wordForms: [key], follow: [], leftOff: {},
+      ...(key.includes(' ') ? { oneWord: undefined, asWord: { [key]: 'x' } } : {}), ...change,
+    });
+    return refused(page, { verses: verses.map((verse) => (verse.verseId === parseAnchorRef('Acts 4:11')!.start ? { ...verse, text } : verse)) });
+  };
+
+  it.each([
+    ['sin', 'sinned'], ['sin', 'sinning'], ['cry', 'cried'], ['cry', 'cries'], ['die', 'died'], ['die', 'dying'], ['marry', 'married'], ['stop', 'stopped'],
+    ['rob', 'robbed'], ['beg', 'begging'], ['lie', 'lying'], ['lie', 'lied'], ['body', 'bodies'], ['baby', 'babies'], ['pity', 'pitied'], ['hurt', 'hurting'],
+    ['divorce', 'divorced'], ['divorced', 'divorces'], ['grieving', 'grieved'], ['curse', 'curses'], ['wish', 'wishes'], ['pass', 'passed'], ['open', 'opened'],
+    ['give', 'gave'], // by the search's own stem alone
+  ])('knows that %s and %s are one word', (key, printed) => {
+    expect(over(key, `they ${printed} there`)).toMatch(new RegExp(`holds "${printed}", a form of "${key}"`));
+    expect(over(key, `they ${printed} there`, { wordForms: [key, printed], follow: ['Acts 4:11'] })).toBe('');
+  });
+
+  it.each([
+    ['mad', 'made'], ['fire', 'firs'], ['war', 'wares'], ['wine', 'win'], ['rage', 'rags'], ['rob', 'robe'], ['hopeles', 'hopeless'],
+  ])('does not take %s and %s for one word', (key, printed) => {
+    expect(over(key, `they ${printed} there`)).toBe('');
+  });
+
+  it('says what a printed word may be a plain ending of', () => {
+    expect(plainBases('robbed')).toContain('rob');
+    expect(plainBases('scared')).toEqual(['scared', 'scare']);
+    expect(plainBases('is')).toEqual(['is']);
+    expect(plainBases('hopeless')).toEqual(['hopeless']);
+  });
+
+  it('takes for one word what the search itself does, until notForms says otherwise', () => {
+    expect(over('scar', 'they were scared there')).toMatch(/holds "scared", a form of "scar"/);
+    expect(over('scar', 'they were scared there', { notForms: { scared: 'afraid, not marked' } })).toBe('');
+  });
+
+  it('lets a word that only looks like a form be named as another word, and nothing else', () => {
+    // `saws` is a tool here, and the past of nothing.
+    const text = 'they were sawed there';
+    expect(over('saw', text)).toMatch(/holds "sawed"/);
+    expect(over('saw', text, { notForms: { sawed: 'cut with a saw' } })).toBe('');
+    expect(over('saw', text, { notForms: { sawed: 'x', sawing: 'x' } })).toMatch(/notForms names "sawing", which no verse prints/);
+    // It is still a form beside a listed one: naming it changes nothing about the verse the listed form holds.
+    expect(over('saw', 'they saw and sawed', { notForms: { sawed: 'x' } })).toMatch(/holds the word, but is neither/);
+  });
+
+  it('wants a reason for a form that holds only part of a phrase, or more than it', () => {
+    const phraseForms = (form: string) => over('good fighter', `it is ${form} there`, { wordForms: ['good fighter', form], follow: ['Acts 4:11'] });
+    for (const form of ['fighter', 'good', 'good fighter hopeless', 'there']) expect(phraseForms(form), form).toMatch(/is not plainly the key's own word/);
+    expect(phraseForms('good fighters')).toBe('');
+    // A phrase of small words only has no word for a form to be of.
+    expect(over('why me', 'it is they there', { wordForms: ['why me', 'they'] })).toMatch(/is not plainly the key's own word/);
+  });
+
+  it('knows a word answered like a sentence by any of its plain forms', () => {
+    expect(over('cry', 'they cried there', { mode: 'only', wordForms: undefined, leftOff: undefined })).toMatch(/is a word that verses hold/);
   });
 
   it('answers a word by its chosen passages alone where the entry says why', () => {
@@ -218,6 +277,7 @@ describe('compileAnswerPages', () => {
     ['a sentence beside its word', lead({ keys: ['hopeless', 'i am hopeless'], replacesTheme: { hopeless: ['hope-in-despair'], 'i am hopeless': ['hope-in-despair'] } }), /"i am hopeless" is not one of its own/],
     ['a phrase as a word, undeclared', phrase({ asWord: {} }), /asWord must say why/],
     ['asWord for one word', lead({ asWord: { hopeless: 'x' } }), /asWord names "hopeless", which is one word/],
+    ['notForms on an only page', only({ notForms: { made: 'x' } }), /nothing that follows/],
     ['asWord on an only page', only({ asWord: { 'how to treat my enemy': 'x' } }), /asWord is for a "lead" page/],
     ['a word answered like a sentence, undeclared', only({ keys: ['hopeless'], oneWord: true, replacesTheme: { hopeless: ['hope-in-despair'] } }), /"hopeless" is a word that verses hold; asSentence must say why/],
     ['asSentence for a sentence', only({ asSentence: { 'how to treat my enemy': 'x' } }), /not a single word that verses hold/],
@@ -410,6 +470,12 @@ describe('page rows in the database', () => {
       crowd.exec(`INSERT INTO concept_anchors SELECT concept_id, start_verse_id, end_verse_id, 'editorial', 1, locator FROM concept_anchors WHERE concept_id = '${concept}'`);
       expect(() => build(answers, crowd), concept).not.toThrow();
     }
+    // The same for a theme that is named and warrants nothing: the maintainer chose the passage.
+    const named = page(answers[1]!, { warrant: 'maintainer', warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: 'standard-curation' });
+    expect(() => build([answers[0]!, named])).not.toThrow();
+    const votes = database();
+    votes.exec("UPDATE concept_anchors SET source_id = 'openbible-topics' WHERE concept_id = 'vengeance'");
+    expect(() => build([answers[0]!, named], votes)).toThrow(/names theme 'vengeance'.*which it does not hold/);
     // Another reviewed source holding it does not either: the row names the source it rests on.
     const moved = database();
     moved.exec("UPDATE concept_anchors SET source_id = 'torrey' WHERE concept_id = 'loving-others'");

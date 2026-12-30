@@ -133,6 +133,7 @@ describe('register lint', () => {
     ['follows that differ', /follows differ/, (s) => { answer(s, 'lead-page').follow.push('James 2:17'); }],
     ['a theme follower nobody confirmed', /confirming theme "grief" for Acts 4:11/, (s) => { answer(s, 'lead-page').follow = [{ range: 'Acts 4:11', theme: 'grief' }]; }],
     ['word forms the approved page does not have', /wordForms are not the ones approved/, (s) => { answer(s, 'lead-page').wordForms.pop(); }],
+    ['a word set aside that was not approved', /notForms are not the ones approved/, (s) => { answer(s, 'lead-page').notForms = { worth: 'why' }; }],
     ['a verse left off that was not approved', /leaves off is not what was approved/, (s) => { answer(s, 'lead-page').leftOff['Zechariah 11:17'] = 'why'; }],
     ['a verse left off for another reason than the approved one', /leaves off is not what was approved/, (s) => { answer(s, 'lead-page').leftOff['Proverbs 6:12'] = 'another'; }],
     ["a word's page nobody approved", /must claim a page the maintainer approved/, (s) => { delete record(s, 'lead-page').approved; }],

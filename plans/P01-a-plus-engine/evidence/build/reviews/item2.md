@@ -54,3 +54,35 @@ A made-up sentence key on a `lead` entry is accepted, and so is one entry holdin
 ### Runs
 
 Type check clean. Pipeline 444 passed, 4 skipped. Engine 199. plan-lints, doctrinal-guardrail and hymn-aliases tests 97. Lint passes. A fresh source build keeps layer `25f8ce45…`. The gauntlet output equals round 1's apart from latency.
+
+## Round 3 (commit 6c68307, Item 2 parts of 0f4b469): NOT PASS
+
+No blockers, one major, three minors. None affects P02's nine drafts or the approved pages.
+
+### Earlier defects
+
+| ID | Status | Check |
+|---|---|---|
+| E5 | fixed for the attacks raised; a gap remains (E13) | Misspelt, unrelated-only and unrelated-extra forms are all refused. |
+| E6 | fixed | A sentence key, alone or beside its word, is refused. It can pass only with `asWord`, a reason, a reader and an approved page. |
+| E7 | fixed | The 1 Samuel range is refused in `leftOff` and as a follower. |
+| E8 | fixed | The warrant's own source must still hold the passage. The theme half works but is untested (E15). |
+| E9 | fixed | All five points are in the amendment. The three questions are open with Jesse. |
+| E10 | fixed | A word's page must claim an approval, and reasons are compared. |
+| E11 | fixed | Both weakenings now fail a test. |
+| E12 | fixed | PLAN.md points to the amendment and the two sentences agree. |
+
+### New defects
+
+**E13, major, correctness.** The check for unlisted forms misses regular inflections in silence (`wordFamily`, `aliasImporter.ts`).
+A page listing only the key is not told about: sinned (120 verses), sinning (6), cried (155), cries (16), died (213), dying (15), married (40), stopped (43), robbed (14), begged (46), lying (67), bodies (58), babies (9), pitied (6). The guide says a plain form is refused, and names only `grief` and `grieve` as beyond it.
+
+**E14, minor, correctness.** The same check joins unrelated words, with no way to say so: mad/made, fire/firs, war/wares, wine/win, rage/rags, scared/scar, rob/robe. A page for `mad` is refused over `made`, which stands in 1,266 verses.
+
+**E15, minor, evidence.** Weakenings that leave every page test green: either half of `wordFamily` removed; the crowd-vote exclusion for a named theme removed; `own.every` to `own.some`; `own.length > 0` dropped; `asSentence` judged by the exact spelling only.
+
+**E16, minor, correctness.** A form that is only a part of a phrase needs no reason. On `not good enough`, the form `enough` is accepted as "plainly the key's own word" and 51 verses follow. P02 told Jesse such verses do not follow.
+
+### Runs
+
+Type check clean. Pipeline 468 passed, 4 skipped. Eval 807 passed and the standing failure. Engine 199. Lint passes. A fresh source build keeps layer `25f8ce45…`. All nine drafts compile. The 19 approved pages compile, with `asSentence` asked for on page DS only.

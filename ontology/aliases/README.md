@@ -113,9 +113,11 @@ sentence or a question gets an `only` page.
 - `wordForms: [hurt, hurts, {form: grieve, why: <reason>}]`: every form of the word
   as the text prints it, with a reason where the spelling does not show it is one.
   The build finds each verse that holds one and refuses the page until each is
-  accounted for. It also refuses a form no verse holds, and a plain form (`hurts`,
-  `divorced`) that a verse holds and the list lacks. It cannot know that `grief` and
-  `grieve` belong together: the readers look for those.
+  accounted for. It also refuses a form no verse holds, and a form with a regular
+  ending (`hurts`, `divorced`, `cried`, `sinning`) that a verse holds and the list
+  lacks. **It cannot see an irregular form** (`grief` and `grieve`, `weep` and `wept`,
+  `lose` and `lost`, `child` and `children`): the readers look for those.
+- `notForms: {<word>: <reason>}`: a word the build takes for a form and is another.
 - `follow`: those verses in the order they show, each alone or inside the passage
   needed to read it rightly, and at most twelve verses long. `{range, theme}` is a theme's own passage that does
   not hold the word.

@@ -344,6 +344,8 @@ export interface AnswerEntrySource {
   readonly follow: readonly AnswerFollowSource[];
   /** A word's page: every form of the word, so that every verse holding one can be accounted for. */
   readonly wordForms: readonly AnswerWordForm[];
+  /** Printed words that look like a form of the word and are another word, each with the reason. */
+  readonly notForms: Readonly<Record<string, string>>;
   /** Verses that hold the word and are not shown, each with the reason. */
   readonly leftOff: Readonly<Record<string, string>>;
   readonly oneWord: boolean;
@@ -359,7 +361,7 @@ export interface AnswerEntrySource {
 
 const ANSWER_ENTRY_FIELDS = new Set([
   'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'wordForms', 'leftOff', 'replacesTheme', 'quotes', 'notAQuotation',
-  'asWord', 'asSentence',
+  'asWord', 'asSentence', 'notForms',
 ]);
 
 function isPlainRecord(value: unknown): value is Record<string, unknown> {
@@ -425,6 +427,8 @@ export function parseAnswersFile(contents: string): {
     }
     const leftOff = raw['leftOff'] ?? {};
     if (!isPlainRecord(leftOff) || !Object.values(leftOff).every(isText)) errors.push(`${where}: leftOff must map a reference to its reason`);
+    const notForms = raw['notForms'] ?? {};
+    if (!isPlainRecord(notForms) || !Object.values(notForms).every(isText)) errors.push(`${where}: notForms must map a word to its reason`);
     if (keys.length === 0) errors.push(`${where}: has no keys`);
     if (raw['oneWord'] !== undefined && raw['oneWord'] !== true) errors.push(`${where}: oneWord can only be true`);
     const byKey = <T>(field: string, valid: (value: unknown) => value is T): Record<string, T> => {
@@ -480,7 +484,7 @@ export function parseAnswersFile(contents: string): {
     if (errors.length > before) continue;
     entries.push({
       id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms,
-      leftOff: leftOff as Record<string, string>, oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation, asWord, asSentence,
+      leftOff: leftOff as Record<string, string>, notForms: notForms as Record<string, string>, oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation, asWord, asSentence,
     });
   }
   return { sourceId: parsed['sourceId'], entries, errors };
@@ -565,16 +569,38 @@ export function readsAsReference(key: string): boolean {
   });
 }
 
+/** The words a printed word may be a plain ending of, by the regular spelling rules, itself among them. */
+export function plainBases(word: string): readonly string[] {
+  const bases = [word];
+  // `robbed` and `sinning` double the last letter; `scared` does not, so it is `scare` and never `scar`.
+  const undone = (stem: string): string[] => [
+    `${stem}e`,
+    ...(/^[^aeiou]*[aeiou][^aeiouwxy]$/.test(stem) ? [] : [stem]),
+    ...(/([^aeiou])\1$/.test(stem) ? [stem.slice(0, -1)] : []),
+  ];
+  // `dying` is `die`: the endings that change a `y` are tried first, and may leave one letter.
+  const ending = /^(.+?)(ying|ied|ies)$/.exec(word) ?? /^(.{2,}?)(ing|ed|es|s)$/.exec(word);
+  if (ending === null || word.endsWith('ss')) return bases;
+  const [, stem, end] = ending as unknown as [string, string, string];
+  if (end === 'ying') bases.push(`${stem}y`, `${stem}ie`);
+  else if (end === 'ied' || end === 'ies') bases.push(`${stem}y`, `${stem}ie`);
+  else if (end === 'ing' || end === 'ed') bases.push(...undone(stem));
+  else if (end === 'es') bases.push(`${stem}e`, ...(/(s|x|z|ch|sh|o)$/.test(stem) ? [stem] : []));
+  else bases.push(stem);
+  return bases;
+}
+
 /**
- * What makes two printed words forms of one word: the search's own stem, or the
- * same letters once a plain ending is off, which joins `divorce` and `divorced`
- * where the stem does not. Neither joins `grief` and `grieve`: people do that.
+ * Whether two printed words are plainly forms of one word: the search's own
+ * stem is the same, or one regular ending apart from the same base. The stem
+ * alone keeps `divorce` from `divorced` and `cry` from `cried`. Neither joins
+ * an irregular form (`grief`, `grieve`; `weep`, `wept`): readers look for those.
  */
 const wordFamilies = new Map<string, readonly string[]>();
 function wordFamily(word: string): readonly string[] {
   let family = wordFamilies.get(word);
   if (family === undefined) {
-    family = [significantWords(word)[0] ?? word, `-${word.replace(/(?<=...)(ing|ed|es|(?<!s)s|e)$/, '')}`];
+    family = [`stem ${significantWords(word)[0] ?? word}`, ...plainBases(word)];
     wordFamilies.set(word, family);
   }
   return family;
@@ -597,6 +623,7 @@ function versesOf(range: Range, present: ReadonlySet<number>, lastVerse: Readonl
 /** Where a word's verses went: how many hold it, and how many of those the page shows and leaves off. */
 export interface WordPageCount {
   readonly id: string;
+  readonly forms: readonly string[];
   readonly holding: number;
   readonly shown: number;
   readonly leftOff: number;
@@ -673,7 +700,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     const formsIn = (span: Range): string[] => forms.filter((form) =>
       holding.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end && verse.words.includes(` ${form} `)));
     if (entry.mode === 'only') {
-      if (entry.follow.length + forms.length + Object.keys(entry.leftOff).length > 0) bad('an "only" page has nothing that follows');
+      if (entry.follow.length + forms.length + Object.keys(entry.leftOff).length + Object.keys(entry.notForms).length > 0) bad('an "only" page has nothing that follows');
       if (Object.keys(entry.asWord).length > 0) bad('asWord is for a "lead" page');
       // The rule for a word is that its verses follow; a word that departs from it says why.
       for (const key of entry.keys) {
@@ -694,10 +721,13 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         if (key.includes(' ') && asWord === undefined) bad(`key "${entry.keys[index]}" is more than one word; asWord must say why it is searched as a word and not said as a sentence`);
         if (!key.includes(' ') && asWord !== undefined) bad(`asWord names "${entry.keys[index]}", which is one word`);
       }
-      const keyWords = keys.flatMap((key) => key.split(' '));
+      const significant = (text: string): string[] => text.split(' ').filter((word) => significantWords(word).length > 0);
       for (const [index, form] of forms.entries()) {
-        const own = form.split(' ').filter((word) => significantWords(word).length > 0);
-        const related = keys.includes(form) || (own.length > 0 && own.every((word) => keyWords.some((each) => sameWord(word, each))));
+        // Every word of the form is one of a key's, and none of that key's is missing: `enough` is not `not good enough`.
+        const own = significant(form);
+        const covers = (some: readonly string[], others: readonly string[]): boolean =>
+          some.length > 0 && some.every((word) => others.some((other) => sameWord(word, other)));
+        const related = keys.includes(form) || keys.some((key) => covers(own, significant(key)) && covers(significant(key), own));
         if (!keys.includes(form) && !holds(form)) bad(`no verse holds the word form "${form}"`);
         if (!related && entry.wordForms[index]!.why === undefined) bad(`word form "${form}" is not plainly the key's own word; give it as {form, why}`);
         if (related && entry.wordForms[index]!.why !== undefined) bad(`word form "${form}" is plainly the key's own word and needs no why`);
@@ -705,17 +735,23 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       // A form nobody listed is a verse nobody accounted for.
       const alike = new Map([...new Set(forms.join(' ').split(' '))].map((word) =>
         [word, new Set(vocabulary.filter((other) => sameWord(word, other)))]));
+      const others = new Map(Object.keys(entry.notForms).map((word) => [normalizedPhrase(word), false]));
       for (const { verseId, words } of spoken) {
-        if (forms.some((form) => words.includes(` ${form} `))) continue;
         const printed = words.trim().split(' ');
         for (const form of forms) {
           const parts = form.split(' ');
-          const at = printed.findIndex((_, from) => parts.every((part, offset) => alike.get(part)!.has(printed[from + offset]!)));
-          if (at < 0) continue;
-          bad(`verse ${verseId} holds "${printed.slice(at, at + parts.length).join(' ')}", a form of "${form}" that wordForms does not list`);
-          break;
+          for (let from = 0; from + parts.length <= printed.length; from += 1) {
+            if (!parts.every((part, offset) => alike.get(part)!.has(printed[from + offset]!))) continue;
+            const found = printed.slice(from, from + parts.length).join(' ');
+            if (forms.includes(found)) continue;
+            if (others.has(found)) others.set(found, true);
+            else if (!forms.some((each) => words.includes(` ${each} `))) {
+              bad(`verse ${verseId} holds "${found}", a form of "${form}" that wordForms does not list; list it, or give it in notForms with why it is another word`);
+            }
+          }
         }
       }
+      for (const [word, met] of others) if (!met) bad(`notForms names "${word}", which no verse prints as a likely form of the word`);
       const left = Object.keys(entry.leftOff).map((ref) => ({ ref, span: read(ref) }));
       for (const { ref, span } of left) {
         if (span === null) continue;
@@ -727,7 +763,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       const inside = (group: readonly (Range | null)[]): number => holding.filter(({ verseId }) =>
         group.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
       wordPages.push({
-        id: entry.id, holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
+        id: entry.id, forms, holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
       });
       for (const { verseId } of holding) {
         if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {

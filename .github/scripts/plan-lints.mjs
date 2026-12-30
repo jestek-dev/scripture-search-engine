@@ -310,6 +310,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       // What a word's page leaves off is approved with it, and so is how its verses were found.
       for (const answer of answers) {
         if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
+        if (!same(answer.notForms ?? {}, found.page.notForms ?? {})) bad(`claims page ${page}, but its notForms are not the ones approved with it`);
         if (!same(answer.leftOff ?? {}, found.page.leftOff ?? {})) bad(`claims page ${page}, but what it leaves off is not what was approved`);
       }
       if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
