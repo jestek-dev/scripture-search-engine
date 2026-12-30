@@ -6,10 +6,14 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 
-/** `--name value` pairs; `need` throws on a missing one. */
-export function readArgs() {
+/** `--name value` pairs, only of the names given; `need` throws on a missing one. */
+export function readArgs(...known) {
   const args = new Map();
-  for (let index = 2; index < process.argv.length; index += 2) args.set(process.argv[index], process.argv[index + 1]);
+  for (let index = 2; index < process.argv.length; index += 2) {
+    const [name, value] = process.argv.slice(index, index + 2);
+    if (!known.includes(name) || value === undefined) throw new Error(`${name} is not known, or has no value (known: ${known.join(', ')})`);
+    args.set(name, value);
+  }
   const need = (name) => { if (!args.has(name)) throw new Error(`missing ${name}`); return args.get(name); };
   return { args, need };
 }

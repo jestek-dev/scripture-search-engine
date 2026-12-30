@@ -766,8 +766,9 @@ export interface BatteryJobCheck {
 }
 
 /**
- * The full-artifact CI job's SOLE success criterion. Fail-closed by
- * construction: no report (the early-abort case), a G12 row that did not
+ * The battery's part of the judgment on a release database. It says nothing of
+ * the other gates: `checkReleaseReport` (releaseReport.ts) calls this and is
+ * what the mint and the CI job go by. Fail-closed by construction: no report (the early-abort case), a G12 row that did not
  * run, and a G12 row that ran and failed are all red — "battery did not
  * run" must never look like "battery passed".
  */

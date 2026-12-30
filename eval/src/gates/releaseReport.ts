@@ -19,7 +19,8 @@ export const ADVISORY_ON_RELEASE: Readonly<Record<string, string>> = {
 type Row = Readonly<Record<string, unknown>>;
 const isRow = (value: unknown): value is Row => typeof value === 'object' && value !== null && !Array.isArray(value);
 
-export function checkReleaseReport(parsed: unknown): BatteryJobCheck {
+/** `roster`: every gate the report must hold a row for. The release script passes the gauntlet's own. */
+export function checkReleaseReport(parsed: unknown, roster: readonly string[] = []): BatteryJobCheck {
   const battery = checkBatteryJobReport(parsed);
   const gates = isRow(parsed) && isRow(parsed['payload']) ? parsed['payload']['gates'] : undefined;
   if (!Array.isArray(gates)) return battery;
@@ -33,24 +34,26 @@ export function checkReleaseReport(parsed: unknown): BatteryJobCheck {
   for (const row of rows) {
     const gate = String(row['gate']);
     if (gate === 'G12-battery' || Object.hasOwn(ADVISORY_ON_RELEASE, gate)) continue;
-    if (!['pass', 'warn', 'not-applicable'].includes(String(row['status']))) problems.push(say(row));
+    // A check that did not run is no pass, unless the gauntlet itself calls it optional.
+    const optional = row['status'] === 'not-applicable' && row['applicability'] === 'optional-advisory';
+    if (row['status'] !== 'pass' && row['status'] !== 'warn' && !optional) problems.push(say(row));
   }
+  for (const gate of roster) if (!rows.some((row) => row['gate'] === gate)) problems.push(`report holds no ${gate} row`);
 
   // The harm register must have run on this database, and held.
   const harm = rows.filter((row) => row['gate'] === HARM_GATE_ID);
   if (harm.length !== 1) problems.push(`report contains ${harm.length} ${HARM_GATE_ID} row(s); expected exactly 1`);
   for (const row of harm) {
-    if (['warn', 'not-applicable'].includes(String(row['status']))) problems.push(say(row));
+    if (row['status'] === 'warn' || (row['status'] === 'not-applicable' && row['applicability'] === 'optional-advisory')) problems.push(say(row));
     if (row['applicability'] !== 'required') {
       problems.push(`${HARM_GATE_ID} applicability is "${String(row['applicability'])}"; a release must run it as required`);
     }
   }
   // The golden fixtures may only warn, and only of fixtures that wait on work not yet done.
-  // (checkReleaseDatabase.mjs also refuses a report with no such row.)
-  for (const golden of rows.filter((row) => row['gate'] === 'G3-golden' && row['status'] !== 'pass' && row['status'] !== 'fail')) {
+  for (const golden of rows.filter((row) => row['gate'] === 'G3-golden' && row['status'] === 'warn')) {
     const findings = Array.isArray(golden['findings']) ? golden['findings'] : [];
     const pending = findings.length > 0 && findings.every((finding) => isRow(finding) && finding['categoryCode'] === PENDING_STILL_FAILING_CATEGORY);
-    if (golden['status'] !== 'warn' || !pending) problems.push(`${say(golden)} (only pending fixtures may warn)`);
+    if (!pending) problems.push(`${say(golden)} (only pending fixtures may warn)`);
   }
   return { ok: problems.length === 0, problems, advisory: battery.advisory };
 }

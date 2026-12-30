@@ -2,7 +2,10 @@
  * CLI for the check of a release database (the mint and the `battery (full
  * artifact)` CI job, through eval/scripts/checkReleaseDatabase.mjs).
  *
- * `check <report.json>` — the SOLE success criterion: exits non-zero unless
+ * `release <report.json>` — the SOLE success criterion of both: `check`, and
+ * the report must hold a row for every gate of the gauntlet's roster.
+ *
+ * `check <report.json>` — exits non-zero unless
  * the machine report exists, parses and satisfies `checkReleaseReport`: the
  * battery (G12) and the harm register (G13) ran and passed, the golden
  * fixtures (G3) hold but for pending ones, and no gate failed outside a named
@@ -19,6 +22,7 @@ import { isAbsolute, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { batteryComparableSection } from './gates/rankMetrics.js';
+import { GAUNTLET_GATE_ROSTER } from './gauntletMachineReport.js';
 import { ADVISORY_ON_RELEASE, checkReleaseReport } from './gates/releaseReport.js';
 
 const ADVISORY_BANNER = `every other gate; only ${Object.keys(ADVISORY_ON_RELEASE).join(', ')} may fail here`;
@@ -56,9 +60,9 @@ function emit(lines: readonly string[]): void {
   }
 }
 
-function runCheck(path: string): number {
+function runCheck(path: string, roster: readonly string[] = []): number {
   const resolved = resolveReportPath(path);
-  const check = checkReleaseReport(parseReport(resolved));
+  const check = checkReleaseReport(parseReport(resolved), roster);
   const lines = [`## Release database checker — ${path}`, `reading ${resolved}`, '', `### ${ADVISORY_BANNER}`, ...check.advisory, ''];
   if (check.ok) {
     const tolerated = check.advisory.some((line) => line.startsWith('G12-battery warn'));
@@ -97,9 +101,11 @@ function runCompare(leftPath: string, rightPath: string): number {
 const [mode, ...paths] = process.argv.slice(2);
 if (mode === 'check' && paths.length === 1) {
   process.exitCode = runCheck(paths[0]!);
+} else if (mode === 'release' && paths.length === 1) {
+  process.exitCode = runCheck(paths[0]!, GAUNTLET_GATE_ROSTER.map((definition) => definition.id));
 } else if (mode === 'compare' && paths.length === 2) {
   process.exitCode = runCompare(paths[0]!, paths[1]!);
 } else {
-  process.stderr.write('Usage: battery-check check <report.json> | compare <left.json> <right.json>\n');
+  process.stderr.write('Usage: battery-check release <report.json> | check <report.json> | compare <left.json> <right.json>\n');
   process.exitCode = 2;
 }

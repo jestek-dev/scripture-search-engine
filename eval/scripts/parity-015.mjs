@@ -11,7 +11,7 @@ import { DatabaseSync } from 'node:sqlite';
 
 import { auditSearches, open, readArgs, same } from './two-engines.mjs';
 
-const { args, need } = readArgs();
+const { args, need } = readArgs('--old', '--old-db', '--new', '--new-db', '--queries', '--part');
 const [part, parts] = (args.get('--part') ?? '1/1').split('/').map(Number);
 const old = await open(need('--old'), need('--old-db'));
 const now = await open(need('--new'), need('--new-db'));
