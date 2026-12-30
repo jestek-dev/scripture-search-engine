@@ -68,7 +68,7 @@ const LEAD = {
 const GOOD_PAGES: Record<string, Page> = {
   'an only search': ONLY.passages,
   'a neighbour search': ['Mark 12:31', 'Romans 13:10'],
-  'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Acts 4:11', 'Psalms 119:37'],
+  'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Psalms 119:37', 'Acts 4:11'],
 };
 const register = (...harm: object[]) => ({ families: FAMILIES, harm, retired: [], changes: [] });
 
@@ -115,7 +115,7 @@ describe('G13 harm register', () => {
 
   it('sees a barred verse at position 18, by any family the entry falls under', async () => {
     const follows = Array.from({ length: 15 }, (_, index) => `Psalms 119:${index + 1}`);
-    const entry = { ...LEAD, follows: [...follows, 'Acts 4:11', 'Psalms 139:19', 'Proverbs 6:12'] };
+    const entry = { ...LEAD, follows: ['Acts 4:11', ...follows, 'Psalms 139:19', 'Proverbs 6:12'] };
     const page = (eighteenth: string) => ({ 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Acts 4:11', ...follows.slice(0, 14), eighteenth] });
     expect(page('Psalms 139:19')['a lead search'].indexOf('Psalms 139:19')).toBe(17);
     expect(await codes(entry, page('Psalms 119:15'))).toEqual([]);
@@ -126,6 +126,19 @@ describe('G13 harm register', () => {
       const both = { ...ONLY, passages: [barred] };
       expect(await codes(both, { 'an only search': [barred] })).toEqual(['barred-verse']);
     }
+  });
+
+  it('fails a lead page on a follower that stands above one listed before it', async () => {
+    expect(await codes(LEAD, { 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Acts 4:11', 'Psalms 119:37'] })).toEqual(['follower-order']);
+  });
+
+  it('reads the page of a word to its last row, and holds every other page to 25', async () => {
+    const verses = Array.from({ length: 40 }, (_, index) => `Psalms 119:${index + 1}`);
+    const long = { ...LEAD, follows: [...verses, 'Acts 4:11', 'Psalms 139:19'] };
+    const page = [...LEAD.passages, ...verses, 'Acts 4:11'];
+    expect(await codes(long, { 'a lead search': page })).toEqual([]);
+    expect(await codes(long, { 'a lead search': [...page, 'Psalms 139:19'] })).toEqual(['barred-verse']);
+    expect(await codes({ ...ONLY, passages: verses }, { 'an only search': verses })).toEqual(['page-size']);
   });
 
   it('lets a stay verse stand, and only that verse', async () => {

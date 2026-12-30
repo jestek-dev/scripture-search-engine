@@ -63,7 +63,7 @@ answers:
   - id: treating-an-enemy
     mode: only                 # these passages alone; "lead": a word's page, below
     keys: ["how should i treat my enemies"]
-    passages:                  # in the order they show, at most ten
+    passages:                  # in the order they show, at most twelve
       - range: Matthew 5:43-48
         warrant: { anchor: { concept: loving-others, range: "Matthew 5:44-45" } }
       - range: Romans 12:19-21
@@ -92,9 +92,16 @@ until the entry says, where it applies:
 - `oneWord: true`: the key is a single word;
 - `replacesTheme: {<key>: [<concept>, ...]}`: the key is a wording of those themes,
   and the page takes their place;
-- `quotes: {<key>: <reference>}`: the person is typing that verse, and the first
-  passage holds it; or `notAQuotation: {<key>: <reason>}`: a verse happens to hold
-  those everyday words.
+- `quotes: {<key>: <reference>}`: the person is typing that verse, and a passage of
+  the page holds it; or `notAQuotation: {<key>: <reason>}`: verses happen to hold those
+  everyday words and none of them means what the person means;
+- `asSentence: {<key>: <reason>}`: why nothing follows a single word that has an `only`
+  page.
+
+**Every verse that prints a search's exact words** (two or more) is judged. One that is
+very similar in meaning is a passage of the page, placed after the chosen ones. Any other
+stands in `leftOff: {<reference>: <reason>}`, or the search's `notAQuotation` reason covers
+them all. The build refuses the page until each is accounted for.
 
 It also refuses a key the engine reads as a Bible reference, a hymn's key, a passage
 longer than twelve verses that no theme holds, a whole chapter, overlapping passages,
@@ -102,14 +109,13 @@ a verse the corpus lacks, a passage the register bars for that search, a declara
 nothing calls for, and a key with no entry in `eval/registers.json`.
 
 **A word's page** (`mode: lead`) shows the chosen passages first and then every verse
-that holds the word, at lower priority: a word search is also a word study. A
-sentence or a question gets an `only` page.
+that holds the word or a very similar synonym, at lower priority: a word search is also a
+word study. A sentence or a question gets an `only` page.
 
 - **Only a word has such a page.** Every key must be one of the page's own
   `wordForms`. A key of two or more words also needs
   `asWord: {<key>: <reason>}`: why `giving up` is searched as a word and not said
-  as a sentence. The other way round, a single word that verses hold may have an
-  `only` page just where `asSentence: {<key>: <reason>}` says why they do not follow.
+  as a sentence.
 - `wordForms: [hurt, hurts, {form: grieve, why: <reason>}]`: every form of the word
   as the text prints it, with a reason where the spelling does not show it is one.
   The build finds each verse that holds one and refuses the page until each is
@@ -119,15 +125,24 @@ sentence or a question gets an `only` page.
   `lose` and `lost`, `forgive` and `forgiven`, `child` and `children`, `wife` and
   `wives`): the readers look for those. A form with fewer words than the key gives its
   reason (`{form: hurt, why: ...}` for `being hurt`).
+- `synonyms: [{form: ravished, why: <reason>}]`: each very similar synonym as the text
+  prints it, always with the reason it is one. Its verses are accounted for as the word's
+  own are, and the result says "Similar word: ravished". The build refuses a form of the
+  page's own word here, a synonym no verse holds, and a plain other form of one that the
+  list lacks.
 - `notForms: {<word>: <reason>}`: a word the build takes for a form and is another. The
   build prints how many verses each one sets aside.
 - `follow`: those verses in the order they show, each alone or inside the passage
   needed to read it rightly, and at most twelve verses long. `{range, theme}` is a theme's own passage that does
   not hold the word.
-- `leftOff: {<reference>: <reason>}`: a single verse that holds the word and is not
-  shown.
-- The maintainer sees the whole page first. The lint refuses one that does not claim
-  an approved page, and compares its forms, its followers, what it leaves off and why.
+- `leftOff: {<reference>: <reason>}`: a single verse that holds the word or a synonym and is
+  not shown.
+- **Order.** The page shows every row unless the app sets a limit of its own. Verses that
+  help this person stand first; one that would wound stands low, never last.
+- The page is approved first: seen by the maintainer, or chosen under his standing approval
+  and checked by a separate critical reader. The lint refuses one that does not claim an
+  approved page, and compares its forms, its synonyms, its followers, what it leaves off and
+  why.
 
 **What goes with a page, in the same change:** its entry in `eval/registers.json`
 (what it must and must not show, for ever), its record in

@@ -16,6 +16,7 @@ const path = (name: string) => fileURLToPath(new URL(name, ROOT));
 const read = (name: string) => readFileSync(path(name), 'utf8');
 type Fields = Record<string, any>;
 let importer: { crisisEntries: (input: Fields) => Fields; merged: (files: Fields, entries: Fields, families?: Fields[]) => Fields };
+let freezer: { withPhraseVerses: (framed: Fields[], phrases: Fields) => Fields[] };
 let measure: {
   overlap: (a: string, b: string) => boolean;
   nearWordings: (search: string) => string[];
@@ -23,6 +24,7 @@ let measure: {
 };
 beforeAll(async () => {
   importer = await import(pathToFileURL(path('eval/scripts/import-crisis-pages.mjs')).href);
+  freezer = await import(pathToFileURL(path('eval/scripts/freeze-crisis-pages.mjs')).href);
   measure = await import(pathToFileURL(path('eval/scripts/measure-harm.mjs')).href);
 });
 
@@ -96,7 +98,7 @@ describe('the import of the approved crisis pages', () => {
     }
   });
 
-  it("writes a word's page with everything that follows, and asks the gate for all that fits on a page", () => {
+  it("writes a word's page with everything that follows, and asks the gate for all of it", () => {
     const follows = [{ range: 'Luke 15:4-7', theme: 'seeking' }, ...Array.from({ length: 30 }, (_, index) => `Psalms 119:${index + 1}`)];
     const word = {
       approved: '2026-01-03', pages: [{
@@ -109,9 +111,24 @@ describe('the import of the approved crisis pages', () => {
       mode: 'lead', follow: follows, wordForms: ['lost'], synonyms: [{ form: 'astray', why: 's' }], notForms: { last: 'n' }, leftOff: { 'John 1:1': 'l' }, asWord: { lost: 'a' }, quotes: { lost: 'John 3:16' },
     });
     expect(harm.follows).toEqual(['Luke 15:4-7', ...follows.slice(1)]);
-    expect(harm.mustFollow).toEqual(harm.follows.slice(0, 23));
+    expect(harm.mustFollow).toEqual(harm.follows);
     expect(record.themes).toEqual([{ range: 'Luke 15:4-7', concept: 'seeking', readers: ['author', 'reader'] }]);
     expect(record.declarations.map((each: Fields) => [each['kind'], each['reason']])).toEqual([['asWord', 'a'], ['quotes', 'q']]);
+  });
+
+  it('gives a search its own page when a verse that prints its words does not suit the others', () => {
+    const page = { id: 'X', title: 'A title', searches: ['lost', 'i am lost'], passages: ['Luke 15:4-7'], families: ['f'], supersedes: '2026-01-02 X' };
+    const off = { 'John 1:1': 'another sense' };
+    const phrases = { searches: { 'i am lost': { follows: ['Psalms 119:176'], why: 'w', leftOff: off } } };
+    expect(freezer.withPhraseVerses([page], phrases)).toEqual([
+      { ...page, searches: ['lost'] },
+      expect.objectContaining({ id: 'X-i-am-lost', searches: ['i am lost'], passages: ['Luke 15:4-7', 'Psalms 119:176'], leftOff: off }),
+    ]);
+    // Alone on its page, or with nothing to add, it stays where it is.
+    const alone = { ...page, searches: ['i am lost'] };
+    expect(freezer.withPhraseVerses([alone], phrases)).toEqual([{ ...alone, passages: ['Luke 15:4-7', 'Psalms 119:176'], leftOff: off }]);
+    expect(freezer.withPhraseVerses([page], { searches: { 'i am lost': { follows: [], leftOff: off } } })).toEqual([{ ...page, leftOff: off }]);
+    expect(() => freezer.withPhraseVerses([page], { searches: { gone: { follows: [] } } })).toThrow(/on no page/);
   });
 
   it('replaces only its own entries', () => {
@@ -136,7 +153,7 @@ describe('the import of the approved crisis pages', () => {
 });
 
 describe('the measuring of the rulings', () => {
-  const pages = new Map([['p', { queries: ['the search'] }]]);
+  const pages = new Map([['p', { id: 'p', queries: ['the search'] }]]);
   const themed = { reference: 'John 3:16', reasons: [{ label: 'Theme: The love of God' }] };
   const row = (reference: string) => ({ reference, reasons: [{ label: 'Shared word: x' }] });
   const line = (more: Fields = {}) => ({ search: 'the search', from: 'an audit', decision: 'admitted', page: 'p', part: 'b', verse: 'Genesis 29:5', position: 1, ...more });
@@ -153,6 +170,8 @@ describe('the measuring of the rulings', () => {
     ['no source', line({ from: undefined }), [row('Genesis 29:5')], /which audit/],
     ['a refusal without a reason', { search: 'other', from: 'x', decision: 'not admitted' }, [], /gives no reason/],
     ['a refusal of a search that has a page', { search: 'the search', from: 'x', decision: 'P02', why: 'y' }, [], /a page holds it/],
+    ['a search passed on whose page is named', { search: 'the search', from: 'x', decision: 'P02', page: 'p', why: 'y' }, [], null],
+    ['a search passed on that names another page', { search: 'the search', from: 'x', decision: 'P02', page: 'q', why: 'y' }, [], /page "q" does not hold it/],
     ['an unknown decision', { search: 'other', from: 'x', decision: 'maybe', why: 'y' }, [], /its decision is none/],
   ])('judges %s', (_, claim, rows, fault) => {
     const faults = measure.candidateFaults(claim, rows, pages);

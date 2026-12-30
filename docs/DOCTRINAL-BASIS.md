@@ -299,9 +299,13 @@ re-ordering, or by removing the wording from the theme, which is always possible
 new anchor's weight and the reason for it are part of its record.
 
 **6.2c A whole-search page.** A page is a set of rows keyed to one exact
-search that fixes what that search shows: the chosen passages alone, or the
-chosen passages first followed only by word matches of that search that both
-readers have read and listed. Because it replaces or outranks every other
+search that fixes what that search shows. For a sentence, a question or a
+phrase: the chosen passages, and after them any verse that prints the search's
+exact words and is very similar to it in meaning. For a single word, or a phrase
+that names a state and is searched like one: the chosen passages first, then at
+lower priority every verse that holds the word or a very similar synonym of it,
+except one left off for a recorded reason; "it does not fit the meaning" is not
+such a reason. (The maintainer's rule, 2026-12-29.) Because it replaces or outranks every other
 result, it is admitted only under these rules, which stand in place of 6.2
 point 1 for it.
 1. The search has a measured harm (a hostile or wrongly commanding verse
@@ -312,8 +316,10 @@ point 1 for it.
    whole, a passage that a curated theme held at the base recorded in
    `ontology/aliases/anchors-base.json`, from a source other than crowd
    votes. Or a closed-list source names it for the subject (6.2 point 1). Or
-   the maintainer has himself seen that passage on that page and approved
-   it; this warrant is claimed only for a passage the approved page shows.
+   the maintainer has approved it: he has himself seen that passage on that
+   page, or it falls under his standing approval of 2026-12-29 and a separate
+   critical reader has checked that choice; this warrant is claimed only for a
+   passage the approved page shows.
    Verses added around an anchor or a named passage are only the context
    needed to read it, and the record gives the misreading each prevents.
 3. Both readers read each passage in context (6.2 point 2) and judge the
@@ -322,7 +328,10 @@ point 1 for it.
    a theme, both confirm that the theme's subject is the search's subject.
    The second reader is told to refute, and reads the page as it finally
    stands.
-   On a lead page both readers read every word match that will follow.
+   On a word's page both readers read every verse that follows, each synonym
+   and why it is one, and each verse left off and why. No verse stands among
+   the first results after the chosen passages that would wound or mislead the
+   person there; such a verse stands lower.
 4. Points 3 to 6 of 6.2 apply. A page either reader doubts is not shipped; a
    doubt about a page the maintainer approved goes to him.
 5. The record states what right results the page removes.

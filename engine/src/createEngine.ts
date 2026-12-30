@@ -208,11 +208,17 @@ export async function createEngine(
    * was read when the page was made is what is shown. `score` restates the
    * order (1 for the last passage, one more for each before it) and is not the
    * sum of the reasons' points.
+   *
+   * The page of a word holds every verse with the word, so the usual limit does
+   * not cut it: only a limit the app itself asks for does.
    */
   async function pageResults(
     rows: readonly CuratedAliasRow[],
   ): Promise<readonly DiscoveryResult[]> {
-    const shown = rows.slice(0, options.rankOptions?.limit ?? DEFAULT_LIMIT);
+    const shown = rows.slice(0, options.rankOptions?.limit);
+    const ranges = await conceptRepository.rangesVerses(
+      shown.map((alias) => [alias.startVerseId!, alias.endVerseId!]),
+    );
     const themeAnchors = await conceptRepository.anchorVerses(
       shown.flatMap((alias) => alias.page!.themeConcept ?? []),
     );
@@ -220,9 +226,7 @@ export async function createEngine(
     for (const [index, alias] of shown.entries()) {
       const [start, end] = [alias.startVerseId!, alias.endVerseId!];
       const verses = new Map<string, ScriptureVerse>();
-      for (const verse of await conceptRepository.aliasRangeVerses(start, end)) {
-        verses.set(targetIdFor(verse), verse);
-      }
+      for (const verse of ranges[index]!) verses.set(targetIdFor(verse), verse);
       // The theme's own passage for exactly this range, and nothing near it.
       const held = new Map(
         dedupeConceptAnchors(

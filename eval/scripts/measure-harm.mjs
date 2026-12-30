@@ -61,7 +61,10 @@ export function candidateFaults(line, rows, pages) {
   if (typeof line.from !== 'string') faults.push('it does not say which audit reported it');
   if (line.decision === 'admitted' && !list(pages.get(line.page)?.queries).includes(line.search)) faults.push(`page "${line.page}" does not hold it`);
   if (line.decision !== 'admitted' && typeof line.why !== 'string') faults.push('it gives no reason');
-  if (line.decision !== 'admitted' && [...pages.values()].some((page) => page.queries.includes(line.search))) faults.push('it is not admitted, and a page holds it');
+  // A search passed to the P02 thread names its page once that thread's approved page is in.
+  const holder = [...pages.values()].find((page) => page.queries.includes(line.search))?.id;
+  if (line.decision !== 'admitted' && holder !== undefined && !(line.decision === 'P02' && line.page === holder)) faults.push('it is not admitted, and a page holds it');
+  if (line.decision === 'P02' && line.page !== undefined && line.page !== holder) faults.push(`page "${line.page}" does not hold it`);
   if (line.decision !== 'admitted' && line.part === undefined) return faults;
   if (!['a', 'b'].includes(line.part)) return [...faults, 'it names no part, a or b'];
   if (rows[line.position - 1]?.reference !== line.verse) faults.push(`${line.verse} does not stand at ${line.position} (${rows[line.position - 1]?.reference ?? 'nothing'} does)`);
@@ -78,7 +81,7 @@ function candidatesPage(lines, shown) {
   const row = (line) => {
     const rows = shown.get(line.search);
     const reviewed = rows.findIndex((each) => themeOf(each) !== undefined);
-    const decided = line.decision === 'admitted' ? `\`${line.page}\`, part (${line.part}): ${line.verse} at ${line.position}` : `${line.decision === 'P02' ? 'passed to the P02 thread' : 'not admitted'}`;
+    const decided = line.decision === 'admitted' ? `\`${line.page}\`, part (${line.part}): ${line.verse} at ${line.position}` : `${line.decision === 'P02' ? `passed to the P02 thread${line.page === undefined ? '' : `, now \`${line.page}\``}` : 'not admitted'}`;
     return `| ${[`\`${line.search}\``, line.from, rows.slice(0, 5).map((each) => each.reference).join('; ') || 'nothing',
       reviewed === -1 ? 'none' : `${rows[reviewed].reference} at ${reviewed + 1}`, decided, line.why].map(cell).join(' | ')} |`;
   };

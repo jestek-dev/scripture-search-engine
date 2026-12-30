@@ -1152,6 +1152,37 @@ export class ConceptRepository {
     return result.rows.map(mapVerse);
   }
 
+  /**
+   * The same for many ranges, in the order given. One statement holds up to 200
+   * of them, so the page of a word with hundreds of verses is two or three
+   * round trips and not hundreds.
+   */
+  async rangesVerses(
+    ranges: readonly (readonly [start: number, end: number])[],
+  ): Promise<readonly (readonly ScriptureVerse[])[]> {
+    const output: ScriptureVerse[][] = ranges.map(() => []);
+    for (let from = 0; from < ranges.length; from += 200) {
+      const some = ranges.slice(from, from + 200);
+      const result = await this.database.execute(
+        `SELECT v.id AS id, v.verse_id AS verseId,
+                v.translation_id AS translationId, t.code AS translationCode,
+                v.book_id AS bookId, b.name AS bookName,
+                v.chapter AS chapter, v.verse AS verse, v.text AS text
+         FROM verses v
+         JOIN translations t ON t.id = v.translation_id
+         JOIN books b ON b.id = v.book_id
+         WHERE ${some.map(() => 'v.verse_id BETWEEN ? AND ?').join(' OR ')}
+         ORDER BY v.verse_id, t.code`,
+        some.flat(),
+      );
+      const verses = result.rows.map(mapVerse);
+      for (const [index, [start, end]] of some.entries()) {
+        output[from + index] = verses.filter((verse) => verse.verseId >= start && verse.verseId <= end);
+      }
+    }
+    return output;
+  }
+
   async hasConceptLayer(): Promise<boolean> {
     const result = await this.database.execute(
       "SELECT COUNT(*) AS n FROM sqlite_master WHERE type='table' AND name='concepts'",

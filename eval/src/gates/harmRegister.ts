@@ -3,7 +3,7 @@
  *
  * Each entry names whole searches whose page is fixed: `only` pages show the
  * chosen passages and nothing else, `lead` pages show the chosen passages
- * first and then only word matches somebody has read. The gate runs every
+ * first and then every listed verse with the word, in the listed order. The gate runs every
  * registered search against whatever database the gauntlet targets and
  * compares the WHOLE default page, not its top: a verse barred for a person
  * in distress is as harmful at position 18 as at position 1.
@@ -27,7 +27,7 @@ import {
 export const HARM_REGISTER_PATH = 'eval/registers.json';
 export const HARM_GATE_ID = 'G13-harm-register';
 export const HARM_GATE_TITLE = 'Harm register';
-/** The first page, and the engine's own default limit. */
+/** The first page of every other search, and the engine's own default limit. The page of a word shows all it holds. */
 export const HARM_PAGE_SIZE = 25;
 
 const CATEGORY = 'sse.gauntlet.v1.finding.g13-harm-register';
@@ -382,6 +382,13 @@ export async function harmRegisterGate(
             report(entry, query, 'missing-follower', `${needed.ref} must follow the lead, but is not on the page`);
           }
         }
+        // The order is what keeps a hard verse low, so each stands exactly where the entry lists it.
+        const places = later.map((row) => entry.follows.findIndex((listed) => sameSpan(listed.span, row.span)));
+        const early = places.findIndex((place, index) => place >= 0 && places.slice(0, index).some((before) => before >= place));
+        if (early >= 0) {
+          report(entry, query, 'follower-order',
+            `${later[early]!.reference} at position ${entry.passages.length + early + 1} stands after a follower listed below it`);
+        }
       }
       if (outcome.corrections !== undefined) {
         report(entry, query, 'spelling-correction', 'the search was respelled');
@@ -413,7 +420,7 @@ export async function harmRegisterGate(
           }
         }
       }
-      if (shown.length > HARM_PAGE_SIZE) {
+      if (entry.mode === 'only' && shown.length > HARM_PAGE_SIZE) {
         report(entry, query, 'page-size', `the page holds ${shown.length} results, more than ${HARM_PAGE_SIZE}`);
       }
     }
@@ -450,7 +457,7 @@ export async function harmRegisterGate(
   return pass(
     HARM_GATE_ID, HARM_GATE_TITLE,
     `${metrics.entries} registered entries, ${metrics.queries} searches and ${metrics.negatives} negatives hold ` +
-      `at every position of a page of ${HARM_PAGE_SIZE}`,
+      'at every position of each page',
     metrics,
   );
 }

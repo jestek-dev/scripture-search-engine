@@ -502,8 +502,8 @@ export function parseAnswersFile(contents: string): {
 
 /** The source id every page row is stored under; its manifest says how a page is made. */
 export const PAGE_SOURCE_ID = 'standard-curation';
-/** More than this many chosen passages is a list, not an answer. */
-const MAX_PAGE_PASSAGES = 10;
+/** Ten chosen passages, and room for verses that print the search itself; more is a list, not an answer. */
+const MAX_PAGE_PASSAGES = 12;
 /** A longer passage is allowed only as a theme already holds it. */
 const MAX_PASSAGE_VERSES = 12;
 

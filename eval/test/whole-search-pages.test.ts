@@ -87,9 +87,9 @@ beforeAll(async () => {
   writePage(db, WORD, 'lead', [
     ['Psalms 139:13-14', maintainer()], ['Romans 12:19-21', anchor('vengeance', 'Romans 12:19-21', { theme_concept: 'vengeance' })], ['Luke 12:6-7', maintainer()],
   ], [
-    ['Acts 4:11', { locator: 'worthless' }],
+    ['Acts 4:11', { locator: 'worthless', similar_words: 'stone' }],
     ['Psalms 34:18', { theme_concept: 'god-of-all-comfort' }],
-    ['Psalms 119:36-37', { locator: 'worthless', similar_words: 'gain' }],
+    ['Psalms 119:36-37', { locator: 'worthless' }],
     ['Psalms 22:6', { similar_words: 'despised, scorned' }],
   ]);
   writePage(db, NUMBER, 'only', [['Psalms 34:18', maintainer()]]);
@@ -189,15 +189,15 @@ describe('a page of chosen passages', () => {
     await low.close();
   });
 
-  it('is 25 rows long at most by default, and its first score says how long it is', async () => {
+  it('shows every row unless the app sets a limit, and its first score says how long it is', async () => {
     const { results } = await search(LONG);
-    expect(order(results)).toEqual(Array.from({ length: 25 }, (_, index) => [`Psalms 119:${index * 2 + 1}`, 30 - index]));
+    expect(order(results)).toEqual(Array.from({ length: 30 }, (_, index) => [`Psalms 119:${index * 2 + 1}`, 30 - index]));
   });
 
   it('is cut to the limit from the end', async () => {
     const two = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: 2 } });
     expect(order((await search(ONLY, two)).results)).toEqual([['Matthew 5:43-48', 3], ['2 Corinthians 1:3-4', 2]]);
-    expect(order((await search(WORD, two)).results)).toEqual([['Psalms 139:13-14', 6], ['Romans 12:19-21', 5]]);
+    expect(order((await search(WORD, two)).results)).toEqual([['Psalms 139:13-14', 7], ['Romans 12:19-21', 6]]);
     await two.close();
   });
 });
@@ -215,9 +215,8 @@ describe("a word's page", () => {
     expect(said(follows[1]!)).toEqual([['Theme: God of all comfort', 20, expect.any(String)]]);
     expect(said(follows[2]!)).toEqual([['Shared word: worthless', 10, null]]);
     // The verse shown only so that the other is read rightly claims nothing.
-    expect(follows[2]!.verses!.map((verse) => [verse.reference, verse.reasons.length])).toEqual([['Psalms 119:36', 1], ['Psalms 119:37', 1]]);
-    // A synonym is never called shared: nobody typed it. Only the words the verse holds are named.
-    expect(follows[2]!.verses![0]!.reasons.map((reason) => reason.label)).toEqual(['Similar word: gain']);
+    expect(follows[2]!.verses!.map((verse) => [verse.reference, verse.reasons.length])).toEqual([['Psalms 119:36', 0], ['Psalms 119:37', 1]]);
+    // A synonym is never called shared: nobody typed it. It is named only where the word itself is missing, and only if the verse holds it.
     expect(said(follows[3]!)).toEqual([['Similar word: despised', 10, null]]);
   });
 

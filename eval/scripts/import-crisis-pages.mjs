@@ -34,8 +34,6 @@ const HEADERS = {
 };
 /** A follower is written as its reference, or as {range, theme}. */
 const rangeOf = (follow) => (typeof follow === 'string' ? follow : follow.range);
-/** What an app shows unless it asks for more; the gate looks at as many. */
-const PAGE_LENGTH = 25;
 const some = (fields) => Object.fromEntries(Object.entries(fields).filter(([, value]) =>
   value !== undefined && !(typeof value === 'object' && Object.keys(value).length === 0)));
 
@@ -107,8 +105,7 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
     result.harm.push(some({
       id, families: page.families, mode: page.mode ?? 'only', queries: page.searches, passages: page.passages,
       follows: page.follows?.map(rangeOf),
-      // Every follower a page of the usual length has room for; the rest are the last in the order.
-      mustFollow: page.follows?.slice(0, PAGE_LENGTH - page.passages.length).map(rangeOf),
+      mustFollow: page.follows?.map(rangeOf),
       stay: Object.entries(own.stay ?? {}).map(([ref, why]) => ({ ref, why })),
       negatives: own.negatives, conditions, pageQuestion: page.openQuestion,
     }));

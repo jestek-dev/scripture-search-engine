@@ -289,7 +289,7 @@ describe('compileAnswerPages', () => {
     ['quotes of another verse', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Romans 12:19' } }), /does not quote/],
     ['quotes the page lacks', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' } }), /which no passage of the page contains/],
     ['quotes of a barred verse', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' } }), /which is barred/],
-    ['eleven passages', only({ passages: Array.from({ length: 11 }, (_, index) => ({ ...PSALM, range: `Psalms 139:${index + 1}` })) }), /at most 10/],
+    ['thirteen passages', only({ passages: Array.from({ length: 13 }, (_, index) => ({ ...PSALM, range: `Psalms 139:${index + 1}` })) }), /at most 12/],
     ['a passage it cannot read', only({ passages: [{ ...ROMANS, range: 'Romans twelve' }] }), /not a passage this build can read/],
     ['a whole chapter', only({ passages: [{ ...ROMANS, range: 'Romans 12' }] }), /not a passage this build can read/],
     ['a verse the corpus lacks', only({ passages: [{ ...ROMANS, range: 'Romans 12:19-22' }] }), /names verse 45012022/],

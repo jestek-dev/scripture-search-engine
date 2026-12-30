@@ -25,10 +25,13 @@
  *   page it replaces (`supersedes`).
  * - the third set: the second set's pages that changed after a refuting read, two
  *   sayings, one saying searched as a word, and fifteen searches that join page G1.
- *   A single word that has a page of its own leaves the page it stood on.
+ *   A single word that has a page of its own leaves the page it stood on. A search
+ *   whose exact words a verse prints, in nearly the same meaning, gets that verse after
+ *   the chosen passages; where the page has other searches, it gets a page of its own.
+ *   The other verses that print a search's words are left off, each with its reason.
  * - the word pages: the chosen passages, then every verse that holds the word or a
  *   very similar one. P02 finds those verses by a pattern; the build finds them by
- *   the forms the text prints, which `WORDS` gives with the reason each needs.
+ *   the forms the text prints, which word-page-forms.mjs gives with the reason each needs.
  * The lint takes the files in the order of their names, so a later file's name
  * must sort after the file it replaces a page of.
  */
@@ -39,6 +42,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+import { WORDS } from './word-page-forms.mjs';
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SOURCE_DIRECTORY = 'plans/P02-verse-connections/evidence/rev2';
 const GUARDS = [`${SOURCE_DIRECTORY}/guard-families.json`, '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'];
@@ -46,7 +51,7 @@ const FIRST_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows/candidates.json`, '55
 const SECOND_PAGES = [`${SOURCE_DIRECTORY}/crisis-rows-2/pages.json`, 'f530354a6589938362ab30bc734e2a7f86cd97142261698e0e51cfc3b433b132'];
 const SECOND_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows-2/candidates.json`, '92592b273719558279ef1b0e99e6e22195b09da5271a012b6f52addc6e7362b4'];
 const THIRD = [`${SOURCE_DIRECTORY}/crisis-rows-3/pages.json`, '59e90702089ec286aa88130f8790dc6e0387d022476927ceb7b1ffeb471f0d95'];
-const WORD_PAGES = [`${SOURCE_DIRECTORY}/lead-pages/word-pages.json`, 'ea858d18c0f076732871c738b4104e35e60d89eab126afcc0534bbdbc50999b7'];
+const WORD_PAGES = [`${SOURCE_DIRECTORY}/lead-pages/word-pages.json`, '8651db44b9650fac515da2e1f7394e078f1c3a8ba9eea07c4dfe36be0c14049b'];
 /** What each approval covered: the file and the bytes he approved. Another commit's bytes are another approval. */
 const SETS = [
   { name: 'first', sources: {
@@ -60,7 +65,8 @@ const SETS = [
   } },
   { name: 'third', sources: {
     pages: THIRD, candidates: [`${SOURCE_DIRECTORY}/crisis-rows-3/candidates.json`, '4cc24c263db63043556df5fe22caeb640bd29e7f2aa332a0884081bcad349671'],
-    changed: [`${SOURCE_DIRECTORY}/crisis-rows-2/pages-amended.json`, '76b94893266ff7d534c27d45d72d660412232516606d3fcbe23cb725a1c5caaf'],
+    changed: [`${SOURCE_DIRECTORY}/crisis-rows-2/pages-amended.json`, '277c4375799325d73d3d2a26b2752b1e51438eaf95764a2da58dbc9fc193c3bc'],
+    phrases: [`${SOURCE_DIRECTORY}/lead-pages/phrase-followers.json`, '51a0a5b09d8890ce53fa57d6c7055be03f77e79052dc186e7bd474d38882e297'],
     words: WORD_PAGES,
   } },
   { name: 'words', sources: { words: WORD_PAGES } },
@@ -89,51 +95,6 @@ const FAMILY_NAMES = {
   'throw yourself down:': 'throw-yourself-down',
   'curse God and die:': 'curse-god-and-die',
   'an eye for an eye:': 'eye-for-eye',
-};
-
-const short = (form, key) => ({ form, why: `the word itself, without the small word before it in "${key}"` });
-/** What each word's page is found by. A form gives its reason where its spelling does not show it is one. */
-const WORDS = {
-  hopeless: {},
-  'giving up': { wordForms: [
-    'giving up', 'give up', 'gives up', { form: 'gave up', why: 'the past form of "give up"' }, { form: 'given up', why: 'the past form of "give up"' },
-  ] },
-  worthless: { wordForms: ['worthless'] },
-  'not good enough': {},
-  'being hurt': {
-    families: ['D', 'G2', 'C'],
-    wordForms: ['being hurt', short('hurt', 'being hurt'), short('hurts', 'being hurt'), short('hurting', 'being hurt')],
-  },
-  divorced: { wordForms: ['divorced', 'divorce', 'divorces'] },
-  divorce: { wordForms: ['divorce', 'divorced', 'divorces'] },
-  grief: { wordForms: ['grief'], themes: { 'Romans 12:15': 'grief-and-loss', 'Isaiah 25:8': 'grief-and-loss', '1 Corinthians 15:54-57': 'grief-and-loss' } },
-  grieving: {
-    wordForms: ['grieving', 'grieve', 'grieves', 'grieved'],
-    themes: { 'Romans 12:15': 'grief-and-loss', 'Isaiah 25:8': 'grief-and-loss', '1 Corinthians 15:54-57': 'grief-and-loss' },
-  },
-  addiction: { wordForms: ['addiction', { form: 'addicted', why: 'the state the word names' }] },
-  raped: {
-    wordForms: ['raped'],
-    synonyms: [
-      { form: 'ravished', why: 'the same act, in the older word this text also uses' },
-      { form: 'forces her', why: 'the same act, named by its force' }, { form: 'forced her', why: 'the same act, named by its force' },
-      { form: 'forced his sister', why: 'the same act, named by its force' },
-    ],
-    leftOff: { 'Song of Solomon 4:9': "a lover's praise of his bride: the word in another sense" },
-  },
-  miscarriage: {
-    wordForms: ['miscarriage', { form: 'miscarry', why: 'what the word names' }, { form: 'miscarrying', why: 'what the word names' }],
-    synonyms: [
-      { form: 'cast their young', why: 'the same Hebrew verb as "miscarry", here of flocks' },
-      { form: 'untimely birth', why: 'the word for a birth out of time' }, { form: 'born at the wrong time', why: 'the word for a birth out of time' },
-    ],
-  },
-  stillbirth: {
-    wordForms: ['stillbirth', { form: 'stillborn', why: 'the form this text prints' }],
-    synonyms: [
-      { form: 'untimely birth', why: 'the same Hebrew word as "stillborn"' }, { form: 'born at the wrong time', why: 'the Greek counterpart of that word' },
-    ],
-  },
 };
 
 export function namedAdditions(additions) {
@@ -243,7 +204,39 @@ function standingPages(earlier) {
   return new Map(earlier.flatMap((file) => file.pages.map((page) => [page.id, { page, name: `${file.approved} ${page.id}` }])));
 }
 
-function thirdSet({ pages, candidates, changed, words }, source, earlier) {
+/**
+ * The verses that print the exact words of a search. Those that follow are passages of
+ * the page, after the chosen ones; they suit that search and not the page's others.
+ */
+export function withPhraseVerses(framed, phrases) {
+  const all = Object.entries(phrases.searches);
+  const output = [];
+  for (const page of framed) {
+    const own = all.filter(([search]) => page.mode !== 'lead' && page.searches.includes(search));
+    const apart = own.filter(([, { follows }]) => follows.length > 0 && page.searches.length > 1);
+    const rest = own.filter((each) => !apart.includes(each));
+    const off = (some) => {
+      const leftOff = Object.assign({}, ...some.map(([, { leftOff: each }]) => each));
+      return Object.keys(leftOff).length > 0 ? { leftOff } : {};
+    };
+    output.push({
+      ...page, searches: page.searches.filter((search) => !apart.some(([each]) => each === search)),
+      passages: [...page.passages, ...rest.flatMap(([, { follows }]) => follows)], ...off(rest),
+    });
+    for (const [search, { follows, why, leftOff }] of apart) {
+      const { supersedes, movedToWordPage, joined, ...same } = page;
+      output.push({
+        ...same, id: `${page.id}-${search.replaceAll(' ', '-')}`, title: `${page.title}, with the verses that print this search's words`, searches: [search],
+        passages: [...page.passages, ...follows], follows: undefined, phraseVerses: { follows, why }, ...off([[search, { leftOff }]]),
+      });
+    }
+  }
+  const placed = new Set(output.flatMap((page) => page.searches));
+  for (const [search] of all) if (!placed.has(search)) throw new Error(`"${search}" is on no page of this set`);
+  return output;
+}
+
+function thirdSet({ pages, candidates, changed, phrases, words }, source, earlier) {
   const standing = standingPages(earlier);
   const guardAdditions = namedAdditions(pages.guardAdditions);
   const own = new Set(words.pages.map((page) => page.q));
@@ -262,8 +255,9 @@ function thirdSet({ pages, candidates, changed, words }, source, earlier) {
     const moved = page.searches.some((search) => own.has(search));
     if (moved || JSON.stringify(page.passages) !== JSON.stringify(before.passages)) framed.push(replaces(page.id, page.searches, page.passages, page));
   }
+  const printed = new Set(Object.keys(phrases.searches));
   for (const { page } of standing.values()) {
-    if (!changed.pages.some((each) => each.id === page.id) && page.searches.some((search) => own.has(search))) {
+    if (!framed.some((each) => each.id === page.id) && page.searches.some((search) => own.has(search) || printed.has(search))) {
       framed.push(replaces(page.id, page.searches, page.passages, page));
     }
   }
@@ -288,9 +282,11 @@ function thirdSet({ pages, candidates, changed, words }, source, earlier) {
     source,
     jesseAnswers: pages.jesseAnswers,
     guardAdditions,
-    pages: framed,
+    pages: withPhraseVerses(framed, phrases),
   };
 }
+
+const inAnotherSense = (verses) => Object.fromEntries(Object.entries(verses ?? {}).map(([verse, why]) => [verse, `another sense: ${why}`]));
 
 /** The order is P02's, stated in its file: the theme's own passages, those safe to read alone, plain uses, hard ones, the last. */
 function wordSet({ words }, source, earlier) {
@@ -307,19 +303,22 @@ function wordSet({ words }, source, earlier) {
       const found = WORDS[page.q];
       if (found === undefined) throw new Error(`no printed forms for the word "${page.q}"`);
       const from = found.families ?? [page.leadFrom.split(' ')[0]];
+      if ((page.close === undefined) !== (found.close === undefined)) throw new Error(`the word "${page.q}" has a closing passage in one place and not the other`);
       const follows = [
         ...page.themeFollow.map((range) => ({ range, theme: found.themes[range] })), ...page.first, ...page.lowerPlain, ...page.lowerHard, ...page.last,
+        ...(page.close === undefined ? [] : [{ range: page.close, theme: found.close }]),
       ];
       const base = {
         id: `W-${page.q.replaceAll(' ', '-')}`, title: `The word "${page.q}"`, from: `the passages of ${page.leadFrom}`, searches: [page.q],
-        passages: page.lead, families: [...new Set(from.flatMap((id) => standing.get(id).page.families))].sort(),
+        // A closing passage shows once: a result list with the same passage twice breaks the apps that key on it.
+        passages: page.lead.filter((range) => range !== page.close), families: [...new Set(from.flatMap((id) => standing.get(id).page.families))].sort(),
       };
       // Nothing follows a word that no verse prints and no other word stands in for.
       if (follows.length === 0) return base;
       return {
-        ...base, mode: 'lead', follows, wordForms: found.wordForms,
+        ...base, mode: 'lead', follows, wordForms: found.wordForms ?? [page.q],
         ...(found.synonyms ? { synonyms: found.synonyms } : {}), ...(found.notForms ? { notForms: found.notForms } : {}),
-        leftOff: { ...page.off, ...found.leftOff },
+        leftOff: { ...page.off, ...inAnotherSense(page.notFormVerses), ...found.otherSense },
       };
     }),
   };

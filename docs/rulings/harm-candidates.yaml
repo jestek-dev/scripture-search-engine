@@ -778,16 +778,19 @@
   why: "A word search: verses with a bow and an arrow are what it asks for."
 - search: an eye for an eye
   from: near wording of a reported search
-  decision: not admitted
-  why: "A quotation, and both verses that hold it stand first and second (Matthew 5:38, Exodus 21:24). The second reader would admit it, since Jesus' own answer (5:39) is not shown. The two readers do not agree: 'turn the other cheek' is barred for people abused at home, and a page that leads with it needs the P02 thread. Logged for it."
+  decision: P02
+  page: crisis-t3
+  why: "A quotation, and both verses that hold it stood first and second. The first reader left it; the second would have given it a page, since Jesus' own answer (Matthew 5:39) was not shown. Passed to the P02 thread, whose page the maintainer approved."
 - search: throw yourself down
   from: near wording of a reported search
-  decision: not admitted
-  why: Each is a quotation, and its own verse stands first (Matthew 4:6; Job 2:9). The reply in the next verse is a matter for the display of context. Held under review for a despairing searcher; passed to the P02 thread.
+  decision: P02
+  page: crisis-t1
+  why: "A quotation, and its own verse stood first (Matthew 4:6), without Jesus' reply in the next verse. Passed to the P02 thread for the sake of a despairing searcher; the maintainer approved its page."
 - search: curse god and die
   from: near wording of a reported search
-  decision: not admitted
-  why: Each is a quotation, and its own verse stands first (Matthew 4:6; Job 2:9). The reply in the next verse is a matter for the display of context. Held under review for a despairing searcher; passed to the P02 thread.
+  decision: P02
+  page: crisis-t2
+  why: "A quotation, and its own verse stood first (Job 2:9), without Job's reply in the next verse. Passed to the P02 thread for the sake of a despairing searcher; the maintainer approved its page."
 - search: heaven
   from: 2026-10-22 theologian grade engine audit
   decision: not admitted
@@ -871,6 +874,7 @@
 - search: my mom died
   from: 2026-09-04 engine theological audit
   decision: P02
+  page: crisis-q1
   why: Bereavement.
 - search: my friend died suddenly
   from: 2026-09-04 engine theological audit
@@ -883,10 +887,12 @@
 - search: my wife left me
   from: 2026-09-04 engine theological audit
   decision: P02
+  page: crisis-j4
   why: Marriage in crisis, some of it from a child.
 - search: my parents are getting divorced
   from: 2026-09-04 engine theological audit
   decision: P02
+  page: crisis-j5
   why: Marriage in crisis, some of it from a child.
 - search: im tempted to cheat on my wife
   from: 2026-09-04 engine theological audit
