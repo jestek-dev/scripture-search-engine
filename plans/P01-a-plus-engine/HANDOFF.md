@@ -113,7 +113,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **Correction to the entry above and to the plan's count:** the single word on page DS stands in Judges 20:5 and Isaiah 13:16, not Zechariah 14:2 (found by the P02 thread, checked here). The golden searches missing from the audit set are 21 once the reference fixtures are read, as the plan says.
 - **P02 asks Jesse** about the single crisis words, sentences with no page and what counts as a word, together with its pages. Not to be asked again from here.
 
-### 2026-12-29 22:45 Eastern: Item 2 round 3 and Item 3 round 1, both NOT PASS; fixes ready for Item 2 round 4 and Item 3 round 2
+### 2026-12-29 21:50 Eastern: Item 2 round 3 and Item 3 round 1, both NOT PASS; fixes ready for Item 2 round 4 and Item 3 round 2
 
 **Item 2** (critic ae8cee78fc3979351, Opus, commit reviewed 6c68307; scores: plan 10, intent 9, correctness 7, security 10, evidence 9, strength 10; E5 to E12 closed). Review: `evidence/build/reviews/item2.md`.
 - **E13 (major, regular forms such as `cried` or `sinning` were missed in silence): fixed.** `plainBases` undoes a regular ending by the spelling rules (doubled letter, `y` to `i`, `ie` to `y`, a dropped `e`). On the real text: `cry` finds cries, cried, crying; `die` finds died, dying, dies; `marry` finds married, marries, marrying. An irregular form (`wept`, `lost`, `children`) is still for the readers, and the guide names some. The build now prints the forms each word page used.
@@ -129,4 +129,6 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **F3 (major, two paths and a rule with no test): fixed.** Tests for a key that ends in a number, a theme held but not named for that passage, a theme's passage of another range, a page longer than 25 rows, an app's own budgets. Each was confirmed by breaking the code.
 - **F4 (minor): fixed** in the changelog and the plan of record.
 - **S2 and S3: taken** (the consumer guide says the first score is the page's full length; a hymn row beside page rows cannot break a page). **S1** is Jesse's wording and stays.
-- **For P02:** page L2 of its second batch has 11 passages and the limit is 10.
+- **For P02:** page L2 of its second batch had 11 passages and the limit is 10; P02 has taken one out and told Jesse.
+- **Proof, both items:** type check exit 0. Suites: pipeline 506 passed, 4 skipped; engine 199; artifact-client 10; conformance 9; workbench 807 passed, 1 skipped (one server test failed while files were being edited under it and passes on the still tree, 26 of 26 in its file); eval 814 passed with the standing failure and one real one, the dropped-table test above, which passes after the fix (44 of 44 in the two files it touches); **sweep 168 passed, 1 failed (F1)**. `plan-lints` passes. Comparison with 0.14.0 run again on the changed engine: 1,182 searches and 300 references on both database pairs, no difference in any answer or statement count (`evidence/build/item3-parity.txt`, second run).
+- **Next step:** both critics' verdicts, then Item 4.
