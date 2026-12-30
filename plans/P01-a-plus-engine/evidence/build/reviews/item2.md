@@ -86,3 +86,33 @@ A page listing only the key is not told about: sinned (120 verses), sinning (6),
 ### Runs
 
 Type check clean. Pipeline 468 passed, 4 skipped. Eval 807 passed and the standing failure. Engine 199. Lint passes. A fresh source build keeps layer `25f8ce45…`. All nine drafts compile. The 19 approved pages compile, with `asSentence` asked for on page DS only.
+
+## Round 4: 850b361 (fixes in 4857981). Verdict: PASS
+
+No blockers, no majors, three minors. None affects P02's nine drafts or the approved pages.
+
+### Earlier defects
+
+| ID | Status | Check |
+|---|---|---|
+| E13 | fixed | All 3,568 regular base and inflection pairs in the real text (12,477 words) were tried. 21 are not joined, and none of the 21 is a form of the other word (`princes`/`princess`, `needles`/`needless`). |
+| E14 | fixed | mad/made, fire/firs, war/wares, wine/win, rage/rags and rob/robe are no longer joined. `notForms` settles scar/scared. |
+| E15 | fixed | Each round 3 weakening now fails a test. |
+| E16 | fixed as raised; a small part remains (E18) | `enough` is refused on `not good enough` without a reason. |
+| S8 | taken | Four word pages, five verses left off. |
+
+E1 to E12 stay fixed. The round 2 and 3 attacks were run again and all are refused.
+
+### New defects
+
+**E17, minor, correctness.** `notForms` takes verses off a word's page and the build does not say so (`aliasImporter.ts`, `loadAnswerPages.ts`).
+Trial: a page for `cry` with `cries`, `cried` and `crying` in `notForms` is accepted, and the count reads 152 hold, 152 shown, 0 left off. 195 verses are gone without a word. The lint still requires the approved page to carry the same `notForms`, so this cannot happen without the maintainer's approval. Fix: print each `notForms` word with its number of verses.
+
+**E18, minor, correctness.** A fragment of a phrase still counts as the word when the rest of the phrase is small words.
+On `giving up`, the forms `giving`, `give` and `gives` need no reason, and an honest reason for `giving` is refused as not needed. Fix: where a key has several words and the form has fewer, allow a reason; ask for one unless the missing words are only a helper such as `being`.
+
+**E19, minor, evidence.** Three spelling rules in `plainBases` can be removed with every page test green: the plain `s` (165 real pairs rest on it, such as son/sons and rib/ribs), `-es` after a hissing sound or `o` (10 pairs, such as tax/taxes) and `-ying` to `-y` (7 pairs, such as cry/crying). The code is right today. Fix: add `son`/`sons`, `tax`/`taxes` and `cry`/`crying` to the table of pairs.
+
+### Runs
+
+Page tests 150 passed. Lint tests 67 passed. Pipeline type check clean. `plan-lints` passes. All nine drafts and the 19 approved pages compile; the second batch, with L2 corrected, compiles too. Every refusal in `compileAnswerPages` and `parseAnswersFile` was switched off one at a time and a test failed each time.

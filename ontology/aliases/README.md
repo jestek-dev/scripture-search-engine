@@ -116,8 +116,11 @@ sentence or a question gets an `only` page.
   accounted for. It also refuses a form no verse holds, and a form with a regular
   ending (`hurts`, `divorced`, `cried`, `sinning`) that a verse holds and the list
   lacks. **It cannot see an irregular form** (`grief` and `grieve`, `weep` and `wept`,
-  `lose` and `lost`, `child` and `children`): the readers look for those.
-- `notForms: {<word>: <reason>}`: a word the build takes for a form and is another.
+  `lose` and `lost`, `forgive` and `forgiven`, `child` and `children`, `wife` and
+  `wives`): the readers look for those. A form with fewer words than the key gives its
+  reason (`{form: hurt, why: ...}` for `being hurt`).
+- `notForms: {<word>: <reason>}`: a word the build takes for a form and is another. The
+  build prints how many verses each one sets aside.
 - `follow`: those verses in the order they show, each alone or inside the passage
   needed to read it rightly, and at most twelve verses long. `{range, theme}` is a theme's own passage that does
   not hold the word.

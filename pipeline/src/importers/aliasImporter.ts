@@ -624,6 +624,8 @@ function versesOf(range: Range, present: ReadonlySet<number>, lastVerse: Readonl
 export interface WordPageCount {
   readonly id: string;
   readonly forms: readonly string[];
+  /** Words set aside as other words, each with the number of verses that hold it. */
+  readonly notForms: Readonly<Record<string, number>>;
   readonly holding: number;
   readonly shown: number;
   readonly leftOff: number;
@@ -727,7 +729,9 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         const own = significant(form);
         const covers = (some: readonly string[], others: readonly string[]): boolean =>
           some.length > 0 && some.every((word) => others.some((other) => sameWord(word, other)));
-        const related = keys.includes(form) || keys.some((key) => covers(own, significant(key)) && covers(significant(key), own));
+        // A form with fewer words than the key says why too: `giving` alone is not `giving up`.
+        const related = keys.includes(form) || keys.some((key) =>
+          form.split(' ').length >= key.split(' ').length && covers(own, significant(key)) && covers(significant(key), own));
         if (!keys.includes(form) && !holds(form)) bad(`no verse holds the word form "${form}"`);
         if (!related && entry.wordForms[index]!.why === undefined) bad(`word form "${form}" is not plainly the key's own word; give it as {form, why}`);
         if (related && entry.wordForms[index]!.why !== undefined) bad(`word form "${form}" is plainly the key's own word and needs no why`);
@@ -735,7 +739,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       // A form nobody listed is a verse nobody accounted for.
       const alike = new Map([...new Set(forms.join(' ').split(' '))].map((word) =>
         [word, new Set(vocabulary.filter((other) => sameWord(word, other)))]));
-      const others = new Map(Object.keys(entry.notForms).map((word) => [normalizedPhrase(word), false]));
+      const others = new Map(Object.keys(entry.notForms).map((word) => [normalizedPhrase(word), new Set<number>()]));
       for (const { verseId, words } of spoken) {
         const printed = words.trim().split(' ');
         for (const form of forms) {
@@ -744,14 +748,14 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
             if (!parts.every((part, offset) => alike.get(part)!.has(printed[from + offset]!))) continue;
             const found = printed.slice(from, from + parts.length).join(' ');
             if (forms.includes(found)) continue;
-            if (others.has(found)) others.set(found, true);
+            if (others.has(found)) others.get(found)!.add(verseId);
             else if (!forms.some((each) => words.includes(` ${each} `))) {
               bad(`verse ${verseId} holds "${found}", a form of "${form}" that wordForms does not list; list it, or give it in notForms with why it is another word`);
             }
           }
         }
       }
-      for (const [word, met] of others) if (!met) bad(`notForms names "${word}", which no verse prints as a likely form of the word`);
+      for (const [word, met] of others) if (met.size === 0) bad(`notForms names "${word}", which no verse prints as a likely form of the word`);
       const left = Object.keys(entry.leftOff).map((ref) => ({ ref, span: read(ref) }));
       for (const { ref, span } of left) {
         if (span === null) continue;
@@ -763,7 +767,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       const inside = (group: readonly (Range | null)[]): number => holding.filter(({ verseId }) =>
         group.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
       wordPages.push({
-        id: entry.id, forms, holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
+        id: entry.id, forms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
       });
       for (const { verseId } of holding) {
         if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {

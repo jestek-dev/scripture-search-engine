@@ -85,7 +85,7 @@ const lead = (change: object = {}) => ({
 /** A phrase people search as a word; the text prints it another way. */
 const phrase = (change: object = {}) => lead({
   id: 'phrase-page', oneWord: undefined, keys: ['being wicked'], replacesTheme: undefined, asWord: { 'being wicked': 'the name of a state' },
-  follow: ['Psalms 139:19'], wordForms: ['being wicked', 'wicked'], leftOff: {}, ...change,
+  follow: ['Psalms 139:19'], wordForms: ['being wicked', { form: 'wicked', why: 'the state itself' }], leftOff: {}, ...change,
 });
 /** A key the text prints only in another plain form. */
 const respects = (change: object = {}) => lead({
@@ -155,8 +155,8 @@ describe('compileAnswerPages', () => {
     const { errors, wordPages, rows } = compileAnswerPages(allowed(phrase()));
     expect(errors).toEqual([]);
     expect(rows.at(-1)).toMatchObject({ normalizedRaw: 'being wicked', locator: 'wicked', page: { kind: 'follow' } });
-    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], holding: 1, shown: 1, leftOff: 0 }]);
-    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], holding: 4, shown: 3, leftOff: 1 }]);
+    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], notForms: {}, holding: 1, shown: 1, leftOff: 0 }]);
+    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], notForms: {}, holding: 4, shown: 3, leftOff: 1 }]);
   });
 
   /** A page for `key` over a corpus that prints `text` in one verse; what the build says of it. */
@@ -170,7 +170,7 @@ describe('compileAnswerPages', () => {
 
   it.each([
     ['sin', 'sinned'], ['sin', 'sinning'], ['cry', 'cried'], ['cry', 'cries'], ['die', 'died'], ['die', 'dying'], ['marry', 'married'], ['stop', 'stopped'],
-    ['rob', 'robbed'], ['beg', 'begging'], ['lie', 'lying'], ['lie', 'lied'], ['body', 'bodies'], ['baby', 'babies'], ['pity', 'pitied'], ['hurt', 'hurting'],
+    ['son', 'sons'], ['tax', 'taxes'], ['cry', 'crying'], ['rob', 'robbed'], ['beg', 'begging'], ['lie', 'lying'], ['lie', 'lied'], ['body', 'bodies'], ['baby', 'babies'], ['pity', 'pitied'], ['hurt', 'hurting'],
     ['divorce', 'divorced'], ['divorced', 'divorces'], ['grieving', 'grieved'], ['curse', 'curses'], ['wish', 'wishes'], ['pass', 'passed'], ['open', 'opened'],
     ['give', 'gave'], // by the search's own stem alone
   ])('knows that %s and %s are one word', (key, printed) => {
@@ -212,6 +212,21 @@ describe('compileAnswerPages', () => {
     expect(phraseForms('good fighters')).toBe('');
     // A phrase of small words only has no word for a form to be of.
     expect(over('why me', 'it is they there', { wordForms: ['why me', 'they'] })).toMatch(/is not plainly the key's own word/);
+  });
+
+  it('wants a reason for a form that drops a small word of the phrase', () => {
+    const page = (forms: Json[]) => over('giving up', 'he was giving there', { wordForms: ['giving up', ...forms], follow: ['Acts 4:11'] });
+    expect(page(['giving'])).toMatch(/"giving" is not plainly the key's own word/);
+    expect(page([{ form: 'giving', why: 'x' }])).toBe('');
+  });
+
+  it('counts the verses of each word set aside', () => {
+    const page = lead({
+      keys: ['saw'], replacesTheme: undefined, wordForms: ['saw'], follow: [], leftOff: {}, notForms: { sawed: 'cut with a saw' },
+    });
+    const at = ['Acts 4:11', 'John 3:1'].map((ref) => parseAnchorRef(ref)!.start);
+    const text = verses.map((verse) => (at.includes(verse.verseId) ? { ...verse, text: 'they were sawed there' } : verse));
+    expect(compileAnswerPages(inputs([page], { verses: text })).wordPages[0]).toMatchObject({ notForms: { sawed: 2 }, holding: 0 });
   });
 
   it('knows a word answered like a sentence by any of its plain forms', () => {

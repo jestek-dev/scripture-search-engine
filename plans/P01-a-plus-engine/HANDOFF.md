@@ -7,9 +7,9 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | IN PROGRESS (round 3 not passed; round 4 with its critic) |
-| 3. The page paths in the engine | High | IN PROGRESS (round 1 not passed; round 2 with its critic) |
-| 4. The release database decides | High | NOT STARTED |
+| 2. Schema 10: page rows | High | PASSED (round 4, 850b361) |
+| 3. The page paths in the engine | High | IN PROGRESS (round 2: only F1 is open, and it is Jesse's) |
+| 4. The release database decides | High | IN PROGRESS |
 | 5. The rows | High | NOT STARTED |
 | 6. The fetch, and release preparation | High | NOT STARTED |
 | Final sweep | | NOT STARTED |
@@ -132,3 +132,14 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 - **For P02:** page L2 of its second batch had 11 passages and the limit is 10; P02 has taken one out and told Jesse.
 - **Proof, both items:** type check exit 0. Suites: pipeline 506 passed, 4 skipped; engine 199; artifact-client 10; conformance 9; workbench 807 passed, 1 skipped (one server test failed while files were being edited under it and passes on the still tree, 26 of 26 in its file); eval 814 passed with the standing failure and one real one, the dropped-table test above, which passes after the fix (44 of 44 in the two files it touches); **sweep 168 passed, 1 failed (F1)**. `plan-lints` passes. Comparison with 0.14.0 run again on the changed engine: 1,182 searches and 300 references on both database pairs, no difference in any answer or statement count (`evidence/build/item3-parity.txt`, second run).
 - **Next step:** both critics' verdicts, then Item 4.
+
+### 2026-12-29 22:30 Eastern: Item 2 PASSED in round 4; Item 3 waits on Jesse alone
+
+- **Item 2,** same critic, commit reviewed 850b361: PASS, no blockers, no majors, three minors. Scores: plan 10, intent 10, correctness 9, security 10, evidence 9, strength 10. It tried every regular pair in the real text (3,568 pairs) and found none missed. Line 2.9's committed run comes with Item 5.
+  - **E17 (minor, words set aside were not printed): fixed.** The build prints each word in `notForms` and how many verses hold it.
+  - **E18 (minor, `giving` counted as `giving up`): fixed.** A form with fewer words than the key gives its reason, so `hurt` on `being hurt` does too.
+  - **E19 (minor, three spelling rules untested): fixed.** S9 taken: the guide names two more irregular kinds.
+- **Item 3,** same critic, commit reviewed 850b361: NOT PASS on F1 alone. F2 to F4 closed, the contested part of F2 withdrawn. Scores: plan 7 (F1), intent 10, correctness 10, security 10, evidence 10, strength 9. Its words: "No building work is left in Item 3 except that one test, which needs his yes." If he says yes, only that expectation changes and the critic checks that change.
+  - **F5 (minor, a comment named a check not built yet): fixed.** S5 taken: a test for a hymn and a page with the same key.
+- **Builder's choice:** Item 4 starts now. It depends on the engine paths, which are closed, and not on the test F1 concerns.
+- **Proof:** the two page test files 155 passed; `whole-search-pages.test.ts` 31 passed; pipeline type check clean.
