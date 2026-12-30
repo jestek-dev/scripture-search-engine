@@ -15,7 +15,7 @@ def ov(x, y):
     a, b = norm(x), norm(y); return a[0] == b[0] and a[1] == b[1] and a[2] <= b[3] and b[2] <= a[3]
 def text(ref):
     b, c, v1, v2 = norm(ref); return ' '.join(t for bb, cc, vv, t in verses if bb == b and cc == c and v1 <= vv <= v2)
-wp = json.load(open('word-pages.json')); cand = json.load(open('follow-candidates.json'))
+wp = json.load(open(sys.argv[2] if len(sys.argv) > 2 else 'word-pages.json')); cand = json.load(open('follow-candidates.json'))
 gf = {f['id']: f['barred'] for f in json.load(open('../guard-families.json'))['families']}
 first = json.load(open('../crisis-rows/pages.json')); second = json.load(open('../crisis-rows-2/pages.json'))
 groups = {}

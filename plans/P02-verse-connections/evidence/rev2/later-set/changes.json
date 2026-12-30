@@ -1,0 +1,51 @@
+{
+ "note": "LATER SET, ruled 2026-12-30 (critic round 11) after the release froze commit 8c3e214. NOT part of that release and not applied to the frozen files (crisis-rows/pages-amended.json, crisis-rows-2/pages-amended.json, lead-pages/word-pages.json). Apply when the next set opens; tell the build thread first.",
+ "sentencePages": [
+  {
+   "page": "G1",
+   "file": "crisis-rows/pages-amended.json",
+   "change": "add Luke 15:20-24 as the ninth and last passage; mark it new",
+   "note": "Chosen passage, ninth and last (critic, round 11): the son says 'I am no longer worthy', and the father answers with the robe, the ring and the feast. Never higher: 'I have sinned' is the son's own case, and a reader may feel worthless because of what others did. Not counted as a word match.",
+   "notExtent": "not 15:21-24 (loses the father running before the son speaks); not 15:17-24 ('I'm dying with hunger', the confession twice)"
+  },
+  {
+   "page": "J1",
+   "file": "crisis-rows-2/pages-amended.json",
+   "change": "Isaiah 54:4-6 in place of Isaiah 54:5-6, fifth; mark it new",
+   "note": "Spoken to Zion pictured as a wife; 'the shame of your youth' and 'widowhood' are part of that picture, not a charge against the reader. Begins at verse 4 for 'Don't be afraid'; stops before verse 7 (critic, round 11)."
+  },
+  {
+   "page": "J3",
+   "file": "crisis-rows-2/pages-amended.json",
+   "change": "Isaiah 54:4-6 in place of Isaiah 54:5-6, second; mark it new",
+   "note": "Spoken to Zion pictured as a wife; 'the shame of your youth' and 'widowhood' are part of that picture, not a charge against the reader. Begins at verse 4 for 'Don't be afraid'; stops before verse 7 (critic, round 11)."
+  },
+  {
+   "page": "J2",
+   "change": "none: it rightly leaves this passage off"
+  }
+ ],
+ "sentencePagesCheck": "check-pages.mts run on copies with these changes (2026-12-30): first batch Problems: 1, the standing one (E2: Psalms 22:24 is new and Torrey does not cite it), unchanged; second batch Problems: 0. No bar stops Luke 15:20-24 for G1's searches or Isaiah 54:4-6 for J1's and J3's. Both passages must be marked `new` or the check reports them as not hand-chosen.",
+ "wordPages": "word-pages.json in this folder, built by `python3 -I ../lead-pages/build-word-pages.py <repo> later`; check-word-pages.txt: Problems: 0. Changes: Luke 15:20-24 leads `worthless` (41 rows, row 25 2 Samuel 6:21-22) and `not good enough` (9 rows); `being hurt` shows Luke 10:17-20 for 10:19-20 and notes Acts 28:5; notes corrected on `divorce` (Numbers 30:9) and `divorced` (Leviticus 22:13); `hopeless` marks Job 11:20 KEPT OFF.",
+ "ruledNoChange": [
+  "`divorce` keeps Leviticus 22:13 as its last row",
+  "'not worthy' stays a not-counted wording on `worthless`; the centurion, Jacob, John the Baptist, Matthew 10:37-38, 22:8, Acts 13:46 and Hebrews 11:38 stay not counted",
+  "Acts 28:5, Isaiah 11:9, Daniel 3:25, Daniel 6:22-23 and Proverbs 1:33 stay where they are on `being hurt`; none stands on the Mark 16:18 ground"
+ ],
+ "knownInFrozen": "In the frozen word-pages.json the note on `worthless` 2 Samuel 6:21-22 says 'row 25'; row 25 there is 1 Samuel 30:22-24 (David overrules the worthless fellows: all share alike). A stale note, not a wrong row; this set restores the order.",
+ "queued": [
+  {
+   "task": "near wordings of the sentence pages",
+   "from": "build thread, 2026-12-30",
+   "facts": "of 2,809 machine-made near wordings, 1,798 show a barred verse on 0.14.0 and 1,276 among the first five (docs/rulings/harm-measurements.json on claude/project-thread-vfila3, counts per page); many are ungrammatical",
+   "todo": "pick the natural ones per page for a later set, each through the critic",
+   "blockedOn": "the page table is at 1,040,384 of 1,048,576 bytes; more rows need a larger limit in eval/budgets.json, which is reviewed data and so a decision for Jesse"
+  }
+ ],
+ "toNameToJesse": [
+  "Luke 15:20-24 joins approved page G1 and so `worthless` and `not good enough`",
+  "Isaiah 54:4-6 replaces 54:5-6 on approved pages J1 and J3",
+  "Luke 10:17-20 is kept on `being hurt`, hard, with the reason it differs from Mark 16:18",
+  "Job 11:20 is kept off `hopeless` too, following his ruling on `giving up`"
+ ]
+}

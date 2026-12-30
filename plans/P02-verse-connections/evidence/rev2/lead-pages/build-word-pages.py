@@ -63,6 +63,9 @@ for pg in v1['pages']:
 # 'addicted' stands in 1 Timothy 3:8 alone. The lead is K1 as amended (../crisis-rows-2/pages-amended.json).
 b2 = {x['id']: x for x in json.load(open('../crisis-rows-2/pages-amended.json'))['pages']}
 b1 = {x['id']: x for x in json.load(open('../crisis-rows/pages-amended.json'))['pages']}
+# Later set (round 11): `python3 -I build-word-pages.py <repo> later` builds ../later-set/word-pages.json with the changes ruled
+# after the release froze commit 8c3e214. Without the second argument the output is the frozen file, byte for byte.
+LATER = len(sys.argv) > 2 and sys.argv[2] == 'later'
 def page(q, batch, word, leadFrom, lead, first=(), plain=(), hard=(), last=(), off=None, **more):
     out['pages'].append(dict({'q': q, 'batch': batch, 'word': word, 'leadFrom': leadFrom, 'lead': lead, 'themeFollow': [], 'themeLeftOff': {},
         'first': list(first), 'lowerPlain': list(plain), 'lowerHard': list(hard), 'last': list(last), 'off': off or {}, 'reasons': {}}, **more))
@@ -535,5 +538,20 @@ notes(q, {'Romans 1:28': "hard and low, never in the first 25. Said of people wh
     'Lamentations 1:22': "hard (round 10): asks God to repay enemies, 'as you have done to me for all my transgressions'",
     'Ezekiel 21:6-7': "hard (round 10): news of judgment; verse 6 shows who is spoken to"})
 out['round8'] = "2026-12-30: the build thread's reader read all 27 pages to the last row and asked for changes; each point was put to the theological critic, who ruled (second-reader-ledger.md, round 8). Endings changed: hopeless (Psalms 43:5), divorced (closes on Lamentations 3:21-23 after Numbers 30:9), addiction and alcoholism (close on Titus 2:11-12). Told to Jesse: those closes; Lamentations 3:19-23 widened on depression and depressed; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown."
-json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
+if LATER:
+    # Round 11 (2026-12-30): four offers from the release's final review, ruled by the theological critic (second-reader-ledger.md, round 11).
+    luke15 = "Chosen passage, ninth and last (critic, round 11): the son says 'I am no longer worthy', and the father answers with the robe, the ring and the feast. Never higher: 'I have sinned' is the son's own case, and a reader may feel worthless because of what others did. Not counted as a word match"
+    g1 = [p_['q'] for p_ in out['pages'] if p_['leadFrom'] == 'G1']; assert g1 == ['worthless', 'not good enough'], g1
+    for q in g1: PG[q]['lead'] = PG[q]['lead'] + ['Luke 15:20-24']; PG[q].setdefault('notes', {})['Luke 15:20-24'] = luke15
+    q = 'worthless'
+    rm(q, '1 Samuel 30:22-24', '2 Samuel 6:21-22'); put(q, 'lowerHard', ['1 Samuel 30:22-24', '2 Samuel 6:21-22'], after='1 Samuel 10:27')
+    q = 'being hurt'
+    swap(q, 'Luke 10:19-20', 'Luke 10:17-20'); PG[q]['notes'].pop('Luke 10:19-20', None)
+    notes(q, {'Luke 10:17-20': "hard: said to the seventy on their return, about the power of the enemy; not a promise that no one will ever hurt the reader, and not a test to try. Verse 20 gives the better joy. Kept, unlike Mark 16:18, which names drinking a deadly thing (critic, round 11)",
+        'Acts 28:5': "plain, alone: an account of what happened to Paul, not a promise. Never widened to verse 4 ('this man is a murderer') (round 11)"})
+    note('divorce', **{'Numbers 30:9': "next to last, the lowest but one, as Jesse asked ('lowest priority on Numbers but still include'); neutral: her word stands. Leviticus 22:13 follows it only to close the page on care (round 11)"})
+    note('divorced', **{'Leviticus 22:13': "first group: the divorced daughter is received home and fed. The page closes on Lamentations 3:21-23 (round 11)"})
+    PG['hopeless']['notForms']['their hope will be the giving up of the spirit (Job 11:20)'] = "KEPT OFF: 'Their hope will be the giving up of the spirit'. Zophar, speaking of the wicked; it names death as a hope. Jesse keeps this verse off `giving up`; the same reason holds here (critic, round 11). Listed here and not under `off` because the check lets `off` hold only the word or a counted wording"
+    out['round11'] = "2026-12-30: the LATER SET. Ruled after the release froze commit 8c3e214; not part of that release. Luke 15:20-24 joins page G1 as its ninth passage and so leads `worthless` and `not good enough`."
+json.dump(out, open('../later-set/word-pages.json' if LATER else 'word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

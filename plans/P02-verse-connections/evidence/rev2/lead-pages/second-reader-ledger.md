@@ -293,3 +293,25 @@ Genesis 34:2 not shown on `raped`; 1 Corinthians 6:9-11 on `alcoholism` touches 
 
 Not checked by the critic: the check script; the 11 new rows against the guard table for the page's families; the other
 findings of the build thread's review (H1, H5, H6, H9), which are that thread's own.
+
+## Round 11 (2026-12-30): four offers from the release's final review. Ruled; recorded as a LATER SET, not applied to the frozen files.
+
+The build thread's final review found no wrong passage on these pages and left offers. The frozen files (8c3e214) stay as
+they are; the rulings are in `../later-set/` (`changes.json`, `word-pages.json`, `check-word-pages.txt`: Problems: 0).
+
+| Offer | My answer | Critic's ruling |
+|---|---|---|
+| Isaiah 54:4-6 for 54:5-6 on J1, J3 | yes | yes, same places, with a note; never on to verses 7-8; J2 unchanged |
+| Luke 15:21-24 on `worthless`, `not good enough` | yes, as 15:20-24, counted under "not worthy" | yes as 15:20-24, but as a CHOSEN passage, ninth and last on G1; "not worthy" stays not counted (counting it for one passage would break the word rule, and other "not worthy" verses would wound this reader); new hard order on `worthless` so that row 25 is 2 Samuel 6:21-22 |
+| end `divorce` on comfort | keep Leviticus 22:13 | keep; two stale notes corrected |
+| Luke 10:19-20 on `being hurt` beside Mark 16:18 | keep, widen to 10:17-20 | keep, widened; it is not on the Mark 16:18 ground (no act named that could kill); Acts 28:5 noted |
+| `hopeless`: Acts 16:19, Job 11:20 | already named in the file | confirmed; Job 11:20 marked KEPT OFF, as on `giving up` |
+
+My own answer overruled: counting Luke 15 under a "not worthy" wording.
+
+Found while applying: in the frozen file the `worthless` note on 2 Samuel 6:21-22 says "row 25", but row 25 there is
+1 Samuel 30:22-24. A stale note, not a wrong row.
+
+Checked by me, not by the critic: `check-pages.mts` on copies with the three sentence-page changes (no bar stops them; both
+passages need `new`); `check-word-pages.py` on the later word pages.
+Queued, not started: near wordings of the sentence pages (see `../later-set/changes.json`).

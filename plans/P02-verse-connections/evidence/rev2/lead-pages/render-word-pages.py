@@ -5,7 +5,7 @@ db = sqlite3.connect(f'file:{sys.argv[1]}/pipeline/output/fixture.db?mode=ro', u
 def text(ref):
     m = re.match(r'(.+) (\d+):(\d+)(?:-(\d+))?$', ref)
     return ' '.join(r[0] for r in db.execute("select v.text from verses v join books k on k.id=v.book_id where v.translation_id=1 and k.name=? and v.chapter=? and v.verse between ? and ? order by v.verse", (m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3)))))
-wp = json.load(open('word-pages.json'))
+wp = json.load(open(sys.argv[2] if len(sys.argv) > 2 else 'word-pages.json'))
 print("# The nine word pages, whole, under Jesse's rule of 2026-12-29\n\nA single word shows the chosen passages first, then every verse that holds the word, at lower priority.\n")
 for pg in wp['pages']:
     n = 0
