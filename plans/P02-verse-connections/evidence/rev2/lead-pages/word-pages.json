@@ -1,5 +1,5 @@
 {
- "note": "Word pages under Jesse's rule of 2026-12-29: a single word (or a phrase that scripture itself holds) shows the chosen passages first, then every verse that holds the word, at lower priority. A sentence or question shows the chosen passages only. PROPOSED order; the rule is his.",
+ "note": "Word pages under Jesse's rule of 2026-12-29: a single word (or a phrase that scripture itself holds) shows the chosen passages first, then every verse that holds the word, at lower priority. A sentence or question shows the chosen passages only. The rule, the verses kept off, and the order are all approved by him: see approvals.",
  "order": "lead, then themeFollow, then first, then lower, then last. Nothing that does not hold the word follows.",
  "pages": [
   {
@@ -1033,6 +1033,42 @@
      "'In this you greatly rejoice, though now for a little while, if need be, you have been grieved': 'this' has nothing to point to, and 'a little while, if need be' makes little of a death (second reader)"
     ]
    }
+  },
+  {
+   "q": "addiction",
+   "batch": 2,
+   "word": "\\baddict(ed|ion|ions|s)?\\b",
+   "leadFrom": "K1",
+   "lead": [
+    "1 Corinthians 6:12",
+    "Hebrews 4:15-16",
+    "John 8:36",
+    "Romans 6:17-18",
+    "Romans 8:2",
+    "Galatians 5:1",
+    "1 Corinthians 10:13",
+    "Romans 7:24-25",
+    "Titus 2:11-12",
+    "Matthew 26:41"
+   ],
+   "themeFollow": [],
+   "themeLeftOff": {},
+   "first": [
+    "1 Timothy 3:8"
+   ],
+   "lowerPlain": [],
+   "lowerHard": [],
+   "last": [],
+   "off": {},
+   "reasons": {}
   }
- ]
+ ],
+ "approvals": {
+  "rule": "Jesse, 2026-12-29 19:16 ET (his notes and message)",
+  "off": "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
+  "order": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
+  "addiction": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
+  "leads": "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1) 2026-12-29 22:33 ET 'Agree to all'",
+  "open": "whether `raped`, `miscarriage`, `stillbirth` stay chosen-passages-only (card)"
+ }
 }

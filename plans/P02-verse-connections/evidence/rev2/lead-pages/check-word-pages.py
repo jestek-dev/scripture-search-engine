@@ -42,9 +42,9 @@ for pg in wp['pages']:
     barred += [b for a in first['guardAdditions'] if a['family'].replace(' (new family)', '') in g['guards'] or g['id'] in a.get('groups', [a['family']]) or set(a.get('groups', [])) & set(g['guards']) for b in a['passages']]
     barred += [b for a in second['guardAdditions'] if g['id'] in a['groups'] for b in a['passages']]
     hit = sorted({r for r in after for b in barred if ov(r, b)})
-    notword = [r['ref'] for r in cand[q]['rows'] if not pat.search(r['text']) and not any(ov(r['ref'], s) for s in shown)]
+    notword = [r['ref'] for r in cand.get(q, {'rows': []})['rows'] if not pat.search(r['text']) and not any(ov(r['ref'], s) for s in shown)]
     print(f"===== {q}: {len(holders)} verses hold the word; lead {len(pg['lead'])} passages; after the lead {len(after)} passages (theme {len(pg['themeFollow'])}, first {len(pg['first'])}, lower {len(pg['lowerPlain']) + len(pg['lowerHard'])}, last {len(pg['last'])}); off {len(pg['off'])}")
     print(f"  shown by the word rule though barred for the family's sentence searches ({len(hit)}): {', '.join(hit) or 'none'}")
     print(f"  today's rows that do not hold the word and do not follow ({len(notword)}): {', '.join(notword) or 'none'}")
-print(f'\nVerses holding a word, all nine pages: {total}\nProblems: {len(problems)}')
+print(f'\nVerses holding a word, all word pages: {total}\nProblems: {len(problems)}')
 for p in problems: print('  ' + p)

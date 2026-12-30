@@ -59,5 +59,17 @@ for pg in v1['pages']:
         'themeFollow': pg['themeFollow'], 'themeLeftOff': pg.get('themeLeftOff', {}), 'first': first,
         'lowerPlain': plain, 'lowerHard': hard, 'last': last, 'off': off,
         'reasons': {r: w for r, w in pg['leftOff'].items()}})
+# `addiction` (batch 2, page K1): a word page by Jesse's yes of 2026-12-29 23:28 ET. No verse prints 'addiction';
+# 'addicted' stands in 1 Timothy 3:8 alone.
+k1 = [x for x in json.load(open('../crisis-rows-2/pages.json'))['pages'] if x['id'] == 'K1'][0]
+out['pages'].append({'q': 'addiction', 'batch': 2, 'word': r'\baddict(ed|ion|ions|s)?\b', 'leadFrom': 'K1', 'lead': k1['passages'],
+    'themeFollow': [], 'themeLeftOff': {}, 'first': ['1 Timothy 3:8'], 'lowerPlain': [], 'lowerHard': [], 'last': [], 'off': {},
+    'reasons': {}})
+out['approvals'] = {'rule': "Jesse, 2026-12-29 19:16 ET (his notes and message)", 'off': "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
+    'order': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
+    'addiction': "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
+    'leads': "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1) 2026-12-29 22:33 ET 'Agree to all'",
+    'open': "whether `raped`, `miscarriage`, `stillbirth` stay chosen-passages-only (card)"}
+out['note'] = out['note'].replace('PROPOSED order; the rule is his.', 'The rule, the verses kept off, and the order are all approved by him: see approvals.')
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

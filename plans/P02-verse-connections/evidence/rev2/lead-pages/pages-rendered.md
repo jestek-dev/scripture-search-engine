@@ -379,3 +379,22 @@ No verse that holds the word follows.
 67. **Daniel 11:30** For ships of Kittim will come against him. Therefore he will be grieved, and will return, and have indignation against the holy covenant, and will take action. He will even return, and have regard to those who forsake the holy covenant.
 68. **Zephaniah 3:18** I will remove those who grieve about the appointed feasts from you. They are a burden and a reproach to you.
 69. **Lamentations 3:31-33** For the Lord will not cast off forever. For though he causes grief, yet he will have compassion according to the multitude of his loving kindnesses. For he does not afflict willingly, nor grieve the children of men.
+
+## `addiction`
+
+**First, the chosen passages (page K1)**
+
+1. **1 Corinthians 6:12** “All things are lawful for me,” but not all things are expedient. “All things are lawful for me,” but I will not be brought under the power of anything.
+2. **Hebrews 4:15-16** For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.
+3. **John 8:36** If therefore the Son makes you free, you will be free indeed.
+4. **Romans 6:17-18** But thanks be to God that, whereas you were bondservants of sin, you became obedient from the heart to that form of teaching to which you were delivered. Being made free from sin, you became bondservants of righteousness.
+5. **Romans 8:2** For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.
+6. **Galatians 5:1** Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.
+7. **1 Corinthians 10:13** No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.
+8. **Romans 7:24-25** What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord! So then with the mind, I myself serve God’s law, but with the flesh, sin’s law.
+9. **Titus 2:11-12** For the grace of God has appeared, bringing salvation to all men, instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;
+10. **Matthew 26:41** Watch and pray, that you don’t enter into temptation. The spirit indeed is willing, but the flesh is weak.”
+
+**Then, verses that hold the word, read and chosen to come first**
+
+11. **1 Timothy 3:8** Servants, in the same way, must be reverent, not double-tongued, not addicted to much wine, not greedy for money,

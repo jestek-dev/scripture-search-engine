@@ -1,7 +1,9 @@
 # Follow lists for the nine bare-word lead pages (2026-12-29)
 
-Status: the RULE is Jesse's (2026-12-29, 19:16 ET); the ORDER below it is proposed. He answered the one open question
-the same evening (19:54 ET): the five verses stay off. Nothing built.
+Status: APPROVED by Jesse in every part but one. The rule (2026-12-29, 19:16 ET), the five verses kept off (19:54 ET,
+card), the order below the lead and `addiction` as a tenth word page (23:28 ET, "Yes"), and all the leads (first batch
+15:04 ET, second batch 22:33 ET). Open: whether `raped`, `miscarriage` and `stillbirth` stay chosen-passages-only (card).
+Nothing built.
 
 Why this folder exists. Jesse's rule for a bare word a person may type in pain is: encouraging passages first, then
 scriptures that hold the word. The first drafts listed only what to take off (`leadPages` in `../crisis-rows/pages.json`

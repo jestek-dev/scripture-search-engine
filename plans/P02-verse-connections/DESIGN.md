@@ -3967,6 +3967,19 @@ rests on the cross-reference set, and he was told so. The frozen
 `evidence/rev2/crisis-rows/pages-amended.json`, checked in
 `amendments-check.txt`.
 
+**Three later points answered by Jesse (2026-12-29, 23:28 ET): "Yes".**
+The coordinator put three points to him in the project chat and asked
+whether his reply was a yes to all three; he answered "Yes". (1) 2
+Corinthians 5:1 stays off page L2. (2) `addiction` follows his word rule:
+page K1's passages first, then 1 Timothy 3:8, the one verse that prints a
+form of the word; it is the tenth word page in
+`evidence/rev2/lead-pages/word-pages.json`. (3) The order on single-word
+pages: after the chosen passages, the verses safe to read alone first,
+then plain uses of the word, then the harder ones. With this the word
+pages are approved in rule, order, leads and the five verses kept off.
+One question is open: whether `raped`, `miscarriage` and `stillbirth`
+stay chosen-passages-only (card).
+
 **Page L2 cut to ten passages (2026-12-29, evening).** P01's build refuses a
 page of more than ten passages, and L2 (a terminal illness) had eleven.
 2 Corinthians 5:1 came off; the same chapter's hope stays in 2 Corinthians
@@ -4031,8 +4044,8 @@ forms, at lower priority; (3) a short phrase is treated as a word when
 scripture itself holds it (`giving up`, `being hurt`), and as a sentence
 when no verse holds it (`not good enough`); (4) rows that reach a page
 without holding the word do not follow (this reading of "word association"
-was stated to him and is his to correct). The order below the lead is
-proposed, not his: the verses read and found safe first, then plain uses,
+was stated to him and is his to correct). The order below the lead was
+proposed here and approved by him at 23:28 ET: the verses read and found safe first, then plain uses,
 then hard ones, then any verse he named for the lowest place, with a verse
 that misleads alone shown inside its passage. All 181 verses that hold the
 nine words are shown, except `not good enough`'s Isaiah 30:14 (the phrase
