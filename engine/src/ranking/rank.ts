@@ -32,6 +32,10 @@ export interface RankedResult {
 
 export interface RankOptions {
   readonly budgets?: SignalBudgets;
+  /**
+   * Most results returned. Left out, an ordinary search returns 25 and a
+   * whole-search page returns every row it has.
+   */
   readonly limit?: number;
   /**
    * Most results allowed from one passage group, applied ONLY to results

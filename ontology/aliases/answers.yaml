@@ -4077,14 +4077,22 @@ answers:
       - Ezekiel 37:11-14
       - Psalms 42:6-8
       - Psalms 42:11
-      - Psalms 43:5
       - Ephesians 2:12-13
       - 1 Thessalonians 4:13-14
-      - 1 Samuel 27:1
+      - Psalms 9:18
+      - Proverbs 23:17-18
+      - Proverbs 24:13-14
+      - Proverbs 10:28
       - Ezekiel 19:5
+      - Proverbs 11:7
+      - Job 8:13
+      - Job 27:8
+      - Job 14:19
       - Ecclesiastes 2:20
+      - Job 19:10
       - Job 7:6
       - Job 13:15-16
+      - Psalms 43:5
     wordForms:
       - hopeless
     synonyms:
@@ -4100,6 +4108,24 @@ answers:
         why: to have lost hope
       - form: despaired
         why: to have lost hope
+      - form: hope of the poor perish
+        why: hope gone, or the promise that it will not be
+      - form: hope of the wicked will perish
+        why: hope gone, or the promise that it will not be
+      - form: hope of the godless man will perish
+        why: hope gone, or the promise that it will not be
+      - form: hope perishes
+        why: hope gone, or the promise that it will not be
+      - form: destroy the hope
+        why: hope gone, or the promise that it will not be
+      - form: plucked my hope up
+        why: hope gone, or the promise that it will not be
+      - form: hope will not be cut off
+        why: hope gone, or the promise that it will not be
+      - form: hope of the godless when he is cut off
+        why: hope gone, or the promise that it will not be
+    leftOff:
+      1 Samuel 27:1: "another sense: Saul giving up the chase"
   - id: crisis-w-giving-up
     mode: lead
     keys:
@@ -4176,12 +4202,14 @@ answers:
       - Deuteronomy 31:8
       - Deuteronomy 20:3-4
       - Jonah 2:7
+      - Isaiah 57:15-16
       - 1 Thessalonians 5:14
       - Isaiah 42:3-4
       - Job 6:14
       - Isaiah 43:5-7
       - Hosea 11:8-9
       - Ephesians 5:2
+      - Psalms 119:81-82
       - Deuteronomy 23:14
       - 1 Samuel 23:13
       - 2 Samuel 24:9
@@ -4201,7 +4229,10 @@ answers:
       - Genesis 25:8
       - Genesis 25:17
       - Genesis 35:29
+      - Mark 15:37
+      - John 19:30
       - Judges 2:19
+      - Isaiah 57:10-11
       - 2 Kings 6:29
       - Job 13:19
       - Job 14:10
@@ -4209,8 +4240,6 @@ answers:
       - Jeremiah 24:8
       - Lamentations 1:19
       - Micah 6:14
-      - Mark 15:37
-      - John 19:30
       - Revelation 20:13
       - Job 4:5
       - Hebrews 12:5-6
@@ -4301,11 +4330,8 @@ answers:
       Ezekiel 31:15: "another sense: the heart failing from shock, dread or grief, which is not giving up"
       Luke 21:26: "another sense: the heart failing from shock, dread or grief, which is not giving up"
       Psalms 84:2: "another sense: longing for God"
-      Psalms 119:81: "another sense: longing for God"
       Song of Solomon 2:5: "another sense: love"
       Song of Solomon 5:8: "another sense: love"
-      Isaiah 57:10: "another sense: a rebuke for going on in idolatry without tiring of it"
-      Isaiah 57:16: "another sense: the spirit failing before God if he were always angry"
   - id: crisis-w-worthless
     mode: lead
     oneWord: true
@@ -4365,6 +4391,7 @@ answers:
       - Isaiah 30:6-7
       - Titus 3:9
       - Hebrews 7:18-19
+      - Isaiah 44:10
       - 1 Samuel 10:27
       - 1 Samuel 25:17
       - James 1:26-27
@@ -4381,6 +4408,7 @@ answers:
       - Proverbs 10:20
       - Matthew 5:13
       - Romans 3:12
+      - Jeremiah 13:7-11
       - Matthew 25:24-30
       - 1 Peter 1:18-19
     wordForms:
@@ -4391,6 +4419,8 @@ answers:
       - form: uselessness
         why: of no use or worth
       - form: unprofitable
+        why: of no use or worth
+      - form: profitable for nothing
         why: of no use or worth
       - form: good for nothing
         why: of no use or worth
@@ -4501,6 +4531,8 @@ answers:
       - Jeremiah 30:17
       - Isaiah 53:4-5
       - 1 Peter 2:24
+      - Isaiah 42:1-4
+      - Matthew 12:15-21
       - Isaiah 30:26
       - Luke 10:33-34
       - Psalms 109:21-22
@@ -4513,6 +4545,9 @@ answers:
       - Isaiah 65:25
       - Numbers 16:15
       - Luke 6:9
+      - Psalms 38:8-9
+      - Psalms 105:17-20
+      - Luke 9:38-42
       - Ezra 4:22
       - Ezekiel 28:24
       - Genesis 26:29
@@ -4548,6 +4583,7 @@ answers:
       - Acts 28:5
       - 1 Corinthians 8:12
       - Revelation 2:11
+      - Genesis 3:14-15
       - Judges 9:40
       - 1 Samuel 17:52
       - 1 Kings 22:34-35
@@ -4561,6 +4597,12 @@ answers:
       - Revelation 13:3
       - Revelation 13:12
       - Revelation 13:14
+      - Daniel 3:25
+      - Daniel 6:22-23
+      - 1 Peter 3:13-14
+      - 2 Corinthians 12:9-10
+      - Luke 10:19-20
+      - Proverbs 1:33
       - Genesis 31:7
       - Genesis 31:29
       - Job 35:8
@@ -4573,9 +4615,7 @@ answers:
       - Jeremiah 7:6
       - Jeremiah 8:11
       - Jeremiah 25:7
-      - Daniel 6:22
       - Mark 16:18
-      - Luke 10:19
       - Revelation 9:4
       - Genesis 4:23
       - Exodus 21:22-25
@@ -4595,14 +4635,16 @@ answers:
       - Job 24:12
       - Psalms 38:5
       - Psalms 105:12-15
-      - Proverbs 1:33
       - Proverbs 6:33
       - Proverbs 7:26
       - Proverbs 13:20
+      - Proverbs 23:29-30
       - Proverbs 27:6
       - Proverbs 31:12
       - Ecclesiastes 8:5
+      - Song of Solomon 5:7
       - Isaiah 1:6
+      - Isaiah 53:10-11
       - Jeremiah 6:7
       - Jeremiah 10:19
       - Jeremiah 25:6
@@ -4616,14 +4658,10 @@ answers:
       - Ezekiel 28:9
       - Ezekiel 28:23
       - Ezekiel 30:24
-      - Daniel 3:25
-      - Daniel 6:23
       - Hosea 5:13
       - Hosea 6:1
       - Micah 6:13
       - Zechariah 12:3
-      - 2 Corinthians 12:9-10
-      - 1 Peter 3:13-14
       - Revelation 9:10
       - Revelation 9:19
       - Revelation 11:5
@@ -4637,6 +4675,14 @@ answers:
       - form: hurting
         why: the word itself, without the small word before it in "being hurt"
     synonyms:
+      - form: bruise
+        why: to be hurt by someone or something
+      - form: bruises
+        why: to be hurt by someone or something
+      - form: bruised
+        why: to be hurt by someone or something
+      - form: bruising
+        why: to be hurt by someone or something
       - form: harm
         why: to be hurt by someone or something
       - form: harmed
@@ -4677,6 +4723,9 @@ answers:
       Mark 15:46: "another sense: 'wound him in the linen cloth': the verb to wind"
       Revelation 7:2: "another sense: the earth and the sea"
       Revelation 7:3: "another sense: the earth, the sea, the trees"
+      Leviticus 22:24: "another sense: an animal for offering"
+      2 Kings 18:21: "another sense: the 'bruised reed' is Egypt, a staff that fails"
+      Isaiah 36:6: "another sense: the 'bruised reed' is Egypt, a staff that fails"
   - id: crisis-w-divorced
     mode: lead
     oneWord: true
@@ -4723,13 +4772,8 @@ answers:
           maintainer:
             approved: 2026-12-29 23:54
             page: W-divorced
-      - range: Lamentations 3:21-23
-        warrant:
-          maintainer:
-            approved: 2026-12-29 23:54
-            page: W-divorced
     follow:
-      - Isaiah 54:5-6
+      - Isaiah 54:4-6
       - Leviticus 22:13
       - Matthew 19:3-9
       - Mark 10:2-12
@@ -4740,6 +4784,7 @@ answers:
       - Deuteronomy 24:1-4
       - Isaiah 50:1
       - Deuteronomy 22:13-19
+      - Deuteronomy 22:28-29
       - Jeremiah 3:1
       - Jeremiah 3:8
       - Ezra 10:2-3
@@ -4747,8 +4792,9 @@ answers:
       - Ezekiel 44:22
       - Leviticus 21:7
       - Leviticus 21:14
-      - Deuteronomy 22:28-29
       - Numbers 30:9
+      - range: Lamentations 3:21-23
+        theme: hope-in-despair
     wordForms:
       - divorced
       - divorce
@@ -4804,12 +4850,13 @@ answers:
             page: W-divorce
     follow:
       - Luke 16:18
-      - Isaiah 54:5-6
+      - Isaiah 54:4-6
       - Mark 10:2-9
       - Matthew 1:19-20
       - Deuteronomy 24:1-4
       - Isaiah 50:1
       - Deuteronomy 22:13-19
+      - Deuteronomy 22:28-29
       - Jeremiah 3:1
       - Ezra 10:2-3
       - Ezra 10:18-19
@@ -4817,7 +4864,6 @@ answers:
       - Jeremiah 3:8
       - Leviticus 21:7
       - Leviticus 21:14
-      - Deuteronomy 22:28-29
       - Numbers 30:9
       - Leviticus 22:13
     wordForms:
@@ -4933,6 +4979,7 @@ answers:
       - 1 Samuel 1:15
       - Ecclesiastes 3:4
       - Jeremiah 8:21
+      - 1 Samuel 30:4-6
       - John 16:20-22
       - Genesis 26:35
       - Genesis 34:7
@@ -4989,7 +5036,7 @@ answers:
       - Proverbs 10:10
       - Proverbs 14:13
       - Isaiah 14:3
-      - Isaiah 54:5-6
+      - Isaiah 54:4-6
       - Isaiah 66:10
       - Jeremiah 8:18
       - Lamentations 5:15
@@ -5041,7 +5088,6 @@ answers:
       - 1 Samuel 6:19
       - 1 Samuel 16:1
       - 1 Samuel 20:3
-      - 1 Samuel 30:6
       - 2 Samuel 11:26-27
       - 1 Kings 14:13
       - 1 Kings 14:18
@@ -5276,6 +5322,7 @@ answers:
       - 1 Samuel 1:15
       - Ecclesiastes 3:4
       - Jeremiah 8:21
+      - 1 Samuel 30:4-6
       - John 16:20-22
       - Genesis 26:35
       - Genesis 34:7
@@ -5332,7 +5379,7 @@ answers:
       - Proverbs 10:10
       - Proverbs 14:13
       - Isaiah 14:3
-      - Isaiah 54:5-6
+      - Isaiah 54:4-6
       - Isaiah 66:10
       - Jeremiah 8:18
       - Lamentations 5:15
@@ -5384,7 +5431,6 @@ answers:
       - 1 Samuel 6:19
       - 1 Samuel 16:1
       - 1 Samuel 20:3
-      - 1 Samuel 30:6
       - 2 Samuel 11:26-27
       - 1 Kings 14:13
       - 1 Kings 14:18
@@ -5570,12 +5616,6 @@ answers:
             approved: 2026-12-29 23:54
             page: W-addiction
         theme: freedom-from-bondage
-      - range: Titus 2:11-12
-        warrant:
-          maintainer:
-            approved: 2026-12-29 23:54
-            page: W-addiction
-        theme: freedom-from-bondage
       - range: Matthew 26:41
         warrant:
           maintainer:
@@ -5586,6 +5626,8 @@ answers:
       - 1 Timothy 3:8
       - Titus 1:7
       - Titus 2:3
+      - range: Titus 2:11-12
+        theme: freedom-from-bondage
     wordForms:
       - addiction
       - form: addicted
@@ -5734,9 +5776,9 @@ answers:
             approved: 2026-12-29 23:54
             page: W-miscarriage
     follow:
+      - 1 Corinthians 15:8-10
       - Genesis 31:38
       - Job 21:10
-      - 1 Corinthians 15:8-10
       - Exodus 23:23-26
       - range: Psalms 56:8
         theme: god-sees-my-suffering
@@ -5861,12 +5903,11 @@ answers:
             approved: 2026-12-29 23:54
             page: W-depression
         theme: hope-in-despair
-      - range: Lamentations 3:21-23
+      - range: Lamentations 3:19-23
         warrant:
           maintainer:
             approved: 2026-12-29 23:54
             page: W-depression
-        theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
@@ -5903,10 +5944,17 @@ answers:
       - Isaiah 61:1-3
       - Psalms 61:2-3
       - Psalms 102:1-2
+      - Psalms 69:14-17
       - Psalms 142:3-7
       - Psalms 143:4-8
       - Proverbs 12:25
-      - 1 Samuel 27:1
+      - Psalms 145:14
+      - Psalms 146:8
+      - Psalms 38:6-9
+      - Psalms 44:23-26
+      - Psalms 57:6-7
+      - Psalms 107:39-41
+      - Psalms 35:14
       - Proverbs 14:13
       - Proverbs 15:13
       - Proverbs 15:4
@@ -5942,13 +5990,34 @@ answers:
         why: the spirit or the heart sinking under its load
       - form: overwhelming
         why: the spirit or the heart sinking under its load
+      - form: bowed down
+        why: a soul bent under trouble
+    notForms:
+      bow down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
+      bows down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
     leftOff:
-      Psalms 55:5: "another sense: horror in the face of enemies, not a spirit that sinks"
+      Psalms 55:5: "another sense: fear and horror, not a spirit that sinks; the answer (Psalm 55:22) stands too far off to be shown with it"
+      1 Samuel 27:1: "another sense: Saul giving up the chase"
       Psalms 65:3: "another sense: sins that are too many, and are atoned for"
+      Genesis 37:7: "another sense: bowing to honor someone"
+      Genesis 37:9: "another sense: bowing to honor someone"
+      Genesis 43:28: "another sense: bowing to honor someone"
+      2 Samuel 9:8: "another sense: bowing to honor someone"
+      1 Kings 1:53: "another sense: bowing to honor someone"
+      1 Chronicles 29:20: "another sense: bowing to honor someone"
+      2 Chronicles 24:17: "another sense: bowing to honor someone"
+      2 Chronicles 25:14: "another sense: bowing to honor someone"
+      Esther 3:2: "another sense: bowing to honor someone"
+      Numbers 25:2: "another sense: bowing to honor someone"
+      Matthew 28:17: "another sense: bowing to honor someone"
+      Mark 5:6: "another sense: bowing to honor someone"
+      Judges 7:6: "another sense: kneeling to drink"
+      Psalms 20:8: "another sense: enemies fallen in battle, or pride brought low"
+      Isaiah 2:11: "another sense: enemies fallen in battle, or pride brought low"
+      Isaiah 2:17: "another sense: enemies fallen in battle, or pride brought low"
       Psalms 78:53: "another sense: waters, or an army like waters"
       Psalms 124:4: "another sense: waters, or an army like waters"
       Daniel 11:22: "another sense: waters, or an army like waters"
-      Psalms 69:15: "another sense: waters, or an army like waters"
       Psalms 139:11: "another sense: darkness that a man says could hide him from God"
       Proverbs 27:4: "another sense: anger, or the violence a man has done"
       Habakkuk 2:17: "another sense: anger, or the violence a man has done"
@@ -5986,12 +6055,11 @@ answers:
             approved: 2026-12-29 23:54
             page: W-depressed
         theme: hope-in-despair
-      - range: Lamentations 3:21-23
+      - range: Lamentations 3:19-23
         warrant:
           maintainer:
             approved: 2026-12-29 23:54
             page: W-depressed
-        theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
@@ -6028,10 +6096,17 @@ answers:
       - Isaiah 61:1-3
       - Psalms 61:2-3
       - Psalms 102:1-2
+      - Psalms 69:14-17
       - Psalms 142:3-7
       - Psalms 143:4-8
       - Proverbs 12:25
-      - 1 Samuel 27:1
+      - Psalms 145:14
+      - Psalms 146:8
+      - Psalms 38:6-9
+      - Psalms 44:23-26
+      - Psalms 57:6-7
+      - Psalms 107:39-41
+      - Psalms 35:14
       - Proverbs 14:13
       - Proverbs 15:13
       - Proverbs 15:4
@@ -6067,13 +6142,34 @@ answers:
         why: the spirit or the heart sinking under its load
       - form: overwhelming
         why: the spirit or the heart sinking under its load
+      - form: bowed down
+        why: a soul bent under trouble
+    notForms:
+      bow down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
+      bows down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
     leftOff:
-      Psalms 55:5: "another sense: horror in the face of enemies, not a spirit that sinks"
+      Psalms 55:5: "another sense: fear and horror, not a spirit that sinks; the answer (Psalm 55:22) stands too far off to be shown with it"
+      1 Samuel 27:1: "another sense: Saul giving up the chase"
       Psalms 65:3: "another sense: sins that are too many, and are atoned for"
+      Genesis 37:7: "another sense: bowing to honor someone"
+      Genesis 37:9: "another sense: bowing to honor someone"
+      Genesis 43:28: "another sense: bowing to honor someone"
+      2 Samuel 9:8: "another sense: bowing to honor someone"
+      1 Kings 1:53: "another sense: bowing to honor someone"
+      1 Chronicles 29:20: "another sense: bowing to honor someone"
+      2 Chronicles 24:17: "another sense: bowing to honor someone"
+      2 Chronicles 25:14: "another sense: bowing to honor someone"
+      Esther 3:2: "another sense: bowing to honor someone"
+      Numbers 25:2: "another sense: bowing to honor someone"
+      Matthew 28:17: "another sense: bowing to honor someone"
+      Mark 5:6: "another sense: bowing to honor someone"
+      Judges 7:6: "another sense: kneeling to drink"
+      Psalms 20:8: "another sense: enemies fallen in battle, or pride brought low"
+      Isaiah 2:11: "another sense: enemies fallen in battle, or pride brought low"
+      Isaiah 2:17: "another sense: enemies fallen in battle, or pride brought low"
       Psalms 78:53: "another sense: waters, or an army like waters"
       Psalms 124:4: "another sense: waters, or an army like waters"
       Daniel 11:22: "another sense: waters, or an army like waters"
-      Psalms 69:15: "another sense: waters, or an army like waters"
       Psalms 139:11: "another sense: darkness that a man says could hide him from God"
       Proverbs 27:4: "another sense: anger, or the violence a man has done"
       Habakkuk 2:17: "another sense: anger, or the violence a man has done"
@@ -6128,12 +6224,6 @@ answers:
             approved: 2026-12-29 23:54
             page: W-alcoholism
         theme: freedom-from-bondage
-      - range: Titus 2:11-12
-        warrant:
-          maintainer:
-            approved: 2026-12-29 23:54
-            page: W-alcoholism
-        theme: freedom-from-bondage
       - range: Matthew 26:41
         warrant:
           maintainer:
@@ -6143,30 +6233,69 @@ answers:
     follow:
       - Ephesians 5:18-20
       - Romans 13:13-14
+      - Matthew 11:18-19
+      - Luke 7:33-35
       - Luke 21:34-36
+      - 1 Thessalonians 5:6-8
       - 1 Peter 4:3
+      - Proverbs 23:29-32
+      - Proverbs 23:19-21
       - Ecclesiastes 10:17
+      - Psalms 69:12-13
+      - Proverbs 26:9
+      - Joel 1:5
       - 1 Timothy 3:8
       - Titus 1:7
       - Titus 2:3
-      - Jeremiah 13:13
-      - Ezekiel 23:33
       - Galatians 5:19-23
+      - Isaiah 5:11-12
+      - Isaiah 5:22-23
+      - Isaiah 56:11-12
+      - Isaiah 28:1-7
+      - Matthew 24:48-51
+      - Luke 12:45-46
+      - Ezekiel 23:42
+      - 1 Corinthians 5:9-11
+      - Deuteronomy 21:18-21
+      - 1 Corinthians 6:9-11
+      - range: Titus 2:11-12
+        theme: freedom-from-bondage
     wordForms:
       - alcoholism
     synonyms:
+      - form: drunkard
+        why: the person held by it, in this text's word
+      - form: drunkards
+        why: the person held by it, in this text's word
       - form: drunkenness
         why: the habit the word names
       - form: drunken with wine
         why: the habit the word names
       - form: drunken binges
         why: the habit the word names
+      - form: stay long at the wine
+        why: the same habit, in a fuller phrase
+      - form: follow strong drink
+        why: the same habit, in a fuller phrase
+      - form: mighty to drink wine
+        why: the same habit, in a fuller phrase
+      - form: reel with wine
+        why: the same habit, in a fuller phrase
+      - form: fill ourselves with strong drink
+        why: the same habit, in a fuller phrase
+      - form: drunk in the night
+        why: the same habit, in a fuller phrase
+      - form: drink and to be drunken
+        why: the same habit, in a fuller phrase
       - form: addicted to much wine
         why: held by drink, as this text says it
       - form: given to wine
         why: held by drink, as this text says it
       - form: enslaved to much wine
         why: held by drink, as this text says it
+    leftOff:
+      Jeremiah 13:13: "another sense: the cup of God's judgment, a picture"
+      Ezekiel 23:33: "another sense: the cup of God's judgment, a picture"
   - id: crisis-w-suicide
     mode: lead
     oneWord: true

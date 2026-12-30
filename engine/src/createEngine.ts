@@ -215,7 +215,7 @@ export async function createEngine(
   async function pageResults(
     rows: readonly CuratedAliasRow[],
   ): Promise<readonly DiscoveryResult[]> {
-    const shown = rows.slice(0, options.rankOptions?.limit);
+    const shown = rows.slice(0, options.rankOptions?.limit ?? undefined);
     const ranges = await conceptRepository.rangesVerses(
       shown.map((alias) => [alias.startVerseId!, alias.endVerseId!]),
     );

@@ -26,7 +26,12 @@ const WORD = 'worthless';
 const NUMBER = 'no hope at 45';
 const THEMES = 'a page of two themes';
 const LONG = 'a page longer than the limit';
+/** More rows than one statement reads. */
+const LONGEST = 'a page of two statements';
 const CURATED = 'Project curation under the connection standard';
+
+// The last verses stand first, so the order of the page is not the order of the Bible.
+const LONGEST_ROWS = [...Array.from({ length: 35 }, (_, index) => `Proverbs 3:${35 - index}`), ...Array.from({ length: 175 }, (_, index) => `Psalms 119:${index + 1}`), 'Psalms 119:2-3'];
 
 let directory: string;
 let engine: ScriptureEngine;
@@ -103,6 +108,7 @@ beforeAll(async () => {
   db.prepare("INSERT INTO concept_anchors(concept_id, start_verse_id, end_verse_id, source_id, weight, locator) VALUES ('vengeance', ?, ?, 'editorial', 1, NULL)")
     .run(comfort.start_verse_id, comfort.end_verse_id);
   writePage(db, LONG, 'only', Array.from({ length: 30 }, (_, index): [string, Row] => [`Psalms 119:${index * 2 + 1}`, maintainer()]));
+  writePage(db, LONGEST, 'only', LONGEST_ROWS.map((ref): [string, Row] => [ref, maintainer()]));
   const { start_verse_id: s, end_verse_id: e } = at('Psalms 34:18');
   db.exec("DELETE FROM concept_anchors WHERE concept_id = 'god-of-all-comfort' AND start_verse_id = " + s);
   db.prepare("INSERT INTO concept_anchors(concept_id, start_verse_id, end_verse_id, source_id, weight, locator) VALUES ('god-of-all-comfort', ?, ?, 'editorial', 0.5, NULL)").run(s, e);
@@ -192,6 +198,18 @@ describe('a page of chosen passages', () => {
   it('shows every row unless the app sets a limit, and its first score says how long it is', async () => {
     const { results } = await search(LONG);
     expect(order(results)).toEqual(Array.from({ length: 30 }, (_, index) => [`Psalms 119:${index * 2 + 1}`, 30 - index]));
+  });
+
+  it('shows a page of more rows than one statement reads, each in its place', async () => {
+    const { results } = await search(LONGEST);
+    expect(results.map((row) => row.reference)).toEqual(LONGEST_ROWS);
+    expect(results.at(-1)!.verses).toHaveLength(2);
+  });
+
+  it('takes a limit of null, which a plain JavaScript app can send, for no limit', async () => {
+    const loose = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: null as unknown as number } });
+    expect(order((await search(ONLY, loose)).results)).toHaveLength(3);
+    await loose.close();
   });
 
   it('is cut to the limit from the end', async () => {
@@ -320,11 +338,11 @@ describe('the database underneath', () => {
     await nine.close(); await ten.close();
   });
 
-  it('is refused when it states schema 10 and its alias table cannot hold a page', async () => {
+  it.each(['answer_mode', 'similar_words'])('is refused when it states schema 10 and its alias table has no %s', async (column) => {
     const path = join(directory, 'damaged.db');
     copyFileSync(pagesPath, path);
     const db = new DatabaseSync(path);
-    db.exec('ALTER TABLE curated_aliases RENAME COLUMN answer_mode TO other');
+    db.exec(`ALTER TABLE curated_aliases RENAME COLUMN ${column} TO other`);
     db.close();
     const port = openCorpus(path);
     await expect(createEngine(port)).rejects.toThrow(/cannot hold them\. Rebuild/);

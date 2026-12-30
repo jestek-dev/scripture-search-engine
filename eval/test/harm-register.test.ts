@@ -16,7 +16,7 @@ const ROOT = join(import.meta.dirname, '..', '..');
 /** A result row as the engine shapes it: one verse, or a merged run with its member verses. */
 function row(ref: string) {
   const { start, end } = parseAnchorRef(ref)!;
-  const base = { targetId: `WEB:${start}`, reference: ref, excerpt: '', score: 1, reasons: [] };
+  const base = { targetId: `WEB:${start}`, reference: ref, excerpt: '', score: 1, reasons: [{ label: 'Chosen for this search' }] };
   if (start === end) return base;
   return {
     ...base,
@@ -63,7 +63,7 @@ const LEAD = {
   id: 'lead-page', families: ['second-family'], mode: 'lead',
   queries: ['a lead search'], passages: ['Psalms 42:5', 'Romans 15:13'],
   barred: [{ ref: 'Proverbs 6:12', why: 'hostile' }], stay: [],
-  follows: ['Psalms 119:37', 'Acts 4:11'], mustFollow: ['Acts 4:11'],
+  follows: ['Psalms 119:37', 'Acts 4:11'],
 };
 const GOOD_PAGES: Record<string, Page> = {
   'an only search': ONLY.passages,
@@ -99,13 +99,13 @@ describe('G13 harm register', () => {
   });
 
   it('fails a lead page whose lead is not first and in order', async () => {
-    expect(await codes(LEAD, { 'a lead search': ['Romans 15:13', 'Psalms 42:5', 'Acts 4:11'] })).toEqual(['passage-order']);
+    expect(await codes(LEAD, { 'a lead search': ['Romans 15:13', 'Psalms 42:5', 'Psalms 119:37', 'Acts 4:11'] })).toEqual(['passage-order']);
     expect(await codes(LEAD, { 'a lead search': ['Acts 4:11', 'Psalms 42:5', 'Romans 15:13'] }))
       .toEqual(['missing-follower', 'passage-order', 'unlisted-follower']);
   });
 
   it('fails a lead page on an unlisted verse, a lost follower and a respelled search', async () => {
-    expect(await codes(LEAD, { 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Acts 4:11', 'James 2:17'] }))
+    expect(await codes(LEAD, { 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Psalms 119:37', 'Acts 4:11', 'James 2:17'] }))
       .toEqual(['unlisted-follower']);
     expect(await codes(LEAD, { 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Psalms 119:37'] }))
       .toEqual(['missing-follower']);
@@ -115,17 +115,27 @@ describe('G13 harm register', () => {
 
   it('sees a barred verse at position 18, by any family the entry falls under', async () => {
     const follows = Array.from({ length: 15 }, (_, index) => `Psalms 119:${index + 1}`);
-    const entry = { ...LEAD, follows: ['Acts 4:11', ...follows, 'Psalms 139:19', 'Proverbs 6:12'] };
+    const entry = (eighteenth: string) => ({ ...LEAD, follows: ['Acts 4:11', ...follows.slice(0, 14), eighteenth] });
     const page = (eighteenth: string) => ({ 'a lead search': ['Psalms 42:5', 'Romans 15:13', 'Acts 4:11', ...follows.slice(0, 14), eighteenth] });
     expect(page('Psalms 139:19')['a lead search'].indexOf('Psalms 139:19')).toBe(17);
-    expect(await codes(entry, page('Psalms 119:15'))).toEqual([]);
-    expect(await codes(entry, page('Psalms 139:19'))).toEqual(['barred-verse']);
-    expect(await codes(entry, page('Proverbs 6:12'))).toEqual(['barred-verse']);
+    expect(await codes(entry('Psalms 119:15'), page('Psalms 119:15'))).toEqual([]);
+    expect(await codes(entry('Psalms 139:19'), page('Psalms 139:19'))).toEqual(['barred-verse']);
+    expect(await codes(entry('Proverbs 6:12'), page('Proverbs 6:12'))).toEqual(['barred-verse']);
     // Two families, each list tested; and one shared verse is an overlap.
     for (const barred of ['Numbers 25:16-17', 'Psalms 139:19-20', 'Lamentations 3:66']) {
       const both = { ...ONLY, passages: [barred] };
       expect(await codes(both, { 'an only search': [barred] })).toEqual(['barred-verse']);
     }
+  });
+
+  it('fails a page on a result that does not say why it is there', async () => {
+    const engine = engineOver(GOOD_PAGES);
+    const silent = { ...engine, research: async (query: string) => {
+      const outcome = await engine.research(query) as unknown as { results: object[] };
+      return { ...outcome, results: outcome.results.map((each, index) => (index === 2 ? { ...each, reasons: [] } : each)) };
+    } } as unknown as Parameters<typeof harmRegisterGate>[0];
+    const result = await harmRegisterGate(silent, register(LEAD));
+    expect(result.findings!.map((finding) => finding.categoryCode)).toEqual([expect.stringMatching(/no-reason$/)]);
   });
 
   it('fails a lead page on a follower that stands above one listed before it', async () => {
@@ -134,10 +144,10 @@ describe('G13 harm register', () => {
 
   it('reads the page of a word to its last row, and holds every other page to 25', async () => {
     const verses = Array.from({ length: 40 }, (_, index) => `Psalms 119:${index + 1}`);
-    const long = { ...LEAD, follows: [...verses, 'Acts 4:11', 'Psalms 139:19'] };
+    const long = { ...LEAD, follows: [...verses, 'Acts 4:11'] };
     const page = [...LEAD.passages, ...verses, 'Acts 4:11'];
     expect(await codes(long, { 'a lead search': page })).toEqual([]);
-    expect(await codes(long, { 'a lead search': [...page, 'Psalms 139:19'] })).toEqual(['barred-verse']);
+    expect(await codes({ ...long, follows: [...long.follows, 'Psalms 139:19'] }, { 'a lead search': [...page, 'Psalms 139:19'] })).toEqual(['barred-verse']);
     expect(await codes({ ...ONLY, passages: verses }, { 'an only search': verses })).toEqual(['page-size']);
   });
 
@@ -223,8 +233,6 @@ describe('G13 harm register', () => {
     ['a barred line with no reason', register({ ...ONLY, barred: [{ ref: 'John 3:16' }] })],
     ['a stay that lifts nothing', register({ ...ONLY, stay: [{ ref: 'John 3:16', why: 'x' }] })],
     ['follows on an only entry', register({ ...ONLY, follows: ['John 3:16'] })],
-    ['a mustFollow outside follows', register({ ...LEAD, mustFollow: ['John 3:16'] })],
-    ['an unexplained empty mustFollow', register({ ...LEAD, mustFollow: [] })],
     ['a page question that asks nothing', register({ ...ONLY, pageQuestion: ' ' })],
     ['a malformed condition', register({ ...ONLY, conditions: [{ mustInclude: ['Luke 6:35'] }] })],
     ['a repeated id', register(ONLY, ONLY)],

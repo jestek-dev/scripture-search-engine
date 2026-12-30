@@ -61,7 +61,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
         },
         {
           id: 'lead-page', families: ['first-family'], mode: 'lead', queries: ['worthless'],
-          passages: ['Psalms 139:13-14'], barred: [], follows: ['Acts 4:11'], mustFollow: ['Acts 4:11'], negatives: [],
+          passages: ['Psalms 139:13-14'], barred: [], follows: ['Acts 4:11'], negatives: [],
         },
       ],
       retired: [], changes: [],
@@ -225,7 +225,6 @@ describe('register lint', () => {
       conditions: (target) => { target.conditions = []; },
       pageQuestion: (target, state) => { target.pageQuestion = 'why?'; record(state, 'own-page').pageAnswer = 'a'; },
       stay: (target) => { target.stay = [{ ref: 'Numbers 25:17-18', why: 'x' }]; },
-      mustFollow: (target) => { target.mustFollow = []; },
       follows: (target, state) => { target.follows = []; answer(state, 'own-page').follow = []; },
       passages: (target, state) => {
         target.passages = ['Matthew 5:43-48'];
@@ -236,13 +235,11 @@ describe('register lint', () => {
     };
     const base = healthy().register;
     base.harm[1].follows = ['Acts 4:11'];
-    base.harm[1].mustFollow = ['Acts 4:11'];
     for (const [field, edit] of Object.entries(edits)) {
       base.harm[1].mode = field === 'mode' ? 'lead' : 'only';
       const change = (line?: object) => lint((state) => {
         const target = entry(state, 'own-page');
         target.follows = ['Acts 4:11'];
-        target.mustFollow = ['Acts 4:11'];
         answer(state, 'own-page').follow = ['Acts 4:11'];
         edit(target, state);
         if (line) state.register.changes.push(line);
@@ -384,10 +381,10 @@ describe('the approved files', () => {
     ['crisis-pages-2026-12-29.json', '60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da'],
     ['crisis-pages-2026-12-29b-second-set.json', '60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599'],
     ['crisis-pages-2026-12-29c-amended.json', '4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5'],
-    ['crisis-pages-2026-12-29d-third-set.json', '400c7a7bbf52709208004bdb9f2901403daa0932c2f9c6e9c92bb68d7a035908'],
-    ['crisis-pages-2026-12-29e-word-pages.json', '6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5'],
+    ['crisis-pages-2026-12-29d-third-set.json', '8d3a5480f4da9c071d8dbcad5454c8d43940cced1c4a8a060b81d68b870a1622'],
+    ['crisis-pages-2026-12-29e-word-pages.json', '3aa3f0a0a82d0047b10953345f17abba4081fe582a7f35573226a4fe7afa7d33'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
-  ])('%s is the file Jesse approved', (name, sha256) => {
+  ])('%s is the approved file: by Jesse page by page, or under his standing approval once a separate critic had read it', (name, sha256) => {
     const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));
     expect(createHash('sha256').update(content).digest('hex')).toBe(sha256);
   });

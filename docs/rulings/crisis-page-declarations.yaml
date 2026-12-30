@@ -386,7 +386,7 @@ pages:
     stay:
       Job 13:15: It prints "no hope", of a man who still argues his case before God. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     themes: [do-not-lose-heart, hope-in-despair]
-    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, and every verse that says someone despairs, is shown or left off with its reason. Verses that say hope perishes (Job 8:13, Proverbs 11:7) or is plucked up or destroyed (Job 19:10, 14:19) use other words.
+    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-giving-up:
@@ -423,7 +423,7 @@ pages:
       Malachi 2:13-16: It prints the word, inside the rebuke of husbands who broke faith with their wives. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
       Leviticus 21:7: It prints the word, in a rule for the priests of Israel. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
       Deuteronomy 24:2: It stands inside Deuteronomy 24:1-4, the law that prints the word, which is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not. Lamentations 3:21-23 closes the page.
     negatives:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
   W-divorce:
@@ -446,7 +446,7 @@ pages:
       - { query: do not grieve the holy spirit, mustLead: "Ephesians 4:30" }
   W-addiction:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
     collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows, and the two that say enslaved or given to wine (Titus 2:3, 1:7).
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
@@ -480,20 +480,20 @@ pages:
 
   W-alcoholism:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
-    collisions: No verse prints the word. Every verse that says drunkenness, or given, addicted or enslaved to wine, is shown or left off with its reason.
+    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
+    collisions: No verse prints the word. Every verse that says drunkard or drunkenness, or names the habit in a fuller phrase (given, addicted or enslaved to wine, staying long at it), is shown or left off with its reason.
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
   W-depression:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
-    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart or a spirit overwhelmed is shown.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39, and with Lamentations 3:21-23 read from verse 19.
+    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-depressed:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
-    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart or a spirit overwhelmed is shown.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39, and with Lamentations 3:21-23 read from verse 19.
+    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-suicide:

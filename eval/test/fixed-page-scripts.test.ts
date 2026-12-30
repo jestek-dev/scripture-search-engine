@@ -98,7 +98,7 @@ describe('the import of the approved crisis pages', () => {
     }
   });
 
-  it("writes a word's page with everything that follows, and asks the gate for all of it", () => {
+  it("writes a word's page with everything that follows, and asks the gate for all of them", () => {
     const follows = [{ range: 'Luke 15:4-7', theme: 'seeking' }, ...Array.from({ length: 30 }, (_, index) => `Psalms 119:${index + 1}`)];
     const word = {
       approved: '2026-01-03', pages: [{
@@ -111,7 +111,6 @@ describe('the import of the approved crisis pages', () => {
       mode: 'lead', follow: follows, wordForms: ['lost'], synonyms: [{ form: 'astray', why: 's' }], notForms: { last: 'n' }, leftOff: { 'John 1:1': 'l' }, asWord: { lost: 'a' }, quotes: { lost: 'John 3:16' },
     });
     expect(harm.follows).toEqual(['Luke 15:4-7', ...follows.slice(1)]);
-    expect(harm.mustFollow).toEqual(harm.follows);
     expect(record.themes).toEqual([{ range: 'Luke 15:4-7', concept: 'seeking', readers: ['author', 'reader'] }]);
     expect(record.declarations.map((each: Fields) => [each['kind'], each['reason']])).toEqual([['asWord', 'a'], ['quotes', 'q']]);
   });

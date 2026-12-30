@@ -4,6 +4,8 @@
  * pattern or a list of verses; the build finds verses by printed forms, so that none
  * can be forgotten. `otherSense` names each verse that prints a similar word
  * and means something else by it; the page leaves it off for that reason.
+ * `close` is the theme that holds the page's last row, a chosen passage kept for the end
+ * so that no page ends on a hard verse.
  * freeze-crisis-pages.mjs reads this file; the frozen page holds the result.
  */
 
@@ -26,11 +28,20 @@ const DESPAIR = {
     ...each('the spirit pressed down', 'crushed spirit', 'crushes the spirit', 'breaks the spirit'),
     ...each('the heart weighed down', 'heaviness', 'heavy heart', 'mans heart weighs it down'),
     ...each('the spirit or the heart sinking under its load', 'overwhelm', 'overwhelmed', 'overwhelming'),
+    ...each('a soul bent under trouble', 'bowed down'),
   ],
+  notForms: Object.fromEntries(['bow down', 'bows down'].map((form) => [form, 'an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble'])),
   otherSense: inSense({
-    'horror in the face of enemies, not a spirit that sinks': ['Psalms 55:5'],
+    'fear and horror, not a spirit that sinks; the answer (Psalm 55:22) stands too far off to be shown with it': ['Psalms 55:5'],
+    'Saul giving up the chase': ['1 Samuel 27:1'],
     'sins that are too many, and are atoned for': ['Psalms 65:3'],
-    'waters, or an army like waters': ['Psalms 78:53', 'Psalms 124:4', 'Daniel 11:22', 'Psalms 69:15'],
+    'bowing to honor someone': [
+      'Genesis 37:7', 'Genesis 37:9', 'Genesis 43:28', '2 Samuel 9:8', '1 Kings 1:53', '1 Chronicles 29:20', '2 Chronicles 24:17', '2 Chronicles 25:14', 'Esther 3:2',
+      'Numbers 25:2', 'Matthew 28:17', 'Mark 5:6',
+    ],
+    'kneeling to drink': ['Judges 7:6'],
+    'enemies fallen in battle, or pride brought low': ['Psalms 20:8', 'Isaiah 2:11', 'Isaiah 2:17'],
+    'waters, or an army like waters': ['Psalms 78:53', 'Psalms 124:4', 'Daniel 11:22'],
     'darkness that a man says could hide him from God': ['Psalms 139:11'],
     'anger, or the violence a man has done': ['Proverbs 27:4', 'Habakkuk 2:17'],
     'a prophet stunned by what God showed him': ['Ezekiel 3:15'],
@@ -42,7 +53,10 @@ const OWN_DEATH = {
 
 export const WORDS = {
   hopeless: {
-    synonyms: [...each('hope gone, in plain words', 'no hope', 'without hope', 'hope is lost', 'hope was lost'), ...each('to have lost hope', 'despair', 'despaired')],
+    synonyms: [...each('hope gone, in plain words', 'no hope', 'without hope', 'hope is lost', 'hope was lost'), ...each('to have lost hope', 'despair', 'despaired'),
+      ...each('hope gone, or the promise that it will not be', 'hope of the poor perish', 'hope of the wicked will perish', 'hope of the godless man will perish', 'hope perishes', 'destroy the hope', 'plucked my hope up', 'hope will not be cut off', 'hope of the godless when he is cut off'),
+    ],
+    otherSense: inSense({ 'Saul giving up the chase': ['1 Samuel 27:1'] }),
   },
   'giving up': {
     wordForms: [
@@ -63,24 +77,22 @@ export const WORDS = {
       'the heart failing from shock, dread or grief, which is not giving up': [
         'Genesis 45:26', 'Job 23:16', 'Jeremiah 4:31', 'Jeremiah 8:18', 'Lamentations 1:13', 'Lamentations 1:22', 'Lamentations 5:17', 'Ezekiel 21:7', 'Ezekiel 31:15', 'Luke 21:26',
       ],
-      'longing for God': ['Psalms 84:2', 'Psalms 119:81'],
+      'longing for God': ['Psalms 84:2'],
       'love': ['Song of Solomon 2:5', 'Song of Solomon 5:8'],
-      'a rebuke for going on in idolatry without tiring of it': ['Isaiah 57:10'],
-      'the spirit failing before God if he were always angry': ['Isaiah 57:16'],
     }),
   },
   worthless: {
     wordForms: ['worthless'],
-    synonyms: each('of no use or worth', 'useless', 'uselessness', 'unprofitable', 'good for nothing', 'of no value', 'of little value', 'of little worth', 'worth nothing', 'futile'),
+    synonyms: each('of no use or worth', 'useless', 'uselessness', 'unprofitable', 'profitable for nothing', 'good for nothing', 'of no value', 'of little value', 'of little worth', 'worth nothing', 'futile'),
     otherSense: inSense({ 'grace that did not fail in its work': ['1 Corinthians 15:10'], 'of no advantage to the hearers': ['Hebrews 13:17'] }),
   },
   'not good enough': {},
   'being hurt': {
     families: ['D', 'G2', 'C'],
     wordForms: ['being hurt', short('hurt', 'being hurt'), short('hurts', 'being hurt'), short('hurting', 'being hurt')],
-    synonyms: each('to be hurt by someone or something', 'harm', 'harmed', 'harming', 'unharmed', 'injures', 'injured', 'injury', 'injuries', 'wound', 'wounds', 'wounded', 'wounding'),
+    synonyms: each('to be hurt by someone or something', 'bruise', 'bruises', 'bruised', 'bruising', 'harm', 'harmed', 'harming', 'unharmed', 'injures', 'injured', 'injury', 'injuries', 'wound', 'wounds', 'wounded', 'wounding'),
   },
-  divorced: { wordForms: ['divorced', 'divorce', 'divorces'], synonyms: DIVORCE },
+  divorced: { wordForms: ['divorced', 'divorce', 'divorces'], synonyms: DIVORCE, close: 'hope-in-despair' },
   divorce: { wordForms: ['divorce', 'divorced', 'divorces'], synonyms: DIVORCE },
   grief: {
     wordForms: ['grief', ...each('the verb of the same word', 'grieve', 'grieves', 'grieved', 'grieving')], synonyms: MOURNING, themes: GRIEF_THEME,
@@ -89,12 +101,17 @@ export const WORDS = {
   addiction: {
     wordForms: ['addiction', { form: 'addicted', why: 'the state the word names' }],
     synonyms: each('held by drink, as this text says it', 'enslaved to much wine', 'given to wine'),
+    close: 'freedom-from-bondage',
   },
   alcoholism: {
     synonyms: [
+      ...each('the person held by it, in this text\'s word', 'drunkard', 'drunkards'),
       ...each('the habit the word names', 'drunkenness', 'drunken with wine', 'drunken binges'),
+      ...each('the same habit, in a fuller phrase', 'stay long at the wine', 'follow strong drink', 'mighty to drink wine', 'reel with wine', 'fill ourselves with strong drink', 'drunk in the night', 'drink and to be drunken'),
       ...each('held by drink, as this text says it', 'addicted to much wine', 'given to wine', 'enslaved to much wine'),
     ],
+    otherSense: inSense({ 'the cup of God\'s judgment, a picture': ['Jeremiah 13:13', 'Ezekiel 23:33'] }),
+    close: 'freedom-from-bondage',
   },
   raped: {
     wordForms: ['raped'],
@@ -103,7 +120,6 @@ export const WORDS = {
       ...each('the same act, named by its force', 'forces her', 'forced her', 'forced his sister'),
     ],
     otherSense: inSense({ "a lover's praise of his bride": ['Song of Solomon 4:9'] }),
-    // The page's last row, so that it does not end on a verse of horror. It is one of the theme's own passages, and shows once.
     close: 'refuge-and-justice-for-the-oppressed',
   },
   miscarriage: {

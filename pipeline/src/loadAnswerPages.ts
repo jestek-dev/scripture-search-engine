@@ -41,6 +41,18 @@ export function readPageReferences(root = REPO_ROOT): Pick<AnswerPageInputs, 'ba
   };
 }
 
+/** What the build says of its pages: where each verse of a word went, and which verses one reason speaks for. */
+export function pageReport({ wordPages, excused }: Pick<ReturnType<typeof compileAnswerPages>, 'wordPages' | 'excused'>): readonly string[] {
+  return [
+    ...wordPages.map((page) => {
+      const similar = page.synonyms.length === 0 ? '' : `, ${page.holding - page.holdingWord} more hold a similar word (${page.synonyms.join(', ')})`;
+      const others = Object.entries(page.notForms).map(([word, verses]) => `; set aside as another word: ${word} in ${verses} verses`).join('');
+      return `word page: ${page.id}: ${page.holdingWord} verses hold the word (${page.forms.join(', ')})${similar}; ${page.shown} shown, ${page.leftOff} left off${others}`;
+    }),
+    ...excused.map((each) => `one reason for ${each.verses} verses: ${each.id}: ${each.by} "${each.search}"`),
+  ];
+}
+
 /** Compiles the repository's pages; throws on any refusal. */
 export function loadAnswerPages(options: {
   readonly ontology: CompiledOntology;
@@ -51,7 +63,7 @@ export function loadAnswerPages(options: {
   const root = options.root ?? REPO_ROOT;
   const path = join(root, 'ontology', 'aliases', ANSWERS_FILE_NAME);
   if (!existsSync(path)) return [];
-  const { rows, errors, wordPages } = compileAnswerPages({
+  const { rows, errors, wordPages, excused } = compileAnswerPages({
     contents: readFileSync(path, 'utf8'),
     hymnKeys: new Set(options.hymnRows.map((row) => row.normalizedRaw)),
     knownConceptIds: new Set(options.ontology.concepts.map((concept) => concept.id)),
@@ -60,9 +72,6 @@ export function loadAnswerPages(options: {
     ...readPageReferences(root),
   });
   if (errors.length > 0) throw new Error(`whole-search pages refused:\n  ${errors.join('\n  ')}`);
-  for (const page of wordPages) {
-    const others = Object.entries(page.notForms).map(([word, verses]) => `; set aside as another word: ${word} in ${verses} verses`).join('');
-    process.stdout.write(`word page: ${page.id}: ${page.holding} verses hold the word (${page.forms.join(', ')}), ${page.shown} shown, ${page.leftOff} left off${others}\n`);
-  }
+  for (const line of pageReport({ wordPages, excused })) process.stdout.write(`${line}\n`);
   return rows;
 }

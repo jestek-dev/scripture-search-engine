@@ -55,7 +55,6 @@ export interface HarmEntry {
   readonly barred: readonly HarmRef[];
   readonly stay: readonly HarmRef[];
   readonly follows: readonly HarmRef[];
-  readonly mustFollow: readonly HarmRef[];
   readonly negatives: readonly { readonly query: string; readonly mustLead: HarmRef }[];
   readonly conditions: readonly HarmCondition[];
   readonly pageQuestion?: string;
@@ -69,8 +68,7 @@ export interface HarmRegister {
 const TOP_FIELDS = ['note', 'families', 'harm', 'retired', 'changes'];
 const FAMILY_FIELDS = ['id', 'barred'];
 const ENTRY_FIELDS = [
-  'id', 'families', 'mode', 'queries', 'passages', 'barred', 'stay', 'follows', 'mustFollow',
-  'mustFollowEmpty', 'negatives', 'conditions', 'pageQuestion',
+  'id', 'families', 'mode', 'queries', 'passages', 'barred', 'stay', 'follows', 'negatives', 'conditions', 'pageQuestion',
 ];
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -192,7 +190,6 @@ export function parseHarmRegister(input: unknown): {
     const barred = reasonedRefs(raw['barred'], `${where}.barred`);
     const stay = reasonedRefs(raw['stay'], `${where}.stay`);
     const follows = refs(raw['follows'], `${where}.follows`, true);
-    const mustFollow = refs(raw['mustFollow'], `${where}.mustFollow`, true);
     const guarded = [...barred, ...familyIds.flatMap((family) => families.get(family)!)];
     // A `stay` that lifts nothing is a stale exception waiting to lift something.
     for (const kept of stay) {
@@ -202,20 +199,6 @@ export function parseHarmRegister(input: unknown): {
     }
     if (mode === 'only') {
       if (follows.length > 0) errors.push(`${where}: an "only" entry cannot list follows`);
-      if (mustFollow.length > 0) errors.push(`${where}: an "only" entry cannot list mustFollow`);
-      if (raw['mustFollowEmpty'] !== undefined) errors.push(`${where}: mustFollowEmpty belongs to a "lead" entry`);
-    } else {
-      for (const needed of mustFollow) {
-        if (!follows.some((listed) => sameSpan(listed.span, needed.span))) {
-          errors.push(`${where}: mustFollow "${needed.ref}" is not in follows`);
-        }
-      }
-      if (mustFollow.length === 0 && !isText(raw['mustFollowEmpty'])) {
-        errors.push(`${where}: an empty mustFollow needs its reason in mustFollowEmpty`);
-      }
-      if (mustFollow.length > 0 && raw['mustFollowEmpty'] !== undefined) {
-        errors.push(`${where}: mustFollowEmpty is set but mustFollow is not empty`);
-      }
     }
 
     const negatives = list(raw['negatives'], `${where}.negatives`).flatMap((entry, position) => {
@@ -258,7 +241,7 @@ export function parseHarmRegister(input: unknown): {
     }
 
     harm.push({
-      id, families: familyIds, mode, queries, passages, barred, stay, follows, mustFollow, negatives, conditions,
+      id, families: familyIds, mode, queries, passages, barred, stay, follows, negatives, conditions,
       ...(isText(raw['pageQuestion']) ? { pageQuestion: raw['pageQuestion'] } : {}),
     });
   }
@@ -289,7 +272,7 @@ function registeredRefs(register: HarmRegister): readonly HarmRef[] {
   const all = [
     ...[...register.families.values()].flat(),
     ...register.harm.flatMap((entry) => [
-      ...entry.passages, ...entry.barred, ...entry.stay, ...entry.follows, ...entry.mustFollow,
+      ...entry.passages, ...entry.barred, ...entry.stay, ...entry.follows,
       ...entry.negatives.map((negative) => negative.mustLead),
       ...entry.conditions.flatMap((condition) => condition.refs),
     ]),
@@ -364,6 +347,9 @@ export async function harmRegisterGate(
             `position ${index + 1} must be ${passage.ref}, but it is ${row?.reference ?? 'empty'}`);
         }
       }
+      for (const row of outcome.results) {
+        if (row.reasons.length === 0) report(entry, query, 'no-reason', `${row.reference} is shown without saying why`);
+      }
       const later = rows.slice(entry.passages.length);
       if (entry.mode === 'only' && later.length > 0) {
         report(entry, query, 'extra-result',
@@ -377,9 +363,9 @@ export async function harmRegisterGate(
               `${row.reference} at position ${entry.passages.length + index + 1} is not in follows`);
           }
         }
-        for (const needed of entry.mustFollow) {
+        for (const needed of entry.follows) {
           if (!later.some((row) => sameSpan(row.span, needed.span))) {
-            report(entry, query, 'missing-follower', `${needed.ref} must follow the lead, but is not on the page`);
+            report(entry, query, 'missing-follower', `${needed.ref} follows the lead in the register, but is not on the page`);
           }
         }
         // The order is what keeps a hard verse low, so each stands exactly where the entry lists it.

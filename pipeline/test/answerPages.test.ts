@@ -17,6 +17,7 @@ import {
   compareAliasRows, compileAnswerPages, isHymnPackName, plainBases, readsAsReference, type AnswerPageInputs, type CompiledAliasRow,
 } from '../src/importers/aliasImporter.js';
 import { parseAnchorRef } from '../src/importers/ontologyImporter.js';
+import { pageReport } from '../src/loadAnswerPages.js';
 import type { ManifestSet } from '../src/provenance/manifest.js';
 import { SCHEMA_SQL } from '../src/schema.js';
 
@@ -141,14 +142,25 @@ describe('compileAnswerPages', () => {
   });
 
   it("says apart which of the word's forms a follower holds and which synonyms", () => {
-    const { rows, errors, wordPages } = compileAnswerPages(inputs([lead({
+    const { rows, errors, wordPages, excused } = compileAnswerPages(inputs([lead({
       synonyms: [{ form: 'abandoned', why: 'left without hope' }, { form: 'works', why: 'stands in for one' }], follow: ['Acts 4:11', 'Romans 12:12', 'Luke 6:46', 'Isaiah 41:29'], leftOff: {},
     })]));
     expect(errors).toEqual([]);
     expect(rows.slice(1).map((row) => [row.startVerseId, row.locator, row.page!.similarWords])).toEqual([
       [44004011, 'hopeless', null], [45012012, 'hopelessness', null], [42006046, '', 'abandoned'], [23041029, 'hopeless, hopelessness', 'works'],
     ]);
-    expect(wordPages[0]).toMatchObject({ synonyms: ['abandoned', 'works'], holding: 5, shown: 5, leftOff: 0 });
+    expect(wordPages[0]).toMatchObject({ synonyms: ['abandoned', 'works'], holding: 5, holdingWord: 4, shown: 5, leftOff: 0 });
+    expect(pageReport({ wordPages, excused })).toEqual([
+      'word page: lead-page: 4 verses hold the word (hopeless, hopelessness), 1 more hold a similar word (abandoned, works); 5 shown, 0 left off',
+    ]);
+  });
+
+  it('says how many verses one reason speaks for', () => {
+    const over = (page: Json) => { const { errors, excused } = compileAnswerPages(inputs([page])); expect(errors).toEqual([]); return excused; };
+    expect(over(printed({ quotes: undefined, leftOff: undefined, notAQuotation: { 'ran to meet him': 'why neither is meant' } })))
+      .toEqual([{ id: 'a-page', search: 'ran to meet him', by: 'notAQuotation', verses: 1 }]);
+    expect(over(only({ keys: ['hopeless'], replacesTheme: undefined, asSentence: { hopeless: 'x' } }))).toEqual([{ id: 'a-page', search: 'hopeless', by: 'asSentence', verses: 4 }]);
+    expect(pageReport({ wordPages: [], excused: [{ id: 'a-page', search: 'made', by: 'asSentence', verses: 2 }] })).toEqual(['one reason for 2 verses: a-page: asSentence "made"']);
   });
 
   it('writes the other two warrants, and a lead page with what may follow it', () => {
@@ -179,8 +191,8 @@ describe('compileAnswerPages', () => {
     const { errors, wordPages, rows } = compileAnswerPages(allowed(phrase()));
     expect(errors).toEqual([]);
     expect(rows.at(-1)).toMatchObject({ normalizedRaw: 'being wicked', locator: 'wicked', page: { kind: 'follow' } });
-    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], synonyms: [], notForms: {}, holding: 1, shown: 1, leftOff: 0 }]);
-    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], synonyms: [], notForms: {}, holding: 4, shown: 3, leftOff: 1 }]);
+    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], synonyms: [], notForms: {}, holding: 1, holdingWord: 1, shown: 1, leftOff: 0 }]);
+    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], synonyms: [], notForms: {}, holding: 4, holdingWord: 4, shown: 3, leftOff: 1 }]);
   });
 
   /** A page for `key` over a corpus that prints `text` in one verse; what the build says of it. */
@@ -227,7 +239,7 @@ describe('compileAnswerPages', () => {
     expect(over('saw', text, { notForms: { sawed: 'cut with a saw' } })).toBe('');
     expect(over('saw', text, { notForms: { sawed: 'x', sawing: 'x' } })).toMatch(/notForms names "sawing", which no verse prints/);
     // It is still a form beside a listed one: naming it changes nothing about the verse the listed form holds.
-    expect(over('saw', 'they saw and sawed', { notForms: { sawed: 'x' } })).toMatch(/holds the word, but is neither/);
+    expect(over('saw', 'they saw and sawed', { notForms: { sawed: 'x' } })).toMatch(/holds the word or a similar one, but is neither/);
   });
 
   it('wants a reason for a form that holds only part of a phrase, or more than it', () => {
@@ -250,7 +262,9 @@ describe('compileAnswerPages', () => {
     });
     const at = ['Acts 4:11', 'John 3:1'].map((ref) => parseAnchorRef(ref)!.start);
     const text = verses.map((verse) => (at.includes(verse.verseId) ? { ...verse, text: 'they were sawed there' } : verse));
-    expect(compileAnswerPages(inputs([page], { verses: text })).wordPages[0]).toMatchObject({ notForms: { sawed: 2 }, holding: 0 });
+    const compiled = compileAnswerPages(inputs([page], { verses: text }));
+    expect(compiled.wordPages[0]).toMatchObject({ notForms: { sawed: 2 }, holding: 0 });
+    expect(pageReport(compiled)[0]).toMatch(/set aside as another word: sawed in 2 verses$/);
   });
 
   it('knows a word answered like a sentence by any of its plain forms', () => {
@@ -301,7 +315,7 @@ describe('compileAnswerPages', () => {
     ['a follower twice', lead({ follow: ['Acts 4:11', 'Acts 4:11-12', 'Romans 12:12'] }), /overlaps another follower/],
     ['a barred follower', lead({ wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }, { form: 'wicked', why: 'x' }], follow: ['Acts 4:11', 'Romans 12:12', 'Psalms 139:19'] }), /is barred for "hopeless"/],
     ['a barred passage', only({ passages: [{ ...ROMANS, range: 'Romans 12:17-21' }] }), /Romans 12:17-21 is barred/],
-    ['a verse of the word that is not accounted for', lead({ follow: ['Acts 4:11'] }), /verse 45012012 holds the word, but is neither/],
+    ['a verse of the word that is not accounted for', lead({ follow: ['Acts 4:11'] }), /verse 45012012 holds the word or a similar one, but is neither/],
     ['a follower that does not hold the word', lead({ follow: ['Acts 4:11', 'Romans 12:12', 'John 3:16'] }), /John 3:16 follows, but holds neither the word nor a synonym/],
     ['a follower of a theme that lacks it', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'vengeance' }] }), /follows for theme 'vengeance'/],
     ['a follower wider than its theme holds', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:10-11', theme: 'hope-in-despair' }] }), /follows for theme 'hope-in-despair'/],
@@ -337,7 +351,8 @@ describe('compileAnswerPages', () => {
     ['a synonym that is a form', lead({ wordForms: ['hopeless'], synonyms: [{ form: 'hopeless', why: 'x' }] }), /given twice/],
     ["a synonym that is the key's own word", respects({ wordForms: ['respects'], synonyms: [{ form: 'respect', why: 'x' }] }), /"respect" is plainly the key's own word; list it in wordForms/],
     ['a synonym with no reason', lead({ synonyms: ['wicked'] }), /synonyms must be a list of \{form, why\}/],
-    ['a verse of a synonym that is not accounted for', lead({ synonyms: [{ form: 'abandoned', why: 'x' }], leftOff: { 'Isaiah 41:29': 'why' } }), /verse 42006046 holds the word, but is neither/],
+    ['a plain other form of a synonym', lead({ synonyms: [{ form: 'abandons', why: 'x' }] }), /holds "abandoned", a form of "abandons" that synonyms do not list/],
+    ['a verse of a synonym that is not accounted for', lead({ synonyms: [{ form: 'abandoned', why: 'x' }], leftOff: { 'Isaiah 41:29': 'why' } }), /verse 42006046 holds the word or a similar one, but is neither/],
     ["a theme's passage claimed for another theme", only({ passages: [{ ...ROMANS, theme: 'loving-others' }] }), /theme 'loving-others' holds no base anchor/],
     ['a Torrey range the passage holds in part', only({ passages: [{ range: 'Matthew 5:46-48', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:45-46' } } }] }), /does not contain the whole/],
     ["a Torrey reference under another of the topic's points", only({ passages: [{ range: 'Matthew 5:44', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:44' } } }] }), /does not cite/],
@@ -429,7 +444,9 @@ describe('compileAnswerPages', () => {
 
 // ---------------------------------------------------------------------------
 
-const PAGE_ROWS = compileAnswerPages(inputs([only({ passages: [{ ...MATTHEW, sameSubject: true }, { ...ROMANS, theme: 'vengeance' }] }), lead()])).rows;
+const PAGE_ROWS = compileAnswerPages(inputs([only({ passages: [{ ...MATTHEW, sameSubject: true }, { ...ROMANS, theme: 'vengeance' }] }), lead({
+  synonyms: [{ form: 'abandoned', why: 'left without hope' }], follow: ['Acts 4:11', 'Romans 12:12', 'Luke 6:46'],
+})])).rows;
 const HYMN: CompiledAliasRow = {
   normalizedRaw: 'it is well', title: 'It Is Well', conceptId: 'vengeance', startVerseId: null, endVerseId: null,
   sourceId: 'hymn-aliases', weight: 1, locator: 'x',

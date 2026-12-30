@@ -33,9 +33,10 @@ version cannot ship.
   case, spacing, punctuation and apostrophes aside, and nothing else), the
   results are that page's rows in the order the page states, and the discovery
   ladder is not run. A page is either the passages chosen for that search alone,
-  or, for a word, those passages followed by the verses that hold the word. It
-  is cut to `rankOptions.limit` from the end, and it never carries
-  `corrections`.
+  or, for a word, those passages followed by the verses that hold the word or a
+  very similar one. **A page returns every row it has** (over 200 for some
+  words): the default of 25 is for ranked results only. A `rankOptions.limit`
+  the app sets cuts a page from the end. A page never carries `corrections`.
 - **On a page, `score` restates the order**: 1 for the last row, one more for
   each row before it. It is not the sum of the reasons' points. Each
   verse of a merged row carries its row's number. Everywhere else `score` is as
@@ -43,7 +44,8 @@ version cannot ship.
 - **New reason label `Chosen for this search`** (family `concept_anchor`,
   source `standard-curation`), beside the theme's own reason where the page
   names a theme. A verse that follows on a word's page carries the existing
-  `Shared word: …` label, or its theme's. In a merged row that follows, a verse
+  `Shared word: …` label, or its theme's; one that holds only a very similar
+  word carries the **new label `Similar word: …`**. In a merged row that follows, a verse
   shown only as context has an empty `reasons` list in `verses[]`.
 - `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
   search with no page returns what 0.14.0 returned.

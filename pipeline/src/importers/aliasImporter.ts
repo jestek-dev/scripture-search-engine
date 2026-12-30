@@ -637,9 +637,19 @@ export interface WordPageCount {
   readonly synonyms: readonly string[];
   /** Words set aside as other words, each with the number of verses that hold it. */
   readonly notForms: Readonly<Record<string, number>>;
+  /** The verses that hold a form or a synonym, and those of them that hold the word itself. */
   readonly holding: number;
+  readonly holdingWord: number;
   readonly shown: number;
   readonly leftOff: number;
+}
+
+/** Verses that one reason (`asSentence`, `notAQuotation`) speaks for: neither shown nor left off by name. */
+export interface ExcusedVerses {
+  readonly id: string;
+  readonly search: string;
+  readonly by: 'asSentence' | 'notAQuotation';
+  readonly verses: number;
 }
 
 /**
@@ -649,14 +659,18 @@ export interface WordPageCount {
  * them must not exist. It is separate from the hymn path, which it never
  * touches.
  */
-export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & { readonly wordPages: readonly WordPageCount[] } {
+export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
+  readonly wordPages: readonly WordPageCount[];
+  readonly excused: readonly ExcusedVerses[];
+} {
   const { sourceId, entries, errors: shapeErrors } = parseAnswersFile(input.contents);
   const errors: string[] = [...shapeErrors];
   const rows: CompiledAliasRow[] = [];
   if (sourceId !== null && sourceId !== PAGE_SOURCE_ID) errors.push(`${ANSWERS_FILE_NAME}: sourceId must be ${PAGE_SOURCE_ID}`);
 
   const wordPages: WordPageCount[] = [];
-  if (entries.length === 0) return { rows, citedSourceIds: [], errors, wordPages };
+  const excused: ExcusedVerses[] = [];
+  if (entries.length === 0) return { rows, citedSourceIds: [], errors, wordPages, excused };
 
   const present = new Set(input.verses.map((verse) => verse.verseId));
   const lastVerse = new Map<number, number>();
@@ -714,6 +728,11 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     const holding = spoken.filter((verse) => printed.some((form) => verse.words.includes(` ${form} `)));
     const printedIn = (span: Range, some: readonly string[]): string[] => some.filter((form) =>
       holding.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end && verse.words.includes(` ${form} `)));
+    const excuse = (search: string, by: ExcusedVerses['by'], some: readonly { readonly verseId: number }[]): void => {
+      const named = [...spans, ...Object.keys(entry.leftOff).map(parseAnchorRef)];
+      const verses = some.filter(({ verseId }) => !named.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
+      if (verses > 0) excused.push({ id: entry.id, search, by, verses });
+    };
     if (entry.mode === 'only') {
       if (entry.follow.length + printed.length + Object.keys(entry.notForms).length > 0) bad('an "only" page has nothing that follows');
       if (Object.keys(entry.asWord).length > 0) bad('asWord is for a "lead" page');
@@ -725,6 +744,8 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
           bad(`key "${key}" is a word that ${held ? 'verses hold; asSentence must say why they do not follow' : 'no verse holds; asSentence must say why none with a very similar word follows'}`);
         }
         if (word.includes(' ') && entry.asSentence[key] !== undefined) bad(`asSentence names "${key}", which is not a single word`);
+        const alike = new Set(vocabulary.filter((other) => sameWord(word, other)));
+        if (entry.asSentence[key] !== undefined) excuse(key, 'asSentence', spoken.filter((verse) => verse.words.split(' ').some((each) => alike.has(each))));
       }
       // What a page leaves out of the verses that print a search's own words, it says verse by verse.
       const typed = entry.keys.map(normalizedPhrase).filter((key) => key !== '');
@@ -796,11 +817,11 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       const inside = (group: readonly (Range | null)[]): number => holding.filter(({ verseId }) =>
         group.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
       wordPages.push({
-        id: entry.id, forms, synonyms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
+        id: entry.id, forms, synonyms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, holdingWord: holding.filter((verse) => forms.some((form) => verse.words.includes(` ${form} `))).length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
       });
       for (const { verseId } of holding) {
         if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {
-          bad(`verse ${verseId} holds the word, but is neither shown nor in leftOff`);
+          bad(`verse ${verseId} holds the word or a similar one, but is neither shown nor in leftOff`);
         }
       }
       for (const [index, { range, theme }] of entry.follow.entries()) {
@@ -920,6 +941,8 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         }
       }
 
+      if (entry.mode === 'only' && denied !== undefined) excuse(key, 'notAQuotation', holders);
+
       // The person who types a verse's words is shown it, or the page says why not. `notAQuotation` speaks for all of them.
       if (entry.mode === 'only' && denied === undefined && words.length > 1) {
         const accounted = [...spans, ...Object.keys(entry.leftOff).map(parseAnchorRef)];
@@ -970,5 +993,6 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     citedSourceIds: [...new Set(rows.flatMap((row) => [row.sourceId, ...(row.page?.warrantSource ? [row.page.warrantSource] : [])]))].sort(),
     errors,
     wordPages,
+    excused,
   };
 }

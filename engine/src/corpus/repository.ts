@@ -1061,7 +1061,8 @@ export class ConceptRepository {
         "SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'curated_aliases'",
       );
       if (table.rows.length === 0) return 'none';
-      const pages = /\banswer_mode\b/.test(str(table.rows[0]!, 'sql'));
+      const definition = str(table.rows[0]!, 'sql');
+      const pages = ['answer_mode', 'similar_words'].every((column) => new RegExp(`\\b${column}\\b`).test(definition));
       if (mayHoldPages && !pages) {
         throw new Error('content.db states a schema with whole-search pages, but curated_aliases cannot hold them. Rebuild the artifact.');
       }
@@ -1154,8 +1155,9 @@ export class ConceptRepository {
 
   /**
    * The same for many ranges, in the order given. One statement holds up to 200
-   * of them, so the page of a word with hundreds of verses is two or three
-   * round trips and not hundreds.
+   * of them, so the page of a word with hundreds of verses is two round trips
+   * and not hundreds. The ranges are joined as a list, because SQLite reads the
+   * whole table for a long run of ORs.
    */
   async rangesVerses(
     ranges: readonly (readonly [start: number, end: number])[],
@@ -1164,21 +1166,19 @@ export class ConceptRepository {
     for (let from = 0; from < ranges.length; from += 200) {
       const some = ranges.slice(from, from + 200);
       const result = await this.database.execute(
-        `SELECT v.id AS id, v.verse_id AS verseId,
+        `WITH wanted(position, first, last) AS (VALUES ${some.map(() => '(?, ?, ?)').join(', ')})
+         SELECT wanted.position AS position, v.id AS id, v.verse_id AS verseId,
                 v.translation_id AS translationId, t.code AS translationCode,
                 v.book_id AS bookId, b.name AS bookName,
                 v.chapter AS chapter, v.verse AS verse, v.text AS text
-         FROM verses v
+         FROM wanted
+         CROSS JOIN verses v ON v.verse_id BETWEEN wanted.first AND wanted.last
          JOIN translations t ON t.id = v.translation_id
          JOIN books b ON b.id = v.book_id
-         WHERE ${some.map(() => 'v.verse_id BETWEEN ? AND ?').join(' OR ')}
-         ORDER BY v.verse_id, t.code`,
-        some.flat(),
+         ORDER BY wanted.position, v.verse_id, t.code`,
+        some.flatMap(([start, end], index) => [from + index, start, end]),
       );
-      const verses = result.rows.map(mapVerse);
-      for (const [index, [start, end]] of some.entries()) {
-        output[from + index] = verses.filter((verse) => verse.verseId >= start && verse.verseId <= end);
-      }
+      for (const row of result.rows) output[num(row, 'position')]!.push(mapVerse(row));
     }
     return output;
   }

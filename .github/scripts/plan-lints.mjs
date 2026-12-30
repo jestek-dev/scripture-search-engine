@@ -42,7 +42,7 @@ export const FROZEN_PATHS = [
 ];
 /** Entry fields whose change needs a line in `changes` that names them. */
 const GUARDED_FIELDS = [
-  'mode', 'families', 'queries', 'passages', 'barred', 'stay', 'follows', 'mustFollow', 'negatives', 'conditions',
+  'mode', 'families', 'queries', 'passages', 'barred', 'stay', 'follows', 'negatives', 'conditions',
   'pageQuestion',
 ];
 

@@ -105,7 +105,6 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
     result.harm.push(some({
       id, families: page.families, mode: page.mode ?? 'only', queries: page.searches, passages: page.passages,
       follows: page.follows?.map(rangeOf),
-      mustFollow: page.follows?.map(rangeOf),
       stay: Object.entries(own.stay ?? {}).map(([ref, why]) => ({ ref, why })),
       negatives: own.negatives, conditions, pageQuestion: page.openQuestion,
     }));
