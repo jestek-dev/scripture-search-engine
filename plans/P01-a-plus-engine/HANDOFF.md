@@ -7,11 +7,11 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | Item | Tier | Status |
 |---|---|---|
 | 1. Harm register and gate G13 | High | PASSED (round 3, c6cc20d) |
-| 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again after Item 5 changed it (7151a93); its two whole-data checks to be run on the final words |
+| 2. Schema 10: page rows | High | PASSED (round 4, 850b361), and again on the final words (8894ed9) |
 | 3. The page paths in the engine | High | IN PROGRESS: only F1 is open, and it is Jesse's |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); the pages passed their eighth reading |
-| 6. The fetch, and release preparation | High | IN PROGRESS: round 2 NOT PASS on one release step, fixed for round 3; Torrey waits for Jesse |
+| 6. The fetch, and release preparation | High | IN PROGRESS: round 3 NOT PASS on one test (J16), fixed; Torrey and F1 wait for Jesse |
 | Final sweep | | NOT STARTED |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
@@ -272,3 +272,18 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **J14 (minor): fixed.** Who signs is put to Jesse as an open question. **J10, J15 (minors): fixed.** The packet command in the governance document is corrected.
 
 **The two baselines** are regenerated on the final pages (`eval/baselines/probes.json`, `ordering.snapshot.json`): the layer's fingerprint changed and no list did. If the final sweep changes a page, they are regenerated again.
+
+### 2026-12-30 05:05 Eastern: Item 2 checked on the final words; Item 6, round 3; every suite on the final code
+
+**Item 2** (critic ae8cee78fc3979351, commit reviewed 8894ed9): PASS. No verse lost on 96 pages, no false reason in 4,426 results. **E26:** closed for `drinker`, withdrawn for `unharmed`, **held as a minor for `hope will not be cut off`** on `hopeless` (Proverbs 23:17-18 and 24:13-14): the label calls these words similar and they say the reverse. A label of their own needs Jesse's yes. Review: `reviews/item2-recheck-4.md`.
+
+**Item 6** (critic aaf042d368c4e5cbc, commit reviewed 8894ed9): NOT PASS. J1 to J15 closed; it signed a trial copy by the written steps and every check went green. Scores: plan, intent, correctness and security 10, evidence 7, strength 7. Review: `reviews/item6-round3.md`.
+- **J16 (major): a test I added for J5 broke the rule another test keeps** (`curationBoundary.test.ts`: no computed import path in `pipeline/`). I had run the test itself and not its suite. **Fixed** in bff9e8e the way the critic tried it. Its suggestion is taken: the commands of step 3 stop at the first that fails.
+
+**Every suite at bff9e8e, run in parts with no critic beside them:** engine 199, artifact-client 10, conformance 9, pipeline 540, eval 908 passed and 1 failed, sweep 168 passed and 1 failed, workbench 807 passed and 1 skipped. Type check exit 0 at db53a3f, `pipeline` again at bff9e8e. The two failures are the known ones:
+- `gauntlet-machine-report` "generates and verifies a real candidate-target report": the baseline failure; it waits for the two signatures.
+- `megaSweepWorkflow` "reports the terminus precondition met": F1, Jesse's card.
+
+**The outside audit's prompt** is `OUTSIDE-AUDIT-PROMPT-release-a.md`.
+
+**Next step:** Item 6's critic on J16, then the final sweep by two fresh critics. Items 3 and 6 stay open for Jesse's two cards alone; what he answers is built and goes back to its critic.
