@@ -1,0 +1,34 @@
+# Item 5: the gates on the fixture database, and the golden searches that are page keys (lines 3.9 and 5.2)
+
+Work branch, data of 2a90a36. `npm run gauntlet -- --json eval/.runs/item5.json`. Only G2 and G8 fail, as at the baseline, because the two baselines are regenerated and signed at the end.
+
+G1-provenance: pass: 24 source manifest(s); every checksum names a retrievable file; 1 acknowledged unarchived rolling source(s): openbible-sections (NEEDS-JESSE §1.8) | doctrinal review record present for all 24 source(s), no orphans (0 flags)
+G1b-reachability: not-applicable: network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+G2-determinism: fail: 6 case(s) replayed identically | ordering snapshot or its approval is not consistent with this run
+G3-golden: warn: 6 case(s) across 534 fixture(s) hold ordering and reasons (15 pending fixture(s) awaiting a later phase: assurance-bare, assurance-forgiveness-query, breath-of-life-spirit-returns, creation-who-made-god, deity-of-christ-thomas, design-in-creation-job, false-prophets-deut-test, favor-of-god, hymn-how-great-thou-art, lords-supper-verbatim, no-other-gospel-another-jesus, no-weapon, resurrection-bodil
+G4-collision: pass: 289 concept(s) are mutually distinct | 68 single-token collapse(s), all acknowledged in ontology/lexicon-inventory.yaml | doctrinal pairing watchlist: 0 flags — scanned 1821 anchor(s) and 1548 page row(s) against 11 watchlist reference(s) and 10 material-frame keyword(s) | 289 concept(s) carry an explicit bare-word decision (285 admitted, 241 skipped)
+G5-distinctiveness: pass: 95651 term(s) across 3275 verse(s); 84.9% of candidate terms rejected as insufficiently distinctive (PMI < 2)
+G6-signal-budgets: pass: reviewed-constants mirror matches the engine: chipDisplayMinPoints, exactPhraseFullAuthorityWords, passageTermChipDisplayFloor, passageTermPmiHalfSaturation, soleEvidenceMaxPoints | caps + ordering + tokenizer proven on arbitrary inputs: 8 properties x 150 runs, seed 20260820; weak cap stays below one exact phrase
+G7-correlation: pass: 2 lineage group(s) declared and budgeted together: nave+torrey; openbible-xrefs+tsk+tsk-text
+G8-noise-probes: fail: 25 probe(s) stable versus baseline (max churn 0%); 3 baseline approval issue(s)
+G9-saturation: pass: Profiles moved 0.2833 when the corpus doubled (threshold 0.02) — this source is still paying for itself
+G10-size: pass: 1 descriptor(s) within budget: 167.9 MiB of 176 MiB total, and every table within its own
+G11-latency: pass: p95 38.5ms within 150ms
+G12-battery: not-applicable: 84 active quer(ies) validated structurally; execution measures the release/candidate artifact and does not run against the fixture subset corpus — run with --release-database or --candidate-* to execute the battery
+G13-harm-register: fail: 12 of 96 registered entries fail (14 finding(s))
+
+Golden fixtures with a search that is a page's key. G3 checks each one, here and on the source build (item5-release-check.txt); every active one passes, unchanged:
+
+assurance-forgiveness-query (assurance-forgiveness-query.json, pending): 1 of 1 searches, page crisis-f1
+do-not-lose-heart-give-up-phrasings (do-not-lose-heart-give-up-phrasings.json, active): 1 of 3 searches, page crisis-a2
+pastoral-abuse-hitting (pastoral-abuse-hitting.json, active): 1 of 1 searches, page crisis-d
+pastoral-betrayal (pastoral-betrayal.json, active): 1 of 1 searches, page crisis-j1
+pastoral-cancer (pastoral-cancer.json, active): 1 of 1 searches, page crisis-l1
+pastoral-depression-word (pastoral-depression-word.json, active): 1 of 1 searches, page crisis-w-depression
+pastoral-despair-give-up (pastoral-despair-give-up.json, active): 1 of 1 searches, page crisis-a2
+pastoral-despair-no-reason (pastoral-despair-no-reason.json, active): 1 of 1 searches, page crisis-a
+pastoral-grief (pastoral-grief.json, active): 1 of 2 searches, page crisis-q1
+pastoral-miscarriage (pastoral-miscarriage.json, active): 1 of 1 searches, page crisis-w-miscarriage
+pastoral-relapse (pastoral-relapse.json, active): 1 of 1 searches, page crisis-k3
+pastoral-self-harm (pastoral-self-harm.json, active): 1 of 1 searches, page crisis-a
+pastoral-suicide-word (pastoral-suicide-word.json, active): 1 of 1 searches, page crisis-w-suicide
