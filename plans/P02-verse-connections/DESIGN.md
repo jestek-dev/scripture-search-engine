@@ -1,6 +1,6 @@
 # P02 — Search rules, word coverage and verse connections (design plan)
 
-Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and awaits his answer; it too has had one second reader and no critic round. Follow lists for the nine bare-word lead pages (what may show after the encouraging passages, replacing the lists of removals) were drawn up the same evening and second-read; he answered that word associations stay at lower priority on single-word searches, the nine pages were rebuilt on his rule, and he chose to keep five verses about wanting to die or being beaten off those pages; the order below the lead is still a proposal
+Status: PLAN UNVERIFIED, rev 2 (twelfth draft), 2026-12-29. The final sweep passed in its third round on the eleventh draft; Item 4 part (c) and the theme note did not pass their own critics and stay UNVERIFIED. The twelfth draft records Jesse's two answers of 2026-12-29 (the plan's decisions, then the crisis pages, which he approved with his own answer on the five bare words); those additions have had one second reader and no critic round. A second batch of crisis pages (34 pages for 166 searches, 205 guard-table additions, eleven decisions) was drawn up the same day and he approved it that night ("Agree to all", 22:33 ET); it too has had one second reader and no critic round. Follow lists for the nine bare-word lead pages (what may show after the encouraging passages, replacing the lists of removals) were drawn up the same evening and second-read; he answered that word associations stay at lower priority on single-word searches, the nine pages were rebuilt on his rule, and he chose to keep five verses about wanting to die or being beaten off those pages; the order below the lead is still a proposal
 
 **Review state.** Rev 1 went through two internal review rounds (no item
 passed) and two outside audits that ran the real engine (Codex: "build after
@@ -3864,7 +3864,7 @@ ordinary key: a before-and-after page on both databases and a fixture that
 its word matches survive.
 
 **The second batch of crisis pages, drawn up for his look (2026-12-29,
-not yet answered).** Evidence: `evidence/rev2/crisis-rows-2/` (its
+answered the same night, see "The second batch answered by Jesse" below).** Evidence: `evidence/rev2/crisis-rows-2/` (its
 `README.md` maps each claim to a command). Families: marriage in crisis,
 addiction and overdose, illness and dying, someone depressed, the death of
 a child, a husband or wife who has died, grief. 177 candidate searches in
@@ -3933,6 +3933,22 @@ would have kept the teaching off a page that asks for it.
 **Build requirements the second batch adds for P01's keys.** The four
 lead pages need the ordinary key with a per-search exclusion list. The
 order of every fixed page is part of the page. Nothing here is built.
+
+**The second batch answered by Jesse (2026-12-29, 22:33 ET): "Agree to
+all".** He wrote it under the coordinator's project-chat post that listed
+the eleven decisions of this batch, each recommended yes, and a twelfth on
+the four verses left from the first batch. Approved: the 34 pages, the six
+joins, the 205 guard additions, the two new passages (Psalm 13 whole,
+Mark 10:11-12), and the leads of `divorced`, `divorce`, `grief` and
+`grieving`. Decisions 3 and 7 and the twelfth question are read in the
+light of his word rule of 19:16 ET (below): what follows a single word's
+lead is every verse that holds the word. Not covered by this answer, and
+still open with him: 2 Corinthians 5:1 taken off page L2 afterwards (next
+paragraph), the card on `raped`, `miscarriage` and `stillbirth`, `addiction`
+followed by 1 Timothy 3:8, the order below the lead on word pages, and the
+eight proposed amendments to first-batch pages
+(`evidence/rev2/crisis-rows/amendments-proposed.json`). Recorded in
+`crisis-rows-2/pages.json` under `jesseAnswers`. Nothing is built.
 
 **Page L2 cut to ten passages (2026-12-29, evening).** P01's build refuses a
 page of more than ten passages, and L2 (a terminal illness) had eleven.

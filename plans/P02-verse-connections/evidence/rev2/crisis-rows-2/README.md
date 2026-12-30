@@ -38,3 +38,5 @@ was written (all eleven families match).
 **Superseded in part (2026-12-29, evening).** The `leave` and `stay` lists of the four lead pages (`leadPages` in `pages.json`) are replaced by follow lists in `../lead-pages/` (proposed, with Jesse).
 
 **Page L2 (2026-12-29, evening).** Cut from eleven passages to ten (2 Corinthians 5:1 removed) because the build refuses a page of more than ten. `pages-check.txt`, `pages-text.json` and `pages-rendered.md` were regenerated; Problems: 0. Batch 2 is 34 pages; no page now has more than ten passages.
+
+**Answered by Jesse (2026-12-29, 22:33 ET): "Agree to all".** Recorded in `pages.json` under `jesseAnswers`, with what the answer does not cover (2 Corinthians 5:1 off L2, three single-word exceptions on a card, `addiction`, the order on word pages). The check was re-run after the record was added: Problems: 0, `pages-check.txt` unchanged.

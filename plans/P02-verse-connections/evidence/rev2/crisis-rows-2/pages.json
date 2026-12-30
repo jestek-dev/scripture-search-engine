@@ -1355,5 +1355,19 @@
     "Exodus 34:16"
    ]
   }
- ]
+ ],
+ "jesseAnswers": {
+  "when": "2026-12-29 22:33 ET (2026-12-30T03:33:37Z)",
+  "words": "Agree to all",
+  "where": "his reply under the coordinator's project-chat post of 2026-12-29 21:07 UTC, which listed the eleven decisions of this batch, each with a recommendation of yes, and a twelfth on four verses left from the first batch; relayed with his message attached (cmsg_01P3QsU2j86UJUbajEtMTYp2BR88jXKXnAcSrcgX9wR1Mu)",
+  "approves": "decisions 1 to 11 of this batch as recommended: the 34 pages, the joins, the 205 guard additions, the two new passages, and the leads of the four bare words",
+  "readInTheLightOfHisWordRule": "decisions 3 and 7 (single words) and the twelfth question are governed by his word rule of 2026-12-29 19:16 ET: see ../lead-pages/word-pages.json. `divorce` leads with the teaching and `divorced`, `grief`, `grieving` with comfort, as he agreed; what follows each lead is every verse that holds the word. Of the four first-batch verses, Matthew 8:12, Psalm 22:15 and 1 Kings 19:4 do not hold their word and so do not follow; Proverbs 23:35 is kept off by his card of 19:54 ET.",
+  "notCoveredByThisAnswer": [
+   "2 Corinthians 5:1 taken off page L2 after the list was posted (the build allows ten passages on a page); noted in his document under decision 10, not answered in words",
+   "the card on `raped`, `miscarriage`, `stillbirth` as chosen-passages-only exceptions",
+   "`addiction` as a word page followed by 1 Timothy 3:8 (proposed)",
+   "the order of the verses below the lead on the word pages",
+   "the eight proposed amendments to first-batch pages (../crisis-rows/amendments-proposed.json)"
+  ]
+ }
 }
