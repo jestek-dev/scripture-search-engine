@@ -202,20 +202,21 @@ export async function selectCandidate(
   const urls = retrievalUrls(manifest);
 
   for (const [index, url] of urls.entries()) {
-    let response: Response;
+    let candidate: Buffer;
     try {
-      response = await fetcher(url, { redirect: 'follow' });
+      const response = await fetcher(url, { redirect: 'follow' });
+      if (!response.ok) {
+        attempts.push(`${url}: HTTP ${response.status}`);
+        continue;
+      }
+      // Inside the try: a connection can also break off midway through the bytes.
+      candidate = Buffer.from(await response.arrayBuffer());
     } catch (error) {
       attempts.push(
         `${url}: unreachable (${error instanceof Error ? error.message : 'network error'})`,
       );
       continue;
     }
-    if (!response.ok) {
-      attempts.push(`${url}: HTTP ${response.status}`);
-      continue;
-    }
-    const candidate = Buffer.from(await response.arrayBuffer());
     const candidateSha = createHash('sha256').update(candidate).digest('hex');
     if (candidateSha !== manifest.sha256 && !manifest.contentSha256) {
       // Both halves of the comparison, so the operator can act without
@@ -229,9 +230,9 @@ export async function selectCandidate(
       let content: string;
       try {
         content = contentOf(manifest, candidate) ?? 'nothing that unpacks';
-      } catch {
-        // An error page served with status 200, or half a download.
-        content = 'nothing that unpacks';
+      } catch (error) {
+        // An error page served with status 200, half a download, or no `unzip` on this machine.
+        content = `nothing that unpacks (${error instanceof Error ? error.message.split('\n')[0] : 'unknown error'})`;
       }
       if (content !== manifest.contentSha256) {
         attempts.push(`${url}: content mismatch: expected ${manifest.contentSha256}, got ${content}`);

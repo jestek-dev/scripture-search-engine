@@ -22,24 +22,40 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 
 ## Jesse's steps to release 0.15.0
 
-Not before the final sweep. Each step needs the one before it.
+Not before the final sweep. Each step needs the one before it. All commands run at the top of the repository, after `npm ci && npm ci --prefix curation --ignore-scripts`.
+
+**Before step 3, both open cards must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost. The test of the other card is red until it is answered.
 
 1. **Outside audit.** Give the audit prompt from the closing report to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **Branch protection** (once, any time): GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
-3. **Sign the two baselines** (gates G2 and G8). They are regenerated here once, after the last page changes. The signer reads the packet and writes `eval/baselines/ordering.snapshot.approval.json` and `eval/baselines/probes.approval.json`, as `docs/governance/probe-baseline-review.md` says; the Study's `/sign` page does the same with guidance. The packet:
+3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. Jesse names the signer, who must be a second person and must not have written this change (`docs/governance/probe-baseline-review.md`, "Who can sign"). The baselines are regenerated here once, after the last page changes. Then:
    ```sh
-   git show 86c59fd:eval/baselines/probes.json > /tmp/probes-before.json
-   npm run review-packet --workspace eval -- --before /tmp/probes-before.json --after eval/baselines/probes.json
+   git fetch origin claude/project-thread-vfila3 && git checkout claude/project-thread-vfila3 && git pull
+   npm run serve --workspace workbench
    ```
-4. **Merge** the pull request into `main`.
-5. **Mint:** GitHub, Actions, `mint-artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails.
-6. **Descriptor:** a pull request that commits the minted `content-artifact.json` (`docs/descriptor-pr-template.md`); merge it.
-7. **Tag,** from his own machine, because this environment cannot push tags:
+   Open the page it prints and go to `/sign`. It shows the packet, takes the signer's own words, and writes three files: the review record `docs/reviews/<date>-j39-baseline-signing.md`, `eval/baselines/probes.approval.json` and `eval/baselines/ordering.snapshot.approval.json`. **Do not copy the commands on its last screen:** they start a branch `sign-baselines`, which exists already from the last release. Use these:
    ```sh
-   git fetch origin && git tag v0.15.0 origin/main && git push origin v0.15.0
+   git add docs/reviews eval/baselines && git commit -m "P01: sign the 0.15.0 baselines"
+   git push origin claude/project-thread-vfila3
    ```
-   The release workflow then publishes. This is the step that cannot be undone.
-8. **The apps** take the new version one at a time, each by its own go-ahead (`docs/CONSUMERS.md`).
+   What the signer will see: the packet lists the probes whose results changed. At the last measurement that was 0 of 25, because no page answers a probe. The changes of this release are in `evidence/build/item5-changed-results.txt`.
+
+   The packet without the page (the `eval` commands run inside `eval/`, so the paths start there):
+   ```sh
+   mkdir -p eval/.runs && git show 86c59fd:eval/baselines/probes.json > eval/.runs/probes-before.json
+   npm run review-packet --workspace eval -- --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md
+   ```
+   It is saved as `eval/.runs/review-packet.md`, and its SHA-256 goes into the probe approval.
+4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected. The descriptor may say so for 90 days, until 2027-03-29; after that the tests fail until a release is minted.
+5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails. It publishes nothing: the release is a draft.
+6. **Descriptor:** a pull request that replaces `artifacts/content-artifact.json` with the file of that run (artifact `content-artifact-descriptor`), byte for byte. Its text is `docs/descriptor-pr-template.md`, filled in. Merge it and note the merge commit.
+7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes.
+8. **Tag that commit,** by its number and not by `origin/main`, which may have moved. From his own machine, because this environment cannot push tags:
+   ```sh
+   git fetch origin && git tag v0.15.0 <merge commit of step 6> && git push origin v0.15.0
+   ```
+   The release workflow then publishes. This is the step that cannot be undone. Section 4 of the form is the check afterwards.
+9. **The apps** take the new version one at a time, each by its own go-ahead (`docs/CONSUMERS.md`).
 
 **Continuation prompt:** "Resume the build of P01 rev 5 (Release A) in jestek-dev/scripture-search-engine on branch claude/project-thread-vfila3 with the critic-loop-implementation skill. Read plans/P01-a-plus-engine/PLAN.md (with its intent sheet and the minors table M1 to M8, which bind the builder) and this whole log before doing anything, check the branch tip against the last entry, and continue from its next step."
 

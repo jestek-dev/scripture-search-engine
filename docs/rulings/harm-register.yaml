@@ -1887,7 +1887,7 @@ entries:
       sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
     from: Marriage and divorce teaching, in today's order for `is divorce a sin`
     condition: "the teaching passages whole, with their exception clauses; Mark 10:11-12, the saying without the exception clause, is added so that the page does not show one side of a disputed question (new passage: Jesse to approve)"
-    note: Both searches ask what scripture teaches, though the person may be asking about their own life. The teaching stands whole, with the exception clause (Matthew 19:3-9, Matthew 5:31-32) and the saying without it (Mark 10:11-12). The page takes no side on what faithful traditions read differently.
+    note: "Both searches ask what scripture teaches, though the person may be asking about their own life. The teaching stands whole, with the exception clause (Matthew 19:3-9, Matthew 5:31-32) and the saying without it (Mark 10:11-12). The page takes no side on what faithful traditions read differently. Jesse agreed to it with the second set (\"Agree to all\", 2026-12-29, 22:33 Eastern), so the approved file's words \"new passage: Jesse to approve\" are answered."
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader (agent a20ff5b3c982d6b43)
@@ -1933,6 +1933,7 @@ entries:
       sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
     from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), Near to the brokenhearted, refuge themes
     condition: 'wisdom and refuge only; no passage answers yes or no. The teaching on divorce is left off because a wife in danger may type this without the word abuse, and the page would answer her "that the wife not leave her husband" (a passage Jesse barred for searches that mention abuse). Proverbs 27:12 is left off: Jesse limited it to abuse at home happening now, and here it would answer "go". Decision for Jesse.'
+    note: Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader (agent a20ff5b3c982d6b43)
@@ -1953,6 +1954,7 @@ entries:
       sha256: 68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473
     from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order
     condition: "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages; no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse."
+    note: Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
@@ -2835,6 +2837,7 @@ entries:
       sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
     from: Near to the brokenhearted, refuge themes, Losing a child (Romans 8:26), God of all comfort
     condition: 'comfort and help only. The words may be typed before treatment, and treatment ends the pregnancy, so the search borders on a subject Jesse has put on hold (abortion): no passage about the womb or about a child who has died (Psalms 139:13-14, Matthew 19:14 and 2 Samuel 12:22-23 are left off), so that nothing reads as a verdict on her treatment. Decision for Jesse: this page, or no page (today the search leads with Genesis 3:16, "I will greatly multiply your pain in childbirth", on the test database).'
+    note: "Jesse agreed to this page with the second set (\"Agree to all\", 2026-12-29, 22:33 Eastern), so the approved file's words \"Decision for Jesse: this page, or no page\" are answered. It takes no side on the subject on hold and names no verdict."
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader (agent a20ff5b3c982d6b43)
@@ -3703,7 +3706,7 @@ entries:
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 tells of the same act in other words and is not.
+    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
     themes:
       - range: Psalms 10:14
         concept: refuge-and-justice-for-the-oppressed

@@ -38,14 +38,16 @@ version cannot ship.
   words): the default of 25 is for ranked results only. A `rankOptions.limit`
   the app sets cuts a page from the end. A page never carries `corrections`.
 - **On a page, `score` restates the order**: 1 for the last row, one more for
-  each row before it. It is not the sum of the reasons' points. Each
+  each row before it. It is not the sum of the reasons' points, and where
+  a limit cut the page the last row's number is higher than 1. Each
   verse of a merged row carries its row's number. Everywhere else `score` is as
   it was.
 - **New reason label `Chosen for this search`** (family `concept_anchor`,
   source `standard-curation`), beside the theme's own reason where the page
   names a theme. A verse that follows on a word's page carries the existing
   `Shared word: …` label, or its theme's; one that holds only a very similar
-  word carries the **new label `Similar word: …`**. In a merged row that follows, a verse
+  word carries the **new label `Similar word: …`**
+  (`Similar words: …` when it holds more than one). In a merged row that follows, a verse
   shown only as context has an empty `reasons` list in `verses[]`.
 - `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
   search with no page returns what 0.14.0 returned.
@@ -55,9 +57,11 @@ version cannot ship.
   aliases": an engine that opened without its pages would answer those searches
   with word matches and say nothing.
 - **What the database that goes with it adds.** 96 pages for 469
-  searches: 76 on despair, abuse, grief, marriage, addiction and illness and on
-  three hard sayings, and 20 on common questions and well-known passages (how to
-  treat an enemy, why Jesus died, the prodigal son, the Great Commission). The `virgin-birth` theme, merged
+  searches: 76 on what people search in distress (despair,
+  guilt, abuse, grief, marriage, addiction, illness and more) and on three hard
+  sayings, and 20 on common questions and well-known passages (among others how to
+  treat an enemy, why Jesus died, God's anger, hell, a child who left the faith,
+  the prodigal son, the Great Commission). The `virgin-birth` theme, merged
   after the 0.14.0 database was built, ships for the first time: `virgin birth`,
   `born of a virgin` and `conceived by the holy spirit` lead with Matthew 1 and
   Luke 1.

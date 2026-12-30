@@ -3,11 +3,13 @@
  * a source comes from, and what is on disk afterwards (P01 rev 5, line 6.1).
  */
 
-import { execFileSync } from 'node:child_process';
+import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { join } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { crc32 } from 'node:zlib';
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
@@ -23,19 +25,45 @@ let sources: string;
 beforeEach(() => { scratch = mkdtempSync(join(tmpdir(), 'fetch-')); sources = join(scratch, 'sources'); });
 afterEach(() => rmSync(scratch, { recursive: true, force: true }));
 
-/** A real archive holding these files; another `name` packs the same files as other bytes. */
-function zip(name: string, files: Record<string, string>, level = '-6'): Buffer {
-  const from = join(scratch, name);
+/**
+ * A real archive holding these files, stored and not compressed, built here because a Windows
+ * runner has `unzip` but no `zip` (APPNOTE.TXT 4.3). `packed` is a date in it: the same files,
+ * other bytes, as when a publisher packs them anew.
+ */
+function zip(files: Record<string, string>, packed = 0): Buffer {
+  const locals: Buffer[] = [];
+  const directory: Buffer[] = [];
+  let offset = 0;
   for (const [path, text] of Object.entries(files)) {
-    mkdirSync(dirname(join(from, path)), { recursive: true });
-    writeFileSync(join(from, path), text);
+    const [name, data] = [Buffer.from(path), Buffer.from(text)];
+    const shared = Buffer.alloc(26);
+    shared.writeUInt16LE(20, 0);
+    shared.writeUInt16LE(packed, 6);
+    shared.writeUInt16LE(0x21, 8);
+    shared.writeUInt32LE(crc32(data) >>> 0, 10);
+    shared.writeUInt32LE(data.length, 14);
+    shared.writeUInt32LE(data.length, 18);
+    shared.writeUInt16LE(name.length, 22);
+    const local = Buffer.concat([Buffer.from('PK\x03\x04'), shared, name, data]);
+    const tail = Buffer.alloc(14);
+    tail.writeUInt32LE(offset, 10);
+    directory.push(Buffer.concat([Buffer.from('PK\x01\x02'), Buffer.from([20, 0]), shared, tail, name]));
+    locals.push(local);
+    offset += local.length;
   }
-  execFileSync('zip', ['-q', '-r', level, join(scratch, `${name}.zip`), '.'], { cwd: from });
-  return readFileSync(join(scratch, `${name}.zip`));
+  const central = Buffer.concat(directory);
+  const end = Buffer.alloc(18);
+  end.writeUInt16LE(directory.length, 4);
+  end.writeUInt16LE(directory.length, 6);
+  end.writeUInt32LE(central.length, 8);
+  end.writeUInt32LE(offset, 12);
+  return Buffer.concat([...locals, central, Buffer.from('PK\x05\x06'), end]);
 }
-const served = (script: Record<string, Buffer | number>): typeof fetch => (async (input: string | URL | Request) => {
+/** Bytes, a status, or 'broken': an answer that stops midway. An address not named refuses the connection. */
+const served = (script: Record<string, Buffer | number | 'broken'>): typeof fetch => (async (input: string | URL | Request) => {
   const answer = script[String(input)];
   if (answer === undefined) throw new Error('ECONNREFUSED');
+  if (answer === 'broken') return new Response(new ReadableStream({ start: (stream) => stream.error(new TypeError('terminated')) }));
   return typeof answer === 'number' ? new Response(null, { status: answer }) : new Response(new Uint8Array(answer));
 }) as typeof fetch;
 
@@ -49,11 +77,10 @@ function pinnedAs(bytes: Buffer): SourceManifest {
 }
 const onDisk = () => readdirSync(join(sources, 'vpl')).sort();
 
-// The fetch runs on Linux (the workflows) and macOS (the maintainer); a Windows runner has no `zip` to make these archives with.
-describe.skipIf(process.platform === 'win32')('fetching a source pinned by its content', () => {
+describe('fetching a source pinned by its content', () => {
   it('takes the archive when the first address serves another edition, and keeps nothing of that edition', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
-    const later = zip('later', { 'web.txt': `${TEXT} revised`, 'extra.txt': 'a file the pinned archive does not hold' });
+    const pinned = zip({ 'web.txt': TEXT });
+    const later = zip({ 'web.txt': `${TEXT} revised`, 'extra.txt': 'a file the pinned archive does not hold' });
     const report = await fetchAll([pinnedAs(pinned)], { sources, fetcher: served({ [LIVE]: later, [ARCHIVE]: pinned }) });
     expect(report).toMatchObject({ fetched: 1, cached: 0, failures: [] });
     expect(report.drift.join()).toContain(`${LIVE}: content mismatch`);
@@ -63,16 +90,26 @@ describe.skipIf(process.platform === 'win32')('fetching a source pinned by its c
   });
 
   it('takes the archive when the first address answers with a page and not an archive', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
+    const pinned = zip({ 'web.txt': TEXT });
     const report = await fetchAll([pinnedAs(pinned)], { sources, fetcher: served({ [LIVE]: Buffer.from('<html>moved</html>'), [ARCHIVE]: pinned }) });
     expect(report.failures).toEqual([]);
     expect(report.drift.join()).toContain('nothing that unpacks');
     expect(onDisk()).toEqual(['web.txt']);
   });
 
+  it('takes the archive when the first address breaks off midway', async () => {
+    const pinned = zip({ 'web.txt': TEXT });
+    const manifest = pinnedAs(pinned);
+    const report = await fetchAll([manifest], { sources, fetcher: served({ [LIVE]: 'broken', [ARCHIVE]: pinned }) });
+    expect(report).toMatchObject({ fetched: 1, failures: [] });
+    expect(report.drift.join()).toContain(`${LIVE}: unreachable (terminated)`);
+    const nothing = await fetchAll([manifest], { sources, force: true, fetcher: served({ [LIVE]: 'broken', [ARCHIVE]: 'broken' }) });
+    expect(nothing.failures[0]).toContain(`${ARCHIVE}: unreachable (terminated)`);
+  });
+
   it('takes the first address when it only packed the same files anew', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
-    const repacked = zip('repacked', { 'web.txt': TEXT }, '-0');
+    const pinned = zip({ 'web.txt': TEXT });
+    const repacked = zip({ 'web.txt': TEXT }, 77);
     expect(sha(repacked)).not.toBe(sha(pinned));
     const said: string[] = [];
     const report = await fetchAll([pinnedAs(pinned)], { sources, fetcher: served({ [LIVE]: repacked, [ARCHIVE]: 500 }), say: (text) => said.push(text) });
@@ -81,10 +118,10 @@ describe.skipIf(process.platform === 'win32')('fetching a source pinned by its c
   });
 
   it('fails when no address has the pinned content, names each, and leaves a sound copy on disk as it was', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
+    const pinned = zip({ 'web.txt': TEXT });
     const manifest = pinnedAs(pinned);
     await fetchAll([manifest], { sources, fetcher: served({ [LIVE]: pinned }) });
-    const later = zip('later', { 'web.txt': 'revised', 'extra.txt': 'more' });
+    const later = zip({ 'web.txt': 'revised', 'extra.txt': 'more' });
     for (const [answers, first, second] of [
       [{ [LIVE]: later, [ARCHIVE]: later }, 'content mismatch', 'content mismatch'],
       [{ [LIVE]: later, [ARCHIVE]: 404 }, 'content mismatch', 'HTTP 404'],
@@ -102,7 +139,7 @@ describe.skipIf(process.platform === 'win32')('fetching a source pinned by its c
   });
 
   it('uses the copy on disk without asking an address, clearing files that are not in it', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
+    const pinned = zip({ 'web.txt': TEXT });
     const manifest = pinnedAs(pinned);
     await fetchAll([manifest], { sources, fetcher: served({ [LIVE]: pinned }) });
     writeFileSync(join(sources, 'vpl', 'left-over.txt'), 'from an archive that was refused');
@@ -111,12 +148,57 @@ describe.skipIf(process.platform === 'win32')('fetching a source pinned by its c
   });
 
   it('fetches again when the copy on disk is half a download', async () => {
-    const pinned = zip('pinned', { 'web.txt': TEXT });
+    const pinned = zip({ 'web.txt': TEXT });
     mkdirSync(sources, { recursive: true });
     writeFileSync(join(sources, 'engwebp_vpl.zip'), pinned.subarray(0, 40));
     expect(await fetchAll([pinnedAs(pinned)], { sources, fetcher: served({ [LIVE]: pinned }) })).toMatchObject({ fetched: 1, failures: [] });
     expect(onDisk()).toEqual(['web.txt']);
   });
+});
+
+it('keeps of a SWORD module its data files alone, whatever else its archive holds', async () => {
+  const [ot, nt] = ['modules/comments/zcom/clarke/ot.bzs', 'modules/comments/zcom/clarke/nt.bzs'];
+  const bytes = zip({ 'mods.d/clarke.conf': '[Clarke]', [ot]: 'old', [nt]: 'new' });
+  const manifest = {
+    id: 'clarke', label: 'x', rightsClass: 'public_domain', licenseRecord: 'x', sourceUrl: LIVE, sha256: sha(bytes), bytes: bytes.length, maxTier: 'public_distribution',
+  } as const;
+  const contentSha256 = fingerprintArchiveBytes(manifest, bytes)!;
+  // The configuration file is not part of the source, so an archive that changed only that is the same one.
+  const repacked = zip({ 'mods.d/clarke.conf': '[Clarke] revised', [ot]: 'old', [nt]: 'new' });
+  expect(await fetchAll([{ ...manifest, contentSha256 }], { sources, fetcher: served({ [LIVE]: repacked }) })).toMatchObject({ fetched: 1, failures: [] });
+  expect(readdirSync(join(sources, 'clarke')).sort()).toEqual(['nt.bzs', 'ot.bzs']);
+});
+
+it('leaves the other sources where they are when an archive unpacks among them', async () => {
+  const bytes = zip({ 'topic-votes.txt': 'votes' });
+  mkdirSync(join(sources, 'vpl'), { recursive: true });
+  writeFileSync(join(sources, 'vpl', 'web.txt'), TEXT);
+  const report = await fetchAll([{
+    id: 'openbible-topics', label: 'x', rightsClass: 'cc_by', licenseRecord: 'x', sourceUrl: 'https://example.invalid/topic-votes.zip', sha256: sha(bytes), bytes: bytes.length, maxTier: 'public_distribution',
+  }], { sources, fetcher: served({ 'https://example.invalid/topic-votes.zip': bytes }) });
+  expect(report.failures).toEqual([]);
+  expect(readFileSync(join(sources, 'topic-votes.txt'), 'utf8')).toBe('votes');
+  expect(readFileSync(join(sources, 'vpl', 'web.txt'), 'utf8')).toBe(TEXT);
+});
+
+it('ends the command with an error, naming the source, when one is missing, and without one when all are there', () => {
+  // The command itself, in a small tree of its own whose only address is a closed port.
+  const pipeline = fileURLToPath(new URL('..', import.meta.url));
+  for (const part of ['scripts/fetchSources.ts', 'src']) cpSync(join(pipeline, part), join(scratch, part), { recursive: true });
+  writeFileSync(join(scratch, 'package.json'), '{"type":"module"}');
+  mkdirSync(join(scratch, 'manifests'));
+  const text = Buffer.from('plain text');
+  writeFileSync(join(scratch, 'manifests', 'here.json'), JSON.stringify({ id: 'here', sourceUrl: 'http://127.0.0.1:1/here.txt', sha256: sha(text) }));
+  const run = () => spawnSync(process.execPath, ['--import', pathToFileURL(fileURLToPath(import.meta.resolve('tsx'))).href, join(scratch, 'scripts', 'fetchSources.ts')], { encoding: 'utf8' });
+  const missing = run();
+  expect(missing.stderr).toContain('1 source(s) failed:\n  here: no retrieval candidate');
+  expect(missing.stderr).toContain('http://127.0.0.1:1/here.txt: unreachable');
+  expect(missing.status).toBe(1);
+  mkdirSync(sources, { recursive: true });
+  writeFileSync(join(sources, 'here.txt'), text);
+  const present = run();
+  expect(present.stdout).toContain('0 fetched, 1 already present');
+  expect(present.status).toBe(0);
 });
 
 it('goes on to the next source after one that nothing can supply', async () => {

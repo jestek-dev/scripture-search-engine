@@ -60,9 +60,16 @@ are forms of its word, and a key of several words must say why it is searched as
 nothing follows (`asSentence`), also where no verse prints it, because a synonym might.
 
 **What he objected to.** His first sentence is about verses left off for not fitting the
-intended meaning. So "it does not fit the meaning" is no reason in `leftOff`. On the four
-word pages of the first batch five verses are left off, and he chose all five himself (card of
-19:54 Eastern). The batch's fifth page, `not good enough`, is a sentence (question 3 below).
+intended meaning. So "it does not fit the meaning" is no reason in `leftOff`. Three grounds are:
+he kept the verse off himself; the verse is not about the thing at all, because the word or its
+synonym is used there **in another sense** (a body that faints from hunger is not giving up); or
+P02's critic ruled that the verse, read by a person in that distress, does harm, and gave the
+reason. On the four word pages of the first batch 62 verses are left off: 41 on `giving up`, 18 on `being hurt`, two on
+`worthless` and one on `hopeless`.
+He chose five of them himself (card of 19:54 Eastern). The rest rest on his message of 23:54
+Eastern, which leaves such choices to the critic. **An earlier version of this paragraph said
+that only his five were left off. That was untrue once synonyms were counted.** He is to be told
+the number in the closing report. The batch's fifth page, `not good enough`, is a sentence (question 3 below).
 
 **A bar on a word's page.** Three verses barred for the sentences of a family (1 Corinthians
 3:20, Proverbs 6:12, Zechariah 11:17) hold the bare word. Under his rule they show for the
@@ -96,7 +103,8 @@ among them.** His rule is carried out for sentences one page at a time, not by a
    (`giving up`, `being hurt`), with the reason stated. Any other phrase is a sentence.
 
 The wording of `docs/DOCTRINAL-BASIS.md` 6.2c and 6.3 was changed to match, in the same
-commit as this file's status. He has been told so and can have it back.
+commit as this file's status. **He has not been told yet.** The closing report says it in one
+plain sentence, and he can have the old wording back.
 
 ## What the build cannot see
 

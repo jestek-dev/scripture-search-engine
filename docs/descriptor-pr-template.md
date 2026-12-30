@@ -1,7 +1,7 @@
-# v0.14.0 descriptor PR — template
+# v0.15.0 descriptor PR — template
 
-Template for the RH-1/P2.4 descriptor PR (the PR that replaces
-`artifacts/content-artifact.json` verbatim with the minted v0.14.0
+Template for the descriptor PR (the PR that replaces
+`artifacts/content-artifact.json` verbatim with the minted v0.15.0
 descriptor). Copy it into the PR body and answer every line before
 requesting merge.
 
@@ -9,6 +9,8 @@ Created by P2.5/RH-8 to carry the J48 counsel gate and its fallback path.
 Extended by P2.4/RH-1 (2026-08-21) with the reviewer-expectation split
 (§2: structurally fixed fields vs identity fields read from the mint run's
 fingerprint diff table) and the release checklist (§3 pre-tag, §4 post-tag).
+Brought up to 0.15.0 and schema 10 on 2026-12-30 (P01 Release A); the form as
+used for v0.14.0 is in the history of this file.
 Companion decision record: `docs/reviews/2026-08-21-ship-forward-v090.md`
 (why v0.9.0 ships forward and v0.7.1 is never republished).
 
@@ -17,10 +19,12 @@ Companion decision record: `docs/reviews/2026-08-21-ship-forward-v090.md`
 ## 0. Counsel go/no-go — BLOCKING, answer before anything else (J48)
 
 > **This PR must not merge while this line is unanswered. Silence is not a
-> go.** Schema 9 ships the ESV/NIV/NLT-derived `verse_translation_tokens`
+> go.** The database ships the ESV/NIV/NLT-derived `verse_translation_tokens`
 > table (~14 MB of derived stem index; see the "Cross-translation vocabulary"
 > entry in `docs/ATTRIBUTIONS.md` for exactly what is and is not stored)
-> publicly for the first time, consumed by commercial apps.
+> publicly, consumed by commercial apps. v0.14.0 was the first release to do so
+> (PR #77). v0.15.0 changes nothing in that table: if the answer given then
+> still stands, say so and give its date.
 
 - [ ] **Jesse confirms counsel review — or explicitly accepts risk — for
       shipping the ESV/NIV/NLT-derived `verse_translation_tokens` table
@@ -35,7 +39,7 @@ Re-mint with the table **empty**. This is a **pipeline data change**, never an
 engine change:
 
 1. The pipeline build excludes the cross-translation input, so
-   `verse_translation_tokens` ships with zero rows. **Schema stays 9** — the
+   `verse_translation_tokens` ships with zero rows. **Schema stays 10** — the
    table remains in the schema; only its rows are gone.
 2. No engine change is needed: the engine tolerates a schema-6 database with
    the table present but empty — proven by
@@ -74,18 +78,16 @@ build produces the sha a release verifies against.
       downloaded descriptor artifact —
       `diff <downloaded content-artifact.json> artifacts/content-artifact.json`
       is empty.
-- [ ] **This PR also annotates `docs/NEEDS-JESSE.md` §1.9 as resolved** —
-      the stale-descriptor record this PR cures (RH-1 DoD item (g)).
 
 ### 2.1 Structurally fixed fields (hardcodable — check by eye)
 
 These four are knowable in advance; anything else in the descriptor is not.
 
-- [ ] `engineVersion: "0.14.0"` — lockstep with `engine/package.json` and
+- [ ] `engineVersion: "0.15.0"` — lockstep with `engine/package.json` and
       `ENGINE_VERSION` (`engine/src/config/engineVersion.ts`), enforced by
       `eval/test/release-contract.test.ts`.
-- [ ] `schemaVersion: "9"`.
-- [ ] `release: { tag: "v0.14.0" }` — with this present, the workbench's
+- [ ] `schemaVersion: "10"`.
+- [ ] `release: { tag: "v0.15.0" }` — with this present, the workbench's
       `releaseTagFor` fallback (`v<engineVersion>`) stops being exercised;
       `release.yml`'s "Assert the descriptor names this tag" step requires it
       to equal the pushed tag.
@@ -104,7 +106,8 @@ today's count would re-arm it the day another pack merges before the mint.
 
 | field | where the reviewer reads the expected value |
 |---|---|
-| `corpusFingerprint`, `layerFingerprint` | the **base commit's approval-bound identity**: `eval/baselines/probes.approval.json` / `ordering.snapshot.approval.json` on the PR's base commit. Because the mint runs strictly after the RH-3/RH-4 re-pins, this is the **post-re-pin identity chained through those PRs' approvals** — not the pre-re-pin identity any earlier document names. The mint diff table's "minted" column must equal it. |
+| `corpusFingerprint` | the **base commit's approval-bound identity**: `eval/baselines/probes.approval.json` / `ordering.snapshot.approval.json` on the PR's base commit. The mint diff table's "minted" column must equal it. |
+| `layerFingerprint` | **not** the approvals' value. They bind the small test database the gauntlet builds from `pipeline/fixtures/`, which does not hold the crowd-vote and other downloaded layers; the mint builds from the real sources. (v0.14.0: approvals `9a11fd56…`, descriptor `21fb9767…`.) The minted value must equal that of a source build of the base commit: `npm run fetch:sources --workspace pipeline`, `npm run build:artifact --workspace pipeline`, and read it from the descriptor that writes. Do not commit that local file. |
 | `manifestFingerprint` | the mint diff table; derived from `pipeline/manifests/*.json` as pinned on the base commit (post-re-pin: archived snapshots with `archiveUrl`). |
 | `databaseSha256`, `databaseBytes` | born in the mint run — no prior copy exists anywhere. Cross-check: the draft release asset's API per-asset sha256 `digest` must equal `databaseSha256` (one API call, no download). |
 | `builtAt` | fresh at every mint; sanity-check it matches the linked run's date. |
@@ -115,8 +118,9 @@ today's count would re-arm it the day another pack merges before the mint.
 **Mechanical acceptance rule (both halves read from artifacts of the actual
 tree, neither from a document):**
 
-- [ ] The diff table's minted `corpusFingerprint`/`layerFingerprint` equal
-      the base commit's approval-bound identity.
+- [ ] The diff table's minted `corpusFingerprint` equals the base commit's
+      approval-bound identity, and its `layerFingerprint` equals a source
+      build's of the same commit.
 - [ ] `counts.concepts` equals the gauntlet-reported concept count on that
       same commit.
 
@@ -150,9 +154,9 @@ tag. Record the merge commit SHA — it is the commit being tagged.
 - [ ] Contract tests green on the merge commit:
       `eval/test/release-contract.test.ts`, `eval/test/consumer-api.test.ts`,
       `workbench/test/descriptor.test.ts`.
-- [ ] **Jesse pushes tag `v0.14.0` on the merge commit.** Nothing before this
+- [ ] **Jesse pushes tag `v0.15.0` on the merge commit, named by its SHA.** Nothing before this
       line publishes anything; after it, npm publish is effectively
-      irreversible — roll forward only (v0.14.1), never mutate
+      irreversible — roll forward only (v0.15.1), never mutate
       (`docs/reviews/2026-08-21-ship-forward-v090.md`).
 
 ## 4. Post-tag verification (RH-1 definition of done)
@@ -162,16 +166,15 @@ tag. Record the merge commit SHA — it is the commit being tagged.
       (`SMOKE_COMMITTED_DESCRIPTOR_PATH`) makes it non-self-referential.
 - [ ] The published release's `content.db` API per-asset sha256 `digest`
       equals the committed descriptor's `databaseSha256`.
-- [ ] npm `dist-tags.latest` is `0.14.0`.
+- [ ] npm `dist-tags.latest` is `0.15.0`.
 - [ ] On a **clean checkout of the merge commit**:
       `npm run fetch-artifact --workspace workbench` prints
       `sha256 verified` — the exact command the audit found broken (F31).
-- [ ] **Negative check:** `@jestek-dev/scripture-engine@0.7.1` against the
-      v0.14.0 `content.db` still refuses with the schema-version message
-      (the v0.7.1 tag's `createEngine.ts` supports schemas 1–5 only) —
-      proving the pinned-0.7.1 consumer story is "keep your pinned pair",
-      never "silently absorb new bytes".
-- [ ] v0.7.0/v0.7.1 assets byte-for-byte untouched. Optional (J50, Jesse's
+- [ ] **Negative check:** `@jestek-dev/scripture-engine@0.14.0` against the
+      v0.15.0 `content.db` refuses with the schema-version message (0.14.0
+      reads schemas 1–9 only) — proving that an app on 0.14.0 keeps its pinned
+      pair and never silently absorbs new bytes.
+- [ ] v0.7.0/v0.7.1/v0.14.0 assets byte-for-byte untouched. Optional (J50, Jesse's
       call): append the notes-only annotation drafted in
       `docs/reviews/2026-08-21-ship-forward-v090.md` §4 to the v0.7.1
       release notes — assets unchanged.
