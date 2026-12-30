@@ -187,7 +187,7 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
         bad(`${where}: its passages differ from those of answer "${answer.id}", or stand in another order`);
       }
       if (answer.mode !== entry.mode) bad(`${where}: its mode differs from answer "${answer.id}"`);
-      if (!same(list(answer.follow), list(entry.follows))) bad(`${where}: its follows differ from the follow list of answer "${answer.id}"`);
+      if (!same(list(answer.follow).map(followRange), list(entry.follows))) bad(`${where}: its follows differ from the follow list of answer "${answer.id}"`);
     }
 
     const own = recordList.filter((record) => record.id === entry.id);
@@ -249,6 +249,9 @@ function approvedInputs(frozen, normalize, bad) {
   return { families, pages, searches };
 }
 
+/** A follower is written as its reference, or as {range, theme}. */
+const followRange = (follow) => (isRecord(follow) ? follow.range : follow);
+
 function checkRecord(entry, answers, record, approved, normalize, bad) {
   const readers = list(record.readers);
   if (readers.length < 2 || !readers.every(isText)) bad('does not name two readers');
@@ -274,7 +277,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
 
   // A result names a theme only when both readers said its subject is the search's (6.2c rule 3).
   for (const answer of answers) {
-    for (const passage of list(answer.passages).filter(isRecord)) {
+    for (const passage of [...list(answer.passages), ...list(answer.follow)].filter(isRecord)) {
       const themes = [passage.theme, passage.sameSubject === true ? passage.warrant?.anchor?.concept : undefined].filter(isText);
       for (const concept of new Set(themes)) {
         const confirmed = list(record.themes).some((line) => line?.range === passage.range && line.concept === concept
@@ -302,6 +305,11 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
       if (entry.mode !== (found.page.mode ?? 'only')) bad(`claims page ${page}, but its mode is not that page's`);
       if (!same(list(entry.follows), list(found.page.follows))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
+      // What a word's page leaves off is approved with it, and so is how its verses were found.
+      for (const answer of answers) {
+        if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
+        if (!same(Object.keys(answer.leftOff ?? {}), Object.keys(found.page.leftOff ?? {}))) bad(`claims page ${page}, but what it leaves off is not what was approved`);
+      }
       if (!same([...list(entry.families)].sort(), [...list(found.page.families)].sort())) bad(`claims page ${page}, but its families are not that page's`);
       const searches = new Set(list(found.page.searches).map(normalize));
       for (const query of list(entry.queries)) {

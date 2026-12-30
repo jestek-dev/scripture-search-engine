@@ -61,7 +61,7 @@ approved. It is not a way to improve a page that is merely thin. The standard is
 sourceId: standard-curation
 answers:
   - id: treating-an-enemy
-    mode: only                 # these passages alone; "lead": these first, then `follow`
+    mode: only                 # these passages alone; "lead": a word's page, below
     keys: ["how should i treat my enemies"]
     passages:                  # in the order they show, at most ten
       - range: Matthew 5:43-48
@@ -96,12 +96,22 @@ until the entry says, where it applies:
   passage holds it; or `notAQuotation: {<key>: <reason>}`: a verse happens to hold
   those everyday words.
 
-It also refuses a key with a digit, a hymn's key, a passage longer than twelve
-verses that no theme holds, overlapping passages, a verse the corpus lacks, and a
-key with no entry in `eval/registers.json`.
+It also refuses a key the engine reads as a Bible reference, a hymn's key, a passage
+longer than twelve verses that no theme holds, a whole chapter, overlapping passages,
+a verse the corpus lacks, a passage the register bars for that search, a declaration
+nothing calls for, and a key with no entry in `eval/registers.json`.
 
-**`follow`** (lead pages only) lists the word matches both readers have read and let
-stand below the passages. Nothing else may follow.
+**A word's page** (`mode: lead`) shows the chosen passages first and then every verse
+that holds the word, at lower priority: a word search is also a word study. A
+sentence or a question gets an `only` page.
+
+- `wordForms: [worthless, worthlessness]`: every form of the word. The build finds
+  each verse that holds one, and refuses the page until each is accounted for.
+- `follow`: those verses in the order they show, each alone or inside the passage
+  needed to read it rightly. `{range, theme}` is a theme's own passage that does
+  not hold the word.
+- `leftOff: {<reference>: <reason>}`: a verse that holds the word and is not shown.
+  The maintainer sees each one.
 
 **What goes with a page, in the same change:** its entry in `eval/registers.json`
 (what it must and must not show, for ever), its record in

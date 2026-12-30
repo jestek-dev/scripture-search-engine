@@ -362,7 +362,8 @@ CREATE TABLE curated_aliases (
       WHEN kind <> 'answer' THEN
         warrant IS NULL AND warrant_concept IS NULL AND warrant_start_verse_id IS NULL AND
         warrant_end_verse_id IS NULL AND warrant_source IS NULL AND warrant_locator IS NULL AND
-        same_subject = 0 AND theme_concept IS NULL
+        same_subject = 0 AND
+        CASE kind WHEN 'follow' THEN theme_concept IS NOT NULL OR COALESCE(locator, '') <> '' ELSE theme_concept IS NULL END
       WHEN warrant_source IS NULL OR warrant_locator IS NULL THEN 0
       WHEN warrant IS 'anchor' THEN
         warrant_concept IS NOT NULL AND

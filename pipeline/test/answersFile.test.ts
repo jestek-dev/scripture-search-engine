@@ -14,17 +14,19 @@ describe('parseAnswersFile', () => {
   it('reads a page and fills in what it leaves out', () => {
     expect(parse([page])).toEqual({
       sourceId: 'standard-curation', errors: [],
-      entries: [{ ...page, follow: [], oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {} }],
+      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {} }],
     });
     const full = {
-      ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11'],
+      ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11', { range: 'Isaiah 25:8', theme: 'grief' }], wordForms: ['word', 'words'], leftOff: { 'Job 3:11': 'why' },
       replacesTheme: { word: ['hope'] }, quotes: { word: 'Acts 4:11' }, notAQuotation: { word: 'why' },
       passages: [
         { range: 'John 3:16', warrant: { torrey: { topic: 'Love', point: 'p', range: 'John 3:16' } } },
         { range: 'John 3:17', warrant: { maintainer: { approved: '2026-12-29', page: 'A' } } },
       ],
     };
-    expect(parse([full])).toMatchObject({ errors: [], entries: [full] });
+    expect(parse([full])).toMatchObject({
+      errors: [], entries: [{ ...full, follow: [{ range: 'Acts 4:11' }, { range: 'Isaiah 25:8', theme: 'grief' }] }],
+    });
   });
 
   it.each<[string, unknown, RegExp]>([
@@ -41,6 +43,12 @@ describe('parseAnswersFile', () => {
     ['two warrants', { ...page, passages: [{ ...passage, warrant: { ...passage.warrant, maintainer: { approved: 'x', page: 'y' } } }] }, /exactly one warrant/],
     ['an unknown warrant', { ...page, passages: [{ ...passage, warrant: { crowd: { votes: '9' } } }] }, /exactly one warrant/],
     ['half a warrant', { ...page, passages: [{ ...passage, warrant: { anchor: { concept: 'vengeance' } } }] }, /exactly one warrant/],
+    ['a follower with no range', { ...page, follow: [{ theme: 'grief' }] }, /follow must be a list/],
+    ['followers that are not a list', { ...page, follow: 'Acts 4:11' }, /follow must be a list/],
+    ['a verse left off for no reason', { ...page, leftOff: { 'Acts 4:11': '' } }, /leftOff must map/],
+    ['sameSubject beside a warrant with no theme', { ...page, passages: [{ range: 'John 3:16', sameSubject: true, warrant: { maintainer: { approved: 'x', page: 'y' } } }] }, /only beside an anchor/],
+    ['a theme that is no id', { ...page, passages: [{ ...passage, theme: 3 }] }, /must be a concept id/],
+    ['declarations that are not a map', { ...page, quotes: ['John 3:16'] }, /must map a key/],
     ['a declaration for a key it lacks', { ...page, quotes: { 'third key': 'John 3:16' } }, /not one of its keys/],
     ['a declaration of nothing', { ...page, replacesTheme: { 'a key': [] } }, /is malformed/],
   ])('refuses %s', (_name, broken, message) => {

@@ -14,7 +14,7 @@ import { bookAliasRows, BOOKS } from '../src/books.js';
 import { aliasLayerFingerprint, buildAliasLayer, readCuratedAliasRows } from '../src/buildAliasLayer.js';
 import type { SqliteReadWriteDatabase } from '../src/buildSpellingIndex.js';
 import {
-  compareAliasRows, compileAnswerPages, isHymnPackName, type AnswerPageInputs, type CompiledAliasRow,
+  compareAliasRows, compileAnswerPages, isHymnPackName, readsAsReference, type AnswerPageInputs, type CompiledAliasRow,
 } from '../src/importers/aliasImporter.js';
 import { parseAnchorRef } from '../src/importers/ontologyImporter.js';
 import type { ManifestSet } from '../src/provenance/manifest.js';
@@ -25,6 +25,10 @@ type Json = any; // eslint-disable-line @typescript-eslint/no-explicit-any -- se
 const TEXT: Record<string, string> = {
   'Romans 12:17': "Repay no one evil for evil. Respect what is honorable in the sight of all men.",
   'Psalms 139:19': 'If only you, God, would kill the wicked!',
+  'Psalms 42:5': 'Why are you hopeless, my soul?',
+  'Acts 4:11': 'the stone they called hopeless',
+  'Romans 12:12': 'no hopelessness here',
+  'Isaiah 41:29': 'hopeless works, and hopelessness',
 };
 /** A corpus of whole chapters, each verse saying where it stands unless TEXT gives its words. */
 const verses = [
@@ -54,9 +58,11 @@ function inputs(answers: Json[], change: Partial<AnswerPageInputs> = {}): Answer
     torrey: {
       topics: [{ torreyTopic: 'Enemies', points: [
         { text: 'Should be loved', refs: [{ book: 'Matthew', chapter: 5, verseStart: 44, verseEnd: 44 }] },
+        { text: 'In part', refs: [{ book: 'Matthew', chapter: 5, verseStart: 45, verseEnd: 46 }] },
         { text: 'In doubt', refs: [{ book: 'Luke', chapter: 6, verseStart: 27, verseEnd: 28 }] },
       ] }],
-      doubted: [{ topic: 'Enemies', point: 'In doubt' }],
+      // The second line doubts another topic's point of the same name as a sound one here.
+      doubted: [{ topic: 'Enemies', point: 'In doubt' }, { topic: 'Friends', point: 'Should be loved' }],
     },
     approved: [{ approved: '2026-12-29', pages: [{ id: 'A2', searches: ['I am giving up'], passages: ['Psalms 42:5', 'Isaiah 41:10'] }] }],
     register: {
@@ -73,7 +79,8 @@ const PSALM = { range: 'Psalms 42:5', warrant: { anchor: { concept: 'hope-in-des
 const only = (change: object = {}) => ({ id: 'a-page', mode: 'only', keys: ['how to treat my enemy'], passages: [MATTHEW, ROMANS], ...change });
 const lead = (change: object = {}) => ({
   id: 'lead-page', mode: 'lead', oneWord: true, keys: ['hopeless'], replacesTheme: { hopeless: ['hope-in-despair'] },
-  passages: [{ ...PSALM, theme: 'hope-in-despair' }], follow: ['Acts 4:11', 'Romans 12:12'], ...change,
+  passages: [{ ...PSALM, theme: 'hope-in-despair' }], follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'hope-in-despair' }],
+  wordForms: ['hopeless', 'Hopelessness'], leftOff: { 'Isaiah 41:29': 'why' }, ...change,
 });
 const refused = (answer: object, change: Partial<AnswerPageInputs> = {}): string => {
   const { rows, errors } = compileAnswerPages(inputs([answer], change));
@@ -124,7 +131,11 @@ describe('compileAnswerPages', () => {
     expect(errors).toEqual([]);
     expect(rows.map((row) => [row.page!.kind, row.page!.mode, row.page!.ordinal, row.startVerseId, row.page!.warrant])).toEqual([
       ['answer', 'lead', 1, 19042005, 'anchor'], ['follow', 'lead', 1, 44004011, null], ['follow', 'lead', 2, 45012012, null],
+      ['follow', 'lead', 3, 19042011, null],
     ]);
+    // A follower says which form of the word it holds, or whose passage it is.
+    expect(rows.map((row) => [row.locator, row.page!.themeConcept])).toEqual([['', 'hope-in-despair'], ['hopeless', null], ['hopelessness', null], ['', 'hope-in-despair']]);
+    expect(refused(lead({ follow: ['Acts 4:11', 'Romans 12:12', 'Isaiah 41:28-29'], leftOff: {} }))).toBe('');
   });
 
   it('accepts everyday words a verse happens to hold, and a verse typed out, once declared', () => {
@@ -144,7 +155,7 @@ describe('compileAnswerPages', () => {
     ['one key twice', only({ keys: ['how to treat my enemy', 'How to treat my enemy?'] }), /already a key of "a-page"/],
     ["a hymn's key", only({ keys: ['It is well with my soul'] }), /also a hymn key/],
     ['one word, undeclared', only({ keys: ['enemy'] }), /is one word/],
-    ['a key that could be a reference', only({ keys: ['romans 12 19'] }), /holds a digit/],
+    ['a key that is a reference', only({ keys: ['romans 12 19'] }), /read as a Bible reference/],
     ["a theme's wording, undeclared", only({ keys: ['hopeless me hopeless'], replacesTheme: {} }), /wording of theme 'hope-in-despair'/],
     ['a theme it is not a wording of', only({ replacesTheme: { 'how to treat my enemy': ['vengeance'] } }), /not a wording of it/],
     ["a verse's words, undeclared", only({ keys: ['would kill the wicked'] }), /declare quotes or notAQuotation/],
@@ -161,9 +172,24 @@ describe('compileAnswerPages', () => {
     ['overlapping passages', only({ passages: [MATTHEW, { ...MATTHEW, range: 'Matthew 5:44-45' }] }), /overlaps Matthew 5:43-48/],
     ['thirteen verses no theme holds', only({ passages: [{ ...MATTHEW, range: 'Matthew 5:36-48' }] }), /is 13 verses/],
     ['followers on an only page', only({ follow: ['Acts 4:11'] }), /nothing that follows/],
-    ['a follower inside a passage', lead({ follow: ['Psalms 42:5'] }), /overlaps a passage of the page/],
-    ['a follower twice', lead({ follow: ['Acts 4:11', 'Acts 4:11-12'] }), /overlaps another follower/],
-    ['a barred follower', lead({ follow: ['Psalms 139:20'] }), /is barred for "hopeless"/],
+    ['a follower inside a passage', lead({ follow: ['Psalms 42:5', 'Acts 4:11', 'Romans 12:12'] }), /overlaps a passage of the page/],
+    ['a follower twice', lead({ follow: ['Acts 4:11', 'Acts 4:11-12', 'Romans 12:12'] }), /overlaps another follower/],
+    ['a barred follower', lead({ wordForms: ['hopeless', 'hopelessness', 'wicked'], follow: ['Acts 4:11', 'Romans 12:12', 'Psalms 139:19'] }), /is barred for "hopeless"/],
+    ['a barred passage', only({ passages: [{ ...ROMANS, range: 'Romans 12:17-21' }] }), /Romans 12:17-21 is barred/],
+    ['a verse of the word that is not accounted for', lead({ follow: ['Acts 4:11'] }), /verse 45012012 holds the word, but is neither/],
+    ['a follower that does not hold the word', lead({ follow: ['Acts 4:11', 'Romans 12:12', 'John 3:16'] }), /John 3:16 follows, but does not hold the word/],
+    ['a follower of a theme that lacks it', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'vengeance' }] }), /follows for theme 'vengeance'/],
+    ['a follower wider than its theme holds', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:10-11', theme: 'hope-in-despair' }] }), /follows for theme 'hope-in-despair'/],
+    ['a word page with no forms', lead({ wordForms: [], follow: [], leftOff: {} }), /must give the wordForms/],
+    ['a form given twice', lead({ wordForms: ['hopeless', 'hopelessness', 'Hopeless'] }), /given twice/],
+    ['a verse left off that lacks the word', lead({ leftOff: { 'Isaiah 41:29': 'why', 'John 3:16': 'why' } }), /John 3:16, which does not hold the word/],
+    ['a verse both shown and left off', lead({ leftOff: { 'Isaiah 41:29': 'why', 'Acts 4:11': 'why' } }), /Acts 4:11, which the page shows/],
+    ['word forms on an only page', only({ wordForms: ['enemy'] }), /nothing that follows/],
+    ['verses left off an only page', only({ leftOff: { 'Acts 4:11': 'why' } }), /nothing that follows/],
+    ["a theme's passage claimed for another theme", only({ passages: [{ ...ROMANS, theme: 'loving-others' }] }), /theme 'loving-others' holds no base anchor/],
+    ['a Torrey range the passage holds in part', only({ passages: [{ range: 'Matthew 5:46-48', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:45-46' } } }] }), /does not contain the whole/],
+    ["a Torrey reference under another of the topic's points", only({ passages: [{ range: 'Matthew 5:44', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:44' } } }] }), /does not cite/],
+    ['quotes the first passage holds in part', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:18-19' }, passages: [{ ...PSALM, range: 'Psalms 139:19-20' }] }), /first passage does not contain/],
     ['an anchor the base lacks', only({ passages: [{ ...ROMANS, warrant: { anchor: { concept: 'vengeance', range: 'Romans 12:17-21' } } }] }), /no base anchor of 'vengeance'/],
     ["another theme's anchor", only({ passages: [{ ...ROMANS, warrant: { anchor: { concept: 'loving-others', range: 'Romans 12:19-21' } } }] }), /no base anchor of 'loving-others'/],
     ['an anchor of a theme since removed', only({ passages: [{ range: 'John 3:16', warrant: { anchor: { concept: 'gone', range: 'John 3:16' } } }] }), /no longer exists/],
@@ -209,6 +235,10 @@ describe('compileAnswerPages', () => {
       baseAnchors: [anchor('vengeance', 'Psalms 139:19-22')], register: { ...base.register, harm: [{ ...base.register.harm[0]!, stay }] },
     });
     expect(refused(page, change([]))).toMatch(/which is barred/);
+    // Letting one verse stay does not let the rest of its passage stay.
+    expect(refused(page, change([{ ref: 'Psalms 139:19' }]))).toMatch(/which is barred/);
+    const broken = { ...change([]), register: { families: [{ id: 'enemies', barred: ['Psalm one'] }], harm: base.register.harm } };
+    expect(refused(page, broken)).toMatch(/bars "Psalm one", which is not a passage/);
     expect(refused(page, change([{ ref: 'Psalms 139:19-22' }]))).toBe('');
   });
 
@@ -219,17 +249,25 @@ describe('compileAnswerPages', () => {
     expect(across('Matthew 5:43-7:1')).toMatch(/names verse 40007001/);
   });
 
-  it('needs no digit rule wider than the parser: nothing without a digit is ever read as a reference', async () => {
-    const aliases = new Map(bookAliasRows().map((row) => [row.aliasKey, BOOKS.find((book) => book.id === row.bookId)!]));
+  it('refuses exactly the searches the reference step keeps, a digit or not', async () => {
+    const book = (id: number) => { const { name, chapterCount } = BOOKS.find((each) => each.id === id)!; return { id, name, chapterCount }; };
+    const aliases = bookAliasRows();
     const resolver = {
-      resolveBookAlias: async (key: string) => { const book = aliases.get(key); return book ? { id: book.id, name: book.name, chapterCount: book.chapterCount } : null; },
-      getLastVerse: async () => 10, listBookAliases: async () => [],
-    } as unknown as Parameters<typeof resolveReferenceAttempt>[1];
-    for (const book of BOOKS) {
-      for (const text of [book.name, `${book.name} chapter`, `${book.name}:`].filter((each) => !/[0-9]/.test(each))) {
-        expect((await resolveReferenceAttempt(text, resolver)).kind, text).toBe('not-reference');
-      }
+      resolveBookAlias: async (key: string) => { const row = aliases.find((each) => each.aliasKey === key); return row ? book(row.bookId) : null; },
+      getChapterVerseCount: async () => 20, verseExists: async () => true,
+      listBookAliases: async () => aliases.map((row) => ({ aliasKey: row.aliasKey, bookId: row.bookId, bookName: book(row.bookId).name, chapterCount: book(row.bookId).chapterCount })),
+    } as Parameters<typeof resolveReferenceAttempt>[1];
+    const kept = async (text: string) => {
+      const attempt = await resolveReferenceAttempt(text, resolver);
+      return attempt.kind === 'resolved' || (attempt.kind === 'invalid-reference' && !attempt.fallthroughToDiscovery);
+    };
+    for (const text of ['romans 12 19', 'Psalm 23', 'ps 23:4', '1 john 3 16', 'romans 99', 'phillipians 4 13', 'call 24:7']) {
+      expect([text, await kept(text), readsAsReference(text)]).toEqual([text, true, true]);
     }
+    for (const text of ['my 3 year old is ill', 'call 911', 'i am 16', '3 16', 'plans 29 11', 'step 4', ...BOOKS.map(({ name }) => `${name} chapter`)]) {
+      expect([text, await kept(text), readsAsReference(text)]).toEqual([text, false, false]);
+    }
+    expect(refused(only({ keys: ['my 3 year old enemy'] }))).toBe('');
   });
 
   it('is never read as a hymn pack', () => {
@@ -252,7 +290,9 @@ function database(): DatabaseSync {
   db.exec(SCHEMA_SQL);
   db.exec("INSERT INTO meta(key, value) VALUES ('layer_fingerprint', 'before')");
   for (const id of ['vengeance', 'loving-others', 'hope-in-despair', 'prodigal']) db.prepare('INSERT INTO concepts(id, label) VALUES (?, ?)').run(id, id);
-  for (const [concept, ref] of [['vengeance', 'Romans 12:19-21'], ['hope-in-despair', 'Psalms 42:5']] as const) {
+  for (const [concept, ref] of [
+    ['vengeance', 'Romans 12:19-21'], ['loving-others', 'Matthew 5:44-45'], ['hope-in-despair', 'Psalms 42:5'], ['hope-in-despair', 'Psalms 42:11'],
+  ] as const) {
     const { start, end } = parseAnchorRef(ref)!;
     db.prepare("INSERT INTO concept_anchors(concept_id, start_verse_id, end_verse_id, source_id, weight) VALUES (?, ?, ?, 'editorial', 1)").run(concept, start, end);
   }
@@ -315,6 +355,9 @@ describe('page rows in the database', () => {
     expect(() => build(PAGE_ROWS.filter((row) => row.page!.kind === 'follow'))).toThrow(/not numbered/);
     expect(() => build([...answers, { ...HYMN, normalizedRaw: answers[0]!.normalizedRaw }])).toThrow(/both a hymn key and a page/);
     expect(() => build([page(answers[0]!, { themeConcept: 'vengeance' }), answers[1]!])).toThrow(/which it does not hold/);
+    const withdrawn = database();
+    withdrawn.exec("DELETE FROM concept_anchors WHERE concept_id = 'loving-others'");
+    expect(() => build(answers, withdrawn)).toThrow(/theme 'loving-others', which no longer holds it/);
     expect(() => build(PAGE_ROWS, database(), { sources: MANIFESTS.sources.filter((each) => each.id !== 'editorial') })).toThrow(/editorial/);
   });
 
@@ -331,11 +374,11 @@ describe('page rows in the database', () => {
       return db;
     };
     const bare = Object.fromEntries(Object.keys(good).filter((name) => name.startsWith('warrant')).map((name) => [name, null]));
-    const follow = { ...bare, kind: 'follow', answer_mode: 'lead' };
+    const follow = { ...bare, kind: 'follow', answer_mode: 'lead', locator: 'word' };
     const hymn = { ...bare, kind: 'hymn', answer_mode: null, ordinal: 0 };
     const torrey = { warrant: 'torrey', warrant_concept: null, warrant_source: 'torrey' };
     const maintainer = { warrant: 'maintainer', warrant_concept: null, warrant_start_verse_id: null, warrant_end_verse_id: null };
-    for (const accepted of [{}, { same_subject: 1, theme_concept: 'vengeance' }, follow, hymn, torrey, maintainer]) insert(accepted);
+    for (const accepted of [{}, { same_subject: 1, theme_concept: 'vengeance' }, follow, { ...follow, locator: null, theme_concept: 'vengeance' }, hymn, torrey, maintainer]) insert(accepted);
     const refusedRows: Record<string, unknown>[] = [
       { concept_id: 'vengeance', start_verse_id: null, end_verse_id: null }, // a page row that targets a theme
       { ...follow, concept_id: 'vengeance', start_verse_id: null, end_verse_id: null },
@@ -344,7 +387,8 @@ describe('page rows in the database', () => {
       { ...torrey, warrant_concept: 'vengeance' }, { ...torrey, warrant_start_verse_id: null }, { ...torrey, same_subject: 1 },
       { ...maintainer, warrant_concept: 'vengeance' }, { ...maintainer, warrant_end_verse_id: 2 }, { ...maintainer, same_subject: 1 },
       { answer_mode: null }, { answer_mode: 'first' }, { ordinal: 0 }, { kind: 'other' }, { same_subject: 2 },
-      { ...follow, answer_mode: 'only' }, { ...follow, answer_mode: null }, { ...follow, warrant: 'anchor' }, { ...follow, theme_concept: 'vengeance' },
+      { ...follow, answer_mode: 'only' }, { ...follow, answer_mode: null }, { ...follow, warrant: 'anchor' }, { ...follow, locator: '' }, { ...follow, locator: null },
+      { ...hymn, theme_concept: 'vengeance' },
       { ...follow, ordinal: 0 }, { ...hymn, answer_mode: 'only' }, { ...hymn, ordinal: 1 }, { ...hymn, warrant_source: 'x' }, { ...hymn, same_subject: 1 },
     ];
     for (const change of refusedRows) expect(() => insert(change), JSON.stringify(change)).toThrow(/constraint/);

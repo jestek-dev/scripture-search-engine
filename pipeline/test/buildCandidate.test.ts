@@ -847,20 +847,23 @@ describe('isolated candidate builder', () => {
     const hymns = readCuratedAliasRows(readWrite);
     expect(hymns.length).toBeGreaterThan(0);
     expect(hymns.every((row) => row.page === undefined)).toBe(true);
-    const row = (ordinal: number, start: number, end: number, page: object): CompiledAliasRow => ({
+    const row = (ordinal: number, start: number, end: number, page: object, locator = ''): CompiledAliasRow => ({
       normalizedRaw: 'a whole search', title: 'a-page', conceptId: null, startVerseId: start, endVerseId: end,
-      sourceId: 'standard-curation', weight: 1, locator: '',
+      sourceId: 'standard-curation', weight: 1, locator,
       page: {
         kind: 'answer', mode: 'lead', ordinal, warrant: 'anchor', warrantConcept: 'hope-in-god', warrantStartVerseId: start,
         warrantEndVerseId: end, warrantSource: 'editorial', warrantLocator: 'Psalms 42:5', sameSubject: false, themeConcept: null, ...page,
       },
     });
+    const [first, second] = database
+      .prepare("SELECT start_verse_id AS s, end_verse_id AS e FROM concept_anchors WHERE concept_id = 'hope-in-god' AND source_id = 'editorial' ORDER BY start_verse_id")
+      .all() as { s: number; e: number }[];
     const pages = [
-      row(1, 19042005, 19042005, { sameSubject: true }),
-      row(2, 19042011, 19042011, {}),
+      row(1, first!.s, first!.e, { sameSubject: true }),
+      row(2, second!.s, second!.e, {}),
       row(1, 44004011, 44004011, {
-        kind: 'follow', warrant: null, warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: null, warrantLocator: null,
-      }),
+        kind: 'follow', themeConcept: null, warrant: null, warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: null, warrantLocator: null,
+      }, 'worthless'),
     ];
     database.prepare("UPDATE meta SET value = ? WHERE key = 'layer_fingerprint'").run(beforeAliases);
     const written = buildAliasLayer(readWrite, [...hymns, ...pages], manifests());

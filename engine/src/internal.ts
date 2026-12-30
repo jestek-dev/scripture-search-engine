@@ -83,6 +83,7 @@ export {
   editDistanceBudget,
   normalizeBookAlias,
   resolveReference,
+  referenceShape,
   resolveReferenceAttempt,
   SUGGESTION_EDIT1_MAX_KEY_LENGTH,
   SUGGESTION_MIN_KEY_LENGTH,

@@ -14,8 +14,10 @@
 
 import { parse as parseYaml } from 'yaml';
 
-import { normalizedPhrase, significantWords } from '@jestek-dev/scripture-engine/internal';
-import { findBook } from '../books.js';
+import {
+  damerauLevenshtein, editDistanceBudget, normalizedPhrase, referenceShape, significantWords,
+} from '@jestek-dev/scripture-engine/internal';
+import { bookAliasRows, findBook } from '../books.js';
 import { makeVerseId } from '../verseId.js';
 import { parseAnchorRef } from './ontologyImporter.js';
 
@@ -319,13 +321,24 @@ export interface AnswerPassageSource {
   readonly theme?: string;
 }
 
+/** One passage below the chosen ones on a word's page. */
+export interface AnswerFollowSource {
+  readonly range: string;
+  /** Set when it stands there as a theme's own passage rather than for holding the word. */
+  readonly theme?: string;
+}
+
 /** One whole-search page as written in `ontology/aliases/answers.yaml`. */
 export interface AnswerEntrySource {
   readonly id: string;
   readonly mode: 'only' | 'lead';
   readonly keys: readonly string[];
   readonly passages: readonly AnswerPassageSource[];
-  readonly follow: readonly string[];
+  readonly follow: readonly AnswerFollowSource[];
+  /** A word's page: every form of the word, so that every verse holding one can be accounted for. */
+  readonly wordForms: readonly string[];
+  /** Verses that hold the word and are not shown, each with the reason. */
+  readonly leftOff: Readonly<Record<string, string>>;
   readonly oneWord: boolean;
   /** Declarations, by key: which themes a key replaces, or how it relates to a verse holding its words. */
   readonly replacesTheme: Readonly<Record<string, readonly string[]>>;
@@ -334,7 +347,7 @@ export interface AnswerEntrySource {
 }
 
 const ANSWER_ENTRY_FIELDS = new Set([
-  'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'replacesTheme', 'quotes', 'notAQuotation',
+  'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'wordForms', 'leftOff', 'replacesTheme', 'quotes', 'notAQuotation',
 ]);
 
 function isPlainRecord(value: unknown): value is Record<string, unknown> {
@@ -384,7 +397,16 @@ export function parseAnswersFile(contents: string): {
       return [];
     };
     const keys = texts('keys');
-    const follow = texts('follow');
+    const wordForms = texts('wordForms');
+    const follow: AnswerFollowSource[] = [];
+    for (const each of Array.isArray(raw['follow'] ?? []) ? (raw['follow'] ?? []) as unknown[] : [null]) {
+      if (isText(each)) follow.push({ range: each });
+      else if (isPlainRecord(each) && isText(each['range']) && isText(each['theme']) && Object.keys(each).length === 2) {
+        follow.push({ range: each['range'], theme: each['theme'] });
+      } else errors.push(`${where}: follow must be a list of references, or {range, theme}`);
+    }
+    const leftOff = raw['leftOff'] ?? {};
+    if (!isPlainRecord(leftOff) || !Object.values(leftOff).every(isText)) errors.push(`${where}: leftOff must map a reference to its reason`);
     if (keys.length === 0) errors.push(`${where}: has no keys`);
     if (raw['oneWord'] !== undefined && raw['oneWord'] !== true) errors.push(`${where}: oneWord can only be true`);
     const byKey = <T>(field: string, valid: (value: unknown) => value is T): Record<string, T> => {
@@ -437,8 +459,8 @@ export function parseAnswersFile(contents: string): {
     if (!Array.isArray(raw['passages']) || raw['passages'].length === 0) errors.push(`${where}: has no passages`);
     if (errors.length > before) continue;
     entries.push({
-      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow,
-      oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation,
+      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms,
+      leftOff: leftOff as Record<string, string>, oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation,
     });
   }
   return { sourceId: parsed['sourceId'], entries, errors };
@@ -506,6 +528,23 @@ const sameRange = (a: Range | null, b: Range | null): boolean => a !== null && b
 const within = (inner: Range, outer: Range): boolean => inner.start >= outer.start && inner.end <= outer.end;
 const overlaps = (a: Range, b: Range): boolean => a.start <= b.end && b.start <= a.end;
 
+const BOOK_KEYS = bookAliasRows().map((row) => row.aliasKey);
+
+/**
+ * Whether the engine's reference step keeps a search: it is shaped like a
+ * reference, and names a book, or is within the spelling distance of one, or
+ * has the chapter:verse separator that commits it. A near miss is refused
+ * whether or not the passage it suggests exists: the engine alone knows that.
+ */
+export function readsAsReference(key: string): boolean {
+  const shape = referenceShape(key);
+  if (shape === null) return false;
+  return shape.explicitSeparator || shape.bookKeys.some((typed) => {
+    const bound = editDistanceBudget(typed.length);
+    return BOOK_KEYS.some((known) => known === typed || (bound > 0 && damerauLevenshtein(typed, known, bound) !== null));
+  });
+}
+
 /** The verses of a range, or the first one the corpus does not hold. */
 function versesOf(range: Range, present: ReadonlySet<number>, lastVerse: ReadonlyMap<number, number>): number[] | { missing: number } {
   const verses: number[] = [];
@@ -564,7 +603,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
       return span;
     };
     const spans = entry.passages.map((passage) => read(passage.range));
-    const follows = entry.follow.map(read);
+    const follows = entry.follow.map((each) => read(each.range));
     for (const [index, span] of spans.entries()) {
       if (span === null) continue;
       const twin = spans.findIndex((other, position) => position < index && other !== null && overlaps(other, span));
@@ -574,14 +613,44 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
         bad(`${entry.passages[index]!.range} is ${length} verses; more than ${MAX_PASSAGE_VERSES} only where a base anchor is exactly that passage`);
       }
     }
-    if (entry.mode === 'only' && entry.follow.length > 0) bad('an "only" page has nothing that follows');
+    const holdsTheme = (theme: string, span: Range | null): boolean =>
+      anchors.some((anchor) => anchor.concept === theme && sameRange(anchor.span, span));
+
+    // A word's page: every verse that holds the word is shown, or left off for a stated reason.
+    const forms = entry.wordForms.map(normalizedPhrase);
+    const formsIn = (span: Range): string[] => forms.filter((form) =>
+      holding.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end && verse.words.includes(` ${form} `)));
+    const holding = spoken.filter((verse) => forms.some((form) => verse.words.includes(` ${form} `)));
+    if (entry.mode === 'only') {
+      if (entry.follow.length + forms.length + Object.keys(entry.leftOff).length > 0) bad('an "only" page has nothing that follows');
+    } else {
+      if (forms.length === 0) bad('a "lead" page must give the wordForms its verses are found by');
+      if (forms.includes('') || new Set(forms).size !== forms.length) bad('a word form is empty or given twice');
+      const left = Object.keys(entry.leftOff).map((ref) => ({ ref, span: read(ref) }));
+      for (const { ref, span } of left) {
+        if (span === null) continue;
+        if (formsIn(span).length === 0) bad(`leftOff names ${ref}, which does not hold the word`);
+        if ([...spans, ...follows].some((shown) => shown !== null && overlaps(shown, span))) bad(`leftOff names ${ref}, which the page shows`);
+      }
+      const accounted = [...spans, ...follows, ...left.map((each) => each.span)];
+      for (const { verseId } of holding) {
+        if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {
+          bad(`verse ${verseId} holds the word, but is neither shown nor in leftOff`);
+        }
+      }
+      for (const [index, { range, theme }] of entry.follow.entries()) {
+        const span = follows[index]!;
+        if (theme !== undefined && !holdsTheme(theme, span)) bad(`${range} follows for theme '${theme}', which holds no base anchor equal to it`);
+        if (theme === undefined && span !== null && formsIn(span).length === 0) bad(`${range} follows, but does not hold the word and names no theme`);
+      }
+    }
 
     // Each passage's warrant (6.2c rule 2).
     const page = entry.passages.map((passage, index) => {
       const span = spans[index]!;
       const at = passage.range;
       const none = { warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null };
-      if (passage.theme !== undefined && !anchors.some((anchor) => anchor.concept === passage.theme && sameRange(anchor.span, span))) {
+      if (passage.theme !== undefined && !holdsTheme(passage.theme, span)) {
         bad(`${at}: theme '${passage.theme}' holds no base anchor equal to it`);
       }
       const { warrant } = passage;
@@ -638,8 +707,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
       seenKeys.set(normalizedRaw, entry.id);
       if (input.hymnKeys.has(normalizedRaw)) bad(`key "${key}" is also a hymn key`);
       if (words.length === 1 && !entry.oneWord) bad(`key "${key}" is one word; the entry must say oneWord: true`);
-      // The reference parser reads nothing without a digit, and a search it reads never reaches a page.
-      if (/[0-9]/.test(key)) bad(`key "${key}" holds a digit and could be read as a Bible reference`);
+      if (readsAsReference(key)) bad(`key "${key}" is read as a Bible reference, so the search never reaches a page`);
 
       // A key that is a theme's own wording takes that theme's page away, so every such theme is named.
       const tokens = tokenSetKey(significantWords(key));
@@ -686,9 +754,12 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
         }
       }
 
+      for (const [index, span] of spans.entries()) {
+        if (span !== null && barred.some((bar) => overlaps(bar, span))) bad(`${entry.passages[index]!.range} is barred for "${key}"`);
+      }
       for (const [index, span] of follows.entries()) {
         if (span === null) continue;
-        const ref = entry.follow[index]!;
+        const ref = entry.follow[index]!.range;
         if (spans.some((passage) => passage !== null && overlaps(passage, span))) bad(`${ref} follows, but overlaps a passage of the page`);
         if (follows.some((other, position) => position < index && other !== null && overlaps(other, span))) bad(`${ref} overlaps another follower`);
         if (barred.some((bar) => overlaps(bar, span))) bad(`${ref} follows, but is barred for "${key}"`);
@@ -707,9 +778,10 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases {
       for (const [index, span] of follows.entries()) {
         rows.push({
           ...base, startVerseId: span?.start ?? null, endVerseId: span?.end ?? null,
+          locator: span === null ? '' : formsIn(span).join(', '),
           page: {
             kind: 'follow', mode: entry.mode, ordinal: index + 1, warrant: null, warrantConcept: null, warrantStartVerseId: null,
-            warrantEndVerseId: null, warrantSource: null, warrantLocator: null, sameSubject: false, themeConcept: null,
+            warrantEndVerseId: null, warrantSource: null, warrantLocator: null, sameSubject: false, themeConcept: entry.follow[index]!.theme ?? null,
           },
         });
       }

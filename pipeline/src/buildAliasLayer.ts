@@ -190,6 +190,11 @@ function assertCoherentPages(
       if (theme !== null && anchor.all(theme, row.startVerseId, row.endVerseId).length === 0) {
         throw new Error(`buildAliasLayer: "${key}" names theme '${theme}' for ${row.startVerseId}-${row.endVerseId}, which it does not hold`);
       }
+      // A theme that has let a passage go no longer vouches for a page that rests on it.
+      const { warrant, warrantConcept, warrantStartVerseId: from, warrantEndVerseId: to } = row.page!;
+      if (warrant === 'anchor' && anchor.all(warrantConcept, from, to).length === 0) {
+        throw new Error(`buildAliasLayer: "${key}" rests on ${from}-${to} of theme '${warrantConcept}', which no longer holds it; the page is read again`);
+      }
     }
   }
 }
