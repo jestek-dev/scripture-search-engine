@@ -302,8 +302,7 @@ Searches it would answer (3): `terminal illness`; `terminal cancer`; `the doctor
 7. **Romans 14:8**: For if we live, we live to the Lord. Or if we die, we die to the Lord. If therefore we live or die, we are the Lord’s.
 8. **Psalms 73:26**: My flesh and my heart fails, but God is the strength of my heart and my portion forever.
 9. **Romans 8:38-39**: For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.
-10. **2 Corinthians 5:1**: For we know that if the earthly house of our tent is dissolved, we have a building from God, a house not made with hands, eternal, in the heavens.
-11. **1 Thessalonians 5:9-10**: For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
+10. **1 Thessalonians 5:9-10**: For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
 
 ## Page L6: I am dying
 

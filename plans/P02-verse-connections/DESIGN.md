@@ -3934,6 +3934,13 @@ would have kept the teaching off a page that asks for it.
 lead pages need the ordinary key with a per-search exclusion list. The
 order of every fixed page is part of the page. Nothing here is built.
 
+**Page L2 cut to ten passages (2026-12-29, evening).** P01's build refuses a
+page of more than ten passages, and L2 (a terminal illness) had eleven.
+2 Corinthians 5:1 came off; the same chapter's hope stays in 2 Corinthians
+5:6-8. It is one of his hand-chosen passages for the theme, so it joins
+decision 10 of this batch, and his document says so on the page. The check
+was re-run after the change (Problems: 0).
+
 **Follow lists for the nine bare-word pages (2026-12-29, proposed, with
 Jesse).** P01's review of its Release A plan found that word matches which
 should not follow still stood after the removals listed for the five
