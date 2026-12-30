@@ -249,3 +249,17 @@ Final file: `word-pages.json` sha256 4f076c1bfdeb8070cccc54f7efd45e77be28a4d7b96
 To tell Jesse (no question, he can reverse any): the closing passages moved on `divorced`, `addiction`, `alcoholism`; Lamentations 3:19-23 on `depression` and `depressed`; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown.
 
 Not read by the critic in rounds 8 and 8b: the full text of every unchanged row; `raped`, `stillbirth`, `suicide`, `suicidal`, `not good enough`; what the build itself returns. Its search for missed verses was by word pattern.
+
+## Round 9 (2026-12-30): four minors from the build thread's seventh reading. All ruled by the critic; applied; Problems: 0.
+
+The build thread's critic passed commit ea4f632 (all 26 points closed) and left four minors. Each was put to the theological
+critic with my answer.
+
+| Point | Critic's ruling | Done |
+|---|---|---|
+| `hopeless`: count "hope ... taken away", show Acts 27:20-25 | yes, 27:20-25, first group after 1 Thessalonians 4:13-14, with a note that the promise was to Paul and that ship; keep Ecclesiastes 2:20 at row 25 by moving it before Job 14:19; name Lamentations 3:18 and Job 41:9 as not counted | applied; row 25 is Ecclesiastes 2:20 |
+| `hopeless`: note that Job 8:13 is Bildad | yes; also a note on Job 27:8 (Job, about the godless) and one shared note on Job 14:19, 19:10, 7:6 (Job's own lament; 42:7 is not a correction of these) | applied |
+| `alcoholism`: 1 Timothy 3:3; Proverbs 21:17 | show 1 Timothy 3:2-3 (verse 2 supplies the subject) before 1 Timothy 3:8; Proverbs 21:17 not counted (costly living); show Proverbs 20:1 (the critic's own miss); new plain order so that 1 Thessalonians 5:6-8 is row 25 and Joel 1:5 follows; Galatians 5:19-23 heads the hard rows at row 27; `addiction` does not gain 1 Timothy 3:3 | applied; row 25 is 1 Thessalonians 5:6-8 |
+| `depression`, `depressed`: name Psalm 51:17 as left off | already named under the not-counted wordings; nothing to change | none |
+
+Not read by the critic in this round: the other single-word pages; the check script.

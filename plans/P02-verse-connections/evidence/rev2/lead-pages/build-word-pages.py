@@ -443,6 +443,31 @@ rm('hopeless', 'Ecclesiastes 2:20'); put('hopeless', 'lowerHard', ['Ecclesiastes
 note('hopeless', **{'Ecclesiastes 2:20': "row 25 (critic, round 8b): he despairs over his labour, not over God or himself, so it is the least bad place for a short list to stop"})
 rm('alcoholism', 'Galatians 5:19-23'); put('alcoholism', 'lowerHard', ['Galatians 5:19-23'], start=True)
 note('alcoholism', **{'Galatians 5:19-23': "head of the hard rows, row 25 (critic, round 8b): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, so that a short list stops on the fruit of the Spirit, 'self-control'"})
+# Round 9 (2026-12-30): four minors from the build thread's seventh reading, each put to the theological critic (second-reader-ledger.md, round 9).
+q = 'hopeless'
+syn(q, 'hope taken away', ['Acts 27:20'])
+put(q, 'first', ['Acts 27:20-25'], after='1 Thessalonians 4:13-14')
+rm(q, 'Ecclesiastes 2:20'); put(q, 'lowerHard', ['Ecclesiastes 2:20'], after='Job 27:8')
+PG[q]['notForms'].update({"My strength has perished, along with my expectation from the LORD (Lamentations 3:18)": "says 'expectation', not 'hope'; its answer (3:21-23) is already in the lead (round 9)",
+    "the hope of him is in vain (Job 41:9)": "about capturing Leviathan, another sense (round 9)"})
+notes(q, {'Acts 27:20-25': "first group (round 9): 'all hope that we would be saved was now taken away', answered in the same passage. God's promise here was to Paul and those on that ship; the row shows God answering lost hope, not a promise that every danger will pass",
+    'Job 8:13': "hard, low: Bildad speaking, pressing Job to see himself in it. God says in 42:7 that Eliphaz and his two friends have not spoken rightly of him (round 9)",
+    'Job 27:8': "hard: Job himself speaking, about the godless and not about himself or the reader (round 9)",
+    'Job 14:19, Job 19:10, Job 7:6': "hard: Job's own lament to or about God in his suffering: how it felt to him, not God's verdict on the reader. Job 42:7 is not a correction of these: it rebukes the friends and says Job spoke rightly (round 9)",
+    'Ecclesiastes 2:20': "row 25 (critic, rounds 8b and 9): he despairs over his labour, not over God or himself, so it is the least bad place for a short list to stop; it stands fourth of the hard rows since Acts 27:20-25 joined the first group"})
+q = 'alcoholism'
+syn(q, 'addicted to, given to, enslaved to (much) wine', ['1 Timothy 3:3'])
+syn(q, "the habit in other words (stay long at the wine; follow strong drink; mighty to drink wine; reel with wine; fill ourselves with strong drink; 'those who are drunk are drunk in the night'; 'to eat and drink and to be drunken')", ['Proverbs 20:1'])
+for r_ in list(PG[q]['lowerPlain']): rm(q, r_)
+put(q, 'lowerPlain', ['Luke 21:34-36', '1 Peter 4:3', 'Proverbs 20:1', 'Proverbs 23:29-32', 'Proverbs 23:19-21', 'Ecclesiastes 10:17', 'Psalms 69:12-13', 'Proverbs 26:9', '1 Timothy 3:2-3', '1 Timothy 3:8', 'Titus 1:7', 'Titus 2:3', '1 Thessalonians 5:6-8', 'Joel 1:5'])
+PG[q]['notForms']["He who loves wine and oil won't be rich (Proverbs 21:17)"] = "not counted (round 9): 'wine and oil' beside 'loves pleasure' is costly living, and its end is poverty, not drunkenness"
+notes(q, {'1 Timothy 3:2-3': "plain, before 1 Timothy 3:8 (round 9): 'not a drinker', shown with verse 2, which supplies the subject. A standard for overseers; who may hold the office is not argued here",
+    'Proverbs 20:1': "plain (round 9): 'Whoever is led astray by them is not wise'; being led astray by drink is counted as the habit in other words, and it is a verse people will look for",
+    '1 Thessalonians 5:6-8': "row 25 (critic, round 9): it ends on 'the hope of salvation'. Titus 2:3 (to older women) and Titus 1:7 (about overseers) are not good places for a short list to stop",
+    'Joel 1:5': "last of the plain rows (round 9): 'weep! Wail' belongs beside the hard rows",
+    'Galatians 5:19-23': "head of the hard rows, now row 27 (round 9 replaces the round 8b ruling that put it at row 25): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, 'self-control'"})
+PG['addiction']['notForms'].pop('drunkard, drunkenness, drinker')
+PG['addiction']['notForms']["drunkard, drunkenness, drinker ('not a drinker', 1 Timothy 3:3)"] = "one kind of the thing, found by its own word; this page counts 'addicted', 'enslaved' and 'given to', which is why Titus 1:7 is here and 1 Timothy 3:3 is not (round 9)"
 out['round8'] = "2026-12-30: the build thread's reader read all 27 pages to the last row and asked for changes; each point was put to the theological critic, who ruled (second-reader-ledger.md, round 8). Endings changed: hopeless (Psalms 43:5), divorced (closes on Lamentations 3:21-23 after Numbers 30:9), addiction and alcoholism (close on Titus 2:11-12). Told to Jesse: those closes; Lamentations 3:19-23 widened on depression and depressed; 1 Corinthians 6:9-11, Deuteronomy 21:18-21 and Exodus 23:23-26 are shown."
 json.dump(out, open('word-pages.json', 'w'), indent=1, ensure_ascii=False)
 for p in out['pages']: print(p['q'], '| first', len(p['first']), '| plain', len(p['lowerPlain']), '| hard', len(p['lowerHard']), '| last', len(p['last']), '| off', len(p['off']))

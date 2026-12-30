@@ -27,6 +27,7 @@
     "Psalms 42:11",
     "Ephesians 2:12-13",
     "1 Thessalonians 4:13-14",
+    "Acts 27:20-25",
     "Psalms 9:18",
     "Proverbs 23:17-18",
     "Proverbs 24:13-14"
@@ -39,8 +40,8 @@
     "Proverbs 11:7",
     "Job 8:13",
     "Job 27:8",
-    "Job 14:19",
     "Ecclesiastes 2:20",
+    "Job 14:19",
     "Job 19:10",
     "Job 7:6"
    ],
@@ -54,7 +55,9 @@
     "Saul will despair of me, to seek me any more (1 Samuel 27:1)": "Saul giving up a search, another sense (round 8)",
     "where then is my hope (Job 17:15)": "a question, not one of the counted wordings; found by its own words",
     "the hope of their gain was gone (Acts 16:19)": "a profit lost, another sense",
-    "their hope will be the giving up of the spirit (Job 11:20)": "prints no counted wording; Jesse keeps this verse off `giving up`, and here it would say the same thing"
+    "their hope will be the giving up of the spirit (Job 11:20)": "prints no counted wording; Jesse keeps this verse off `giving up`, and here it would say the same thing",
+    "My strength has perished, along with my expectation from the LORD (Lamentations 3:18)": "says 'expectation', not 'hope'; its answer (3:21-23) is already in the lead (round 9)",
+    "the hope of him is in vain (Job 41:9)": "about capturing Leviathan, another sense (round 9)"
    },
    "notes": {
     "Ezekiel 37:11-14": "first of all: God's own answer to 'our hope is lost'",
@@ -67,7 +70,11 @@
     "Proverbs 24:13-14": "'Your hope will not be cut off'",
     "Job 14:19": "hard: 'you destroy the hope of man', said to God",
     "Job 19:10": "hard: 'He has plucked my hope up like a tree'",
-    "Ecclesiastes 2:20": "row 25 (critic, round 8b): he despairs over his labour, not over God or himself, so it is the least bad place for a short list to stop"
+    "Ecclesiastes 2:20": "row 25 (critic, rounds 8b and 9): he despairs over his labour, not over God or himself, so it is the least bad place for a short list to stop; it stands fourth of the hard rows since Acts 27:20-25 joined the first group",
+    "Acts 27:20-25": "first group (round 9): 'all hope that we would be saved was now taken away', answered in the same passage. God's promise here was to Paul and those on that ship; the row shows God answering lost hope, not a promise that every danger will pass",
+    "Job 8:13": "hard, low: Bildad speaking, pressing Job to see himself in it. God says in 42:7 that Eliphaz and his two friends have not spoken rightly of him (round 9)",
+    "Job 27:8": "hard: Job himself speaking, about the godless and not about himself or the reader (round 9)",
+    "Job 14:19, Job 19:10, Job 7:6": "hard: Job's own lament to or about God in his suffering: how it felt to him, not God's verdict on the reader. Job 42:7 is not a correction of these: it rebukes the friends and says Job spoke rightly (round 9)"
    },
    "synonyms": {
     "no hope / without hope / hope is lost": [
@@ -94,6 +101,9 @@
      "Proverbs 11:7",
      "Proverbs 23:18",
      "Proverbs 24:14"
+    ],
+    "hope taken away": [
+     "Acts 27:20"
     ]
    }
   },
@@ -2645,7 +2655,7 @@
    "reasons": {},
    "notForms": {
     "bondservant of sin, brought into bondage (John 8:34, 2 Peter 2:19)": "describes the thing but is not the word; John 8:34-36 and Romans 6:17-18 already lead the page",
-    "drunkard, drunkenness, drinker": "one kind of the thing, found by its own word"
+    "drunkard, drunkenness, drinker ('not a drinker', 1 Timothy 3:3)": "one kind of the thing, found by its own word; this page counts 'addicted', 'enslaved' and 'given to', which is why Titus 1:7 is here and 1 Timothy 3:3 is not (round 9)"
    },
    "notes": {},
    "synonyms": {
@@ -3094,17 +3104,19 @@
    ],
    "lowerPlain": [
     "Luke 21:34-36",
-    "1 Thessalonians 5:6-8",
     "1 Peter 4:3",
+    "Proverbs 20:1",
     "Proverbs 23:29-32",
     "Proverbs 23:19-21",
     "Ecclesiastes 10:17",
     "Psalms 69:12-13",
     "Proverbs 26:9",
-    "Joel 1:5",
+    "1 Timothy 3:2-3",
     "1 Timothy 3:8",
     "Titus 1:7",
-    "Titus 2:3"
+    "Titus 2:3",
+    "1 Thessalonians 5:6-8",
+    "Joel 1:5"
    ],
    "lowerHard": [
     "Galatians 5:19-23",
@@ -3136,7 +3148,8 @@
     "addicted to, given to, enslaved to (much) wine": [
      "1 Timothy 3:8",
      "Titus 1:7",
-     "Titus 2:3"
+     "Titus 2:3",
+     "1 Timothy 3:3"
     ],
     "drunkard, drunkards": [
      "Deuteronomy 21:20",
@@ -3160,17 +3173,19 @@
      "Isaiah 28:7",
      "Isaiah 56:12",
      "Luke 12:45",
-     "1 Thessalonians 5:7"
+     "1 Thessalonians 5:7",
+     "Proverbs 20:1"
     ]
    },
    "notForms": {
     "drunk or drunken of one occasion, or as a picture (Genesis 9:21, 1 Kings 16:9, Job 12:25, Isaiah 29:9, 51:21, 63:6, Jeremiah 25:27, 51:7, Acts 2:15, Revelation 17:2, 17:6 and the like)": "one occasion or a figure of judgment, not the condition",
     "the cup of judgment (Jeremiah 13:13, Ezekiel 23:33: 'filled with drunkenness')": "God's cup of judgment, a figure, not drinking (round 8); Ezekiel 23:33 stays on `grief` for 'sorrow'",
     "strong drink, alone": "not counted (round 8): it would bring in Proverbs 31:6-7 ('Give strong drink to him who is ready to perish'), which is dangerous for this reader",
-    "Proverbs 23:33-35": "the passage is shown to verse 32 and stops before the verse Jesse keeps off `being hurt` (23:35)"
+    "Proverbs 23:33-35": "the passage is shown to verse 32 and stops before the verse Jesse keeps off `being hurt` (23:35)",
+    "He who loves wine and oil won't be rich (Proverbs 21:17)": "not counted (round 9): 'wine and oil' beside 'loves pleasure' is costly living, and its end is poverty, not drunkenness"
    },
    "notes": {
-    "Galatians 5:19-23": "head of the hard rows, row 25 (critic, round 8b): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, so that a short list stops on the fruit of the Spirit, 'self-control'",
+    "Galatians 5:19-23": "head of the hard rows, now row 27 (round 9 replaces the round 8b ruling that put it at row 25): 'those who practice such things will not inherit God's Kingdom'; shown to verse 23, 'self-control'",
     "Romans 13:13-14": "ends 'put on the Lord Jesus Christ'",
     "Ephesians 5:18-20": "the command with its remedy: 'be filled with the Spirit'",
     "Luke 21:34-36": "Jesus: 'be careful, or your hearts will be loaded down with ... drunkenness'; ends 'praying that you may be counted worthy'",
@@ -3178,7 +3193,7 @@
     "Luke 7:33-35": "as Matthew 11:18-19",
     "Proverbs 23:29-32": "plain: a true warning, not comfort; stops before 23:35",
     "Proverbs 23:19-21": "plain: a true warning",
-    "1 Thessalonians 5:6-8": "plain: 'those who are drunk are drunk in the night ... let's be sober': a way of living, not one occasion",
+    "1 Thessalonians 5:6-8": "row 25 (critic, round 9): it ends on 'the hope of salvation'. Titus 2:3 (to older women) and Titus 1:7 (about overseers) are not good places for a short list to stop",
     "Psalms 69:12-13": "plain: 'I am the song of the drunkards', shown with his prayer",
     "Isaiah 5:11-12": "hard: a 'Woe'",
     "Isaiah 5:22-23": "hard: a 'Woe'",
@@ -3189,7 +3204,10 @@
     "Ezekiel 23:42": "hard, that verse alone: the people named are drunkards",
     "1 Corinthians 5:9-11": "hard: shows it is about someone 'called a brother'; stops before 'Put away the wicked man'",
     "Deuteronomy 21:18-21": "hard and low, whole, never verse 20 alone: a court law on a rebel son that ends in a stoning. It wishes no one dead, so it is not of the kind Jesse keeps off. Named to Jesse",
-    "1 Corinthians 6:9-11": "hard, whole, the last word row: shown for 'drunkards', with its answer in verse 11 ('Some of you were such, but you were washed'). Verse 9 names a held subject; the row takes no side on it, as Romans 1:24-28 does not on `giving up`. Named to Jesse: if he says the subject must stay off, the row comes off"
+    "1 Corinthians 6:9-11": "hard, whole, the last word row: shown for 'drunkards', with its answer in verse 11 ('Some of you were such, but you were washed'). Verse 9 names a held subject; the row takes no side on it, as Romans 1:24-28 does not on `giving up`. Named to Jesse: if he says the subject must stay off, the row comes off",
+    "1 Timothy 3:2-3": "plain, before 1 Timothy 3:8 (round 9): 'not a drinker', shown with verse 2, which supplies the subject. A standard for overseers; who may hold the office is not argued here",
+    "Proverbs 20:1": "plain (round 9): 'Whoever is led astray by them is not wise'; being led astray by drink is counted as the habit in other words, and it is a verse people will look for",
+    "Joel 1:5": "last of the plain rows (round 9): 'weep! Wail' belongs beside the hard rows"
    },
    "close": "Titus 2:11-12",
    "closeWhy": "This chosen passage is the page's last row (critic, round 8). The build cannot show a passage twice, so it shows it once, as the last row, and takes it from its place among the chosen passages. 'the grace of God has appeared ... instructing us' to live self-controlled. Ephesians 5:18-20 keeps its place at the head of the word rows. 1 Corinthians 6:9-11 is not the last row: its end is right, but it opens on a held subject."
