@@ -365,3 +365,9 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **The speed fix changes no result.** The old and the new importer were run side by side on the real pages and on four damaged copies of them: the same 4,567 rows, and the same 2,525, 2,531, 2,338 and 2,295 refusals in the same order. The fixture database is byte for byte the same (`d9e33f94…`). A full build is the same in every table but the time of the build, which is in the file: so two builds never have the same sha256, and `bd799862…` names one build, not the data. The new one is `86b72116…`, layer `181157a2…`, release check exit 0. The data are named by the layer's fingerprint.
 
 **Next step:** CI on both systems, every suite here, then sweep round 3.
+
+### 2026-12-30 07:20 Eastern: the first repair of SB6 did not work; the second
+
+**A correction to SB6 in the entry above.** CI at a9ad039 stopped at the new check on Windows: Git's folder was on the path all along, and the Git of the newest image (2.56.1) no longer has `unzip`. The step now takes it from the image's MSYS2, and installs it there when it is missing. That run also showed the byte comparison green with nothing regenerated, because the job had stopped before it built anything. The steps that run after a red one now need a built engine.
+
+**Every suite here at a9ad039:** engine 199, artifact-client 10, conformance 9, pipeline 540, eval 908 passed and 1 failed, sweep 168 passed and 1 failed; type check exit 0; browser tests 156. The two failures are the known ones.
