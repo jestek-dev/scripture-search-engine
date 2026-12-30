@@ -40,3 +40,23 @@ was written (all eleven families match).
 **Page L2 (2026-12-29, evening).** Cut from eleven passages to ten (2 Corinthians 5:1 removed) because the build refuses a page of more than ten. `pages-check.txt`, `pages-text.json` and `pages-rendered.md` were regenerated; Problems: 0. Batch 2 is 34 pages; no page now has more than ten passages.
 
 **Answered by Jesse (2026-12-29, 22:33 ET): "Agree to all".** Recorded in `pages.json` under `jesseAnswers`, with what the answer does not cover (2 Corinthians 5:1 off L2, three single-word exceptions on a card, `addiction`, the order on word pages). The check was re-run after the record was added: Problems: 0, `pages-check.txt` unchanged.
+
+## Changes proposed after the build thread's second refuting read (2026-12-30) — PROPOSED, not approved
+
+The build thread read all 34 pages again with fresh eyes and held eight with one doubt each (its report:
+`/mnt/project-files/plans/P01-a-plus-engine/evidence/build/crisis-pages-refuting-read-2.md`). I weighed each and
+support all but one part. `pages.json` (approved) is untouched; the changed copy is `pages-amended.json`, whose
+`amended` key holds the earlier passages of each page and the reason for each change.
+
+| Page | Change | Kept or rejected |
+|---|---|---|
+| J11 | 1 Corinthians 7:10-15 in place of 7:10-16; Matthew 5:31-32 off | supported |
+| J11 | Proverbs 27:12 fourth | rejected: Jesse limited it to abuse happening now; beside this search it would answer "go" (his own doc says so of J7). The main doubt was put to him as decision 2 and answered yes |
+| L2 | Philippians 1:21-24 in place of 1:21-23 | supported |
+| K1, K2, K3 | order only | supported |
+| K6, N4 | Lamentations 3:21-23 off | supported |
+| N2 | 2 Samuel 12:22-23 off (stays last on N3) | supported |
+
+Check: `amendments-check.txt` is `check-pages.mts` run on a folder holding `pages-amended.json` as `pages.json` beside
+this batch's `candidates.json` and `today-*.json`: Problems 0, nothing barred on a page, the five golden fixtures that
+name one of these searches are still satisfied.
