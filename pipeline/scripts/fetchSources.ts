@@ -19,7 +19,10 @@
 
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import {
+  existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync, writeFileSync,
+} from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -98,18 +101,17 @@ function fileNameFor(manifest: SourceManifest): string {
   return last.includes('.') ? last : `${manifest.id}.bin`;
 }
 
-/** Where a source's payload lands, or null if it is a plain file. */
-function contentDirectory(manifest: SourceManifest): string | null {
-  const rule = UNPACK[manifest.id] ?? { kind: 'plain' };
-  if (rule.kind === 'plain') return null;
-  return rule.into ? join(SOURCES, rule.into) : null;
-}
-
-function unpack(manifest: SourceManifest, archivePath: string): void {
+/**
+ * Unpacks an archive where the build reads it. A directory that belongs to one
+ * source is emptied first: a file left by an earlier archive would otherwise
+ * stay in the source as if the pinned archive held it.
+ */
+function unpack(manifest: SourceManifest, archivePath: string, sources: string): void {
   const rule = UNPACK[manifest.id] ?? { kind: 'plain' };
   if (rule.kind === 'plain') return;
 
-  const target = rule.into ? join(SOURCES, rule.into) : SOURCES;
+  const target = rule.into ? join(sources, rule.into) : sources;
+  if (rule.into) rmSync(target, { recursive: true, force: true });
   mkdirSync(target, { recursive: true });
 
   if (rule.kind === 'zip-flat') {
@@ -131,6 +133,41 @@ function unpack(manifest: SourceManifest, archivePath: string): void {
   ]);
 }
 
+/**
+ * Unpacks a downloaded archive into a throwaway directory and fingerprints
+ * its CONTENT, by the same unpack rules. The fetch and the drift check
+ * (checkSourceDrift.ts) both judge an archive with it, so they can never
+ * disagree about what a source's payload is, and an archive that is refused
+ * leaves nothing behind for the next one's fingerprint.
+ *
+ * This is what lets a repack-without-change report `repacked` instead of
+ * `DRIFTED`: CrossWire regenerates zips whose files are byte-identical, and a
+ * sentinel that fires on a repack teaches people to update checksums without
+ * reading them — worse than no sentinel at all.
+ */
+export function fingerprintArchiveBytes(manifest: SourceManifest, bytes: Buffer): string | null {
+  const rule = UNPACK[manifest.id];
+  if (!rule || rule.kind === 'plain') return null;
+
+  // Canonicalized at creation (team memory: windows-ci-tmpdir-gotcha) so any
+  // downstream realpath comparison sees the same path we created.
+  const scratch = realpathSync(mkdtempSync(join(tmpdir(), 'source-drift-')));
+  try {
+    const archivePath = join(scratch, 'archive.zip');
+    writeFileSync(archivePath, bytes);
+    const content = join(scratch, 'content');
+    mkdirSync(content);
+    if (rule.kind === 'zip-flat') {
+      execFileSync('unzip', ['-o', '-q', archivePath, '-d', content]);
+    } else {
+      execFileSync('unzip', ['-o', '-q', '-j', archivePath, SWORD_ARCHIVE_GLOB, '-d', content]);
+    }
+    return fingerprintDirectory(content);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+}
+
 export interface CandidateSelection {
   /** Bytes matching the manifest, or null when no candidate produced them. */
   readonly bytes: Buffer | null;
@@ -149,14 +186,17 @@ export interface CandidateSelection {
  * live — a candidate loop that silently accepts wrong bytes is exactly the
  * class of bug that makes a checksum decorative.
  *
- * A source declaring `contentSha256` is verified on its unpacked CONTENT
- * later, because publishers repack archives without changing the payload; for
- * those, byte equality is not the admission test and the first HTTP success
- * wins here.
+ * A source declaring `contentSha256` is judged on its unpacked CONTENT, because
+ * publishers repack archives without changing the payload; for those, byte
+ * equality is not the admission test. `contentOf` reads that content. It is
+ * asked of every candidate in turn, so an address that serves another edition
+ * does not end the search while the archive holds the pinned one. Without it
+ * (a caller that judges the content itself) the first HTTP success is returned.
  */
 export async function selectCandidate(
   manifest: SourceManifest,
   fetcher: typeof fetch = fetch,
+  contentOf?: (manifest: SourceManifest, bytes: Buffer) => string | null,
 ): Promise<CandidateSelection> {
   const attempts: string[] = [];
   const urls = retrievalUrls(manifest);
@@ -184,6 +224,19 @@ export async function selectCandidate(
         `${url}: checksum mismatch — expected ${manifest.sha256}, got ${candidateSha}`,
       );
       continue;
+    }
+    if (manifest.contentSha256 && contentOf) {
+      let content: string;
+      try {
+        content = contentOf(manifest, candidate) ?? 'nothing that unpacks';
+      } catch {
+        // An error page served with status 200, or half a download.
+        content = 'nothing that unpacks';
+      }
+      if (content !== manifest.contentSha256) {
+        attempts.push(`${url}: content mismatch: expected ${manifest.contentSha256}, got ${content}`);
+        continue;
+      }
     }
     attempts.push(`${url}: ok`);
     return { bytes: candidate, sha256: candidateSha, usedFallback: index > 0, attempts };
@@ -216,55 +269,65 @@ export function cachedCopyIsCurrent(
   return contentFingerprint() === manifest.contentSha256;
 }
 
-async function main(): Promise<void> {
-  const force = process.argv.includes('--force');
-  mkdirSync(SOURCES, { recursive: true });
+export interface FetchReport {
+  readonly fetched: number;
+  readonly cached: number;
+  /** One entry per source nothing could supply, naming every address tried. */
+  readonly failures: readonly string[];
+  /**
+   * Sources whose authoritative URL stopped serving the pinned bytes but whose
+   * archive supplied them. Not a failure, but never silent: an unrecorded
+   * fallback turns a loud break into a slow drift nobody notices.
+   */
+  readonly drift: readonly string[];
+}
 
-  const manifests = readdirSync(join(ROOT, 'manifests'))
-    .filter((name) => name.endsWith('.json'))
-    .sort()
-    .map((name) => JSON.parse(readFileSync(join(ROOT, 'manifests', name), 'utf8')) as SourceManifest)
-    // A manifest with no checksum pins no bytes — it exists so other sources
-    // can declare lineage against it (G7).
-    .filter((manifest) => manifest.sha256 && manifest.sourceUrl);
-
+/** Puts every pinned source into `sources`, from the first address that serves what its manifest pins. */
+export async function fetchAll(
+  manifests: readonly SourceManifest[],
+  { sources, force = false, fetcher = fetch, say = () => undefined }: {
+    readonly sources: string;
+    readonly force?: boolean;
+    readonly fetcher?: typeof fetch;
+    readonly say?: (text: string) => void;
+  },
+): Promise<FetchReport> {
+  mkdirSync(sources, { recursive: true });
   let fetched = 0;
   let cached = 0;
   const failures: string[] = [];
-  // Sources whose authoritative URL stopped serving the pinned bytes but whose
-  // archive supplied them. Not a failure, but never silent: an unrecorded
-  // fallback turns a loud break into a slow drift nobody notices.
   const drift: string[] = [];
 
   for (const manifest of manifests) {
-    const path = join(SOURCES, fileNameFor(manifest));
+    const path = join(sources, fileNameFor(manifest));
 
     if (!force && existsSync(path)) {
-      const sha256 = createHash('sha256').update(readFileSync(path)).digest('hex');
-      const directory = contentDirectory(manifest);
+      const bytes = readFileSync(path);
+      const sha256 = createHash('sha256').update(bytes).digest('hex');
       const current = cachedCopyIsCurrent(manifest, sha256, () => {
-        // Fingerprinting means unpacking; a mismatch falls through to the
-        // fetch path, which unpacks the verified bytes over these.
-        unpack(manifest, path);
-        return directory ? fingerprintDirectory(directory) : '';
+        try {
+          return fingerprintArchiveBytes(manifest, bytes) ?? '';
+        } catch {
+          return ''; // Half a download on disk is fetched again, not a crash.
+        }
       });
       if (current) {
-        if (sha256 === manifest.sha256) unpack(manifest, path);
+        unpack(manifest, path, sources);
         cached += 1;
-        process.stdout.write(
+        say(
           `  ${manifest.id.padEnd(24)} cached` +
             `${sha256 === manifest.sha256 ? '' : ' (archive repacked upstream, content identical)'}\n`,
         );
         continue;
       }
-      process.stdout.write(`  ${manifest.id.padEnd(24)} on-disk copy differs, re-fetching\n`);
+      say(`  ${manifest.id.padEnd(24)} on-disk copy differs, re-fetching\n`);
     }
 
-    process.stdout.write(`  ${manifest.id.padEnd(24)} fetching…`);
+    say(`  ${manifest.id.padEnd(24)} fetching…`);
 
-    const selection = await selectCandidate(manifest);
+    const selection = await selectCandidate(manifest, fetcher, fingerprintArchiveBytes);
     if (!selection.bytes) {
-      process.stdout.write(' FAILED\n');
+      say(' FAILED\n');
       failures.push(
         `${manifest.id}: no retrieval candidate produced the pinned bytes.\n` +
           selection.attempts.map((line) => `      ${line}`).join('\n') +
@@ -279,45 +342,41 @@ async function main(): Promise<void> {
     // slow failure G1b exists to catch, and swallowing it would trade a loud
     // break for a silent drift.
     if (selection.usedFallback) {
-      process.stdout.write(' (from archive)');
+      say(' (from archive)');
       drift.push(
         `${manifest.id}: authoritative URL no longer serves the pinned bytes; the archive did. ` +
           selection.attempts.join('; '),
       );
     }
 
+    // No check after this: selectCandidate only returns what already matched
+    // the manifest, by its bytes or by its content, so one here could never
+    // fire and would read as protection.
     writeFileSync(path, bytes);
-    unpack(manifest, path);
-
-    // Prefer the CONTENT identity where the manifest declares one: publishers
-    // repack archives, and the payload is what admission is about.
-    const directory = contentDirectory(manifest);
-    if (manifest.contentSha256 && directory) {
-      const content = fingerprintDirectory(directory);
-      if (content !== manifest.contentSha256) {
-        process.stdout.write(' CONTENT MISMATCH\n');
-        failures.push(
-          `${manifest.id}: content fingerprint ${content} does not match the manifest's ` +
-            `${manifest.contentSha256}. The payload itself changed, not just its packaging. ` +
-            'Re-admit it as a reviewed change.',
-        );
-        continue;
-      }
-      const repacked = sha256 !== manifest.sha256;
-      fetched += 1;
-      process.stdout.write(
-        ` ok (${(bytes.length / 1048576).toFixed(1)} MiB)` +
-          `${repacked ? ' — archive repacked upstream, content identical' : ''}\n`,
-      );
-      continue;
-    }
-
-    // No trailing checksum compare: selectCandidate only returns bytes that
-    // already matched the manifest (or that are content-fingerprinted above),
-    // so a check here could never fire and would read as protection.
+    unpack(manifest, path, sources);
     fetched += 1;
-    process.stdout.write(` ok (${(bytes.length / 1048576).toFixed(1)} MiB)\n`);
+    say(
+      ` ok (${(bytes.length / 1048576).toFixed(1)} MiB)` +
+        `${sha256 === manifest.sha256 ? '' : ' — archive repacked upstream, content identical'}\n`,
+    );
   }
+  return { fetched, cached, failures, drift };
+}
+
+async function main(): Promise<void> {
+  const manifests = readdirSync(join(ROOT, 'manifests'))
+    .filter((name) => name.endsWith('.json'))
+    .sort()
+    .map((name) => JSON.parse(readFileSync(join(ROOT, 'manifests', name), 'utf8')) as SourceManifest)
+    // A manifest with no checksum pins no bytes — it exists so other sources
+    // can declare lineage against it (G7).
+    .filter((manifest) => manifest.sha256 && manifest.sourceUrl);
+
+  const { fetched, cached, failures, drift } = await fetchAll(manifests, {
+    sources: SOURCES,
+    force: process.argv.includes('--force'),
+    say: (text) => void process.stdout.write(text),
+  });
 
   process.stdout.write(`\n${fetched} fetched, ${cached} already present\n`);
 

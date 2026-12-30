@@ -22,16 +22,13 @@
  *   npm run check:drift --workspace pipeline
  */
 
-import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { fingerprintDirectory } from '../src/provenance/contentFingerprint.js';
 import type { SourceManifest } from '../src/provenance/manifest.js';
-import { SWORD_ARCHIVE_GLOB, UNPACK } from './fetchSources.js';
+import { fingerprintArchiveBytes } from './fetchSources.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -72,39 +69,6 @@ export interface DriftCheckDeps {
   readonly fetcher?: typeof fetch;
   /** Unpacks archive bytes and fingerprints the payload; null = not an archive we know how to unpack. */
   readonly fingerprintArchive?: (manifest: SourceManifest, bytes: Buffer) => string | null;
-}
-
-/**
- * Unpacks a downloaded archive into a throwaway directory and fingerprints
- * its CONTENT, mirroring the unpack rules fetchSources uses so the two
- * scripts can never disagree about what a source's payload is.
- *
- * This is what lets a repack-without-change report `repacked` instead of
- * `DRIFTED`: CrossWire regenerates zips whose files are byte-identical, and a
- * sentinel that fires on a repack teaches people to update checksums without
- * reading them — worse than no sentinel at all.
- */
-export function fingerprintArchiveBytes(manifest: SourceManifest, bytes: Buffer): string | null {
-  const rule = UNPACK[manifest.id];
-  if (!rule || rule.kind === 'plain') return null;
-
-  // Canonicalized at creation (team memory: windows-ci-tmpdir-gotcha) so any
-  // downstream realpath comparison sees the same path we created.
-  const scratch = realpathSync(mkdtempSync(join(tmpdir(), 'source-drift-')));
-  try {
-    const archivePath = join(scratch, 'archive.zip');
-    writeFileSync(archivePath, bytes);
-    const content = join(scratch, 'content');
-    mkdirSync(content);
-    if (rule.kind === 'zip-flat') {
-      execFileSync('unzip', ['-o', '-q', archivePath, '-d', content]);
-    } else {
-      execFileSync('unzip', ['-o', '-q', '-j', archivePath, SWORD_ARCHIVE_GLOB, '-d', content]);
-    }
-    return fingerprintDirectory(content);
-  } finally {
-    rmSync(scratch, { recursive: true, force: true });
-  }
 }
 
 function sha256Of(bytes: Buffer): string {
