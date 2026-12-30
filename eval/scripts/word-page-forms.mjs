@@ -54,7 +54,7 @@ const OWN_DEATH = {
 export const WORDS = {
   hopeless: {
     synonyms: [...each('hope gone, in plain words', 'no hope', 'without hope', 'hope is lost', 'hope was lost'), ...each('to have lost hope', 'despair', 'despaired'),
-      ...each('hope gone, or the promise that it will not be', 'hope of the poor perish', 'hope of the wicked will perish', 'hope of the godless man will perish', 'hope perishes', 'destroy the hope', 'plucked my hope up', 'hope will not be cut off', 'hope of the godless when he is cut off'),
+      ...each('hope gone, or the promise that it will not be', 'hope of the poor perish', 'hope of the wicked will perish', 'hope of the godless man will perish', 'hope perishes', 'destroy the hope', 'plucked my hope up', 'hope will not be cut off', 'hope of the godless when he is cut off', 'hope that we would be saved was now taken away'),
     ],
     otherSense: inSense({ 'Saul giving up the chase': ['1 Samuel 27:1'] }),
   },
@@ -107,8 +107,8 @@ export const WORDS = {
     synonyms: [
       ...each('the person held by it, in this text\'s word', 'drunkard', 'drunkards'),
       ...each('the habit the word names', 'drunkenness', 'drunken with wine', 'drunken binges'),
-      ...each('the same habit, in a fuller phrase', 'stay long at the wine', 'follow strong drink', 'mighty to drink wine', 'reel with wine', 'fill ourselves with strong drink', 'drunk in the night', 'drink and to be drunken'),
-      ...each('held by drink, as this text says it', 'addicted to much wine', 'given to wine', 'enslaved to much wine'),
+      ...each('the same habit, in a fuller phrase', 'stay long at the wine', 'follow strong drink', 'mighty to drink wine', 'reel with wine', 'fill ourselves with strong drink', 'drunk in the night', 'drink and to be drunken', 'led astray by them'),
+      ...each('held by drink, as this text says it', 'addicted to much wine', 'given to wine', 'enslaved to much wine', 'not a drinker'),
     ],
     otherSense: inSense({ 'the cup of God\'s judgment, a picture': ['Jeremiah 13:13', 'Ezekiel 23:33'] }),
     close: 'freedom-from-bondage',

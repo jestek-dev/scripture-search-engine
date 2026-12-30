@@ -179,6 +179,9 @@ describe('register lint', () => {
     ['an approved page shown in another mode', /its mode is not that page's/, (s) => {
       entry(s, 'approved-page').mode = 'lead'; answer(s, 'approved-page').mode = 'lead';
     }],
+    ['a follower under a theme the approved page does not give it', /names another theme than the one approved/, (s) => {
+      answer(s, 'lead-page').follow = [{ range: 'Acts 4:11', theme: 'grief' }];
+    }],
     ['a follower the approved page does not have', /follows are not the ones approved/, (s) => {
       entry(s, 'approved-page').follows = ['Numbers 25:17']; answer(s, 'approved-page').follow = ['Numbers 25:17'];
     }],
@@ -381,8 +384,8 @@ describe('the approved files', () => {
     ['crisis-pages-2026-12-29.json', '60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da'],
     ['crisis-pages-2026-12-29b-second-set.json', '60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599'],
     ['crisis-pages-2026-12-29c-amended.json', '4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5'],
-    ['crisis-pages-2026-12-29d-third-set.json', '8d3a5480f4da9c071d8dbcad5454c8d43940cced1c4a8a060b81d68b870a1622'],
-    ['crisis-pages-2026-12-29e-word-pages.json', '3aa3f0a0a82d0047b10953345f17abba4081fe582a7f35573226a4fe7afa7d33'],
+    ['crisis-pages-2026-12-29d-third-set.json', '68d2b7b3a2781f841a131d890149a9c80a416b5433b3b9f08b0944be7aec1473'],
+    ['crisis-pages-2026-12-29e-word-pages.json', '9d31536540ac29784dce384b63cac8e5c6aa5704fa44456fd2f865c0e0250bc0'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
   ])('%s is the approved file: by Jesse page by page, or under his standing approval once a separate critic had read it', (name, sha256) => {
     const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));

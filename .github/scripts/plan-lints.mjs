@@ -253,6 +253,7 @@ function approvedInputs(frozen, normalize, bad) {
 
 /** A follower is written as its reference, or as {range, theme}. */
 const followRange = (follow) => (isRecord(follow) ? follow.range : follow);
+const followTheme = (follow) => (isRecord(follow) ? follow.theme ?? null : null);
 
 function checkRecord(entry, answers, record, approved, normalize, bad) {
   const readers = list(record.readers);
@@ -311,6 +312,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       if (!same(list(entry.follows), list(found.page.follows).map(followRange))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
       // What a word's page leaves off is approved with it, and so is how its verses were found.
       for (const answer of answers) {
+        if (!same(list(answer.follow).map(followTheme), list(found.page.follows).map(followTheme))) bad(`claims page ${page}, but a follower names another theme than the one approved with it`);
         if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
         if (!same(list(answer.synonyms), list(found.page.synonyms))) bad(`claims page ${page}, but its synonyms are not the ones approved with it`);
         if (!same(answer.notForms ?? {}, found.page.notForms ?? {})) bad(`claims page ${page}, but its notForms are not the ones approved with it`);

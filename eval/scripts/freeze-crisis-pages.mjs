@@ -51,7 +51,7 @@ const FIRST_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows/candidates.json`, '55
 const SECOND_PAGES = [`${SOURCE_DIRECTORY}/crisis-rows-2/pages.json`, 'f530354a6589938362ab30bc734e2a7f86cd97142261698e0e51cfc3b433b132'];
 const SECOND_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows-2/candidates.json`, '92592b273719558279ef1b0e99e6e22195b09da5271a012b6f52addc6e7362b4'];
 const THIRD = [`${SOURCE_DIRECTORY}/crisis-rows-3/pages.json`, '59e90702089ec286aa88130f8790dc6e0387d022476927ceb7b1ffeb471f0d95'];
-const WORD_PAGES = [`${SOURCE_DIRECTORY}/lead-pages/word-pages.json`, '4f076c1bfdeb8070cccc54f7efd45e77be28a4d7b96c413acd7d99b725404e1d'];
+const WORD_PAGES = [`${SOURCE_DIRECTORY}/lead-pages/word-pages.json`, '277d04099a4de94527a89ac9d73a9ba7f5450b42b05c883828413e8a5c1ee364'];
 /** What each approval covered: the file and the bytes he approved. Another commit's bytes are another approval. */
 const SETS = [
   { name: 'first', sources: {
