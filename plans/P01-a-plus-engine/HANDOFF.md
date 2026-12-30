@@ -12,7 +12,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); 29 searches and Romans 6:1-2 added since (3c7844e), and the pages passed their ninth and tenth readings |
 | 6. The fetch, and release preparation | High | IN PROGRESS: what is built passes (round 4, 45d35fb); Torrey and F1 wait for Jesse |
-| Final sweep | | Round 2 (a88235e): coverage passes but for Jesse's two cards; regression NOT PASS on two faults of the first CI run, fixed, round 3 next |
+| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey, Jesse's two cards. No blocker or major is open |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
@@ -37,7 +37,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
-   - `verify`, on both systems: the suites, and only by two tests (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card). The step `Gauntlet` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
+   - `verify`, on both systems: the suites, and only by two tests (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
    - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his second card). After that it is red because the committed descriptor is stale, until step 6.
    - `plan-lints` must be green, and is.
@@ -371,3 +371,24 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **A correction to SB6 in the entry above.** CI at a9ad039 stopped at the new check on Windows: Git's folder was on the path all along, and the Git of the newest image (2.56.1) no longer has `unzip`. The step now takes it from the image's MSYS2, and installs it there when it is missing. That run also showed the byte comparison green with nothing regenerated, because the job had stopped before it built anything. The steps that run after a red one now need a built engine.
 
 **Every suite here at a9ad039:** engine 199, artifact-client 10, conformance 9, pipeline 540, eval 908 passed and 1 failed, sweep 168 passed and 1 failed; type check exit 0; browser tests 156. The two failures are the known ones.
+
+### 2026-12-30 08:35 Eastern: final sweep round 3: both critics pass, but for Jesse's two cards
+
+**Sweep round 3** on f7df854, the same two critics. No blocker, no major.
+- Coverage, consistency, top-tier result (`ae1d7c92549ffab2b`): **PASS but for F1 and Torrey.** 10, 9, 9. All 498 pages read back the same from the new build. `reviews/sweep-round3-coverage.md`.
+- Regression and security (`a6d11e8786bfe89d3`): **PASS but for F1 and Torrey.** Plan 9, intent 10, correctness 10, security 10, evidence 9, strength 9. SB6 and SB7 closed. `reviews/sweep-round3-regression.md`.
+
+**CI on f7df854, both systems:** two red tests, the known ones; browser tests green; `Ordering snapshot updated` in both logs and the byte comparison green. Unit tests on Linux 30.2 min to 16.1, on Windows 46.1 to 21.6.
+
+| Id | Severity | What | Outcome |
+|---|---|---|---|
+| SB8, SA12 | minor | The entry of 07:00 says two builds never have the same sha256 | **Corrected here.** Two builds are byte for byte the same when they are given the same build time (`--built-at`). The regression critic rebuilt `bd799862…` that way with the new importer, so the evidence filed under it stands |
+| SA11 | minor | Release step 2 misnamed one step and did not say that another is red until the signatures | **Fixed** |
+
+**The regression critic's one difference** between the old and the new importer: an empty word form against a verse with no text. Both refuse an empty form, and the Bible text has no such verse.
+
+**Workbench here:** 807 passed, 1 skipped.
+
+**Status: BUILD UNVERIFIED,** because Items 3 and 6 wait for Jesse's two cards. Everything else that a session can do before the outside audit is done.
+
+**Next step:** Jesse's answers. F1, if yes: the test follows the descriptor and its `stale` block; run sweep; the critics of Items 3 and 6 check that one change. Torrey, if yes: Item 6 deliverable 2, option (b), with tests, and its critic. Then the outside audit, release step 1.

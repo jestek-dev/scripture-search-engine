@@ -67,8 +67,9 @@ version cannot ship.
   Luke 1.
 - **What a page does not cover.** A page opens for its registered searches and
   for no other wording, however near. Near wordings made from the registered ones
-  by small changes, many of them ungrammatical, keep the answer of 0.14.0: of 3,470, 2,290 show a verse that is barred from the page beside
-  them, 1,693 of those among the first five. On the pages for sentences typed in distress it is
+  by small changes, many of them ungrammatical, keep the answer of 0.14.0: of
+  3,470, 2,290 show a verse that is barred from the page beside them, 1,693 of
+  those among the first five. On the pages for sentences typed in distress it is
   1,798 of 2,809, and 1,276 (`docs/rulings/harm-measurements.json`). The most
   natural were added; ordinary ones remain, `how should we treat our enemy` among
   them. Exact matching has no end, and the page table is near its size limit.
