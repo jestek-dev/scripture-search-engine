@@ -22,7 +22,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 3. Who signs (release step 3).
 4. E26: the label `Similar words` on two verses of `hopeless` that hold "hope will not be cut off" (Proverbs 23:17-18 and 24:13-14). They say the reverse. A label of their own needs his yes.
 5. S4: the pending fixture `assurance-forgiveness-query` now passes. Counting it as active changes a test's expectation, so it is his.
-6. Isaiah 54:4-6 instead of 54:5-6 on `crisis-j1` and `crisis-j3`, as on the word pages.
+6. Nothing on Isaiah 54:4-6 for `crisis-j1` and `crisis-j3` any more: the P02 thread has ruled yes for its next set, under his standing approval. This release keeps 54:5-6.
 7. What he must be told by name: the thirteen points at the end of `evidence/build/reviews/item5-eighth-reading.md`; Luke 10:19-20 on `crisis-w-being-hurt`; that `crisis-k2` and `crisis-j8` rest partly on the theme Sexual purity, and take no side on what is held; the 55 verses left off and who chose them; and that his rule was written into `docs/DOCTRINAL-BASIS.md` 6.2c and 6.3 (`AMENDMENT-A.md`).
 8. How often a near wording still misses its page (`engine/CHANGELOG.md`, 0.15.0). The crisis ones are with the P02 thread.
 9. The page table holds 1,040,384 of its 1,048,576 bytes (`eval/budgets.json`). The next page needs a larger limit.
@@ -36,8 +36,11 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **Before step 3, both open cards must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost. The test of the other card is red until it is answered.
 
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
-2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: PR_LINK. Red there until step 3, and why:
-   PR_REDS
+2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
+   - `verify`, on both systems: the suites (`gauntlet-machine-report` waits for the signatures, `megaSweepWorkflow` for his first card) and the gauntlet (G2 and G8, the signatures). **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
+   - `cross-platform ordering (G2)` does not run until `verify` is green, and `ordering snapshot provenance` says that the approval is not of these bytes: both the signatures.
+   - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his second card). After that it is red because the committed descriptor is stale, until step 6.
+   - `plan-lints` must be green, and is.
    Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
    Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
 3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. **Who signs is Jesse's to decide, because the documents disagree:** `docs/governance/probe-baseline-review.md` ("Who can sign") asks for a second person who did not write the change; this plan says that he signs; and he signed the last release himself, on 2026-08-29. The baselines are regenerated here once, after the last page changes. Then:
@@ -310,3 +313,35 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 **The outside audit's prompt** is `OUTSIDE-AUDIT-PROMPT-release-a.md`.
 
 **Next step:** Item 6's critic on J16, then the final sweep by two fresh critics. Items 3 and 6 stay open for Jesse's two cards alone; what he answers is built and goes back to its critic.
+
+### 2026-12-30 05:45 Eastern: final sweep round 1, its fixes, and the draft pull request
+
+**Sweep round 1** on 45d35fb, two fresh Opus critics. **NOT PASS**, both. No blocker, no wrong passage, no regression, no security fault.
+- Coverage, consistency, top-tier result (`ae1d7c92549ffab2b`): coverage 7, consistency 9, top-tier 7. `reviews/sweep-round1-coverage.md`.
+- Regression and security (`a6d11e8786bfe89d3`): plan 7, intent 10, correctness 9, security 10, evidence 7, strength 9. `reviews/sweep-round1-regression.md`.
+- Item 6, round 4 (`aaf042d368c4e5cbc`): what is built passes, open only for F1. `reviews/item6-round4.md`.
+
+| Id | Severity | What | Outcome |
+|---|---|---|---|
+| SA1 | major | Natural near wordings of four pages still showed the reported harm, and the size of the gap was told to nobody | **Fixed.** 29 searches added, five refused with reasons in `harm-candidates.yaml`. The ungrammatical ones are refused as a class: nobody types them, and each costs four to seven rows of a table near its limit. Totals in the changelog, `CONSUMERS.md`, the audit prompt, the pull request. The crisis ones went to the P02 thread |
+| SA2, SB2 | major, minor | No step opened the pull request; CI had never run | **Fixed.** Draft pull request 83, with the ten closest rows; release step 2 |
+| SA3 | minor | Acts 16:19 and Job 11:20 on `crisis-w-hopeless` neither shown nor left off | **Fixed** in the declaration, and sent to P02 |
+| SA4, SB4 | minor | Old wording in the gauntlet report's document and the descriptor form | **Fixed**, but for the title of a test in `spellingIndex.test.ts` ("schema is v9"), an existing test, which waits for Jesse's yes to touch tests |
+| SA5, SA6, SA7, J17, J18 | minor | Audit prompt, release steps, the list of what waits on Jesse | **Fixed.** The smoke test's command was run on the built database: `SMOKE PASS` |
+| SB1 | major | The changed-results report was made with an outline (`/tmp/p6.txt`) in place of the audit set | **Fixed.** A correction to the entries above that cite it: made again with `evidence/queries-all.txt` (1,160 lines): 1,741 searches, 510 changed, exactly the registered ones. The report now names its file and its line count |
+| SB3 | minor | A page's stated reason could be removed with nothing red | **Fixed** in `plan-lints.mjs`, both directions, with tests |
+| SB5 | minor | No test for a one-verse `stay` inside a longer bar | **Fixed**; it fails when the guard is weakened as the critic did |
+
+**The added searches** were read by the theological critic (`a881c6dc9c1c6188e`), ninth and tenth readings: PASS. Its four minors are taken, one of them a passage: **Romans 6:1-2** on `i-keep-sinning`, after Romans 8:1-4 (Torrey, Grace, "Not to be abused"), the plain no to anyone who asks whether to go on in sin. It asked for one more correction, in the reason of two refusals, and that is made.
+
+**The final data:** 96 pages, 498 searches, 150 negatives, 4,567 rows. Database sha256 `bd799862…`, layer `181157a2…`. Release check exit 0. Takeover test: 13,446 other searches, 0 changed, 165 key and family pairs, 0 barred verses shown. 184 candidates measured: 129 admitted, 38 not, 17 to P02. Baselines regenerated.
+
+**Every suite at the data commit and its documents (branch tip when the pull request was opened):** engine 199, artifact-client 10, conformance 9, pipeline 540, eval 908 passed and 1 failed, sweep 168 passed and 1 failed, workbench 807 passed and 1 skipped. Type check exit 0. The two failures are the known ones: `gauntlet-machine-report` (signatures) and `megaSweepWorkflow` (F1).
+
+**CI on the pull request, first run:** `plan-lints` green; `battery` red at the Torrey fetch, which got every other source; `verify` still running at this entry. A red suite used to skip every later step, so the comparison of Windows with Linux could not run before the signatures. Two steps of `gauntlet.yml` now run after a red one (`!cancelled()`); the job stays red.
+
+**From the P02 thread** (its commit f4c12f2, a later set, nothing for this release): it takes Isaiah 54:4-6 on j1 and j3 and Luke 15:20-24 on g1 and the two word pages, keeps Leviticus 22:13 last on divorce, keeps Luke 10:19-20 and names it to Jesse. One stale note in what is frozen: on `worthless` the note on 2 Samuel 6:21-22 says "row 25", which is another verse now. A note, not a wrong row
+
+**Not taken:** a length limit for searches, `permissions: contents: read` in `gauntlet.yml`, and the release check inside `release.yml`: suggestions outside the plan, kept for a later release.
+
+**Next step:** sweep round 2, the same two critics, on one commit.

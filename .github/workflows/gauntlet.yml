@@ -122,9 +122,16 @@ jobs:
         # already compared observed orderings against the committed snapshot),
         # and this OS produces the exact committed bytes — the next step
         # fails on any drift.
+        #
+        # This step and the next run after a red step too. Before the baselines
+        # are signed the suites and the gauntlet are red by design, and a
+        # platform difference found only after signing would cost a second
+        # signature. The job stays red either way.
+        if: ${{ !cancelled() }}
         run: npm run gauntlet -- --update-ordering-snapshot
 
       - name: Committed ordering snapshot matches this OS byte-for-byte
+        if: ${{ !cancelled() }}
         run: git diff --exit-code -- eval/baselines/ordering.snapshot.json
 
       - name: Upload ordering snapshot
