@@ -58,9 +58,10 @@ export const WORDS = {
         'Genesis 47:13', 'Deuteronomy 25:18', 'Judges 4:21', 'Judges 8:4', 'Judges 8:5', '1 Samuel 14:28', '1 Samuel 14:31', '1 Samuel 30:10', '1 Samuel 30:21',
         '2 Samuel 16:2', '2 Samuel 21:15', 'Psalms 107:5', 'Isaiah 29:8', 'Isaiah 44:12', 'Isaiah 51:20', 'Lamentations 2:19', 'Amos 8:13', 'Jonah 4:8', 'Matthew 15:32', 'Mark 8:3',
       ],
+      'a nation pictured as a sick and beaten body': ['Isaiah 1:5'],
       'the body failing in sickness': ['Psalms 6:2', 'Psalms 38:8', 'Isaiah 10:18', 'Daniel 8:27'],
       'the heart failing from shock, dread or grief, which is not giving up': [
-        'Genesis 45:26', 'Job 23:16', 'Isaiah 1:5', 'Jeremiah 4:31', 'Jeremiah 8:18', 'Lamentations 1:13', 'Lamentations 1:22', 'Lamentations 5:17', 'Ezekiel 21:7', 'Ezekiel 31:15', 'Luke 21:26',
+        'Genesis 45:26', 'Job 23:16', 'Jeremiah 4:31', 'Jeremiah 8:18', 'Lamentations 1:13', 'Lamentations 1:22', 'Lamentations 5:17', 'Ezekiel 21:7', 'Ezekiel 31:15', 'Luke 21:26',
       ],
       'longing for God': ['Psalms 84:2', 'Psalms 119:81'],
       'love': ['Song of Solomon 2:5', 'Song of Solomon 5:8'],

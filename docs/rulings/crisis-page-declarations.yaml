@@ -39,7 +39,7 @@ pages:
     replacesTheme: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
     notAQuotation:
       i am a burden: In Job 7:20 Job asks God why he has become a burden to himself. The person typing it means a burden to others, and Job 7:20 is barred for these searches.
-      kill me: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. Nobody types these words to find one of the twenty-seven.
+      kill me: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. (After Moses asks, God answers in Numbers 11:16-17 by sharing his load; page A already shows an answer of that kind, in 1 Kings 19:4-7.) Nobody types these words to find one of the twenty-seven.
       let me die: Israel says it content, having seen Joseph alive (Genesis 46:30); Balaam wishes to die as the righteous do (Numbers 23:10); Samson says it as he pulls the house down (Judges 16:30, barred for these searches). The person typing it asks for their own death.
     negatives:
       - { query: lay down my life, mustLead: "John 13:37" }
@@ -212,7 +212,7 @@ pages:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
   K1:
     themes: [freedom-from-bondage]
-    replacesTheme: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+    replacesTheme: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
     negatives:
       - { query: it is for freedom that christ has set us free, mustLead: "Galatians 5:1" }
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
@@ -224,7 +224,7 @@ pages:
   K3:
     themes: [relapse-and-restoration, freedom-from-bondage]
     asSentence:
-      relapse: "No verse prints the word. \"Backsliding\" in this text is a nation turning away from God, and the dog that returns to its vomit is an insult; neither names this."
+      relapse: "No verse prints the word. \"Backsliding\" in this text is turning away from God, mostly of a nation, and the dog that returns to its vomit is an insult; neither names this."
     replacesTheme: The page is all of this theme's own passages in the approved order, with Hebrews 4:15-16, Romans 7:24-25 and Lamentations 3:21-23 added. The theme's page also lets chance word matches stand below them.
     collisions: No verse holds "relapse" in any form, so no word search is lost.
     negatives:
@@ -386,7 +386,7 @@ pages:
     stay:
       Job 13:15: It prints "no hope", of a man who still argues his case before God. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     themes: [do-not-lose-heart, hope-in-despair]
-    collisions: No verse prints "hopeless". Every verse that says hope is gone, or that names despair, is shown.
+    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, and every verse that says someone despairs, is shown or left off with its reason. Verses that say hope perishes (Job 8:13, Proverbs 11:7) or is plucked up or destroyed (Job 19:10, 14:19) use other words.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-giving-up:
@@ -423,13 +423,13 @@ pages:
       Malachi 2:13-16: It prints the word, inside the rebuke of husbands who broke faith with their wives. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
       Leviticus 21:7: It prints the word, in a rule for the priests of Israel. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
       Deuteronomy 24:2: It stands inside Deuteronomy 24:1-4, the law that prints the word, which is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-    collisions: Every verse that holds the word is shown, and every verse that says a wife is put away or cast off.
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
     negatives:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
   W-divorce:
     stay:
       Matthew 1:19: It stands inside Matthew 1:19-20, which prints "put her away" of Joseph and Mary, and the angel who tells him not to fear. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-    collisions: Every verse that holds the word is shown, and every verse that says a wife is put away or cast off.
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
     negatives:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
   W-grief:
@@ -446,7 +446,7 @@ pages:
       - { query: do not grieve the holy spirit, mustLead: "Ephesians 4:30" }
   W-addiction:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
     collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows, and the two that say enslaved or given to wine (Titus 2:3, 1:7).
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
@@ -456,7 +456,7 @@ pages:
       Judges 20:5: It prints the word, of the crime for which Israel calls Gibeah to account. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
       Isaiah 13:16: It prints the word, in the oracle against Babylon. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     replacesTheme: The page opens with this theme's own passages, without the three the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added. Psalm 10:17-18, one of the theme's own, closes the page.
-    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown.
+    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 tells of the same act in other words and is not.
     negatives:
       - { query: you have ravished my heart, mustLead: "Song of Solomon 4:9" }
   W-miscarriage:
@@ -480,31 +480,31 @@ pages:
 
   W-alcoholism:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
-    collisions: No verse prints the word. Every verse that names drunkenness as a habit, or says given, addicted or enslaved to wine, is shown.
+    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+    collisions: No verse prints the word. Every verse that says drunkenness, or given, addicted or enslaved to wine, is shown or left off with its reason.
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
   W-depression:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, which are this theme's own in the approved order.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
     collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart or a spirit overwhelmed is shown.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-depressed:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, which are this theme's own in the approved order.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
     collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart or a spirit overwhelmed is shown.
     negatives:
       - { query: hope in god, mustLead: "Psalms 43:5" }
   W-suicide:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, which are this theme's own in the approved order.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
     collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
     negatives:
       - { query: lay down my life, mustLead: "John 13:37" }
   W-suicidal:
     themes: [hope-in-despair]
-    replacesTheme: The page opens with the passages of page A, which are this theme's own in the approved order.
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
     collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
     negatives:
       - { query: lay down my life, mustLead: "John 13:37" }

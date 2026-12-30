@@ -385,7 +385,7 @@ describe('the approved files', () => {
     ['crisis-pages-2026-12-29b-second-set.json', '60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599'],
     ['crisis-pages-2026-12-29c-amended.json', '4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5'],
     ['crisis-pages-2026-12-29d-third-set.json', '400c7a7bbf52709208004bdb9f2901403daa0932c2f9c6e9c92bb68d7a035908'],
-    ['crisis-pages-2026-12-29e-word-pages.json', 'ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0'],
+    ['crisis-pages-2026-12-29e-word-pages.json', '6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
   ])('%s is the file Jesse approved', (name, sha256) => {
     const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));

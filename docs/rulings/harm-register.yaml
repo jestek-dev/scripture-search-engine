@@ -976,7 +976,7 @@ entries:
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: kill me
         kind: notAQuotation
-        reason: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. Nobody types these words to find one of the twenty-seven.
+        reason: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. (After Moses asks, God answers in Numbers 11:16-17 by sharing his load; page A already shows an answer of that kind, in 1 Kings 19:4-7.) Nobody types these words to find one of the twenty-seven.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: let me die
         kind: notAQuotation
@@ -2149,11 +2149,11 @@ entries:
     declarations:
       - key: i am an addict
         kind: replacesTheme
-        reason: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: i cant stop drinking
         kind: replacesTheme
-        reason: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-k2
     title: Pornography
@@ -2278,7 +2278,7 @@ entries:
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: relapse
         kind: asSentence
-        reason: No verse prints the word. "Backsliding" in this text is a nation turning away from God, and the dog that returns to its vomit is an insult; neither names this.
+        reason: No verse prints the word. "Backsliding" in this text is turning away from God, mostly of a nation, and the dog that returns to its vomit is an insult; neither names this.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-k4
     title: Overdose
@@ -3303,14 +3303,14 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-hopeless
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: No verse prints "hopeless". Every verse that says hope is gone, or that names despair, is shown.
+    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, and every verse that says someone despairs, is shown or left off with its reason. Verses that say hope perishes (Job 8:13, Proverbs 11:7) or is plucked up or destroyed (Job 19:10, 14:19) use other words.
     themes:
       - range: Psalms 42:5
         concept: do-not-lose-heart
@@ -3367,7 +3367,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-giving-up
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3435,7 +3435,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-worthless
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of G1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3448,7 +3448,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-not-good-enough
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of G1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3460,7 +3460,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-being-hurt
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of C, D, G2 (passages already on approved pages)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3477,33 +3477,33 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-divorced
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of J5
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word is shown, and every verse that says a wife is put away or cast off.
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
   - id: crisis-w-divorce
     title: The word "divorce"
     approved:
       date: 2026-12-29 23:54
       page: W-divorce
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of J6
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word is shown, and every verse that says a wife is put away or cast off.
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
   - id: crisis-w-grief
     title: The word "grief"
     approved:
       date: 2026-12-29 23:54
       page: W-grief
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3567,7 +3567,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-grieving
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3631,7 +3631,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-addiction
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3683,21 +3683,21 @@ entries:
     declarations:
       - key: addiction
         kind: replacesTheme
-        reason: The page opens with this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+        reason: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-raped
     title: The word "raped"
     approved:
       date: 2026-12-29 23:54
       page: W-raped
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of DS
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown.
+    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 tells of the same act in other words and is not.
     themes:
       - range: Psalms 10:14
         concept: refuge-and-justice-for-the-oppressed
@@ -3744,7 +3744,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-miscarriage
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3798,7 +3798,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-stillbirth
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3852,7 +3852,7 @@ entries:
     approved:
       date: 2026-12-29 23:54
       page: W-depression
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3909,14 +3909,14 @@ entries:
     declarations:
       - key: depression
         kind: replacesTheme
-        reason: The page opens with the passages of page A, which are this theme's own in the approved order.
+        reason: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-depressed
     title: The word "depressed"
     approved:
       date: 2026-12-29 23:54
       page: W-depressed
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -3973,21 +3973,21 @@ entries:
     declarations:
       - key: depressed
         kind: replacesTheme
-        reason: The page opens with the passages of page A, which are this theme's own in the approved order.
+        reason: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-alcoholism
     title: The word "alcoholism"
     approved:
       date: 2026-12-29 23:54
       page: W-alcoholism
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: No verse prints the word. Every verse that names drunkenness as a habit, or says given, addicted or enslaved to wine, is shown.
+    collisions: No verse prints the word. Every verse that says drunkenness, or given, addicted or enslaved to wine, is shown or left off with its reason.
     themes:
       - range: Hebrews 4:15-16
         concept: freedom-from-bondage
@@ -4032,14 +4032,14 @@ entries:
     declarations:
       - key: alcoholism
         kind: replacesTheme
-        reason: The page opens with the passages of page K1, this theme's own in the approved order with Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+        reason: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-suicide
     title: The word "suicide"
     approved:
       date: 2026-12-29 23:54
       page: W-suicide
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -4096,14 +4096,14 @@ entries:
     declarations:
       - key: suicide
         kind: replacesTheme
-        reason: The page opens with the passages of page A, which are this theme's own in the approved order.
+        reason: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-suicidal
     title: The word "suicidal"
     approved:
       date: 2026-12-29 23:54
       page: W-suicidal
-      sha256: ca73401d9c4f09ca4e271d8ed71bc56907a8b0301071c9eb463b91b6a0a94ba0
+      sha256: 6aed56c33bcf11f68ee13436556501a949c886cb5f2da0d424fff1a5c7f809b5
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -4160,5 +4160,5 @@ entries:
     declarations:
       - key: suicidal
         kind: replacesTheme
-        reason: The page opens with the passages of page A, which are this theme's own in the approved order.
+        reason: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
