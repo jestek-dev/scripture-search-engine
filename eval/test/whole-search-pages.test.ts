@@ -62,6 +62,10 @@ function writePage(db: DatabaseSync, key: string, mode: 'only' | 'lead', answers
 beforeAll(async () => {
   directory = mkdtempSync(join(tmpdir(), 'scripture-pages-'));
   hymnsPath = buildFixtureDatabase(join(directory, 'hymns.db')).path;
+  // The repository's own pages are left out, so that the pages here are the only ones.
+  const hymns = new DatabaseSync(hymnsPath);
+  hymns.exec("DELETE FROM curated_aliases WHERE kind <> 'hymn'");
+  hymns.close();
   pagesPath = join(directory, 'pages.db');
   copyFileSync(hymnsPath, pagesPath);
   const db = new DatabaseSync(pagesPath);
@@ -85,7 +89,8 @@ beforeAll(async () => {
   ], [
     ['Acts 4:11', { locator: 'worthless' }],
     ['Psalms 34:18', { theme_concept: 'god-of-all-comfort' }],
-    ['Psalms 119:36-37', { locator: 'worthless' }],
+    ['Psalms 119:36-37', { locator: 'worthless', similar_words: 'gain' }],
+    ['Psalms 22:6', { similar_words: 'despised, scorned' }],
   ]);
   writePage(db, NUMBER, 'only', [['Psalms 34:18', maintainer()]]);
   // Two themes named on one page, and the first passage held by both of them.
@@ -201,7 +206,8 @@ describe("a word's page", () => {
   it('shows the chosen passages, then what follows, in the order it states', async () => {
     const outcome = await search(WORD);
     expect(order(outcome.results)).toEqual([
-      ['Psalms 139:13-14', 6], ['Romans 12:19-21', 5], ['Luke 12:6-7', 4], ['Acts 4:11', 3], ['Psalms 34:18', 2], ['Psalms 119:36-37', 1],
+      ['Psalms 139:13-14', 7], ['Romans 12:19-21', 6], ['Luke 12:6-7', 5], ['Acts 4:11', 4], ['Psalms 34:18', 3], ['Psalms 119:36-37', 2],
+      ['Psalms 22:6', 1],
     ]);
     expect(outcome).not.toHaveProperty('corrections');
     const follows = outcome.results.slice(3);
@@ -209,7 +215,10 @@ describe("a word's page", () => {
     expect(said(follows[1]!)).toEqual([['Theme: God of all comfort', 20, expect.any(String)]]);
     expect(said(follows[2]!)).toEqual([['Shared word: worthless', 10, null]]);
     // The verse shown only so that the other is read rightly claims nothing.
-    expect(follows[2]!.verses!.map((verse) => [verse.reference, verse.reasons.length])).toEqual([['Psalms 119:36', 0], ['Psalms 119:37', 1]]);
+    expect(follows[2]!.verses!.map((verse) => [verse.reference, verse.reasons.length])).toEqual([['Psalms 119:36', 1], ['Psalms 119:37', 1]]);
+    // A synonym is never called shared: nobody typed it. Only the words the verse holds are named.
+    expect(follows[2]!.verses![0]!.reasons.map((reason) => reason.label)).toEqual(['Similar word: gain']);
+    expect(said(follows[3]!)).toEqual([['Similar word: despised', 10, null]]);
   });
 
   it('never shows a verse the page does not name, though the search alone would lead with it', async () => {

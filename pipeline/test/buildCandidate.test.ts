@@ -852,7 +852,7 @@ describe('isolated candidate builder', () => {
       sourceId: 'standard-curation', weight: 1, locator,
       page: {
         kind: 'answer', mode: 'lead', ordinal, warrant: 'anchor', warrantConcept: 'hope-in-god', warrantStartVerseId: start,
-        warrantEndVerseId: end, warrantSource: 'editorial', warrantLocator: 'Psalms 42:5', sameSubject: false, themeConcept: null, ...page,
+        warrantEndVerseId: end, warrantSource: 'editorial', warrantLocator: 'Psalms 42:5', sameSubject: false, themeConcept: null, similarWords: null, ...page,
       },
     });
     const [first, second] = database
@@ -862,7 +862,7 @@ describe('isolated candidate builder', () => {
       row(1, first!.s, first!.e, { sameSubject: true }),
       row(2, second!.s, second!.e, {}),
       row(1, 44004011, 44004011, {
-        kind: 'follow', themeConcept: null, warrant: null, warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: null, warrantLocator: null,
+        kind: 'follow', themeConcept: null, warrant: null, warrantConcept: null, warrantStartVerseId: null, warrantEndVerseId: null, warrantSource: null, warrantLocator: null, similarWords: 'despised',
       }, 'worthless'),
     ];
     database.prepare("UPDATE meta SET value = ? WHERE key = 'layer_fingerprint'").run(beforeAliases);

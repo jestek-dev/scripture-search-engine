@@ -317,7 +317,8 @@ CREATE INDEX idx_spelling_deletes_key ON spelling_deletes(delete_key);
  * one chosen passage of a whole-search page, in its place (ordinal) and with
  * its warrant: what admits the passage to that page (DOCTRINAL-BASIS 6.2c),
  * stored so that the result can say it and nothing has to derive it. 'follow'
- * is one word match a 'lead' page lets stand below its passages.
+ * is one word match a 'lead' page lets stand below its passages: locator lists the
+ * forms of the word it prints, similar_words the synonyms of it.
  * same_subject says that both readers confirmed the warranting theme's subject
  * is the search's; theme_concept is the theme the result names, and is set
  * only where the passage equals an anchor of that theme.
@@ -346,6 +347,7 @@ CREATE TABLE curated_aliases (
   warrant_locator TEXT,
   same_subject INTEGER NOT NULL DEFAULT 0 CHECK (same_subject IN (0, 1)),
   theme_concept TEXT REFERENCES concepts(id),
+  similar_words TEXT,
   CHECK (
     (concept_id IS NOT NULL AND start_verse_id IS NULL AND end_verse_id IS NULL) OR
     (concept_id IS NULL AND start_verse_id IS NOT NULL AND end_verse_id IS NOT NULL)
@@ -363,8 +365,11 @@ CREATE TABLE curated_aliases (
         warrant IS NULL AND warrant_concept IS NULL AND warrant_start_verse_id IS NULL AND
         warrant_end_verse_id IS NULL AND warrant_source IS NULL AND warrant_locator IS NULL AND
         same_subject = 0 AND
-        CASE kind WHEN 'follow' THEN theme_concept IS NOT NULL OR COALESCE(locator, '') <> '' ELSE theme_concept IS NULL END
-      WHEN warrant_source IS NULL OR warrant_locator IS NULL THEN 0
+        CASE kind WHEN 'follow'
+          THEN theme_concept IS NOT NULL OR COALESCE(locator, '') <> '' OR COALESCE(similar_words, '') <> ''
+          ELSE theme_concept IS NULL AND similar_words IS NULL
+        END
+      WHEN warrant_source IS NULL OR warrant_locator IS NULL OR similar_words IS NOT NULL THEN 0
       WHEN warrant IS 'anchor' THEN
         warrant_concept IS NOT NULL AND
         warrant_start_verse_id IS NOT NULL AND warrant_end_verse_id IS NOT NULL

@@ -1010,24 +1010,30 @@ export interface GroupingSpanInfo {
 function pageEvidence(
   alias: CuratedAliasRow,
   verse: ScriptureVerse,
-  held: ConceptAnchorRow | undefined,
+  anchor: ConceptAnchorRow | undefined,
 ): Evidence[] {
   const page = alias.page!;
   // Equal counts of two: the whole search is what was matched, so the anchor
   // speaks at its curated weight and no less.
-  const theme = held ? [conceptAnchorEvidence(held, 2, 2)] : [];
+  const theme = anchor ? [conceptAnchorEvidence(anchor, 2, 2)] : [];
   if (page.kind === 'answer') {
     const wider =
-      !held && page.sameSubject
+      !anchor && page.sameSubject
         ? sectionLabel(verse.bookName, page.warrantStartVerseId!, page.warrantEndVerseId!)
         : null;
     return [...theme, pageChoiceEvidence(alias, wider)];
   }
   const text = ` ${normalizedPhrase(verse.text)} `;
-  const forms = (alias.locator ?? '')
-    .split(', ')
-    .filter((form) => form !== '' && text.includes(` ${form} `));
-  return [...theme, ...(forms.length > 0 ? [pageWordEvidence(forms)] : [])];
+  const held = (listed: string | null): string[] =>
+    (listed ?? '').split(', ').filter((form) => form !== '' && text.includes(` ${form} `));
+  const own = held(alias.locator);
+  // The searched word itself says enough; a synonym speaks only where it stands alone.
+  const similar = own.length > 0 ? [] : held(page.similarWords);
+  return [
+    ...theme,
+    ...(own.length > 0 ? [pageWordEvidence('Shared', own)] : []),
+    ...(similar.length > 0 ? [pageWordEvidence('Similar', similar)] : []),
+  ];
 }
 
 /** On a page the theme is what a reader learns from; that somebody chose it comes second. */

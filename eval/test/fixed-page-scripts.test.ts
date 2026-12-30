@@ -15,7 +15,7 @@ const ROOT = new URL('../../', import.meta.url);
 const path = (name: string) => fileURLToPath(new URL(name, ROOT));
 const read = (name: string) => readFileSync(path(name), 'utf8');
 type Fields = Record<string, any>;
-let importer: { crisisEntries: (input: Fields) => Fields; merged: (files: Fields, entries: Fields) => Fields };
+let importer: { crisisEntries: (input: Fields) => Fields; merged: (files: Fields, entries: Fields, families?: Fields[]) => Fields };
 let measure: {
   overlap: (a: string, b: string) => boolean;
   nearWordings: (search: string) => string[];
@@ -35,11 +35,11 @@ describe('the import of the approved crisis pages', () => {
     ],
   };
   const declarations = (x: Fields = {}, y: Fields = { held: 'with the maintainer' }, more: Fields = {}) => ({
-    readers: ['one', 'two'], declarationAuthor: 'author', declarationReader: 'reader',
+    declarationAuthor: 'author', declarationReader: 'reader',
     pages: { X: { themes: ['seeking'], replacesTheme: 'why', notAQuotation: { lost: 'everyday word' }, pageAnswer: 'No.', collisions: 'none', ...x }, Y: y }, ...more,
   });
-  const run = (own: Fields = declarations(), approved: Fields = file) => importer.crisisEntries({
-    approved: Buffer.from(JSON.stringify(approved)), declarations: own,
+  const run = (own: Fields = declarations(), approved: Fields | Fields[] = file) => importer.crisisEntries({
+    approved: [approved].flat().map((each) => ({ bytes: Buffer.from(JSON.stringify(each)), readers: each['readers'] ?? ['one', 'two'] })), declarations: own,
     anchors: [{ concept: 'seeking', range: 'Luke 15:4-7' }],
     wordings: (search: string) => (search === 'i am lost' ? ['seeking'] : []),
     words: (search: string) => search.split(' '),
@@ -82,11 +82,45 @@ describe('the import of the approved crisis pages', () => {
     ['a note on a search of another page', () => run(declarations({ notAQuotation: { 'far off': 'x' } })), /not one of its searches/],
   ])('refuses %s', (_, act, message) => { expect(act).toThrow(message); });
 
+  it('puts a page approved again in the place of the one it names, with its own approval and readers', () => {
+    const again = { approved: '2026-01-02 23:27', readers: ['one', 'three'], pages: [{ ...file.pages[0], passages: ['Psalms 23:1-6', 'Luke 15:4-7'], supersedes: '2026-01-02 X' }] };
+    const { answers, records } = run(declarations(), [file, again]);
+    expect(answers).toHaveLength(1);
+    expect(answers[0].passages.map((each: Fields) => [each['range'], each['warrant'].maintainer.approved])).toEqual([['Psalms 23:1-6', '2026-01-02 23:27'], ['Luke 15:4-7', '2026-01-02 23:27']]);
+    expect(records[0]).toMatchObject({
+      approved: { date: '2026-01-02 23:27', page: 'X', sha256: createHash('sha256').update(JSON.stringify(again)).digest('hex') },
+      readers: ['one', 'three', 'author', 'reader'],
+    });
+    for (const supersedes of [undefined, '2026-01-01 X']) {
+      expect(() => run(declarations(), [file, { ...again, pages: [{ ...again.pages[0], supersedes }] }])).toThrow(/approved twice, and the later one does not name the earlier/);
+    }
+  });
+
+  it("writes a word's page with everything that follows, and asks the gate for all that fits on a page", () => {
+    const follows = [{ range: 'Luke 15:4-7', theme: 'seeking' }, ...Array.from({ length: 30 }, (_, index) => `Psalms 119:${index + 1}`)];
+    const word = {
+      approved: '2026-01-03', pages: [{
+        id: 'W', title: 'A word', searches: ['lost'], passages: ['Psalms 23:1-6', 'John 3:16'], families: ['f'], mode: 'lead', follows,
+        wordForms: ['lost'], synonyms: [{ form: 'astray', why: 's' }], notForms: { last: 'n' }, leftOff: { 'John 1:1': 'l' },
+      }],
+    };
+    const { answers: [answer], harm: [harm], records: [record] } = run({ ...declarations(), pages: { W: { asWord: { lost: 'a' }, quotes: { lost: { verse: 'John 3:16', why: 'q' } } } } }, word);
+    expect(answer).toMatchObject({
+      mode: 'lead', follow: follows, wordForms: ['lost'], synonyms: [{ form: 'astray', why: 's' }], notForms: { last: 'n' }, leftOff: { 'John 1:1': 'l' }, asWord: { lost: 'a' }, quotes: { lost: 'John 3:16' },
+    });
+    expect(harm.follows).toEqual(['Luke 15:4-7', ...follows.slice(1)]);
+    expect(harm.mustFollow).toEqual(harm.follows.slice(0, 23));
+    expect(record.themes).toEqual([{ range: 'Luke 15:4-7', concept: 'seeking', readers: ['author', 'reader'] }]);
+    expect(record.declarations.map((each: Fields) => [each['kind'], each['reason']])).toEqual([['asWord', 'a'], ['quotes', 'q']]);
+  });
+
   it('replaces only its own entries', () => {
     const files = importer.merged(
       { answers: { answers: [{ id: 'ours' }, { id: 'crisis-old' }] }, register: { note: 'n', harm: [{ id: 'ours' }, { id: 'crisis-old' }] }, records: { entries: [{ id: 'crisis-old' }, { id: 'ours' }] } },
       { answers: [{ id: 'crisis-x' }], harm: [{ id: 'crisis-x' }], records: [{ id: 'crisis-x' }] },
+      [{ id: 'f', barred: ['John 1:1'] }],
     );
+    expect(JSON.parse(files['register'])).toMatchObject({ note: 'n', families: [{ id: 'f', barred: ['John 1:1'] }] });
     const ids = (list: Fields[]) => list.map((each) => each['id']);
     expect(ids(parse(files['answers']).answers)).toEqual(['ours', 'crisis-x']);
     expect(ids(JSON.parse(files['register']).harm)).toEqual(['ours', 'crisis-x']);

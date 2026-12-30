@@ -678,7 +678,7 @@ export interface CuratedAliasRow {
  * What a whole-search page row adds to an alias row (0.15.0). An `answer` row is
  * a passage chosen for that exact search. A `follow` row stands below them on
  * the page of a word: a passage that holds the word (its `locator` says in what
- * form), or one of a theme's own passages (`themeConcept`).
+ * form) or a synonym of it (`similarWords`), or one of a theme's own passages (`themeConcept`).
  */
 export interface AliasPageRow {
   readonly kind: 'answer' | 'follow';
@@ -693,6 +693,8 @@ export interface AliasPageRow {
   readonly sameSubject: boolean;
   /** The theme whose reason the result also carries. */
   readonly themeConcept: string | null;
+  /** A follower: the synonyms of the searched word it holds, where it does not hold the word itself or besides it. */
+  readonly similarWords: string | null;
 }
 
 /** What the artifact's alias table holds: nothing, hymn rows only, or the page columns too. */
@@ -711,6 +713,7 @@ function mapAliasPage(row: Readonly<Record<string, unknown>>): AliasPageRow {
     warrantLocator: text('warrantLocator'),
     sameSubject: row['sameSubject'] === 1,
     themeConcept: text('themeConcept'),
+    similarWords: text('similarWords'),
   };
 }
 
@@ -1096,7 +1099,8 @@ export class ConceptRepository {
               a.warrant_start_verse_id AS warrantStartVerseId,
               a.warrant_end_verse_id AS warrantEndVerseId,
               a.warrant_locator AS warrantLocator,
-              a.same_subject AS sameSubject, a.theme_concept AS themeConcept`
+              a.same_subject AS sameSubject, a.theme_concept AS themeConcept,
+              a.similar_words AS similarWords`
                   : ''
               }
        FROM curated_aliases a

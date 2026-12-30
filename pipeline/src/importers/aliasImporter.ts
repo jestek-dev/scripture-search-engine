@@ -66,6 +66,8 @@ export interface AliasPageFields {
   /** Both readers confirmed that the warranting theme's subject is the search's. */
   readonly sameSubject: boolean;
   readonly themeConcept: string | null;
+  /** A follower of a word's page: the synonyms of the word it prints, as `locator` lists the word's own forms. */
+  readonly similarWords: string | null;
 }
 
 /** The one order rows are written, read and hashed in: key, kind, place, range. Never rowid. */
@@ -344,9 +346,11 @@ export interface AnswerEntrySource {
   readonly follow: readonly AnswerFollowSource[];
   /** A word's page: every form of the word, so that every verse holding one can be accounted for. */
   readonly wordForms: readonly AnswerWordForm[];
+  /** Other words that say very nearly the same thing, each with the reason; their verses are accounted for like the word's own. */
+  readonly synonyms: readonly Required<AnswerWordForm>[];
   /** Printed words that look like a form of the word and are another word, each with the reason. */
   readonly notForms: Readonly<Record<string, string>>;
-  /** Verses that hold the word and are not shown, each with the reason. */
+  /** Verses that hold the word (or, on an `only` page, the exact words of a search) and are not shown, each with the reason. */
   readonly leftOff: Readonly<Record<string, string>>;
   readonly oneWord: boolean;
   /** Declarations, by key: which themes a key replaces, or how it relates to a verse holding its words. */
@@ -355,13 +359,13 @@ export interface AnswerEntrySource {
   readonly notAQuotation: Readonly<Record<string, string>>;
   /** Why a key of two or more words is searched as a word (`giving up`) rather than said as a sentence. */
   readonly asWord: Readonly<Record<string, string>>;
-  /** Why a single word that verses hold is answered like a sentence, by its chosen passages alone. */
+  /** Why a single word is answered like a sentence, by its chosen passages alone: every one on an `only` page says so. */
   readonly asSentence: Readonly<Record<string, string>>;
 }
 
 const ANSWER_ENTRY_FIELDS = new Set([
   'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'wordForms', 'leftOff', 'replacesTheme', 'quotes', 'notAQuotation',
-  'asWord', 'asSentence', 'notForms',
+  'asWord', 'asSentence', 'notForms', 'synonyms',
 ]);
 
 function isPlainRecord(value: unknown): value is Record<string, unknown> {
@@ -417,6 +421,12 @@ export function parseAnswersFile(contents: string): {
       else if (isPlainRecord(each) && isText(each['form']) && isText(each['why']) && Object.keys(each).length === 2) {
         wordForms.push({ form: each['form'], why: each['why'] });
       } else errors.push(`${where}: wordForms must be a list of words, or {form, why}`);
+    }
+    const synonyms: Required<AnswerWordForm>[] = [];
+    for (const each of Array.isArray(raw['synonyms'] ?? []) ? (raw['synonyms'] ?? []) as unknown[] : [null]) {
+      if (isPlainRecord(each) && isText(each['form']) && isText(each['why']) && Object.keys(each).length === 2) {
+        synonyms.push({ form: each['form'], why: each['why'] });
+      } else errors.push(`${where}: synonyms must be a list of {form, why}`);
     }
     const follow: AnswerFollowSource[] = [];
     for (const each of Array.isArray(raw['follow'] ?? []) ? (raw['follow'] ?? []) as unknown[] : [null]) {
@@ -483,7 +493,7 @@ export function parseAnswersFile(contents: string): {
     if (!Array.isArray(raw['passages']) || raw['passages'].length === 0) errors.push(`${where}: has no passages`);
     if (errors.length > before) continue;
     entries.push({
-      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms,
+      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms, synonyms,
       leftOff: leftOff as Record<string, string>, notForms: notForms as Record<string, string>, oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation, asWord, asSentence,
     });
   }
@@ -624,6 +634,7 @@ function versesOf(range: Range, present: ReadonlySet<number>, lastVerse: Readonl
 export interface WordPageCount {
   readonly id: string;
   readonly forms: readonly string[];
+  readonly synonyms: readonly string[];
   /** Words set aside as other words, each with the number of verses that hold it. */
   readonly notForms: Readonly<Record<string, number>>;
   readonly holding: number;
@@ -697,24 +708,37 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
 
     // A word's page: every verse that holds the word is shown, or left off for a stated reason.
     const forms = entry.wordForms.map((each) => normalizedPhrase(each.form));
+    const synonyms = entry.synonyms.map((each) => normalizedPhrase(each.form));
+    const printed = [...forms, ...synonyms];
     const holds = (form: string): boolean => spoken.some((verse) => verse.words.includes(` ${form} `));
-    const holding = spoken.filter((verse) => forms.some((form) => verse.words.includes(` ${form} `)));
-    const formsIn = (span: Range): string[] => forms.filter((form) =>
+    const holding = spoken.filter((verse) => printed.some((form) => verse.words.includes(` ${form} `)));
+    const printedIn = (span: Range, some: readonly string[]): string[] => some.filter((form) =>
       holding.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end && verse.words.includes(` ${form} `)));
     if (entry.mode === 'only') {
-      if (entry.follow.length + forms.length + Object.keys(entry.leftOff).length + Object.keys(entry.notForms).length > 0) bad('an "only" page has nothing that follows');
+      if (entry.follow.length + printed.length + Object.keys(entry.notForms).length > 0) bad('an "only" page has nothing that follows');
       if (Object.keys(entry.asWord).length > 0) bad('asWord is for a "lead" page');
-      // The rule for a word is that its verses follow; a word that departs from it says why.
+      // The rule for a word is that the verses holding it, or a very similar one, follow; a word that departs from it says why.
       for (const key of entry.keys) {
         const word = normalizedPhrase(key);
-        const departs = !word.includes(' ') && vocabulary.some((other) => sameWord(word, other));
-        if (departs && entry.asSentence[key] === undefined) bad(`key "${key}" is a word that verses hold; asSentence must say why they do not follow`);
-        if (!departs && entry.asSentence[key] !== undefined) bad(`asSentence names "${key}", which is not a single word that verses hold`);
+        if (!word.includes(' ') && entry.asSentence[key] === undefined) {
+          const held = vocabulary.some((other) => sameWord(word, other));
+          bad(`key "${key}" is a word that ${held ? 'verses hold; asSentence must say why they do not follow' : 'no verse holds; asSentence must say why none with a very similar word follows'}`);
+        }
+        if (word.includes(' ') && entry.asSentence[key] !== undefined) bad(`asSentence names "${key}", which is not a single word`);
+      }
+      // What a page leaves out of the verses that print a search's own words, it says verse by verse.
+      const typed = entry.keys.map(normalizedPhrase).filter((key) => key !== '');
+      for (const ref of Object.keys(entry.leftOff)) {
+        const span = read(ref);
+        if (span === null) continue;
+        if (span.start !== span.end) bad(`leftOff names ${ref}; each verse is left off by itself, for its own reason`);
+        if (!spoken.some((verse) => verse.verseId === span.start && typed.some((key) => verse.words.includes(` ${key} `)))) bad(`leftOff names ${ref}, which prints none of the page's searches`);
+        if (spans.some((shown) => shown !== null && overlaps(shown, span))) bad(`leftOff names ${ref}, which the page shows`);
       }
     } else {
       if (Object.keys(entry.asSentence).length > 0) bad('asSentence is for an "only" page');
       if (forms.length === 0) bad('a "lead" page must give the wordForms its verses are found by');
-      if (forms.includes('') || new Set(forms).size !== forms.length) bad('a word form is empty or given twice');
+      if (printed.includes('') || new Set(printed).size !== printed.length) bad('a word form or synonym is empty or given twice');
       const keys = entry.keys.map(normalizedPhrase);
       for (const [index, key] of keys.entries()) {
         // A sentence shows its chosen passages alone, so only a word may have a page like this.
@@ -723,8 +747,9 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         if (key.includes(' ') && asWord === undefined) bad(`key "${entry.keys[index]}" is more than one word; asWord must say why it is searched as a word and not said as a sentence`);
         if (!key.includes(' ') && asWord !== undefined) bad(`asWord names "${entry.keys[index]}", which is one word`);
       }
+      for (const synonym of synonyms) if (!holds(synonym)) bad(`no verse holds the synonym "${synonym}"`);
       const significant = (text: string): string[] => text.split(' ').filter((word) => significantWords(word).length > 0);
-      for (const [index, form] of forms.entries()) {
+      for (const [index, form] of printed.entries()) {
         // Every word of the form is one of a key's, and none of that key's is missing: `enough` is not `not good enough`.
         const own = significant(form);
         const covers = (some: readonly string[], others: readonly string[]): boolean =>
@@ -732,25 +757,29 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         // A form with fewer words than the key says why too: `giving` alone is not `giving up`.
         const related = keys.includes(form) || keys.some((key) =>
           form.split(' ').length >= key.split(' ').length && covers(own, significant(key)) && covers(significant(key), own));
+        if (index >= forms.length) {
+          if (related) bad(`synonym "${form}" is plainly the key's own word; list it in wordForms`);
+          continue;
+        }
         if (!keys.includes(form) && !holds(form)) bad(`no verse holds the word form "${form}"`);
         if (!related && entry.wordForms[index]!.why === undefined) bad(`word form "${form}" is not plainly the key's own word; give it as {form, why}`);
         if (related && entry.wordForms[index]!.why !== undefined) bad(`word form "${form}" is plainly the key's own word and needs no why`);
       }
       // A form nobody listed is a verse nobody accounted for.
-      const alike = new Map([...new Set(forms.join(' ').split(' '))].map((word) =>
+      const alike = new Map([...new Set(printed.join(' ').split(' '))].map((word) =>
         [word, new Set(vocabulary.filter((other) => sameWord(word, other)))]));
       const others = new Map(Object.keys(entry.notForms).map((word) => [normalizedPhrase(word), new Set<number>()]));
       for (const { verseId, words } of spoken) {
-        const printed = words.trim().split(' ');
-        for (const form of forms) {
+        const text = words.trim().split(' ');
+        for (const form of printed) {
           const parts = form.split(' ');
-          for (let from = 0; from + parts.length <= printed.length; from += 1) {
-            if (!parts.every((part, offset) => alike.get(part)!.has(printed[from + offset]!))) continue;
-            const found = printed.slice(from, from + parts.length).join(' ');
-            if (forms.includes(found)) continue;
+          for (let from = 0; from + parts.length <= text.length; from += 1) {
+            if (!parts.every((part, offset) => alike.get(part)!.has(text[from + offset]!))) continue;
+            const found = text.slice(from, from + parts.length).join(' ');
+            if (printed.includes(found)) continue;
             if (others.has(found)) others.get(found)!.add(verseId);
-            else if (!forms.some((each) => words.includes(` ${each} `))) {
-              bad(`verse ${verseId} holds "${found}", a form of "${form}" that wordForms does not list; list it, or give it in notForms with why it is another word`);
+            else if (!printed.some((each) => words.includes(` ${each} `))) {
+              bad(`verse ${verseId} holds "${found}", a form of "${form}" that ${forms.includes(form) ? 'wordForms does' : 'synonyms do'} not list; list it, or give it in notForms with why it is another word`);
             }
           }
         }
@@ -760,14 +789,14 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       for (const { ref, span } of left) {
         if (span === null) continue;
         if (span.start !== span.end) bad(`leftOff names ${ref}; each verse is left off by itself, for its own reason`);
-        if (formsIn(span).length === 0) bad(`leftOff names ${ref}, which does not hold the word`);
+        if (printedIn(span, printed).length === 0) bad(`leftOff names ${ref}, which does not hold the word`);
         if ([...spans, ...follows].some((shown) => shown !== null && overlaps(shown, span))) bad(`leftOff names ${ref}, which the page shows`);
       }
       const accounted = [...spans, ...follows, ...left.map((each) => each.span)];
       const inside = (group: readonly (Range | null)[]): number => holding.filter(({ verseId }) =>
         group.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
       wordPages.push({
-        id: entry.id, forms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
+        id: entry.id, forms, synonyms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
       });
       for (const { verseId } of holding) {
         if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {
@@ -777,7 +806,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       for (const [index, { range, theme }] of entry.follow.entries()) {
         const span = follows[index]!;
         if (theme !== undefined && !holdsTheme(theme, span)) bad(`${range} follows for theme '${theme}', which holds no base anchor equal to it`);
-        if (theme === undefined && span !== null && formsIn(span).length === 0) bad(`${range} follows, but does not hold the word and names no theme`);
+        if (theme === undefined && span !== null && printedIn(span, printed).length === 0) bad(`${range} follows, but holds neither the word nor a synonym and names no theme`);
       }
     }
 
@@ -873,7 +902,8 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       });
 
       // A search that is a verse's own words belongs to that verse, unless the entry says how it does not.
-      const holders = words.length < 2 ? [] : spoken.filter((verse) => verse.words.includes(` ${normalizedRaw} `));
+      // A word's page has accounted for every verse that prints its key already.
+      const holders = words.length < 2 || entry.mode === 'lead' ? [] : spoken.filter((verse) => verse.words.includes(` ${normalizedRaw} `));
       const quoted = entry.quotes[key];
       const denied = entry.notAQuotation[key];
       if (quoted !== undefined && denied !== undefined) bad(`key "${key}" declares both quotes and notAQuotation`);
@@ -885,8 +915,18 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         if (span === null || !holders.some((verse) => verse.verseId >= span.start && verse.verseId <= span.end)) {
           bad(`key "${key}" does not quote ${quoted}`);
         } else {
-          if (!spans[0] || !within(span, spans[0])) bad(`key "${key}" quotes ${quoted}, which the first passage does not contain`);
+          if (!spans.some((shown) => shown !== null && within(span, shown))) bad(`key "${key}" quotes ${quoted}, which no passage of the page contains`);
           if (barred.some((bar) => overlaps(bar, span))) bad(`key "${key}" quotes ${quoted}, which is barred for it`);
+        }
+      }
+
+      // The person who types a verse's words is shown it, or the page says why not. `notAQuotation` speaks for all of them.
+      if (entry.mode === 'only' && denied === undefined && words.length > 1) {
+        const accounted = [...spans, ...Object.keys(entry.leftOff).map(parseAnchorRef)];
+        for (const { verseId } of holders) {
+          if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {
+            bad(`verse ${verseId} prints the words of "${key}", but is neither on the page nor in leftOff`);
+          }
         }
       }
 
@@ -907,17 +947,18 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
           ...base, startVerseId: spans[index]?.start ?? null, endVerseId: spans[index]?.end ?? null,
           page: {
             kind: 'answer', mode: entry.mode, ordinal: index + 1, ...page[index]!,
-            sameSubject: passage.sameSubject === true, themeConcept: passage.theme ?? null,
+            sameSubject: passage.sameSubject === true, themeConcept: passage.theme ?? null, similarWords: null,
           },
         });
       }
       for (const [index, span] of follows.entries()) {
         rows.push({
           ...base, startVerseId: span?.start ?? null, endVerseId: span?.end ?? null,
-          locator: span === null ? '' : formsIn(span).join(', '),
+          locator: span === null ? '' : printedIn(span, forms).join(', '),
           page: {
             kind: 'follow', mode: entry.mode, ordinal: index + 1, warrant: null, warrantConcept: null, warrantStartVerseId: null,
             warrantEndVerseId: null, warrantSource: null, warrantLocator: null, sameSubject: false, themeConcept: entry.follow[index]!.theme ?? null,
+            similarWords: span === null ? null : printedIn(span, synonyms).join(', ') || null,
           },
         });
       }

@@ -14,7 +14,7 @@ describe('parseAnswersFile', () => {
   it('reads a page and fills in what it leaves out', () => {
     expect(parse([page])).toEqual({
       sourceId: 'standard-curation', errors: [],
-      entries: [{ ...page, follow: [], wordForms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {}, asWord: {}, asSentence: {}, notForms: {} }],
+      entries: [{ ...page, follow: [], wordForms: [], synonyms: [], leftOff: {}, oneWord: false, replacesTheme: {}, quotes: {}, notAQuotation: {}, asWord: {}, asSentence: {}, notForms: {} }],
     });
     const full = {
       ...page, id: 'full', mode: 'lead', keys: ['word'], oneWord: true, follow: ['Acts 4:11', { range: 'Isaiah 25:8', theme: 'grief' }], wordForms: ['word', 'words'], leftOff: { 'Job 3:11': 'why' },

@@ -29,6 +29,9 @@ const TEXT: Record<string, string> = {
   'Acts 4:11': 'the stone they called hopeless',
   'Romans 12:12': 'no hopelessness here',
   'Isaiah 41:29': 'hopeless works, and hopelessness',
+  'Luke 15:20': 'his father ran to meet him',
+  'Luke 6:45': 'another who ran to meet him',
+  'Luke 6:46': 'the lost, abandoned',
 };
 /** A corpus of whole chapters, each verse saying where it stands unless TEXT gives its words. */
 const verses = [
@@ -87,6 +90,11 @@ const phrase = (change: object = {}) => lead({
   id: 'phrase-page', oneWord: undefined, keys: ['being wicked'], replacesTheme: undefined, asWord: { 'being wicked': 'the name of a state' },
   follow: ['Psalms 139:19'], wordForms: ['being wicked', { form: 'wicked', why: 'the state itself' }], leftOff: {}, ...change,
 });
+/** A search that two verses print: the page holds one and says why the other is left off. */
+const printed = (change: object = {}) => only({
+  keys: ['ran to meet him'], quotes: { 'ran to meet him': 'Luke 15:20' }, leftOff: { 'Luke 6:45': 'why' },
+  passages: [{ range: 'Luke 15:11-32', warrant: { anchor: { concept: 'prodigal', range: 'Luke 15:11-32' } } }], ...change,
+});
 /** A key the text prints only in another plain form. */
 const respects = (change: object = {}) => lead({
   keys: ['respects'], replacesTheme: undefined, wordForms: ['respects', 'respect'], follow: ['Romans 12:17'], leftOff: {}, ...change,
@@ -121,10 +129,26 @@ describe('compileAnswerPages', () => {
       page: {
         kind: 'answer', mode: 'only', ordinal: 1, warrant: 'anchor', warrantConcept: 'loving-others',
         warrantStartVerseId: 40005044, warrantEndVerseId: 40005045, warrantSource: 'editorial', warrantLocator: 'Matthew 5:44-45',
-        sameSubject: true, themeConcept: null,
+        sameSubject: true, themeConcept: null, similarWords: null,
       },
     });
     expect(rows[1]!.page).toMatchObject({ sameSubject: false, themeConcept: 'vengeance' });
+  });
+
+  it("takes a page whose search other verses print too, once each is left off for a reason or none is meant", () => {
+    expect(refused(printed())).toBe('');
+    expect(refused(printed({ quotes: undefined, leftOff: undefined, notAQuotation: { 'ran to meet him': 'why neither is meant' } }))).toBe('');
+  });
+
+  it("says apart which of the word's forms a follower holds and which synonyms", () => {
+    const { rows, errors, wordPages } = compileAnswerPages(inputs([lead({
+      synonyms: [{ form: 'abandoned', why: 'left without hope' }, { form: 'works', why: 'stands in for one' }], follow: ['Acts 4:11', 'Romans 12:12', 'Luke 6:46', 'Isaiah 41:29'], leftOff: {},
+    })]));
+    expect(errors).toEqual([]);
+    expect(rows.slice(1).map((row) => [row.startVerseId, row.locator, row.page!.similarWords])).toEqual([
+      [44004011, 'hopeless', null], [45012012, 'hopelessness', null], [42006046, '', 'abandoned'], [23041029, 'hopeless, hopelessness', 'works'],
+    ]);
+    expect(wordPages[0]).toMatchObject({ synonyms: ['abandoned', 'works'], holding: 5, shown: 5, leftOff: 0 });
   });
 
   it('writes the other two warrants, and a lead page with what may follow it', () => {
@@ -155,8 +179,8 @@ describe('compileAnswerPages', () => {
     const { errors, wordPages, rows } = compileAnswerPages(allowed(phrase()));
     expect(errors).toEqual([]);
     expect(rows.at(-1)).toMatchObject({ normalizedRaw: 'being wicked', locator: 'wicked', page: { kind: 'follow' } });
-    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], notForms: {}, holding: 1, shown: 1, leftOff: 0 }]);
-    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], notForms: {}, holding: 4, shown: 3, leftOff: 1 }]);
+    expect(wordPages).toEqual([{ id: 'phrase-page', forms: ['being wicked', 'wicked'], synonyms: [], notForms: {}, holding: 1, shown: 1, leftOff: 0 }]);
+    expect(compileAnswerPages(inputs([lead()])).wordPages).toEqual([{ id: 'lead-page', forms: ['hopeless', 'hopelessness'], synonyms: [], notForms: {}, holding: 4, shown: 3, leftOff: 1 }]);
   });
 
   /** A page for `key` over a corpus that prints `text` in one verse; what the build says of it. */
@@ -236,7 +260,7 @@ describe('compileAnswerPages', () => {
   it('answers a word by its chosen passages alone where the entry says why', () => {
     const word = { keys: ['hopeless'], oneWord: true, replacesTheme: { hopeless: ['hope-in-despair'] } };
     expect(refused(only({ ...word, asSentence: { hopeless: 'the maintainer kept it so' } }))).toBe('');
-    expect(refused(only({ keys: ['enemy'], oneWord: true }))).toBe('');
+    expect(refused(only({ keys: ['enemy'], oneWord: true, asSentence: { enemy: 'no verse of this text prints it' } }))).toBe('');
   });
 
   it('accepts everyday words a verse happens to hold, and a verse typed out, once declared', () => {
@@ -263,7 +287,7 @@ describe('compileAnswerPages', () => {
     ['both declarations', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' }, notAQuotation: { 'the wicked': 'x' } }), /declares both/],
     ['a declaration nothing calls for', only({ notAQuotation: { 'how to treat my enemy': 'x' } }), /no verse holds its words/],
     ['quotes of another verse', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Romans 12:19' } }), /does not quote/],
-    ['quotes the first passage lacks', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' } }), /first passage does not contain/],
+    ['quotes the page lacks', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' } }), /which no passage of the page contains/],
     ['quotes of a barred verse', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:19' } }), /which is barred/],
     ['eleven passages', only({ passages: Array.from({ length: 11 }, (_, index) => ({ ...PSALM, range: `Psalms 139:${index + 1}` })) }), /at most 10/],
     ['a passage it cannot read', only({ passages: [{ ...ROMANS, range: 'Romans twelve' }] }), /not a passage this build can read/],
@@ -278,7 +302,7 @@ describe('compileAnswerPages', () => {
     ['a barred follower', lead({ wordForms: ['hopeless', { form: 'Hopelessness', why: 'the state of it' }, { form: 'wicked', why: 'x' }], follow: ['Acts 4:11', 'Romans 12:12', 'Psalms 139:19'] }), /is barred for "hopeless"/],
     ['a barred passage', only({ passages: [{ ...ROMANS, range: 'Romans 12:17-21' }] }), /Romans 12:17-21 is barred/],
     ['a verse of the word that is not accounted for', lead({ follow: ['Acts 4:11'] }), /verse 45012012 holds the word, but is neither/],
-    ['a follower that does not hold the word', lead({ follow: ['Acts 4:11', 'Romans 12:12', 'John 3:16'] }), /John 3:16 follows, but does not hold the word/],
+    ['a follower that does not hold the word', lead({ follow: ['Acts 4:11', 'Romans 12:12', 'John 3:16'] }), /John 3:16 follows, but holds neither the word nor a synonym/],
     ['a follower of a theme that lacks it', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:11', theme: 'vengeance' }] }), /follows for theme 'vengeance'/],
     ['a follower wider than its theme holds', lead({ follow: ['Acts 4:11', 'Romans 12:12', { range: 'Psalms 42:10-11', theme: 'hope-in-despair' }] }), /follows for theme 'hope-in-despair'/],
     ['a word page with no forms', lead({ wordForms: [], follow: [], leftOff: {} }), /must give the wordForms/],
@@ -295,8 +319,8 @@ describe('compileAnswerPages', () => {
     ['notForms on an only page', only({ notForms: { made: 'x' } }), /nothing that follows/],
     ['asWord on an only page', only({ asWord: { 'how to treat my enemy': 'x' } }), /asWord is for a "lead" page/],
     ['a word answered like a sentence, undeclared', only({ keys: ['hopeless'], oneWord: true, replacesTheme: { hopeless: ['hope-in-despair'] } }), /"hopeless" is a word that verses hold; asSentence must say why/],
-    ['asSentence for a sentence', only({ asSentence: { 'how to treat my enemy': 'x' } }), /not a single word that verses hold/],
-    ['asSentence for a word no verse holds', only({ keys: ['enemy'], oneWord: true, asSentence: { enemy: 'x' } }), /not a single word that verses hold/],
+    ['asSentence for a sentence', only({ asSentence: { 'how to treat my enemy': 'x' } }), /not a single word/],
+    ['a word no verse holds, undeclared', only({ keys: ['enemy'], oneWord: true }), /"enemy" is a word that no verse holds; asSentence must say why none with a very similar word follows/],
     ['asSentence on a word page', lead({ asSentence: { hopeless: 'x' } }), /asSentence is for an "only" page/],
     ['a range left off under one reason', lead({ leftOff: { 'Isaiah 41:28-29': 'why' } }), /each verse is left off by itself/],
     ['a follower of thirteen verses', lead({ follow: ['Acts 4:1-13', 'Romans 12:12'] }), /Acts 4:1-13 is 13 verses/],
@@ -304,11 +328,20 @@ describe('compileAnswerPages', () => {
     ['a verse left off that lacks the word', lead({ leftOff: { 'Isaiah 41:29': 'why', 'John 3:16': 'why' } }), /John 3:16, which does not hold the word/],
     ['a verse both shown and left off', lead({ leftOff: { 'Isaiah 41:29': 'why', 'Acts 4:11': 'why' } }), /Acts 4:11, which the page shows/],
     ['word forms on an only page', only({ wordForms: ['enemy'] }), /nothing that follows/],
-    ['verses left off an only page', only({ leftOff: { 'Acts 4:11': 'why' } }), /nothing that follows/],
+    ['synonyms on an only page', only({ synonyms: [{ form: 'wicked', why: 'x' }] }), /nothing that follows/],
+    ['a verse left off an only page that prints none of its searches', only({ leftOff: { 'Acts 4:11': 'why' } }), /Acts 4:11, which prints none of the page's searches/],
+    ['a verse of a search neither shown nor left off', printed({ leftOff: {} }), /verse 42006045 prints the words of "ran to meet him", but is neither on the page nor in leftOff/],
+    ['a verse of a search both shown and left off', printed({ leftOff: { 'Luke 6:45': 'why', 'Luke 15:20': 'why' } }), /Luke 15:20, which the page shows/],
+    ['a range of a search left off', printed({ leftOff: { 'Luke 6:45-46': 'why' } }), /each verse is left off by itself/],
+    ['a synonym no verse holds', lead({ synonyms: [{ form: 'forlorn', why: 'x' }] }), /no verse holds the synonym "forlorn"/],
+    ['a synonym that is a form', lead({ wordForms: ['hopeless'], synonyms: [{ form: 'hopeless', why: 'x' }] }), /given twice/],
+    ["a synonym that is the key's own word", respects({ wordForms: ['respects'], synonyms: [{ form: 'respect', why: 'x' }] }), /"respect" is plainly the key's own word; list it in wordForms/],
+    ['a synonym with no reason', lead({ synonyms: ['wicked'] }), /synonyms must be a list of \{form, why\}/],
+    ['a verse of a synonym that is not accounted for', lead({ synonyms: [{ form: 'abandoned', why: 'x' }], leftOff: { 'Isaiah 41:29': 'why' } }), /verse 42006046 holds the word, but is neither/],
     ["a theme's passage claimed for another theme", only({ passages: [{ ...ROMANS, theme: 'loving-others' }] }), /theme 'loving-others' holds no base anchor/],
     ['a Torrey range the passage holds in part', only({ passages: [{ range: 'Matthew 5:46-48', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:45-46' } } }] }), /does not contain the whole/],
     ["a Torrey reference under another of the topic's points", only({ passages: [{ range: 'Matthew 5:44', warrant: { torrey: { topic: 'Enemies', point: 'In part', range: 'Matthew 5:44' } } }] }), /does not cite/],
-    ['quotes the first passage holds in part', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:18-19' }, passages: [{ ...PSALM, range: 'Psalms 139:19-20' }] }), /first passage does not contain/],
+    ['quotes the page holds in part', only({ keys: ['the wicked'], quotes: { 'the wicked': 'Psalms 139:18-19' }, passages: [{ ...PSALM, range: 'Psalms 139:19-20' }] }), /which no passage of the page contains/],
     ['an anchor the base lacks', only({ passages: [{ ...ROMANS, warrant: { anchor: { concept: 'vengeance', range: 'Romans 12:17-21' } } }] }), /no base anchor of 'vengeance'/],
     ["another theme's anchor", only({ passages: [{ ...ROMANS, warrant: { anchor: { concept: 'loving-others', range: 'Romans 12:19-21' } } }] }), /no base anchor of 'loving-others'/],
     ['an anchor of a theme since removed', only({ passages: [{ range: 'John 3:16', warrant: { anchor: { concept: 'gone', range: 'John 3:16' } } }] }), /no longer exists/],
@@ -451,7 +484,7 @@ describe('page rows in the database', () => {
           page: { ...row.page!, [field]: typeof value === 'boolean' ? !value : typeof value === 'number' ? value + 1 : value === null ? 'x' : `${value}x` },
         })),
       ];
-      expect(changed).toHaveLength(7 + 11);
+      expect(changed).toHaveLength(7 + 12);
       for (const each of changed) {
         const digest = aliasLayerFingerprint('before', PAGE_ROWS.map((old, position) => (position === index ? each : old)));
         expect(seen.has(digest), JSON.stringify(each)).toBe(false);
@@ -515,7 +548,7 @@ describe('page rows in the database', () => {
     const hymn = { ...bare, kind: 'hymn', answer_mode: null, ordinal: 0 };
     const torrey = { warrant: 'torrey', warrant_concept: null, warrant_source: 'torrey' };
     const maintainer = { warrant: 'maintainer', warrant_concept: null, warrant_start_verse_id: null, warrant_end_verse_id: null };
-    for (const accepted of [{}, { same_subject: 1, theme_concept: 'vengeance' }, follow, { ...follow, locator: null, theme_concept: 'vengeance' }, hymn, torrey, maintainer]) insert(accepted);
+    for (const accepted of [{}, { same_subject: 1, theme_concept: 'vengeance' }, follow, { ...follow, locator: null, theme_concept: 'vengeance' }, { ...follow, locator: null, similar_words: 'word' }, hymn, torrey, maintainer]) insert(accepted);
     const refusedRows: Record<string, unknown>[] = [
       { concept_id: 'vengeance', start_verse_id: null, end_verse_id: null }, // a page row that targets a theme
       { ...follow, concept_id: 'vengeance', start_verse_id: null, end_verse_id: null },
@@ -525,7 +558,7 @@ describe('page rows in the database', () => {
       { ...maintainer, warrant_concept: 'vengeance' }, { ...maintainer, warrant_end_verse_id: 2 }, { ...maintainer, same_subject: 1 },
       { answer_mode: null }, { answer_mode: 'first' }, { ordinal: 0 }, { kind: 'other' }, { same_subject: 2 },
       { ...follow, answer_mode: 'only' }, { ...follow, answer_mode: null }, { ...follow, warrant: 'anchor' }, { ...follow, locator: '' }, { ...follow, locator: null },
-      { ...hymn, theme_concept: 'vengeance' },
+      { ...hymn, theme_concept: 'vengeance' }, { ...hymn, similar_words: 'word' }, { similar_words: 'word' }, { ...follow, locator: null, similar_words: '' },
       { ...follow, ordinal: 0 }, { ...hymn, answer_mode: 'only' }, { ...hymn, ordinal: 1 }, { ...hymn, warrant_source: 'x' }, { ...hymn, same_subject: 1 },
     ];
     for (const change of refusedRows) expect(() => insert(change), JSON.stringify(change)).toThrow(/constraint/);

@@ -64,6 +64,7 @@ export function aliasLayerFingerprint(
         row.startVerseId, row.endVerseId, row.sourceId, row.weight, row.locator,
         page.warrant, page.warrantConcept, page.warrantStartVerseId, page.warrantEndVerseId,
         page.warrantSource, page.warrantLocator, page.sameSubject ? 1 : 0, page.themeConcept,
+        page.similarWords,
       ];
       // An absent field is "-", which no length prefix can spell.
       feed([fields.map((field) => (field === null ? '-' : `${String(field).length}:${field}`)).join('')]);
@@ -101,7 +102,7 @@ export function readCuratedAliasRows(
               kind, answer_mode AS mode, ordinal, warrant, warrant_concept AS warrantConcept,
               warrant_start_verse_id AS warrantStartVerseId, warrant_end_verse_id AS warrantEndVerseId,
               warrant_source AS warrantSource, warrant_locator AS warrantLocator,
-              same_subject AS sameSubject, theme_concept AS themeConcept` : ''}
+              same_subject AS sameSubject, theme_concept AS themeConcept, similar_words AS similarWords` : ''}
        FROM curated_aliases`,
     )
     .all() as (Omit<AliasPageFields, 'kind' | 'sameSubject'> & {
@@ -131,7 +132,7 @@ export function readCuratedAliasRows(
         warrant: row.warrant, warrantConcept: row.warrantConcept,
         warrantStartVerseId: row.warrantStartVerseId, warrantEndVerseId: row.warrantEndVerseId,
         warrantSource: row.warrantSource, warrantLocator: row.warrantLocator,
-        sameSubject: row.sameSubject === 1, themeConcept: row.themeConcept,
+        sameSubject: row.sameSubject === 1, themeConcept: row.themeConcept, similarWords: row.similarWords,
       },
     }),
   })).sort(compareAliasRows);
@@ -237,8 +238,8 @@ export function buildAliasLayer(
                                  end_verse_id, source_id, weight, locator,
                                  kind, answer_mode, ordinal, warrant, warrant_concept,
                                  warrant_start_verse_id, warrant_end_verse_id,
-                                 warrant_source, warrant_locator, same_subject, theme_concept)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+                                 warrant_source, warrant_locator, same_subject, theme_concept, similar_words)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   );
   database.exec('BEGIN');
   try {
@@ -264,6 +265,7 @@ export function buildAliasLayer(
         row.page?.warrantLocator ?? null,
         row.page?.sameSubject ? 1 : 0,
         row.page?.themeConcept ?? null,
+        row.page?.similarWords ?? null,
       );
     }
     database.exec('COMMIT');

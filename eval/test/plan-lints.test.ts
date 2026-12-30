@@ -40,7 +40,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
       passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'],
     }, {
       id: 'W1', mode: 'lead', families: ['first-family'], searches: ['worthless'], passages: ['Psalms 139:13-14'], follows: ['Acts 4:11'],
-      wordForms: ['worthless', { form: 'useless', why: 'the same word' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
+      wordForms: ['worthless', { form: 'useless', why: 'the same word' }], synonyms: [{ form: 'vain', why: 'very nearly it' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
     }],
   }));
   return {
@@ -80,7 +80,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
         },
         {
           id: 'lead-page', mode: 'lead', keys: ['worthless'], passages: [{ range: 'Psalms 139:13-14' }], follow: ['Acts 4:11'],
-          wordForms: ['worthless', { form: 'useless', why: 'the same word' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
+          wordForms: ['worthless', { form: 'useless', why: 'the same word' }], synonyms: [{ form: 'vain', why: 'very nearly it' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
         },
       ],
     },
@@ -132,6 +132,7 @@ describe('register lint', () => {
     ['a mode that differs', /mode differs/, (s) => { answer(s, 'lead-page').mode = 'only'; }],
     ['follows that differ', /follows differ/, (s) => { answer(s, 'lead-page').follow.push('James 2:17'); }],
     ['a theme follower nobody confirmed', /confirming theme "grief" for Acts 4:11/, (s) => { answer(s, 'lead-page').follow = [{ range: 'Acts 4:11', theme: 'grief' }]; }],
+    ['a synonym the approved page does not have', /synonyms are not the ones approved/, (s) => { answer(s, 'lead-page').synonyms.pop(); }],
     ['word forms the approved page does not have', /wordForms are not the ones approved/, (s) => { answer(s, 'lead-page').wordForms.pop(); }],
     ['a word set aside that was not approved', /notForms are not the ones approved/, (s) => { answer(s, 'lead-page').notForms = { worth: 'why' }; }],
     ['a verse left off that was not approved', /leaves off is not what was approved/, (s) => { answer(s, 'lead-page').leftOff['Zechariah 11:17'] = 'why'; }],
@@ -345,6 +346,19 @@ describe('register lint', () => {
     const replaced = second({ searches: ['my son left'], supersedes: '2026-12-29 I1' });
     expect(replaced).not.toMatch(/already answered/);
     expect(replaced).toMatch(/does not claim page Z1/);
+    // A search it no longer lists is free for another page, and only then.
+    const freed = (searches: string[]) => second({ supersedes: '2026-12-29 I1', searches, passages: ['John 3:16'] });
+    expect(freed(['my son left', 'the rest'])).toMatch(/does not claim page Z1/);
+    const moved = lint((state) => {
+      state.frozen.set('ontology/aliases/approved/pages-2.json', Buffer.from(JSON.stringify({
+        approved: '2026-12-30', pages: [
+          { id: 'Z1', families: ['first-family'], searches: ['the rest'], passages: ['John 3:16'], supersedes: '2026-12-29 I1' },
+          { id: 'Z2', families: ['first-family'], searches: ['my son left'], passages: ['John 3:16'] },
+        ],
+      })));
+    }).join('\n');
+    expect(moved).not.toMatch(/already answered/);
+    expect(moved).toMatch(/does not claim page Z2/);
   });
 
   it('refuses any change to a frozen input, and its disappearance', () => {
@@ -368,6 +382,10 @@ describe('the approved files', () => {
   // Until they are on main the lint has nothing to compare them with, so their bytes are pinned here.
   it.each([
     ['crisis-pages-2026-12-29.json', '60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da'],
+    ['crisis-pages-2026-12-29b-second-set.json', '60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599'],
+    ['crisis-pages-2026-12-29c-amended.json', '4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5'],
+    ['crisis-pages-2026-12-29d-third-set.json', '84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5'],
+    ['crisis-pages-2026-12-29e-word-pages.json', 'b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
   ])('%s is the file Jesse approved', (name, sha256) => {
     const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));

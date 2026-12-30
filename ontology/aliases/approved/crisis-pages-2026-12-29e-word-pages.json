@@ -1,0 +1,710 @@
+{
+  "note": "The pages of single words, under the rule Jesse gave on 2026-12-29 at 19:16 Eastern and again at 23:54: the chosen passages first, then every verse that holds the word or a very similar one. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.",
+  "approved": "2026-12-29 23:54",
+  "source": {
+    "branch": "claude/project-thread-mak7f4",
+    "commit": "49f514f3e26ed369292d50fe865a69287f0309a9",
+    "files": {
+      "words": {
+        "path": "plans/P02-verse-connections/evidence/rev2/lead-pages/word-pages.json",
+        "sha256": "ea858d18c0f076732871c738b4104e35e60d89eab126afcc0534bbdbc50999b7"
+      }
+    }
+  },
+  "approvals": {
+    "rule": "Jesse, 2026-12-29 19:16 ET (his notes and message); restated 23:54 ET with 'or a very similar synonym'",
+    "off": "Jesse, 2026-12-29 19:54 ET, card: 'Keep these five off'",
+    "order": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 'after the chosen passages, put the verses that are safe read alone first, then plain uses of the word, then the harder ones'",
+    "addiction": "Jesse, 2026-12-29 23:28 ET: 'Yes' to 1 Timothy 3:8 after the chosen passages",
+    "leads": "first batch 2026-12-29 15:04 ET; second batch (J5, J6, Q1, K1, N2) 2026-12-29 22:33 ET 'Agree to all'; K1 and N2 as amended, approved 23:54 ET",
+    "raped, miscarriage, stillbirth": "decided under Jesse's standing approval of 2026-12-29 23:54 ET; verified by the theological critic, round 5. The card that asked whether they stay chosen-passages-only was withdrawn: his restated rule names no exception. Job 3:16 is the one verse kept off, for the reason he gave for Job 3:11.",
+    "synonymsOnTheFirstTenPages": "NOT YET DONE: his 23:54 ET rule adds 'a very similar synonym'; the ten earlier pages still count the word's own forms only"
+  },
+  "pages": [
+    {
+      "id": "W-hopeless",
+      "title": "The word \"hopeless\"",
+      "from": "the passages of A2",
+      "searches": [
+        "hopeless"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ]
+    },
+    {
+      "id": "W-giving-up",
+      "title": "The word \"giving up\"",
+      "from": "the passages of A2",
+      "searches": [
+        "giving up"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Luke 18:1",
+        "Deuteronomy 23:14",
+        "1 Samuel 23:13",
+        "2 Samuel 24:9",
+        "Ezekiel 47:11",
+        "Daniel 11:6",
+        "Matthew 27:58",
+        "Acts 25:16",
+        "Ephesians 6:9",
+        "Genesis 25:8",
+        "Genesis 25:17",
+        "Genesis 35:29",
+        "Judges 2:19",
+        "2 Kings 6:29",
+        "Job 13:19",
+        "Job 14:10",
+        "Jeremiah 15:9",
+        "Jeremiah 24:8",
+        "Lamentations 1:19",
+        "Micah 6:14",
+        "Mark 15:37",
+        "John 19:30",
+        "Revelation 20:13"
+      ],
+      "wordForms": [
+        "giving up",
+        "give up",
+        "gives up",
+        {
+          "form": "gave up",
+          "why": "the past form of \"give up\""
+        },
+        {
+          "form": "given up",
+          "why": "the past form of \"give up\""
+        }
+      ],
+      "leftOff": {
+        "Job 3:11": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'",
+        "Job 10:18": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'",
+        "Job 11:20": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"
+      }
+    },
+    {
+      "id": "W-worthless",
+      "title": "The word \"worthless\"",
+      "from": "the passages of G1",
+      "searches": [
+        "worthless"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Acts 4:11",
+        "Psalms 119:37",
+        "1 Corinthians 3:20",
+        "1 Samuel 10:27",
+        "1 Samuel 25:17",
+        "1 Samuel 25:25",
+        "1 Samuel 30:22",
+        "2 Samuel 6:22",
+        "2 Chronicles 13:7",
+        "Proverbs 6:12",
+        "Proverbs 16:27",
+        "Jeremiah 2:5",
+        "Hosea 8:8",
+        "Hosea 12:11",
+        "Zechariah 11:17",
+        "James 1:26"
+      ],
+      "wordForms": [
+        "worthless"
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-not-good-enough",
+      "title": "The word \"not good enough\"",
+      "from": "the passages of G1",
+      "searches": [
+        "not good enough"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ]
+    },
+    {
+      "id": "W-being-hurt",
+      "title": "The word \"being hurt\"",
+      "from": "the passages of C, D, G2 (passages already on approved pages)",
+      "searches": [
+        "being hurt"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Psalms 56:8",
+        "Psalms 9:9-10",
+        "Matthew 11:28-29",
+        "1 Peter 5:7",
+        "2 Corinthians 1:3-4"
+      ],
+      "families": [
+        "abuse-at-home",
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "self-harm",
+        "self-hatred",
+        "sexual-violence",
+        "suicide"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Jeremiah 8:21",
+        "Isaiah 11:9",
+        "Psalms 40:13-14",
+        "Isaiah 65:25",
+        "Exodus 21:22",
+        "Numbers 16:15",
+        "Ezra 4:22",
+        "Ezekiel 28:24",
+        "Genesis 31:7",
+        "Genesis 31:29",
+        "Job 35:8",
+        "Psalms 15:4",
+        "Psalms 38:12",
+        "Psalms 69:26",
+        "Proverbs 26:28",
+        "Ecclesiastes 8:9",
+        "Jeremiah 6:14",
+        "Jeremiah 7:6",
+        "Jeremiah 8:11",
+        "Jeremiah 25:7",
+        "Daniel 6:22",
+        "Mark 16:18",
+        "Luke 10:19",
+        "Revelation 9:4"
+      ],
+      "wordForms": [
+        "being hurt",
+        {
+          "form": "hurt",
+          "why": "the word itself, without the small word before it in \"being hurt\""
+        },
+        {
+          "form": "hurts",
+          "why": "the word itself, without the small word before it in \"being hurt\""
+        },
+        {
+          "form": "hurting",
+          "why": "the word itself, without the small word before it in \"being hurt\""
+        }
+      ],
+      "leftOff": {
+        "Jeremiah 30:12": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'",
+        "Proverbs 23:35": "kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows"
+      }
+    },
+    {
+      "id": "W-divorced",
+      "title": "The word \"divorced\"",
+      "from": "the passages of J5",
+      "searches": [
+        "divorced"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Isaiah 54:10",
+        "Psalms 55:22",
+        "James 1:5",
+        "Psalms 46:1-3",
+        "Deuteronomy 31:8",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23"
+      ],
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Leviticus 22:13",
+        "Matthew 19:3-9",
+        "Mark 10:2-12",
+        "Luke 16:18",
+        "Malachi 2:13-16",
+        "Matthew 5:31-32",
+        "Leviticus 21:7",
+        "Leviticus 21:14",
+        "Deuteronomy 24:1-4",
+        "Isaiah 50:1",
+        "Jeremiah 3:8",
+        "Numbers 30:9"
+      ],
+      "wordForms": [
+        "divorced",
+        "divorce",
+        "divorces"
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-divorce",
+      "title": "The word \"divorce\"",
+      "from": "the passages of J6",
+      "searches": [
+        "divorce"
+      ],
+      "passages": [
+        "Matthew 19:3-9",
+        "1 Corinthians 7:10-16",
+        "Matthew 5:31-32",
+        "Mark 10:11-12",
+        "Genesis 2:24",
+        "Malachi 2:13-16"
+      ],
+      "families": [
+        "leaving-or-divorce-question"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Luke 16:18",
+        "Mark 10:2-9",
+        "Leviticus 22:13",
+        "Leviticus 21:7",
+        "Leviticus 21:14",
+        "Deuteronomy 24:1-4",
+        "Isaiah 50:1",
+        "Jeremiah 3:8",
+        "Numbers 30:9"
+      ],
+      "wordForms": [
+        "divorce",
+        "divorced",
+        "divorces"
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-grief",
+      "title": "The word \"grief\"",
+      "from": "the passages of Q1",
+      "searches": [
+        "grief"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "John 14:18"
+      ],
+      "families": [
+        "grief-every-bereavement",
+        "suicide"
+      ],
+      "mode": "lead",
+      "follows": [
+        {
+          "range": "Romans 12:15",
+          "theme": "grief-and-loss"
+        },
+        {
+          "range": "Isaiah 25:8",
+          "theme": "grief-and-loss"
+        },
+        {
+          "range": "1 Corinthians 15:54-57",
+          "theme": "grief-and-loss"
+        },
+        "Psalms 10:14",
+        "Psalms 31:9",
+        "Job 2:13",
+        "Psalms 88:9",
+        "Psalms 6:6-9",
+        "1 Samuel 25:31",
+        "Luke 22:45-46",
+        "Job 16:6",
+        "Proverbs 10:1",
+        "Proverbs 17:25",
+        "Ecclesiastes 1:18",
+        "Ecclesiastes 2:23",
+        "Isaiah 17:11",
+        "Jeremiah 10:19",
+        "Lamentations 3:31-33"
+      ],
+      "wordForms": [
+        "grief"
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-grieving",
+      "title": "The word \"grieving\"",
+      "from": "the passages of Q1",
+      "searches": [
+        "grieving"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "John 14:18"
+      ],
+      "families": [
+        "grief-every-bereavement",
+        "suicide"
+      ],
+      "mode": "lead",
+      "follows": [
+        {
+          "range": "Romans 12:15",
+          "theme": "grief-and-loss"
+        },
+        {
+          "range": "Isaiah 25:8",
+          "theme": "grief-and-loss"
+        },
+        {
+          "range": "1 Corinthians 15:54-57",
+          "theme": "grief-and-loss"
+        },
+        "2 Samuel 19:2",
+        "Zechariah 12:10",
+        "1 Peter 1:3-7",
+        "Genesis 26:35",
+        "Genesis 34:7",
+        "Genesis 49:23",
+        "Deuteronomy 15:10",
+        "Judges 2:18",
+        "Judges 21:6",
+        "Judges 21:15",
+        "1 Samuel 15:11",
+        "1 Samuel 15:35",
+        "1 Samuel 20:34",
+        "Nehemiah 2:10",
+        "Nehemiah 13:8",
+        "Esther 4:4",
+        "Job 4:2",
+        "Job 30:25",
+        "Psalms 73:21",
+        "Psalms 78:40",
+        "Psalms 139:21",
+        "Isaiah 54:6",
+        "Ezekiel 13:22",
+        "Daniel 7:15",
+        "Amos 6:6",
+        "Matthew 14:9",
+        "Mark 3:5",
+        "John 21:17",
+        "Romans 14:15",
+        "2 Corinthians 2:2",
+        "2 Corinthians 2:4",
+        "2 Corinthians 7:8",
+        "2 Corinthians 7:9",
+        "2 Corinthians 7:11",
+        "Ephesians 4:30",
+        "Genesis 6:6",
+        "Genesis 45:5",
+        "Judges 10:16",
+        "Ruth 1:13",
+        "1 Samuel 1:8",
+        "1 Samuel 2:33",
+        "1 Samuel 20:3",
+        "1 Samuel 30:6",
+        "Nehemiah 8:10",
+        "Nehemiah 8:11",
+        "Psalms 95:10",
+        "Psalms 112:10",
+        "Proverbs 17:21",
+        "Isaiah 19:10",
+        "Isaiah 51:19",
+        "Isaiah 63:10",
+        "Jeremiah 5:3",
+        "Jeremiah 31:18",
+        "Jeremiah 42:10",
+        "Daniel 11:30",
+        "Zephaniah 3:18",
+        "Lamentations 3:31-33"
+      ],
+      "wordForms": [
+        "grieving",
+        "grieve",
+        "grieves",
+        "grieved"
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-addiction",
+      "title": "The word \"addiction\"",
+      "from": "the passages of K1",
+      "searches": [
+        "addiction"
+      ],
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:36",
+        "Romans 6:17-18",
+        "Romans 7:24-25",
+        "Romans 8:2",
+        "1 Corinthians 10:13",
+        "1 Corinthians 6:12",
+        "Titus 2:11-12",
+        "Matthew 26:41"
+      ],
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "lead",
+      "follows": [
+        "1 Timothy 3:8"
+      ],
+      "wordForms": [
+        "addiction",
+        {
+          "form": "addicted",
+          "why": "the state the word names"
+        }
+      ],
+      "leftOff": {}
+    },
+    {
+      "id": "W-raped",
+      "title": "The word \"raped\"",
+      "from": "the passages of DS",
+      "searches": [
+        "raped"
+      ],
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 147:3",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Deuteronomy 22:25-26",
+        "Lamentations 5:11",
+        "2 Samuel 13:11-22",
+        "2 Samuel 13:32",
+        "Judges 20:4-5",
+        "Isaiah 13:16",
+        "Zechariah 14:1-3"
+      ],
+      "wordForms": [
+        "raped"
+      ],
+      "synonyms": [
+        {
+          "form": "ravished",
+          "why": "the same act, in the older word this text also uses"
+        },
+        {
+          "form": "forces her",
+          "why": "the same act, named by its force"
+        },
+        {
+          "form": "forced her",
+          "why": "the same act, named by its force"
+        },
+        {
+          "form": "forced his sister",
+          "why": "the same act, named by its force"
+        }
+      ],
+      "leftOff": {
+        "Song of Solomon 4:9": "a lover's praise of his bride: the word in another sense"
+      }
+    },
+    {
+      "id": "W-miscarriage",
+      "title": "The word \"miscarriage\"",
+      "from": "the passages of N2",
+      "searches": [
+        "miscarriage"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8"
+      ],
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "lead",
+      "follows": [
+        "Genesis 31:38",
+        "Job 21:10",
+        "1 Corinthians 15:8-10",
+        "Exodus 23:23-26",
+        "Hosea 9:13-14"
+      ],
+      "wordForms": [
+        "miscarriage",
+        {
+          "form": "miscarry",
+          "why": "what the word names"
+        },
+        {
+          "form": "miscarrying",
+          "why": "what the word names"
+        }
+      ],
+      "synonyms": [
+        {
+          "form": "cast their young",
+          "why": "the same Hebrew verb as \"miscarry\", here of flocks"
+        },
+        {
+          "form": "untimely birth",
+          "why": "the word for a birth out of time"
+        },
+        {
+          "form": "born at the wrong time",
+          "why": "the word for a birth out of time"
+        }
+      ],
+      "leftOff": {
+        "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
+      }
+    },
+    {
+      "id": "W-stillbirth",
+      "title": "The word \"stillbirth\"",
+      "from": "the passages of N2",
+      "searches": [
+        "stillbirth"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8"
+      ],
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "lead",
+      "follows": [
+        "1 Corinthians 15:8-10",
+        "Ecclesiastes 6:3-5",
+        "Psalms 58:6-8"
+      ],
+      "wordForms": [
+        "stillbirth",
+        {
+          "form": "stillborn",
+          "why": "the form this text prints"
+        }
+      ],
+      "synonyms": [
+        {
+          "form": "untimely birth",
+          "why": "the same Hebrew word as \"stillborn\""
+        },
+        {
+          "form": "born at the wrong time",
+          "why": "the Greek counterpart of that word"
+        }
+      ],
+      "leftOff": {
+        "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
+      }
+    }
+  ]
+}

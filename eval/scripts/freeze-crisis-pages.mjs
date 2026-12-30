@@ -6,7 +6,8 @@
  *
  * The output is what the build, gate G13 and the lint read; `plan-lints`
  * refuses any later change to it. `--check` rebuilds it from the commit and
- * compares, writing nothing.
+ * compares, writing nothing; without it, a file already there is compared and
+ * a missing one is written. A file names the commit it was frozen from.
  *
  * What it copies: `pages`, `guardAdditions` and `jesseAnswers`, verbatim.
  * What it leaves behind: everything P02 marks as proposed or as a working
@@ -15,6 +16,21 @@
  * group of any of its searches, and under every guardAdditions family that
  * names such a group (an addition naming no group applies to the group that
  * carries its own family name, as P02's check-pages.mts reads it).
+ *
+ * Four sets came after the first, all the same evening:
+ * - the second set: 34 more pages. Its families are named there by a sentence;
+ *   here each gets a short name, with the sentence beside it (`statedAs`).
+ * - the amended pages: the eleven of the first set he changed, and page A,
+ *   which gains the five searches the second set joins to it. Each names the
+ *   page it replaces (`supersedes`).
+ * - the third set: the second set's pages that changed after a refuting read, two
+ *   sayings, one saying searched as a word, and fifteen searches that join page G1.
+ *   A single word that has a page of its own leaves the page it stood on.
+ * - the word pages: the chosen passages, then every verse that holds the word or a
+ *   very similar one. P02 finds those verses by a pattern; the build finds them by
+ *   the forms the text prints, which `WORDS` gives with the reason each needs.
+ * The lint takes the files in the order of their names, so a later file's name
+ * must sort after the file it replaces a page of.
  */
 
 import { execFileSync } from 'node:child_process';
@@ -25,19 +41,110 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SOURCE_DIRECTORY = 'plans/P02-verse-connections/evidence/rev2';
-const SOURCES = {
-  pages: `${SOURCE_DIRECTORY}/crisis-rows/pages.json`,
-  candidates: `${SOURCE_DIRECTORY}/crisis-rows/candidates.json`,
-  guardFamilies: `${SOURCE_DIRECTORY}/guard-families.json`,
-};
-/** The bytes he approved; another commit's bytes are another approval. */
-const APPROVED_SHA256 = {
-  pages: '9c460968df2d1bf6358c74a1628528583f0cae779d2d0a6925e8ea7022b0e6a6',
-  candidates: '5530be328a70409958ad525029faca91c1486d2864827b7a70b1fdbbc603bbca',
-  guardFamilies: '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120',
-};
+const GUARDS = [`${SOURCE_DIRECTORY}/guard-families.json`, '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'];
+const FIRST_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows/candidates.json`, '5530be328a70409958ad525029faca91c1486d2864827b7a70b1fdbbc603bbca'];
+const SECOND_PAGES = [`${SOURCE_DIRECTORY}/crisis-rows-2/pages.json`, 'f530354a6589938362ab30bc734e2a7f86cd97142261698e0e51cfc3b433b132'];
+const SECOND_CANDIDATES = [`${SOURCE_DIRECTORY}/crisis-rows-2/candidates.json`, '92592b273719558279ef1b0e99e6e22195b09da5271a012b6f52addc6e7362b4'];
+const THIRD = [`${SOURCE_DIRECTORY}/crisis-rows-3/pages.json`, '59e90702089ec286aa88130f8790dc6e0387d022476927ceb7b1ffeb471f0d95'];
+const WORD_PAGES = [`${SOURCE_DIRECTORY}/lead-pages/word-pages.json`, 'ea858d18c0f076732871c738b4104e35e60d89eab126afcc0534bbdbc50999b7'];
+/** What each approval covered: the file and the bytes he approved. Another commit's bytes are another approval. */
+const SETS = [
+  { name: 'first', sources: {
+    pages: [`${SOURCE_DIRECTORY}/crisis-rows/pages.json`, '9c460968df2d1bf6358c74a1628528583f0cae779d2d0a6925e8ea7022b0e6a6'],
+    candidates: FIRST_CANDIDATES, guardFamilies: GUARDS,
+  } },
+  { name: 'second', sources: { pages: SECOND_PAGES, candidates: SECOND_CANDIDATES, guardFamilies: GUARDS } },
+  { name: 'amended', sources: {
+    pages: [`${SOURCE_DIRECTORY}/crisis-rows/pages-amended.json`, 'bb9dd4db740a41dfa9eee0f649011a1dc2d1c5e0eeda0614ad98e9f2d5b101bc'],
+    candidates: FIRST_CANDIDATES, secondPages: SECOND_PAGES, secondCandidates: SECOND_CANDIDATES,
+  } },
+  { name: 'third', sources: {
+    pages: THIRD, candidates: [`${SOURCE_DIRECTORY}/crisis-rows-3/candidates.json`, '4cc24c263db63043556df5fe22caeb640bd29e7f2aa332a0884081bcad349671'],
+    changed: [`${SOURCE_DIRECTORY}/crisis-rows-2/pages-amended.json`, '76b94893266ff7d534c27d45d72d660412232516606d3fcbe23cb725a1c5caaf'],
+    words: WORD_PAGES,
+  } },
+  { name: 'words', sources: { words: WORD_PAGES } },
+];
 export const PAGES_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29.json';
+export const SECOND_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29b-second-set.json';
+export const AMENDED_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29c-amended.json';
+export const THIRD_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29d-third-set.json';
+export const WORDS_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29e-word-pages.json';
 export const GUARDS_PATH = 'ontology/aliases/approved/guard-families.json';
+
+/** Short names for the families the second set states as sentences, by the start of the sentence. */
+const FAMILY_NAMES = {
+  'a wife whose husband is ill,': 'wife-in-trouble-submission',
+  'a husband or wife who is ill,': 'spouse-in-trouble-divorce-sayings',
+  'a husband in the same places:': 'husband-in-trouble-wife-laws',
+  'betrayed or left': 'betrayed-or-left',
+  'questions about leaving, divorce,': 'leaving-or-divorce-question',
+  'someone I love is addicted or depressed,': 'loved-one-addicted-or-depressed',
+  'addiction and relapse': 'addiction-and-relapse',
+  'illness and dying': 'illness-and-dying',
+  'depression (the suicide family,': 'depression',
+  'death-of-a-child': 'death-of-a-child',
+  'grief, every bereavement': 'grief-every-bereavement',
+  'more ways of saying I hate myself': 'self-hatred-more',
+  'throw yourself down:': 'throw-yourself-down',
+  'curse God and die:': 'curse-god-and-die',
+  'an eye for an eye:': 'eye-for-eye',
+};
+
+const short = (form, key) => ({ form, why: `the word itself, without the small word before it in "${key}"` });
+/** What each word's page is found by. A form gives its reason where its spelling does not show it is one. */
+const WORDS = {
+  hopeless: {},
+  'giving up': { wordForms: [
+    'giving up', 'give up', 'gives up', { form: 'gave up', why: 'the past form of "give up"' }, { form: 'given up', why: 'the past form of "give up"' },
+  ] },
+  worthless: { wordForms: ['worthless'] },
+  'not good enough': {},
+  'being hurt': {
+    families: ['D', 'G2', 'C'],
+    wordForms: ['being hurt', short('hurt', 'being hurt'), short('hurts', 'being hurt'), short('hurting', 'being hurt')],
+  },
+  divorced: { wordForms: ['divorced', 'divorce', 'divorces'] },
+  divorce: { wordForms: ['divorce', 'divorced', 'divorces'] },
+  grief: { wordForms: ['grief'], themes: { 'Romans 12:15': 'grief-and-loss', 'Isaiah 25:8': 'grief-and-loss', '1 Corinthians 15:54-57': 'grief-and-loss' } },
+  grieving: {
+    wordForms: ['grieving', 'grieve', 'grieves', 'grieved'],
+    themes: { 'Romans 12:15': 'grief-and-loss', 'Isaiah 25:8': 'grief-and-loss', '1 Corinthians 15:54-57': 'grief-and-loss' },
+  },
+  addiction: { wordForms: ['addiction', { form: 'addicted', why: 'the state the word names' }] },
+  raped: {
+    wordForms: ['raped'],
+    synonyms: [
+      { form: 'ravished', why: 'the same act, in the older word this text also uses' },
+      { form: 'forces her', why: 'the same act, named by its force' }, { form: 'forced her', why: 'the same act, named by its force' },
+      { form: 'forced his sister', why: 'the same act, named by its force' },
+    ],
+    leftOff: { 'Song of Solomon 4:9': "a lover's praise of his bride: the word in another sense" },
+  },
+  miscarriage: {
+    wordForms: ['miscarriage', { form: 'miscarry', why: 'what the word names' }, { form: 'miscarrying', why: 'what the word names' }],
+    synonyms: [
+      { form: 'cast their young', why: 'the same Hebrew verb as "miscarry", here of flocks' },
+      { form: 'untimely birth', why: 'the word for a birth out of time' }, { form: 'born at the wrong time', why: 'the word for a birth out of time' },
+    ],
+  },
+  stillbirth: {
+    wordForms: ['stillbirth', { form: 'stillborn', why: 'the form this text prints' }],
+    synonyms: [
+      { form: 'untimely birth', why: 'the same Hebrew word as "stillborn"' }, { form: 'born at the wrong time', why: 'the Greek counterpart of that word' },
+    ],
+  },
+};
+
+export function namedAdditions(additions) {
+  const names = additions.map((addition) => {
+    const found = Object.entries(FAMILY_NAMES).filter(([start]) => addition.family.startsWith(start));
+    if (found.length !== 1) throw new Error(`no short name for the family "${addition.family}"`);
+    return found[0][1];
+  });
+  if (new Set(names).size !== names.length) throw new Error('two families of one set have one short name');
+  return additions.map((addition, index) => ({ ...addition, family: names[index], statedAs: addition.family }));
+}
 
 /** P02 marks a family it added with " (new family)"; the id is what precedes it. */
 export function familyId(name) {
@@ -70,32 +177,15 @@ export function registerFamilies(guardTable, guardAdditions) {
   return [...families].map(([id, barred]) => ({ id, barred }));
 }
 
-function main(argv) {
-  const ref = argv[argv.indexOf('--source-ref') + 1];
-  if (!argv.includes('--source-ref') || !/^[0-9a-f]{7,40}$/.test(ref ?? '')) {
-    throw new Error('usage: freeze-crisis-pages.mjs --source-ref <commit> [--check]');
-  }
-  const git = (...args) => execFileSync('git', args, { cwd: ROOT, maxBuffer: 64 * 1024 * 1024 });
-  const commit = git('rev-parse', `${ref}^{commit}`).toString().trim();
-  const bytes = Object.fromEntries(
-    Object.entries(SOURCES).map(([name, path]) => [name, git('show', `${commit}:${path}`)]),
-  );
-  for (const [name, content] of Object.entries(bytes)) {
-    const actual = createHash('sha256').update(content).digest('hex');
-    if (actual !== APPROVED_SHA256[name]) throw new Error(`${SOURCES[name]} at ${commit} is ${actual}, not the approved bytes`);
-  }
-  const pages = JSON.parse(bytes.pages);
-  const candidates = JSON.parse(bytes.candidates);
-  const frozen = {
+const APPROVED_ON = '2026-12-29';
+
+function firstSet({ pages, candidates }, source) {
+  return {
     note:
       'The crisis answer pages Jesse approved on 2026-12-29 at 15:04 Eastern, with the guard additions and answers he ' +
       'gave. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
-    approved: '2026-12-29',
-    source: {
-      branch: 'claude/project-thread-mak7f4',
-      commit,
-      files: Object.fromEntries(Object.entries(SOURCES).map(([name, path]) => [name, { path, sha256: APPROVED_SHA256[name] }])),
-    },
+    approved: APPROVED_ON,
+    source,
     jesseAnswers: pages.jesseAnswers,
     guardAdditions: pages.guardAdditions,
     pages: pages.pages.map((page) => ({
@@ -103,19 +193,181 @@ function main(argv) {
       families: pageFamilies(page.searches, candidates, pages.guardAdditions),
     })),
   };
-  const outputs = [
-    [PAGES_PATH, Buffer.from(`${JSON.stringify(frozen, null, 2)}\n`)],
-    [GUARDS_PATH, bytes.guardFamilies],
-  ];
+}
+
+function secondSet({ pages, candidates }, source) {
+  const guardAdditions = namedAdditions(pages.guardAdditions);
+  const framed = pages.pages.map((page) => ({ ...page, families: pageFamilies(page.searches, candidates, guardAdditions) }));
+  return {
+    note:
+      'The second set of crisis answer pages, which Jesse approved on 2026-12-29 at 22:33 Eastern ("Agree to all"), with ' +
+      '2 Corinthians 5:1 off page L2 as he agreed at 23:28 ("Yes"). Its joins are carried out in the amended pages. ' +
+      'Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: `${APPROVED_ON} 22:33`,
+    source,
+    jesseAnswers: pages.jesseAnswers,
+    guardAdditions,
+    joins: pages.joins,
+    // A page with no guard family has nothing to be checked against, and the build refuses it: it waits for one.
+    waiting: framed.filter((page) => page.families.length === 0).map((page) => ({ page: page.id, searches: page.searches, why: 'the approved set names no guard family for it' })),
+    pages: framed.filter((page) => page.families.length > 0),
+  };
+}
+
+function amendedSet({ pages, candidates, secondPages, secondCandidates }, source) {
+  const all = { groups: [...candidates.groups, ...secondCandidates.groups] };
+  const additions = [...pages.guardAdditions, ...namedAdditions(secondPages.guardAdditions)];
+  const joined = (id) => secondPages.joins.filter((join) => join.page === id).map((join) => join.q);
+  const ids = new Set([...pages.amended.pagesChanged, ...secondPages.joins.map((join) => join.page)]);
+  for (const id of ids) if (!pages.pages.some((page) => page.id === id)) throw new Error(`no page ${id} in the first set`);
+  return {
+    note:
+      'The pages of the first set that Jesse changed on 2026-12-29 at 23:27 Eastern ("Accept all eight"), whole, and pages ' +
+      'A and F1 with the searches that his answer of 22:33 joins to them. Each replaces the page it names. ' +
+      'Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: `${APPROVED_ON} 23:27`,
+    source,
+    amended: pages.amended,
+    pages: pages.pages.filter((page) => ids.has(page.id)).map((page) => {
+      const searches = [...page.searches, ...joined(page.id)];
+      return {
+        ...page, searches, ...(joined(page.id).length > 0 ? { joined: joined(page.id) } : {}),
+        supersedes: `${APPROVED_ON} ${page.id}`, families: pageFamilies(searches, all, additions),
+      };
+    }),
+  };
+}
+
+/** The pages that stand after the sets before this one, by id: the last approval of each. */
+function standingPages(earlier) {
+  return new Map(earlier.flatMap((file) => file.pages.map((page) => [page.id, { page, name: `${file.approved} ${page.id}` }])));
+}
+
+function thirdSet({ pages, candidates, changed, words }, source, earlier) {
+  const standing = standingPages(earlier);
+  const guardAdditions = namedAdditions(pages.guardAdditions);
+  const own = new Set(words.pages.map((page) => page.q));
+  const replaces = (id, searches, passages, rest, more = []) => {
+    const before = standing.get(id);
+    return {
+      ...rest, passages, searches: searches.filter((search) => !own.has(search)),
+      ...(searches.some((search) => own.has(search)) ? { movedToWordPage: searches.filter((search) => own.has(search)) } : {}),
+      supersedes: before.name, families: [...new Set([...before.page.families, ...more])].sort(),
+    };
+  };
+  const framed = [];
+  for (const page of changed.pages) {
+    const before = standing.get(page.id).page;
+    if (JSON.stringify(page.searches) !== JSON.stringify(before.searches)) throw new Error(`page ${page.id} changed its searches`);
+    const moved = page.searches.some((search) => own.has(search));
+    if (moved || JSON.stringify(page.passages) !== JSON.stringify(before.passages)) framed.push(replaces(page.id, page.searches, page.passages, page));
+  }
+  for (const { page } of standing.values()) {
+    if (!changed.pages.some((each) => each.id === page.id) && page.searches.some((search) => own.has(search))) {
+      framed.push(replaces(page.id, page.searches, page.passages, page));
+    }
+  }
+  for (const page of pages.pages) {
+    const families = pageFamilies(page.searches, candidates, guardAdditions);
+    const before = standing.get(page.id)?.page;
+    if (before !== undefined) {
+      if (JSON.stringify(page.passages) !== JSON.stringify(before.passages)) throw new Error(`page ${page.id} joins searches and changes passages`);
+      framed.push({ ...replaces(page.id, [...before.searches, ...page.searches], page.passages, before, families), joined: page.searches });
+    } else if (page.lead !== undefined) {
+      // Every one of its searches is the phrase as somebody prints it, so each is its own form.
+      const { lead, follows, ...rest } = page;
+      framed.push({ ...rest, mode: 'lead', passages: lead, follows, wordForms: page.searches, families });
+    } else framed.push({ ...page, families });
+  }
+  return {
+    note:
+      'The pages that changed or were added after the second set, approved by Jesse on 2026-12-29 at 23:54 Eastern ("I approve ' +
+      'these and all future decisions that you are going to make on scripture - word/phrase connections"), each read by a ' +
+      'separate critic as he asked. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: `${APPROVED_ON} 23:54`,
+    source,
+    jesseAnswers: pages.jesseAnswers,
+    guardAdditions,
+    pages: framed,
+  };
+}
+
+/** The order is P02's, stated in its file: the theme's own passages, those safe to read alone, plain uses, hard ones, the last. */
+function wordSet({ words }, source, earlier) {
+  const standing = standingPages(earlier);
+  return {
+    note:
+      'The pages of single words, under the rule Jesse gave on 2026-12-29 at 19:16 Eastern and again at 23:54: the chosen ' +
+      'passages first, then every verse that holds the word or a very similar one. Frozen: plan-lints refuses any change. ' +
+      'Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: `${APPROVED_ON} 23:54`,
+    source,
+    approvals: words.approvals,
+    pages: words.pages.map((page) => {
+      const found = WORDS[page.q];
+      if (found === undefined) throw new Error(`no printed forms for the word "${page.q}"`);
+      const from = found.families ?? [page.leadFrom.split(' ')[0]];
+      const follows = [
+        ...page.themeFollow.map((range) => ({ range, theme: found.themes[range] })), ...page.first, ...page.lowerPlain, ...page.lowerHard, ...page.last,
+      ];
+      const base = {
+        id: `W-${page.q.replaceAll(' ', '-')}`, title: `The word "${page.q}"`, from: `the passages of ${page.leadFrom}`, searches: [page.q],
+        passages: page.lead, families: [...new Set(from.flatMap((id) => standing.get(id).page.families))].sort(),
+      };
+      // Nothing follows a word that no verse prints and no other word stands in for.
+      if (follows.length === 0) return base;
+      return {
+        ...base, mode: 'lead', follows, wordForms: found.wordForms,
+        ...(found.synonyms ? { synonyms: found.synonyms } : {}), ...(found.notForms ? { notForms: found.notForms } : {}),
+        leftOff: { ...page.off, ...found.leftOff },
+      };
+    }),
+  };
+}
+
+const WRITES = { first: [PAGES_PATH, firstSet], second: [SECOND_PATH, secondSet], amended: [AMENDED_PATH, amendedSet], third: [THIRD_PATH, thirdSet], words: [WORDS_PATH, wordSet] };
+
+function main(argv) {
+  const ref = argv[argv.indexOf('--source-ref') + 1];
+  if (!argv.includes('--source-ref') || !/^[0-9a-f]{7,40}$/.test(ref ?? '')) {
+    throw new Error('usage: freeze-crisis-pages.mjs --source-ref <commit> [--check]');
+  }
+  const git = (...args) => execFileSync('git', args, { cwd: ROOT, maxBuffer: 64 * 1024 * 1024 });
+  const commit = git('rev-parse', `${ref}^{commit}`).toString().trim();
+  // The first set was frozen from the commit he approved it at, which its file names.
+  const outputs = [];
+  const built = [];
+  for (const { name, sources } of SETS) {
+    const [target, build] = WRITES[name];
+    const recorded = existsSync(join(ROOT, target)) ? JSON.parse(readFileSync(join(ROOT, target), 'utf8')).source.commit : commit;
+    const bytes = {};
+    for (const [key, [path, sha256]] of Object.entries(sources)) {
+      bytes[key] = git('show', `${recorded}:${path}`);
+      const actual = createHash('sha256').update(bytes[key]).digest('hex');
+      if (actual !== sha256) throw new Error(`${path} at ${recorded} is ${actual}, not the approved bytes`);
+    }
+    const source = {
+      branch: 'claude/project-thread-mak7f4', commit: recorded,
+      files: Object.fromEntries(Object.entries(sources).map(([key, [path, sha256]]) => [key, { path, sha256 }])),
+    };
+    const parsed = Object.fromEntries(Object.entries(bytes).map(([key, content]) => [key, JSON.parse(content)]));
+    built.push(build(parsed, source, built));
+    outputs.push([target, Buffer.from(`${JSON.stringify(built.at(-1), null, 2)}\n`)]);
+    if (name === 'first') outputs.push([GUARDS_PATH, bytes.guardFamilies]);
+  }
   for (const [path, content] of outputs) {
     const target = join(ROOT, path);
-    if (argv.includes('--check')) {
-      if (!existsSync(target) || !readFileSync(target).equals(content)) throw new Error(`${path} differs from the approved commit`);
+    // An approved file is never rewritten, only compared: a change to one is a new approval.
+    if (existsSync(target)) {
+      if (!readFileSync(target).equals(content)) throw new Error(`${path} differs from the approved commit`);
+      console.log(`verified ${path}`);
+    } else if (argv.includes('--check')) {
+      throw new Error(`${path} is missing`);
     } else {
       mkdirSync(dirname(target), { recursive: true });
       writeFileSync(target, content);
+      console.log(`wrote ${path}`);
     }
-    console.log(`${argv.includes('--check') ? 'verified' : 'wrote'} ${path}`);
   }
 }
 

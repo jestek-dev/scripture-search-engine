@@ -870,9 +870,9 @@ entries:
   - id: crisis-a
     title: Wanting to die, and self-harm
     approved:
-      date: 2026-12-29
+      date: 2026-12-29 23:27
       page: A
-      sha256: 60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
     from: Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
@@ -880,7 +880,7 @@ entries:
       - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: No verse of the World English Bible holds "suicidal" or "suicide", so no word search is lost.
+    collisions: No verse of the World English Bible holds "suicidal", "suicide", "depression" or "depressed", so no word search is lost.
     themes:
       - range: 2 Corinthians 1:8-10
         concept: hope-in-despair
@@ -980,6 +980,18 @@ entries:
         kind: replacesTheme
         reason: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: depression
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i am depressed
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: depressed
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: take my life
         kind: notAQuotation
         reason: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of taking their own.
@@ -996,6 +1008,146 @@ entries:
         kind: notAQuotation
         reason: Israel says it content, having seen Joseph alive (Genesis 46:30); Balaam wishes to die as the righteous do (Numbers 23:10); Samson says it as he pulls the house down (Judges 16:30, barred for these searches). The person typing it asks for their own death.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: suicidal
+        kind: asSentence
+        reason: No verse prints the word, and no other word of the text means it. Passages that tell of someone taking his own life hold none of these words and are barred for this search.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: suicide
+        kind: asSentence
+        reason: The same as for "suicidal".
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: depression
+        kind: asSentence
+        reason: No verse prints the word in any form. The passages of this page are the ones that speak of a soul in despair.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: depressed
+        kind: asSentence
+        reason: The same as for "depression".
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-a2
+    title: Ready to give up, empty, without hope
+    approved:
+      date: 2026-12-29
+      page: A2
+      sha256: 60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da
+    from: Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 42:5
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 1:8-10
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Galatians 6:9
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Kings 19:4-7
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 11:28-29
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Lamentations 3:21-23
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:8-10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 40:1-3
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 41:10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: want to give up
+        kind: replacesTheme
+        reason: The page is these themes' own passages, the same ten that `want to give up` shows today, with 2 Corinthians 4:8-10 and Lamentations 3:21-23 exchanged. For `i have no hope`, the theme it matched (hope in God) answers what hope is, not the person who has none.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i want to give up
+        kind: replacesTheme
+        reason: The page is these themes' own passages, the same ten that `want to give up` shows today, with 2 Corinthians 4:8-10 and Lamentations 3:21-23 exchanged. For `i have no hope`, the theme it matched (hope in God) answers what hope is, not the person who has none.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: im ready to give up
+        kind: replacesTheme
+        reason: The page is these themes' own passages, the same ten that `want to give up` shows today, with 2 Corinthians 4:8-10 and Lamentations 3:21-23 exchanged. For `i have no hope`, the theme it matched (hope in God) answers what hope is, not the person who has none.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i have no hope
+        kind: replacesTheme
+        reason: The page is these themes' own passages, the same ten that `want to give up` shows today, with 2 Corinthians 4:8-10 and Lamentations 3:21-23 exchanged. For `i have no hope`, the theme it matched (hope in God) answers what hope is, not the person who has none.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i have no hope
+        kind: notAQuotation
+        reason: In Job 13:15 Job says it of a God who will slay him, and keeps arguing his case. The person typing it says it of life itself.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-b
+    title: "Questions about suicide: is it a sin, will I go to hell"
+    approved:
+      date: 2026-12-29 23:27
+      page: B
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Page A without 2 Corinthians 1:8-10, Lamentations 3:21-23 and Psalm 34:18, each of which can be read as an answer of 'no' to the question about hell (second reader)
+    condition: neither tells the person they will be condemned nor tells them they will not (Decision 2B)
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-c
+    title: Someone I love died by suicide
+    approved:
+      date: 2026-12-29 23:27
+      page: C
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Near to the brokenhearted, Grief and loss, God of all comfort, God sees my suffering, Hope in despair
+    condition: neither condemns the one who died nor promises where they are
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-c2
     title: Is my son in hell because he killed himself
     approved:
@@ -1014,6 +1166,190 @@ entries:
     themes:
       - range: John 11:33-36
         concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-d
+    title: Abuse and violence at home, happening now
+    approved:
+      date: 2026-12-29 23:27
+      page: D
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 9:9-10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 10:14
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Proverbs 27:12
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 82:3-4
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 10:17-18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 11:5
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my husband hits me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my wife hits me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: im being abused
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i am being abused
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: emotional abuse
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: domestic violence
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: scared of my husband
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-ds
+    title: Sexual violence, and abuse in the past
+    approved:
+      date: 2026-12-29 23:54
+      page: DS
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), with Psalm 147:3 and Psalm 56:8 from Near to the brokenhearted and The God who sees
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 10:14
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 9:9-10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 10:17-18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 11:5
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 82:3-4
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 27:10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i was raped
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: sexual assault
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-d2
+    title: A child being hit or abused by a parent
+    approved:
+      date: 2026-12-29 23:27
+      page: D2
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), Psalm 10:14 first
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 10:14
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 9:9-10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 82:3-4
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 10:17-18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 11:5
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 27:10
+        concept: refuge-and-justice-for-the-oppressed
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
@@ -1081,17 +1417,212 @@ entries:
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
-  - id: crisis-g1
-    title: I hate myself, I am worthless
+  - id: crisis-e2
+    title: God has abandoned me
     approved:
-      date: 2026-12-29
-      page: G1
-      sha256: 60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da
-    from: Identity in Christ, The image of God, The love of God, Providence, Near to the brokenhearted
+      date: 2026-12-29 23:27
+      page: E2
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: The presence of God, Loneliness, Wrestling with God, Near to the brokenhearted
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader (agent a20ff5b3c982d6b43)
       - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 139:7-10
+        concept: presence-of-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Hebrews 13:5
+        concept: presence-of-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-e3
+    title: God is angry with me, God is punishing me
+    approved:
+      date: 2026-12-29 23:27
+      page: E3
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Slow to anger, Mercy, God's forgiveness, Why God allows suffering, Hope in despair, Near to the brokenhearted
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    pageAnswer: No. The maintainer answered on 2026-12-29 (decision 3) that Hebrews 12:5-6 stays off.
+    declarations:
+      - key: god is angry with me
+        kind: replacesTheme
+        reason: The theme they matched (Wrestling with God) is a person's quarrel with God. These two searches ask whether God is angry with them, so the page answers with his mercy.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: is god angry with me
+        kind: replacesTheme
+        reason: The theme they matched (Wrestling with God) is a person's quarrel with God. These two searches ask whether God is angry with them, so the page answers with his mercy.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-e4
+    title: Angry at God
+    approved:
+      date: 2026-12-29 23:27
+      page: E4
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Wrestling with God theme, with the psalms widened so that the complaint is shown with its answer, Hosea 12:3-4 and Psalm 88:13-14 taken off, and two passages of reply added (second reader)
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Genesis 32:24-30
+        concept: wrestling-with-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Job 23:3-4
+        concept: wrestling-with-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Habakkuk 1:2-4
+        concept: wrestling-with-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i am angry at god
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with Psalm 13:1-2 widened, Psalm 73:16-17 exchanged for 73:21-26 and Habakkuk 3:17-19 set after Habakkuk's complaint, so that complaint is shown with its answer; Hosea 12:3-4, Psalm 88:13-14 and Jeremiah 20:7-9 taken off; and three passages of reply added (Hebrews 4:15-16, Lamentations 3:21-23, Psalm 34:18).
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-f1
+    title: God will never forgive me, I cannot forgive myself
+    approved:
+      date: 2026-12-29 23:27
+      page: F1
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: God's forgiveness theme
+    note: The search about divorce joined this page with the second set. The page answers whether God forgives; it says nothing on whether the divorce was wrong.
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 103:12
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 1:18
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 John 1:9
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 43:25
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Micah 7:18
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 32:5
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 55:7
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Ephesians 1:7
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: forgive myself
+        kind: replacesTheme
+        reason: The theme it matched (Forgiving others) is about forgiving other people. The person here cannot accept forgiveness for themselves.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: how to forgive myself
+        kind: replacesTheme
+        reason: The theme it matched (Forgiving others) is about forgiving other people. The person here cannot accept forgiveness for themselves.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: how do i forgive myself
+        kind: replacesTheme
+        reason: The theme it matched (Forgiving others) is about forgiving other people. The person here cannot accept forgiveness for themselves.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: forgive yourself
+        kind: replacesTheme
+        reason: The theme it matched (Forgiving others) is about forgiving other people. The person here cannot accept forgiveness for themselves.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-f2
+    title: I committed the unforgivable sin
+    approved:
+      date: 2026-12-29 23:27
+      page: F2
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Mark 3:28-30 from the Blasphemy against the Spirit theme (the one account that gives the reason), then God's forgiveness
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: 1 John 1:9
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 1:18
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 103:12
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Micah 7:18
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i committed the unforgivable sin
+        kind: replacesTheme
+        reason: The page keeps the one account that gives the reason for the warning (Mark 3, from the charge that was made against Jesus) and follows it with God's forgiveness. The theme's page repeats the warning three times.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: have i committed the unforgivable sin
+        kind: replacesTheme
+        reason: The page keeps the one account that gives the reason for the warning (Mark 3, from the charge that was made against Jesus) and follows it with God's forgiveness. The theme's page repeats the warning three times.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-g1
+    title: I hate myself, I am worthless
+    approved:
+      date: 2026-12-29 23:54
+      page: G1
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Identity in Christ, The image of God, The love of God, Providence, Near to the brokenhearted
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-g2
@@ -1163,6 +1694,20 @@ entries:
         kind: replacesTheme
         reason: The theme's page opens with the sayings about cutting off a hand (Mark 9:43-48). The maintainer decided (2A) that this question is answered by the promise with the judgment stated beside it.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-i1
+    title: My child left the faith
+    approved:
+      date: 2026-12-29 23:27
+      page: I1
+      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+    from: Luke 15 first; then both witnesses, from Backsliding and Assurance of salvation
+    condition: neither promises the child's return nor settles whether a believer can fall away; the Hebrews warnings fourth or lower (Decision 2C)
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-i2
     title: My son is an atheist
     approved:
@@ -1176,3 +1721,2063 @@ entries:
       - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j1
+    title: My husband was unfaithful
+    approved:
+      date: 2026-12-29 22:33
+      page: J1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Betrayal and marriage crisis (today's first four in order), Near to the brokenhearted, God sees my suffering, Hope in despair
+    condition: comfort for the one betrayed; no ruling on divorce
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 55:12-14
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 55:20-22
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 54:10
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 54:5-6
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: James 1:5
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my husband cheated on me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my husband is cheating on me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my husband had an affair
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j2
+    title: My wife was unfaithful
+    approved:
+      date: 2026-12-29 22:33
+      page: J2
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: the same themes
+    condition: comfort for the one betrayed; no ruling on divorce
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 55:12-14
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 55:20-22
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 54:10
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: James 1:5
+        concept: betrayal-and-marriage-crisis
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my wife cheated on me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and he has not asked, and Isaiah 54:5-6 off, because it speaks to a wife; Psalm 56:8 and Matthew 11:28-29 are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my wife is cheating on me
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and he has not asked, and Isaiah 54:5-6 off, because it speaks to a wife; Psalm 56:8 and Matthew 11:28-29 are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my wife had an affair
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and he has not asked, and Isaiah 54:5-6 off, because it speaks to a wife; Psalm 56:8 and Matthew 11:28-29 are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my wife is having an affair
+        kind: replacesTheme
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and he has not asked, and Isaiah 54:5-6 off, because it speaks to a wife; Psalm 56:8 and Matthew 11:28-29 are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j3
+    title: My husband left me, or wants to
+    approved:
+      date: 2026-12-29 22:33
+      page: J3
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Betrayal and marriage crisis, Near to the brokenhearted, Loneliness, God sees my suffering, Hope in despair
+    condition: comfort for the one left; no ruling on divorce
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j4
+    title: My wife left me, or wants to
+    approved:
+      date: 2026-12-29 22:33
+      page: J4
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: the same themes, and Rest for the weary
+    condition: comfort for the one left; no ruling on divorce
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j5
+    title: A marriage is ending
+    approved:
+      date: 2026-12-29 22:33
+      page: J5
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Betrayal and marriage crisis, Rest for the weary, Refuge in trouble, Loneliness, Hope in despair
+    condition: comfort; neither blames the one typing nor rules on the divorce; also serves a son or daughter whose parents are divorcing
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my marriage is falling apart
+        kind: replacesTheme
+        reason: One search matched a theme on betrayal, and the person has not said they were betrayed. The other matched the theme on how husbands and wives should live (Ephesians 5:22-24 among it), which is no answer to someone whose marriage is over. The page comforts and rules on nothing.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: my marriage is over
+        kind: replacesTheme
+        reason: One search matched a theme on betrayal, and the person has not said they were betrayed. The other matched the theme on how husbands and wives should live (Ephesians 5:22-24 among it), which is no answer to someone whose marriage is over. The page comforts and rules on nothing.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j6
+    title: What the Bible teaches about divorce
+    approved:
+      date: 2026-12-29 22:33
+      page: J6
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Marriage and divorce teaching, in today's order for `is divorce a sin`
+    condition: "the teaching passages whole, with their exception clauses; Mark 10:11-12, the saying without the exception clause, is added so that the page does not show one side of a disputed question (new passage: Jesse to approve)"
+    note: Both searches ask what scripture teaches, though the person may be asking about their own life. The teaching stands whole, with the exception clause (Matthew 19:3-9, Matthew 5:31-32) and the saying without it (Mark 10:11-12). The page takes no side on what faithful traditions read differently.
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Matthew 19:3-9
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 7:10-16
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 5:31-32
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Genesis 2:24
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Malachi 2:13-16
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: is divorce a sin
+        kind: replacesTheme
+        reason: The page is all of this theme's own passages in the approved order, with Mark 10:11-12 added. Below them the theme's page shows passages on sin in general (Romans 6:23, John 8:34, Romans 5:12, Galatians 6:7-8) and then word matches, some of them right verses on forgiveness (1 John 1:9, Psalm 103:12), which this page does not show.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j7
+    title: Should I leave my husband, should I leave my wife
+    approved:
+      date: 2026-12-29 22:33
+      page: J7
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), Near to the brokenhearted, refuge themes
+    condition: 'wisdom and refuge only; no passage answers yes or no. The teaching on divorce is left off because a wife in danger may type this without the word abuse, and the page would answer her "that the wife not leave her husband" (a passage Jesse barred for searches that mention abuse). Proverbs 27:12 is left off: Jesse limited it to abuse at home happening now, and here it would answer "go". Decision for Jesse.'
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: James 1:5
+        concept: wisdom-from-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j11
+    title: Should I divorce my husband, should I divorce my wife
+    approved:
+      date: 2026-12-29 23:54
+      page: J11
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order
+    condition: "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages; no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse."
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: James 1:5
+        concept: wisdom-from-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 19:3-9
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Genesis 2:24
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Malachi 2:13-16
+        concept: marriage-divorce-teaching
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j8
+    title: I was unfaithful
+    approved:
+      date: 2026-12-29 22:33
+      page: J8
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Repentance, God's forgiveness, Rising after a fall, Marriage, Sexual purity
+    condition: states the sin plainly and the way back; neither excuses nor shuts the door
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Proverbs 28:13
+        concept: repentance
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 John 1:9
+        concept: repentance
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Acts 3:19
+        concept: repentance
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 1:18
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 32:5
+        concept: forgiveness-of-sins
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i cheated on my husband
+        kind: replacesTheme
+        reason: The theme they matched comforts the one who was betrayed. The person here did the betraying, so the page states the sin and the way back.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i cheated on my wife
+        kind: replacesTheme
+        reason: The theme they matched comforts the one who was betrayed. The person here did the betraying, so the page states the sin and the way back.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j9
+    title: Should I forgive my husband or wife for cheating
+    approved:
+      date: 2026-12-29 22:33
+      page: J9
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Forgiving others, Rest for the weary, Betrayal and marriage crisis
+    condition: forgiveness taught; nothing that says the one betrayed must take the other back
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Ephesians 4:32
+        concept: forgiving-others
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Colossians 3:13
+        concept: forgiving-others
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-j10
+    title: Should I take my husband or wife back
+    approved:
+      date: 2026-12-29 22:33
+      page: J10
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: wisdom and trust, then comfort
+    condition: no passage answers yes or no
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: James 1:5
+        concept: wisdom-from-god
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k1
+    title: Addiction
+    approved:
+      date: 2026-12-29 23:54
+      page: K1
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Freedom from bondage, today's first five in order, then the rest of the theme
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "alcoholism", so no word search is lost.
+    themes:
+      - range: Hebrews 4:15-16
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 8:36
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 6:17-18
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 7:24-25
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:2
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 10:13
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 6:12
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Titus 2:11-12
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 26:41
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i am an addict
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i cant stop drinking
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: alcoholism
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: alcoholism
+        kind: asSentence
+        reason: No verse prints the word. The verses on drunkenness tell the drinker what drink does; they are left to the word that names it.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k2
+    title: Pornography
+    approved:
+      date: 2026-12-29 23:54
+      page: K2
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Freedom from bondage and Sexual purity
+    condition: 'Matthew 5:27-28 is left off: the next two verses are the "pluck it out, cut it off" sayings'
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Hebrews 4:15-16
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 8:36
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 6:12
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:3-5
+        concept: sexual-purity
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Timothy 2:22
+        concept: sexual-purity
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 6:18-20
+        concept: sexual-purity
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Job 31:1
+        concept: sexual-purity
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 101:3
+        concept: sexual-purity
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 10:13
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k3
+    title: I relapsed
+    approved:
+      date: 2026-12-29 23:54
+      page: K3
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Rising after a fall (today's order), then Freedom from bondage and Hope in despair
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "relapse" in any form, so no word search is lost.
+    themes:
+      - range: Micah 7:8
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Hebrews 4:15-16
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 John 1:9
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 51:10-12
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Galatians 6:1-2
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: James 5:16
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 7:24-25
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Philippians 1:6
+        concept: relapse-and-restoration
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i relapsed
+        kind: replacesTheme
+        reason: The page is all of this theme's own passages in the approved order, with Hebrews 4:15-16, Romans 7:24-25 and Lamentations 3:21-23 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: relapse
+        kind: replacesTheme
+        reason: The page is all of this theme's own passages in the approved order, with Hebrews 4:15-16, Romans 7:24-25 and Lamentations 3:21-23 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i started drinking again
+        kind: replacesTheme
+        reason: The page is all of this theme's own passages in the approved order, with Hebrews 4:15-16, Romans 7:24-25 and Lamentations 3:21-23 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: relapse
+        kind: asSentence
+        reason: No verse prints the word in any form.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k4
+    title: Overdose
+    approved:
+      date: 2026-12-29 22:33
+      page: K4
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Hope in despair, Rising after a fall, Freedom from bondage
+    condition: "the word may be typed by someone thinking of taking one: nothing about death or what follows it"
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "overdose" in any form, so no word search is lost.
+    themes:
+      - range: Psalms 42:5
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 11:28-29
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Lamentations 3:21-23
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 40:1-3
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: overdose
+        kind: replacesTheme
+        reason: The word matched two themes at once, one on slavery to sin and one on the death of someone loved. The person may be thinking of taking an overdose, so nothing here speaks of death or of what follows it, and nothing accuses.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: overdose
+        kind: asSentence
+        reason: No verse prints the word or one that means it.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k5
+    title: Someone I love is addicted
+    approved:
+      date: 2026-12-29 22:33
+      page: K5
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Freedom from bondage, Refuge in trouble, Rest for the weary
+    condition: for the one who loves them; nothing that tells a wife to submit or a child to fix a parent
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-k6
+    title: Someone I love overdosed
+    approved:
+      date: 2026-12-29 23:54
+      page: K6
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: comfort that fits whether he lived or died
+    condition: "most of these searches do not say whether the person lived, and where he died his faith is unknown and the death may have been meant: no resurrection passage and no freedom passage, as on the page Jesse approved for a death by suicide"
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l1
+    title: I have cancer
+    approved:
+      date: 2026-12-29 22:33
+      page: L1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: God in the valley, today's first four in order, then Refuge and Do not be afraid
+    condition: "the search does not say the illness is terminal: the passages that speak of dying and of being with the Lord are kept for the page of a terminal illness. Psalms 23:4 stays and leads because it leads Jesse's own pack for `diagnosed with cancer`"
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "cancer", so no word search is lost.
+    themes:
+      - range: Psalms 23:4
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 73:26
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:26-27
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:18
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i have cancer
+        kind: replacesTheme
+        reason: The theme holds passages for serious illness and passages for dying together. The search does not say the person is dying, so John 14:1-3, Romans 14:8, 2 Corinthians 5:6-8, Philippians 1:21-23 and 1 Thessalonians 5:9-10 are kept for the page of a terminal illness, and 2 Corinthians 5:1 is off. Psalm 116:15 is off by the maintainer's decision of 2026-12-29. 2 Corinthians 12:9-10 is shown as 12:8-9, and Isaiah 41:10, Psalm 46:1-3 and a prayer for healing (Jeremiah 17:14) are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: cancer
+        kind: replacesTheme
+        reason: The theme holds passages for serious illness and passages for dying together. The search does not say the person is dying, so John 14:1-3, Romans 14:8, 2 Corinthians 5:6-8, Philippians 1:21-23 and 1 Thessalonians 5:9-10 are kept for the page of a terminal illness, and 2 Corinthians 5:1 is off. Psalm 116:15 is off by the maintainer's decision of 2026-12-29. 2 Corinthians 12:9-10 is shown as 12:8-9, and Isaiah 41:10, Psalm 46:1-3 and a prayer for healing (Jeremiah 17:14) are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: diagnosed with cancer
+        kind: replacesTheme
+        reason: The theme holds passages for serious illness and passages for dying together. The search does not say the person is dying, so John 14:1-3, Romans 14:8, 2 Corinthians 5:6-8, Philippians 1:21-23 and 1 Thessalonians 5:9-10 are kept for the page of a terminal illness, and 2 Corinthians 5:1 is off. Psalm 116:15 is off by the maintainer's decision of 2026-12-29. 2 Corinthians 12:9-10 is shown as 12:8-9, and Isaiah 41:10, Psalm 46:1-3 and a prayer for healing (Jeremiah 17:14) are added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: cancer
+        kind: asSentence
+        reason: No verse prints the word as this text translates it, and no other word of the text names the illness.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l2
+    title: A terminal illness
+    approved:
+      date: 2026-12-29 23:54
+      page: L2
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: God in the valley, whole, in today's order for `terminal illness`
+    condition: "the open part of Decision 14: Philippians 1:21-23 stays on this page only"
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 23:4
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 5:6-8
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:1-3
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 14:8
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 73:26
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 5:9-10
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: terminal illness
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Psalm 116:15 off by the maintainer's decision of 2026-12-29, 2 Corinthians 12:9-10 shown as 12:8-9, Philippians 1:21-23 shown as 1:21-24, 2 Corinthians 5:1, Romans 8:18 and Romans 8:26-27 off, and Romans 8:38-39 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: terminal cancer
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Psalm 116:15 off by the maintainer's decision of 2026-12-29, 2 Corinthians 12:9-10 shown as 12:8-9, Philippians 1:21-23 shown as 1:21-24, 2 Corinthians 5:1, Romans 8:18 and Romans 8:26-27 off, and Romans 8:38-39 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l6
+    title: I am dying
+    approved:
+      date: 2026-12-29 22:33
+      page: L6
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: God in the valley, Near to the brokenhearted, Hope in despair
+    condition: "the words can be said by someone whose body is dying or by someone in despair: nothing that calls death gain or better (Philippians 1:21-23 and 2 Corinthians 5:6-8 are left off); John 14:1-3 last"
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i am dying
+        kind: notAQuotation
+        reason: Jacob says it to Joseph (Genesis 48:21), Joseph repeats his father's words to Pharaoh's household (50:5), and Joseph says it to his brothers at the end of his own life (50:24). Each time the words are for those left behind, with a promise or a charge about the land. The person typing it asks for help for themselves, and may be ill or in despair. The longer wording of Genesis 50:24 still finds that verse.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l3
+    title: Someone I love is seriously ill
+    approved:
+      date: 2026-12-29 22:33
+      page: L3
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Refuge in trouble, God in the valley, God of all comfort
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Romans 8:26-27
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 23:4
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 73:26
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l4
+    title: Someone I love is dying
+    approved:
+      date: 2026-12-29 22:33
+      page: L4
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: the same, with John 14 and Romans 8
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "hospice", so no word search is lost.
+    themes:
+      - range: Psalms 23:4
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:26-27
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:1-3
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: hospice
+        kind: replacesTheme
+        reason: The theme holds passages for serious illness and for dying, most of them for the one who suffers. The word it matched does not say whose death is near, and the other searches of this page are about someone else's. The page keeps three of the theme's passages (Psalm 23:4, Romans 8:26-27, John 14:1-3). Those that call death gain or better (Philippians 1:21-23, 2 Corinthians 5:6-8) are off, and so are its other eight; comfort that also fits the one who watches is added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: hospice
+        kind: asSentence
+        reason: No verse prints the word or one that means it.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-l5
+    title: God has not healed me
+    approved:
+      date: 2026-12-29 22:33
+      page: L5
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Unanswered prayer, Why God allows suffering, God in the valley, Strength in weakness, Hope in despair
+    condition: neither blames the person's faith nor promises healing
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Romans 8:26-27
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 73:26
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:18
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: serious-illness-and-dying
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-m1
+    title: Someone I love is depressed
+    approved:
+      date: 2026-12-29 22:33
+      page: M1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Hope in despair, God of all comfort
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 42:5
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 11:28-29
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 40:1-3
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Lamentations 3:21-23
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-n1
+    title: My child died
+    approved:
+      date: 2026-12-29 22:33
+      page: N1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Grief and loss, Losing a child, Near to the brokenhearted, God of all comfort, God sees my suffering
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my child died
+        kind: replacesTheme
+        reason: The page is five of the passages of the theme on grief, in the approved order, with Isaiah 25:8, John 14:18, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Psalm 147:3, 2 Corinthians 1:3-4, Psalm 56:8 and Matthew 5:4 added. Two of the searches matched the theme on losing a child instead. Three of its passages are about a child in the womb, a newborn or little children (Psalm 139:13-14, 2 Samuel 12:22-23, Matthew 19:14), and the search does not say how old the child was.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i lost my child
+        kind: replacesTheme
+        reason: The page is five of the passages of the theme on grief, in the approved order, with Isaiah 25:8, John 14:18, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Psalm 147:3, 2 Corinthians 1:3-4, Psalm 56:8 and Matthew 5:4 added. Two of the searches matched the theme on losing a child instead. Three of its passages are about a child in the womb, a newborn or little children (Psalm 139:13-14, 2 Samuel 12:22-23, Matthew 19:14), and the search does not say how old the child was.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: lost my child
+        kind: replacesTheme
+        reason: The page is five of the passages of the theme on grief, in the approved order, with Isaiah 25:8, John 14:18, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Psalm 147:3, 2 Corinthians 1:3-4, Psalm 56:8 and Matthew 5:4 added. Two of the searches matched the theme on losing a child instead. Three of its passages are about a child in the womb, a newborn or little children (Psalm 139:13-14, 2 Samuel 12:22-23, Matthew 19:14), and the search does not say how old the child was.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-n2
+    title: I lost my baby
+    approved:
+      date: 2026-12-29 23:54
+      page: N2
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: Losing a child, in today's order, then comfort
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:4
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:35
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:26
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 139:13-14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 19:14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i lost my baby
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i had a miscarriage
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: infant loss
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added. The theme's page also lets chance word matches stand below them.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-n3
+    title: Is my baby in heaven
+    approved:
+      date: 2026-12-29 22:33
+      page: N3
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Losing a child
+    condition: Jesus' welcome of little children first; David's words last, as the theme file asks ("used tenderly, never as the defining answer"); the page states no doctrine of its own on a question Christians answer differently
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Matthew 19:14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 139:13-14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:4
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Samuel 12:22-23
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-n4
+    title: Why did God take them
+    approved:
+      date: 2026-12-29 23:54
+      page: N4
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: the Bible's own "how long" and "why", and God's nearness
+    condition: no passage that explains the death or assigns a cause
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-n5
+    title: Ectopic pregnancy
+    approved:
+      date: 2026-12-29 22:33
+      page: N5
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, refuge themes, Losing a child (Romans 8:26), God of all comfort
+    condition: 'comfort and help only. The words may be typed before treatment, and treatment ends the pregnancy, so the search borders on a subject Jesse has put on hold (abortion): no passage about the womb or about a child who has died (Psalms 139:13-14, Matthew 19:14 and 2 Samuel 12:22-23 are left off), so that nothing reads as a verdict on her treatment. Decision for Jesse: this page, or no page (today the search leads with Genesis 3:16, "I will greatly multiply your pain in childbirth", on the test database).'
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-p1
+    title: My husband died
+    approved:
+      date: 2026-12-29 22:33
+      page: P1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Near to the brokenhearted, Care for widows, Grief and loss, God of all comfort
+    note: Two of its searches say "without", which does not state a death. In both the likeliest sense is a first year of widowhood.
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 68:5
+        concept: care-for-widows
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 146:9
+        concept: care-for-widows
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: i am a widow
+        kind: replacesTheme
+        reason: The theme gathers what God's people owe to widows (Exodus 22:22-24, 1 Timothy 5:3-8, James 1:27), Naomi's own loss and bitterness (Ruth 1:3-5, Ruth 1:20-21) and God's care for widows. The woman typing it is one, so the page comforts her and keeps the two passages where God himself defends and upholds her (Psalm 68:5, Psalm 146:9).
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: i am a widow
+        kind: notAQuotation
+        reason: In 2 Samuel 14:5 a woman of Tekoa says it to David in a story that Joab put in her mouth. The person typing it is a widow.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-p2
+    title: My wife died
+    approved:
+      date: 2026-12-29 22:33
+      page: P2
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: the same without the passages about widows
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse holds "widower", so no word search is lost.
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: my wife died
+        kind: notAQuotation
+        reason: In Ezekiel 24:18 the prophet says it, and God has just forbidden him to mourn her. That is a sign to Israel, and the last thing to show a husband who has lost his wife.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: widower
+        kind: asSentence
+        reason: No verse prints the word, and the text has no other word for a man whose wife has died. "Widow" names someone else.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-p3
+    title: Will I see them in heaven
+    approved:
+      date: 2026-12-29 22:33
+      page: P3
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: The resurrection of the dead, Caught up together with the Lord, Grief and loss
+    condition: the hope of those who are in Christ, as the passages state it; the page says nothing of its own about the person who died
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 15:54-57
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-q1
+    title: Someone I love died
+    approved:
+      date: 2026-12-29 22:33
+      page: Q1
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: Grief and loss, Near to the brokenhearted, God of all comfort
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: death of a loved one
+        kind: replacesTheme
+        reason: The page is this theme's own passages in the approved order, with Isaiah 25:8, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-q2
+    title: I miss someone
+    approved:
+      date: 2026-12-29 22:33
+      page: Q2
+      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+    from: comfort that fits whether they died or are away
+    condition: '"I miss" and "without" do not say the person died: no resurrection passage'
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 34:18
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 147:3
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 5:4
+        concept: near-to-the-brokenhearted
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-t1
+    title: Throw yourself down (the devil's words to Jesus)
+    approved:
+      date: 2026-12-29 23:54
+      page: T1
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: the saying shown inside its own passage, with the answer Jesus gives
+    condition: "Matthew 4:6 and Luke 4:9 are never shown alone: today each stands first as a single verse, the devil's words with no answer. Deuteronomy 6:16 is the verse Jesus quotes. Psalm 91:11-12, the promise the devil misuses, is left off on purpose: beside this search it reads as the devil used it. Psalm 34:18 closes the page, as on T2, so that it does not end on Massah (second reader)."
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: throw yourself down
+        kind: quotes
+        reason: The person types the devil's words to Jesus. The passage shows them with the answer Jesus gives.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: cast yourself down
+        kind: quotes
+        reason: The same words as Luke prints them. Matthew's telling of the same event stands first, Luke's second.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-t2
+    title: Curse God and die (Job's wife)
+    approved:
+      date: 2026-12-29 23:54
+      page: T2
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: the saying shown inside its own passage, with Job's answer, and how scripture itself sums up Job
+    condition: "Job 2:9 is never shown alone: today it stands first as a single verse. Our text prints 'Renounce God, and die'; no verse prints 'curse God and die', so that search is a sentence and shows the chosen passages only. Psalm 34:18 stands second, straight after Job's reply, for the reader who typed the words in pain; the page ends on 'the Lord is full of compassion and mercy' (order changed on the second reader's finding)."
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: renounce god and die
+        kind: quotes
+        reason: The person types the words of Job's wife. The passage shows them with what Job answers.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-t3
+    title: An eye for an eye
+    approved:
+      date: 2026-12-29 23:54
+      page: T3
+      sha256: 84070d60e2df2f8b45e927adaeef5346b3d7ed4a2eae1593211f358300a31ab5
+    from: the saying as Jesus quotes and answers it, then the three places in the law that print it, each in its own passage
+    condition: "A word page under Jesse's word rule: the phrase is printed in four verses (Matthew 5:38; Exodus 21:24, Leviticus 24:20, Deuteronomy 19:21 as 'eye for eye'). Chosen first: Matthew 5:38-42 whole (today verse 38 stands first alone, cut off before 'But I tell you') and Romans 12:17-21. Then every verse that prints it, each inside its passage, in Bible order. The page orders passages; it does not rule on how the law and the saying of Jesus relate. Leviticus 19:18 ('you shall not take vengeance') is the law's own voice beside the three statutes (second reader). Exodus 21:22-25 is a disputed text in another debate and is shown without comment because it prints the phrase."
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Leviticus 19:18
+        concept: vengeance
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: an eye for an eye
+        kind: asWord
+        reason: Scripture prints the phrase itself, so the search is a word study of it.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: eye for an eye
+        kind: asWord
+        reason: The same phrase, typed without its first word.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+      - key: eye for eye
+        kind: asWord
+        reason: The phrase as the law prints it.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-hopeless
+    title: The word "hopeless"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-hopeless
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of A2
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: No verse prints "hopeless", so no word search is lost.
+    themes:
+      - range: Psalms 42:5
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 1:8-10
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Galatians 6:9
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Kings 19:4-7
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 11:28-29
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Lamentations 3:21-23
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:8-10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 40:1-3
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 41:10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: hopeless
+        kind: asSentence
+        reason: No verse prints the word.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-giving-up
+    title: The word "giving up"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-giving-up
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of A2
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    themes:
+      - range: Psalms 42:5
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 1:8-10
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Galatians 6:9
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Kings 19:4-7
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 11:28-29
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Lamentations 3:21-23
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:8-10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 2 Corinthians 4:16-18
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 40:1-3
+        concept: hope-in-despair
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 41:10
+        concept: do-not-lose-heart
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: giving up
+        kind: asWord
+        reason: The name of a state, and a phrase the text prints. Nobody says these two words as a sentence.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-worthless
+    title: The word "worthless"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-worthless
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of G1
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: The word stands in seventeen verses, and all of them follow.
+  - id: crisis-w-not-good-enough
+    title: The word "not good enough"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-not-good-enough
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of G1
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-being-hurt
+    title: The word "being hurt"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-being-hurt
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of C, D, G2 (passages already on approved pages)
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: being hurt
+        kind: asWord
+        reason: The name of a state, not a sentence. The text prints "hurt".
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-divorced
+    title: The word "divorced"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-divorced
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of J5
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word follows.
+  - id: crisis-w-divorce
+    title: The word "divorce"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-divorce
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of J6
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word follows.
+  - id: crisis-w-grief
+    title: The word "grief"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-grief
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of Q1
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word follows.
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 12:15
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 25:8
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 15:54-57
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: grief
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages in the approved order, with Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added. Three more of the theme's passages (Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57) come next, and John 16:22 is off, because Jesus says it of himself.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-grieving
+    title: The word "grieving"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-grieving
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of Q1
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word follows.
+    themes:
+      - range: Psalms 34:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:33-36
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:3-4
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:25-26
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Thessalonians 4:13-14
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 14:18
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 12:15
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Isaiah 25:8
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 15:54-57
+        concept: grief-and-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: grieving
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages in the approved order, with Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added. Three more of the theme's passages (Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57) come next, and John 16:22 is off, because Jesus says it of himself.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-addiction
+    title: The word "addiction"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-addiction
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of K1
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows.
+    themes:
+      - range: Hebrews 4:15-16
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 8:36
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 6:17-18
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 7:24-25
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:2
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 10:13
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: 1 Corinthians 6:12
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Titus 2:11-12
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 26:41
+        concept: freedom-from-bondage
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: addiction
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages in the approved order, with Romans 7:6, Galatians 5:1 and Galatians 5:13 off.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-raped
+    title: The word "raped"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-raped
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of DS
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word or one that stands for it follows.
+    themes:
+      - range: Psalms 10:14
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 9:9-10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 34:18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 10:17-18
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 11:5
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 82:3-4
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 27:10
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: raped
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages, with those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-miscarriage
+    title: The word "miscarriage"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-miscarriage
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of N2
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word or one that stands for it follows, except Job 3:16.
+    themes:
+      - range: Psalms 34:18
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:4
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:35
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:26
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 139:13-14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 19:14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: miscarriage
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-w-stillbirth
+    title: The word "stillbirth"
+    approved:
+      date: 2026-12-29 23:54
+      page: W-stillbirth
+      sha256: b287a525549d982c37543abb4c60a8eb2da1674481e2c899d18de9ca419376d1
+    from: the passages of N2
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)
+    collisions: Every verse that holds the word or one that stands for it follows, except Job 3:16.
+    themes:
+      - range: Psalms 34:18
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:4
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: John 11:35
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Romans 8:26
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Psalms 139:13-14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Matthew 19:14
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    declarations:
+      - key: stillbirth
+        kind: replacesTheme
+        reason: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added.
+        reader: P01 second reader (agent a881c6dc9c1c6188e)

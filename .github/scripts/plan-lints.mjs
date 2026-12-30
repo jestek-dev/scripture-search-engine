@@ -238,10 +238,12 @@ function approvedInputs(frozen, normalize, bad) {
       const name = `${parsed.approved} ${page.id}`;
       if (pages.has(name)) bad(`${path}: page ${page.id} approved ${parsed.approved} is already defined by ${pages.get(name).path}`);
       else pages.set(name, { page, name, sha256: createHash('sha256').update(content).digest('hex'), path });
+      // A page approved again gives up every search of the one it replaces; what it no longer lists is free for another page.
+      for (const [search, owner] of [...searches]) if (owner.name === page.supersedes) searches.delete(search);
       for (const search of list(page.searches).filter(isText)) {
         const owner = searches.get(normalize(search));
         // A page approved later may take a search over, but only by naming the page it replaces.
-        if (owner !== undefined && page.supersedes !== owner.name) bad(`${path}: "${search}" of page ${page.id} is already answered by page ${owner.page.id} (${owner.path})`);
+        if (owner !== undefined) bad(`${path}: "${search}" of page ${page.id} is already answered by page ${owner.page.id} (${owner.path})`);
         else searches.set(normalize(search), { page, name, path });
       }
     }
@@ -306,10 +308,11 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
       if (sha256 !== found.sha256) bad(`gives a sha256 that is not the approved file's (${found.sha256})`);
       if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
       if (entry.mode !== (found.page.mode ?? 'only')) bad(`claims page ${page}, but its mode is not that page's`);
-      if (!same(list(entry.follows), list(found.page.follows))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
+      if (!same(list(entry.follows), list(found.page.follows).map(followRange))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
       // What a word's page leaves off is approved with it, and so is how its verses were found.
       for (const answer of answers) {
         if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
+        if (!same(list(answer.synonyms), list(found.page.synonyms))) bad(`claims page ${page}, but its synonyms are not the ones approved with it`);
         if (!same(answer.notForms ?? {}, found.page.notForms ?? {})) bad(`claims page ${page}, but its notForms are not the ones approved with it`);
         if (!same(answer.leftOff ?? {}, found.page.leftOff ?? {})) bad(`claims page ${page}, but what it leaves off is not what was approved`);
       }

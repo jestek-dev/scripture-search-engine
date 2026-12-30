@@ -305,13 +305,14 @@ export function pageChoiceEvidence(alias: CuratedAliasRow, heldAnchor: string | 
 
 /**
  * Why a verse stands below the chosen passages on a word's page (0.15.0): it
- * holds the word, in the form shown. Weak, as every shared word is.
+ * holds the word, in the form shown, or a very similar one, which is never
+ * called shared: the reader did not type it. Weak, as every shared word is.
  */
-export function pageWordEvidence(forms: readonly string[]): Evidence {
+export function pageWordEvidence(relation: 'Shared' | 'Similar', forms: readonly string[]): Evidence {
   const several = forms.length > 1 || forms[0]!.includes(' ');
   return {
     family: 'token_overlap',
-    label: `Shared word${several ? 's' : ''}: ${forms.join(', ')}`,
+    label: `${relation} word${several ? 's' : ''}: ${forms.join(', ')}`,
     strength: 1,
   };
 }

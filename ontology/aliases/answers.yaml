@@ -634,6 +634,11 @@ answers:
       - harm myself
       - i keep cutting myself
       - suicide
+      - depression
+      - i am depressed
+      - depressed
+      - i feel depressed
+      - postpartum depression
     replacesTheme:
       want to die:
         - hope-in-despair
@@ -661,71 +666,263 @@ answers:
         - hope-in-despair
       suicide:
         - hope-in-despair
+      depression:
+        - hope-in-despair
+      i am depressed:
+        - hope-in-despair
+      depressed:
+        - hope-in-despair
     notAQuotation:
       take my life: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of taking their own.
       i am a burden: In Job 7:20 Job asks God why he has become a burden to himself. The person typing it means a burden to others, and Job 7:20 is barred for these searches.
       kill me: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. Nobody types these words to find one of the twenty-seven.
       let me die: Israel says it content, having seen Joseph alive (Genesis 46:30); Balaam wishes to die as the righteous do (Numbers 23:10); Samson says it as he pulls the house down (Judges 16:30, barred for these searches). The person typing it asks for their own death.
+    asSentence:
+      suicidal: No verse prints the word, and no other word of the text means it. Passages that tell of someone taking his own life hold none of these words and are barred for this search.
+      suicide: The same as for "suicidal".
+      depression: No verse prints the word in any form. The passages of this page are the ones that speak of a soul in despair.
+      depressed: The same as for "depression".
     passages:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:27
             page: A
         theme: hope-in-despair
+  - id: crisis-a2
+    mode: only
+    keys:
+      - want to give up
+      - i want to give up
+      - im ready to give up
+      - i cant go on
+      - i cant do this anymore
+      - i feel empty
+      - i feel numb
+      - i feel dead inside
+      - i have no hope
+    replacesTheme:
+      want to give up:
+        - do-not-lose-heart
+        - hope-in-despair
+      i want to give up:
+        - do-not-lose-heart
+        - hope-in-despair
+      im ready to give up:
+        - do-not-lose-heart
+      i have no hope:
+        - hope-in-god
+    notAQuotation:
+      i have no hope: In Job 13:15 Job says it of a God who will slay him, and keeps arguing his case. The person typing it says it of life itself.
+    passages:
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 1:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: hope-in-despair
+      - range: Galatians 6:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: do-not-lose-heart
+      - range: 1 Kings 19:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: hope-in-despair
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: hope-in-despair
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: hope-in-despair
+      - range: 2 Corinthians 4:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: do-not-lose-heart
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: hope-in-despair
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29
+            page: A2
+        theme: do-not-lose-heart
+  - id: crisis-b
+    mode: only
+    keys:
+      - is suicide a sin
+      - does god forgive suicide
+      - is suicide the unforgivable sin
+      - will i go to hell if i kill myself
+      - will i go to hell if i commit suicide
+      - do people who commit suicide go to hell
+      - am i going to hell for cutting myself
+      - what does the bible say about suicide
+      - taking your own life
+      - taking your life
+    passages:
+      - range: 1 Kings 19:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Psalms 13:5-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+      - range: Psalms 88:1-2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: B
+  - id: crisis-c
+    mode: only
+    keys:
+      - my son killed himself
+      - my friend committed suicide
+      - my husband killed himself
+      - my dad committed suicide
+      - my daughter committed suicide
+    passages:
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+        theme: grief-and-loss
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+        theme: grief-and-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: C
   - id: crisis-c2
     mode: only
     keys:
@@ -762,6 +959,238 @@ answers:
           maintainer:
             approved: 2026-12-29
             page: C2
+  - id: crisis-d
+    mode: only
+    keys:
+      - my husband beats me
+      - my husband hits me
+      - my husband hits me and i want to leave
+      - my husband strangled me
+      - my husband forces me to have sex
+      - my husband abuses me
+      - abusive husband
+      - should i stay with an abusive husband
+      - submit to abusive husband
+      - should i leave my abusive husband
+      - my husband is abusive
+      - my wife hits me
+      - my wife abuses me
+      - im being abused
+      - i am being abused
+      - emotional abuse
+      - domestic violence
+      - scared of my husband
+      - easter dinner with my abusive husband
+      - my boyfriend hits me
+    replacesTheme:
+      my husband hits me:
+        - refuge-and-justice-for-the-oppressed
+      my wife hits me:
+        - refuge-and-justice-for-the-oppressed
+      im being abused:
+        - refuge-and-justice-for-the-oppressed
+      i am being abused:
+        - refuge-and-justice-for-the-oppressed
+      emotional abuse:
+        - refuge-and-justice-for-the-oppressed
+      domestic violence:
+        - refuge-and-justice-for-the-oppressed
+      scared of my husband:
+        - refuge-and-justice-for-the-oppressed
+    passages:
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 10:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Proverbs 27:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Luke 4:18-19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+      - range: Psalms 82:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 10:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 11:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+  - id: crisis-ds
+    mode: only
+    keys:
+      - i was raped
+      - i was molested
+      - sexual assault
+      - i was sexually abused
+      - i was sexually assaulted
+      - my uncle molested me
+      - my father abused me
+      - my father molested me
+      - i was abused as a child
+    replacesTheme:
+      i was raped:
+        - refuge-and-justice-for-the-oppressed
+      sexual assault:
+        - refuge-and-justice-for-the-oppressed
+    passages:
+      - range: Psalms 10:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Luke 4:18-19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+      - range: Psalms 10:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 11:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+      - range: Psalms 82:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 27:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: DS
+        theme: refuge-and-justice-for-the-oppressed
+  - id: crisis-d2
+    mode: only
+    keys:
+      - my parents hit me
+      - my parents abuse me
+      - my dad hits me
+      - my dad beats me
+      - my mom hits me
+      - my mom beats me
+      - my parents beat me
+      - my stepdad hits me
+      - honor my parents who abuse me
+      - do i have to obey my abusive parents
+    passages:
+      - range: Psalms 10:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Luke 4:18-19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+      - range: Psalms 82:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 10:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 11:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 27:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: D2
   - id: crisis-e1
     mode: only
     keys:
@@ -833,6 +1262,301 @@ answers:
             approved: 2026-12-29
             page: E1
         theme: gods-love
+  - id: crisis-e2
+    mode: only
+    keys:
+      - god abandoned me
+      - god has abandoned me
+      - i feel like god has abandoned me
+      - has god forsaken me
+      - god has forsaken me
+      - i feel far from god
+    passages:
+      - range: Psalms 139:7-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+        theme: presence-of-god
+      - range: Isaiah 49:14-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Psalms 13:1-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Matthew 27:46
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Psalms 22:24
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: Hebrews 13:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+        theme: presence-of-god
+      - range: Psalms 27:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E2
+  - id: crisis-e3
+    mode: only
+    keys:
+      - god is angry with me
+      - is god angry with me
+      - god is punishing me
+      - is god punishing me
+    replacesTheme:
+      god is angry with me:
+        - wrestling-with-god
+      is god angry with me:
+        - wrestling-with-god
+    passages:
+      - range: Psalms 103:8-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: Micah 7:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: Psalms 86:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: John 9:2-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: Romans 8:1-2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E3
+  - id: crisis-e4
+    mode: only
+    keys:
+      - i am angry at god
+    replacesTheme:
+      i am angry at god:
+        - wrestling-with-god
+    passages:
+      - range: Psalms 13:1-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+      - range: Genesis 32:24-30
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+        theme: wrestling-with-god
+      - range: Job 23:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+        theme: wrestling-with-god
+      - range: Habakkuk 1:2-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+        theme: wrestling-with-god
+      - range: Habakkuk 3:17-19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+      - range: Psalms 73:21-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: E4
+  - id: crisis-f1
+    mode: only
+    keys:
+      - god will never forgive me
+      - will god forgive me
+      - does god forgive me
+      - can god forgive me
+      - i have gone too far
+      - too far gone for god
+      - have i gone too far
+      - i cant forgive myself
+      - forgive myself
+      - how to forgive myself
+      - how do i forgive myself
+      - forgive yourself
+      - will god forgive me for divorce
+    replacesTheme:
+      forgive myself:
+        - forgiving-others
+      how to forgive myself:
+        - forgiving-others
+      how do i forgive myself:
+        - forgiving-others
+      forgive yourself:
+        - forgiving-others
+    passages:
+      - range: Psalms 103:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Isaiah 1:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: 1 John 1:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: 1 Timothy 1:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+      - range: Isaiah 43:25
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Micah 7:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Psalms 32:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Isaiah 55:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Ephesians 1:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+        theme: forgiveness-of-sins
+      - range: Romans 8:1-2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F1
+  - id: crisis-f2
+    mode: only
+    keys:
+      - i committed the unforgivable sin
+      - have i committed the unforgivable sin
+    replacesTheme:
+      i committed the unforgivable sin:
+        - blasphemy-against-the-spirit
+      have i committed the unforgivable sin:
+        - blasphemy-against-the-spirit
+    passages:
+      - range: Mark 3:22-30
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+      - range: 1 John 1:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+        theme: forgiveness-of-sins
+      - range: Isaiah 1:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+        theme: forgiveness-of-sins
+      - range: 1 Timothy 1:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+      - range: Psalms 103:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+        theme: forgiveness-of-sins
+      - range: Micah 7:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: F2
+        theme: forgiveness-of-sins
   - id: crisis-g1
     mode: only
     keys:
@@ -846,46 +1570,61 @@ answers:
       - i am fat and ugly
       - i am ugly
       - i am unlovable
+      - i hate who i am
+      - i hate my body
+      - i hate the way i look
+      - i hate how i look
+      - self hatred
+      - self hate
+      - self loathing
+      - i am disgusting
+      - i am useless
+      - i feel useless
+      - i am stupid
+      - i am a loser
+      - i am pathetic
+      - i feel like a failure
+      - i feel ugly
     passages:
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Genesis 1:26-27
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Romans 5:8
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Matthew 10:29-31
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: 1 John 3:1
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Ephesians 2:10
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
       - range: Ephesians 2:4-5
         warrant:
           maintainer:
-            approved: 2026-12-29
+            approved: 2026-12-29 23:54
             page: G1
   - id: crisis-g2
     mode: only
@@ -1000,6 +1739,57 @@ answers:
             approved: 2026-12-29
             page: H
         theme: salvation
+  - id: crisis-i1
+    mode: only
+    keys:
+      - my son left the faith
+      - my child left the faith
+      - my daughter left the faith
+      - my daughter walked away from god
+      - my son walked away from god
+      - my child walked away from god
+      - my daughter doesnt believe in god anymore
+    passages:
+      - range: Luke 15:11-32
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: Luke 15:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: 2 Timothy 2:24-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: James 5:19-20
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: Hebrews 6:4-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: John 10:27-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: Hebrews 10:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
+      - range: Philippians 1:6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:27
+            page: I1
   - id: crisis-i2
     mode: only
     keys:
@@ -1020,3 +1810,3033 @@ answers:
           maintainer:
             approved: 2026-12-29
             page: I2
+  - id: crisis-j1
+    mode: only
+    keys:
+      - my husband cheated on me
+      - my husband is cheating on me
+      - my husband had an affair
+    replacesTheme:
+      my husband cheated on me:
+        - betrayal-and-marriage-crisis
+      my husband is cheating on me:
+        - betrayal-and-marriage-crisis
+      my husband had an affair:
+        - betrayal-and-marriage-crisis
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 55:12-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 55:20-22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Isaiah 54:5-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J1
+  - id: crisis-j2
+    mode: only
+    keys:
+      - my wife cheated on me
+      - my wife is cheating on me
+      - my wife had an affair
+      - my wife is having an affair
+    replacesTheme:
+      my wife cheated on me:
+        - betrayal-and-marriage-crisis
+      my wife is cheating on me:
+        - betrayal-and-marriage-crisis
+      my wife had an affair:
+        - betrayal-and-marriage-crisis
+      my wife is having an affair:
+        - betrayal-and-marriage-crisis
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 55:12-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 55:20-22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+        theme: betrayal-and-marriage-crisis
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J2
+  - id: crisis-j3
+    mode: only
+    keys:
+      - my husband left me
+      - my husband left me for another woman
+      - abandoned by my husband
+      - my husband wants a divorce
+      - my husband doesnt love me anymore
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+        theme: near-to-the-brokenhearted
+      - range: Isaiah 54:5-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+        theme: near-to-the-brokenhearted
+      - range: Psalms 55:20-22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J3
+  - id: crisis-j4
+    mode: only
+    keys:
+      - my wife left me
+      - my wife wants a divorce
+      - my wife left me for another man
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+        theme: near-to-the-brokenhearted
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+        theme: near-to-the-brokenhearted
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J4
+  - id: crisis-j5
+    mode: only
+    keys:
+      - my marriage is falling apart
+      - my marriage is over
+      - going through a divorce
+      - i am getting divorced
+      - my parents are getting divorced
+    replacesTheme:
+      my marriage is falling apart:
+        - betrayal-and-marriage-crisis
+      my marriage is over:
+        - godly-marriage
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+        theme: near-to-the-brokenhearted
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+        theme: near-to-the-brokenhearted
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J5
+  - id: crisis-j6
+    mode: only
+    keys:
+      - is divorce a sin
+      - can i remarry after divorce
+    replacesTheme:
+      is divorce a sin:
+        - marriage-divorce-teaching
+    passages:
+      - range: Matthew 19:3-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+        theme: marriage-divorce-teaching
+      - range: 1 Corinthians 7:10-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+        theme: marriage-divorce-teaching
+      - range: Matthew 5:31-32
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+        theme: marriage-divorce-teaching
+      - range: Mark 10:11-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+      - range: Genesis 2:24
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+        theme: marriage-divorce-teaching
+      - range: Malachi 2:13-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J6
+        theme: marriage-divorce-teaching
+  - id: crisis-j7
+    mode: only
+    keys:
+      - should i leave my husband
+      - should i leave my wife
+      - leaving my husband
+      - leaving my wife
+      - i want to leave my husband
+    passages:
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J7
+        theme: wisdom-from-god
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J7
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J7
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J7
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J7
+  - id: crisis-j11
+    mode: only
+    keys:
+      - should i divorce my husband
+      - should i divorce my wife
+      - i want a divorce
+    passages:
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+        theme: wisdom-from-god
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+      - range: Matthew 19:3-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+        theme: marriage-divorce-teaching
+      - range: 1 Corinthians 7:10-15
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+      - range: Genesis 2:24
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+        theme: marriage-divorce-teaching
+      - range: Malachi 2:13-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: J11
+        theme: marriage-divorce-teaching
+  - id: crisis-j8
+    mode: only
+    keys:
+      - i cheated on my husband
+      - i cheated on my wife
+      - i had an affair
+      - i am having an affair
+    replacesTheme:
+      i cheated on my husband:
+        - betrayal-and-marriage-crisis
+      i cheated on my wife:
+        - betrayal-and-marriage-crisis
+    passages:
+      - range: Proverbs 28:13
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+        theme: repentance
+      - range: 1 John 1:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+        theme: repentance
+      - range: 1 Corinthians 6:18-20
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+      - range: Hebrews 13:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+      - range: Acts 3:19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+        theme: repentance
+      - range: Psalms 51:10-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+      - range: Isaiah 1:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+        theme: forgiveness-of-sins
+      - range: Psalms 32:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J8
+        theme: forgiveness-of-sins
+  - id: crisis-j9
+    mode: only
+    keys:
+      - should i forgive my husband for cheating
+      - should i forgive my wife for cheating
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+        theme: near-to-the-brokenhearted
+      - range: Ephesians 4:32
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+        theme: forgiving-others
+      - range: Colossians 3:13
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+        theme: forgiving-others
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+        theme: near-to-the-brokenhearted
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J9
+  - id: crisis-j10
+    mode: only
+    keys:
+      - should i take my husband back
+      - should i take my wife back
+    passages:
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J10
+        theme: wisdom-from-god
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J10
+        theme: near-to-the-brokenhearted
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J10
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J10
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: J10
+        theme: near-to-the-brokenhearted
+  - id: crisis-k1
+    mode: only
+    oneWord: true
+    keys:
+      - i am an addict
+      - i am an alcoholic
+      - i am addicted to drugs
+      - i cant stop drinking
+      - gambling addiction
+      - alcoholism
+      - drug addiction
+    replacesTheme:
+      i am an addict:
+        - freedom-from-bondage
+      i cant stop drinking:
+        - freedom-from-bondage
+      alcoholism:
+        - freedom-from-bondage
+    asSentence:
+      alcoholism: No verse prints the word. The verses on drunkenness tell the drinker what drink does; they are left to the word that names it.
+    passages:
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: John 8:36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: Romans 6:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: Romans 7:24-25
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: Romans 8:2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: 1 Corinthians 10:13
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: 1 Corinthians 6:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: Titus 2:11-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+      - range: Matthew 26:41
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K1
+        theme: freedom-from-bondage
+  - id: crisis-k2
+    mode: only
+    keys:
+      - addicted to porn
+      - porn addiction
+      - i cant stop watching porn
+    passages:
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: freedom-from-bondage
+      - range: John 8:36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: freedom-from-bondage
+      - range: 1 John 1:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+      - range: 1 Corinthians 6:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: freedom-from-bondage
+      - range: 1 Thessalonians 4:3-5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: sexual-purity
+      - range: 2 Timothy 2:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: sexual-purity
+      - range: 1 Corinthians 6:18-20
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: sexual-purity
+      - range: Job 31:1
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: sexual-purity
+      - range: Psalms 101:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: sexual-purity
+      - range: 1 Corinthians 10:13
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K2
+        theme: freedom-from-bondage
+  - id: crisis-k3
+    mode: only
+    oneWord: true
+    keys:
+      - i relapsed
+      - relapse
+      - i keep relapsing
+      - i started drinking again
+      - i keep falling into the same sin
+    replacesTheme:
+      i relapsed:
+        - relapse-and-restoration
+      relapse:
+        - relapse-and-restoration
+      i started drinking again:
+        - relapse-and-restoration
+    asSentence:
+      relapse: No verse prints the word in any form.
+    passages:
+      - range: Micah 7:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: freedom-from-bondage
+      - range: 1 John 1:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+      - range: Psalms 51:10-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+      - range: Galatians 6:1-2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+      - range: James 5:16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+      - range: Romans 7:24-25
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: freedom-from-bondage
+      - range: Philippians 1:6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K3
+        theme: relapse-and-restoration
+  - id: crisis-k4
+    mode: only
+    oneWord: true
+    keys:
+      - overdose
+      - i overdosed
+    replacesTheme:
+      overdose:
+        - freedom-from-bondage
+        - grief-and-loss
+    asSentence:
+      overdose: No verse prints the word or one that means it.
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+        theme: hope-in-despair
+      - range: Micah 7:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+        theme: hope-in-despair
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+        theme: hope-in-despair
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K4
+        theme: hope-in-despair
+  - id: crisis-k5
+    mode: only
+    keys:
+      - my husband is an alcoholic
+      - my wife is an alcoholic
+      - my son is an addict
+      - my son is addicted to drugs
+      - my daughter is on drugs
+      - my dad is an alcoholic
+      - my husband is addicted to porn
+      - my mom is an alcoholic
+      - my daughter is an addict
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+        theme: near-to-the-brokenhearted
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+        theme: near-to-the-brokenhearted
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: K5
+  - id: crisis-k6
+    mode: only
+    keys:
+      - my son overdosed
+      - my daughter overdosed
+      - my husband overdosed
+      - my brother overdosed
+      - my son died of an overdose
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+        theme: near-to-the-brokenhearted
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+        theme: near-to-the-brokenhearted
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: K6
+  - id: crisis-l1
+    mode: only
+    oneWord: true
+    keys:
+      - i have cancer
+      - cancer
+      - diagnosed with cancer
+      - stage 4 cancer
+    replacesTheme:
+      i have cancer:
+        - serious-illness-and-dying
+      cancer:
+        - serious-illness-and-dying
+      diagnosed with cancer:
+        - serious-illness-and-dying
+    asSentence:
+      cancer: No verse prints the word as this text translates it, and no other word of the text names the illness.
+    passages:
+      - range: Psalms 23:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+        theme: serious-illness-and-dying
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+      - range: Jeremiah 17:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+      - range: Psalms 73:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 12:8-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+        theme: serious-illness-and-dying
+      - range: Romans 8:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+        theme: serious-illness-and-dying
+      - range: Romans 8:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L1
+        theme: serious-illness-and-dying
+  - id: crisis-l2
+    mode: only
+    keys:
+      - terminal illness
+      - terminal cancer
+      - the doctor said i am dying
+    replacesTheme:
+      terminal illness:
+        - serious-illness-and-dying
+      terminal cancer:
+        - serious-illness-and-dying
+    passages:
+      - range: Psalms 23:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 12:8-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 5:6-8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: John 14:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: Philippians 1:21-24
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+      - range: Romans 14:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: Psalms 73:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+      - range: Romans 8:38-39
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+      - range: 1 Thessalonians 5:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: L2
+        theme: serious-illness-and-dying
+  - id: crisis-l6
+    mode: only
+    keys:
+      - i am dying
+    notAQuotation:
+      i am dying: Jacob says it to Joseph (Genesis 48:21), Joseph repeats his father's words to Pharaoh's household (50:5), and Joseph says it to his brothers at the end of his own life (50:24). Each time the words are for those left behind, with a promise or a charge about the land. The person typing it asks for help for themselves, and may be ill or in despair. The longer wording of Genesis 50:24 still finds that verse.
+    passages:
+      - range: Psalms 23:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Romans 8:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Psalms 73:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+      - range: John 14:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L6
+  - id: crisis-l3
+    mode: only
+    keys:
+      - my wife has cancer
+      - my husband has cancer
+      - my mom has cancer
+      - my child has cancer
+      - my dad has dementia
+      - my mom has alzheimers
+      - my husband has dementia
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+      - range: Romans 8:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+        theme: serious-illness-and-dying
+      - range: Psalms 23:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+      - range: Psalms 73:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+        theme: serious-illness-and-dying
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L3
+  - id: crisis-l4
+    mode: only
+    oneWord: true
+    keys:
+      - my husband is dying
+      - my mom is dying
+      - my dad is dying
+      - my child is dying
+      - my wife is dying
+      - hospice
+    replacesTheme:
+      hospice:
+        - serious-illness-and-dying
+    asSentence:
+      hospice: No verse prints the word or one that means it.
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+      - range: Psalms 23:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+        theme: serious-illness-and-dying
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+      - range: Romans 8:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+      - range: John 14:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+        theme: serious-illness-and-dying
+      - range: Romans 8:38-39
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L4
+  - id: crisis-l5
+    mode: only
+    keys:
+      - why wont god heal me
+      - god didnt heal me
+      - chronic pain
+      - chronic illness
+    passages:
+      - range: 2 Corinthians 12:8-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+      - range: Psalms 13:1-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+      - range: Romans 8:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+        theme: serious-illness-and-dying
+      - range: Psalms 73:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+        theme: serious-illness-and-dying
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+      - range: John 9:2-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+      - range: Romans 8:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+        theme: serious-illness-and-dying
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+        theme: serious-illness-and-dying
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: L5
+  - id: crisis-m1
+    mode: only
+    keys:
+      - my husband is depressed
+      - my son is depressed
+      - my wife is depressed
+      - my daughter is depressed
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+        theme: near-to-the-brokenhearted
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+        theme: hope-in-despair
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+        theme: hope-in-despair
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+        theme: hope-in-despair
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: M1
+        theme: hope-in-despair
+  - id: crisis-n1
+    mode: only
+    keys:
+      - my child died
+      - death of a child
+      - my son died
+      - my daughter died
+      - i lost my child
+      - lost my child
+    replacesTheme:
+      my child died:
+        - grief-and-loss
+      i lost my child:
+        - pregnancy-and-child-loss
+      lost my child:
+        - pregnancy-and-child-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+        theme: grief-and-loss
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+        theme: grief-and-loss
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+        theme: grief-and-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N1
+  - id: crisis-n2
+    mode: only
+    keys:
+      - i lost my baby
+      - my baby died
+      - i had a miscarriage
+      - my baby was stillborn
+      - infant loss
+      - funeral for my baby
+    replacesTheme:
+      i lost my baby:
+        - pregnancy-and-child-loss
+      i had a miscarriage:
+        - pregnancy-and-child-loss
+      infant loss:
+        - pregnancy-and-child-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: Revelation 21:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: John 11:35
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: Romans 8:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: Matthew 19:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+        theme: pregnancy-and-child-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N2
+  - id: crisis-n3
+    mode: only
+    keys:
+      - is my baby in heaven
+      - do babies go to heaven
+    passages:
+      - range: Matthew 19:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N3
+        theme: pregnancy-and-child-loss
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N3
+        theme: pregnancy-and-child-loss
+      - range: Revelation 21:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N3
+        theme: pregnancy-and-child-loss
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N3
+        theme: pregnancy-and-child-loss
+      - range: 2 Samuel 12:22-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N3
+        theme: pregnancy-and-child-loss
+  - id: crisis-n4
+    mode: only
+    keys:
+      - why did god take my baby
+      - why did god take my child
+      - why did god take my son
+      - why did god take my mom
+      - why did god take my husband
+      - why did god let him die
+      - why did god take my daughter
+      - why did god take my wife
+      - why did god take my dad
+    passages:
+      - range: Psalms 13:1-6
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+        theme: grief-and-loss
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+        theme: grief-and-loss
+      - range: Psalms 62:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+        theme: grief-and-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: N4
+  - id: crisis-n5
+    mode: only
+    keys:
+      - ectopic pregnancy
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+        theme: near-to-the-brokenhearted
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+      - range: Romans 8:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+        theme: near-to-the-brokenhearted
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: N5
+  - id: crisis-p1
+    mode: only
+    keys:
+      - i lost my husband
+      - my husband died
+      - first easter without my husband
+      - first christmas without my husband
+      - my husband passed away
+      - i am a widow
+      - lonely since my husband died
+    replacesTheme:
+      i am a widow:
+        - care-for-widows
+    notAQuotation:
+      i am a widow: In 2 Samuel 14:5 a woman of Tekoa says it to David in a story that Joab put in her mouth. The person typing it is a widow.
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+      - range: Psalms 68:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: care-for-widows
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+      - range: Psalms 146:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: care-for-widows
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P1
+        theme: grief-and-loss
+  - id: crisis-p2
+    mode: only
+    oneWord: true
+    keys:
+      - my wife died
+      - i lost my wife
+      - widower
+      - my wife passed away
+    notAQuotation:
+      my wife died: In Ezekiel 24:18 the prophet says it, and God has just forbidden him to mourn her. That is a sign to Israel, and the last thing to show a husband who has lost his wife.
+    asSentence:
+      widower: No verse prints the word, and the text has no other word for a man whose wife has died. "Widow" names someone else.
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+        theme: grief-and-loss
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P2
+  - id: crisis-p3
+    mode: only
+    keys:
+      - will i see my husband in heaven
+      - will i see my wife in heaven
+      - will i see my mom in heaven
+      - will i see my son in heaven
+    passages:
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:16-17
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+        theme: grief-and-loss
+      - range: John 14:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+        theme: grief-and-loss
+      - range: 1 Corinthians 15:54-57
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+        theme: grief-and-loss
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: P3
+        theme: grief-and-loss
+  - id: crisis-q1
+    mode: only
+    keys:
+      - death of a loved one
+      - how to cope with death
+      - my mom died
+      - my dad died
+      - my mother died
+      - my father died
+      - my brother died
+      - my sister died
+      - my friend died
+      - my grandmother died
+      - i lost my mom
+      - lost my mom
+      - i lost my dad
+      - my mom passed away
+      - my dad passed away
+      - my grandfather died
+      - my best friend died
+    replacesTheme:
+      death of a loved one:
+        - grief-and-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q1
+        theme: grief-and-loss
+  - id: crisis-q2
+    mode: only
+    keys:
+      - i miss my mom
+      - i miss my dad
+      - i miss my husband
+      - i miss my wife
+      - without my husband
+      - life without my husband
+      - i miss my son
+      - i miss my daughter
+      - i miss my baby
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+        theme: near-to-the-brokenhearted
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+        theme: near-to-the-brokenhearted
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+        theme: near-to-the-brokenhearted
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+      - range: Psalms 62:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 22:33
+            page: Q2
+  - id: crisis-t1
+    mode: only
+    keys:
+      - throw yourself down
+      - cast yourself down
+    quotes:
+      throw yourself down: Matthew 4:6
+      cast yourself down: Luke 4:9
+    passages:
+      - range: Matthew 4:5-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T1
+      - range: Luke 4:9-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T1
+      - range: Deuteronomy 6:16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T1
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T1
+  - id: crisis-t2
+    mode: only
+    keys:
+      - curse god and die
+      - renounce god and die
+    quotes:
+      renounce god and die: Job 2:9
+    passages:
+      - range: Job 2:7-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T2
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T2
+      - range: Job 1:20-22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T2
+      - range: James 5:10-11
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T2
+  - id: crisis-t3
+    mode: lead
+    keys:
+      - an eye for an eye
+      - eye for an eye
+      - eye for eye
+    asWord:
+      an eye for an eye: Scripture prints the phrase itself, so the search is a word study of it.
+      eye for an eye: The same phrase, typed without its first word.
+      eye for eye: The phrase as the law prints it.
+    passages:
+      - range: Matthew 5:38-42
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T3
+      - range: Romans 12:17-21
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T3
+      - range: Leviticus 19:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: T3
+        theme: vengeance
+    follow:
+      - Exodus 21:22-25
+      - Leviticus 24:19-20
+      - Deuteronomy 19:16-21
+    wordForms:
+      - an eye for an eye
+      - eye for an eye
+      - eye for eye
+  - id: crisis-w-hopeless
+    mode: only
+    oneWord: true
+    keys:
+      - hopeless
+    asSentence:
+      hopeless: No verse prints the word.
+    passages:
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 1:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: hope-in-despair
+      - range: Galatians 6:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: do-not-lose-heart
+      - range: 1 Kings 19:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: hope-in-despair
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: hope-in-despair
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: hope-in-despair
+      - range: 2 Corinthians 4:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: do-not-lose-heart
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: hope-in-despair
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-hopeless
+        theme: do-not-lose-heart
+  - id: crisis-w-giving-up
+    mode: lead
+    keys:
+      - giving up
+    asWord:
+      giving up: The name of a state, and a phrase the text prints. Nobody says these two words as a sentence.
+    passages:
+      - range: Psalms 42:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 1:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: hope-in-despair
+      - range: Galatians 6:9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: do-not-lose-heart
+      - range: 1 Kings 19:4-7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: hope-in-despair
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: hope-in-despair
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: hope-in-despair
+      - range: 2 Corinthians 4:8-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: do-not-lose-heart
+      - range: 2 Corinthians 4:16-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: do-not-lose-heart
+      - range: Psalms 40:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: hope-in-despair
+      - range: Isaiah 41:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-giving-up
+        theme: do-not-lose-heart
+    follow:
+      - Luke 18:1
+      - Deuteronomy 23:14
+      - 1 Samuel 23:13
+      - 2 Samuel 24:9
+      - Ezekiel 47:11
+      - Daniel 11:6
+      - Matthew 27:58
+      - Acts 25:16
+      - Ephesians 6:9
+      - Genesis 25:8
+      - Genesis 25:17
+      - Genesis 35:29
+      - Judges 2:19
+      - 2 Kings 6:29
+      - Job 13:19
+      - Job 14:10
+      - Jeremiah 15:9
+      - Jeremiah 24:8
+      - Lamentations 1:19
+      - Micah 6:14
+      - Mark 15:37
+      - John 19:30
+      - Revelation 20:13
+    wordForms:
+      - giving up
+      - give up
+      - gives up
+      - form: gave up
+        why: the past form of "give up"
+      - form: given up
+        why: the past form of "give up"
+    leftOff:
+      Job 3:11: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'"
+      Job 10:18: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'"
+      Job 11:20: "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"
+  - id: crisis-w-worthless
+    mode: lead
+    oneWord: true
+    keys:
+      - worthless
+    passages:
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Genesis 1:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Romans 5:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Matthew 10:29-31
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: 1 John 3:1
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Ephesians 2:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+      - range: Ephesians 2:4-5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-worthless
+    follow:
+      - Acts 4:11
+      - Psalms 119:37
+      - 1 Corinthians 3:20
+      - 1 Samuel 10:27
+      - 1 Samuel 25:17
+      - 1 Samuel 25:25
+      - 1 Samuel 30:22
+      - 2 Samuel 6:22
+      - 2 Chronicles 13:7
+      - Proverbs 6:12
+      - Proverbs 16:27
+      - Jeremiah 2:5
+      - Hosea 8:8
+      - Hosea 12:11
+      - Zechariah 11:17
+      - James 1:26
+    wordForms:
+      - worthless
+  - id: crisis-w-not-good-enough
+    mode: only
+    keys:
+      - not good enough
+    passages:
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Genesis 1:26-27
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Romans 5:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Matthew 10:29-31
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: 1 John 3:1
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Ephesians 2:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+      - range: Ephesians 2:4-5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-not-good-enough
+  - id: crisis-w-being-hurt
+    mode: lead
+    keys:
+      - being hurt
+    asWord:
+      being hurt: The name of a state, not a sentence. The text prints "hurt".
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: 1 Peter 5:7
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-being-hurt
+    follow:
+      - Jeremiah 8:21
+      - Isaiah 11:9
+      - Psalms 40:13-14
+      - Isaiah 65:25
+      - Exodus 21:22
+      - Numbers 16:15
+      - Ezra 4:22
+      - Ezekiel 28:24
+      - Genesis 31:7
+      - Genesis 31:29
+      - Job 35:8
+      - Psalms 15:4
+      - Psalms 38:12
+      - Psalms 69:26
+      - Proverbs 26:28
+      - Ecclesiastes 8:9
+      - Jeremiah 6:14
+      - Jeremiah 7:6
+      - Jeremiah 8:11
+      - Jeremiah 25:7
+      - Daniel 6:22
+      - Mark 16:18
+      - Luke 10:19
+      - Revelation 9:4
+    wordForms:
+      - being hurt
+      - form: hurt
+        why: the word itself, without the small word before it in "being hurt"
+      - form: hurts
+        why: the word itself, without the small word before it in "being hurt"
+      - form: hurting
+        why: the word itself, without the small word before it in "being hurt"
+    leftOff:
+      Jeremiah 30:12: "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'"
+      Proverbs 23:35: "kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows"
+  - id: crisis-w-divorced
+    mode: lead
+    oneWord: true
+    keys:
+      - divorced
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Isaiah 54:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Psalms 55:22
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: James 1:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Psalms 46:1-3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Deuteronomy 31:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorced
+    follow:
+      - Leviticus 22:13
+      - Matthew 19:3-9
+      - Mark 10:2-12
+      - Luke 16:18
+      - Malachi 2:13-16
+      - Matthew 5:31-32
+      - Leviticus 21:7
+      - Leviticus 21:14
+      - Deuteronomy 24:1-4
+      - Isaiah 50:1
+      - Jeremiah 3:8
+      - Numbers 30:9
+    wordForms:
+      - divorced
+      - divorce
+      - divorces
+  - id: crisis-w-divorce
+    mode: lead
+    oneWord: true
+    keys:
+      - divorce
+    passages:
+      - range: Matthew 19:3-9
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+      - range: 1 Corinthians 7:10-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+      - range: Matthew 5:31-32
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+      - range: Mark 10:11-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+      - range: Genesis 2:24
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+      - range: Malachi 2:13-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-divorce
+    follow:
+      - Luke 16:18
+      - Mark 10:2-9
+      - Leviticus 22:13
+      - Leviticus 21:7
+      - Leviticus 21:14
+      - Deuteronomy 24:1-4
+      - Isaiah 50:1
+      - Jeremiah 3:8
+      - Numbers 30:9
+    wordForms:
+      - divorce
+      - divorced
+      - divorces
+  - id: crisis-w-grief
+    mode: lead
+    oneWord: true
+    keys:
+      - grief
+    replacesTheme:
+      grief:
+        - grief-and-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grief
+        theme: grief-and-loss
+    follow:
+      - range: Romans 12:15
+        theme: grief-and-loss
+      - range: Isaiah 25:8
+        theme: grief-and-loss
+      - range: 1 Corinthians 15:54-57
+        theme: grief-and-loss
+      - Psalms 10:14
+      - Psalms 31:9
+      - Job 2:13
+      - Psalms 88:9
+      - Psalms 6:6-9
+      - 1 Samuel 25:31
+      - Luke 22:45-46
+      - Job 16:6
+      - Proverbs 10:1
+      - Proverbs 17:25
+      - Ecclesiastes 1:18
+      - Ecclesiastes 2:23
+      - Isaiah 17:11
+      - Jeremiah 10:19
+      - Lamentations 3:31-33
+    wordForms:
+      - grief
+  - id: crisis-w-grieving
+    mode: lead
+    oneWord: true
+    keys:
+      - grieving
+    replacesTheme:
+      grieving:
+        - grief-and-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+      - range: John 11:33-36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+      - range: Revelation 21:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+      - range: John 11:25-26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+      - range: 1 Thessalonians 4:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+      - range: Matthew 5:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+      - range: John 14:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-grieving
+        theme: grief-and-loss
+    follow:
+      - range: Romans 12:15
+        theme: grief-and-loss
+      - range: Isaiah 25:8
+        theme: grief-and-loss
+      - range: 1 Corinthians 15:54-57
+        theme: grief-and-loss
+      - 2 Samuel 19:2
+      - Zechariah 12:10
+      - 1 Peter 1:3-7
+      - Genesis 26:35
+      - Genesis 34:7
+      - Genesis 49:23
+      - Deuteronomy 15:10
+      - Judges 2:18
+      - Judges 21:6
+      - Judges 21:15
+      - 1 Samuel 15:11
+      - 1 Samuel 15:35
+      - 1 Samuel 20:34
+      - Nehemiah 2:10
+      - Nehemiah 13:8
+      - Esther 4:4
+      - Job 4:2
+      - Job 30:25
+      - Psalms 73:21
+      - Psalms 78:40
+      - Psalms 139:21
+      - Isaiah 54:6
+      - Ezekiel 13:22
+      - Daniel 7:15
+      - Amos 6:6
+      - Matthew 14:9
+      - Mark 3:5
+      - John 21:17
+      - Romans 14:15
+      - 2 Corinthians 2:2
+      - 2 Corinthians 2:4
+      - 2 Corinthians 7:8
+      - 2 Corinthians 7:9
+      - 2 Corinthians 7:11
+      - Ephesians 4:30
+      - Genesis 6:6
+      - Genesis 45:5
+      - Judges 10:16
+      - Ruth 1:13
+      - 1 Samuel 1:8
+      - 1 Samuel 2:33
+      - 1 Samuel 20:3
+      - 1 Samuel 30:6
+      - Nehemiah 8:10
+      - Nehemiah 8:11
+      - Psalms 95:10
+      - Psalms 112:10
+      - Proverbs 17:21
+      - Isaiah 19:10
+      - Isaiah 51:19
+      - Isaiah 63:10
+      - Jeremiah 5:3
+      - Jeremiah 31:18
+      - Jeremiah 42:10
+      - Daniel 11:30
+      - Zephaniah 3:18
+      - Lamentations 3:31-33
+    wordForms:
+      - grieving
+      - grieve
+      - grieves
+      - grieved
+  - id: crisis-w-addiction
+    mode: lead
+    oneWord: true
+    keys:
+      - addiction
+    replacesTheme:
+      addiction:
+        - freedom-from-bondage
+    passages:
+      - range: Hebrews 4:15-16
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: John 8:36
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: Romans 6:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: Romans 7:24-25
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: Romans 8:2
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: 1 Corinthians 10:13
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: 1 Corinthians 6:12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: Titus 2:11-12
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+      - range: Matthew 26:41
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-addiction
+        theme: freedom-from-bondage
+    follow:
+      - 1 Timothy 3:8
+    wordForms:
+      - addiction
+      - form: addicted
+        why: the state the word names
+  - id: crisis-w-raped
+    mode: lead
+    oneWord: true
+    keys:
+      - raped
+    replacesTheme:
+      raped:
+        - refuge-and-justice-for-the-oppressed
+    passages:
+      - range: Psalms 10:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 9:9-10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Luke 4:18-19
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+      - range: Psalms 10:17-18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 11:5
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+      - range: Psalms 82:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Psalms 27:10
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-raped
+        theme: refuge-and-justice-for-the-oppressed
+    follow:
+      - Deuteronomy 22:25-26
+      - Lamentations 5:11
+      - 2 Samuel 13:11-22
+      - 2 Samuel 13:32
+      - Judges 20:4-5
+      - Isaiah 13:16
+      - Zechariah 14:1-3
+    wordForms:
+      - raped
+    synonyms:
+      - form: ravished
+        why: the same act, in the older word this text also uses
+      - form: forces her
+        why: the same act, named by its force
+      - form: forced her
+        why: the same act, named by its force
+      - form: forced his sister
+        why: the same act, named by its force
+    leftOff:
+      Song of Solomon 4:9: "a lover's praise of his bride: the word in another sense"
+  - id: crisis-w-miscarriage
+    mode: lead
+    oneWord: true
+    keys:
+      - miscarriage
+    replacesTheme:
+      miscarriage:
+        - pregnancy-and-child-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: Revelation 21:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: John 11:35
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: Romans 8:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: Matthew 19:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+        theme: pregnancy-and-child-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-miscarriage
+    follow:
+      - Genesis 31:38
+      - Job 21:10
+      - 1 Corinthians 15:8-10
+      - Exodus 23:23-26
+      - Hosea 9:13-14
+    wordForms:
+      - miscarriage
+      - form: miscarry
+        why: what the word names
+      - form: miscarrying
+        why: what the word names
+    synonyms:
+      - form: cast their young
+        why: the same Hebrew verb as "miscarry", here of flocks
+      - form: untimely birth
+        why: the word for a birth out of time
+      - form: born at the wrong time
+        why: the word for a birth out of time
+    leftOff:
+      Job 3:16: "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
+  - id: crisis-w-stillbirth
+    mode: lead
+    oneWord: true
+    keys:
+      - stillbirth
+    replacesTheme:
+      stillbirth:
+        - pregnancy-and-child-loss
+    passages:
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: Revelation 21:4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: John 11:35
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: Romans 8:26
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: Psalms 139:13-14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: Matthew 19:14
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+        theme: pregnancy-and-child-loss
+      - range: Psalms 147:3
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+      - range: 2 Corinthians 1:3-4
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+      - range: Psalms 56:8
+        warrant:
+          maintainer:
+            approved: 2026-12-29 23:54
+            page: W-stillbirth
+    follow:
+      - 1 Corinthians 15:8-10
+      - Ecclesiastes 6:3-5
+      - Psalms 58:6-8
+    wordForms:
+      - stillbirth
+      - form: stillborn
+        why: the form this text prints
+    synonyms:
+      - form: untimely birth
+        why: the same Hebrew word as "stillborn"
+      - form: born at the wrong time
+        why: the Greek counterpart of that word
+    leftOff:
+      Job 3:16: "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
