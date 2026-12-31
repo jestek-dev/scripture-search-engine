@@ -3,9 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "1:8–10",
+"said": "the practice itself, against denial: \"If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness\" (1:8–10)",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
 "tag": "confession-of-sin"
 }
@@ -16,18 +22,51 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
-]
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"1:9"
+{
+"cites": "1:9",
+"reason": "\"If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness\" (1:9)"
+}
 ],
 "hand": [
 "1 John 1:9"
@@ -35,10 +74,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"confess your sins"
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -46,10 +96,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"forgive others"
+{
+"key_words": [
+"forgive"
+],
+"text": "forgive others",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiving-others"
 },
 {
@@ -58,6 +118,7 @@
 "1 John 1:1-3"
 ]
 },
+"strongest": "hand",
 "theme": "giving-an-answer"
 },
 {
@@ -65,10 +126,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -76,25 +146,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"telling the truth",
-"do not lie"
+{
+"key_words": [
+"tell",
+"truth"
+],
+"text": "telling the truth",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
 "from": {
 "august": [
-"1:1–3"
+{
+"cites": "1:1–3",
+"reason": "the eternal life \"was revealed\" to be heard, seen, and touched: \"our hands touched, concerning the Word of life\" (1:1–3)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:1-2"
+"ref": "1:1-2",
+"status": "proposed",
+"text": "`incarnation` ← 1 John 1:1-2, proposed weight 0.7. Quote: \"and the life was revealed, and we have seen, and testify, and declare to you the life, the eternal life, which was with the Father, and was revealed to us\" (1:2…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "incarnation"
 },
 {
@@ -102,10 +197,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -113,10 +218,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"light and darkness"
+{
+"key_words": [
+"light",
+"darkness"
+],
+"text": "light and darkness",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "light-and-darkness"
 },
 {
@@ -127,10 +243,13 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:3, 1:6",
+"status": "proposed",
+"text": "— the chapter's fellowship-with-God thread: \"Yes, and our fellowship is with the Father and with his Son, Jesus Christ.\" (1:3); \"If we say that we have fellowship with him and walk in the darkness, we lie and don’t tell…"
 }
 ]
 },
+"strongest": "hand",
 "theme": "presence-of-god"
 },
 {
@@ -139,25 +258,38 @@
 "1 John 1:9"
 ]
 },
+"strongest": "hand",
 "theme": "relapse-and-restoration"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "hand": [
 "1 John 1:9"
 ]
 },
+"strongest": "hand",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"1:1–3; scope caveat: the referent is the whole incarnate life of the Word, not the resurrection appearances alone; both-tags beside `incarnation`, which owns the revealed-in-flesh doctrine"
+{
+"cites": "1:1–3; scope caveat: the referent is the whole incarnate life of the Word, not the resurrection appearances alone; both-tags beside `incarnation`, which owns the revealed-in-flesh doctrine",
+"reason": "first-person sensory testimony opening a letter whose stated purpose is testimony: what the writer has heard, seen with his eyes, and touched with his hands — \"our hands touched, concerning the Word of life,\" the life t…"
+}
 ],
 "hand": [
 "1 John 1:1-2"
 ]
 },
+"strongest": "hand",
 "theme": "resurrection"
 },
 {
@@ -165,21 +297,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"eternal life"
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"1:8, 10"
+{
+"cites": "1:8, 10",
+"reason": "\"If we say that we have no sin, we deceive ourselves, and the truth is not in us\" (1:8, 10)"
+}
 ],
 "hand": [
 "1 John 1:8"
 ]
 },
+"strongest": "hand",
 "theme": "self-deception"
 },
 {
@@ -187,10 +334,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"tell others about jesus"
-]
+{
+"key_words": [
+"tell",
+"jesu"
+],
+"text": "tell others about jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -198,11 +354,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+7,
+8
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+7,
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -210,10 +386,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -221,10 +406,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the blood of jesus"
+{
+"key_words": [
+"blood",
+"jesu"
+],
+"text": "the blood of jesus",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -232,17 +428,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+6,
+8
 ]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
 "august": [
-"1:5–7"
+{
+"cites": "1:5–7",
+"reason": "\"if we walk in the light as he is in the light, we have fellowship with one another,\" under the chapter’s message that \"God is light\" (1:5–7)"
+}
 ],
 "hand": [
 "1 John 1:5-7"
@@ -250,12 +467,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in the light",
-"walk as Jesus walked",
-"walk in darkness"
+{
+"key_words": [
+"walk",
+"light"
+],
+"text": "walking in the light",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "hand",
 "theme": "walking-in-the-light"
 },
 {
@@ -263,10 +509,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -274,10 +529,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"testify about jesus"
-]
+{
+"key_words": [
+"testify",
+"jesu"
+],
+"text": "testify about jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "witness-testimony"
 }
 ],
@@ -484,9 +748,22 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "the-anointing",
+"ref": "2:20, 2:27",
+"said": "`the-anointing` — 1 John 2:20, 27: \"You have an anointing from the Holy One, and you all have knowledge.\" (2:20); \"the anointing which you received from him remains in you, and you don’t need for anyone to teach you.\" (…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [
 {
 "ref": "2:18–26",
+"said": "former members who deny that Jesus is the Christ: \"They went out from us, but they didn’t belong to us,\" written \"concerning those who would lead you astray\" (2:18–26)",
+"see_also": [
+"false-prophets"
+],
 "source": "august",
 "tag": "false-teachers"
 }
@@ -495,21 +772,39 @@
 {
 "from": {
 "august": [
-"2:24, 27–28"
+{
+"cites": "2:24, 27–28",
+"reason": "\"remain in him, that when he appears, we may have boldness\" (2:24, 27–28)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:24-28"
+"ref": "2:24-28",
+"status": "proposed",
+"text": "`abiding-in-christ` ← 1 John 2:24-28, proposed weight 0.85. Quote: \"Therefore, as for you, let that remain in you which you heard from the beginning.\" (2:24) … \"Now, little children, remain in him, that when he appears,…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+6,
+10,
+14,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "abiding-in-christ"
 },
 {
@@ -517,16 +812,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"2:18, 22"
+{
+"cites": "2:18, 22",
+"reason": "the letter’s own name for the deniers in \"the final hour\": many antichrists have arisen, and whoever denies that Jesus is the Christ is \"the liar\" and the Antichrist (2:18, 22)"
+}
 ],
 "hand": [
 "1 John 2:18",
@@ -535,10 +842,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "antichrist"
+],
+"text": "antichrist",
+"verses": [
+18,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "antichrist"
 },
 {
@@ -549,10 +867,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know that you have eternal life"
-]
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "assurance-of-salvation"
 },
 {
@@ -560,10 +888,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
@@ -571,23 +909,70 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "false-teachers"
+}
+]
+},
+"strongest": "alias",
+"theme": "false-prophets"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"confess your sins"
-]
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -595,10 +980,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god keeps his promises"
-]
+{
+"key_words": [
+"god",
+"keep",
+"promis"
+],
+"text": "god keeps his promises",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -606,12 +1001,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"for his names sake",
-"for your names sake",
-"gods holy name"
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for his names sake",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for your names sake",
+"verses": [
+12
+]
+},
+{
+"key_words": [
+"gods",
+"holy",
+"name"
+],
+"text": "gods holy name",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -619,11 +1042,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+5,
+10,
+15
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -631,10 +1073,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods will for my life"
-]
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -642,10 +1093,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -653,10 +1114,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "counselor"
+],
+"text": "counselor",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -664,10 +1135,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+21,
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -675,10 +1157,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
@@ -689,11 +1181,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "knowing-god"
 },
 {
@@ -701,18 +1211,51 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"light and darkness",
-"jesus light of the world",
-"light of the world"
+{
+"key_words": [
+"light",
+"darkness"
+],
+"text": "light and darkness",
+"verses": [
+8,
+9
 ]
+},
+{
+"key_words": [
+"light",
+"shin",
+"darkness"
+],
+"text": "the light shines in the darkness",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"jesu",
+"light",
+"world"
+],
+"text": "jesus light of the world",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "light-and-darkness"
 },
 {
 "from": {
 "august": [
-"2:15–17"
+{
+"cites": "2:15–17",
+"reason": "\"Don’t love the world or the things that are in the world,\" for \"The world is passing away with its lusts\" (2:15–17)"
+}
 ],
 "hand": [
 "1 John 2:15-17"
@@ -720,19 +1263,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love not the world",
-"do not love the world"
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "love-not-the-world"
 },
 {
 "from": {
 "august": [
-"2:7–11"
+{
+"cites": "2:7–11",
+"reason": "the old-yet-new commandment: \"He who loves his brother remains in the light\" (2:7–11)"
+}
 ]
 },
+"strongest": "august",
 "theme": "loving-others"
 },
 {
@@ -740,27 +1307,72 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how many gods are there",
-"the only true god"
-]
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+},
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
 "from": {
 "august": [
-"2:3–5"
+{
+"cites": "2:3–5",
+"reason": "\"This is how we know that we know him: if we keep his commandments\" (2:3–5)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+3,
+4
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
@@ -768,10 +1380,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
@@ -779,10 +1401,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will do a new thing"
-]
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -790,11 +1422,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again",
-"eternal life"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+29
+]
+},
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+25
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -802,10 +1453,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"ashamed"
+{
+"key_words": [
+"asham"
+],
+"text": "ashamed",
+"verses": [
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -813,11 +1474,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -825,17 +1504,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god",
-"gods word"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
 "from": {
 "august": [
-"2:1–2"
+{
+"cites": "2:1–2",
+"reason": "\"he is the atoning sacrifice for our sins, and not for ours only, but also for the whole world\" (2:1–2)"
+}
 ],
 "hand": [
 "1 John 2:2"
@@ -843,10 +1545,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"atoning sacrifice"
+{
+"key_words": [
+"aton",
+"sacrifice"
+],
+"text": "atoning sacrifice",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "the-cross"
 },
 {
@@ -854,10 +1567,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the beginning and the end"
-]
+{
+"key_words": [
+"beginn",
+"end"
+],
+"text": "the beginning and the end",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-first-and-the-last"
 },
 {
@@ -865,10 +1587,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods anointed"
-]
+{
+"key_words": [
+"gods",
+"anoint"
+],
+"text": "gods anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -876,11 +1607,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"gods name"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -888,12 +1635,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+4,
+21
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+4,
+21
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -901,16 +1676,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"overcome the world"
-]
+{
+"key_words": [
+"overcome",
+"world"
+],
+"text": "overcome the world",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
 "from": {
 "august": [
-"2:8–11"
+{
+"cites": "2:8–11",
+"reason": "\"the darkness is passing away and the true light already shines,\" and the one who loves \"remains in the light\" (2:8–11)"
+}
 ],
 "hand": [
 "1 John 2:6"
@@ -918,12 +1705,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in the light",
-"walk as Jesus walked",
-"walk in darkness"
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"walk",
+"light"
+],
+"text": "walking in the light",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "hand",
 "theme": "walking-in-the-light"
 }
 ],
@@ -1256,6 +2068,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1263,10 +2076,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+6,
+9,
+14,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -1274,40 +2100,74 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:1, 3:2, 3:10",
+"status": "proposed",
+"text": "— \"that we should be called children of God!\" (3:1); \"Beloved, now we are children of God.\" (3:2); \"In this the children of God are revealed\" (3:10). The engine pack's lexicon carries plain \"children of god\"; applied be…"
 },
 {
 "kind": "anchor",
-"ref": "3:1-2"
+"ref": "3:1-2",
+"status": "proposed",
+"text": "`adoption-as-gods-children` ← 1 John 3:1-2, proposed weight 0.9. Quote: \"See how great a love the Father has given to us, that we should be called children of God!\" (3:1). The pack has no Johannine anchor (Romans 8 / Ga…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+1,
+2,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"3:14, 19–21"
+{
+"cites": "3:14, 19–21",
+"reason": "\"We know that we have passed out of death into life, because we love the brothers,\" and hearts persuaded before him even when they condemn us (3:14, 19–21)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:19-21"
+"ref": "3:19-21",
+"status": "proposed",
+"text": "`assurance-of-salvation` ← 1 John 3:19-21, proposed weight 0.75. Quote: \"because if our heart condemns us, God is greater than our heart, and knows all things.\" (3:20). Secondary: 1 John 3:14 (\"We know that we have pass…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"know that you have eternal life"
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "assurance-of-salvation"
 },
 {
@@ -1315,10 +2175,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
@@ -1326,12 +2196,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
-]
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -1339,10 +2232,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1350,17 +2252,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the God who sees me",
-"does God see me"
-]
+{
+"key_words": [
+"god",
+"sees"
+],
+"text": "the God who sees me",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
 "from": {
 "august": [
-"3:1"
+{
+"cites": "3:1",
+"reason": "\"See how great a love the Father has given to us, that we should be called children of God!\" (3:1)"
+}
 ],
 "hand": [
 "1 John 3:1"
@@ -1368,11 +2290,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+1,
+10
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+1,
+10,
+11,
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "gods-love"
 },
 {
@@ -1380,11 +2325,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"good deeds",
-"doing good works"
-]
+{
+"key_words": [
+"good",
+"deed"
+],
+"text": "good deeds",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -1392,21 +2354,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods will for my life"
-]
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"3:3, 7"
+{
+"cites": "3:3, 7",
+"reason": "\"Everyone who has this hope set on him purifies himself, even as he is pure\" (3:3, 7)"
+}
 ],
 "hand": [
 "1 John 3:3"
 ]
 },
+"strongest": "hand",
 "theme": "holiness"
 },
 {
@@ -1414,10 +2389,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"spirit of truth"
-]
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -1425,10 +2409,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -1436,19 +2429,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
 "from": {
 "august": [
-"3:1–2"
+{
+"cites": "3:1–2",
+"reason": "\"now we are children of God,\" and when he is revealed \"we will be like him\" (3:1–2)"
+}
 ]
 },
+"strongest": "august",
 "theme": "identity-in-christ"
 },
 {
@@ -1456,10 +2470,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+1,
+2,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -1467,11 +2494,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love not the world",
-"do not love the world"
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": [
+1,
+17
+]
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": [
+1,
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -1479,16 +2528,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
 "from": {
 "august": [
-"3:11, 16–18"
+{
+"cites": "3:11, 16–18",
+"reason": "\"we should love one another,\" proved \"in deed and truth\" toward a brother in need (3:11, 16–18)"
+}
 ],
 "hand": [
 "1 John 3:18"
@@ -1496,10 +2558,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love one another"
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": [
+11,
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "loving-others"
 },
 {
@@ -1510,12 +2584,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+22,
+24
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "hand",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1523,10 +2623,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
@@ -1534,10 +2644,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ask and it will be given to you"
-]
+{
+"key_words": [
+"ask",
+"give"
+],
+"text": "ask and it will be given to you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "prayer"
 },
 {
@@ -1545,12 +2664,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -1558,11 +2705,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -1570,11 +2733,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart",
-"whatever you do work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+},
+{
+"key_words": [
+"whatever",
+"work",
+"heart"
+],
+"text": "whatever you do work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -1582,10 +2762,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the devil"
+{
+"key_words": [
+"devil"
+],
+"text": "the devil",
+"verses": [
+8,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "resisting-the-devil"
 },
 {
@@ -1593,11 +2784,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again",
-"eternal life"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -1608,10 +2818,13 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:2, 3:3, 3:2-3",
+"status": "proposed",
+"text": "— \"we know that when he is revealed, we will be like him, for we will see him just as he is.\" (3:2), with the purifying hope of 3:3. The engine pack itself anchors 1 John 3:2-3 (weight 0.65). Flagged as this chapter's t…"
 }
 ]
 },
+"strongest": "hand",
 "theme": "second-coming"
 },
 {
@@ -1619,25 +2832,62 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
 "from": {
 "august": [
-"3:4, 8"
+{
+"cites": "3:4, 8",
+"reason": "\"Sin is lawlessness,\" and \"He who sins is of the devil\" (3:4, 8)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+4,
+5,
+6,
+9
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+4,
+5,
+6,
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -1645,11 +2895,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god",
-"gods word"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1657,10 +2923,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the beginning and the end"
+{
+"key_words": [
+"beginn",
+"end"
+],
+"text": "the beginning and the end",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-first-and-the-last"
 },
 {
@@ -1668,11 +2945,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"gods name"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -1680,12 +2973,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+18,
+19
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -1693,10 +3013,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"greater is he who is in you"
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
@@ -1704,11 +3034,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"life in the spirit",
-"live by the spirit"
-]
+{
+"key_words": [
+"life",
+"spirit"
+],
+"text": "life in the spirit",
+"verses": []
+},
+{
+"key_words": [
+"live",
+"spirit"
+],
+"text": "live by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -1716,10 +3062,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2178,9 +3534,14 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "4:1–6",
+"said": "the discernment command against the many false prophets in the world: \"don’t believe every spirit, but test the spirits, whether they are of God\" (4:1–6)",
+"see_also": [
+"false-prophets"
+],
 "source": "august",
 "tag": "false-teachers"
 }
@@ -2191,10 +3552,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+12,
+13,
+15,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -2202,16 +3576,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"4:2–3"
+{
+"cites": "4:2–3",
+"reason": "the test’s negative side: the spirit that will not confess \"that Jesus Christ has come in the flesh\" is named the spirit of the Antichrist, already in the world (4:2–3)"
+}
 ],
 "hand": [
 "1 John 4:2-3"
@@ -2219,10 +3607,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "antichrist"
+],
+"text": "antichrist",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "antichrist"
 },
 {
@@ -2230,10 +3628,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
@@ -2241,10 +3649,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -2252,12 +3670,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+2,
+3,
+15
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+2,
+3,
+15
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+2,
+3
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -2265,11 +3717,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods judgment",
-"the day of judgment"
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"gods",
+"judgment"
+],
+"text": "gods judgment",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -2277,25 +3747,61 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "false-teachers"
+}
+],
 "hand": [
 "1 John 4:1"
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"false prophets",
-"test the spirits"
+{
+"key_words": [
+"false",
+"prophet"
+],
+"text": "false prophets",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"test",
+"spirit"
+],
+"text": "test the spirits",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "false-prophets"
 },
 {
@@ -2303,16 +3809,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
 "from": {
 "august": [
-"4:17–18"
+{
+"cites": "4:17–18",
+"reason": "\"There is no fear in love; but perfect love casts out fear\" (4:17–18)"
+}
 ],
 "hand": [
 "1 John 4:18"
@@ -2320,12 +3839,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not",
-"perfect love casts out fear",
-"spirit of fear"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"perfect",
+"love",
+"cast",
+"fear"
+],
+"text": "perfect love casts out fear",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"spirit",
+"fear"
+],
+"text": "spirit of fear",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "fear-not"
 },
 {
@@ -2333,11 +3880,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of god",
-"fearing god"
-]
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -2345,16 +3908,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"confess your sins"
-]
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
 "from": {
 "august": [
-"4:8–10, 16"
+{
+"cites": "4:8–10, 16",
+"reason": "\"God is love,\" and \"not that we loved God, but that he loved us, and sent his Son\" (4:8–10, 16)"
+}
 ],
 "hand": [
 "1 John 4:9-10",
@@ -2364,12 +3939,45 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"god so loved the world",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+7,
+8,
+9,
+10
 ]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+7,
+8,
+9,
+10
+]
+},
+{
+"key_words": [
+"god",
+"loved",
+"world"
+],
+"text": "god so loved the world",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "gods-love"
 },
 {
@@ -2377,10 +3985,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"spirit of truth"
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -2388,10 +4007,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -2399,18 +4027,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"false gods"
-]
+{
+"key_words": [
+"false",
+"gods"
+],
+"text": "false gods",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "idolatry"
 },
 {
 "from": {
 "august": [
-"4:2–3"
+{
+"cites": "4:2–3",
+"reason": "the test of every spirit: confessing \"that Jesus Christ has come in the flesh\" (4:2–3)"
+}
 ]
 },
+"strongest": "august",
 "theme": "incarnation"
 },
 {
@@ -2418,10 +4059,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is jesus the only way"
-]
+{
+"key_words": [
+"jesu",
+"way"
+],
+"text": "is jesus the only way",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -2432,10 +4082,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+2,
+6,
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "knowing-god"
 },
 {
@@ -2443,17 +4107,42 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love not the world",
-"do not love the world"
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": [
+9,
+17
+]
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": [
+9,
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
 "from": {
 "august": [
-"4:7, 11, 20–21"
+{
+"cites": "4:7, 11, 20–21",
+"reason": "\"if God loved us in this way, we also ought to love one another\" (4:7, 11, 20–21)"
+}
 ],
 "hand": [
 "1 John 4:11",
@@ -2462,10 +4151,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love one another"
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": [
+7,
+11,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "loving-others"
 },
 {
@@ -2473,10 +4175,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how many gods are there"
-]
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -2484,10 +4195,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -2495,10 +4215,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+7,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -2506,10 +4237,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -2517,16 +4258,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is testing me"
+{
+"key_words": [
+"god",
+"test"
+],
+"text": "god is testing me",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "testing"
 },
 {
 "from": {
 "august": [
-"4:10"
+{
+"cites": "4:10",
+"reason": "God \"sent his Son as the atoning sacrifice for our sins\" (4:10)"
+}
 ],
 "hand": [
 "1 John 4:10"
@@ -2534,10 +4289,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"atoning sacrifice"
+{
+"key_words": [
+"aton",
+"sacrifice"
+],
+"text": "atoning sacrifice",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "the-cross"
 },
 {
@@ -2545,18 +4311,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
 "august": [
-"4:4"
+{
+"cites": "4:4",
+"reason": "\"You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the world\" (4:4)"
+}
 ],
 "hand": [
 "1 John 4:4"
@@ -2564,11 +4359,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"overcome the world",
-"greater is he who is in you"
+{
+"key_words": [
+"overcome",
+"world"
+],
+"text": "overcome the world",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "victory-in-christ"
 },
 {
@@ -2576,10 +4390,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live by the spirit"
-]
+{
+"key_words": [
+"live",
+"spirit"
+],
+"text": "live by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -2587,10 +4410,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"testify about jesus"
-]
+{
+"key_words": [
+"testify",
+"jesu"
+],
+"text": "testify about jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "witness-testimony"
 }
 ],
@@ -2875,10 +4707,16 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": null,
-"source": "sweep-add",
+"ref": "5:11, 5:13, 5:20",
+"said": "(adopted display id) — the chapter's own purpose statement and refrain: \"The testimony is this: that God gave to us eternal life, and this life is in his Son.\" (5:11); \"that you may know that you have eternal life\" (5:1…",
+"see_also": [
+"salvation",
+"assurance-of-salvation"
+],
+"source": "sweep-add-proposed",
 "tag": "eternal-life"
 }
 ],
@@ -2888,27 +4726,52 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"5:14–15"
+{
+"cites": "5:14–15",
+"reason": "\"if we ask anything according to his will, he listens to us,\" and \"we have the petitions which we have asked of him\" (5:14–15)"
+}
 ],
 "hand": [
 "1 John 5:14-15"
 ]
 },
+"strongest": "hand",
 "theme": "asking-in-gods-will"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-add-proposed",
+"tag": "eternal-life"
+}
+],
 "august": [
-"5:12–13"
+{
+"cites": "5:12–13",
+"reason": "\"that you may know that you have eternal life,\" for \"He who has the Son has the life\" (5:12–13)"
+}
 ],
 "hand": [
 "1 John 5:11-13"
@@ -2916,10 +4779,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"know that you have eternal life"
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": [
+13,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "assurance-of-salvation"
 },
 {
@@ -2927,10 +4803,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
@@ -2938,17 +4824,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world",
-"all things were made through him"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"5:9–12"
+{
+"cites": "5:9–12",
+"reason": "the letter’s closing identification, \"we are in him who is true, in his Son Jesus Christ. This is the true God and eternal life\" (5:20) — read, with the broad conservative consensus, as spoken of the Son, whom God’s own…"
+}
 ],
 "hand": [
 "1 John 5:20"
@@ -2956,12 +4862,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+1,
+5,
+20
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+1,
+5,
+20
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+1,
+20
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "deity-of-christ"
 },
 {
@@ -2969,26 +4909,66 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
 "from": {
 "august": [
-"5:1, 4"
+{
+"cites": "5:1, 4",
+"reason": "\"This is the victory that has overcome the world: your faith\" (5:1, 4)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "august",
 "theme": "faith"
 },
 {
@@ -2996,10 +4976,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the God who sees me"
+{
+"key_words": [
+"god",
+"sees"
+],
+"text": "the God who sees me",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -3007,11 +4998,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+1,
+2
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+1,
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -3019,10 +5031,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods will for my life"
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -3030,10 +5053,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"spirit of truth"
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -3042,17 +5076,22 @@
 "1 John 5:21"
 ]
 },
+"strongest": "hand",
 "theme": "idolatry"
 },
 {
 "from": {
 "august": [
-"5:11–12, fixture-verified; John’s summary testimony — life located in the Son"
+{
+"cites": "5:11–12, fixture-verified; John’s summary testimony — life located in the Son",
+"reason": "having the Son and having life are one: \"He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.\" (5:11–12, fixture-verified; John’s summary testimony — life located in the Son)"
+}
 ],
 "hand": [
 "1 John 5:11-12"
 ]
 },
+"strongest": "hand",
 "theme": "jesus-the-only-way"
 },
 {
@@ -3060,10 +5099,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+2,
+13,
+18,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -3071,10 +5124,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"water of life"
-]
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -3082,11 +5144,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love not the world",
-"do not love the world"
-]
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -3097,10 +5175,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "loving-god"
 },
 {
@@ -3108,10 +5197,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the only true god"
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -3119,11 +5219,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"keep my commandments",
-"if you love me keep my commandments"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+2,
+3
+]
+},
+{
+"key_words": [
+"love",
+"keep",
+"commandment"
+],
+"text": "if you love me keep my commandments",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -3131,16 +5253,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"whatever is true"
-]
+{
+"key_words": [
+"whatever",
+"true"
+],
+"text": "whatever is true",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"5:14–16"
+{
+"cites": "5:14–16",
+"reason": "bold asking, including intercession for a sinning brother: \"he shall ask, and God will give him life\" (5:14–16)"
+}
 ],
 "hand": [
 "1 John 5:14-15"
@@ -3148,23 +5282,73 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"ask and it will be given to you",
-"ask according to his will"
+{
+"key_words": [
+"ask",
+"give"
+],
+"text": "ask and it will be given to you",
+"verses": [
+16
+]
+},
+{
+"key_words": [
+"ask",
+"accord"
+],
+"text": "ask according to his will",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "prayer"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-add-proposed",
+"tag": "eternal-life"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again",
-"eternal life"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+1,
+4,
+18
+]
+},
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+11,
+13,
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "alias",
 "theme": "salvation"
 },
 {
@@ -3172,10 +5356,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the father of lies"
-]
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
@@ -3183,10 +5376,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+16,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -3194,11 +5398,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"witnessing",
-"be my witnesses"
+{
+"key_words": [
+"witness"
+],
+"text": "witnessing",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"witness"
+],
+"text": "be my witnesses",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -3206,11 +5428,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+16,
+17,
+18
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+16,
+17,
+18
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -3218,10 +5462,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the blood of jesus"
+{
+"key_words": [
+"blood",
+"jesu"
+],
+"text": "the blood of jesus",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -3229,11 +5484,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"gods name"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -3241,18 +5514,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
 "august": [
-"5:4–5"
+{
+"cites": "5:4–5",
+"reason": "\"whatever is born of God overcomes the world,\" through believing \"that Jesus is the Son of God\" (5:4–5)"
+}
 ],
 "hand": [
 "1 John 5:4"
@@ -3260,12 +5562,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"victory in jesus",
-"overcome the world",
+{
+"key_words": [
+"overcome",
+"world"
+],
+"text": "overcome the world",
+"verses": [
+4
+]
+},
+{
+"key_words": [
 "victory"
+],
+"text": "victory",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "hand",
 "theme": "victory-in-christ"
 },
 {
@@ -3273,10 +5602,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"life in the spirit"
-]
+{
+"key_words": [
+"life",
+"spirit"
+],
+"text": "life in the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -3284,17 +5622,37 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:9-11"
+"ref": "5:9-11",
+"status": "proposed",
+"text": "`witness-testimony` ← 1 John 5:9-11, proposed weight 0.7. Quote: \"If we receive the witness of men, the witness of God is greater; for this is God’s testimony which he has testified concerning his Son.\" (5:9). REGISTER…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"witnesses to jesus",
-"testify about jesus"
+{
+"key_words": [
+"testify",
+"jesu"
+],
+"text": "testify about jesus",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"witness",
+"jesu"
+],
+"text": "witnesses to jesus",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "witness-testimony"
 }
 ],
@@ -3680,5 +6038,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

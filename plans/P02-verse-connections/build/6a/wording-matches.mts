@@ -17,22 +17,26 @@ const lex = themes.map((t: any) => ({
   }).filter((a: any) => a.words.length),
 }));
 const V = JSON.parse(readFileSync(R + '/pipeline/fixtures/web-subset.json', 'utf8')).verses;
-const order: string[] = []; const chap = new Map<string, { book: string; chapter: number; all: Set<string>; verses: Set<string>[] }>();
+const order: string[] = []; const chap = new Map<string, { book: string; chapter: number; all: Set<string>; verses: { n: number; words: Set<string> }[] }>();
 for (const v of V) {
   const k = v.book_name + ' ' + v.chapter;
   if (!chap.has(k)) { chap.set(k, { book: v.book_name, chapter: v.chapter, all: new Set(), verses: [] }); order.push(k); }
   const s = significantWords(v.text) as string[]; const c = chap.get(k)!;
-  s.forEach((x) => c.all.add(x)); c.verses.push(new Set(s));
+  s.forEach((x) => c.all.add(x)); c.verses.push({ n: v.verse, words: new Set(s) });
 }
+// For each chapter and theme: the wordings whose key words are ALL in the chapter. For each wording, the verses that
+// hold all its key words at once (none means the words are scattered over the chapter: a weak match).
 const out: string[] = []; let total = 0, oneVerse = 0;
 for (const k of order) {
   const c = chap.get(k)!;
   for (const l of lex) {
-    const hit = l.w.filter((w: any) => w.words.every((x: string) => c.all.has(x)));
+    const hit = l.w.filter((w: any) => w.words.every((x: string) => c.all.has(x)))
+      .map((w: any) => ({ text: w.text, key_words: w.words, verses: c.verses.filter((u) => w.words.every((x: string) => u.words.has(x))).map((u) => u.n) }));
     if (!hit.length) continue;
-    const inOne = hit.some((w: any) => c.verses.some((u) => w.words.every((x: string) => u.has(x))));
+    hit.sort((a: any, b: any) => (b.verses.length ? 1 : 0) - (a.verses.length ? 1 : 0));
+    const inOne = hit.some((w: any) => w.verses.length > 0);
     total++; if (inOne) oneVerse++;
-    out.push(JSON.stringify({ book: c.book, chapter: c.chapter, theme: l.id, wordings: hit.slice(0, 3).map((w: any) => w.text), wordings_matched: hit.length, in_one_verse: inOne }));
+    out.push(JSON.stringify({ book: c.book, chapter: c.chapter, theme: l.id, wordings: hit.slice(0, 3).map((w: any) => ({ ...w, verses: w.verses.slice(0, 4) })), wordings_matched: hit.length, in_one_verse: inOne }));
   }
 }
 writeFileSync(R + '/ontology/reading-list/extracts/wording-matches.jsonl', out.join('\n') + '\n');

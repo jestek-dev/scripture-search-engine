@@ -1,0 +1,27 @@
+{
+ "chapters": 1189,
+ "lines_to_rule_on": 55847,
+ "median_per_chapter": 40,
+ "ninetieth_percentile": 90,
+ "heaviest": [
+  [
+   180,
+   "Romans 8"
+  ],
+  [
+   182,
+   "Luke 1"
+  ],
+  [
+   268,
+   "Psalms 119"
+  ]
+ ],
+ "theme_lines_by_strongest_source": {
+  "hand": 1682,
+  "sweep": 2339,
+  "august": 2513,
+  "alias": 64,
+  "wording": 28126
+ }
+}

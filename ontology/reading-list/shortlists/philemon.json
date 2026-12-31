@@ -3,6 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +11,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -21,27 +31,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
 "from": {
 "august": [
-"1:8–21"
+{
+"cites": "1:8–21",
+"reason": "the one letter wholly occupied with a master and an enslaved believer: Paul sends Onesimus home asking that he be received \"no longer as a slave, but more than a slave, a beloved brother\" (1:15–16), the appeal running t…"
+}
 ],
 "hand": [
 "Philemon 1:8-21"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "1:8-21"
-}
 ]
 },
+"strongest": "hand",
 "theme": "bondservants-and-masters"
 },
 {
@@ -49,12 +67,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -62,51 +109,96 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+5,
+6
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+5,
+6
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+5,
+6
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
 "from": {
 "august": [
-"1:15–16"
+{
+"cites": "1:15–16",
+"reason": "the letter's whole work is restoring an estranged pair into one family: separated \"for a while that you would have him forever, no longer as a slave, but more than a slave, a beloved brother—especially to me, but how mu…"
+}
 ],
 "hand": [
 "Philemon 1:15-18"
 ]
 },
+"strongest": "hand",
 "theme": "family-reconciliation"
 },
 {
 "from": {
 "august": [
-"1:17–18"
+{
+"cites": "1:17–18",
+"reason": "the substance asked of Philemon: receive the one who wronged you \"as you would receive me,\" with the wrong not held against him — \"if he has wronged you at all or owes you anything, put that to my account\" (1:17–18)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:17-18"
+"ref": "1:17-18",
+"status": "proposed",
+"text": "`forgiving-others` — Philemon 1:17-18 — proposed weight 0.7.** WEB: \"If then you count me a partner, receive him as you would receive me. But if he has wronged you at all or owes you anything, put that to my account.\" (…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "forgiving-others"
 },
 {
 "from": {
 "august": [
-"1:20"
+{
+"cites": "1:20",
+"reason": "the appeal runs on the bond between the two men: \"our beloved fellow worker\" (1:1), \"If then you count me a partner\" (1:17), \"Yes, brother, let me have joy from you in the Lord. Refresh my heart in the Lord.\" (1:20)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:17"
+"ref": "1:17, 1:20, 1:8-21, 1:15-18",
+"status": "declined",
+"text": "- **Considered, not proposed:** `friendship` (1:17/1:20 — too thin for an anchor; the display tag carries it); `bondservants-and-masters` and `family-reconciliation` already anchor the letter (1:8–21 at 0.95; 1:15–18 at…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "friendship"
 },
 {
@@ -114,11 +206,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"comfort",
-"god of all comfort"
+{
+"key_words": [
+"comfort"
+],
+"text": "comfort",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"god",
+"comfort"
+],
+"text": "god of all comfort",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-of-all-comfort"
 },
 {
@@ -126,11 +235,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+5,
+7,
+9
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -138,10 +266,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+3,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -149,10 +288,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+3,
+5,
+16,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -160,12 +312,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
-"hope",
-"confidence in what we hope for"
+{
+"key_words": [
+"hope"
+],
+"text": "hope",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+},
+{
+"key_words": [
+"confidence",
+"hope"
+],
+"text": "confidence in what we hope for",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -173,11 +349,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": [
+20
+]
+},
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+7,
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -185,12 +381,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -198,11 +417,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -210,10 +447,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:10-11"
+"ref": "1:10-11",
+"status": "proposed",
+"text": "`new-creation` — Philemon 1:10-11 — proposed weight 0.5.** WEB: \"I appeal to you for my child Onesimus, whom I have become the father of in my chains, who once was useless to you, but now is useful to you and to me.\" (1…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "new-creation"
 },
 {
@@ -221,10 +461,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no god besides me"
-]
+{
+"key_words": [
+"god",
+"besid"
+],
+"text": "no god besides me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -232,10 +481,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "obedience"
+],
+"text": "obedience",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -243,10 +502,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"prayer for my child"
-]
+{
+"key_words": [
+"prayer",
+"child"
+],
+"text": "prayer for my child",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "parenting"
 },
 {
@@ -254,11 +522,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -266,11 +553,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords prayer",
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+4,
+22
 ]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer"
 },
 {
@@ -278,10 +583,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:15"
+"ref": "1:15",
+"status": "proposed",
+"text": "`providence` — Philemon 1:15 — proposed weight 0.5.** WEB: \"For perhaps he was therefore separated from you for a while that you would have him forever\" (1:15). The hindsight-providence register (Gen 50:20 family, which…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "providence"
 },
 {
@@ -289,10 +597,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"confidence in what we hope for"
-]
+{
+"key_words": [
+"confidence",
+"hope"
+],
+"text": "confidence in what we hope for",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-faith-as-assurance"
 },
 {
@@ -300,10 +617,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+3,
+5,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -311,10 +641,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"thank you lord"
-]
+{
+"key_words": [
+"thank",
+"lord"
+],
+"text": "thank you lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "thanksgiving"
 },
 {
@@ -322,11 +661,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -334,10 +689,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "confidence"
+],
+"text": "confidence",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "trust-in-god"
 }
 ],
@@ -417,5 +782,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

@@ -3,6 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. Checked: sent-storm/sea material has no concept home but is carried here by `providence` + `the-lords-discipline` (refuge-in-trouble's storm register is the shelter-seeker's, not the sent storm)…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +19,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -21,10 +41,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -32,11 +61,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fasting"
 },
 {
@@ -44,11 +91,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid",
-"fear not"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+5,
+10
+]
+},
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+9,
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -56,29 +123,65 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:9, 1:16, 1:5, 1:10",
+"status": "proposed",
+"text": "| \"I am a Hebrew, and I fear the LORD, the God of heaven, who has made the sea and the dry land.\" / \"Then the men feared the LORD exceedingly; and they offered a sacrifice to the LORD and made vows.\" | 1:9, 1:16 | The c…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+9,
+16
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "sweep",
 "theme": "fear-of-the-lord"
 },
 {
 "from": {
 "august": [
-"1:14–16"
+{
+"cites": "1:14–16",
+"reason": "the pagan crew's plea is heard: \"you, LORD, have done as it pleased you\" (1:14), the sea ceases its raging, and the sailors are left fearing the LORD, offering a sacrifice, and making vows (1:14–16)"
+}
 ],
 "hand": [
 "Jonah 1:14-16"
 ]
 },
+"strongest": "hand",
 "theme": "gods-compassion-for-outsiders"
 },
 {
@@ -86,10 +189,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+4,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -97,10 +213,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -108,10 +233,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"responsible before god"
-]
+{
+"key_words": [
+"responsible",
+"god"
+],
+"text": "responsible before god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "individual-responsibility"
 },
 {
@@ -119,12 +253,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"what does it mean to know god"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"mean",
+"know",
+"god"
+],
+"text": "what does it mean to know god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -132,10 +293,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do people die"
-]
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -143,10 +313,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -154,11 +333,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing",
-"fear of man"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -166,43 +361,87 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+3,
+10
 ]
+},
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"1:17"
+{
+"cites": "1:17",
+"reason": "God commands sea, storm, lot, and creature to arrest his runaway prophet: \"the LORD sent out a great wind on the sea\" (1:4), \"the lot fell on Jonah\" (1:7), the sailors confess \"you, LORD, have done as it pleased you\" (1…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:17"
+"kind": "anchor",
+"ref": "1:17",
+"status": "proposed",
+"text": "`providence` — Jonah 1:17 — \"The LORD prepared a huge fish to swallow up Jonah\" — proposed weight 0.55 — the \"prepared\" verb chain (fish 1:17; vine, worm, wind in ch 4) is the book's providence signature; low weight, th…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "providence"
 },
 {
 "from": {
 "august": [
-"1:9–10"
+{
+"cites": "1:9–10",
+"reason": "Scripture's defining flight-from-the-call narrative: Jonah boards a ship \"to flee to Tarshish from the presence of the LORD\" (1:3), then must admit he is fleeing \"the LORD, the God of heaven, who has made the sea and th…"
+}
 ],
 "hand": [
 "Jonah 1:1-3",
 "Jonah 1:10"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:3, 1:17",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 34 (`running-from-god`) — query phrasings \"jonah runs from god\"; \"jonah and the whale\"; \"swallowed by a big fish\" belong to that row's territory; new evidence for its curator: \"But Jonah ro…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "running-from-god"
 },
 {
@@ -210,24 +449,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
 "from": {
 "august": [
-"1:15, 17"
+{
+"cites": "1:15, 17",
+"reason": "the storm is corrective, aimed at God's own servant and owned by him — \"I know that because of me this great storm is on you\" (1:12) — and it ends not in the prophet's destruction but in his preservation inside the fish…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:4-17"
+"kind": "anchor",
+"ref": "1:4-17",
+"status": "proposed",
+"text": "`the-lords-discipline` — Jonah 1:4–17 — \"I know that because of me this great storm is on you\" (1:12); \"The LORD prepared a huge fish to swallow up Jonah\" (1:17) — proposed weight 0.60 — the pack holds only two anchors,…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "the-lords-discipline"
 },
 {
@@ -235,10 +489,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -295,6 +558,15 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -302,10 +574,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the flood"
+{
+"key_words": [
+"flood"
+],
+"text": "the flood",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -313,22 +595,43 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god looks at the heart",
-"the lord looks at the heart"
-]
+{
+"key_words": [
+"god",
+"look",
+"heart"
+],
+"text": "god looks at the heart",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:2"
+"kind": "anchor",
+"ref": "2:2",
+"status": "proposed",
+"text": "- `god-sees-my-suffering` (pack file `ontology/concepts/pastoral-god-sees-my-suffering.yaml`) — Jonah 2:2 — \"Out of the belly of Sheol I cried. You heard my voice.\" — proposed weight 0.60 — fits the pack's \"God hears my…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -336,10 +639,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+6,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -347,29 +663,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+4,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"2:6"
+{
+"cites": "2:6",
+"reason": "hope rising at the bottom: banished from God's sight yet \"I will look again toward your holy temple\" (2:4), soul fainting yet \"I remembered the LORD\" (2:7), life brought \"up from the pit\" (2:6)"
+}
 ]
 },
+"strongest": "august",
 "theme": "hope-in-despair"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:8"
+"kind": "anchor",
+"ref": "2:8",
+"status": "proposed",
+"text": "`idolatry` — Jonah 2:8 — \"Those who regard vain idols forsake their own mercy.\" — proposed weight 0.55 — single-verse aphorism (noted), but a widely-quoted verse (NIV-remembered \"cling to worthless idols\") with no ancho…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "idolatry"
 },
 {
@@ -377,10 +711,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"water of life"
-]
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -388,60 +731,128 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
 "from": {
 "august": [
-"2:7"
+{
+"cites": "2:7",
+"reason": "the whole chapter is a prayer \"to the LORD, his God, out of the fish's belly\" (2:1), and its testimony is that God hears: \"I called because of my affliction to the LORD. He answered me... You heard my voice\" (2:2), \"my…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray",
-"the lords prayer",
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"lord",
 "prayer"
+],
+"text": "the lords prayer",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"prayer"
+],
+"text": "prayer",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
 "from": {
 "august": [
-"2:9"
+{
+"cites": "2:9",
+"reason": "deliverance is God's alone to give, and the psalm names it: \"you have brought my life up from the pit\" (2:6), \"Salvation belongs to the LORD\" (2:9)"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:9"
+"kind": "anchor",
+"ref": "2:9",
+"status": "proposed",
+"text": "`salvation` — Jonah 2:9 — \"Salvation belongs to the LORD.\" — proposed weight 0.65 — every current anchor is NT gospel-register; this is the OT's compressed statement that deliverance is God's alone (the book doc's susta…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"2:9"
+{
+"cites": "2:9",
+"reason": "the rescued man's response: \"I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed\" (2:9)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thanksgiving"
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "thanksgiving"
 }
 ],
@@ -504,6 +915,15 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. `revival-and-reformation` checked and declined for the citywide turning: its register is renewal among God's own people (\"if my people humble themselves\"); Nineveh is a pagan city, and the subst…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -511,10 +931,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -522,32 +951,51 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"3:10"
+{
+"cites": "3:10",
+"reason": "the announced sentence drives everything: \"In forty days, Nineveh will be overthrown!\" (3:4), the king's dread of God's \"fierce anger\" (3:9), and \"the disaster which he said he would do to them\" — averted only when they…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"3:5"
+{
+"cites": "3:5",
+"reason": "\"The people of Nineveh believed God\" (3:5): they take the bare word of a foreign prophet as God's word and act on it immediately, from greatest to least"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:5"
+"kind": "anchor",
+"ref": "3:5",
+"status": "proposed",
+"text": "`faith` — Jonah 3:5 — \"The people of Nineveh believed God; and they proclaimed a fast\" — proposed weight 0.60 — the pack holds only two anchors (Heb 11:6; Rom 10:17); this is Rom 10:17's substance (faith comes by the pr…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "faith"
 },
 {
@@ -555,21 +1003,43 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:5, 3:7, 3:6",
+"status": "proposed",
+"text": "| \"they proclaimed a fast and put on sackcloth, from their greatest even to their least\" | 3:5 | Citywide penitential fast is the chapter's depicted practice — man and animal decreed to fast (3:7), sackcloth and ashes f…"
 },
 {
-"kind": "anchor-routed",
-"ref": "3:5-9"
+"kind": "anchor",
+"ref": "3:5-9",
+"status": "proposed",
+"text": "`fasting` — Jonah 3:5–9 — \"they proclaimed a fast and put on sackcloth, from their greatest even to their least\" (3:5); \"let neither man nor animal, herd nor flock, taste anything\" (3:7) — proposed weight 0.75 — the can…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "fasting"
 },
 {
@@ -577,11 +1047,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -589,22 +1075,62 @@
 "hand": [
 "Jonah 3:10"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:9, 3:10",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 7 (`god-relents`) — query phrasings \"does god change his mind\"; \"god relented\"; \"who knows whether god will relent\" belong to that row; new evidence for its curator: \"Who knows whether God…"
+},
+{
+"kind": "anchor",
+"ref": "3:9-10",
+"status": "routed",
+"text": "- ROUTED, not minted: god-relents material (3:9–10) → backlog roster row 7, per the route-don't-duplicate rule; recorded in (c)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god relents",
-"god relented"
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relents",
+"verses": [
+9,
+10
+]
+},
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relented",
+"verses": [
+9,
+10
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "god-relents"
 },
 {
 "from": {
 "august": [
-"3:10"
+{
+"cites": "3:10",
+"reason": "God's mercy enacted on a pagan city: \"God saw their works, that they turned from their evil way\" (3:10), and he relents of \"the disaster which he said he would do to them\" (3:10)"
+}
 ]
 },
+"strongest": "august",
 "theme": "gods-compassion-for-outsiders"
 },
 {
@@ -612,10 +1138,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -623,33 +1160,61 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"3:1–3"
+{
+"cites": "3:1–3",
+"reason": "hearing and doing after failure: \"So Jonah arose, and went to Nineveh, according to the LORD's word\" (3:1–3), the exact commission he had fled, now carried out as given"
+}
 ]
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"3:10"
+{
+"cites": "3:10",
+"reason": "the chapter is Scripture's largest-scale repentance scene: a whole city turning \"from his evil way and from the violence that is in his hands\" (3:8), and God responding to exactly that — \"God saw their works, that they…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:5-10"
+"kind": "anchor",
+"ref": "3:5-10",
+"status": "proposed",
+"text": "`repentance` — Jonah 3:5–10 — \"God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it.\" (3:10) — proposed weight 0.80 — the pack's…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "repentance"
 },
 {
@@ -657,10 +1222,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -668,10 +1242,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -679,10 +1263,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -745,6 +1338,15 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. Anger-at-God phrasings checked: `wrestling-with-god` lexicon already carries \"angry at god\" and \"arguing with god\" — covered, no row.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -752,10 +1354,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -763,11 +1376,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -775,23 +1405,71 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:2",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 7 (`god-relents`) — \"you relent of doing harm\" (4:2) is that row's register; evidence recorded for its curator alongside the ch 3 material in (c) above. Not duplicated."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god relents",
-"god relented"
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relents",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relented",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "god-relents"
 },
 {
@@ -799,30 +1477,48 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
 "from": {
 "august": [
-"4:2"
+{
+"cites": "4:2",
+"reason": "the theme's defining text, the book's closing question: \"Shouldn't I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can't discern between their right hand and t…"
+}
 ],
 "hand": [
 "Jonah 4:10-11",
 "Jonah 4:2"
 ]
 },
+"strongest": "hand",
 "theme": "gods-compassion-for-outsiders"
 },
 {
 "from": {
 "august": [
-"4:10–11"
+{
+"cites": "4:10–11",
+"reason": "the chapter turns on God's self-revealed character, quoted by Jonah as the reason he fled: \"you are a gracious God and merciful, slow to anger, and abundant in loving kindness\" (4:2), and enacted in God's closing plea o…"
+}
 ]
 },
+"strongest": "august",
 "theme": "gods-love"
 },
 {
@@ -830,10 +1526,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+4,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -841,10 +1550,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"take my life"
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -852,11 +1572,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"made right with god",
-"right with god"
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -864,10 +1603,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kindness"
+],
+"text": "kindness",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -875,11 +1624,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -887,10 +1656,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -898,11 +1678,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving kindness",
-"be merciful"
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"merciful"
+],
+"text": "be merciful",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -910,10 +1709,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray"
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "prayer"
 },
 {
@@ -921,11 +1730,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be still and know",
-"be still and know that i am god"
+{
+"key_words": [
+"still",
+"know"
+],
+"text": "be still and know",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"still",
+"know",
+"god"
+],
+"text": "be still and know that i am god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "refuge-in-trouble"
 },
 {
@@ -933,10 +1763,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"flee from god"
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -944,10 +1785,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -955,40 +1806,71 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "4:2, 4:5, 4:4, 4:9-11",
+"status": "proposed",
+"text": "| \"I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.\" | 4:2 | The Exod 34:6 formula verbatim in-chapter as the chapter's hinge, and God's pati…"
 },
 {
-"kind": "anchor-routed",
-"ref": "4:2"
+"kind": "anchor",
+"ref": "4:2",
+"status": "proposed",
+"text": "`slow-to-anger` — Jonah 4:2 — \"I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.\" — proposed weight 0.85 — a verbatim instance of the formula…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"slow to anger"
+{
+"key_words": [
+"slow",
+"anger"
+],
+"text": "slow to anger",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "slow-to-anger"
 },
 {
 "from": {
 "august": [
-"4:4, 9–11"
+{
+"cites": "4:4, 9–11",
+"reason": "an entire chapter of the prophet angry at God and arguing with him — \"wasn't this what I said...?\" (4:2), \"I am right to be angry, even to death\" (4:9) — met not by dismissal but by God's patient, probing questions (4:4…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "4:1-9"
+"kind": "anchor",
+"ref": "4:1-9",
+"status": "proposed",
+"text": "`wrestling-with-god` — Jonah 4:1–9 — \"He prayed to the LORD\" (4:2); \"Is it right for you to be angry?\" (4:4); \"I am right to be angry, even to death.\" (4:9) — proposed weight 0.75 — the pack's \"angry at god\" / \"arguing…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"angry at god"
+{
+"key_words": [
+"angry",
+"god"
+],
+"text": "angry at god",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "wrestling-with-god"
 },
 {
@@ -996,10 +1878,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1049,5 +1940,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

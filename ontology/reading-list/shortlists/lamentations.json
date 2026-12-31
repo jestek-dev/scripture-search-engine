@@ -3,6 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +11,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2"
+"ref": "1:2",
+"status": "proposed",
+"text": "`betrayal` | Lam 1:2 | \"All her friends have dealt treacherously with her. They have become her enemies.\" | w=0.55 — CAVEAT for curation: the betrayed figure is the personified city (political allies); reads honestly fo…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "betrayal"
 },
 {
@@ -21,10 +25,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "widow"
+],
+"text": "widow",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "care-for-widows"
 },
 {
@@ -32,10 +46,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"comfort those who mourn"
-]
+{
+"key_words": [
+"comfort",
+"mourn"
+],
+"text": "comfort those who mourn",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "comforting-others"
 },
 {
@@ -43,10 +66,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -54,11 +86,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -66,10 +117,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord delivered me"
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -77,18 +139,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"unclean spirits"
-]
+{
+"key_words": [
+"unclean",
+"spirit"
+],
+"text": "unclean spirits",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deliverance-from-demons"
 },
 {
 "from": {
 "august": [
-"1:12–15"
+{
+"cites": "1:12–15",
+"reason": "the LORD has afflicted her \"in the day of his fierce anger\" (1:12), the sorrow \"which is brought on me\" by his hand (1:12–15)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -96,10 +171,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"friends"
+{
+"key_words": [
+"friend"
+],
+"text": "friends",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "friendship"
 },
 {
@@ -107,10 +192,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord looks at the heart"
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -118,11 +215,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"comfort",
-"comfort in affliction"
+{
+"key_words": [
+"comfort"
+],
+"text": "comfort",
+"verses": [
+2,
+17,
+21
 ]
+},
+{
+"key_words": [
+"comfort",
+"affliction"
+],
+"text": "comfort in affliction",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-of-all-comfort"
 },
 {
@@ -130,10 +246,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "sorrow"
+],
+"text": "sorrow",
+"verses": [
+12,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -141,10 +268,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+5,
+9,
+11,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -152,17 +292,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the comforter",
+{
+"key_words": [
 "comforter"
+],
+"text": "the comforter",
+"verses": [
+9,
+16
+]
+},
+{
+"key_words": [
+"comforter"
+],
+"text": "comforter",
+"verses": [
+9,
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
 "from": {
 "august": [
-"1:1–22"
+{
+"cites": "1:1–22",
+"reason": "the book's opening alphabet poem is Scripture's canonical lament: \"How the city sits solitary, that was full of people!\" (1:1), grief given ordered form and told whole before God (1:1–22)"
+}
 ],
 "hand": [
 "Lamentations 1:12"
@@ -170,18 +333,25 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:1-2"
+"ref": "1:1-2",
+"status": "proposed",
+"text": "`lament` | Lam 1:1-2 | \"How the city sits solitary, that was full of people!\" | w=0.8 (pack already anchors Lam 1:12 at 0.7 and Lam 3:19-20 at 1.0; the book's signature opening is the stronger city-lament anchor)."
 }
 ]
 },
+"strongest": "hand",
 "theme": "lament"
 },
 {
 "from": {
 "august": [
-"1:1–2, 17"
+{
+"cites": "1:1–2, 17",
+"reason": "the city \"sits solitary,\" widowed, with the refrain \"no one to comfort her\" (1:1–2, 17) tolling through the poem in variations at 1:9, 16, and 21"
+}
 ]
 },
+"strongest": "august",
 "theme": "loneliness"
 },
 {
@@ -189,11 +359,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+1,
+3,
+10
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -201,10 +391,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"crushed spirit"
-]
+{
+"key_words": [
+"crush",
+"spirit"
+],
+"text": "crushed spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "near-to-the-brokenhearted"
 },
 {
@@ -212,11 +411,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": [
+21
+]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -224,11 +443,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"high priest",
-"great high priest"
-]
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"high",
+"priest"
+],
+"text": "great high priest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "priesthood"
 },
 {
@@ -236,10 +472,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -247,11 +493,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -259,12 +521,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
-"rest for your souls",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+},
+{
+"key_words": [
+"rest",
+"soul"
+],
+"text": "rest for your souls",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -272,10 +558,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"day of rest"
-]
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -283,10 +578,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"every eye will see him"
-]
+{
+"key_words": [
+"eye",
+"see"
+],
+"text": "every eye will see him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "second-coming"
 },
 {
@@ -294,11 +598,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seek the lord",
-"seek him with all your heart"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"seek",
+"heart"
+],
+"text": "seek him with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -306,10 +628,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deceiving yourselves"
+{
+"key_words": [
+"deceiv"
+],
+"text": "deceiving yourselves",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "self-deception"
 },
 {
@@ -317,32 +649,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
 "from": {
 "august": [
-"1:20"
+{
+"cites": "1:20",
+"reason": "the ruin is traced to \"the multitude of her transgressions\" (1:5): \"Jerusalem has grievously sinned\" (1:8), \"I have grievously rebelled\" (1:20)"
+}
 ]
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
 "from": {
 "august": [
-"1:3"
+{
+"cites": "1:3",
+"reason": "the exile register stated at the poem's head: \"Judah has gone into captivity... She dwells among the nations. She finds no rest\" (1:3)"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"far from home"
-]
+{
+"key_words": [
+"far",
+"home"
+],
+"text": "far from home",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "sojourners-and-strangers"
 },
 {
@@ -350,10 +708,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"as your days so your strength will be"
-]
+{
+"key_words": [
+"days",
+"strength"
+],
+"text": "as your days so your strength will be",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "strength-in-weakness"
 },
 {
@@ -361,24 +728,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"many are the afflictions of the righteous"
-]
+{
+"key_words": [
+"many",
+"affliction",
+"righteou"
+],
+"text": "many are the afflictions of the righteous",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "suffering-of-the-righteous"
 },
 {
 "from": {
 "august": [
-"1:21–22"
+{
+"cites": "1:21–22",
+"reason": "the city's closing plea leaves repayment to God: she asks him to look on her gloating enemies and to bring on them the day he has proclaimed, dealing with them as he has dealt with her (1:21–22)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:21-22"
+"ref": "1:21-22",
+"status": "proposed",
+"text": "`vengeance` | Lam 1:21-22 | \"Let all their wickedness come before you. Do to them as you have done to me for all my transgressions.\" | w=0.55 (pack already anchors Lam 3:64-66 at 0.75; this is the communal parallel — mo…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "vengeance"
 },
 {
@@ -386,10 +769,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 },
 {
@@ -397,10 +789,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+4,
+6,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -469,6 +873,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -476,10 +881,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -487,10 +902,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"comfort those who mourn"
-]
+{
+"key_words": [
+"comfort",
+"mourn"
+],
+"text": "comfort those who mourn",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "comforting-others"
 },
 {
@@ -498,10 +922,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"standing up for what is right"
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -509,24 +944,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+1,
+7,
+18,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"2:1–9, 17"
+{
+"cites": "2:1–9, 17",
+"reason": "\"The Lord has become as an enemy. He has swallowed up Israel\" (2:5), throwing down stronghold, altar, and sanctuary and fulfilling his threatened word (2:1–9, 17)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:1-5"
+"ref": "2:1-5",
+"status": "proposed",
+"text": "`divine-judgment` | Lam 2:1-5 | \"In the tent of the daughter of Zion, he has poured out his wrath like fire.\" | w=0.7 — the wrath-of-God anchor the book doc's extension-candidates list pointed at; note the LEXICON side…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "divine-judgment"
 },
 {
@@ -534,10 +989,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -545,24 +1011,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"visions"
+{
+"key_words": [
+"vision"
+],
+"text": "visions",
+"verses": [
+9,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "dreams-and-visions"
 },
 {
 "from": {
 "august": [
-"2:14"
+{
+"cites": "2:14",
+"reason": "the aftermath register: the prophets who saw \"false and foolish visions\" for the city and never uncovered her iniquity to reverse her captivity (2:14)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"false prophets"
+{
+"key_words": [
+"false",
+"prophet"
+],
+"text": "false prophets",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "false-prophets"
 },
 {
@@ -573,10 +1064,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no vision from the lord"
+{
+"key_words": [
+"vision",
+"lord"
+],
+"text": "no vision from the lord",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -584,10 +1086,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"rejoice when your enemy falls"
-]
+{
+"key_words": [
+"rejoice",
+"enemy",
+"fall"
+],
+"text": "rejoice when your enemy falls",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gloating-over-downfall"
 },
 {
@@ -595,10 +1107,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord looks at the heart"
-]
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -606,10 +1128,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "comfort"
+],
+"text": "comfort",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-of-all-comfort"
 },
 {
@@ -617,10 +1149,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+6,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -628,10 +1172,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+5,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -639,10 +1196,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"should women cover their heads"
-]
+{
+"key_words": [
+"women",
+"cover",
+"head"
+],
+"text": "should women cover their heads",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "head-coverings"
 },
 {
@@ -650,10 +1217,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -661,11 +1238,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -673,31 +1267,64 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
 "from": {
 "august": [
-"2:1–22"
+{
+"cites": "2:1–22",
+"reason": "the second alphabet poem: communal grief that faces the Lord's own hand in the ruin and drives it toward prayer, \"Pour out your heart like water before the face of the Lord\" (2:1–22)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:18-19"
+"ref": "2:18-19",
+"status": "proposed",
+"text": "`lament` | Lam 2:18-19 | \"Pour out your heart like water before the face of the Lord.\" | w=0.8 — the OT text behind the pack's own lexicon phrase \"pour out your heart to god\" (currently anchored only via Ps 62:8)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"lament",
-"how to lament"
+{
+"key_words": [
+"lament"
+],
+"text": "lament",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"lament"
+],
+"text": "how to lament",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "lament"
 },
 {
@@ -705,11 +1332,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"river of life",
-"water of life"
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"river",
+"life"
+],
+"text": "river of life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -717,10 +1362,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -728,10 +1383,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"broken heart"
-]
+{
+"key_words": [
+"broken",
+"heart"
+],
+"text": "broken heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "near-to-the-brokenhearted"
 },
 {
@@ -739,10 +1403,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"doers of the word"
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -750,24 +1425,46 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
 "from": {
 "august": [
-"2:20–22"
+{
+"cites": "2:20–22",
+"reason": "the summons \"Arise, cry out in the night,\" \"Pour out your heart like water before the face of the Lord\" (2:18–19), which the chapter obeys in its closing appeal, \"Look, LORD, and see to whom you have done thus!\" (2:20–2…"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ask and it will be given to you"
-]
+{
+"key_words": [
+"ask",
+"give"
+],
+"text": "ask and it will be given to you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -775,11 +1472,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"heal me Lord",
-"healing"
+{
+"key_words": [
+"heal"
+],
+"text": "healing",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"heal",
+"lord"
+],
+"text": "heal me Lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer-for-healing"
 },
 {
@@ -787,10 +1501,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -798,12 +1522,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
-"rest for your souls",
+{
+"key_words": [
+"give",
 "rest"
+],
+"text": "i will give you rest",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"rest"
+],
+"text": "rest",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"rest",
+"soul"
+],
+"text": "rest for your souls",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -811,11 +1561,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right in their own eyes",
-"no king in israel"
-]
+{
+"key_words": [
+"right",
+"eyes"
+],
+"text": "right in their own eyes",
+"verses": []
+},
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -823,12 +1589,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"remember the sabbath day",
-"sabbath rest"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"lord",
+"sabbath"
+],
+"text": "lord of the sabbath",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -836,10 +1630,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"every eye will see him"
-]
+{
+"key_words": [
+"eye",
+"see"
+],
+"text": "every eye will see him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "second-coming"
 },
 {
@@ -847,10 +1650,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -858,10 +1670,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by his wounds we are healed"
-]
+{
+"key_words": [
+"wound",
+"heal"
+],
+"text": "by his wounds we are healed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -869,10 +1690,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -880,11 +1712,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him",
-"we exalt you"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"exalt"
+],
+"text": "we exalt you",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "worship"
 },
 {
@@ -892,10 +1742,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+1,
+4,
+6,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -958,6 +1821,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -965,10 +1829,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -976,11 +1849,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -988,10 +1878,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -999,10 +1898,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+57
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1010,10 +1919,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1021,59 +1940,139 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god looks at the heart",
-"the lord looks at the heart",
-"god searches the heart"
-]
+{
+"key_words": [
+"god",
+"look",
+"heart"
+],
+"text": "god looks at the heart",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"search",
+"heart"
+],
+"text": "god searches the heart",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
 "from": {
 "august": [
-"3:59–63"
+{
+"cites": "3:59–63",
+"reason": "the sufferer appeals to the God who sees: \"until the LORD looks down, and sees from heaven\" (3:50), \"LORD, you have seen my wrong. Judge my cause\" (3:59–63)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:58-60"
+"ref": "3:58-60",
+"status": "proposed",
+"text": "`god-sees-my-suffering` | Lam 3:58-60 | \"LORD, you have seen my wrong. Judge my cause.\" | w=0.65 — pack anchors stop at Ps 27:10; this adds the sufferer's appeal to the God who has seen it all."
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the God who sees me",
-"does God see me",
-"God hears my cry"
-]
+{
+"key_words": [
+"god",
+"sees"
+],
+"text": "the God who sees me",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "god-sees-my-suffering"
 },
 {
 "from": {
 "august": [
-"3:32"
+{
+"cites": "3:32",
+"reason": "\"his mercies don’t fail. They are new every morning. Great is your faithfulness\" (3:22–23), with compassion \"according to the multitude of his loving kindnesses\" (3:32)"
+}
 ],
 "hand": [
 "Lamentations 3:22-23"
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:22-23"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"great is your faithfulness",
-"his mercies are new every morning",
+{
+"key_words": [
+"great",
 "faithfulness"
+],
+"text": "great is your faithfulness",
+"verses": [
+23
 ]
+},
+{
+"key_words": [
+"faithfulness"
+],
+"text": "faithfulness",
+"verses": [
+23
+]
+},
+{
+"key_words": [
+"mercy",
+"new",
+"morn"
+],
+"text": "his mercies are new every morning",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "gods-faithfulness"
 },
 {
@@ -1081,10 +2080,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -1092,11 +2101,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grief",
-"grieve with hope"
+{
+"key_words": [
+"grief"
+],
+"text": "grief",
+"verses": [
+32
 ]
+},
+{
+"key_words": [
+"grieve",
+"hope"
+],
+"text": "grieve with hope",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -1104,10 +2130,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"complaining"
+{
+"key_words": [
+"complain"
+],
+"text": "complaining",
+"verses": [
+39
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grumbling-and-complaining"
 },
 {
@@ -1115,10 +2151,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+18,
+22,
+24,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1126,10 +2175,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hardness of heart"
+{
+"key_words": [
+"hardness",
+"heart"
+],
+"text": "hardness of heart",
+"verses": [
+65
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "hardness-of-heart"
 },
 {
@@ -1137,10 +2197,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -1148,43 +2217,81 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "lying"
+],
+"text": "lying",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
 "from": {
 "august": [
-"3:21"
+{
+"cites": "3:21",
+"reason": "from \"My strength has perished, along with my expectation from the LORD\" (3:18) to \"This I recall to my mind; therefore I have hope\" (3:21), hope recovered at the bottom, not instead of it"
+}
 ],
 "hand": [
 "Lamentations 3:21-23"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:21-23"
-}
 ]
 },
+"strongest": "hand",
 "theme": "hope-in-despair"
 },
 {
 "from": {
 "august": [
-"3:25–26"
+{
+"cites": "3:25–26",
+"reason": "\"The LORD is my portion,\" says my soul. \"Therefore I will hope in him\" (3:24), and the goodness of waiting for him (3:25–26)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
-"living hope",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+21,
+24,
+26,
+29
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+},
+{
+"key_words": [
+"living",
+"hope"
+],
+"text": "living hope",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "hope-in-god"
 },
 {
@@ -1192,10 +2299,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judge not"
+{
+"key_words": [
+"judge"
+],
+"text": "judge not",
+"verses": [
+59
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
@@ -1203,10 +2320,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:34-36"
+"ref": "3:34-36",
+"status": "proposed",
+"text": "`justice-and-oppression` | Lam 3:34-36 | \"to subvert a man in his cause, the Lord doesn’t approve.\" | w=0.6 — direct teaching that God never approves crushing prisoners or denying a man justice (3:34-36); too thin for a…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -1214,11 +2334,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -1226,33 +2363,51 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kindness"
+],
+"text": "kindness",
+"verses": [
+22,
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
 "from": {
 "august": [
-"3:1–66"
+{
+"cites": "3:1–66",
+"reason": "the book's formal and theological center: an individual lament in triple acrostic, \"I am the man who has seen affliction by the rod of his wrath\" (3:1), descending to the bottom before hope is found there (3:1–66)"
+}
 ],
 "hand": [
 "Lamentations 3:19-20"
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:19-20"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"pour out your heart to god"
-]
+{
+"key_words": [
+"pour",
+"heart",
+"god"
+],
+"text": "pour out your heart to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "lament"
 },
 {
@@ -1260,10 +2415,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"light and darkness"
+{
+"key_words": [
+"light",
+"darkness"
+],
+"text": "light and darkness",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "light-and-darkness"
 },
 {
@@ -1271,12 +2437,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"living water",
-"water of life",
-"streams of living water"
-]
+{
+"key_words": [
+"living",
+"water"
+],
+"text": "living water",
+"verses": []
+},
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": []
+},
+{
+"key_words": [
+"stream",
+"living",
+"water"
+],
+"text": "streams of living water",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -1284,10 +2474,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"loving god"
-]
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -1295,12 +2494,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"mercy",
-"mercy and compassion",
-"loving kindness"
+{
+"key_words": [
+"mercy"
+],
+"text": "mercy",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+22,
+32
+]
+},
+{
+"key_words": [
+"mercy",
+"compassion"
+],
+"text": "mercy and compassion",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -1308,16 +2534,27 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:55-57"
+"ref": "3:55-57",
+"status": "proposed",
+"text": "`near-to-the-brokenhearted` | Lam 3:55-57 | \"You came near in the day that I called on you.\" | w=0.7 — preserves the book doc's Decisions #6 yield (`pastoral-near-to-the-brokenhearted` dropped at the display cap) as an…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"broken heart"
-]
+{
+"key_words": [
+"broken",
+"heart"
+],
+"text": "broken heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "near-to-the-brokenhearted"
 },
 {
@@ -1325,11 +2562,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a new heart",
-"heart of stone"
-]
+{
+"key_words": [
+"new",
+"heart"
+],
+"text": "a new heart",
+"verses": []
+},
+{
+"key_words": [
+"heart",
+"stone"
+],
+"text": "heart of stone",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "new-creation"
 },
 {
@@ -1337,11 +2590,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"new heaven and new earth",
-"new heavens and a new earth"
-]
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heaven and new earth",
+"verses": []
+},
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heavens and a new earth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "new-heaven-and-earth"
 },
 {
@@ -1349,11 +2620,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1361,11 +2648,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1373,31 +2677,46 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:55-56"
+"ref": "3:55-56",
+"status": "proposed",
+"text": "`prayer` | Lam 3:55-56 | \"I called on your name, LORD, out of the lowest dungeon.\" | w=0.6 — preserves the Decisions #6 `prayer` yield; CURATION NOTE: overlaps the near-to-the-brokenhearted candidate above on 3:55-57 —…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords prayer",
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+8,
+44
 ]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "prayer"
 },
 {
 "from": {
 "hand": [
 "Lamentations 3:37-38"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:37-38"
-}
 ]
 },
+"strongest": "hand",
 "theme": "providence"
 },
 {
@@ -1405,10 +2724,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will redeem my soul"
-]
+{
+"key_words": [
+"god",
+"redeem",
+"soul"
+],
+"text": "god will redeem my soul",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "redeemer"
 },
 {
@@ -1416,11 +2745,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again",
-"back to my old ways"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"back",
+"old",
+"ways"
+],
+"text": "back to my old ways",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -1428,11 +2775,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart",
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -1440,24 +2804,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"remember what god has done"
-]
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
 "from": {
 "august": [
-"3:40–42"
+{
+"cites": "3:40–42",
+"reason": "\"Let us search and try our ways, and turn again to the LORD\" with the confession \"We have transgressed and have rebelled\" (3:40–42)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:40-41"
+"ref": "3:40-41",
+"status": "proposed",
+"text": "`repentance` | Lam 3:40-41 | \"Let us search and try our ways, and turn again to the LORD.\" | w=0.7 — the self-examination register; pack lexicon already carries \"return to the lord\" but no Lamentations anchor."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "repentance"
 },
 {
@@ -1465,10 +2845,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hiding from god"
-]
+{
+"key_words": [
+"hiding",
+"god"
+],
+"text": "hiding from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -1476,12 +2865,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"plan of salvation",
-"no other name under heaven",
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+26
 ]
+},
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": [
+55
+]
+},
+{
+"key_words": [
+"plan",
+"salvation"
+],
+"text": "plan of salvation",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -1489,10 +2905,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"every eye will see him"
-]
+{
+"key_words": [
+"eye",
+"see"
+],
+"text": "every eye will see him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "second-coming"
 },
 {
@@ -1500,26 +2925,57 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+25
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
 "from": {
 "august": [
-"3:31–33, 39"
+{
+"cites": "3:31–33, 39",
+"reason": "affliction borne as a yoke that can do a man good (3:27–30), from a God who \"does not afflict willingly\" and \"will not cast off forever\" (3:31–33, 39)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:31-33"
+"ref": "3:31-33",
+"status": "proposed",
+"text": "`the-lords-discipline` | Lam 3:31-33 | \"For he does not afflict willingly, nor grieve the children of men.\" | w=0.75 — the pack currently anchors only Heb 12:7-11 and Rev 3:19; this is the OT witness for \"why is god dis…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "the-lords-discipline"
 },
 {
@@ -1527,25 +2983,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+55
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "hand": [
 "Lamentations 3:25-26"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:25-26"
-}
 ]
 },
+"strongest": "hand",
 "theme": "trust-in-god"
 },
 {
@@ -1557,34 +3026,52 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:8"
+"ref": "3:8, 3:44, 3:22-23, 3:21-23",
+"status": "proposed",
+"text": "- Already engine data at this SHA (verified; no action needed — listed so the refinement pass doesn't re-propose them): `unanswered-prayer` anchors Lam 3:8 (w=0.9) and Lam 3:44 (w=0.8) — the Decisions #14 display yield…"
 }
 ]
 },
+"strongest": "hand",
 "theme": "unanswered-prayer"
 },
 {
 "from": {
 "august": [
-"3:58–66"
+{
+"cites": "3:58–66",
+"reason": "repayment entrusted to God, never taken: \"You will pay them back, LORD, according to the work of their hands\" (3:64), the closing appeal of the cause committed to the God who has seen it all (3:58–66)"
+}
 ],
 "hand": [
 "Lamentations 3:64-66"
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:64-66"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vengeance",
-"vengeance is mine"
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance",
+"verses": [
+60
+]
+},
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance is mine",
+"verses": [
+60
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "vengeance"
 },
 {
@@ -1592,11 +3079,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in the light",
-"walk in darkness"
+{
+"key_words": [
+"walk",
+"light"
+],
+"text": "walking in the light",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -1604,10 +3111,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+64
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -1615,10 +3132,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 },
 {
@@ -1626,10 +3153,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 },
 {
@@ -1637,10 +3173,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1895,6 +3440,7 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1902,38 +3448,65 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"4:16"
+{
+"cites": "4:16",
+"reason": "\"The LORD has accomplished his wrath. He has poured out his fierce anger. He has kindled a fire in Zion\" (4:11), and his anger has scattered the guilty leaders (4:16)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:11"
+"ref": "4:11",
+"status": "proposed",
+"text": "`divine-judgment` | Lam 4:11 | \"He has kindled a fire in Zion\" | w=0.7 — the second wrath anchor the book doc's extension-candidates list named (with 2:1-4)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"4:13"
+{
+"cites": "4:13",
+"reason": "the verdict on the city's religious leaders: the breach traces to \"the sins of her prophets and the iniquities of her priests,\" who \"shed the blood of the just\" (4:13)"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "false-prophets"
 },
 {
@@ -1941,10 +3514,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -1952,10 +3534,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+11,
+16,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1963,18 +3557,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"4:1–22"
+{
+"cites": "4:1–22",
+"reason": "the fourth alphabet poem: grief that walks the streets after the fall — \"How the gold has become dim!\" (4:1) — cataloging the siege's reversals without looking away (4:1–22)"
+}
 ]
 },
+"strongest": "august",
 "theme": "lament"
 },
 {
@@ -1982,10 +3589,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"breaking of bread"
+{
+"key_words": [
+"break",
+"bread"
+],
+"text": "breaking of bread",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "lords-supper"
 },
 {
@@ -1993,11 +3611,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+15,
+17,
+20
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -2005,10 +3643,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"be still and know"
-]
+{
+"key_words": [
+"still",
+"know"
+],
+"text": "be still and know",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "refuge-in-trouble"
 },
 {
@@ -2016,10 +3663,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -2027,10 +3684,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -2038,10 +3705,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:22"
+"ref": "4:22",
+"status": "proposed",
+"text": "`restoration-of-israel` | Lam 4:22 | \"He will no more carry you away into captivity.\" | w=0.5 — modest: the book's first turn toward captivity's end; display-tag rejection (Decisions #5) unaffected."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -2049,25 +3719,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"sin offering"
-]
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
 "from": {
 "august": [
-"4:13"
+{
+"cites": "4:13",
+"reason": "iniquity \"greater than the sin of Sodom\" (4:6), the ruin traced to \"the sins of her prophets and the iniquities of her priests\" (4:13)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -2075,11 +3775,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"touch not the lords anointed",
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+20
 ]
+},
+{
+"key_words": [
+"touch",
+"lord",
+"anoint"
+],
+"text": "touch not the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -2087,14 +3806,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "4:17, 4:20",
+"status": "proposed",
+"text": "— the chapter depicts misplaced human trust failing twice over: \"In our watching we have watched for a nation that could not save.\" (4:17), and the king in whose shadow they hoped to live \"was taken in their pits\" (4:20…"
 },
 {
 "kind": "anchor",
-"ref": "4:17"
+"ref": "4:17",
+"status": "proposed",
+"text": "`trusting-in-man` | Lam 4:17 | \"In our watching we have watched for a nation that could not save.\" | w=0.7 — fits the pack's failed-reliance register (cf. its Ezek 29:6-7 anchor)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "trusting-in-man"
 },
 {
@@ -2102,10 +3826,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"greater is he who is in you"
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
@@ -2113,10 +3847,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -2124,10 +3867,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -2135,10 +3888,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+2,
+11,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -2177,6 +3942,15 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "re-proposed",
+"ref": null,
+"said": "re-proposed.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2184,10 +3958,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -2195,11 +3979,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"widow"
+],
+"text": "widow",
+"verses": [
+3
+]
+},
+{
+"key_words": [
 "widow",
-"widows and orphans"
+"orphan"
+],
+"text": "widows and orphans",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "care-for-widows"
 },
 {
@@ -2207,10 +4010,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord delivered me"
-]
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -2218,10 +4030,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord looks at the heart"
-]
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -2229,10 +4051,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:19"
+"ref": "5:19",
+"status": "proposed",
+"text": "`god-reigns` | Lam 5:19 | \"You, LORD, remain forever. Your throne is from generation to generation.\" | w=0.6 — matches the pack's enthronement register (cf. its Ps 93:1-2 anchor); the one fixed point the chapter's praye…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "god-reigns"
 },
 {
@@ -2240,10 +4065,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "famine"
+],
+"text": "famine",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -2251,10 +4086,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+19,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2262,10 +4109,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
@@ -2273,10 +4130,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord is my inheritance"
-]
+{
+"key_words": [
+"lord",
+"inheritance"
+],
+"text": "the lord is my inheritance",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "inheritance"
 },
 {
@@ -2284,27 +4150,52 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
 "from": {
 "august": [
-"5:1"
+{
+"cites": "5:1",
+"reason": "the closing communal lament: the alphabet's discipline released, the whole chapter one grieving prayer from \"Remember, LORD, what has come on us. Look, and see our reproach\" (5:1) to the unresolved last word of 5:22"
+}
 ]
 },
+"strongest": "august",
 "theme": "lament"
 },
 {
 "from": {
 "august": [
-"5:21"
+{
+"cites": "5:21",
+"reason": "the whole chapter is one communal prayer, from \"Remember, LORD, what has come on us\" (5:1) to \"Turn us to yourself, LORD\" (5:21)"
+}
 ]
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -2312,32 +4203,72 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"come to me all who are weary",
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"weary"
+],
+"text": "weary",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"come",
+"weary"
+],
+"text": "come to me all who are weary",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
 "from": {
 "august": [
-"5:21, grounded in the everlasting throne of 5:19"
+{
+"cites": "5:21, grounded in the everlasting throne of 5:19",
+"reason": "the plea for God to restore what fell: \"Turn us to yourself, LORD, and we will be turned. Renew our days as of old\" (5:21, grounded in the everlasting throne of 5:19)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:21"
+"ref": "5:21",
+"status": "proposed",
+"text": "`restoration` | Lam 5:21 | \"Turn us to yourself, LORD, and we will be turned. Renew our days as of old.\" | w=0.75 — the pack's \"restore me / renew me\" register in communal form; strong fit beside its Ps 23:3 / Isa 43:18…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"renew me"
+{
+"key_words": [
+"renew"
+],
+"text": "renew me",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "restoration"
 },
 {
@@ -2345,10 +4276,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a time to mourn and a time to dance"
-]
+{
+"key_words": [
+"time",
+"mourn",
+"dance"
+],
+"text": "a time to mourn and a time to dance",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seasons-of-life"
 },
 {
@@ -2356,10 +4297,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"forgets what he looks like"
-]
+{
+"key_words": [
+"forget",
+"look",
+"like"
+],
+"text": "forgets what he looks like",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "self-deception"
 },
 {
@@ -2367,18 +4318,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
 "from": {
 "august": [
-"5:16"
+{
+"cites": "5:16",
+"reason": "\"Our fathers sinned, and are no more. We have borne their iniquities\" (5:7) and the community's own \"Woe to us, for we have sinned!\" (5:16)"
+}
 ]
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -2386,10 +4350,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 },
 {
@@ -2397,10 +4370,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+11,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -2456,5 +4440,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

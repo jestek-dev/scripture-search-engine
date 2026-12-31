@@ -1,43 +1,80 @@
 #!/usr/bin/env python3
-"""P02 Item 6a, part 3: one shortlist per chapter, from the five extracts in ontology/reading-list/extracts/.
+"""P02 Item 6a, part 3: one shortlist per chapter, from the extracts in ontology/reading-list/extracts/.
 
   python3 -I plans/P02-verse-connections/build/6a/build_shortlists.py <repo>
 
-Writes ontology/reading-list/shortlists/<book>.json: for each chapter, every theme some source names for it
-(with what each source said), the tags that name no listed theme, and Torrey's references as heading plus verse.
-A reader rules on every line of a chapter's shortlist. The engine build reads none of this.
+Writes ontology/reading-list/shortlists/<book>.json: for each chapter, every theme some source names for it, with
+what each source said in its own words; the tags that name no listed theme; themes the sweep proposed that are not
+on the list; and Torrey's references as heading plus verse. A reader rules on every theme line, every tag with no
+theme and every Torrey line of a chapter. The engine build reads none of this.
 """
-import sys, os, json, sqlite3, collections
-R = sys.argv[1]; X = os.path.join(R, 'ontology', 'reading-list', 'extracts'); OUT = os.path.join(R, 'ontology', 'reading-list', 'shortlists')
+import sys, os, json, sqlite3
+R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); X = os.path.join(L, 'extracts'); OUT = os.path.join(L, 'shortlists')
 os.makedirs(OUT, exist_ok=True)
 def rows(name): return [json.loads(l) for l in open(os.path.join(X, name)) if l.strip()]
+HELD = json.load(open(os.path.join(L, 'held-marks.json')))
+ALIAS = json.load(open(os.path.join(L, 'tag-aliases.json')))['aliases']
 db = sqlite3.connect('file:%s/pipeline/output/fixture.db?mode=ro' % R, uri=True)
 BOOKS = [b for (b,) in db.execute('select name from books order by id')]
 NCH = dict(db.execute('select b.name, max(v.chapter) from verses v join books b on b.id=v.book_id where v.translation_id=1 group by 1'))
-S = {(b, c): {'themes': {}, 'none': [], 'torrey': []} for b in BOOKS for c in range(1, NCH[b] + 1)}
+S = {(b, c): {'themes': {}, 'none': [], 'new': [], 'torrey': []} for b in BOOKS for c in range(1, NCH[b] + 1)}
 def T(b, c, theme): return S[(b, c)]['themes'].setdefault(theme, {})
+def no_theme(b, c, tag, source, ref, said, also):
+    e = {'tag': tag, 'source': source, 'ref': ref, 'said': said, 'see_also': also}
+    if tag in HELD['tags']: e['held_subject'] = HELD['tags'][tag]
+    S[(b, c)]['none'].append(e)
+    for t in also: T(b, c, t).setdefault('alias', []).append({'tag': tag, 'source': source, 'basis': ALIAS[tag]['basis']})
 for h in rows('hand-links.jsonl'):
     for c in range(h['chapter'], h['chapterEnd'] + 1): T(h['book'], c, h['theme']).setdefault('hand', []).append(h['ref'])
 for t in rows('august-tags.jsonl'):
-    if t['theme']: T(t['book'], t['chapter'], t['theme']).setdefault('august', []).append(t['cites'])
-    else: S[(t['book'], t['chapter'])]['none'].append({'tag': t['tag'], 'source': 'august', 'ref': t['cites']})
+    if t['theme']: T(t['book'], t['chapter'], t['theme']).setdefault('august', []).append({'cites': t['cites'], 'reason': t['reason']})
+    else: no_theme(t['book'], t['chapter'], t['tag'], 'august', t['cites'], t['reason'], t['see_also'])
 for x in rows('sweep-candidates.jsonl'):
-    if x['theme']: T(x['book'], x['chapter'], x['theme']).setdefault('sweep', []).append({'kind': x['kind'], 'ref': x['ref']})
-    else: S[(x['book'], x['chapter'])]['none'].append({'tag': x['tag'], 'source': 'sweep-' + x['kind'], 'ref': x['ref']})
+    if x['theme']:
+        e = {'kind': x['kind'], 'status': x['status'], 'ref': x['ref'], 'text': x['text']}
+        if x.get('ledger_section'): e['ledger_section'] = x['ledger_section']
+        T(x['book'], x['chapter'], x['theme']).setdefault('sweep', []).append(e)
+    else: no_theme(x['book'], x['chapter'], x['tag'], 'sweep-%s-%s' % (x['kind'], x['status']), x['ref'], x['text'], x['see_also'])
 for w in rows('wording-matches.jsonl'):
-    T(w['book'], w['chapter'], w['theme'])['wording'] = {'wordings': w['wordings'], 'in_one_verse': w['in_one_verse']}
+    T(w['book'], w['chapter'], w['theme'])['wording'] = {'wordings': w['wordings'], 'wordings_matched': w['wordings_matched'], 'in_one_verse': w['in_one_verse']}
+for n in rows('sweep-new-concepts.jsonl'):
+    S[(n['book'], n['chapter'])]['new'].append({'proposed_id': n['proposed_id'], 'listed_theme': n['theme'], 'ref': n['ref'], 'said': n['text'], 'see_also': n['see_also']})
 for r in rows('torrey-refs.jsonl'):
-    S[(r['book'], r['chapter'])]['torrey'].append({'heading': r['heading'], 'point': r['point'], 'verseStart': r['verseStart'], 'verseEnd': r['verseEnd']})
-load = []
+    e = {k: r[k] for k in ('heading', 'point', 'verseStart', 'verseEnd')}
+    for k in ('torrey_printed', 'not_in_this_text'):
+        if k in r: e[k] = r[k]
+    S[(r['book'], r['chapter'])]['torrey'].append(e)
+NOTE = ('P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. '
+        'Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line '
+        '(yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; '
+        '`august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, '
+        'with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the '
+        'corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through '
+        'tag-aliases.json (weaker); `wording` = one of the theme\'s wordings has all its key words in the chapter (a word match only, '
+        'most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). '
+        '`strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey\'s own '
+        'outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that '
+        'touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), '
+        'so an unmarked line is not thereby clear.')
+ORDER = ['hand', 'sweep', 'august', 'alias', 'wording']
+load = []; tiers = {k: 0 for k in ORDER}
 for b in BOOKS:
     chapters = []
     for c in range(1, NCH[b] + 1):
-        s = S[(b, c)]
-        themes = [{'theme': k, 'from': s['themes'][k]} for k in sorted(s['themes'])]
+        s = S[(b, c)]; themes = []
+        for k in sorted(s['themes']):
+            f = s['themes'][k]
+            src = [o for o in ORDER if o in f]
+            if src == ['sweep'] and all(x['status'] in ('declined', 'already-anchored') or x['kind'] == 'drop' for x in f['sweep']): strongest = 'sweep-not-proposed'
+            else: strongest = src[0]
+            e = {'theme': k, 'strongest': strongest, 'from': f}
+            if k in HELD['themes']: e['held_subject'] = HELD['themes'][k]
+            themes.append(e); tiers[src[0]] += 1
         torrey = sorted(s['torrey'], key=lambda r: (r['verseStart'], r['verseEnd'], r['heading'], r['point']))
-        chapters.append({'chapter': c, 'themes': themes, 'tags_with_no_theme': s['none'], 'torrey': torrey})
+        chapters.append({'chapter': c, 'themes': themes, 'tags_with_no_theme': s['none'], 'new_themes_the_sweep_proposed': s['new'], 'torrey': torrey})
         load.append((len(themes) + len(torrey) + len(s['none']), '%s %d' % (b, c)))
-    json.dump({'book': b, 'note': 'P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand.', 'chapters': chapters},
-              open(os.path.join(OUT, b.lower().replace(' ', '-') + '.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+    json.dump({'book': b, 'note': NOTE, 'chapters': chapters}, open(os.path.join(OUT, b.lower().replace(' ', '-') + '.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 load.sort(); n = [x[0] for x in load]
-print('chapters', len(n), 'rulings', sum(n), 'median', n[len(n) // 2], 'p90', n[int(.9 * len(n))], 'heaviest', load[-3:], 'lightest', load[:2])
+stats = {'chapters': len(n), 'lines_to_rule_on': sum(n), 'median_per_chapter': n[len(n) // 2], 'ninetieth_percentile': n[int(.9 * len(n))], 'heaviest': load[-3:], 'theme_lines_by_strongest_source': tiers}
+json.dump(stats, open(os.path.join(X, 'SHORTLIST-LOAD.json'), 'w'), indent=1)
+print(stats)

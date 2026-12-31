@@ -3,15 +3,24 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "1:7, 10–11",
+"said": "the letter’s reason for existing: \"many deceivers have gone out into the world,\" and the teacher who does not bring Christ’s teaching is not to be received or welcomed, \"for he who welcomes him participates in his evil…",
+"see_also": [
+"false-prophets"
+],
 "source": "august",
 "tag": "false-teachers"
 },
 {
-"ref": null,
-"source": "sweep-add",
+"ref": "1:4, 1:1, 1:2",
+"said": "(adopted display id) — \"I rejoice greatly that I have found some of your children walking in truth\" (1:4), inside the letter's dense truth frame: \"whom I love in truth\" (1:1), \"all those who know the truth\" (1:1), \"for…",
+"see_also": [
+"walking-in-the-light"
+],
+"source": "sweep-add-proposed",
 "tag": "walking-in-truth"
 }
 ],
@@ -21,10 +30,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+2,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -32,10 +52,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -46,16 +75,34 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:7",
+"status": "proposed",
+"text": "— \"This is the deceiver and the Antichrist.\" (1:7) — the word's fourth and last scriptural occurrence, and the engine pack itself anchors 2 John 1:7 (weight 0.8). Applied beside `false-teachers` under the §11.2 both-tag…"
+},
+{
+"kind": "anchor",
+"ref": "1:7",
+"status": "declined",
+"text": "`antichrist` ← 2 John 1:7 already exists in the pack — no candidate needed."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "antichrist"
+],
+"text": "antichrist",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "antichrist"
 },
 {
@@ -63,10 +110,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -74,11 +130,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god made the world",
-"all things were made through him"
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -86,24 +161,89 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+3,
+9
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "false-teachers"
+}
+]
+},
+"strongest": "alias",
+"theme": "false-prophets"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+1,
+3,
+5,
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -111,10 +251,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -122,24 +272,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"1:8"
+{
+"cites": "1:8",
+"reason": "\"Watch yourselves, that we don’t lose the things which we have accomplished, but that we receive a full reward\" (1:8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:8"
+"ref": "1:8",
+"status": "proposed",
+"text": "`heavenly-reward` ← 2 John 1:8, proposed weight 0.7. Quote: \"Watch yourselves, that we don’t lose the things which we have accomplished, but that we receive a full reward.\" (1:8). The pack currently has no losing-your-r…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "heavenly-reward"
 },
 {
@@ -147,10 +313,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -158,25 +333,48 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
 "from": {
 "august": [
-"1:7, 9"
+{
+"cites": "1:7, 9",
+"reason": "the dividing line of the letter: the deceivers are \"those who don’t confess that Jesus Christ came in the flesh\" (1:7, 9)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:7"
+"ref": "1:7",
+"status": "declined",
+"text": "`incarnation` ← 2 John 1:7 — the verse names the doctrine by denial (\"don’t confess\"), exactly the pattern the pack header's sense-inversion sweep forbids (its recorded 1 John 4:2-3 decline); honored, not re-litigated."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "incarnation"
 },
 {
@@ -184,11 +382,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -196,11 +411,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -208,11 +439,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love not the world",
-"do not love the world"
-]
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -220,30 +467,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
 "from": {
 "august": [
-"1:5–6"
+{
+"cites": "1:5–6",
+"reason": "the commandment \"which we had from the beginning, that we love one another\" (1:5–6)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:5-6"
+"ref": "1:5-6",
+"status": "proposed",
+"text": "`loving-others` ← 2 John 1:5-6, proposed weight 0.75. Quote: \"that which we had from the beginning, that we love one another.\" (1:5). The pack's 1 John anchors (4:11; 3:18; 4:12) sit at 0.75–0.7; this is the same comman…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love one another"
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "loving-others"
 },
 {
@@ -251,24 +526,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
 "from": {
 "august": [
-"1:4, 6"
+{
+"cites": "1:4, 6",
+"reason": "\"This is love, that we should walk according to his commandments,\" and children found \"walking in truth, even as we have been commanded by the Father\" (1:4, 6)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:6"
+"ref": "1:6",
+"status": "proposed",
+"text": "`obedience-to-the-word` ← 2 John 1:6, proposed weight 0.7. Quote: \"This is love, that we should walk according to his commandments.\" (1:6)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "obedience-to-the-word"
 },
 {
@@ -276,10 +567,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -287,11 +587,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -299,10 +618,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will do a new thing"
-]
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -310,10 +639,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -321,10 +661,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -332,11 +682,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -344,30 +710,88 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+1,
+2,
+3,
+4
+]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "sweep-add-proposed",
+"tag": "walking-in-truth"
+}
+],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:4"
+"ref": "1:4",
+"status": "proposed",
+"text": "`walking-in-the-light` ← 2 John 1:4, proposed weight 0.7. Quote: \"I have found some of your children walking in truth\" (1:4). Sibling of the pack's existing 3 John 1:4 anchor (0.85), under the batch-6 walking-in-truth l…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walk as Jesus walked",
-"walking in truth"
+{
+"key_words": [
+"walk",
+"truth"
+],
+"text": "walking in truth",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "walking-in-the-light"
 }
 ],
@@ -465,5 +889,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

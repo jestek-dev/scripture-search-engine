@@ -1709,7 +1709,7 @@
 {"book": "Galatians", "chapter": 3, "heading": "Baptism", "point": "Unity of the Church effected by", "verseEnd": 28, "verseStart": 28}
 {"book": "Matthew", "chapter": 3, "heading": "Baptism", "point": "Confession of sin necessary to", "verseEnd": 6, "verseStart": 6}
 {"book": "Acts", "chapter": 2, "heading": "Baptism", "point": "Repentance necessary to", "verseEnd": 38, "verseStart": 38}
-{"book": "Acts", "chapter": 8, "heading": "Baptism", "point": "Faith necessary to", "verseEnd": 37, "verseStart": 37}
+{"book": "Acts", "chapter": 8, "heading": "Baptism", "not_in_this_text": true, "point": "Faith necessary to", "verseEnd": 37, "verseStart": 37}
 {"book": "Acts", "chapter": 18, "heading": "Baptism", "point": "Faith necessary to", "verseEnd": 8, "verseStart": 8}
 {"book": "Ephesians", "chapter": 4, "heading": "Baptism", "point": "There is but one", "verseEnd": 5, "verseStart": 5}
 {"book": "Acts", "chapter": 8, "heading": "Baptism", "point": "Individuals.", "verseEnd": 38, "verseStart": 38}
@@ -5220,7 +5220,7 @@
 {"book": "John", "chapter": 20, "heading": "Faith", "point": "Thomas.", "verseEnd": 28, "verseStart": 28}
 {"book": "Acts", "chapter": 6, "heading": "Faith", "point": "Stephen.", "verseEnd": 5, "verseStart": 5}
 {"book": "Acts", "chapter": 6, "heading": "Faith", "point": "Priests.", "verseEnd": 7, "verseStart": 7}
-{"book": "Acts", "chapter": 8, "heading": "Faith", "point": "Ethiopian.", "verseEnd": 37, "verseStart": 37}
+{"book": "Acts", "chapter": 8, "heading": "Faith", "not_in_this_text": true, "point": "Ethiopian.", "verseEnd": 37, "verseStart": 37}
 {"book": "Acts", "chapter": 11, "heading": "Faith", "point": "Barnabas.", "verseEnd": 24, "verseStart": 24}
 {"book": "Acts", "chapter": 13, "heading": "Faith", "point": "Sergius Paulus.", "verseEnd": 12, "verseStart": 12}
 {"book": "Acts", "chapter": 16, "heading": "Faith", "point": "Philippian jailor.", "verseEnd": 31, "verseStart": 31}
@@ -6218,6 +6218,7 @@
 {"book": "Psalms", "chapter": 102, "heading": "God", "point": "Immutable.", "verseEnd": 26, "verseStart": 26}
 {"book": "Psalms", "chapter": 102, "heading": "God", "point": "Immutable.", "verseEnd": 27, "verseStart": 27}
 {"book": "James", "chapter": 1, "heading": "God", "point": "Immutable.", "verseEnd": 17, "verseStart": 17}
+{"book": "Romans", "chapter": 14, "heading": "God", "point": "Only-wise.", "torrey_printed": "Romans 16:27-27", "verseEnd": 26, "verseStart": 26}
 {"book": "1 Timothy", "chapter": 1, "heading": "God", "point": "Only-wise.", "verseEnd": 17, "verseStart": 17}
 {"book": "Exodus", "chapter": 15, "heading": "God", "point": "Glorious.", "verseEnd": 11, "verseStart": 11}
 {"book": "Psalms", "chapter": 145, "heading": "God", "point": "Glorious.", "verseEnd": 5, "verseStart": 5}
@@ -6376,6 +6377,7 @@
 {"book": "Matthew", "chapter": 24, "heading": "Gospel, The", "point": "Gospel of the kingdom.", "verseEnd": 14, "verseStart": 14}
 {"book": "Ephesians", "chapter": 1, "heading": "Gospel, The", "point": "Gospel of salvation.", "verseEnd": 13, "verseStart": 13}
 {"book": "2 Corinthians", "chapter": 4, "heading": "Gospel, The", "point": "Glorious gospel of Jesus Christ.", "verseEnd": 4, "verseStart": 4}
+{"book": "Romans", "chapter": 14, "heading": "Gospel, The", "point": "Preaching of Jesus Christ.", "torrey_printed": "Romans 16:25-25", "verseEnd": 24, "verseStart": 24}
 {"book": "Ephesians", "chapter": 6, "heading": "Gospel, The", "point": "Mystery of the gospel.", "verseEnd": 19, "verseStart": 19}
 {"book": "1 Thessalonians", "chapter": 2, "heading": "Gospel, The", "point": "Word of God.", "verseEnd": 13, "verseStart": 13}
 {"book": "Colossians", "chapter": 3, "heading": "Gospel, The", "point": "Word of Christ.", "verseEnd": 16, "verseStart": 16}
@@ -6811,7 +6813,7 @@
 {"book": "Colossians", "chapter": 3, "heading": "Heart, The", "point": "Single.", "verseEnd": 22, "verseStart": 22}
 {"book": "Ephesians", "chapter": 4, "heading": "Heart, The", "point": "Tender.", "verseEnd": 32, "verseStart": 32}
 {"book": "Proverbs", "chapter": 4, "heading": "Heart, The", "point": "Kept with diligence.", "verseEnd": 23, "verseStart": 23}
-{"book": "Acts", "chapter": 8, "heading": "Heart, The", "point": "Believe with.", "verseEnd": 37, "verseStart": 37}
+{"book": "Acts", "chapter": 8, "heading": "Heart, The", "not_in_this_text": true, "point": "Believe with.", "verseEnd": 37, "verseStart": 37}
 {"book": "Romans", "chapter": 10, "heading": "Heart, The", "point": "Believe with.", "verseEnd": 10, "verseStart": 10}
 {"book": "Deuteronomy", "chapter": 11, "heading": "Heart, The", "point": "Serve God with all.", "verseEnd": 13, "verseStart": 13}
 {"book": "Deuteronomy", "chapter": 26, "heading": "Heart, The", "point": "Keep God’s statutes with all.", "verseEnd": 16, "verseStart": 16}
@@ -6904,6 +6906,7 @@
 {"book": "Psalms", "chapter": 96, "heading": "Heathen, The", "point": "The glory of God to be declared among", "verseEnd": 3, "verseStart": 3}
 {"book": "Matthew", "chapter": 24, "heading": "Heathen, The", "point": "The gospel to be preached to", "verseEnd": 14, "verseStart": 14}
 {"book": "Matthew", "chapter": 28, "heading": "Heathen, The", "point": "The gospel to be preached to", "verseEnd": 19, "verseStart": 19}
+{"book": "Romans", "chapter": 14, "heading": "Heathen, The", "point": "The gospel to be preached to", "torrey_printed": "Romans 16:26-26", "verseEnd": 25, "verseStart": 25}
 {"book": "Galatians", "chapter": 1, "heading": "Heathen, The", "point": "The gospel to be preached to", "verseEnd": 16, "verseStart": 16}
 {"book": "Romans", "chapter": 10, "heading": "Heathen, The", "point": "Necessity for preaching to", "verseEnd": 14, "verseStart": 14}
 {"book": "Acts", "chapter": 11, "heading": "Heathen, The", "point": "The gospel received by", "verseEnd": 1, "verseStart": 1}
@@ -17113,6 +17116,7 @@
 {"book": "Psalms", "chapter": 19, "heading": "Scriptures, The", "point": "Precious.", "verseEnd": 10, "verseStart": 10}
 {"book": "Hebrews", "chapter": 4, "heading": "Scriptures, The", "point": "Quick and powerful.", "verseEnd": 12, "verseStart": 12}
 {"book": "Romans", "chapter": 15, "heading": "Scriptures, The", "point": "Written for our instruction", "verseEnd": 4, "verseStart": 4}
+{"book": "Romans", "chapter": 14, "heading": "Scriptures, The", "point": "Intended for the use of all men", "torrey_printed": "Romans 16:26-26", "verseEnd": 25, "verseStart": 25}
 {"book": "Deuteronomy", "chapter": 4, "heading": "Scriptures, The", "point": "Nothing to be taken from, or added to", "verseEnd": 2, "verseStart": 2}
 {"book": "Deuteronomy", "chapter": 12, "heading": "Scriptures, The", "point": "Nothing to be taken from, or added to", "verseEnd": 32, "verseStart": 32}
 {"book": "1 Corinthians", "chapter": 2, "heading": "Scriptures, The", "point": "One portion of, to be compared with another", "verseEnd": 13, "verseStart": 13}
@@ -20811,6 +20815,7 @@
 {"book": "Psalms", "chapter": 139, "heading": "Wisdom of God, The", "point": "Nothing is concealed from", "verseEnd": 12, "verseStart": 12}
 {"book": "Psalms", "chapter": 73, "heading": "Wisdom of God, The", "point": "The wicked question", "verseEnd": 11, "verseStart": 11}
 {"book": "Isaiah", "chapter": 47, "heading": "Wisdom of God, The", "point": "The wicked question", "verseEnd": 10, "verseStart": 10}
+{"book": "Romans", "chapter": 14, "heading": "Wisdom of God, The", "point": "Should be magnified", "torrey_printed": "Romans 16:27-27", "verseEnd": 26, "verseStart": 26}
 {"book": "Jude", "chapter": 1, "heading": "Wisdom of God, The", "point": "Should be magnified", "verseEnd": 25, "verseStart": 25}
 {"book": "1 John", "chapter": 5, "heading": "Witness of the Holy Spirit", "point": "Is truth", "verseEnd": 6, "verseStart": 6}
 {"book": "1 John", "chapter": 5, "heading": "Witness of the Holy Spirit", "point": "To be implicitly received", "verseEnd": 6, "verseStart": 6}

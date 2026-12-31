@@ -3,9 +3,14 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "1:3–4",
+"said": "the letter’s stated greatest joy: \"I have no greater joy than this: to hear about my children walking in truth\" (1:3–4)",
+"see_also": [
+"walking-in-the-light"
+],
 "source": "august",
 "tag": "walking-in-truth"
 }
@@ -16,10 +21,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -27,10 +41,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"being content"
+{
+"key_words": [
+"content"
+],
+"text": "being content",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
@@ -38,10 +62,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -49,10 +82,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -60,10 +103,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"friends"
+{
+"key_words": [
+"friend"
+],
+"text": "friends",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "friendship"
 },
 {
@@ -71,10 +124,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -82,10 +145,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -93,11 +165,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"for his names sake",
-"for your names sake"
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for his names sake",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for your names sake",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -105,12 +197,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"love",
-"god rejoices over you"
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+1,
+6,
+9
+]
+},
+{
+"key_words": [
+"god",
+"rejoic"
+],
+"text": "god rejoices over you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -118,11 +238,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"good deeds",
-"doing good works"
-]
+{
+"key_words": [
+"good",
+"deed"
+],
+"text": "good deeds",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -130,10 +267,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -141,22 +287,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
 "from": {
 "august": [
-"1:5–8"
+{
+"cites": "1:5–8",
+"reason": "\"you do a faithful work in whatever you accomplish for those who are brothers and strangers,\" and \"You will do well to send them forward on their journey in a way worthy of God\" (1:5–8)"
+}
 ],
 "hand": [
 "3 John 1:5-8"
 ]
 },
+"strongest": "hand",
 "theme": "hospitality"
 },
 {
@@ -164,10 +331,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -175,26 +352,43 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"1:9–10"
+{
+"cites": "1:9–10",
+"reason": "the negative portrait: Diotrephes, \"who loves to be first among them,\" rejects the elder’s word and expels from the assembly those who would receive the brothers (1:9–10)"
+}
 ]
 },
+"strongest": "august",
 "theme": "leadership"
 },
 {
 "from": {
 "august": [
-"1:6, 5"
+{
+"cites": "1:6, 5",
+"reason": "\"They have testified about your love before the assembly\" — Gaius' love shown in concrete care for the brothers (1:6, 5)"
+}
 ]
 },
+"strongest": "august",
 "theme": "loving-others"
 },
 {
@@ -202,10 +396,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only true god"
-]
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -213,12 +416,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -226,12 +454,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace",
-"whatever is true"
+{
+"key_words": [
+"peace"
+],
+"text": "peace",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"whatever",
+"true"
+],
+"text": "whatever is true",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -239,10 +491,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray"
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "prayer"
 },
 {
@@ -250,10 +512,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do the wicked prosper"
-]
+{
+"key_words": [
+"wick",
+"prosper"
+],
+"text": "why do the wicked prosper",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "prosperity-of-the-wicked"
 },
 {
@@ -261,12 +532,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -274,11 +573,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -286,18 +601,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
 "from": {
 "august": [
-"1:5–8"
+{
+"cites": "1:5–8",
+"reason": "the letter’s occasion: workers of whom it says \"for the sake of the Name they went out, taking nothing from the Gentiles,\" to be sent forward \"in a way worthy of God\" so that their helpers become \"fellow workers for the…"
+}
 ]
 },
+"strongest": "august",
 "theme": "supporting-gospel-workers"
 },
 {
@@ -305,10 +633,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -316,10 +654,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -327,11 +674,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+1,
+3,
+4,
+8
+]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -339,24 +708,53 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"greater is he who is in you"
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "walking-in-truth"
+}
+],
 "hand": [
 "3 John 1:4"
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in truth"
+{
+"key_words": [
+"walk",
+"truth"
+],
+"text": "walking in truth",
+"verses": [
+3,
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "walking-in-the-light"
 },
 {
@@ -364,10 +762,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -447,5 +855,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

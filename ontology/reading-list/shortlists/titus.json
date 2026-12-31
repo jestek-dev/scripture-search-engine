@@ -3,11 +3,26 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "1:10–16",
+"said": "the urgency behind the task: many \"vain talkers and deceivers\" overthrowing whole houses, teaching what they should not \"for dishonest gain's sake,\" whose mouths must be stopped (1:10–16). (The first tag was this chapte…",
+"see_also": [
+"false-prophets"
+],
 "source": "august",
 "tag": "false-teachers"
+},
+{
+"ref": "1:2",
+"said": "- **`eternal-life` → the roster's re-open note** (eternal-life standalone-pack question, recorded in `salvation.yaml`'s lexicon-extension comment): Titus 1:2 \"in hope of eternal life\" recorded as an additional witness.",
+"see_also": [
+"salvation",
+"assurance-of-salvation"
+],
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
 }
 ],
 "themes": [
@@ -16,22 +31,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know that you have eternal life",
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "alias",
 "theme": "assurance-of-salvation"
 },
 {
@@ -39,10 +87,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"left the faith"
-]
+{
+"key_words": [
+"left",
+"faith"
+],
+"text": "left the faith",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "backsliding"
 },
 {
@@ -50,10 +107,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "conscience"
+],
+"text": "conscience",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "conscience"
 },
 {
@@ -61,12 +128,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+1,
+4
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+1,
+4
+]
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -74,12 +172,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+1,
+4,
+13
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+1,
+4,
+13
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+1,
+4,
+13
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -87,35 +217,49 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith and works"
-]
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "faith-and-works"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "false-teachers"
+}
+],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:10-11"
+"ref": "1:10-11",
+"status": "proposed",
+"text": "`false-prophets` — Titus 1:10-11 — proposed weight 0.7.** WEB: \"For there are also many unruly men, vain talkers and deceivers … whose mouths must be stopped: men who overthrow whole houses, teaching things which they o…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "false-prophets"
 },
 {
 "from": {
 "hand": [
 "Titus 1:9"
-],
-"sweep": [
-{
-"kind": "anchor-routed",
-"ref": "1:9"
-}
 ]
 },
+"strongest": "hand",
 "theme": "giving-an-answer"
 },
 {
@@ -123,12 +267,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands",
-"being a good husband",
-"being a good wife"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"good",
+"husband"
+],
+"text": "being a good husband",
+"verses": []
+},
+{
+"key_words": [
+"good",
+"wife"
+],
+"text": "being a good wife",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -136,16 +304,27 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2"
+"ref": "1:2",
+"status": "proposed",
+"text": "`gods-faithfulness` — Titus 1:2 — proposed weight 0.7.** WEB: \"in hope of eternal life, which God, who can’t lie, promised before time began\" (1:2). The God-cannot-lie promise text serves the pack's \"god keeps his promi…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "gods-faithfulness"
 },
 {
@@ -153,19 +332,24 @@
 "hand": [
 "Titus 1:16"
 ],
-"sweep": [
-{
-"kind": "anchor-routed",
-"ref": "1:16"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"good deeds"
+{
+"key_words": [
+"good",
+"deed"
+],
+"text": "good deeds",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "good-works"
 },
 {
@@ -173,10 +357,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -184,11 +378,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods will for my life",
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -196,10 +407,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -207,10 +427,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -218,10 +448,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -229,11 +469,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": [
+2
+]
+},
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -241,11 +500,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hospitality",
-"given to hospitality"
+{
+"key_words": [
+"hospitality"
+],
+"text": "hospitality",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"give",
+"hospitality"
+],
+"text": "given to hospitality",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "hospitality"
 },
 {
@@ -253,35 +531,105 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"1:5–9"
+{
+"cites": "1:5–9",
+"reason": "Titus's first task: \"set in order the things that were lacking\" and appoint elders in every city, the overseer qualified almost entirely by character as \"God's steward\" (1:5–9)"
+}
 ],
 "hand": [
 "Titus 1:5-9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:5-9, 1:9, 1:16",
+"status": "proposed",
+"text": "- No-duplicate check: `leadership` already anchors 1:5–9 (0.85); `giving-an-answer` already anchors 1:9 (0.5, with its own rehoming sub-call toward the corpus-blocked `contending-for-the-faith` row — noted, not disturbe…"
+}
 ]
 },
+"strongest": "hand",
 "theme": "leadership"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:14",
+"status": "routed",
+"text": "- **`legalism` → roster row 43** (Col 2 register, SKIPPED-blocked): Titus 1:14 \"not paying attention to Jewish fables and commandments of men who turn away from the truth\" recorded as an additional witness for the re-pi…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "legalism"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"mercy",
-"gods mercy"
+{
+"key_words": [
+"mercy"
+],
+"text": "mercy",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"gods",
+"mercy"
+],
+"text": "gods mercy",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -289,11 +637,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how many gods are there",
-"the only true god"
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -301,11 +667,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": [
+4
+]
+},
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -313,11 +698,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -325,21 +730,49 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"eternal life"
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "alias",
 "theme": "salvation"
 },
 {
@@ -347,18 +780,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"self controlled"
+{
+"key_words": [
+"self",
+"controll"
+],
+"text": "self controlled",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "self-control"
 },
 {
 "from": {
 "august": [
-"1:15"
+{
+"cites": "1:15",
+"reason": "religious profession contradicted by life: \"They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work\" (1:16), with \"both their mind and their conscien…"
+}
 ]
 },
+"strongest": "august",
 "theme": "self-deception"
 },
 {
@@ -366,10 +814,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -377,10 +834,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faithful steward"
-]
+{
+"key_words": [
+"faithful",
+"steward"
+],
+"text": "faithful steward",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "stewardship"
 },
 {
@@ -388,11 +854,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god",
-"gods word"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -400,11 +884,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deny yourself",
-"jesus is lord"
+{
+"key_words": [
+"deny"
+],
+"text": "deny yourself",
+"verses": [
+16
+]
+},
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -412,23 +915,68 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"set your mind on things above"
-]
+{
+"key_words": [
+"set",
+"mind",
+"thing"
+],
+"text": "set your mind on things above",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "thought-life"
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:1",
+"status": "routed",
+"text": "- **`truth` (roster row 42) checked, NOT routed:** the row waits on the what-is-truth register (John 18:37–38); Titus 1:1's \"the knowledge of the truth which is according to godliness\" is a different register — recorded…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+1,
+14
 ]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "truth"
 },
 {
@@ -436,10 +984,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -447,10 +1005,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -777,6 +1344,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -784,10 +1352,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -795,10 +1372,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:2-3"
+"ref": "2:2-3",
+"status": "proposed",
+"text": "`aging-and-old-age` — Titus 2:2-3 — proposed weight 0.55.** WEB: \"that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance, and that older women likewise be reverent in be…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "aging-and-old-age"
 },
 {
@@ -806,17 +1386,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods blessing",
-"blessed to be a blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"gods",
+"bless"
+],
+"text": "gods blessing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
 "from": {
 "august": [
-"2:9–10"
+{
+"cites": "2:9–10",
+"reason": "the servants' instruction among the groups: subjection and \"all good fidelity,\" so \"that they may adorn the doctrine of God, our Savior, in all things\" (2:9–10)"
+}
 ],
 "hand": [
 "Titus 2:9-10"
@@ -824,16 +1424,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work as unto your master"
-]
+{
+"key_words": [
+"work",
+"master"
+],
+"text": "work as unto your master",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "bondservants-and-masters"
 },
 {
 "from": {
 "august": [
-"2:13"
+{
+"cites": "2:13",
+"reason": "the WEB's rendering titles Jesus directly: \"our great God and Savior, Jesus Christ\" (2:13)"
+}
 ],
 "hand": [
 "Titus 2:13"
@@ -841,20 +1453,53 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "hand",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"2:3–7"
+{
+"cites": "2:3–7",
+"reason": "the older-training-younger pattern: older women as \"teachers of that which is good, that they may train the young wives,\" with Titus himself \"an example of good works\" (2:3–7)"
+}
 ]
 },
+"strongest": "august",
 "theme": "discipleship"
 },
 {
@@ -862,12 +1507,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -875,11 +1546,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith and works",
-"show me your faith"
-]
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+},
+{
+"key_words": [
+"show",
+"faith"
+],
+"text": "show me your faith",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "faith-and-works"
 },
 {
@@ -888,6 +1575,7 @@
 "Titus 2:11-12"
 ]
 },
+"strongest": "hand",
 "theme": "freedom-from-bondage"
 },
 {
@@ -895,31 +1583,96 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"gods glory",
-"show me your glory"
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"gods",
+"glory"
+],
+"text": "gods glory",
+"verses": []
+},
+{
+"key_words": [
+"show",
+"glory"
+],
+"text": "show me your glory",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
 "from": {
 "august": [
-"2:4–5"
+{
+"cites": "2:4–5",
+"reason": "older women are to \"train the young wives to love their husbands, to love their children,\" living \"in subjection to their own husbands, that God's word may not be blasphemed\" (2:4–5)"
+}
 ],
 "hand": [
 "Titus 2:3-5"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:3-5, 2:7, 2:9-10, 2:11",
+"status": "proposed",
+"text": "- No-duplicate check: 2:3–5 `godly-marriage` (0.75); 2:7 `good-works` (0.9); 2:9–10 `bondservants-and-masters` (0.85); 2:11 `salvation` (0.7); 2:11–12 `pastoral-freedom-from-bondage` (0.85); 2:13 `deity-of-christ` (0.8)…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands",
-"wives",
-"husbands love your wives"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+4,
+5
+]
+},
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"husband",
+"love",
+"wive"
+],
+"text": "husbands love your wives",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "hand",
 "theme": "godly-marriage"
 },
 {
@@ -927,11 +1680,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+2,
+4
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -943,24 +1714,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"zealous for good works"
+{
+"key_words": [
+"zealou",
+"good",
+"work"
+],
+"text": "zealous for good works",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "good-works"
 },
 {
 "from": {
 "august": [
-"2:11–12"
+{
+"cites": "2:11–12",
+"reason": "salvation arrives as grace before it asks anything: \"For the grace of God has appeared, bringing salvation to all men,\" and grace itself does the instructing (2:11–12)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "grace-not-earned"
 },
 {
@@ -968,11 +1764,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -980,10 +1795,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "integrity"
+],
+"text": "integrity",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "integrity"
 },
 {
@@ -991,10 +1816,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -1003,6 +1838,7 @@
 "Titus 2:13"
 ]
 },
+"strongest": "hand",
 "theme": "mormon-evangelism"
 },
 {
@@ -1010,10 +1846,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1021,12 +1866,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -1034,10 +1907,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "perseverance"
+],
+"text": "perseverance",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-joy-in-trials"
 },
 {
@@ -1048,36 +1931,63 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"salvation in christ",
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"salvation",
+"christ"
+],
+"text": "salvation in christ",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"2:13"
+{
+"cites": "2:13",
+"reason": "\"looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ\" (2:13)"
+}
 ],
 "hand": [
 "Titus 2:13"
 ]
 },
+"strongest": "hand",
 "theme": "second-coming"
 },
 {
 "from": {
 "august": [
-"2:12"
+{
+"cites": "2:12",
+"reason": "the chapter's refrain across every group: older men \"temperate, sensible, sober minded\" (2:2), young wives \"sober minded, chaste\" (2:5), \"exhort the younger men to be sober minded\" (2:6), and all taught to \"live soberly…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:2-6"
+"ref": "2:2-6",
+"status": "proposed",
+"text": "`self-control` — Titus 2:2-6 — proposed weight 0.7.** WEB: \"older men should be temperate, sensible, sober minded\" (2:2); \"exhort the younger men to be sober minded\" (2:6). The pack has no Titus anchor and its lexicon (…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "self-control"
 },
 {
@@ -1085,10 +1995,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"ashamed"
+{
+"key_words": [
+"asham"
+],
+"text": "ashamed",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -1096,11 +2016,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god",
-"gods word"
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1108,18 +2046,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deny yourself"
+{
+"key_words": [
+"deny"
+],
+"text": "deny yourself",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
 "from": {
 "august": [
-"2:14"
+{
+"cites": "2:14",
+"reason": "\"who gave himself for us, that he might redeem us from all iniquity and purify for himself a people for his own possession\" (2:14)"
+}
 ]
 },
+"strongest": "august",
 "theme": "the-cross"
 },
 {
@@ -1127,10 +2079,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+7,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -1138,10 +2101,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"zealous for god"
-]
+{
+"key_words": [
+"zealou",
+"god"
+],
+"text": "zealous for god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zeal-for-god"
 }
 ],
@@ -1492,35 +2464,79 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "3:5–6",
+"said": "the letter-side outpouring text: the Holy Spirit \"whom he poured out on us richly through Jesus Christ our Savior\" in the washing of regeneration (3:5–6)",
+"see_also": [
+"empowered-by-the-spirit",
+"holy-spirit"
+],
 "source": "august",
 "tag": "outpouring-of-the-spirit"
+},
+{
+"ref": "3:7",
+"said": "- **`eternal-life` → the roster's re-open note:** Titus 3:7 \"the hope of eternal life\" recorded (with 1:2).",
+"see_also": [
+"salvation",
+"assurance-of-salvation"
+],
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
 }
 ],
 "themes": [
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know i am saved",
-"know that you have eternal life"
-]
+{
+"key_words": [
+"know",
+"saved"
+],
+"text": "know i am saved",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "alias",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"3:10–11"
+{
+"cites": "3:10–11",
+"reason": "the avoid-after-warnings procedure: a factious man gets a first and second warning, then avoidance, \"being self-condemned\" (3:10–11)"
+}
 ],
 "hand": [
 "Titus 3:10-11"
 ]
 },
+"strongest": "hand",
 "theme": "church-discipline"
 },
 {
@@ -1528,10 +2544,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -1539,24 +2564,78 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
-]
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "judgement",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+]
+},
+"strongest": "alias",
+"theme": "empowered-by-the-spirit"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"envy",
-"love does not envy"
+{
+"key_words": [
+"envy"
+],
+"text": "envy",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"love",
+"do",
+"envy"
+],
+"text": "love does not envy",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
@@ -1564,12 +2643,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -1580,12 +2685,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith and works",
-"show me your faith",
-"justified by works"
-]
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+},
+{
+"key_words": [
+"show",
+"faith"
+],
+"text": "show me your faith",
+"verses": []
+},
+{
+"key_words": [
+"justifi",
+"work"
+],
+"text": "justified by works",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "faith-and-works"
 },
 {
@@ -1593,10 +2721,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is faithful"
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -1604,17 +2743,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+4,
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
 "from": {
 "august": [
-"3:1, 8, 14"
+{
+"cites": "3:1, 8, 14",
+"reason": "the letter's refrain pressed home: \"ready for every good work\" and, as the faithful saying's stated aim, \"careful to maintain good works\" — always downstream of the mercy that saved (3:1, 8, 14)"
+}
 ],
 "hand": [
 "Titus 3:14"
@@ -1622,27 +2784,52 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "good-works"
 },
 {
 "from": {
 "august": [
-"3:1–2"
+{
+"cites": "3:1–2",
+"reason": "the chapter's opening charge: \"in subjection to rulers and to authorities,\" obedient toward the society believers live in (3:1–2)"
+}
 ],
 "hand": [
 "Titus 3:1-2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:1-2, 3:5, 3:5-7, 3:8",
+"status": "proposed",
+"text": "- No-duplicate check: 3:1–2 `governing-authorities` (0.85); 3:5 `grace-not-earned` (0.8); 3:5–7 `justification-by-faith` (0.8); 3:8 `faith-and-works` (0.65, torrey); 3:10–11 `church-discipline` (0.9); 3:14 `good-works`…"
+}
 ]
 },
+"strongest": "hand",
 "theme": "governing-authorities"
 },
 {
 "from": {
 "august": [
-"3:5"
+{
+"cites": "3:5",
+"reason": "\"not by works of righteousness which we did ourselves, but according to his mercy\" (3:5)"
+}
 ],
 "hand": [
 "Titus 3:5"
@@ -1650,26 +2837,59 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"saved by grace",
-"saved not by works",
-"grace"
+{
+"key_words": [
+"saved",
+"work"
+],
+"text": "saved not by works",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"grace"
+],
+"text": "grace",
+"verses": [
+7,
+15
+]
+},
+{
+"key_words": [
+"saved",
+"grace"
+],
+"text": "saved by grace",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "grace-not-earned"
 },
 {
 "from": {
 "august": [
-"3:9"
+{
+"cites": "3:9",
+"reason": "\"to speak evil of no one, not to be contentious, to be gentle, showing all humility toward all men\" (3:2), with quarrels over questionings and genealogies shunned as \"unprofitable and vain\" (3:9)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:2"
+"ref": "3:2",
+"status": "proposed",
+"text": "`harmony-with-others` — Titus 3:2 — proposed weight 0.65.** WEB: \"to speak evil of no one, not to be contentious, to be gentle, showing all humility toward all men\" (3:2). Exactly the pack's peaceable-relations register…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "harmony-with-others"
 },
 {
@@ -1677,28 +2897,65 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "judgement",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:5-6"
+"ref": "3:5-6",
+"status": "proposed",
+"text": "`holy-spirit` — Titus 3:5-6 — proposed weight 0.7.** WEB: \"he saved us through the washing of regeneration and renewing by the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior\" (3:5–6). The d…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"pour out my spirit"
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"pour",
+"spirit"
+],
+"text": "pour out my spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "holy-spirit"
 },
 {
@@ -1706,12 +2963,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
-"living hope",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+},
+{
+"key_words": [
+"living",
+"hope"
+],
+"text": "living hope",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -1719,16 +3000,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "humility"
+],
+"text": "humility",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:7",
+"status": "routed",
+"text": "- **`inheritance` → roster row 26** (NT in-Christ heirs register recorded there for re-pin): Titus 3:7 \"we might be made heirs according to the hope of eternal life\" recorded as an additional NT-register witness."
+}
+]
+},
+"strongest": "sweep",
+"theme": "inheritance"
+},
+{
+"from": {
 "august": [
-"3:7"
+{
+"cites": "3:7",
+"reason": "\"that being justified by his grace, we might be made heirs according to the hope of eternal life\" (3:7)"
+}
 ],
 "hand": [
 "Titus 3:5-7"
@@ -1736,10 +3044,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"justified by faith"
-]
+{
+"key_words": [
+"justifi",
+"faith"
+],
+"text": "justified by faith",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "justification-by-faith"
 },
 {
@@ -1747,17 +3064,36 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:4"
+"ref": "3:4",
+"status": "proposed",
+"text": "`kindness` — Titus 3:4 — proposed weight 0.5, CAVEATED.** WEB: \"But when the kindness of God our Savior and his love toward mankind appeared\" (3:4). A famous kindness-of-God text that would serve \"what does the bible sa…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kindness",
-"showing kindness"
+{
+"key_words": [
+"kindness"
+],
+"text": "kindness",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"show",
+"kindness"
+],
+"text": "showing kindness",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "kindness"
 },
 {
@@ -1765,21 +3101,53 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:9",
+"status": "routed",
+"text": "- **`legalism` → roster row 43:** Titus 3:9 \"shun foolish questionings, genealogies, strife, and disputes about the law; for they are unprofitable and vain\" recorded as an additional witness (with 1:14) for the re-pin c…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "legalism"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love one another"
-]
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-others"
 },
 {
@@ -1787,10 +3155,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -1798,12 +3176,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -1811,25 +3221,64 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"renew me"
+{
+"key_words": [
+"renew"
+],
+"text": "renew me",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "eternal-life"
+}
+],
 "august": [
-"3:6"
+{
+"cites": "3:6",
+"reason": "the chapter's center: \"he saved us through the washing of regeneration and renewing by the Holy Spirit\" (3:5), poured out \"through Jesus Christ our Savior\" (3:6)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how can i be saved",
-"eternal life"
+{
+"key_words": [
+"saved"
+],
+"text": "how can i be saved",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "salvation"
 },
 {
@@ -1837,10 +3286,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deceiving yourselves"
+{
+"key_words": [
+"deceiv"
+],
+"text": "deceiving yourselves",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "self-deception"
 },
 {
@@ -1848,10 +3307,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"serving one another"
+{
+"key_words": [
+"serv",
+"another"
+],
+"text": "serving one another",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -1859,10 +3329,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"life in the spirit"
-]
+{
+"key_words": [
+"life",
+"spirit"
+],
+"text": "life in the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -1870,11 +3349,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"work",
+{
+"key_words": [
+"work"
+],
+"text": "work",
+"verses": [
+1,
+5,
+8,
+14
+]
+},
+{
+"key_words": [
 "diligent"
+],
+"text": "diligent",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2140,5 +3640,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

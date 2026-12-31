@@ -3,6 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. (Locust-plague-as-event checked against `divine-judgment`, `restoration` (ch 2 lexicon candidate below), and `gods-provision` famine entries — covered; no vocabulary gap.)",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +19,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the vine and the branches"
+{
+"key_words": [
+"vine",
+"branch"
+],
+"text": "the vine and the branches",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -21,31 +41,64 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"1:15"
+{
+"cites": "1:15",
+"reason": "the book's organizing phrase, sounded first here: \"the day of the LORD is at hand, and it will come as destruction from the Almighty\" (1:15)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:15"
+"ref": "1:15",
+"status": "proposed",
+"text": "`day-of-the-lord` — Joel 1:15 — \"Alas for the day! For the day of the LORD is at hand, and it will come as destruction from the Almighty.\" — proposed weight 0.75 — the phrase's first Joel occurrence. PACK-COMMENT MISMAT…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "day-of-the-lord"
 },
 {
@@ -53,33 +106,67 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"1:15; the devastation itself, 1:4–12, 16–20"
+{
+"cites": "1:15; the devastation itself, 1:4–12, 16–20",
+"reason": "the ruined land is named the front edge of God's own arriving day: \"the day of the LORD is at hand, and it will come as destruction from the Almighty\" (1:15; the devastation itself, 1:4–12, 16–20)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"1:14"
+{
+"cites": "1:14",
+"reason": "the commanded corporate fast: \"Sanctify a fast. Call a solemn assembly\" (1:14)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "fasting"
 },
 {
@@ -87,10 +174,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"God hears my cry"
-]
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -98,10 +195,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -109,10 +216,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+9,
+14,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -120,10 +240,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -131,10 +261,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -142,25 +282,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+12,
+16
 ]
+},
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
 "from": {
 "august": [
-"1:14"
+{
+"cites": "1:14",
+"reason": "the practice of communal lament over calamity: drunkards told to weep, farmers to wail, priests to mourn in sackcloth (1:8–13), and the whole land to \"cry to the LORD\" (1:14)"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:8-14"
+"kind": "anchor",
+"ref": "1:8-14",
+"status": "proposed",
+"text": "`lament` — Joel 1:8–14 — \"Mourn like a virgin dressed in sackcloth for the husband of her youth!\" (1:8); \"Put on sackcloth and mourn, you priests! Wail, you ministers of the altar.\" (1:13) — proposed weight 0.70 — forma…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "lament"
 },
 {
@@ -168,10 +332,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"number our days"
-]
+{
+"key_words": [
+"number",
+"days"
+],
+"text": "number our days",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -179,26 +352,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
 "from": {
 "august": [
-"1:14"
+{
+"cites": "1:14",
+"reason": "the prophet models the cry he commands: \"LORD, I cry to you\" (1:19), after summoning the whole land to \"cry to the LORD\" (1:14)"
+}
 ]
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
 "from": {
 "august": [
-"1:13–14"
+{
+"cites": "1:13–14",
+"reason": "\"Sanctify a fast. Call a solemn assembly. Gather the elders and all the inhabitants of the land to the house of the LORD, your God, and cry to the LORD\" (1:14) — mourning in sackcloth turned toward God (1:13–14)"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -206,11 +397,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god",
-"gods word"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -218,11 +425,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+13,
+14,
+16
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+9,
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 }
 ],
@@ -285,9 +515,23 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. (Checked: the relenting-God theme → backlog row 7; the outpoured-Spirit theme → engine `holy-spirit` (fold decided) + `dreams-and-visions`; the Exod-34:6 creed → engine `slow-to-anger`; the remn…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [
 {
 "ref": "2:28–29",
+"said": "the promise itself, in the chapter's own words: \"I will pour out my Spirit on all flesh\" (2:28) — sons and daughters, old and young, even servants and handmaids included (2:28–29)",
+"see_also": [
+"empowered-by-the-spirit",
+"holy-spirit"
+],
 "source": "august",
 "tag": "outpouring-of-the-spirit"
 }
@@ -298,10 +542,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -309,11 +564,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"know i am saved",
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+14,
+27
 ]
+},
+{
+"key_words": [
+"know",
+"saved"
+],
+"text": "know i am saved",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -321,16 +595,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blessed to be a blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
 "from": {
 "august": [
-"2:31"
+{
+"cites": "2:31",
+"reason": "the chapter's hinge question about the arriving day: \"the day of the LORD is great and very awesome, and who can endure it?\" (2:11), sounded again before the wonders as \"the great and terrible day of the LORD\" (2:31)"
+}
 ],
 "hand": [
 "Joel 2:1-11"
@@ -338,26 +625,67 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:30-31"
+"ref": "2:30-31",
+"status": "proposed",
+"text": "`day-of-the-lord` — Joel 2:30-31 — \"The sun will be turned into darkness, and the moon into blood, before the great and terrible day of the LORD comes.\" — proposed weight 0.85 — the verse behind the pack's own \"great an…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"great and terrible day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+1,
+11,
+31
+]
+},
+{
+"key_words": [
+"great",
+"terrible",
+"day",
+"lord"
+],
+"text": "great and terrible day of the lord",
+"verses": [
+31
+]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": [
+11,
+31
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"2:11; the advancing army and darkened skies, 2:1–11; \"the great and terrible day of the LORD,\" 2:31"
+{
+"cites": "2:11; the advancing army and darkened skies, 2:1–11; \"the great and terrible day of the LORD,\" 2:31",
+"reason": "\"the day of the LORD is great and very awesome, and who can endure it?\" (2:11; the advancing army and darkened skies, 2:1–11; \"the great and terrible day of the LORD,\" 2:31)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -365,16 +693,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
 "from": {
 "august": [
-"2:28–29"
+{
+"cites": "2:28–29",
+"reason": "\"Your old men will dream dreams. Your young men will see visions\" (2:28) — marks of the promised outpoured Spirit (2:28–29)"
+}
 ],
 "hand": [
 "Joel 2:28"
@@ -382,23 +724,73 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dreams and visions",
-"dreams",
-"visions"
+{
+"key_words": [
+"dream",
+"vision"
+],
+"text": "dreams and visions",
+"verses": [
+28
+]
+},
+{
+"key_words": [
+"dream"
+],
+"text": "dreams",
+"verses": [
+28
+]
+},
+{
+"key_words": [
+"vision"
+],
+"text": "visions",
+"verses": [
+28
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "dreams-and-visions"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "judgement",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+]
+},
+"strongest": "alias",
+"theme": "empowered-by-the-spirit"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jealous"
+{
+"key_words": [
+"jealou"
+],
+"text": "jealous",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
@@ -406,10 +798,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -417,10 +818,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no vision from the lord"
-]
+{
+"key_words": [
+"vision",
+"lord"
+],
+"text": "no vision from the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -431,11 +841,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+12,
+15
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+12,
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "fasting"
 },
 {
@@ -443,10 +873,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+21,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -457,11 +898,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god relents",
-"god relented"
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relents",
+"verses": [
+13,
+14
+]
+},
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relented",
+"verses": [
+13,
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "god-relents"
 },
 {
@@ -469,10 +932,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -480,24 +953,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will israel be saved"
-]
+{
+"key_words": [
+"israel",
+"saved"
+],
+"text": "will israel be saved",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-plan-for-israel"
 },
 {
 "from": {
 "august": [
-"2:23–24, 26"
+{
+"cites": "2:23–24, 26",
+"reason": "\"I will send you grain, new wine, and oil, and you will be satisfied with them\" (2:19); rain \"in just measure\" and overflowing threshing floors and vats (2:23–24, 26)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:23-26"
+"ref": "2:23-26",
+"status": "proposed",
+"text": "`gods-provision` — Joel 2:23-26 — \"he gives you the early rain in just measure\" (2:23); \"You will have plenty to eat and be satisfied\" (2:26) — proposed weight 0.70 — the answered-famine text behind the pack's famine-si…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-provision"
 },
 {
@@ -505,10 +993,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+11,
+12,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -516,10 +1017,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"bearing with one another"
-]
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -527,26 +1037,71 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+1
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+15,
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "judgement",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+],
 "hand": [
 "Joel 2:28-29"
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"pour out my spirit"
+{
+"key_words": [
+"pour",
+"spirit"
+],
+"text": "pour out my spirit",
+"verses": [
+28,
+29
 ]
+},
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "holy-spirit"
 },
 {
@@ -554,11 +1109,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kindness",
-"showing kindness"
+{
+"key_words": [
+"kindness"
+],
+"text": "kindness",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"show",
+"kindness"
+],
+"text": "showing kindness",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -566,11 +1138,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+14,
+27
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+14,
+27
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -578,10 +1172,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"pour out your heart to god"
-]
+{
+"key_words": [
+"pour",
+"heart",
+"god"
+],
+"text": "pour out your heart to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lament"
 },
 {
@@ -589,10 +1193,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -600,11 +1215,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving kindness",
-"be merciful"
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"merciful"
+],
+"text": "be merciful",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -612,11 +1246,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+17,
+19
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -624,10 +1277,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a new heart"
-]
+{
+"key_words": [
+"new",
+"heart"
+],
+"text": "a new heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "new-creation"
 },
 {
@@ -635,12 +1297,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"new heaven and new earth",
-"new heavens and a new earth",
-"new jerusalem"
-]
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heaven and new earth",
+"verses": []
+},
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heavens and a new earth",
+"verses": []
+},
+{
+"key_words": [
+"new",
+"jerusalem"
+],
+"text": "new jerusalem",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "new-heaven-and-earth"
 },
 {
@@ -648,10 +1335,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:27"
+"ref": "2:27",
+"status": "proposed",
+"text": "`no-other-god` — Joel 2:27 — \"You will know that I am among Israel, and that I am the LORD, your God, and there is no one else\" — proposed weight 0.65 — the exclusivity formula outside Isaiah; supporting-grade."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "no-other-god"
 },
 {
@@ -659,11 +1349,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": [
+26
+]
+},
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
@@ -671,11 +1380,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -683,10 +1409,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god rules over the nations"
+{
+"key_words": [
+"god",
+"rule",
+"nation"
+],
+"text": "god rules over the nations",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "providence"
 },
 {
@@ -694,11 +1432,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -706,10 +1460,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fruit of the spirit"
-]
+{
+"key_words": [
+"fruit",
+"spirit"
+],
+"text": "fruit of the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-fruit-of-the-spirit"
 },
 {
@@ -717,52 +1480,100 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:32"
+"ref": "2:32",
+"status": "proposed",
+"text": "`remnant` — Joel 2:32 — \"and among the remnant, those whom the LORD calls\" — proposed weight 0.65 — the word itself; verse-scoped sibling with the `salvation` candidate above (distinct clauses of one verse; record in bo…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remnant",
-"remnant of israel"
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+32
 ]
+},
+{
+"key_words": [
+"remnant",
+"israel"
+],
+"text": "remnant of israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "remnant"
 },
 {
 "from": {
 "august": [
-"2:12–13; the solemn assembly, 2:15–17"
+{
+"cites": "2:12–13; the solemn assembly, 2:15–17",
+"reason": "\"turn to me with all your heart, and with fasting, and with weeping, and with mourning\" ... \"Tear your heart and not your garments\" (2:12–13; the solemn assembly, 2:15–17)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:12-13"
+"ref": "2:12-13",
+"status": "proposed",
+"text": "`repentance` — Joel 2:12-13 — \"turn to me with all your heart\" ... \"Tear your heart and not your garments, and turn to the LORD, your God\" — proposed weight 0.85 — the OT's most-quoted return-to-the-LORD call; pack lexi…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"2:18–27"
+{
+"cites": "2:18–27",
+"reason": "\"I will restore to you the years that the swarming locust has eaten\" (2:25); land, harvests, and people renewed after the devastation (2:18–27)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:25"
+"ref": "2:25",
+"status": "proposed",
+"text": "`restoration` — Joel 2:25 — \"I will restore to you the years that the swarming locust has eaten, the great locust, the grasshopper, and the caterpillar, my great army, which I sent among you.\" — proposed weight 0.85 — a…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me",
-"god will do a new thing"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+25
 ]
+},
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "restoration"
 },
 {
@@ -770,11 +1581,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will god restore israel",
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"restore",
+"israel"
+],
+"text": "will god restore israel",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -782,32 +1611,73 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"run from god"
-]
+{
+"key_words": [
+"run",
+"god"
+],
+"text": "run from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
 "from": {
 "august": [
-"2:32"
+{
+"cites": "2:32",
+"reason": "\"It will happen that whoever will call on the LORD's name shall be saved\" (2:32)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:32"
+"ref": "2:32",
+"status": "proposed",
+"text": "`salvation` — Joel 2:32 — \"It will happen that whoever will call on the LORD’s name shall be saved\" — proposed weight 0.80 — the OT source text of the pack's Romans 10:13 anchor and \"call on the name of the lord\" lexico…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how can i be saved",
-"no other name under heaven",
-"call on the name of the lord"
+{
+"key_words": [
+"saved"
+],
+"text": "how can i be saved",
+"verses": [
+32
 ]
+},
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": [
+32
+]
+},
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "salvation"
 },
 {
@@ -815,27 +1685,49 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:13"
+"kind": "anchor",
+"ref": "2:13",
+"status": "proposed",
+"text": "`slow-to-anger` — Joel 2:13 — \"for he is gracious and merciful, slow to anger, and abundant in loving kindness, and relents from sending calamity\" — proposed weight 0.85 — the Exodus 34:6 formula verbatim in a corpus-bl…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"slow to anger"
+{
+"key_words": [
+"slow",
+"anger"
+],
+"text": "slow to anger",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "slow-to-anger"
 },
 {
@@ -843,10 +1735,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"as your days so your strength will be"
-]
+{
+"key_words": [
+"days",
+"strength"
+],
+"text": "as your days so your strength will be",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "strength-in-weakness"
 },
 {
@@ -854,11 +1755,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+26
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+26,
+32
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -866,10 +1788,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when god doesnt answer"
-]
+{
+"key_words": [
+"god",
+"doesnt",
+"answer"
+],
+"text": "when god doesnt answer",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "unanswered-prayer"
 },
 {
@@ -877,10 +1809,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "barren"
+],
+"text": "barren",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "waiting-for-a-child"
 },
 {
@@ -888,10 +1830,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -899,12 +1850,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"zion",
-"city of god",
-"mount zion"
+{
+"key_words": [
+"zion"
+],
+"text": "zion",
+"verses": [
+1,
+15,
+23,
+32
 ]
+},
+{
+"key_words": [
+"mount",
+"zion"
+],
+"text": "mount zion",
+"verses": [
+32
+]
+},
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1033,6 +2013,15 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. (Checked: Zion → `zion-city-of-god`; judgment-of-nations → `divine-judgment` + `day-of-the-lord`; end-times framing → backlog row 5 (`end-times`, merge question with day-of-the-lord open — nothi…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1040,10 +2029,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -1051,51 +2049,101 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"3:16"
+{
+"cites": "3:16",
+"reason": "the day completed from the judgment side: multitudes crowd \"the valley of decision\" (3:14), where the text names the day of the LORD near, and the LORD roars from Zion (3:16)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:14"
+"ref": "3:14",
+"status": "proposed",
+"text": "`day-of-the-lord` — Joel 3:14 — \"For the day of the LORD is near in the valley of decision.\" — proposed weight 0.70 — the phrase's third Joel occurrence; alternative home for the \"valley of decision\" query family (see (…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+14,
+18
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"3:12; the valley of decision, 3:13–14"
+{
+"cites": "3:12; the valley of decision, 3:13–14",
+"reason": "\"I will gather all nations, and will bring them down into the valley of Jehoshaphat; and I will execute judgment on them there\" (3:2); \"there I will sit to judge all the surrounding nations\" (3:12; the valley of decisio…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:12-14"
+"ref": "3:12-14",
+"status": "proposed",
+"text": "`divine-judgment` — Joel 3:12-14 — \"for there I will sit to judge all the surrounding nations.\" (3:12); \"Multitudes, multitudes in the valley of decision!\" (3:14) — proposed weight 0.70 — the judgment-of-the-nations sce…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of judgment"
-]
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "divine-judgment"
 },
 {
@@ -1103,10 +2151,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+8,
+11,
+14,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1114,10 +2175,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -1125,10 +2196,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judge not"
+{
+"key_words": [
+"judge"
+],
+"text": "judge not",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
@@ -1136,22 +2217,45 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:18"
+"kind": "anchor",
+"ref": "3:18",
+"status": "proposed",
+"text": "`living-water` — Joel 3:18 — \"and a fountain will flow out from the LORD’s house, and will water the valley of Shittim\" — proposed weight 0.65 — the temple-fountain image family the pack already collects (Ezek 47:1-12 i…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "living-water"
 },
 {
@@ -1159,57 +2263,132 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+2,
+8,
+9,
+11
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:10",
+"status": "routed",
+"text": "- **ROUTED to backlog row 29 (`peace-among-nations`):** Joel 3:10 \"Beat your plowshares into swords, and your pruning hooks into spears.\" — the verbatim INVERSE of that row's twin texts (Mic 4:3 / Isa 2:4). Recorded for…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"swords into plowshares"
+{
+"key_words": [
+"sword",
+"plowshar"
+],
+"text": "swords into plowshares",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "peace-among-nations"
 },
 {
 "from": {
 "august": [
-"3:21"
+{
+"cites": "3:21",
+"reason": "\"I am the LORD, your God, dwelling in Zion, my holy mountain\" (3:17); \"for the LORD dwells in Zion\" (3:21)"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"draw near to god"
-]
+{
+"key_words": [
+"draw",
+"near",
+"god"
+],
+"text": "draw near to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"3:16"
+{
+"cites": "3:16",
+"reason": "\"the LORD will be a refuge to his people, and a stronghold to the children of Israel\" (3:16)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:16"
+"ref": "3:16",
+"status": "proposed",
+"text": "`refuge-in-trouble` — Joel 3:16 — \"but the LORD will be a refuge to his people, and a stronghold to the children of Israel\" — proposed weight 0.75 — \"god is our refuge\" / \"stronghold in distress\" register verbatim; the…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is our refuge",
+{
+"key_words": [
 "refuge"
+],
+"text": "refuge",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"god",
+"refuge"
+],
+"text": "god is our refuge",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "refuge-in-trouble"
 },
 {
@@ -1217,24 +2396,46 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"3:18–20"
+{
+"cites": "3:18–20",
+"reason": "\"when I restore the fortunes of Judah and Jerusalem\" (3:1); the land flowing with sweet wine, milk, and water, and \"Judah will be inhabited forever\" (3:18–20)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "restoration"
 },
 {
@@ -1242,21 +2443,43 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:1, 3:20, 3:2",
+"status": "proposed",
+"text": "| \"in that time, when I restore the fortunes of Judah and Jerusalem\" (3:1); \"But Judah will be inhabited forever, and Jerusalem from generation to generation.\" (3:20) | 3:1, 18-20 | National restoration after scattering…"
 },
 {
 "kind": "anchor",
-"ref": "3:1"
+"ref": "3:1",
+"status": "proposed",
+"text": "`restoration-of-israel` — Joel 3:1 — \"when I restore the fortunes of Judah and Jerusalem\" — proposed weight 0.65 — restore-the-fortunes formula in the prophets; supporting-grade beside the pack's Jer 29/31 keystones."
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will god restore israel",
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"restore",
+"israel"
+],
+"text": "will god restore israel",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -1264,10 +2487,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"returning to god as a nation"
-]
+{
+"key_words": [
+"return",
+"god",
+"nation"
+],
+"text": "returning to god as a nation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "revival-and-reformation"
 },
 {
@@ -1275,10 +2508,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"war in heaven"
-]
+{
+"key_words": [
+"war",
+"heaven"
+],
+"text": "war in heaven",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "spiritual-warfare"
 },
 {
@@ -1286,11 +2528,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1298,10 +2558,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -1309,20 +2578,36 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:16, 3:17, 3:21, 3:16-17",
+"status": "proposed",
+"text": "| \"The LORD will roar from Zion\" (3:16); \"I am the LORD, your God, dwelling in Zion, my holy mountain. Then Jerusalem will be holy\" (3:17); \"for the LORD dwells in Zion\" (3:21) | 3:16-17, 21 | The chapter resolves ON Zi…"
 },
 {
 "kind": "anchor",
-"ref": "3:16-17"
+"ref": "3:16-17",
+"status": "proposed",
+"text": "`zion-city-of-god` — Joel 3:16-17 — \"The LORD will roar from Zion\" ... \"dwelling in Zion, my holy mountain. Then Jerusalem will be holy\" — proposed weight 0.70 — the pack's anchors are currently all-Psalms; this is the…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+16,
+17,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1348,5 +2633,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

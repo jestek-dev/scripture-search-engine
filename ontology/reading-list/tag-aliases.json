@@ -1,0 +1,25 @@
+{
+ "note": "Written by hand and reviewed by a critic (P02 Item 6a). The August notes and sweep ledgers sometimes name a subject that is not a theme on the list. For each such name this table says which LISTED themes a reader should also weigh in that chapter (`see_also`), and why. It never turns one name into another silently: the original name stays on the shortlist line, and each `see_also` theme is added to the chapter's shortlist as a candidate to rule on, marked as coming from this table. `basis` is `ledger` (a sweep ledger itself names the engine home), `lexicon` (the theme's own wordings hold the phrase) or `judgement` (mine, weaker). An empty `see_also` means no listed theme fits; the reason is given.",
+ "aliases": {
+  "false-teachers": {"see_also": ["false-prophets"], "basis": "ledger", "why": "The 2 Timothy sweep ledger says the display id's engine home is false-prophets; that theme's wordings hold 'false teachers'."},
+  "walking-in-truth": {"see_also": ["walking-in-the-light"], "basis": "ledger", "why": "The 2 John sweep ledger routes it to walking-in-the-light."},
+  "confession-of-sin": {"see_also": ["forgiveness-of-sins", "repentance"], "basis": "lexicon", "why": "forgiveness-of-sins holds the wording 'confession of sin'; confession belongs with repentance too."},
+  "eternal-life": {"see_also": ["salvation", "assurance-of-salvation"], "basis": "lexicon", "why": "Both themes hold the wording 'eternal life'."},
+  "freedom-in-christ": {"see_also": ["freedom-from-bondage", "legalism"], "basis": "lexicon", "why": "freedom-from-bondage holds 'freedom in christ' but is a pastoral theme about bondage to sin; in Galatians the freedom is from the law, so legalism is offered as well. The reader rules."},
+  "living-for-gods-glory": {"see_also": ["glory-of-god"], "basis": "lexicon", "why": "glory-of-god holds the wording."},
+  "new-heart": {"see_also": ["new-creation", "circumcision-of-the-heart"], "basis": "lexicon", "why": "new-creation holds 'new heart'; the Old Testament promise of a new heart stands beside the circumcised heart."},
+  "new-birth": {"see_also": ["new-creation", "salvation"], "basis": "judgement", "why": "No theme is named for the new birth; these two carry it."},
+  "speaking-in-tongues": {"see_also": ["spiritual-gifts"], "basis": "lexicon", "why": "spiritual-gifts holds the wording. Christians differ on tongues; the theme takes no side and neither does this line."},
+  "the-branch": {"see_also": ["messianic-prophecy"], "basis": "lexicon", "why": "The Branch is a title of the Messiah in Isaiah, Jeremiah and Zechariah. Not abiding-in-christ, whose 'branch' is John 15."},
+  "wholehearted-devotion": {"see_also": ["loving-god"], "basis": "lexicon", "why": "loving-god holds the wording."},
+  "sovereignty-of-god": {"see_also": ["god-reigns", "providence"], "basis": "judgement", "why": "No theme has this name. god-reigns and providence carry God's rule. Where a chapter uses it of hardening or choosing (Exodus 9, Romans 9) the passage touches the held subject of free will and any record is held."},
+  "outpouring-of-the-spirit": {"see_also": ["empowered-by-the-spirit", "holy-spirit"], "basis": "judgement", "why": "No theme has this name; these two carry the Spirit given and poured out."},
+  "death-of-a-believer": {"see_also": ["resurrection-of-the-dead", "mortality"], "basis": "judgement", "why": "No theme has this name. Offered as candidates only; a passage on a believer's death is never to answer a search about suicide (guard, not this table)."},
+  "gods-delight-in-his-people": {"see_also": ["gods-love"], "basis": "judgement", "why": "No theme has this name; gods-love is the nearest."},
+  "contending-for-the-faith": {"see_also": ["false-prophets", "giving-an-answer"], "basis": "judgement", "why": "Jude 3; contending is against false teachers and by giving an answer."},
+  "gentleness-of-christ": {"see_also": [], "basis": "none", "why": "No listed theme is about Christ's gentleness as such."},
+  "sowing-and-reaping": {"see_also": [], "basis": "none", "why": "No listed theme. generosity fits 2 Corinthians 9:6 only, and Galatians 6:7 is a warning; offering one theme for both would mislead."},
+  "exile-and-captivity": {"see_also": [], "basis": "none", "why": "A theme Jesse has not yet ruled on (one of the two rows left from August). Nothing is offered in its place."},
+  "end-times": {"see_also": [], "basis": "none", "held": true, "why": "A subject on hold for Jesse. Nothing is offered in its place, and no record is written for it."}
+ }
+}

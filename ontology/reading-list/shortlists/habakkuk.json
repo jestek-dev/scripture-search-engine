@@ -3,14 +3,27 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "1:11, 1:16",
+"said": "honest-and-empty — none. (Checked: violence/injustice → `justice-and-oppression`; theodicy → `suffering-of-the-righteous` + `why-god-allows-suffering` + `prosperity-of-the-wicked`, all live; Babylon's self-worship, \"who…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"1:12"
+{
+"cites": "1:12",
+"reason": "God raising up the Chaldeans against Judah's sin: \"I am raising up the Chaldeans\" (1:6), \"you have appointed them for judgment... established him to punish\" (1:12)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -18,10 +31,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -29,12 +52,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
-]
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -42,10 +88,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "guilty"
+],
+"text": "guilty",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -53,10 +109,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -64,11 +130,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -76,10 +158,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"God hears my cry"
-]
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -87,10 +179,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god rejoices over you"
-]
+{
+"key_words": [
+"god",
+"rejoic"
+],
+"text": "god rejoices over you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -98,10 +199,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -109,10 +221,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -120,10 +242,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -131,22 +262,31 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:4, 1:2-4, 1:3",
+"status": "proposed",
+"text": "| \"Therefore the law is paralyzed, and justice never prevails; for the wicked surround the righteous; therefore justice comes out perverted.\" | 1:4 | The first complaint's whole subject is violence and failed civic just…"
 },
 {
-"kind": "anchor-routed",
-"ref": "1:2-4"
+"kind": "anchor",
+"ref": "1:2-4",
+"status": "proposed",
+"text": "`justice-and-oppression` — Habakkuk 1:2-4 — \"LORD, how long will I cry, and you will not hear? I cry out to you “Violence!” and will you not save?\" (1:2); \"Therefore the law is paralyzed, and justice never prevails\" (1:…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
 "from": {
 "august": [
-"1:12–17"
+{
+"cites": "1:12–17",
+"reason": "the chapter is a prophetic lament in the classic complaint form, carried to God and held there: \"LORD, how long will I cry, and you will not hear?\" (1:2–4), renewed in the second complaint over the wicked swallowing up…"
+}
 ]
 },
+"strongest": "august",
 "theme": "lament"
 },
 {
@@ -154,10 +294,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -165,10 +315,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+5,
+6,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -176,29 +338,45 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:14-17"
+"kind": "anchor",
+"ref": "1:14-17",
+"status": "proposed",
+"text": "`prosperity-of-the-wicked` — Habakkuk 1:14-17 — \"He takes up all of them with the hook. He catches them in his net and gathers them in his dragnet. Therefore he rejoices and is glad.\" (1:15); \"because by them his life i…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "prosperity-of-the-wicked"
 },
 {
 "from": {
 "august": [
-"1:5–6"
+{
+"cites": "1:5–6",
+"reason": "God's unseen governance of nations announced in advance: \"I am working a work in your days which you will not believe though it is told you\" (1:5–6)"
+}
 ]
 },
+"strongest": "august",
 "theme": "providence"
 },
 {
@@ -206,11 +384,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -218,10 +416,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -229,10 +437,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"everlasting life"
-]
+{
+"key_words": [
+"everlast",
+"life"
+],
+"text": "everlasting life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -240,21 +457,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"as your days so your strength will be"
-]
+{
+"key_words": [
+"days",
+"strength"
+],
+"text": "as your days so your strength will be",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "strength-in-weakness"
 },
 {
 "from": {
 "august": [
-"1:13"
+{
+"cites": "1:13",
+"reason": "the theodicy question put to God from God's own holiness, canonical warrant that the question itself is faithful speech: the One with \"purer eyes than to see evil\" is asked how he can stay silent while the wicked swallo…"
+}
 ],
 "hand": [
 "Habakkuk 1:13"
 ]
 },
+"strongest": "hand",
 "theme": "suffering-of-the-righteous"
 },
 {
@@ -262,11 +492,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"those who never heard",
-"what about those who never heard"
-]
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "those who never heard",
+"verses": []
+},
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "what about those who never heard",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "those-who-never-heard"
 },
 {
@@ -274,16 +520,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
 "from": {
 "august": [
-"1:12–17"
+{
+"cites": "1:12–17",
+"reason": "the prophet's protest carried directly to God and held there, twice: \"LORD, how long will I cry, and you will not hear?\" (1:2–4) and \"why do you tolerate those who deal treacherously...?\" (1:12–17)"
+}
 ],
 "hand": [
 "Habakkuk 1:2-4"
@@ -291,11 +550,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"when god is silent",
-"how long o lord"
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"god",
+"silent"
+],
+"text": "when god is silent",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "wrestling-with-god"
 }
 ],
@@ -358,6 +635,15 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "2:2, 2:5",
+"said": "honest-and-empty — none. (Checked: \"write the vision, and make it plain\" (2:2) — quote-retrieval need, served lexically once the corpus lands, and `dreams-and-visions` would be the register home if fixtures ever show a…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -365,10 +651,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -376,18 +671,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord delivered me"
-]
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"2:16"
+{
+"cites": "2:16",
+"reason": "five woes pronounced over the oppressor (2:6–19), with the certainty spoken over him: \"The cup of the LORD's right hand will come around to you\" (2:16)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -395,32 +703,74 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"visions"
+{
+"key_words": [
+"vision"
+],
+"text": "visions",
+"verses": [
+2,
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "dreams-and-visions"
 },
 {
 "from": {
 "august": [
-"2:4"
+{
+"cites": "2:4",
+"reason": "the book's hinge verse: \"the righteous will live by his faith\" (2:4), set against the puffed-up soul as the way God's people survive the coming judgment"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:4"
+"kind": "anchor",
+"ref": "2:4",
+"status": "proposed",
+"text": "`faith` — Habakkuk 2:4 — \"Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.\" — proposed weight 0.90 — the pack has only two anchors (Heb 11:6, Rom 10:17) and lacks the OT…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "faith"
 },
 {
@@ -428,10 +778,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"false teachers"
-]
+{
+"key_words": [
+"false",
+"teacher"
+],
+"text": "false teachers",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -439,10 +798,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no vision from the lord"
+{
+"key_words": [
+"vision",
+"lord"
+],
+"text": "no vision from the lord",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -450,27 +820,51 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:14"
+"kind": "anchor",
+"ref": "2:14",
+"status": "proposed",
+"text": "`glory-of-god` — Habakkuk 2:14 — \"For the earth will be filled with the knowledge of the LORD’s glory, as the waters cover the sea.\" — proposed weight 0.80 — the famous earth-filled-with-glory promise (Isa 11:9's twin);…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": [
+14,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "glory-of-god"
 },
 {
@@ -478,10 +872,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+13,
+14,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -489,10 +896,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -500,32 +917,52 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"cutting myself"
+{
+"key_words": [
+"cutt"
+],
+"text": "cutting myself",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
 "from": {
 "august": [
-"2:16"
+{
+"cites": "2:16",
+"reason": "the arrogant one who \"gathers to himself all nations\" (2:5) is brought low by the very peoples he plundered: \"all the remnant of the peoples will plunder you\" (2:6–8), \"filled with shame, and not glory\" (2:16)"
+}
 ]
 },
+"strongest": "august",
 "theme": "humble-exaltation"
 },
 {
 "from": {
 "august": [
-"2:20"
+{
+"cites": "2:20",
+"reason": "the fifth woe is a whole unit on the futility of idols: the idol-maker trusting a mute, lifeless image of his own making (2:18–19), answered by the living God — \"But the LORD is in his holy temple. Let all the earth be…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:18-19"
+"kind": "anchor",
+"ref": "2:18-19",
+"status": "proposed",
+"text": "`idolatry` — Habakkuk 2:18-19 — \"What value does the engraved image have, that its maker has engraved it; the molten image, even the teacher of lies, that he who fashions its form trusts in it, to make mute idols?\" — pr…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "idolatry"
 },
 {
@@ -533,14 +970,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "2:12, 2:6, 2:9, 2:8",
+"status": "proposed",
+"text": "| \"Woe to him who builds a town with blood, and establishes a city by iniquity!\" | 2:12 | Woes 1–3 are oppression-economics through and through — extortion (\"Woe to him who increases that which is not his, and who enric…"
 },
 {
-"kind": "anchor-routed",
-"ref": "2:6-12"
+"kind": "anchor",
+"ref": "2:6-12",
+"status": "proposed",
+"text": "`justice-and-oppression` — Habakkuk 2:6-12 — \"Woe to him who increases that which is not his, and who enriches himself by extortion!\" (2:6); \"Woe to him who builds a town with blood, and establishes a city by iniquity!\"…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -548,11 +990,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+5,
+8,
+13
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -560,10 +1022,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "remnant"
+],
+"text": "remnant",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remnant"
 },
 {
@@ -571,11 +1043,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"come to me all who are weary",
+{
+"key_words": [
 "weary"
+],
+"text": "weary",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"come",
+"weary"
+],
+"text": "come to me all who are weary",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -583,10 +1072,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -594,10 +1093,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+10,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -605,31 +1115,62 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"2:3"
+{
+"cites": "2:3",
+"reason": "the explicit call to wait on God's sure promise: \"Though it takes time, wait for it, because it will surely come. It won't delay\" (2:3)"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:3"
+"kind": "anchor",
+"ref": "2:3",
+"status": "proposed",
+"text": "`trust-in-god` — Habakkuk 2:3 — \"For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it, because it will surely come. It won’t delay.\" — pro…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"trust in the lord",
+{
+"key_words": [
 "trust"
+],
+"text": "trust",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"trust",
+"lord"
+],
+"text": "trust in the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "trust-in-god"
 },
 {
@@ -637,10 +1178,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"trusting in man"
-]
+{
+"key_words": [
+"trust",
+"man"
+],
+"text": "trusting in man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "trusting-in-man"
 },
 {
@@ -648,10 +1198,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vanity of vanities"
+{
+"key_words": [
+"vanity"
+],
+"text": "vanity of vanities",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "vanity-of-life"
 },
 {
@@ -659,10 +1219,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -670,10 +1239,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -838,6 +1416,15 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "3:19",
+"said": "honest-and-empty — none. (Checked: trust-amid-loss → `joy-in-the-lord` + `trust-in-god`, both live and both anchored here; theophany → `glory-of-god`; \"He makes my feet like deer’s feet\" (3:19) — quote-retrieval, in cor…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -845,11 +1432,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"old age",
-"strength in old age"
+{
+"key_words": [
+"old",
+"age"
+],
+"text": "old age",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"strength",
+"old",
+"age"
+],
+"text": "strength in old age",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "aging-and-old-age"
 },
 {
@@ -857,10 +1463,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -868,18 +1485,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"3:13"
+{
+"cites": "3:13",
+"reason": "God's wrath against wickedness remembered in the sung vision of his appearing in storm and splendor: \"You marched through the land in wrath. You threshed the nations in anger\" (3:12), \"You crushed the head of the land o…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -887,10 +1517,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -898,10 +1537,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -912,17 +1561,37 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:3, 3:3-4, 3:11",
+"status": "proposed",
+"text": "| \"His glory covered the heavens, and his praise filled the earth.\" | 3:3 | The theophany recital's substance is God's glorious appearing (3:3–4 \"His splendor is like the sunrise. Rays shine from his hand\", plus 3:11's…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "glory-of-god"
 },
 {
@@ -930,10 +1599,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+8,
+18,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -941,21 +1623,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"3:17–18"
+{
+"cites": "3:17–18",
+"reason": "joy located in God himself when everything else is gone: \"yet I will rejoice in the LORD. I will be joyful in the God of my salvation!\" (3:17–18)"
+}
 ],
 "hand": [
 "Habakkuk 3:17-18"
 ]
 },
+"strongest": "hand",
 "theme": "joy-in-the-lord"
 },
 {
@@ -963,11 +1659,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -975,16 +1689,28 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:2"
+"ref": "3:2",
+"status": "proposed",
+"text": "`mercy` — Habakkuk 3:2 — \"In wrath, you remember mercy.\" — proposed weight 0.65 — the wrath-tempered-by-mercy plea users quote; ASSERTABLE NOW (Hab 3 is main-corpus witnessed). Verse-scoped sibling note: revival-and-ref…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "mercy"
 },
 {
@@ -992,10 +1718,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+6,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -1003,26 +1740,63 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
 "from": {
 "august": [
-"3:2"
+{
+"cites": "3:2",
+"reason": "the chapter is itself a prayer (3:1) with its plea at the front: \"Renew your work in the middle of the years... In wrath, you remember mercy\" (3:2)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords prayer",
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+1
 ]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -1030,12 +1804,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"secret place of the most high",
-"be still and know",
-"be still and know that i am god"
-]
+{
+"key_words": [
+"secret",
+"place",
+"high"
+],
+"text": "secret place of the most high",
+"verses": []
+},
+{
+"key_words": [
+"still",
+"know"
+],
+"text": "be still and know",
+"verses": []
+},
+{
+"key_words": [
+"still",
+"know",
+"god"
+],
+"text": "be still and know that i am god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "refuge-in-trouble"
 },
 {
@@ -1043,10 +1842,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -1054,10 +1863,21 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"those who wait for the LORD will renew their strength"
-]
+{
+"key_words": [
+"wait",
+"lord",
+"renew",
+"strength"
+],
+"text": "those who wait for the LORD will renew their strength",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-wait-for-the-lord"
 },
 {
@@ -1065,10 +1885,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"renew me"
+{
+"key_words": [
+"renew"
+],
+"text": "renew me",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -1077,6 +1907,7 @@
 "Habakkuk 3:2"
 ]
 },
+"strongest": "hand",
 "theme": "revival-and-reformation"
 },
 {
@@ -1084,10 +1915,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+8,
+13,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -1095,18 +1938,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords anointed"
-]
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
 "from": {
 "august": [
-"3:19"
+{
+"cites": "3:19",
+"reason": "trembling trust that holds while ruin approaches: \"I must wait quietly for the day of trouble\" (3:16), sustained by \"GOD, the Lord, is my strength\" (3:19)"
+}
 ]
 },
+"strongest": "august",
 "theme": "trust-in-god"
 },
 {
@@ -1114,10 +1970,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -1125,10 +1991,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 }
 ],
@@ -1202,5 +2078,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

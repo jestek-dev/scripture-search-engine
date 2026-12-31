@@ -3,6 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. (Checked: gloating → backlog row 14; edom/oracle-against-a-nation → `divine-judgment` + `nations-and-peoples` per the Jeremiah oracles-against-the-nations routing, declines.md §3.5; pride → `hum…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +19,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+14,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -21,24 +41,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"1:7"
+{
+"cites": "1:7",
+"reason": "both sides of betrayal in one vision: Edom's violence against \"your brother Jacob\" (1:10), standing \"like one of them\" on Jerusalem's day of calamity (1:11), and Edom itself betrayed by its own allies — \"Friends who eat…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:7"
+"kind": "anchor",
+"ref": "1:7",
+"status": "proposed",
+"text": "`betrayal` — Obadiah 1:7 — \"All the men of your alliance have brought you on your way, even to the border. The men who were at peace with you have deceived you, and prevailed against you. Friends who eat your bread lay…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "betrayal"
 },
 {
@@ -46,16 +81,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "wealth"
+],
+"text": "wealth",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
 "from": {
 "august": [
-"1:15–16"
+{
+"cites": "1:15–16",
+"reason": "the phrase's own text, widening the sentence to every nation: \"the day of the LORD is near all the nations! As you have done, it will be done to you\" (1:15–16)"
+}
 ],
 "hand": [
 "Obadiah 1:15"
@@ -63,10 +111,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+8,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
@@ -74,19 +134,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
-]
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"1:15–16, 18"
+{
+"cites": "1:15–16, 18",
+"reason": "the whole vision is God's sentence on Edom — \"I will bring you down from there\" (1:4), \"How Esau will be ransacked!\" (1:6), \"you will be cut off forever\" (1:10) — widening to all nations: \"the day of the LORD is near al…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -94,10 +174,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"visions"
+{
+"key_words": [
+"vision"
+],
+"text": "visions",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "dreams-and-visions"
 },
 {
@@ -105,10 +195,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"my brother and i dont speak"
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -116,10 +218,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no vision from the lord"
+{
+"key_words": [
+"vision",
+"lord"
+],
+"text": "no vision from the lord",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -127,10 +240,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be not dismayed"
+{
+"key_words": [
+"dismay"
+],
+"text": "be not dismayed",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -138,21 +261,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"friends"
+{
+"key_words": [
+"friend"
+],
+"text": "friends",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "friendship"
 },
 {
 "from": {
 "august": [
-"1:12–14"
+{
+"cites": "1:12–14",
+"reason": "the most direct text on rejoicing at another's ruin: \"don't rejoice over the children of Judah in the day of their destruction\" (1:12), with the whole cascade of prohibitions against looking on, boasting, and looting a…"
+}
 ],
 "hand": [
 "Obadiah 1:12-13"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:12, 1:13, 1:14, 1:12-13",
+"status": "routed",
+"text": "- **ROUTED to backlog row 14 (`gloating-over-downfall`):** matches backlog row 14; new evidence: \"But don’t look down on your brother in the day of his disaster, and don’t rejoice over the children of Judah in the day o…"
+}
 ]
 },
+"strongest": "hand",
 "theme": "gloating-over-downfall"
 },
 {
@@ -160,11 +305,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god looks at the heart",
-"the lord looks at the heart"
-]
+{
+"key_words": [
+"god",
+"look",
+"heart"
+],
+"text": "god looks at the heart",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -172,10 +335,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:21"
+"ref": "1:21",
+"status": "proposed",
+"text": "`god-reigns` — Obadiah 1:21 — \"Saviors will go up on Mount Zion to judge the mountains of Esau, and the kingdom will be the LORD’s.\" — proposed weight 0.65 — the doxological-kingship register the pack owns (OT declarati…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "god-reigns"
 },
 {
@@ -183,10 +349,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+4,
+8,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -194,10 +373,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace with all men"
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -205,30 +395,56 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+16,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"1:2–4"
+{
+"cites": "1:2–4",
+"reason": "God bringing down the proud: \"The pride of your heart has deceived you... Though you mount on high as the eagle, and though your nest is set among the stars, I will bring you down from there\" (1:2–4)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2-4"
+"ref": "1:2-4",
+"status": "proposed",
+"text": "`humble-exaltation` — Obadiah 1:2-4 — \"The pride of your heart has deceived you\" (1:3); \"Though you mount on high as the eagle, and though your nest is set among the stars, I will bring you down from there,\" says the LO…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "humble-exaltation"
 },
 {
@@ -236,10 +452,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judge not"
+{
+"key_words": [
+"judge"
+],
+"text": "judge not",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
@@ -247,11 +473,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kingdom",
-"enter the kingdom"
+{
+"key_words": [
+"kingdom"
+],
+"text": "kingdom",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"enter",
+"kingdom"
+],
+"text": "enter the kingdom",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -259,10 +502,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+1,
+2,
+15,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -270,11 +526,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -282,10 +554,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace among nations"
-]
+{
+"key_words": [
+"peace",
+"among",
+"nation"
+],
+"text": "peace among nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -293,12 +575,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace i leave with you",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"leave"
+],
+"text": "peace i leave with you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -306,10 +612,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:17"
+"ref": "1:17",
+"status": "proposed",
+"text": "`remnant` — Obadiah 1:17 — \"But in Mount Zion, there will be those who escape, and it will be holy.\" — proposed weight 0.60 — THEME WITNESS, NOT PHRASE WITNESS (the book never uses a remnant word) — the same lower-confi…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "remnant"
 },
 {
@@ -317,24 +626,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"return to the lord"
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"1:21"
+{
+"cites": "1:21",
+"reason": "the vision's second movement: escape and holiness on Mount Zion, \"The house of Jacob will possess their possessions\" (1:17), the land repossessed and \"the kingdom will be the LORD's\" (1:21)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:17-21"
+"ref": "1:17-21",
+"status": "proposed",
+"text": "`restoration-of-israel` — Obadiah 1:17-21 — \"But in Mount Zion, there will be those who escape, and it will be holy. The house of Jacob will possess their possessions.\" (1:17); \"and the kingdom will be the LORD’s.\" (1:2…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -342,10 +668,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"returning to god as a nation"
-]
+{
+"key_words": [
+"return",
+"god",
+"nation"
+],
+"text": "returning to god as a nation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "revival-and-reformation"
 },
 {
@@ -353,32 +689,71 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
-]
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
 "from": {
 "august": [
-"1:3"
+{
+"cites": "1:3",
+"reason": "Edom's heart-deception about its own security: \"The pride of your heart has deceived you... who says in his heart, 'Who will bring me down to the ground?'\" (1:3)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:3"
+"ref": "1:3",
+"status": "proposed",
+"text": "`self-deception` — Obadiah 1:3 — \"The pride of your heart has deceived you, you who dwell in the clefts of the rock, whose habitation is high, who says in his heart, ‘Who will bring me down to the ground?’\" — proposed w…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deceiving yourselves"
+{
+"key_words": [
+"deceiv"
+],
+"text": "deceiving yourselves",
+"verses": [
+3,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "self-deception"
 },
 {
@@ -386,10 +761,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -397,11 +782,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -409,17 +812,40 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:17"
+"ref": "1:17, 21",
+"status": "proposed",
+"text": "`zion-city-of-god` — Obadiah 1:17, 21 — \"But in Mount Zion, there will be those who escape, and it will be holy.\" (1:17); \"Saviors will go up on Mount Zion\" (1:21) — proposed weight 0.60 — LOW PRIORITY, stated honestly:…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"zion",
-"mount zion"
+{
+"key_words": [
+"zion"
+],
+"text": "zion",
+"verses": [
+17,
+21
+]
+},
+{
+"key_words": [
+"mount",
+"zion"
+],
+"text": "mount zion",
+"verses": [
+17,
+21
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "zion-city-of-god"
 }
 ],
@@ -499,5 +925,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

@@ -3,12 +3,16 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"1:5"
+{
+"cites": "1:5",
+"reason": "the adoption metaphor's own text: \"predestined us for adoption as children through Jesus Christ to himself\" (1:5)"
+}
 ],
 "hand": [
 "Ephesians 1:5"
@@ -16,38 +20,79 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"adoption",
-"spirit of adoption",
-"children of god"
+{
+"key_words": [
+"adoption"
+],
+"text": "adoption",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"spirit",
+"adoption"
+],
+"text": "spirit of adoption",
+"verses": []
+},
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"1:13–14"
+{
+"cites": "1:13–14",
+"reason": "believers \"sealed with the promised Holy Spirit, who is a pledge of our inheritance\" (1:13–14)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:13-14"
+"ref": "1:13-14",
+"status": "proposed",
+"text": "`assurance-of-salvation` — Ephesians 1:13-14, quote \"having also believed, you were sealed with the promised Holy Spirit, who is a pledge of our inheritance\", proposed weight 0.85 (no Ephesians anchor in the pack; the s…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"1:3"
+{
+"cites": "1:3",
+"reason": "\"blessed us with every spiritual blessing in the heavenly places in Christ\" (1:3)"
+}
 ],
 "hand": [
 "Ephesians 1:3"
@@ -55,12 +100,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods blessing",
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"gods",
+"bless"
+],
+"text": "gods blessing",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "blessing"
 },
 {
@@ -68,11 +139,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world",
-"all things were made through him"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -80,12 +168,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+1,
+2,
+3,
+17
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+1,
+2,
+3,
+17
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+1,
+2,
+3,
+17
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -93,10 +219,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the world was made with wisdom"
-]
+{
+"key_words": [
+"world",
+"made",
+"wisdom"
+],
+"text": "the world was made with wisdom",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "design-in-creation"
 },
 {
@@ -104,16 +240,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
 "from": {
 "august": [
-"1:4–5, 11"
+{
+"cites": "1:4–5, 11",
+"reason": "the blessing's opening movement in the text's own words: chosen \"before the foundation of the world,\" predestined \"according to the good pleasure of his desire,\" by the God \"who does all things after the counsel of his…"
+}
 ],
 "hand": [
 "Ephesians 1:4-5",
@@ -121,11 +271,15 @@
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:4-5"
+"kind": "anchor",
+"ref": "1:4-5, 1:11, 1:4",
+"status": "proposed",
+"text": "- `election-and-predestination` — no action: pack already anchors Eph 1:4-5 (keystone) and Eph 1:11; the corpus-blocked file's flagged item 2 records 1 Thess 1:4 / 2 Thess 2:13-14 riding the re-pin (those books belong t…"
 }
 ]
 },
+"held_subject": "free will and election",
+"strongest": "hand",
 "theme": "election-and-predestination"
 },
 {
@@ -133,12 +287,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"faith comes by hearing"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -146,12 +326,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith without works",
-"faith and works",
-"dead faith"
-]
+{
+"key_words": [
+"faith",
+"without",
+"work"
+],
+"text": "faith without works",
+"verses": []
+},
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+},
+{
+"key_words": [
+"dead",
+"faith"
+],
+"text": "dead faith",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "faith-and-works"
 },
 {
@@ -162,16 +366,28 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:7"
+"ref": "1:7",
+"status": "proposed",
+"text": "- `forgiveness-of-sins` — no action: pack already anchors Eph 1:7."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "forgiveness"
+],
+"text": "forgiveness",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -179,12 +395,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"gods glory",
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"gods",
+"glory"
+],
+"text": "gods glory",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
@@ -192,10 +437,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is faithful"
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -203,10 +459,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods holy name"
-]
+{
+"key_words": [
+"gods",
+"holy",
+"name"
+],
+"text": "gods holy name",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -214,11 +480,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+4,
+15
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -226,10 +510,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -237,10 +531,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+2,
+6,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -248,10 +554,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+15,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -259,10 +578,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+4,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -270,12 +600,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"filled with the spirit",
-"be filled with the holy spirit"
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"fill",
+"spirit"
+],
+"text": "filled with the spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"holy",
+"spirit"
+],
+"text": "be filled with the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit"
 },
 {
@@ -283,10 +639,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"spirit of truth"
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -294,17 +661,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
 "from": {
 "august": [
-"1:11"
+{
+"cites": "1:11",
+"reason": "\"predestined us for adoption as children through Jesus Christ to himself\" (1:5); \"In him we have our redemption\" (1:7) and an assigned inheritance \"in him\" (1:11)"
+}
 ],
 "hand": [
 "Ephesians 1:3"
@@ -312,10 +699,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"every spiritual blessing"
+{
+"key_words": [
+"spiritual",
+"bless"
+],
+"text": "every spiritual blessing",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "identity-in-christ"
 },
 {
@@ -326,12 +724,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"our inheritance in christ",
-"pledge of our inheritance",
-"the lord is my inheritance"
+{
+"key_words": [
+"pledge",
+"inheritance"
+],
+"text": "pledge of our inheritance",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"inheritance",
+"christ"
+],
+"text": "our inheritance in christ",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"inheritance"
+],
+"text": "the lord is my inheritance",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "inheritance"
 },
 {
@@ -339,11 +762,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -351,12 +791,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -364,10 +829,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the body and blood of christ"
-]
+{
+"key_words": [
+"body",
+"blood",
+"christ"
+],
+"text": "the body and blood of christ",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lords-supper"
 },
 {
@@ -375,11 +850,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love not the world",
-"do not love the world"
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -387,11 +882,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -399,12 +912,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -412,10 +948,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"raising children"
-]
+{
+"key_words": [
+"rais",
+"children"
+],
+"text": "raising children",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "parenting"
 },
 {
@@ -423,10 +968,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -434,12 +988,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace",
-"let the peace of god rule"
+"god"
+],
+"text": "peace of god",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"peace"
+],
+"text": "peace",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"peace",
+"god",
+"rule"
+],
+"text": "let the peace of god rule",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -447,10 +1028,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"power of gods word"
-]
+{
+"key_words": [
+"power",
+"gods",
+"word"
+],
+"text": "power of gods word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
@@ -458,17 +1049,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+6,
+12,
+14
 ]
+},
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
 "from": {
 "august": [
-"1:16–18"
+{
+"cites": "1:16–18",
+"reason": "\"making mention of you in my prayers,\" asking that \"the eyes of your hearts\" be enlightened (1:16–18)"
+}
 ],
 "hand": [
 "Ephesians 1:17-18"
@@ -476,25 +1089,48 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords prayer",
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "prayer"
 },
 {
 "from": {
 "august": [
-"1:5, 11"
+{
+"cites": "1:5, 11",
+"reason": "God \"who does all things after the counsel of his will,\" predestining \"according to the good pleasure of his desire\" (1:5, 11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:11"
+"ref": "1:11",
+"status": "proposed",
+"text": "`providence` — Ephesians 1:11, quote \"him who does all things after the counsel of his will\", proposed weight 0.7 (pack has no Ephesians anchor; the counsel-of-his-will phrase is providence's own vocabulary)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "providence"
 },
 {
@@ -502,12 +1138,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -515,11 +1179,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -527,10 +1207,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -538,11 +1227,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"raised from the dead",
-"raised with christ"
+{
+"key_words": [
+"rais",
+"dead"
+],
+"text": "raised from the dead",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"rais",
+"christ"
+],
+"text": "raised with christ",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "resurrection"
 },
 {
@@ -550,10 +1259,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right in their own eyes"
-]
+{
+"key_words": [
+"right",
+"eyes"
+],
+"text": "right in their own eyes",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -561,12 +1279,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"salvation in christ",
-"no other name under heaven",
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"salvation",
+"christ"
+],
+"text": "salvation in christ",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -574,11 +1316,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god",
-"gods word"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -586,14 +1344,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:21, 1:22, 1:20-23",
+"status": "proposed",
+"text": "— the prayer's climax is four verses of Christ enthroned over everything: seated \"far above all rule, authority, power, dominion, and every name that is named, not only in this age, but also in that which is to come\" (1…"
 },
 {
 "kind": "anchor",
-"ref": "1:20-22"
+"ref": "1:20-22",
+"status": "proposed",
+"text": "`supremacy-of-christ` — Ephesians 1:20-22, quote \"made him to sit at his right hand in the heavenly places, far above all rule, authority, power, dominion, and every name that is named\", proposed weight 0.8 (pack curren…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "supremacy-of-christ"
 },
 {
@@ -601,10 +1364,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+2,
+3,
+15,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -612,11 +1389,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"give thanks",
-"thank you lord"
+{
+"key_words": [
+"give",
+"thank"
+],
+"text": "give thanks",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"thank",
+"lord"
+],
+"text": "thank you lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "thanksgiving"
 },
 {
@@ -624,10 +1419,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the blood of jesus"
-]
+{
+"key_words": [
+"blood",
+"jesu"
+],
+"text": "the blood of jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -635,12 +1439,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"gods name",
-"the name of the lord"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -648,12 +1475,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+13
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -661,10 +1512,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"one body in christ"
-]
+{
+"key_words": [
+"body",
+"christ"
+],
+"text": "one body in christ",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "unity-of-the-church"
 },
 {
@@ -672,10 +1532,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -683,10 +1552,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "wisdom"
+],
+"text": "wisdom",
+"verses": [
+8,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "wisdom-from-god"
 },
 {
@@ -694,10 +1574,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+19,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -1144,6 +2035,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1151,16 +2043,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"2:20–21"
+{
+"cites": "2:20–21",
+"reason": "\"Christ Jesus himself being the chief cornerstone,\" on whom \"the whole building, fitted together, grows into a holy temple\" (2:20–21)"
+}
 ],
 "hand": [
 "Ephesians 2:19-22"
@@ -1168,11 +2072,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"cornerstone",
-"christ the cornerstone"
+{
+"key_words": [
+"cornerstone"
+],
+"text": "cornerstone",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"christ",
+"cornerstone"
+],
+"text": "christ the cornerstone",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "christ-the-cornerstone"
 },
 {
@@ -1180,11 +2103,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"covenant",
-"the new covenant"
+{
+"key_words": [
+"covenant"
+],
+"text": "covenant",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"new",
+"covenant"
+],
+"text": "the new covenant",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -1192,10 +2132,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -1203,12 +2153,42 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+10
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+10
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+10,
+12
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -1216,10 +2196,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the spirit of the lord came on him"
-]
+{
+"key_words": [
+"spirit",
+"lord",
+"came"
+],
+"text": "the spirit of the lord came on him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -1227,12 +2217,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"grow in faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -1243,12 +2259,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith without works",
-"faith and works",
-"dead faith"
-]
+{
+"key_words": [
+"faith",
+"without",
+"work"
+],
+"text": "faith without works",
+"verses": []
+},
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+},
+{
+"key_words": [
+"dead",
+"faith"
+],
+"text": "dead faith",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "hand",
 "theme": "faith-and-works"
 },
 {
@@ -1256,10 +2296,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+20,
+21,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1267,16 +2319,22 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "2:11, 2:13, 2:19, 2:11-19",
+"status": "proposed",
+"text": "(adopted id, §11.3) — the second half of the chapter is the Gentiles-brought-near teaching itself: \"once you, the Gentiles in the flesh\" (2:11), \"you who once were far off are made near in the blood of Christ\" (2:13), \"…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gentile-inclusion"
 },
 {
 "from": {
 "august": [
-"2:4"
+{
+"cites": "2:4",
+"reason": "\"But God, being rich in mercy, for his great love with which he loved us\" (2:4)"
+}
 ],
 "hand": [
 "Ephesians 2:4-5"
@@ -1284,12 +2342,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"god so loved the world",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"god",
+"loved",
+"world"
+],
+"text": "god so loved the world",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "gods-love"
 },
 {
@@ -1297,10 +2382,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will israel be saved"
-]
+{
+"key_words": [
+"israel",
+"saved"
+],
+"text": "will israel be saved",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-plan-for-israel"
 },
 {
@@ -1308,22 +2402,37 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:10"
+"ref": "2:10",
+"status": "proposed",
+"text": "`good-works` — Ephesians 2:10, quote \"For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.\", proposed weight 0.75 (pack anchors are Titus-only; the gr…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "good-works"
 },
 {
 "from": {
 "august": [
-"2:8–9"
+{
+"cites": "2:8–9",
+"reason": "\"for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast\" (2:8–9)"
+}
 ],
 "hand": [
 "Ephesians 2:8-9"
@@ -1331,18 +2440,51 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:8-9"
+"ref": "2:8-9, 2:8, 2:4-5, 2:10",
+"status": "already-anchored",
+"text": "- Everything else verified already anchored: `grace-not-earned` 2:8-9, `salvation` 2:8, `gods-love` 2:4-5, `identity-in-christ` 2:10, `unity-of-the-church` 2:14-16, `christ-the-cornerstone` 2:19-22, `the-house-of-god` 2…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"saved by grace",
-"saved not by works",
-"gift of god"
+{
+"key_words": [
+"saved",
+"grace"
+],
+"text": "saved by grace",
+"verses": [
+5,
+8
+]
+},
+{
+"key_words": [
+"gift",
+"god"
+],
+"text": "gift of god",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"grace"
+],
+"text": "grace",
+"verses": [
+5,
+7,
+8
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "hand",
 "theme": "grace-not-earned"
 },
 {
@@ -1350,10 +2492,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1361,10 +2513,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -1372,11 +2534,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"holy spirit",
-"power of the holy spirit"
-]
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": []
+},
+{
+"key_words": [
+"power",
+"holy",
+"spirit"
+],
+"text": "power of the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit"
 },
 {
@@ -1384,22 +2563,45 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": [
+12
+]
+},
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
 "from": {
 "august": [
-"2:19"
+{
+"cites": "2:19",
+"reason": "\"For we are his workmanship, created in Christ Jesus for good works\" (2:10); \"fellow citizens with the saints and of the household of God\" (2:19)"
+}
 ],
 "hand": [
 "Ephesians 2:10"
 ]
 },
+"strongest": "hand",
 "theme": "identity-in-christ"
 },
 {
@@ -1407,11 +2609,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kindness",
-"showing kindness"
+{
+"key_words": [
+"kindness"
+],
+"text": "kindness",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"show",
+"kindness"
+],
+"text": "showing kindness",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -1419,10 +2640,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the body and blood of christ"
-]
+{
+"key_words": [
+"body",
+"blood",
+"christ"
+],
+"text": "the body and blood of christ",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lords-supper"
 },
 {
@@ -1430,11 +2661,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love not the world",
-"do not love the world"
-]
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -1442,10 +2689,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -1453,10 +2710,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -1465,6 +2732,7 @@
 "Ephesians 2:8-9"
 ]
 },
+"strongest": "hand",
 "theme": "mormon-evangelism"
 },
 {
@@ -1472,10 +2740,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"raising children"
-]
+{
+"key_words": [
+"rais",
+"children"
+],
+"text": "raising children",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "parenting"
 },
 {
@@ -1483,10 +2760,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -1494,11 +2780,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+14,
+15,
+17
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1506,10 +2811,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"works for the good of those who love him"
-]
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -1517,10 +2832,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"remember what god has done"
-]
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -1528,10 +2853,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -1539,17 +2874,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"raised from the dead",
-"raised with christ"
+{
+"key_words": [
+"rais",
+"christ"
+],
+"text": "raised with christ",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"rais",
+"dead"
+],
+"text": "raised from the dead",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "resurrection"
 },
 {
 "from": {
 "august": [
-"2:1, 4–5"
+{
+"cites": "2:1, 4–5",
+"reason": "\"even when we were dead through our trespasses,\" God \"made us alive together with Christ—by grace you have been saved\" (2:1, 4–5)"
+}
 ],
 "hand": [
 "Ephesians 2:8"
@@ -1557,10 +2913,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how can i be saved"
+{
+"key_words": [
+"saved"
+],
+"text": "how can i be saved",
+"verses": [
+5,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "salvation"
 },
 {
@@ -1568,11 +2935,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gifts of the spirit",
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"gift",
+"spirit"
+],
+"text": "gifts of the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "spiritual-gifts"
 },
 {
@@ -1580,11 +2964,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"grow in christ",
-"grow in your faith"
-]
+{
+"key_words": [
+"grow",
+"christ"
+],
+"text": "grow in christ",
+"verses": []
+},
+{
+"key_words": [
+"grow",
+"faith"
+],
+"text": "grow in your faith",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "spiritual-growth"
 },
 {
@@ -1592,25 +2992,56 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is lord"
-]
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
 "from": {
 "august": [
-"2:16"
+{
+"cites": "2:16",
+"reason": "\"made near in the blood of Christ\" (2:13); Christ \"might reconcile them both in one body to God through the cross\" (2:16)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the blood of jesus",
-"the cross"
+{
+"key_words": [
+"blood",
+"jesu"
+],
+"text": "the blood of jesus",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"cross"
+],
+"text": "the cross",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "the-cross"
 },
 {
@@ -1619,12 +3050,16 @@
 "Ephesians 2:21-22"
 ]
 },
+"strongest": "hand",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"2:14–16"
+{
+"cites": "2:14–16",
+"reason": "the two made one: Christ \"broke down the middle wall of separation\" to \"create in himself one new man of the two, making peace,\" and to \"reconcile them both in one body to God through the cross\" (2:14–16)"
+}
 ],
 "hand": [
 "Ephesians 2:14-16"
@@ -1632,10 +3067,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"one body in christ"
-]
+{
+"key_words": [
+"body",
+"christ"
+],
+"text": "one body in christ",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "unity-of-the-church"
 },
 {
@@ -1643,11 +3087,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walk in the spirit",
-"walking by the spirit"
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walk in the spirit",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walking by the spirit",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -1655,10 +3119,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walk as Jesus walked"
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -1666,10 +3141,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -1677,10 +3161,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+2,
+9,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2181,6 +3677,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2188,10 +3685,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -2199,10 +3705,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -2210,10 +3725,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "boldness"
+],
+"text": "boldness",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "boldness-in-witness"
 },
 {
@@ -2221,10 +3746,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -2232,12 +3766,42 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+9,
+19
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -2245,30 +3809,56 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"let the word of christ dwell in you"
-]
+{
+"key_words": [
+"word",
+"christ",
+"dwell"
+],
+"text": "let the word of christ dwell in you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
 "from": {
 "august": [
-"3:13"
+{
+"cites": "3:13",
+"reason": "\"Therefore I ask that you may not lose heart at my troubles for you\" (3:13)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:13"
+"ref": "3:13",
+"status": "proposed",
+"text": "`do-not-lose-heart` — Ephesians 3:13, quote \"Therefore I ask that you may not lose heart at my troubles for you, which are your glory.\", proposed weight 0.65 (no Ephesians anchor in the pack; the concept's exact phrase)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lose heart"
+{
+"key_words": [
+"lose",
+"heart"
+],
+"text": "do not lose heart",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "do-not-lose-heart"
 },
 {
@@ -2276,12 +3866,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+12,
+17
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+12,
+17
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+12,
+17
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -2289,10 +3908,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith and works"
-]
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "faith-and-works"
 },
 {
@@ -2300,10 +3928,13 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:6, 3:3-9, 3:8, 3:1-13",
+"status": "proposed",
+"text": "(adopted id, §11.3) — the revealed mystery IS the Gentiles' inclusion, stated as the chapter's teaching center: \"that the Gentiles are fellow heirs and fellow members of the body, and fellow partakers of his promise in…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gentile-inclusion"
 },
 {
@@ -2311,17 +3942,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the glory of god",
-"the glory of the lord"
-]
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": []
+},
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
 "from": {
 "august": [
-"3:17"
+{
+"cites": "3:17",
+"reason": "\"to know Christ's love which surpasses knowledge\" (3:19), the readers \"rooted and grounded in love\" (3:17)"
+}
 ],
 "hand": [
 "Ephesians 3:17-19"
@@ -2329,17 +3979,39 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:17-19"
+"ref": "3:17-19",
+"status": "proposed",
+"text": "- `gods-love` — no action: pack already anchors Eph 3:17-19."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+17,
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "gods-love"
 },
 {
@@ -2347,11 +4019,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gift of god",
+{
+"key_words": [
+"gift",
+"god"
+],
+"text": "gift of god",
+"verses": [
+7
+]
+},
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+2,
+7,
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -2359,10 +4052,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+11,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2370,10 +4074,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -2381,12 +4095,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"filled with the spirit",
-"be filled with the holy spirit"
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"fill",
+"spirit"
+],
+"text": "filled with the spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"holy",
+"spirit"
+],
+"text": "be filled with the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit"
 },
 {
@@ -2394,12 +4134,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+10,
+19
 ]
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -2407,11 +4175,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -2419,31 +4205,63 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"think about such things"
-]
+{
+"key_words": [
+"think",
+"thing"
+],
+"text": "think about such things",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"3:16–19"
+{
+"cites": "3:16–19",
+"reason": "\"I bow my knees to the Father of our Lord Jesus Christ\" (3:14), asking strength, indwelling, and comprehension for the saints (3:16–19)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:14-19"
+"ref": "3:14-19",
+"status": "proposed",
+"text": "`prayer` — Ephesians 3:14-19, quote \"I bow my knees to the Father of our Lord Jesus Christ… that Christ may dwell in your hearts through faith\", proposed weight 0.7 (the pack anchors Eph 1:17-18 and 6:18 but not this pr…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"ask and it will be given to you",
-"ask according to his will"
+{
+"key_words": [
+"ask",
+"accord"
+],
+"text": "ask according to his will",
+"verses": [
+20
 ]
+},
+{
+"key_words": [
+"ask",
+"give"
+],
+"text": "ask and it will be given to you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "prayer"
 },
 {
@@ -2451,12 +4269,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"works for the good of those who love him",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -2464,11 +4310,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart",
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -2476,10 +4339,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -2487,11 +4359,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gifts of the spirit",
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"gift",
+"spirit"
+],
+"text": "gifts of the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "spiritual-gifts"
 },
 {
@@ -2499,18 +4388,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
 "from": {
 "august": [
-"3:13"
+{
+"cites": "3:13",
+"reason": "\"I, Paul, am the prisoner of Christ Jesus on behalf of you Gentiles\" (3:1); \"my troubles for you, which are your glory\" (3:13)"
+}
 ]
 },
+"strongest": "august",
 "theme": "suffering-for-christ"
 },
 {
@@ -2518,10 +4420,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all things were created through him"
+{
+"key_words": [
+"thing",
+"creat"
+],
+"text": "all things were created through him",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "supremacy-of-christ"
 },
 {
@@ -2529,10 +4442,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+11,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -2540,10 +4465,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"think about these things"
-]
+{
+"key_words": [
+"think",
+"thing"
+],
+"text": "think about these things",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "thought-life"
 },
 {
@@ -2551,10 +4485,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is the holy spirit a person"
-]
+{
+"key_words": [
+"holy",
+"spirit",
+"person"
+],
+"text": "is the holy spirit a person",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "trinity"
 },
 {
@@ -2562,10 +4506,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "confidence"
+],
+"text": "confidence",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "trust-in-god"
 },
 {
@@ -2573,10 +4527,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"one body in christ"
+{
+"key_words": [
+"body",
+"christ"
+],
+"text": "one body in christ",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "unity-of-the-church"
 },
 {
@@ -2584,11 +4549,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"wisdom",
-"ask god for wisdom"
+{
+"key_words": [
+"wisdom"
+],
+"text": "wisdom",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"ask",
+"god",
+"wisdom"
+],
+"text": "ask god for wisdom",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "wisdom-from-god"
 },
 {
@@ -2596,10 +4579,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+7,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -2607,10 +4601,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 }
 ],
@@ -2853,6 +4857,15 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "anger",
+"ref": "4:26-27, 4:31",
+"said": "`anger` (human anger; id illustrative) — refs Eph 4:26–27 (\"Be angry, and don’t sin.\" Don’t let the sun go down on your wrath, \"and don’t give place to the devil\"), 4:31. Queries: \"what does the bible say about anger\";…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2860,10 +4873,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -2871,10 +4893,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"growing old"
+{
+"key_words": [
+"grow",
+"old"
+],
+"text": "growing old",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "aging-and-old-age"
 },
 {
@@ -2882,10 +4915,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -2894,6 +4936,7 @@
 "Ephesians 4:8-10"
 ]
 },
+"strongest": "hand",
 "theme": "ascension"
 },
 {
@@ -2901,10 +4944,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "baptism"
+],
+"text": "baptism",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "baptism"
 },
 {
@@ -2912,10 +4965,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2923,12 +4985,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"christ is god"
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+13,
+32
 ]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -2936,10 +5024,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -2947,12 +5046,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"increase my faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+5,
+13
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+5,
+13
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+5,
+13
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -2960,10 +5088,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faith and works"
-]
+{
+"key_words": [
+"faith",
+"work"
+],
+"text": "faith and works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "faith-and-works"
 },
 {
@@ -2971,16 +5108,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god forgives"
+{
+"key_words": [
+"god",
+"forgiv"
+],
+"text": "god forgives",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
 "from": {
 "august": [
-"4:32"
+{
+"cites": "4:32",
+"reason": "\"forgiving each other, just as God also in Christ forgave you\" (4:32)"
+}
 ],
 "hand": [
 "Ephesians 4:32"
@@ -2988,10 +5139,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"forgiving one another"
+{
+"key_words": [
+"forgiv",
+"another"
+],
+"text": "forgiving one another",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "forgiving-others"
 },
 {
@@ -2999,10 +5161,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+12,
+16,
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -3010,11 +5184,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+2,
+15,
+16
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -3022,10 +5215,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my god shall supply all your needs"
-]
+{
+"key_words": [
+"god",
+"supply",
+"need"
+],
+"text": "my god shall supply all your needs",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -3033,11 +5236,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gift of god",
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+7,
+29
 ]
+},
+{
+"key_words": [
+"gift",
+"god"
+],
+"text": "gift of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -3045,10 +5266,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"grieve with hope"
-]
+{
+"key_words": [
+"grieve",
+"hope"
+],
+"text": "grieve with hope",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -3056,10 +5286,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+5,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -3070,18 +5312,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hardened heart",
-"do not harden your hearts",
-"is my heart hardened"
+{
+"key_words": [
+"harden",
+"heart"
+],
+"text": "hardened heart",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"harden",
+"heart"
+],
+"text": "do not harden your hearts",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"heart",
+"harden"
+],
+"text": "is my heart hardened",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "hardness-of-heart"
 },
 {
 "from": {
 "august": [
-"4:31"
+{
+"cites": "4:31",
+"reason": "\"with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace\" (4:2–3), putting away bitterness, wrath, and slander (4:31)"
+}
 ],
 "hand": [
 "Ephesians 4:2-3"
@@ -3089,18 +5363,48 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:2-3"
+"ref": "4:2-3, 4:4-6, 4:8-10, 4:11-12",
+"status": "already-anchored",
+"text": "- Verified already anchored, no proposals: `harmony-with-others` 4:2-3, `unity-of-the-church` 4:4-6, `ascension` 4:8-10, `spiritual-gifts` 4:11-12, `spiritual-growth` 4:15, `taming-the-tongue` 4:15/4:29/4:31, `hardness-…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace with all men",
-"bearing with one another",
-"keep the unity of the spirit"
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"keep",
+"unity",
+"spirit"
+],
+"text": "keep the unity of the spirit",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "harmony-with-others"
 },
 {
@@ -3108,11 +5412,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+30
+]
+},
+{
+"key_words": [
 "holiness"
+],
+"text": "holiness",
+"verses": [
+24
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -3120,12 +5442,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"filled with the spirit",
-"be filled with the holy spirit"
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": [
+30
 ]
+},
+{
+"key_words": [
+"fill",
+"spirit"
+],
+"text": "filled with the spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"holy",
+"spirit"
+],
+"text": "be filled with the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit"
 },
 {
@@ -3133,16 +5481,27 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:30"
+"ref": "4:30",
+"status": "proposed",
+"text": "`holy-spirit-the-comforter` — Ephesians 4:30, quote \"Don’t grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.\", proposed weight 0.6 (nearest home per the book doc's motif 9; pair with the…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"spirit of truth"
-]
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -3153,16 +5512,30 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "4:25, 4:15, 4:21",
+"status": "proposed",
+"text": "— restores the book doc's own Decisions-8 cap casualty (\"any can be swapped in\") under the §11.6 ceiling: \"Therefore, putting away falsehood, speak truth each one with his neighbor, for we are members of one another.\" (…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"speak truth"
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": [
+15,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "honesty"
 },
 {
@@ -3170,11 +5543,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hope in god",
+{
+"key_words": [
 "hope"
+],
+"text": "hope",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"hope",
+"god"
+],
+"text": "hope in god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -3182,10 +5572,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "humility"
+],
+"text": "humility",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
@@ -3193,10 +5593,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"likeness of god"
+{
+"key_words": [
+"likeness",
+"god"
+],
+"text": "likeness of god",
+"verses": [
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "image-of-god"
 },
 {
@@ -3204,11 +5615,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is jesus the only way",
-"the only way to heaven"
-]
+{
+"key_words": [
+"jesu",
+"way"
+],
+"text": "is jesus the only way",
+"verses": []
+},
+{
+"key_words": [
+"way",
+"heaven"
+],
+"text": "the only way to heaven",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -3219,10 +5646,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "kindness"
 },
 {
@@ -3230,10 +5667,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowledge of god"
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -3241,11 +5689,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -3253,31 +5719,63 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love one another",
-"love your neighbor"
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"love",
+"neighbor"
+],
+"text": "love your neighbor",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-others"
 },
 {
 "from": {
 "august": [
-"4:22–24"
+{
+"cites": "4:22–24",
+"reason": "\"put on the new man, who in the likeness of God has been created in righteousness and holiness of truth\" (4:22–24)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:22-24"
+"ref": "4:22-24",
+"status": "proposed",
+"text": "`new-creation` — Ephesians 4:22-24, quote \"put away, as concerning your former way of life, the old man… and put on the new man, who in the likeness of God has been created in righteousness and holiness of truth\", propo…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a new heart"
-]
+{
+"key_words": [
+"new",
+"heart"
+],
+"text": "a new heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "new-creation"
 },
 {
@@ -3285,11 +5783,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"new heaven and new earth",
-"new heavens and a new earth"
-]
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heaven and new earth",
+"verses": []
+},
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heavens and a new earth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "new-heaven-and-earth"
 },
 {
@@ -3297,12 +5813,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"perfect peace",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"perfect",
+"peace"
+],
+"text": "perfect peace",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -3310,10 +5850,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"putting god first"
-]
+{
+"key_words": [
+"putt",
+"god",
+"first"
+],
+"text": "putting god first",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "putting-god-first"
 },
 {
@@ -3321,12 +5871,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things work together for good",
-"god works all things for good",
-"works for the good of those who love him"
-]
+{
+"key_words": [
+"thing",
+"work",
+"together",
+"good"
+],
+"text": "all things work together for good",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"good",
+"love"
+],
+"text": "works for the good of those who love him",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -3334,11 +5912,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -3346,10 +5940,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "patience"
+],
+"text": "patience",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-joy-in-trials"
 },
 {
@@ -3357,10 +5961,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"thou wilt keep him in perfect peace"
-]
+{
+"key_words": [
+"keep",
+"perfect",
+"peace"
+],
+"text": "thou wilt keep him in perfect peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-mind-stayed-on-thee"
 },
 {
@@ -3368,10 +5982,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"renewing of your mind"
+{
+"key_words": [
+"renew",
+"mind"
+],
+"text": "renewing of your mind",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-transformed-not-conformed"
 },
 {
@@ -3379,11 +6004,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart",
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+},
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -3391,10 +6033,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the devil"
+{
+"key_words": [
+"devil"
+],
+"text": "the devil",
+"verses": [
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "resisting-the-devil"
 },
 {
@@ -3402,11 +6054,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -3414,11 +6083,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"renew me",
-"god will do a new thing"
+{
+"key_words": [
+"renew"
+],
+"text": "renew me",
+"verses": [
+23
 ]
+},
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -3426,10 +6113,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"day of rest"
-]
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -3437,10 +6133,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"i am the way the truth and the life"
-]
+{
+"key_words": [
+"way",
+"truth",
+"life"
+],
+"text": "i am the way the truth and the life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -3448,10 +6154,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"serving one another"
-]
+{
+"key_words": [
+"serv",
+"another"
+],
+"text": "serving one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -3459,12 +6174,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"shepherd",
-"the lord is my shepherd",
-"god as shepherd"
+{
+"key_words": [
+"shepherd"
+],
+"text": "shepherd",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"lord",
+"shepherd"
+],
+"text": "the lord is my shepherd",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"shepherd"
+],
+"text": "god as shepherd",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {
@@ -3472,11 +6211,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+26
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -3484,10 +6241,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "slander"
+],
+"text": "slander",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -3495,16 +6262,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords patience"
-]
+{
+"key_words": [
+"lord",
+"patience"
+],
+"text": "the lords patience",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slow-to-anger"
 },
 {
 "from": {
 "august": [
-"4:11–12"
+{
+"cites": "4:11–12",
+"reason": "\"to each one of us, the grace was given according to the measure of the gift of Christ\" (4:7); apostles, prophets, evangelists, shepherds and teachers given \"for the perfecting of the saints, to the work of serving\" (4:…"
+}
 ],
 "hand": [
 "Ephesians 4:11-12"
@@ -3512,18 +6291,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gifts of the spirit",
-"serving with your gifts",
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+7,
+8
 ]
+},
+{
+"key_words": [
+"gift",
+"spirit"
+],
+"text": "gifts of the spirit",
+"verses": []
+},
+{
+"key_words": [
+"serv",
+"gift"
+],
+"text": "serving with your gifts",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "spiritual-gifts"
 },
 {
 "from": {
 "august": [
-"4:15"
+{
+"cites": "4:15",
+"reason": "\"until we all attain to the unity of the faith… to a full grown man\" (4:13); \"grow up in all things into him who is the head\" (4:15)"
+}
 ],
 "hand": [
 "Ephesians 4:15"
@@ -3531,11 +6338,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grow in christ",
-"grow in your faith"
+{
+"key_words": [
+"grow",
+"christ"
+],
+"text": "grow in christ",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"grow",
+"faith"
+],
+"text": "grow in your faith",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "spiritual-growth"
 },
 {
@@ -3543,10 +6368,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were created through him"
-]
+{
+"key_words": [
+"thing",
+"creat"
+],
+"text": "all things were created through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "supremacy-of-christ"
 },
 {
@@ -3554,16 +6388,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is lord"
-]
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
 "from": {
 "august": [
-"4:29"
+{
+"cites": "4:29",
+"reason": "\"Let no corrupt speech proceed out of your mouth, but only what is good for building others up\" (4:29)"
+}
 ],
 "hand": [
 "Ephesians 4:29",
@@ -3573,10 +6419,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"speak the truth in love"
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "taming-the-tongue"
 },
 {
@@ -3584,10 +6442,21 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"father son and holy spirit"
-]
+{
+"key_words": [
+"father",
+"son",
+"holy",
+"spirit"
+],
+"text": "father son and holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "trinity"
 },
 {
@@ -3595,17 +6464,42 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+15,
+21,
+24,
+25
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
 "august": [
-"4:3–6, 13"
+{
+"cites": "4:3–6, 13",
+"reason": "the walk's first charge is ecclesial oneness: \"to keep the unity of the Spirit in the bond of peace,\" grounded in \"one Lord, one faith, one baptism, one God and Father of all\" (4:3–6, 13)"
+}
 ],
 "hand": [
 "Ephesians 4:4-6"
@@ -3613,10 +6507,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"one body in christ"
+{
+"key_words": [
+"body",
+"christ"
+],
+"text": "one body in christ",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "unity-of-the-church"
 },
 {
@@ -3624,12 +6529,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk in the spirit",
-"walking by the spirit",
-"led by the spirit"
-]
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walk in the spirit",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walking by the spirit",
+"verses": []
+},
+{
+"key_words": [
+"led",
+"spirit"
+],
+"text": "led by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -3637,11 +6565,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk as Jesus walked",
-"walking in truth"
-]
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"truth"
+],
+"text": "walking in truth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -3649,10 +6593,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"testify about jesus"
-]
+{
+"key_words": [
+"testify",
+"jesu"
+],
+"text": "testify about jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "witness-testimony"
 },
 {
@@ -3663,10 +6616,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+12,
+16,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "work-and-diligence"
 },
 {
@@ -3674,10 +6639,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"angry at god"
-]
+{
+"key_words": [
+"angry",
+"god"
+],
+"text": "angry at god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -4268,6 +7242,7 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4275,10 +7250,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+1,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4286,10 +7273,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why did jesus leave"
-]
+{
+"key_words": [
+"do",
+"jesu",
+"leave"
+],
+"text": "why did jesus leave",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "ascension"
 },
 {
@@ -4297,10 +7294,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -4308,10 +7314,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covetousness"
+],
+"text": "covetousness",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covetousness"
 },
 {
@@ -4319,10 +7335,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"everything has a cause"
-]
+{
+"key_words": [
+"everyth",
+"cause"
+],
+"text": "everything has a cause",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -4330,12 +7355,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -4343,10 +7397,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"unclean spirits"
-]
+{
+"key_words": [
+"unclean",
+"spirit"
+],
+"text": "unclean spirits",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deliverance-from-demons"
 },
 {
@@ -4354,10 +7417,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -4366,6 +7438,7 @@
 "Ephesians 5:18"
 ]
 },
+"strongest": "hand",
 "theme": "drunkenness"
 },
 {
@@ -4373,10 +7446,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -4384,11 +7466,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not",
-"spirit of fear"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"spirit",
+"fear"
+],
+"text": "spirit of fear",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -4396,12 +7495,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
-]
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -4409,16 +7531,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
 "from": {
 "august": [
-"5:31–33"
+{
+"cites": "5:31–33",
+"reason": "\"Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her\" (5:25); \"Wives, be subject to your own husbands, as to the Lord\" (5:22); \"the two will become one flesh\" (5:31–33)"
+}
 ],
 "hand": [
 "Ephesians 5:25",
@@ -4428,12 +7563,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands",
-"wives",
-"husbands love your wives"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+22,
+23,
+24,
+25
+]
+},
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+22,
+24,
+25,
+28
+]
+},
+{
+"key_words": [
+"husband",
+"love",
+"wive"
+],
+"text": "husbands love your wives",
+"verses": [
+25,
+28
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "godly-marriage"
 },
 {
@@ -4441,12 +7611,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"love",
-"god sings over you"
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+2,
+25,
+28,
+33
+]
+},
+{
+"key_words": [
+"god",
+"sing"
+],
+"text": "god sings over you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -4454,10 +7653,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"was god ever a man"
-]
+{
+"key_words": [
+"god",
+"ever",
+"man"
+],
+"text": "was god ever a man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-unchanging-nature"
 },
 {
@@ -4468,25 +7677,59 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+8,
+10,
+17,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"5:26–27"
+{
+"cites": "5:26–27",
+"reason": "sexual immorality, uncleanness, and covetousness \"not even be mentioned among you, as becomes saints\" (5:3), Christ cleansing the assembly \"that she should be holy and without defect\" (5:26–27)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+27
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -4494,18 +7737,46 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:18"
+"ref": "5:18",
+"status": "proposed",
+"text": "`holy-spirit` — Ephesians 5:18, quote \"Don’t be drunken with wine, in which is dissipation, but be filled with the Spirit\", proposed weight 0.8 (the pack has NO Pauline anchor, yet its own lexicon carries \"filled with t…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"filled with the spirit",
-"be filled with the holy spirit"
+{
+"key_words": [
+"fill",
+"spirit"
+],
+"text": "filled with the spirit",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"holy",
+"spirit"
+],
+"text": "be filled with the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "holy-spirit"
 },
 {
@@ -4516,10 +7787,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"spirit of truth"
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -4527,10 +7809,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -4538,11 +7829,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"our inheritance in christ",
-"the lord is my inheritance"
+{
+"key_words": [
+"inheritance",
+"christ"
+],
+"text": "our inheritance in christ",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"lord",
+"inheritance"
+],
+"text": "the lord is my inheritance",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "inheritance"
 },
 {
@@ -4550,10 +7859,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -4561,11 +7880,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -4573,10 +7910,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"light and darkness"
+{
+"key_words": [
+"light",
+"darkness"
+],
+"text": "light and darkness",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "light-and-darkness"
 },
 {
@@ -4584,31 +7932,63 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
 "from": {
 "august": [
-"5:2"
+{
+"cites": "5:2",
+"reason": "\"Walk in love, even as Christ also loved us and gave himself up for us\" (5:2)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:2"
+"ref": "5:2",
+"status": "proposed",
+"text": "`loving-others` — Ephesians 5:2, quote \"Walk in love, even as Christ also loved us and gave himself up for us, an offering and a sacrifice to God\", proposed weight 0.7 (pack's Ephesians coverage is nil; the walk-in-love…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love one another"
-]
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "loving-others"
 },
 {
@@ -4616,10 +7996,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -4627,10 +8016,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -4639,6 +8037,7 @@
 "Ephesians 5:11-13"
 ]
 },
+"strongest": "hand",
 "theme": "refuge-and-justice-for-the-oppressed"
 },
 {
@@ -4646,11 +8045,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fruit of the spirit",
-"the fruit of the spirit is love"
+{
+"key_words": [
+"fruit",
+"spirit"
+],
+"text": "fruit of the spirit",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"fruit",
+"spirit",
+"love"
+],
+"text": "the fruit of the spirit is love",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-fruit-of-the-spirit"
 },
 {
@@ -4658,10 +8076,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a time for everything"
-]
+{
+"key_words": [
+"time",
+"everyth"
+],
+"text": "a time for everything",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seasons-of-life"
 },
 {
@@ -4669,16 +8096,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
 "from": {
 "august": [
-"5:15–16"
+{
+"cites": "5:15–16",
+"reason": "\"redeeming the time, because the days are evil\" (5:15–16)"
+}
 ],
 "hand": [
 "Ephesians 5:15-17"
@@ -4686,10 +8126,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"redeeming the time"
+{
+"key_words": [
+"redeem",
+"time"
+],
+"text": "redeeming the time",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "stewardship-of-days"
 },
 {
@@ -4697,10 +8148,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -4708,10 +8170,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -4719,10 +8192,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -4733,18 +8216,46 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "5:20, 5:4",
+"status": "proposed",
+"text": "— restores the book doc's own Decisions-8 cap casualty under the §11.6 ceiling: \"giving thanks always concerning all things in the name of our Lord Jesus Christ to God, even the Father\" (5:20), with thanks set against f…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"give thanks",
-"thank you lord",
-"in everything give thanks"
+{
+"key_words": [
+"thank",
+"lord"
+],
+"text": "thank you lord",
+"verses": [
+20
 ]
+},
+{
+"key_words": [
+"give",
+"thank"
+],
+"text": "give thanks",
+"verses": []
+},
+{
+"key_words": [
+"everyth",
+"give",
+"thank"
+],
+"text": "in everything give thanks",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "thanksgiving"
 },
 {
@@ -4752,11 +8263,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -4764,10 +8295,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is the holy spirit a person"
-]
+{
+"key_words": [
+"holy",
+"spirit",
+"person"
+],
+"text": "is the holy spirit a person",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "trinity"
 },
 {
@@ -4775,12 +8316,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -4788,10 +8353,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"one body in christ"
+{
+"key_words": [
+"body",
+"christ"
+],
+"text": "one body in christ",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "unity-of-the-church"
 },
 {
@@ -4799,17 +8375,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk in the spirit",
-"walking by the spirit"
-]
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walk in the spirit",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walking by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
 "from": {
 "august": [
-"5:11–14"
+{
+"cites": "5:11–14",
+"reason": "\"For you were once darkness, but are now light in the Lord. Walk as children of light\" (5:8), reproving rather than joining the deeds of darkness (5:11–14)"
+}
 ],
 "hand": [
 "Ephesians 5:8-9"
@@ -4817,26 +8412,59 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:8-9"
+"ref": "5:8-9, 5:11-13, 5:15-17, 5:17",
+"status": "already-anchored",
+"text": "- Verified already anchored, no proposals: `walking-in-the-light` 5:8-9, `pastoral-refuge-and-justice` 5:11-13, `stewardship-of-days` 5:15-17, `guidance` 5:17, `drunkenness` 5:18, `holy-spirit-the-comforter` 5:18, `than…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in the light",
-"walk as Jesus walked",
-"walk in darkness"
+{
+"key_words": [
+"walk",
+"light"
+],
+"text": "walking in the light",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "hand",
 "theme": "walking-in-the-light"
 },
 {
 "from": {
 "august": [
-"5:19"
+{
+"cites": "5:19",
+"reason": "\"speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord\" (5:19)"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 }
 ],
@@ -5409,6 +9037,7 @@
 },
 {
 "chapter": 6,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5416,10 +9045,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -5427,18 +9065,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+8,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"6:23–24"
+{
+"cites": "6:23–24",
+"reason": "\"Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ\" (6:23–24)"
+}
 ]
 },
+"strongest": "august",
 "theme": "benediction"
 },
 {
@@ -5449,29 +9103,62 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "6:19, 6:20, 6:19-20",
+"status": "proposed",
+"text": "— the chapter's own prayer-for-witness teaching, and this pack's source text: \"Pray for me, that utterance may be given to me in opening my mouth, to make known with boldness the mystery of the Good News\" (6:19), \"for w…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"boldness",
-"praying for boldness",
-"speak the word with boldness"
+{
+"key_words": [
+"boldness"
+],
+"text": "boldness",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"pray",
+"boldness"
+],
+"text": "praying for boldness",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"speak",
+"word",
+"boldness"
+],
+"text": "speak the word with boldness",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "boldness-in-witness"
 },
 {
 "from": {
 "august": [
-"6:5–9"
+{
+"cites": "6:5–9",
+"reason": "the reciprocal charges of 6:5–9: servants obeying \"in singleness of your heart, as to Christ,\" masters told to \"do the same things to them\" and \"give up threatening,\" under the one Master in heaven — \"there is no partia…"
+}
 ],
 "hand": [
 "Ephesians 6:5-9"
 ]
 },
+"strongest": "hand",
 "theme": "bondservants-and-masters"
 },
 {
@@ -5480,6 +9167,7 @@
 "Ephesians 6:2-3"
 ]
 },
+"strongest": "hand",
 "theme": "caring-for-aging-parents"
 },
 {
@@ -5487,10 +9175,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -5498,10 +9195,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -5509,12 +9215,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+23
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+23
+]
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -5522,10 +9257,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -5533,12 +9277,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"how to have more faith"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+16,
+23
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+16,
+23
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+16,
+23
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -5546,10 +9319,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -5560,10 +9343,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "partiality"
+],
+"text": "partiality",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "favoritism"
 },
 {
@@ -5571,11 +9364,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not",
-"spirit of fear"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"spirit",
+"fear"
+],
+"text": "spirit of fear",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -5583,12 +9393,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
-]
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -5596,11 +9429,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"comfort",
-"god of all comfort"
+{
+"key_words": [
+"comfort"
+],
+"text": "comfort",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"god",
+"comfort"
+],
+"text": "god of all comfort",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-of-all-comfort"
 },
 {
@@ -5608,10 +9458,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -5619,11 +9478,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+23
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+23,
+24
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -5631,10 +9510,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -5642,10 +9531,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+4,
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -5653,10 +9555,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -5665,6 +9576,7 @@
 "Ephesians 6:8"
 ]
 },
+"strongest": "hand",
 "theme": "heavenly-reward"
 },
 {
@@ -5672,10 +9584,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"spirit of truth"
-]
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -5683,10 +9604,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -5694,10 +9624,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"praying to jesus"
-]
+{
+"key_words": [
+"pray",
+"jesu"
+],
+"text": "praying to jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honor-the-son"
 },
 {
@@ -5705,11 +9644,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is jesus the only way",
-"the only way to heaven"
-]
+{
+"key_words": [
+"jesu",
+"way"
+],
+"text": "is jesus the only way",
+"verses": []
+},
+{
+"key_words": [
+"way",
+"heaven"
+],
+"text": "the only way to heaven",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -5717,10 +9672,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right with god"
-]
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -5728,11 +9692,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+8,
+21
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -5740,11 +9723,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love not the world",
-"do not love the world"
-]
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -5752,11 +9751,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+23
 ]
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -5764,17 +9783,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word",
-"obey the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+},
+{
+"key_words": [
+"obey",
+"word"
+],
+"text": "obey the word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"6:4"
+{
+"cites": "6:4",
+"reason": "\"Children, obey your parents in the Lord\" (6:1); fathers, \"don't provoke your children to wrath, but nurture them in the discipline and instruction of the Lord\" (6:4)"
+}
 ],
 "hand": [
 "Ephesians 6:4"
@@ -5782,11 +9820,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"parenting",
-"children obey your parents"
+{
+"key_words": [
+"parent"
+],
+"text": "parenting",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"children",
+"obey",
+"parent"
+],
+"text": "children obey your parents",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "parenting"
 },
 {
@@ -5794,10 +9852,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -5805,17 +9872,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": [
+23
+]
+},
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+15,
+23
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"6:19–20"
+{
+"cites": "6:19–20",
+"reason": "\"with all prayer and requests, praying at all times in the Spirit\" (6:18), with Paul's request for utterance and boldness (6:19–20)"
+}
 ],
 "hand": [
 "Ephesians 6:18"
@@ -5823,18 +9913,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray",
-"the lords prayer",
-"prayer"
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+18,
+19
 ]
+},
+{
+"key_words": [
+"prayer"
+],
+"text": "prayer",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "prayer"
 },
 {
 "from": {
 "august": [
-"6:13–17"
+{
+"cites": "6:13–17",
+"reason": "\"Put on the whole armor of God, that you may be able to stand against the wiles of the devil\" (6:11), the armor named piece by piece (6:13–17)"
+}
 ],
 "hand": [
 "Ephesians 6:11",
@@ -5843,16 +9962,31 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:11"
+"ref": "6:11, 6:13-17, 6:11-12, 6:18",
+"status": "already-anchored",
+"text": "- Verified already anchored, no proposals: `remembered-full-armor-of-god` 6:11 + 6:13-17, `victory-in-christ` 6:11-12, `prayer` 6:18, `boldness-in-witness` 6:19-20, `caring-for-aging-parents` 6:2-3, `parenting` 6:4, `bo…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the whole armor of God"
+{
+"key_words": [
+"whole",
+"armor",
+"god"
+],
+"text": "the whole armor of God",
+"verses": [
+11,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "remembered-full-armor-of-god"
 },
 {
@@ -5860,44 +9994,75 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "perseverance"
+],
+"text": "perseverance",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-joy-in-trials"
 },
 {
 "from": {
 "august": [
-"6:5–8"
+{
+"cites": "6:5–8",
+"reason": "\"with good will doing service as to the Lord and not to men\" (6:7), serving \"as servants of Christ, doing the will of God from the heart\" (6:5–8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:7"
+"ref": "6:7",
+"status": "proposed",
+"text": "`remembered-work-as-for-the-lord` — Ephesians 6:7, quote \"with good will doing service as to the Lord and not to men\", proposed weight 0.7 (pack's single anchor is Col 3:23; the native Ephesians statement)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
 "from": {
 "august": [
-"6:11"
+{
+"cites": "6:11",
+"reason": "\"our wrestling is not against flesh and blood, but against the principalities, against the powers\" (6:12), standing \"against the wiles of the devil\" (6:11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:11-13"
+"ref": "6:11-13",
+"status": "proposed",
+"text": "`resisting-the-devil` — Ephesians 6:11-13, quote \"Put on the whole armor of God, that you may be able to stand against the wiles of the devil.\", proposed weight 0.75 (the pack has only two anchors and no Ephesians ref;…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the devil"
+{
+"key_words": [
+"devil"
+],
+"text": "the devil",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "resisting-the-devil"
 },
 {
@@ -5905,10 +10070,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right in their own eyes"
-]
+{
+"key_words": [
+"right",
+"eyes"
+],
+"text": "right in their own eyes",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -5916,11 +10090,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"salvation in christ",
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"salvation",
+"christ"
+],
+"text": "salvation in christ",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -5928,10 +10119,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -5939,10 +10141,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ambassadors for christ"
-]
+{
+"key_words": [
+"ambassador",
+"christ"
+],
+"text": "ambassadors for christ",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -5950,10 +10161,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "singleness"
+],
+"text": "singleness",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "singleness"
 },
 {
@@ -5961,10 +10182,22 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"well done good and faithful servant"
-]
+{
+"key_words": [
+"well",
+"do",
+"good",
+"faithful",
+"servant"
+],
+"text": "well done good and faithful servant",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "stewardship"
 },
 {
@@ -5972,10 +10205,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -5983,10 +10227,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+23,
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -5994,10 +10250,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -6005,10 +10271,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the blood of jesus"
-]
+{
+"key_words": [
+"blood",
+"jesu"
+],
+"text": "the blood of jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -6016,12 +10291,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -6030,6 +10329,7 @@
 "Ephesians 6:11-12"
 ]
 },
+"strongest": "hand",
 "theme": "victory-in-christ"
 },
 {
@@ -6037,10 +10337,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live by the spirit"
-]
+{
+"key_words": [
+"live",
+"spirit"
+],
+"text": "live by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -6048,10 +10357,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live according to the word"
-]
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -6059,11 +10378,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"wrestling with god",
-"how long o lord"
-]
+{
+"key_words": [
+"wrestl",
+"god"
+],
+"text": "wrestling with god",
+"verses": []
+},
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -6515,5 +10850,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

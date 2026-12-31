@@ -3,6 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "1:11",
+"said": "honest-and-empty — none. (Amos 1:11 — Edom \"pursued his brother with the sword and cast off all pity\" — was checked against backlog row 14 `gloating-over-downfall` (Obadiah/Edom): register mismatch — this is war cruelty…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +19,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -21,10 +39,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -32,10 +60,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -43,10 +80,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -54,25 +100,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+6,
+9
 ]
+},
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"1:4, 7, 10, 12, 14"
+{
+"cites": "1:4, 7, 10, 12, 14",
+"reason": "five oracles of announced punishment, \"For three transgressions of Damascus, yes, for four, I will not turn away its punishment\" (1:3), with fire sent on Hazael's house, Gaza, Tyre, Teman, and Rabbah (1:4, 7, 10, 12, 14…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:3-2:3"
+"ref": "1:3-2:3, 1:2-6",
+"status": "proposed",
+"text": "- honest-and-empty — none. (`divine-judgment` anchor for the 1:3–2:3 oracle cycle was considered and declined: the pack's wrath-on-nations register is already carried in-corpus by Nahum 1:2-6 and Genesis 19:24-25, the o…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "divine-judgment"
 },
 {
@@ -80,11 +151,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -92,10 +181,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+5,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -103,11 +205,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remnant",
-"remnant of israel"
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"remnant",
+"israel"
+],
+"text": "remnant of israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remnant"
 },
 {
@@ -115,10 +234,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no king in israel"
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -126,12 +256,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"shepherd",
-"the lord is my shepherd",
-"god as shepherd"
+{
+"key_words": [
+"shepherd"
+],
+"text": "shepherd",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"lord",
+"shepherd"
+],
+"text": "the lord is my shepherd",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"god",
+"shepherd"
+],
+"text": "god as shepherd",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {
@@ -139,10 +295,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -150,11 +315,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -162,10 +345,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "zion"
+],
+"text": "zion",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -210,6 +403,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -217,10 +411,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -228,10 +431,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -239,19 +453,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
-]
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"2:1, 4, 6, 13–16"
+{
+"cites": "2:1, 4, 6, 13–16",
+"reason": "the formula falls on Moab, Judah, and Israel alike, and closes with \"Behold, I will crush you in your place, as a cart crushes that is full of grain\" (2:1, 4, 6, 13–16)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -259,10 +493,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -270,11 +515,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+1
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -282,10 +545,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"has god rejected israel"
-]
+{
+"key_words": [
+"god",
+"reject",
+"israel"
+],
+"text": "has god rejected israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-plan-for-israel"
 },
 {
@@ -293,10 +566,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+4,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -304,10 +590,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -315,24 +611,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judge not"
+{
+"key_words": [
+"judge"
+],
+"text": "judge not",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
 "from": {
 "august": [
-"2:7"
+{
+"cites": "2:7",
+"reason": "the Israel oracle's core charges are economic and judicial: \"they have sold the righteous for silver, and the needy for a pair of sandals\" (2:6), the poor trampled and the oppressed denied justice (2:7)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:6-7"
+"ref": "2:6-7",
+"status": "proposed",
+"text": "`justice-and-oppression` — Amos 2:6-7 — \"they have sold the righteous for silver, and the needy for a pair of sandals\" (2:6) — proposed weight 0.80 — the book's opening economic-injustice indictment, the verse pair the…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -340,10 +652,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only true god"
-]
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -351,21 +672,57 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"raising children"
+{
+"key_words": [
+"rais",
+"children"
+],
+"text": "raising children",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "parenting"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:12",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 4 (`persecuted-for-gods-word`) — new evidence: \"commanded the prophets, saying, ‘Don’t prophesy!’\" (2:12) — Israel silencing the LORD's prophets, the suppression-of-God's-word register that…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"justice for the oppressed"
+{
+"key_words": [
+"justice",
+"oppress"
+],
+"text": "justice for the oppressed",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "refuge-and-justice-for-the-oppressed"
 },
 {
@@ -373,10 +730,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -384,10 +750,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -395,18 +770,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the father of lies"
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
 "from": {
 "august": [
-"2:6–8"
+{
+"cites": "2:6–8",
+"reason": "Israel's indictment is an itemized catalog of transgression and its coming wages: \"they have sold the righteous for silver... They trample the heads of the poor into the dust of the earth\" (2:6–8) answered by 2:13–16"
+}
 ]
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -414,10 +804,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deny yourself"
+{
+"key_words": [
+"deny"
+],
+"text": "deny yourself",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -425,11 +825,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -437,11 +855,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"the name of the lord"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -449,10 +883,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 }
 ],
@@ -497,6 +941,15 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "3:7-8",
+"said": "honest-and-empty — none. (3:7-8's prophetic-revelation theme resolved as the `dreams-and-visions` extension above — extension over mint; no other id checked closer: `watchman-and-warning` is the Ezekiel warning-responsi…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -504,10 +957,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -515,10 +977,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -526,10 +999,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"caught up together"
-]
+{
+"key_words": [
+"caught",
+"together"
+],
+"text": "caught up together",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "caught-up-together"
 },
 {
@@ -537,11 +1019,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -549,18 +1048,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"3:14–15"
+{
+"cites": "3:14–15",
+"reason": "\"Therefore I will punish you for all of your sins\" (3:2), an adversary who \"will pull down your strongholds\" (3:11), and the day God visits Israel's transgressions on the altars of Bethel and the great houses (3:14–15).…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -568,10 +1080,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:7"
+"ref": "3:7",
+"status": "proposed",
+"text": "`dreams-and-visions` — Amos 3:7 — \"Surely the Lord GOD will do nothing, unless he reveals his secret to his servants the prophets.\" — proposed weight 0.60 — the pack's Numbers 12:6 register (God making himself known to…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "dreams-and-visions"
 },
 {
@@ -579,11 +1094,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid",
-"fear not"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -591,12 +1124,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -604,11 +1166,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me",
-"God hears my cry"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -616,10 +1196,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+6,
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -627,10 +1220,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right with god"
-]
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -638,11 +1240,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -650,12 +1270,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -663,10 +1306,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -674,12 +1328,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"shepherd",
-"the lord is my shepherd",
-"god as shepherd"
+{
+"key_words": [
+"shepherd"
+],
+"text": "shepherd",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"lord",
+"shepherd"
+],
+"text": "the lord is my shepherd",
+"verses": [
+12
+]
+},
+{
+"key_words": [
+"god",
+"shepherd"
+],
+"text": "god as shepherd",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {
@@ -687,10 +1367,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -698,22 +1387,66 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+13,
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:3, 3:3-8",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 47 (`unequally-yoked`) — new evidence: \"Do two walk together, unless they have agreed?\" (3:3) — the popular \"can two walk together except they be agreed\" query family quoted for partnership…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "unequally-yoked"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -794,6 +1527,15 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "4:6-8",
+"said": "honest-and-empty — none. (The famine/drought stanzas (4:6-8) were checked against the §3.1 famine/scarcity decline — that routing (PR #41 `gods-provision` lexicon extension) covers scarcity queries; here the register is…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -801,10 +1543,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -812,10 +1565,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -823,10 +1585,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:13"
+"ref": "4:13",
+"status": "proposed",
+"text": "`creation` — Amos 4:13 — \"he who forms the mountains, creates the wind\" — proposed weight 0.60 — first of the book's three doxologies (with 5:8 and 9:5-6, each logged in its chapter); the book doc's Decision 6 kept them…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "creation"
 },
 {
@@ -834,38 +1599,67 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"4:12"
+{
+"cites": "4:12",
+"reason": "the sworn oath against the oppressors of Samaria, \"they will take you away with hooks\" (4:2–3), and the summons \"prepare to meet your God, Israel\" now that lesser judgments have failed (4:12)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sodom and gomorrah"
+{
+"key_words": [
+"sodom",
+"gomorrah"
+],
+"text": "sodom and gomorrah",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"4:4–5"
+{
+"cites": "4:4–5",
+"reason": "the biting irony of self-pleasing religion: \"Go to Bethel, and sin; to Gilgal, and sin more\" — sacrifices, tithes, and bragged-about freewill offerings brought because \"this pleases you\" (4:4–5), worship that pleases th…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:4-5"
+"ref": "4:4-5",
+"status": "proposed",
+"text": "`empty-worship` — Amos 4:4-5 — \"Go to Bethel, and sin; to Gilgal, and sin more.\" (4:4) — proposed weight 0.70 — the self-pleasing-worship register (\"for this pleases you, you children of Israel,\" 4:5), distinct from the…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "empty-worship"
 },
 {
@@ -873,10 +1667,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -884,10 +1688,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+5,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -895,18 +1712,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "holiness"
+],
+"text": "holiness",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"4:1"
+{
+"cites": "4:1",
+"reason": "the oracle's target is the leisured who \"oppress the poor\" and \"crush the needy\" (4:1)"
+}
 ]
 },
+"strongest": "august",
 "theme": "justice-and-oppression"
 },
 {
@@ -914,10 +1745,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"breaking of bread"
-]
+{
+"key_words": [
+"break",
+"bread"
+],
+"text": "breaking of bread",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lords-supper"
 },
 {
@@ -925,10 +1765,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -936,10 +1785,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"return to the lord"
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": [
+6,
+8,
+9,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -947,10 +1810,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"sin offering"
-]
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -958,11 +1830,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -970,10 +1860,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -981,24 +1880,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thanksgiving"
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "thanksgiving"
 },
 {
 "from": {
 "august": [
-"4:6–11"
+{
+"cites": "4:6–11",
+"reason": "a fivefold series of corrective troubles (famine, drought, blight and locusts, plagues, overthrow) each sent so that Israel would come back, each closing \"yet you haven't returned to me\" (4:6–11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:6-11"
+"ref": "4:6-11",
+"status": "proposed",
+"text": "`the-lords-discipline` — Amos 4:6-11 — \"yet you haven’t returned to me\" (4:6, refrain through 4:11) — proposed weight 0.85 — the pack has only two anchors, both NT (Heb 12:7-11; Rev 3:19); this is the OT's most sustaine…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "the-lords-discipline"
 },
 {
@@ -1006,11 +1921,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -1018,10 +1953,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tithing"
+{
+"key_words": [
+"tith"
+],
+"text": "tithing",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "tithing"
 },
 {
@@ -1029,10 +1974,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1071,6 +2025,15 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1078,10 +2041,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -1089,10 +2061,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -1100,16 +2081,22 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:8"
+"ref": "5:8",
+"status": "proposed",
+"text": "`creation` — Amos 5:8 — \"Seek him who made the Pleiades and Orion\" — proposed weight 0.60 — second doxology; the only star-naming creation text outside Job, and the landing verse for constellation queries (see lexicon c…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"5:18–20"
+{
+"cites": "5:18–20",
+"reason": "the longed-for day overturned: the day of the LORD \"is darkness, and not light\" — like a man fleeing a lion only to meet a bear (5:18–20)"
+}
 ],
 "hand": [
 "Amos 5:18-20"
@@ -1117,11 +2104,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+8,
+18,
+20
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
@@ -1129,29 +2137,46 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"5:27"
+{
+"cites": "5:27",
+"reason": "the lamentation over fallen Israel (5:1–3), the day of the LORD as darkness and not light (5:18–20), and the sentence \"I will cause you to go into captivity beyond Damascus\" (5:27)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"5:21–23"
+{
+"cites": "5:21–23",
+"reason": "the landmark text on worship God rejects: \"I hate, I despise your feasts\" (5:21), offerings and songs refused where justice is absent (5:21–23)"
+}
 ],
 "hand": [
 "Amos 5:21-24"
 ]
 },
+"strongest": "hand",
 "theme": "empty-worship"
 },
 {
@@ -1159,10 +2184,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1170,11 +2205,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": [
+26
 ]
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -1182,11 +2235,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -1194,16 +2266,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+3,
+4,
+6,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"5:24"
+{
+"cites": "5:24",
+"reason": "justice turned to wormwood, the reprover hated in the gate, the poor trampled and taxed in wheat (5:7, 10–12), and the demand \"let justice roll on like rivers, and righteousness like a mighty stream\" (5:24)"
+}
 ],
 "hand": [
 "Amos 5:24"
@@ -1211,11 +2299,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"let justice roll down like waters",
-"justice rolls on like rivers"
+{
+"key_words": [
+"justice",
+"roll",
+"like",
+"river"
+],
+"text": "justice rolls on like rivers",
+"verses": [
+24
 ]
+},
+{
+"key_words": [
+"justice",
+"roll",
+"like",
+"water"
+],
+"text": "let justice roll down like waters",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "justice-and-oppression"
 },
 {
@@ -1223,22 +2333,41 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "5:1-2"
+"kind": "anchor",
+"ref": "5:1-2",
+"status": "proposed",
+"text": "`lament` — Amos 5:1-2 — \"Listen to this word which I take up for a lamentation over you, O house of Israel\" (5:1) — proposed weight 0.55 — a composed prophetic dirge, kin to the pack's own corpus-blocked riders Ezek 19:…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "lament"
 },
 {
@@ -1246,10 +2375,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"light and darkness"
+{
+"key_words": [
+"light",
+"darkness"
+],
+"text": "light and darkness",
+"verses": [
+18,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "light-and-darkness"
 },
 {
@@ -1257,10 +2398,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -1268,10 +2421,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1279,11 +2441,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1291,10 +2470,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
@@ -1302,25 +2491,48 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:14-15"
+"ref": "5:14-15",
+"status": "proposed",
+"text": "`remnant` — Amos 5:14-15 — \"It may be that the LORD, the God of Armies, will be gracious to the remnant of Joseph.\" (5:15) — proposed weight 0.60 — the word itself in the conditional-hope register; supporting anchor bes…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remnant",
-"remnant of israel"
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"remnant",
+"israel"
+],
+"text": "remnant of israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "remnant"
 },
 {
 "from": {
 "august": [
-"5:4, 6, 14–15"
+{
+"cites": "5:4, 6, 14–15",
+"reason": "the chapter's living center is a threefold call to turn: \"Seek me, and you will live,\" \"Seek the LORD, and you will live,\" \"Seek good, and not evil, that you may live\" with \"Hate evil, love good\" (5:4, 6, 14–15)"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -1328,10 +2540,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -1339,10 +2560,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"call on the name of the lord"
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -1350,22 +2583,58 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "5:4, 5:6, 5:8, 5:14",
+"status": "proposed",
+"text": "| \"Seek me, and you will live\" | 5:4 | Sustained seek-the-LORD teaching, the pack's exact register: \"Seek me, and you will live\" (5:4), \"Seek the LORD, and you will live\" (5:6), \"Seek him who made the Pleiades and Orion…"
 },
 {
 "kind": "anchor",
-"ref": "5:4-6"
+"ref": "5:4-6",
+"status": "proposed",
+"text": "`seeking-god` — Amos 5:4-6 — \"Seek me, and you will live\" (5:4); \"Seek the LORD, and you will live\" (5:6) — proposed weight 0.85 — the prophets' seek-and-live imperative; the pack's OT anchors are Jer 29:12-13 / Isa 55:…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+4,
+6,
+8,
+14
+]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "seeking-god"
 },
 {
@@ -1373,10 +2642,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -1384,10 +2663,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1395,11 +2683,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+3,
+4,
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1407,19 +2717,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+27
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+8,
+27
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "august": [
-"5:21–24"
+{
+"cites": "5:21–24",
+"reason": "a landmark teaching on what worship God accepts: feasts, offerings, and harp music are refused — \"I hate, I despise your feasts\" — where justice and righteousness are absent (5:21–24)"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 },
 {
@@ -1427,11 +2762,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"when god is silent",
-"how long o lord"
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"god",
+"silent"
+],
+"text": "when god is silent",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 },
 {
@@ -1439,10 +2792,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"city of god"
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1589,6 +2953,15 @@
 },
 {
 "chapter": 6,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1596,10 +2969,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -1607,10 +2990,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -1618,14 +3010,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "6:1, 6:4-6, 6:6",
+"status": "proposed",
+"text": "| \"Woe to those who are at ease in Zion, and to those who are secure on the mountain of Samaria\" | 6:1 | The woe's whole target is settled ease unmoved by ruin — luxury detailed (6:4-6) and crowned by \"but they are not…"
 },
 {
 "kind": "anchor",
-"ref": "6:1-6"
+"ref": "6:1-6",
+"status": "proposed",
+"text": "`complacency` — Amos 6:1-6 — \"Woe to those who are at ease in Zion, and to those who are secure on the mountain of Samaria\" (6:1); \"but they are not grieved for the affliction of Joseph\" (6:6) — proposed weight 0.85 — A…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "complacency"
 },
 {
@@ -1633,11 +3030,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -1645,19 +3059,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"6:14"
+{
+"cites": "6:14",
+"reason": "the sworn oath \"I abhor the pride of Jacob... Therefore I will deliver up the city with all that is in it\" (6:8), houses smashed to pieces and bits (6:11), and a nation raised up to afflict Israel border to border (6:14)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -1665,10 +3103,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -1676,10 +3124,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grieving"
+{
+"key_words": [
+"griev"
+],
+"text": "grieving",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -1687,10 +3145,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+8,
+10,
+11,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1698,30 +3169,55 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
 "from": {
 "august": [
-"6:1, 7–8"
+{
+"cites": "6:1, 7–8",
+"reason": "the proud who are \"at ease in Zion\" and first among the nations are answered by God bringing them down first: \"they will now go captive with the first who go captive\" (6:1, 7–8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:8"
+"ref": "6:8",
+"status": "proposed",
+"text": "`humble-exaltation` — Amos 6:8 — \"I abhor the pride of Jacob, and detest his fortresses.\" — proposed weight 0.60 — the sworn-oath pride text; supporting OT witness (the pack's OT anchors are Ps 75:6-7, Prov 15:33, Mic 6…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "humble-exaltation"
 },
 {
@@ -1729,10 +3225,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -1740,11 +3246,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+1,
+14
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -1752,10 +3277,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"what happens to our bodies when we die"
-]
+{
+"key_words": [
+"happen",
+"bodi",
+"die"
+],
+"text": "what happens to our bodies when we die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "resurrection-of-the-dead"
 },
 {
@@ -1763,18 +3298,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"run from god"
-]
+{
+"key_words": [
+"run",
+"god"
+],
+"text": "run from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
 "from": {
 "august": [
-"6:3, 13"
+{
+"cites": "6:3, 13",
+"reason": "a people telling themselves what is not true: they \"put far away the evil day\" while bringing violence near, and credit their strength to themselves — \"Haven't we taken for ourselves horns by our own strength?\" (6:3, 13)"
+}
 ]
 },
+"strongest": "august",
 "theme": "self-deception"
 },
 {
@@ -1782,10 +3330,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what happens when we die"
+{
+"key_words": [
+"happen",
+"die"
+],
+"text": "what happens when we die",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -1793,10 +3352,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lamb of god"
-]
+{
+"key_words": [
+"lamb",
+"god"
+],
+"text": "the lamb of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -1804,11 +3372,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+10,
+11,
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1816,10 +3406,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords anointed"
-]
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -1827,11 +3426,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -1839,10 +3456,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"greater is he who is in you"
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
@@ -1850,11 +3477,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"zion",
-"city of god"
+{
+"key_words": [
+"zion"
+],
+"text": "zion",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1917,6 +3563,7 @@
 },
 {
 "chapter": 7,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1924,32 +3571,51 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"7:8–9, 16–17"
+{
+"cites": "7:8–9, 16–17",
+"reason": "the plumb-line verdict \"I will not again pass by them any more,\" desolate high places, the sword against the house of Jeroboam, and the oracle against Amaziah's household (7:8–9, 16–17)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"7:8"
+{
+"cites": "7:8",
+"reason": "three visions in the book's showing formula — \"Thus the Lord GOD showed me\" (7:1, 4), \"Thus he showed me\" (7:7) — with God asking \"Amos, what do you see?\" (7:8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "7:7-9"
+"ref": "7:7-9",
+"status": "proposed",
+"text": "`dreams-and-visions` — Amos 7:7-9 — \"behold, the Lord stood beside a wall made by a plumb line, with a plumb line in his hand\" (7:7) — proposed weight 0.65 — the plumb-line vision, the landing text for a real query fami…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "dreams-and-visions"
 },
 {
@@ -1957,10 +3623,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"forgive others"
+{
+"key_words": [
+"forgive"
+],
+"text": "forgive others",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiving-others"
 },
 {
@@ -1968,11 +3644,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -1980,25 +3676,80 @@
 "hand": [
 "Amos 7:3"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:3, 7:6",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 7 (`god-relents`) — new evidence: \"The LORD relented concerning this. “It shall not be,” says the LORD.\" (7:3; again 7:6 \"The LORD relented concerning this. “This also shall not be,” says t…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god relents",
-"god relented"
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relents",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"god",
+"relent"
+],
+"text": "god relented",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "god-relents"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:14-15",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 21 (`gods-surprising-choice`) — new evidence: \"I was no prophet, neither was I a prophet’s son, but I was a herdsman, and a farmer of sycamore figs; and the LORD took me from following the…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gods-surprising-choice"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2006,18 +3757,45 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do people die"
-]
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
 "from": {
-"august": [
-"7:13–16"
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:10, 7:13",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 4 (`persecuted-for-gods-word`) — new evidence: \"Amos has conspired against you in the middle of the house of Israel. The land is not able to bear all his words.\" (7:10) with the expulsion o…"
+}
 ]
 },
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
+},
+{
+"from": {
+"august": [
+{
+"cites": "7:13–16",
+"reason": "ordered by priest and crown to be silent, Amos stands on God's commission instead: \"the LORD said to me, 'Go, prophesy to my people Israel'\" against Amaziah's \"don't prophesy again any more at Bethel\" (7:13–16)"
+}
+]
+},
+"strongest": "august",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -2025,24 +3803,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "power-of-gods-word"
 },
 {
 "from": {
 "august": [
-"7:2–3, 5–6"
+{
+"cites": "7:2–3, 5–6",
+"reason": "Amos's twofold intercession — \"Lord GOD, forgive, I beg you!\" (7:2), then \"Lord GOD, stop, I beg you! How could Jacob stand? For he is small\" (7:5) — each time answered by \"The LORD relented concerning this\" (7:2–3, 5–6)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "7:2"
+"ref": "7:2, 7:5",
+"status": "proposed",
+"text": "`prayer` — Amos 7:2, 7:5 (verse-scoped) — \"Lord GOD, stop, I beg you! How could Jacob stand? For he is small.\" (7:5) — proposed weight 0.60 — prophetic intercession that turns announced judgment; the pack's intercession…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "prayer"
 },
 {
@@ -2050,11 +3844,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"high priest",
-"great high priest"
-]
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"high",
+"priest"
+],
+"text": "great high priest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "priesthood"
 },
 {
@@ -2062,10 +3873,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no king in israel"
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -2073,10 +3895,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -2084,10 +3915,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -2095,11 +3935,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2107,10 +3965,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -2137,6 +4004,7 @@
 },
 {
 "chapter": 8,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2144,24 +4012,48 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
 "from": {
 "august": [
-"8:9–10; the chapter says \"in that day,\" not the phrase itself"
+{
+"cites": "8:9–10; the chapter says \"in that day,\" not the phrase itself",
+"reason": "the reckoning drawn in the chapter's own \"in that day\" images: the sun going down at noon and feasts turned to mourning \"like the mourning for an only son\" (8:9–10; the chapter says \"in that day,\" not the phrase itself)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+3,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "day-of-the-lord"
 },
 {
@@ -2169,44 +4061,96 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"8:9–14"
+{
+"cites": "8:9–14",
+"reason": "\"The end has come on my people Israel\" (8:2), the sworn oath \"Surely I will never forget any of their works\" (8:7), and the day of darkened noon, mourning, and a word-famine none can relieve (8:9–14)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"8:1–2"
+{
+"cites": "8:1–2",
+"reason": "the vision of \"a basket of summer fruit,\" in the book's formula \"Thus the Lord GOD showed me,\" with the question \"Amos, what do you see?\" (8:1–2)"
+}
 ]
 },
+"strongest": "august",
 "theme": "dreams-and-visions"
 },
 {
 "from": {
 "august": [
-"8:11–12"
+{
+"cites": "8:11–12",
+"reason": "the theme's primary passage: a famine \"not a famine of bread, nor a thirst for water, but of hearing the LORD's words,\" with people wandering from sea to sea and not finding it (8:11–12)"
+}
 ],
 "hand": [
 "Amos 8:11-12"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:11-12",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 10 (`famine-of-hearing-gods-word`) — this chapter is the row's DEFINING text, already named in the roster: \"I will send a famine in the land, not a famine of bread, nor a thirst for water,…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"famine of the word",
-"a famine of hearing the words of the lord"
+{
+"key_words": [
+"famine",
+"word"
+],
+"text": "famine of the word",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"famine",
+"hear",
+"word",
+"lord"
+],
+"text": "a famine of hearing the words of the lord",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -2214,11 +4158,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"famine in the land",
+{
+"key_words": [
+"famine",
+"land"
+],
+"text": "famine in the land",
+"verses": [
+11
+]
+},
+{
+"key_words": [
 "famine"
+],
+"text": "famine",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -2226,19 +4189,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"show me the way to go",
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+7
 ]
+},
+{
+"key_words": [
+"show",
+"way"
+],
+"text": "show me the way to go",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"8:5–6"
+{
+"cites": "8:5–6",
+"reason": "crooked commerce is named sin God will judge: \"making the ephah small, and the shekel large, and dealing falsely with balances of deceit,\" selling \"the sweepings with the wheat\" (8:5–6)"
+}
 ]
 },
+"strongest": "august",
 "theme": "honesty"
 },
 {
@@ -2246,10 +4233,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
@@ -2257,24 +4254,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thirst for god"
+{
+"key_words": [
+"thirst",
+"god"
+],
+"text": "thirst for god",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "hunger-for-god"
 },
 {
 "from": {
 "august": [
-"8:6"
+{
+"cites": "8:6",
+"reason": "merchants \"who desire to swallow up the needy\" (8:4), buying \"the poor for silver, and the needy for a pair of sandals\" (8:6)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:4-6"
+"ref": "8:4-6",
+"status": "proposed",
+"text": "`justice-and-oppression` — Amos 8:4-6 — \"that we may buy the poor for silver, and the needy for a pair of sandals, and sell the sweepings with the wheat?\" (8:6) — proposed weight 0.85 — the merchants oracle: predatory c…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -2282,11 +4296,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fell back into sin",
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"fall",
+"back",
+"sin"
+],
+"text": "fell back into sin",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -2294,10 +4326,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -2305,10 +4347,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -2316,10 +4367,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"run from god"
-]
+{
+"key_words": [
+"run",
+"god"
+],
+"text": "run from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -2327,11 +4387,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"lord of the sabbath"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"lord",
+"sabbath"
+],
+"text": "lord of the sabbath",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -2339,12 +4416,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -2352,11 +4454,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2364,10 +4484,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -2375,11 +4506,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"those who never heard",
-"what about those who never heard"
-]
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "those who never heard",
+"verses": []
+},
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "what about those who never heard",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "those-who-never-heard"
 },
 {
@@ -2387,10 +4534,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2471,6 +4628,7 @@
 },
 {
 "chapter": 9,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2478,10 +4636,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -2489,37 +4656,71 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:5-6"
+"ref": "9:5-6",
+"status": "proposed",
+"text": "`creation` — Amos 9:5-6 — \"It is he who builds his rooms in the heavens, and has founded his vault on the earth\" (9:6) — proposed weight 0.60 — third doxology (with 4:13 and 5:8, logged in their chapters). (Amos NOT in…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "creation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:11",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 44 (`davidic-covenant`) — new evidence: \"In that day I will raise up the tent of David who is fallen and close up its breaches... and I will build it as in the days of old\" (9:11) — the fal…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "davidic-covenant"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"9:1–4, 8, 10"
+{
+"cites": "9:1–4, 8, 10",
+"reason": "the altar vision with its fivefold \"though they...\" pursuit — \"Though they dig into Sheol, there my hand will take them\" — and the destruction of the sinful kingdom (9:1–4, 8, 10)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
 "from": {
 "august": [
-"9:1"
+{
+"cites": "9:1",
+"reason": "the fifth and last vision of the chapters 7–9 cycle: \"I saw the Lord standing beside the altar\" (9:1)"
+}
 ]
 },
+"strongest": "august",
 "theme": "dreams-and-visions"
 },
 {
@@ -2527,21 +4728,59 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+6,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:12",
+"status": "routed",
+"text": "- ROUTED: matches backlog row 40 (`gentile-inclusion`) — new evidence: \"that they may possess the remnant of Edom and all the nations who are called by my name\" (9:12) — this is the passage James quotes at the Jerusalem…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+5,
+6,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2549,10 +4788,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -2560,25 +4809,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"why do people die"
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
 "from": {
 "august": [
-"9:7, 12"
+{
+"cites": "9:7, 12",
+"reason": "God claims sovereign dealings with every people — \"Haven't I brought up Israel out of the land of Egypt, and the Philistines from Caphtor, and the Syrians from Kir?\" — and promises \"all the nations who are called by my…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+9,
+12
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "nations-and-peoples"
 },
 {
@@ -2586,29 +4868,54 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "9:8, 9:9, 9:12, 9:8-9",
+"status": "proposed",
+"text": "| \"I will destroy it from off the surface of the earth, except that I will not utterly destroy the house of Jacob\" | 9:8 | The preserved-through-judgment doctrine taught in full: sifting \"among all the nations as grain…"
 },
 {
-"kind": "anchor-routed",
-"ref": "9:8-9"
+"kind": "anchor",
+"ref": "9:8-9",
+"status": "proposed",
+"text": "`remnant` — Amos 9:8-9 — \"except that I will not utterly destroy the house of Jacob\" (9:8) — proposed weight 0.75 — the sieve that loses no kernel; joins the pack's corpus-blocked prophet riders (Mic 2:12; Zeph 3:12-13;…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remnant",
-"remnant of israel"
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"remnant",
+"israel"
+],
+"text": "remnant of israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "remnant"
 },
 {
 "from": {
 "august": [
-"9:11, 14–15"
+{
+"cites": "9:11, 14–15",
+"reason": "the promise \"I will raise up the tent of David who is fallen and close up its breaches, and I will raise up its ruins,\" with captivity reversed, cities rebuilt, and a people replanted \"on their land\" (9:11, 14–15)"
+}
 ]
 },
+"strongest": "august",
 "theme": "restoration"
 },
 {
@@ -2616,14 +4923,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "9:14, 9:15",
+"status": "proposed",
+"text": "| \"I will bring my people Israel back from captivity, and they will rebuild the ruined cities, and inhabit them\" | 9:14 | The pack's exact national register — return, rebuilding, replanting: \"I will plant them on their…"
 },
 {
-"kind": "anchor-routed",
-"ref": "9:14-15"
+"kind": "anchor",
+"ref": "9:14-15",
+"status": "proposed",
+"text": "`restoration-of-israel` — Amos 9:14-15 — \"I will bring my people Israel back from captivity, and they will rebuild the ruined cities, and inhabit them\" (9:14) — proposed weight 0.85 — a first-rank regathering promise; s…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -2631,10 +4943,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -2642,11 +4963,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no other name under heaven",
-"call on the name of the lord"
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": [
+6,
+12
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -2654,11 +4997,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2666,11 +5029,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+6,
+12
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 }
 ],
@@ -2690,5 +5072,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

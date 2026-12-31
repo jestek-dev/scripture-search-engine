@@ -3,6 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +11,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"law written on their hearts"
-]
+{
+"key_words": [
+"law",
+"written",
+"heart"
+],
+"text": "law written on their hearts",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "conscience"
 },
 {
@@ -21,10 +32,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of judgment"
-]
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -32,11 +52,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands",
-"wives"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+17,
+20
+]
+},
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -44,10 +83,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
@@ -55,10 +104,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -66,10 +125,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+2,
+4,
+14,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -77,10 +149,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the golden rule"
-]
+{
+"key_words": [
+"golden",
+"rule"
+],
+"text": "the golden rule",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-others"
 },
 {
@@ -88,12 +169,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -101,10 +207,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -112,10 +227,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -123,10 +248,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the seventh day"
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -134,10 +270,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"serving one another"
-]
+{
+"key_words": [
+"serv",
+"another"
+],
+"text": "serving one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -145,11 +290,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"those who never heard",
-"what about those who never heard"
-]
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "those who never heard",
+"verses": []
+},
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "what about those who never heard",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "those-who-never-heard"
 }
 ],
@@ -176,9 +337,12 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "2:5–6",
+"said": "the book’s cast is introduced as the deportation’s descendants: Mordecai is of a family “carried away from Jerusalem with the captives” in Nebuchadnezzar’s day, and the whole story runs downstream of that removal (2:5–6)",
+"see_also": [],
 "source": "august",
 "tag": "exile-and-captivity"
 }
@@ -189,10 +353,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"appointed feasts"
-]
+{
+"key_words": [
+"appoint",
+"feast"
+],
+"text": "appointed feasts",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -200,10 +373,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -211,10 +393,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
@@ -222,10 +414,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kindness"
+],
+"text": "kindness",
+"verses": [
+9,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -233,10 +436,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -244,12 +457,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"hear and obey"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"obey"
+],
+"text": "hear and obey",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -257,10 +493,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -268,10 +513,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -279,11 +534,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -291,18 +562,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the seventh day"
-]
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
 "from": {
 "august": [
-"2:5–6, 10, 20"
+{
+"cites": "2:5–6, 10, 20",
+"reason": "the living-as-foreigners register of the same facts: a deported family’s orphan rises in a foreign court with her people undisclosed at Mordecai’s instruction (2:5–6, 10, 20). (Until 2026-08-25 this line read “none — no…"
+}
 ]
 },
+"strongest": "august",
 "theme": "sojourners-and-strangers"
 },
 {
@@ -310,11 +594,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"serving with your gifts",
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"serv",
+"gift"
+],
+"text": "serving with your gifts",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "spiritual-gifts"
 }
 ],
@@ -347,9 +648,12 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "3:8, 12–14",
+"said": "the diaspora-at-risk register: the community the deportations created, described by the empire itself as “scattered abroad and dispersed among the peoples in all the provinces,” now marked for destruction where it lives…",
+"see_also": [],
 "source": "august",
 "tag": "exile-and-captivity"
 }
@@ -360,10 +664,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -371,10 +685,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -382,11 +705,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up",
-"ready to give up"
+{
+"key_words": [
+"ready",
+"give"
+],
+"text": "ready to give up",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -394,10 +735,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+6,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -405,21 +757,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep my commandments"
-]
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"3:4, 6, 8–13"
+{
+"cites": "3:4, 6, 8–13",
+"reason": "the row’s national-scale case: an empire-wide decree “to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day” against “a certain people scattered abroad and disp…"
+}
 ],
 "hand": [
 "Esther 3:6"
 ]
 },
+"strongest": "hand",
 "theme": "persecuted-for-gods-word"
 },
 {
@@ -427,10 +792,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -438,10 +812,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seek first the kingdom"
-]
+{
+"key_words": [
+"seek",
+"first",
+"kingdom"
+],
+"text": "seek first the kingdom",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "putting-god-first"
 },
 {
@@ -449,11 +833,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -461,11 +861,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ten commandments",
-"the ten commandments"
-]
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "ten commandments",
+"verses": []
+},
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "the ten commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-ten-commandments"
 },
 {
@@ -473,10 +889,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+2,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 }
 ],
@@ -533,6 +960,7 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -540,10 +968,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -551,32 +989,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "money"
+],
+"text": "money",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
 "from": {
 "august": [
-"4:11, 16"
+{
+"cites": "4:11, 16",
+"reason": "the book’s defining act of costly courage, resolved and spoken with no recorded divine word answering it: knowing the law that whoever comes to the inner court uncalled dies “except those to whom the king might hold out…"
+}
 ],
 "hand": [
 "Esther 4:16"
 ]
 },
+"strongest": "hand",
 "theme": "courage"
 },
 {
 "from": {
 "august": [
-"4:14"
+{
+"cites": "4:14",
+"reason": "the searched phrase itself: Mordecai asserts a deliverance certain with no deliverer named — “relief and deliverance will come to the Jews from another place” (4:14) — and the register is kept exactly as the text keeps…"
+}
 ],
 "hand": [
 "Esther 4:14"
 ]
 },
+"strongest": "hand",
 "theme": "deliverance"
 },
 {
@@ -584,16 +1040,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
 "from": {
 "august": [
-"4:3, 16"
+{
+"cites": "4:3, 16",
+"reason": "the decree’s arrival brings “great mourning… and fasting, and weeping, and wailing” across the provinces, and Esther commands the three-day fast of Susa, “night or day” (4:3, 16) — fasting named with no prayer named, th…"
+}
 ],
 "hand": [
 "Esther 4:15-16"
@@ -601,17 +1069,39 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:3"
+"ref": "4:3",
+"status": "proposed",
+"text": "`fasting` [engine] | Esther 4:3 | \"there was great mourning among the Jews, and fasting,"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+3,
+16
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+3,
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "fasting"
 },
 {
@@ -619,10 +1109,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grieving"
+{
+"key_words": [
+"griev"
+],
+"text": "grieving",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -630,10 +1130,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"show me the way to go"
-]
+{
+"key_words": [
+"show",
+"way"
+],
+"text": "show me the way to go",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -641,10 +1150,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -652,21 +1171,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"4:14"
+{
+"cites": "4:14",
+"reason": "argued from the chapter’s own words, since the book never names God: Mordecai is certain of a deliverance that depends on no visible power — “relief and deliverance will come to the Jews from another place” (4:14) — and…"
+}
 ],
 "hand": [
 "Esther 4:14"
 ]
 },
+"strongest": "hand",
 "theme": "providence"
 },
 {
@@ -674,10 +1206,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -685,10 +1227,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live according to the word"
-]
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 }
 ],
@@ -745,17 +1297,22 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"5:1–4"
+{
+"cites": "5:1–4",
+"reason": "the resolve carried into act: uncalled, Esther puts on her royal clothing and stands in the inner court until the king holds out the golden scepter, then spends his open-handed “What is your request? It shall be given y…"
+}
 ],
 "hand": [
 "Esther 5:1-2"
 ]
 },
+"strongest": "hand",
 "theme": "courage"
 },
 {
@@ -763,24 +1320,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"5:9"
+{
+"cites": "5:9",
+"reason": "the chapter’s second half is the concept’s anatomy narrated: Haman inventories riches, children, honors, and a royal invitation, and one man’s unbent knee poisons it all — “Yet all this avails me nothing, so long as I s…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:9-13"
+"ref": "5:9-13",
+"status": "proposed",
+"text": "`envy-and-jealousy` [engine] | Esther 5:9-13 | \"Yet all this avails me nothing, so long as"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "envy-and-jealousy"
 },
 {
@@ -788,10 +1360,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"friends"
+{
+"key_words": [
+"friend"
+],
+"text": "friends",
+"verses": [
+10,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "friendship"
 },
 {
@@ -799,10 +1382,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the king of glory"
+{
+"key_words": [
+"king",
+"glory"
+],
+"text": "the king of glory",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -810,10 +1404,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"being a good wife"
-]
+{
+"key_words": [
+"good",
+"wife"
+],
+"text": "being a good wife",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -821,10 +1424,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+3,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -832,11 +1446,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 }
 ],
@@ -875,6 +1505,7 @@
 },
 {
 "chapter": 6,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -882,10 +1513,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"friends"
+{
+"key_words": [
+"friend"
+],
+"text": "friends",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "friendship"
 },
 {
@@ -893,10 +1534,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
@@ -904,24 +1555,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
 "from": {
 "august": [
-"6:13"
+{
+"cites": "6:13",
+"reason": "the chapter turns on Haman deceived by his own self-estimate: asked about honoring another, he “said in his heart, ‘Who would the king delight to honor more than myself?’” (6:6), designs the honors accordingly, and must…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:6"
+"ref": "6:6",
+"status": "proposed",
+"text": "`self-deception` [engine] | Esther 6:6 | \"said in his heart, “Who would the king delight"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "self-deception"
 }
 ],
@@ -942,9 +1609,20 @@
 },
 {
 "chapter": 7,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "sowing-and-reaping",
+"ref": null,
+"said": "`sowing-and-reaping` row's design question, already logged — not re-proposed.)",
+"see_also": []
+}
+],
 "tags_with_no_theme": [
 {
 "ref": "7:9–10",
+"said": "the reversal the text leaves uncommented: Haman is hanged on “the gallows that he had prepared for Mordecai” (7:9–10) — the schemer’s own device returning on him, carried here as narrative pattern with no named divine j…",
+"see_also": [],
 "source": "august",
 "tag": "sowing-and-reaping"
 }
@@ -953,12 +1631,16 @@
 {
 "from": {
 "august": [
-"7:3–6"
+{
+"cites": "7:3–6",
+"reason": "the confrontation made with the adversary at the table: asked her petition, Esther answers, “let my life be given me at my petition, and my people at my request. For we are sold, I and my people, to be destroyed, to be…"
+}
 ],
 "hand": [
 "Esther 7:6"
 ]
 },
+"strongest": "hand",
 "theme": "courage"
 },
 {
@@ -966,10 +1648,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -977,10 +1669,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -988,10 +1690,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -999,10 +1711,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"people pleasing"
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 }
 ],
@@ -1029,6 +1752,7 @@
 },
 {
 "chapter": 8,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1036,18 +1760,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
 "from": {
 "august": [
-"8:8–14"
+{
+"cites": "8:8–14",
+"reason": "the way through an irreversible decree: the counter-decree grants the Jews of every city “to gather themselves together and to defend their lives,” carried out by couriers on swift royal horses (8:8–14) — deliverance ar…"
+}
 ]
 },
+"strongest": "august",
 "theme": "deliverance"
 },
 {
@@ -1055,10 +1792,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"ready to give up"
+{
+"key_words": [
+"ready",
+"give"
+],
+"text": "ready to give up",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1066,10 +1814,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1077,10 +1835,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
@@ -1088,10 +1856,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"honor the son"
-]
+{
+"key_words": [
+"honor",
+"son"
+],
+"text": "honor the son",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honor-the-son"
 },
 {
@@ -1099,10 +1876,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+16,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "joy-in-the-lord"
 },
 {
@@ -1110,11 +1898,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing",
-"fear of man"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1122,10 +1926,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"shout for joy"
-]
+{
+"key_words": [
+"shout",
+"joy"
+],
+"text": "shout for joy",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
@@ -1133,10 +1946,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -1144,11 +1967,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -1156,10 +1995,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"right in their own eyes"
+{
+"key_words": [
+"right",
+"eyes"
+],
+"text": "right in their own eyes",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 }
 ],
@@ -1167,9 +2017,12 @@
 },
 {
 "chapter": 9,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "9:24–25",
+"said": "the letters’ own summary of the story’s pattern: Haman’s “his wicked plan… should return on his own head” (9:24–25) — stated as the narrative’s shape, never as formula",
+"see_also": [],
 "source": "august",
 "tag": "sowing-and-reaping"
 }
@@ -1178,7 +2031,10 @@
 {
 "from": {
 "august": [
-"9:19–28, 31–32"
+{
+"cites": "9:19–28, 31–32",
+"reason": "Purim, the one biblical feast instituted outside the law of Moses: “a day of gladness and feasting, a holiday, and a day of sending presents of food to one another,” named “from the word ‘Pur’” — an observance the text…"
+}
 ],
 "hand": [
 "Esther 9:20-28"
@@ -1186,16 +2042,27 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:20-28"
+"ref": "9:20-28",
+"status": "proposed",
+"text": "- `appointed-feasts` — the pack's existing Esther 9:20-28 (w0.6) anchor already spans the"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"appointed feasts"
-]
+{
+"key_words": [
+"appoint",
+"feast"
+],
+"text": "appointed feasts",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "appointed-feasts"
 },
 {
@@ -1203,18 +2070,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"9:1, 16, 22"
+{
+"cites": "9:1, 16, 22",
+"reason": "the rescue realized, agent unnamed: “the opposite happened, that the Jews conquered those who hated them” (9:1), and the days are kept “as the days in which the Jews had rest from their enemies” (9:1, 16, 22)"
+}
 ]
 },
+"strongest": "august",
 "theme": "deliverance"
 },
 {
@@ -1222,10 +2102,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"want to give up"
-]
+{
+"key_words": [
+"want",
+"give"
+],
+"text": "want to give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1233,10 +2122,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+2,
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1244,10 +2144,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seventy times seven"
-]
+{
+"key_words": [
+"seventy",
+"time",
+"seven"
+],
+"text": "seventy times seven",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "forgiving-others"
 },
 {
@@ -1255,10 +2165,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"where two or three gather"
-]
+{
+"key_words": [
+"two",
+"three",
+"gather"
+],
+"text": "where two or three gather",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1266,10 +2186,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "sorrow"
+],
+"text": "sorrow",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -1277,10 +2207,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -1288,10 +2227,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"want to give up"
-]
+{
+"key_words": [
+"want",
+"give"
+],
+"text": "want to give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -1299,10 +2247,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"I know the plans I have for you"
+{
+"key_words": [
+"know",
+"plan"
+],
+"text": "I know the plans I have for you",
+"verses": [
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "hope-in-god"
 },
 {
@@ -1310,10 +2269,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -1321,10 +2290,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"number our days"
-]
+{
+"key_words": [
+"number",
+"days"
+],
+"text": "number our days",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -1332,11 +2310,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doers of the word",
-"keep my commandments"
-]
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+},
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1344,10 +2338,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1355,11 +2359,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing",
-"fear of man"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1367,10 +2387,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+27,
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -1378,19 +2409,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
 "from": {
 "august": [
-"9:26–28"
+{
+"cites": "9:26–28",
+"reason": "a feast, not a stone, as the memorial: the days bound on every generation so that they “should be remembered and kept throughout every generation” and their memory never perish (9:26–28). (Until 2026-08-25 this line rea…"
+}
 ]
 },
+"strongest": "august",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -1398,11 +2449,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+12,
+16,
+17,
+18
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -1410,10 +2481,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of rest"
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": [
+17,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -1421,10 +2504,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"man of sorrows"
-]
+{
+"key_words": [
+"man",
+"sorrow"
+],
+"text": "man of sorrows",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -1432,10 +2524,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "spiritual-gifts"
 },
 {
@@ -1443,11 +2545,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ten commandments",
-"the ten commandments"
-]
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "ten commandments",
+"verses": []
+},
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "the ten commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-ten-commandments"
 },
 {
@@ -1455,19 +2573,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+30
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
 "from": {
 "august": [
-"9:5, 15–16"
+{
+"cites": "9:5, 15–16",
+"reason": "decree-authorized avenging narrated without moral comment: seventy-five thousand killed “of those who hated them; but they didn’t lay their hand on the plunder” (9:5, 15–16) — reported exactly, neither endorsed nor cond…"
+}
 ]
 },
+"strongest": "august",
 "theme": "vengeance"
 },
 {
@@ -1475,10 +2614,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"greater is he who is in you"
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
@@ -1486,10 +2635,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live according to the word"
-]
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 }
 ],
@@ -1510,20 +2669,27 @@
 },
 {
 "chapter": 10,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"10:2–3"
+{
+"cites": "10:2–3",
+"reason": "influence held and spent for a people’s good, the epilogue’s whole note: Mordecai next to the king, great among the Jews, “accepted by the multitude of his brothers, seeking the good of his people and speaking peace to…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "10:3"
+"ref": "10:3",
+"status": "proposed",
+"text": "`leadership` [engine] | Esther 10:3 | \"seeking the good of his people and speaking peace"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "leadership"
 },
 {
@@ -1531,10 +2697,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 }
 ],
@@ -1554,5 +2730,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

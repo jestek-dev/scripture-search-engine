@@ -3,6 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,24 +11,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"1:3–9"
+{
+"cites": "1:3–9",
+"reason": "the manual's first offering carries the system's purpose: hand laid on the head, blood and fire at the altar, \"and it shall be accepted for him to make atonement for him\" (1:3–9)"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood makes atonement"
-]
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -35,10 +62,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -46,18 +83,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
 "from": {
 "august": [
-"1:9, 13, 17"
+{
+"cites": "1:9, 13, 17",
+"reason": "the chapter opens Israel's manual for approaching God: the offering brought \"that he may be accepted before the LORD\" (1:3–4), rising as \"a pleasant aroma to the LORD\" (1:9, 13, 17). (Only one honest tag from the 2026-0…"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 }
 ],
@@ -84,6 +134,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -91,10 +142,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -102,10 +163,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all things were made through him"
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -113,10 +185,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -124,10 +209,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+3,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -135,24 +231,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords anointed"
-]
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
 "from": {
 "august": [
-"2:14–16"
+{
+"cites": "2:14–16",
+"reason": "the firstfruits side of the concept: \"As an offering of first fruits you shall offer them to the LORD\" (2:12), with its own rite for \"a meal offering of first fruits\" of fresh parched grain (2:14–16). (Only one honest t…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:12-16"
+"ref": "2:12-16",
+"status": "proposed",
+"text": "`tithing` | Leviticus 2:12–16 | \"If you offer a meal offering of first fruits to the LORD\" (2:14) | low"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "tithing"
 }
 ],
@@ -167,6 +278,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -174,10 +286,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+5,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -185,10 +310,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+1,
+3,
+6,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -196,10 +334,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blood on your hands"
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": [
+2,
+8,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -220,6 +371,7 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -227,10 +379,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -238,10 +399,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -249,31 +419,65 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"4:20, 26, 31, 35"
+{
+"cites": "4:20, 26, 31, 35",
+"reason": "the sin offering's refrain: \"the priest shall make atonement for them, and they shall be forgiven\" (4:20, 26, 31, 35)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:27-31"
+"ref": "4:27-31",
+"status": "proposed",
+"text": "`forgiveness-of-sins` | Leviticus 4:27–31 | \"the priest shall make atonement for him, and he will be forgiven\" (4:31) | moderate — an OT mediated-forgiveness anchor for a pack whose anchors are all Psalms/prophets/NT."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"guilt",
+{
+"key_words": [
+"guilt"
+],
+"text": "guilt",
+"verses": [
+3
+]
+},
+{
+"key_words": [
 "guilty"
+],
+"text": "guilty",
+"verses": [
+13,
+22,
+27
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -281,10 +485,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -292,11 +509,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -304,11 +537,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+10,
+26,
+31,
+35
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -316,41 +569,115 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+7,
+12,
+18,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
 "from": {
 "august": [
-"4:3–35"
+{
+"cites": "4:3–35",
+"reason": "the sin offering itself, graded by who sinned — bull, goat, or lamb, hand on the head, blood applied, fat burned — the appointed ritual remedy behind the refrain (4:3–35)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sin offering",
-"guilt offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+3,
+8,
+14,
+20
 ]
+},
+{
+"key_words": [
+"guilt",
+"offer"
+],
+"text": "guilt offering",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
 "from": {
 "august": [
-"4:3, 13, 22, 27"
+{
+"cites": "4:3, 13, 22, 27",
+"reason": "the chapter takes even unwitting sin seriously as guilt: \"If anyone sins unintentionally... and does any one of them\" (4:2), through priest, congregation, ruler, and commoner (4:3, 13, 22, 27)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+3,
+8,
+14,
+20
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+3,
+8,
+14,
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -358,11 +685,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lamb of god",
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+20,
+26,
+31,
+35
 ]
+},
+{
+"key_words": [
+"lamb",
+"god"
+],
+"text": "the lamb of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -370,10 +717,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -381,10 +739,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -423,10 +790,26 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "5:5",
+"said": "confession commanded as the remedy's first step: \"he shall confess that in which he has sinned,\" then bring his offering (5:5)",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
+"tag": "confession-of-sin"
+},
+{
+"ref": "5:5",
+"said": "— the id exists in neither the engine vocabulary (concept-index.md @ e762d1c) nor the 50-row corpus-blocked roster, so it is outside the sweep's legal exact-id universe; the substance is not a vocabulary gap — `forgiven…",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
+"source": "sweep-drop-proposed",
 "tag": "confession-of-sin"
 }
 ],
@@ -436,10 +819,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -447,10 +839,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -458,10 +861,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:2-3"
+"ref": "5:2-3",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 5:2–3 | \"if anyone touches any unclean thing, whether it is the carcass of an unclean animal\" (5:2) | low"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -469,25 +875,69 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+},
+{
+"basis": "lexicon",
+"source": "sweep-drop-proposed",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"5:5–6, 10, 13, 16, 18"
+{
+"cites": "5:5–6, 10, 13, 16, 18",
+"reason": "confession joined to atonement, \"and he shall be forgiven\" through every grade of offering (5:5–6, 10, 13, 16, 18)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"guilty",
-"confess your sins"
+{
+"key_words": [
+"guilty"
+],
+"text": "guilty",
+"verses": [
+2,
+3,
+4,
+5
 ]
+},
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -495,10 +945,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+6,
+7,
+12,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -506,10 +969,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+15,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -517,25 +991,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"5:4"
+{
+"cites": "5:4",
+"reason": "the rash oath counted as sin needing confession and offering: one who \"swears rashly with his lips to do evil or to do good\" (5:4)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"oath",
-"swearing an oath"
+{
+"key_words": [
+"oath"
+],
+"text": "oath",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"swear",
+"oath"
+],
+"text": "swearing an oath",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "oaths-and-vows"
 },
 {
@@ -543,11 +1050,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -555,52 +1078,146 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be still and know"
+{
+"key_words": [
+"still",
+"know"
+],
+"text": "be still and know",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "refuge-in-trouble"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+},
+{
+"basis": "lexicon",
+"source": "sweep-drop-proposed",
+"tag": "confession-of-sin"
+}
+]
+},
+"strongest": "alias",
+"theme": "repentance"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+9,
+13
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
 "from": {
 "august": [
-"5:16"
+{
+"cites": "5:16",
+"reason": "the trespass offering's repair clause: restitution of the loss in the holy thing with a fifth part added (5:16)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restitution",
-"make restitution"
+{
+"key_words": [
+"restitution"
+],
+"text": "restitution",
+"verses": [
+16
+]
+},
+{
+"key_words": [
+"make",
+"restitution"
+],
+"text": "make restitution",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "restitution"
 },
 {
 "from": {
 "august": [
-"5:5–13"
+{
+"cites": "5:5–13",
+"reason": "the sin offering bent to the offerer's means — lamb, birds, or flour — with the same atonement and forgiveness at the end (5:5–13)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+6,
+7,
+8,
+9
 ]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -608,26 +1225,71 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"witnessing",
-"be my witnesses"
+{
+"key_words": [
+"witness"
+],
+"text": "witnessing",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"witness"
+],
+"text": "be my witnesses",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
 "from": {
 "august": [
-"5:1, 4, 17"
+{
+"cites": "5:1, 4, 17",
+"reason": "sin counted where we might excuse it — silence under oath, rash vows, wrongs done unknowingly: \"though he didn't know it, he is still guilty, and shall bear his iniquity\" (5:1, 4, 17)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+6,
+7,
+8,
+9
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+6,
+7,
+8,
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -635,10 +1297,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+6,
+10,
+13,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 }
 ],
@@ -665,6 +1340,7 @@
 },
 {
 "chapter": 6,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -672,10 +1348,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -683,10 +1368,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -694,25 +1388,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"6:7"
+{
+"cites": "6:7",
+"reason": "restitution and sacrifice end in the promise \"he will be forgiven concerning whatever he does to become guilty\" (6:7)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean",
+{
+"key_words": [
 "guilty"
+],
+"text": "guilty",
+"verses": [
+4,
+5,
+7
 ]
+},
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -720,10 +1447,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -731,10 +1468,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+6,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -742,30 +1492,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+16,
+17,
+18,
+25
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"6:4–5"
+{
+"cites": "6:4–5",
+"reason": "wrong gain named in full — false dealing, robbery, lying about what was found, swearing to a lie (6:2–3) — and undone in full: \"he shall restore it in full, and shall add a fifth part more to it\" (6:4–5)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:2-5"
+"ref": "6:2-5",
+"status": "proposed",
+"text": "`honesty` | Leviticus 6:2–5 | \"deals falsely with his neighbor in a matter of deposit, or of bargain, or of robbery\" (6:2) | moderate — the pack's anchors are all NT; this is the OT lying-and-repair statute."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "honesty"
 },
 {
@@ -773,18 +1551,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"6:8–30"
+{
+"cites": "6:8–30",
+"reason": "at 6:8 the priests receive their own working law: the never-dying altar fire to tend, their portions of the meal offering, the anointed priest's daily offering, and the careful handling of the most holy things (6:8–30)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
@@ -792,21 +1584,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"6:1–7"
+{
+"cites": "6:1–7",
+"reason": "the neighbor put first in the remedy: \"he shall restore it in full, and shall add a fifth part more to it\" on the day guilt is admitted, before the ram is offered (6:1–7)"
+}
 ],
 "hand": [
 "Leviticus 6:4-5"
 ]
 },
+"strongest": "hand",
 "theme": "restitution"
 },
 {
@@ -814,26 +1619,71 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
 "from": {
 "august": [
-"6:6–7"
+{
+"cites": "6:6–7",
+"reason": "the ram of the trespass offering completes the repair — restitution first, then atonement, \"and he will be forgiven\" (6:6–7)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+17,
+25,
+26,
+30
 ]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": [
+30
+]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -841,11 +1691,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+17,
+25,
+26,
+30
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+17,
+25,
+26,
+30
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -853,10 +1727,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+7,
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -864,11 +1749,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"touch not the lords anointed",
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+20,
+22
 ]
+},
+{
+"key_words": [
+"touch",
+"lord",
+"anoint"
+],
+"text": "touch not the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 }
 ],
@@ -907,6 +1812,7 @@
 },
 {
 "chapter": 7,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -914,10 +1820,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+16,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -925,10 +1842,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -936,17 +1862,38 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "7:19-21"
+"ref": "7:19-21",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 7:19–21 | \"The meat that touches any unclean thing shall not be eaten\" (7:19) | low — considered as a chapter tag and judged below the substantial-presence bar (the clean/unclean rules si…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean",
-"clean and unclean animals"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"clean",
+"unclean",
+"animal"
+],
+"text": "clean and unclean animals",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -954,10 +1901,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -965,10 +1921,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+35,
+36,
+38
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -976,10 +1945,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+5,
+11,
+14,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -987,11 +1969,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men",
-"bearing with one another"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+},
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -999,10 +1997,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+1,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -1010,10 +2019,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "vow"
+],
+"text": "vow",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "oaths-and-vows"
 },
 {
@@ -1021,19 +2040,45 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace i leave with you",
+{
+"key_words": [
+"peace",
+"leave"
+],
+"text": "peace i leave with you",
+"verses": [
+15
+]
+},
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+11,
+13,
+14,
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"7:6–10, 28–36"
+{
+"cites": "7:6–10, 28–36",
+"reason": "the priests' portions fixed forever: the officiating priest's share of the offerings, and the waved breast and heaved right thigh \"given... to Aaron the priest and to his sons as their portion forever\" (7:6–10, 28–36)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
@@ -1041,12 +2086,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+7,
+37
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -1054,31 +2126,68 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+7,
+37
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+7,
+37
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
 "from": {
 "august": [
-"7:12–13, 15"
+{
+"cites": "7:12–13, 15",
+"reason": "the thank offering has its own law: peace offerings brought \"for a thanksgiving,\" with their cakes and same-day feast (7:12–13, 15). (Only one honest tag from the 2026-08-23 vocabulary; the one below was added 2026-08-2…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "7:12-15"
+"ref": "7:12-15",
+"status": "proposed",
+"text": "`thanksgiving` | Leviticus 7:12–15 | \"the sacrifice of his peace offerings for thanksgiving shall be eaten on the day of his offering\" (7:15) | moderate — Scripture's thank-offering law; the pack has no OT-rite anchor."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thanksgiving"
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+12,
+13,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "thanksgiving"
 },
 {
@@ -1086,10 +2195,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -1097,11 +2216,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"touch not the lords anointed",
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+36
 ]
+},
+{
+"key_words": [
+"touch",
+"lord",
+"anoint"
+],
+"text": "touch not the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -1109,10 +2247,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -1151,6 +2298,7 @@
 },
 {
 "chapter": 8,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1158,10 +2306,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -1169,10 +2327,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -1180,11 +2347,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+35
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -1192,10 +2378,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+4,
+5,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1203,48 +2402,100 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
 "from": {
 "august": [
-"8:33"
+{
+"cites": "8:33",
+"reason": "persons set apart to God: Aaron anointed \"to sanctify him\" (8:12), he and his sons and their garments sanctified with oil and blood (8:30) through seven days of consecration (8:33)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
-"sanctified",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"sanctifi"
+],
+"text": "sanctified",
+"verses": [
+10,
+15,
+30
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+11,
+12
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"8:36"
+{
+"cites": "8:36",
+"reason": "the ordination is carried out to the letter, \"as the LORD commanded Moses\" again and again (8:4, 9, 13, 17, 21, 29), closing with \"Aaron and his sons did all the things which the LORD commanded by Moses\" (8:36)"
+}
 ]
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"8:1–36"
+{
+"cites": "8:1–36",
+"reason": "ordination enacted before the whole congregation: washing, vestments, anointing, the three ordination offerings with blood on ear, thumb, and toe, and seven days kept at the Tent door (8:1–36)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:1-36"
+"ref": "8:1-36",
+"status": "proposed",
+"text": "`priesthood` | Leviticus 8:1–36 | \"He poured some of the anointing oil on Aaron’s head, and anointed him, to sanctify him\" (8:12) | moderate — the OT priesthood's institution narrative; the pack's only OT anchors are Ex…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "priesthood"
 },
 {
@@ -1252,12 +2503,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+2,
+14
 ]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -1265,11 +2545,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+2,
+14
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+2,
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -1277,10 +2577,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+15,
+34
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -1288,10 +2599,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords anointed"
-]
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -1299,10 +2619,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blood on your hands"
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": [
+23,
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -1323,20 +2655,27 @@
 },
 {
 "chapter": 9,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"9:22–23"
+{
+"cites": "9:22–23",
+"reason": "the first priestly blessing in action: \"Aaron lifted up his hands toward the people, and blessed them,\" then Moses and Aaron bless them again from the Tent (9:22–23)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:22"
+"ref": "9:22",
+"status": "proposed",
+"text": "`benediction` | Leviticus 9:22 | \"Aaron lifted up his hands toward the people, and blessed them\" (9:22) | low — the priestly blessing's first enactment beside the pack's Numbers 6:24–26 source text."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "benediction"
 },
 {
@@ -1344,10 +2683,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blessed to be a blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+22,
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -1355,10 +2705,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -1366,10 +2725,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -1377,10 +2745,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord delivered me"
-]
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -1388,20 +2765,36 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "9:23, 9:6, 9:24",
+"status": "proposed",
+"text": "— WEB quote: \"the LORD’s glory appeared to all the people\" (9:23; announced at 9:6, \"the LORD’s glory shall appear to you\"; \"Fire came out from before the LORD,\" 9:24) — the chapter's climax is the manifest glory of the…"
 },
 {
 "kind": "anchor",
-"ref": "9:23-24"
+"ref": "9:23-24",
+"status": "proposed",
+"text": "`glory-of-god` | Leviticus 9:23–24 | \"the LORD’s glory appeared to all the people\" (9:23) | moderate — a narrative appearing-glory anchor alongside the pack's Exodus 33:18–23 and Ezekiel 43:1–5."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": [
+6,
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "glory-of-god"
 },
 {
@@ -1409,10 +2802,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+4,
+5,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1420,26 +2826,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+4,
+18,
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"9:6, 23–24"
+{
+"cites": "9:6, 23–24",
+"reason": "\"today the LORD appears to you\" (9:4) is fulfilled before the whole camp: \"the LORD's glory appeared to all the people\" and fire came out from before the LORD (9:6, 23–24)"
+}
 ]
 },
+"strongest": "august",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"9:8–22"
+{
+"cites": "9:8–22",
+"reason": "the consecrated priesthood's first ministry: Aaron offers for himself and then for the people, doing everything according to the ordinance, and blesses in the office he now holds (9:8–22)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
@@ -1447,27 +2873,75 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
 "from": {
 "august": [
-"9:7–24"
+{
+"cites": "9:7–24",
+"reason": "sin, burnt, meal, and peace offerings for priest and people — atonement made in God's appointed way, answered by his glory and fire (9:7–24)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+2,
+3,
+7,
+8
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -1475,11 +2949,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+2,
+3,
+7,
+8
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+2,
+3,
+7,
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -1487,10 +2985,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -1498,18 +3006,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
 "from": {
 "august": [
-"9:8–22, 24"
+{
+"cites": "9:8–22, 24",
+"reason": "the first full service at the altar, ending with the people who \"shouted, and fell on their faces\" (9:8–22, 24)"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 }
 ],
@@ -1517,6 +3038,15 @@
 },
 {
 "chapter": 10,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "unauthorized-worship",
+"ref": "10:1-2",
+"said": "`unauthorized-worship` | the strange-fire register — approaching God on self-chosen terms — is a real query family (\"strange fire in the bible meaning\", \"why did God kill Nadab and Abihu\") with no honest home in the cur…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1524,16 +3054,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
 "from": {
 "august": [
-"10:10"
+{
+"cites": "10:10",
+"reason": "the system's charter given to the priests: \"make a distinction between the holy and the common, and between the unclean and the clean\" (10:10)"
+}
 ],
 "hand": [
 "Leviticus 10:10"
@@ -1541,10 +3084,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "clean-and-unclean"
 },
 {
@@ -1552,18 +3106,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"10:6"
+{
+"cites": "10:6",
+"reason": "\"Fire came out from before the LORD, and devoured them, and they died before the LORD\" (10:2), a judgment the whole house of Israel is left to bewail (10:6)"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -1571,10 +3138,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1582,10 +3158,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "10:8-11"
+"ref": "10:8-11",
+"status": "proposed",
+"text": "`drunkenness` | Leviticus 10:8–11 | \"You and your sons are not to drink wine or strong drink whenever you go into the Tent of Meeting, or you will die\" (10:9) | low — a ministry-sobriety statute, adjacent to but not ide…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "drunkenness"
 },
 {
@@ -1593,18 +3172,32 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
 "from": {
 "august": [
-"10:19–20"
+{
+"cites": "10:19–20",
+"reason": "a father's loss inside the judgment: \"Aaron held his peace\" (10:3), mourning forbidden to the anointed (10:6–7), and his grief-worn answer about the sin offering, which Moses accepts (10:19–20)"
+}
 ]
 },
+"strongest": "august",
 "theme": "grief-and-loss"
 },
 {
@@ -1612,24 +3205,53 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"10:10"
+{
+"cites": "10:10",
+"reason": "the event's own interpretation: \"I will show myself holy to those who come near me, and before all the people I will be glorified\" (10:3), and the priests' standing charge to \"make a distinction between the holy and the…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+3,
+10,
+12,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -1637,10 +3259,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do people die"
-]
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -1648,12 +3279,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1661,10 +3317,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+3,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1672,18 +3339,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "august": [
-"10:8–11"
+{
+"cites": "10:8–11",
+"reason": "the LORD's direct charge to Aaron's house: no wine or strong drink entering the Tent, distinguishing holy from common, and teaching Israel all the statutes (10:8–11)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
@@ -1691,11 +3371,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -1703,11 +3399,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+16,
+17,
+19
 ]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -1715,10 +3432,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"what happens when we die"
-]
+{
+"key_words": [
+"happen",
+"die"
+],
+"text": "what happens when we die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -1726,11 +3452,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+16,
+17,
+19
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+16,
+17,
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -1738,10 +3486,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -1749,10 +3507,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1760,10 +3529,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 }
 ],
@@ -1820,6 +3600,7 @@
 },
 {
 "chapter": 11,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1827,16 +3608,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"11:1–47"
+{
+"cites": "11:1–47",
+"reason": "the category system's food laws: clean and unclean animals marked out for Israel's table, carcass-uncleanness until evening, a law \"to make a distinction between the unclean and the clean\" (11:1–47)"
+}
 ],
 "hand": [
 "Leviticus 11:1-47"
@@ -1844,11 +3637,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean",
-"clean and unclean animals"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+32,
+36,
+47
 ]
+},
+{
+"key_words": [
+"clean",
+"unclean",
+"animal"
+],
+"text": "clean and unclean animals",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "clean-and-unclean"
 },
 {
@@ -1856,10 +3670,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"washed clean"
-]
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -1867,25 +3690,59 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+44,
+45
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"11:44–45"
+{
+"cites": "11:44–45",
+"reason": "the chapter's stated purpose: \"Sanctify yourselves therefore, and be holy; for I am holy,\" grounded in the God \"who brought you up out of the land of Egypt\" (11:44–45). (Only one honest tag from the 2026-08-23 vocabular…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+44,
+45
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+44
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -1893,10 +3750,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+14,
+15,
+16,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -1904,10 +3774,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"living water"
+{
+"key_words": [
+"living",
+"water"
+],
+"text": "living water",
+"verses": [
+10,
+46
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -1915,10 +3797,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -1926,10 +3818,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"washing feet"
-]
+{
+"key_words": [
+"wash",
+"feet"
+],
+"text": "washing feet",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -1937,10 +3838,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -1948,10 +3859,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -1972,26 +3892,41 @@
 },
 {
 "chapter": 12,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"12:1–8"
+{
+"cites": "12:1–8",
+"reason": "the category system's childbirth register: set seasons of uncleanness and \"the blood of purification,\" kept away from sanctuary and holy things until the days are completed (12:1–8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "12:1-8"
+"ref": "12:1-8",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 12:1–8 | \"If a woman conceives, and bears a male child, then she shall be unclean seven days\" (12:2) | low — the childbirth register is absent from the pack's anchors."
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"clean and unclean"
-]
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -1999,10 +3934,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2010,10 +3954,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2021,26 +3976,68 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"12:6–8"
+{
+"cites": "12:6–8",
+"reason": "the season closed by offering: the priest offers the burnt and sin offerings to \"make atonement for her; then she shall be cleansed,\" scaled down for the poor mother (12:6–8). (This chapter was honest-and-empty against…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+6,
+8
 ]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -2048,11 +4045,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+6,
+8
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+6,
+8
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2060,10 +4077,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 }
 ],
@@ -2071,26 +4099,43 @@
 },
 {
 "chapter": 13,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"13:1–59"
+{
+"cites": "13:1–59",
+"reason": "the diagnostic heart of the system: the priest examines rather than assumes, \"to pronounce it clean, or to pronounce it unclean,\" and the confirmed leper dwells outside the camp (13:1–59). (This chapter was honest-and-e…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:45-46"
+"ref": "13:45-46",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 13:45–46 | \"He shall cover his upper lip, and shall cry, 'Unclean! Unclean!' ... He shall dwell alone. His dwelling shall be outside of the camp.\" (13:45–46) | medium — the leper-exclusio…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+59
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -2098,10 +4143,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -2109,10 +4163,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2120,10 +4183,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean"
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": [
+6,
+34,
+58
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -2131,10 +4207,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2142,11 +4228,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"heal me Lord",
-"healing"
+{
+"key_words": [
+"heal"
+],
+"text": "healing",
+"verses": [
+18,
+37
 ]
+},
+{
+"key_words": [
+"heal",
+"lord"
+],
+"text": "heal me Lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer-for-healing"
 },
 {
@@ -2154,10 +4258,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the seventh day"
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+5,
+6,
+27,
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -2165,10 +4283,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"washing feet"
-]
+{
+"key_words": [
+"wash",
+"feet"
+],
+"text": "washing feet",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 }
 ],
@@ -2189,6 +4316,7 @@
 },
 {
 "chapter": 14,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2196,30 +4324,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
 "from": {
 "august": [
-"14:1–57"
+{
+"cites": "14:1–57",
+"reason": "the system's homecoming law: \"This shall be the law of the leper in the day of his cleansing\" — the two-bird rite, washing, re-entry, and even the mildewed house pronounced clean or torn down (14:1–57)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "14:1-9"
+"ref": "14:1-9",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 14:1–9 | \"This shall be the law of the leper in the day of his cleansing\" (14:2) | low — the restoration/readmission side of the leprosy laws, absent from the pack's anchors."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+57
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -2227,10 +4380,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -2238,10 +4400,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2249,10 +4422,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean"
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": [
+8,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -2260,10 +4445,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+11,
+12,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2271,10 +4469,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -2282,10 +4490,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -2293,10 +4511,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"living water"
+{
+"key_words": [
+"living",
+"water"
+],
+"text": "living water",
+"verses": [
+6,
+51,
+52
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -2304,11 +4535,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"heal me Lord",
-"healing"
+{
+"key_words": [
+"heal"
+],
+"text": "healing",
+"verses": [
+3,
+48
 ]
+},
+{
+"key_words": [
+"heal",
+"lord"
+],
+"text": "heal me Lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer-for-healing"
 },
 {
@@ -2316,11 +4565,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+17,
+18,
+29
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -2328,27 +4596,78 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the seventh day",
-"day of rest"
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+9,
+39
 ]
+},
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
 "from": {
 "august": [
-"14:10–20, 53"
+{
+"cites": "14:10–20, 53",
+"reason": "cleansing completed by the eighth-day offerings, blood and oil on ear, thumb, and toe: \"The priest shall make atonement for him, and he shall be clean\" (14:10–20, 53). (This chapter was honest-and-empty against the 2026…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+13,
+19,
+22,
+31
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -2356,11 +4675,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+13,
+19,
+22,
+31
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+13,
+19,
+22,
+31
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2368,10 +4711,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"living sacrifice"
-]
+{
+"key_words": [
+"living",
+"sacrifice"
+],
+"text": "living sacrifice",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -2379,10 +4731,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+18,
+19,
+20,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -2390,10 +4755,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2401,10 +4775,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blood on your hands"
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": [
+14,
+17,
+25,
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -2419,6 +4807,7 @@
 },
 {
 "chapter": 15,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2426,30 +4815,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
 "from": {
 "august": [
-"15:1–33"
+{
+"cites": "15:1–33",
+"reason": "the bodily-discharge register of the system, uncleanness spread by contact and answered by washing and evening, with its stated purpose: \"Thus you shall separate the children of Israel from their uncleanness,\" lest they…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "15:31"
+"ref": "15:31",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 15:31 | \"Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness when they defile my tabernacle that is among them\" (15:31) | low…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -2457,10 +4871,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2468,10 +4893,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean"
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": [
+8,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -2479,10 +4916,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+14,
+15,
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2490,12 +4940,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+15,
+30
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -2503,10 +4980,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a time for everything"
-]
+{
+"key_words": [
+"time",
+"everyth"
+],
+"text": "a time for everything",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seasons-of-life"
 },
 {
@@ -2514,11 +5000,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+15,
+30
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+15,
+30
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2526,10 +5032,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+15,
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -2537,10 +5054,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 }
 ],
@@ -2548,9 +5074,15 @@
 },
 {
 "chapter": 16,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "16:21",
+"said": "confession enacted nationally: both hands on the scapegoat's head as Aaron confesses \"all the iniquities of the children of Israel\" over it (16:21)",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
 "tag": "confession-of-sin"
 }
@@ -2561,10 +5093,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -2572,10 +5113,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -2583,39 +5134,84 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"16:29–31"
+{
+"cites": "16:29–31",
+"reason": "the day's commanded self-denial: \"afflict your souls,\" rest and self-denial from evening to evening — traditionally understood as fasting, as the text's own gloss here notes (16:29–31)"
+}
 ]
 },
+"strongest": "august",
 "theme": "fasting"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"16:21–22, 34"
+{
+"cites": "16:21–22, 34",
+"reason": "the day's own promise: \"on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before the LORD\" (16:30), the goat carrying the confessed iniquities away (16:21–22, 34)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "16:29-34"
+"ref": "16:29-34",
+"status": "proposed",
+"text": "`forgiveness-of-sins` | Leviticus 16:29–34 | \"for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before the LORD\" (16:30) | medium — the OT's yearly cleansing-from-all…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean",
-"confess your sins"
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -2623,10 +5219,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2634,10 +5243,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+2,
+4,
+16,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -2645,10 +5267,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the soul who sins shall die"
-]
+{
+"key_words": [
+"soul",
+"sins",
+"die"
+],
+"text": "the soul who sins shall die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "individual-responsibility"
 },
 {
@@ -2656,10 +5288,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -2667,10 +5309,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "mercy"
+],
+"text": "mercy",
+"verses": [
+2,
+13,
+14,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -2678,40 +5333,70 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do people die"
-]
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
 "from": {
 "august": [
-"16:2, 12–13"
+{
+"cites": "16:2, 12–13",
+"reason": "the whole ritual is governed by God's presence over the mercy seat: \"I will appear in the cloud on the mercy seat,\" and only so may Aaron enter and live (16:2, 12–13)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "16:2"
+"ref": "16:2",
+"status": "proposed",
+"text": "`presence-of-god` | Leviticus 16:2 | \"for I will appear in the cloud on the mercy seat\" (16:2) | low — a presence-on-God's-terms anchor; the pack has no Torah anchor."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"16:2–4, 32–33"
+{
+"cites": "16:2–4, 32–33",
+"reason": "approach on God's terms only: not \"at just any time,\" but the anointed priest alone, bathed and in plain linen, entering within the veil to make the yearly atonement (16:2–4, 32–33)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"16:21, 29–31"
+{
+"cites": "16:21, 29–31",
+"reason": "the people's required posture: \"you shall afflict your souls,\" while Aaron confesses over the goat \"all the iniquities of the children of Israel\" (16:21, 29–31)"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -2719,11 +5404,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"rest for your souls",
+{
+"key_words": [
+"rest",
+"soul"
+],
+"text": "rest for your souls",
+"verses": [
+31
+]
+},
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -2731,18 +5435,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+31
+]
+},
+{
+"key_words": [
 "sabbath",
-"sabbath rest",
-"the seventh day"
+"rest"
+],
+"text": "sabbath rest",
+"verses": [
+31
+]
+},
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
 "from": {
 "august": [
-"16:1–34"
+{
+"cites": "16:1–34",
+"reason": "the concept's central OT chapter: the bull, the slain goat's blood on the mercy seat, and the sent-away goat, \"an everlasting statute\" of atonement \"once in the year because of all their sins\" (16:1–34)"
+}
 ],
 "hand": [
 "Leviticus 16:20-22",
@@ -2750,19 +5485,55 @@
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "16:8-10"
+"kind": "anchor",
+"ref": "16:8-10",
+"status": "proposed",
+"text": "(Engine-side scapegoat/Day-of-Atonement anchor material — 16:8–10, 20–22, 30, 34 — matches corpus-blocked roster row 1 `sacrifice-and-atonement`, which names Lev 16: ROUTED there, not proposed fresh.)"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": [
+30
+]
+},
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+3,
+5,
+6,
+9
+]
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": [
+18,
+27
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "hand",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -2770,10 +5541,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -2781,10 +5562,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a time to be born and a time to die"
-]
+{
+"key_words": [
+"time",
+"born",
+"die"
+],
+"text": "a time to be born and a time to die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seasons-of-life"
 },
 {
@@ -2792,10 +5583,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -2803,11 +5604,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+3,
+5,
+6,
+9
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+3,
+5,
+6,
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2815,10 +5640,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"body and soul"
-]
+{
+"key_words": [
+"body",
+"soul"
+],
+"text": "body and soul",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-breath-of-life"
 },
 {
@@ -2826,10 +5660,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+6,
+10,
+11,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -2837,10 +5684,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2848,10 +5704,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lords anointed"
-]
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -2859,10 +5724,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -2870,10 +5744,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2936,6 +5820,7 @@
 },
 {
 "chapter": 17,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2943,11 +5828,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean",
-"clean and unclean animals"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"clean",
+"unclean",
+"animal"
+],
+"text": "clean and unclean animals",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "clean-and-unclean"
 },
 {
@@ -2955,10 +5861,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"washed clean"
+{
+"key_words": [
+"wash",
+"clean"
+],
+"text": "washed clean",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -2966,10 +5883,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2977,11 +5907,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no reason to live",
-"take my life"
-]
+{
+"key_words": [
+"reason",
+"live"
+],
+"text": "no reason to live",
+"verses": []
+},
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -2989,10 +5935,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+10,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -3000,10 +5957,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"water of life"
-]
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -3011,27 +5977,60 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"17:11"
+{
+"cites": "17:11",
+"reason": "the system's own rationale verse: \"For the life of the flesh is in the blood... it is the blood that makes atonement by reason of the life\" (17:11)"
+}
 ],
 "hand": [
 "Leviticus 17:11"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:11",
+"status": "routed",
+"text": "- None. (17:11 — the \"life is in the blood\" anchor — is roster row 1's own named territory: ROUTED, not proposed fresh.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blood makes atonement"
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -3039,10 +6038,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -3050,10 +6059,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -3061,18 +6080,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"17:5–7"
+{
+"cites": "17:5–7",
+"reason": "sacrifice is redirected to the one appointed place and the one true God: \"bring them to the LORD, to the door of the Tent of Meeting,\" and \"no more sacrifice their sacrifices to the goat idols\" (17:5–7). (Only one hones…"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 }
 ],
@@ -3093,6 +6125,15 @@
 },
 {
 "chapter": 18,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "child-sacrifice-and-molech",
+"ref": "18:9-14, 18:21",
+"said": "`child-sacrifice-and-molech` | \"who was Molech\" / \"child sacrifice in the bible\" is a realistic query family with no honest home: `idolatry` and `occult-and-divination` are adjacent (the latter's Deut 18:9–14 anchor inc…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3100,10 +6141,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+2,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -3111,10 +6164,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -3122,10 +6184,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -3133,10 +6205,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -3144,10 +6226,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -3155,10 +6250,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+20,
+22,
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -3166,10 +6273,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god became man"
-]
+{
+"key_words": [
+"god",
+"became",
+"man"
+],
+"text": "god became man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "incarnation"
 },
 {
@@ -3177,18 +6294,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+24,
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
 "from": {
 "august": [
-"18:3–5, 26, 30"
+{
+"cites": "18:3–5, 26, 30",
+"reason": "the chapter's frame on both ends: \"You shall do my ordinances. You shall keep my statutes and walk in them,\" statutes \"which if a man does, he shall live in them\" (18:3–5, 26, 30)"
+}
 ]
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
@@ -3196,24 +6328,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+9,
+26
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"18:6–23"
+{
+"cites": "18:6–23",
+"reason": "Scripture's foundational catalogue of sexual boundaries, given as covenant statute: the forbidden unions of 18:6–18 and \"You shall not lie carnally with your neighbor's wife, and defile yourself with her\" (18:6–23)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "18:6-23"
+"ref": "18:6-23, 18:20",
+"status": "proposed",
+"text": "- `sexual-purity` (display id in book docs: `pastoral-sexual-purity`) | Leviticus 18:6–23 | \"You shall not lie carnally with your neighbor's wife, and defile yourself with her\" (18:20) | medium — the pack's anchors are…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "sexual-purity"
 },
 {
@@ -3221,10 +6370,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -3232,11 +6390,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+21
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -3244,10 +6422,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -3292,6 +6479,15 @@
 },
 {
 "chapter": 19,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "tattoos-and-cuttings",
+"ref": "19:28",
+"said": "`tattoos-and-cuttings` | \"tattoos in the bible\" / \"is it a sin to get a tattoo\" is a genuinely heavy lay query family with no home in any legal list (nothing adjacent carries body-marking vocabulary); not declined, not…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3299,10 +6495,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+6,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -3310,10 +6517,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -3321,18 +6539,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
 "from": {
 "august": [
-"19:3, 32"
+{
+"cites": "19:3, 32",
+"reason": "\"Each one of you shall respect his mother and his father,\" and \"You shall rise up before the gray head and honor the face of the elderly\" (19:3, 32)"
+}
 ]
 },
+"strongest": "august",
 "theme": "caring-for-aging-parents"
 },
 {
@@ -3340,10 +6571,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"head of the corner"
-]
+{
+"key_words": [
+"head",
+"corner"
+],
+"text": "head of the corner",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "christ-the-cornerstone"
 },
 {
@@ -3351,10 +6591,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -3362,11 +6611,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -3374,12 +6640,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods judgment",
-"the day of judgment",
-"gods judgment on sin"
-]
+{
+"key_words": [
+"gods",
+"judgment"
+],
+"text": "gods judgment",
+"verses": []
+},
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"judgment",
+"sin"
+],
+"text": "gods judgment on sin",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -3387,10 +6677,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -3398,10 +6697,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -3412,16 +6721,28 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:15"
+"ref": "19:15, 19:33-34, 19:3, 19:4",
+"status": "proposed",
+"text": "(`favoritism` (19:15), `hospitality` (19:33–34), `sabbath-rest` (19:3), `idolatry` (19:4), and `the-name-of-god` (19:12) already carry these verses in their anchor lists — no extensions needed.)"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "favoritism"
+],
+"text": "favoritism",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "favoritism"
 },
 {
@@ -3429,10 +6750,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+14,
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -3440,18 +6772,52 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:14"
+"ref": "19:14, 32",
+"status": "proposed",
+"text": "`fear-of-the-lord` | Leviticus 19:14, 32 | \"but you shall fear your God\" (19:14) | low — the fear of God as motive for unseen ethics; caveat: motive clauses, not fear-of-the-LORD teaching."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+14,
+32
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+14,
+32
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+14,
+32
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "sweep",
 "theme": "fear-of-the-lord"
 },
 {
@@ -3459,10 +6825,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"slave to sin"
-]
+{
+"key_words": [
+"slave",
+"sin"
+],
+"text": "slave to sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "freedom-from-bondage"
 },
 {
@@ -3470,24 +6845,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"where two or three gather"
-]
+{
+"key_words": [
+"two",
+"three",
+"gather"
+],
+"text": "where two or three gather",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
 "from": {
 "august": [
-"19:9–10"
+{
+"cites": "19:9–10",
+"reason": "harvest corners, gleanings, and fallen grapes left behind: \"You shall leave them for the poor and for the foreigner\" (19:9–10)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:9-10"
+"ref": "19:9-10",
+"status": "proposed",
+"text": "`generosity` | Leviticus 19:9–10 | \"You shall leave them for the poor and for the foreigner\" (19:10) | medium — the gleaning law, a heavy query family with no anchor in the pack."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "generosity"
 },
 {
@@ -3495,10 +6886,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods holy name"
-]
+{
+"key_words": [
+"gods",
+"holy",
+"name"
+],
+"text": "gods holy name",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -3506,11 +6907,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
+"god",
 "love"
+],
+"text": "god loves you",
+"verses": [
+34
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+18,
+34
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -3518,10 +6939,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods heart for the poor"
-]
+{
+"key_words": [
+"gods",
+"heart",
+"poor"
+],
+"text": "gods heart for the poor",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-news-for-the-poor"
 },
 {
@@ -3529,11 +6960,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods will for my life",
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+4
 ]
+},
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -3541,39 +6992,84 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live at peace with everyone",
-"bearing with one another"
-]
+{
+"key_words": [
+"live",
+"peace",
+"everyone"
+],
+"text": "live at peace with everyone",
+"verses": []
+},
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
 "from": {
 "august": [
-"19:2"
+{
+"cites": "19:2",
+"reason": "the charge that heads the chapter and the Holiness Code: \"You shall be holy; for I, the LORD your God, am holy\" (19:2)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+2,
+8,
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"19:11–12, 35–36"
+{
+"cites": "19:11–12, 35–36",
+"reason": "\"You shall not steal,\" \"You shall not lie,\" \"You shall not deceive one another,\" no false swearing, and \"just balances, just weights\" (19:11–12, 35–36)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "honesty"
 },
 {
@@ -3581,10 +7077,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -3593,6 +7098,7 @@
 "Leviticus 19:33-34"
 ]
 },
+"strongest": "hand",
 "theme": "hospitality"
 },
 {
@@ -3601,6 +7107,7 @@
 "Leviticus 19:4"
 ]
 },
+"strongest": "hand",
 "theme": "idolatry"
 },
 {
@@ -3608,30 +7115,55 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judge not"
+{
+"key_words": [
+"judge"
+],
+"text": "judge not",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
 "from": {
 "august": [
-"19:13–15, 33–34"
+{
+"cites": "19:13–15, 33–34",
+"reason": "the statute layer of everyday justice: \"You shall not oppress your neighbor, nor rob him,\" wages not held overnight, \"You shall do no injustice in judgment\" — partial neither to poor nor great — and no wronging the fore…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:13-15"
+"ref": "19:13-15",
+"status": "proposed",
+"text": "`justice-and-oppression` | Leviticus 19:13–15 | \"You shall not oppress your neighbor, nor rob him\" (19:13) | medium — the civic-statute base beneath the pack's prophetic anchors."
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god hates injustice"
-]
+{
+"key_words": [
+"god",
+"hate",
+"injustice"
+],
+"text": "god hates injustice",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -3639,10 +7171,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+19,
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -3650,44 +7193,91 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+34
 ]
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
 "from": {
 "august": [
-"19:18, 33–34"
+{
+"cites": "19:18, 33–34",
+"reason": "\"you shall love your neighbor as yourself,\" extended even to the foreigner: \"you shall love him as yourself\" (19:18, 33–34)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:18"
+"ref": "19:18, 33-34",
+"status": "proposed",
+"text": "`loving-others` | Leviticus 19:18, 33–34 | \"you shall love your neighbor as yourself\" (19:18) | high — the command's own source text; the pack's anchors are all NT (Matthew 22:39 quotes this verse)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love one another",
-"love your neighbor"
+{
+"key_words": [
+"love",
+"neighbor"
+],
+"text": "love your neighbor",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"love",
+"another"
+],
+"text": "love one another",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "loving-others"
 },
 {
 "from": {
 "august": [
-"19:26, 31"
+{
+"cites": "19:26, 31",
+"reason": "the command-law base against the occult: \"You shall not use enchantments, nor practice sorcery,\" and \"Don't turn to those who are mediums, nor to the wizards\" (19:26, 31)"
+}
 ],
 "hand": [
 "Leviticus 19:31",
 "Leviticus 19:26"
 ]
 },
+"strongest": "hand",
 "theme": "occult-and-divination"
 },
 {
@@ -3695,12 +7285,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace i leave with you",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"leave"
+],
+"text": "peace i leave with you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -3708,10 +7322,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -3719,11 +7342,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": [
+24
+]
+},
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+24
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
@@ -3731,10 +7373,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -3742,10 +7393,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -3756,12 +7417,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"keep the sabbath holy",
-"lord of the sabbath"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+3,
+30
 ]
+},
+{
+"key_words": [
+"lord",
+"sabbath"
+],
+"text": "lord of the sabbath",
+"verses": [
+3,
+30
+]
+},
+{
+"key_words": [
+"keep",
+"sabbath",
+"holy"
+],
+"text": "keep the sabbath holy",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "sabbath-rest"
 },
 {
@@ -3769,12 +7459,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering",
-"blood makes atonement"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+22
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+},
+{
+"key_words": [
+"blood",
+"make",
+"atonement"
+],
+"text": "blood makes atonement",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -3782,10 +7498,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+34
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -3793,10 +7519,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the father of lies"
-]
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
@@ -3804,12 +7539,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": [
+31
+]
+},
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+31
+]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 5
+}
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -3817,10 +7581,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -3828,10 +7602,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -3839,12 +7622,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
-"sin",
-"the wages of sin"
+{
+"key_words": [
+"sin"
+],
+"text": "what is sin",
+"verses": [
+17,
+22
 ]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+17,
+22
+]
+},
+{
+"key_words": [
+"wage",
+"sin"
+],
+"text": "the wages of sin",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -3852,16 +7662,27 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:16"
+"ref": "19:16",
+"status": "proposed",
+"text": "`slander-and-false-accusation` | Leviticus 19:16 | \"You shall not go around as a slanderer among your people\" (19:16) | low"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -3869,10 +7690,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take up your cross"
-]
+{
+"key_words": [
+"take",
+"cross"
+],
+"text": "take up your cross",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -3880,11 +7710,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"atonement",
-"the cross"
+{
+"key_words": [
+"atonement"
+],
+"text": "atonement",
+"verses": [
+22
+]
+},
+{
+"key_words": [
+"cross"
+],
+"text": "the cross",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -3895,18 +7743,48 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"gods name",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+12
+]
+},
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "august": [
-"19:18"
+{
+"cites": "19:18",
+"reason": "Scripture's most direct prohibition of personal revenge: \"You shall not take vengeance, nor bear any grudge against the children of your people\" (19:18)"
+}
 ],
 "hand": [
 "Leviticus 19:18"
@@ -3914,11 +7792,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vengeance",
-"vengeance is mine"
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance",
+"verses": [
+18
+]
+},
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance is mine",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "vengeance"
 }
 ],
@@ -4113,6 +8009,15 @@
 },
 {
 "chapter": 20,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "child-sacrifice-and-molech",
+"ref": "20:1-5, 20:2, 20:4",
+"said": "`child-sacrifice-and-molech` | continuation of this ledger's Leviticus 18 candidate (same id, one candidate — do not double-mint): here the register is sustained, 20:1–5, with the court penalty, God's own sentence, and…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4120,10 +8025,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4131,10 +8045,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the man of sin"
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -4142,17 +8067,40 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "20:25"
+"ref": "20:25",
+"status": "proposed",
+"text": "`clean-and-unclean` | Leviticus 20:25 | \"You shall therefore make a distinction between the clean animal and the unclean\" (20:25) | low"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean",
-"clean and unclean animals"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+25
+]
+},
+{
+"key_words": [
+"clean",
+"unclean",
+"animal"
+],
+"text": "clean and unclean animals",
+"verses": [
+25
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "clean-and-unclean"
 },
 {
@@ -4160,18 +8108,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
 "from": {
 "august": [
-"20:3–6, 23"
+{
+"cites": "20:3–6, 23",
+"reason": "beyond the human courts, God's own verdicts: \"I also will set my face against that person, and will cut him off from among his people,\" repeated against Molech worship and the occult, and the abhorrence that expelled th…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -4179,10 +8140,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"dont give up"
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -4190,10 +8162,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -4201,10 +8183,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -4212,10 +8204,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the God who sees me"
-]
+{
+"key_words": [
+"god",
+"sees"
+],
+"text": "the God who sees me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -4223,10 +8224,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+7,
+8,
+24
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -4234,32 +8248,76 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"bearing with one another"
-]
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
 "from": {
 "august": [
-"20:7–8, 26"
+{
+"cites": "20:7–8, 26",
+"reason": "the double word at the center and close: \"Sanctify yourselves therefore, and be holy,\" \"I am the LORD who sanctifies you,\" and \"You shall be holy to me... and have set you apart from the peoples, that you should be mine…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "20:26"
+"ref": "20:26",
+"status": "proposed",
+"text": "`holiness` | Leviticus 20:26 | \"You shall be holy to me, for I, the LORD, am holy, and have set you apart from the peoples, that you should be mine\" (20:26) | medium — the set-apart-to-belong text; the pack has no Torah…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
-"set apart",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+3,
+7,
+26
+]
+},
+{
+"key_words": [
+"set",
+"apart"
+],
+"text": "set apart",
+"verses": [
+26
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+7,
+8
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "holiness"
 },
 {
@@ -4267,10 +8325,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"why do people die"
-]
+{
+"key_words": [
+"people",
+"die"
+],
+"text": "why do people die",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -4278,24 +8345,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
 "from": {
 "august": [
-"20:6, 27"
+{
+"cites": "20:6, 27",
+"reason": "the practice itself sentenced: turning to mediums and wizards draws God's own set-face judgment, and the medium or wizard bears the capital penalty (20:6, 27)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "20:6"
+"ref": "20:6, 27",
+"status": "proposed",
+"text": "`occult-and-divination` | Leviticus 20:6, 27 | \"A man or a woman that is a medium or is a wizard shall surely be put to death\" (20:27) | medium — the penalty side; the pack anchors ch 19's commands but not ch 20."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "occult-and-divination"
 },
 {
@@ -4303,10 +8386,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -4314,10 +8406,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the father of lies"
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
@@ -4325,18 +8428,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+2,
+4,
+9,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
 "from": {
 "august": [
-"20:10–21"
+{
+"cites": "20:10–21",
+"reason": "the sexual boundaries of chapter 18 restated with their penalties, from adultery (\"The man who commits adultery with another man's wife... shall surely be put to death\") through the incest and other cases (20:10–21)"
+}
 ]
 },
+"strongest": "august",
 "theme": "sexual-purity"
 },
 {
@@ -4344,11 +8464,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -4356,10 +8494,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"adultery against god"
-]
+{
+"key_words": [
+"adultery",
+"against",
+"god"
+],
+"text": "adultery against god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "spiritual-adultery"
 },
 {
@@ -4367,11 +8515,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"the name of the lord"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -4379,10 +8543,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "childless"
+],
+"text": "childless",
+"verses": [
+20,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "waiting-for-a-child"
 }
 ],
@@ -4403,6 +8578,15 @@
 },
 {
 "chapter": 21,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "disability",
+"ref": "21:22, 21:17",
+"said": "`disability` | \"what does the bible say about disability\" / \"disability in the bible\" is a genuine query family with no home in any legal list (`image-of-god` carries \"human dignity\" but no disability vocabulary); not d…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4410,10 +8594,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4421,10 +8614,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "widow"
+],
+"text": "widow",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "care-for-widows"
 },
 {
@@ -4432,10 +8635,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"head of the corner"
+{
+"key_words": [
+"head",
+"corner"
+],
+"text": "head of the corner",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "christ-the-cornerstone"
 },
 {
@@ -4443,10 +8657,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"husbands"
+{
+"key_words": [
+"husband"
+],
+"text": "husbands",
+"verses": [
+3,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -4454,10 +8679,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+6,
+8,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -4465,25 +8703,61 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"crowns"
+{
+"key_words": [
+"crown"
+],
+"text": "crowns",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "heavenly-reward"
 },
 {
 "from": {
 "august": [
-"21:6–8, 15, 23"
+{
+"cites": "21:6–8, 15, 23",
+"reason": "the priestly form of the book's central call: \"They shall be holy to their God,\" \"He shall be holy to you, for I the LORD, who sanctify you, am holy\" (21:6–8, 15, 23). (Only one honest tag from the 2026-08-23 vocabulary…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+6,
+7,
+8,
+22
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+8,
+15,
+23
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -4491,30 +8765,56 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"draw near to god"
-]
+{
+"key_words": [
+"draw",
+"near",
+"god"
+],
+"text": "draw near to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"21:1–23"
+{
+"cites": "21:1–23",
+"reason": "the priests' own holiness code: mourning and marriage bounded for those who \"offer the offerings of the LORD made by fire,\" the high priest held closer still under \"the crown of the anointing oil of his God,\" and the de…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "21:1-23"
+"ref": "21:1-23",
+"status": "proposed",
+"text": "`priesthood` | Leviticus 21:1–23 | \"They shall be holy to their God, and not profane the name of their God, for they offer the offerings of the LORD made by fire\" (21:6) | low — the priests' conduct code; the pack's OT…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"high priest"
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "priesthood"
 },
 {
@@ -4522,10 +8822,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords anointed"
+{
+"key_words": [
+"lord",
+"anoint"
+],
+"text": "the lords anointed",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {
@@ -4533,11 +8844,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 }
 ],
@@ -4582,6 +8913,7 @@
 },
 {
 "chapter": 22,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4589,10 +8921,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -4600,10 +8942,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4611,10 +8962,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -4622,10 +8982,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "widow"
+],
+"text": "widow",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "care-for-widows"
 },
 {
@@ -4633,11 +9003,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"clean and unclean",
-"clean and unclean animals"
+{
+"key_words": [
+"clean",
+"unclean"
+],
+"text": "clean and unclean",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"clean",
+"unclean",
+"animal"
+],
+"text": "clean and unclean animals",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "clean-and-unclean"
 },
 {
@@ -4645,10 +9034,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "money"
+],
+"text": "money",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
@@ -4656,10 +9055,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all things were made through him"
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -4667,10 +9077,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+27,
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -4678,10 +9100,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "guilt"
+],
+"text": "guilt",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -4689,21 +9121,33 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"slave to sin"
-]
+{
+"key_words": [
+"slave",
+"sin"
+],
+"text": "slave to sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "freedom-from-bondage"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "22:32"
+"kind": "anchor",
+"ref": "22:32",
+"status": "proposed",
+"text": "- (Engine-side material for 22:32's sanctified-name register — \"I will be made holy among the children of Israel\" — matches corpus-blocked roster row 8 `gods-holy-name`, whose recorded decision keeps it a separate regis…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-holy-name"
 },
 {
@@ -4711,25 +9155,63 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"22:9, 16, 32"
+{
+"cites": "22:9, 16, 32",
+"reason": "the refrain that carries the chapter: \"I am the LORD who sanctifies them,\" ending in \"You shall not profane my holy name, but I will be made holy among the children of Israel\" (22:9, 16, 32)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy",
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+2,
+3,
+4,
+6
+]
+},
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+9,
+16
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -4737,10 +9219,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"living water"
-]
+{
+"key_words": [
+"living",
+"water"
+],
+"text": "living water",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -4748,12 +9239,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vow",
-"vow to god",
-"keep your vows"
+{
+"key_words": [
+"vow"
+],
+"text": "vow",
+"verses": [
+21,
+23
 ]
+},
+{
+"key_words": [
+"vow",
+"god"
+],
+"text": "vow to god",
+"verses": []
+},
+{
+"key_words": [
+"keep",
+"vows"
+],
+"text": "keep your vows",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "oaths-and-vows"
 },
 {
@@ -4761,10 +9277,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"keep my commandments"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -4772,20 +9299,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"perfect peace",
-"peace i leave with you"
+{
+"key_words": [
+"perfect",
+"peace"
+],
+"text": "perfect peace",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"peace"
+],
+"text": "peace",
+"verses": [
+21
+]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "august": [
-"22:1–16"
+{
+"cites": "22:1–16",
+"reason": "the priests' handling of the holy things: unclean priests kept back on pain of being cut off, and the careful rule of who in a priest's household eats the holy food (22:1–16)"
+}
 ]
 },
+"strongest": "august",
 "theme": "priesthood"
 },
 {
@@ -4793,10 +9350,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"thou wilt keep him in perfect peace"
-]
+{
+"key_words": [
+"keep",
+"perfect",
+"peace"
+],
+"text": "thou wilt keep him in perfect peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-mind-stayed-on-thee"
 },
 {
@@ -4804,10 +9371,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -4815,10 +9391,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"running from god"
-]
+{
+"key_words": [
+"runn",
+"god"
+],
+"text": "running from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -4826,11 +9411,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"sin offering",
-"guilt offering"
-]
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": []
+},
+{
+"key_words": [
+"guilt",
+"offer"
+],
+"text": "guilt offering",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -4838,10 +9439,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+11,
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -4849,10 +9461,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -4860,11 +9481,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -4872,10 +9511,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"living as a foreigner"
+{
+"key_words": [
+"living",
+"foreigner"
+],
+"text": "living as a foreigner",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sojourners-and-strangers"
 },
 {
@@ -4883,10 +9533,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"living sacrifice"
-]
+{
+"key_words": [
+"living",
+"sacrifice"
+],
+"text": "living sacrifice",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -4894,10 +9553,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thanksgiving"
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "thanksgiving"
 },
 {
@@ -4905,10 +9574,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"body and soul"
-]
+{
+"key_words": [
+"body",
+"soul"
+],
+"text": "body and soul",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-breath-of-life"
 },
 {
@@ -4916,10 +9594,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lamb of god"
-]
+{
+"key_words": [
+"lamb",
+"god"
+],
+"text": "the lamb of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -4927,40 +9614,86 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"22:32"
+{
+"cites": "22:32",
+"reason": "the honor of the name as the ground of it all: \"You shall not profane my holy name, but I will be made holy among the children of Israel\" (22:32)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+2,
+32
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "august": [
-"22:17–25, 29–30"
+{
+"cites": "22:17–25, 29–30",
+"reason": "acceptable offerings as the shape of honoring God: \"that you may be accepted, you shall offer a male without defect,\" nothing blemished brought to his altar (22:17–25, 29–30)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "22:17-25"
+"ref": "22:17-25",
+"status": "proposed",
+"text": "`worship` | Leviticus 22:17–25 | \"that you may be accepted, you shall offer a male without defect\" (22:19) | low — the give-God-your-best register; the pack has no offering-law anchor."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "worship"
 }
 ],
@@ -5023,6 +9756,7 @@
 },
 {
 "chapter": 23,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5030,16 +9764,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+43
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"23:1–44"
+{
+"cites": "23:1–44",
+"reason": "the calendar as a system: \"The set feasts of the LORD, which you shall proclaim to be holy convocations, even these are my set feasts\" — Sabbath, Passover and Unleavened Bread, Firstfruits, Weeks, Trumpets, the Day of A…"
+}
 ],
 "hand": [
 "Leviticus 23:1-44"
@@ -5047,12 +9795,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"appointed feasts",
-"feasts of the lord",
-"feast of booths"
+{
+"key_words": [
+"appoint",
+"feast"
+],
+"text": "appointed feasts",
+"verses": [
+4,
+37,
+44
+]
+},
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": [
+2,
+4,
+6,
+34
+]
+},
+{
+"key_words": [
+"feast",
+"booth"
+],
+"text": "feast of booths",
+"verses": [
+34
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "appointed-feasts"
 },
 {
@@ -5060,10 +9842,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+43
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -5071,10 +9864,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+3,
+5,
+6,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -5082,10 +9889,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -5093,26 +9909,44 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"set free from sin"
-]
+{
+"key_words": [
+"set",
+"free",
+"sin"
+],
+"text": "set free from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "freedom-from-bondage"
 },
 {
 "from": {
 "august": [
-"23:2–8, 21, 35–36"
+{
+"cites": "23:2–8, 21, 35–36",
+"reason": "the feasts are commanded assemblies: \"holy convocations\" proclaimed to all Israel, work laid down so the people can gather (23:2–8, 21, 35–36)"
+}
 ]
 },
+"strongest": "august",
 "theme": "gathering-together"
 },
 {
 "from": {
 "august": [
-"23:22"
+{
+"cites": "23:22",
+"reason": "the gleaning law repeated inside the harvest feast: \"You must leave them for the poor and for the foreigner\" (23:22)"
+}
 ]
 },
+"strongest": "august",
 "theme": "generosity"
 },
 {
@@ -5120,10 +9954,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gift of god"
-]
+{
+"key_words": [
+"gift",
+"god"
+],
+"text": "gift of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -5131,10 +9974,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -5142,24 +9998,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+2,
+3,
+4,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"23:40"
+{
+"cites": "23:40",
+"reason": "commanded gladness at the feast of booths: \"you shall rejoice before the LORD your God seven days\" (23:40)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "23:40"
+"ref": "23:40",
+"status": "proposed",
+"text": "`joy-in-the-lord` | Leviticus 23:40 | \"you shall rejoice before the LORD your God seven days\" (23:40) | low — commanded feast joy; the pack has no OT-feast anchor."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "joy-in-the-lord"
 },
 {
@@ -5167,10 +10042,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+3,
+28,
+30,
+31
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -5178,11 +10066,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+43
+]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+43
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -5190,16 +10098,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep your vows"
-]
+{
+"key_words": [
+"keep",
+"vows"
+],
+"text": "keep your vows",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "oaths-and-vows"
 },
 {
 "from": {
 "august": [
-"23:4–8"
+{
+"cites": "23:4–8",
+"reason": "the feast's fixed place in the calendar: \"the LORD's Passover\" on the fourteenth day of the first month, with the seven days of unleavened bread following (23:4–8)"
+}
 ],
 "hand": [
 "Leviticus 23:4-8"
@@ -5207,12 +10127,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"passover",
-"the passover lamb",
-"feast of unleavened bread"
+{
+"key_words": [
+"passover"
+],
+"text": "passover",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"feast",
+"unleaven",
+"bread"
+],
+"text": "feast of unleavened bread",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"passover",
+"lamb"
+],
+"text": "the passover lamb",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "passover"
 },
 {
@@ -5220,12 +10167,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace i leave with you",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"leave"
+],
+"text": "peace i leave with you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -5233,11 +10204,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+3,
+24,
+32,
+39
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -5245,32 +10236,82 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
 "from": {
 "august": [
-"23:3, 24, 32, 39"
+{
+"cites": "23:3, 24, 32, 39",
+"reason": "the Sabbath heads the sacred calendar (\"on the seventh day is a Sabbath of solemn rest,\" 23:3), and its rhythm structures the feasts — solemn rest opens and closes the festal months (23:3, 24, 32, 39)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "23:3"
+"ref": "23:3",
+"status": "proposed",
+"text": "`sabbath-rest` | Leviticus 23:3 | \"on the seventh day is a Sabbath of solemn rest, a holy convocation\" (23:3) | low — the Sabbath inside the feast calendar; the pack anchors Lev 19:3 but not 23."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+3,
+11,
+15,
+16
+]
+},
+{
+"key_words": [
 "sabbath",
-"keep the sabbath holy",
-"sabbath rest"
+"rest"
+],
+"text": "sabbath rest",
+"verses": [
+3,
+32
+]
+},
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+3,
+8,
+16,
+24
 ]
 }
+],
+"wordings_matched": 7
+}
 },
+"strongest": "sweep",
 "theme": "sabbath-rest"
 },
 {
@@ -5278,11 +10319,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering"
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": [
+27,
+28
+]
+},
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -5290,10 +10352,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+42
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -5301,11 +10373,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -5313,10 +10403,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what are my gifts"
+{
+"key_words": [
+"gift"
+],
+"text": "what are my gifts",
+"verses": [
+38
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "spiritual-gifts"
 },
 {
@@ -5324,10 +10424,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deny yourself"
+{
+"key_words": [
+"deny"
+],
+"text": "deny yourself",
+"verses": [
+29,
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -5335,25 +10446,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lamb of god",
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+27,
+28
 ]
+},
+{
+"key_words": [
+"lamb",
+"god"
+],
+"text": "the lamb of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
 "from": {
 "august": [
-"23:10–14, 17, 20"
+{
+"cites": "23:10–14, 17, 20",
+"reason": "the firstfruits side of the concept: \"you shall bring the sheaf of the first fruits of your harvest to the priest,\" and the two loaves baked \"for first fruits to the LORD\" (23:10–14, 17, 20)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "23:10-11"
+"ref": "23:10-11, 17",
+"status": "proposed",
+"text": "`tithing` | Leviticus 23:10–11, 17 | \"you shall bring the sheaf of the first fruits of your harvest to the priest\" (23:10) | low — the firstfruits rites, beside the ch 2 candidate already logged."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "tithing"
 },
 {
@@ -5361,18 +10496,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+3,
+7,
+8,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
 "from": {
 "august": [
-"23:2, 4, 37–38"
+{
+"cites": "23:2, 4, 37–38",
+"reason": "a year built of \"holy convocations... which you shall proclaim in their appointed season,\" each with its offerings before the LORD (23:2, 4, 37–38)"
+}
 ]
 },
+"strongest": "august",
 "theme": "worship"
 }
 ],
@@ -5399,6 +10551,7 @@
 },
 {
 "chapter": 24,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5406,10 +10559,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -5417,10 +10581,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -5428,10 +10601,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -5439,18 +10622,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"24:12–16, 23"
+{
+"cites": "24:12–16, 23",
+"reason": "the case is decided by God himself: the people wait \"until the LORD's will should be declared,\" and his verdict — \"He who blasphemes the LORD's name, he shall surely be put to death\" — is carried out as he commanded (24…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -5458,10 +10656,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"meeting together"
-]
+{
+"key_words": [
+"meet",
+"together"
+],
+"text": "meeting together",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -5469,10 +10676,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -5480,10 +10697,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+4,
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -5491,10 +10721,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -5502,10 +10742,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -5513,10 +10762,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"i am the bread of life"
-]
+{
+"key_words": [
+"bread",
+"life"
+],
+"text": "i am the bread of life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "i-am-sayings"
 },
 {
@@ -5524,10 +10782,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -5535,11 +10803,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -5547,27 +10831,42 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"memorial stones"
-]
+{
+"key_words": [
+"memorial",
+"ston"
+],
+"text": "memorial stones",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
 "from": {
 "august": [
-"24:17–21"
+{
+"cites": "24:17–21",
+"reason": "the measured laws of injury: life for life, \"fracture for fracture, eye for eye, tooth for tooth,\" and making good a killed animal (24:17–21)"
+}
 ],
 "hand": [
 "Leviticus 24:18-21"
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "24:17-21"
+"kind": "anchor",
+"ref": "24:17-21",
+"status": "routed",
+"text": "- (Engine-side eye-for-eye material — 24:17–21 — matches corpus-blocked roster row 28 `restitution`, whose refs name these verses: ROUTED, not proposed fresh. No `lords-supper` showbread anchor — book-doc Decisions #25'…"
 }
 ]
 },
+"strongest": "hand",
 "theme": "restitution"
 },
 {
@@ -5575,12 +10874,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"keep the sabbath holy",
-"lord of the sabbath"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"lord",
+"sabbath"
+],
+"text": "lord of the sabbath",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"keep",
+"sabbath",
+"holy"
+],
+"text": "keep the sabbath holy",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -5588,10 +10914,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"sin offering"
-]
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -5599,11 +10934,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again",
-"everlasting life"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+16,
+22
 ]
+},
+{
+"key_words": [
+"everlast",
+"life"
+],
+"text": "everlasting life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -5611,10 +10964,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+16,
+17,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -5622,25 +10987,50 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+15
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
 "from": {
 "august": [
-"24:22"
+{
+"cites": "24:22",
+"reason": "the one-law principle sealing the case: \"You shall have one kind of law for the foreigner as well as the native-born\" (24:22)"
+}
 ]
 },
+"strongest": "august",
 "theme": "sojourners-and-strangers"
 },
 {
 "from": {
 "august": [
-"24:10–16, 23"
+{
+"cites": "24:10–16, 23",
+"reason": "the canon's paradigm blasphemy narrative: the man who \"blasphemed the Name, and cursed,\" and the standing law that guards the name's honor for foreigner and native-born alike (24:10–16, 23)"
+}
 ],
 "hand": [
 "Leviticus 24:15-16"
@@ -5648,25 +11038,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "august": [
-"24:2–4, 8"
+{
+"cites": "24:2–4, 8",
+"reason": "the sanctuary's unbroken daily service: the lamp burning \"before the LORD continually\" and the bread set in order every Sabbath \"before the LORD continually\" (24:2–4, 8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "24:1-9"
+"ref": "24:1-9",
+"status": "proposed",
+"text": "`worship` | Leviticus 24:1–9 | \"Every Sabbath day he shall set it in order before the LORD continually\" (24:8) | low — the continual-service register; caveat: procedure, adjacent to the pack's praise register."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "worship"
 }
 ],
@@ -5723,6 +11137,7 @@
 },
 {
 "chapter": 25,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5730,10 +11145,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+28,
+52
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -5741,10 +11167,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+55
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -5752,10 +11189,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"growing old"
-]
+{
+"key_words": [
+"grow",
+"old"
+],
+"text": "growing old",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "aging-and-old-age"
 },
 {
@@ -5763,10 +11209,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord bless you and keep you"
-]
+{
+"key_words": [
+"lord",
+"bless",
+"keep"
+],
+"text": "the lord bless you and keep you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "benediction"
 },
 {
@@ -5774,12 +11230,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blessed to be a blessing",
-"bless my family",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"bless",
+"family"
+],
+"text": "bless my family",
+"verses": []
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -5787,14 +11267,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "25:39-40, 25:39-55, 25:42, 25:44, 25:43",
+"status": "proposed",
+"text": "— WEB quote: \"you shall not make him to serve as a slave. As a hired servant, and as a temporary resident, he shall be with you\" (25:39–40) — seventeen verses of bondservice law (25:39–55): the impoverished Israelite se…"
 },
 {
 "kind": "anchor",
-"ref": "25:39-46"
+"ref": "25:39-46",
+"status": "proposed",
+"text": "`bondservants-and-masters` | Leviticus 25:39–46 | \"you shall not make him to serve as a slave\" (25:39) | medium — the OT statute base beside the pack's Jeremiah 34:8–17 anchor; the same span carries the permit text (25:…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "bondservants-and-masters"
 },
 {
@@ -5802,10 +11287,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "money"
+],
+"text": "money",
+"verses": [
+37,
+51
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
@@ -5813,10 +11309,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -5824,10 +11329,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+17,
+36,
+43
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -5835,40 +11352,85 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "25:17"
+"ref": "25:17, 36, 43",
+"status": "proposed",
+"text": "`fear-of-the-lord` | Leviticus 25:17, 36, 43 | \"You shall not wrong one another, but you shall fear your God\" (25:17) | low — the fear of God as the sanction protecting the vulnerable in unenforceable dealings; caveat:…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+17,
+36,
+43
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+17,
+36,
+43
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "fear-of-the-lord"
 },
 {
 "from": {
 "august": [
-"25:35–37"
+{
+"cites": "25:35–37",
+"reason": "\"If your brother has become poor... you shall uphold him,\" with no interest on money and no profit on food (25:35–37)"
+}
 ]
 },
+"strongest": "august",
 "theme": "generosity"
 },
 {
 "from": {
 "august": [
-"25:19–22"
+{
+"cites": "25:19–22",
+"reason": "the covenant pledge that makes the fallow year possible: \"I will command my blessing on you in the sixth year, and it shall bear fruit for the three years\" (25:19–22)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "25:20-22"
+"ref": "25:20-22",
+"status": "proposed",
+"text": "`gods-provision` | Leviticus 25:20–22 | \"then I will command my blessing on you in the sixth year, and it shall bear fruit for the three years\" (25:21) | medium — a covenant-provision anchor with the register caveat: Is…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-provision"
 },
 {
@@ -5876,10 +11438,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blessed are the poor"
-]
+{
+"key_words": [
+"bless",
+"poor"
+],
+"text": "blessed are the poor",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-news-for-the-poor"
 },
 {
@@ -5887,10 +11458,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+4,
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -5898,10 +11482,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"bearing with one another"
-]
+{
+"key_words": [
+"bear",
+"another"
+],
+"text": "bearing with one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -5909,10 +11502,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+10,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -5920,10 +11524,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord is my inheritance"
-]
+{
+"key_words": [
+"lord",
+"inheritance"
+],
+"text": "the lord is my inheritance",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "inheritance"
 },
 {
@@ -5931,18 +11544,32 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"give account of himself to god"
-]
+{
+"key_words": [
+"give",
+"account",
+"god"
+],
+"text": "give account of himself to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "judgment-seat-of-christ"
 },
 {
 "from": {
 "august": [
-"25:14, 17, 35–43, 53"
+{
+"cites": "25:14, 17, 35–43, 53",
+"reason": "\"You shall not wrong one another\": sales priced fairly by the years to Jubilee, no interest from the poor, no harsh rule over Israelite bondservants (25:14, 17, 35–43, 53)"
+}
 ]
 },
+"strongest": "august",
 "theme": "justice-and-oppression"
 },
 {
@@ -5950,28 +11577,51 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
 "from": {
 "august": [
-"25:25–28, 47–55"
+{
+"cites": "25:25–28, 47–55",
+"reason": "the institution's statute base: sold land redeemed by a kinsman, and a brother sold into servitude redeemed by his family or himself, with Jubilee behind both (25:25–28, 47–55)"
+}
 ],
 "hand": [
 "Leviticus 25:25"
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "25:8-13"
+"kind": "anchor",
+"ref": "25:8-13",
+"status": "routed",
+"text": "(Engine-side redemption/Jubilee material — 25:8–13, 23–34, 47–55 — matches corpus-blocked roster row 27 `kinsman-redeemer`: ROUTED there, not proposed fresh.)"
 }
 ]
 },
+"strongest": "hand",
 "theme": "kinsman-redeemer"
 },
 {
@@ -5979,10 +11629,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"number our days"
-]
+{
+"key_words": [
+"number",
+"days"
+],
+"text": "number our days",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -5990,10 +11649,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+44
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -6001,10 +11670,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -6012,10 +11690,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god rules over the nations"
-]
+{
+"key_words": [
+"god",
+"rule",
+"nation"
+],
+"text": "god rules over the nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "providence"
 },
 {
@@ -6023,10 +11711,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -6034,11 +11731,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+4,
+5
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -6046,10 +11761,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+27
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -6057,11 +11782,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will god restore israel",
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"restore",
+"israel"
+],
+"text": "will god restore israel",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -6069,32 +11812,78 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"returning to god as a nation"
-]
+{
+"key_words": [
+"return",
+"god",
+"nation"
+],
+"text": "returning to god as a nation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "revival-and-reformation"
 },
 {
 "from": {
 "august": [
-"25:2–5, 11"
+{
+"cites": "25:2–5, 11",
+"reason": "the Sabbath principle written into the land: \"in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to the LORD\" (25:2–5, 11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "25:1-7"
+"ref": "25:1-7",
+"status": "proposed",
+"text": "`sabbath-rest` | Leviticus 25:1–7 | \"in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to the LORD\" (25:4) | low — the sabbath-year register, absent from the pack's anchors."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+2,
+4,
+6,
+8
+]
+},
+{
+"key_words": [
 "sabbath",
-"keep the sabbath holy",
-"sabbath rest"
+"rest"
+],
+"text": "sabbath rest",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 7
+}
 },
+"strongest": "sweep",
 "theme": "sabbath-rest"
 },
 {
@@ -6102,10 +11891,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement"
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -6113,10 +11913,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+55
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -6124,10 +11935,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"serve one another"
-]
+{
+"key_words": [
+"serve",
+"another"
+],
+"text": "serve one another",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -6135,24 +11955,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"reap what you sow"
+{
+"key_words": [
+"reap",
+"sow"
+],
+"text": "reap what you sow",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
 "from": {
 "august": [
-"25:23"
+{
+"cites": "25:23",
+"reason": "the claim beneath the whole chapter: \"The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me\" (25:23)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"living as a foreigner"
+{
+"key_words": [
+"living",
+"foreigner"
+],
+"text": "living as a foreigner",
+"verses": [
+47
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "sojourners-and-strangers"
 },
 {
@@ -6160,10 +12005,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"redeeming the time"
+{
+"key_words": [
+"redeem",
+"time"
+],
+"text": "redeeming the time",
+"verses": [
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "stewardship-of-days"
 },
 {
@@ -6171,10 +12027,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
@@ -6182,11 +12048,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -6194,10 +12076,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -6380,9 +12271,15 @@
 },
 {
 "chapter": 26,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "26:40–42",
+"said": "confession as the exile's turning point: \"If they confess their iniquity and the iniquity of their fathers,\" God remembers the covenant (26:40–42)",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
 "tag": "confession-of-sin"
 }
@@ -6393,51 +12290,101 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"26:3–13"
+{
+"cites": "26:3–13",
+"reason": "the covenant's promised good for Israel's obedience in the land: rain in season, \"You shall eat your bread to the full, and dwell in your land safely,\" peace and fruitfulness — covenant terms, not a general guarantee (2…"
+}
 ]
 },
+"strongest": "august",
 "theme": "blessing"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "26:41"
+"kind": "anchor",
+"ref": "26:41",
+"status": "proposed",
+"text": "(Engine-side heart-circumcision material — \"if then their uncircumcised heart is humbled\" (26:41) — matches corpus-blocked roster row 37 `circumcision-of-the-heart` (Deut 30:6; 10:16 register): ROUTED to row 37, not pro…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "circumcision-of-the-heart"
 },
 {
 "from": {
 "august": [
-"26:9–12, 15, 42–45"
+{
+"cites": "26:9–12, 15, 42–45",
+"reason": "the chapter is the covenant's own sanctions: \"I will... establish my covenant with you,\" \"I will walk among you, and will be your God, and you will be my people,\" broken by rebellion (26:15) yet remembered — \"I will rem…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "26:9-13"
+"ref": "26:9-13, 40-45",
+"status": "proposed",
+"text": "`covenant` | Leviticus 26:9–13, 40–45 | \"I will walk among you, and will be your God, and you will be my people\" (26:12) | medium — the covenant formula and the remember-my-covenant texts; the pack has no Leviticus anch…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"covenant",
-"the new covenant",
-"covenant with abraham"
+{
+"key_words": [
+"covenant"
+],
+"text": "covenant",
+"verses": [
+9,
+15,
+25,
+42
 ]
+},
+{
+"key_words": [
+"covenant",
+"abraham"
+],
+"text": "covenant with abraham",
+"verses": [
+42
+]
+},
+{
+"key_words": [
+"new",
+"covenant"
+],
+"text": "the new covenant",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "covenant"
 },
 {
@@ -6445,10 +12392,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -6456,11 +12412,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
-]
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -6468,10 +12440,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -6479,35 +12461,66 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"reverence for god"
-]
+{
+"key_words": [
+"reverence",
+"god"
+],
+"text": "reverence for god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"confess your sins"
-]
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "alias",
 "theme": "forgiveness-of-sins"
 },
 {
 "from": {
 "august": [
-"26:42, 44–45"
+{
+"cites": "26:42, 44–45",
+"reason": "even under the curses God holds to his people: \"I will not reject them, neither will I abhor them, to destroy them utterly and to break my covenant with them\" (26:42, 44–45)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "26:44-45"
+"ref": "26:44-45",
+"status": "proposed",
+"text": "`gods-faithfulness` | Leviticus 26:44–45 | \"I will not reject them, neither will I abhor them, to destroy them utterly and to break my covenant with them\" (26:44) | low"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-faithfulness"
 },
 {
@@ -6515,10 +12528,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god delights in you"
-]
+{
+"key_words": [
+"god",
+"delight"
+],
+"text": "god delights in you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -6526,10 +12548,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"has god rejected israel"
-]
+{
+"key_words": [
+"god",
+"reject",
+"israel"
+],
+"text": "has god rejected israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-plan-for-israel"
 },
 {
@@ -6537,10 +12569,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+13,
+44
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -6548,10 +12593,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -6559,18 +12614,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
 "from": {
 "august": [
-"26:1, 30"
+{
+"cites": "26:1, 30",
+"reason": "the covenant's opening line and its curse-side purge: no idols, engraved images, pillars, or figured stones, and the high places and incense altars destroyed under judgment (26:1, 30)"
+}
 ]
 },
+"strongest": "august",
 "theme": "idolatry"
 },
 {
@@ -6578,10 +12647,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"image of god"
+{
+"key_words": [
+"image",
+"god"
+],
+"text": "image of god",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "image-of-god"
 },
 {
@@ -6589,10 +12669,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"breaking of bread"
+{
+"key_words": [
+"break",
+"bread"
+],
+"text": "breaking of bread",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "lords-supper"
 },
 {
@@ -6600,10 +12691,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+33,
+38,
+45
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -6611,10 +12714,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"broken heart"
-]
+{
+"key_words": [
+"broken",
+"heart"
+],
+"text": "broken heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "near-to-the-brokenhearted"
 },
 {
@@ -6622,25 +12734,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a new heart",
-"heart of stone"
-]
+{
+"key_words": [
+"new",
+"heart"
+],
+"text": "a new heart",
+"verses": []
+},
+{
+"key_words": [
+"heart",
+"stone"
+],
+"text": "heart of stone",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "new-creation"
 },
 {
 "from": {
 "august": [
-"26:3, 14–15, 18, 21, 23, 27"
+{
+"cites": "26:3, 14–15, 18, 21, 23, 27",
+"reason": "everything hangs on the hinge repeated at each turn: \"If you walk in my statutes and keep my commandments, and do them\" against \"if you will not listen to me\" (26:3, 14–15, 18, 21, 23, 27)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"keep my commandments"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
@@ -6648,10 +12790,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace among nations"
-]
+{
+"key_words": [
+"peace",
+"among",
+"nation"
+],
+"text": "peace among nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -6659,12 +12811,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace",
-"let the peace of god rule"
+{
+"key_words": [
+"peace"
+],
+"text": "peace",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"god",
+"rule"
+],
+"text": "let the peace of god rule",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -6672,18 +12849,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god rules over the nations"
-]
+{
+"key_words": [
+"god",
+"rule",
+"nation"
+],
+"text": "god rules over the nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "providence"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"26:40–41"
+{
+"cites": "26:40–41",
+"reason": "the door out of judgment: \"If they confess their iniquity and the iniquity of their fathers... if then their uncircumcised heart is humbled, and they then accept the punishment of their iniquity\" (26:40–41)"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -6691,12 +12889,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
-"rest for your souls",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+34,
+35
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+},
+{
+"key_words": [
+"rest",
+"soul"
+],
+"text": "rest for your souls",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -6704,10 +12927,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will do a new thing"
-]
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -6715,10 +12948,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -6726,10 +12969,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -6737,12 +12989,44 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+2,
+34,
+35,
+43
+]
+},
+{
+"key_words": [
 "sabbath",
-"sabbath rest",
-"lord of the sabbath"
+"rest"
+],
+"text": "sabbath rest",
+"verses": [
+34,
+35
+]
+},
+{
+"key_words": [
+"lord",
+"sabbath"
+],
+"text": "lord of the sabbath",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -6750,10 +13034,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the father of lies"
-]
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
@@ -6761,10 +13054,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"covenant with my eyes"
-]
+{
+"key_words": [
+"covenant",
+"eyes"
+],
+"text": "covenant with my eyes",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sexual-purity"
 },
 {
@@ -6772,24 +13074,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
 "from": {
 "august": [
-"26:18, 23–24, 28"
+{
+"cites": "26:18, 23–24, 28",
+"reason": "the curses escalate as correction, not mere destruction: \"I will chastise you seven times more for your sins,\" each wave answering the refusal to be \"turned back to me\" (26:18, 23–24, 28)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "26:18-28"
+"ref": "26:18-28",
+"status": "proposed",
+"text": "`the-lords-discipline` | Leviticus 26:18–28 | \"then I will chastise you seven times more for your sins\" (26:18) | medium — the pack's only anchors are Hebrews 12:7–11 and Revelation 3:19; caveat carried: national-covena…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "the-lords-discipline"
 },
 {
@@ -6797,11 +13114,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ten commandments",
-"the ten commandments"
-]
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "ten commandments",
+"verses": []
+},
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "the ten commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-ten-commandments"
 },
 {
@@ -6809,11 +13142,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vengeance",
-"vengeance is mine"
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance",
+"verses": [
+25
+]
+},
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance is mine",
+"verses": [
+25
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "vengeance"
 },
 {
@@ -6821,10 +13172,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"bow down before him"
+{
+"key_words": [
+"bow"
+],
+"text": "bow down before him",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "worship"
 },
 {
@@ -6832,10 +13193,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -7048,6 +13418,15 @@
 },
 {
 "chapter": 27,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "devoted-to-destruction",
+"ref": "27:29, 27:28",
+"said": "`devoted-to-destruction` | \"devoted to destruction meaning\" / \"what does herem mean in the bible\" is a genuine query family with no home in any legal list; not declined, not on the corpus-blocked roster. Caution carried…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -7055,10 +13434,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remain in me"
+{
+"key_words": [
+"remain"
+],
+"text": "remain in me",
+"verses": [
+18,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -7066,10 +13456,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "money"
+],
+"text": "money",
+"verses": [
+15,
+18,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
@@ -7077,10 +13479,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -7088,10 +13499,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -7099,10 +13521,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+9,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -7110,30 +13545,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+9,
+10,
+14,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"27:1–29"
+{
+"cites": "27:1–29",
+"reason": "the Bible's fullest vow-valuation system: persons, animals, houses, and fields freely vowed to the LORD, released by valuation with mercy scaled to the poor, and devoted things beyond redemption — vows voluntary, but on…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "27:1-13"
+"ref": "27:1-13",
+"status": "proposed",
+"text": "`oaths-and-vows` | Leviticus 27:1–13 | \"When a man consecrates a person to the LORD in a vow, according to your valuation\" (27:2) | low — the vow-valuation law; the pack's Torah anchors are Numbers 6:1–8 and 30:2 only."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "vow"
+],
+"text": "vow",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "oaths-and-vows"
 },
 {
@@ -7141,10 +13604,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -7152,10 +13624,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "death"
+],
+"text": "death",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "serious-illness-and-dying"
 },
 {
@@ -7163,10 +13645,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -7174,17 +13667,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ten commandments",
-"the ten commandments"
-]
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "ten commandments",
+"verses": []
+},
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "the ten commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-ten-commandments"
 },
 {
 "from": {
 "august": [
-"27:30–33"
+{
+"cites": "27:30–33",
+"reason": "the concept's core Old Testament text: \"All the tithe of the land... is the LORD's. It is holy to the LORD,\" and the tenth of herd and flock \"shall be holy to the LORD\" (27:30–33). (Only one honest tag from the 2026-08-…"
+}
 ],
 "hand": [
 "Leviticus 27:30"
@@ -7192,10 +13704,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "tithe"
+],
+"text": "tithe",
+"verses": [
+30,
+31,
+32
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "tithing"
 }
 ],
@@ -7281,5 +13805,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

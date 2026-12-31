@@ -3,6 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. Checked: polluted-offerings material → `empty-worship` (add above); honor-of-the-name → `the-name-of-god` (add above); Jacob/Esau choice → `election-and-predestination` anchor candidate (b); no…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +19,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -21,21 +39,34 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:2-3"
+"kind": "anchor",
+"ref": "1:2-3",
+"status": "proposed",
+"text": "`election-and-predestination` — Malachi 1:2-3 — \"Yet I loved Jacob; but Esau I hated\" (1:2-3) — proposed weight 0.70 — the OT source text of Rom 9:13 (which is itself deliberately not yet anchored: the pack's header def…"
 }
 ]
 },
+"held_subject": "free will and election",
+"strongest": "sweep",
 "theme": "election-and-predestination"
 },
 {
@@ -43,14 +74,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:10, 1:8, 1:7, 1:13",
+"status": "proposed",
+"text": "| \"Oh that there were one among you who would shut the doors, that you might not kindle fire on my altar in vain! I have no pleasure in you\" | 1:10 | Worship kept up and hollowed out is the chapter's indictment — defect…"
 },
 {
-"kind": "anchor-routed",
-"ref": "1:6-14"
+"kind": "anchor",
+"ref": "1:6-14",
+"status": "proposed",
+"text": "`empty-worship` — Malachi 1:6-14 — \"When you offer the blind for sacrifice, isn’t that evil? And when you offer the lame and sick, isn’t that evil? Present it now to your governor! Will he be pleased with you?\" (1:8) —…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "empty-worship"
 },
 {
@@ -58,10 +94,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -69,25 +115,49 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the book's opening dispute is the LORD's love itself:"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:2-3"
+"kind": "anchor",
+"ref": "1:2-3",
+"status": "proposed",
+"text": "`gods-love` — Malachi 1:2-3 — \"I have loved you,\" says the LORD. Yet you say, \"How have you loved us?\" \"Wasn’t Esau Jacob’s brother?\" says the LORD, \"Yet I loved Jacob\" — proposed weight 0.65 — God's love asserted again…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-love"
 },
 {
@@ -95,10 +165,23 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -106,10 +189,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"honor the son"
+{
+"key_words": [
+"honor",
+"son"
+],
+"text": "honor the son",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honor-the-son"
 },
 {
@@ -117,11 +211,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"table of nations",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+11,
+14
 ]
+},
+{
+"key_words": [
+"table",
+"nation"
+],
+"text": "table of nations",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -129,33 +241,47 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "2:5-7"
-}
-]
-},
-"theme": "priesthood"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -163,10 +289,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"return to the lord"
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -174,10 +311,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"returning to god as a nation"
-]
+{
+"key_words": [
+"return",
+"god",
+"nation"
+],
+"text": "returning to god as a nation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "revival-and-reformation"
 },
 {
@@ -185,10 +332,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -196,10 +352,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"call on the name of the lord"
-]
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -207,10 +373,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -218,10 +395,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -229,21 +415,45 @@ null
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:11, 1:6, 1:14",
+"status": "proposed",
+"text": "| \"For from the rising of the sun even to its going down, my name is great among the nations\" | 1:11 | The name honored/despised is the chapter's own vocabulary — \"you priests who despise my name\" (1:6), \"my name is gre…"
 },
 {
-"kind": "anchor-routed",
-"ref": "1:11"
+"kind": "anchor",
+"ref": "1:11",
+"status": "proposed",
+"text": "`the-name-of-god` — Malachi 1:11 — \"For from the rising of the sun even to its going down, my name is great among the nations, and in every place incense will be offered to my name, and a pure offering; for my name is g…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+6,
+11,
+14
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "the-name-of-god"
 }
 ],
@@ -330,6 +540,15 @@ null
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none. Checked: marriage-treachery → existing `pastoral-marriage-divorce-teaching` + `covenant`; corrupt-clergy → `priesthood` (add above) + the declines' recorded ruling that Malachi indicts corrupt p…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -337,10 +556,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -348,10 +576,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -359,24 +598,49 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"unfaithful wife"
-]
+{
+"key_words": [
+"unfaithful",
+"wife"
+],
+"text": "unfaithful wife",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "betrayal-and-marriage-crisis"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the chapter turns on covenants kept and profaned: the"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+4,
+5,
+8,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "covenant"
 },
 {
@@ -384,10 +648,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -395,10 +670,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"delight in the word"
+{
+"key_words": [
+"delight",
+"word"
+],
+"text": "delight in the word",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
@@ -406,10 +692,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -417,11 +712,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
@@ -429,11 +742,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"godly wife",
-"being a good wife"
+{
+"key_words": [
+"godly",
+"wife"
+],
+"text": "godly wife",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"good",
+"wife"
+],
+"text": "being a good wife",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -441,12 +772,40 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"love",
-"god delights in you"
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"god",
+"delight"
+],
+"text": "god delights in you",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -454,10 +813,23 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+4,
+7,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -465,10 +837,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "holiness"
+],
+"text": "holiness",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -476,10 +858,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"spirit of truth"
-]
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -487,10 +878,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -498,12 +898,37 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -511,11 +936,31 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -524,6 +969,7 @@ null
 "Malachi 2:13-16"
 ]
 },
+"strongest": "hand",
 "theme": "marriage-divorce-teaching"
 },
 {
@@ -531,12 +977,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"doers of the word",
-"keep my commandments",
-"if you love me keep my commandments"
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"keep",
+"commandment"
+],
+"text": "if you love me keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -544,26 +1016,50 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+5,
+6
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "add",
-"ref": null
+"kind": "anchor",
+"ledger_section": 1,
+"ref": "2:5-7",
+"status": "proposed",
+"text": "`priesthood` — Malachi 2:5-7 (logged here for visibility, detailed under Malachi 2 (b))."
 },
 {
-"kind": "anchor",
-"ref": "2:5-7"
+"kind": "add",
+"ref": "2:7, 2:1, 2:4-7, 2:8-9",
+"status": "proposed",
+"text": "| \"For the priest’s lips should keep knowledge, and they should seek the law at his mouth; for he is the messenger of the LORD of Armies\" | 2:7 | Nine verses on the priestly office — its charge (\"this commandment is for…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "priesthood"
 },
 {
@@ -571,10 +1067,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"i am the way the truth and the life"
-]
+{
+"key_words": [
+"way",
+"truth",
+"life"
+],
+"text": "i am the way the truth and the life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -582,12 +1088,37 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -595,11 +1126,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"witnessing",
-"be my witnesses"
+{
+"key_words": [
+"witness"
+],
+"text": "witnessing",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"witness"
+],
+"text": "be my witnesses",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -607,10 +1156,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"unfaithful to god"
+{
+"key_words": [
+"unfaithful",
+"god"
+],
+"text": "unfaithful to god",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "spiritual-adultery"
 },
 {
@@ -618,10 +1178,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -629,11 +1200,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -641,11 +1230,28 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -653,10 +1259,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when god doesnt answer"
-]
+{
+"key_words": [
+"god",
+"doesnt",
+"answer"
+],
+"text": "when god doesnt answer",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "unanswered-prayer"
 },
 {
@@ -664,12 +1280,35 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk in the spirit",
-"walking by the spirit",
-"life in the spirit"
-]
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walk in the spirit",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"spirit"
+],
+"text": "walking by the spirit",
+"verses": []
+},
+{
+"key_words": [
+"life",
+"spirit"
+],
+"text": "life in the spirit",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -677,10 +1316,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"walking in truth"
+{
+"key_words": [
+"walk",
+"truth"
+],
+"text": "walking in truth",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 }
 ],
@@ -791,6 +1441,7 @@ null
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -798,10 +1449,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord bless you and keep you"
-]
+{
+"key_words": [
+"lord",
+"bless",
+"keep"
+],
+"text": "the lord bless you and keep you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "benediction"
 },
 {
@@ -809,11 +1470,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+10,
+12
 ]
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -821,11 +1500,28 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"widow",
-"god of the fatherless"
+{
+"key_words": [
+"widow"
+],
+"text": "widow",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"god",
+"fatherless"
+],
+"text": "god of the fatherless",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "care-for-widows"
 },
 {
@@ -833,10 +1529,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -847,10 +1553,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
@@ -858,10 +1575,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -869,10 +1595,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of judgment"
-]
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -880,10 +1615,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+5,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -894,12 +1640,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+5,
+16
 ]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "fear-of-the-lord"
 },
 {
@@ -907,10 +1679,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -918,11 +1700,27 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"for his names sake",
-"for your names sake"
-]
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for his names sake",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"sake"
+],
+"text": "for your names sake",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -933,10 +1731,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i the lord do not change"
+{
+"key_words": [
+"lord",
+"change"
+],
+"text": "i the lord do not change",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "gods-unchanging-nature"
 },
 {
@@ -944,10 +1753,23 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -955,10 +1777,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"honor the son"
-]
+{
+"key_words": [
+"honor",
+"son"
+],
+"text": "honor the son",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honor-the-son"
 },
 {
@@ -966,10 +1797,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only way to heaven"
-]
+{
+"key_words": [
+"way",
+"heaven"
+],
+"text": "the only way to heaven",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -977,10 +1817,13 @@ null
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:5"
+"ref": "3:5",
+"status": "proposed",
+"text": "`justice-and-oppression` — Malachi 3:5 — \"I will be a swift witness against the sorcerers, against the adulterers, against the perjurers, and against those who oppress the hireling in his wages, the widow, and the fathe…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -988,10 +1831,13 @@ null
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:1"
+"ref": "3:1",
+"status": "proposed",
+"text": "`messianic-prophecy` — Malachi 3:1 — \"Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple.\" — proposed weight 0.80 — fits the pack's LOCATOR DESI…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "messianic-prophecy"
 },
 {
@@ -999,10 +1845,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+9,
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -1010,10 +1867,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1021,14 +1887,19 @@ null
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:15, 3:13-18, 3:14, 3:18",
+"status": "proposed",
+"text": "| \"Now we call the proud happy; yes, those who work wickedness are built up; yes, they tempt God, and escape.\" | 3:15 | The closing dispute (3:13-18) is the grievance itself — \"It is vain to serve God\" (3:14) — answered…"
 },
 {
 "kind": "anchor",
-"ref": "3:14-15"
+"ref": "3:14-15",
+"status": "proposed",
+"text": "`prosperity-of-the-wicked` — Malachi 3:14-15 — \"You have said, ‘It is vain to serve God,’ and ‘What profit is it that we have followed his instructions... Now we call the proud happy; yes, those who work wickedness are…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "prosperity-of-the-wicked"
 },
 {
@@ -1036,10 +1907,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"open rebuke"
-]
+{
+"key_words": [
+"open",
+"rebuke"
+],
+"text": "open rebuke",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "receiving-correction"
 },
 {
@@ -1047,10 +1927,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"justice for the oppressed"
+{
+"key_words": [
+"justice",
+"oppress"
+],
+"text": "justice for the oppressed",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "refuge-and-justice-for-the-oppressed"
 },
 {
@@ -1058,27 +1949,50 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tempted"
+{
+"key_words": [
+"tempt"
+],
+"text": "tempted",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-a-way-of-escape"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:7"
+"kind": "anchor",
+"ref": "3:7",
+"status": "proposed",
+"text": "`repentance` — Malachi 3:7 — \"Return to me, and I will return to you,\" says the LORD of Armies — proposed weight 0.75 — the pack's lexicon carries \"return to the lord\" but its anchors are NT-weighted (Acts, 1 John, 2 Co…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"return to the lord"
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "repentance"
 },
 {
@@ -1086,10 +2000,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"returning to god as a nation"
-]
+{
+"key_words": [
+"return",
+"god",
+"nation"
+],
+"text": "returning to god as a nation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "revival-and-reformation"
 },
 {
@@ -1097,11 +2021,28 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no other name under heaven",
-"call on the name of the lord"
-]
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -1109,12 +2050,37 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+1
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -1122,11 +2088,27 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"serve one another",
-"serving one another"
-]
+{
+"key_words": [
+"serve",
+"another"
+],
+"text": "serve one another",
+"verses": []
+},
+{
+"key_words": [
+"serv",
+"another"
+],
+"text": "serving one another",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "servanthood"
 },
 {
@@ -1134,11 +2116,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"witnessing",
-"be my witnesses"
+{
+"key_words": [
+"witness"
+],
+"text": "witnessing",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"witness"
+],
+"text": "be my witnesses",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -1146,10 +2146,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1160,12 +2169,37 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is testing me",
-"tested by fire",
-"the refiners fire"
+{
+"key_words": [
+"refiner",
+"fire"
+],
+"text": "the refiners fire",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"god",
+"test"
+],
+"text": "god is testing me",
+"verses": []
+},
+{
+"key_words": [
+"test",
+"fire"
+],
+"text": "tested by fire",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "testing"
 },
 {
@@ -1173,11 +2207,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1185,17 +2237,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the charge and the call in full: \"Will a man rob God?"
+}
 ],
 "hand": [
 "Malachi 3:10",
@@ -1204,12 +2277,40 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tithing",
-"tithe",
-"bring the whole tithe"
+{
+"key_words": [
+"tith"
+],
+"text": "tithing",
+"verses": [
+8
+]
+},
+{
+"key_words": [
+"tithe"
+],
+"text": "tithe",
+"verses": [
+10
+]
+},
+{
+"key_words": [
+"bring",
+"whole",
+"tithe"
+],
+"text": "bring the whole tithe",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "tithing"
 },
 {
@@ -1217,10 +2318,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -1391,6 +2502,15 @@ null
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "4:4",
+"said": "honest-and-empty — none. Checked: the day material → `day-of-the-lord` (admitted); the Elijah-forerunner material is barred from tag rationales (prose signpost) and engine-served via the day-of-the-lord rider; \"remember…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1401,26 +2521,66 @@ null
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:1-5"
+"ref": "4:1-5, 4:5-6, 4:5",
+"status": "proposed",
+"text": "- honest-and-empty — none. Verified: `day-of-the-lord` already anchors Mal 4:1-5 (0.85 rider) and `family-reconciliation` already anchors Mal 4:5-6 (0.7 rider) — the chapter's two engine-worthy spans are claimed; `messi…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"great and terrible day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+1,
+3,
+5
+]
+},
+{
+"key_words": [
+"great",
+"terrible",
+"day",
+"lord"
+],
+"text": "great and terrible day of the lord",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the day itself, \"burning like a furnace,\" when"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -1429,6 +2589,7 @@ null
 "Malachi 4:5-6"
 ]
 },
+"strongest": "hand",
 "theme": "family-reconciliation"
 },
 {
@@ -1436,10 +2597,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1447,10 +2618,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the fear of the lord"
-]
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -1458,33 +2638,51 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+3,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor-routed",
-"ref": "4:5-6"
-}
-]
-},
-"theme": "messianic-prophecy"
 },
 {
 "from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"heal me Lord",
-"healing"
+{
+"key_words": [
+"heal"
+],
+"text": "healing",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"heal",
+"lord"
+],
+"text": "heal me Lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer-for-healing"
 },
 {
@@ -1492,10 +2690,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -1503,10 +2710,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -1514,10 +2730,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of the lord"
-]
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -1525,10 +2750,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -1578,5 +2813,5 @@ null
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

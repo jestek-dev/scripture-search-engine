@@ -3,6 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -10,10 +11,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -21,10 +31,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -32,17 +53,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the avenging-God poem itself: \"The LORD takes"
+}
 ],
 "hand": [
 "Nahum 1:2-6"
@@ -50,17 +93,36 @@ null
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2-6"
+"ref": "1:2-6, 1:7",
+"status": "proposed",
+"text": "- honest-and-empty — none, deliberately, on the one main-witnessed chapter: `divine-judgment` (Nah 1:2–6) and `refuge-in-trouble` (Nah 1:7) already anchor this chapter, and the two remaining natural extensions are BLOCK…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods wrath",
-"the flood"
+{
+"key_words": [
+"flood"
+],
+"text": "the flood",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"gods",
+"wrath"
+],
+"text": "gods wrath",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "hand",
 "theme": "divine-judgment"
 },
 {
@@ -68,10 +130,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"visions"
+{
+"key_words": [
+"vision"
+],
+"text": "visions",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "dreams-and-visions"
 },
 {
@@ -79,10 +151,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jealous"
+{
+"key_words": [
+"jealou"
+],
+"text": "jealous",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
@@ -90,10 +172,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no vision from the lord"
-]
+{
+"key_words": [
+"vision",
+"lord"
+],
+"text": "no vision from the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -101,10 +192,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "guilty"
+],
+"text": "guilty",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -112,10 +213,23 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+7,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -123,10 +237,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"image of god"
-]
+{
+"key_words": [
+"image",
+"god"
+],
+"text": "image of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "image-of-god"
 },
 {
@@ -134,11 +257,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -146,10 +287,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how many gods are there"
-]
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -157,10 +307,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"keep your vows"
+{
+"key_words": [
+"keep",
+"vows"
+],
+"text": "keep your vows",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "oaths-and-vows"
 },
 {
@@ -168,10 +329,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -179,12 +349,36 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace i leave with you",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"leave"
+],
+"text": "peace i leave with you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -192,11 +386,28 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -207,12 +418,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"refuge in trouble",
-"god is our refuge",
-"refuge"
+{
+"key_words": [
+"refuge",
+"trouble"
+],
+"text": "refuge in trouble",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"refuge"
+],
+"text": "refuge",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"god",
+"refuge"
+],
+"text": "god is our refuge",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "refuge-in-trouble"
 },
 {
@@ -220,10 +457,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"slow to anger"
+{
+"key_words": [
+"slow",
+"anger"
+],
+"text": "slow to anger",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "slow-to-anger"
 },
 {
@@ -231,12 +479,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord",
-"gods dwelling place"
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"dwell",
+"place"
+],
+"text": "gods dwelling place",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -244,12 +518,39 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"gods name",
-"the name of the lord"
+{
+"key_words": [
+"gods",
+"name"
+],
+"text": "gods name",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -257,11 +558,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"vengeance",
-"vengeance is mine"
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"vengeance"
+],
+"text": "vengeance is mine",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "vengeance"
 }
 ],
@@ -342,6 +661,15 @@ null
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -349,10 +677,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the vine and the branches"
+{
+"key_words": [
+"vine",
+"branch"
+],
+"text": "the vine and the branches",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "abiding-in-christ"
 },
 {
@@ -360,10 +699,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -371,18 +719,31 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "the sack of the city is the LORD's own sentence"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -390,10 +751,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -401,10 +772,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord looks at the heart"
-]
+{
+"key_words": [
+"lord",
+"look",
+"heart"
+],
+"text": "the lord looks at the heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -412,10 +793,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -423,10 +815,13 @@ null
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:11-13"
+"ref": "2:11-13, 2:2",
+"status": "proposed",
+"text": "- honest-and-empty — none. `justice-and-oppression` @ Nah 2:11–13 checked: the tyrant-predation register is already carried by its Prov 28:15–16 (the roaring-lion wicked ruler) and Isa 10:1–2 anchors; a Nahum 2 anchor w…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -434,10 +829,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"back to my old ways"
-]
+{
+"key_words": [
+"back",
+"old",
+"ways"
+],
+"text": "back to my old ways",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -445,10 +850,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 }
 ],
@@ -463,6 +877,15 @@ null
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": null,
+"said": "honest-and-empty — none.",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -470,10 +893,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -481,19 +913,40 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-null
+{
+"cites": null,
+"reason": "judgment pronounced with its indictment attached:"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -501,10 +954,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -512,10 +974,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -523,12 +995,38 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the comforter",
-"comforter",
+{
+"key_words": [
+"comforter"
+],
+"text": "the comforter",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"comforter"
+],
+"text": "comforter",
+"verses": [
+7
+]
+},
+{
+"key_words": [
 "helper"
+],
+"text": "helper",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -536,21 +1034,34 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:1"
+"kind": "anchor",
+"ref": "3:1",
+"status": "proposed",
+"text": "`justice-and-oppression` — Nahum 3:1 — \"Woe to the bloody city! It is all full of lies and robbery—no end to the prey.\" — proposed weight 0.60 — the woe-against-the-oppressor-empire register: the pack's anchors indict c…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
@@ -558,10 +1069,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -569,10 +1090,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -580,10 +1110,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+4,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -591,10 +1132,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "witchcraft"
+],
+"text": "witchcraft",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "occult-and-divination"
 },
 {
@@ -602,11 +1153,28 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"heal me Lord",
-"healing"
+{
+"key_words": [
+"heal"
+],
+"text": "healing",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"heal",
+"lord"
+],
+"text": "heal me Lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "prayer-for-healing"
 },
 {
@@ -614,10 +1182,20 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seek first the kingdom"
-]
+{
+"key_words": [
+"seek",
+"first",
+"kingdom"
+],
+"text": "seek first the kingdom",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "putting-god-first"
 },
 {
@@ -625,10 +1203,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seek the lord"
-]
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -636,10 +1223,20 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -647,11 +1244,28 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"shepherd",
-"the lord is my shepherd"
+{
+"key_words": [
+"shepherd"
+],
+"text": "shepherd",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"lord",
+"shepherd"
+],
+"text": "the lord is my shepherd",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {
@@ -659,10 +1273,21 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"when people lie about you"
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -670,10 +1295,19 @@ null
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"guard my mouth"
-]
+{
+"key_words": [
+"guard",
+"mouth"
+],
+"text": "guard my mouth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -681,11 +1315,29 @@ null
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"by his wounds we are healed",
-"with his stripes we are healed"
+{
+"key_words": [
+"wound",
+"heal"
+],
+"text": "by his wounds we are healed",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"strip",
+"heal"
+],
+"text": "with his stripes we are healed",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-cross"
 }
 ],
@@ -711,5 +1363,5 @@ null
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

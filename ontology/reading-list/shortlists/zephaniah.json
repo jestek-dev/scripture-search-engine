@@ -3,28 +3,44 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "1:5",
+"said": "honest-and-empty — none. (Checked: astral worship (1:5) → `idolatry` (the `occult-and-divination` astrology register is divination practice, not host-of-heaven worship); syncretistic double-oath (1:5) → `idolatry`; sett…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "1:6"
+"kind": "anchor",
+"ref": "1:6",
+"status": "proposed",
+"text": "`backsliding` — Zephaniah 1:6 — \"those who have turned back from following the LORD, and those who haven’t sought the LORD nor inquired after him.\" — proposed weight 0.60 — the turned-back register in its plainest oracl…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "backsliding"
 },
 {
 "from": {
 "august": [
-"1:12"
+{
+"cites": "1:12",
+"reason": "the row's classic text: the LORD searching Jerusalem with lamps for those \"settled on their dregs\" who say, \"The LORD will not do good, neither will he do evil\" (1:12). (The 2026-08-23 note \"Only one honest tag from the…"
+}
 ],
 "hand": [
 "Zephaniah 1:12"
 ]
 },
+"strongest": "hand",
 "theme": "complacency"
 },
 {
@@ -32,16 +48,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "wealth"
+],
+"text": "wealth",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
 "from": {
 "august": [
-"1:14–15"
+{
+"cites": "1:14–15",
+"reason": "one of the theme's core chapters: the day pictured as a sacrifice the LORD has prepared (1:7–8), and \"The great day of the LORD is near… a day of wrath, a day of distress and anguish\" (1:14–15)"
+}
 ],
 "hand": [
 "Zephaniah 1:14-18"
@@ -49,12 +78,46 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"great and terrible day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+7,
+8,
+10,
+14
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": [
+10,
+14
+]
+},
+{
+"key_words": [
+"great",
+"terrible",
+"day",
+"lord"
+],
+"text": "great and terrible day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "hand",
 "theme": "day-of-the-lord"
 },
 {
@@ -62,10 +125,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -73,19 +145,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
 "from": {
 "august": [
-"1:18"
+{
+"cites": "1:18",
+"reason": "the sweeping judgment announced from the first oracle, \"I will utterly sweep away everything from the surface of the earth\" (1:2–6), the LORD's \"I will punish\" falling on princes, the violent, and the complacent (1:8–13…"
+}
 ]
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -93,10 +187,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "jealousy"
+],
+"text": "jealousy",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
@@ -104,10 +208,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -115,10 +229,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god searches the heart"
-]
+{
+"key_words": [
+"god",
+"search",
+"heart"
+],
+"text": "god searches the heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -126,11 +250,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+1,
+8
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -138,18 +281,35 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+2,
+3,
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
 "from": {
 "august": [
-"1:4–6"
+{
+"cites": "1:4–6",
+"reason": "the hand stretched out against \"the remnant of Baal,\" the idolatrous priests, the housetop worshipers of the army of the sky, and those who swear by the LORD and by Malcam in one breath (1:4–6)"
+}
 ]
 },
+"strongest": "august",
 "theme": "idolatry"
 },
 {
@@ -157,10 +317,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"pour out your heart to god"
-]
+{
+"key_words": [
+"pour",
+"heart",
+"god"
+],
+"text": "pour out your heart to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lament"
 },
 {
@@ -168,14 +338,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "1:18, 1:11, 1:13",
+"status": "proposed",
+"text": "| \"Neither their silver nor their gold will be able to deliver them in the day of the LORD’s wrath\" | 1:18 | Wealth's impotence under judgment is a recurring chapter strand — \"All those who were loaded with silver are c…"
 },
 {
-"kind": "anchor-routed",
-"ref": "1:18"
+"kind": "anchor",
+"ref": "1:18",
+"status": "proposed",
+"text": "`money-and-possessions` — Zephaniah 1:18 — \"Neither their silver nor their gold will be able to deliver them in the day of the LORD’s wrath\" — proposed weight 0.60 — the wealth-cannot-deliver-in-judgment witness (twin o…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "money-and-possessions"
 },
 {
@@ -183,11 +358,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -195,11 +389,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"high priest",
-"great high priest"
-]
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"high",
+"priest"
+],
+"text": "great high priest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "priesthood"
 },
 {
@@ -207,10 +418,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "remnant"
+],
+"text": "remnant",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remnant"
 },
 {
@@ -218,10 +439,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"a time for everything"
-]
+{
+"key_words": [
+"time",
+"everyth"
+],
+"text": "a time for everything",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "seasons-of-life"
 },
 {
@@ -229,12 +459,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -242,10 +497,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -253,11 +517,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -265,11 +545,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god",
-"the name of the lord"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -277,10 +573,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk in darkness"
-]
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -288,10 +593,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blood on your hands"
-]
+{
+"key_words": [
+"blood",
+"hand"
+],
+"text": "blood on your hands",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "watchman-and-warning"
 },
 {
@@ -299,11 +613,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"worship the lord",
+{
+"key_words": [
+"worship",
+"lord"
+],
+"text": "worship the lord",
+"verses": [
+5
+]
+},
+{
+"key_words": [
 "worship"
+],
+"text": "worship",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "worship"
 },
 {
@@ -311,10 +644,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"when god is silent"
+{
+"key_words": [
+"god",
+"silent"
+],
+"text": "when god is silent",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -383,6 +727,15 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "2:15, 2:8, 2:8-10",
+"said": "honest-and-empty — none. (Checked: nation-oracles → `divine-judgment` + `nations-and-peoples` per the Jeremiah oracles-against-the-nations routing (declines.md §3.5); Nineveh's self-deification (\"I am, and there is no o…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -390,35 +743,64 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "2:15"
+"kind": "anchor",
+"ref": "2:15",
+"status": "proposed",
+"text": "`complacency` — Zephaniah 2:15 — \"This is the joyous city that lived carelessly, that said in her heart, “I am, and there is no one besides me.”\" — proposed weight 0.60 — the careless-ease register at national scale; co…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "complacency"
 },
 {
 "from": {
 "august": [
-"2:2–3"
+{
+"cites": "2:2–3",
+"reason": "the summons is framed by the approaching day: seek the LORD \"before the fierce anger of the LORD comes on you,\" for \"It may be that you will be hidden in the day of the LORD's anger\" (2:2–3)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+2,
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "day-of-the-lord"
 },
 {
@@ -426,24 +808,47 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
 "from": {
 "august": [
-"2:13–15"
+{
+"cites": "2:13–15",
+"reason": "the LORD's judgment ringing the nations: \"The LORD's word is against you, Canaan, the land of the Philistines\" (2:5), \"Moab will be as Sodom, and the children of Ammon as Gomorrah\" (2:9), and Nineveh made \"a desolation,…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sodom and gomorrah"
+{
+"key_words": [
+"sodom",
+"gomorrah"
+],
+"text": "sodom and gomorrah",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -451,10 +856,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+3,
+5,
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -462,10 +880,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+7,
+14,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -473,12 +903,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"humility",
-"humble yourselves",
+{
+"key_words": [
+"humility"
+],
+"text": "humility",
+"verses": [
+3
+]
+},
+{
+"key_words": [
+"humble"
+],
+"text": "humble yourselves",
+"verses": [
+3
+]
+},
+{
+"key_words": [
 "pride"
+],
+"text": "pride",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "humble-exaltation"
 },
 {
@@ -486,10 +942,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -497,10 +963,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+1,
+5,
+9,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -508,33 +987,69 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no god besides me"
-]
+{
+"key_words": [
+"god",
+"besid"
+],
+"text": "no god besides me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
 "from": {
 "august": [
-"2:9"
+{
+"cites": "2:9",
+"reason": "each oracle's hope-note: the Philistine coast held in the end for \"the remnant of the house of Judah\" (2:7), and Moab and Ammon plundered by the remnant they insulted (2:9)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+7,
+9
+]
+},
+{
+"key_words": [
 "remnant",
-"remnant of israel"
+"israel"
+],
+"text": "remnant of israel",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "remnant"
 },
 {
 "from": {
 "august": [
-"2:1–3"
+{
+"cites": "2:1–3",
+"reason": "the summons to turn back to God before judgment falls: \"Seek the LORD, all you humble of the land… Seek righteousness. Seek humility,\" spoken \"before the fierce anger of the LORD comes on you\" (2:1–3)"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -542,10 +1057,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -553,11 +1078,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will god restore israel",
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"restore",
+"israel"
+],
+"text": "will god restore israel",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -565,22 +1108,51 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "2:3, 2:1-3",
+"status": "proposed",
+"text": "| \"Seek the LORD, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility.\" | 2:3 | The triple \"Seek\" imperative is the pack's own register (\"seek the lord\" is its lexicon) and the ch…"
 },
 {
-"kind": "anchor-routed",
-"ref": "2:3"
+"kind": "anchor",
+"ref": "2:3",
+"status": "proposed",
+"text": "`seeking-god` — Zephaniah 2:3 — \"Seek the LORD, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of the LORD’s anger.\" — proposed…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"seeking god",
-"seek the lord",
-"how to seek god"
+{
+"key_words": [
+"seek",
+"lord"
+],
+"text": "seek the lord",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "sweep",
 "theme": "seeking-god"
 },
 {
@@ -588,10 +1160,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "shame"
 },
 {
@@ -599,12 +1181,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"shepherd",
-"the lord is my shepherd",
-"god as shepherd"
+{
+"key_words": [
+"shepherd"
+],
+"text": "shepherd",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"shepherd",
+"flock"
+],
+"text": "shepherd the flock",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"lord",
+"shepherd"
+],
+"text": "the lord is my shepherd",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {
@@ -612,10 +1220,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -623,11 +1240,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god",
-"gods word"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -635,11 +1268,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+7
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -647,12 +1300,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"worship the lord",
-"come let us worship",
-"worship"
+{
+"key_words": [
+"worship",
+"lord"
+],
+"text": "worship the lord",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"worship"
+],
+"text": "worship",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"come",
+"worship"
+],
+"text": "come let us worship",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "worship"
 },
 {
@@ -660,10 +1339,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -726,9 +1414,22 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "honest-and-empty",
+"ref": "3:3-4, 3:2, 3:9-10",
+"said": "honest-and-empty — none. (Checked: purified-lips universal worship → `nations-and-peoples`; corrupt princes/judges/prophets/priests (3:3–4) → `justice-and-oppression` + `leadership` registers, and the display-tag questi…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [
 {
 "ref": "3:14–17",
+"said": "the theme's landing text, in the WEB's own wording: the LORD among his people, \"a mighty one who will save,\" who \"will rejoice over you with joy,\" \"will calm you in his love,\" and \"will rejoice over you with singing\" (3…",
+"see_also": [
+"gods-love"
+],
 "source": "august",
 "tag": "gods-delight-in-his-people"
 }
@@ -739,11 +1440,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"appointed feasts",
-"feasts of the lord"
+{
+"key_words": [
+"appoint",
+"feast"
+],
+"text": "appointed feasts",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -751,10 +1470,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -762,11 +1492,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"cities of refuge",
-"city of refuge"
-]
+{
+"key_words": [
+"citi",
+"refuge"
+],
+"text": "cities of refuge",
+"verses": []
+},
+{
+"key_words": [
+"city",
+"refuge"
+],
+"text": "city of refuge",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "cities-of-refuge"
 },
 {
@@ -774,24 +1520,47 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"3:8"
+{
+"cites": "3:8",
+"reason": "woe on the oppressing city whose leaders devour and whose priests \"have done violence to the law\" (3:1–4), and the day the LORD gathers the kingdoms \"to pour on them my indignation, even all my fierce anger\" (3:8)"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of judgment"
-]
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -799,10 +1568,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -810,28 +1588,60 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "jealousy"
+],
+"text": "jealousy",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:16"
+"kind": "anchor",
+"ref": "3:16",
+"status": "proposed",
+"text": "`fear-not` — Zephaniah 3:16 — \"Don’t be afraid, Zion. Don’t let your hands be weak.\" — proposed weight 0.65 — discharges the §3.5 recorded lead (\"do-not-fear → fear-not anchor-extension lead\"); the chapter triple-states…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid",
-"fear not"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+13,
+15,
+16
+]
+},
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "fear-not"
 },
 {
@@ -839,12 +1649,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
-]
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -852,11 +1685,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -864,16 +1715,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god profaned among the nations"
-]
+{
+"key_words": [
+"god",
+"profan",
+"among",
+"nation"
+],
+"text": "god profaned among the nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "judgement",
+"source": "august",
+"tag": "gods-delight-in-his-people"
+}
+],
 "august": [
-"3:17"
+{
+"cites": "3:17",
+"reason": "\"He will calm you in his love. He will rejoice over you with singing\" — God's love for his people expressed as his own delight and song over them (3:17)"
+}
 ],
 "hand": [
 "Zephaniah 3:17"
@@ -881,12 +1753,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"love",
-"god sings over you"
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"god",
+"sing"
+],
+"text": "god sings over you",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "hand",
 "theme": "gods-love"
 },
 {
@@ -894,10 +1794,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+5,
+8,
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -905,10 +1818,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -916,39 +1839,77 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not lie"
+{
+"key_words": [
+"lie"
+],
+"text": "do not lie",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
 "from": {
 "august": [
-"3:19–20"
+{
+"cites": "3:19–20",
+"reason": "the \"proudly exulting ones\" are removed and \"an afflicted and poor people\" are left (3:11–12), and God gives \"praise and honor\" to those \"whose shame has been in all the earth\" (3:19–20)"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:11"
+"kind": "anchor",
+"ref": "3:11",
+"status": "proposed",
+"text": "`humble-exaltation` — Zephaniah 3:11 — \"for then I will take away out from among you your proudly exulting ones, and you will no more be arrogant in my holy mountain.\" — proposed weight 0.65 — the proud-removed / lowly-…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "humble-exaltation"
 },
 {
 "from": {
 "august": [
-"3:17"
+{
+"cites": "3:17",
+"reason": "Zion's commanded joy in her God: \"Sing, daughter of Zion!… Be glad and rejoice with all your heart,\" because \"The King of Israel, the LORD, is among you\" (3:14–15) — answered by the LORD's own rejoicing over his people…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": [
+17
+]
+},
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "august",
 "theme": "joy-in-the-lord"
 },
 {
@@ -956,10 +1917,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"judging others"
+{
+"key_words": [
+"judg"
+],
+"text": "judging others",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "judging-others"
 },
 {
@@ -967,10 +1938,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -978,11 +1959,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -990,10 +1989,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"pour out your heart to god"
-]
+{
+"key_words": [
+"pour",
+"heart",
+"god"
+],
+"text": "pour out your heart to god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "lament"
 },
 {
@@ -1001,11 +2010,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -1013,30 +2042,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love your enemies"
-]
+{
+"key_words": [
+"love",
+"enemy"
+],
+"text": "love your enemies",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "loving-others"
 },
 {
 "from": {
 "august": [
-"3:10"
+{
+"cites": "3:10",
+"reason": "the peoples of the whole earth purified for worship: \"I will purify the lips of the peoples, that they may all call on the LORD's name, to serve him shoulder to shoulder\" (3:9), with worshipers coming from \"beyond the r…"
+}
 ],
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:9-10"
+"kind": "anchor",
+"ref": "3:9-10",
+"status": "proposed",
+"text": "`nations-and-peoples` — Zephaniah 3:9-10 — \"For then I will purify the lips of the peoples, that they may all call on the LORD’s name, to serve him shoulder to shoulder.\" (3:9); \"From beyond the rivers of Cush, my worsh…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+6,
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "nations-and-peoples"
 },
 {
@@ -1044,10 +2098,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1055,29 +2118,70 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
-"shout for joy",
-"praise"
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": [
+20
 ]
+},
+{
+"key_words": [
+"praise"
+],
+"text": "praise",
+"verses": [
+19,
+20
+]
+},
+{
+"key_words": [
+"shout",
+"joy"
+],
+"text": "shout for joy",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:15"
+"kind": "anchor",
+"ref": "3:15",
+"status": "proposed",
+"text": "`presence-of-god` — Zephaniah 3:15 — \"The King of Israel, the LORD, is among you. You will not be afraid of evil any more.\" — proposed weight 0.65 — the in-the-midst register recorded in §3.5 as a lexicon lead (\"presenc…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"draw near to god"
+{
+"key_words": [
+"draw",
+"near",
+"god"
+],
+"text": "draw near to god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "presence-of-god"
 },
 {
@@ -1085,10 +2189,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"justice for the oppressed"
-]
+{
+"key_words": [
+"justice",
+"oppress"
+],
+"text": "justice for the oppressed",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "refuge-and-justice-for-the-oppressed"
 },
 {
@@ -1096,11 +2209,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is our refuge",
+{
+"key_words": [
 "refuge"
+],
+"text": "refuge",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"god",
+"refuge"
+],
+"text": "god is our refuge",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "refuge-in-trouble"
 },
 {
@@ -1108,10 +2238,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"failed again"
+{
+"key_words": [
+"fail"
+],
+"text": "failed again",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -1119,16 +2259,30 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"every tongue that shall rise against thee in judgment"
-]
+{
+"key_words": [
+"tongue",
+"rise",
+"against",
+"judgment"
+],
+"text": "every tongue that shall rise against thee in judgment",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-no-weapon-shall-prosper"
 },
 {
 "from": {
 "august": [
-"3:12–13"
+{
+"cites": "3:12–13",
+"reason": "a whole section leaves \"an afflicted and poor people\" — a remnant who take refuge in the LORD's name, do no iniquity, and speak no lies (3:12–13)"
+}
 ],
 "hand": [
 "Zephaniah 3:12-13"
@@ -1136,43 +2290,95 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+13
+]
+},
+{
+"key_words": [
 "remnant",
-"remnant of israel"
+"israel"
+],
+"text": "remnant of israel",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "remnant"
 },
 {
 "from": {
 "august": [
-"3:19–20"
+{
+"cites": "3:19–20",
+"reason": "\"I will save those who are lame and gather those who were driven away… when I restore your fortunes before your eyes\" (3:19–20)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "restoration"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:20"
+"kind": "anchor",
+"ref": "3:20",
+"status": "proposed",
+"text": "`restoration-of-israel` — Zephaniah 3:20 — \"At that time I will bring you in, and at that time I will gather you; for I will give you honor and praise among all the peoples of the earth when I restore your fortunes befo…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will god restore israel",
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"restore",
+"israel"
+],
+"text": "will god restore israel",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -1180,10 +2386,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no king in israel"
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -1191,27 +2408,52 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"call on the name of the lord"
+{
+"key_words": [
+"call",
+"name",
+"lord"
+],
+"text": "call on the name of the lord",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "sweep": [
 {
-"kind": "anchor-routed",
-"ref": "3:19"
+"kind": "anchor",
+"ref": "3:19",
+"status": "proposed",
+"text": "`shame` — Zephaniah 3:19 — \"I will give them praise and honor, whose shame has been in all the earth.\" — proposed weight 0.60 — the shame-LIFTED comfort register shame.yaml names as its first register (Isa 54:4 / Isa 61…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "shame"
+],
+"text": "shame",
+"verses": [
+5,
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "shame"
 },
 {
@@ -1219,10 +2461,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"when people lie about you"
-]
+{
+"key_words": [
+"people",
+"lie"
+],
+"text": "when people lie about you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -1230,11 +2481,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+9,
+12
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -1242,11 +2512,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"trust in the lord",
+{
+"key_words": [
+"trust",
+"lord"
+],
+"text": "trust in the lord",
+"verses": [
+2
+]
+},
+{
+"key_words": [
 "trust"
+],
+"text": "trust",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "trust-in-god"
 },
 {
@@ -1254,11 +2543,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"trusting in man",
-"trusting in people not god"
-]
+{
+"key_words": [
+"trust",
+"man"
+],
+"text": "trusting in man",
+"verses": []
+},
+{
+"key_words": [
+"trust",
+"people",
+"god"
+],
+"text": "trusting in people not god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "trusting-in-man"
 },
 {
@@ -1266,11 +2572,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"zion",
-"city of god"
+{
+"key_words": [
+"zion"
+],
+"text": "zion",
+"verses": [
+14,
+16
 ]
+},
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -1362,5 +2686,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

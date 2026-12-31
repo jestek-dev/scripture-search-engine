@@ -3,27 +3,53 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "august": [
-"1:10–11"
+{
+"cites": "1:10–11",
+"reason": "\"be more diligent to make your calling and election sure. For if you do these things, you will never stumble\" (1:10–11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:10"
+"ref": "1:10",
+"status": "proposed",
+"text": "`assurance-of-salvation` — 2 Peter 1:10 — \"Therefore, brothers, be more diligent to make your calling and election sure.\" — proposed weight 0.85 (pack anchors 1 John texts only; 1:10–11 is the make-it-sure register in t…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"know that you have eternal life",
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+14,
+16
 ]
+},
+{
+"key_words": [
+"know",
+"eternal",
+"life"
+],
+"text": "know that you have eternal life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "assurance-of-salvation"
 },
 {
@@ -31,11 +57,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world",
-"all things were made through him"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -43,33 +86,86 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
 "from": {
 "august": [
-"1:17"
+{
+"cites": "1:17",
+"reason": "\"the righteousness of our God and Savior, Jesus Christ\" (1:1), with the Father’s own voice: \"This is my beloved Son\" (1:17)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:1"
+"ref": "1:1",
+"status": "proposed",
+"text": "`deity-of-christ` — 2 Peter 1:1 — \"in the righteousness of our God and Savior, Jesus Christ\" — proposed weight 0.75 (a plain God-applied-to-Jesus construction; pack anchors 1 John 5:20 only in these books)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": [
+1,
+2
+]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": [
+1,
+2
+]
+},
+{
+"key_words": [
+"christ",
+"god"
+],
+"text": "christ is god",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "sweep",
 "theme": "deity-of-christ"
 },
 {
@@ -77,10 +173,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"follow jesus"
+{
+"key_words": [
+"follow",
+"jesu"
+],
+"text": "follow jesus",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "discipleship"
 },
 {
@@ -88,10 +195,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "election"
+],
+"text": "election",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"held_subject": "free will and election",
+"strongest": "wording",
 "theme": "election-and-predestination"
 },
 {
@@ -99,10 +217,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the spirit of the lord came on him"
-]
+{
+"key_words": [
+"spirit",
+"lord",
+"came"
+],
+"text": "the spirit of the lord came on him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -110,12 +238,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"faith",
-"what is faith",
-"faith comes by hearing"
+{
+"key_words": [
+"faith"
+],
+"text": "faith",
+"verses": [
+1,
+5
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "what is faith",
+"verses": [
+1,
+5
+]
+},
+{
+"key_words": [
+"faith"
+],
+"text": "how to have more faith",
+"verses": [
+1,
+5
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "faith"
 },
 {
@@ -124,6 +281,7 @@
 "2 Peter 1:16"
 ]
 },
+"strongest": "hand",
 "theme": "giving-an-answer"
 },
 {
@@ -131,11 +289,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": [
+17
 ]
+},
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
@@ -143,11 +319,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
+{
+"key_words": [
 "love"
+],
+"text": "love",
+"verses": [
+7
 ]
+},
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -155,10 +348,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"was god ever a man"
+{
+"key_words": [
+"god",
+"ever",
+"man"
+],
+"text": "was god ever a man",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-unchanging-nature"
 },
 {
@@ -166,10 +371,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -177,10 +392,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+8,
+11,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -188,10 +416,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -199,10 +436,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+18,
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -210,11 +458,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"holy spirit",
-"power of the holy spirit"
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": [
+21
 ]
+},
+{
+"key_words": [
+"power",
+"holy",
+"spirit"
+],
+"text": "power of the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit"
 },
 {
@@ -222,10 +489,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"spirit of truth"
-]
+{
+"key_words": [
+"spirit",
+"truth"
+],
+"text": "spirit of truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "holy-spirit-the-comforter"
 },
 {
@@ -233,10 +509,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -244,10 +529,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"honor the son"
+{
+"key_words": [
+"honor",
+"son"
+],
+"text": "honor the son",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "honor-the-son"
 },
 {
@@ -255,11 +551,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -267,10 +580,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -278,12 +601,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+14,
+16
 ]
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -291,11 +642,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love not the world",
-"do not love the world"
-]
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "love not the world",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"world"
+],
+"text": "do not love the world",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "love-not-the-world"
 },
 {
@@ -303,11 +670,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"love the lord your god",
-"love god with all your heart"
-]
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": []
+},
+{
+"key_words": [
+"love",
+"god",
+"heart"
+],
+"text": "love god with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -315,10 +700,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"prophecies about jesus"
-]
+{
+"key_words": [
+"prophecy",
+"jesu"
+],
+"text": "prophecies about jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "messianic-prophecy"
 },
 {
@@ -326,10 +720,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -337,12 +740,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace",
-"think about such things"
+"god"
+],
+"text": "peace of god",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"peace"
+],
+"text": "peace",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"think",
+"thing"
+],
+"text": "think about such things",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -350,10 +779,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is in control"
-]
+{
+"key_words": [
+"god",
+"control"
+],
+"text": "god is in control",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "providence"
 },
 {
@@ -361,10 +799,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"putting god first"
-]
+{
+"key_words": [
+"putt",
+"god",
+"first"
+],
+"text": "putting god first",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "putting-god-first"
 },
 {
@@ -372,11 +820,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": [
+3,
+10
+]
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": [
+3,
+10
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -384,10 +854,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "perseverance"
+],
+"text": "perseverance",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-joy-in-trials"
 },
 {
@@ -395,18 +875,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"eternal life"
-]
+{
+"key_words": [
+"eternal",
+"life"
+],
+"text": "eternal life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"1:19"
+{
+"cites": "1:19",
+"reason": "the stated subject of the chapter’s whole closing argument is \"the power and coming of our Lord Jesus Christ,\" certified by eyewitness testimony against \"cunningly devised fables\" (1:16) and by the prophetic word to be…"
+}
 ]
 },
+"strongest": "august",
 "theme": "second-coming"
 },
 {
@@ -414,10 +907,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"self control"
+{
+"key_words": [
+"self",
+"control"
+],
+"text": "self control",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "self-control"
 },
 {
@@ -425,44 +929,73 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
 "from": {
 "august": [
-"1:5–8"
+{
+"cites": "1:5–8",
+"reason": "\"in your faith supply moral excellence; and in moral excellence, knowledge; and in knowledge, self-control ...\" up to love, so as not to be \"idle or unfruitful\" (1:5–8)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:5-8"
+"ref": "1:5-8",
+"status": "proposed",
+"text": "`spiritual-growth` — 2 Peter 1:5–8 — \"in your faith supply moral excellence; and in moral excellence, knowledge; and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness\" — propo…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "spiritual-growth"
 },
 {
 "from": {
 "august": [
-"1:19–21"
+{
+"cites": "1:19–21",
+"reason": "\"We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place,\" for prophecy came as \"holy men of God spoke, being moved by the Holy Spirit\" (1:19–21)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:19"
+"ref": "1:19",
+"status": "proposed",
+"text": "`studying-the-word` — 2 Peter 1:19 — \"We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place\" — proposed weight 0.8 (pack anchors Hebrews 4:12 only in these books)."
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "studying-the-word"
 },
 {
@@ -470,10 +1003,24 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+2,
+8,
+11,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -481,10 +1028,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak the truth in love"
-]
+{
+"key_words": [
+"speak",
+"truth",
+"love"
+],
+"text": "speak the truth in love",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -492,11 +1049,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"those who never heard",
-"what about those who never heard"
-]
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "those who never heard",
+"verses": []
+},
+{
+"key_words": [
+"never",
+"hear"
+],
+"text": "what about those who never heard",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "those-who-never-heard"
 },
 {
@@ -504,10 +1077,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"think about these things"
-]
+{
+"key_words": [
+"think",
+"thing"
+],
+"text": "think about these things",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "thought-life"
 },
 {
@@ -515,22 +1097,37 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"father son and holy spirit"
-]
+{
+"key_words": [
+"father",
+"son",
+"holy",
+"spirit"
+],
+"text": "father son and holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "trinity"
 },
 {
 "from": {
 "august": [
-"1:16; the context is the Transfiguration, not a resurrection-eyewitness claim; both-tags beside `studying-the-word`, which carries the heed-the-lamp register of 1:19–21"
+{
+"cites": "1:16; the context is the Transfiguration, not a resurrection-eyewitness claim; both-tags beside `studying-the-word`, which carries the heed-the-lamp register of 1:19–21",
+"reason": "Peter’s own account of Scripture’s origin, grounding the prophetic word’s reliability: \"no prophecy ever came by the will of man, but holy men of God spoke, being moved by the Holy Spirit\" (1:20–21), paired with the not…"
+}
 ],
 "hand": [
 "2 Peter 1:20-21",
 "2 Peter 1:16"
 ]
 },
+"strongest": "hand",
 "theme": "trustworthiness-of-scripture"
 },
 {
@@ -538,12 +1135,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": [
+12
+]
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -551,10 +1174,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"life in the spirit"
-]
+{
+"key_words": [
+"life",
+"spirit"
+],
+"text": "life in the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -562,10 +1194,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:16-18"
+"ref": "1:16-18",
+"status": "proposed",
+"text": "`witness-testimony` — 2 Peter 1:16–18 — \"but we were eyewitnesses of his majesty\" (1:16); \"We heard this voice come out of heaven when we were with him on the holy mountain.\" (1:18) — proposed weight 0.75 (the pack's wi…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "witness-testimony"
 },
 {
@@ -573,11 +1208,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"diligence",
+{
+"key_words": [
+"diligence"
+],
+"text": "diligence",
+"verses": [
+5
+]
+},
+{
+"key_words": [
 "diligent"
+],
+"text": "diligent",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -585,10 +1238,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how long o lord"
-]
+{
+"key_words": [
+"long",
+"lord"
+],
+"text": "how long o lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -837,9 +1499,14 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "2:1–3, 17–19",
+"said": "the chapter’s subject from its first verse: \"false teachers will also be among you, who will secretly bring in destructive heresies, denying even the Master who bought them,\" exploiting \"with deceptive words\" and promis…",
+"see_also": [
+"false-prophets"
+],
 "source": "august",
 "tag": "false-teachers"
 }
@@ -850,31 +1517,65 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"2:11"
+{
+"cites": "2:11",
+"reason": "the chapter’s two angel texts: the angels who sinned, held in \"pits of darkness to be reserved for judgment\" (2:4), and the angels greater in might who bring no slandering judgment (2:11)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:4"
+"ref": "2:4",
+"status": "proposed",
+"text": "`angels` — 2 Peter 2:4 — \"For if God didn’t spare angels when they sinned, but cast them down to Tartarus, and committed them to pits of darkness to be reserved for judgment\" — proposed weight 0.7 (doctrinally significa…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"angels",
-"the angel of the lord"
+{
+"key_words": [
+"angel"
+],
+"text": "angels",
+"verses": [
+4,
+11
+]
+},
+{
+"key_words": [
+"angel",
+"lord"
+],
+"text": "the angel of the lord",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "angels"
 },
 {
@@ -882,10 +1583,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -893,10 +1603,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"feasts of the lord"
-]
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -904,10 +1623,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lord knows those who are his"
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -915,14 +1645,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "2:20, 2:22, 2:20-22",
+"status": "proposed",
+"text": "— \"For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has become worse for them than the fi…"
 },
 {
 "kind": "anchor",
-"ref": "2:20-22"
+"ref": "2:20-22",
+"status": "proposed",
+"text": "`backsliding` — 2 Peter 2:20–22 — \"For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has b…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "backsliding"
 },
 {
@@ -930,10 +1665,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"bondservants and masters"
-]
+{
+"key_words": [
+"bondservant",
+"master"
+],
+"text": "bondservants and masters",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "bondservants-and-masters"
 },
 {
@@ -941,10 +1685,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covetousness"
+],
+"text": "covetousness",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "covetousness"
 },
 {
@@ -952,10 +1706,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god made the world"
-]
+{
+"key_words": [
+"god",
+"made",
+"world"
+],
+"text": "god made the world",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -963,11 +1727,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -975,12 +1758,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
-]
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+},
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -988,10 +1794,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"let the word of christ dwell in you"
-]
+{
+"key_words": [
+"word",
+"christ",
+"dwell"
+],
+"text": "let the word of christ dwell in you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
@@ -999,11 +1815,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -1011,38 +1845,90 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"follow jesus"
-]
+{
+"key_words": [
+"follow",
+"jesu"
+],
+"text": "follow jesus",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "discipleship"
 },
 {
 "from": {
 "august": [
-"2:9"
+{
+"cites": "2:9",
+"reason": "\"their destruction will not slumber\" (2:3): sinning angels are held in \"pits of darkness to be reserved for judgment\" (2:4), the flood and Sodom’s ashes stand as judgments God has already carried out (2:5–6), and \"the u…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:4-9"
+"ref": "2:4-9",
+"status": "proposed",
+"text": "`divine-judgment` — 2 Peter 2:4–9 — \"and didn’t spare the ancient world, but preserved Noah with seven others, a preacher of righteousness, when he brought a flood on the world of the ungodly\" (2:5); \"to keep the unrigh…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of judgment",
-"the flood",
-"sodom and gomorrah"
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": [
+9
+]
+},
+{
+"key_words": [
+"flood"
+],
+"text": "the flood",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"sodom",
+"gomorrah"
+],
+"text": "sodom and gomorrah",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "divine-judgment"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "false-teachers"
+}
+],
 "august": [
-"2:1; both-tags beside `false-teachers`, which carries the chapter’s full profile of them"
+{
+"cites": "2:1; both-tags beside `false-teachers`, which carries the chapter’s full profile of them",
+"reason": "the bridge verse names the OT phenomenon and the church-age phenomenon as one continuum in a single sentence: as false prophets once arose among the people, \"false teachers will also be among you, who will secretly brin…"
+}
 ],
 "hand": [
 "2 Peter 2:1"
@@ -1050,11 +1936,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"false prophets",
-"false teachers"
+{
+"key_words": [
+"false",
+"prophet"
+],
+"text": "false prophets",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"false",
+"teacher"
+],
+"text": "false teachers",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "false-prophets"
 },
 {
@@ -1062,10 +1968,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1073,10 +1989,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"overcoming temptation"
-]
+{
+"key_words": [
+"overcom",
+"temptation"
+],
+"text": "overcoming temptation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "freedom-from-bondage"
 },
 {
@@ -1084,10 +2009,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god keeps his promises"
-]
+{
+"key_words": [
+"god",
+"keep",
+"promis"
+],
+"text": "god keeps his promises",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -1095,24 +2030,40 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god so loved the world"
-]
+{
+"key_words": [
+"god",
+"loved",
+"world"
+],
+"text": "god so loved the world",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
 "from": {
 "august": [
-"2:5–9"
+{
+"cites": "2:5–9",
+"reason": "God \"preserved Noah\" and \"delivered righteous Lot,\" for \"the Lord knows how to deliver the godly out of temptation\" (2:5–9)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:9"
+"ref": "2:9",
+"status": "proposed",
+"text": "`gods-protection` — 2 Peter 2:9 — \"then the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment\" — proposed weight 0.8 (pack records no anchor in th…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-protection"
 },
 {
@@ -1120,10 +2071,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+9,
+11,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1131,10 +2094,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -1142,10 +2115,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"speak truth"
-]
+{
+"key_words": [
+"speak",
+"truth"
+],
+"text": "speak truth",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "honesty"
 },
 {
@@ -1153,10 +2135,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"is jesus the only way"
-]
+{
+"key_words": [
+"jesu",
+"way"
+],
+"text": "is jesus the only way",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -1164,11 +2155,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -1176,12 +2184,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -1189,10 +2222,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"water of life"
-]
+{
+"key_words": [
+"water",
+"life"
+],
+"text": "water of life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -1200,10 +2242,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only true god"
-]
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -1211,10 +2262,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep my commandments"
-]
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1222,10 +2282,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"back to my old ways"
-]
+{
+"key_words": [
+"back",
+"old",
+"ways"
+],
+"text": "back to my old ways",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "relapse-and-restoration"
 },
 {
@@ -1233,10 +2303,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "temptation"
+],
+"text": "temptation",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-a-way-of-escape"
 },
 {
@@ -1244,10 +2324,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -1255,10 +2344,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"right in their own eyes"
-]
+{
+"key_words": [
+"right",
+"eyes"
+],
+"text": "right in their own eyes",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -1266,27 +2364,73 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"you must be born again",
-"i am the way the truth and the life"
+{
+"key_words": [
+"born"
+],
+"text": "you must be born again",
+"verses": [
+12
 ]
+},
+{
+"key_words": [
+"way",
+"truth",
+"life"
+],
+"text": "i am the way the truth and the life",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"2:13–14"
+{
+"cites": "2:13–14",
+"reason": "teachers \"who can’t cease from sin,\" with \"eyes full of adultery\" and hearts \"trained in greed,\" \"receiving the wages of unrighteousness\" (2:13–14)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
-"sin",
-"the wages of sin"
+{
+"key_words": [
+"sin"
+],
+"text": "what is sin",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"wage",
+"sin"
+],
+"text": "the wages of sin",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -1294,10 +2438,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"adultery against god"
-]
+{
+"key_words": [
+"adultery",
+"against",
+"god"
+],
+"text": "adultery against god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "spiritual-adultery"
 },
 {
@@ -1305,10 +2459,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1316,11 +2479,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"deny yourself",
-"jesus is lord"
+{
+"key_words": [
+"deny"
+],
+"text": "deny yourself",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -1328,12 +2510,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is truth",
-"you will know the truth",
-"jesus is the truth"
+{
+"key_words": [
+"truth"
+],
+"text": "what is truth",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"know",
+"truth"
+],
+"text": "you will know the truth",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"truth"
+],
+"text": "jesus is the truth",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "truth"
 },
 {
@@ -1341,12 +2547,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"overcome the world",
-"greater is he who is in you",
-"he who overcomes"
+{
+"key_words": [
+"overcome",
+"world"
+],
+"text": "overcome the world",
+"verses": [
+20
+]
+},
+{
+"key_words": [
+"greater"
+],
+"text": "greater is he who is in you",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"overcom"
+],
+"text": "he who overcomes",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "wording",
 "theme": "victory-in-christ"
 },
 {
@@ -1354,12 +2587,36 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk as Jesus walked",
-"walk in darkness",
-"live according to the word"
-]
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+},
+{
+"key_words": [
+"walk",
+"darkness"
+],
+"text": "walk in darkness",
+"verses": []
+},
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 }
 ],
@@ -1800,6 +3057,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1807,10 +3065,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"growing old"
-]
+{
+"key_words": [
+"grow",
+"old"
+],
+"text": "growing old",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "aging-and-old-age"
 },
 {
@@ -1818,10 +3085,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -1829,10 +3105,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "creation"
+],
+"text": "creation",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -1840,21 +3126,47 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:10, 3:12",
+"status": "proposed",
+"text": "— \"But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise\" (3:10); \"looking for and earnestly desiring the coming of the day of God\" (3:12). Honest substantial…"
 },
 {
 "kind": "anchor",
-"ref": "3:10"
+"ref": "3:10",
+"status": "proposed",
+"text": "`day-of-the-lord` — 2 Peter 3:10 — \"But the day of the Lord will come as a thief in the night\" — proposed weight 0.9 (the concept's exact phrase; batch-1 pack's in-corpus anchors are 1 Thess 5:1–3 and Mal 3:1–2)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+8,
+10
+]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "day-of-the-lord"
 },
 {
@@ -1862,12 +3174,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is god",
-"is jesus god",
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "jesus is god",
+"verses": []
+},
+{
+"key_words": [
+"jesu",
+"god"
+],
+"text": "is jesus god",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -1875,16 +3212,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"let the word of christ dwell in you"
-]
+{
+"key_words": [
+"word",
+"christ",
+"dwell"
+],
+"text": "let the word of christ dwell in you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
 "from": {
 "august": [
-"3:7, 10"
+{
+"cites": "3:7, 10",
+"reason": "the present heavens and earth are \"stored up for fire, being reserved against the day of judgment and destruction of ungodly men\" (3:7, 10)"
+}
 ],
 "hand": [
 "2 Peter 3:7"
@@ -1892,10 +3242,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of judgment"
+{
+"key_words": [
+"day",
+"judgment"
+],
+"text": "the day of judgment",
+"verses": [
+7
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "divine-judgment"
 },
 {
@@ -1903,10 +3264,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1914,10 +3284,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -1925,11 +3305,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the glory of god",
-"the glory of the lord"
+{
+"key_words": [
+"glory",
+"lord"
+],
+"text": "the glory of the lord",
+"verses": [
+18
 ]
+},
+{
+"key_words": [
+"glory",
+"god"
+],
+"text": "the glory of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "glory-of-god"
 },
 {
@@ -1937,10 +3335,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "grace"
+],
+"text": "grace",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -1948,10 +3356,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+2,
+8,
+9,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1959,24 +3380,47 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
 "from": {
 "august": [
-"3:11, 14"
+{
+"cites": "3:11, 14",
+"reason": "\"what kind of people ought you to be in holy living and godliness,\" found \"in peace, without defect and blameless\" (3:11, 14)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+2,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "holiness"
 },
 {
@@ -1984,10 +3428,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -1995,12 +3449,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord",
-"knowledge of god"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+},
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -2008,10 +3485,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"living water"
-]
+{
+"key_words": [
+"living",
+"water"
+],
+"text": "living water",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "living-water"
 },
 {
@@ -2019,31 +3505,67 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"new creation"
-]
+{
+"key_words": [
+"new",
+"creation"
+],
+"text": "new creation",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "new-creation"
 },
 {
 "from": {
 "august": [
-"3:13"
+{
+"cites": "3:13",
+"reason": "\"according to his promise, we look for new heavens and a new earth, in which righteousness dwells\" (3:13)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:13"
+"ref": "3:13",
+"status": "proposed",
+"text": "`new-heaven-and-earth` — 2 Peter 3:13 — \"But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells.\" — proposed weight 0.9 (the pack's lexicon carries \"new heavens and a new e…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"new heaven and new earth",
-"new heavens and a new earth"
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heaven and new earth",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"new",
+"heaven",
+"earth"
+],
+"text": "new heavens and a new earth",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "new-heaven-and-earth"
 },
 {
@@ -2051,10 +3573,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"world peace"
-]
+{
+"key_words": [
+"world",
+"peace"
+],
+"text": "world peace",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -2062,12 +3593,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
-"peace that passes understanding",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"pass",
+"understand"
+],
+"text": "peace that passes understanding",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -2075,16 +3631,28 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:5-7"
+"ref": "3:5-7",
+"status": "proposed",
+"text": "`power-of-gods-word` — 2 Peter 3:5–7 — \"and an earth formed out of water and amid water by the word of God\" (3:5); \"But the heavens that exist now and the earth, by the same word have been stored up for fire\" (3:7) — pr…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my words will not pass away"
-]
+{
+"key_words": [
+"word",
+"pass",
+"away"
+],
+"text": "my words will not pass away",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "power-of-gods-word"
 },
 {
@@ -2092,10 +3660,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "patience"
+],
+"text": "patience",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembered-joy-in-trials"
 },
 {
@@ -2103,30 +3681,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
 "from": {
 "august": [
-"3:9"
+{
+"cites": "3:9",
+"reason": "the Lord is \"patient with us, not wishing that anyone should perish, but that all should come to repentance\" (3:9)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:9"
+"ref": "3:9",
+"status": "proposed",
+"text": "`repentance` — 2 Peter 3:9 — \"The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.\" — proposed we…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "repentance"
+],
+"text": "repentance",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "repentance"
 },
 {
@@ -2134,10 +3737,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will do a new thing"
-]
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -2145,32 +3758,71 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"salvation in christ",
+{
+"key_words": [
 "salvation"
+],
+"text": "salvation",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"salvation",
+"christ"
+],
+"text": "salvation in christ",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
 "from": {
 "august": [
-"3:4, 10–12"
+{
+"cites": "3:4, 10–12",
+"reason": "against \"Where is the promise of his coming?\", \"the day of the Lord will come as a thief in the night,\" a coming to be looked for and \"earnestly\" desired (3:4, 10–12)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:3-4"
+"ref": "3:3-4",
+"status": "proposed",
+"text": "`second-coming` — 2 Peter 3:3–4 — \"in the last days mockers will come, walking after their own lusts and saying, “Where is the promise of his coming?\" — proposed weight 0.8 (the mockers-of-the-promise register; heavy qu…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the second coming",
-"like a thief in the night"
-]
+{
+"key_words": [
+"second",
+"coming"
+],
+"text": "the second coming",
+"verses": []
+},
+{
+"key_words": [
+"like",
+"thief",
+"night"
+],
+"text": "like a thief in the night",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "second-coming"
 },
 {
@@ -2178,10 +3830,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"forgets what he looks like"
-]
+{
+"key_words": [
+"forget",
+"look",
+"like"
+],
+"text": "forgets what he looks like",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "self-deception"
 },
 {
@@ -2189,35 +3851,71 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "3:9, 3:15",
+"status": "proposed",
+"text": "— \"The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.\" (3:9); \"Regard the patience of our Lord…"
 },
 {
 "kind": "anchor",
-"ref": "3:9"
+"ref": "3:9",
+"status": "proposed",
+"text": "`slow-to-anger` — 2 Peter 3:9 — same span as the tag above — proposed weight 0.9 (the pack's NT patience keystone; no current anchor in these books)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is patient",
-"the lords patience"
+{
+"key_words": [
+"lord",
+"patience"
+],
+"text": "the lords patience",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"god",
+"patient"
+],
+"text": "god is patient",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "slow-to-anger"
 },
 {
 "from": {
 "august": [
-"3:17–18"
+{
+"cites": "3:17–18",
+"reason": "the closing charge: \"grow in the grace and knowledge of our Lord and Savior Jesus Christ\" (3:17–18)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grow in christ"
+{
+"key_words": [
+"grow",
+"christ"
+],
+"text": "grow in christ",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "spiritual-growth"
 },
 {
@@ -2225,10 +3923,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -2236,10 +3945,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"jesus is lord"
+{
+"key_words": [
+"jesu",
+"lord"
+],
+"text": "jesus is lord",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "surrender-to-god"
 },
 {
@@ -2247,10 +3967,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"slow to speak"
-]
+{
+"key_words": [
+"slow",
+"speak"
+],
+"text": "slow to speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -2258,10 +3987,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:15-16"
+"ref": "3:15-16",
+"status": "proposed",
+"text": "`trustworthiness-of-scripture` — 2 Peter 3:15–16 — \"even as our beloved brother Paul also, according to the wisdom given to him, wrote to you\" (3:15); \"as they also do to the other Scriptures\" (3:16) — proposed weight 0…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "trustworthiness-of-scripture"
 },
 {
@@ -2269,10 +4001,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"walk as Jesus walked"
-]
+{
+"key_words": [
+"walk",
+"jesu"
+],
+"text": "walk as Jesus walked",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -2280,10 +4021,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "wisdom"
+],
+"text": "wisdom",
+"verses": [
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "wisdom-from-god"
 },
 {
@@ -2291,12 +4042,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"work",
-"hard work",
-"diligent"
+{
+"key_words": [
+"work"
+],
+"text": "work",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"diligent"
+],
+"text": "diligent",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"hard",
+"work"
+],
+"text": "hard work",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2520,5 +4296,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

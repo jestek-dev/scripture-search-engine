@@ -3,9 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "1:6–7",
+"said": "the practice itself, an intercessor confessing the nation’s sins from a distance and owning them as his: “I confess the sins of the children of Israel which we have sinned against you. Yes, I and my father’s house have…",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
 "tag": "confession-of-sin"
 }
@@ -16,24 +22,46 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"1:8–9"
+{
+"cites": "1:8–9",
+"reason": "the prayer stands on the God “who keeps covenant and loving kindness” (1:5) and pleads the covenant word given to Moses, scattering and gathering alike: “Remember, I beg you, the word that you commanded your servant Mos…"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "covenant"
+],
+"text": "covenant",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "covenant"
 },
 {
@@ -41,11 +69,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -53,10 +98,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -64,32 +120,71 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"delight in the word"
-]
+{
+"key_words": [
+"delight",
+"word"
+],
+"text": "delight in the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
 "from": {
 "august": [
-"1:4"
+{
+"cites": "1:4",
+"reason": "the personal penitential fast narrated with its occasion: “I fasted and prayed before the God of heaven” (1:4)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:4"
+"ref": "1:4",
+"status": "proposed",
+"text": "`fasting` | Nehemiah 1:4 | “I fasted and prayed before the God of heaven” | w0.55 — personal penitential fast; matches the tag-gaps append 1c."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"fasting and prayer",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+4
+]
+},
+{
+"key_words": [
+"fast",
+"prayer"
+],
+"text": "fasting and prayer",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "fasting"
 },
 {
@@ -97,10 +192,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -108,23 +213,66 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": []
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"confess your sins"
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "alias",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -132,11 +280,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -144,12 +310,38 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god loves you",
-"love",
-"god delights in you"
+{
+"key_words": [
+"god",
+"love"
+],
+"text": "god loves you",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"love"
+],
+"text": "love",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"god",
+"delight"
+],
+"text": "god delights in you",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -157,10 +349,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+5,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -168,10 +371,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kindness"
+],
+"text": "kindness",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -179,11 +392,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god",
-"love the lord your god"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"love",
+"lord",
+"god"
+],
+"text": "love the lord your god",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -191,11 +425,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"mercy",
-"loving kindness"
+{
+"key_words": [
+"mercy"
+],
+"text": "mercy",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -203,11 +456,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"keep my commandments",
-"if you love me keep my commandments"
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+5,
+7,
+9
+]
+},
+{
+"key_words": [
+"love",
+"keep",
+"commandment"
+],
+"text": "if you love me keep my commandments",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -215,79 +491,182 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear of man"
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "august": [
-"1:6, 11"
+{
+"cites": "1:6, 11",
+"reason": "the chapter is one extended prayer, born of grief: “I fasted and prayed before the God of heaven” (1:4), asking day and night that God’s ear be attentive (1:6, 11)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray",
-"the lords prayer",
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+4,
+6
+]
+},
+{
+"key_words": [
+"lord",
 "prayer"
+],
+"text": "the lords prayer",
+"verses": [
+11
+]
+},
+{
+"key_words": [
+"prayer"
+],
+"text": "prayer",
+"verses": [
+6,
+11
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
 "from": {
 "august": [
-"1:2–3"
+{
+"cites": "1:2–3",
+"reason": "the book opens by naming the post-exilic community with the word itself: “The remnant who are left of the captivity there in the province are in great affliction and reproach” (1:2–3)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2-3"
+"ref": "1:2-3",
+"status": "proposed",
+"text": "`remnant` | Nehemiah 1:2-3 | “The remnant who are left of the captivity there in the province are in great affliction and reproach.” (1:3) | w0.7 — post-exilic phrase witness; the pack has no Ezra-Nehemiah anchor."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remnant",
-"remnant of israel",
-"a remnant will return"
+{
+"key_words": [
+"remnant"
+],
+"text": "remnant",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"remnant",
+"israel"
+],
+"text": "remnant of israel",
+"verses": []
+},
+{
+"key_words": [
+"remnant",
+"return"
+],
+"text": "a remnant will return",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "remnant"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "alias",
 "theme": "repentance"
 },
 {
 "from": {
 "august": [
-"1:8–9"
+{
+"cites": "1:8–9",
+"reason": "the scatter-and-gather promise pleaded back to its giver: scattering for trespass, but “if you return to me, and keep my commandments and do them,” a gathering to the place God chose for his name (1:8–9)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:8-9"
+"ref": "1:8-9",
+"status": "proposed",
+"text": "`restoration-of-israel` | Nehemiah 1:8-9 | “but if you return to me, and keep my commandments and do them” … “yet I will gather them from there, and will bring them to the place that I have chosen” (1:9) | w0.6 — the pr…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "sweep",
 "theme": "restoration-of-israel"
 },
 {
@@ -295,10 +674,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -306,10 +694,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no other name under heaven"
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -317,10 +716,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -328,18 +738,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"covenant with my eyes"
-]
+{
+"key_words": [
+"covenant",
+"eyes"
+],
+"text": "covenant with my eyes",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sexual-purity"
 },
 {
 "from": {
 "august": [
-"1:6–7"
+{
+"cites": "1:6–7",
+"reason": "the nation’s guilt confessed and personally owned: “Yes, I and my father’s house have sinned. We have dealt very corruptly against you” (1:6–7)"
+}
 ]
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -347,10 +770,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"redeeming the time"
-]
+{
+"key_words": [
+"redeem",
+"time"
+],
+"text": "redeeming the time",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "stewardship-of-days"
 },
 {
@@ -358,10 +790,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -369,11 +812,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -381,11 +840,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 }
 ],
@@ -490,6 +967,7 @@
 },
 {
 "chapter": 2,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -497,10 +975,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -508,10 +995,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -519,10 +1017,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -530,10 +1038,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+5,
+17,
+18,
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -541,10 +1062,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king"
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": [
+4,
+8,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -552,10 +1086,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -563,10 +1107,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -574,11 +1128,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grieving",
+{
+"key_words": [
+"griev"
+],
+"text": "grieving",
+"verses": [
+10
+]
+},
+{
+"key_words": [
 "sorrow"
+],
+"text": "sorrow",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -586,10 +1158,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"right with god"
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -597,18 +1180,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"2:11–18"
+{
+"cites": "2:11–18",
+"reason": "the governance register the book is searched for: inspect first, speak after — the secret night survey of the walls, then the call, “Come, let’s build up the wall of Jerusalem, that we won’t be disgraced,” answered by “…"
+}
 ]
 },
+"strongest": "august",
 "theme": "leadership"
 },
 {
@@ -616,10 +1212,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"broken heart"
-]
+{
+"key_words": [
+"broken",
+"heart"
+],
+"text": "broken heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "near-to-the-brokenhearted"
 },
 {
@@ -627,12 +1232,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -641,27 +1273,50 @@
 "Nehemiah 2:19-20"
 ]
 },
+"strongest": "hand",
 "theme": "opposition-to-gods-work"
 },
 {
 "from": {
 "august": [
-"2:4"
+{
+"cites": "2:4",
+"reason": "the instant prayer between the king’s “What is your request?” and the spoken answer: “So I prayed to the God of heaven” (2:4)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:4"
+"ref": "2:4",
+"status": "proposed",
+"text": "`prayer` | Nehemiah 2:4 | “So I prayed to the God of heaven.” | w0.55 — the prayed-in-the-instant scene the book is famous for; the pack has no arrow-prayer anchor."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how to pray",
-"ask and it will be given to you"
+{
+"key_words": [
+"pray"
+],
+"text": "how to pray",
+"verses": [
+4
 ]
+},
+{
+"key_words": [
+"ask",
+"give"
+],
+"text": "ask and it will be given to you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "prayer"
 },
 {
@@ -669,25 +1324,48 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+1
 ]
+},
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
 "from": {
 "august": [
-"2:18"
+{
+"cites": "2:18",
+"reason": "every door opens under one explanation, given twice: “The king granted my requests, because of the good hand of my God on me” (2:8), retold to the builders as “the hand of my God which was good on me” (2:18)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "2:8"
+"ref": "2:8",
+"status": "proposed",
+"text": "`providence` | Nehemiah 2:8 | “The king granted my requests, because of the good hand of my God on me.” | w0.6 — God's unseen hand moving a pagan king; sits beside the pack's Esther 4:14 anchor in register."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "providence"
 },
 {
@@ -695,11 +1373,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -707,10 +1405,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -718,11 +1425,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -730,10 +1454,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -741,10 +1474,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the father of lies"
+{
+"key_words": [
+"father",
+"lies"
+],
+"text": "the father of lies",
+"verses": [
+3
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "satan"
 },
 {
@@ -752,12 +1496,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seeking god",
-"how to seek god",
-"seek him with all your heart"
-]
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"heart"
+],
+"text": "seek him with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
@@ -765,10 +1532,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"man of sorrows"
-]
+{
+"key_words": [
+"man",
+"sorrow"
+],
+"text": "man of sorrows",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -776,10 +1552,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -787,10 +1574,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -798,10 +1596,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+16,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -809,10 +1618,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"city of god"
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -875,6 +1695,7 @@
 },
 {
 "chapter": 3,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -882,10 +1703,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+1,
+2,
+3,
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -893,10 +1727,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -904,10 +1747,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -915,10 +1768,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sanctified"
+{
+"key_words": [
+"sanctifi"
+],
+"text": "sanctified",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -926,11 +1789,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"high priest",
-"great high priest"
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": [
+1,
+20
 ]
+},
+{
+"key_words": [
+"great",
+"high",
+"priest"
+],
+"text": "great high priest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "priesthood"
 },
 {
@@ -938,10 +1821,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -949,10 +1842,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -960,10 +1862,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -971,10 +1882,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -989,6 +1910,7 @@
 },
 {
 "chapter": 4,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -996,10 +1918,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -1007,11 +1938,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -1019,10 +1967,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -1030,30 +1987,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
 "from": {
 "august": [
-"4:14"
+{
+"cites": "4:14",
+"reason": "fear named and answered from who God is: “Don’t be afraid of them! Remember the Lord, who is great and awesome” (4:14)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:14"
+"ref": "4:14",
+"status": "proposed",
+"text": "`fear-not` | Nehemiah 4:14 | “Don’t be afraid of them! Remember the Lord, who is great and awesome” | w0.65 — a spoken do-not-fear command grounded in God, the pack's design register (Josh 1:9 sibling)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "fear-not"
 },
 {
@@ -1061,10 +2043,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+1,
+3,
+6,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1072,10 +2067,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"does God see me"
-]
+{
+"key_words": [
+"do",
+"god",
+"see"
+],
+"text": "does God see me",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -1083,24 +2088,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"wives"
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
 "from": {
 "august": [
-"4:20"
+{
+"cites": "4:20",
+"reason": "the plot collapses before it lands: “God had brought their counsel to nothing” (4:15), and the rallying word is “Our God will fight for us” (4:20)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:15"
+"ref": "4:15",
+"status": "proposed",
+"text": "`gods-protection` | Nehemiah 4:15 | “God had brought their counsel to nothing” | w0.5 — a narrated protection outcome; the pack currently anchors Psalms/Isaiah promises only."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-protection"
 },
 {
@@ -1108,10 +2129,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1119,19 +2150,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowing god",
-"know the lord"
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": [
+15
 ]
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
 "from": {
 "august": [
-"4:13–14, 16–20"
+{
+"cites": "4:13–14, 16–20",
+"reason": "crisis leadership narrated move by move: guards posted by families with swords, spears, and bows, the fearful rallied, a trumpeter stationed to gather the scattered line — “Our God will fight for us” (4:13–14, 16–20)"
+}
 ]
 },
+"strongest": "august",
 "theme": "leadership"
 },
 {
@@ -1139,10 +2192,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"what God has joined together"
-]
+{
+"key_words": [
+"god",
+"join",
+"together"
+],
+"text": "what God has joined together",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "marriage-divorce-teaching"
 },
 {
@@ -1150,37 +2213,77 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"4:1–3, 7–8, 11–12"
+{
+"cites": "4:1–3, 7–8, 11–12",
+"reason": "the opposition playbook escalating stage by stage: public mockery — “What are these feeble Jews doing?” — then a conspiracy of all the surrounding peoples to attack and kill, and tenfold warnings meant to drain the work…"
+}
 ],
 "hand": [
 "Nehemiah 4:1-3"
 ]
 },
+"strongest": "hand",
 "theme": "opposition-to-gods-work"
 },
 {
 "from": {
 "august": [
-"4:9"
+{
+"cites": "4:9",
+"reason": "opposition is met first by prayer, twice: the raw plea of 4:4–5 and the summary sentence “But we made our prayer to our God, and set a watch” (4:9)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the lords prayer",
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"lord",
+"prayer"
+],
+"text": "the lords prayer",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -1188,10 +2291,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -1199,10 +2312,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"remember what god has done"
-]
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -1210,11 +2333,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin",
-"return to the lord"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+},
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -1222,11 +2361,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+14,
+19
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -1234,10 +2391,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"day of rest"
-]
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -1245,10 +2411,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -1256,11 +2431,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -1268,11 +2461,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1280,30 +2489,59 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:20"
+"ref": "4:20",
+"status": "proposed",
+"text": "`victory-in-christ` | Nehemiah 4:20 | “Our God will fight for us.” | w0.6 — the pack's lexicon already carries \"god fights for us\" / \"the battle belongs to the lord\" and anchors Exodus 14:13-14 in exactly this God-fight…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god fights for us"
+{
+"key_words": [
+"god",
+"fight"
+],
+"text": "god fights for us",
+"verses": [
+20
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "victory-in-christ"
 },
 {
 "from": {
 "august": [
-"4:21"
+{
+"cites": "4:21",
+"reason": "the chapter’s working spine: “the people had a mind to work” (4:6), one hand on the work and one on the weapon (4:17), labor “from the rising of the morning until the stars appeared” (4:21)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+6,
+11,
+15,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "august",
 "theme": "work-and-diligence"
 },
 {
@@ -1311,10 +2549,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"angry at god"
-]
+{
+"key_words": [
+"angry",
+"god"
+],
+"text": "angry at god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -1407,6 +2654,7 @@
 },
 {
 "chapter": 5,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1414,10 +2662,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -1425,10 +2682,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "money"
+],
+"text": "money",
+"verses": [
+4,
+10,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
@@ -1436,11 +2705,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -1448,10 +2734,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -1459,11 +2754,29 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"famine of the word",
-"a famine of hearing the words of the lord"
-]
+{
+"key_words": [
+"famine",
+"word"
+],
+"text": "famine of the word",
+"verses": []
+},
+{
+"key_words": [
+"famine",
+"hear",
+"word",
+"lord"
+],
+"text": "a famine of hearing the words of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -1471,46 +2784,97 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+9,
+15
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
 "from": {
 "august": [
-"5:15"
+{
+"cites": "5:15",
+"reason": "the fear of God as the stated ground of public ethics and office: “Shouldn’t you walk in the fear of our God because of the reproach of the nations, our enemies?” (5:9), and the governor’s own rights refused “because of…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:9"
+"ref": "5:9",
+"status": "proposed",
+"text": "`fear-of-the-lord` | Nehemiah 5:9 | “Shouldn’t you walk in the fear of our God because of the reproach of the nations, our enemies?” | w0.65 — the ethics-and-office register the pack's Psalms/Proverbs anchors don't carr…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the fear of the lord",
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+9,
+15
 ]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+9,
+15
+]
+},
+{
+"key_words": [
+"fear",
+"lord"
+],
+"text": "the fear of the lord",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "fear-of-the-lord"
 },
 {
 "from": {
 "august": [
-"5:17–18"
+{
+"cites": "5:17–18",
+"reason": "the governor who feeds one hundred fifty at his own table and refuses the allowance he was owed: “I didn’t demand the governor’s pay, because the bondage was heavy on this people” (5:17–18)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:17-18"
+"ref": "5:17-18",
+"status": "proposed",
+"text": "`generosity` | Nehemiah 5:17-18 | “I didn’t demand the governor’s pay, because the bondage was heavy on this people.” | w0.5 — costly giving by a ruler; a narrative anchor the pack lacks."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "generosity"
 },
 {
@@ -1518,11 +2882,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
-]
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -1530,10 +2910,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"God hears my cry"
-]
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
@@ -1541,10 +2931,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"wives"
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -1552,11 +2952,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"famine in the land",
+{
+"key_words": [
 "famine"
+],
+"text": "famine",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"famine",
+"land"
+],
+"text": "famine in the land",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -1564,10 +2981,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -1575,10 +3002,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -1586,33 +3023,60 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live at peace with everyone",
-"peace with all men"
-]
+{
+"key_words": [
+"live",
+"peace",
+"everyone"
+],
+"text": "live at peace with everyone",
+"verses": []
+},
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
 "from": {
 "august": [
-"5:1–13"
+{
+"cites": "5:1–13",
+"reason": "national-scale economic oppression confronted and reversed: “we bring our sons and our daughters into bondage to be servants,” answered by “You exact usury, everyone of his brother” and a sworn, performed restoration (5…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:1-13"
+"ref": "5:1-13",
+"status": "proposed",
+"text": "`justice-and-oppression` | Nehemiah 5:1-13 | “Behold, we bring our sons and our daughters into bondage to be servants” (5:5); “You exact usury, everyone of his brother.” (5:7) | w0.7 — the row's remediation register: op…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "justice-and-oppression"
 },
 {
 "from": {
 "august": [
-"5:14–18"
+{
+"cites": "5:14–18",
+"reason": "rights refused for the people’s sake: twelve years without the governor’s bread, servants kept at the work, a costly open table (5:14–18)"
+}
 ]
 },
+"strongest": "august",
 "theme": "leadership"
 },
 {
@@ -1620,31 +3084,67 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"table of nations",
-"all nations"
+{
+"key_words": [
+"table",
+"nation"
+],
+"text": "table of nations",
+"verses": [
+17
+]
+},
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+8,
+9,
+17
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
 "from": {
 "august": [
-"5:12–13"
+{
+"cites": "5:12–13",
+"reason": "the remedy bound by oath with the priests called in and an enacted sanction, the shaken-out lap: “We will restore them, and will require nothing of them” — and “The people did according to this promise” (5:12–13)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "5:12-13"
+"ref": "5:12-13",
+"status": "proposed",
+"text": "`oaths-and-vows` | Nehemiah 5:12-13 | “Then I called the priests, and took an oath of them, that they would do according to this promise.” | w0.55 — an oath with priests and enacted sanction (matches append 1e)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "oath"
+],
+"text": "oath",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "oaths-and-vows"
 },
 {
@@ -1652,12 +3152,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -1665,10 +3188,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace among nations"
-]
+{
+"key_words": [
+"peace",
+"among",
+"nation"
+],
+"text": "peace among nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "peace-among-nations"
 },
 {
@@ -1676,11 +3209,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+8
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -1688,10 +3238,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
@@ -1699,11 +3258,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -1711,11 +3290,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -1723,10 +3318,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"working for the Lord and not for men"
-]
+{
+"key_words": [
+"work",
+"lord",
+"men"
+],
+"text": "working for the Lord and not for men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -1734,18 +3339,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remember what god has done"
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": [
+19
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
 "from": {
 "august": [
-"5:13"
+{
+"cites": "5:13",
+"reason": "wrong is named, its doers fall silent (5:8), and the turning is completed in action: “We will restore them, and will require nothing of them” (5:12), put under oath with the priests called in, and kept — “The people did…"
+}
 ]
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -1753,11 +3374,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"restore me",
-"god will do a new thing"
+{
+"key_words": [
+"restore"
+],
+"text": "restore me",
+"verses": [
+11,
+12
 ]
+},
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -1765,10 +3405,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -1776,10 +3425,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"redeeming the time"
-]
+{
+"key_words": [
+"redeem",
+"time"
+],
+"text": "redeeming the time",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "stewardship-of-days"
 },
 {
@@ -1787,10 +3445,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -1798,11 +3465,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -1810,10 +3497,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live according to the word"
-]
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -1821,10 +3518,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -1832,10 +3539,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"angry at god"
-]
+{
+"key_words": [
+"angry",
+"god"
+],
+"text": "angry at god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "wrestling-with-god"
 }
 ],
@@ -1886,6 +3602,7 @@
 },
 {
 "chapter": 6,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1893,10 +3610,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the man of sin"
-]
+{
+"key_words": [
+"man",
+"sin"
+],
+"text": "the man of sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "antichrist"
 },
 {
@@ -1904,21 +3630,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"law written on their hearts"
-]
+{
+"key_words": [
+"law",
+"written",
+"heart"
+],
+"text": "law written on their hearts",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "conscience"
 },
 {
 "from": {
 "august": [
-"6:9"
+{
+"cites": "6:9",
+"reason": "costly courage that stands and refuses: “Should a man like me flee?… I will not go in” (6:11) — courage entwined with prayer, “But now, strengthen my hands” (6:9), yet answered by no recorded divine word (the register c…"
+}
 ],
 "hand": [
 "Nehemiah 6:11"
 ]
 },
+"strongest": "hand",
 "theme": "courage"
 },
 {
@@ -1926,10 +3666,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -1937,10 +3686,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -1948,14 +3706,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "6:12, 6:13, 6:14",
+"status": "proposed",
+"text": "— a hired prophet tested and refused: “I discerned, and behold, God had not sent him, but he pronounced this prophecy against me. Tobiah and Sanballat had hired him.” (6:12), “He was hired so that I would be afraid, do…"
 },
 {
 "kind": "anchor",
-"ref": "6:10-14"
+"ref": "6:10-14",
+"status": "proposed",
+"text": "`false-prophets` | Nehemiah 6:10-14 | “I discerned, and behold, God had not sent him” (6:12) | w0.6 — an OT narrative instance of testing a prophecy; complements the pack's Deut 18:21-22 test anchor."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "false-prophets"
 },
 {
@@ -1963,11 +3726,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"do not be afraid",
-"fear not"
+{
+"key_words": [
+"afraid"
+],
+"text": "do not be afraid",
+"verses": [
+9,
+13,
+16
+]
+},
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+14,
+19
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -1975,11 +3759,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -1987,11 +3791,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"meeting together",
-"build each other up"
+{
+"key_words": [
+"meet",
+"together"
+],
+"text": "meeting together",
+"verses": [
+2,
+10
+]
+},
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+1,
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -1999,10 +3824,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is king"
-]
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -2010,18 +3844,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"being a good wife"
-]
+{
+"key_words": [
+"good",
+"wife"
+],
+"text": "being a good wife",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
 "from": {
 "august": [
-"6:16"
+{
+"cites": "6:16",
+"reason": "every snare fails, from the Ono ambush (6:2–4) to the hired prophecy Nehemiah is enabled to see through — “I discerned, and behold, God had not sent him” (6:12) — and the finished wall itself becomes the evidence: “they…"
+}
 ]
 },
+"strongest": "august",
 "theme": "gods-protection"
 },
 {
@@ -2029,11 +3876,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"good deeds",
-"doing good works"
+{
+"key_words": [
+"good",
+"deed"
+],
+"text": "good deeds",
+"verses": [
+19
 ]
+},
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -2041,10 +3907,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods will for my life"
-]
+{
+"key_words": [
+"gods",
+"life"
+],
+"text": "gods will for my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2052,10 +3927,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"take my life"
-]
+{
+"key_words": [
+"take",
+"life"
+],
+"text": "take my life",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "hope-in-despair"
 },
 {
@@ -2063,11 +3947,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+6,
+16
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -2075,10 +3978,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how many gods are there"
-]
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -2086,18 +3998,48 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": [
+16
 ]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": [
+16
+]
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"6:1–14, 19"
+{
+"cites": "6:1–14, 19",
+"reason": "the full playbook against one man: four Ono invitations from those who “intended to harm me,” an open letter of slander, a hired prophet, and after the wall stands, still “letters to put me in fear” — the campaign named…"
+}
 ],
 "hand": [
 "Nehemiah 6:9"
@@ -2105,10 +4047,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"enemies of gods work"
-]
+{
+"key_words": [
+"enemy",
+"gods",
+"work"
+],
+"text": "enemies of gods work",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "hand",
 "theme": "opposition-to-gods-work"
 },
 {
@@ -2116,18 +4068,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fear of man"
-]
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "august": [
-"6:14"
+{
+"cites": "6:14",
+"reason": "the memoir’s arrow-prayers under pressure: “But now, strengthen my hands” (6:9), and the appeal that God take note of the intimidation — “Remember, my God, Tobiah and Sanballat according to these their works” (6:14), re…"
+}
 ]
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -2135,12 +4100,41 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things work together for good",
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"thing",
+"work",
+"together",
+"good"
+],
+"text": "all things work together for good",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -2148,10 +4142,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -2159,10 +4162,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"remember what god has done"
-]
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -2170,10 +4183,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+1,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -2181,10 +4205,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"flee from god"
-]
+{
+"key_words": [
+"flee",
+"god"
+],
+"text": "flee from god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "running-from-god"
 },
 {
@@ -2192,10 +4225,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"day of rest"
-]
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -2203,11 +4245,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+13
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+13
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -2215,14 +4275,19 @@
 "sweep": [
 {
 "kind": "add",
-"ref": null
+"ref": "6:6, 6:8, 6:13",
+"status": "proposed",
+"text": "— the chapter's central weapon is a public false accusation: an open letter alleging “It is reported among the nations, and Gashmu says it, that you and the Jews intend to rebel.” (6:6), answered “There are no such thin…"
 },
 {
 "kind": "anchor",
-"ref": "6:5-9"
+"ref": "6:5-9",
+"status": "proposed",
+"text": "`slander-and-false-accusation` | Nehemiah 6:5-9 | “There are no such things done as you say, but you imagine them out of your own heart.” (6:8) | w0.6 — a public false accusation answered plainly; the pack's anchors are…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "slander-and-false-accusation"
 },
 {
@@ -2230,11 +4295,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god",
-"gods word"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -2242,10 +4323,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2253,10 +4343,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "confidence"
+],
+"text": "confidence",
+"verses": [
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "trust-in-god"
 },
 {
@@ -2264,10 +4364,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+3,
+9,
+14,
+16
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -2312,6 +4425,7 @@
 },
 {
 "chapter": 7,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2319,10 +4433,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -2330,10 +4453,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -2341,10 +4473,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear not"
+{
+"key_words": [
+"fear"
+],
+"text": "fear not",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "fear-not"
 },
 {
@@ -2352,11 +4494,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear of god",
-"fearing god"
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fear of god",
+"verses": [
+2
+]
+},
+{
+"key_words": [
+"fear",
+"god"
+],
+"text": "fearing god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fear-of-the-lord"
 },
 {
@@ -2364,11 +4526,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where two or three gather",
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+1,
+4
 ]
+},
+{
+"key_words": [
+"two",
+"three",
+"gather"
+],
+"text": "where two or three gather",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -2376,10 +4557,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god searches the heart"
-]
+{
+"key_words": [
+"god",
+"search",
+"heart"
+],
+"text": "god searches the heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -2387,10 +4578,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is king"
-]
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -2398,10 +4598,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is faithful"
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -2409,10 +4620,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god sings over you"
-]
+{
+"key_words": [
+"god",
+"sing"
+],
+"text": "god sings over you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -2420,10 +4640,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+65
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -2431,30 +4661,56 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fear of man"
+{
+"key_words": [
+"fear",
+"man"
+],
+"text": "fear of man",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "august": [
-"7:63–65"
+{
+"cites": "7:63–65",
+"reason": "the office’s genealogical-qualification register: priestly families unable to prove their line are excluded from the most holy things “until a priest stood up to minister with Urim and Thummim” (7:63–65). (Until 2026-08…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "7:63-65"
+"ref": "7:63-65",
+"status": "proposed",
+"text": "`priesthood` | Nehemiah 7:63-65 | “Therefore they were deemed disqualified and removed from the priesthood.” (7:64) | w0.5 — the qualification register the pack's anchors (Exod 28, Heb 4-10) don't carry; COORDINATE with…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "priesthood"
+],
+"text": "priesthood",
+"verses": [
+64
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "priesthood"
 },
 {
@@ -2462,11 +4718,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"calleth the things that are not as though they were",
-"calls the things that are not as though they were"
-]
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calleth the things that are not as though they were",
+"verses": []
+},
+{
+"key_words": [
+"call",
+"thing"
+],
+"text": "calls the things that are not as though they were",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-calls-things-that-are-not"
 },
 {
@@ -2474,10 +4746,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
@@ -2485,11 +4766,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
+"give",
 "rest"
+],
+"text": "i will give you rest",
+"verses": [
+72
+]
+},
+{
+"key_words": [
+"rest"
+],
+"text": "rest",
+"verses": [
+72
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -2497,10 +4797,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -2508,10 +4818,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -2519,10 +4838,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -2530,10 +4858,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the name of god"
-]
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -2541,10 +4878,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+70,
+71
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -2552,10 +4900,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -2588,6 +4945,7 @@
 },
 {
 "chapter": 8,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2595,16 +4953,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"8:14–17"
+{
+"cites": "8:14–17",
+"reason": "a feast recovered from the text and kept: the command that Israel “should dwell in booths in the feast of the seventh month” is found written, proclaimed, and obeyed with a gladness unmatched “since the days of Joshua t…"
+}
 ],
 "hand": [
 "Nehemiah 8:13-18"
@@ -2612,11 +4982,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"feasts of the lord",
-"feast of booths"
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": [
+14
+]
+},
+{
+"key_words": [
+"feast",
+"booth"
+],
+"text": "feast of booths",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "hand",
 "theme": "appointed-feasts"
 },
 {
@@ -2624,10 +5014,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord bless you and keep you"
-]
+{
+"key_words": [
+"lord",
+"bless",
+"keep"
+],
+"text": "the lord bless you and keep you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "benediction"
 },
 {
@@ -2635,12 +5035,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods blessing",
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"gods",
+"bless"
+],
+"text": "gods blessing",
+"verses": []
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -2648,10 +5072,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"standing up for what is right"
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": [
+4
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -2659,11 +5094,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -2671,10 +5123,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word was god"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": [
+9
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -2682,10 +5145,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -2693,10 +5165,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -2704,10 +5186,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grieving"
+{
+"key_words": [
+"griev"
+],
+"text": "grieving",
+"verses": [
+10,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -2715,10 +5208,23 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+1,
+6,
+9,
+10
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -2726,10 +5232,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"peace with all men"
-]
+{
+"key_words": [
+"peace",
+"men"
+],
+"text": "peace with all men",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "harmony-with-others"
 },
 {
@@ -2737,16 +5252,31 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+9,
+10,
+11
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
 "from": {
 "august": [
-"8:17"
+{
+"cites": "8:17",
+"reason": "grief at the law turned to commanded celebration: “Don’t be grieved, for the joy of the LORD is your strength” (8:10), feasting “because they had understood” (8:12), and “very great gladness” at the restored feast (8:17…"
+}
 ],
 "hand": [
 "Nehemiah 8:10"
@@ -2754,12 +5284,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"joy of the lord",
-"joy comes in the morning",
-"the joy of the lord is my strength"
+{
+"key_words": [
+"joy",
+"lord"
+],
+"text": "joy of the lord",
+"verses": [
+10
+]
+},
+{
+"key_words": [
+"joy",
+"lord",
+"strength"
+],
+"text": "the joy of the lord is my strength",
+"verses": [
+10
+]
+},
+{
+"key_words": [
+"joy"
+],
+"text": "joy",
+"verses": [
+10
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "hand",
 "theme": "joy-in-the-lord"
 },
 {
@@ -2767,33 +5326,78 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
 "from": {
 "august": [
-"8:16–17"
+{
+"cites": "8:16–17",
+"reason": "what is found written is done at once: the booths command discovered (8:14), proclaimed “as it is written” (8:15), and kept by the whole assembly (8:16–17)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:14-17"
+"ref": "8:14-17",
+"status": "proposed",
+"text": "`obedience-to-the-word` | Nehemiah 8:14-17 | “They found written in the law how the LORD had commanded by Moses that the children of Israel should dwell in booths in the feast of the seventh month” (8:14) | w0.55 — foun…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"do",
+"word"
+],
+"text": "doers of the word",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "obedience-to-the-word"
 },
 {
@@ -2801,11 +5405,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"peace of god",
+{
+"key_words": [
 "peace"
+],
+"text": "peace",
+"verses": [
+11
 ]
+},
+{
+"key_words": [
+"peace",
+"god"
+],
+"text": "peace of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "peace-of-god"
 },
 {
@@ -2813,11 +5434,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the presence of god",
-"in your presence"
+{
+"key_words": [
+"presence"
+],
+"text": "in your presence",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"presence",
+"god"
+],
+"text": "the presence of god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "presence-of-god"
 },
 {
@@ -2825,21 +5463,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
 "from": {
 "august": [
-"8:1–18"
+{
+"cites": "8:1–18",
+"reason": "Scripture’s fullest word-driven corporate renewal begins here: the book brought and read, Levites who “gave the sense, so that they understood the reading,” weeping turned to commanded feasting — “Don’t be grieved, for…"
+}
 ],
 "hand": [
 "Nehemiah 8:1-8"
 ]
 },
+"strongest": "hand",
 "theme": "revival-and-reformation"
 },
 {
@@ -2847,10 +5499,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the seventh day"
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -2858,31 +5521,63 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"as your days so your strength will be"
-]
+{
+"key_words": [
+"days",
+"strength"
+],
+"text": "as your days so your strength will be",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "strength-in-weakness"
 },
 {
 "from": {
 "august": [
-"8:13"
+{
+"cites": "8:13",
+"reason": "Scripture read, heard, and explained until it is understood: attentive ears from morning to midday (8:3), Levites who “gave the sense, so that they understood the reading” (8:8), and leaders gathered the next day “to st…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:8"
+"ref": "8:8",
+"status": "proposed",
+"text": "`studying-the-word` | Nehemiah 8:8 | “They read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading.” | w0.8 — the read-and-explain register; the pack's four anchors…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the word of god",
-"gods word"
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": [
+9
 ]
+},
+{
+"key_words": [
+"gods",
+"word"
+],
+"text": "gods word",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "sweep",
 "theme": "studying-the-word"
 },
 {
@@ -2890,34 +5585,89 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god",
-"house of the lord",
-"gods dwelling place"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": []
+},
+{
+"key_words": [
+"gods",
+"dwell",
+"place"
+],
+"text": "gods dwelling place",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"8:5–6"
+{
+"cites": "8:5–6",
+"reason": "the people stand at the opened book, answer “Amen, Amen” with lifted hands, and bow to the ground before the LORD (8:5–6)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:6"
+"ref": "8:6",
+"status": "proposed",
+"text": "`worship` | Nehemiah 8:6 | “They bowed their heads, and worshiped the LORD with their faces to the ground.” | w0.55 — corporate bodily worship at the opened book."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"worship the lord",
-"come let us worship",
-"worship"
+{
+"key_words": [
+"worship",
+"lord"
+],
+"text": "worship the lord",
+"verses": [
+6
 ]
+},
+{
+"key_words": [
+"worship"
+],
+"text": "worship",
+"verses": [
+6
+]
+},
+{
+"key_words": [
+"come",
+"worship"
+],
+"text": "come let us worship",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "sweep",
 "theme": "worship"
 }
 ],
@@ -2974,9 +5724,15 @@
 },
 {
 "chapter": 9,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "9:2–3, 33",
+"said": "the practice at national scale, structuring the whole day: the assembly “confessed their sins and the iniquities of their fathers,” confessing and worshiping by quarter-days, down to the prayer’s own verdict, “you have…",
+"see_also": [
+"forgiveness-of-sins",
+"repentance"
+],
 "source": "august",
 "tag": "confession-of-sin"
 }
@@ -2987,10 +5743,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"children of god"
-]
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -2998,10 +5763,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"growing old"
+{
+"key_words": [
+"grow",
+"old"
+],
+"text": "growing old",
+"verses": [
+21
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "aging-and-old-age"
 },
 {
@@ -3009,19 +5785,39 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"know i am saved",
-"the lord knows those who are his"
-]
+{
+"key_words": [
+"know",
+"saved"
+],
+"text": "know i am saved",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"know"
+],
+"text": "the lord knows those who are his",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
 "from": {
 "august": [
-"9:26–28"
+{
+"cites": "9:26–28",
+"reason": "the corporate relapse cycle stated liturgically: “But after they had rest, they did evil again before you,” and delivered again they turn again — “many times” — the recited pattern of rebellion, rescue, and relapse the…"
+}
 ]
 },
+"strongest": "august",
 "theme": "backsliding"
 },
 {
@@ -3029,10 +5825,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the lord bless you and keep you"
-]
+{
+"key_words": [
+"lord",
+"bless",
+"keep"
+],
+"text": "the lord bless you and keep you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "benediction"
 },
 {
@@ -3040,11 +5846,30 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"blasphemy against the holy spirit",
-"blasphemy against the spirit"
-]
+{
+"key_words": [
+"blasphemy",
+"against",
+"holy",
+"spirit"
+],
+"text": "blasphemy against the holy spirit",
+"verses": []
+},
+{
+"key_words": [
+"blasphemy",
+"against",
+"spirit"
+],
+"text": "blasphemy against the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "blasphemy-against-the-spirit"
 },
 {
@@ -3052,11 +5877,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+5
 ]
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -3064,25 +5906,56 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
 "from": {
 "august": [
-"9:38"
+{
+"cites": "9:38",
+"reason": "God “made a covenant” with Abram and “performed your words” (9:8), is addressed as the God “who keeps covenant and loving kindness” (9:32), and the people answer in kind: “we make a sure covenant, and write it” (9:38)"
+}
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"covenant",
-"covenant with abraham"
+{
+"key_words": [
+"covenant"
+],
+"text": "covenant",
+"verses": [
+8,
+32,
+38
 ]
+},
+{
+"key_words": [
+"covenant",
+"abraham"
+],
+"text": "covenant with abraham",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "august",
 "theme": "covenant"
 },
 {
@@ -3090,16 +5963,29 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:6"
+"ref": "9:6",
+"status": "proposed",
+"text": "`creation` | Nehemiah 9:6 | “You have made heaven, the heaven of heavens, with all their army, the earth and all things that are on it, the seas and all that is in them, and you preserve them all.” | w0.55 — making AND…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all things were made through him"
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": [
+6
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "creation"
 },
 {
@@ -3107,11 +5993,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the day of the lord",
-"the great day of the lord"
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": [
+3
 ]
+},
+{
+"key_words": [
+"great",
+"day",
+"lord"
+],
+"text": "the great day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -3119,10 +6024,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word was god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word was god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "deity-of-christ"
 },
 {
@@ -3130,10 +6044,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"delight in the word"
-]
+{
+"key_words": [
+"delight",
+"word"
+],
+"text": "delight in the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "delight-in-the-word"
 },
 {
@@ -3141,11 +6064,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will deliver you",
-"the lord delivered me"
-]
+{
+"key_words": [
+"god",
+"deliver"
+],
+"text": "god will deliver you",
+"verses": []
+},
+{
+"key_words": [
+"lord",
+"deliver"
+],
+"text": "the lord delivered me",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "deliverance"
 },
 {
@@ -3153,11 +6092,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up",
-"ready to give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+},
+{
+"key_words": [
+"ready",
+"give"
+],
+"text": "ready to give up",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -3165,10 +6120,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the spirit of the lord came on him"
-]
+{
+"key_words": [
+"spirit",
+"lord",
+"came"
+],
+"text": "the spirit of the lord came on him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -3176,10 +6141,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"by their fruits you will know them"
-]
+{
+"key_words": [
+"fruit",
+"know"
+],
+"text": "by their fruits you will know them",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "false-prophets"
 },
 {
@@ -3187,10 +6161,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god withholding his word"
-]
+{
+"key_words": [
+"god",
+"withhold",
+"word"
+],
+"text": "god withholding his word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "famine-of-hearing-gods-word"
 },
 {
@@ -3198,22 +6182,58 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"fasting",
-"when you fast"
+{
+"key_words": [
+"fast"
+],
+"text": "fasting",
+"verses": [
+1
+]
+},
+{
+"key_words": [
+"fast"
+],
+"text": "when you fast",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "fasting"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"confess your sins"
+{
+"key_words": [
+"confess",
+"sins"
+],
+"text": "confess your sins",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "alias",
 "theme": "forgiveness-of-sins"
 },
 {
@@ -3221,10 +6241,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -3232,11 +6262,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king",
-"king of kings and lord of lords"
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": [
+32
 ]
+},
+{
+"key_words": [
+"king",
+"lord"
+],
+"text": "king of kings and lord of lords",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -3244,24 +6292,46 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"God hears my cry"
-]
+{
+"key_words": [
+"god",
+"hear",
+"cry"
+],
+"text": "God hears my cry",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-sees-my-suffering"
 },
 {
 "from": {
 "august": [
-"9:31"
+{
+"cites": "9:31",
+"reason": "the prayer’s engine is mercy that outlasts rebellion: “you are a God ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness” (9:17), “in your manifold mercies you didn’t make a full end o…"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "gods-faithfulness"
 },
 {
@@ -3269,10 +6339,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god delights in you"
-]
+{
+"key_words": [
+"god",
+"delight"
+],
+"text": "god delights in you",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -3280,10 +6359,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"will israel be saved"
-]
+{
+"key_words": [
+"israel",
+"saved"
+],
+"text": "will israel be saved",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-plan-for-israel"
 },
 {
@@ -3291,10 +6379,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:20-21"
+"ref": "9:20-21",
+"status": "proposed",
+"text": "`gods-provision` | Nehemiah 9:20-21 | “forty years you sustained them in the wilderness. They lacked nothing.” (9:21) | w0.6 — manna, water, and forty years' sustaining recited (book doc Decisions #10 flagged exactly th…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "gods-provision"
 },
 {
@@ -3302,10 +6393,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"doing good works"
-]
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -3313,10 +6414,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"saved not by works"
-]
+{
+"key_words": [
+"saved",
+"work"
+],
+"text": "saved not by works",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "grace-not-earned"
 },
 {
@@ -3324,11 +6434,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"show me the way to go",
-"the will of the lord"
+{
+"key_words": [
+"show",
+"way"
+],
+"text": "show me the way to go",
+"verses": [
+19
+]
+},
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+3,
+4,
+5,
+6
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -3336,18 +6468,45 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:16-17"
+"ref": "9:16-17",
+"status": "proposed",
+"text": "`hardness-of-heart` | Nehemiah 9:16-17 | “But they and our fathers behaved proudly, hardened their neck, didn’t listen to your commandments” (9:16) | w0.6 — corporate self-hardening vocabulary, kin to the pack's Prov 29…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hardened heart",
-"god hardened pharaohs heart",
-"do not harden your hearts"
-]
+{
+"key_words": [
+"harden",
+"heart"
+],
+"text": "hardened heart",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"harden",
+"pharaoh",
+"heart"
+],
+"text": "god hardened pharaohs heart",
+"verses": []
+},
+{
+"key_words": [
+"harden",
+"heart"
+],
+"text": "do not harden your hearts",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "sweep",
 "theme": "hardness-of-heart"
 },
 {
@@ -3355,10 +6514,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -3366,18 +6535,44 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:20"
+"ref": "9:20",
+"status": "proposed",
+"text": "`holy-spirit` | Nehemiah 9:20 | “You gave also your good Spirit to instruct them” | w0.5 — the Spirit as instructor; 9:30 (“testified against them by your Spirit through your prophets”) rides with it (matches tag-gaps a…"
 }
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"holy spirit",
-"filled with the spirit",
-"be filled with the holy spirit"
-]
+{
+"key_words": [
+"holy",
+"spirit"
+],
+"text": "holy spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"spirit"
+],
+"text": "filled with the spirit",
+"verses": []
+},
+{
+"key_words": [
+"fill",
+"holy",
+"spirit"
+],
+"text": "be filled with the holy spirit",
+"verses": []
+}
+],
+"wordings_matched": 4
 }
 },
+"strongest": "sweep",
 "theme": "holy-spirit"
 },
 {
@@ -3385,11 +6580,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hunger for god",
-"thirst for god"
-]
+{
+"key_words": [
+"hunger",
+"god"
+],
+"text": "hunger for god",
+"verses": []
+},
+{
+"key_words": [
+"thirst",
+"god"
+],
+"text": "thirst for god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "hunger-for-god"
 },
 {
@@ -3397,10 +6608,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god became man"
-]
+{
+"key_words": [
+"god",
+"became",
+"man"
+],
+"text": "god became man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "incarnation"
 },
 {
@@ -3408,10 +6629,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only way to heaven"
-]
+{
+"key_words": [
+"way",
+"heaven"
+],
+"text": "the only way to heaven",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "jesus-the-only-way"
 },
 {
@@ -3419,11 +6649,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -3431,11 +6678,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kindness",
-"showing kindness"
+{
+"key_words": [
+"kindness"
+],
+"text": "kindness",
+"verses": [
+17,
+32
 ]
+},
+{
+"key_words": [
+"show",
+"kindness"
+],
+"text": "showing kindness",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -3443,10 +6708,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "kingdom"
+],
+"text": "kingdom",
+"verses": [
+22,
+35
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -3454,11 +6730,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"knowing god",
-"know the lord"
-]
+{
+"key_words": [
+"know",
+"god"
+],
+"text": "knowing god",
+"verses": []
+},
+{
+"key_words": [
+"know",
+"lord"
+],
+"text": "know the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -3466,11 +6758,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god",
-"divided heart"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+17,
+32
 ]
+},
+{
+"key_words": [
+"divid",
+"heart"
+],
+"text": "divided heart",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -3478,18 +6789,52 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:27-28"
+"ref": "9:27-28",
+"status": "proposed",
+"text": "`mercy` | Nehemiah 9:27-28 | “according to your manifold mercies you gave them saviors who saved them out of the hands of their adversaries” (9:27) | w0.55 — \"manifold mercies\" is a phrase family the pack lacks."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"mercy",
-"loving kindness",
-"be merciful"
+{
+"key_words": [
+"mercy"
+],
+"text": "mercy",
+"verses": [
+19,
+27,
+28,
+31
+]
+},
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+17,
+32
+]
+},
+{
+"key_words": [
+"merciful"
+],
+"text": "be merciful",
+"verses": [
+17,
+31
 ]
 }
+],
+"wordings_matched": 3
+}
 },
+"strongest": "sweep",
 "theme": "mercy"
 },
 {
@@ -3497,10 +6842,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"heart of stone"
-]
+{
+"key_words": [
+"heart",
+"stone"
+],
+"text": "heart of stone",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "new-creation"
 },
 {
@@ -3508,10 +6862,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the only true god"
-]
+{
+"key_words": [
+"true",
+"god"
+],
+"text": "the only true god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -3519,12 +6882,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"doers of the word"
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": [
+28,
+29
+]
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": [
+28,
+29
+]
+},
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": [
+34
 ]
 }
+],
+"wordings_matched": 6
+}
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -3532,39 +6926,76 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"people pleasing"
-]
+{
+"key_words": [
+"people",
+"pleas"
+],
+"text": "people pleasing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "pleasing-god-not-people"
 },
 {
 "from": {
 "august": [
-"9:5"
+{
+"cites": "9:5",
+"reason": "the summons that opens the prayer: “Stand up and bless the LORD your God from everlasting to everlasting! Blessed be your glorious name, which is exalted above all blessing and praise!” (9:5)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:5"
+"ref": "9:5",
+"status": "proposed",
+"text": "`praise` | Nehemiah 9:5 | “Stand up and bless the LORD your God from everlasting to everlasting!” | w0.5 — a corporate doxology summons outside the Psalter."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"praise the lord",
+{
+"key_words": [
+"praise",
+"lord"
+],
+"text": "praise the lord",
+"verses": [
+5
+]
+},
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+5
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "praise"
 },
 {
 "from": {
 "august": [
-"9:4"
+{
+"cites": "9:4",
+"reason": "a day structured around prayer itself: reading, confession, and worship by quarter-days (9:3), a loud cry to the LORD (9:4), and the long recited prayer of 9:5–38"
+}
 ]
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -3572,11 +7003,31 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -3584,10 +7035,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"fruit of the spirit"
-]
+{
+"key_words": [
+"fruit",
+"spirit"
+],
+"text": "fruit of the spirit",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-fruit-of-the-spirit"
 },
 {
@@ -3595,24 +7055,52 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"work at it with all your heart"
-]
+{
+"key_words": [
+"work",
+"heart"
+],
+"text": "work at it with all your heart",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "remembered-work-as-for-the-lord"
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "confession-of-sin"
+}
+],
 "august": [
-"9:38"
+{
+"cites": "9:38",
+"reason": "repentance enacted at national scale: fasting, sackcloth, and separation (9:1–2), confession joined to worship by quarter-days (9:2–3), the recited pattern “when they returned and cried to you, you heard from heaven” (9…"
+}
 ],
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"return to the lord"
-]
+{
+"key_words": [
+"return",
+"lord"
+],
+"text": "return to the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "august",
 "theme": "repentance"
 },
 {
@@ -3620,11 +7108,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+28
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -3632,10 +7137,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -3643,12 +7157,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"keep the sabbath holy",
-"sabbath rest"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"keep",
+"sabbath",
+"holy"
+],
+"text": "keep the sabbath holy",
+"verses": []
+},
+{
+"key_words": [
+"sabbath",
+"rest"
+],
+"text": "sabbath rest",
+"verses": []
+}
+],
+"wordings_matched": 5
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -3656,11 +7195,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"how can i be saved",
-"no other name under heaven"
+{
+"key_words": [
+"saved"
+],
+"text": "how can i be saved",
+"verses": [
+27
 ]
+},
+{
+"key_words": [
+"name",
+"heaven"
+],
+"text": "no other name under heaven",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -3668,10 +7224,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"servant of the lord"
-]
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -3679,19 +7244,42 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"signs and wonders",
-"mighty works and wonders"
+{
+"key_words": [
+"sign",
+"wonder"
+],
+"text": "signs and wonders",
+"verses": [
+10
 ]
+},
+{
+"key_words": [
+"mighty",
+"work",
+"wonder"
+],
+"text": "mighty works and wonders",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "signs-and-wonders"
 },
 {
 "from": {
 "august": [
-"9:33"
+{
+"cites": "9:33",
+"reason": "sin confessed as the family story: “confessed their sins and the iniquities of their fathers” (9:2), “hardened their neck” (9:16, 17), “stiffened their neck” (9:29), “you have dealt truly, but we have done wickedly” (9:…"
+}
 ]
 },
+"strongest": "august",
 "theme": "sin"
 },
 {
@@ -3702,16 +7290,29 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "9:31"
+"ref": "9:31",
+"status": "proposed",
+"text": "`slow-to-anger` | Nehemiah 9:31 | “Nevertheless in your manifold mercies you didn’t make a full end of them, nor forsake them; for you are a gracious and merciful God.” | w0.6 — the pack already anchors Neh 9:17 (w0.8);…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"slow to anger"
+{
+"key_words": [
+"slow",
+"anger"
+],
+"text": "slow to anger",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "hand",
 "theme": "slow-to-anger"
 },
 {
@@ -3719,10 +7320,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"faithful with little"
-]
+{
+"key_words": [
+"faithful",
+"little"
+],
+"text": "faithful with little",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "stewardship"
 },
 {
@@ -3730,10 +7340,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the word of god"
-]
+{
+"key_words": [
+"word",
+"god"
+],
+"text": "the word of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "studying-the-word"
 },
 {
@@ -3741,10 +7360,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"many are the afflictions of the righteous"
-]
+{
+"key_words": [
+"many",
+"affliction",
+"righteou"
+],
+"text": "many are the afflictions of the righteous",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "suffering-of-the-righteous"
 },
 {
@@ -3752,10 +7381,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"slow to speak"
-]
+{
+"key_words": [
+"slow",
+"speak"
+],
+"text": "slow to speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "taming-the-tongue"
 },
 {
@@ -3763,11 +7401,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the name of god",
-"the name of the lord"
+{
+"key_words": [
+"name",
+"god"
+],
+"text": "the name of god",
+"verses": [
+5,
+7
+]
+},
+{
+"key_words": [
+"name",
+"lord"
+],
+"text": "the name of the lord",
+"verses": [
+5,
+7
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "the-name-of-god"
 },
 {
@@ -3775,11 +7435,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"led by the spirit",
-"live by the spirit"
-]
+{
+"key_words": [
+"led",
+"spirit"
+],
+"text": "led by the spirit",
+"verses": []
+},
+{
+"key_words": [
+"live",
+"spirit"
+],
+"text": "live by the spirit",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "walking-by-the-spirit"
 },
 {
@@ -3787,10 +7463,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"live according to the word"
-]
+{
+"key_words": [
+"live",
+"accord",
+"word"
+],
+"text": "live according to the word",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "walking-in-the-light"
 },
 {
@@ -3798,10 +7484,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+35
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -3809,12 +7505,41 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"worship the lord",
-"come let us worship",
-"we exalt you"
+{
+"key_words": [
+"worship",
+"lord"
+],
+"text": "worship the lord",
+"verses": [
+3,
+6
+]
+},
+{
+"key_words": [
+"exalt"
+],
+"text": "we exalt you",
+"verses": [
+5
+]
+},
+{
+"key_words": [
+"worship"
+],
+"text": "worship",
+"verses": [
+3,
+6
 ]
 }
+],
+"wordings_matched": 4
+}
 },
+"strongest": "wording",
 "theme": "worship"
 }
 ],
@@ -4267,6 +7992,7 @@
 },
 {
 "chapter": 10,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4274,10 +8000,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+39
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4285,11 +8022,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"appointed feasts",
-"feasts of the lord"
-]
+{
+"key_words": [
+"appoint",
+"feast"
+],
+"text": "appointed feasts",
+"verses": []
+},
+{
+"key_words": [
+"feast",
+"lord"
+],
+"text": "feasts of the lord",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "appointed-feasts"
 },
 {
@@ -4297,18 +8050,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "debt"
+],
+"text": "debt",
+"verses": [
+31
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "contentment"
 },
 {
 "from": {
 "august": [
-"10:29"
+{
+"cites": "10:29",
+"reason": "a written, sealed, sworn commitment: the signatories listed (10:1–27) and the whole community “entered into a curse and into an oath, to walk in God’s law” (10:29)"
+}
 ]
 },
+"strongest": "august",
 "theme": "covenant"
 },
 {
@@ -4316,10 +8083,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things were made through him"
-]
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -4327,10 +8103,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the day of the lord"
-]
+{
+"key_words": [
+"day",
+"lord"
+],
+"text": "the day of the lord",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "day-of-the-lord"
 },
 {
@@ -4338,10 +8123,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"wives"
+{
+"key_words": [
+"wive"
+],
+"text": "wives",
+"verses": [
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "godly-marriage"
 },
 {
@@ -4349,10 +8144,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the will of the lord"
+{
+"key_words": [
+"lord"
+],
+"text": "the will of the lord",
+"verses": [
+29,
+34,
+35
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "guidance"
 },
 {
@@ -4360,10 +8167,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+31,
+33
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -4371,10 +8189,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be kind"
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+35,
+37
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
@@ -4382,10 +8211,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"knowledge of god"
+{
+"key_words": [
+"knowledge",
+"god"
+],
+"text": "knowledge of god",
+"verses": [
+28
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "knowing-god"
 },
 {
@@ -4393,18 +8233,32 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "oath"
+],
+"text": "oath",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "oaths-and-vows"
 },
 {
 "from": {
 "august": [
-"10:34, 36"
+{
+"cites": "10:34, 36",
+"reason": "the oath’s content is hearing-and-doing itself: “to observe and do all the commandments of the LORD our Lord, and his ordinances and his statutes” (10:29), with the practices pegged to “as it is written in the law” (10:…"
+}
 ]
 },
+"strongest": "august",
 "theme": "obedience-to-the-word"
 },
 {
@@ -4412,11 +8266,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"i will give you rest",
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+28
 ]
+},
+{
+"key_words": [
+"give",
+"rest"
+],
+"text": "i will give you rest",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -4424,18 +8295,34 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god will do a new thing"
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": [
+33
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
 "from": {
 "august": [
-"10:28–39"
+{
+"cites": "10:28–39",
+"reason": "the renewal spelled into practice: the whole understanding community — “all those who had separated themselves from the peoples of the lands to the law of God” — binds itself term by concrete term, marriage to tithe (10…"
+}
 ]
 },
+"strongest": "august",
 "theme": "revival-and-reformation"
 },
 {
@@ -4443,12 +8330,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"sabbath",
-"sabbath rest",
-"the seventh day"
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+31,
+33
 ]
+},
+{
+"key_words": [
+"seventh",
+"day"
+],
+"text": "the seventh day",
+"verses": [
+31
+]
+},
+{
+"key_words": [
+"sabbath",
+"rest"
+],
+"text": "sabbath rest",
+"verses": []
+}
+],
+"wordings_matched": 6
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -4456,11 +8370,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"day of atonement",
-"sin offering"
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": [
+33
 ]
+},
+{
+"key_words": [
+"day",
+"atonement"
+],
+"text": "day of atonement",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -4468,10 +8400,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"servant of the lord"
+{
+"key_words": [
+"servant",
+"lord"
+],
+"text": "servant of the lord",
+"verses": [
+29
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "servant-of-the-lord"
 },
 {
@@ -4479,11 +8422,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+33
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+33
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
@@ -4491,52 +8452,115 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "atonement"
+],
+"text": "atonement",
+"verses": [
+33
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "the-cross"
 },
 {
 "from": {
 "august": [
-"10:32–39"
+{
+"cites": "10:32–39",
+"reason": "the covenant’s terms converge on the house: the temple charge, the wood offering, the firstfruits and tithes brought in, and the single vow that sums up all the rest — “We will not forsake the house of our God” (10:32–3…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "10:39"
+"ref": "10:39",
+"status": "proposed",
+"text": "`the-house-of-god` | Nehemiah 10:39 | “We will not forsake the house of our God.” | w0.7 — a quotable vow phrase; the pack's post-exilic anchors are Haggai/Ezra only."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god",
-"house of the lord"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+32,
+33,
+34,
+36
+]
+},
+{
+"key_words": [
+"house",
+"lord"
+],
+"text": "house of the lord",
+"verses": [
+34,
+35
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"10:37–38"
+{
+"cites": "10:37–38",
+"reason": "firstfruits and tithes pledged in detail: “the first fruits of our ground” (10:35), “the tithes of our ground to the Levites,” and “the tithe of the tithes to the house of our God” (10:37–38)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "10:35-38"
+"ref": "10:35-38",
+"status": "proposed",
+"text": "`tithing` | Nehemiah 10:35-38 | “and the tithes of our ground to the Levites” (10:37) | w0.6 — firstfruits-and-tithes system detail; the pack has no Ezra-Nehemiah anchor."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tithing",
+{
+"key_words": [
+"tith"
+],
+"text": "tithing",
+"verses": [
+37,
+38
+]
+},
+{
+"key_words": [
 "tithe"
+],
+"text": "tithe",
+"verses": [
+38
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "tithing"
 },
 {
@@ -4544,10 +8568,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+33
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -4610,6 +8644,7 @@
 },
 {
 "chapter": 11,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4617,12 +8652,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods blessing",
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"gods",
+"bless"
+],
+"text": "gods blessing",
+"verses": []
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -4630,10 +8689,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "provision"
+],
+"text": "provision",
+"verses": [
+23
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -4641,10 +8710,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"be holy"
+{
+"key_words": [
+"holy"
+],
+"text": "be holy",
+"verses": [
+1,
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -4652,10 +8732,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep my commandments"
-]
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -4663,10 +8752,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "prayer"
+],
+"text": "prayer",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "prayer"
 },
 {
@@ -4674,10 +8773,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "rest"
+],
+"text": "rest",
+"verses": [
+1
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "rest-for-the-weary"
 },
 {
@@ -4685,10 +8794,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"no king in israel"
-]
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
@@ -4696,10 +8814,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"day of rest"
-]
+{
+"key_words": [
+"day",
+"rest"
+],
+"text": "day of rest",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sabbath-rest"
 },
 {
@@ -4707,10 +8834,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"thanksgiving"
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+17
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "thanksgiving"
 },
 {
@@ -4718,11 +8855,27 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"ten commandments",
-"the ten commandments"
-]
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "ten commandments",
+"verses": []
+},
+{
+"key_words": [
+"ten",
+"commandment"
+],
+"text": "the ten commandments",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "the-ten-commandments"
 },
 {
@@ -4730,10 +8883,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 }
 ],
@@ -4748,6 +8911,7 @@
 },
 {
 "chapter": 12,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4755,10 +8919,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+43
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
@@ -4766,10 +8941,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"standing up for what is right"
-]
+{
+"key_words": [
+"stand",
+"right"
+],
+"text": "standing up for what is right",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "courage"
 },
 {
@@ -4777,12 +8961,37 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"meeting together",
-"let us not give up meeting together",
-"build each other up"
+{
+"key_words": [
+"build"
+],
+"text": "build each other up",
+"verses": [
+29
 ]
+},
+{
+"key_words": [
+"meet",
+"together"
+],
+"text": "meeting together",
+"verses": []
+},
+{
+"key_words": [
+"give",
+"meet",
+"together"
+],
+"text": "let us not give up meeting together",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -4790,10 +8999,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god reigns"
-]
+{
+"key_words": [
+"god",
+"reign"
+],
+"text": "god reigns",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -4801,11 +9019,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god rejoices over you",
-"god sings over you"
+{
+"key_words": [
+"god",
+"rejoic"
+],
+"text": "god rejoices over you",
+"verses": [
+43
 ]
+},
+{
+"key_words": [
+"god",
+"sing"
+],
+"text": "god sings over you",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gods-love"
 },
 {
@@ -4813,10 +9049,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"set apart"
+{
+"key_words": [
+"set",
+"apart"
+],
+"text": "set apart",
+"verses": [
+47
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -4824,30 +9071,55 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god became man"
-]
+{
+"key_words": [
+"god",
+"became",
+"man"
+],
+"text": "god became man",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "incarnation"
 },
 {
 "from": {
 "august": [
-"12:43"
+{
+"cites": "12:43",
+"reason": "the joy is named as God’s own doing: “God had made them rejoice with great joy… so that the joy of Jerusalem was heard even far away” (12:43)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "12:43"
+"ref": "12:43",
+"status": "proposed",
+"text": "`joy-in-the-lord` | Nehemiah 12:43 | “for God had made them rejoice with great joy; and the women and the children also rejoiced, so that the joy of Jerusalem was heard even far away” | w0.6 — God-given corporate joy; p…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "joy"
+],
+"text": "joy",
+"verses": [
+43
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "joy-in-the-lord"
 },
 {
@@ -4855,11 +9127,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"made right with god",
-"right with god"
-]
+{
+"key_words": [
+"made",
+"right",
+"god"
+],
+"text": "made right with god",
+"verses": []
+},
+{
+"key_words": [
+"right",
+"god"
+],
+"text": "right with god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "justification-by-faith"
 },
 {
@@ -4867,12 +9156,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"keep my commandments"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
@@ -4880,10 +9192,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "praise"
+],
+"text": "praise",
+"verses": [
+24,
+46
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "praise"
 },
 {
@@ -4891,10 +9214,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
@@ -4902,10 +9235,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"song of solomon"
-]
+{
+"key_words": [
+"song",
+"solomon"
+],
+"text": "song of solomon",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "romantic-love-and-intimacy"
 },
 {
@@ -4913,32 +9255,76 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"seeking god",
-"how to seek god"
-]
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "seeking god",
+"verses": []
+},
+{
+"key_words": [
+"seek",
+"god"
+],
+"text": "how to seek god",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "seeking-god"
 },
 {
 "from": {
 "august": [
-"12:31, 40"
+{
+"cites": "12:31, 40",
+"reason": "thanksgiving is the day’s organizing act: Levites appointed “to praise and give thanks” (12:24), and “two great companies who gave thanks” processing the wall to meet in God’s house (12:31, 40)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "12:31"
+"ref": "12:31",
+"status": "proposed",
+"text": "`thanksgiving` | Nehemiah 12:31 | “appointed two great companies who gave thanks and went in procession” | w0.6 — corporate thanksgiving as public act; the pack's anchors are all epistolary/psalmic."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"give thanks",
-"thanksgiving"
+{
+"key_words": [
+"give",
+"thank"
+],
+"text": "give thanks",
+"verses": [
+24,
+31,
+38,
+40
+]
+},
+{
+"key_words": [
+"thanksgiv"
+],
+"text": "thanksgiving",
+"verses": [
+8,
+46
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "thanksgiving"
 },
 {
@@ -4946,10 +9332,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"the house of god"
-]
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "the-house-of-god"
 },
 {
@@ -4957,24 +9352,40 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tithing"
+{
+"key_words": [
+"tith"
+],
+"text": "tithing",
+"verses": [
+44
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "tithing"
 },
 {
 "from": {
 "august": [
-"12:45–46"
+{
+"cites": "12:45–46",
+"reason": "dedication “with singing, with cymbals, stringed instruments, and with harps” (12:27), purification of people, gates, and wall (12:30), great sacrifices (12:43), and the singers’ office kept “according to the commandmen…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "12:27"
+"ref": "12:27",
+"status": "proposed",
+"text": "`worship` | Nehemiah 12:27 | “to keep the dedication with gladness, both with giving thanks and with singing, with cymbals, stringed instruments, and with harps” | w0.55 — instrumental corporate worship; the pack has no…"
 }
 ]
 },
+"strongest": "sweep",
 "theme": "worship"
 },
 {
@@ -4982,10 +9393,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"city of god"
-]
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -5024,6 +9444,7 @@
 },
 {
 "chapter": 13,
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5031,18 +9452,33 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"children of god"
+{
+"key_words": [
+"children",
+"god"
+],
+"text": "children of god",
+"verses": [
+2
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "adoption-as-gods-children"
 },
 {
 "from": {
 "august": [
-"13:4–31"
+{
+"cites": "13:4–31",
+"reason": "the sealed covenant found broken at point after point on Nehemiah’s return — storerooms profaned, portions unpaid, Sabbath traded, marriages made — down to the priesthood itself: “Remember them, my God, because they hav…"
+}
 ]
 },
+"strongest": "august",
 "theme": "backsliding"
 },
 {
@@ -5050,12 +9486,36 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"gods blessing",
-"blessed to be a blessing",
-"fathers blessing"
+{
+"key_words": [
+"bless"
+],
+"text": "blessed to be a blessing",
+"verses": [
+2
 ]
+},
+{
+"key_words": [
+"gods",
+"bless"
+],
+"text": "gods blessing",
+"verses": []
+},
+{
+"key_words": [
+"father",
+"bless"
+],
+"text": "fathers blessing",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "blessing"
 },
 {
@@ -5063,11 +9523,28 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"covenant",
-"the new covenant"
+{
+"key_words": [
+"covenant"
+],
+"text": "covenant",
+"verses": [
+29
 ]
+},
+{
+"key_words": [
+"new",
+"covenant"
+],
+"text": "the new covenant",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "covenant"
 },
 {
@@ -5075,10 +9552,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"all things were made through him"
+{
+"key_words": [
+"thing",
+"made"
+],
+"text": "all things were made through him",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "creation"
 },
 {
@@ -5086,10 +9574,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"gods wrath"
-]
+{
+"key_words": [
+"gods",
+"wrath"
+],
+"text": "gods wrath",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "divine-judgment"
 },
 {
@@ -5097,10 +9594,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"dont give up"
-]
+{
+"key_words": [
+"dont",
+"give"
+],
+"text": "dont give up",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -5108,10 +9614,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"my brother and i dont speak"
-]
+{
+"key_words": [
+"brother",
+"dont",
+"speak"
+],
+"text": "my brother and i dont speak",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "family-reconciliation"
 },
 {
@@ -5119,11 +9635,28 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"meeting together",
-"let us not give up meeting together"
-]
+{
+"key_words": [
+"meet",
+"together"
+],
+"text": "meeting together",
+"verses": []
+},
+{
+"key_words": [
+"give",
+"meet",
+"together"
+],
+"text": "let us not give up meeting together",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "gathering-together"
 },
 {
@@ -5131,10 +9664,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"keep the law of moses"
-]
+{
+"key_words": [
+"keep",
+"law",
+"mose"
+],
+"text": "keep the law of moses",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gentile-inclusion"
 },
 {
@@ -5142,10 +9685,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"god is king"
+{
+"key_words": [
+"god",
+"king"
+],
+"text": "god is king",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "god-reigns"
 },
 {
@@ -5153,10 +9707,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god is faithful"
-]
+{
+"key_words": [
+"god",
+"faithful"
+],
+"text": "god is faithful",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-faithfulness"
 },
 {
@@ -5164,10 +9727,21 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god profaned among the nations"
-]
+{
+"key_words": [
+"god",
+"profan",
+"among",
+"nation"
+],
+"text": "god profaned among the nations",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "gods-holy-name"
 },
 {
@@ -5175,11 +9749,30 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"good deeds",
-"doing good works"
+{
+"key_words": [
+"good",
+"deed"
+],
+"text": "good deeds",
+"verses": [
+14
 ]
+},
+{
+"key_words": [
+"do",
+"good",
+"work"
+],
+"text": "doing good works",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "good-works"
 },
 {
@@ -5187,10 +9780,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"grieving"
+{
+"key_words": [
+"griev"
+],
+"text": "grieving",
+"verses": [
+8
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "grief-and-loss"
 },
 {
@@ -5198,10 +9801,20 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "sanctify"
+],
+"text": "sanctify",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "holiness"
 },
 {
@@ -5209,19 +9822,43 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"kindness",
-"be kind"
+{
+"key_words": [
+"kindness"
+],
+"text": "kindness",
+"verses": [
+22
+]
+},
+{
+"key_words": [
+"kind"
+],
+"text": "be kind",
+"verses": [
+15,
+16,
+20
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "kindness"
 },
 {
 "from": {
 "august": [
-"13:6–31"
+{
+"cites": "13:6–31",
+"reason": "reform against entrenched interests, enforced point by point: the storeroom emptied, treasurers “counted faithful” appointed, gates shut for the Sabbath with a warning to the merchants — “If you do so again, I will lay…"
+}
 ]
 },
+"strongest": "august",
 "theme": "leadership"
 },
 {
@@ -5229,10 +9866,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving god"
+{
+"key_words": [
+"loving",
+"god"
+],
+"text": "loving god",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "loving-god"
 },
 {
@@ -5240,10 +9888,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"loving kindness"
+{
+"key_words": [
+"loving",
+"kindness"
+],
+"text": "loving kindness",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -5251,11 +9910,29 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"where did the nations come from",
-"all nations"
+{
+"key_words": [
+"nation"
+],
+"text": "all nations",
+"verses": [
+26
 ]
+},
+{
+"key_words": [
+"do",
+"nation",
+"come"
+],
+"text": "where did the nations come from",
+"verses": []
+}
+],
+"wordings_matched": 2
 }
 },
+"strongest": "wording",
 "theme": "nations-and-peoples"
 },
 {
@@ -5263,10 +9940,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"new jerusalem"
-]
+{
+"key_words": [
+"new",
+"jerusalem"
+],
+"text": "new jerusalem",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "new-heaven-and-earth"
 },
 {
@@ -5274,10 +9960,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"how many gods are there"
-]
+{
+"key_words": [
+"many",
+"gods"
+],
+"text": "how many gods are there",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "no-other-god"
 },
 {
@@ -5285,20 +9980,47 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"hearing and doing",
-"hearers and doers",
-"keep my commandments"
-]
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearing and doing",
+"verses": []
+},
+{
+"key_words": [
+"hear",
+"do"
+],
+"text": "hearers and doers",
+"verses": []
+},
+{
+"key_words": [
+"keep",
+"commandment"
+],
+"text": "keep my commandments",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "obedience-to-the-word"
 },
 {
 "from": {
 "august": [
-"13:31"
+{
+"cites": "13:31",
+"reason": "the memoir’s closing refrain, reported as the text’s own voice: “Remember me, my God, concerning this” (13:14), “Remember me for this also, my God, and spare me according to the greatness of your loving kindness” (13:22…"
+}
 ]
 },
+"strongest": "august",
 "theme": "prayer"
 },
 {
@@ -5306,12 +10028,39 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"priesthood",
-"high priest",
-"great high priest"
+{
+"key_words": [
+"priesthood"
+],
+"text": "priesthood",
+"verses": [
+29
 ]
+},
+{
+"key_words": [
+"high",
+"priest"
+],
+"text": "high priest",
+"verses": [
+28
+]
+},
+{
+"key_words": [
+"great",
+"high",
+"priest"
+],
+"text": "great high priest",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "priesthood"
 },
 {
@@ -5319,10 +10068,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:2"
+"ref": "13:2",
+"status": "proposed",
+"text": "`providence` | Nehemiah 13:2 | “however, our God turned the curse into a blessing” | w0.5 — one verse, but a strong phrase witness for the pack's God-overrules register (book doc motif 9's flag honored)."
 }
 ]
 },
+"strongest": "sweep",
 "theme": "providence"
 },
 {
@@ -5330,12 +10082,41 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"all things work together for good",
-"god works all things for good",
-"all things god works for the good"
-]
+{
+"key_words": [
+"thing",
+"work",
+"together",
+"good"
+],
+"text": "all things work together for good",
+"verses": []
+},
+{
+"key_words": [
+"god",
+"work",
+"thing",
+"good"
+],
+"text": "god works all things for good",
+"verses": []
+},
+{
+"key_words": [
+"thing",
+"god",
+"work",
+"good"
+],
+"text": "all things god works for the good",
+"verses": []
+}
+],
+"wordings_matched": 3
 }
 },
+"strongest": "wording",
 "theme": "remembered-all-things-for-good"
 },
 {
@@ -5343,10 +10124,22 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"remember what god has done"
+{
+"key_words": [
+"remember",
+"god",
+"do"
+],
+"text": "remember what god has done",
+"verses": [
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -5354,10 +10147,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"turn from sin"
-]
+{
+"key_words": [
+"turn",
+"sin"
+],
+"text": "turn from sin",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "repentance"
 },
 {
@@ -5365,10 +10167,20 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will do a new thing"
-]
+{
+"key_words": [
+"god",
+"new",
+"thing"
+],
+"text": "god will do a new thing",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration"
 },
 {
@@ -5376,21 +10188,35 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"god will gather israel"
-]
+{
+"key_words": [
+"god",
+"gather",
+"israel"
+],
+"text": "god will gather israel",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "restoration-of-israel"
 },
 {
 "from": {
 "august": [
-"13:4–31"
+{
+"cites": "13:4–31",
+"reason": "the row’s sober coda: reform requires re-reforming — each broken term forced back into place, temple, tithe, Sabbath, and marriage, with duties appointed and offerings provided for as the memoir stops (13:4–31)"
+}
 ],
 "hand": [
 "Nehemiah 13:30-31"
 ]
 },
+"strongest": "hand",
 "theme": "revival-and-reformation"
 },
 {
@@ -5398,31 +10224,70 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"no king in israel"
+{
+"key_words": [
+"king",
+"israel"
+],
+"text": "no king in israel",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "right-in-their-own-eyes"
 },
 {
 "from": {
 "august": [
-"13:22"
+{
+"cites": "13:22",
+"reason": "the Sabbath profaned by commerce and defended: “What evil thing is this that you do, and profane the Sabbath day?” (13:17), gates shut before the Sabbath (13:19), and Levites set “to sanctify the Sabbath day” (13:22)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:15-22"
+"ref": "13:15-22",
+"status": "proposed",
+"text": "`sabbath-rest` | Nehemiah 13:15-22 | “What evil thing is this that you do, and profane the Sabbath day?” (13:17) | w0.6 — the pack's anchors are command/promise texts; this is the confronted-profanation narrative."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
+"sabbath"
+],
+"text": "sabbath",
+"verses": [
+15,
+16,
+17,
+18
+]
+},
+{
+"key_words": [
+"remember",
 "sabbath",
-"remember the sabbath day"
+"day"
+],
+"text": "remember the sabbath day",
+"verses": [
+22
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "sabbath-rest"
 },
 {
@@ -5430,10 +10295,19 @@
 "wording": {
 "in_one_verse": false,
 "wordings": [
-"sin offering"
-]
+{
+"key_words": [
+"sin",
+"offer"
+],
+"text": "sin offering",
+"verses": []
+}
+],
+"wordings_matched": 1
 }
 },
+"strongest": "wording",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -5441,63 +10315,125 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"what is sin",
+{
+"key_words": [
 "sin"
+],
+"text": "what is sin",
+"verses": [
+26
+]
+},
+{
+"key_words": [
+"sin"
+],
+"text": "sin",
+"verses": [
+26
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "wording",
 "theme": "sin"
 },
 {
 "from": {
 "august": [
-"13:4–14"
+{
+"cites": "13:4–14",
+"reason": "the vow’s breach-and-repair story: Tobiah lodged in a temple storeroom and thrown out, the rooms cleansed, and the pointed question over the unpaid Levites — “Why is God’s house forsaken?” (13:4–14)"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:11"
+"ref": "13:11",
+"status": "proposed",
+"text": "`the-house-of-god` | Nehemiah 13:11 | “Why is God’s house forsaken?” | w0.6 — a quotable question phrase for the pack's neglect register (Haggai 1 sibling)."
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"the house of god"
+{
+"key_words": [
+"house",
+"god"
+],
+"text": "the house of god",
+"verses": [
+4,
+14
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "sweep",
 "theme": "the-house-of-god"
 },
 {
 "from": {
 "august": [
-"13:13"
+{
+"cites": "13:13",
+"reason": "the tithe system found collapsed and rebuilt: portions unpaid and Levites scattered (13:10), “Then all Judah brought the tithe of the grain, the new wine, and the oil to the treasuries” (13:12), distributed by men “coun…"
+}
 ],
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:10-12"
+"ref": "13:10-12",
+"status": "proposed",
+"text": "`tithing` | Nehemiah 13:10-12 | “Then all Judah brought the tithe of the grain, the new wine, and the oil to the treasuries.” (13:12) | w0.55 — withheld tithes and their restoration; kin to the pack's Malachi 3:8-10 reg…"
 }
 ],
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"tithing",
+{
+"key_words": [
+"tith"
+],
+"text": "tithing",
+"verses": [
+5
+]
+},
+{
+"key_words": [
 "tithe"
+],
+"text": "tithe",
+"verses": [
+12
 ]
 }
+],
+"wordings_matched": 2
+}
 },
+"strongest": "sweep",
 "theme": "tithing"
 },
 {
 "from": {
 "august": [
-"13:23–27"
+{
+"cites": "13:23–27",
+"reason": "the intermarriage pledge confronted at its breach, pressed with the Solomon argument, “Nevertheless foreign women caused even him to sin” (13:23–27) — a covenant-national background text, never a direct template for the…"
+}
 ],
 "hand": [
 "Nehemiah 13:26-27"
 ]
 },
+"strongest": "hand",
 "theme": "unequally-yoked"
 },
 {
@@ -5505,10 +10441,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
+{
+"key_words": [
 "work"
+],
+"text": "work",
+"verses": [
+10,
+30
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "work-and-diligence"
 },
 {
@@ -5516,10 +10463,21 @@
 "wording": {
 "in_one_verse": true,
 "wordings": [
-"city of god"
+{
+"key_words": [
+"city",
+"god"
+],
+"text": "city of god",
+"verses": [
+18
 ]
 }
+],
+"wordings_matched": 1
+}
 },
+"strongest": "wording",
 "theme": "zion-city-of-god"
 }
 ],
@@ -5695,5 +10653,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
 }

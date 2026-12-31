@@ -4,32 +4,41 @@
   python3 -I plans/P02-verse-connections/build/6a/build_extracts.py <repo>
 
 Reads only files in the repository. Writes, under ontology/reading-list/:
-  theme-ids.json                 every theme a reader may use: id, file name, label, shipped or not-shipped
-  extracts/hand-links.jsonl      every hand-chosen passage of every theme file
-  extracts/august-tags.jsonl     every chapter tag of the August rollout (66 book documents and the Genesis pilot)
-  extracts/sweep-candidates.jsonl  every ADD and every anchor candidate of the August sweep ledgers
-  extracts/torrey-refs.jsonl     every Torrey reference, as heading plus verse
-  extracts/COUNTS.json           the counts, so a change in a source is seen
+  theme-ids.json                    every theme a reader may use: id, file name, label, shipped or not-shipped
+  extracts/hand-links.jsonl         every hand-chosen passage of every theme file
+  extracts/august-tags.jsonl        every chapter tag of the August rollout (65 book documents and the Genesis pilot)
+  extracts/sweep-candidates.jsonl   every ADD, DROP and anchor candidate of the 66 August sweep ledgers, with what the
+                                    ledger said of it (proposed, routed, declined, already-anchored)
+  extracts/sweep-new-concepts.jsonl themes the sweep proposed that were not on the list then
+  extracts/sweep-lines-not-read.txt lines that name a verse in a candidates part and gave no candidate, with the reason
+  extracts/torrey-refs.jsonl        every Torrey reference, as heading plus verse
+  extracts/COUNTS.json              the counts, so a change in a source is seen
+It reads ontology/reading-list/tag-aliases.json (written by hand, reviewed) for tag names that match no theme.
 Nothing here is read by the engine build (it reads ontology/concepts and ontology/aliases only).
 """
 import sys, os, re, json, glob, sqlite3, collections, ast
 import yaml
+
 R = sys.argv[1]
 OUT = os.path.join(R, 'ontology', 'reading-list')
 H = os.path.join(R, 'project-handoff', 'project-files', 'research')
+os.makedirs(os.path.join(OUT, 'extracts'), exist_ok=True)
 db = sqlite3.connect('file:%s/pipeline/output/fixture.db?mode=ro' % R, uri=True)
 BOOKS = [b for (b,) in db.execute('select name from books order by id')]
-LAST = {(b, ch): n for b, ch, n in db.execute('select b.name, v.chapter, max(v.verse) from verses v join books b on b.id=v.book_id where v.translation_id=1 group by 1,2')}
-CHAPTERS = sorted(LAST, key=lambda k: (BOOKS.index(k[0]), k[1]))
+VERSES = set(db.execute('select b.name, v.chapter, v.verse from verses v join books b on b.id=v.book_id where v.translation_id=1'))
+LAST = {}
+for b, c, v in VERSES: LAST[(b, c)] = max(v, LAST.get((b, c), 0))
 def slug(b): return b.lower().replace(' ', '-')
 BYSLUG = {slug(b): b for b in BOOKS}
-BYSLUG.update({'psalm': 'Psalms', 'song-of-songs': 'Song of Solomon', 'song-of-solomon': 'Song of Solomon'})
 problems = []
 def dump(name, rows):
     with open(os.path.join(OUT, 'extracts', name), 'w') as f:
         for r in rows: f.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + '\n')
+def clip(s, n=220):
+    s = re.sub(r'\s+', ' ', s).strip()
+    return s if len(s) <= n else s[:n - 1].rstrip() + '…'
 
-# ---- part 1: themes
+# ---------------------------------------------------------------- part 1: themes
 themes = []
 for f in sorted(glob.glob(R + '/ontology/concepts/*.yaml')):
     d = yaml.safe_load(open(f)); fn = os.path.basename(f)[:-5]
@@ -44,14 +53,26 @@ for t in new:
 FILE2ID = {t['file']: t['id'] for t in themes}
 for t in themes:
     if t['id'] in FILE2ID and FILE2ID[t['id']] != t['id']: problems.append('theme id %s is also the FILE name of another theme' % t['id'])
-# the August notes name a theme by its file name; the sweep notes sometimes by its id. Both are accepted.
+# The August notes name a theme by its file name; the sweep notes sometimes by its id. Both are accepted.
 NAME2ID = dict(FILE2ID); NAME2ID.update({t['id']: t['id'] for t in themes})
+LISTED = set(NAME2ID.values()) | {t['id'] for t in new}
 json.dump({'note': 'The theme ids a reader may use (P02 Item 6a). 289 shipped themes from ontology/concepts and the new themes Jesse agreed to (not-shipped: listed, never eligible until the theme ships). `file` is the file name without .yaml; the August tags name themes by FILE name, so join on `file`, not on `id`.',
            'themes': [{k: t[k] for k in ('id', 'file', 'label', 'status')} for t in themes] + new,
            'file_differs_from_id': {t['file']: t['id'] for t in themes if t['file'] != t['id']}},
           open(os.path.join(OUT, 'theme-ids.json'), 'w'), indent=1, ensure_ascii=False)
 
-# ---- hand links
+# Tag names that match no theme: a hand-written table says which listed theme, if any, a reader should also weigh.
+ALIAS = {}
+ap = os.path.join(OUT, 'tag-aliases.json')
+if os.path.exists(ap):
+    for tag, a in json.load(open(ap))['aliases'].items():
+        for t in a.get('see_also', []):
+            if t not in LISTED: problems.append('tag-aliases.json: %s points to %s, which is not a listed theme' % (tag, t))
+        if tag in NAME2ID: problems.append('tag-aliases.json: %s is a theme name already' % tag)
+        ALIAS[tag] = a
+def see_also(tag): return list(ALIAS.get(tag, {}).get('see_also', []))
+
+# ---------------------------------------------------------------- hand links
 REF = re.compile(r'^(.+?) (\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?$')
 hand = []
 for t in themes:
@@ -60,36 +81,44 @@ for t in themes:
         m = REF.match(ref.strip())
         if not m: problems.append('hand link not understood: %s in %s' % (ref, t['file'])); continue
         b, ch, v1 = m.group(1), int(m.group(2)), int(m.group(3)); ch2 = int(m.group(4) or ch); v2 = int(m.group(5) or v1)
-        if (b, ch) not in LAST or (b, ch2) not in LAST: problems.append('hand link outside the text: %s in %s' % (ref, t['file'])); continue
+        if (b, ch, v1) not in VERSES or (b, ch2, v2) not in VERSES: problems.append('hand link outside the text: %s in %s' % (ref, t['file'])); continue
         hand.append({'theme': t['id'], 'file': t['file'], 'ref': ref, 'book': b, 'chapter': ch, 'verseStart': v1, 'chapterEnd': ch2, 'verseEnd': v2})
 dump('hand-links.jsonl', hand)
 
-# ---- August tags (they name themes by FILE name)
+# ---------------------------------------------------------------- chapter sections of a document
 ALIASES = {'Psalms': ['Psalms', 'Psalm'], 'Song of Solomon': ['Song of Solomon', 'Song of Songs']}
+PARTS = r'existing tags|applied-tag deltas|deltas \(applied tags\)|anchor-extension candidates|anchor candidates|lexicon candidates|new-concept candidates|new concepts|decline-overturn|decline overturns|corpus-blocked|routing|routes? to|per-verse refinement|decisions record|ceiling|seam check'
+LABEL = re.compile(r'^[\s#>*_\-]*(?:\(?[a-z0-9]{1,2}[.)]\s*)?\**\s*(%s)' % PARTS, re.I)
 def chapters_of(path, book):
-    """yield (chapter, lines) for each '## <Book> N' section. A deeper heading stays inside its chapter;
-    a heading of level 1 or 2 that names no chapter of this book ends the section."""
+    """yield (chapter or None, lines). None is the text outside every chapter section.
+    Inside a chapter a deeper heading stays when it names one of the fixed parts (deltas, anchor candidates...)
+    or a range of that chapter; any other heading (a block summary, a correction, an audit) ends the section."""
     names = '|'.join(re.escape(n) for n in ALIASES.get(book, [book]))
     head = re.compile(r'^(#{1,4})\s+\**(?:%s)\s+(\d+)\b' % names)
     cur, buf = None, []
     for line in open(path, errors='ignore'):
         if line.startswith('#'):
-            m = head.match(line)
-            if m and (book, int(m.group(2))) in LAST:
+            m = head.match(line); low = line.lower()
+            if m and (book, int(m.group(2))) in LAST and 'block' not in low and 'summary' not in low and 'roll-up' not in low:
                 if int(m.group(2)) != cur:
-                    if cur is not None: yield cur, buf
+                    yield cur, buf
                     cur, buf = int(m.group(2)), []
                 continue
-            if len(line) - len(line.lstrip('#')) <= 2:
-                if cur is not None: yield cur, buf
-                cur, buf = None, []
-                continue
-        if cur is not None: buf.append(line)
-    if cur is not None: yield cur, buf
+            level = len(line) - len(line.lstrip('#'))
+            if cur is not None and level >= 3 and (LABEL.match(line) or re.match(r'^#+\s+\**%d:\d' % cur, line)) and 'summary' not in low:
+                buf.append(line); continue
+            yield cur, buf
+            cur, buf = None, [line]
+            continue
+        buf.append(line)
+    yield cur, buf
+
+# ---------------------------------------------------------------- August tags (they name themes by FILE name)
 tags = []; none_chapters = []
 def read_tags(path, book, source):
     n = 0
     for ch, buf in chapters_of(path, book):
+        if ch is None: continue
         for line in buf:
             if line.startswith('**Tags:**'):
                 n += 1; got = 0
@@ -98,7 +127,8 @@ def read_tags(path, book, source):
                     if m:
                         got += 1
                         cites = re.findall(r'\((\d+:[^()]*?)\)', part)
-                        tags.append({'book': book, 'chapter': ch, 'tag': m.group(1), 'theme': NAME2ID.get(m.group(1)), 'cites': cites[-1] if cites else None, 'source': source})
+                        tags.append({'book': book, 'chapter': ch, 'tag': m.group(1), 'theme': NAME2ID.get(m.group(1)), 'see_also': see_also(m.group(1)) if m.group(1) not in NAME2ID else [],
+                                     'cites': cites[-1] if cites else None, 'reason': clip(part[m.end():].lstrip(' —–-')), 'source': source})
                 if not got: none_chapters.append('%s %d' % (book, ch))
     return n
 taglines = 0; taglines_all = 0
@@ -110,81 +140,202 @@ for path in sorted(glob.glob(H + '/bible-rollout/*.md')):
 taglines_gen = read_tags(H + '/2026-08-22-genesis-pilot-summaries.md', 'Genesis', '2026-08-22-genesis-pilot-summaries.md')
 dump('august-tags.jsonl', tags)
 
-# ---- sweep ledgers: every ADD and every anchor candidate. The 66 ledgers were written by eight threads in
-# several layouts (bullets, numbered lines, tables, one line with ';'), so this reads by MEANING: inside a
-# chapter, a part labelled as anchor candidates is cut into items, and an item is a candidate when it names
-# a theme-like id and a verse.
-LABEL = re.compile(r'^[\s#>*_\-]*(?:\(?[a-z0-9]{1,2}[.)]\s*)?\**\s*(existing tags|applied-tag deltas|anchor-extension candidates|anchor candidates|lexicon candidates|new-concept candidates|decline-overturn|corpus-blocked|routes? to|per-verse refinement)', re.I)
-IDTOK = re.compile(r'`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`|(?:^|[\s|*])([a-z][a-z0-9]*(?:-[a-z0-9]+)+)(?=[\s|*:←—–\[]|$)')
-VREF = re.compile(r'(\d+:\d+[a-c]?(?:\s*[-–]\s*(?:\d+:)?\d+[a-c]?)?)')
-unread = []; sweep = []; sweep_files = collections.Counter(); anchor_lines_with_verse = collections.Counter()
-def items_of(text):
-    text = text.strip()
-    if not text: return []
-    if text.startswith('|'): return [text]
-    return [x for x in re.split(r';\s+(?=`)', text)]
+# ---------------------------------------------------------------- sweep ledgers
+# The 66 ledgers were written by eight threads in several layouts (bullets, numbered lines, tables, several candidates
+# on one line), so they are read by MEANING. Kinds: add, drop (a change to the chapter's tags), anchor (a passage
+# proposed for a theme). Status says what the ledger said of it:
+#   proposed          the sweep proposes it
+#   routed            the sweep sent it to the corpus-blocked list (the text was not in the test corpus then; it is now)
+#   declined          the sweep looked at it and did not propose it
+#   already-anchored  the sweep notes the theme already hand-links it
+ID_BT = r'`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`'
+NUM = r'(?!0)\d+[a-c]?(?!\.\d)'
+VTOK = r'\d+:' + NUM + r'(?:\s*[-–]\s*(?:\d+:)?' + NUM + r')?'
+VLIST = VTOK + r'(?:\s*[,;]\s*(?:\d+:)?' + NUM + r'(?:\s*[-–]\s*(?:\d+:)?' + NUM + r')?)*'
+BOOKPFX = r'(?:(?:[1-3]\s)?[A-Z][A-Za-z]+\.?(?:\sof\s[A-Z][a-z]+)?\s+)?'
+REFC = r'(' + BOOKPFX + VLIST + r')'
+P1 = re.compile(ID_BT + r'\*{0,2}\s*(?:\[[a-z -]+\]\s*)?\|\s*\*{0,2}' + REFC)                    # `id` | ref |
+P2 = re.compile(ID_BT + r'\*{0,2}\s*[←→]\s*\*{0,2}' + REFC)                                      # `id` ← ref
+P3 = re.compile(ID_BT + r'\*{0,2}\s*[—–]\s*\*{0,2}' + REFC)                                      # `id` — ref
+P4 = re.compile(r'(' + VLIST + r')\s*→\s*' + ID_BT)                                               # ref → `id`
+PB = re.compile(r'^[\s\-*|>]*([a-z][a-z0-9]*(?:-[a-z0-9]+)*)\s*(?:\[[a-z -]+\]\s*)?(\||[—–])\s*' + REFC)  # id | ref (no backticks)
+VT = re.compile(VTOK)
+def norm_ref(ref):
+    ref = re.sub(r'^' + BOOKPFX, '', ref.strip()) if re.match(BOOKPFX + r'\d+:', ref.strip()) else ref.strip()
+    return re.sub(r'\s*([,;])\s*', r'\1 ', re.sub(r'\s*[-–]\s*', '-', ref)).strip()
+def first_chapter(ref):
+    m = re.match(r'(\d+):', ref); return int(m.group(1)) if m else None
+def in_chapter(text, ch, cap=6):
+    out = []
+    for m in VT.finditer(text):
+        r = norm_ref(m.group(0))
+        if first_chapter(r) == ch and r not in out: out.append(r)
+    return ', '.join(out[:cap]) or None
+SPLIT = re.compile(r'(?=\*\*(?:Already|Checked|Deliberately|Not proposed|NOT proposed)[^*]*\*\*)')
+def head_status(head, default):
+    low = head.lower()
+    if re.search(r'corpus-blocked|routed|roster row|backlog row', low): return 'routed'
+    if re.match(r'[\s\-*|>(\d.]*\**\s*(none\b|no\s|n/a)', low): return None
+    if re.search(r'already anchor|already carr|already in the pack|no new proposals', low): return 'already-anchored'
+    if re.search(r'not proposed|not urged|declined|not applied|considered and', low): return 'declined'
+    return default
+ADDRX = re.compile(r'(?:^\s*(?:\d+\.\s*)?|[;|:·]\s*)[\-*>\s]*\**\s*(ADD|DROP)\b\**\s*(?:\([^)]{0,260}\))?[\s*:|—–\-]{0,8}(?:`([a-z][a-z0-9-]*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)*))')
+TABRX = re.compile(r'\|\s*(add|drop)\s*\|\s*`([a-z0-9-]+)`', re.I)
+ROW2ID = {}
+for l in open(H + '/bible-rollout/engine-pack-backlog.md', errors='ignore'):
+    m = re.match(r'^\|\s*(\d+)\s*\|\s*`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?\s*\|', l)
+    if m: ROW2ID.setdefault(int(m.group(1)), set()).add(m.group(2))
+ROW2ID = {k: next(iter(v)) for k, v in ROW2ID.items() if len(v) == 1}
+sweep = []; newc = []; unread = []; corrections = []; per_book = collections.defaultdict(collections.Counter)
+def row(book, ch, kind, status, tag, ref, text, src, section=None):
+    sweep.append({'book': book, 'chapter': ch, 'kind': kind, 'status': status, 'tag': tag, 'theme': NAME2ID.get(tag),
+                  'see_also': see_also(tag) if tag not in NAME2ID else [], 'ref': ref, 'text': clip(text), 'source': src, **({'ledger_section': section} if section else {})})
 for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     s = os.path.basename(path)[:-3]
     if s not in BYSLUG: problems.append('sweep file with no book: ' + s); continue
     book = BYSLUG[s]; src = 'bible-rollout/sweep/%s.md' % s
+    names = '|'.join(re.escape(n) for n in ALIASES.get(book, [book]))
+    CORR1 = re.compile(r'(?:%s)\s+(\d+):\s*\**\s*(ADD|DROP)\b\**\s+`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?' % names)
+    CORR2 = re.compile(r'\b(ADD|DROP)\b\**\s*[—–-]\s*(?:%s)\s+(\d+):\s*\**`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?' % names)
     for ch, buf in chapters_of(path, book):
-        block = None
+        if ch is None:
+            # corrections written after the chapter sections: "Exodus 9: ADD sovereignty-of-god", "ADD — Numbers 5: `confession-of-sin`"
+            ctx = None
+            for line in buf:
+                mc = re.search(r'(?:%s)\s+(\d+)\b' % names, line)
+                if mc and (book, int(mc.group(1))) in LAST and (line.startswith('#') or line.lstrip().startswith(('**', '- **'))): ctx = int(mc.group(1))
+                if ctx and not CORR1.search(line) and not CORR2.search(line):
+                    for m in ADDRX.finditer(line):
+                        tag = m.group(2) or m.group(3)
+                        if not m.group(2) and tag not in NAME2ID and '-' not in tag: continue
+                        row(book, ctx, m.group(1).lower(), 'proposed', tag, in_chapter(line[m.end():m.end() + 400], ctx), line[m.end():], src + ' (correction)'); corrections.append('%s %d %s %s' % (book, ctx, m.group(1), tag))
+                for m in CORR1.finditer(line):
+                    c = int(m.group(1))
+                    if (book, c) in LAST: row(book, c, m.group(2).lower(), 'proposed', m.group(3), in_chapter(line[m.end():m.end() + 400], c), line[m.end():], src + ' (correction)')
+                for m in CORR2.finditer(line):
+                    c = int(m.group(2))
+                    if (book, c) in LAST: row(book, c, m.group(1).lower(), 'proposed', m.group(3), in_chapter(line[m.end():m.end() + 400], c), line[m.end():], src + ' (correction)')
+            continue
+        block = None; default = 'proposed'
         for line in buf:
-            for m in re.finditer(r'(?:\bADD\b[\s*:|—–-]{0,8}|\|\s*add\s*\|\s*)(`?)([a-z][a-z0-9-]*)`?', line):
-                if not (m.group(1) or m.group(2) in NAME2ID): continue
-                sweep.append({'book': book, 'chapter': ch, 'kind': 'add', 'tag': m.group(2), 'theme': NAME2ID.get(m.group(2)), 'ref': None, 'source': src}); sweep_files[(s, 'add')] += 1
-            m = LABEL.match(line)
-            text = line
+            # ---- changes to the chapter's tags
+            for m in ADDRX.finditer(line):
+                tag = m.group(2) or m.group(3)
+                if not m.group(2) and tag not in NAME2ID and '-' not in tag: continue
+                rest = re.split(r';\s*\**(?:KEEP|ADD|DROP)\b', line[m.end():])[0]
+                row(book, ch, m.group(1).lower(), 'proposed', tag, in_chapter(rest, ch), rest, src)
+            for m in TABRX.finditer(line):
+                rest = line[m.end():]
+                row(book, ch, m.group(1).lower(), 'proposed', m.group(2), in_chapter(rest, ch), rest, src)
+            # ---- which part of the chapter's entry is this
+            m = LABEL.match(line); text = line
             if m:
-                block = 'anchor' if 'anchor' in m.group(1).lower() else None
-                text = line[m.end():].lstrip(' :*')
-            if block != 'anchor': continue
-            if VREF.search(text): anchor_lines_with_verse[s] += 1
-            for item in items_of(text):
-                head = item.lstrip(' -*|>').lstrip()
-                if re.match(r'(none|no\b|n/a)', head, re.I): continue
-                routed = bool(re.search(r'corpus-blocked|routed', item, re.I))
-                v = VREF.search(item)
-                if not v: continue
-                ok = lambda L: [i for i in L if i in NAME2ID or '`%s`' % i in item]
-                ids = ok([a or b for a, b in IDTOK.findall(item[:v.start()])]) or ok([a or b for a, b in IDTOK.findall(item)])[:1]
-                first = re.match(r'[a-z][a-z0-9-]*', head)
-                if first and first.group(0) in NAME2ID: ids = [first.group(0)]
-                if not ids: unread.append('%s %d: %s' % (book, ch, item.strip()[:110]))
-                if not ids: continue
-                tag = ids[0]
-                sweep.append({'book': book, 'chapter': ch, 'kind': 'anchor-routed' if routed else 'anchor', 'tag': tag, 'theme': NAME2ID.get(tag), 'ref': v.group(1).replace('–', '-').replace(' ', ''), 'source': src}); sweep_files[(s, 'anchor')] += 1
+                name = m.group(1).lower()
+                block = 'anchor' if 'anchor' in name else 'newconcept' if 'new' in name else 'routing' if name.startswith(('routing', 'route', 'corpus-blocked')) else None
+                default = 'routed' if (block == 'routing' or 'corpus-blocked' in line.lower()[:m.end() + 40]) else 'proposed'
+                text = line[m.end():]
+                text = re.sub(r'^\s*\([^)]*\)', '', text).lstrip(' :*—–-')
+            if not text.strip(): continue
+            routed_line = bool(re.match(r'[\s\-*|>(]*\**\s*(ROUTED|Routed|CORPUS-BLOCKED)\b', text))
+            if block == 'newconcept' and not routed_line:
+                hd = text.lstrip(' -*|>')
+                if re.match(r'\**\s*(none\b|no\s|n/a)', hd, re.I): continue
+                mm = re.match(r'\**\s*' + ID_BT, hd) or re.match(r'\**\s*([a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b', hd)
+                if mm:
+                    pid = mm.group(1)
+                    newc.append({'book': book, 'chapter': ch, 'proposed_id': pid, 'theme': NAME2ID.get(pid), 'see_also': see_also(pid) if pid not in NAME2ID else [],
+                                 'ref': in_chapter(text, ch), 'text': clip(hd), 'source': src})
+                continue
+            if block not in ('anchor', 'routing') and not routed_line: continue
+            # ---- passages
+            for seg in SPLIT.split(text):
+                if not seg.strip(): continue
+                found = []      # (position, tag, ref)
+                for rx in (P1, P2, P3):
+                    for mm in rx.finditer(seg): found.append((mm.start(), mm.group(1), mm.group(2)))
+                for mm in P4.finditer(seg): found.append((mm.start(), mm.group(2), mm.group(1)))
+                mm = PB.match(seg)
+                if mm and (mm.group(1) in NAME2ID or (mm.group(2) == '|' and '-' in mm.group(1))): found.append((mm.start(), mm.group(1), mm.group(3)))
+                found.sort(); seen = set(); found = [f for f in found if not (f[0] in seen or seen.add(f[0]))]
+                first_id = re.search(ID_BT, seg)
+                head = seg[:min([f[0] for f in found] + ([first_id.start()] if first_id else []) + [90])]
+                status = head_status(head, default)
+                if routed_line or block == 'routing': status = 'routed' if status is not None or routed_line else None
+                if status is None: continue
+                if not found:
+                    # no fixed layout: the first theme named, with the chapter's verses named in the item
+                    bt = [x for x in re.findall(ID_BT, seg)]
+                    known = [x for x in bt if x in NAME2ID] or bt
+                    ref = in_chapter(seg, ch, cap=4)
+                    if not known:
+                        mb = re.match(r'[\s\-*|>]*([a-z][a-z0-9]*(?:-[a-z0-9]+)*)\s*\|', seg)
+                        if mb and mb.group(1) in NAME2ID: known = [mb.group(1)]
+                    if not known and status == 'routed':
+                        mr = re.search(r'\brow\s+(\d+)', seg)
+                        if mr and int(mr.group(1)) in ROW2ID: known = [ROW2ID[int(mr.group(1))]]
+                    if known and ref: found = [(0, known[0], ref)]
+                    elif VT.search(seg) and block == 'anchor': unread.append('%s %d [no theme found]: %s' % (book, ch, clip(seg, 130)))
+                for i, (pos, tag, ref) in enumerate(found):
+                    ref = norm_ref(ref)
+                    if first_chapter(ref) != ch:
+                        alt = in_chapter(seg[pos:found[i + 1][0] if i + 1 < len(found) else len(seg)], ch, cap=4)
+                        if not alt:
+                            other = first_chapter(ref)
+                            if (book, other) in LAST:    # the ledger lists it under this chapter; it is filed where the verse is
+                                row(book, other, 'anchor', status, tag, ref, seg[pos:found[i + 1][0] if i + 1 < len(found) else len(seg)], src, section=ch)
+                            else: unread.append('%s %d [verse of another chapter]: `%s` %s' % (book, ch, tag, ref))
+                            continue
+                        ref = alt
+                    end = found[i + 1][0] if i + 1 < len(found) else len(seg)
+                    row(book, ch, 'anchor', status, tag, ref, seg[pos:end], src)
 seen = set(); uniq = []
 for x in sweep:
-    k = (x['book'], x['chapter'], x['kind'], x['tag'], x['ref'])
+    k = (x['book'], x['chapter'], x['kind'], x['tag']) if x['kind'] in ('add', 'drop') else (x['book'], x['chapter'], x['kind'], x['tag'], x['ref'], x['status'])
     if k not in seen: seen.add(k); uniq.append(x)
 sweep_repeats = len(sweep) - len(uniq); sweep = uniq
+for x in sweep: per_book[slug(x['book'])][x['kind'] + '/' + x['status']] += 1
 dump('sweep-candidates.jsonl', sweep)
-open(os.path.join(OUT, 'extracts', 'sweep-lines-not-read.txt'), 'w').write('Lines inside an anchor-candidates part of a sweep ledger that name a verse but no theme the reader of this file could find. Kept so the loss is seen.\n' + '\n'.join(unread) + '\n')
+dump('sweep-new-concepts.jsonl', newc)
+open(os.path.join(OUT, 'extracts', 'sweep-lines-not-read.txt'), 'w').write(
+    'Items in a candidates part of a sweep ledger that name a verse and gave no candidate, with the reason. Kept so the loss is seen.\n' + '\n'.join(unread) + '\n')
 
-# ---- Torrey: heading plus verse
+# ---------------------------------------------------------------- Torrey: heading plus verse
+# This text prints the doxology of Romans at 14:24-26 where Torrey's Bible has it at 16:25-27.
+REMAP = {('Romans', 16, 25): ('Romans', 14, 24), ('Romans', 16, 26): ('Romans', 14, 25), ('Romans', 16, 27): ('Romans', 14, 26)}
 T = json.load(open(R + '/docs/research/torrey-topical/torrey-miller-topics.json'))
-torrey = []; outside = 0
+torrey = []; outside = []; remapped = 0; absent = 0
 for t in T:
     for p in t['points']:
         for r in p['refs']:
-            if (r['book'], r['chapter']) not in LAST or r['verseStart'] > LAST[(r['book'], r['chapter'])]: outside += 1; continue
-            torrey.append({'heading': t.get('torreyTopic') or t.get('millerHeading'), 'point': p.get('text', ''), 'book': r['book'], 'chapter': r['chapter'], 'verseStart': r['verseStart'], 'verseEnd': r['verseEnd']})
+            b, c, v1, v2 = r['book'], r['chapter'], r['verseStart'], r['verseEnd']; was = None
+            if (b, c, v1) in REMAP and (b, c, v2) in REMAP:
+                was = '%s %d:%d-%d' % (b, c, v1, v2); (b, c, v1), (_, _, v2) = REMAP[(b, c, v1)], REMAP[(b, c, v2)]; remapped += 1
+            if (b, c) not in LAST or v1 > LAST[(b, c)]:
+                outside.append('%s %d:%d' % (b, c, v1)); continue
+            e = {'heading': t.get('torreyTopic') or t.get('millerHeading'), 'point': p.get('text', ''), 'book': b, 'chapter': c, 'verseStart': v1, 'verseEnd': v2}
+            if was: e['torrey_printed'] = was
+            if not any((b, c, v) in VERSES for v in range(v1, v2 + 1)): e['not_in_this_text'] = True; absent += 1
+            torrey.append(e)
 dump('torrey-refs.jsonl', torrey)
 
+# ---------------------------------------------------------------- counts
 unk = collections.Counter(t['tag'] for t in tags if t['theme'] is None)
-past = [t for t in tags if t['theme'] and t['tag'] != t['theme']]
-counts = {'chapters': len(CHAPTERS), 'themes_shipped': len(themes), 'themes_not_shipped': len(new), 'files_whose_id_differs': sum(1 for t in themes if t['file'] != t['id']),
+kinds = collections.Counter(x['kind'] + '/' + x['status'] for x in sweep)
+counts = {'chapters': len(LAST), 'themes_shipped': len(themes), 'themes_not_shipped': len(new), 'files_whose_id_differs': sum(1 for t in themes if t['file'] != t['id']),
           'hand_links': len(hand), 'chapters_with_a_hand_link': len(set((h['book'], h['chapter']) for h in hand)),
-          'august_tag_lines_book_documents': taglines_all, 'august_tag_lines_inside_a_chapter': taglines, 'august_chapters_whose_tag_line_says_none': none_chapters, 'august_tag_lines_genesis_pilot': taglines_gen, 'august_tags': len(tags), 'august_tags_genesis_pilot': sum(1 for t in tags if t['source'].startswith('2026')), 
-          'august_tag_names': len(set(t['tag'] for t in tags)), 'august_tags_matching_no_theme_file': sum(unk.values()), 'august_tag_names_matching_no_theme_file': dict(unk.most_common()),
-          'august_tags_on_files_whose_id_differs': len(past), 'chapters_with_an_august_tag': len(set((t['book'], t['chapter']) for t in tags)),
-          'sweep_candidates': len(sweep), 'sweep_repeats_dropped': sweep_repeats, 'sweep_adds': sum(1 for x in sweep if x['kind'] == 'add'), 'sweep_anchor_candidates': sum(1 for x in sweep if x['kind'] == 'anchor'), 'sweep_anchor_candidates_routed_to_the_corpus_list': sum(1 for x in sweep if x['kind'] == 'anchor-routed'), 'sweep_books_with_an_add': sum(1 for b in BYSLUG if sweep_files[(b, 'add')]), 'sweep_books_with_an_anchor_candidate': sum(1 for b in BYSLUG if sweep_files[(b, 'anchor')]), 'sweep_by_book': {b: [sweep_files[(b, 'add')], sweep_files[(b, 'anchor')], anchor_lines_with_verse[b]] for b in sorted(set(k[0] for k in sweep_files) | set(anchor_lines_with_verse))},
-          'sweep_anchor_lines_not_read': len(unread), 'sweep_candidates_matching_no_theme_file': sum(1 for x in sweep if x['theme'] is None),
-          'torrey_headings': len(T), 'torrey_references': len(torrey), 'torrey_references_outside_the_text': outside}
+          'august_tag_lines_book_documents': taglines_all, 'august_tag_lines_inside_a_chapter': taglines, 'august_chapters_whose_tag_line_says_none': none_chapters,
+          'august_tag_lines_genesis_pilot': taglines_gen, 'august_tags': len(tags), 'august_tags_genesis_pilot': sum(1 for t in tags if t['source'].startswith('2026')),
+          'august_tag_names': len(set(t['tag'] for t in tags)), 'august_tags_matching_no_theme': sum(unk.values()), 'august_tag_names_matching_no_theme': dict(unk.most_common()),
+          'august_tags_matching_no_theme_with_a_see_also': sum(1 for t in tags if t['theme'] is None and t['see_also']),
+          'august_tags_on_files_whose_id_differs': sum(1 for t in tags if t['theme'] and t['tag'] != t['theme']), 'chapters_with_an_august_tag': len(set((t['book'], t['chapter']) for t in tags)),
+          'sweep_rows': len(sweep), 'sweep_repeats_dropped': sweep_repeats, 'sweep_by_kind_and_status': dict(sorted(kinds.items())),
+          'sweep_rows_matching_no_theme': sum(1 for x in sweep if x['theme'] is None), 'sweep_lines_not_read': len(unread), 'sweep_new_concepts': len(newc), 'sweep_adds_read_from_corrections_by_context': corrections, 'sweep_rows_filed_under_another_chapter_than_the_ledger_section': sum(1 for x in sweep if x.get('ledger_section')),
+          'sweep_by_book': {b: dict(sorted(c.items())) for b, c in sorted(per_book.items())},
+          'torrey_headings': len(T), 'torrey_references': len(torrey), 'torrey_references_moved_to_romans_14': remapped, 'torrey_references_outside_the_text': outside,
+          'torrey_references_to_a_verse_this_text_omits': absent}
 json.dump(counts, open(os.path.join(OUT, 'extracts', 'COUNTS.json'), 'w'), indent=1, ensure_ascii=False, sort_keys=True)
 for k, v in counts.items():
-    if not isinstance(v, (dict, list)): print(k, v)
-print('tag names matching no theme file:', len(unk), dict(unk.most_common(6)))
+    if k != 'sweep_by_book' and not isinstance(v, list) and k != 'august_tag_names_matching_no_theme': print(k, v)
 print('Problems:', len(problems))
 for p in problems[:30]: print('  ', p)
+sys.exit(1 if problems else 0)
