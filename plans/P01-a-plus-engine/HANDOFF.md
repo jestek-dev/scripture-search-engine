@@ -11,14 +11,14 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 3. The page paths in the engine | High | PASSED (round of 32a9fad, after Jesse's yes to F1) |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); 29 searches and Romans 6:1-2 added since (3c7844e), and the pages passed their ninth and tenth readings |
-| 6. The fetch, and release preparation | High | PASSED (round 5, 32a9fad); Torrey (6.4, RELEASE) waits for Jesse |
-| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey. F1 is closed since; both confirm on one commit once Torrey is settled |
+| 6. The fetch, and release preparation | High | PASSED (round 5, 32a9fad). Torrey: Jesse said yes on 2026-12-31, and the change is made; its critic confirms it |
+| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey. Both are closed since; round 4 reads the commit that holds them |
 
-**Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey, and the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
+**Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey is decided; the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
-**Waiting on Jesse. Items 1 and 2 are decision cards; the rest is asked in the closing report:**
+**Waiting on Jesse. Both decision cards are answered; the rest is asked in the closing report:**
 1. ~~A fourth test change (F1).~~ **Answered yes** on 2026-12-30, 10:02 Eastern, and made.
-2. Torrey (asked 2026-12-30, 01:58 Eastern): record the file as lost and let the fetch report it instead of stopping on it.
+2. ~~Torrey: record the file as lost and let the fetch report it instead of stopping on it.~~ **Answered yes** on 2026-12-31, 00:00 Eastern, and made.
 3. Who signs (release step 3).
 4. E26: the label `Similar words` on two verses of `hopeless` that hold "hope will not be cut off" (Proverbs 23:17-18 and 24:13-14). They say the reverse. A label of their own needs his yes.
 5. S4: the pending fixture `assurance-forgiveness-query` now passes. Counting it as active changes a test's expectation, so it is his.
@@ -33,13 +33,11 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 **What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the last, read the results back to him.
 
-**Before step 3, the open card (Torrey) must be settled.** The mint fetches every source, so it stops while the Torrey file is neither found nor recorded as lost.
-
 1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
    - `verify`, on both systems: the suites, and only by one test (`gauntlet-machine-report`, which waits for the signatures). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
-   - `battery (full artifact)`, all parts: its build fetches every source and stops at Torrey (his open card). After that it is red because the committed descriptor is stale, until step 6.
+   - `battery (full artifact)`, all parts: its build fetches every source, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that `Fetch pinned sources` and the build itself are green.
    - `plan-lints` must be green, and is.
    Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
    Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
@@ -422,3 +420,13 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **What it does not do:** it does not bring back the pinned bytes, and the new files are other bytes. Pointing `torrey.json` at them would say our data was taken from a file it was not taken from. So the way for this release stays option (b), and his card on it is still open. Taking in the 1897 text as a source of its own is later work, with its own rights record: CCEL's copy carries a copyright line, the scan does not.
 
 **Next step:** unchanged: Jesse's answer on the Torrey card, then the outside audit.
+
+### 2026-12-31 00:10 Eastern: Torrey answered and made
+
+- **Jesse, 00:00 Eastern, on the decision card:** "Yes, record it as lost and go on".
+- **Made** (Item 6, deliverable 2, option (b)): `pipeline/manifests/torrey.json` records that upstream removed the file, where a copy was looked for, and what we hold. The fetch still tries the address, reports the file as lost and goes on, but only because no build step reads it: `pipeline/src/buildInputs.ts` says which sources the build reads, and the build refuses to open one that is not listed there. A source the build reads still stops everything, marked or not.
+- **Item 6 critic, round 6** (`evidence/build/reviews/item6-round6.md`), on the change before it was on this branch: PASS, four minors. J20: the record now names the Actions cache, which had held the file and was gone by 2026-10-20 (run 39505065664 says "Cache not found"; run 33930756095 of 2026-09-04 still had it). J21: a test now reads every source the build opens and holds it against the list. J22: this header, the release steps and the audit prompt say what is true now, and gate G1 names a source recorded as removed. J23: fixed before (7c92cf3).
+- **Run on it:** typecheck 0; the real fetch with 17 sources present ends without an error and names Torrey, and with the record taken out ends in an error; two full builds, from the tree before and after, are the same bytes (874f5000... at `--built-at 2026-12-30T00:00:00.000Z`); pipeline suite 544 of 544 before J21's test, 16 of 16 in its file after; gauntlet red in G2 and G8 alone.
+- **Left as it is, and said to Jesse:** the weekly check that every source still answers (`sources.yml`) stays red for Torrey.
+
+**Next step:** the Item 6 critic confirms this commit; CI: `Fetch pinned sources` green in `battery`; final sweep, round 4.
