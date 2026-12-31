@@ -65,6 +65,40 @@ the independence policy is quoted on the page rather than restated.
 - Committing, pushing, or approving anything on its own. There is no AI
   anywhere in the flow — deterministic digests, git lookups, and forms.
 
+## Which earlier baseline the signature compares with
+
+The review packet runs from an earlier baseline to the current one, and each
+approval names that earlier file in `priorProvenance`. CI's provenance job
+requires the name to be the file at the merge base with `origin/main`. The
+page decides "earlier" once, for each of the two files by itself, and uses
+that one decision for the packet and for both records, so the packet a
+reviewer reads and the file the approval names are never two different files
+(P01 amendment B6, 2026-12-31). The page prints the commit it takes as the
+merge base and what `origin/main` points at in this checkout; if main has
+moved since the last fetch, run `git fetch origin main` and reload.
+
+"Signed" below means the approval committed at the merge base binds the
+baseline committed there.
+
+1. **The file at the merge base is the current one** (the usual train: merged
+   first, signed once). The earlier baseline is the last signed one, found in
+   git history by the digest the committed approval binds. Nothing changed
+   here.
+2. **It differs and is signed.** The merge-base file is the earlier one.
+3. **It differs and nobody signed it.** The merge-base file is the earlier
+   one, and the engine identity in `priorProvenance` is taken from it. The
+   page also shows the movement nobody signed, from the last signed baseline
+   to the merge-base one: a second probe packet with its SHA-256, and the
+   ordering difference. The review notes must name that digest, or the preview
+   is refused (`unsigned_movement_unnamed`).
+
+A checkout with a remote named `origin` that does not know `origin/main` is
+refused (`merge_base_unavailable`). A checkout with no remote at all has no
+main to have moved, and is case 1.
+
+Nothing is rewritten after signing. The one-release script that renamed
+`priorProvenance` after the fact is gone.
+
 ## A third baseline the trains do not regenerate: the page snapshot
 
 `eval/baselines/pages.snapshot.json` holds what every registered page of

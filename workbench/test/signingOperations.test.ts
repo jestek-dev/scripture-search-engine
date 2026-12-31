@@ -22,7 +22,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 
 import { canonicalJsonSha256, validateProbeBaselineApproval } from '../../eval/src/gates/probes.js';
 import { probeListsSha256, validateOrderingSnapshotApproval } from '../../eval/src/gates/orderingSnapshot.js';
-import { reviewPacketSha256 } from '../../eval/src/baselineReviewPacket.js';
+import { renderBaselineReviewPacket, reviewPacketSha256 } from '../../eval/src/baselineReviewPacket.js';
 import {
   ORDERING_APPROVAL_PATH,
   ORDERING_SNAPSHOT_PATH,
@@ -361,5 +361,164 @@ describe('write-path guard', () => {
       guardedRepositoryWriteTarget(root, 'docs/reviews/2026-08-27-j39-baseline-signing.md'),
       'unsafe_path',
     );
+  });
+});
+
+/**
+ * P01 amendment B6. The earlier baseline is decided for each of the two files
+ * by itself, from the merge base with origin/main, and the packet and both
+ * records use that one decision.
+ */
+describe('the earlier baseline is the one this change replaces (merge base with origin/main)', () => {
+  const IDENTITY_M: SigningIdentity = {
+    engineVersion: '0.1.5',
+    corpusFingerprint: 'e'.repeat(64),
+    layerFingerprint: 'f'.repeat(64),
+  };
+  const PROBE_FILE = { probes: [{ id: 'probe-one', query: 'a test query', kind: 'broad' }] };
+  const NOISE = { maxTop10ChurnRatio: 0.4, maxWeakReasonShareIncrease: 0.15 };
+  const at = (root: string, commit: string, relativePath: string) =>
+    JSON.parse(git(root, ['show', `${commit}:${relativePath}`])) as never;
+  /** Gives the repository a remote and says where its main is. */
+  function originMainAt(root: string, commit: string): void {
+    if (!git(root, ['remote']).split('\n').includes('origin')) git(root, ['remote', 'add', 'origin', 'https://example.invalid/repository.git']);
+    git(root, ['update-ref', 'refs/remotes/origin/main', commit]);
+  }
+  /** What CI's provenance job requires of an approval, for the file it names (`.github/workflows/gauntlet.yml`). */
+  function expectCiAccepts(root: string, mergeBase: string): void {
+    const probes = JSON.parse(readFileSync(path.join(root, ...PROBES_APPROVAL_PATH.split('/')), 'utf8')) as { priorProvenance: Record<string, unknown> };
+    const ordering = JSON.parse(readFileSync(path.join(root, ...ORDERING_APPROVAL_PATH.split('/')), 'utf8')) as { priorProvenance: Record<string, unknown> };
+    const baseSnapshot = at(root, mergeBase, ORDERING_SNAPSHOT_PATH) as SigningIdentity & { probes: never };
+    const baseBaseline = at(root, mergeBase, PROBES_BASELINE_PATH) as SigningIdentity;
+    const triple = (value: SigningIdentity) => ({
+      engineVersion: value.engineVersion, corpusFingerprint: value.corpusFingerprint, layerFingerprint: value.layerFingerprint,
+    });
+    expect(ordering.priorProvenance).toEqual({
+      snapshotGitBlobSha1: git(root, ['rev-parse', `${mergeBase}:${ORDERING_SNAPSHOT_PATH}`]),
+      probeListsSha256: probeListsSha256(baseSnapshot.probes),
+      engine: triple(baseSnapshot),
+    });
+    expect(probes.priorProvenance).toEqual({
+      baselineGitBlobSha1: git(root, ['rev-parse', `${mergeBase}:${PROBES_BASELINE_PATH}`]),
+      engine: triple(baseBaseline),
+    });
+  }
+  /** A signed, then main regenerated without a signature (M), then this change (B) on top. */
+  function scaffoldUnsignedMain(onMain: readonly ('probes' | 'ordering')[] = ['probes', 'ordering']): { root: string; main: string } {
+    const root = scaffoldSigningRepo();
+    git(root, ['reset', '--quiet', '--hard', 'HEAD~1']);
+    if (onMain.includes('probes')) writeRepoFile(root, PROBES_BASELINE_PATH, baselineFor(IDENTITY_M, ['X:3', 'X:1']));
+    if (onMain.includes('ordering')) writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_M, 'X:3'));
+    git(root, ['add', '-A']);
+    git(root, ['commit', '--quiet', '-m', 'main: baselines regenerated, nobody signed']);
+    const main = git(root, ['rev-parse', 'HEAD']);
+    originMainAt(root, main);
+    writeRepoFile(root, PROBES_BASELINE_PATH, baselineFor(IDENTITY_B, ['X:2', 'X:1']));
+    writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_B, 'X:2'));
+    git(root, ['add', '-A']);
+    git(root, ['commit', '--quiet', '-m', 'this change: generation B']);
+    return { root, main };
+  }
+
+  it('case 1, the usual train: main already holds these baselines, so the earlier one is the last signed', async () => {
+    const root = scaffoldSigningRepo();
+    const head = git(root, ['rev-parse', 'HEAD']);
+    originMainAt(root, head);
+    const operations = operationsFor(root);
+    const packet = await operations.reviewPacket();
+    expect(packet.cases).toEqual({ probes: 1, ordering: 1 });
+    expect(packet.mergeBase).toMatchObject({ commit: head, originMain: head });
+    expect(packet.unsignedMovement).toEqual({ probes: null, ordering: null });
+    expect(packet.prior.probes.blobSha1).toBe(git(root, ['rev-parse', `HEAD~1:${PROBES_BASELINE_PATH}`]));
+    const preview = await operations.preview(FORM);
+    await operations.write(FORM, preview.confirmDigest);
+    // Exactly what the same repository gives with no remote at all, which is what every test above runs.
+    const bare = scaffoldSigningRepo();
+    const without = await operationsFor(bare).preview(FORM);
+    expect(preview.files).toEqual(without.files);
+    expect((await operationsFor(bare).reviewPacket()).mergeBase).toMatchObject({ commit: null, originMain: null });
+  });
+
+  it('case 2: main holds a signed baseline that differs, and it is the earlier one for the packet and both records', async () => {
+    const root = scaffoldSigningRepo();
+    const mergeBase = git(root, ['rev-parse', 'HEAD~1']);
+    originMainAt(root, mergeBase);
+    const operations = operationsFor(root);
+    const packet = await operations.reviewPacket();
+    expect(packet.cases).toEqual({ probes: 2, ordering: 2 });
+    expect(packet.mergeBase.commit).toBe(mergeBase);
+    expect(packet.unsignedMovement).toEqual({ probes: null, ordering: null });
+    const independent = reviewPacketSha256(renderBaselineReviewPacket({
+      before: at(root, mergeBase, PROBES_BASELINE_PATH), after: at(root, 'HEAD', PROBES_BASELINE_PATH), probeFile: PROBE_FILE as never, noise: NOISE,
+    }));
+    expect(packet.packetSha256).toBe(independent);
+    const preview = await operations.preview(FORM);
+    expect(preview.digests.reviewPacketSha256).toBe(independent);
+    await operations.write(FORM, preview.confirmDigest);
+    expectCiAccepts(root, mergeBase);
+  });
+
+  it('case 3: main holds a baseline nobody signed; the packet starts from it, and the unsigned movement is shown and must be named', async () => {
+    const { root, main } = scaffoldUnsignedMain();
+    const operations = operationsFor(root);
+    const packet = await operations.reviewPacket();
+    expect(packet.cases).toEqual({ probes: 3, ordering: 3 });
+    expect(packet.mergeBase).toMatchObject({ commit: main, originMain: main });
+    // The packet the record names runs from main's baseline to this one.
+    const independent = reviewPacketSha256(renderBaselineReviewPacket({
+      before: at(root, main, PROBES_BASELINE_PATH), after: at(root, 'HEAD', PROBES_BASELINE_PATH), probeFile: PROBE_FILE as never, noise: NOISE,
+    }));
+    expect(packet.packetSha256).toBe(independent);
+    expect(packet.prior.probes).toEqual({ blobSha1: git(root, ['rev-parse', `${main}:${PROBES_BASELINE_PATH}`]), engine: IDENTITY_M });
+    expect(packet.orderingDiff.identityBefore.engineVersion).toBe('0.1.5');
+    // What nobody signed: from the last signed baseline (A) to main's.
+    const signed = git(root, ['rev-parse', `${main}~1`]);
+    const unsigned = reviewPacketSha256(renderBaselineReviewPacket({
+      before: at(root, signed, PROBES_BASELINE_PATH), after: at(root, main, PROBES_BASELINE_PATH), probeFile: PROBE_FILE as never, noise: NOISE,
+    }));
+    expect(packet.unsignedMovement.probes).toMatchObject({
+      packetSha256: unsigned,
+      lastSignedBlobSha1: git(root, ['rev-parse', `${signed}:${PROBES_BASELINE_PATH}`]),
+      mergeBaseBlobSha1: git(root, ['rev-parse', `${main}:${PROBES_BASELINE_PATH}`]),
+    });
+    expect(unsigned).not.toBe(independent);
+    const saved = readFileSync(path.join(root, ...packet.unsignedMovement.probes!.packetPath.split('/')));
+    expect(createHash('sha256').update(saved).digest('hex')).toBe(unsigned);
+    expect(packet.unsignedMovement.ordering).toMatchObject({
+      probes: [{ id: 'probe-one', changed: true, beforeTop: ['X:1@4.5'], afterTop: ['X:3@4.5'] }],
+      lastSignedBlobSha1: git(root, ['rev-parse', `${signed}:${ORDERING_SNAPSHOT_PATH}`]),
+    });
+    expect(packet.unsignedMovement.ordering!.identityBefore.engineVersion).toBe('0.1.0');
+    expect(packet.unsignedMovement.ordering!.identityAfter.engineVersion).toBe('0.1.5');
+
+    // A statement that does not name the unsigned movement is refused, and nothing is written.
+    const refused = await expectSigningError(operations.preview(FORM), 'unsigned_movement_unnamed');
+    expect(refused.message).toContain(unsigned);
+    const named = { ...FORM, reviewNotes: `${FORM.reviewNotes}\n\nI also read the movement nobody signed, packet ${unsigned}.` };
+    const preview = await operations.preview(named);
+    expect(preview.digests.reviewPacketSha256).toBe(independent);
+    await operations.write(named, preview.confirmDigest);
+    expectCiAccepts(root, main);
+    const approval = JSON.parse(readFileSync(path.join(root, ...PROBES_APPROVAL_PATH.split('/')), 'utf8')) as Record<string, unknown>;
+    expect(approval['reviewPacketSha256']).toBe(independent);
+    expect((approval['priorProvenance'] as { engine: unknown }).engine).toEqual(IDENTITY_M);
+  });
+
+  it('decides each file by itself: main moved one baseline without a signature and left the other signed', async () => {
+    const { root, main } = scaffoldUnsignedMain(['probes']);
+    const packet = await operationsFor(root).reviewPacket();
+    expect(packet.cases).toEqual({ probes: 3, ordering: 2 });
+    expect(packet.unsignedMovement.probes).not.toBeNull();
+    expect(packet.unsignedMovement.ordering).toBeNull();
+    expect(packet.prior.ordering.blobSha1).toBe(git(root, ['rev-parse', `${main}:${ORDERING_SNAPSHOT_PATH}`]));
+    expect(packet.prior.ordering.engine).toEqual(IDENTITY_A);
+  });
+
+  it('refuses when the checkout has a remote and does not know its main', async () => {
+    const root = scaffoldSigningRepo();
+    git(root, ['remote', 'add', 'origin', 'https://example.invalid/repository.git']);
+    const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unavailable');
+    expect(error.message).toContain('git fetch origin main');
+    await expectSigningError(operationsFor(root).preview(FORM), 'merge_base_unavailable');
   });
 });
