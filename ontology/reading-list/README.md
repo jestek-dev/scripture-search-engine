@@ -274,12 +274,13 @@ Commands (from the repository root; all are in `plans/P02-verse-connections/buil
     python3 -I plans/P02-verse-connections/build/6a/check_cards.py .          # rebuilds, compares, and shows the checks fire
     python3 -I plans/P02-verse-connections/build/6a/card_review.py . 0 14     # a reading aid: each sentence beside its cited lines, and the lines read as notes only
     python3 -I plans/P02-verse-connections/build/6a/card_owners.py .          # a reading aid: owner claims on the cards that do not hold today
+    python3 -I plans/P02-verse-connections/build/6a/card_registers.py .       # a reading aid: rules-out sentences that name no passage, beside the theme's own anchors
     python3 -I plans/P02-verse-connections/build/6a/card_digest.py . 0 14     # a reading aid: prints theme files with line numbers
 
 **What a card holds.** `label`; `covers` and `does_not_cover` (text and cited lines); `rules_out` (kind of passage and
 cited lines); `shared` (text and cited lines: a dual anchor, or a verse nested in another theme's span); `neighbours`
 (the file's `related:` list, with line numbers); `anchors` (how many passages the file anchors); `single_passage`, with
-`more_passages` where one anchor does not mean one passage; `accepts_connections` with `accepts_note`; `crisis` with `crisis_reason`;
+`more_passages` where one anchor does not mean one passage; `accepts_connections` with `accepts_note`; `crisis` with `crisis_family` (hand-marked cards) and `crisis_reason`;
 `disputed_subjects`; `notes_only`; and `file_sha256`, so that a card written against an older theme file is refused
 by the check.
 
@@ -301,12 +302,18 @@ readings (2026-12-31):
   overlapping one of the theme's own anchors is refused unless the sentence says the passage is kept ("anchored
   here", "shared", "stays here", "keystone"). The reference reader behind this check missed a reference that followed
   a word such as "and" until the second reading; mended, it raised 19 more sentences, all reworded.
-- *"Shared" said of a passage the theme does not hold.* Every `shared` sentence must name one of the theme's own anchors.
+- *"Shared" said of a passage the theme does not hold.* Every `shared` sentence must name one of the theme's own
+  anchors, and (third reading) at least one other theme that anchors the passage today.
+- *Any line that names another theme and a verse* (third reading). The ownership check no longer depends on guessing
+  the verb: a comment line that holds another theme's id and a verse ("3:16", "v8", "vv16-17"), or one of the forms
+  "also anchors", "OVERLAP", "SPAN NOTE", "dual claim", "kept to", must be on the card or listed as a note. The caution
+  check also reads "SCOPE", "not a license", "CONTEXT verified", "and no more", "not as a", "not the ... frame". At
+  first run these raised 82 lines on 41 themes; 56 cards were changed in the round.
 - *History in a crisis reason.* A reason on a card says who may reach the theme and what must not reach them; words
   such as "critic", "round 1" or "was false" are refused there and belong in `history`.
 
 `check_cards.py` plants a fault for each of these on a scratch copy and requires the build to refuse it for its own
-reason (20 faults, 20 refused).
+reason (24 faults, 24 refused).
 
 **Choices made where the plan is silent.**
 
@@ -330,7 +337,13 @@ reason (20 faults, 20 refused).
    in all). The one rule is whether a person in distress may reach the theme. The hand list leans to the safe side:
    the flag makes every strong connection to the theme answer "is this safe to show a person in distress". Themes
    outside the plan's six families say so in their family (four anxiety themes; `contentment` and `gods-provision`
-   for a person in financial ruin).
+   for a person in financial ruin). A hand-marked card prints its family (`crisis_family`) and a reason that names the
+   person and the harm. A card marked by a script (a guarded search fires the theme, or it is a pastoral theme) has no
+   single family, so its reason carries one standing line instead: read it against the guard table's families. The
+   fixed list a reader asks the safe-in-distress question against is the `families` list in `crisis-by-hand.json`
+   (the six families, acute anxiety and financial ruin), and the question is asked of **every** family on it, not only
+   the one printed: `serious-illness-and-dying` prints "cancer" as its example, but its wordings include the bare
+   "death" and "to die is gain", which a suicidal person may type.
 
    **A point the plan must settle before the pilot's confirmation set (critic T1-0, Tr2-12).** On a crisis theme the
    plan rejects a central or direct record whose `safe_in_distress` is "no" (DESIGN.md line 2663). With 150 crisis
@@ -346,7 +359,11 @@ reason (20 faults, 20 refused).
    lowering an unsafe record is not enough: it would still stand on a distressed person's page. Until Jesse rules,
    the pilot's sets A and H1 may be read only if every "no" is recorded with its family and its reason, so that it
    can be scored again; the confirmation set H2 waits, because the plan says a change of standard after H2 needs a
-   new confirmation set. No person is at risk meanwhile: pilot records are never admitted.
+   new confirmation set. How a kept "no" is counted in the pilot (critic Tr3-7): a record with a "no" is set aside. It
+   is not eligible, is not placed in the scratch build or drawn in the sample, and is not counted as a rejection
+   under the pilot's condition 2; its count is reported by family. No person is at risk meanwhile: pilot records are
+   never admitted. A caution that bars a passage from a person must also be entered in `guards.yaml` (Part 6): a
+   card or a shortlist stops no search.
 4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`. On a theme such a mark is a
    warning to the reader that a held subject lies close by; it holds nothing by itself (the one exception is
    `election-and-predestination`, which `held-marks.json` holds as a theme). A record is held by its passage:
@@ -359,20 +376,28 @@ reason (20 faults, 20 refused).
    theme that does not anchor it today, the card says so ("not anchored there today", or where it is anchored
    today): `spiritual-growth` on Colossians 3:16, `the-lords-discipline` on Romans 8:28, `mediator` on Hebrews 8:6
    and 9:15 (anchored by no theme: an open gap), `slow-to-anger` on James 1:19, `warfare` on the armor of God, and
-   about a dozen more. `card_owners.py` lists what is left to look at (four lines today, each explained by its own
-   wording). No theme file is changed.
+   about a dozen more, among them three found at the third reading (`forgiveness-of-sins` on Psalm 51:7,
+   `nations-and-peoples` on Matthew 28:19, `drunkenness` on 1 Corinthians 6:11, which no theme anchors: an open gap
+   beside Hebrews 8:6 and 9:15). `card_owners.py` lists what is left to look at (four lines today, each explained by
+   its own wording); it reads only the forms "X's" and "stays X's". No theme file is changed.
 7. *Lines added after approval.* The six not-shipped cards are Jesse's approved text. The critic asked for sixteen
    more rules-out lines on five of them (thirteen at its first reading, three more and one widened at its second);
    they are kept in `draft-theme-additions.json`, marked `ADDED RULES OUT` in the draft files, and reported to him.
 8. *A caution that belongs to a passage, not to a theme.* Psalm 68:6 opens with comfort ("God sets the lonely in
    families") and ends "but the rebellious dwell in a sun-scorched land". The `loneliness` file anchors the verse
    and says nothing about that, so its card cannot. The caution is in `passage-notes.json` and is printed on the
-   shortlist of Psalm 68, where the reader meets it: prefer Psalm 68:5 for the lonely, the widowed and the single
-   parent, and weigh the last clause before verse 6 is shown to them.
+   shortlist of Psalm 68, where the reader meets it: for the widowed, the fatherless or a single parent use Psalm
+   68:5; for the lonely, verse 6 is the verse that names them, and "the rebellious" are those who set themselves
+   against God (verses 1-2), not people who are alone, so the last clause is never to be read as a verdict on being
+   single, divorced or estranged. The shipped `loneliness` theme shows Psalm 68:6 whole today; that is reported to
+   Jesse and is not changed here.
 
 **What no script can check.** Whether a sentence means what the cited lines mean, whether a line listed in
 `notes_only` really sets no limit, whether a rules-out sentence that names only a register (and no reference) leaves
-out passages the theme itself anchors in that register, whether a crisis reason is right, and whether a theme touches
-a disputed subject.
+out passages the theme itself anchors in that register (`card_registers.py` prints the candidates for a person to
+judge: 30 sentences today, read on 2026-12-31, when it found `covenant` ruling out the promise-keeping register
+without saying that Deuteronomy 7:9 is kept), whether a crisis reason is right, and whether a theme touches a disputed
+subject. The own-anchor check is also loose in one way: one "kept" or "anchored here" in a sentence clears every
+reference in that sentence.
 The word-overlap test only shows that a sentence is made of the file's words. Those are for the critical reader,
 whose rounds are in `plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.

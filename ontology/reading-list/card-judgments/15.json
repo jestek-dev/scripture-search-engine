@@ -231,7 +231,15 @@
    ]
   ],
   "not": null,
-  "rules_out": [],
+  "rules_out": [
+   [
+    "Romans 11:1-2, which gods-plan-for-israel anchors: the anchor here is kept to verses 4-5, no span overlap",
+    [
+     52,
+     53
+    ]
+   ]
+  ],
   "notes_only": [
    11,
    12,
@@ -473,7 +481,16 @@
     11
    ]
   ],
-  "rules_out": []
+  "rules_out": [
+   [
+    "Psalm 103:2-3 ('heals all your diseases'), which already anchor prayer-for-healing: the anchor here is kept to verses 4-5",
+    [
+     31,
+     32,
+     33
+    ]
+   ]
+  ]
  },
  "resurrection-of-the-dead": {
   "covers": [
@@ -542,6 +559,14 @@
      100,
      101
     ]
+   ],
+   [
+    "1 Thessalonians 4:16-17, which caught-up-together owns (a cross edge on the map, recorded)",
+    [
+     81,
+     82,
+     84
+    ]
    ]
   ],
   "shared": [
@@ -551,6 +576,15 @@
      67,
      68,
      69
+    ]
+   ],
+   [
+    "1 Thessalonians 4:13-14 is also anchored by grief-and-loss and caring-for-aging-parents for their pastoral registers",
+    [
+     81,
+     82,
+     83,
+     84
     ]
    ]
   ]
@@ -596,7 +630,9 @@
    ]
   ],
   "notes_only": [
+   89,
    123,
+   157,
    171,
    174
   ],

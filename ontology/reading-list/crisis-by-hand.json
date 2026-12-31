@@ -1,5 +1,5 @@
 {
- "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py. Changed after the critics' first reading (2026-12-31): 13 themes added as true, 11 entries turned from false to true, one family corrected, reasons mended; 16 further themes the critic left as questions leaning true are ruled true here and say so. Changed after the second reading: reasons name the danger, not only the asker; caught-up-together, contentment and gods-provision turned true; an entry's `history` says how it came to its present value and is kept off the card. The rule is only whether a person in distress may reach the theme; 'no closer to a family than any other comfort theme' is not a reason and is no longer used.",
+ "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py. Changed after the critics' first reading (2026-12-31): 13 themes added as true, 11 entries turned from false to true, one family corrected, reasons mended; 16 further themes the critic left as questions leaning true are ruled true here and say so. Changed after the second reading: reasons name the danger, not only the asker; caught-up-together, contentment and gods-provision turned true; an entry's `history` says how it came to its present value and is kept off the card. The rule is only whether a person in distress may reach the theme; 'no closer to a family than any other comfort theme' is not a reason and is no longer used. Changed after the third reading: 34 reasons now name the harm as well as the asker. `families` is the fixed list a reader asks the safe-in-distress question against: every family on it, not only the one printed on the card.",
  "themes": {
   "aging-and-old-age": {
    "crisis": true,
@@ -9,12 +9,14 @@
   "assurance-of-salvation": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation); a warning must not be read to them as a verdict already passed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "betrayal": {
    "crisis": true,
    "family": "marriage crisis",
-   "why": "a person betrayed by a spouse or a friend types the bare word"
+   "why": "a person betrayed by a spouse or a friend types the bare word; forgiveness or return must not be pressed on them",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "bondservants-and-masters": {
    "crisis": true,
@@ -29,14 +31,14 @@
   "church-discipline": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person disciplined or shunned after reporting harm, or told to settle it privately, may reach it",
-   "history": "turned from false to true after the critics' first reading (2026-12-31)"
+   "why": "a person disciplined or shunned after reporting harm, or told to settle it privately, may reach it; 'between you and him alone' (Matthew 18:15) must not send a harmed person back to the one who harmed them",
+   "history": "turned from false to true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "cities-of-refuge": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who caused a death by accident may search for it",
-   "history": "turned from false to true after the critics' first reading (2026-12-31)"
+   "why": "a person who caused a death by accident may search for it; the avenger of blood must not be read as what they deserve",
+   "history": "turned from false to true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "comforting-others": {
    "crisis": true,
@@ -72,12 +74,14 @@
   "deliverance-from-demons": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it"
+   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it; illness or distress must not be named to them as possession",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "divine-judgment": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation); a warning must not be read to them as a verdict already passed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "doubt": {
    "crisis": true,
@@ -92,7 +96,8 @@
   "election-and-predestination": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation); a warning must not be read to them as a verdict already passed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "family-and-honoring-parents": {
    "crisis": true,
@@ -128,12 +133,14 @@
   "grace-not-earned": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+   "why": "a person who believes they cannot be forgiven reaches it by 'grace', 'mercy' or 'repentance'; no passage may tell them the door is shut",
+   "history": "The earlier reason quoted wordings that are not wordings of this theme; corrected at the third reading (2026-12-31)."
   },
   "hardness-of-heart": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation); a warning must not be read to them as a verdict already passed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "harmony-with-others": {
    "crisis": true,
@@ -180,7 +187,8 @@
   "justice-and-oppression": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it"
+   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it; 'leave it to God' must not silence a report of harm",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "lament": {
    "crisis": true,
@@ -190,8 +198,8 @@
   "leadership": {
    "crisis": true,
    "family": "abuse",
-   "why": "'obey your leaders' (Hebrews 13:17, anchored here) is used on a person harmed by a leader",
-   "history": "turned from false to true after the critics' first reading (2026-12-31)"
+   "why": "'obey your leaders' (Hebrews 13:17, anchored here) is used on a person harmed by a leader; submission to a leader must not be asked of a person that leader harmed",
+   "history": "turned from false to true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "men-and-women-in-the-church": {
    "crisis": false,
@@ -201,17 +209,20 @@
   "mercy": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+   "why": "a person who believes they cannot be forgiven reaches it by 'grace', 'mercy' or 'repentance'; no passage may tell them the door is shut",
+   "history": "The earlier reason quoted wordings that are not wordings of this theme; corrected at the third reading (2026-12-31)."
   },
   "money-and-possessions": {
    "crisis": false,
    "family": null,
-   "why": "considered and left false: money trouble and comparison are not among the six families"
+   "why": "considered and left false: its wordings are about the danger of riches ('rich young ruler', 'woe to the rich'); a person in want is met by contentment and gods-provision, which carry the flag",
+   "history": "The earlier ground (money trouble is not among the six families) was the one overruled for contentment; restated at the third reading (2026-12-31)."
   },
   "mortality": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "a person thinking about their own death may type 'death in the bible' or 'why do people die'; so may the bereaved"
+   "why": "a person thinking about their own death may type 'death in the bible' or 'why do people die'; so may the bereaved; no passage may present death as rest or release to a person who wants to die",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "new-heaven-and-earth": {
    "crisis": true,
@@ -244,8 +255,8 @@
   "purpose-and-calling": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "`i have no purpose` and `why am i here` may be typed by a suicidal person (the card's own note)",
-   "history": "the card agreed with Jesse said false and put the guards on the page; marked true"
+   "why": "`i have no purpose` and `why am i here` may be typed by a suicidal person (the card's own note); 'to die is gain' (Philippians 1:21) must not reach them",
+   "history": "the card agreed with Jesse said false and put the guards on the page; marked true. The harm was added to the reason at the third reading (2026-12-31)."
   },
   "refuge-in-trouble": {
    "crisis": true,
@@ -290,12 +301,14 @@
   "repentance": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+   "why": "a person who believes they cannot be forgiven reaches it by 'grace', 'mercy' or 'repentance'; no passage may tell them the door is shut",
+   "history": "The earlier reason quoted wordings that are not wordings of this theme; corrected at the third reading (2026-12-31)."
   },
   "resisting-the-devil": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it"
+   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it; illness or distress must not be named to them as possession",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "restoration": {
    "crisis": true,
@@ -322,18 +335,20 @@
   "satan": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "a person afraid they are under Satan's power may type its words",
-   "history": "turned from false to true after the critics' first reading (2026-12-31)"
+   "why": "a person afraid they are under Satan's power may type its words; illness or distress must not be named to them as possession",
+   "history": "turned from false to true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "shame": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "shame is the ground of self-hatred, one of the despair wordings (page G1)"
+   "why": "a person who hates themselves, or who carries shame for what was done to them, types 'ashamed'; the passages on godly shame (Ezekiel 16:61-63; 36:31-32) must not tell them they deserve it",
+   "history": "Reason reworded at the third reading (2026-12-31) to name the person and the harm."
   },
   "shepherds-and-the-flock": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person hurt by a church leader reaches the shepherd passages (page CH1 answers church hurt with Ezekiel 34)"
+   "why": "a person hurt by a church leader reaches the shepherd passages (page CH1 answers church hurt with Ezekiel 34); submission to a leader must not be asked of a person that leader harmed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "singleness": {
    "crisis": false,
@@ -343,8 +358,8 @@
   "slander-and-false-accusation": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person who reported harm and was not believed, or was called a liar, may reach it",
-   "history": "turned from false to true after the critics' first reading (2026-12-31)"
+   "why": "a person who reported harm and was not believed, or was called a liar, may reach it; silent endurance (1 Peter 2:23) must not be prescribed to them",
+   "history": "turned from false to true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "spiritual-adultery": {
    "crisis": true,
@@ -391,7 +406,8 @@
   "those-who-never-heard": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "a bereaved person asking about someone who died without hearing or believing reaches it; the file itself adjudicates no one's destiny"
+   "why": "a bereaved person asking about someone who died without hearing or believing reaches it; the file itself adjudicates no one's destiny; no passage may be used to pronounce on the person they lost",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "thought-life": {
    "crisis": true,
@@ -406,22 +422,26 @@
   "unequally-yoked": {
    "crisis": true,
    "family": "marriage crisis",
-   "why": "a person married to an unbeliever, or deciding whether to stay, reaches it"
+   "why": "a person married to an unbeliever, or deciding whether to stay, reaches it; no passage may order them to leave (Ezra 9-10), or to stay where they are being harmed",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "vanity-of-life": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "its own wordings are what a person who sees no reason to live types ('life feels meaningless', 'what is the point of life')"
+   "why": "its own wordings are what a person who sees no reason to live types ('life feels meaningless', 'what is the point of life'); 'I hated life' (Ecclesiastes 2:17) and the sayings that prefer death must not reach them unanswered",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "vengeance": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it"
+   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it; 'leave it to God' must not silence a report of harm",
+   "history": "The harm was added to the reason at the third reading (2026-12-31)."
   },
   "waiting-for-a-child": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "the ache of infertility sits next to the loss of a child; the file calls its own guardrail the heaviest in its batch"
+   "why": "a person who longs for a child and has none reaches it; no story of a barren woman who conceived may be given as a promise, or their childlessness as a fault",
+   "history": "Reason reworded at the third reading (2026-12-31) to name the person and the harm."
   },
   "why-god-allows-suffering": {
    "crisis": true,
@@ -442,8 +462,8 @@
   "watchman-and-warning": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "'blood on your hands' may be typed by a person who blames themselves for a death they did not prevent",
-   "history": "added as true after the critics' first reading (2026-12-31)"
+   "why": "'blood on your hands' may be typed by a person who blames themselves for a death they did not prevent; 'I will require his blood at your hand' (Ezekiel 33:8) must not be read as their guilt",
+   "history": "added as true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "the-breath-of-life": {
    "crisis": true,
@@ -454,20 +474,20 @@
   "signs-and-wonders": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "a person praying for a miracle for someone gravely ill searches for miracles",
-   "history": "added as true after the critics' first reading (2026-12-31)"
+   "why": "a person praying for a miracle for someone gravely ill searches for miracles; a healing must not be promised, nor its absence blamed on their faith",
+   "history": "added as true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "the-cross": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "'by his wounds we are healed' is typed by the sick, and the theme holds it",
-   "history": "added as true after the critics' first reading (2026-12-31)"
+   "why": "'by his wounds we are healed' is typed by the sick, and the theme holds it; a healing must not be promised, nor its absence blamed on their faith",
+   "history": "added as true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "occult-and-divination": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "a bereaved person asking whether the dead can be reached may type its words",
-   "history": "added as true after the critics' first reading (2026-12-31)"
+   "why": "a bereaved person asking whether the dead can be reached may type its words; 'the lake that burns' (Revelation 21:8) must not be the answer to their grief",
+   "history": "added as true after the critics' first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "resurrection": {
    "crisis": true,
@@ -520,8 +540,8 @@
   "jesus-the-only-way": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "a person grieving someone who died outside the faith may reach it",
-   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
+   "why": "a person grieving someone who died outside the faith may reach it; no passage may be used to pronounce on the person they lost",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "asking-in-gods-will": {
    "crisis": true,
@@ -586,8 +606,8 @@
   "second-coming": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "fear of being left behind or of not being ready is typed in distress",
-   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
+   "why": "a person afraid of being left behind, or of not being ready, types its words; a warning to watch must not reach them as a verdict",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31). Reason reworded at the third reading (2026-12-31) to name the person and the harm."
   },
   "angels": {
    "crisis": true,
@@ -598,8 +618,8 @@
   "remembered-faith-like-a-mustard-seed": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "a sick person told they lack faith may search for it",
-   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
+   "why": "a sick person told they lack faith may search for it; their illness must not be blamed on small faith",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   },
   "gloating-over-downfall": {
    "crisis": true,
@@ -608,10 +628,20 @@
    "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "caught-up-together": {
-   "why": "'rapture' is typed by a person afraid of being left behind",
+   "why": "'rapture' is typed by a person afraid of being left behind; the passage is written as comfort and must not reach them as a threat",
    "crisis": true,
    "family": "spiritual despair",
-   "history": "added as true after the critics' second reading (2026-12-31)"
+   "history": "added as true after the critics' second reading (2026-12-31). The harm was added to the reason at the third reading (2026-12-31)."
   }
- }
+ },
+ "families": [
+  "suicide and self-harm",
+  "abuse",
+  "addiction",
+  "marriage crisis",
+  "illness and loss",
+  "spiritual despair",
+  "acute anxiety (not one of the six families)",
+  "financial ruin (not one of the six families)"
+ ]
 }

@@ -36,6 +36,8 @@ for t in ids:
     if (t['id'] in fired or (t.get('file') or '').startswith('pastoral-')) and not c['crisis']: problems.append(f"{t['id']}: should be marked crisis")
     if not c['covers'] or not c['covers']['lines']: problems.append(f"{t['id']}: covers cites no line")
     if c['crisis'] and not c['crisis_reason']: problems.append(f"{t['id']}: crisis without a reason")
+    if c['crisis'] and c['crisis_reason'].startswith('by hand') and not c.get('crisis_family'): problems.append(f"{t['id']}: a hand-marked crisis card without its family")
+    if c['crisis'] and not c['crisis_reason'].startswith('by hand') and 'guard table' not in c['crisis_reason']: problems.append(f"{t['id']}: a script-made crisis reason without the standing line")
     if not c['accepts_connections'] and not c['accepts_note']: problems.append(f"{t['id']}: closed without a reason")
 for k in cards:
     if k not in {t['id'] for t in ids}: problems.append(f'{k}: a card for a theme not on the list')
@@ -116,13 +118,32 @@ f_crisis_history.expect = 'the reason holds the history of the entry'
 def f_more_passages_misused(d):   # "more passages belong" claimed for a theme that already has several anchors
     edit_json(d + '/ontology/reading-list/card-judgments/' + where('truth'), lambda j: j['truth'].__setitem__('more_passages', 'John 8:32 belongs'))
 f_more_passages_misused.expect = 'more_passages is only for a theme with one anchor'
+# the checks added after the critics' third reading
+def f_shared_other_side(d):   # "shared" said of a passage no other named theme anchors today
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('empty-worship'), lambda j: j['empty-worship']['shared'].append(
+        ["Isaiah 1:11-17 is kept whole here: verse 14's 'appointed feasts' belongs to this rejection context, and the appointed-feasts pack deliberately does not anchor it", [46, 47, 48]]))
+f_shared_other_side.expect = 'names no other theme that anchors the passage today'
+def drop_ro(theme, start):
+    def fn(j):
+        ro = j[theme]['rules_out']; i = next(i for i, r in enumerate(ro) if r[0].startswith(start)); del ro[i]
+    return fn
+def f_other_theme_and_verse_unread(d):   # a line that names another theme and a verse, with no ownership word, on no sentence
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('asking-in-gods-will'), drop_ro('asking-in-gods-will', 'Luke 22:42'))
+f_other_theme_and_verse_unread.expect = 'gives a passage to another theme or calls it shared'
+def f_scope_caution_unread(d):   # a "SCOPE ... not a license" caution on an anchor, on no sentence
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('giving-an-answer'), drop_ro('giving-an-answer', 'Colossians 2:8'))
+f_scope_caution_unread.expect = 'has boundary or caution language that no sentence cites'
+def f_family_list_short(d):   # the fixed list of families loses one
+    edit_json(d + '/ontology/reading-list/crisis-by-hand.json', lambda j: j['families'].pop())
+f_family_list_short.expect = 'the fixed list of families'
 def where(theme):
     for f in sorted(os.listdir(RL + 'card-judgments')):
         if theme in json.load(open(RL + 'card-judgments/' + f)): return f
     raise SystemExit(f'self-test: no judgment for {theme}')
 faults = [f_blank_line, f_other_words, f_theme_changed, f_missing, f_narrow, f_card_edited, f_crisis_unknown, f_crisis_no_reason, f_subject_unknown, f_draft_reworded,
           f_boundary_unread, f_own_anchor_ruled_out, f_own_anchor_not_covered, f_addition_unknown, f_addition_dropped,
-          f_owner_unread, f_shared_not_held, f_own_anchor_after_and, f_crisis_history, f_more_passages_misused]
+          f_owner_unread, f_shared_not_held, f_own_anchor_after_and, f_crisis_history, f_more_passages_misused,
+          f_shared_other_side, f_other_theme_and_verse_unread, f_scope_caution_unread, f_family_list_short]
 caught = 0
 for f in faults:
     d = scratch()

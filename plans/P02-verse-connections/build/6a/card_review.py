@@ -17,5 +17,5 @@ for c in cards[a:b]:
     for n in c.get('notes_only') or []:   # lines with boundary or caution words that were read and judged to set no limit on passages
         print(f"  READ AS A NOTE ONLY: {n}| " + ' '.join(x.strip().lstrip('#').strip() for x in L[max(0, n-2):n+1]))
     print(f"  accepts new passages: {c['accepts_connections']}" + (f" ({c['accepts_note']})" if c['accepts_note'] else '') + f"; single passage: {c['single_passage']}" + (f" (more passages belong: {c['more_passages']})" if c.get('more_passages') else ''))
-    print(f"  crisis: {c['crisis']}" + (f" ({c['crisis_reason']})" if c['crisis_reason'] else '') + (f"; subjects: {', '.join(c['disputed_subjects'])}" if c['disputed_subjects'] else ''))
+    print(f"  crisis: {c['crisis']}" + (f" [family: {c['crisis_family']}]" if c.get('crisis_family') else '') + (f" ({c['crisis_reason']})" if c['crisis_reason'] else '') + (f"; subjects: {', '.join(c['disputed_subjects'])}" if c['disputed_subjects'] else ''))
     print(f"  neighbours: {', '.join(n['id'] for n in c['neighbours'])}")

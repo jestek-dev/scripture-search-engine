@@ -317,3 +317,86 @@ subjects stay proposals. No theme file, and no line of DESIGN.md, is changed.
 **Checks at this commit.** `build_draft_themes.py` Problems: 0; `build_cards.py` 295 of 295, Problems: 0;
 `check_cards.py` 20 faults planted, 20 refused, Problems: 0; `check_shortlists.py` Problems: 0. Not run: the pipeline
 tests (nothing under `pipeline/` changed since they last passed) and the engine suites (no engine input changed).
+
+## Part 5, round 3
+
+Read at commit 80be3fa by the same three critics, resumed. **Verdicts: F1 (cards 0 to 147) NOT PASS, 0 blockers, 1 major,
+8 minor, "no further full round is needed: apply, and send only the changed cards"; F2 (cards 148 to 288) PASS, 7 minor,
+all appliable without another round; T: crisis list PASS (6 minor), disputed and held PASS, closed rulings PASS, six new
+themes PASS, README and passage note PASS (2 minor), all appliable without another round.** All of F1r2, F2r2 and Tr2
+confirmed closed by the critics against the built cards. No critic found a card teaching anything unsound, a passage
+called shared that stays elsewhere, or an own anchor ruled out.
+
+| id | sev | theme | finding |
+|---|---|---|---|
+| F1r3-1 | major | giving-an-answer | four limits on its own anchors missing: Colossians 2:8 (not a license to dismiss reasoning), 1 John 1:1-3 (whole-incarnate-life caveat), Isaiah 48:5 (God's own stated reason and no more), Jude 1:22 (not a method text). Widen the caution pattern |
+| F1r3-2 | minor | check; baptism, blessing, covenant, envy-and-jealousy, giving-an-answer, jesus-the-only-way, loneliness, nations-and-peoples, creation-testifies | own anchors held by another theme too, written as "also anchors", "OVERLAP NOTE", "SPAN NOTE", "dual claim", "shared passage" |
+| F1r3-3 | minor | creation-testifies | line 77 listed as a note; it opens a real ownership statement on Acts 17:26-27 |
+| F1r3-4 | minor | gods-unchanging-nature | line 66 a note; Hebrews 1:10-12 is supremacy-of-christ's |
+| F1r3-5 | minor | forgiveness-of-sins, nations-and-peoples, drunkenness | stale owners stated as fact (Psalm 51:7; Matthew 28:19; 1 Corinthians 6:11, anchored by no theme) |
+| F1r3-6 | minor | empty-worship, nations-and-peoples; check | `shared` used for what is not shared; a shared sentence should name a theme that anchors the passage today |
+| F1r3-7 | minor | conscience | Ecclesiastes 3:11 "not as a moral-law text" |
+| F1r3-8 | minor | family-reconciliation | Luke 15:11-32 for the reunion frame, not the repentance frame |
+| F1r3-9 | minor | mediator, living-water, conscience, identity-in-christ, governing-authorities | duplicate sentences (optional) |
+| F2r3-1 | minor | shame | a search report stated as a limit |
+| F2r3-2 | minor | no-other-god | Isaiah 43:11: the New Testament confession handled under deity-of-christ |
+| F2r3-3 | minor | wrestling-with-god | Psalm 88:13-14 "validation, never the lead" |
+| F2r3-4 | minor | supporting-gospel-workers | 3 John 1:5-8, its home text, never named |
+| F2r3-5 | minor | resurrection-of-the-dead | 1 Thessalonians 4:13-14 shared; 4:16-17 caught-up-together's |
+| F2r3-6 | minor | slow-to-anger, providence, restoration, remnant, priesthood, no-other-gospel | boundaries written "kept to", "kept clear of", "takes", "owns" |
+| F2r3-7 | minor, optional | temptation, prosperity-of-the-wicked, suffering-of-the-righteous, the-breath-of-life, why-god-allows-suffering, the-house-of-god, priesthood | shared passages not in `shared` |
+| Tr3-1 | minor | shame, waiting-for-a-child, second-coming | reason names no person or no harm |
+| Tr3-2 | minor | grace-not-earned, mercy, repentance | reason quotes wordings that are not the theme's |
+| Tr3-3 | minor | money-and-possessions | left false on the ground overruled for contentment |
+| Tr3-4 | minor | 27 themes | the asker is named and the harm is not |
+| Tr3-5 | minor | script-made reasons | name a search and no harm; print one standing line |
+| Tr3-6 | minor | cards | the family is not on the card; give the fixed list; ask the question of every family |
+| Tr3-7 | minor | README choice 3 | how a kept "no" is counted in the pilot |
+| Tr3-8 | minor | passage note | "prefer 68:5 for the lonely" steers the lonely from the line that names them (the critic's own earlier wording); explain "the rebellious" |
+
+Both card critics proposed the same repair of the check: stop guessing the verb. Flag any comment line that names another
+theme and a verse. The F2 critic also proposed a reading aid for rules-out sentences that name a register and no passage.
+The T critic named three later points where risk to a person would become real: the full reading admitted before T1-0 is
+settled; the six themes shipped without the 16 added lines (Jesse has not seen them); a caution left only on a card or a
+shortlist (it must also be in `guards.yaml`). And one live matter outside this work: the shipped `loneliness` theme
+shows Psalm 68:6 whole today.
+
+### What was done (round 3)
+
+Each line was checked against the built cards by script before it was written.
+
+- **Checks.** `build_cards.py`: the caution pattern widened as F1r3-1 asked; the ownership check now also fires on any
+  comment line that names another theme's id and a verse, and on "also anchors", "OVERLAP", "SPAN NOTE", "dual claim",
+  "kept to", "kept clear of", "EXISTING CLAIMANTS"; a `shared` sentence must name another theme that anchors the passage
+  today (it refused exactly one item, `empty-worship`, as F1r3-6 said). First run of the widened checks: 82 lines on 41
+  themes. `check_cards.py` plants four more faults (24 planted, 24 refused).
+- **F1r3-1.** Four rules-out items on `giving-an-answer`, each saying "anchored here", worded from lines 159-162,
+  181-185, 210-214, 241-245; five `shared` items for its overlapping spans.
+- **F1r3-2 to F1r3-9, F2r3-1 to F2r3-7.** Applied as given, in the critics' wording where the 40% rule allowed and in
+  the file's words where it did not. The widened checks raised further lines the critics had not listed, handled the
+  same way: asking-in-gods-will (Luke 22:42 is surrender-to-god's), deity-of-christ (Philippians 2:9-11 is
+  honor-the-son's), dreams-and-visions (Genesis 37:11), hardness-of-heart (Psalm 95:7, anchored by no theme),
+  honor-the-son ("firstborn" in Hebrews 1:6 is rank), justice-and-oppression (the other verses of Psalm 103),
+  new-heaven-and-earth (Revelation 21:2-4 with grief-and-loss), revival-and-reformation (2 Chronicles 7:14, three
+  claims), sabbath-rest (inside the Ten), supremacy-of-christ, trinity (John 1:1 with deity-of-christ). Lines that are
+  attribution or map history were listed as notes (baptism 21, do-not-lose-heart 91, peace-of-god 39,
+  power-of-gods-word 12, prosperity-of-the-wicked 78, resurrection 89 and 157, testing 57-58: the Genesis pilot's
+  display tags, which are not anchors today, trustworthiness-of-scripture 14, walking-in-the-light 66,
+  why-god-allows-suffering 109). 56 cards changed in all; 108 shared items on 86 themes now.
+- **The reading aid, built and read.** `card_registers.py` prints rules-out sentences that name no passage beside the
+  theme's own anchors that use the same words. 32 sentences; I read each. One real fault: `covenant` ruled out "the
+  promise-keeping register, gods-faithfulness's" while anchoring Deuteronomy 7:9 as "the bridge to gods-faithfulness"
+  (both themes anchor it). Now a `shared` item. Two sentences made clearer (`design-in-creation` on Job 38:4,
+  `christ-the-cornerstone` on the builders' parable).
+- **Tr3-1 to Tr3-4.** 34 reasons in `crisis-by-hand.json` reworded or extended in the critic's wording; quotations
+  checked against the WEB (Matthew 18:15 reads "between you and him alone", used in place of the critic's "go to him
+  alone"). `money-and-possessions` stays false on its restated ground.
+- **Tr3-5, Tr3-6.** Script-made reasons carry the standing line; hand-marked cards print `crisis_family`; the fixed
+  list of families is in `crisis-by-hand.json` and the README, with the instruction to ask every family.
+- **Tr3-7, Tr3-8.** README choice 3 says how a kept "no" is counted; the Psalm 68:6 note is reworded in the critic's
+  text and reprinted on the Psalm 68 shortlist.
+- **Not done.** The looseness F1 named in the own-anchor check (one "kept" clears every reference in the sentence) is
+  recorded in the README; no card exploits it today. `card_owners.py` still reads only "X's" and "stays X's".
+
+**Checks at this commit.** `build_draft_themes.py` Problems: 0; `build_cards.py` 295 of 295, Problems: 0;
+`check_cards.py` 24 of 24 faults refused, Problems: 0; `check_shortlists.py` Problems: 0.
