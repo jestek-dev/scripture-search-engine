@@ -153,6 +153,10 @@ catch it:
     only. The first row's `score` is the page's full length. Show the rows as
     the reader scrolls, or set `rankOptions.limit`, which cuts from the end:
     the first rows are the ones that matter most, and hard verses stand low.
+    The limit is a whole number of zero or more, read once when the engine is
+    created: `createEngine` throws a `RangeError` for anything else (a
+    negative number, a fraction, a string such as `"5"`), `null` or a limit
+    left out means the default, and zero returns no results at all.
 
   A page opens only for the exact searches it is registered for. A near wording
   still gets the ranked list, and on a subject like abuse or despair that list

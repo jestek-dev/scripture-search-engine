@@ -64,6 +64,8 @@ version cannot ship.
   `createEngine` throws a `RangeError` for anything else (`-1` used to drop the
   last row of a page). `null` from a plain JavaScript app means the default;
   zero returns no results.
+  The limit is read once, when the engine is created: an app that writes to
+  its options object afterwards changes nothing.
 - `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
   search with no page returns what 0.14.0 returned.
 - **Schema acceptance is now v1–v10.** v10 adds the page columns to

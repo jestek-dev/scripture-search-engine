@@ -153,6 +153,20 @@ const SUPPORTED_SCHEMA_VERSIONS = new Set(['1', '2', '3', '4', '5', '6', '7', '8
  */
 const MAX_LYRIC_TOKENS = 40;
 
+/**
+ * A refused limit, named for the error: a number or a string as written, anything else by its
+ * kind. Never `String()` of an object, which prints `[5]` as 5 and throws on some objects.
+ */
+function describeLimit(value: unknown): string {
+  if (typeof value === 'number') return String(value);
+  if (typeof value === 'string') return JSON.stringify(value);
+  if (typeof value === 'bigint') return `a bigint (${value}n)`;
+  if (typeof value === 'boolean') return `the boolean ${value}`;
+  if (Array.isArray(value)) return 'an array';
+  if (typeof value === 'object') return 'an object';
+  return `a ${typeof value}`;
+}
+
 export async function createEngine(
   database: ContentQueryPort,
   options: EngineOptions = {},
@@ -163,11 +177,12 @@ export async function createEngine(
   const asked: unknown = options.rankOptions?.limit;
   if (asked !== undefined && asked !== null && !(typeof asked === 'number' && Number.isInteger(asked) && asked >= 0)) {
     throw new RangeError(
-      `createEngine: rankOptions.limit must be a whole number of zero or more, or left out; got ${
-        typeof asked === 'string' ? JSON.stringify(asked) : String(asked)
-      }`,
+      `createEngine: rankOptions.limit must be a whole number of zero or more, or left out; got ${describeLimit(asked)}`,
     );
   }
+  // The limit as it was checked. Every search reads this and never the app's own object again, so
+  // an app that keeps its options and writes to them later cannot bring back an unchecked value.
+  const askedLimit: number | undefined = asked ?? undefined;
   const repository = new CorpusRepository(database);
   const meta = await repository.readMeta();
 
@@ -227,7 +242,7 @@ export async function createEngine(
   async function pageResults(
     rows: readonly CuratedAliasRow[],
   ): Promise<readonly DiscoveryResult[]> {
-    const shown = rows.slice(0, options.rankOptions?.limit ?? undefined);
+    const shown = rows.slice(0, askedLimit);
     const ranges = await conceptRepository.rangesVerses(
       shown.map((alias) => [alias.startVerseId!, alias.endVerseId!]),
     );
@@ -716,7 +731,7 @@ export async function createEngine(
     // cut would hand back fewer results than asked for: a four-verse anchor run
     // inside the top 25 becomes one row, and the three freed slots stay empty
     // while genuinely different passages sit just outside the window.
-    const limit = options.rankOptions?.limit ?? DEFAULT_LIMIT;
+    const limit = askedLimit ?? DEFAULT_LIMIT;
     const ranked = rank(
       // Complete-match subsumption (0.10.0 stage 3): a complete whole-query
       // exact_phrase match drops its same-token token_overlap/proximity
@@ -848,7 +863,11 @@ export async function createEngine(
         });
       }
 
-      const ranked = rank(mergeCandidates(contributions), options.rankOptions);
+      const { limit: _appsOwn, ...otherRankOptions } = options.rankOptions ?? {};
+      const ranked = rank(
+        mergeCandidates(contributions),
+        askedLimit === undefined ? otherRankOptions : { ...otherRankOptions, limit: askedLimit },
+      );
       return {
         kind: 'related',
         reference: resolved.label,

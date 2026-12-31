@@ -27,6 +27,8 @@ const NUMBER = 'no hope at 45';
 const OPPOSITE = 'a page with opposite words';
 const THEMES = 'a page of two themes';
 const LONG = 'a page longer than the limit';
+/** An ordinary search with more results than the default of 25. */
+const RANKED = 'love';
 /** More rows than one statement reads. */
 const LONGEST = 'a page of two statements';
 const CURATED = 'Project curation under the connection standard';
@@ -231,6 +233,48 @@ describe('a page of chosen passages', () => {
     }
     await expect(createEngine(unread, { rankOptions: { limit: '5' as unknown as number } })).rejects.toThrow('rankOptions.limit must be a whole number of zero or more, or left out; got "5"');
     await expect(createEngine(unread, { rankOptions: { limit: -1 } })).rejects.toThrow('got -1');
+    // B3-C2, C3: a value that is no number or string is named by its kind, never printed as if it were 5.
+    for (const [bad, named] of [[5n, 'got a bigint (5n)'], [[5], 'got an array'], [new Number(5), 'got an object'], [[], 'got an array'],
+      [Object.create(null), 'got an object'], [true, 'got the boolean true'], [() => 5, 'got a function']] as const) {
+      const refused = createEngine(unread, { rankOptions: { limit: bad as unknown as number } });
+      await expect(refused, named).rejects.toThrow(RangeError);
+      await expect(refused, named).rejects.toThrow(named);
+    }
+  });
+
+  it('gives an ordinary search 25 results for a limit left out, undefined, null or 25 (B3-C3)', async () => {
+    const wide = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: 200 } });
+    const whole = order((await search(RANKED, wide)).results);
+    await wide.close();
+    expect(whole.length).toBeGreaterThan(25);
+    expect(order((await search(RANKED)).results)).toEqual(whole.slice(0, 25));
+    for (const limit of [undefined, null, 25]) {
+      const made = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: limit as number } });
+      expect(order((await search(RANKED, made)).results), String(limit)).toEqual(whole.slice(0, 25));
+      await made.close();
+    }
+    const bare = await createEngine(openCorpus(pagesPath), { rankOptions: {} });
+    expect(order((await search(RANKED, bare)).results)).toEqual(whole.slice(0, 25));
+    await bare.close();
+  });
+
+  it('keeps the limit it checked: an app that writes to its options afterwards changes nothing (B3-C1)', async () => {
+    const held = { rankOptions: { limit: 5 } as { limit: number } };
+    const made = await createEngine(openCorpus(pagesPath), held);
+    const before = {
+      page: order((await search(LONG, made)).results),
+      ranked: order((await search(RANKED, made)).results),
+      related: (await made.related('Matthew 5:44')).results.map((row) => row.reference),
+    };
+    expect(before.page).toHaveLength(5);
+    expect(before.ranked).toHaveLength(5);
+    for (const written of [-1, 2, Number.NaN, '3' as unknown as number, 100]) {
+      held.rankOptions.limit = written;
+      expect(order((await search(LONG, made)).results), `page, ${String(written)}`).toEqual(before.page);
+      expect(order((await search(RANKED, made)).results), `ranked, ${String(written)}`).toEqual(before.ranked);
+      expect((await made.related('Matthew 5:44')).results.map((row) => row.reference), `related, ${String(written)}`).toEqual(before.related);
+    }
+    await made.close();
   });
 
   it('takes a limit left out, undefined or 25 as before, and returns nothing for zero', async () => {
