@@ -5,10 +5,11 @@
 
   K1  every range parses, lies in one book, and every verse of it is in the text
   K2  the speaker is one of the fixed speakers or a name in lower case with hyphens
-  K3  scripture_treats_words_as is affirmed, corrected or not-judged; the adversary and an unclean spirit are
-      never affirmed; god and christ are never anything else
+  K3  scripture_treats_words_as is affirmed, corrected, doubtful or not-judged; the adversary, an unclean spirit
+      and an opponent are corrected or doubtful, never affirmed and never not-judged (that class is at most
+      direct with no exception needed); god and christ are never anything but affirmed
   K4  `by` is given: for affirmed and corrected it names at least one verse, and every verse it names is in the
-      text; for not-judged it is a sentence saying why the text passes no verdict
+      text; for doubtful and not-judged it is a sentence saying why the text passes no verdict
   K5  the quote stands in the range's own text (World English Bible)
   K6  no two rows overlap (a verse has one row)
   K7  where a corrected row is answered in its own chapter (its `by` names a verse of that chapter), the answer
@@ -27,7 +28,7 @@ import yaml
 repo = sys.argv[1]
 L = os.path.join(repo, 'ontology', 'reading-list')
 FIXED = ['narrator', 'god', 'christ', 'prophet-or-apostle-teaching', 'faithful-person', 'opponent', 'adversary']
-TREATS = ['affirmed', 'corrected', 'not-judged']
+TREATS = ['affirmed', 'corrected', 'doubtful', 'not-judged']
 KEYS = {'range', 'speaker', 'scripture_treats_words_as', 'by', 'quote', 'note', 'no_answer_row'}
 
 verses = json.load(open(os.path.join(repo, 'pipeline', 'fixtures', 'web-subset.json')))['verses']
@@ -74,7 +75,7 @@ def check(doc):
         if not isinstance(sp, str) or not (sp in FIXED or re.fullmatch(r'[a-z]+(-[a-z]+)*', sp)): P.append(f'K2 {tag}: the speaker {sp!r} is not a fixed speaker or a lower-case name')
         if sp == 'narrator': P.append(f'K2 {tag}: the narrator needs no row')
         if tr not in TREATS: P.append(f'K3 {tag}: does not say how the text treats these words ({", ".join(TREATS)})')
-        if sp in ('adversary', 'unclean-spirit') and tr == 'affirmed': P.append(f'K3 {tag}: the words of {sp} are never affirmed')
+        if sp in ('adversary', 'unclean-spirit', 'opponent') and tr in ('affirmed', 'not-judged'): P.append(f'K3 {tag}: the words of {sp} are never {tr}')
         if sp in ('god', 'christ') and tr != 'affirmed': P.append(f'K3 {tag}: the words of {sp} are affirmed')
         by = r.get('by')
         if not isinstance(by, str) or not by.strip(): P.append(f'K4 {tag}: no `by`')
@@ -83,7 +84,7 @@ def check(doc):
             if not refs: P.append(f'K4 {tag}: `by` names no verse')
             for m, got in zip(INLINE.finditer(by), refs):
                 if isinstance(got, str): P.append(f'K4 {tag}: `by` names {m.group(0)}: {got}')
-        elif len(by.split()) < 6: P.append(f'K4 {tag}: a row that is not judged says why in a sentence')
+        elif len(by.split()) < 6: P.append(f'K4 {tag}: a row that is doubtful or not judged says why in a sentence')
         q = r.get('quote')
         if not isinstance(q, str) or len(q.split()) < 2: P.append(f'K5 {tag}: no quote')
         elif norm(q) not in norm(' '.join(TEXT[v] for v in vs)): P.append(f'K5 {tag}: the quote does not stand in the range: {q!r}')
@@ -116,10 +117,13 @@ if __name__ == '__main__':
         'a row that does not say how the words are treated': (lambda d: row(d, 'Job 8:1-22').pop('scripture_treats_words_as'), 'K3 row'),
         'the adversary affirmed': (lambda d: row(d, 'Matthew 4:6').__setitem__('scripture_treats_words_as', 'affirmed'), 'the words of adversary are never affirmed'),
         'an unclean spirit affirmed': (lambda d: row(d, 'Mark 1:24').__setitem__('scripture_treats_words_as', 'affirmed'), 'the words of unclean-spirit are never affirmed'),
+        'an unclean spirit put in the class that needs no exception': (lambda d: row(d, 'Mark 1:24').__setitem__('scripture_treats_words_as', 'not-judged'), 'the words of unclean-spirit are never not-judged'),
+        'an opponent put in the class that needs no exception': (lambda d: row(d, 'John 10:33').__setitem__('scripture_treats_words_as', 'not-judged'), 'the words of opponent are never not-judged'),
         'Christ corrected': (lambda d: row(d, 'Matthew 4:4').__setitem__('scripture_treats_words_as', 'corrected'), 'the words of christ are affirmed'),
         'a corrected row with no verse that corrects it': (lambda d: row(d, 'Job 8:1-22').__setitem__('by', 'God says so at the end'), '`by` names no verse'),
         'a `by` verse that is not in the text': (lambda d: row(d, 'Job 8:1-22').__setitem__('by', 'Job 42:70'), 'K4 row'),
-        'a not-judged row with no reason': (lambda d: row(d, 'Acts 5:35-39').__setitem__('by', 'unclear'), 'says why in a sentence'),
+        'a doubtful row with no reason': (lambda d: row(d, 'Acts 5:35-39').__setitem__('by', 'unclear'), 'says why in a sentence'),
+        'a not-judged row with no reason': (lambda d: row(d, 'Job 33:1-33').__setitem__('by', 'unclear'), 'says why in a sentence'),
         'a quote that is not in the range': (lambda d: row(d, 'Job 8:1-22').__setitem__('quote', 'who ever perished, being innocent'), 'K5 row'),
         'two rows on one verse': (lambda d: d['speakers'].append({'range': 'Job 8:5-6', 'speaker': 'bildad', 'scripture_treats_words_as': 'corrected', 'by': 'Job 42:7', 'quote': 'seek God diligently'}), 'K6 row'),
         'an answer in the chapter that is not a row': (lambda d: d['speakers'].remove(row(d, 'Matthew 4:7')), 'K7 row'),
@@ -143,7 +147,7 @@ if __name__ == '__main__':
     if '--links' in sys.argv:
         flagged = {}
         for r, vs in zip(rows, parsed):
-            if vs and r['scripture_treats_words_as'] != 'affirmed':
+            if vs and r['scripture_treats_words_as'] != 'affirmed':  # corrected, doubtful and not-judged alike
                 for v in vs: flagged[v] = r
         hits = collections.defaultdict(list)
         for line in open(os.path.join(L, 'extracts', 'hand-links.jsonl')):

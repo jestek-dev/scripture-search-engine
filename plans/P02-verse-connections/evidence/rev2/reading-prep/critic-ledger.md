@@ -562,3 +562,25 @@ After round 1: 311 headings, 438 pairs (479 less 41), 206 themes spoken to, 39 e
 ## Part 6b: speakers.yaml (built 2026-12-31)
 
 First draft: 199 rows (95 corrected, 30 not judged, 74 affirmed answers), written by hand. `check_speakers.py`: K1 to K8, 16 planted faults, Problems: 0 (its first run found 20 quotations of mine that did not stand in this text, which prints "the LORD", and 33 answers with no row; all fixed before any critic). Loader `readSpeakers` wired; 220 tests; five mutation trials each fail a test. `--links`: 22 existing hand links take in a verse of a row that is not affirmed. Sent to the theological critic; rounds recorded below.
+
+### speakers.yaml, round 1 (theological critic a031f49a8941d1271, Opus; commit 471dea8): NOT PASS, no blocker, four majors
+
+The critic applied its rows to a scratch copy and ran the checker (Problems 0). I checked each added row with the checker too (quotations stand in the text) and the plan lines it cited for SP-1 (DESIGN.md 2062 and 2618: "Speaker not judged by the text: at most direct, with a listed source").
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| SP-1 | major | not-judged rows were capped harder than the plan (Elihu could never be shown) | BUILT: a fourth treatment `doubtful`, capped as `corrected`; `not-judged` now is direct at most with no exception, and holds only Elihu, Jephthah's vow and Hosea 6:1-3. 22 former not-judged rows became `doubtful` (unclean spirits, opponents, the crowd, Pilate, Gamaliel, Cain, Lamech, Shimei, Endor, Judas, the man born blind). The adversary, a spirit and an opponent can never be `not-judged` (checker, loader, tests). A record whose range takes in a not-judged row cannot be central whatever it calls the words. Four mutation trials each fail a test |
+| SP-2 | major | four affirmed rows held a verse wholly another's (2 Kings 19:24, Isaiah 37:25, Luke 7:49, John 9:40) | replaced by the ten rows the critic gave |
+| SP-3 | major | missing rows for words that wound (Tamar, the widow of Zarephath, Jairus's messengers, Eli and Hannah, Psalm 41, Deuteronomy 1:27, John 8, 2 Kings 6:33) | 18 rows added as given; the two the critic wrote as not-judged (Absalom, the widow) are `doubtful` under SP-1 |
+| SP-4 | major | missing sayings that claim God's leave (1 Samuel 23:7, 24:4; Judges 17:13; 2 Samuel 14:14; Luke 13:14; Acts 8:19; Colossians 2:21) | 11 rows added; Micah and the woman of Tekoa are `doubtful` under SP-1 |
+| SP-5 | minor | Psalm 22 had no affirmed row before verse 22 | 22:1-7 and 22:9-21 added |
+| SP-6 | minor | Job 19:6-7 too wide | narrowed to 19:6 |
+| SP-7 | minor | "the three places" overstated | header and README reworded; notes on the three rows |
+| SP-8 | minor | wording of Genesis 4:13-14, Genesis 3:14-19, Numbers 24:15-24 | changed as given |
+| SP-9 | minor | note on Job 5:17 | added |
+| SP-10 | minor | the six Peter vow rows cap the denial narratives for nothing | removed, with the five answer rows that existed only for them; Matthew 16:22-23 kept |
+| SP-11 | minor | six optional rows | all added (John 7:49 as `doubtful`) |
+
+Recorded for Jesse in the README, not built: the critic's proposal of a row that names a speaker and cautions without capping (the plan's "recorded, not capped" class). Hand links for Jesse: five (Job 32:8 added); 26 links in all, listed in `hand-links-in-listed-speeches.txt`.
+
+After round 1: 231 rows (107 corrected, 27 doubtful, 8 not-judged, 89 affirmed). `check_speakers.py`: 19 planted faults, Problems: 0; 223 tests.

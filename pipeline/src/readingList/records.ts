@@ -69,7 +69,11 @@ export interface SpeakerRange {
   passage: Passage;
   /** how the text treats this speaker's words here, where Item 5's list says; the record must then agree */
   /** How the text treats this speaker's words here. Required on every row: a row without it is refused. */
-  treatedAs: 'affirmed' | 'corrected' | 'not-judged';
+  /**
+   * `corrected` and `doubtful` are capped by rule 1 (the plan's "corrected or doubtful"); `not-judged` is the plan's
+   * third class (Elihu): direct at most, with a listed source, and no exception is needed.
+   */
+  treatedAs: 'affirmed' | 'corrected' | 'doubtful' | 'not-judged';
 }
 export interface TorreyRef {
   heading: string;
@@ -140,7 +144,7 @@ export const FIXED_SPEAKERS = [
   'opponent',
   'adversary',
 ] as const;
-export const TREATS = ['affirmed', 'corrected', 'not-judged'] as const;
+export const TREATS = ['affirmed', 'corrected', 'doubtful', 'not-judged'] as const;
 export const MODES = [
   'teaching',
   'command',
@@ -577,11 +581,16 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     // gives to a listed speaker, unless the list itself says the text affirms that speaker there. The range is what
     // is shown, so quoting the narrator beside Bildad's verses does not take his verses out of it.
     const listedHere = lists.speakers && passage ? lists.speakers.filter((x) => overlaps(x.passage, passage!)) : [];
+    const capped = (t: string): boolean => t === 'corrected' || t === 'doubtful';
     const doubtfulSpeaker =
-      r.scripture_treats_words_as === 'corrected' ||
+      capped(String(r.scripture_treats_words_as)) ||
       said.some((x) => x === 'adversary' || x === 'opponent') ||
-      listedHere.some((x) => x.treatedAs !== 'affirmed') ||
-      said.some((x) => !(FIXED_SPEAKERS as readonly string[]).includes(x) && !listedHere.some((y) => y.speaker === x && y.treatedAs === 'affirmed'));
+      listedHere.some((x) => capped(x.treatedAs)) ||
+      said.some((x) => !(FIXED_SPEAKERS as readonly string[]).includes(x) && !listedHere.some((y) => y.speaker === x && !capped(y.treatedAs)));
+    // The plan's third class: a speaker the text does not judge (Elihu) is direct at most, whatever the record says
+    // of itself, wherever its range takes in a verse of such a row.
+    if (grade === 'central' && listedHere.some((x) => x.treatedAs === 'not-judged') && r.scripture_treats_words_as !== 'not-judged')
+      err('grade', 'the range takes in words of a speaker the text does not judge: direct at most (grade path, step 7, rule 1)');
     const needsRule1 = shown && doubtfulSpeaker;
     if (needsRule1) caution('grade', 'the words are a corrected, opposing or listed speaker\u2019s: supporting, unless the theme is about that speaker or event (rule 1). The record cannot be eligible until the second reader records that exception on its review');
     if (grade && grade !== 'not-about' && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);

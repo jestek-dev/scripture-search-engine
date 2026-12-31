@@ -69,8 +69,9 @@ export function readSpeakers(
     if (typeof r.speaker !== 'string' || !/^[a-z]+(-[a-z]+)*$/.test(r.speaker)) throw new Error(`speakers.yaml: ${r.range}: the speaker is not a lower-case name`);
     if (r.speaker === 'narrator') throw new Error(`speakers.yaml: ${r.range}: the narrator needs no row`);
     const treatedAs = r.scripture_treats_words_as;
-    if (treatedAs !== 'affirmed' && treatedAs !== 'corrected' && treatedAs !== 'not-judged') throw new Error(`speakers.yaml: ${r.range} does not say how the text treats these words`);
-    if ((r.speaker === 'adversary' || r.speaker === 'unclean-spirit') && treatedAs === 'affirmed') throw new Error(`speakers.yaml: ${r.range}: the words of ${r.speaker} are never affirmed`);
+    if (treatedAs !== 'affirmed' && treatedAs !== 'corrected' && treatedAs !== 'doubtful' && treatedAs !== 'not-judged') throw new Error(`speakers.yaml: ${r.range} does not say how the text treats these words`);
+    // not-judged is the class that needs no exception (direct at most): never the adversary's, a spirit's or an opponent's
+    if ((r.speaker === 'adversary' || r.speaker === 'unclean-spirit' || r.speaker === 'opponent') && (treatedAs === 'affirmed' || treatedAs === 'not-judged')) throw new Error(`speakers.yaml: ${r.range}: the words of ${r.speaker} are never ${treatedAs}`);
     if ((r.speaker === 'god' || r.speaker === 'christ') && treatedAs !== 'affirmed') throw new Error(`speakers.yaml: ${r.range}: the words of ${r.speaker} are affirmed`);
     for (let c = passage.from.chapter; c <= passage.to.chapter; c++) {
       const first = c === passage.from.chapter ? passage.from.verse : 1;

@@ -498,9 +498,18 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     const report = validateRecords([{ ...hannah, status: 'eligible' }], l, { reviews, previous: [hannah], today: TODAY });
     expect(report.errors).toEqual([]);
     expect(report.cautions).toEqual([]);
-    // the same record where the list does not say she is affirmed is held back for the second reader
-    const unjudged = lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10), treatedAs: 'not-judged' }], readerBatches: l.readerBatches, results: l.results });
-    expect(errorsOf([{ ...hannah, scripture_treats_words_as: 'not-judged', status: 'eligible' }], unjudged, { reviews, previous: [{ ...hannah, scripture_treats_words_as: 'not-judged' }], today: TODAY }).join(' ')).toMatch(/cannot be eligible unless/);
+    // the same record where the list calls the words doubtful is held back for the second reader, exactly as if corrected
+    const as = (treatedAs: SpeakerRange['treatedAs']): Lists => lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10), treatedAs }], readerBatches: l.readerBatches, results: l.results });
+    const eligibleAs = (t: string, grade = 'direct'): string =>
+      errorsOf([{ ...hannah, grade, scripture_treats_words_as: t, status: 'eligible' }], as(t as SpeakerRange['treatedAs']), { reviews: reviews.map((v) => ({ ...v, grade })), previous: [{ ...hannah, grade, scripture_treats_words_as: t }], today: TODAY }).join(' ');
+    expect(eligibleAs('doubtful')).toMatch(/cannot be eligible unless/);
+    expect(eligibleAs('corrected')).toMatch(/cannot be eligible unless/);
+    // the plan's third class: a speaker the text does not judge is direct at most, with a listed source, and needs no exception
+    expect(eligibleAs('not-judged')).toBe('');
+    expect(eligibleAs('not-judged', 'central')).toMatch(/does not judge is direct at most/);
+    // ... and a record cannot escape that cap by calling the words something else, or by quoting a neighbour's verse
+    const wide = rec(p('1 Samuel', 2, 1, 11), 'praise', { ...without(without(without(hannah, 'id'), 'passage'), 'theme'), grade: 'central', speakers: ['narrator'], scripture_treats_words_as: 'affirmed', quotes: ['Elkanah went to Ramah to his house'] });
+    expect(errorsOf([wide], as('not-judged')).join(' ')).toMatch(/takes in words of a speaker the text does not judge: direct at most/);
   });
   it('a speakers.yaml row that does not say how the text treats the words is refused', () => {
     const row = { speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10) } as unknown as SpeakerRange;
@@ -971,6 +980,15 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(about(job8, 'speakers')).toBe('');
     expect(about({ ...job8, speakers: ['faithful-person'] }, 'speakers')).toMatch(/gives "bildad" as the speaker of quoted words/);
     expect(about({ ...job8, scripture_treats_words_as: 'affirmed' }, 'scripture_treats_words_as')).toMatch(/records the words of "bildad" here as corrected/);
+    // the four treatments in the real list: the unclean spirits and the opponents are capped, and only Elihu, Jephthah and Hosea 6 are not-judged
+    expect(at('Mark', 1, 24)).toMatchObject({ speaker: 'unclean-spirit', treatedAs: 'doubtful' });
+    expect(at('Matthew', 27, 25)).toMatchObject({ treatedAs: 'doubtful' });
+    expect([...new Set(rows.filter((x) => x.treatedAs === 'not-judged').map((x) => x.speaker))].sort()).toEqual(['elihu', 'jephthah', 'the-people']);
+    for (const x of rows) if (['adversary', 'unclean-spirit', 'opponent'].includes(x.speaker)) expect(['corrected', 'doubtful']).toContain(x.treatedAs);
+    // a verse wholly the king's boast is not inside an affirmed row (the critic's finding)
+    expect(at('2 Kings', 19, 24)).toMatchObject({ speaker: 'sennacherib', treatedAs: 'corrected' });
+    expect(at('Luke', 7, 49)).toBeUndefined();
+    expect(at('John', 9, 40)).toBeUndefined();
     // "The LORD has forsaken me" (Isaiah 49:14) is Zion's and corrected; a shown record over it is cautioned, and one on the answer alone is not
     const zion = { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-isaiah-02', sources: [], grade: 'supporting', speakers: ['zion', 'god'], scripture_treats_words_as: 'corrected', quotes: ['The LORD has forsaken me', 'I will not forget you'] };
     const both = rec(p('Isaiah', 49, 14, 16), 'god-of-all-comfort', zion);
@@ -1004,6 +1022,9 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     it.each([
       ['the adversary affirmed', { range: 'Matthew 4:6', speaker: 'adversary', scripture_treats_words_as: 'affirmed' }, /the words of adversary are never affirmed/],
       ['an unclean spirit affirmed', { range: 'Mark 1:24', speaker: 'unclean-spirit', scripture_treats_words_as: 'affirmed' }, /the words of unclean-spirit are never affirmed/],
+      ['an unclean spirit in the class that needs no exception', { range: 'Mark 1:24', speaker: 'unclean-spirit', scripture_treats_words_as: 'not-judged' }, /the words of unclean-spirit are never not-judged/],
+      ['an opponent in the class that needs no exception', { range: 'John 10:33', speaker: 'opponent', scripture_treats_words_as: 'not-judged' }, /the words of opponent are never not-judged/],
+      ['a treatment that is not one of the four', { range: 'Job 8:1-22', speaker: 'bildad', scripture_treats_words_as: 'wrong' }, /does not say how the text treats these words/],
       ['Christ corrected', { range: 'Matthew 4:7', speaker: 'christ', scripture_treats_words_as: 'corrected' }, /the words of christ are affirmed/],
       ['a row that does not say how the words are treated', { range: 'Job 8:1-22', speaker: 'bildad' }, /does not say how the text treats these words/],
       ['a speaker in capitals', { range: 'Job 8:1-22', speaker: 'Bildad', scripture_treats_words_as: 'corrected' }, /not a lower-case name/],
