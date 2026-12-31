@@ -1,0 +1,153 @@
+# Critic ledger: preparing the reading (P02 Item 6a)
+
+The record of what independent critics found in the preparation and what was done about each finding.
+A critic is a fresh agent that has not seen the work being made and changes no file.
+
+Parts 1 to 4 (theme ids, extracts, shortlists, the record validators) were read by one critic (agent
+`a3acc67e7fee7d892`) in nine readings before this ledger was started; Parts 1 to 3 closed at its fifth reading
+and Part 4 passed at its ninth. Their findings are recorded in the commit messages of that work and in
+`ontology/reading-list/README.md` ("The record validator"); they are not repeated here.
+
+## Part 5, the theme cards. Round 1 (2026-12-31, commit 0a6664f): NOT PASS by all three critics
+
+Three critics (model: Opus), each fresh:
+- F1 `a8a1524f325e9d20f`: cards 0 to 147, each sentence against its cited lines. 148 of 148 read; 109 whole files opened. 2 blockers, 21 majors, 32 minors, 7 questions.
+- F2 `ad693db484f5f4fa9`: cards 148 to 294. 147 of 147 read; about 66 whole files opened. 1 blocker, 16 majors, 25 minors.
+- T `a031f49a8941d1271`: the crisis list, the disputed-subject table, the closed rulings, the six new themes. 62 + 21 + 167 crisis entries, 46 mappings and all 295 themes against 25 subjects, 22 closed-or-narrow files.
+
+**Patterns the critics named (the cause of most findings):**
+1. A note about a search wording, the tokenizer, the corpus of the day or history was rewritten as a limit on passages.
+2. A passage the theme shares on purpose with another theme (a dual anchor), or a rule about another theme, was shown as ruled out. The most harmful, because it strips a theme of its own passages.
+3. "The card gives none" was taken from a file's header while the boundaries sit beside the wordings or anchors.
+4. Caveats on single anchors and the "does not adjudicate / promises no outcome" lines were missed; crisis themes lost the file's own safety qualifier.
+5. Stale routing was copied, so neighbouring cards contradict each other.
+They proposed three mechanical checks: (A) a reference in a does-not-cover or rules-out sentence that falls inside the theme's own anchors; (B) a card with no does-not-cover sentence whose file says "stays", "went to", "Boundaries"; (C) an uncited line saying "adjudicat", "promises no", "prescribes no", "diagnoses", "names no".
+
+### F1 findings (cards 0 to 147)
+| id | sev | theme | finding, and the change asked |
+|---|---|---|---|
+| F1-1 | blocker | identity-in-christ | Card sends Psalm 139:13-14 away; it is anchored here and shared with creation; "am i enough" is a tokenizer note. Rewrite the limit (god-looks-at-the-heart; 1 Samuel 16:7 shared) |
+| F1-2 | blocker | holy-spirit | Joel 2:28-29 ruled out though anchored here (106-112). Remove; say shared with dreams-and-visions |
+| F1-3 | major | holy-spirit-the-comforter | "filled with the spirit moved" is phrases only; Ephesians 5:18 is anchored here |
+| F1-4 | major | holy-spirit-the-comforter | add: John 16:13 as a promise of personal decision-guidance (65-69) |
+| F1-5 | major | governing-authorities | phrase ownership shown as a limit; Romans 13:1-7 is a dual anchor; 1 Peter 2:13-17 is praying-for-leaders' alone |
+| F1-6 | major | deity-of-christ | John 8:58 is a deliberate dual anchor with i-am-sayings |
+| F1-7 | major | i-am-sayings | John 11:25 is anchored here |
+| F1-8 | major | conscience | "without excuse" is a lexicon boundary; Romans 2:14-15 dual, 1:32 anchored. Rules out Romans 14:5, 14:19, 14:4, 14:13, 13:5 (37-40); Micah 6:8 as pure natural law (89-91) |
+| F1-9 | major | creation-testifies | Romans 1:19-20 anchored (dual). Rule out the fate-of-the-unevangelized question; Romans 1:19-20 as if the witness saves; Job 12:7-9 as a serene nature-hymn |
+| F1-10 | major | family-reconciliation | Matthew 5:23-24 is anchored; rule out passages on forgiving an offence as such |
+| F1-11 | major | covenant | Luke 22:20 is here for its covenant clause; drop "that name no covenant" |
+| F1-12 | major | baptism | delete "plain narrative baptized searches never fire it" (tokenizer) |
+| F1-13 | major | care-for-widows | the widow's own grief (Ruth 1:20-21) is here |
+| F1-14 | major | mortality | Sheol and the pit belong here as death; covers must say so |
+| F1-15 | major | deliverance | add "it promises no outcome" (24-26); retained refs 10-18 |
+| F1-16 | major | harmony-with-others | rule out Romans 12:18 without its own limits (24-26); Ephesians 4:4-6 |
+| F1-17 | major | gods-compassion-for-outsiders | add "adjudicates nothing about the scope of salvation" (30-32) |
+| F1-18 | major | doubt | rule out Israel's unbelief texts and Matthew 17:20 for a doubter (70-73); James 1:6 without 1:5 |
+| F1-19 | major | caring-for-aging-parents | add Ephesians 6:1 (60-64) |
+| F1-20 | major | death-and-burial | add "prescribes no funeral rite, adjudicates no cremation or burial question" (25-27) |
+| F1-21 | major | jesus-the-only-way | covers must keep the universal offer (96-98, 107-109) |
+| F1-22 | major | gods-unchanging-nature | Hebrews 13:8 is a lexicon note, not a limit; remove |
+| F1-23 | major | fasting | 1 Kings 21 "first cut" is timing, not a limit; remove |
+| F1-24 | minor | holiness | 1 Thessalonians 4:3, 4:7 are anchored here |
+| F1-25 | minor | image-of-god | rules-out 2 is lexicon only |
+| F1-26 | minor | jehovahs-witness-evangelism, mormon-evangelism | drop "any passage that is not a deliberate dual anchor" |
+| F1-27 | minor | jehovahs-witness-evangelism | delete the bare-"jehovah" sentence |
+| F1-28 | minor | design-in-creation | cite 48-50 and state the reason |
+| F1-29 | minor | generosity | Proverbs 11:25 kept, never leading |
+| F1-30 | minor | envy-and-jealousy | Exodus 20:5 demoted, not forbidden; add line 22 |
+| F1-31 | minor | creation | Hebrews 3:4 is anchored for that general truth |
+| F1-32 | minor | adoption-as-gods-children | Deuteronomy 14:1 is anchored in its own sense |
+| F1-33 | minor | god-relents | except Joel 2:13's "relents" clause |
+| F1-34 | minor | gods-love | not: one-another love (loving-others); Psalm 147:1-3 |
+| F1-35 | minor | loving-others | 1 Corinthians 13:1 is spiritual-gifts' |
+| F1-36 | minor | joy-in-the-lord | 1 Peter 1:6-7 is suffering-for-christ's |
+| F1-37 | minor | comforting-others | add persecution texts (6-9) |
+| F1-38 | minor | blasphemy-against-the-spirit | covers: each passage leads with what is forgiven (42-45) |
+| F1-39 | minor | good-news-for-the-poor | "the Micah row" is jargon; say justice-and-oppression's |
+| F1-40 | minor | kindness | reword; Ephesians 4:32 shared; Luke 6:36, 6:37, 6:31 |
+| F1-41 | minor | discipleship | Luke 9:23, Matthew 16:24 surrender's; Matthew 10:37-39 here |
+| F1-42 | minor | discipleship | name the owners of Matthew 28:19-20 |
+| F1-43 | minor | good-works | name owners of Titus 2:9-10, 3:1-2; drop "on plain queries" |
+| F1-44 | minor | glory-of-god | add 1 Corinthians 6:20 (surrender-to-god's) |
+| F1-45 | minor | gods-holy-name | "hallowed be your name" in its Ezekiel 36:23 background; add 29-30 |
+| F1-46 | minor | gods-plan-for-israel | Romans 11:4-5 is remnant's |
+| F1-47 | minor | money-and-possessions | not contentment (1 Timothy 6, Matthew 6, Hebrews 13:5) |
+| F1-48 | minor | money-and-possessions | covers: Jesus' own answer, Luke 18:27 |
+| F1-49 | minor | mediator | add "does not adjudicate the typology"; 1 Timothy 2:5 anchored here |
+| F1-50 | minor | incarnation | add 1 John 4:2-3 not anchored (38-44) |
+| F1-51 | minor | craftsmanship-and-creativity | add 34-35 |
+| F1-52 | minor | empowered-by-the-spirit | add 22-23 |
+| F1-53 | minor | davidic-covenant | 2 Samuel 7:12-16 shared with covenant |
+| F1-54 | minor | asking-in-gods-will | add 10-11 |
+| F1-55 | minor | empty-worship | Proverbs 16:6: give the reason or drop |
+| F1-Q | question | ascension, guidance, giving-an-answer, new-creation, appointed-feasts (two), holy-spirit header | say "shared" or "wording" where that is what the file means; the holy-spirit header (25-31) is older than its anchors |
+
+### F2 findings (cards 148 to 294)
+| id | sev | theme | finding, and the change asked |
+|---|---|---|---|
+| F2-1 | blocker | second-coming | "a catching-up text" ruled out though 1 Thessalonians 4:16-17 and John 14:3 are anchored here. Delete; limit is the departure (ascension's) |
+| F2-2 | major | restitution | "eye for an eye" is a tokenizer note; Leviticus 24:18-21 anchored. Limit: not the oppressed person's rescue |
+| F2-3 | major | restoration-of-israel | delete "exile and captivity vocabulary" |
+| F2-4 | major | the-ten-commandments | "not a theme of law-keeping" is not in the file; Deuteronomy 5 is a wanted parallel, not a limit |
+| F2-5 | major | servant-of-the-lord | Isaiah 53:5 is shared on purpose with the-cross |
+| F2-6 | major | thought-life | 2 Corinthians 10:3-5 is a dual anchor |
+| F2-7 | major | passover | Exodus 12 is the keystone; reword |
+| F2-8 | major | opposition-to-gods-work | Ezra 4:4-5 is its own anchor; rule out naming a modern enemy (17-18) |
+| F2-9 | major | freedom-from-bondage | covers must add Christian liberty (40, 51, 54-56) |
+| F2-10 | major | the-first-and-the-last | only a wording was removed; add Revelation 1:8 alone as proof (49-51) |
+| F2-11 | major | remnant | Malachi 3:16-18 is not a limit |
+| F2-12 | major | trinity | add 1 John 5:7 and Deuteronomy 6:4 (32-41) |
+| F2-13 | major | why-god-allows-suffering | add John 9:2-3 generalized (116-121); Luke 13:2-5; 1 Peter 4:19 |
+| F2-14 | major | waiting-for-a-child | add Isaiah 54:1 as a promise of conception; a barrenness narrative as a promise |
+| F2-15 | major | the-breath-of-life | add Genesis 2:7 as proof of a distinct soul (41-47); Job 32:8 is Elihu |
+| F2-16 | major | salvation | "(none)" is false: 31-33 |
+| F2-17 | major | surrender-to-god | "(none)" is false: 24-27, 45-46 |
+| F2-18 | minor | resurrection | 1 Corinthians 15:3 the-cross's; covers adds being raised with Christ |
+| F2-19 | minor | repentance | 2 Corinthians 7:8-12 arc is church-discipline's; 7:10 here |
+| F2-20 | minor | obedience-to-the-word | Romans 6:13; Isaiah 1:19-20 frame |
+| F2-21 | minor | redeemer | does not decide whom Job's hope names |
+| F2-22 | minor | romantic-love-and-intimacy | allegory or plain sense not adjudicated |
+| F2-23 | minor | running-from-god | diagnoses no reader |
+| F2-24 | minor | spiritual-adultery | adjudicates nothing about human marriage |
+| F2-25 | minor | trustworthiness-of-scripture | 2 Timothy 3:16-17 not canon closure |
+| F2-26 | minor | unequally-yoked | 2 Corinthians 6:14 names no marriage; 1 Corinthians 7:39; counsels no reader |
+| F2-27 | minor | unanswered-prayer | Proverbs 28:9, Psalm 88:1-2, 88:13-14 |
+| F2-28 | minor | wrestling-with-god | delete the "found none" item; lament boundary |
+| F2-29 | minor | spiritual-growth | Colossians 3:16 is delight-in-the-word's (the theme file's line 6 is stale) |
+| F2-30 | minor | the-lords-discipline | Romans 8:28: remembered-all-things-for-good |
+| F2-31 | minor | warfare | armor of God: remembered-full-armor-of-god |
+| F2-32 | minor | self-control | drop the token note |
+| F2-33 | minor | wisdom-from-god | "passages on God's own wisdom as his attribute" |
+| F2-34 | minor | supremacy-of-christ | state the limit; cite 33-44 |
+| F2-35 | minor | the-house-of-god | glory as such; Haggai 2:6-9 and Ezekiel 43:4-7 stay |
+| F2-36 | minor | priesthood, no-other-gospel, sojourners-and-strangers | "row" is jargon |
+| F2-37 | minor | watchman-and-warning | add 40-42 (no condemnation of others) |
+| F2-38 | minor | supporting-gospel-workers | never a giving-to-get formula (26-28) |
+| F2-39 | minor | sacrifice-and-atonement | atonement theories, communion doctrine |
+| F2-40 | question | grief-and-loss | Psalm 116:15: "rejected from this theme" |
+| F2-41 | question | betrayal-and-marriage-crisis | Psalm 55 is not about adultery specifically |
+| F2-42 | question | seasons-of-life | two anchors |
+Confirmed clean by F2: the pastoral rules-out sentence on all 14; the six draft cards against their files.
+
+### T findings
+**Crisis.** T1-0 (major, structural): on a crisis theme the plan says a "no" to `safe_in_distress` rejects the record, so on hard themes (hell, divine-judgment, election, hardness-of-heart) honest warning passages would be rejected from the theme. Not a card fault; a plan point for before the reading.
+- Default-false themes that must be true (T1-1 to T1-13, all major): the-lords-anointed (abuse), watchman-and-warning (illness and loss), the-breath-of-life (illness and loss), signs-and-wonders (illness and loss), the-cross (illness and loss), complacency (spiritual despair), sojourners-and-strangers (suicide), prosperity-of-the-wicked (abuse), oaths-and-vows (marriage crisis), occult-and-divination (illness and loss), creation (spiritual despair), resurrection (illness and loss), seasons-of-life (illness and loss).
+- Explicit-false to overturn (T1-14 to T1-24): providence (abuse), church-discipline (abuse), surrender-to-god (abuse), cities-of-refuge (spiritual despair: a person who caused a death by accident), romantic-love-and-intimacy (marriage crisis), leadership (abuse), spiritual-adultery (marriage crisis), presence-of-god (spiritual despair), restoration (addiction, minor), slander-and-false-accusation (abuse, minor), satan (spiritual despair, minor). Confirmed false: contentment, courage, gods-faithfulness, gods-provision, heavenly-reward, men-and-women-in-the-church, money-and-possessions, remembered-wait-for-the-lord, singleness, spiritual-warfare; the reason "tied to none of the families more closely than any other comfort theme" is not the rule.
+- Questions, leaning true: fear-of-the-lord, jesus-the-only-way, asking-in-gods-will, hunger-for-god, grumbling-and-complaining, gathering-together, justification-by-faith, faith-and-works, redeemer, god-looks-at-the-heart, slow-to-anger, thanksgiving, second-coming, angels, remembered-faith-like-a-mustard-seed, gloating-over-downfall.
+- Hand-true entries: 62 of 62 rightly true. T1-25 (major) suffering-for-christ: family is abuse (1 Peter 2:19-20 anchored). T1-26 to T1-28 (minor): reasons for family-and-honoring-parents, youth, human-anger, bondservants-and-masters.
+- Both README choices upheld; the reason given for purpose-and-calling is a note, not a rules-out.
+
+**Disputed subjects.** T2-1 (major): `held:end-times` on second-coming, caught-up-together, antichrist, day-of-the-lord contradicts `held-marks.json` ("admitted in August and are not held as themes"); remove, keep millennial-views. T2-2 (major): a theme-level `held:` mark has no defined effect; state that it is a warning and that a record is held by its passage. T2-3 purpose-and-calling drop held:free-will. T2-4 pregnancy-and-child-loss reason. T2-5 assurance-of-salvation reason. 39 of 46 confirmed.
+Missing mappings (T2-6 to T2-21 major, T2-22 to T2-28 minor): image-of-god (held:abortion, held:gender-identity); praying-for-leaders (war-and-peace, capital-punishment); disputable-matters (sabbath, alcohol); divine-judgment (nature-of-hell, millennial-views); the-breath-of-life (nature-of-hell); resurrection-of-the-dead (nature-of-hell, millennial-views); the-cross (healing-promised-now); signs-and-wonders (healing-promised-now); circumcision-of-the-heart (israel-and-the-church, covenant-continuity); covenant (israel-and-the-church); gentile-inclusion (israel-and-the-church, election); abiding-in-christ (perseverance); providence (election); singleness, unequally-yoked (divorce-and-remarriage); repentance (baptism-and-salvation); vengeance (war-and-peace); kingdom-of-heaven, new-heaven-and-earth, peace-among-nations (millennial-views); sabbath-rest, the-ten-commandments, leviathan-and-behemoth (creation-days); shepherds-and-the-flock, priesthood (church-polity); legalism (sabbath, covenant-continuity); false-prophets (gifts); enjoying-gods-gifts (alcohol); generosity (tithing); loving-others (war-and-peace); prayer-for-healing (gifts).
+Questions: held:sexual-ethics as a warning on romantic-love-and-intimacy, godly-marriage, marriage-divorce-teaching, honoring-god-with-the-body.
+Subjects proposed for the plan's list (proposals only, for Jesse): the fate of those who never heard and of infants who die; justification and works; the state of the dead before the resurrection; the extent of the atonement; whether God changes his mind; original sin and inherited guilt.
+
+**Closed themes.** The principle is half right: "names no passage waiting" tracks when a file was written. Better test: closed only when the file ties the theme to a named text or saying, or says it is kept small on purpose.
+T3-1 truth OPEN (major). T3-2 unequally-yoked OPEN (major). T3-3 gloating-over-downfall OPEN (minor). T3-4 blasphemy-against-the-spirit CLOSE, lines 13-18 (major). T3-5 the-ten-commandments open but limited to passages that give or name the Ten as a whole (major). T3-6 putting-god-first, T3-7 money-and-possessions: reasons wrong. T3-8 right-in-their-own-eyes: cite 12, 18-20. Confirmed closed: caught-up-together, famine-of-hearing-gods-word, gods-compassion-for-outsiders, head-coverings, legalism, right-in-their-own-eyes, seasons-of-life, judgment-seat-of-christ, pleasing-god-not-people. Confirmed open: the nine "narrow" files. Questions for Jesse (leaning to open): legalism, gods-compassion-for-outsiders.
+
+**The six new themes** (additions to rules-out; the draft files are built from cards agreed with Jesse): T4-1 (major) honoring-god-with-the-body: Proverbs 23:2, 1 Corinthians 9:27, Matthew 5:29-30, Philippians 3:19, fasting urged on a person with an eating disorder. T4-2 (major) purpose-and-calling: Philippians 1:21-23; worth measured by usefulness. T4-3 human-anger: "be angry and do not sin" given to a harmed person; Matthew 5:22 alone to a scrupulous person. T4-4 family-and-honoring-parents: second half of Psalm 68:6; Luke 14:26 alone. T4-5 youth: 2 Kings 2:23-24; Deuteronomy 21:18-21.
+
+**Psalm 68:6** on `loneliness`: flag it for the reading as a note on the passage (prefer 68:5; weigh the last line); leave the hand link; report to Jesse.
+
+### What was done (round 1)
