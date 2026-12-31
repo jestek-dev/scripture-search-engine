@@ -108,6 +108,11 @@ def apply_hand(src, hand):
         rows.append(r)
     return rows, P
 
+def holds_held(name):
+    """a held name in another spelling or inside a longer name ("anti christ"): as holdsHeldName in records.ts"""
+    ws, want = name.split(), {h.replace(' ', '') for h in pins.HELD_NAMES}
+    return any(''.join(ws[i:j]) in want for i in range(len(ws)) for j in range(i + 1, len(ws) + 1))
+
 def build(src, held_ranges, bars=()):
     """-> (document, problems, report lines)"""
     P, R, out, seen = [], [], [], {}
@@ -152,7 +157,7 @@ def build(src, held_ranges, bars=()):
         held_now = {x for e in out if e.get('held') for x in [e['name']] + e.get('also', [])}
         for n in sorted(set(pins.HELD_NAMES) - held_now): P.append(f'N8 {n}: is on hold in pins.py and not here; only Jesse lifts a hold')
         for n in sorted(held_now - set(pins.HELD_NAMES)): P.append(f'N8 {n}: is held here and is not written in pins.py')
-        for n in sorted(x for e in out if not e.get('held') for x in [e['name']] + e.get('also', []) if re.search(pins.HELD_WORDS, x) or any(f' {h} ' in f' {x} ' for h in pins.HELD_NAMES)):
+        for n in sorted(x for e in out if not e.get('held') for x in [e['name']] + e.get('also', []) if re.search(pins.HELD_WORDS, x) or holds_held(x)):
             P.append(f'N8 {n}: holds a name or word of a subject on hold and is not held')
     return {'names': out}, P, R
 
@@ -214,6 +219,7 @@ if __name__ == '__main__':
         'a name of pins.py moved off its passage': (lambda d: row(d, 'seven churches').__setitem__('passage', 'Revelation 2:1-29'), 'N7 seven churches: is written in pins.py'),
         'a held name set free': (lambda d: row(d, 'antichrist').update(status='proposed', section='Teaching'), 'N8 antichrist: is on hold in pins.py'),
         'an open name that holds a held one': (lambda d: row(d, 'good samaritan').__setitem__('also', ['the olivet discourse']), 'N8 the olivet discourse: holds a name or word'),
+        'a held name spelled apart': (lambda d: row(d, 'good samaritan').__setitem__('also', ['anti christ']), 'N8 anti christ: holds a name or word'),
         'an open name with a word of a held subject': (lambda d: row(d, 'good samaritan').__setitem__('also', ['gay marriage passage']), 'N8 gay marriage passage: holds a name or word'),
         'a new held name that is not pinned': (lambda d: row(d, 'good samaritan').update(status='held', section='HELD'), 'N8 good samaritan: is held here and is not written in pins.py'),
         'a status that is neither': (lambda d: row(d, 'good samaritan').__setitem__('status', 'approved'), 'N3 good samaritan: status must be'),

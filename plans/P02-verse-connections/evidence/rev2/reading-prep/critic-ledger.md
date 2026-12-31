@@ -876,3 +876,10 @@ a spirit in the 66 books lack a row (every place was searched and read). Reporte
 Micaiah's vision are rightly left as they are, and no row is due at Matthew 12:44 or Luke 11:24, where Christ speaks.
 SP-18 (minor): one sentence added to the header's S5 on the commands that drive a spirit out. SP-19 (minor): the
 evidence file of hand links was printed again (still 26 links).
+
+### The code, reading 4 (at f5f203a): PASS
+
+PE-1 to PE-5 closed; no blocker or major. PF-1 (minor): `build_names.py` compared spellings the old way; it now joins
+runs of words as the validator does, with a planted fault. PF-2 (minor): the K3 and K9 descriptions completed; the two
+redundant steps in `holdsHeldName` are harmless and stay. Not checked by the critic: a real CI run, Windows, and the
+files in the subfolders, which `check_shortlists.py` and `check_cards.py` rebuild but the pins do not cover.

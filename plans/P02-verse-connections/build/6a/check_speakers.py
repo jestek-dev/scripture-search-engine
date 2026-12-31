@@ -8,7 +8,8 @@
       adversary or an unclean spirit ("serpent", "a-demon"): K3 goes by the name, so a second name would step round it
   K3  scripture_treats_words_as is affirmed, corrected, doubtful or not-judged; the adversary, an unclean spirit
       and an opponent are corrected or doubtful, never affirmed and never not-judged (that class is at most
-      direct with no exception needed); god and christ are never anything but affirmed
+      direct with no exception needed); god and christ are never anything but affirmed, and neither is
+      prophet-or-apostle-teaching: name the speaker of words that are not
   K4  `by` is given: for affirmed and corrected it names at least one verse, and every verse it names is in the
       text; for doubtful and not-judged it is a sentence saying why the text passes no verdict. A corrected row is
       not corrected only by its own verses, unless pins.py says that verse carries the correction itself
@@ -19,7 +20,8 @@
       that quotes only the answer has no honest route
   K8  a row carries only the fields range, speaker, scripture_treats_words_as, by, quote, note, no_answer_row
   K9  every verse of pins.NOT_AFFIRMED stands in a row with the treatment written there, whatever the speaker is
-      called; every row, affirmed or not, is written there (so a new one is pinned when it is added); and the ranges
+      called; every row, affirmed or not, is written there (so a new one is pinned when it is added), and every affirmed verse of pins.AFFIRMED
+      still stands in an affirmed row; and the ranges
       of the adversary, an unclean spirit, God and Christ carry that speaker and no other (pins.SPOKEN_BY)
 
 Reports (for a person to read):
