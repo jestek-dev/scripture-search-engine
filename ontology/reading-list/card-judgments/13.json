@@ -1,0 +1,565 @@
+{
+ "peace-among-nations": {
+  "covers": [
+   "The peace-between-nations register: swords into plowshares, world peace, 'learn war no more'; the prophets' vision.",
+   [
+    8,
+    9,
+    10,
+    21,
+    22,
+    25,
+    27,
+    28,
+    30
+   ]
+  ],
+  "not": [
+   "Not the war-law register (warfare) and not the inner-peace and anxiety register (peace-of-god); the pack does not date the vision or map it onto any politics.",
+   [
+    7,
+    8,
+    10,
+    22,
+    23
+   ]
+  ],
+  "rules_out": [
+   [
+    "John 14:27 and Philippians 4:6-7 as the answer to 'world peace': the measured hijack this pack fixes",
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   [
+    "a passage used to date the vision or map it onto any politics",
+    [
+     21,
+     22,
+     23
+    ]
+   ]
+  ]
+ },
+ "peace-of-god": {
+  "covers": [
+   "The peace of God: the peace that passes understanding, perfect peace, do not be anxious, 'peace I leave with you', worry and stress.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    32,
+    35
+   ]
+  ],
+  "not": null,
+  "rules_out": [],
+  "narrow_other": [
+   27,
+   43
+  ]
+ },
+ "persecuted-for-gods-word": {
+  "covers": [
+   "The Old Testament persecuted-prophet and state-power register: persecuted prophets, persecution in the Old Testament, the fiery furnace, Daniel in the lions' den.",
+   [
+    11,
+    12,
+    13,
+    14,
+    37,
+    39,
+    40,
+    42,
+    43
+   ]
+  ],
+  "not": [
+   "suffering-for-christ owns bare 'persecution' and every New Testament suffering-with-Christ phrasing; the Acts persecution-of-the-church material stays its concern.",
+   [
+    9,
+    10,
+    11,
+    18,
+    19
+   ]
+  ],
+  "rules_out": [
+   [
+    "the Acts persecution-of-the-church material and Matthew 5:10-12 (suffering-for-christ's and slander's)",
+    [
+     18,
+     19,
+     23,
+     24,
+     25
+    ]
+   ],
+   [
+    "Esther's doctrinal register (providence, 'for such a time as this') and Daniel 3:17-18, the confession",
+    [
+     20,
+     21,
+     22,
+     26,
+     27
+    ]
+   ]
+  ]
+ },
+ "pleasing-god-not-people": {
+  "covers": [
+   "People-pleasing and the fear of man, a small concept kept small on purpose: people pleaser, seeking approval, the approval of people.",
+   [
+    3,
+    16,
+    18,
+    19,
+    20,
+    25,
+    26,
+    27
+   ]
+  ],
+  "not": [
+   "Proverbs 31:30 was rejected here: it is about the fear of the LORD versus fleeting beauty, not about craving human approval.",
+   [
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "rules_out": [
+   [
+    "Proverbs 31:30: pairing it here would be the decontextualization this pass exists to prevent",
+    [
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "closed_by_design": {
+   "lines": [
+    3
+   ],
+   "why": "the file calls it a small concept, kept small on purpose"
+  }
+ },
+ "power-of-gods-word": {
+  "covers": [
+   "God's word endures forever, cannot be broken, and accomplishes what he sends it to do: the permanence and efficacy register.",
+   [
+    6,
+    7,
+    26,
+    29,
+    31,
+    35,
+    37,
+    39
+   ]
+  ],
+  "not": [
+   "Distinct from studying-the-word's engagement register and trustworthiness-of-scripture's veracity register.",
+   [
+    7,
+    8,
+    9
+   ]
+  ],
+  "rules_out": [
+   [
+    "Matthew 24:35 as a claim about manuscript transmission: it teaches the indestructible certainty of Jesus' words",
+    [
+     55,
+     56,
+     57
+    ]
+   ],
+   [
+    "the 'you are gods' deification misuse of John 10: only the unbreakability parenthesis is anchored",
+    [
+     89,
+     90,
+     91,
+     92
+    ]
+   ]
+  ]
+ },
+ "praise": {
+  "covers": [
+   "Praise: praise the LORD, sing praises to God, make a joyful noise, hallelujah, shout for joy.",
+   [
+    2,
+    7,
+    8,
+    9,
+    11,
+    12,
+    16
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "prayer": {
+  "covers": [
+   "Prayer: how to pray, pray without ceasing, 'ask and it will be given to you', the Lord's Prayer, pray in secret, intercession.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
+   ]
+  ],
+  "not": [
+   "Mark 11:24 is honest as believing prayer and forbidden as a claim-it guarantee; John 14:13-14 is never the leading answer to the name-it-claim-it slogan.",
+   [
+    68,
+    69,
+    70,
+    79,
+    80,
+    81
+   ]
+  ],
+  "rules_out": [
+   [
+    "Mark 11:24 as a claim-it guarantee",
+    [
+     68,
+     69,
+     70
+    ]
+   ],
+   [
+    "John 14:13-14 as the leading answer to the name-it-claim-it slogan",
+    [
+     79,
+     80,
+     81
+    ]
+   ]
+  ]
+ },
+ "praying-for-leaders": {
+  "covers": [
+   "Praying for rulers and the nation, and submitting to and honoring the governing authorities: submit, honor, pray, nothing more.",
+   [
+    10,
+    11,
+    12,
+    18,
+    25,
+    27,
+    28,
+    30,
+    33
+   ]
+  ],
+  "not": [
+   "The books' other civic frames were rejected: 'National Patriotism' and 'Time of War' attach Scripture to a civic posture the passages don't teach.",
+   [
+    12,
+    13,
+    14,
+    15
+   ]
+  ],
+  "rules_out": [
+   [
+    "2 Chronicles 7:14 as a modern-nation promise, Acts 2:17 as national revival, Matthew 26:41 as national defense, Ephesians 6:18-20 as prayer for the President: each misassigns the passage's referent",
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   [
+    "Psalm 33:12 as a national-election promise",
+    [
+     69,
+     70,
+     71,
+     72
+    ]
+   ],
+   [
+    "Jeremiah 29:7 as a covenant claim over the polity: it was written to exiles about the pagan city holding them",
+    [
+     42,
+     43,
+     44
+    ]
+   ]
+  ]
+ },
+ "presence-of-god": {
+  "covers": [
+   "The presence of God: draw near to God, Immanuel God with us, 'I will never leave you nor forsake you', in your presence.",
+   [
+    2,
+    7,
+    8,
+    13,
+    14,
+    15
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "priesthood": {
+  "covers": [
+   "The priesthood, one id spanning the Old Testament institution and Christ's high-priestly office, with the believer-priesthood texts at supporting weight.",
+   [
+    6,
+    8,
+    9,
+    10,
+    11,
+    31,
+    34,
+    35,
+    37,
+    40
+   ]
+  ],
+  "not": [
+   "The Job mediator row is a different register, deliberately not absorbed.",
+   [
+    11,
+    12,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "the Job mediator row, a different register, deliberately not absorbed",
+    [
+     11,
+     12,
+     13,
+     14
+    ]
+   ]
+  ]
+ },
+ "prosperity-of-the-wicked": {
+  "covers": [
+   "Scripture's open grievance that the wicked flourish, and where the psalmists take that grievance (Psalm 73's sanctuary hinge): why do the wicked prosper.",
+   [
+    4,
+    5,
+    6,
+    27,
+    30,
+    32,
+    34,
+    36
+   ]
+  ],
+  "not": [
+   "The grievance register, not a promise register; the engine reports what the texts teach and adjudicates nothing.",
+   [
+    6,
+    7,
+    24,
+    25
+   ]
+  ],
+  "rules_out": [
+   [
+    "the prosperity-gospel pairings (Luke 6:38, Malachi 3:10, Philippians 4:19, Mark 11:24, John 14:13-14), none anchored here",
+    [
+     12,
+     13,
+     14,
+     15
+    ]
+   ]
+  ]
+ },
+ "providence": {
+  "covers": [
+   "God's unseen governance of events toward his purposes: God is in control, God's sovereignty, 'God meant it for good'; counsel standing, boundaries appointed, evil overruled for good.",
+   [
+    1,
+    2,
+    8,
+    9,
+    46,
+    51,
+    53,
+    54,
+    57
+   ]
+  ],
+  "not": [
+   "Not gods-provision (needs met); Romans 8:28 is deliberately not an anchor; and providence must not slide into 'God will make it work out for my increase'.",
+   [
+    5,
+    7,
+    19,
+    20,
+    28,
+    29,
+    30
+   ]
+  ],
+  "rules_out": [
+   [
+    "Romans 8:28 and the 'all things work together' wording, remembered-all-things-for-good's",
+    [
+     18,
+     19,
+     20,
+     21
+    ]
+   ],
+   [
+    "the classic transactional proof-texts (Malachi 3:10, Mark 11:24, Philippians 4:19) for sovereignty-register queries",
+    [
+     34,
+     35,
+     36,
+     37
+    ]
+   ],
+   [
+    "Genesis 39:2-5, 'Yahweh made all he did prosper': considered and left out",
+    [
+     37,
+     38,
+     39
+    ]
+   ],
+   [
+    "Matthew 6:26, gods-provision's row",
+    [
+     11,
+     12
+    ]
+   ]
+  ],
+  "narrow_other": [
+   21
+  ]
+ },
+ "putting-god-first": {
+  "covers": [
+   "Putting God first: priorities, 'seek first the kingdom'; the first-place question Haggai 1 poses and Matthew 6:33 answers.",
+   [
+    15,
+    16,
+    17,
+    54,
+    56,
+    57,
+    58,
+    59
+   ]
+  ],
+  "not": [
+   "Never give-to-get: no wording implies putting God first purchases outcomes; the surrounding span's provision promise stays with gods-provision.",
+   [
+    23,
+    24,
+    27,
+    28,
+    29,
+    30
+   ]
+  ],
+  "rules_out": [
+   [
+    "Haggai 1:6-11 and 2:15-19 framed as give-to-get: they are covenant discipline and covenant pledge",
+    [
+     27,
+     28,
+     29
+    ]
+   ],
+   [
+    "Matthew 6:24 and 6:19-21 (contentment's), Exodus 20:3 (idolatry's and the-ten-commandments'), Proverbs 3:9 (tithing's)",
+    [
+     32,
+     33,
+     34
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    39
+   ],
+   "accepts": true,
+   "why": "'narrow one-anchor design' describes what the corpus held; the file names the Haggai texts and Matthew 10:37 as waiting"
+  }
+ },
+ "receiving-correction": {
+  "covers": [
+   "Receiving human rebuke and criticism teachably: accepting correction, how to take criticism, a teachable spirit, open rebuke, the wounds of a friend.",
+   [
+    6,
+    11,
+    12,
+    38,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ]
+  ],
+  "not": [
+   "Not divine chastening (the-lords-discipline): answering 'how to take criticism' with Hebrews 12:7-11 would be a register mismatch; church discipline is a different register.",
+   [
+    10,
+    11,
+    13,
+    14,
+    19,
+    20,
+    21
+   ]
+  ],
+  "rules_out": [
+   [
+    "Hebrews 12:7-11 and Revelation 3:19, divine chastening",
+    [
+     10,
+     11,
+     13,
+     14
+    ]
+   ],
+   [
+    "Proverbs 29:1 (hardness-of-heart's) and Proverbs 3:11-12 (parenting's)",
+    [
+     17,
+     18,
+     22,
+     23
+    ]
+   ]
+  ]
+ }
+}

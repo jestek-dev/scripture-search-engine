@@ -1,0 +1,586 @@
+{
+ "redeemer": {
+  "covers": [
+   "The personal 'my redeemer lives' confession and the ransom vocabulary: my redeemer, redeemer of Israel, 'God will redeem my soul'.",
+   [
+    9,
+    10,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
+  ],
+  "not": [
+   "Not the goel institution (kinsman-redeemer: Ruth's canonical text, property and levirate law); Psalm 19:14 stays thought-life's anchor.",
+   [
+    8,
+    9,
+    20,
+    21
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 19:14, 'my rock and my redeemer', thought-life's anchor",
+    [
+     20,
+     21,
+     22
+    ]
+   ],
+   [
+    "the goel institution texts, kinsman-redeemer's",
+    [
+     8,
+     9
+    ]
+   ]
+  ]
+ },
+ "refuge-in-trouble": {
+  "covers": [
+   "Refuge in trouble: shelter in the storm, God is our refuge, a hiding place, a stronghold in distress, 'dwells in the shelter of the Most High', 'be still and know'.",
+   [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    15,
+    19,
+    27
+   ]
+  ],
+  "not": [
+   "'Be still and know' is, in the psalm, God's word amid the roaring nations, not a relaxation mantra.",
+   [
+    23,
+    24
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 46:10 as a relaxation mantra: minting a rest or quiet concept over it would decontextualize the verse",
+    [
+     22,
+     23,
+     24
+    ]
+   ]
+  ]
+ },
+ "remembered-a-way-of-escape": {
+  "covers": [
+   "The remembered wording of one verse (1 Corinthians 10:13), a way of escape under temptation: 'tempted beyond what you can bear', 'he will provide a way of escape'; the lexicon holds the remembered phrasing and the anchor names the verse.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    28,
+    29
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16,
+    25
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-all-things-for-good": {
+  "covers": [
+   "The remembered phrasing of Romans 8:28, single-anchor by design: 'all things work together for good', 'God works all things for good'.",
+   [
+    1,
+    2,
+    5,
+    14,
+    16,
+    17,
+    18
+   ]
+  ],
+  "not": [
+   "The promise is scoped by its own words ('for those who love God, for those who are called according to his purpose'); a bare 'everything happens for a reason' slogan is not this verse and is not curated here.",
+   [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  ],
+  "rules_out": [
+   [
+    "the 'everything happens for a reason' slogan, which is not this verse",
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   [
+    "Romans 8:28 without its own scope, 'for those who love God'",
+    [
+     8,
+     9
+    ]
+   ]
+  ],
+  "closed_by_design": {
+   "lines": [
+    1,
+    2
+   ],
+   "why": "a remembered-phrasing pack, single-anchor by design"
+  }
+ },
+ "remembered-anxious-for-nothing": {
+  "covers": [
+   "The remembered wording of one verse (Philippians 4:6-7), anxious for nothing: 'do not be anxious about anything', 'be anxious for nothing', anxiety; the lexicon holds the remembered phrasing and the anchor names the verse.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    26
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-calls-things-that-are-not": {
+  "covers": [
+   "The remembered phrase of Romans 4:17, 'calls the things that are not as though they were', in public-domain wording: the phrase names exactly one verse.",
+   [
+    10,
+    11,
+    13,
+    17,
+    46,
+    47,
+    49,
+    51,
+    52
+   ]
+  ],
+  "not": [
+   "Deliberately not included: routing the slogan query 'speak things into existence' to Romans 4:17; that phrasing is prosperity-teaching vocabulary, not translation wording.",
+   [
+    39,
+    40,
+    41
+   ]
+  ],
+  "rules_out": [
+   [
+    "the slogan 'speak things into existence' answered with Romans 4:17: Jesse's editorial call, not a data row's",
+    [
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   ],
+   [
+    "any passage other than the one verse the phrase names",
+    [
+     46,
+     47
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    47
+   ],
+   "accepts": false,
+   "why": "one anchor per pack, deliberately: the phrase names exactly one verse; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-cast-your-care": {
+  "covers": [
+   "The remembered 'care' wording of 1 Peter 5:7 in public-domain translations: 'having cast all your care upon him'; the phrase names exactly one verse.",
+   [
+    5,
+    6,
+    8,
+    9,
+    23,
+    24,
+    28,
+    30,
+    31
+   ]
+  ],
+  "not": [
+   "Deliberately not the anxiety register: peace-of-god's own lexicon carries 'cast all your anxiety on him'.",
+   [
+    16,
+    17
+   ]
+  ],
+  "rules_out": [
+   [
+    "the anxiety register, peace-of-god's (Philippians 4:6-7 guarded above 1 Peter 5:7 for it)",
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   [
+    "any passage other than the one verse the phrase names",
+    [
+     23,
+     24
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    24
+   ],
+   "accepts": false,
+   "why": "one anchor per pack, deliberately: the phrase names exactly one verse; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-faith-as-assurance": {
+  "covers": [
+   "The remembered wording of one verse, faith as assurance of what is hoped for: 'confidence in what we hope for', 'assurance of things hoped for', 'evidence of things not seen'; the lexicon holds the remembered phrasing and the anchor names the verse.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-faith-like-a-mustard-seed": {
+  "covers": [
+   "The remembered wording of one verse, faith like a mustard seed: 'faith as small as a mustard seed', 'mustard seed faith moves mountains'; the lexicon holds the remembered phrasing and the anchor names the verse.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-fruit-of-the-spirit": {
+  "covers": [
+   "The remembered wording of one verse, the fruit of the Spirit: 'the fruit of the Spirit is love', 'love joy peace patience kindness goodness'; the lexicon holds the remembered phrasing and the anchor names the verse.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-full-armor-of-god": {
+  "covers": [
+   "The remembered wording of one passage (Ephesians 6:11, 13-17), the full armor of God: 'put on the full armor of God', 'the whole armor of God', 'stand against the schemes of the devil'; the lexicon holds the remembered phrasing and the anchor names the passage.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    28,
+    29
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16,
+    29
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-joy-in-trials": {
+  "covers": [
+   "The remembered wording of one passage (James 1:2-4), joy in trials: 'consider it pure joy', 'pure joy when you face trials', 'trials of many kinds', patience, perseverance; the lexicon holds the remembered phrasing and the anchor names the passage.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    26,
+    27
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16,
+    32
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-looking-to-jesus": {
+  "covers": [
+   "The remembered wording of one passage (Hebrews 12:1-2), looking to Jesus: 'fixing our eyes on Jesus', 'author and finisher of our faith', 'run the race', 'cloud of witnesses'; the lexicon holds the remembered phrasing and the anchor names the passage.",
+   [
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    24,
+    26,
+    31,
+    32
+   ]
+  ],
+  "not": [
+   "ONE anchor per pack, deliberately: narrow anchor, narrow claim; the engine reports that a curated source names this passage and does not claim the wording is the verse.",
+   [
+    11,
+    12,
+    14,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than the one the remembered phrasing names: a pack bundling phrasings against many anchors would answer with all the passages",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16,
+    32
+   ],
+   "accepts": false,
+   "why": "a remembered-phrasing pack: one anchor per pack, deliberately; narrow anchor, narrow claim"
+  }
+ },
+ "remembered-mind-stayed-on-thee": {
+  "covers": [
+   "The remembered ASV wording of Isaiah 26:3, a mind stayed on God: 'whose mind is stayed on thee', 'thou wilt keep him in perfect peace'.",
+   [
+    5,
+    6,
+    8,
+    13,
+    25,
+    27,
+    28
+   ]
+  ],
+  "not": [
+   "One anchor per pack, deliberately; additive on purpose: peace-of-god keeps its reviewed Isaiah 26:3 anchor.",
+   [
+    19,
+    20,
+    21
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage other than Isaiah 26:3: one anchor per pack, deliberately",
+    [
+     19,
+     20
+    ]
+   ]
+  ],
+  "closed_by_design": {
+   "lines": [
+    19
+   ],
+   "why": "one anchor per pack, deliberately (the remembered design)"
+  }
+ }
+}
