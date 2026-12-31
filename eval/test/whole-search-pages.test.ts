@@ -261,18 +261,24 @@ describe('a page of chosen passages', () => {
   it('keeps the limit it checked: an app that writes to its options afterwards changes nothing (B3-C1)', async () => {
     const held = { rankOptions: { limit: 5 } as { limit: number } };
     const made = await createEngine(openCorpus(pagesPath), held);
+    const relatedRows = async (): Promise<string[]> => {
+      const outcome = await made.related('Matthew 5:44');
+      if (outcome.kind !== 'related') throw new Error('Matthew 5:44 did not resolve');
+      return outcome.results.map((row) => row.reference);
+    };
     const before = {
       page: order((await search(LONG, made)).results),
       ranked: order((await search(RANKED, made)).results),
-      related: (await made.related('Matthew 5:44')).results.map((row) => row.reference),
+      related: await relatedRows(),
     };
     expect(before.page).toHaveLength(5);
     expect(before.ranked).toHaveLength(5);
+    expect(before.related.length).toBeGreaterThan(0);
     for (const written of [-1, 2, Number.NaN, '3' as unknown as number, 100]) {
       held.rankOptions.limit = written;
       expect(order((await search(LONG, made)).results), `page, ${String(written)}`).toEqual(before.page);
       expect(order((await search(RANKED, made)).results), `ranked, ${String(written)}`).toEqual(before.ranked);
-      expect((await made.related('Matthew 5:44')).results.map((row) => row.reference), `related, ${String(written)}`).toEqual(before.related);
+      expect(await relatedRows(), `related, ${String(written)}`).toEqual(before.related);
     }
     await made.close();
   });
