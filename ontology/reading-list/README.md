@@ -139,7 +139,9 @@ thread's reading, open to correction):
   `<book>.jsonl` holds that book's records only.
 - No record can be `eligible` unless the previous version of its file was
   given to the validator, so a rejected record cannot come back by being
-  written fresh. CI is to pass the folder at the base commit to `load.ts`.
+  written fresh. CI is to pass the folder at the base commit to `load.ts`,
+  which reads every record file of that commit, so deleting a whole file is
+  reported as deleting its records.
 - `claims_fulfilment` is one of `none`, `nt-cites`, `nt-echoes`,
   `messianic-promise`, `commentator-typology` (rule 8's own cases). The last
   is supporting at most, names the expositor, and needs no `nt_link`.
@@ -160,12 +162,22 @@ thread's reading, open to correction):
   which records one of two exceptions by name:
   `rule-1-theme-is-about-the-speaker`, or, where the text itself affirms the
   words, `rule-1-the-text-affirms-these-words: <the verse that affirms
-  them>` (Caiaphas in John 11:49-52, affirmed in 11:51). The second is not
-  accepted for words the text corrects, nor for the adversary, whose words
-  are never `affirmed` even where he quotes Scripture (Matthew 4:6). Where
-  `speakers.yaml` says how the text treats a speaker's words, the record
-  must agree. Every record carrying an exception goes to the outside family,
-  drawn by the seed or not.
+  them>` (Caiaphas in John 11:49-52, affirmed in 11:51). The second does
+  not rest on the record's or the review's say-so: `speakers.yaml` must
+  itself mark the speaker of a quoted verse as affirmed there, and where
+  the range takes in verses of a speaker the list does not mark as affirmed,
+  every quoted verse must be an affirmed speaker's (Job's answer in 2:10
+  beside his wife's words in 2:9). So an opponent the list does not name,
+  or the narrator's verse beside Bildad's, cannot use it, whatever verse is
+  cited. It is not accepted for words the text corrects, nor for the
+  adversary, whose words are never `affirmed` even where he quotes Scripture
+  (Matthew 4:6). Every row of `speakers.yaml` must say how the text treats
+  the words (a row that does not is refused), and the record must agree
+  with it. Every record carrying an exception goes to the outside family,
+  drawn by the seed or not. **A cost for the pilot to measure:** if
+  `speakers.yaml` lists the lines of those who object to Christ in the
+  Gospels, every record whose range takes one in needs the second reader's
+  exception and a place in the outside sample.
 - **The source test.** Torrey listing a verse under some heading is not
   enough: the heading's own point must be the theme's (his "Jews, The" at
   Psalm 137:8 is no witness for `vengeance`). That needs a table of Torrey's
@@ -196,7 +208,9 @@ thread's reading, open to correction):
   passages and their allowed grades come from a key fixed beforehand, and
   the outside sample is measured against the batch's central and direct
   records as counted from the record files. The outside family may not be
-  the readers' own.
+  the readers' own: the two names may share no word, so "claude-opus" and
+  "claude-sonnet" are one family. A batch with no central or direct record
+  gets no verdict, since nothing was read.
 
 **What no script checks.** Whether the quoted words carry the theme, whether
 Scripture stands behind the speaker, polarity, the terms of a promise, and
@@ -219,4 +233,10 @@ it does.
   record goes to the outside family.
 - In the coverage log a Torrey candidate may be ruled "became a record" by a
   record of any theme that takes in the verse.
+- Two family names that share no word pass as different families whatever
+  they are. Jesse hands the sealed sample over himself (Decision 11), and
+  that is the guard.
+- `load.ts` does not yet read the register of reader batches or the result
+  files, so today every record fails on its batch. That is the safe side;
+  wiring them in belongs with the CI step.
 

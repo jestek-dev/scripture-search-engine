@@ -65,7 +65,8 @@ export interface SpeakerRange {
   speaker: string;
   passage: Passage;
   /** how the text treats this speaker's words here, where Item 5's list says; the record must then agree */
-  treatedAs?: 'affirmed' | 'corrected' | 'not-judged';
+  /** How the text treats this speaker's words here. Required on every row: a row without it is refused. */
+  treatedAs: 'affirmed' | 'corrected' | 'not-judged';
 }
 export interface TorreyRef {
   heading: string;
@@ -394,6 +395,13 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!(GRADES as readonly string[]).includes(v.grade) && v.grade !== 'doubt') errors.push({ record: v.record_id, field: 'review', message: `the grade "${v.grade}" given by the ${v.role} is not a grade` });
     }
 
+  // speakers.yaml says how the text treats each listed speaker's words. A row that does not say is refused, because
+  // a reader could otherwise call those words whatever suits the record.
+  if (lists.speakers)
+    for (const s of lists.speakers)
+      if (!(TREATS as readonly string[]).includes(s.treatedAs as string))
+        errors.push({ record: 'speakers.yaml', field: s.speaker, message: `the row for ${s.passage.book} ${s.passage.from.chapter}:${s.passage.from.verse} does not say how the text treats these words (${TREATS.join(', ')})` });
+
   records.forEach((raw, index) => {
     const label = isObj(raw) && isStr(raw.id) ? raw.id : `#${index}`;
     const err = (field: string, message: string): void => void errors.push({ record: label, field, message });
@@ -536,7 +544,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             for (const s of lists.speakers) {
               if (!vs.some((v) => overlaps(s.passage, { book: passage!.book, from: v, to: v }))) continue;
               if (!r.speakers.includes(s.speaker)) err('speakers', `speakers.yaml gives "${s.speaker}" as the speaker of quoted words; the record does not name them`);
-              if (s.treatedAs && r.scripture_treats_words_as !== undefined && r.scripture_treats_words_as !== s.treatedAs)
+              if (r.scripture_treats_words_as !== undefined && r.scripture_treats_words_as !== s.treatedAs)
                 err('scripture_treats_words_as', `speakers.yaml records the words of "${s.speaker}" here as ${s.treatedAs}`);
             }
         }
@@ -748,8 +756,18 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         if (first && second) {
           if (rank(grade) !== Math.max(rank(first), rank(second))) err('grade', `must be the lower of the two readers\u2019 grades (${first}, ${second})`);
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
-        // the text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it corrects)
-        const mayBeAffirmed = r.scripture_treats_words_as === 'affirmed' && !said.includes('adversary');
+        // The text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it
+        // corrects). That claim is not taken from the record or the review: speakers.yaml must itself mark a quoted
+        // verse's speaker as affirmed there. And where the range takes in verses of a speaker the list does not mark
+        // as affirmed, every quoted verse must be an affirmed speaker's (Job's answer in 2:10 beside his wife's 2:9),
+        // so the narrator's verse beside Bildad's does not carry Bildad's in.
+        const affirmedRows = listedHere.filter((x) => x.treatedAs === 'affirmed');
+        const inAffirmedRow = (vs: readonly VerseRef[]): boolean => vs.length > 0 && vs.every((v) => affirmedRows.some((x) => overlaps(x.passage, { book: passage!.book, from: v, to: v })));
+        const mayBeAffirmed =
+          r.scripture_treats_words_as === 'affirmed' &&
+          !said.includes('adversary') &&
+          quoteVerses.some(inAffirmedRow) &&
+          (listedHere.every((x) => x.treatedAs === 'affirmed') || quoteVerses.every(inAffirmedRow));
         const excepted = mine.some(
           (v) =>
             v.role === 'second-reader' &&
@@ -760,7 +778,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             }),
         );
         if (needsRule1 && status === 'eligible' && !excepted)
-          err('status', `a corrected, opposing or listed speaker\u2019s words cannot be eligible unless the second reader\u2019s review records "${RULE_1_EXCEPTION}", or "${RULE_1_AFFIRMED}: <the verse that affirms them>" where the text affirms them`);
+          err('status', `a corrected, opposing or listed speaker\u2019s words cannot be eligible unless the second reader\u2019s review records "${RULE_1_EXCEPTION}", or "${RULE_1_AFFIRMED}: <the verse that affirms them>" where speakers.yaml marks the quoted words as affirmed`);
       }
     }
 

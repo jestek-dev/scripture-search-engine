@@ -95,8 +95,11 @@ export function loadLists(repo: string): Lists {
  */
 function main(repo: string, previousDir?: string): number {
   const dir = join(repo, 'ontology', 'connections');
-  const files = existsSync(dir) ? readdirSync(dir, { recursive: true }).map(String).filter((f) => f.endsWith('.jsonl') && !/(^|[\\/])(coverage|reviews)[\\/]/.test(f)) : [];
-  if (files.length === 0) {
+  const recordFiles = (d: string): string[] => (existsSync(d) ? readdirSync(d, { recursive: true }).map(String).filter((f) => f.endsWith('.jsonl') && !/(^|[\\/])(coverage|reviews)[\\/]/.test(f)) : []);
+  const files = recordFiles(dir);
+  // every file of the base commit is read, whether or not it still exists: a deleted file is deleted records
+  const filesBefore = previousDir ? recordFiles(previousDir) : [];
+  if (files.length === 0 && filesBefore.length === 0) {
     console.log('No record file under ontology/connections/: nothing to validate. This is NOT a pass of any record.');
     return 0;
   }
@@ -105,9 +108,10 @@ function main(repo: string, previousDir?: string): number {
   // The reading's files are one set, and the pilot's are another: pilot records are stored apart and validated on their own.
   const isPilot = (f: string): boolean => /(^|[\\/])pilot[\\/]/.test(f);
   for (const [name, group] of [['the reading', files.filter((f) => !isPilot(f))], ['the pilot', files.filter(isPilot)]] as const) {
-    if (group.length === 0) continue;
+    const groupBefore = filesBefore.filter((f) => isPilot(f) === (name === 'the pilot'));
+    if (group.length === 0 && groupBefore.length === 0) continue;
     const now = new Map(group.sort().map((f) => [f, jsonl(join(dir, f))]));
-    const before = previousDir ? group.flatMap((f) => (existsSync(join(previousDir, f)) ? jsonl(join(previousDir, f)) : [])) : undefined;
+    const before = previousDir ? groupBefore.flatMap((f) => jsonl(join(previousDir, f))) : undefined;
     const report = validateRecordFiles(now, lists, { previous: before, today: new Date().toISOString().slice(0, 10) });
     for (const e of report.errors) console.log(`${name}: ${e.record}: ${e.field}: ${e.message}`);
     for (const c of report.cautions) console.log(`${name}: CAUTION ${c.record}: ${c.field}: ${c.message}`);

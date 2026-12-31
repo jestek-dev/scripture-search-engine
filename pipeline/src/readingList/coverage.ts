@@ -320,7 +320,12 @@ export function validateBatchResult(raw: unknown, ctx: BatchContext, inputs: Res
   else if (!isObj(out) || !isStr(out.seed) || !isStr(out.model_family) || !isStr(out.reader_family) || !Array.isArray(out.records) || !out.records.every(isStr) || !count(out.confirmed_misuse) || !count(out.other_confirmed_errors) || !Array.isArray(out.objections))
     err('outside_family', 'is {seed, reader_family, model_family, records, confirmed_misuse, other_confirmed_errors, objections: [{record, ruled_by, upheld}]}, with counts of zero or more');
   else {
-    if (out.model_family.trim().toLowerCase() === out.reader_family.trim().toLowerCase()) err('outside_family', 'the outside family is the readers\u2019 own: the sealed sample goes to a different model family');
+    // "claude-opus" and "claude-sonnet" are one family: the two names may share no word
+    const words = (x: string): string[] => x.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !['model', 'family', 'the'].includes(w));
+    const mine = words(out.reader_family);
+    if (mine.length === 0 || words(out.model_family).length === 0) err('outside_family', 'reader_family and model_family each name a model family');
+    else if (words(out.model_family).some((w) => mine.includes(w))) err('outside_family', 'the outside family is the readers\u2019 own: the sealed sample goes to a different model family');
+    if (inputs.shown.size === 0) err('outside_family', 'the batch has no central or direct record, so the outside family has read nothing: no verdict can be given on it');
     // 300 drawn by seed, or all of them if there are fewer; and every record carrying an exception, drawn or not
     const want = Math.min(300, inputs.shown.size);
     const read = new Set(out.records as string[]);

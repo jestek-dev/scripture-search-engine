@@ -27,7 +27,7 @@ import { describe, expect, it } from 'vitest';
 
 import { loadLists } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
-import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type ThemeEntry } from '../src/readingList/records.js';
+import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url));
 const real = loadLists(REPO);
@@ -59,7 +59,7 @@ function lists(over: Partial<Lists> = {}): Lists {
       { subject: 'election-and-free-will', passage: p('Romans', 9, 6, 24), side: 'both' },
       { subject: 'baptism', passage: p('Matthew', 28, 19, 19), side: 'both' },
     ],
-    speakers: [{ speaker: 'bildad', passage: p('Job', 8, 1, 22) }],
+    speakers: [{ speaker: 'bildad', passage: p('Job', 8, 1, 22), treatedAs: 'corrected' }],
     questions: new Map([['how-do-i-repent', ['how do i repent']]]),
     names: new Set(['prodigal son', 'lost son']),
     // which Torrey headings speak to which themes (the source test); only the headings these tests cite
@@ -497,22 +497,72 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     expect(report.errors).toEqual([]);
     expect(report.cautions).toEqual([]);
     // the same record where the list does not say she is affirmed is held back for the second reader
-    const unmarked = lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10) }], readerBatches: l.readerBatches, results: l.results });
-    expect(errorsOf([{ ...hannah, status: 'eligible' }], unmarked, { reviews, previous: [hannah], today: TODAY }).join(' ')).toMatch(/cannot be eligible unless/);
+    const unjudged = lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10), treatedAs: 'not-judged' }], readerBatches: l.readerBatches, results: l.results });
+    expect(errorsOf([{ ...hannah, scripture_treats_words_as: 'not-judged', status: 'eligible' }], unjudged, { reviews, previous: [{ ...hannah, scripture_treats_words_as: 'not-judged' }], today: TODAY }).join(' ')).toMatch(/cannot be eligible unless/);
   });
-  it('an opponent\u2019s words the text itself affirms are eligible with that exception, naming the verse (Caiaphas)', () => {
-    const caiaphas = rec(p('John', 11, 49, 52), 'the-cross', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['that one man should die for the people'], speakers: ['opponent'], mode: 'narrative', sources: [{ id: 'mhc', locator: '11:51', sentence: 'He prophesied of the cross of Christ without knowing it.' }], test_search: (real.themes.get('the-cross')?.wordings[0] ?? ''), safe_in_distress: undefined });
-    const two = (exceptions?: string[]): Review[] => [
-      { record_id: String(caiaphas.id), role: 'first-reader', grade: 'direct' },
-      { record_id: String(caiaphas.id), role: 'second-reader', grade: 'direct', ...(exceptions ? { exceptions } : {}) },
+  it('a speakers.yaml row that does not say how the text treats the words is refused', () => {
+    const row = { speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10) } as unknown as SpeakerRange;
+    const report = validateRecords([], lists({ speakers: [row] }));
+    expect(report.errors.map((e) => `${e.record}: ${e.field}`)).toEqual(['speakers.yaml: hannah']);
+    expect(validateRecords([], lists({ speakers: [{ ...row, treatedAs: 'sometimes' as 'affirmed' }] })).errors).toHaveLength(1);
+    expect(validateRecords([], lists({ speakers: [{ ...row, treatedAs: 'affirmed' }] })).errors).toEqual([]);
+  });
+  describe('"the text affirms these words" rests on speakers.yaml, not on the record or the review', () => {
+    const base = without(without(without(john14, 'id'), 'passage'), 'theme');
+    const two = (r: Rec, exceptions?: string[]): Review[] => [
+      { record_id: String(r.id), role: 'first-reader', grade: 'direct' },
+      { record_id: String(r.id), role: 'second-reader', grade: 'direct', ...(exceptions ? { exceptions } : {}) },
     ];
-    const l = lists({ results: verdict('matthew-to-john', ['rb-gospels-03']) });
-    const run = (r: Rec, exceptions?: string[]): string => errorsOf([{ ...r, status: 'eligible' }], l, { reviews: two(exceptions), previous: [r], today: TODAY }).join(' ');
-    expect(run(caiaphas)).toMatch(/cannot be eligible unless/);
-    expect(run(caiaphas, [`${RULE_1_AFFIRMED}: John 11:51`])).toBe('');
-    expect(run(caiaphas, [`${RULE_1_AFFIRMED}: somewhere`])).toMatch(/cannot be eligible unless/);
-    // the text does not affirm words it corrects, nor the adversary's
-    expect(run({ ...caiaphas, scripture_treats_words_as: 'corrected' }, [`${RULE_1_AFFIRMED}: John 11:51`])).toMatch(/cannot be eligible unless/);
+    const run = (r: Rec, l: Lists, exceptions?: string[]): string => errorsOf([{ ...r, status: 'eligible' }], l, { reviews: two(r, exceptions), previous: [r], today: TODAY }).join(' ');
+    const gospels = { results: verdict('matthew-to-john', ['rb-gospels-03']) };
+    const wisdom = { results: verdict('job-proverbs-ecclesiastes-song', ['rb-wisdom-01']) };
+    const caiaphas = rec(p('John', 11, 49, 52), 'the-cross', { ...base, quotes: ['that one man should die for the people'], speakers: ['opponent', 'caiaphas'], mode: 'narrative', sources: [{ id: 'mhc', locator: '11:51', sentence: 'He prophesied of the cross of Christ without knowing it.' }], test_search: (real.themes.get('the-cross')?.wordings[0] ?? ''), safe_in_distress: undefined });
+    const listed = lists({ ...gospels, speakers: [{ speaker: 'caiaphas', passage: p('John', 11, 49, 50), treatedAs: 'affirmed' }] });
+
+    it('an opponent whom the list marks as affirmed is eligible with the exception, naming the verse (Caiaphas)', () => {
+      expect(run(caiaphas, listed)).toMatch(/cannot be eligible unless/);
+      expect(run(caiaphas, listed, [`${RULE_1_AFFIRMED}: John 11:51`])).toBe('');
+      expect(run(caiaphas, listed, [`${RULE_1_AFFIRMED}: somewhere`])).toMatch(/cannot be eligible unless/);
+      // the text does not affirm words it corrects
+      expect(run({ ...caiaphas, scripture_treats_words_as: 'corrected' }, listed, [`${RULE_1_AFFIRMED}: John 11:51`])).toMatch(/cannot be eligible unless/);
+    });
+    it('an opponent the list does not mark as affirmed is not, whatever verse is cited', () => {
+      const unlisted = { ...caiaphas, speakers: ['opponent'] };
+      expect(run(unlisted, lists({ ...gospels, speakers: [] }), [`${RULE_1_AFFIRMED}: John 11:51`])).toMatch(/cannot be eligible unless/);
+      const pharisees = rec(p('Matthew', 12, 24, 24), 'hardness-of-heart', { ...base, quotes: ['This man does not cast out demons except by Beelzebul'], speakers: ['opponent'], mode: 'narrative', sources: [{ id: 'mhc', locator: '12:24', sentence: 'Such hardness of heart called his work the devil\u2019s.' }], test_search: (real.themes.get('hardness-of-heart')?.wordings[0] ?? ''), safe_in_distress: undefined });
+      expect(run(pharisees, lists({ ...gospels, speakers: [] }), [`${RULE_1_AFFIRMED}: Revelation 22:21`])).toMatch(/cannot be eligible unless/);
+      // the general exception is still the second reader's word
+      expect(run(pharisees, lists({ ...gospels, speakers: [] }), [RULE_1_EXCEPTION])).toBe('');
+    });
+    it('the narrator\u2019s verse beside a corrected speaker\u2019s does not carry his verses in', () => {
+      const l = lists({ ...wisdom, speakers: [{ speaker: 'bildad', passage: p('Job', 8, 2, 22), treatedAs: 'corrected' }] });
+      const beside = rec(p('Job', 8, 1, 6), 'seeking-god', { ...base, batch: 'rb-wisdom-01', quotes: ['Then Bildad the Shuhite answered,'], speakers: ['narrator'], mode: 'narrative', sources: [{ id: 'kd', locator: '8:5', sentence: 'Bildad counsels Job to seek God with his whole heart.' }], test_search: 'seeking god', safe_in_distress: undefined });
+      expect(validateRecords([beside], l).errors).toEqual([]);
+      expect(run(beside, l, [`${RULE_1_AFFIRMED}: Genesis 1:1`])).toMatch(/cannot be eligible unless/);
+      expect(run(beside, l, [`${RULE_1_AFFIRMED}: Job 8:1`])).toMatch(/cannot be eligible unless/);
+    });
+    it('an affirmed speaker\u2019s answer beside a corrected speaker\u2019s words is eligible with the exception (Job 2:9-10)', () => {
+      const wife = { speaker: 'jobs-wife', passage: p('Job', 2, 9, 9), treatedAs: 'corrected' } as const;
+      const l = lists({ ...wisdom, speakers: [wife, { speaker: 'job', passage: p('Job', 2, 10, 10), treatedAs: 'affirmed' }] });
+      const answer = rec(p('Job', 2, 9, 10), 'trust-in-god', { ...base, batch: 'rb-wisdom-01', quotes: ['Shall we receive good at the hand of God, and shall we not receive evil?'], speakers: ['job'], mode: 'narrative', sources: [{ id: 'kd', locator: '2:10', sentence: 'Job answers with trust in God, receiving evil as he had received good.' }], test_search: (real.themes.get('trust-in-god')?.wordings[0] ?? ''), safe_in_distress: undefined });
+      expect(validateRecords([answer], l).errors).toEqual([]);
+      expect(run(answer, l)).toMatch(/cannot be eligible unless/);
+      expect(run(answer, l, [`${RULE_1_AFFIRMED}: Job 2:10`])).toBe('');
+      // the same answer where the list does not name Job as affirmed there
+      const unnamed = { ...answer, speakers: ['faithful-person'] };
+      expect(run(unnamed, lists({ ...wisdom, speakers: [wife] }), [`${RULE_1_AFFIRMED}: Job 2:10`])).toMatch(/cannot be eligible unless/);
+      // and where her words are quoted too
+      const both = { ...answer, quotes: [...(answer.quotes as string[]), 'Renounce God, and die.'], speakers: ['job', 'jobs-wife'] };
+      expect(run(both, l, [`${RULE_1_AFFIRMED}: Job 2:10`])).toMatch(/cannot be eligible unless/);
+      // one quotation running from her words into his
+      const across = { ...answer, quotes: ['Renounce God, and die.\u201D But he said to her'], speakers: ['job', 'jobs-wife'] };
+      expect(run(across, l, [`${RULE_1_AFFIRMED}: Job 2:10`])).toMatch(/cannot be eligible unless/);
+      expect(run(across, l, [`${RULE_1_AFFIRMED}: Job 2:10`])).not.toMatch(/does not occur in the passage/);
+      // and where the narrator's verse before them is quoted with his: not every quoted verse is an affirmed speaker's
+      const wider = { ...rec(p('Job', 2, 8, 10), 'trust-in-god', without(without(without(answer, 'id'), 'passage'), 'theme')), quotes: [...(answer.quotes as string[]), 'He took for himself a potsherd to scrape himself with'] };
+      expect(validateRecords([wider], l).errors).toEqual([]);
+      expect(run(wider, l, [`${RULE_1_AFFIRMED}: Job 2:10`])).toMatch(/cannot be eligible unless/);
+    });
   });
   it('a central or direct record with no listed source is refused', () => {
     expect(errorsOf([{ ...lukeCentral, sources: [], web_witness: undefined }]).join(' ')).toMatch(/closed list/);
@@ -924,6 +974,12 @@ describe('reader batches and the result file', () => {
   });
   it('the outside family is not the readers\u2019 own', () => {
     expect(check(outside({ model_family: 'The-Readers-Family' })).join(' ')).toMatch(/different model family/);
+    // two names of one family
+    expect(check(outside({ reader_family: 'claude-opus', model_family: 'claude-sonnet' })).join(' ')).toMatch(/different model family/);
+    expect(check(outside({ reader_family: 'claude-opus', model_family: 'gpt-5' }))).toEqual([]);
+    expect(check(outside({ model_family: '-' })).join(' ')).toMatch(/each name a model family/);
+    // a batch with nothing to read is not a batch that passed
+    expect(check(outside({ records: [] }), {}, { shown: new Set(), excepted: new Set() }).join(' ')).toMatch(/has read nothing/);
   });
   it('a check batch that is not one is reported, not thrown', () => {
     expect(check(result({ check_batch: 'constructor' })).join(' ')).toMatch(/one of the nine check batches/);
