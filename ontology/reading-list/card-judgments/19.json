@@ -653,8 +653,8 @@
    "lines": [
     10
    ],
-   "accepts": false,
-   "why": "the file says it was minted narrow on the what-is-truth register: it reports what John says truth is"
+   "accepts": true,
+   "why": "'minted narrow' marks the what-is-truth register off from its neighbours (the walk register, the Counselor wording); the file ties the theme to no single text or saying and does not say it is kept small on purpose, so further passages on what truth is may be received"
   }
  },
  "unanswered-prayer": {

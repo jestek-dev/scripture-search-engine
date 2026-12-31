@@ -47,7 +47,7 @@ def scratch():
     os.makedirs(d + '/ontology/reading-list/extracts'); os.makedirs(d + '/plans/P02-verse-connections/evidence/rev2/theme-list')
     shutil.copytree(repo + '/ontology/concepts', d + '/ontology/concepts')
     for x in ('card-judgments', 'draft-themes'): shutil.copytree(RL + x, d + '/ontology/reading-list/' + x)
-    for x in ('theme-ids.json', 'crisis-by-hand.json', 'disputed-by-theme.json', 'cards.jsonl', 'extracts/crisis-themes.json'):
+    for x in ('theme-ids.json', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json', 'cards.jsonl', 'extracts/crisis-themes.json'):
         shutil.copy(RL + x, d + '/ontology/reading-list/' + x)
     shutil.copy(repo + '/plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json', d + '/plans/P02-verse-connections/evidence/rev2/theme-list/')
     return d
@@ -75,15 +75,43 @@ def f_subject_unknown(d):
 def f_draft_reworded(d):
     p = d + '/ontology/reading-list/draft-themes/youth.yaml'; s = open(p, encoding='utf8').read()
     open(p, 'w', encoding='utf8').write(s.replace('COVERS: ', 'COVERS: everything and ', 1))
-faults = [f_blank_line, f_other_words, f_theme_changed, f_missing, f_narrow, f_card_edited, f_crisis_unknown, f_crisis_no_reason, f_subject_unknown, f_draft_reworded]
+# the two checks added after the critics' first reading; each must be refused FOR ITS OWN REASON, so the message is required
+def f_boundary_unread(d):   # a boundary line of the theme file that no sentence cites and no note lists
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('knowing-god'), lambda j: j['knowing-god'].pop('notes_only'))
+f_boundary_unread.expect = 'has boundary or caution language that no sentence cites'
+def f_own_anchor_ruled_out(d):   # a rules-out sentence names the theme's own anchor and does not say it is kept
+    def fn(j):
+        ro = j['parenting']['rules_out']
+        i = next(i for i, r in enumerate(ro) if r[0].startswith('Proverbs 22:6 (anchored here)'))
+        ro[i][0] = ro[i][0].replace(' (anchored here)', '')
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('parenting'), fn)
+f_own_anchor_ruled_out.expect = "overlaps one of the theme's own anchors"
+def f_own_anchor_not_covered(d):   # the same fault in a does-not-cover sentence
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('sexual-purity'),
+              lambda j: j['sexual-purity']['not'].__setitem__(0, 'Matthew 5:27-28 and 5:29-30 are not for this theme.'))
+f_own_anchor_not_covered.expect = "overlaps one of the theme's own anchors"
+def f_addition_unknown(d):   # a line added after approval for a theme that is not one of the six
+    edit_json(d + '/ontology/reading-list/draft-theme-additions.json', lambda j: j['themes'].__setitem__('worship', ['a line']))
+f_addition_unknown.expect = 'is not one of the not-shipped themes'
+def f_addition_dropped(d):   # an added rules-out line taken out of the additions file but left in the draft
+    edit_json(d + '/ontology/reading-list/draft-theme-additions.json', lambda j: j['themes']['youth'].pop())
+f_addition_dropped.expect = 'differs from what the card gives'
+def where(theme):
+    for f in sorted(os.listdir(RL + 'card-judgments')):
+        if theme in json.load(open(RL + 'card-judgments/' + f)): return f
+    raise SystemExit(f'self-test: no judgment for {theme}')
+faults = [f_blank_line, f_other_words, f_theme_changed, f_missing, f_narrow, f_card_edited, f_crisis_unknown, f_crisis_no_reason, f_subject_unknown, f_draft_reworded,
+          f_boundary_unread, f_own_anchor_ruled_out, f_own_anchor_not_covered, f_addition_unknown, f_addition_dropped]
 caught = 0
 for f in faults:
     d = scratch()
     try:
         f(d)
-        a, _ = run('build_cards.py', d, '--check'); b, _ = run('build_draft_themes.py', d, '--check')
-        if a or b: caught += 1
-        else: problems.append(f'self-test: the fault {f.__name__} was not refused')
+        a, oa = run('build_cards.py', d, '--check'); b, ob = run('build_draft_themes.py', d, '--check')
+        want = getattr(f, 'expect', None)
+        if not (a or b): problems.append(f'self-test: the fault {f.__name__} was not refused')
+        elif want and want not in oa + ob: problems.append(f'self-test: the fault {f.__name__} was refused, but not for its own reason ("{want}")')
+        else: caught += 1
     finally:
         shutil.rmtree(d)
 d = scratch()

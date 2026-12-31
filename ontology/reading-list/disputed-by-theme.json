@@ -1,5 +1,5 @@
 {
- "note": "Which themes touch a disputed subject (shown only under the plan's test, with a label) or a subject on hold (ids beginning held:). Hand-written; 'why' gives the ground for each. The list of subjects is DOCTRINAL-BASIS.md §4 as extended by DESIGN.md, plus the five subjects Jesse has on hold. A reader may propose an addition. Read with build_cards.py.",
+ "note": "Which themes touch a disputed subject (shown only under the plan's test, with a label) or a subject on hold (ids beginning held:). Hand-written; 'why' gives the ground for each. The list of subjects is DOCTRINAL-BASIS.md §4 as extended by DESIGN.md, plus the five subjects Jesse has on hold. A reader may propose an addition. Read with build_cards.py. A mark beginning held: on a THEME is a warning to the reader that a subject on hold lies close by; it holds nothing by itself. A record is held by its PASSAGE (disputed-passages.yaml, from held-marks.json). The end-times themes admitted in August (second-coming, caught-up-together, antichrist, day-of-the-lord) are not held as themes and carry no held mark. Changed after the critics' first reading (2026-12-31); additions say so in their reason.",
  "subjects": {
   "baptism-mode-or-subjects": {
    "name": "Baptism: mode or subjects",
@@ -109,8 +109,7 @@
  },
  "themes": {
   "antichrist": [
-   "millennial-views",
-   "held:end-times"
+   "millennial-views"
   ],
   "appointed-feasts": [
    "covenant-continuity"
@@ -129,8 +128,7 @@
    "divorce-and-remarriage"
   ],
   "caught-up-together": [
-   "millennial-views",
-   "held:end-times"
+   "millennial-views"
   ],
   "church-discipline": [
    "church-polity"
@@ -142,7 +140,8 @@
    "covenant-continuity"
   ],
   "covenant": [
-   "covenant-continuity"
+   "covenant-continuity",
+   "israel-and-the-church"
   ],
   "creation": [
    "creation-days"
@@ -152,8 +151,7 @@
    "israel-and-the-church"
   ],
   "day-of-the-lord": [
-   "millennial-views",
-   "held:end-times"
+   "millennial-views"
   ],
   "dreams-and-visions": [
    "continuation-or-cessation-of-gifts"
@@ -166,10 +164,13 @@
    "held:free-will"
   ],
   "gentile-inclusion": [
-   "covenant-continuity"
+   "covenant-continuity",
+   "israel-and-the-church",
+   "election"
   ],
   "godly-marriage": [
-   "gender-roles-in-church-and-home"
+   "gender-roles-in-church-and-home",
+   "held:sexual-ethics"
   ],
   "gods-plan-for-israel": [
    "election",
@@ -193,7 +194,9 @@
    "continuation-or-cessation-of-gifts"
   ],
   "image-of-god": [
-   "capital-punishment"
+   "capital-punishment",
+   "held:abortion",
+   "held:gender-identity"
   ],
   "judgment-seat-of-christ": [
    "millennial-views"
@@ -206,23 +209,25 @@
    "christs-presence-in-the-supper"
   ],
   "marriage-divorce-teaching": [
-   "divorce-and-remarriage"
+   "divorce-and-remarriage",
+   "held:sexual-ethics"
   ],
   "men-and-women-in-the-church": [
    "gender-roles-in-church-and-home"
   ],
   "peace-among-nations": [
-   "war-and-peace"
+   "war-and-peace",
+   "millennial-views"
   ],
   "prayer-for-healing": [
-   "healing-promised-now"
+   "healing-promised-now",
+   "continuation-or-cessation-of-gifts"
   ],
   "pregnancy-and-child-loss": [
    "held:abortion"
   ],
   "purpose-and-calling": [
-   "election",
-   "held:free-will"
+   "election"
   ],
   "remnant": [
    "israel-and-the-church"
@@ -235,78 +240,197 @@
    "millennial-views"
   ],
   "sabbath-rest": [
-   "sabbath"
+   "sabbath",
+   "creation-days"
   ],
   "second-coming": [
-   "millennial-views",
-   "held:end-times"
+   "millennial-views"
   ],
   "sexual-purity": [
    "held:sexual-ethics"
   ],
   "signs-and-wonders": [
-   "continuation-or-cessation-of-gifts"
+   "continuation-or-cessation-of-gifts",
+   "healing-promised-now"
   ],
   "spiritual-gifts": [
    "continuation-or-cessation-of-gifts"
   ],
   "the-ten-commandments": [
    "covenant-continuity",
-   "sabbath"
+   "sabbath",
+   "creation-days"
   ],
   "tithing": [
    "tithing"
   ],
   "warfare": [
    "war-and-peace"
+  ],
+  "praying-for-leaders": [
+   "war-and-peace",
+   "capital-punishment"
+  ],
+  "disputable-matters": [
+   "sabbath",
+   "alcohol"
+  ],
+  "divine-judgment": [
+   "nature-of-hell",
+   "millennial-views"
+  ],
+  "the-breath-of-life": [
+   "nature-of-hell"
+  ],
+  "resurrection-of-the-dead": [
+   "nature-of-hell",
+   "millennial-views"
+  ],
+  "the-cross": [
+   "healing-promised-now"
+  ],
+  "circumcision-of-the-heart": [
+   "israel-and-the-church",
+   "covenant-continuity"
+  ],
+  "abiding-in-christ": [
+   "perseverance"
+  ],
+  "providence": [
+   "election"
+  ],
+  "singleness": [
+   "divorce-and-remarriage"
+  ],
+  "unequally-yoked": [
+   "divorce-and-remarriage"
+  ],
+  "repentance": [
+   "baptism-and-salvation"
+  ],
+  "vengeance": [
+   "war-and-peace"
+  ],
+  "kingdom-of-heaven": [
+   "millennial-views"
+  ],
+  "new-heaven-and-earth": [
+   "millennial-views"
+  ],
+  "leviathan-and-behemoth": [
+   "creation-days"
+  ],
+  "shepherds-and-the-flock": [
+   "church-polity"
+  ],
+  "priesthood": [
+   "church-polity"
+  ],
+  "legalism": [
+   "sabbath",
+   "covenant-continuity"
+  ],
+  "false-prophets": [
+   "continuation-or-cessation-of-gifts"
+  ],
+  "enjoying-gods-gifts": [
+   "alcohol"
+  ],
+  "generosity": [
+   "tithing"
+  ],
+  "loving-others": [
+   "war-and-peace"
+  ],
+  "romantic-love-and-intimacy": [
+   "held:sexual-ethics"
+  ],
+  "honoring-god-with-the-body": [
+   "held:sexual-ethics"
   ]
  },
  "why": {
-  "antichrist": "Revelation 13 and 2 Thessalonians 2",
+  "antichrist": "Revelation 13 and 2 Thessalonians 2 are read differently by the millennial views; admitted in August and not held as a theme",
   "appointed-feasts": "whether the church keeps the feasts",
-  "assurance-of-salvation": "whether assurance can be lost is the perseverance question",
+  "assurance-of-salvation": "whether a believer can lose salvation is the perseverance question, and a person asking for assurance is asking inside it; the theme reports the assurance texts and takes no side",
   "backsliding": "anchors Hebrews 6:4-6 and 10:26-27, the texts of the perseverance question",
   "baptism": "anchors Acts 2:38 and 1 Peter 3:21, the texts of the baptism-and-salvation question, and the theme is where mode and subjects are asked",
   "betrayal-and-marriage-crisis": "anchors 1 Corinthians 7:15, the desertion text",
-  "caught-up-together": "the timing of 1 Thessalonians 4:16-17 divides the millennial views",
+  "caught-up-together": "the timing of 1 Thessalonians 4:16-17 divides the millennial views; admitted in August and not held as a theme",
   "church-discipline": "who acts for 'the church' in Matthew 18:15-17 depends on church order",
   "cities-of-refuge": "Numbers 35 and the avenger of blood",
   "clean-and-unclean": "whether the food laws bind the church",
-  "covenant": "how the covenants relate, and what of the law binds the church",
+  "covenant": "how the covenants relate, and what of the law binds the church; critic round 1: whether the new covenant is made with the church, with Israel, or both",
   "creation": "anchors Genesis 1:1; the length of the days is asked under it",
   "davidic-covenant": "how the throne promise is fulfilled divides covenant and dispensational readings",
-  "day-of-the-lord": "the timing of the day",
+  "day-of-the-lord": "the timing of the day divides the millennial views; admitted in August and not held as a theme",
   "dreams-and-visions": "its wordings ask whether God speaks through dreams now (Acts 2:17)",
   "drunkenness": "whether drinking at all is permitted is asked under it",
   "election-and-predestination": "the subject itself; free will is on hold",
-  "gentile-inclusion": "its wordings ask whether Christians must keep the law of Moses",
-  "godly-marriage": "anchors Ephesians 5:22-24, 1 Peter 3:1-6 and Titus 2:3-5",
+  "gentile-inclusion": "its wordings ask whether Christians must keep the law of Moses; critic round 1: the grafting-in of the Gentiles (Romans 11) is read differently on Israel and the church and on election",
+  "godly-marriage": "anchors Ephesians 5:22-24, 1 Peter 3:1-6 and Titus 2:3-5; ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
   "gods-plan-for-israel": "anchors Romans 9 to 11",
   "governing-authorities": "anchors Romans 13:1-7 ('he does not bear the sword in vain')",
   "hardness-of-heart": "anchors Exodus 7:13-14 and 14:4, Pharaoh's heart, a chief free-will text",
   "head-coverings": "1 Corinthians 11:2-16; the file takes no position on modern practice",
   "hell": "the subject itself",
   "holy-spirit": "anchors Acts 1:4-5 and 2:1-4, the texts of the baptism-in-the-Spirit question",
-  "image-of-god": "anchors Genesis 9, where verse 6 is the chief capital-punishment text",
+  "image-of-god": "anchors Genesis 9, where verse 6 is the chief capital-punishment text; critic round 1: the image of God in every human life is cited in the abortion debate, and 'male and female he created them' (Genesis 1:27) in the gender-identity debate; both marks are warnings",
   "judgment-seat-of-christ": "whether this judgment is separate from the last judgment divides the views; the file only locates the two passages",
   "leadership": "anchors the elder lists (1 Timothy 3:1-7, Titus 1:5-9), read differently by church order and on who may hold office",
   "lords-supper": "anchors 'this is my body' and 1 Corinthians 10:16",
-  "marriage-divorce-teaching": "the subject itself",
+  "marriage-divorce-teaching": "the subject itself; ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
   "men-and-women-in-the-church": "the subject itself",
-  "peace-among-nations": "swords into ploughshares, read by pacifist and just-war traditions alike",
-  "prayer-for-healing": "the subject itself",
-  "pregnancy-and-child-loss": "anchors Psalm 139:13-14, cited in the abortion debate; the theme is grief and takes no side",
-  "purpose-and-calling": "its own rules-out names a verse on election used to settle a disputed question",
+  "peace-among-nations": "swords into ploughshares, read by pacifist and just-war traditions alike; critic round 1: when the swords-into-ploughshares vision is fulfilled divides the views; the file does not date it",
+  "prayer-for-healing": "the subject itself; critic round 1: whether gifts of healing continue is asked under it",
+  "pregnancy-and-child-loss": "its wordings ('lost the pregnancy', 'lost my baby') may be typed by a person after an abortion, and it anchors Psalm 139:13-14, which is cited in the abortion debate; the theme is grief and takes no side, and the mark is a warning to the reader",
+  "purpose-and-calling": "its own rules-out names a verse on election used to settle a disputed question; free will is named on the card only as something the theme does not cover, so no hold is marked",
   "remnant": "anchors Romans 11:4-5",
   "restitution": "anchors Leviticus 24:18-21 (life for life)",
   "restoration-of-israel": "whether the regathering promises are for ethnic Israel in a future age",
-  "sabbath-rest": "the subject itself",
-  "second-coming": "the order of the last things; whether this is 'an end-times theme' on hold is an open question for Jesse",
+  "sabbath-rest": "the subject itself; critic round 1: the seventh day of Genesis 2:2-3 is part of the creation-days question",
+  "second-coming": "the order of the last things divides the millennial views; the theme was admitted in August and is not held as a theme (held-marks.json), so no end-times hold is marked on it",
   "sexual-purity": "the subject of sexual ethics is on hold; this pastoral theme exists and is not widened",
-  "signs-and-wonders": "whether miracles of this kind continue",
+  "signs-and-wonders": "whether miracles of this kind continue; critic round 1: whether miracles of healing may be expected now is asked under it; the file promises nothing about miracles on demand",
   "spiritual-gifts": "anchors Acts 2:1-4 and 1 Corinthians 14:1-5",
-  "the-ten-commandments": "the standing of the Decalogue, and of its fourth word, in the church",
+  "the-ten-commandments": "the standing of the Decalogue, and of its fourth word, in the church; critic round 1: Exodus 20:11, 'in six days', is a chief text of the creation-days question",
   "tithing": "the subject itself; the file reads Malachi 3:10 in its frame and takes no side",
-  "warfare": "the Old Testament war laws; the file adjudicates no ethic"
+  "warfare": "the Old Testament war laws; the file adjudicates no ethic",
+  "praying-for-leaders": "critic round 1: its own text names submitting to the governing authorities, and Romans 13:1-7 with its sword clause is read by both debates",
+  "disputable-matters": "critic round 1: Romans 14 names days and food and drink; whether one day is to be kept and whether to drink are asked under it",
+  "divine-judgment": "critic round 1: what final judgment is and when it falls are asked under it",
+  "the-breath-of-life": "critic round 1: whether the soul is immortal bears on the nature of hell (Matthew 10:28 is anchored here); the file takes no position on the make-up of the person",
+  "resurrection-of-the-dead": "critic round 1: it anchors John 5:28-29, the resurrection to two outcomes, and whether there is one resurrection or two divides the millennial views",
+  "the-cross": "critic round 1: it holds 'by his wounds we are healed' and 'with his stripes we are healed', the chief text of the healing-in-the-atonement question",
+  "circumcision-of-the-heart": "critic round 1: who the true circumcision is, and what of the covenant sign carries over, divide covenant and dispensational readings",
+  "abiding-in-christ": "critic round 1: John 15:2 and 15:6, the branch taken away and burned, stand between its anchors (15:4, 15:5, 15:7) and are chief texts of the perseverance question",
+  "providence": "critic round 1: how far God's governance reaches into human choices is asked under it",
+  "singleness": "critic round 1: it anchors 1 Corinthians 7, where remaining unmarried after a divorce and the widow's freedom to marry are asked",
+  "unequally-yoked": "critic round 1: whether a believer may leave or marry an unbeliever is asked under it (1 Corinthians 7:39 is anchored here); the file counsels no reader",
+  "repentance": "critic round 1: Acts 2:38, 'repent and be baptized', is the chief text of the baptism-and-salvation question",
+  "vengeance": "critic round 1: 'do not resist him who is evil' and 'vengeance is mine' are the pacifist tradition's texts; the file describes without adjudicating",
+  "kingdom-of-heaven": "critic round 1: the file itself says it adjudicates no millennial or already and not-yet scheme",
+  "new-heaven-and-earth": "critic round 1: the order of the last things before the new creation divides the views",
+  "leviathan-and-behemoth": "critic round 1: what these creatures were is argued in the age-of-the-earth debate",
+  "shepherds-and-the-flock": "critic round 1: it anchors the elder charges (Acts 20:28-31; 1 Peter 5:2-3), read differently by church order",
+  "priesthood": "critic round 1: the priesthood of all believers, and whether the church has priests, divide church orders",
+  "legalism": "critic round 1: what of the law binds the believer, days included, is the question the theme's texts are used to settle",
+  "false-prophets": "critic round 1: whether prophecy continues, and how to test it, is asked under it",
+  "enjoying-gods-gifts": "critic round 1: wine as a gift ('drink your wine with a merry heart') is cited in the alcohol question",
+  "generosity": "critic round 1: whether giving is owed as a tithe is asked under it",
+  "loving-others": "critic round 1: 'love your enemies' is the pacifist tradition's chief text",
+  "romantic-love-and-intimacy": "ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
+  "honoring-god-with-the-body": "ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself"
+ },
+ "proposed_subjects": {
+  "note": "Six subjects the theological critic proposed for the plan's list (round 1). Proposals only: the list of disputed subjects is the plan's and Jesse's, so none of these is used by any check until he rules.",
+  "subjects": [
+   "the fate of those who never heard, and of infants who die",
+   "justification and works",
+   "the state of the dead before the resurrection",
+   "the extent of the atonement",
+   "whether God changes his mind",
+   "original sin and inherited guilt"
+  ]
  }
 }

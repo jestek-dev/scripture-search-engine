@@ -1,5 +1,5 @@
 {
- "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py.",
+ "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py. Changed after the critics' first reading (2026-12-31): 13 themes added as true, 11 entries turned from false to true, one family corrected, reasons mended; 16 further themes the critic left as questions leaning true are ruled true here and say so. The rule is only whether a person in distress may reach the theme; 'no closer to a family than any other comfort theme' is not a reason and is no longer used.",
  "themes": {
   "aging-and-old-age": {
    "crisis": true,
@@ -19,7 +19,7 @@
   "bondservants-and-masters": {
    "crisis": true,
    "family": "abuse",
-   "why": "the submit-and-endure passages for servants (1 Peter 2:18-20) are on the guard list for abuse searches"
+   "why": "it holds the submit-and-endure passages for servants (1 Peter 2:18-20), which are barred from abuse searches because a harmed person may be handed them"
   },
   "caring-for-aging-parents": {
    "crisis": true,
@@ -27,14 +27,14 @@
    "why": "a carer for a dying or failing parent, and a person facing their own decline, reach these"
   },
   "church-discipline": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: reached by people asking how a church should act, not by the person harmed; church hurt has its own page"
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: a person disciplined or shunned after reporting harm, or told to settle it privately, may reach it; was false"
   },
   "cities-of-refuge": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: a lookup of a law, not a refuge a person in danger searches for"
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "critic round 1: a person who caused a death by accident may search for it; was false"
   },
   "comforting-others": {
    "crisis": true,
@@ -53,8 +53,7 @@
   },
   "courage": {
    "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "why": "considered and left false (confirmed by the critic): its wordings are about being brave for a task; fear and anxiety have their own themes, which carry the flag"
   },
   "death-and-burial": {
    "crisis": true,
@@ -94,7 +93,7 @@
   "family-and-honoring-parents": {
    "crisis": true,
    "family": "abuse",
-   "why": "the earlier card says true: a harmed child may type its words"
+   "why": "a child harmed by a parent may type its words ('obey your parents', 'honor your father and mother'); its own rules-out bars those passages for a harmed child"
   },
   "family-reconciliation": {
    "crisis": true,
@@ -108,8 +107,7 @@
   },
   "gods-faithfulness": {
    "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "why": "considered and left false (confirmed by the critic): its wordings name God's faithfulness as such; the despair and doubt wordings fire other themes, which carry the flag"
   },
   "gods-protection": {
    "crisis": true,
@@ -154,7 +152,7 @@
   "human-anger": {
    "crisis": true,
    "family": "abuse",
-   "why": "its own rules-out names a person who fears another's anger; the earlier card said false"
+   "why": "a person who fears another's anger, or who was harmed and is angry, may type its words; its own rules-out names the first (the earlier card said false)"
   },
   "identity-in-christ": {
    "crisis": true,
@@ -182,9 +180,9 @@
    "why": "a person in grief or pain looks for lament; the theme is the Bible's own language of distress"
   },
   "leadership": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: reached by people asking how a church should act, not by the person harmed; church hurt has its own page"
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: 'obey your leaders' (Hebrews 13:17, anchored here) is used on a person harmed by a leader; was false"
   },
   "men-and-women-in-the-church": {
    "crisis": false,
@@ -222,19 +220,19 @@
    "why": "a person in panic types 'worry', 'stress' or 'do not be anxious'; the plan records a hostile first result for `panic attacks` and says anxiety is in none of the six families, so this rests on the wider words of the rule ('a person in distress may reach the theme')"
   },
   "presence-of-god": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "critic round 1: 'where is God' and God feeling absent are typed in despair; was false"
   },
   "providence": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: 'God meant it for good' can be handed to a harmed person as if God willed the harm; was false"
   },
   "purpose-and-calling": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "its own note says `i have no purpose` and `why am i here` may be typed by a suicidal person; the earlier card said false and put the guards on the page"
+   "why": "`i have no purpose` and `why am i here` may be typed by a suicidal person (the card's own note; the earlier card said false and put the guards on the page)"
   },
   "refuge-in-trouble": {
    "crisis": true,
@@ -273,8 +271,7 @@
   },
   "remembered-wait-for-the-lord": {
    "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "why": "considered and left false (confirmed by the critic): a remembered phrase of one verse; no distress wording fires it"
   },
   "repentance": {
    "crisis": true,
@@ -287,9 +284,9 @@
    "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it"
   },
   "restoration": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+   "crisis": true,
+   "family": "addiction",
+   "why": "critic round 1: 'restore me' is typed by a person who has fallen again; was false"
   },
   "resurrection-of-the-dead": {
    "crisis": true,
@@ -297,9 +294,9 @@
    "why": "the bereaved ask what happens to the dead; passages on being with the Lord must not reach a suicidal person as an invitation (lesson recorded with the final theme list)"
   },
   "romantic-love-and-intimacy": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: loneliness already carries the flag; these two are about a state of life, not a crisis"
+   "crisis": true,
+   "family": "marriage crisis",
+   "why": "critic round 1: a person in a loveless or betrayed marriage may reach it; was false"
   },
   "running-from-god": {
    "crisis": true,
@@ -307,9 +304,9 @@
    "why": "a person who has walked away from God, or fears they have lost their faith, reaches it (the left-the-faith page)"
   },
   "satan": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: a lookup of who Satan is or of the war in heaven, not a wording a person in distress types"
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "critic round 1: a person afraid they are under Satan's power may type its words; was false"
   },
   "shame": {
    "crisis": true,
@@ -327,14 +324,14 @@
    "why": "considered and left false: loneliness already carries the flag; these two are about a state of life, not a crisis"
   },
   "slander-and-false-accusation": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: false accusation is an injury but not one of the six families"
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: a person who reported harm and was not believed, or was called a liar, may reach it; was false"
   },
   "spiritual-adultery": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: about being unfaithful to God, not about a spouse's adultery"
+   "crisis": true,
+   "family": "marriage crisis",
+   "why": "critic round 1: Hosea's unfaithful-spouse language is reached by a betrayed husband or wife; was false"
   },
   "spiritual-warfare": {
    "crisis": false,
@@ -343,8 +340,8 @@
   },
   "suffering-for-christ": {
    "crisis": true,
-   "family": "illness and loss",
-   "why": "it holds the bare word 'suffering', which any sufferer may type"
+   "family": "abuse",
+   "why": "it anchors 1 Peter 2:19-20, the endure-unjust-suffering passage barred from abuse searches, and holds the bare word 'suffering', which any sufferer may type"
   },
   "suffering-of-the-righteous": {
    "crisis": true,
@@ -352,9 +349,9 @@
    "why": "a person who suffers and has done no wrong reaches it"
   },
   "surrender-to-god": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: 'surrender' is giving oneself to God; the giving-up wordings are answered by the crisis pages"
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: 'deny yourself' and 'take up your cross' are used to tell a harmed person to endure; was false"
   },
   "temptation": {
    "crisis": true,
@@ -414,7 +411,152 @@
   "youth": {
    "crisis": true,
    "family": "abuse",
-   "why": "the earlier card says true: a young person in trouble may type its words"
+   "why": "a young person who is being harmed, or who is depressed, may type its words; its own rules-out names both"
+  },
+  "the-lords-anointed": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: 'touch not the LORD's anointed' is quoted to silence a person harmed by a leader, and that person may search it"
+  },
+  "watchman-and-warning": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: 'blood on your hands' may be typed by a person who blames themselves for a death they did not prevent"
+  },
+  "the-breath-of-life": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: what the soul is and where the spirit goes at death is asked by the dying and the bereaved"
+  },
+  "signs-and-wonders": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: a person praying for a miracle for someone gravely ill searches for miracles"
+  },
+  "the-cross": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: 'by his wounds we are healed' is typed by the sick, and the theme holds it"
+  },
+  "occult-and-divination": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: a bereaved person asking whether the dead can be reached may type its words"
+  },
+  "resurrection": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: the bereaved and the dying search for the resurrection"
+  },
+  "seasons-of-life": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "critic round 1: 'a time to be born, and a time to die' is a funeral text the bereaved search for"
+  },
+  "complacency": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "critic round 1: 'lukewarm' and 'I will vomit you out' are read by a person afraid that God has rejected them"
+  },
+  "creation": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "critic round 1: it holds 'fearfully and wonderfully made', which a person who feels worthless may type"
+  },
+  "sojourners-and-strangers": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "critic round 1: 'I do not belong here' and the longing for a better country can be typed by a person who wants to leave this life"
+  },
+  "prosperity-of-the-wicked": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "critic round 1: a person who was harmed and sees the one who harmed them prosper asks this question"
+  },
+  "oaths-and-vows": {
+   "crisis": true,
+   "family": "marriage crisis",
+   "why": "critic round 1: a person in a broken or harmful marriage asks about breaking a vow"
+  },
+  "fear-of-the-lord": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): a scrupulous or frightened person afraid of God may type its words"
+  },
+  "jesus-the-only-way": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): a person grieving someone who died outside the faith may reach it"
+  },
+  "asking-in-gods-will": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): a person praying for the healing of someone dying asks about God's will in prayer"
+  },
+  "hunger-for-god": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): 'spiritually dry' and God feeling far are typed in despair"
+  },
+  "grumbling-and-complaining": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): a depressed or suffering person who complains may be handed its judgment texts as a rebuke"
+  },
+  "gathering-together": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "ruled true on the critic's question (round 1): a person hurt in a church is told 'do not forsake the assembling' (Hebrews 10:25)"
+  },
+  "justification-by-faith": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): a scrupulous person asking whether they are right with God may reach it"
+  },
+  "faith-and-works": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): 'faith without works is dead' is read by a person afraid they are not saved"
+  },
+  "redeemer": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): 'I know that my Redeemer lives' is searched by the suffering and the bereaved"
+  },
+  "god-looks-at-the-heart": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): a person afraid of what God sees in them may type its words"
+  },
+  "slow-to-anger": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): 'is God angry with me' reaches it"
+  },
+  "thanksgiving": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): 'give thanks in all circumstances' is handed to the grieving and the depressed"
+  },
+  "second-coming": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "ruled true on the critic's question (round 1): fear of being left behind or of not being ready is typed in distress"
+  },
+  "angels": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): the bereaved ask whether the dead become angels, and the frightened ask for angels' protection"
+  },
+  "remembered-faith-like-a-mustard-seed": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "ruled true on the critic's question (round 1): a sick person told they lack faith may search for it"
+  },
+  "gloating-over-downfall": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "ruled true on the critic's question (round 1): a harmed person who feels glad at the fall of the one who harmed them may ask whether that is sin"
   }
  }
 }

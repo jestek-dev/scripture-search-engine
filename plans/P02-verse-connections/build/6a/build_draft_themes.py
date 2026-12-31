@@ -5,6 +5,8 @@
 Source: the cards agreed in plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json ("themes"),
 which a critical reader verified before Jesse approved the list. Nothing is reworded here: each sentence of the
 draft file is the card's own text, one statement to a comment line, so that a theme card can cite the line.
+The one other source is ontology/reading-list/draft-theme-additions.json: rules-out lines the critics asked for
+after his approval. Each is written under the mark ADDED RULES OUT, never mixed into the card's own lines.
 The engine build reads only ontology/concepts/ and ontology/aliases/, so these files change no result.
 
   python3 -I build_draft_themes.py <repo>            write the files
@@ -18,7 +20,11 @@ ids = json.load(open(f'{repo}/ontology/reading-list/theme-ids.json'))
 by_file = {t['file']: t['id'] for t in ids['themes'] if t.get('file')}
 known = {t['id'] for t in ids['themes']}
 themes = json.load(open(f'{repo}/{SRC}'))['themes']
+ADD = 'ontology/reading-list/draft-theme-additions.json'
+added = json.load(open(f'{repo}/{ADD}'))['themes']
 problems = []; judg = {}; files = {}
+for k in added:
+    if k not in {t['id'] for t in themes}: problems.append(f'{ADD}: {k} is not one of the not-shipped themes')
 
 def wrap(prefix, text, cont='    '):
     out = textwrap.wrap(text, 96, initial_indent='# ' + prefix, subsequent_indent='# ' + cont, break_long_words=False, break_on_hyphens=False)
@@ -42,6 +48,16 @@ for t in themes:
     items = [x.strip() for x in ro.split(';') if x.strip()]
     for x in items: add('rules_out', wrap('RULES OUT: ', x))
     if note: L.append('#'); add('note', wrap('NOTE: ', note))
+    extra_ro = added.get(tid, [])
+    if extra_ro:
+        L.append('#')
+        L.append(f'# The lines marked ADDED RULES OUT are not on the card Jesse approved. The critics asked for them')
+        L.append(f'# afterwards ({ADD}).')
+        for x in extra_ro:
+            if ';' in x or not x.strip(): problems.append(f'{ADD}: {tid}: an added line must be one statement with no semicolon')
+            if x in items: problems.append(f'{ADD}: {tid}: repeats a line the card already has: {x[:50]}')
+            add('rules_out', wrap('ADDED RULES OUT: ', x))
+        items = items + list(extra_ro)
     L.append('#')
     L.extend(wrap('CRISIS ON THE EARLIER CARD: ', 'true' if t['crisis'] else 'false'))
     L.extend(wrap('PAGES THAT ANSWER ITS SEARCHES: ', ', '.join(t['pages'])))

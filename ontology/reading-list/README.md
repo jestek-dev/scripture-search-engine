@@ -258,11 +258,12 @@ approved list but not shipped. A reader of the Bible works from the card, not fr
 
 | File | What it is | Made by |
 |---|---|---|
-| `card-judgments/01.json` to `20.json` | for each shipped theme: one sentence on what it covers, one on what it leaves out (or none, when the file says nothing on that), the kinds of passage the file rules out, and how the file's word "narrow" is read; every sentence with the line numbers of the theme file it is drawn from | hand, from reading each theme file |
+| `card-judgments/01.json` to `20.json` | for each shipped theme: one sentence on what it covers, one on what it leaves out (or none, when the file says nothing on that), the kinds of passage the file rules out, how the file's word "narrow" is read, and `notes_only` (lines with boundary or caution words that were read and judged to set no limit on passages); every sentence with the line numbers of the theme file it is drawn from | hand, from reading each theme file |
 | `draft-themes/<id>.yaml`, `card-judgments/21.json` | the six not-shipped themes: the card agreed with Jesse, one statement to a line, and its judgment | `build_draft_themes.py` from `plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json`; nothing is reworded |
+| `draft-theme-additions.json` | rules-out lines the critics asked for on the six not-shipped themes AFTER Jesse approved their cards; written into the draft files under the mark `ADDED RULES OUT` and never mixed with the card's own lines | hand, from critic findings T4-1 to T4-5 |
 | `extracts/crisis-themes.json` | the themes a guarded search fires today (engine 0.14.0) | `crisis-themes.mts` |
 | `crisis-by-hand.json` | themes a person in distress may reach that no guarded search fires: each with its family and a reason; also the themes considered and left out, with the reason | hand |
-| `disputed-by-theme.json` | which themes touch a disputed subject, or a subject on hold (ids beginning `held:`), and why | hand |
+| `disputed-by-theme.json` | which themes touch a disputed subject, or a subject on hold (ids beginning `held:`), and why; also six subjects the critic proposed, as proposals only | hand |
 | `cards.jsonl` | the cards | `build_cards.py` |
 
 Commands (from the repository root; all are in `plans/P02-verse-connections/build/6a/`):
@@ -270,39 +271,71 @@ Commands (from the repository root; all are in `plans/P02-verse-connections/buil
     python3 -I plans/P02-verse-connections/build/6a/build_draft_themes.py .   # the six draft files and 21.json
     python3 -I plans/P02-verse-connections/build/6a/build_cards.py .          # writes cards.jsonl
     python3 -I plans/P02-verse-connections/build/6a/check_cards.py .          # rebuilds, compares, and shows the checks fire
+    python3 -I plans/P02-verse-connections/build/6a/card_review.py . 0 14     # a reading aid: each sentence beside its cited lines, and the lines read as notes only
     python3 -I plans/P02-verse-connections/build/6a/card_digest.py . 0 14     # a reading aid: prints theme files with line numbers
 
 **What a card holds.** `label`; `covers` and `does_not_cover` (text and cited lines); `rules_out` (kind of passage and
 cited lines); `neighbours` (the file's `related:` list, with line numbers); `anchors` (how many passages the file
 anchors); `single_passage`; `accepts_connections` with `accepts_note`; `crisis` with `crisis_reason`;
-`disputed_subjects`; and `file_sha256`, so that a card written against an older theme file is refused by the check.
+`disputed_subjects`; `notes_only`; and `file_sha256`, so that a card written against an older theme file is refused
+by the check.
 
 **What the build refuses.** A sentence with no cited line; a cited line that is blank or is not a comment, the label
 or a wording; a sentence that shares too few words with the lines it cites (60% for covers, 50% for does-not-cover,
 40% for a kind ruled out, counted on five-letter stems); a comment line using the word "narrow" that the judgment does
 not account for; a theme judged twice or not at all; a hand list naming a theme that is not on the list, giving no
-reason, or repeating what a script already settles; a neighbour that is not a theme.
+reason, or repeating what a script already settles; a neighbour that is not a theme. Two more since the critics'
+first reading (2026-12-31):
+
+- *A boundary or caution line nobody read.* Every comment line of a theme file that uses boundary or caution language
+  ("stays", "went to", "BOUNDARY", "CAVEAT", "never", "deliberately NOT", "does not adjudicate", "promises no", and
+  the like) must be cited, within two lines, by some sentence of the card, or be listed in `notes_only`. A card can
+  no longer say "the file gives no limit" while a limit sits beside an anchor.
+- *A card ruling out a passage its own theme holds.* A does-not-cover or rules-out sentence that names a reference
+  overlapping one of the theme's own anchors is refused unless the sentence says the passage is kept ("anchored
+  here", "shared", "stays here", "keystone"). So a shared anchor is always shown as shared, and a caution on an
+  anchored passage is shown as a caution on how it is used, never as its removal.
 
 **Choices made where the plan is silent.**
 
 1. *Closed to new passages.* The plan closes the 16 remembered-phrase themes and "any theme its file calls deliberately
-   narrow". Theme files use "narrow" in three ways, so each use is read: closed when the narrowness is a choice about
-   what the theme claims and the file names no passage waiting (`truth`, `unequally-yoked`, `legalism`,
-   `gloating-over-downfall`, and others; `judgment-seat-of-christ` and `pleasing-god-not-people` say the same without
-   the word, recorded as `closed_by_design`); open when the word is about the corpus or the wording list, or the file
-   names passages waiting (`kindness`, `davidic-covenant`, and others); and `narrow_other` when the word is about another
-   theme. Each ruling carries its reason on the card.
-2. *No does-not-cover sentence.* 32 older theme files say nothing about what they leave out. Their cards say `null`
-   and do not invent a limit.
-3. *Crisis.* True for a theme a guarded search fires, for the 14 pastoral themes, and for the hand list. The hand
-   list leans to the safe side: the flag makes every strong connection to the theme answer "is this safe to show a
-   person in distress". Four of the six new themes are marked true although the earlier card said false, because
-   their own rules-out names a person in distress; four anxiety themes are marked true although the plan says anxiety
-   is in none of the six families, and say so.
-4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`, so that a reader sees both.
+   narrow". Theme files use "narrow" in several ways, so each use is read against one test (the critic's, round 1):
+   a theme is closed only when its file ties it to a named text or saying, or says it is kept small on purpose.
+   "Names no passage waiting" is not the test, because it only tracks when a file was written. Closed on that test:
+   `caught-up-together`, `famine-of-hearing-gods-word`, `gods-compassion-for-outsiders`, `head-coverings`, `legalism`,
+   `right-in-their-own-eyes`, `seasons-of-life`, `judgment-seat-of-christ`, `pleasing-god-not-people`, and
+   `blasphemy-against-the-spirit` (it locates the passages that name one saying). Open: `truth`, `unequally-yoked`
+   and `gloating-over-downfall` (their "narrow" marks a register off from a neighbour), and every theme whose word
+   is about the corpus or the wording list. `the-ten-commandments` is open but its card limits it to the passage that
+   gives the Ten as a whole and rules out a passage on one commandment. Each ruling carries its reason on the card.
+   Two rulings are left for Jesse as questions, because the critic leaned to opening them: `legalism` (tied to
+   Colossians 2) and `gods-compassion-for-outsiders` (tied to Jonah).
+2. *No does-not-cover sentence.* 30 theme files say nothing about what the theme as a whole leaves out. Their cards
+   say `null` and do not invent a limit; any boundary beside an anchor is still shown under `rules_out`.
+3. *Crisis.* True for a theme a guarded search fires, for the 14 pastoral themes, and for the hand list (147 of 295
+   in all). The one rule is whether a person in distress may reach the theme. The hand list leans to the safe side:
+   the flag makes every strong connection to the theme answer "is this safe to show a person in distress". After the
+   critics' first reading 24 themes were added or turned to true and 16 more, which the critic left as questions
+   leaning true, were ruled true; each entry says which. Four anxiety themes are marked true although the plan says
+   anxiety is in none of the six families, and say so. A point for the plan before the reading starts (critic T1-0):
+   on a crisis theme the plan rejects a record whose `safe_in_distress` is "no", so on the hard themes (`hell`,
+   `divine-judgment`, `election-and-predestination`, `hardness-of-heart`) an honest warning passage would be rejected
+   from its own theme. The cards do not solve that; it needs a rule in the plan (for example "no" lowers a record's
+   place and adds a guard instead of rejecting it), and that is Jesse's to approve.
+4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`. On a theme such a mark is a
+   warning to the reader that a held subject lies close by; it holds nothing by itself. A record is held by its
+   passage (`disputed-passages.yaml`, to be made from `held-marks.json`). The end-times themes admitted in August
+   carry no held mark.
 5. *Cards do not import golden exclusions* (the plan's rule): `rules_out` comes only from the theme file's own words.
+6. *A theme file that is out of date about another theme.* Where a file says a passage "went to" a theme that does
+   not hold it today (`spiritual-growth` on Colossians 3:16, `the-lords-discipline` on Romans 8:28, the
+   `holy-spirit` header on Joel 2:28-29), the card says where the passage is anchored today and that the file's
+   note is older. No theme file is changed.
+7. *Lines added after approval.* The six not-shipped cards are Jesse's approved text. The critic asked for thirteen
+   more rules-out lines on them; they are kept in `draft-theme-additions.json`, marked `ADDED RULES OUT` in the draft
+   files, and reported to him.
 
-**What no script can check.** Whether a sentence means what the cited lines mean, whether a crisis reason is right,
-and whether a theme touches a disputed subject. The word-overlap test only shows that a sentence is made of the
-file's words. Those three are for the critical reader, whose rounds are in
-`plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.
+**What no script can check.** Whether a sentence means what the cited lines mean, whether a line listed in
+`notes_only` really sets no limit, whether a crisis reason is right, and whether a theme touches a disputed subject.
+The word-overlap test only shows that a sentence is made of the file's words. Those are for the critical reader,
+whose rounds are in `plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.
