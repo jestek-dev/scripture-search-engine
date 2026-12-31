@@ -226,5 +226,19 @@
     }
    ]
   }
- ]
+ ],
+ "miss_check": {
+  "seed": "p02-pilot-miss-check-2026-12-31",
+  "draw": "Python random.Random(seed).sample(sorted(chapters), 61), the first eight; more in that order until 20 connections are upheld",
+  "chapters": [
+   "Hebrews 6",
+   "1 Peter 3",
+   "Mark 6",
+   "Job 42",
+   "Mark 12",
+   "Mark 11",
+   "1 Peter 2",
+   "Ecclesiastes 2"
+  ]
+ }
 }

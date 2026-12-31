@@ -619,7 +619,8 @@ function run(paths: readonly string[], write: boolean): number {
   return errors.length === 0 ? 0 : 1;
 }
 
-export { run as runDesk };
+export { arr, cardText, compile, lists, obj, PILOT, range, REPO, run as runDesk, sheetFiles, str };
+export type { Compiled, Obj };
 
 if (process.argv[1] !== undefined && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main(process.argv.slice(2));
 
