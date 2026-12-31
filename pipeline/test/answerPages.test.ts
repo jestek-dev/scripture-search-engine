@@ -230,6 +230,24 @@ describe('compileAnswerPages', () => {
     expect(refused(lead({ follow: ['Acts 4:11', 'Romans 12:12', 'Isaiah 41:28-29'], leftOff: {} }))).toBe('');
   });
 
+  it('lets a follower be wider than its theme\'s own passage where it names that passage', () => {
+    const wider = (follower: object, change: Partial<AnswerPageInputs> = {}) =>
+      compileAnswerPages(inputs([lead({ follow: ['Acts 4:11', 'Romans 12:12', follower] })], change));
+    const { rows, errors } = wider({ range: 'Psalms 42:10-11', theme: 'hope-in-despair', themeRange: 'Psalms 42:11' });
+    expect(errors).toEqual([]);
+    expect([rows.at(-1)!.startVerseId, rows.at(-1)!.endVerseId, rows.at(-1)!.page!.themeConcept]).toEqual([19042010, 19042011, 'hope-in-despair']);
+    for (const [follower, why, change] of [
+      [{ range: 'Psalms 42:10-11', theme: 'hope-in-despair', themeRange: 'Psalms 42:10' }, /with Psalms 42:10 of theme 'hope-in-despair', which holds no base anchor equal to it/],
+      [{ range: 'Psalms 42:11', theme: 'hope-in-despair', themeRange: 'Psalms 42:11' }, /must lie inside it and be shorter/],
+      [{ range: 'Psalms 42:9-10', theme: 'hope-in-despair', themeRange: 'Psalms 42:11' }, /must lie inside it and be shorter/],
+      [{ range: 'Psalms 42:10-11', theme: 'vengeance', themeRange: 'Psalms 42:11' }, /which holds no base anchor equal to it/],
+      [{ range: 'Psalms 42:10-11', theme: 'hope-in-despair', themeRange: 'Psalms 42:11' }, /holds another passage of that theme as well/,
+        { baseAnchors: [...inputs([]).baseAnchors, anchor('hope-in-despair', 'Psalms 42:10')] }],
+    ] as const) {
+      expect(wider(follower, change).errors.join('\n')).toMatch(why);
+    }
+  });
+
   it('gives a phrase searched as a word its page, and counts where the verses of a word went', () => {
     const allowed = (answer: object) => {
       const base = inputs([answer]);
@@ -593,6 +611,14 @@ describe('page rows in the database', () => {
     const votes = database();
     votes.exec("UPDATE concept_anchors SET source_id = 'openbible-topics' WHERE concept_id = 'vengeance'");
     expect(() => build([answers[0]!, named], votes)).toThrow(/names theme 'vengeance'.*which it does not hold/);
+    // A follower may be wider than its theme's own passage, while the theme still holds one inside it.
+    const word = PAGE_ROWS.filter((row) => row.title === 'lead-page');
+    const follower = (start: number, end: number) => word.map((row) => (row === word.at(-1) ? { ...page(row, { themeConcept: 'hope-in-despair' }), startVerseId: start, endVerseId: end } : row));
+    expect(() => build(follower(19042010, 19042011))).not.toThrow();
+    expect(() => build(follower(19042009, 19042010))).toThrow(/names theme 'hope-in-despair' for 19042009-19042010, which it does not hold/);
+    const crowdOnly = database();
+    crowdOnly.exec("UPDATE concept_anchors SET source_id = 'openbible-topics' WHERE concept_id = 'hope-in-despair' AND start_verse_id = 19042011");
+    expect(() => build(follower(19042010, 19042011), crowdOnly)).toThrow(/which it does not hold/);
     // Another reviewed source holding it does not either: the row names the source it rests on.
     const moved = database();
     moved.exec("UPDATE concept_anchors SET source_id = 'torrey' WHERE concept_id = 'loving-others'");

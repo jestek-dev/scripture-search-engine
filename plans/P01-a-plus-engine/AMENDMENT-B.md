@@ -234,6 +234,17 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
 3. No gloss label is built. On `giving up` the verses that hold the words in another meaning
    come off (answer 7). On a single-word page a verse that prints the word in another sense
    stays and says `Shared word: <word>`, which is true of it: the verse does share the word.
+4. **Added in the build, after his approval, for P02's second freeze (small; named to him in the
+   closing report).** (a) An opposite form that holds a similar word inside it (`not futile`
+   holds `futile`) is labelled opposite: the word and its synonyms are looked for in what the
+   opposite forms leave of the verse. (b) A follower wider than its theme's own passage (Titus
+   2:11-14, where the theme holds 2:11-12) is written `{range, theme, themeRange}`; every verse
+   of it says `Chosen for this search` with `...; includes Titus 2:11-12 from the theme: <name>`,
+   the wording a chosen passage already uses, and the theme is not credited with the other
+   verses. The build refuses a `themeRange` that is not a base passage of the theme, is not
+   inside the follower, equals it, or shares the follower with another passage of the theme.
+   No table column changes. Done when: tests for each (proof: `pipeline/test/answerPages.test.ts`,
+   `eval/test/whole-search-pages.test.ts`; cloud; PASS).
 
 Critic focus: every label on every page is true of its verse; nothing else moved.
 

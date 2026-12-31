@@ -175,6 +175,11 @@ function assertCoherentPages(
      WHERE concept_id = ? AND start_verse_id = ? AND end_verse_id = ? AND source_id = COALESCE(?, source_id)
        AND source_id <> 'openbible-topics' LIMIT 1`,
   );
+  // A follower may be wider than its theme's own passage; the theme must still hold one inside it.
+  const anchorInside = database.prepare(
+    `SELECT 1 AS held FROM concept_anchors
+     WHERE concept_id = ? AND start_verse_id >= ? AND end_verse_id <= ? AND source_id <> 'openbible-topics' LIMIT 1`,
+  );
   for (const [key, all] of byKey) {
     const pages = all.filter((row) => row.page !== undefined);
     if (pages.length === 0) continue;
@@ -190,7 +195,8 @@ function assertCoherentPages(
     }
     for (const row of pages) {
       const theme = row.page!.themeConcept;
-      if (theme !== null && anchor.all(theme, row.startVerseId, row.endVerseId, null).length === 0) {
+      const holds = row.page!.kind === 'follow' ? anchorInside : anchor;
+      if (theme !== null && holds.all(...[theme, row.startVerseId, row.endVerseId, ...(holds === anchor ? [null] : [])]).length === 0) {
         throw new Error(`buildAliasLayer: "${key}" names theme '${theme}' for ${row.startVerseId}-${row.endVerseId}, which it does not hold`);
       }
       // A theme that has let a passage go no longer vouches for a page that rests on it.

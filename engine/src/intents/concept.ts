@@ -283,13 +283,18 @@ export function aliasPassageEvidence(alias: CuratedAliasRow, _verse: ScriptureVe
  * theme passage a wider choice contains, given only when the theme's own reason
  * is not on the row and both readers confirmed the theme is the search's subject.
  */
-export function pageChoiceEvidence(alias: CuratedAliasRow, heldAnchor: string | null): Evidence {
+export function pageChoiceEvidence(
+  alias: CuratedAliasRow,
+  heldAnchor: string | null,
+  /** The theme's name, for a follower wider than the theme's own passage; a chosen passage carries its own. */
+  followTheme: string | null = null,
+): Evidence {
   const { warrant, warrantConceptLabel, warrantLocator } = alias.page!;
   const detail =
     warrant === 'torrey'
       ? `; named in Torrey's topical textbook under: ${warrantLocator}`
-      : warrant === 'anchor' && heldAnchor !== null
-        ? `; includes ${heldAnchor} from the theme: ${warrantConceptLabel}`
+      : (warrant === 'anchor' || followTheme !== null) && heldAnchor !== null
+        ? `; includes ${heldAnchor} from the theme: ${followTheme ?? warrantConceptLabel}`
         : '';
   return {
     family: 'concept_anchor',

@@ -45,6 +45,8 @@ describe('parseAnswersFile', () => {
     ['half a warrant', { ...page, passages: [{ ...passage, warrant: { anchor: { concept: 'vengeance' } } }] }, /exactly one warrant/],
     ['a follower with no range', { ...page, follow: [{ theme: 'grief' }] }, /follow must be a list/],
     ['followers that are not a list', { ...page, follow: 'Acts 4:11' }, /follow must be a list/],
+    ['a follower with a field nobody knows', { ...page, follow: [{ range: 'Acts 4:11', theme: 'grief', themeRange: 'Acts 4:11', more: 1 }] }, /follow must be a list/],
+    ['a follower with its theme\'s passage and no theme', { ...page, follow: [{ range: 'Acts 4:11', themeRange: 'Acts 4:11' }] }, /follow must be a list/],
     ['a word that is no form, for no reason', { ...page, notForms: { made: '' } }, /notForms must map/],
     ['a word form with no word', { ...page, wordForms: [''] }, /wordForms must be a list/],
     ['a word form with an empty reason', { ...page, wordForms: [{ form: 'grieve', why: '' }] }, /wordForms must be a list/],

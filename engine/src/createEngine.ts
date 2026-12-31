@@ -250,6 +250,24 @@ export async function createEngine(
           ),
         ).map((anchor) => [targetIdFor(anchor), anchor]),
       );
+      // A follower wider than its theme's own passage: the longest such passage inside it, then the
+      // earliest. It is named as part of what was chosen; the theme is not credited with the rest.
+      const inside =
+        alias.page!.kind === 'follow' && held.size === 0
+          ? themeAnchors
+              .filter(
+                (anchor) =>
+                  anchor.conceptId === alias.page!.themeConcept &&
+                  anchor.anchorStartVerseId >= start &&
+                  anchor.anchorEndVerseId <= end,
+              )
+              .sort(
+                (a, b) =>
+                  b.anchorEndVerseId - b.anchorStartVerseId - (a.anchorEndVerseId - a.anchorStartVerseId) ||
+                  a.anchorStartVerseId - b.anchorStartVerseId ||
+                  a.anchorEndVerseId - b.anchorEndVerseId,
+              )[0]
+          : undefined;
       const members = [...verses].map(
         ([targetId, verse]): DiscoveryResult => ({
           targetId,
@@ -257,7 +275,7 @@ export async function createEngine(
           excerpt: verse.text,
           score: rows.length - index,
           reasons: applyBudgets(
-            pageEvidence(alias, verse, held.get(targetId)),
+            pageEvidence(alias, verse, held.get(targetId), inside),
             options.rankOptions?.budgets,
           ).reasons,
         }),
@@ -1027,6 +1045,8 @@ function pageEvidence(
   alias: CuratedAliasRow,
   verse: ScriptureVerse,
   anchor: ConceptAnchorRow | undefined,
+  /** A passage of the follower's theme that lies inside it, where the follower is the wider of the two. */
+  inside?: ConceptAnchorRow,
 ): Evidence[] {
   const page = alias.page!;
   // Equal counts of two: the whole search is what was matched, so the anchor
@@ -1039,23 +1059,32 @@ function pageEvidence(
         : null;
     return [...theme, pageChoiceEvidence(alias, wider)];
   }
-  const text = ` ${normalizedPhrase(verse.text)} `;
-  const held = (listed: readonly string[]): string[] => listed.filter((form) => text.includes(` ${form} `));
   const list = (listed: string | null): string[] => (listed ?? '').split(', ').filter((form) => form !== '');
   const others = list(page.similarWords);
+  const whole = ` ${normalizedPhrase(verse.text)} `;
+  const opposites = others
+    .filter((form) => form.startsWith(OPPOSITE_WORD_MARK))
+    .map((form) => form.slice(OPPOSITE_WORD_MARK.length))
+    .filter((form) => whole.includes(` ${form} `));
+  // A word that stands only inside an opposite form ("futile" in "not futile") is not there in
+  // its own sense: the word and its synonyms are looked for in what the opposite forms leave.
+  const rest = [...opposites]
+    .sort((a, b) => b.length - a.length)
+    .reduce((text, form) => text.split(` ${form} `).join(' | '), whole);
+  const held = (listed: readonly string[]): string[] => listed.filter((form) => rest.includes(` ${form} `));
   const own = held(list(alias.locator));
   // The searched word itself says enough; a synonym speaks only where it stands
   // alone, and a word of the opposite meaning only where neither stands.
   const similar = own.length > 0 ? [] : held(others.filter((form) => !form.startsWith(OPPOSITE_WORD_MARK)));
-  const opposite =
-    own.length > 0 || similar.length > 0
-      ? []
-      : held(others.filter((form) => form.startsWith(OPPOSITE_WORD_MARK)).map((form) => form.slice(OPPOSITE_WORD_MARK.length)));
+  const opposite = own.length > 0 || similar.length > 0 ? [] : opposites;
   return [
     ...theme,
     ...(own.length > 0 ? [pageWordEvidence('Shared', own)] : []),
     ...(similar.length > 0 ? [pageWordEvidence('Similar', similar)] : []),
     ...(opposite.length > 0 ? [pageWordEvidence('Opposite', opposite)] : []),
+    ...(inside
+      ? [pageChoiceEvidence(alias, sectionLabel(inside.bookName, inside.anchorStartVerseId, inside.anchorEndVerseId), inside.conceptLabel)]
+      : []),
   ];
 }
 

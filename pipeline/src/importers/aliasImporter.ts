@@ -331,6 +331,11 @@ export interface AnswerFollowSource {
   readonly range: string;
   /** Set when it stands there as a theme's own passage rather than for holding the word. */
   readonly theme?: string;
+  /**
+   * The theme's own passage, where the follower is wider than it (Titus 2:11-14 around the theme's 2:11-12). The
+   * result then says that the passage was chosen and includes those verses, and does not credit the theme with the rest.
+   */
+  readonly themeRange?: string;
 }
 
 /** One form of a word's page, as it is printed in the text. */
@@ -448,7 +453,9 @@ export function parseAnswersFile(contents: string): {
       if (isText(each)) follow.push({ range: each });
       else if (isPlainRecord(each) && isText(each['range']) && isText(each['theme']) && Object.keys(each).length === 2) {
         follow.push({ range: each['range'], theme: each['theme'] });
-      } else errors.push(`${where}: follow must be a list of references, or {range, theme}`);
+      } else if (isPlainRecord(each) && isText(each['range']) && isText(each['theme']) && isText(each['themeRange']) && Object.keys(each).length === 3) {
+        follow.push({ range: each['range'], theme: each['theme'], themeRange: each['themeRange'] });
+      } else errors.push(`${where}: follow must be a list of references, or {range, theme}, or {range, theme, themeRange}`);
     }
     const leftOff = raw['leftOff'] ?? {};
     if (!isPlainRecord(leftOff) || !Object.values(leftOff).every(isText)) errors.push(`${where}: leftOff must map a reference to its reason`);
@@ -868,9 +875,16 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
           bad(`verse ${verseId} holds the word or a similar one, but is neither shown nor in leftOff`);
         }
       }
-      for (const [index, { range, theme }] of entry.follow.entries()) {
+      for (const [index, { range, theme, themeRange }] of entry.follow.entries()) {
         const span = follows[index]!;
-        if (theme !== undefined && !holdsTheme(theme, span)) bad(`${range} follows for theme '${theme}', which holds no base anchor equal to it`);
+        if (themeRange !== undefined && span !== null) {
+          // Wider than the theme's own passage: that passage is named, lies inside, and is the only one of the theme there.
+          const own = read(themeRange);
+          const inside = (each: Range): boolean => each.start >= span.start && each.end <= span.end;
+          if (own === null || !holdsTheme(theme!, own)) bad(`${range} follows with ${themeRange} of theme '${theme}', which holds no base anchor equal to it`);
+          else if (!inside(own) || sameRange(own, span)) bad(`${range} follows with ${themeRange} of theme '${theme}', which must lie inside it and be shorter; where the two are equal, themeRange is left out`);
+          else if (anchors.some((anchor) => anchor.concept === theme && anchor.span !== null && inside(anchor.span) && !sameRange(anchor.span, own))) bad(`${range} follows with ${themeRange} of theme '${theme}', but holds another passage of that theme as well`);
+        } else if (theme !== undefined && !holdsTheme(theme, span)) bad(`${range} follows for theme '${theme}', which holds no base anchor equal to it`);
         if (theme === undefined && span !== null && printedIn(span, printed).length === 0) bad(`${range} follows, but holds neither the word nor a synonym and names no theme`);
       }
     }

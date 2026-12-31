@@ -105,6 +105,10 @@ beforeAll(async () => {
     ['Psalms 22:6', { similar_words: 'despised, !worm' }],
     ['Acts 4:11', { locator: 'worthless', similar_words: 'stone, !builders' }],
     ['Psalms 119:36-37', { similar_words: '!gain, !revive me, !absent' }],
+    // The opposite form holds a similar word inside it ("stone" in "the stone which").
+    ['Psalms 118:22', { similar_words: 'stone, rejected, !the stone which' }],
+    // Wider than the theme's own passage, Romans 12:19-21.
+    ['Romans 12:17-21', { theme_concept: 'vengeance' }],
   ]);
   // Two themes named on one page, and the first passage held by both of them.
   writePage(db, THEMES, 'only', [
@@ -237,7 +241,7 @@ describe('a page of chosen passages', () => {
       await engine.close();
     }
     const none = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: 0 } });
-    expect((await none.research('forgiveness')).results).toEqual([]);
+    expect((await search('forgiveness', none)).results).toEqual([]);
     await none.close();
   });
 
@@ -269,13 +273,26 @@ describe("a word's page", () => {
 
   it('calls a word of the opposite meaning opposite, and only where neither the word nor a synonym stands', async () => {
     const follows = (await search(OPPOSITE)).results.slice(1);
-    expect(follows.map((row) => row.reference)).toEqual(['Daniel 3:25', 'Psalms 22:6', 'Acts 4:11', 'Psalms 119:36-37']);
+    expect(follows.map((row) => row.reference)).toEqual(['Daniel 3:25', 'Psalms 22:6', 'Acts 4:11', 'Psalms 119:36-37', 'Psalms 118:22', 'Romans 12:17-21']);
     expect(said(follows[0]!)).toEqual([['Opposite word: unharmed', 10, null]]);
     expect(said(follows[1]!)).toEqual([['Similar word: despised', 10, null]]);
     expect(said(follows[2]!)).toEqual([['Shared word: worthless', 10, null]]);
     // Each verse says only what it holds; a listed word no verse of the row holds is not named.
     expect(follows[3]!.verses!.map((verse) => verse.reasons.map((reason) => reason.label))).toEqual([['Opposite word: gain'], ['Opposite words: revive me']]);
+    // A word that stands only inside an opposite form is not there in its own sense; another similar word still speaks.
+    expect(said(follows[4]!)).toEqual([['Similar word: rejected', 10, null]]);
     expect(JSON.stringify(follows)).not.toContain('!');
+  });
+
+  it('says of a follower wider than its theme\'s own passage that it includes that passage, on every verse', async () => {
+    const wider = (await search(OPPOSITE)).results[6]!;
+    const chosen = ['Chosen for this search', 40, `${CURATED}; includes Romans 12:19-21 from the theme: Vengeance`];
+    expect(said(wider)).toEqual([chosen]);
+    expect(wider.verses!.map((verse) => [verse.reference, ...verse.reasons.map((reason) => [reason.label, reason.provenance?.label])])).toEqual(
+      [17, 18, 19, 20, 21].map((verse) => [`Romans 12:${verse}`, [chosen[0], chosen[2]]]),
+    );
+    // Where the two are equal the theme itself is named, as before.
+    expect(said((await search(WORD)).results[4]!).map(([label]) => label)).toEqual(['Theme: God of all comfort']);
   });
 
   it('never shows a verse the page does not name, though the search alone would lead with it', async () => {
