@@ -476,3 +476,11 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **Psalm 68:6 (owed from 12-31 04:17 Eastern):** on this build it shows on none of the 498 covered searches (one on v0.14.0, at place 18); through the loneliness theme it is first for `being single` and fourth for `lonely`. Left for the next set; P02 was told.
 
 **Next step:** his answers to P02 with his message attached; then the amendment for his approval, P02's new freeze, and the fixes.
+
+### 2026-12-31 12:35 Eastern: Jesse's answers; amendment B written and passed by its critic
+
+- **Jesse, 11:41 Eastern: "Agree with all"** to the eleven numbered questions (yes to each recommendation). Before he answered he was also told that his yes to 7 keeps off every verse that holds the searched words in a different meaning. Sent to P02 with his message attached.
+- **`AMENDMENT-B.md`** holds what the audits change: B0 pages (P02, no approval asked), B1 page gate and snapshot, B2 lint, B3 limit, B4 labels, B5 release database test, B6 signing, B7 who signs this release, B8 release steps, and what is not done with reasons. Status AWAITING APPROVAL. One critic, overall only, three rounds (2 blockers and 11 majors in round 1, two majors in round 2, PASS in round 3): `CRITIC-LEDGER.md`, "Amendment B".
+- **Nothing is built.** B1 to B8 wait for his yes. P02 is building the new freeze and its critic is ruling on the rest of the audits' scripture findings.
+
+**Next step:** his yes to amendment B; then B4's code, P02's freeze taken in, and the order in the amendment.

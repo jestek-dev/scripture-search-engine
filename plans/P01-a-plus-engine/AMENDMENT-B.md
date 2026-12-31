@@ -4,7 +4,7 @@ Status: AWAITING APPROVAL (Jesse). Nothing below is built. The pages part (B0) g
 his standing approval and his answers of 2026-12-31; B1 to B8 change checks, engine code and
 release steps that rev 5 does not name, so they wait for his yes to this amendment.
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
-overall assessment); rounds in `CRITIC-LEDGER.md`.
+overall assessment); PASS in round 3 at e09e7ea; rounds in `CRITIC-LEDGER.md`.
 
 ## Why
 
@@ -308,9 +308,10 @@ no signature, no tag) and each works (proof: its transcript; cloud; PASS).
 - **Machine proof that a new page's measured harm is real, and that its prose says something**
   (Google 11.3, 11.4; Codex section 3, actions 3 and 4). Read by people: B2.4 for this release,
   the lint against `main` and the readers afterwards.
-- **A record, per approved page, of the right results it removes** (Codex section 2). Every
-  changed result of every search is already listed in
-  `evidence/build/item5-changed-results.txt`; it is not copied into each record.
+- **A record, per approved page, of the right results it removes** (Codex section 2).
+  `evidence/build/item5-changed-results.txt` lists every search whose first 25 results changed,
+  with the first three before and after, and `pages.snapshot.json` holds each new page whole;
+  neither is copied into each record.
 - **The fetch's message when a host is down** (Codex minor). Next release.
 
 ## What needs Jesse

@@ -945,3 +945,5 @@ It measured (read-only): fixture and full database return the same rows for all 
 | A26 | minor | B6: per-file case, what "signed" means, ordering movement in case 3 | fixed |
 | A27 | minor | the merge-base commit no longer shown | fixed |
 | A28 | minor | B0's data cannot build before B4's code | fixed: order changed; intermediate commits not expected green |
+
+**Round 3.** Same critic, commit e09e7ea. **PASS.** No blocker, no major. Scores: intent 10, code truth 9, no regression 10, safeguards 10, executability 10, strength 10, consistency 10. One minor, A29 (the changed-results list was described as fuller than it is), fixed in the next commit. Not verified by it: Windows and live CI; the page table's size after B0 and B4; fixture and full-database equality on the new data; that only Maskil calls the engine; the verses (P02's critic). Its two points to tell Jesse plainly: answer 7 may take more verses off the word pages; the outside reread is a new step for him before he signs.
