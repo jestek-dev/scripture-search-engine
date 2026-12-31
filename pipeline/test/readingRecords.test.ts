@@ -980,10 +980,17 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(about(job8, 'speakers')).toBe('');
     expect(about({ ...job8, speakers: ['faithful-person'] }, 'speakers')).toMatch(/gives "bildad" as the speaker of quoted words/);
     expect(about({ ...job8, scripture_treats_words_as: 'affirmed' }, 'scripture_treats_words_as')).toMatch(/records the words of "bildad" here as corrected/);
-    // the four treatments in the real list: the unclean spirits and the opponents are capped, and only Elihu, Jephthah and Hosea 6 are not-judged
+    // the four treatments in the real list: the unclean spirits and the opponents are capped, and only Elihu and Hosea 6 are not-judged
     expect(at('Mark', 1, 24)).toMatchObject({ speaker: 'unclean-spirit', treatedAs: 'doubtful' });
     expect(at('Matthew', 27, 25)).toMatchObject({ treatedAs: 'doubtful' });
-    expect([...new Set(rows.filter((x) => x.treatedAs === 'not-judged').map((x) => x.speaker))].sort()).toEqual(['elihu', 'jephthah', 'the-people']);
+    expect([...new Set(rows.filter((x) => x.treatedAs === 'not-judged').map((x) => x.speaker))].sort()).toEqual(['elihu', 'the-people']);
+    // Jephthah's vow, his blame of his daughter and her consent are capped: never a pattern of a good child (the critic's SP-12)
+    for (const n of [31, 35, 36]) expect(at('Judges', 11, n)).toMatchObject({ treatedAs: 'doubtful' });
+    // Christ's own words beside a capped verse have their affirmed row, and the healed man's good witness is not capped
+    expect(at('Mark', 2, 5)).toMatchObject({ speaker: 'christ', treatedAs: 'affirmed' });
+    expect(at('John', 10, 30)).toMatchObject({ speaker: 'christ', treatedAs: 'affirmed' });
+    expect(at('John', 9, 31)).toMatchObject({ treatedAs: 'doubtful' });
+    expect(at('John', 9, 33)).toBeUndefined();
     for (const x of rows) if (['adversary', 'unclean-spirit', 'opponent'].includes(x.speaker)) expect(['corrected', 'doubtful']).toContain(x.treatedAs);
     // a verse wholly the king's boast is not inside an affirmed row (the critic's finding)
     expect(at('2 Kings', 19, 24)).toMatchObject({ speaker: 'sennacherib', treatedAs: 'corrected' });

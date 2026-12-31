@@ -11,10 +11,11 @@
 #               most (rule 1), unless the second reader records an exception by name.
 #   doubtful    the text reports the words and corrects them nowhere in so many words, but they are an enemy's, an
 #               unclean spirit's, a mocker's, or a saying nobody may rest a theme on. Capped exactly as `corrected`
-#               (the plan's "corrected or doubtful").
+#               (the plan's "corrected or doubtful"). The word judges the use, not the person: a grieving mother's
+#               fear (1 Kings 17:18) stands here because no theme may rest on it, not because she is blamed.
 #   not-judged  the plan's own third class: a speaker God neither rebukes nor commends (Elihu). At most `direct`,
-#               and only with a listed source; no exception is needed. Only Elihu, Jephthah's vow and the people's
-#               words at Hosea 6:1-3 are in this class.
+#               and only with a listed source; no exception is needed. Only Elihu and the people's words at
+#               Hosea 6:1-3 are in this class.
 #   affirmed    the text owns the words. No cap.
 #
 # WHAT IS LISTED.
@@ -90,7 +91,9 @@ speakers:
   - {range: "Deuteronomy 1:29-33", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Deuteronomy 1:32", quote: "the LORD your God carried you, as a man carries his son", note: "Moses"}
 
   # ---- Judges to Esther
-  - {range: "Judges 11:30-31", speaker: jephthah, scripture_treats_words_as: not-judged, by: "the text reports the vow and its keeping (11:39) and passes no verdict on either", quote: "it shall be the LORD’s, and I will offer it up for a burnt offering"}
+  - {range: "Judges 11:30-31", speaker: jephthah, scripture_treats_words_as: doubtful, by: "the text reports the vow and its keeping (11:39) and passes no verdict in so many words; it says the Spirit came on him (11:29), not that the Spirit gave the vow, and the LORD elsewhere calls the burning of sons and daughters an abomination (Deuteronomy 12:31)", quote: "it shall be the LORD’s, and I will offer it up for a burnt offering"}
+  - {range: "Judges 11:35", speaker: jephthah, scripture_treats_words_as: doubtful, by: "a father lays on his daughter the cost of his own vow; the text reports it and does not say the trouble is hers, nor that the vow could not be left unkept", quote: "you are one of those who trouble me"}
+  - {range: "Judges 11:36", speaker: jephthahs-daughter, scripture_treats_words_as: doubtful, by: "a daughter's consent to her father's vow; the text reports it with mourning (11:37-40) and nowhere makes it a pattern for children to follow", quote: "do to me according to that which has proceeded out of your mouth", note: "Torrey files this verse under 'Children, Good' (Jephthah's daughter); never a pattern shown to a child harmed at home"}
   - {range: "Judges 17:13", speaker: micah, scripture_treats_words_as: doubtful, by: "a man with a house of idols takes a hired priest as a pledge of blessing; the narrator says only that everyone did what was right in his own eyes (17:6), and he loses priest and idols both (18:24)", quote: "Now I know that the LORD will do good to me"}
   - {range: "1 Samuel 1:14", speaker: eli, scripture_treats_words_as: corrected, by: "1 Samuel 1:15-17", quote: "How long will you be drunk", note: "a priest's false charge against a woman praying in grief; he withdraws it with a blessing (1:17)"}
   - {range: "1 Samuel 1:15-16", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "1 Samuel 1:17", quote: "I poured out my soul before the LORD", note: "Hannah"}
@@ -107,7 +110,7 @@ speakers:
   - {range: "2 Samuel 14:14", speaker: woman-of-tekoa, scripture_treats_words_as: doubtful, by: "words Joab put in her mouth to move the king (14:3, 14:19); the text reports the plea and does not say that what it claims about God is so", quote: "neither does God take away life"}
   - {range: "1 Chronicles 17:2", speaker: nathan, scripture_treats_words_as: corrected, by: "1 Chronicles 17:4", quote: "Do all that is in your heart; for God is with you"}
   - {range: "1 Chronicles 17:4-14", speaker: god, scripture_treats_words_as: affirmed, by: "1 Chronicles 17:3", quote: "I will establish his throne forever", note: "the word of God that came to Nathan that night"}
-  - {range: "2 Samuel 16:7-8", speaker: shimei, scripture_treats_words_as: doubtful, by: "David will not say whether the LORD sent the curse (16:10-12); Shimei later owns that he sinned (19:19-20)", quote: "The LORD has returned on you all the blood of Saul’s house"}
+  - {range: "2 Samuel 16:7-8", speaker: shimei, scripture_treats_words_as: doubtful, by: "David says the LORD has told him to curse, and lets him alone (16:10-12), but nowhere owns the charge of Saul's blood; Shimei later owns that he sinned (19:19-20)", quote: "The LORD has returned on you all the blood of Saul’s house"}
   - {range: "1 Kings 13:18", speaker: old-prophet, scripture_treats_words_as: corrected, by: "1 Kings 13:18", quote: "an angel spoke to me by the LORD’s word", note: "the verse itself says 'He lied to him'"}
   - {range: "1 Kings 17:18", speaker: widow-of-zarephath, scripture_treats_words_as: doubtful, by: "a grieving mother's fear that her sin killed her son; the text nowhere says so, and the LORD gives the child back (17:22)", quote: "You have come to me to bring my sin to memory, and to kill my son"}
   - {range: "1 Kings 22:6", speaker: false-prophets, scripture_treats_words_as: corrected, by: "1 Kings 22:23", quote: "Go up; for the Lord will deliver it into the hand of the king", note: "the verse opens with the king's question"}
@@ -244,8 +247,10 @@ speakers:
   - {range: "Luke 8:50", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 8:50", quote: "Don’t be afraid. Only believe"}
   - {range: "Luke 13:14", speaker: synagogue-ruler, scripture_treats_words_as: corrected, by: "Luke 13:15-16", quote: "come on those days and be healed, and not on the Sabbath day"}
   - {range: "Luke 13:15-16", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 13:16", quote: "Ought not this woman, being a daughter of Abraham"}
+  - {range: "Mark 2:5", speaker: christ, scripture_treats_words_as: affirmed, by: "Mark 2:10-12", quote: "Son, your sins are forgiven you", note: "the verse opens in the narrator's words"}
   - {range: "Mark 2:7", speaker: opponent, scripture_treats_words_as: doubtful, by: "the scribes' charge of blasphemy is answered (2:8-11); their premise, that God alone forgives sins, the passage lets stand and uses", quote: "Who can forgive sins but God alone"}
   - {range: "Mark 2:8-11", speaker: christ, scripture_treats_words_as: affirmed, by: "Mark 2:10", quote: "the Son of Man has authority on earth to forgive sins", note: "verse 8 opens in the narrator's words"}
+  - {range: "Luke 5:20", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 5:24-25", quote: "Man, your sins are forgiven you", note: "the verse opens in the narrator's words"}
   - {range: "Luke 5:21", speaker: opponent, scripture_treats_words_as: doubtful, by: "the charge of blasphemy is answered (5:22-24); the premise, that God alone forgives sins, the passage lets stand and uses", quote: "Who can forgive sins, but God alone"}
   - {range: "Luke 5:22-24", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 5:24", quote: "the Son of Man has authority on earth to forgive sins", note: "verse 22 opens in the narrator's words"}
   - {range: "Luke 7:39", speaker: opponent, scripture_treats_words_as: corrected, by: "Luke 7:44-47", quote: "that she is a sinner"}
@@ -264,7 +269,7 @@ speakers:
   - {range: "John 9:2", speaker: disciples, scripture_treats_words_as: corrected, by: "John 9:3", quote: "who sinned, this man or his parents"}
   - {range: "John 9:3-5", speaker: christ, scripture_treats_words_as: affirmed, by: "John 9:3", quote: "This man didn’t sin, nor did his parents"}
   - {range: "John 9:24", speaker: opponent, scripture_treats_words_as: corrected, by: "John 9:39", quote: "We know that this man is a sinner"}
-  - {range: "John 9:30-33", speaker: man-born-blind, scripture_treats_words_as: doubtful, by: "the man argues from what his judges grant; the text commends his faith (9:35-38) and nowhere makes 'God doesn’t listen to sinners' a rule about prayer (Luke 18:13-14)", quote: "We know that God doesn’t listen to sinners"}
+  - {range: "John 9:31", speaker: man-born-blind, scripture_treats_words_as: doubtful, by: "the man argues from what his judges grant; the text commends his faith (9:35-38) and nowhere makes 'God doesn’t listen to sinners' a rule about prayer (Luke 18:13-14)", quote: "We know that God doesn’t listen to sinners"}
   - {range: "John 9:34", speaker: opponent, scripture_treats_words_as: corrected, by: "John 9:3", quote: "You were altogether born in sins"}
   - {range: "John 9:39", speaker: christ, scripture_treats_words_as: affirmed, by: "John 9:39", quote: "that those who don’t see may see"}
   - {range: "John 9:41", speaker: christ, scripture_treats_words_as: affirmed, by: "John 9:41", quote: "If you were blind, you would have no sin"}
@@ -272,6 +277,7 @@ speakers:
   - {range: "John 8:4-5", speaker: opponent, scripture_treats_words_as: corrected, by: "John 8:7", quote: "Moses commanded us to stone such women", note: "they cite the law to test him (8:6); Christ answers the use they make of it, not the law"}
   - {range: "John 8:7", speaker: christ, scripture_treats_words_as: affirmed, by: "John 8:7", quote: "let him throw the first stone at her"}
   - {range: "John 8:10-11", speaker: christ, scripture_treats_words_as: affirmed, by: "John 8:11", quote: "Neither do I condemn you", note: "verse 11 opens with the woman's answer; a record quotes both halves of what he says, 'sin no more' included"}
+  - {range: "John 10:30", speaker: christ, scripture_treats_words_as: affirmed, by: "John 10:30", quote: "I and the Father are one"}
   - {range: "John 10:33", speaker: opponent, scripture_treats_words_as: doubtful, by: "said as a charge; the text shows by it what his hearers understood him to claim (5:18) and Christ answers the charge of blasphemy (10:34-38)", quote: "because you, being a man, make yourself God"}
   - {range: "John 10:34-38", speaker: christ, scripture_treats_words_as: affirmed, by: "John 10:36", quote: "the Father is in me, and I in the Father"}
   - {range: "John 11:50", speaker: caiaphas, scripture_treats_words_as: affirmed, by: "John 11:51-52", quote: "it is advantageous for us that one man should die for the people", note: "narrowed to verse 50: 'You know nothing at all' (11:49) is not what the text affirms"}

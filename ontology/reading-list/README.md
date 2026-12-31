@@ -601,7 +601,7 @@ hand links today and each unlisted pair with four or more in common. Neither is 
 
 **`speakers.yaml`** (written by hand; checked by `plans/P02-verse-connections/build/6a/check_speakers.py`, K1 to K8,
 19 planted faults, and by the loader's `readSpeakers`, which stops on a wrong row). It names the places where who
-speaks changes what the words can be used for: 231 rows. Every row gives the range, the speaker, how the text
+speaks changes what the words can be used for: 236 rows. Every row gives the range, the speaker, how the text
 treats the words, the verse that corrects or affirms them (or a sentence saying why the text passes no verdict), and
 a few of the speaker's words, which the check finds in the range so that a wrong reference cannot pass. The file's
 header states the four treatments, what is listed (S1 to S6) and what is left out on purpose.
@@ -612,15 +612,23 @@ path, step 7):
 | Treatment | Rows | What it means | Effect on a record whose range takes in such a verse |
 |---|---|---|---|
 | `corrected` | 107 | the text itself corrects the words | supporting at most (rule 1), unless the second reader records an exception by name |
-| `doubtful` | 27 | reported, corrected nowhere in so many words, but an enemy's, an unclean spirit's, a mocker's, or a saying nobody may rest a theme on | the same cap as `corrected` (the plan's "corrected or doubtful") |
-| `not-judged` | 8 | the plan's third class: Elihu, Jephthah's vow, the people's words at Hosea 6:1-3 | direct at most, with a listed source; no exception needed |
-| `affirmed` | 89 | the text owns the words; mostly the answers that stand beside a capped row | none |
+| `doubtful` | 30 | reported, corrected nowhere in so many words, but an enemy's, an unclean spirit's, a mocker's, or a saying nobody may rest a theme on | the same cap as `corrected` (the plan's "corrected or doubtful") |
+| `not-judged` | 7 | the plan's third class: Elihu, and the people's words at Hosea 6:1-3 | direct at most, with a listed source; no exception needed |
+| `affirmed` | 92 | the text owns the words; mostly the answers that stand beside a capped row | none |
 
 The first draft had three treatments and capped every not-judged row like a corrected one. The critic showed that
 this was stricter than the plan (Elihu at Job 33:23-24 could never be shown, though the plan allows "direct, with a
 listed source"), so `doubtful` was added for the rows that must stay capped, and `not-judged` now does what the
 plan says. The adversary, an unclean spirit and an opponent can only be `corrected` or `doubtful`: the check and
-the loader both refuse anything else.
+the loader both refuse anything else. `doubtful` judges the use, not the person: a grieving mother's fear
+(1 Kings 17:18) stands there because no theme may rest on it, not because she is blamed.
+
+Jephthah's vow is `doubtful`, not `not-judged` (the critic's second reading): Torrey lists Judges 11:30-31 under
+"Vows", so as `not-judged` the vow could have been shown as a direct passage on vows with no second look, and the
+LORD calls the burning of sons and daughters an abomination (Deuteronomy 12:31). His words to his daughter (11:35,
+"you are one of those who trouble me") and her consent (11:36) are rows too: Torrey files 11:36 under "Children,
+Good", which the heading table sends to `family-and-honoring-parents` and `youth`, and a child harmed at home must
+never be shown it as the pattern of a good child. The rows do not decide whether she died.
 
 Choices made here, for a reviewer to weigh:
 
@@ -648,6 +656,9 @@ Choices made here, for a reviewer to weigh:
    gives a record which quotes only the answer its honest route ("the text affirms these words"). No affirmed row
    takes in a verse that is wholly another speaker's (Sennacherib's boast inside the LORD's word, 2 Kings 19:23-24,
    is its own corrected row; the guests' question at Luke 7:49 and the Pharisees' at John 9:40 are left out).
+   Christ's own sayings beside a capped verse have their rows as well ("Son, your sins are forgiven you",
+   Mark 2:5 and Luke 5:20; "I and the Father are one", John 10:30), and a capped row is drawn no wider than the
+   words that need it (John 9:31 only, so the healed man's witness at 9:33 stays free).
 5. *True words from a doubtful mouth.* Balaam's oracles, Caiaphas at John 11:50 (narrowed to that verse) and
    Eliphaz at Job 5:13 are `affirmed`, each by the verse that owns them. The words of unclean spirits ("You are
    the Son of God") are true and are `doubtful`, never a witness to rest on: Christ silences them.

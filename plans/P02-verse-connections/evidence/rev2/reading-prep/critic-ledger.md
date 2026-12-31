@@ -584,3 +584,17 @@ The critic applied its rows to a scratch copy and ran the checker (Problems 0). 
 Recorded for Jesse in the README, not built: the critic's proposal of a row that names a speaker and cautions without capping (the plan's "recorded, not capped" class). Hand links for Jesse: five (Job 32:8 added); 26 links in all, listed in `hand-links-in-listed-speeches.txt`.
 
 After round 1: 231 rows (107 corrected, 27 doubtful, 8 not-judged, 89 affirmed). `check_speakers.py`: 19 planted faults, Problems: 0; 223 tests.
+
+### speakers.yaml, round 2 (same critic, commit c104646): NOT PASS on one major; SP-1 to SP-11 confirmed as applied
+
+The critic compared every round-1 row by script, read the capping code, and ran its eight new rows through the checker on a scratch copy. I checked each of its quotations against the text (Judges 11:29, 11:31, 11:35, 11:36, 11:39; Deuteronomy 12:31; 2 Samuel 16:10-11, 19:20; John 9:31, 9:33; Mark 2:5; Luke 5:20; John 10:30; Hosea 6:4) and its Torrey claim against the extract (Judges 11:36 is filed under "Children, Good" at "Jephthah's daughter."; 11:30 and 11:31 under "Vows").
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| SP-12 | major | Jephthah's vow as `not-judged` could be shown as direct on Torrey's "Vows" alone; 11:35 (the father blames his daughter) and 11:36 (her consent, filed by Torrey under "Children, Good") had no row | three rows as given, all `doubtful`; `not-judged` now holds only Elihu and Hosea 6:1-3; header, README and a test say so |
+| SP-13 | minor | Shimei's `by` contradicted 2 Samuel 16:10-11 | reworded as given |
+| SP-14 | minor | John 9:30-33 capped the healed man's good witness (9:33) | narrowed to 9:31 |
+| SP-15 | minor | Christ's sayings at Mark 2:5, Luke 5:20, John 10:30 had no affirmed row beside a capped verse | three rows added |
+| SP-16 | minor | the definition of `doubtful` must not shame the speaker | sentence added to the header and the README |
+
+After round 2: 236 rows (107 corrected, 30 doubtful, 7 not-judged, 92 affirmed). `check_speakers.py`: 19 planted faults, Problems: 0; 26 hand links; 223 tests.
