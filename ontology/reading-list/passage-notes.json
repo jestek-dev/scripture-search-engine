@@ -1,0 +1,12 @@
+{
+ "note": "Notes for the reader on single passages: a caution that belongs to the passage and that no theme file states. Hand-written. build_shortlists.py prints each note on the shortlist of its chapter under `reader_notes`, so a reader meets it when the chapter is read. A note rules on nothing and removes no candidate. When guards.yaml is written (Item 6a, Part 6) a note that bars a passage from a family of searches is to be entered there as well.",
+ "notes": [
+  {
+   "book": "Psalms",
+   "chapter": 68,
+   "verses": "5-6",
+   "note": "Psalm 68:6 opens with comfort, 'God sets the lonely in families', and ends 'but the rebellious dwell in a sun-scorched land', which can read as a verdict to a person who is single, divorced or estranged from family. For a connection made for the lonely, the widowed, the fatherless or a single parent prefer Psalm 68:5, and weigh the last clause of verse 6 before verse 6 is shown to them. The hand link from `loneliness` to Psalm 68:6 is left as it is.",
+   "from": "theological critic, first reading of the theme cards (2026-12-31); the fixed page for a single parent already uses Psalm 68:5 and never verse 6"
+  }
+ ]
+}

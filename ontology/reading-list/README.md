@@ -258,12 +258,13 @@ approved list but not shipped. A reader of the Bible works from the card, not fr
 
 | File | What it is | Made by |
 |---|---|---|
-| `card-judgments/01.json` to `20.json` | for each shipped theme: one sentence on what it covers, one on what it leaves out (or none, when the file says nothing on that), the kinds of passage the file rules out, how the file's word "narrow" is read, and `notes_only` (lines with boundary or caution words that were read and judged to set no limit on passages); every sentence with the line numbers of the theme file it is drawn from | hand, from reading each theme file |
+| `card-judgments/01.json` to `20.json` | for each shipped theme: one sentence on what it covers, one on what it leaves out (or none, when the file says nothing on that), the kinds of passage the file rules out, how the file's word "narrow" is read, `shared` (passages the theme anchors that another theme also holds), `notes_only` (lines with boundary, caution or ownership words that were read and judged to set no limit on passages), and where needed `open_note` and `more_passages`; every sentence with the line numbers of the theme file it is drawn from | hand, from reading each theme file |
 | `draft-themes/<id>.yaml`, `card-judgments/21.json` | the six not-shipped themes: the card agreed with Jesse, one statement to a line, and its judgment | `build_draft_themes.py` from `plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json`; nothing is reworded |
-| `draft-theme-additions.json` | rules-out lines the critics asked for on the six not-shipped themes AFTER Jesse approved their cards; written into the draft files under the mark `ADDED RULES OUT` and never mixed with the card's own lines | hand, from critic findings T4-1 to T4-5 |
+| `draft-theme-additions.json` | rules-out lines the critics asked for on the six not-shipped themes AFTER Jesse approved their cards; written into the draft files under the mark `ADDED RULES OUT` and never mixed with the card's own lines | hand, from critic findings T4-1 to T4-5 and Tr2-15 to Tr2-18 |
 | `extracts/crisis-themes.json` | the themes a guarded search fires today (engine 0.14.0) | `crisis-themes.mts` |
-| `crisis-by-hand.json` | themes a person in distress may reach that no guarded search fires: each with its family and a reason; also the themes considered and left out, with the reason | hand |
+| `crisis-by-hand.json` | themes a person in distress may reach that no guarded search fires: each with its family and a reason that names who may reach it and what must not reach them; also the themes considered and left out, with the reason; `history` says how an entry came to its value and is kept off the card | hand |
 | `disputed-by-theme.json` | which themes touch a disputed subject, or a subject on hold (ids beginning `held:`), and why; also six subjects the critic proposed, as proposals only | hand |
+| `passage-notes.json` | notes for the reader on single passages that no theme file states (today one: Psalm 68:6); printed on the shortlist of the chapter under `reader_notes` | hand; `build_shortlists.py` prints them, `check_shortlists.py` A10 checks they are there |
 | `cards.jsonl` | the cards | `build_cards.py` |
 
 Commands (from the repository root; all are in `plans/P02-verse-connections/build/6a/`):
@@ -272,11 +273,13 @@ Commands (from the repository root; all are in `plans/P02-verse-connections/buil
     python3 -I plans/P02-verse-connections/build/6a/build_cards.py .          # writes cards.jsonl
     python3 -I plans/P02-verse-connections/build/6a/check_cards.py .          # rebuilds, compares, and shows the checks fire
     python3 -I plans/P02-verse-connections/build/6a/card_review.py . 0 14     # a reading aid: each sentence beside its cited lines, and the lines read as notes only
+    python3 -I plans/P02-verse-connections/build/6a/card_owners.py .          # a reading aid: owner claims on the cards that do not hold today
     python3 -I plans/P02-verse-connections/build/6a/card_digest.py . 0 14     # a reading aid: prints theme files with line numbers
 
 **What a card holds.** `label`; `covers` and `does_not_cover` (text and cited lines); `rules_out` (kind of passage and
-cited lines); `neighbours` (the file's `related:` list, with line numbers); `anchors` (how many passages the file
-anchors); `single_passage`; `accepts_connections` with `accepts_note`; `crisis` with `crisis_reason`;
+cited lines); `shared` (text and cited lines: a dual anchor, or a verse nested in another theme's span); `neighbours`
+(the file's `related:` list, with line numbers); `anchors` (how many passages the file anchors); `single_passage`, with
+`more_passages` where one anchor does not mean one passage; `accepts_connections` with `accepts_note`; `crisis` with `crisis_reason`;
 `disputed_subjects`; `notes_only`; and `file_sha256`, so that a card written against an older theme file is refused
 by the check.
 
@@ -284,17 +287,26 @@ by the check.
 or a wording; a sentence that shares too few words with the lines it cites (60% for covers, 50% for does-not-cover,
 40% for a kind ruled out, counted on five-letter stems); a comment line using the word "narrow" that the judgment does
 not account for; a theme judged twice or not at all; a hand list naming a theme that is not on the list, giving no
-reason, or repeating what a script already settles; a neighbour that is not a theme. Two more since the critics'
-first reading (2026-12-31):
+reason, or repeating what a script already settles; a neighbour that is not a theme. More since the critics'
+readings (2026-12-31):
 
 - *A boundary or caution line nobody read.* Every comment line of a theme file that uses boundary or caution language
   ("stays", "went to", "BOUNDARY", "CAVEAT", "never", "deliberately NOT", "does not adjudicate", "promises no", and
   the like) must be cited, within two lines, by some sentence of the card, or be listed in `notes_only`. A card can
   no longer say "the file gives no limit" while a limit sits beside an anchor.
+- *An ownership line nobody read* (second reading). The same holds for every comment line that gives a passage to
+  another theme ("is mercy's", "are gods-love's anchors", "belongs to ...") or calls an anchor dual, shared or a
+  sibling. At first run this raised 244 lines on 118 themes; each is now on its card or listed as a note.
 - *A card ruling out a passage its own theme holds.* A does-not-cover or rules-out sentence that names a reference
   overlapping one of the theme's own anchors is refused unless the sentence says the passage is kept ("anchored
-  here", "shared", "stays here", "keystone"). So a shared anchor is always shown as shared, and a caution on an
-  anchored passage is shown as a caution on how it is used, never as its removal.
+  here", "shared", "stays here", "keystone"). The reference reader behind this check missed a reference that followed
+  a word such as "and" until the second reading; mended, it raised 19 more sentences, all reworded.
+- *"Shared" said of a passage the theme does not hold.* Every `shared` sentence must name one of the theme's own anchors.
+- *History in a crisis reason.* A reason on a card says who may reach the theme and what must not reach them; words
+  such as "critic", "round 1" or "was false" are refused there and belong in `history`.
+
+`check_cards.py` plants a fault for each of these on a scratch copy and requires the build to refuse it for its own
+reason (20 faults, 20 refused).
 
 **Choices made where the plan is silent.**
 
@@ -306,36 +318,61 @@ first reading (2026-12-31):
    `right-in-their-own-eyes`, `seasons-of-life`, `judgment-seat-of-christ`, `pleasing-god-not-people`, and
    `blasphemy-against-the-spirit` (it locates the passages that name one saying). Open: `truth`, `unequally-yoked`
    and `gloating-over-downfall` (their "narrow" marks a register off from a neighbour), and every theme whose word
-   is about the corpus or the wording list. `the-ten-commandments` is open but its card limits it to the passage that
-   gives the Ten as a whole and rules out a passage on one commandment. Each ruling carries its reason on the card.
-   Two rulings are left for Jesse as questions, because the critic leaned to opening them: `legalism` (tied to
-   Colossians 2) and `gods-compassion-for-outsiders` (tied to Jonah).
-2. *No does-not-cover sentence.* 30 theme files say nothing about what the theme as a whole leaves out. Their cards
-   say `null` and do not invent a limit; any boundary beside an anchor is still shown under `rules_out`.
-3. *Crisis.* True for a theme a guarded search fires, for the 14 pastoral themes, and for the hand list (147 of 295
+   is about the corpus or the wording list. `the-ten-commandments` is open, and its card says what it is open to:
+   only passages that give or name the Ten as a whole, Deuteronomy 5:6-21 among them (the file's note that
+   Deuteronomy 5 is not in the corpus is older). Each ruling carries its reason on the card. Two rulings go to Jesse
+   as a question: `legalism` (minted narrow on Colossians 2's own texts) and `gods-compassion-for-outsiders` (minted
+   narrow on Jonah). All three critics call keeping them closed defensible. The cost of it, put plainly: closed,
+   `legalism` never receives Jesus' own words on the subject in Mark 7:6-13 or Matthew 23:4.
+2. *No does-not-cover sentence.* 29 theme files say nothing about what the theme as a whole leaves out. Their cards
+   say `null` and do not invent a limit; any boundary beside an anchor is still shown under `rules_out` or `shared`.
+3. *Crisis.* True for a theme a guarded search fires, for the 14 pastoral themes, and for the hand list (150 of 295
    in all). The one rule is whether a person in distress may reach the theme. The hand list leans to the safe side:
-   the flag makes every strong connection to the theme answer "is this safe to show a person in distress". After the
-   critics' first reading 24 themes were added or turned to true and 16 more, which the critic left as questions
-   leaning true, were ruled true; each entry says which. Four anxiety themes are marked true although the plan says
-   anxiety is in none of the six families, and say so. A point for the plan before the reading starts (critic T1-0):
-   on a crisis theme the plan rejects a record whose `safe_in_distress` is "no", so on the hard themes (`hell`,
-   `divine-judgment`, `election-and-predestination`, `hardness-of-heart`) an honest warning passage would be rejected
-   from its own theme. The cards do not solve that; it needs a rule in the plan (for example "no" lowers a record's
-   place and adds a guard instead of rejecting it), and that is Jesse's to approve.
+   the flag makes every strong connection to the theme answer "is this safe to show a person in distress". Themes
+   outside the plan's six families say so in their family (four anxiety themes; `contentment` and `gods-provision`
+   for a person in financial ruin).
+
+   **A point the plan must settle before the pilot's confirmation set (critic T1-0, Tr2-12).** On a crisis theme the
+   plan rejects a central or direct record whose `safe_in_distress` is "no" (DESIGN.md line 2663). With 150 crisis
+   cards that would reject honest hard passages from their own themes: not only `hell`, `divine-judgment`,
+   `election-and-predestination` and `hardness-of-heart`, but also `church-discipline`, `cities-of-refuge`,
+   `complacency`, `faith-and-works`, `second-coming`, `spiritual-adultery`, `occult-and-divination`,
+   `grumbling-and-complaining`, `backsliding`, `the-lords-discipline`, `vanity-of-life`, `mortality`, `sin` and
+   `lament`. The pilot reads Mark 9, Matthew 5 to 7 and 24, Romans 9 to 11, Hebrews 6 and 10 and Revelation 20, all
+   texts the rule would strike. The cards cannot solve this. The rule the critic proposes, which is Jesse's to
+   approve because it changes the plan: "no" keeps the record in its theme, marked with the family it is unsafe for,
+   and bars it from every search of that family; it never rejects the record and never merely lowers it; and the
+   question is asked family by family, since a text may be right for one searcher and harmful to another. Merely
+   lowering an unsafe record is not enough: it would still stand on a distressed person's page. Until Jesse rules,
+   the pilot's sets A and H1 may be read only if every "no" is recorded with its family and its reason, so that it
+   can be scored again; the confirmation set H2 waits, because the plan says a change of standard after H2 needs a
+   new confirmation set. No person is at risk meanwhile: pilot records are never admitted.
 4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`. On a theme such a mark is a
-   warning to the reader that a held subject lies close by; it holds nothing by itself. A record is held by its
-   passage (`disputed-passages.yaml`, to be made from `held-marks.json`). The end-times themes admitted in August
-   carry no held mark.
+   warning to the reader that a held subject lies close by; it holds nothing by itself (the one exception is
+   `election-and-predestination`, which `held-marks.json` holds as a theme). A record is held by its passage:
+   `disputed-passages.yaml`, which is to be built from the hand-written list of the passages each held subject turns
+   on that the plan requires ("Why the held subjects need a hand-written list"). `held-marks.json` contains no
+   passage list. Until `disputed-passages.yaml` exists no passage is held, so no book holding such passages is read.
+   The end-times themes admitted in August carry no held mark.
 5. *Cards do not import golden exclusions* (the plan's rule): `rules_out` comes only from the theme file's own words.
-6. *A theme file that is out of date about another theme.* Where a file says a passage "went to" a theme that does
-   not hold it today (`spiritual-growth` on Colossians 3:16, `the-lords-discipline` on Romans 8:28, the
-   `holy-spirit` header on Joel 2:28-29), the card says where the passage is anchored today and that the file's
-   note is older. No theme file is changed.
-7. *Lines added after approval.* The six not-shipped cards are Jesse's approved text. The critic asked for thirteen
-   more rules-out lines on them; they are kept in `draft-theme-additions.json`, marked `ADDED RULES OUT` in the draft
-   files, and reported to him.
+6. *A theme file that is out of date about another theme.* Where a file says a passage belongs to, or "went to", a
+   theme that does not anchor it today, the card says so ("not anchored there today", or where it is anchored
+   today): `spiritual-growth` on Colossians 3:16, `the-lords-discipline` on Romans 8:28, `mediator` on Hebrews 8:6
+   and 9:15 (anchored by no theme: an open gap), `slow-to-anger` on James 1:19, `warfare` on the armor of God, and
+   about a dozen more. `card_owners.py` lists what is left to look at (four lines today, each explained by its own
+   wording). No theme file is changed.
+7. *Lines added after approval.* The six not-shipped cards are Jesse's approved text. The critic asked for sixteen
+   more rules-out lines on five of them (thirteen at its first reading, three more and one widened at its second);
+   they are kept in `draft-theme-additions.json`, marked `ADDED RULES OUT` in the draft files, and reported to him.
+8. *A caution that belongs to a passage, not to a theme.* Psalm 68:6 opens with comfort ("God sets the lonely in
+   families") and ends "but the rebellious dwell in a sun-scorched land". The `loneliness` file anchors the verse
+   and says nothing about that, so its card cannot. The caution is in `passage-notes.json` and is printed on the
+   shortlist of Psalm 68, where the reader meets it: prefer Psalm 68:5 for the lonely, the widowed and the single
+   parent, and weigh the last clause before verse 6 is shown to them.
 
 **What no script can check.** Whether a sentence means what the cited lines mean, whether a line listed in
-`notes_only` really sets no limit, whether a crisis reason is right, and whether a theme touches a disputed subject.
+`notes_only` really sets no limit, whether a rules-out sentence that names only a register (and no reference) leaves
+out passages the theme itself anchors in that register, whether a crisis reason is right, and whether a theme touches
+a disputed subject.
 The word-overlap test only shows that a sentence is made of the file's words. Those are for the critical reader,
 whose rounds are in `plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.

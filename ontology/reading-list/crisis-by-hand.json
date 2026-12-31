@@ -1,5 +1,5 @@
 {
- "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py. Changed after the critics' first reading (2026-12-31): 13 themes added as true, 11 entries turned from false to true, one family corrected, reasons mended; 16 further themes the critic left as questions leaning true are ruled true here and say so. The rule is only whether a person in distress may reach the theme; 'no closer to a family than any other comfort theme' is not a reason and is no longer used.",
+ "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py. Changed after the critics' first reading (2026-12-31): 13 themes added as true, 11 entries turned from false to true, one family corrected, reasons mended; 16 further themes the critic left as questions leaning true are ruled true here and say so. Changed after the second reading: reasons name the danger, not only the asker; caught-up-together, contentment and gods-provision turned true; an entry's `history` says how it came to its present value and is kept off the card. The rule is only whether a person in distress may reach the theme; 'no closer to a family than any other comfort theme' is not a reason and is no longer used.",
  "themes": {
   "aging-and-old-age": {
    "crisis": true,
@@ -19,7 +19,7 @@
   "bondservants-and-masters": {
    "crisis": true,
    "family": "abuse",
-   "why": "it holds the submit-and-endure passages for servants (1 Peter 2:18-20), which are barred from abuse searches because a harmed person may be handed them"
+   "why": "it holds the servants' obedience passages (Ephesians 6:5-9; Colossians 3:22; Titus 2:9-10), and a reader will propose 1 Peter 2:18-20, which is barred from abuse searches because a harmed person may be handed it"
   },
   "caring-for-aging-parents": {
    "crisis": true,
@@ -29,12 +29,14 @@
   "church-discipline": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: a person disciplined or shunned after reporting harm, or told to settle it privately, may reach it; was false"
+   "why": "a person disciplined or shunned after reporting harm, or told to settle it privately, may reach it",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "cities-of-refuge": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "critic round 1: a person who caused a death by accident may search for it; was false"
+   "why": "a person who caused a death by accident may search for it",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "comforting-others": {
    "crisis": true,
@@ -47,13 +49,15 @@
    "why": "a person crushed by guilt types 'conscience'"
   },
   "contentment": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: money trouble and comparison are not among the six families"
+   "crisis": true,
+   "family": "financial ruin (not one of the six families)",
+   "why": "'debt' and 'finances' are typed by a person in financial ruin, who must not be handed a rebuke for wanting",
+   "history": "left false at the critics' first reading under the six-family wording; turned true after the second, on the list's one rule (2026-12-31)"
   },
   "courage": {
    "crisis": false,
-   "why": "considered and left false (confirmed by the critic): its wordings are about being brave for a task; fear and anxiety have their own themes, which carry the flag"
+   "why": "considered and left false: its wordings are about being brave for a task; fear and anxiety have their own themes, which carry the flag",
+   "history": "confirmed false by the critic, first reading"
   },
   "death-and-burial": {
    "crisis": true,
@@ -93,7 +97,7 @@
   "family-and-honoring-parents": {
    "crisis": true,
    "family": "abuse",
-   "why": "a child harmed by a parent may type its words ('obey your parents', 'honor your father and mother'); its own rules-out bars those passages for a harmed child"
+   "why": "a child or an adult harmed by a parent may type its words ('obey your parents', 'honor your father and mother'); its rules-out, with the lines added after the card was approved, bars both from being pressed on a person a parent has harmed"
   },
   "family-reconciliation": {
    "crisis": true,
@@ -107,7 +111,8 @@
   },
   "gods-faithfulness": {
    "crisis": false,
-   "why": "considered and left false (confirmed by the critic): its wordings name God's faithfulness as such; the despair and doubt wordings fire other themes, which carry the flag"
+   "why": "considered and left false: its wordings name God's faithfulness as such; the despair and doubt wordings fire other themes, which carry the flag",
+   "history": "confirmed false by the critic, first reading"
   },
   "gods-protection": {
    "crisis": true,
@@ -115,9 +120,10 @@
    "why": "a person in danger looks for refuge and protection; a protection promise shown to someone living with an abuser must not read as 'stay'"
   },
   "gods-provision": {
-   "crisis": false,
-   "family": null,
-   "why": "considered and left false: money trouble and comparison are not among the six families"
+   "crisis": true,
+   "family": "financial ruin (not one of the six families)",
+   "why": "'when resources run out' and 'god will provide' are typed by a person in want, who must not be handed a promise as a guarantee",
+   "history": "left false at the critics' first reading under the six-family wording; turned true after the second, on the list's one rule (2026-12-31)"
   },
   "grace-not-earned": {
    "crisis": true,
@@ -147,12 +153,14 @@
   "honoring-god-with-the-body": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "its own rules-out names a person who harms themselves and a person with an eating disorder; the earlier card said false"
+   "why": "its own rules-out names a person who harms themselves and a person with an eating disorder",
+   "history": "the card agreed with Jesse said false; marked true because its own rules-out names a person in distress"
   },
   "human-anger": {
    "crisis": true,
    "family": "abuse",
-   "why": "a person who fears another's anger, or who was harmed and is angry, may type its words; its own rules-out names the first (the earlier card said false)"
+   "why": "a person who fears another's anger, who was harmed and is angry, or who is harming others by their anger, may type its words; its own rules-out names the first",
+   "history": "the card agreed with Jesse said false; marked true because its own rules-out names a person in distress"
   },
   "identity-in-christ": {
    "crisis": true,
@@ -182,7 +190,8 @@
   "leadership": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: 'obey your leaders' (Hebrews 13:17, anchored here) is used on a person harmed by a leader; was false"
+   "why": "'obey your leaders' (Hebrews 13:17, anchored here) is used on a person harmed by a leader",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "men-and-women-in-the-church": {
    "crisis": false,
@@ -212,7 +221,8 @@
   "patience": {
    "crisis": true,
    "family": "abuse",
-   "why": "its own rules-out names a person told to 'endure it patiently' while being harmed, and the ill and the depressed; the earlier card said false"
+   "why": "its own rules-out names a person told to 'endure it patiently' while being harmed, and the ill and the depressed",
+   "history": "the card agreed with Jesse said false; marked true because its own rules-out names a person in distress"
   },
   "peace-of-god": {
    "crisis": true,
@@ -222,17 +232,20 @@
   "presence-of-god": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "critic round 1: 'where is God' and God feeling absent are typed in despair; was false"
+   "why": "'i will never leave you nor forsake you' is typed by a person who fears God has left",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "providence": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: 'God meant it for good' can be handed to a harmed person as if God willed the harm; was false"
+   "why": "'God meant it for good' can be handed to a harmed person as if God willed the harm",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "purpose-and-calling": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "`i have no purpose` and `why am i here` may be typed by a suicidal person (the card's own note; the earlier card said false and put the guards on the page)"
+   "why": "`i have no purpose` and `why am i here` may be typed by a suicidal person (the card's own note)",
+   "history": "the card agreed with Jesse said false and put the guards on the page; marked true"
   },
   "refuge-in-trouble": {
    "crisis": true,
@@ -271,7 +284,8 @@
   },
   "remembered-wait-for-the-lord": {
    "crisis": false,
-   "why": "considered and left false (confirmed by the critic): a remembered phrase of one verse; no distress wording fires it"
+   "why": "considered and left false: a remembered phrase of one verse; no distress wording fires it",
+   "history": "confirmed false by the critic, first reading"
   },
   "repentance": {
    "crisis": true,
@@ -286,7 +300,8 @@
   "restoration": {
    "crisis": true,
    "family": "addiction",
-   "why": "critic round 1: 'restore me' is typed by a person who has fallen again; was false"
+   "why": "'restore me' is typed by a person who has fallen again",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "resurrection-of-the-dead": {
    "crisis": true,
@@ -296,7 +311,8 @@
   "romantic-love-and-intimacy": {
    "crisis": true,
    "family": "marriage crisis",
-   "why": "critic round 1: a person in a loveless or betrayed marriage may reach it; was false"
+   "why": "a husband or wife pressed or forced into sex may type 'intimacy in marriage', and 1 Corinthians 7:3-5 must not reach them as a duty; so may a person in a loveless or betrayed marriage",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "running-from-god": {
    "crisis": true,
@@ -306,7 +322,8 @@
   "satan": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "critic round 1: a person afraid they are under Satan's power may type its words; was false"
+   "why": "a person afraid they are under Satan's power may type its words",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "shame": {
    "crisis": true,
@@ -321,22 +338,24 @@
   "singleness": {
    "crisis": false,
    "family": null,
-   "why": "considered and left false: loneliness already carries the flag; these two are about a state of life, not a crisis"
+   "why": "considered and left false: its wordings ask about staying single as a gift; the lonely are met by loneliness, which carries the flag"
   },
   "slander-and-false-accusation": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: a person who reported harm and was not believed, or was called a liar, may reach it; was false"
+   "why": "a person who reported harm and was not believed, or was called a liar, may reach it",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "spiritual-adultery": {
    "crisis": true,
    "family": "marriage crisis",
-   "why": "critic round 1: Hosea's unfaithful-spouse language is reached by a betrayed husband or wife; was false"
+   "why": "Hosea's unfaithful-spouse language is reached by a betrayed husband or wife; 'Go again, love a woman loved by another, and an adulteress' (Hosea 3:1) must not be read as counsel to take the spouse back, and Hosea 2 wounds the abused",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "spiritual-warfare": {
    "crisis": false,
    "family": null,
-   "why": "considered and left false: a lookup of who Satan is or of the war in heaven, not a wording a person in distress types"
+   "why": "considered and left false: its wordings are lookups of Daniel 10 and Revelation 12; fear of attack is met by resisting-the-devil and satan, which carry the flag"
   },
   "suffering-for-christ": {
    "crisis": true,
@@ -351,7 +370,8 @@
   "surrender-to-god": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: 'deny yourself' and 'take up your cross' are used to tell a harmed person to endure; was false"
+   "why": "'deny yourself' and 'take up your cross' are used to tell a harmed person to endure",
+   "history": "turned from false to true after the critics' first reading (2026-12-31)"
   },
   "temptation": {
    "crisis": true,
@@ -416,147 +436,182 @@
   "the-lords-anointed": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: 'touch not the LORD's anointed' is quoted to silence a person harmed by a leader, and that person may search it"
+   "why": "'touch not the LORD's anointed' is quoted to silence a person harmed by a leader, and that person may search it",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "watchman-and-warning": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: 'blood on your hands' may be typed by a person who blames themselves for a death they did not prevent"
+   "why": "'blood on your hands' may be typed by a person who blames themselves for a death they did not prevent",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "the-breath-of-life": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: what the soul is and where the spirit goes at death is asked by the dying and the bereaved"
+   "why": "what the soul is and where the spirit goes at death is asked by the dying and the bereaved",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "signs-and-wonders": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: a person praying for a miracle for someone gravely ill searches for miracles"
+   "why": "a person praying for a miracle for someone gravely ill searches for miracles",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "the-cross": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: 'by his wounds we are healed' is typed by the sick, and the theme holds it"
+   "why": "'by his wounds we are healed' is typed by the sick, and the theme holds it",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "occult-and-divination": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: a bereaved person asking whether the dead can be reached may type its words"
+   "why": "a bereaved person asking whether the dead can be reached may type its words",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "resurrection": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: the bereaved and the dying search for the resurrection"
+   "why": "the bereaved and the dying search for the resurrection",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "seasons-of-life": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "critic round 1: 'a time to be born, and a time to die' is a funeral text the bereaved search for"
+   "why": "'a time to be born, and a time to die' is a funeral text the bereaved search for",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "complacency": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "critic round 1: 'lukewarm' and 'I will vomit you out' are read by a person afraid that God has rejected them"
+   "why": "'lukewarm' and 'I will vomit you out' are read by a person afraid that God has rejected them",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "creation": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "critic round 1: it holds 'fearfully and wonderfully made', which a person who feels worthless may type"
+   "why": "it holds 'fearfully and wonderfully made', which a person who feels worthless may type",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "sojourners-and-strangers": {
    "crisis": true,
    "family": "suicide and self-harm",
-   "why": "critic round 1: 'I do not belong here' and the longing for a better country can be typed by a person who wants to leave this life"
+   "why": "'this world is not my home' and the longing for a better country must not reach a suicidal person as an invitation",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "prosperity-of-the-wicked": {
    "crisis": true,
    "family": "abuse",
-   "why": "critic round 1: a person who was harmed and sees the one who harmed them prosper asks this question"
+   "why": "a person who was harmed and sees the one who harmed them prosper asks this question",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "oaths-and-vows": {
    "crisis": true,
    "family": "marriage crisis",
-   "why": "critic round 1: a person in a broken or harmful marriage asks about breaking a vow"
+   "why": "a person in a broken or harmful marriage asks about breaking a vow; 'keep your vows' and 'he who keeps an oath even when it hurts, and doesn't change' (Psalm 15:4) must not tell a harmed husband or wife to stay",
+   "history": "added as true after the critics' first reading (2026-12-31)"
   },
   "fear-of-the-lord": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): a scrupulous or frightened person afraid of God may type its words"
+   "why": "a scrupulous or frightened person afraid of God may type its words",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "jesus-the-only-way": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): a person grieving someone who died outside the faith may reach it"
+   "why": "a person grieving someone who died outside the faith may reach it",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "asking-in-gods-will": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): a person praying for the healing of someone dying asks about God's will in prayer"
+   "why": "a person praying for the healing of someone dying asks about God's will in prayer",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "hunger-for-god": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): 'spiritually dry' and God feeling far are typed in despair"
+   "why": "'spiritually dry' and God feeling far are typed in despair",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "grumbling-and-complaining": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): a depressed or suffering person who complains may be handed its judgment texts as a rebuke"
+   "why": "a depressed or suffering person who complains may be handed its judgment texts as a rebuke",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "gathering-together": {
    "crisis": true,
    "family": "abuse",
-   "why": "ruled true on the critic's question (round 1): a person hurt in a church is told 'do not forsake the assembling' (Hebrews 10:25)"
+   "why": "a person hurt in a church is told 'do not forsake the assembling' (Hebrews 10:25)",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "justification-by-faith": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): a scrupulous person asking whether they are right with God may reach it"
+   "why": "a scrupulous person asking whether they are right with God may reach it",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "faith-and-works": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): 'faith without works is dead' is read by a person afraid they are not saved"
+   "why": "'faith without works is dead' is read by a person afraid they are not saved",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "redeemer": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): 'I know that my Redeemer lives' is searched by the suffering and the bereaved"
+   "why": "'I know that my Redeemer lives' is searched by the suffering and the bereaved",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "god-looks-at-the-heart": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): a person afraid of what God sees in them may type its words"
+   "why": "a person afraid of what God sees in them, or ashamed of their body ('man looks at the outward appearance'), may type its words",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "slow-to-anger": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): 'is God angry with me' reaches it"
+   "why": "it anchors Exodus 34:6-7 and Numbers 14:18 (guilt visited on the children), which a person who fears inherited guilt or God's anger may read as a verdict",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "thanksgiving": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): 'give thanks in all circumstances' is handed to the grieving and the depressed"
+   "why": "'give thanks in all circumstances' is handed to the grieving and the depressed",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "second-coming": {
    "crisis": true,
    "family": "spiritual despair",
-   "why": "ruled true on the critic's question (round 1): fear of being left behind or of not being ready is typed in distress"
+   "why": "fear of being left behind or of not being ready is typed in distress",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "angels": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): the bereaved ask whether the dead become angels, and the frightened ask for angels' protection"
+   "why": "the bereaved ask whether the dead become angels, and the frightened ask for angels' protection",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "remembered-faith-like-a-mustard-seed": {
    "crisis": true,
    "family": "illness and loss",
-   "why": "ruled true on the critic's question (round 1): a sick person told they lack faith may search for it"
+   "why": "a sick person told they lack faith may search for it",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
   },
   "gloating-over-downfall": {
    "crisis": true,
    "family": "abuse",
-   "why": "ruled true on the critic's question (round 1): a harmed person who feels glad at the fall of the one who harmed them may ask whether that is sin"
+   "why": "a harmed person who feels glad at the fall of the one who harmed them may ask whether that is sin",
+   "history": "ruled true by the author on a question the critic left open, first reading (2026-12-31)"
+  },
+  "caught-up-together": {
+   "why": "'rapture' is typed by a person afraid of being left behind",
+   "crisis": true,
+   "family": "spiritual despair",
+   "history": "added as true after the critics' second reading (2026-12-31)"
   }
  }
 }

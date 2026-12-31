@@ -295,6 +295,9 @@
      39
     ]
    ]
+  ],
+  "notes_only": [
+   33
   ]
  },
  "salvation": {
@@ -366,14 +369,14 @@
     ]
    ],
    [
-    "a harmonization of 1 Chronicles 21:1 against 2 Samuel 24:1",
+    "a harmonization of 1 Chronicles 21:1 (anchored here) against 2 Samuel 24:1",
     [
      13,
      14
     ]
    ],
    [
-    "Zechariah 3:1-2 and 1 Peter 5:8-9 (resisting-the-devil's), Job 1:8-12 (stay testing's and suffering-of-the-righteous's), Luke 22:42 and Matthew 16:24 (surrender-to-god's)",
+    "Zechariah 3:1-2 (routed to resisting-the-devil; not anchored there today) and 1 Peter 5:8-9 (resisting-the-devil's), Job 1:8-12 (stay testing's and suffering-of-the-righteous's), Luke 22:42 and Matthew 16:24 (surrender-to-god's)",
     [
      15,
      29,
@@ -383,6 +386,15 @@
      35,
      60,
      61
+    ]
+   ]
+  ],
+  "shared": [
+   [
+    "Mark 1:13 is a dual span: temptation anchors Mark 1:12-13, the temptation narrative being both packs' claim",
+    [
+     88,
+     89
     ]
    ]
   ]
@@ -513,7 +525,7 @@
     ]
    ],
    [
-    "Jeremiah 29:11 (stays hope-in-god's), Psalm 34:10 (gods-provision's), Hebrews 11:6 (faith's), Matthew 6:33 (putting-god-first's), Psalm 27:4 (stays the-house-of-god's), 27:12 (slander-and-false-accusation's), Psalm 63:1 (hunger-for-god's territory at the boundary: named, not claimed)",
+    "Jeremiah 29:11 (stays hope-in-god's), Psalm 34:10 (gods-provision's), Hebrews 11:6 (faith's), Matthew 6:33 (putting-god-first's), Psalm 27:4 (stays the-house-of-god's), 27:12 (slander-and-false-accusation's), Psalm 63:1 (hunger-for-god's territory at the boundary: named, not claimed; no theme anchors it today)",
     [
      38,
      39,
@@ -531,6 +543,19 @@
   ],
   "notes_only": [
    54
+  ],
+  "shared": [
+   [
+    "2 Chronicles 7:14 is claimed verse-scoped inside the-house-of-god's 2 Chronicles 7:12-16 keystone",
+    [
+     33,
+     34,
+     35,
+     89,
+     90,
+     91
+    ]
+   ]
   ]
  },
  "self-control": {
@@ -546,7 +571,13 @@
     12
    ]
   ],
-  "not": null,
+  "not": [
+   "The Lord's chastening is not here: the word 'discipline' in that sense must stay free for the-lords-discipline.",
+   [
+    4,
+    5
+   ]
+  ],
   "rules_out": [
    [
     "Romans 13:13, which the drunkenness pack anchors: adjacent, disjoint verses",
@@ -557,9 +588,7 @@
     ]
    ]
   ],
-  "notes_only": [
-   5
-  ]
+  "notes_only": []
  },
  "self-deception": {
   "covers": [
@@ -615,6 +644,16 @@
   ],
   "notes_only": [
    29
+  ],
+  "shared": [
+   [
+    "Isaiah 53:1-12 is anchored here whole; the-cross anchors 53:5 alone for the atonement register, a deliberate dual",
+    [
+     52,
+     53,
+     54
+    ]
+   ]
   ]
  }
 }

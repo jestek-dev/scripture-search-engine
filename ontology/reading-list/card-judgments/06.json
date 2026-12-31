@@ -66,8 +66,20 @@
    269
   ],
   "notes_only": [
+   69,
    145,
    294
+  ],
+  "shared": [
+   [
+    "Jude 1:3 is a dual anchor with no-other-gospel; 2 Peter 1:16 is a dual anchor with trustworthiness-of-scripture",
+    [
+     138,
+     139,
+     231,
+     232
+    ]
+   ]
   ]
  },
  "gloating-over-downfall": {
@@ -167,6 +179,15 @@
      113,
      114
     ]
+   ],
+   [
+    "Habakkuk 3:17-18 (joy-in-the-lord's) and Revelation 21:2-4 (new-heaven-and-earth's)",
+    [
+     74,
+     75,
+     80,
+     81
+    ]
    ]
   ],
   "notes_only": [
@@ -204,6 +225,18 @@
      31
     ]
    ]
+  ],
+  "shared": [
+   [
+    "1 Samuel 16:7 is dual-anchored with identity-in-christ (the self-worth register), which keeps its anchor",
+    [
+     25,
+     26,
+     50,
+     51,
+     52
+    ]
+   ]
   ]
  },
  "god-of-all-comfort": {
@@ -217,14 +250,23 @@
    ]
   ],
   "not": [
-   "Not the Comforter: the bare words 'comfort' and 'comforter' route to different packs by design (holy-spirit-the-comforter).",
+   "Not the Holy Spirit as Comforter (holy-spirit-the-comforter): different packs by design.",
    [
     9,
     10,
     11
    ]
   ],
-  "rules_out": []
+  "rules_out": [],
+  "shared": [
+   [
+    "2 Corinthians 1:3-4 is anchored here; comforting-others claims 1:4 as a verse-scoped sibling inside this span",
+    [
+     24,
+     25
+    ]
+   ]
+  ]
  },
  "god-reigns": {
   "covers": [
@@ -264,6 +306,17 @@
      23,
      24,
      55
+    ]
+   ],
+   [
+    "Psalm 95:6 (worship's) and Jeremiah 10:3-5 (idolatry's): the anchors here are kept to Psalm 95:3 and Jeremiah 10:10",
+    [
+     64,
+     65,
+     69,
+     70,
+     71,
+     72
     ]
    ]
   ],
@@ -453,7 +506,7 @@
    ]
   ],
   "not": [
-   "Not the revelation and honor of the name (the-name-of-god: I AM, the third commandment, the name as refuge); Psalm 23:3 stays restoration's and Matthew 6:9 inside prayer's span: 'hallowed be your name' here carries the Ezekiel 36:23 sanctify-my-great-name register, the petition's Old Testament background, not a Matthew claim. It adjudicates nothing about Israel, the nations, or prayer formulas.",
+   "Not the revelation and honor of the name (the-name-of-god: I AM, the third commandment, the name as refuge); Psalm 23:3 stays restoration's and Matthew 6:9 inside prayer's span: 'hallowed be your name' here carries the sanctify-my-great-name register of Ezekiel 36:23 (anchored here), the petition's Old Testament background, not a Matthew claim. It adjudicates nothing about Israel, the nations, or prayer formulas.",
    [
     9,
     10,
@@ -493,14 +546,11 @@
    ]
   ],
   "not": [
-   "Not our love for one another: the bare word 'love' defaults here, and loving-others is listed as a related theme, deliberately not given the word as well.",
+   "Not one-another love, which is loving-others' (a related theme).",
    [
-    12,
     13,
     14,
-    15,
-    16,
-    17
+    15
    ]
   ],
   "rules_out": [
@@ -519,6 +569,11 @@
      97
     ]
    ]
+  ],
+  "notes_only": [
+   12,
+   16,
+   17
   ]
  },
  "gods-plan-for-israel": {
@@ -566,6 +621,10 @@
      38
     ]
    ]
+  ],
+  "notes_only": [
+   21,
+   23
   ]
  },
  "gods-protection": {

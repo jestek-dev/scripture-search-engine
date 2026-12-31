@@ -103,7 +103,7 @@
    ]
   ],
   "not": [
-   "One anchor per pack, deliberately; additive on purpose: rest-for-the-weary and trust-in-god keep their reviewed Isaiah 40:31 anchors.",
+   "One anchor per pack, deliberately; additive on purpose: Isaiah 40:31 is shared, and rest-for-the-weary and trust-in-god keep their reviewed anchors.",
    [
     18,
     19,
@@ -112,7 +112,7 @@
   ],
   "rules_out": [
    [
-    "any passage other than Isaiah 40:31: one anchor per pack, deliberately",
+    "any passage other than Isaiah 40:31, this theme's own anchor: one anchor per pack, deliberately",
     [
      18
     ]
@@ -189,10 +189,8 @@
    ]
   ],
   "not": [
-   "'Remembering God's faithfulness' is already served by gods-faithfulness and deliberately not in this lexicon; no forget-vocabulary entry is admitted that could hijack prosperity queries.",
+   "'Remembering God's faithfulness' is already served by gods-faithfulness.",
    [
-    12,
-    13,
     18,
     19,
     20
@@ -206,20 +204,18 @@
      16,
      17
     ]
-   ],
-   [
-    "the forgetting-in-prosperity texts beyond Deuteronomy 8:11-14",
-    [
-     10,
-     11,
-     12,
-     13
-    ]
    ]
   ],
   "narrow_other": [
    11
-  ]
+  ],
+  "notes_only": [
+   10,
+   11,
+   12,
+   13
+  ],
+  "open_note": "forgetting-in-prosperity texts were flagged borderline: Deuteronomy 8:11-14 is anchored, at modest weight, and the file sets no limit on other remember-and-do-not-forget texts"
  },
  "remnant": {
   "covers": [
@@ -239,7 +235,8 @@
   "notes_only": [
    11,
    12,
-   13
+   13,
+   22
   ]
  },
  "repentance": {
@@ -434,12 +431,23 @@
      32,
      33
     ]
+   ],
+   [
+    "Jeremiah 29:11, 'thoughts of peace' (hope-in-god's anchor): the anchor here is kept to verse 14",
+    [
+     54,
+     55,
+     56
+    ]
    ]
   ],
   "notes_only": [
    16,
    17,
-   18
+   18,
+   24,
+   27,
+   76
   ]
  },
  "restoration": {
@@ -535,6 +543,16 @@
      101
     ]
    ]
+  ],
+  "shared": [
+   [
+    "John 11:25-26 is a dual with i-am-sayings' John 11:25 (the saying-locator register there)",
+    [
+     67,
+     68,
+     69
+    ]
+   ]
   ]
  },
  "resurrection": {
@@ -579,7 +597,18 @@
   ],
   "notes_only": [
    123,
+   171,
    174
+  ],
+  "shared": [
+   [
+    "John 20:27-28: the confession itself is deity-of-christ ground (dual anchored there); here it carries the touch-the-wounds evidence",
+    [
+     147,
+     148,
+     149
+    ]
+   ]
   ]
  }
 }

@@ -175,3 +175,145 @@ Reviewed at commit 0a6664f; reworked in fc92514 and the commit that carries this
 
 ## Part 5, round 2
 
+Read at commit bff4595 by the same three critics (Opus; F1 `a8a1524f325e9d20f`, F2 `ad693db484f5f4fa9`, T `a031f49a8941d1271`), resumed with their round-1 history. **Verdicts: F1 NOT PASS (0 blockers, 5 major, 17 minor); F2 NOT PASS (0 blockers, 3 major, 9 minor); T: crisis NOT PASS, disputed NOT PASS, closed themes PASS (two minor fixes), six new themes NOT PASS.** No critic found a card that teaches something unsound.
+
+A correction to "What was done (round 1)": I wrote that F2-1 to F2-42 were all applied as given. The F2 critic found six not closed as given (F2-4, F2-31, F2-32, F2-34, F2-35, F2-40); my re-check after the last patch covered F1 items only. I also wrote that Psalm 68:6 was recorded in the README; it was not (Tr2-19). And "39 before" should read 46 (Tr2-20).
+
+**F1 (cards 0 to 147).** Read all 148 cards with cited and note-only lines; opened 40 theme files whole.
+| id | sev | theme | finding and fix |
+|---|---|---|---|
+| F1r2-1 | major | mediator | Hebrews 8:6 and 9:15 are said to "stay with their owners"; no theme anchors them today. Say so; list as an open gap |
+| F1r2-2 | major | governing-authorities | third pole missing: Acts 16:35-39, the believer's use of the law's protection; Jeremiah 29:7 and Psalm 33:12 stay praying-for-leaders' (line 12 is a limit, not a note) |
+| F1r2-3 | major | idolatry | covers hides the heart-idol anchors (Ezekiel 14:3-7; 1 Samuel 15:23); the Exodus 20 split (lines 50-54) is missing |
+| F1r2-4 | major | build check (a) | misses "is/are X's", "belongs to X", "DUAL with", "SIBLING", "shared"; widen, rerun over all cards |
+| F1r2-5 | major | caught-up-together | add the file's frame: comfort about believers who have died (28-30) |
+| F1r2-6 | minor | 12 cards (list A) | passages the file gives to another theme are not on the card: angels, care-for-widows, justice-and-oppression, knowing-god, glory-of-god, holy-spirit, mortality, grumbling-and-complaining, god-reigns |
+| F1r2-7 | minor | 12 cards (list B) | shared or nested anchors not stated: comforting-others, do-not-lose-heart, hardness-of-heart, mercy, fear-of-the-lord, knowing-god, justice-and-oppression, holy-spirit, favoritism, ascension, justification-by-faith, church-discipline |
+| F1r2-8 | minor | counsel-and-advisers | Psalm 1:1 is anchored by blessing (inside 1:1-3), not delight-in-the-word |
+| F1r2-9 | minor | ascension | Acts 2:34-35 is anchored nowhere |
+| F1r2-10 | minor | circumcision-of-the-heart, empowered-by-the-spirit, kingdom-of-heaven, lament, fear-of-the-lord, integrity | named owner does not anchor the passage; say "goes to X by subject; not anchored there yet" |
+| F1r2-11 | minor | church-discipline | 2 Corinthians 7:8-12 kept here; verse 10 also repentance's |
+| F1r2-12 | minor | holy-spirit | Joel 2:28-29 belongs in does-not-cover as shared, not in rules-out; Ephesians 5:18 is the comforter's and drunkenness' (line 14) |
+| F1r2-13 | minor | men-and-women-in-the-church | covers: the modesty verses, 1 Timothy 2:8-10 |
+| F1r2-14 | minor | circumcision-of-the-heart, kinsman-redeemer, gentile-inclusion | doctrinal cautions missing (order of salvation; Boaz as a type; the council's decision) |
+| F1r2-15 | minor | light-and-darkness | John 3:19-21 accent is the open door; John 8:12 claimed here |
+| F1r2-16 | minor | judgment-seat-of-christ | give the real limit (only passages naming the judgment seat); deferrals are notes |
+| F1r2-17 | minor | leadership | Joshua 1:8 delight-in-the-word's; 1:9 fear-not's and do-not-lose-heart's |
+| F1r2-18 | minor | gods-love, god-of-all-comfort, holiness | does-not-cover still leads with wording notes |
+| F1r2-19 | minor | disputable-matters | delete the tokenizer parenthesis |
+| F1r2-20 | minor | kindness, money-and-possessions | tooling history given as a rule (F1-40 not fully closed) |
+| F1r2-21 | minor | honesty | "two leads rejected or rehomed" is history |
+| F1r2-22 | minor | justification-by-faith | Titus 3:5-7 overlap with grace-not-earned is a shared-anchor statement, not a note |
+Round-1 status: F1-1 to F1-39 and F1-41 to F1-55 closed in substance (residue on F1-2, F1-24, F1-47); F1-40 not fully closed. The critic accepts keeping `legalism` and `gods-compassion-for-outsiders` closed.
+
+**F2 (cards 148 to 288).** Read all 141 cards; checked by script every reference a card assigns to another theme.
+| id | sev | theme | finding and fix |
+|---|---|---|---|
+| F2r2-1 | major | the-ten-commandments | card still says Deuteronomy 5 "is not in the corpus yet": a corpus note, and false today; prints single passage true. Deuteronomy 5:6-21 belongs |
+| F2r2-2 | major | the-house-of-god | glory ruled out without keeping its own Haggai 2:6-9 and Ezekiel 43:4-7 |
+| F2r2-3 | major | remembrance-and-memorials | "forgetting-in-prosperity texts beyond Deuteronomy 8:11-14" is an anchor choice, not a limit; it would turn away Deuteronomy 6:10-12 |
+| F2r2-4 | minor | warfare | armor of God is remembered-full-armor-of-god's, not spiritual-warfare's |
+| F2r2-5 | minor | grief-and-loss, serious-illness-and-dying | Psalm 116:15: rejected from grief, anchored on serious-illness-and-dying; both cards must say so |
+| F2r2-6 | minor | supremacy-of-christ | does-not-cover opens with a sentence no reader can use |
+| F2r2-7 | minor | self-control | the Lord's chastening is the-lords-discipline's (lines 4-5) |
+| F2r2-8 | minor | slow-to-anger | James 1:19 is anchored on taming-the-tongue; no theme anchors Proverbs 14:29 |
+| F2r2-9 | minor | satan, the-name-of-god, stewardship | owner claims not true today (Zechariah 3:1-2; Proverbs 18:10; Proverbs 6) |
+| F2r2-10 | minor | trinity, watchman-and-warning, witness-testimony | search-result notes still stated as limits |
+| F2r2-11 | minor | tithing | "an answer that is all storehouse" is about the mix of answers, not a kind of passage |
+| F2r2-12 | minor | unequally-yoked | rework overstated: the card forbade the theme's own main use of 2 Corinthians 6:14-15 |
+Gap named in check (b): a rules-out sentence naming only a register passes even when the theme anchors texts in that register. Round-1 status: 36 closed; F2-4, F2-31, F2-32, F2-34, F2-35, F2-40 not closed.
+
+**T.** Read all 295 cards' crisis fields and every crisis reason.
+| id | sev | where | finding and fix |
+|---|---|---|---|
+| Tr2-1 | major | romantic-love-and-intimacy reason | must name coercion: 1 Corinthians 7:3-5 must not reach a spouse pressed or forced into sex as a duty |
+| Tr2-2 | major | bondservants-and-masters reason | it does not hold 1 Peter 2:18-20; a reader will propose it |
+| Tr2-3 | major | slow-to-anger reason | "is God angry with me" does not reach it; the ground is Exodus 34:6-7 and Numbers 14:18 (guilt visited on the children) |
+| Tr2-4 | major | oaths-and-vows reason | name the harm: "keep your vows" and Psalm 15:4 must not tell a harmed spouse to stay |
+| Tr2-5 | major | family-and-honoring-parents reason | claims the card bars "honor your father and mother" for a harmed child; it bars only "obey" (see Tr2-15) |
+| Tr2-6 | minor | caught-up-together | crisis true: "rapture" is typed by a person afraid of being left behind |
+| Tr2-7 | minor | contentment, gods-provision | on the list's one rule, a person in financial ruin reaches them: true, or restate the rule |
+| Tr2-8 | minor | singleness, spiritual-warfare reasons | stale grounds |
+| Tr2-9 | minor | spiritual-adultery, sojourners-and-strangers, presence-of-god reasons | give the danger and words the theme holds |
+| Tr2-10 | minor | human-anger reason | add the person harming others by their anger |
+| Tr2-11 | minor | about 40 reasons | "critic round 1", "ruled true on the critic's question", "was false" are history; keep them off the card |
+| Tr2-12 | major | README record of T1-0 | scope understated (also church-discipline, cities-of-refuge, complacency, faith-and-works, second-coming, spiritual-adultery, occult-and-divination, grumbling-and-complaining, backsliding, the-lords-discipline, vanity-of-life, mortality, sin, lament); "lowers a record's place" is unsafe. Suggested rule: "no" keeps the record in its theme, marked with the family it is unsafe for, and bars it from every search of that family; asked by family |
+| Tr2-13 | major | README choice 4; note in disputed-by-theme.json | the passage list is written by hand as the plan requires, not made from held-marks.json |
+| Tr2-14 | minor | same note | except election-and-predestination, which held-marks.json holds as a theme |
+| (minor) | | disputed reasons | gentile-inclusion: ground is Acts 13:48; providence: reason described free will; salvation: add perseverance; remnant: add election |
+| (minor) | | closed notes | legalism, famine-of-hearing-gods-word notes lean on the retired limb; the-ten-commandments has no accepting note |
+| Tr2-15 | major | family-and-honoring-parents | add: "honor your father and your mother" (Exodus 20:12) pressed on a person, child or adult, whom a parent has harmed |
+| Tr2-16 | major | honoring-god-with-the-body | Matthew 5:29-30 line must name a person who harms themselves |
+| Tr2-17 | minor | honoring-god-with-the-body | add 1 Corinthians 6:18-20 given to a person who was sexually assaulted, as if the shame were theirs |
+| Tr2-18 | minor | family-and-honoring-parents | the death-penalty texts also stand at Exodus 21:15, Leviticus 20:9, Matthew 15:4, Mark 7:10 |
+| Tr2-19 | major | README | the Psalm 68:6 note is not there |
+| Tr2-20 | minor | ledger | "39 before" should be 46 |
+On T1-0 and the pilot: no person is at risk (pilot records are never admitted), but the pilot's result would be spoiled, since Mark 9, Matthew 5-7 and 24, Romans 9-11, Hebrews 6 and 10 and Revelation 20 are struck by the rule. Sets A and H1 may begin only if each "no" is kept with its family and reason; H2 waits for Jesse. `disputed-passages.yaml` must exist first. The 16 themes ruled true all stand.
+
+### What was done (round 2)
+
+
+Every line below was re-checked against the built cards before it was written (a script looked for the named passage or
+the removed wording on each card named in a finding). That re-check found one finding I had not applied (F1r2-21,
+`honesty`), now applied.
+
+**The check, widened (F1r2-4).** `build_cards.py` now refuses a comment line that gives a passage to another theme
+(possessive of a theme id, "belongs to", "DUAL", "SIBLING", "dual anchor", "shared with", "co-anchor") unless a card
+sentence cites it within two lines or `notes_only` lists it. First run: 244 lines on 118 themes. 110 cards were given a
+`shared` item, a rules-out item, or a note-only acknowledgement. `shared` is a new card field for a passage the theme
+anchors and another theme also holds; each `shared` sentence must name one of the theme's own anchors. The cards now
+carry 77 shared items on 75 themes and 205 note-only lines on 112 themes.
+
+**A fault in my own check, found while widening it.** The reference reader skipped a reference that followed a word
+("and Revelation 21:2-4"), so the round-1 check "a card may not rule out its own anchor" missed such sentences. Mended;
+it raised 19 more sentences on 15 themes (adoption, divine-judgment, envy-and-jealousy, gods-holy-name,
+gods-surprising-choice, harmony-with-others, honor-the-son, individual-responsibility, living-water,
+new-heaven-and-earth, four remembered themes, satan), all reworded to keep the anchor. A planted fault now covers it.
+
+**Owner claims checked against today's anchors.** `card_owners.py` lists every "X's" or "stays X's" claim on a card where
+X does not anchor the passage today. It found seven cards that had dropped or misstated an owner (mercy on Titus 3:5,
+servanthood on Acts 20:19, signs-and-wonders on Acts 3:19, sojourners-and-strangers on Hebrews 11:1, seeking-god on
+Psalm 63:1, trusting-in-man on Jeremiah 17:7-8, receiving-correction on Proverbs 27:17), all corrected. Four lines
+remain on its list, each explained by its own wording.
+
+| finding | what was done |
+|---|---|
+| F1r2-1 | `mediator`: the card says Hebrews 8:6 and 9:15 are anchored by no theme today (an open gap) |
+| F1r2-2 | `governing-authorities`: third pole added (Acts 16:35-39); Jeremiah 29:7 and Psalm 33:12 ruled out as praying-for-leaders' |
+| F1r2-3 | `idolatry`: heart idols in covers (Ezekiel 14:3-7, 1 Samuel 15:23); the Exodus 20 split stated as shared |
+| F1r2-4 | the widened check, above |
+| F1r2-5 | `caught-up-together`: the comfort frame added to covers |
+| F1r2-6, F1r2-7 | lists A and B: each card now has the passage as a rules-out item (owned elsewhere) or a `shared` item (held by both) |
+| F1r2-8 to F1r2-11 | counsel-and-advisers (Psalm 1:1 is blessing's), ascension (Acts 2:34-35 anchored nowhere), the six stale owner claims ("goes to X by subject; not anchored there today"), church-discipline (2 Corinthians 7:8-12 kept; verse 10 also repentance's) |
+| F1r2-12 | `holy-spirit`: Joel 2:28-29 moved to `shared`; Ephesians 5:18 and Titus 3:5-6 ruled out with their owners |
+| F1r2-13 to F1r2-17 | men-and-women-in-the-church, circumcision-of-the-heart, kinsman-redeemer, gentile-inclusion, light-and-darkness, judgment-seat-of-christ, leadership: applied as given |
+| F1r2-18 to F1r2-22 | gods-love, god-of-all-comfort, holiness, disputable-matters, kindness, money-and-possessions, justification-by-faith: wording and tooling notes removed or moved to notes; `honesty` applied late (see above) |
+| F2r2-1 | `the-ten-commandments`: the corpus sentence removed; the card is open to passages that give or name the Ten as a whole and says Deuteronomy 5:6-21 belongs (`more_passages`, so "single passage" is no longer printed) |
+| F2r2-2 | `the-house-of-god`: Haggai 2:6-9 and Ezekiel 43:4-7 stated as kept |
+| F2r2-3 | `remembrance-and-memorials`: the rules-out item deleted; the lines are notes; the card says what the theme is open to |
+| F2r2-4 to F2r2-12 | warfare, grief-and-loss and serious-illness-and-dying (Psalm 116:15 on both), supremacy-of-christ, self-control, slow-to-anger, satan, the-name-of-god, stewardship, trinity, watchman-and-warning, witness-testimony, tithing, unequally-yoked: applied as given |
+| F2 round-1 residue | F2-4, 31, 32, 34, 35, 40 closed inside the items above |
+| gap in check (b) | not closable by script (a register named without a reference); recorded in the README under "What no script can check" |
+| Tr2-1 to Tr2-5, Tr2-8 to Tr2-10 | reasons rewritten in `crisis-by-hand.json`; Psalm 15:4 and Hosea 3:1 quoted in the WEB wording, not the critic's |
+| Tr2-6 | `caught-up-together` crisis true (spiritual despair) |
+| Tr2-7 | **my ruling between the critic's two options:** `contentment` and `gods-provision` turned true, family "financial ruin (not one of the six families)", so the one rule stands unrestated. 150 crisis cards now |
+| Tr2-11 | all provenance moved to a `history` field; the build refuses history words in a reason |
+| Tr2-12 | README record of T1-0 rewritten with the wider list, "lowering is unsafe", the proposed rule, and the pilot condition |
+| Tr2-13, Tr2-14 | README choice 4 and the note in `disputed-by-theme.json` corrected |
+| disputed reasons | gentile-inclusion, providence, salvation (perseverance added), remnant (election added) corrected. Other reasons in that file still carry "critic round 1" wording: left, because a reader sees the subject ids on a card, never these reasons |
+| closed notes | legalism and famine-of-hearing-gods-word reworded; the-ten-commandments has its accepting note |
+| Tr2-15 to Tr2-18 | three lines added and one widened in `draft-theme-additions.json` (16 lines now on five of the six cards); quotations checked against the WEB |
+| Tr2-19 | new `passage-notes.json`; the Psalm 68:6 note is printed on the Psalm 68 shortlist (`reader_notes`), checked by `check_shortlists.py` A10, and stated in the README (choice 8) |
+| Tr2-20 | corrected above |
+
+**Also mended.** `check_shortlists.py` reported five Part 5 files as "not rebuilt by the scripts" (its file comparison
+did not know them); it now names the files other scripts build or a hand writes. `crisis-themes.mts` failed on a
+relative path; it now resolves it, and a re-run gives the committed file byte for byte.
+
+**Not done, and why.** T1-0 is a change to the plan and is Jesse's. Whether to open `legalism` and
+`gods-compassion-for-outsiders` is put to Jesse (all three critics call closed defensible). The six proposed disputed
+subjects stay proposals. No theme file, and no line of DESIGN.md, is changed.
+
+**Checks at this commit.** `build_draft_themes.py` Problems: 0; `build_cards.py` 295 of 295, Problems: 0;
+`check_cards.py` 20 faults planted, 20 refused, Problems: 0; `check_shortlists.py` Problems: 0. Not run: the pipeline
+tests (nothing under `pipeline/` changed since they last passed) and the engine suites (no engine input changed).

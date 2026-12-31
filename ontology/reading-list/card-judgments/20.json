@@ -114,6 +114,9 @@
   ],
   "narrow_other": [
    10
+  ],
+  "notes_only": [
+   66
   ]
  },
  "victory-in-christ": {
@@ -132,7 +135,19 @@
    ]
   ],
   "not": null,
-  "rules_out": []
+  "rules_out": [],
+  "shared": [
+   [
+    "2 Corinthians 10:4-5 is shared by design among three registers: this pack's (the spiritual-warfare register), giving-an-answer's 10:5 (the arguments register) and thought-life's 10:3-5 (take-every-thought-captive)",
+    [
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   ]
+  ]
  },
  "virgin-birth": {
   "covers": [
@@ -192,7 +207,10 @@
    ]
   ],
   "notes_only": [
-   56
+   19,
+   56,
+   59,
+   61
   ]
  },
  "waiting-for-a-child": {
@@ -277,6 +295,14 @@
     [
      115,
      116
+    ]
+   ],
+   [
+    "Genesis 16:13, 'the God who sees' (god-sees-my-suffering's): this row claims only the barrenness verses, Genesis 16:1-2 (anchored here)",
+    [
+     106,
+     107,
+     108
     ]
    ]
   ]
@@ -382,7 +408,7 @@
    ]
   ],
   "not": [
-   "Not the armor-of-God register (spiritual-warfare owns it, and Ephesians 6's armor passage is anchored on remembered-full-armor-of-god) nor the peace register (peace-among-nations); the pack reports the war-law and adjudicates no ethic and no modern application.",
+   "Not the armor-of-God register (Ephesians 6's armor passage is anchored on remembered-full-armor-of-god; the file's note that spiritual-warfare owns the register is older) nor the peace register (peace-among-nations); the pack reports the war-law and adjudicates no ethic and no modern application.",
    [
     8,
     9,
@@ -454,14 +480,6 @@
     ]
    ],
    [
-    "Luke 9:21, Jesus warning the disciples to tell no one: the wrong sense entirely",
-    [
-     9,
-     10,
-     11
-    ]
-   ],
-   [
     "a passage used to instruct condemnation of others: the gist describes the accountability the text states",
     [
      40,
@@ -470,6 +488,12 @@
      43
     ]
    ]
+  ],
+  "notes_only": [
+   9,
+   10,
+   11,
+   36
   ]
  },
  "why-god-allows-suffering": {
@@ -543,6 +567,20 @@
      94
     ]
    ]
+  ],
+  "shared": [
+   [
+    "Job 1:21 is a dual anchor: surrender-to-god also carries it; Romans 8:18 is also anchored by serious-illness-and-dying for the comfort register",
+    [
+     58,
+     59,
+     70,
+     71
+    ]
+   ]
+  ],
+  "notes_only": [
+   35
   ]
  },
  "wisdom-from-god": {
@@ -600,8 +638,9 @@
   ],
   "rules_out": [
    [
-    "the Great-Commission anchors of sharing-your-faith, which hijacked 'witnesses to jesus'",
+    "the Great-Commission anchors of sharing-your-faith, which keeps the believer's-evangelism register",
     [
+     7,
      8,
      9,
      10

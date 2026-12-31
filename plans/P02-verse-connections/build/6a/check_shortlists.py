@@ -166,9 +166,14 @@ try:
         shutil.copy(os.path.join(L, 'extracts', 'wording-matches.jsonl'), os.path.join(tmp, 'extracts', 'wording-matches.jsonl'))
     r3 = subprocess.run([sys.executable, '-I', os.path.join(here, 'build_shortlists.py'), R, tmp], capture_output=True, text=True)
     if r3.returncode != 0: bad('A8 build_shortlists.py failed in the scratch build: ' + r3.stderr[-300:])
+    # Files the shortlist scripts do not build: hand-written inputs, and the files of the theme cards (Part 5), which
+    # build_cards.py, build_draft_themes.py and crisis-themes.mts build and check_cards.py checks.
+    HAND = {'': {'README.md', 'tag-aliases.json', 'held-marks.json', 'passage-notes.json',
+                 'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json'},
+            'extracts': {'crisis-themes.json'}}
     compared = 0
     for sub in ('', 'extracts', 'shortlists'):
-        mine = {f for f in os.listdir(os.path.join(L, sub)) if os.path.isfile(os.path.join(L, sub, f))} - ({'README.md', 'tag-aliases.json', 'held-marks.json'} if not sub else set())
+        mine = {f for f in os.listdir(os.path.join(L, sub)) if os.path.isfile(os.path.join(L, sub, f))} - HAND.get(sub, set())
         theirs = {f for f in os.listdir(os.path.join(tmp, sub)) if os.path.isfile(os.path.join(tmp, sub, f))} if os.path.isdir(os.path.join(tmp, sub)) else set()
         for f in sorted(mine | theirs):
             compared += 1
@@ -176,6 +181,12 @@ try:
             elif not filecmp.cmp(os.path.join(L, sub, f), os.path.join(tmp, sub, f), shallow=False): bad('A8 %s differs from what the scripts build from the sources' % os.path.join(sub, f))
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
+
+# ---- A10: every passage note is on the shortlist of its chapter
+for _n in json.load(open(os.path.join(L, 'passage-notes.json')))['notes']:
+    _d = json.load(open(os.path.join(L, 'shortlists', _n['book'].lower().replace(' ', '-') + '.json')))
+    _ch = next((c for c in _d['chapters'] if c['chapter'] == _n['chapter']), None)
+    if not _ch or not any(x['note'] == _n['note'] for x in _ch.get('reader_notes', [])): bad('A10 the note on %s %s:%s is not on its chapter shortlist' % (_n['book'], _n['chapter'], _n['verses']))
 
 # ---- B
 def J(x): return json.dumps(x, sort_keys=True, ensure_ascii=False)

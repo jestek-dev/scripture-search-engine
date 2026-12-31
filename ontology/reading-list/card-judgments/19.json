@@ -40,6 +40,16 @@
      51
     ]
    ]
+  ],
+  "shared": [
+   [
+    "Isaiah 44:6 is a dual anchor with no-other-god: that pack claims the exclusivity clause, this one the title",
+    [
+     69,
+     70,
+     71
+    ]
+   ]
   ]
  },
  "the-house-of-god": {
@@ -71,11 +81,14 @@
   ],
   "rules_out": [
    [
-    "glory as such, the glory register: this pack claims dwelling, not glory, and the overlap is to be weighed with glory-of-god",
+    "passages on God's glory as such (this pack claims dwelling, not glory); Haggai 2:6-9, the latter glory of this house, and Ezekiel 43:4-7, the LORD's glory came into the house, are anchored here for the dwelling",
     [
      13,
      14,
-     15
+     15,
+     74,
+     84,
+     85
     ]
    ],
    [
@@ -190,7 +203,7 @@
    ]
   ],
   "not": [
-   "Not God acting for his name's sake (gods-holy-name, a distinct register); Proverbs 18:10 stays routed to refuge-in-trouble and Matthew 6:9 inside prayer's span. Exodus 20:7, the commandment guarding the name, is anchored here, claimed inside the-ten-commandments' span (shared).",
+   "Not God acting for his name's sake (gods-holy-name, a distinct register); Proverbs 18:10 stays routed to refuge-in-trouble (not anchored there today) and Matthew 6:9 inside prayer's span. Exodus 20:7, the commandment guarding the name, is anchored here, claimed inside the-ten-commandments' span (shared).",
    [
     9,
     10,
@@ -205,7 +218,7 @@
   ],
   "rules_out": [
    [
-    "Proverbs 18:10 (refuge-in-trouble's) and Matthew 6:9 (inside prayer's Lord's-Prayer span)",
+    "Proverbs 18:10 (routed to refuge-in-trouble; not anchored there today) and Matthew 6:9 (inside prayer's Lord's-Prayer span)",
     [
      15,
      16,
@@ -220,10 +233,34 @@
      10,
      11
     ]
+   ],
+   [
+    "Exodus 3:2 (angels') and 3:7 (god-sees-my-suffering's); Leviticus 19:3 (sabbath-rest's), 19:4 (idolatry's) and 19:33-34 (hospitality's); Deuteronomy 6:4 (no-other-god's) and 6:6-7 (parenting's)",
+    [
+     51,
+     52,
+     69,
+     70,
+     71,
+     76,
+     77
+    ]
    ]
   ],
   "notes_only": [
    30
+  ],
+  "shared": [
+   [
+    "Exodus 20:7 is claimed inside the-ten-commandments' Exodus 20:1-17 span; Exodus 34:5 is kept here as the proclamation event, while Exodus 34:6-7 itself is slow-to-anger's",
+    [
+     21,
+     22,
+     83,
+     84,
+     85
+    ]
+   ]
   ]
  },
  "the-ten-commandments": {
@@ -240,11 +277,10 @@
    ]
   ],
   "not": [
-   "A lookup concept: the searcher wants the passage itself, the Decalogue, so a passage on one commandment is not what the theme looks up; Deuteronomy 5's parallel is wanted and is not in the corpus yet (backlog).",
+   "A lookup concept: the searcher wants the passage itself, the Decalogue, so a passage on one commandment is not what the theme looks up.",
    [
     2,
     3,
-    4,
     15
    ]
   ],
@@ -256,7 +292,9 @@
      3
     ]
    ]
-  ]
+  ],
+  "open_note": "open only to passages that give or name the Ten as a whole (Deuteronomy 5:6-21, the second giving; Exodus 34:28; Deuteronomy 4:13; 10:4); the file's line 3, that Deuteronomy 5 is not in the corpus, is older: it is in the corpus today",
+  "more_passages": "Deuteronomy 5:6-21, the second giving of the Ten, belongs with Exodus 20:1-17"
  },
  "those-who-never-heard": {
   "covers": [
@@ -343,6 +381,25 @@
      78,
      79
     ]
+   ],
+   [
+    "Colossians 3:5 (covetousness's) and 3:9-25, which belong to their standing owners: verse-disjoint claims on a shared chapter",
+    [
+     64,
+     65,
+     66,
+     67
+    ]
+   ]
+  ],
+  "shared": [
+   [
+    "Philippians 4:8 is a sibling claim inside peace-of-god's Philippians 4:8-9 span",
+    [
+     58,
+     59,
+     60
+    ]
    ]
   ]
  },
@@ -361,14 +418,17 @@
    ]
   ],
   "not": [
-   "Not the tithe-transaction recruitment the prosperity fixtures forbid; Malachi 3:10 is anchored here and read in context (covenant Israel rebuked for withholding), and the blessing of Proverbs 3:9 is a wisdom-genre generalization, not a mechanism.",
+   "Not the tithe-transaction recruitment the prosperity fixtures forbid; Malachi 3:10 is anchored here and read in context (covenant Israel rebuked for withholding), and the blessing of Proverbs 3:9 is a wisdom-genre generalization, not a mechanism. Matthew 23:23, Jesus' own word on tithing, is anchored here so that the topic is never all storehouse and no justice.",
    [
     13,
     14,
     29,
     30,
     44,
-    45
+    45,
+    59,
+    60,
+    61
    ]
   ],
   "rules_out": [
@@ -386,13 +446,6 @@
      43,
      44,
      45
-    ]
-   ],
-   [
-    "an answer that is all storehouse: Jesus' own word on tithing belongs in any honest answer",
-    [
-     59,
-     60
     ]
    ]
   ],
@@ -434,16 +487,6 @@
     ]
    ],
    [
-    "narrative counting texts that merely share 'three' ('Peter denied three times', 'three days'): the wrong-concept harm class",
-    [
-     54,
-     55,
-     56,
-     58,
-     59
-    ]
-   ],
-   [
     "1 John 5:7, deliberately not anchored: the WEB, with the manuscript consensus, reads it without the heavenly-witnesses clause, so anchoring it would claim a wording this text does not carry",
     [
      35,
@@ -453,16 +496,35 @@
     ]
    ],
    [
-    "Deuteronomy 6:4, the Shema, deliberately not anchored: affirming God's oneness is not locating the three persons together",
+    "Deuteronomy 6:4, the Shema, deliberately not anchored: affirming God's oneness is not locating the three persons together; its oneness-pole duty is served by no-other-god's anchor",
     [
      39,
      40,
-     41
+     41,
+     178,
+     179,
+     180
     ]
    ]
   ],
   "notes_only": [
+   54,
+   55,
+   56,
+   58,
+   59,
    97
+  ],
+  "shared": [
+   [
+    "Acts 2:32-33 is anchored here; ascension claims 2:33 for the exalted-to-the-right-hand register; John 14:16-17 is a dual claim with holy-spirit-the-comforter (the Comforter register there; the persons-together locator here)",
+    [
+     132,
+     133,
+     165,
+     166
+    ]
+   ]
   ]
  },
  "trust-in-god": {
@@ -554,6 +616,17 @@
      63,
      64
     ]
+   ],
+   [
+    "Jeremiah 17:7-8, the blessed contrast (left to trust-in-god's territory; not anchored there today); Psalm 146:9 (care-for-widows') and 146:10 (god-reigns')",
+    [
+     49,
+     50,
+     55,
+     56,
+     57,
+     58
+    ]
    ]
   ],
   "notes_only": [
@@ -599,6 +672,18 @@
      57,
      58,
      59
+    ]
+   ]
+  ],
+  "shared": [
+   [
+    "Psalm 19:7-9 is a dual claim with studying-the-word's Psalm 19:7-11 (the engagement register; the spans differ by design); John 17:17 is a dual anchor with truth: 'your word is truth' is this pack's claim",
+    [
+     46,
+     47,
+     48,
+     73,
+     74
     ]
    ]
   ]
@@ -655,7 +740,17 @@
    ],
    "accepts": true,
    "why": "'minted narrow' marks the what-is-truth register off from its neighbours (the walk register, the Counselor wording); the file ties the theme to no single text or saying and does not say it is kept small on purpose, so further passages on what truth is may be received"
-  }
+  },
+  "shared": [
+   [
+    "John 17:17 is a dual anchor with trustworthiness-of-scripture: this pack's claim is the sanctify-them-in-truth register",
+    [
+     48,
+     49,
+     50
+    ]
+   ]
+  ]
  },
  "unanswered-prayer": {
   "covers": [
@@ -720,6 +815,16 @@
   ],
   "notes_only": [
    23
+  ],
+  "shared": [
+   [
+    "2 Corinthians 12:8-9 is a sibling anchor overlapping serious-illness-and-dying's and strength-in-weakness's 12:9-10: verse 8, the thrice-asked plea, is this register",
+    [
+     28,
+     29,
+     30
+    ]
+   ]
   ]
  },
  "unequally-yoked": {
@@ -771,8 +876,10 @@
     ]
    ],
    [
-    "2 Corinthians 6:14-15 (anchored here) taken as a passage on marriage: note it names no marriage, and the questions are its own frame; the one direct marriage application in the New Testament's own words is 1 Corinthians 7:39 (anchored here)",
+    "2 Corinthians 6:14-15 (anchored here), the passage itself, presented as if it named marriage: note it names no marriage, and the questions are its own frame; the one direct marriage application is 1 Corinthians 7:39 (anchored here)",
     [
+     35,
+     36,
      37,
      38,
      48,

@@ -19,17 +19,16 @@
    ]
   ],
   "not": [
-   "Not contentment, which deliberately owns the bare money tokens (wealth, money, finances, debt) and the 1 Timothy 6, Matthew 6 and Hebrews 13:5 anchors, none re-anchored here; extension of contentment was checked and declined as the wrong register for a salvation-edge question. The pack teaches the danger the texts teach, the exact opposite of a return-on-riches frame.",
+   "Not contentment, which owns the 1 Timothy 6, Matthew 6 and Hebrews 13:5 anchors (none re-anchored here) and the debt texts; this pack is the danger-of-riches teaching. It teaches the danger the texts teach, the exact opposite of a return-on-riches frame.",
    [
     6,
     7,
     8,
+    9,
+    10,
     12,
     13,
-    16,
-    17,
-    18,
-    19,
+    21,
     29,
     30
    ]
@@ -67,7 +66,13 @@
    ],
    "accepts": true,
    "why": "'narrowly' describes the wordings (multi-token danger phrasings only) and the register (the danger-of-riches teaching, apart from contentment); it puts no limit on which danger-of-riches passages the theme may hold"
-  }
+  },
+  "notes_only": [
+   16,
+   17,
+   18,
+   19
+  ]
  },
  "mormon-evangelism": {
   "covers": [
@@ -103,6 +108,29 @@
   "notes_only": [
    38,
    46
+  ],
+  "shared": [
+   [
+    "Every anchor here is a deliberate dual anchor whose home is another theme: Galatians 1:8 (no-other-gospel), Isaiah 43:10 (no-other-god and gods-unchanging-nature), Ephesians 2:8-9 (grace-not-earned), John 1:3 and Titus 2:13 (deity-of-christ), Psalm 19:7-9 (trustworthiness-of-scripture), Matthew 28:19 (trinity), Matthew 7:15-16 (false-prophets, kept lowest here)",
+    [
+     68,
+     69,
+     75,
+     76,
+     83,
+     84,
+     89,
+     90,
+     94,
+     95,
+     100,
+     101,
+     106,
+     107,
+     112,
+     113
+    ]
+   ]
   ]
  },
  "mortality": {
@@ -164,6 +192,26 @@
      69,
      70
     ]
+   ],
+   [
+    "Psalm 39:12 (sojourners-and-strangers'); Psalm 103:6 (justice-and-oppression's), 103:8 (slow-to-anger's), 103:10-11 (mercy's), 103:19 (providence's) and 103:20-21 (angels'); Isaiah 40:8, 'the word of our God stands forever' (power-of-gods-word's: the anchor deliberately stops at verse 7); James 4:1-2 (covetousness's), 4:7 (resisting-the-devil's), 4:10 (humble-exaltation's) and 4:11-12 (judging-others'); Psalm 90:2 (creation's and gods-unchanging-nature's)",
+    [
+     75,
+     76,
+     77,
+     82,
+     83,
+     84,
+     85,
+     100,
+     101,
+     113,
+     114,
+     115,
+     120,
+     121,
+     122
+    ]
    ]
   ],
   "notes_only": [
@@ -220,6 +268,19 @@
   ],
   "notes_only": [
    55
+  ],
+  "shared": [
+   [
+    "The file records that Genesis 11:8-9 (Babel) is also a divine-judgment seed reference and that Genesis 12:3 also belongs to the blessing and covenant drafts; Matthew 28:19 is kept here at supporting weight for the all-nations scope, the going being sharing-your-faith's claim",
+    [
+     33,
+     34,
+     35,
+     132,
+     133,
+     134
+    ]
+   ]
   ]
  },
  "new-creation": {
@@ -298,7 +359,7 @@
     ]
    ],
    [
-    "Isaiah 65:17-25 quoted as a straight Revelation 21 parallel: its new heavens and new earth still contains death (65:20), and that is itself a system move",
+    "Isaiah 65:17-25 quoted as a straight parallel to Revelation 21 (anchored here): its new heavens and new earth still contains death (65:20), and that is itself a system move",
     [
      10,
      11,
@@ -370,6 +431,19 @@
   "notes_only": [
    47,
    56
+  ],
+  "shared": [
+   [
+    "Isaiah 43:10 is a dual anchor with gods-unchanging-nature, which carries the no-attained-godhood register; Isaiah 44:6 is a dual anchor with the-first-and-the-last: each pack claims its half",
+    [
+     48,
+     49,
+     50,
+     73,
+     74,
+     75
+    ]
+   ]
   ]
  },
  "no-other-gospel": {
@@ -560,6 +634,20 @@
      27,
      28
     ]
+   ],
+   [
+    "Acts 13:2-3 (fasting's); Jeremiah 10:3-5 (idolatry's) and 10:10 (god-reigns'); Revelation 21:2-4 (new-heaven-and-earth's) and 21:23 (glory-of-god's)",
+    [
+     69,
+     70,
+     71,
+     76,
+     77,
+     78,
+     89,
+     90,
+     91
+    ]
    ]
   ]
  },
@@ -708,7 +796,17 @@
      18,
      22
     ]
+   ],
+   [
+    "Luke 22:19-20, lords-supper's institution anchor: the anchor here stops at verse 15",
+    [
+     48,
+     49
+    ]
    ]
+  ],
+  "notes_only": [
+   31
   ]
  }
 }

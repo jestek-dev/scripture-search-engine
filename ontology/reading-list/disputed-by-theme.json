@@ -1,5 +1,5 @@
 {
- "note": "Which themes touch a disputed subject (shown only under the plan's test, with a label) or a subject on hold (ids beginning held:). Hand-written; 'why' gives the ground for each. The list of subjects is DOCTRINAL-BASIS.md §4 as extended by DESIGN.md, plus the five subjects Jesse has on hold. A reader may propose an addition. Read with build_cards.py. A mark beginning held: on a THEME is a warning to the reader that a subject on hold lies close by; it holds nothing by itself. A record is held by its PASSAGE (disputed-passages.yaml, from held-marks.json). The end-times themes admitted in August (second-coming, caught-up-together, antichrist, day-of-the-lord) are not held as themes and carry no held mark. Changed after the critics' first reading (2026-12-31); additions say so in their reason.",
+ "note": "Which themes touch a disputed subject (shown only under the plan's test, with a label) or a subject on hold (ids beginning held:). Hand-written; 'why' gives the ground for each. The list of subjects is DOCTRINAL-BASIS.md §4 as extended by DESIGN.md, plus the five subjects Jesse has on hold. A reader may propose an addition. Read with build_cards.py. A mark beginning held: on a THEME is a warning to the reader that a subject on hold lies close by; it holds nothing by itself, except election-and-predestination, which held-marks.json holds as a theme. A record is held by its PASSAGE: disputed-passages.yaml, which is to be built from the hand-written list of the passages each held subject turns on that the plan requires (DESIGN.md, 'Why the held subjects need a hand-written list'); held-marks.json only marks shortlist lines by theme or by tag name and contains no passage list. Until that file exists no passage is held, and no book holding such passages is to be read. The end-times themes admitted in August (second-coming, caught-up-together, antichrist, day-of-the-lord) are not held as themes and carry no held mark. Changed after the critics' first reading (2026-12-31); additions say so in their reason. Changed again after the second reading: salvation (perseverance) and remnant (election) added; the grounds for gentile-inclusion and providence corrected.",
  "subjects": {
   "baptism-mode-or-subjects": {
    "name": "Baptism: mode or subjects",
@@ -230,7 +230,8 @@
    "election"
   ],
   "remnant": [
-   "israel-and-the-church"
+   "israel-and-the-church",
+   "election"
   ],
   "restitution": [
    "capital-punishment"
@@ -347,6 +348,9 @@
   ],
   "honoring-god-with-the-body": [
    "held:sexual-ethics"
+  ],
+  "salvation": [
+   "perseverance"
   ]
  },
  "why": {
@@ -367,7 +371,7 @@
   "dreams-and-visions": "its wordings ask whether God speaks through dreams now (Acts 2:17)",
   "drunkenness": "whether drinking at all is permitted is asked under it",
   "election-and-predestination": "the subject itself; free will is on hold",
-  "gentile-inclusion": "its wordings ask whether Christians must keep the law of Moses; critic round 1: the grafting-in of the Gentiles (Romans 11) is read differently on Israel and the church and on election",
+  "gentile-inclusion": "its wordings ask whether Christians must keep the law of Moses; for election, it anchors Acts 13:48, 'As many as were appointed to eternal life believed'",
   "godly-marriage": "anchors Ephesians 5:22-24, 1 Peter 3:1-6 and Titus 2:3-5; ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
   "gods-plan-for-israel": "anchors Romans 9 to 11",
   "governing-authorities": "anchors Romans 13:1-7 ('he does not bear the sword in vain')",
@@ -385,7 +389,7 @@
   "prayer-for-healing": "the subject itself; critic round 1: whether gifts of healing continue is asked under it",
   "pregnancy-and-child-loss": "its wordings ('lost the pregnancy', 'lost my baby') may be typed by a person after an abortion, and it anchors Psalm 139:13-14, which is cited in the abortion debate; the theme is grief and takes no side, and the mark is a warning to the reader",
   "purpose-and-calling": "its own rules-out names a verse on election used to settle a disputed question; free will is named on the card only as something the theme does not cover, so no hold is marked",
-  "remnant": "anchors Romans 11:4-5",
+  "remnant": "anchors Romans 11:4-5, 'a remnant according to the election of grace'",
   "restitution": "anchors Leviticus 24:18-21 (life for life)",
   "restoration-of-israel": "whether the regathering promises are for ethnic Israel in a future age",
   "sabbath-rest": "the subject itself; critic round 1: the seventh day of Genesis 2:2-3 is part of the creation-days question",
@@ -404,7 +408,7 @@
   "the-cross": "critic round 1: it holds 'by his wounds we are healed' and 'with his stripes we are healed', the chief text of the healing-in-the-atonement question",
   "circumcision-of-the-heart": "critic round 1: who the true circumcision is, and what of the covenant sign carries over, divide covenant and dispensational readings",
   "abiding-in-christ": "critic round 1: John 15:2 and 15:6, the branch taken away and burned, stand between its anchors (15:4, 15:5, 15:7) and are chief texts of the perseverance question",
-  "providence": "critic round 1: how far God's governance reaches into human choices is asked under it",
+  "providence": "'god ordains events' and 'gods sovereignty' (Proverbs 16:9; Lamentations 3:37-38) are argued over in the election question; free will is held by passage",
   "singleness": "critic round 1: it anchors 1 Corinthians 7, where remaining unmarried after a divorce and the widow's freedom to marry are asked",
   "unequally-yoked": "critic round 1: whether a believer may leave or marry an unbeliever is asked under it (1 Corinthians 7:39 is anchored here); the file counsels no reader",
   "repentance": "critic round 1: Acts 2:38, 'repent and be baptized', is the chief text of the baptism-and-salvation question",
@@ -420,7 +424,8 @@
   "generosity": "critic round 1: whether giving is owed as a tithe is asked under it",
   "loving-others": "critic round 1: 'love your enemies' is the pacifist tradition's chief text",
   "romantic-love-and-intimacy": "ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
-  "honoring-god-with-the-body": "ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself"
+  "honoring-god-with-the-body": "ruled on the critic's question (round 1): sexual ethics is on hold, and this theme stands beside it; the mark is a warning to the reader and holds no record by itself",
+  "salvation": "the plan records that `can i lose my salvation` and `once saved always saved` reach only this theme"
  },
  "proposed_subjects": {
   "note": "Six subjects the theological critic proposed for the plan's list (round 1). Proposals only: the list of disputed subjects is the plan's and Jesse's, so none of these is used by any check until he rules.",

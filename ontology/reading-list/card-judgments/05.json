@@ -199,7 +199,7 @@
     20
    ],
    "accepts": false,
-   "why": "the file says it was minted narrow on the one primary passage, with two supporting witnesses in the same register, and names no others to add"
+   "why": "the file says it was minted narrow on the one primary passage, with two supporting witnesses in the same register"
   }
  },
  "fasting": {
@@ -259,6 +259,17 @@
      15
     ]
    ]
+  ],
+  "shared": [
+   [
+    "Ephesians 6:9 is kept here for its no-partiality clause; bondservants-and-masters anchors the containing Ephesians 6:5-9 passage",
+    [
+     57,
+     58,
+     59,
+     60
+    ]
+   ]
   ]
  },
  "fear-not": {
@@ -308,15 +319,33 @@
     ]
    ],
    [
-    "Proverbs 9:10 (which stays wisdom-from-god's), Psalm 147:11 (gods-love's), Job 1:1, 8 (suffering-of-the-righteous and testing)",
+    "Proverbs 9:10 (which stays wisdom-from-god's) and Psalm 147:11 (gods-love's); Psalm 19:9 is not re-anchored (it sits inside trustworthiness-of-scripture's and mormon-evangelism's Psalm 19:7-9 spans and reaches the search by exact phrase); Job 1:1 and 1:8 stay with suffering-of-the-righteous and testing by subject (those themes anchor 1:8 today, not 1:1)",
     [
      14,
      15,
+     18,
+     19,
+     20,
      21,
      22,
      23,
      89,
      90
+    ]
+   ]
+  ],
+  "notes_only": [
+   32,
+   82
+  ],
+  "shared": [
+   [
+    "Proverbs 28:14 is dual-noted with hardness-of-heart: the verse's two halves are the two packs' two subjects, one claim each, recorded in both files",
+    [
+     68,
+     69,
+     70,
+     71
     ]
    ]
   ]
@@ -352,6 +381,15 @@
      21,
      22
     ]
+   ],
+   [
+    "Psalm 51:10-12 and 51:7, which belong to relapse-and-restoration (Psalm 51:3-4 is anchored here for the confession itself)",
+    [
+     88,
+     89,
+     90,
+     91
+    ]
    ]
   ]
  },
@@ -368,7 +406,16 @@
    ]
   ],
   "not": null,
-  "rules_out": []
+  "rules_out": [],
+  "shared": [
+   [
+    "Ephesians 4:32 is a dual anchor: kindness also anchors it, 'Be kind to one another' being the verse's own first clause",
+    [
+     16,
+     17
+    ]
+   ]
+  ]
  },
  "friendship": {
   "covers": [
@@ -470,14 +517,16 @@
    ]
   ],
   "not": [
-   "Not the origin-of-nations register (nations-and-peoples) nor the soteriology (grace-not-earned); Acts 10:34-35 stays favoritism's and Acts 13:46 boldness-in-witness'.",
+   "Not the origin-of-nations register (nations-and-peoples) nor the soteriology (grace-not-earned); Acts 10:34-35 stays favoritism's and Acts 13:46 boldness-in-witness'. The pack reports the council's own resolution and relitigates nothing.",
    [
     7,
     8,
     9,
     12,
     13,
-    14
+    14,
+    18,
+    19
    ]
   ],
   "rules_out": [

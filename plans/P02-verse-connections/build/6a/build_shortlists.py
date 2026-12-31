@@ -14,6 +14,10 @@ X = os.path.join(D, 'extracts'); OUT = os.path.join(D, 'shortlists')     # hand-
 os.makedirs(OUT, exist_ok=True)
 def rows(name): return [json.loads(l) for l in open(os.path.join(X, name)) if l.strip()]
 HELD = json.load(open(os.path.join(L, 'held-marks.json')))
+# notes on single passages (passage-notes.json): printed on the shortlist of the chapter, only where a note exists
+PNOTES = {}
+for _n in json.load(open(os.path.join(L, 'passage-notes.json')))['notes']:
+    PNOTES.setdefault((_n['book'], _n['chapter']), []).append({'verses': _n['verses'], 'note': _n['note'], 'from': _n['from']})
 ALIAS = json.load(open(os.path.join(L, 'tag-aliases.json')))['aliases']
 db = sqlite3.connect('file:%s/pipeline/output/fixture.db?mode=ro' % R, uri=True)
 BOOKS = [b for (b,) in db.execute('select name from books order by id')]
@@ -78,8 +82,10 @@ for b in BOOKS:
             themes.append(e); tiers[src[0]] += 1
         torrey = sorted(s['torrey'], key=lambda r: (r['verseStart'], r['verseEnd'], r['heading'], r['point']))
         chapters.append({'chapter': c, 'themes': themes, 'tags_with_no_theme': s['none'], 'new_themes_the_sweep_proposed': s['new'], 'torrey': torrey})
+        if (b, c) in PNOTES: chapters[-1]['reader_notes'] = PNOTES.pop((b, c))
         load.append((len(themes) + len(torrey) + len(s['none']), '%s %d' % (b, c)))
     json.dump({'book': b, 'note': NOTE, 'chapters': chapters}, open(os.path.join(OUT, b.lower().replace(' ', '-') + '.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+if PNOTES: raise SystemExit('passage-notes.json names a chapter that does not exist: %s' % sorted(PNOTES))
 load.sort(); n = [x[0] for x in load]
 stats = {'chapters': len(n), 'lines_to_rule_on': sum(n), 'median_per_chapter': n[len(n) // 2], 'ninetieth_percentile': n[int(.9 * len(n))], 'heaviest': load[-3:], 'theme_lines_by_strongest_source': tiers, 'theme_lines_marked_held': held_lines, 'tag_lines_marked_held': sum(1 for v in S.values() for n in v['none'] if n.get('held_subject'))}
 json.dump(stats, open(os.path.join(X, 'SHORTLIST-LOAD.json'), 'w'), indent=1)

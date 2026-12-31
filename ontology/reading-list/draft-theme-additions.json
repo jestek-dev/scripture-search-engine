@@ -1,5 +1,5 @@
 {
- "note": "Rules-out lines added to the six not-shipped themes AFTER Jesse approved their cards on 2026-12-30. They are not on the cards he saw. Each was asked for by the theological critic that read the theme cards on 2026-12-31 (findings T4-1 to T4-5 in plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md) and is made under his standing approval of word and passage choices that a critic has verified. build_draft_themes.py writes each one into the draft theme file under the mark ADDED RULES OUT, so a reader can always tell it from the card's own text. The cards in theme-pages.json are not changed.",
+ "note": "Rules-out lines added to the six not-shipped themes AFTER Jesse approved their cards on 2026-12-30. They are not on the cards he saw. Each was asked for by the theological critic that read the theme cards on 2026-12-31 (findings T4-1 to T4-5 of its first reading and Tr2-15 to Tr2-18 of its second, in plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md) and is made under his standing approval of word and passage choices that a critic has verified. build_draft_themes.py writes each one into the draft theme file under the mark ADDED RULES OUT, so a reader can always tell it from the card's own text. The cards in theme-pages.json are not changed.",
  "themes": {
   "human-anger": [
    "'be angry, and don't sin' (Ephesians 4:26) handed to a person who has been harmed, as a rebuke of their anger",
@@ -12,13 +12,16 @@
   "honoring-god-with-the-body": [
    "'put a knife to your throat' (Proverbs 23:2) given to a person with an eating disorder or to one who harms themselves",
    "'I beat my body' (1 Corinthians 9:27) given as a model for punishing the body",
-   "the 'cut it off' sayings (Matthew 5:29-30) given to a person asking about their body",
+   "the 'cut it off' sayings (Matthew 5:29-30) given to a person who harms themselves, or to one asking about their body",
    "'whose god is the belly' (Philippians 3:19) given to a person ashamed of their weight or their eating",
-   "fasting urged on a person with an eating disorder"
+   "fasting urged on a person with an eating disorder",
+   "'You are not your own' or 'sins against his own body' (1 Corinthians 6:18-20) given to a person who was sexually assaulted, as if the shame were theirs"
   ],
   "family-and-honoring-parents": [
    "the second half of Psalm 68:6 ('the rebellious dwell in a sun-scorched land') given to the estranged or the lonely",
-   "'doesn't disregard his own father, mother' (Luke 14:26) given alone, without its sense of first loyalty to Christ"
+   "'doesn't disregard his own father, mother' (Luke 14:26) given alone, without its sense of first loyalty to Christ",
+   "'Honor your father and your mother' (Exodus 20:12) pressed on a person, child or adult, whom a parent has harmed",
+   "the death penalty for attacking or cursing a parent (Exodus 21:15, Leviticus 20:9) given as counsel, or Matthew 15:4 and Mark 7:10 read as a threat to a child, where Jesus quotes the penalty to defend parents against neglect"
   ],
   "youth": [
    "the bears and the youths (2 Kings 2:23-24) given as a warning to a young person",

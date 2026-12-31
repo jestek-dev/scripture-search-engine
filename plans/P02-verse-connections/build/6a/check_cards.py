@@ -96,12 +96,33 @@ f_addition_unknown.expect = 'is not one of the not-shipped themes'
 def f_addition_dropped(d):   # an added rules-out line taken out of the additions file but left in the draft
     edit_json(d + '/ontology/reading-list/draft-theme-additions.json', lambda j: j['themes']['youth'].pop())
 f_addition_dropped.expect = 'differs from what the card gives'
+# the checks added after the critics' second reading
+def f_owner_unread(d):   # a line that calls an anchor a dual anchor with another theme, on no sentence of the card
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('betrayal'), lambda j: j['betrayal'].pop('shared'))
+f_owner_unread.expect = 'gives a passage to another theme or calls it shared'
+def f_shared_not_held(d):   # "shared" said of a passage the theme does not anchor
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('truth'), lambda j: j['truth']['shared'][0].__setitem__(0, j['truth']['shared'][0][0].replace('John 17:17', 'John 14:6')))
+f_shared_not_held.expect = "names no passage that overlaps one of the theme's own anchors"
+def f_own_anchor_after_and(d):   # the theme's own anchor named after another reference ("... and 1 Chronicles 21:1"), not said to be kept
+    def fn(j):
+        ro = j['satan']['rules_out']
+        i = next(i for i, r in enumerate(ro) if '1 Chronicles 21:1 (anchored here)' in r[0])
+        ro[i][0] = 'a harmonization of 2 Samuel 24:1 and 1 Chronicles 21:1'
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('satan'), fn)
+f_own_anchor_after_and.expect = "overlaps one of the theme's own anchors"
+def f_crisis_history(d):   # the history of a crisis entry written into the reason a reader sees
+    edit_json(d + '/ontology/reading-list/crisis-by-hand.json', lambda j: j['themes']['satan'].__setitem__('why', 'critic round 1: ' + j['themes']['satan']['why']))
+f_crisis_history.expect = 'the reason holds the history of the entry'
+def f_more_passages_misused(d):   # "more passages belong" claimed for a theme that already has several anchors
+    edit_json(d + '/ontology/reading-list/card-judgments/' + where('truth'), lambda j: j['truth'].__setitem__('more_passages', 'John 8:32 belongs'))
+f_more_passages_misused.expect = 'more_passages is only for a theme with one anchor'
 def where(theme):
     for f in sorted(os.listdir(RL + 'card-judgments')):
         if theme in json.load(open(RL + 'card-judgments/' + f)): return f
     raise SystemExit(f'self-test: no judgment for {theme}')
 faults = [f_blank_line, f_other_words, f_theme_changed, f_missing, f_narrow, f_card_edited, f_crisis_unknown, f_crisis_no_reason, f_subject_unknown, f_draft_reworded,
-          f_boundary_unread, f_own_anchor_ruled_out, f_own_anchor_not_covered, f_addition_unknown, f_addition_dropped]
+          f_boundary_unread, f_own_anchor_ruled_out, f_own_anchor_not_covered, f_addition_unknown, f_addition_dropped,
+          f_owner_unread, f_shared_not_held, f_own_anchor_after_and, f_crisis_history, f_more_passages_misused]
 caught = 0
 for f in faults:
     d = scratch()

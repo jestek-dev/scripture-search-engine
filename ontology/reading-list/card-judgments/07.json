@@ -44,6 +44,17 @@
      5
     ]
    ]
+  ],
+  "shared": [
+   [
+    "Matthew 6:31-33 is anchored here; putting-god-first claims Matthew 6:33 as a verse-scoped sibling inside this span; Psalm 23:1 is a dual anchor: shepherds-and-the-flock anchors the same verse for the shepherd figure",
+    [
+     62,
+     63,
+     87,
+     88
+    ]
+   ]
   ]
  },
  "gods-surprising-choice": {
@@ -82,7 +93,7 @@
     ]
    ],
    [
-    "deliverance narratives beyond Judges 7:2",
+    "deliverance narratives beyond Judges 7:2 (anchored here for the lest-Israel-brag logic), which stay with their own registers",
     [
      22,
      23,
@@ -123,7 +134,19 @@
    ]
   ],
   "notes_only": [
-   15
+   15,
+   66
+  ],
+  "shared": [
+   [
+    "Isaiah 43:10 is a dual anchor with no-other-god (here the claim is the no-attained-godhood register); Psalm 90:2 is a dual anchor with creation (the who-made-God text)",
+    [
+     43,
+     44,
+     51,
+     52
+    ]
+   ]
   ]
  },
  "good-news-for-the-poor": {
@@ -167,6 +190,9 @@
      23
     ]
    ]
+  ],
+  "notes_only": [
+   15
   ]
  },
  "good-works": {
@@ -219,6 +245,14 @@
      65,
      66
     ]
+   ],
+   [
+    "work-and-diligence's labor-register anchors (Genesis 2:15, Ephesians 4:28): the work-ethic register, not good deeds",
+    [
+     7,
+     8,
+     9
+    ]
    ]
   ],
   "notes_only": [
@@ -227,7 +261,7 @@
  },
  "governing-authorities": {
   "covers": [
-   "The believer-and-state query family: should Christians pay taxes, render to Caesar, obey God rather than men; both poles stated as the texts state them.",
+   "The believer-and-state query family: should Christians pay taxes, render to Caesar, obey God rather than men; submission, obeying God rather than men, and the believer using the law's own protections (Acts 16:35-39, the third pole), each stated as the texts state them.",
    [
     7,
     8,
@@ -236,12 +270,21 @@
     28,
     43,
     45,
-    47
+    47,
+    82,
+    83,
+    84,
+    85
    ]
   ],
   "not": [
-   "Not the prayer-and-submission register: 1 Peter 2:13-17 stays praying-for-leaders' alone, while Romans 13:1-7 is shared with it (one dual anchor, the register's central text: the believer-and-state question here). The pack adjudicates no modern application.",
+   "Not the prayer-and-submission register: 1 Peter 2:13-17, Jeremiah 29:7 and Psalm 33:12 stay praying-for-leaders' alone, while Romans 13:1-7 is shared with it (one dual anchor, the register's central text: the believer-and-state question here). The pack adjudicates no modern application.",
    [
+    11,
+    12,
+    13,
+    15,
+    16,
     18,
     19,
     21,
@@ -255,8 +298,13 @@
   ],
   "rules_out": [
    [
-    "1 Peter 2:13-17, which stays praying-for-leaders' alone",
+    "1 Peter 2:13-17, Jeremiah 29:7 and Psalm 33:12, which stay praying-for-leaders' anchors alone",
     [
+     11,
+     12,
+     13,
+     15,
+     16,
      21
     ]
    ],
@@ -279,7 +327,6 @@
    ]
   ],
   "notes_only": [
-   12,
    34,
    73
   ]
@@ -337,6 +384,13 @@
     [
      41,
      42
+    ]
+   ],
+   [
+    "Exodus 14:13-14, the deliverance (victory-in-christ's span, disjoint)",
+    [
+     48,
+     49
     ]
    ]
   ],
@@ -453,6 +507,15 @@
   ],
   "notes_only": [
    70
+  ],
+  "shared": [
+   [
+    "Proverbs 28:14: the hardens half is this pack's and the fears half is fear-of-the-lord's, one claim each, recorded in both files",
+    [
+     28,
+     29
+    ]
+   ]
   ]
  },
  "harmony-with-others": {
@@ -468,7 +531,7 @@
    ]
   ],
   "not": [
-   "Deliberately distinct from loving-others (the love command itself) and forgiving-others (repair after offense); the church-body register of Ephesians 4:4-6 is unity-of-the-church's, while Ephesians 4:2-3 stays this pack's.",
+   "Deliberately distinct from loving-others (the love command itself) and forgiving-others (repair after offense); the church-body register of Ephesians 4:4-6 is unity-of-the-church's, while Ephesians 4:2-3 stays here, this pack's.",
    [
     7,
     8,
@@ -673,7 +736,7 @@
    ]
   ],
   "not": [
-   "Not sexual purity as its own subject: sexual-purity keeps its multi-word phrases, and the bare word 'purity' has its honest home in the general call to holiness. 1 Thessalonians 4:3 ('your sanctification, that you abstain from sexual immorality') is anchored here as the noun's own definitional sentence.",
+   "Not sexual purity as its own subject (sexual-purity's); purity belongs here only as the general call to holiness. 1 Thessalonians 4:3 ('your sanctification, that you abstain from sexual immorality') is anchored here as the noun's own definitional sentence.",
    [
     13,
     14,

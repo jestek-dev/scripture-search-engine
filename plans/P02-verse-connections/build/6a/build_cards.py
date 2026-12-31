@@ -30,13 +30,17 @@ disputed = opt('disputed-by-theme.json', {'subjects': {}, 'themes': {}})
 # the two hand lists name only themes on the list, give a reason for every entry, and do not repeat what a script
 # or a file name already settles
 FAMILIES = {'suicide and self-harm', 'abuse', 'marriage crisis', 'addiction', 'illness and loss', 'spiritual despair',
-            'acute anxiety (not one of the six families)'}
+            'acute anxiety (not one of the six families)', 'financial ruin (not one of the six families)'}
 _known = {t['id'] for t in ids}; _pastoral = {t['id'] for t in ids if (t.get('file') or '').startswith('pastoral-')}
 for k, v in by_hand.items():
     if k not in _known: bad(k, 'crisis-by-hand.json names a theme that is not on the list')
     if not isinstance(v.get('crisis'), bool): bad(k, 'crisis-by-hand.json: crisis must be true or false')
     if not (v.get('why') or '').strip(): bad(k, 'crisis-by-hand.json: a reason is required')
     if v.get('crisis') is True and v.get('family') not in FAMILIES: bad(k, 'crisis-by-hand.json: a crisis theme names its family')
+    # the reason is printed on the card: it says who may reach the theme and what must not reach them; how the entry
+    # came to its value (a critic's round, an earlier value) belongs in "history", which is kept off the card
+    if re.search(r"critic|round \d|was false|earlier card|confirmed by", v.get('why') or ''): bad(k, 'crisis-by-hand.json: the reason holds the history of the entry; move that to "history"')
+    if 'history' in v and (not isinstance(v['history'], str) or not v['history'].strip()): bad(k, 'crisis-by-hand.json: history, when given, is a sentence')
     if k in fired or k in _pastoral: bad(k, 'crisis-by-hand.json repeats a theme that a guarded search or its file name already marks')
 for k, v in disputed['themes'].items():
     if k not in _known: bad(k, 'disputed-by-theme.json names a theme that is not on the list')
@@ -59,7 +63,7 @@ CAUTION = re.compile(r"adjudicat|promises? no|prescribes no|diagnos|names no|[Nn
 # passages must say that the passage is kept (the critics' most harmful finding: a shared passage shown as ruled out).
 BOOKS = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings','1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah','Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi','Matthew','Mark','Luke','John','Acts','Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians','Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon','Hebrews','James','1 Peter','2 Peter','1 John','2 John','3 John','Jude','Revelation']
 _bk = '|'.join(sorted((re.escape(b) for b in BOOKS + ['Psalm']), key=len, reverse=True))
-REF = re.compile(r"(?<![A-Za-z0-9] )(?<![A-Za-z])(" + _bk + r")\s+(\d+)(?::(\d+)(?:-(?:(\d+):)?(\d+))?)?")
+REF = re.compile(r"(?<![123] )(?<![A-Za-z])(" + _bk + r")\s+(\d+)(?::(\d+)(?:-(?:(\d+):)?(\d+))?)?")
 MORE = re.compile(r"\s*(?:,|;|and|or|to)\s+(\d+):(\d+)(?:-(\d+))?")
 def refs(text):
     out = []; i = 0
@@ -85,6 +89,14 @@ def theme_file(t):
     # theme-ids.json gives a shipped theme's file name without its ending; a not-shipped theme has a draft file
     if t.get('status') == 'not-shipped': return 'ontology/reading-list/draft-themes/' + t['id'] + '.yaml'
     return 'ontology/concepts/' + t['file'] + '.yaml'
+
+# Ownership language (added after the critics' second reading, finding F1r2-4): a comment line that gives a passage to
+# another theme ("is mercy's", "are praying-for-leaders' anchors", "belongs to ...") or calls an anchor shared, dual or
+# a sibling. Such a line must be cited or listed as a note exactly like a boundary line.
+_names = sorted({x for t in ids for x in (t['id'], t.get('file') or t['id'])}, key=len, reverse=True)
+OWNER = re.compile(r"\b(?:" + '|'.join(re.escape(n) for n in _names if '-' in n) + r")(?:'s|')(?!\w)"
+                   r"|\b(?:is|are|stays?|remains?|to|with|inside|in)\s+(?:" + '|'.join(re.escape(n) for n in _names if '-' not in n) + r")(?:'s|s')(?!\w)"
+                   r"|\bDUAL\b|\bSIBLING\b|[Dd]ual[- ]anchor|[Ss]hared with|\bbelongs? to\b|\bco-anchor")
 
 cards = []
 for t in ids:
@@ -128,6 +140,16 @@ for t in ids:
         s = sentence('rules_out', [kind, lines], 0.4)
         if s: rules_out.append({'kind': s['text'], 'lines': s['lines']})
     own = [r for l in L if re.match(r'\s+- ref:', l) for r in refs(l.split('ref:', 1)[1])]
+    # "shared": passages this theme anchors that another theme also holds (a dual anchor, or a verse nested in another
+    # theme's span). Each sentence must name at least one of the theme's own anchors, so that "shared" can never be
+    # said of a passage the theme does not hold.
+    shared = []
+    for text, lines in j.get('shared', []):
+        s = sentence('shared', [text, lines], 0.4)
+        if not s: continue
+        if not any(overlap(r, a) for r in refs(s['text']) for a in own):
+            bad(tid, "shared: the sentence names no passage that overlaps one of the theme's own anchors")
+        shared.append(s)
     for name, sent in [('does_not_cover', not_)] + [('rules_out', {'text': r['kind']}) for r in rules_out]:
         if not sent: continue
         hit = [r for r in refs(sent['text']) if any(overlap(r, a) for a in own)]
@@ -160,9 +182,12 @@ for t in ids:
     for sent in [covers, not_]:
         if sent: read |= set(sent['lines'])
     for r in rules_out: read |= set(r['lines'])
+    for r in shared: read |= set(r['lines'])
     for i, l in enumerate(L):
         if l.lstrip().startswith('#') and (BOUNDARY.search(l) or CAUTION.search(l)) and not any(abs(i + 1 - k) <= 2 for k in read):
             bad(tid, f'line {i + 1} has boundary or caution language that no sentence cites and notes_only does not list: {l.strip()[:90]}')
+        elif l.lstrip().startswith('#') and OWNER.search(l) and not any(abs(i + 1 - k) <= 2 for k in read):
+            bad(tid, f'line {i + 1} gives a passage to another theme or calls it shared, and no sentence cites it and notes_only does not list it: {l.strip()[:110]}')
     remembered = tid.startswith('remembered-')
     anchors = len([l for l in L if re.match(r'\s+- ref:', l)])
     related = []
@@ -176,6 +201,18 @@ for t in ids:
     elif nj and nj['accepts'] is False: accepts, why = False, nj['why']
     elif cbd: accepts, why = False, cbd['why']
     else: accepts, why = True, (nj['why'] if nj else None)
+    # An open theme may still carry a note on what it is open to (the-ten-commandments: only passages giving the Ten).
+    if j.get('open_note'):
+        if not accepts: bad(tid, 'open_note is for a theme that accepts new passages')
+        elif not isinstance(j['open_note'], str) or not j['open_note'].strip(): bad(tid, 'open_note: a sentence is required')
+        else: why = j['open_note'].strip() + ((' (' + why + ')') if why else '')
+    # One anchor does not always mean one passage: the judgment may say that more passages belong, with its reason.
+    single = remembered or anchors == 1
+    if 'more_passages' in j:
+        mp = j['more_passages']
+        if remembered or anchors != 1: bad(tid, 'more_passages is only for a theme with one anchor that is not a remembered phrase')
+        elif not isinstance(mp, str) or not refs(mp): bad(tid, 'more_passages: a sentence naming at least one passage is required')
+        else: single = False
     if tid in fired: crisis, cwhy = True, f"a guarded search fires it today ({fired[tid]['searches']} searches, for example \"{fired[tid]['examples'][0]}\")"
     elif (t.get('file') or '').startswith('pastoral-'): crisis, cwhy = True, 'one of the pastoral themes written for a person in crisis'
     elif tid in by_hand: crisis, cwhy = bool(by_hand[tid].get('crisis', True)), 'by hand: ' + by_hand[tid]['why']
@@ -185,8 +222,8 @@ for t in ids:
         if s not in disputed['subjects']: bad(tid, f'disputed subject "{s}" is not on the list of subjects')
     cards.append({'id': tid, 'file': path, 'file_sha256': hashlib.sha256(raw.encode()).hexdigest(), 'shipped': t.get('status') != 'not-shipped',
                   'label': {'text': L[label_n - 1].split(':', 1)[1].strip(), 'line': label_n},
-                  'covers': covers, 'does_not_cover': not_, 'rules_out': rules_out, 'neighbours': related,
-                  'anchors': anchors, 'single_passage': remembered or anchors == 1,
+                  'covers': covers, 'does_not_cover': not_, 'rules_out': rules_out, 'shared': shared, 'neighbours': related,
+                  'anchors': anchors, 'single_passage': single, 'more_passages': j.get('more_passages') if not single else None,
                   'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None, 'closed_by_design': cbd or None, 'notes_only': sorted(notes_only),
                   'crisis': crisis, 'crisis_reason': cwhy, 'disputed_subjects': subj})
 for k in judg:

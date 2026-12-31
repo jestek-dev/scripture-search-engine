@@ -7,7 +7,8 @@
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-const R = process.argv[2]!;
+import { resolve } from 'node:path';
+const R = resolve(process.argv[2]!);   // createRequire and import() need an absolute path
 const EV = R + '/plans/P02-verse-connections/evidence/rev2/';
 const YAML = createRequire(R + '/pipeline/package.json')('yaml');
 const byLabel = new Map<string, string>();
