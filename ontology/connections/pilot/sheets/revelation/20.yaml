@@ -10,7 +10,7 @@ records:
     theme: satan
     grade: central
     quotes: ["the dragon, the old serpent, who is the devil and Satan, who deceives the whole inhabited earth"]
-    why: "John names the dragon as the devil and Satan, the deceiver of the whole earth, and sees an angel bind him until he must be freed for a short time."
+    why: "John names the dragon as the devil and Satan, the deceiver of the whole earth, and sees an angel bind him for a thousand years, after which he must be freed for a short time."
     speakers: [narrator]
     treated: affirmed
     mode: vision
@@ -46,10 +46,7 @@ records:
     treated: affirmed
     mode: vision
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Devil, The", point: "Shall be condemned at the judgment", other_points: ["Deceived by."]}
     consulted: {mhc: "says that Satan stirs the nations to war with the saints; read of the church's troubles"}
-    search: battle in the heavenly realms
     label: [millennial-views, not-cited-for-a-side]
   - at: 20:1-3
     theme: spiritual-warfare

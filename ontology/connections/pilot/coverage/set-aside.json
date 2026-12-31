@@ -318,7 +318,7 @@
   "reason": "a sick person may conclude that healing was refused because he doubted"
  },
  {
-  "record": "james/2.9-2.11/sin",
+  "record": "james/2.9-2.13/sin",
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "one who fears he is beyond pardon reads that a single stumble makes him guilty of everything"
@@ -906,6 +906,12 @@
   "reason": "shown alone, it ties God's pardon to forgiving the one who wronged them"
  },
  {
+  "record": "matthew/6.12-6.12/forgiveness-of-sins",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "one who cannot yet forgive a deep wrong may hear that God has not forgiven them"
+ },
+ {
   "record": "matthew/7.21-7.23/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
@@ -1024,6 +1030,12 @@
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "a person who fears God has passed them over is shown \"I will have mercy on whom I have mercy\" with no answer beside it"
+ },
+ {
+  "record": "romans/9.14-9.16/grace-not-earned",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "a person who fears God has passed them over reads that mercy goes to whom he will, with no answer beside it"
  },
  {
   "record": "1-peter/3.8-3.9/loving-others",

@@ -52,8 +52,8 @@ records:
     treated: not-judged
     mode: lament
     polarity: laments
-    sources: [{"id": "mhc", "locator": "7:17", "sentence": "Job here reasons with God, I."}]
-    consulted: {kd: "calls it dispute with God, wrong in its premise but answering to real anguish", jfb: "notes Job turns Psalm 8's wonder into a protest"}
+    sources: [{"id": "jfb", "locator": "7:20", "sentence": "Job had borne with patience his trials, as sent by God ( Job 1:21 ; 2:10); only his reason cannot reconcile the ceaseless continuance of his mental and bodily pains with his ideas of the divine nature. set me as a mark-- Wherefore dost thou make me thy point of attack? that is, ever assail me with new pains?"}]
+    consulted: {"kd": "calls it dispute with God, wrong in its premise but answering to real anguish", "mhc": "says that Job here reasons with God"}
     search: arguing with god
     safe: no
     unsafe_for:

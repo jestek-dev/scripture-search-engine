@@ -238,7 +238,7 @@ records:
     grade: direct
     quotes: ["we have left all and have followed you"]
     why: Peter says they have left everything to follow, and Jesus answers that no one who does so is the loser, though persecution comes with it.
-    speakers: [christ, faithful-person]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: promise
     to: whoever has left home or family for Jesus' sake and the gospel's
@@ -253,7 +253,7 @@ records:
     grade: direct
     quotes: ["with persecutions; and in the age to come eternal life"]
     why: Jesus promises those who have lost home and family for him a new family now, with persecutions, and eternal life in the age to come.
-    speakers: [christ, faithful-person]
+    speakers: ["christ"]
     treated: affirmed
     mode: promise
     to: whoever has left home or family for Jesus' sake and the gospel's
@@ -404,7 +404,7 @@ records:
     grade: direct
     quotes: ["Jesus, you son of David, have mercy on me!"]
     why: A blind beggar whom the crowd tries to silence cries twice for mercy, and Jesus stops, calls him and gives him his sight.
-    speakers: ["faithful-person", "christ"]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -421,7 +421,7 @@ records:
     grade: direct
     quotes: ["Your faith has made you well."]
     why: Bartimaeus trusts that the Son of David can help him, will not be silenced, and Jesus says his faith has made him well.
-    speakers: ["christ", "faithful-person"]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     to: Bartimaeus
@@ -439,7 +439,7 @@ records:
     grade: direct
     quotes: ["Rabboni, that I may see again."]
     why: Asked what he wants, a blind man tells Jesus plainly, and Jesus gives him his sight.
-    speakers: ["faithful-person", "christ"]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: narrative
     to: Bartimaeus

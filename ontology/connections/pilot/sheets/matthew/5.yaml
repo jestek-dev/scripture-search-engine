@@ -51,11 +51,11 @@ records:
     theme: harmony-with-others
     grade: supporting
     quotes: ["whoever strikes you on your right cheek, turn to him the other also"]
-    why: Christ tells his disciples to yield under a personal wrong instead of answering it, which ends a quarrel, though his subject is retaliation.
+    why: "Christ tells his disciples to yield instead of answering a wrong in kind, which ends a quarrel, though his subject is retaliation."
     speakers: [christ]
     treated: affirmed
     mode: command
-    to: the disciples, about wrongs done to them personally
+    to: "the disciples"
     reach: Romans 12:17-19 gives believers the same charge
     polarity: supports
     because: not-the-main-subject
@@ -433,7 +433,7 @@ records:
     theme: vengeance
     grade: central
     quotes: ["don’t resist him who is evil", "whoever strikes you on your right cheek, turn to him the other also"]
-    why: "Christ sets his word against \"an eye for an eye\", and tells his disciples to give where they could strike back."
+    why: "Christ sets his word against \"an eye for an eye\": his disciples are not to resist an evil person, but to turn the other cheek and give more than is demanded."
     speakers: [christ]
     treated: affirmed
     mode: command

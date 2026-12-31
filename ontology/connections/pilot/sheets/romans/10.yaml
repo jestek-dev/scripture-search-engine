@@ -100,11 +100,11 @@ records:
     treated: affirmed
     mode: prophecy
     polarity: supports
-    sources:
-      - {id: barnes, locator: "10:21", sentence: "God is represented as stretching out his hands in vain; they rejected him, and he was sought and found by others."}
-    consulted: {jfb: "calls it gracious entreaty, but adds that Israel is put out of its privileges"}
+    sources: [{"id": "mhc", "locator": "10:21", "sentence": "[ a. ] His offers: I have stretched forth my hands, offering them life and salvation with the greatest sincerity and seriousness that can be, with all possible expressions of earnestness and importunity, showing them the happiness tendered, setting it before them with the greatest evidence, reasoning the case with them."}]
+    consulted: {"jfb": "calls it gracious entreaty, but adds that Israel is put out of its privileges", "barnes": "tells only of the refusal"}
     search: "gods plan for israel"
     label: [israel-and-the-church, not-cited-for-a-side]
+    not_for: ["has god rejected israel"]
   - at: 10:1-4
     theme: gods-plan-for-israel
     grade: direct

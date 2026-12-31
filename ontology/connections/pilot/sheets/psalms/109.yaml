@@ -50,7 +50,7 @@ records:
     theme: refuge-and-justice-for-the-oppressed
     grade: direct
     quotes: ["They may curse, but you bless", "he will stand at the right hand of the needy"]
-    why: "Against people who curse and condemn him, the psalmist trusts that God stands at the needy man's right hand, on his side and there to save him."
+    why: "The psalmist tells God, \"They may curse, but you bless\": people curse and condemn him, but God blesses him and stands at the needy man's right hand to save him."
     speakers: [faithful-person]
     treated: affirmed
     mode: prayer-or-praise
@@ -60,6 +60,7 @@ records:
     consulted: {clarke: "agrees: God will vindicate his servant's innocence"}
     search: verbal abuse
     safe: yes
+    not_for: ["do i have to bless the person who abuses me"]
   - at: 109:30-31
     theme: justice-and-oppression
     grade: supporting

@@ -149,7 +149,7 @@ records:
     grade: central
     quotes: ["You shall love the Lord your God with all your heart, with all your soul, with all your mind, and with all your strength."]
     why: Asked which commandment is greatest, Jesus answers that it is to love the one God with everything we are.
-    speakers: [christ, faithful-person]
+    speakers: ["christ"]
     treated: affirmed
     mode: command
     to: "Israel, in the words of Deuteronomy 6:4-5, and the scribe who asked"
@@ -165,7 +165,7 @@ records:
     grade: central
     quotes: ["You shall love your neighbor as yourself."]
     why: Asked for one commandment Jesus gives two, setting love for the neighbour beside love for God as the commandments none exceed.
-    speakers: [christ, faithful-person]
+    speakers: ["christ"]
     treated: affirmed
     mode: command
     to: "Israel, in the words of Leviticus 19:18, and the scribe who asked"

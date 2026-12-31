@@ -129,7 +129,7 @@ records:
     question: god.repentance-and-forgiveness
     safe: no
     not_for: ["i cannot forgive the man who abused me"]
-    unsafe_for: {"abuse": "shown alone, it ties God's pardon to forgiving the one who wronged them"}
+    unsafe_for: {"abuse": "shown alone, it ties God's pardon to forgiving the one who wronged them", "spiritual-despair": "one who cannot yet forgive a deep wrong may hear that God has not forgiven them"}
   - at: 6:13
     theme: temptation
     grade: direct

@@ -54,9 +54,10 @@ records:
     sources:
       - {id: mhc, locator: "9:16", sentence: "Whatever good comes from God to man, the glory of it is not to be ascribed to the most generous desire, nor to the most industrious endeavour, of man, but only and purely to the free grace and mercy of God."}
     search: unmerited favor
-    safe: yes
+    safe: no
     not_for: ["am i one of the elect", "has god rejected me"]
     label: [election, unconditional-election]
+    unsafe_for: {"spiritual-despair": "a person who fears God has passed them over reads that mercy goes to whom he will, with no answer beside it"}
   - at: 9:14-18
     theme: hardness-of-heart
     grade: supporting

@@ -109,7 +109,7 @@ records:
     grade: direct
     quotes: ["Those who are healthy have no need for a physician, but those who are sick."]
     why: Asked why he eats with sinners, Jesus says they are the ones he came to call, as a physician comes for the sick.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports

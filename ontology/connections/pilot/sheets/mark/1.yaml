@@ -30,7 +30,7 @@ records:
     grade: direct
     quotes: ["As it is written in the prophets", "Make ready the way of the Lord!"]
     why: Mark opens the good news of Jesus Christ by quoting Malachi 3:1 and Isaiah 40:3, the promised messenger and the voice that readies the Lord's way.
-    speakers: [narrator]
+    speakers: ["narrator", "prophet-or-apostle-teaching"]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -101,9 +101,8 @@ records:
     to: the crowds from Judea and Jerusalem who came to John
     reach: "The risen Christ repeats it to his disciples (Acts 1:5), and Peter remembers it when the Spirit falls on Gentile believers (Acts 11:16)."
     polarity: supports
-    sources:
-      - {id: clarke, locator: "1:8", sentence: "It is he only who can communicate the Holy Spirit; and water baptism is nothing, but as it points out, and leads to, the baptism of the Holy Ghost."}
-    consulted: {barnes: "lists Joel 2:28, Acts 1:5 and 1 Corinthians 12:13 for the words"}
+    sources: [{"id": "mhc", "locator": "1:8", "sentence": "They shall be baptized with the Holy Ghost, shall be purified by his graces, and refreshed by his comforts."}]
+    consulted: {"barnes": "lists Joel 2:28, Acts 1:5 and 1 Corinthians 12:13 for the words", "clarke": "calls water baptism nothing, one side of a disputed question"}
     search: baptized in the holy spirit
     safe: yes
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
@@ -112,7 +111,7 @@ records:
     grade: direct
     quotes: ["You are my beloved Son, in whom I am well pleased."]
     why: As Jesus comes up from the Jordan, God himself says from heaven who he is, his beloved Son.
-    speakers: [god, narrator]
+    speakers: ["god"]
     treated: affirmed
     mode: narrative
     polarity: supports

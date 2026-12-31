@@ -18,8 +18,6 @@ records:
     treated: affirmed
     mode: parable
     polarity: supports
-    sources:
-      - {id: jfb, locator: "4:14", sentence: "And so, the great general lesson held forth in this parable of the sower is, that however faithful the preacher, and how pure soever his message, the effect of the preaching of the word depends upon the state of the hearer's heart."}
     consulted: {mhc: "draws out seven lessons on hearers of the word, agreeing"}
     search: hearing and doing
     not_for: ["hundredfold return on my giving"]
@@ -174,18 +172,18 @@ records:
   - at: 4:35-41
     theme: faith
     grade: direct
-    quotes: ["How is it that you have no faith?"]
-    why: In the storm the disciples wake Jesus as if he did not care; when he has calmed it he asks how it is that they have no faith.
+    quotes: ["Peace! Be still!", "How is it that you have no faith?"]
+    why: "When the disciples fear they will die, Jesus first stills the storm, and then asks how it is that they have no faith."
     speakers: ["christ"]
     treated: affirmed
     mode: narrative
-    polarity: supports
+    polarity: warns
     sources:
       - {id: jfb, locator: "4:40", sentence: "Faith they had, for they applied to Christ for relief: but little, for they were afraid, though Christ was in the ship."}
     consulted: {clarke: "says they had already had proofs of Jesus' power and goodness"}
     search: "faith"
     safe: yes
-    not_for: ["is my anxiety a lack of faith"]
+    not_for: ["is my anxiety a lack of faith", "do i have enough faith"]
     names: ["jesus calms the storm"]
   - at: 4:35-41
     theme: deity-of-christ
@@ -206,7 +204,7 @@ records:
     grade: direct
     quotes: ["The wind ceased and there was a great calm."]
     why: At Jesus' word a violent storm becomes a great calm, and it makes his disciples ask who he is.
-    speakers: [narrator, christ]
+    speakers: ["narrator"]
     treated: affirmed
     mode: narrative
     polarity: supports
