@@ -2,6 +2,8 @@
 # removes names the right results that go, as both readers saw them; harm-measurements.json counts the theme passages among them,
 # and the near wordings a page does not reach.
 # Entries named "crisis-" are written by eval/scripts/import-crisis-pages.mjs; do not edit them here.
+# On an approved page, `from` is the approved file's own note of where the page began, kept word for word. The passages listed
+# are what was approved: where the two do not add up, the passages hold.
 entries:
   - id: treating-an-enemy
     measured:
@@ -3812,7 +3814,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which a parent in mourning may read as saying the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which a parent in mourning may read as saying the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn"; the page of that word shows Ecclesiastes 6:3 and leaves Psalm 58:8 off.
     themes:
       - range: Psalms 34:18
         concept: pregnancy-and-child-loss

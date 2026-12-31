@@ -32,7 +32,7 @@ const DECLARED = [
 ];
 const HEADERS = {
   answers: '# Whole-search pages. The rules are in README.md beside this file.\n# Entries named "crisis-" are written by eval/scripts/import-crisis-pages.mjs; do not edit them here.\n',
-  records: '# Why each fixed page exists, what it shows and who read it (docs/DOCTRINAL-BASIS.md 6.2c, 6.3).\n# removes names the right results that go, as both readers saw them; harm-measurements.json counts the theme passages among them,\n# and the near wordings a page does not reach.\n# Entries named "crisis-" are written by eval/scripts/import-crisis-pages.mjs; do not edit them here.\n',
+  records: '# Why each fixed page exists, what it shows and who read it (docs/DOCTRINAL-BASIS.md 6.2c, 6.3).\n# removes names the right results that go, as both readers saw them; harm-measurements.json counts the theme passages among them,\n# and the near wordings a page does not reach.\n# Entries named "crisis-" are written by eval/scripts/import-crisis-pages.mjs; do not edit them here.\n# On an approved page, `from` is the approved file\'s own note of where the page began, kept word for word. The passages listed\n# are what was approved: where the two do not add up, the passages hold.\n',
 };
 /** A follower is written as its reference, or as {range, theme}. */
 const rangeOf = (follow) => (typeof follow === 'string' ? follow : follow.range);
