@@ -171,7 +171,7 @@ try:
     # Part 6 (disputed-passages.yaml by hand, checked by check_disputed.py; themes.yaml built by build_themes.py).
     HAND = {'': {'README.md', 'tag-aliases.json', 'held-marks.json', 'passage-notes.json',
                  'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json',
-                 'disputed-passages.yaml', 'themes.yaml', 'names.yaml'},
+                 'disputed-passages.yaml', 'themes.yaml', 'names.yaml', 'torrey-headings.yaml'},
             'extracts': {'crisis-themes.json'}}
     compared = 0
     for sub in ('', 'extracts', 'shortlists'):

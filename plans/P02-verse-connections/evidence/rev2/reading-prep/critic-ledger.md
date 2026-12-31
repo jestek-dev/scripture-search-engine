@@ -508,3 +508,9 @@ perseverance-side record on John 6:37 is not held, and that is the line it meant
 the loader); it goes to the preparation critic with the Part 6b loaders. Open for Jesse, not for a critic: whether
 the nature of hell keeps two readings (an anchor confession names one); the release-first list, when he freezes
 the lists.
+
+
+## Part 6b: names.yaml and torrey-headings.yaml (built 2026-12-31, no critic yet)
+
+- `names.yaml`: generated from the approved names by `build_names.py` (253 names, 15 held, 7 planted faults, Problems: 0); the loader reads it and the validator refuses an unlisted name, and a held name used or proposed. Tests added; not yet read by a critic.
+- `torrey-headings.yaml`: written by hand, 311 headings, 479 heading-theme pairs, 221 themes spoken to, 26 headings that speak to no theme (1,603 of 21,002 references), 48 open themes no heading reaches. `check_torrey_headings.py`: 10 planted faults, Problems: 0. Loader wired; 209 tests; mutation trials: a closed theme listed (the loader stops), `vengeance` added to "Jews, The" (the test fails). Sent to the theological critic for its first reading; outcome recorded below when it returns.

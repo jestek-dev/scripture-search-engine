@@ -761,6 +761,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
     disputed: null,
     names: null,
     heldNames: null,
+    torreyThemes: null,
     readerBatches: lists().readerBatches,
   };
   const plain = { ...without(without(without(without(lukeCentral, 'names'), 'answers_question'), 'safe_in_distress'), 'web_witness') };
@@ -906,6 +907,21 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(named(['olivet discourse'])).toMatch(/a subject on hold/);
     expect(named([{ name: 'mark of the beast', proposed: true }])).toMatch(/a subject on hold/);
     expect(named([{ name: 'Mark of the Beast', proposed: true }])).toMatch(/a subject on hold/);
+  });
+  it('torrey-headings.yaml: every heading is there, and a heading is a witness only for a theme it speaks to', () => {
+    expect(real.torreyThemes?.size).toBe(new Set((real.torrey ?? []).map((t) => t.heading)).size);
+    expect(real.torreyThemes?.get('Mercy of God, The')?.has('mercy')).toBe(true);
+    // the plan's own example: Torrey files Psalm 137:8 under "Jews, The", and that is no witness for vengeance
+    expect(real.torreyThemes?.get('Jews, The')?.has('vengeance')).toBe(false);
+    // a list (T2) speaks to no theme, and no closed theme is ever listed (T3)
+    expect(real.torreyThemes?.get('Parables of Christ')?.size).toBe(0);
+    for (const [, themes] of real.torreyThemes ?? []) for (const t of themes) expect(real.themes.get(t)?.card?.acceptsConnections).toBe(true);
+    const withTable = lists({ torreyThemes: real.torreyThemes });
+    const witness = (r: Rec): string => errorsOf([r], withTable).filter((e) => /no witness/.test(e)).join(' | ');
+    expect(witness(lukeCentral)).toBe('');
+    expect(witness({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ' }] })).toMatch(/is no witness for it/);
+    // without the table the check is reported as not run, never as passed
+    expect(validateRecords([lukeCentral], lists({ torreyThemes: null })).notApplicable.map((n) => n.check).join(' ')).toMatch(/Torrey heading/);
   });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([

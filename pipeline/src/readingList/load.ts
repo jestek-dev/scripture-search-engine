@@ -162,9 +162,35 @@ export function loadLists(repo: string): Lists {
       }
     }
   }
-  const torrey = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'))
+  const torreyAll = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'));
+  const torrey = torreyAll
     .filter((t) => !t.not_in_this_text)
     .map((t): TorreyRef => ({ heading: String(t.heading), book: String(t.book), chapter: Number(t.chapter), verseStart: Number(t.verseStart), verseEnd: Number(t.verseEnd) }));
+
+  // torrey-headings.yaml (by hand): which themes each of Torrey's headings speaks to (the source test). Every
+  // heading of the extract must be there once, so that a heading left out is an error here and never a silent
+  // "no witness"; a theme must be on the list and open, since no record could use a closed one.
+  const headingsPath = join(list, 'torrey-headings.yaml');
+  let torreyThemes: Map<string, Set<string>> | null = null;
+  if (existsSync(headingsPath)) {
+    const doc = parse(readFileSync(headingsPath, 'utf8')) as { headings: { heading: unknown; themes: unknown; why?: unknown }[] };
+    const known = new Set(torreyAll.map((t) => String(t.heading)));
+    torreyThemes = new Map();
+    for (const h of doc.headings) {
+      const heading = String(h.heading);
+      if (!known.has(heading)) throw new Error(`torrey-headings.yaml: "${heading}" is not one of Torrey's headings`);
+      if (torreyThemes.has(heading)) throw new Error(`torrey-headings.yaml: "${heading}" is given twice`);
+      if (!Array.isArray(h.themes)) throw new Error(`torrey-headings.yaml: "${heading}" has no list of themes`);
+      if (h.themes.length === 0 && (typeof h.why !== 'string' || h.why.trim() === '')) throw new Error(`torrey-headings.yaml: "${heading}" speaks to no theme and does not say why`);
+      for (const t of h.themes as unknown[]) {
+        const card = typeof t === 'string' ? cards.get(t) : undefined;
+        if (typeof t !== 'string' || !ids.themes.some((x) => x.id === t)) throw new Error(`torrey-headings.yaml: "${heading}" names ${String(t)}, which is not a theme`);
+        if (card && !card.acceptsConnections) throw new Error(`torrey-headings.yaml: "${heading}" names ${t}, which takes no new passages`);
+      }
+      torreyThemes.set(heading, new Set(h.themes as string[]));
+    }
+    for (const h of known) if (!torreyThemes.has(h)) throw new Error(`torrey-headings.yaml: Torrey's heading "${h}" is missing`);
+  }
 
   return {
     books,
@@ -172,7 +198,7 @@ export function loadLists(repo: string): Lists {
     verseText: (book, chapter, verse) => text.get(`${book}\u0000${chapter}\u0000${verse}`),
     themes,
     torrey,
-    torreyThemes: null,
+    torreyThemes,
     subjects,
     disputed,
     // not built yet: each makes the validator report its checks as not applicable, with the reason
