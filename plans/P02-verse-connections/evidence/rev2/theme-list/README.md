@@ -27,5 +27,8 @@ agreed by Jesse; the word states; the names. Critic rounds 3 and 3b.
 reading: 289 existing themes and six new ones, `youth` now agreed. Recorded in `data.py`, `word-states.txt` and DESIGN.md
 Item 9. `theme-pages.json` after this record: sha256 `e7028b79...`.
 
+**Added 2026-12-31:** the single-word page for `youth` (223 rows; critic round 12). 23 word pages now. It belongs to the later
+set, not to the release that froze 8c3e214.
+
 Not yet done: the takeover test of each new wording on both databases (Item 4(c)); fixtures; the hand-over
 to the build thread; Jesse's approval of the final theme list.

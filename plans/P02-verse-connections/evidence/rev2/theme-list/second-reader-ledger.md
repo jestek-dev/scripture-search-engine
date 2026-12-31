@@ -86,3 +86,29 @@ Not read by the critic: the 561 `wrath` rows again (it relied on round 2 for the
 through (ranges were checked by first words, last words and the next verse); about half of the starting passages in the
 database (judged from knowledge of the passage); which passages each existing theme file holds; what any search shows today;
 the three check scripts.
+
+## Round 12 (2026-12-31): the single-word page for `youth`. Passes once changed; changes applied; Problems: 0.
+
+Drawn after Jesse approved the final theme list and agreed to the Youth theme (2026-12-30, 23:46 ET). First draft: 225 rows.
+The critic read all 225 and, in the database, every verse it ruled on.
+
+| Point | My draft | Critic's ruling | Done |
+|---|---|---|---|
+| What is counted | youth, youths, youthful, young man/men, young woman/lady, younger men/ones, 1 Timothy 5:2 | keep all ("young man" and "young lady" are this text's ordinary words for a youth); add "young" said of a person by itself, eight verses, 2 Chronicles 34:1-3 into the first group | applied |
+| First group | 22 rows | 21 rows in a given order; Hosea 2:14-15 and Zechariah 2:4-5 to plain; Psalms 89:19-21 third; Jeremiah 31:18-20 below row 25 | applied; row 25 Psalms 103:1-5 |
+| Extents | as drafted | most right; Rehoboam rows and Judges 19:3-9 to hard; Job 31:16-18, Job 33:24-26, Zechariah 13:4-6 | applied |
+| Verses that may need to be off | Judges 9:54 off; the rest asked | Judges 9:54 off (Jesse's kind). Ezekiel 23:3, 23:8, 23:19, 23:21 and Deuteronomy 22:20-21 OFF on a NEW ground. Genesis 34 shown as 34:1-4 and 34:11-19. Deuteronomy 22:13-19 and 22:23-26 shown. 2 Samuel 1:5-6 and 1:13-16; Psalms 88:13-15; Job 36:13-15; Esther 2:12-14; 1 Kings 1:3-4; 2 Kings 2:23-24 stays | applied |
+| Wrong group | | Mark 14:51-52 and Acts 7:58 to hard; Jeremiah 3:4, Proverbs 2:16-17, Jeremiah 48:11, 2 Samuel 18:29 to plain | applied |
+| Ending | Psalms 89:19 | Psalms 71:17-18, with no chosen passage moved down | applied |
+
+Result: 223 rows (lead 10, first 21, plain 111, hard 80, last 1), 7 verses off, as the critic's count.
+
+The new ground, in the critic's words for Jesse: "It lays on a girl, as her own guilt, sexual acts from her youth. An abused
+child who types `youth` would read it as God's verdict on her." Fallback if he wants them back: Ezekiel 23:2-4, 23:8, 23:19
+and 23:21, and Deuteronomy 22:13-21 whole, as the lowest hard rows.
+
+To be named to Jesse: the six verses off on the new ground; Judges 9:54 off; the story of Dinah shown hard and low; "young
+man" and "young lady" counted, which is why the page is long.
+
+Not checked by the critic: the build; guard families other than abuse-of-a-child, suicide and self-harm; how `youth` behaves
+inside longer searches.
