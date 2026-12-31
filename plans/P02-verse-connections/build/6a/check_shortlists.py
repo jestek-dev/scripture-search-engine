@@ -49,19 +49,24 @@ for p, src in docs:
     if n != per[src]: bad('A2 %s has %d tags on its Tags lines, the extract %d' % (src, n, per[src]))
 if len(docs) != 66: bad('A2 %d tag documents found, not 66' % len(docs))
 # ---- A3
-have = collections.defaultdict(set)
-for x in sweep: have[(x['book'], x['tag'])].add(x['chapter'])
+have = collections.defaultdict(set); refs = collections.defaultdict(str)
+for x in sweep:
+    have[(x['book'], x['tag'])].add(x['chapter']); refs[(x['book'], x['tag'], x['chapter'])] += ' ' + (x['ref'] or '')
+def verse_ok(b, tag, ch, v, where):
+    # the verse the ledger wrote beside the theme is the verse the extract carries
+    if not re.search(r'(?<![\d:])%d:%d(?!\d)' % (ch, v), refs[(b, tag, ch)]): bad('A3v %s `%s`: the ledger writes %d:%d, the extract has%s' % (where, tag, ch, v, refs[(b, tag, ch)] or ' no verse'))
 census = 0; exempt = 0
 for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     b = BYSLUG.get(os.path.basename(p)[:-3])
     if not b: bad('A3 ledger with no book: ' + p); continue
     for i, l in enumerate(open(p, errors='ignore'), 1):
         if re.match(r'\s*(?:\d+\.|[-*])?\s*(?:\*\*)?(?:Lexicon|New-concept|Existing tags)', l): continue
-        for m in re.finditer(r'`([a-z][a-z0-9-]*)`\*{0,2}\s*(?:\[[a-z -]+\]\s*)?\|\s*\*{0,2}(?:(?:[1-3]\s)?[A-Z][A-Za-z.]+(?:\sof\s[A-Z][a-z]+)?\s+)?(\d+):\d', l):
+        for m in re.finditer(r'`([a-z][a-z0-9-]*)`\*{0,2}\s*(?:\[[a-z -]+\]\s*)?\|\s*\*{0,2}(?:(?:[1-3]\s)?[A-Z][A-Za-z.]+(?:\sof\s[A-Z][a-z]+)?\s+)?(\d+):(\d+)', l):
             ch = int(m.group(2))
             if (b, ch) not in CHAPTERS: continue
             census += 1
-            if ch in have[(b, m.group(1))]: continue
+            if ch in have[(b, m.group(1))]:
+                verse_ok(b, m.group(1), ch, int(m.group(3)), '%s:%d' % (os.path.basename(p), i)); continue
             if re.match(r'[\s\-*|>(\d.]*(?:Anchor-extension candidates:)?\s*\**\s*(None\b|No\s)', l) and not re.search(r'corpus-blocked|ROUTED|roster row', l): exempt += 1; continue
             bad('A3 %s:%d `%s` | %s:… is in the ledger and not in the extract' % (os.path.basename(p), i, m.group(1), ch))
         m = re.match(r'\s*[-*]\s+([a-z][a-z0-9]*(?:-[a-z0-9]+)*)\s*(?:\[[a-z -]+\]\s*)?\|\s*(?:(?:[1-3]\s)?[A-Z][A-Za-z.]+(?:\sof\s[A-Z][a-z]+)?\s+)?(\d+):\d', l)
@@ -79,7 +84,7 @@ for l in open(H + '/bible-rollout/engine-pack-backlog.md', errors='ignore'):
     if m and re.match(r'[a-z]', m.group(2)): ROWS.setdefault(int(m.group(1)), m.group(2))
 anybook = collections.defaultdict(set)
 for x in sweep: anybook[x['book']].add(x['tag'])
-routes = 0; newids = 0; newhave = collections.defaultdict(set)
+routes = 0; newids = 0; drops = 0; newhave = collections.defaultdict(set)
 for n in newc: newhave[n['book']].add(n['proposed_id'])
 for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     b = BYSLUG.get(os.path.basename(p)[:-3])
@@ -103,13 +108,31 @@ for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
         for m in re.finditer(r'[Pp]roposed[- ]id:?\s*\**\s*`([a-z][a-z0-9]*(?:-[a-z0-9]+)+)`', l):
             newids += 1
             if m.group(1) not in newhave[b] and m.group(1) not in ids and m.group(1) not in files: bad('A3d %s:%d proposes `%s`, which sweep-new-concepts.jsonl does not hold for this book' % (os.path.basename(p), i, m.group(1)))
+        # A3e: a DROP of a chapter tag; A3f: a proposed new theme in the "id | rationale" layout
+        for m in re.finditer(r'(?:^|[.;:|])\s*[-*\s]*\**DROP\**[\s:—–-]{1,4}`([a-z][a-z0-9-]*)`', l):
+            drops += 1
+            if not any(x['kind'] == 'drop' and x['book'] == b and x['tag'] == m.group(1) for x in sweep): bad('A3e %s:%d DROP `%s` is in the ledger and not in the extract' % (os.path.basename(p), i, m.group(1)))
+        m = re.match(r'\s*[-*]\s+\**(?:proposed-id\s+)?`?([a-z][a-z0-9]*(?:-[a-z0-9]+)+)`?\**\s*\|\s*\**[Rr]ationale', l)
+        if m and m.group(1) not in ('proposed-id', 'honest-and-empty'):
+            newids += 1
+            if m.group(1) not in newhave[b] and m.group(1) not in ids and m.group(1) not in files: bad('A3f %s:%d proposes %s, which sweep-new-concepts.jsonl does not hold for this book' % (os.path.basename(p), i, m.group(1)))
+# ---- A9: tripwires for what no census can recount (a reader of this file should distrust a pass that rests on them alone)
+HELD = json.load(open(os.path.join(L, 'held-marks.json')))
+for kind, key in (('themes', 'election-and-predestination'), ('tags', 'end-times'), ('tags', 'sovereignty-of-god')):
+    if key not in HELD.get(kind, {}): bad('A9 held-marks.json no longer marks %s' % key)
+st = collections.Counter(x['kind'] + '/' + x['status'] for x in sweep)
+for key, floor in (('anchor/proposed', 2000), ('anchor/routed', 300), ('add/proposed', 390), ('drop/proposed', 10)):
+    if st[key] < floor: bad('A9 only %d sweep rows are %s (expected at least %d)' % (st[key], key, floor))
+if len(newc) < 35: bad('A9 only %d proposed new themes' % len(newc))
+for x in sweep:
+    if x['kind'] == 'anchor' and x['ref'] and not x.get('ledger_section') and not re.match(r'%d:' % x['chapter'], x['ref']): bad('A9 %s %d `%s`: the verse %s is not of that chapter' % (x['book'], x['chapter'], x['tag'], x['ref']))
 # ---- A4
 OWN = {'Torah': (76, 'Genesis Exodus Leviticus Numbers Deuteronomy'.split()), 'History': (55, ['Joshua', 'Judges', 'Ruth', '1 Samuel', '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles', 'Ezra', 'Nehemiah', 'Esther']),
        'Wisdom': (37, ['Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Solomon']), 'Major prophets': (41, ['Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel']),
        'Minor prophets': (38, 'Hosea Joel Amos Obadiah Jonah Micah Nahum Habakkuk Zephaniah Haggai Zechariah Malachi'.split()), 'Gospels and Acts': (69, ['Matthew', 'Mark', 'Luke', 'John', 'Acts']),
        'Pauline': (46, ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Ephesians', 'Philippians', 'Colossians', '1 Thessalonians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Titus', 'Philemon']),
        'Hebrews to Revelation': (38, ['Hebrews', 'James', '1 Peter', '2 Peter', '1 John', '2 John', '3 John', 'Jude', 'Revelation'])}
-adds = collections.Counter(x['book'] for x in sweep if x['kind'] == 'add'); addline = []
+adds = collections.Counter(x['book'] for x in sweep if x['kind'] == 'add' and x['status'] == 'proposed'); addline = []
 for g, (own, bs) in OWN.items():
     n = sum(adds[b] for b in bs); addline.append('%s %d/%d' % (g, n, own))
     if abs(n - own) > 2: bad('A4 %s: %d ADDs in the extract, the sweep reported %d' % (g, n, own))
@@ -173,7 +196,7 @@ for x in sweep:
 for w in word: want[('wording', w['book'], w['chapter'], w['theme'], J(w['wordings']), w['wordings_matched'], w['in_one_verse'])] += 1
 for n in newc: want[('new', n['book'], n['chapter'], n['proposed_id'], n['ref'], n['text'])] += 1
 for r in torrey: want[('torrey', r['book'], r['chapter'], r['heading'], r['point'], r['verseStart'], r['verseEnd'], r.get('torrey_printed'), r.get('not_in_this_text'))] += 1
-chapters = 0
+chapters = 0; marks = [0, 0]
 for p in sorted(glob.glob(os.path.join(L, 'shortlists', '*.json'))):
     d = json.load(open(p)); b = d['book']
     for ch in d['chapters']:
@@ -192,7 +215,14 @@ for p in sorted(glob.glob(os.path.join(L, 'shortlists', '*.json'))):
             for a in n['see_also']:
                 if a not in ids: bad('C %s %d: see_also %s is not a listed theme' % (b, c, a))
         for n in ch['new_themes_the_sweep_proposed']: got[('new', b, c, n['proposed_id'], n['ref'], n['said'])] += 1
+        marks[0] += sum(1 for t in ch['themes'] if t.get('held_subject')); marks[1] += sum(1 for n in ch['tags_with_no_theme'] if n.get('held_subject'))
+        for t in ch['themes']:
+            if t['theme'] in HELD['themes'] and not t.get('held_subject'): bad('A9 %s %d %s carries no hold mark' % (b, c, t['theme']))
+            if any(a['tag'] in HELD['tags'] for a in t['from'].get('alias', [])) and not t.get('held_subject'): bad('A9 %s %d %s is offered in place of a held tag and carries no hold mark' % (b, c, t['theme']))
+        for n in ch['tags_with_no_theme']:
+            if n['tag'] in HELD['tags'] and not n.get('held_subject'): bad('A9 %s %d tag %s carries no hold mark' % (b, c, n['tag']))
         for r in ch['torrey']: got[('torrey', b, c, r['heading'], r['point'], r['verseStart'], r['verseEnd'], r.get('torrey_printed'), r.get('not_in_this_text'))] += 1
+if marks[0] < 18 or marks[1] < 9: bad('A9 only %d theme lines and %d tag lines carry a hold mark (at least 18 and 9 expected)' % tuple(marks))
 if chapters != 1189: bad('B %d chapters have a shortlist, not 1,189' % chapters)
 for k in want:
     if want[k] != got[k]: bad('B in the extracts %d time(s), in the shortlists %d: %s' % (want[k], got[k], str(k)[:200]))
@@ -200,7 +230,7 @@ for k in got:
     if k not in want: bad('B in a shortlist with no extract line behind it: %s' % str(k)[:200])
 by = collections.Counter(k[0] for k in got.elements())
 print('A3 census: %d "`id` | verse" pairs in the ledgers, %d on lines the ledger marks as no proposal' % (census, exempt))
-print('A3b census: %d "`id` ← verse" and "`id` — verse" pairs; A3c: %d routings to a numbered row; A3d: %d "proposed id" lines' % (census2, routes, newids))
+print('A3b census: %d arrow and dash pairs; A3c: %d routings to a numbered row; A3d/f: %d proposed new themes; A3e: %d DROPs; A9: %d theme lines and %d tag lines marked held' % (census2, routes, newids, drops, marks[0], marks[1]))
 print('A8 rebuild: %d files compared byte for byte; wording matches: %s' % (compared, rebuilt_wording))
 print('A4 ADDs, extract/sweep own total:', '; '.join(addline))
 print('B chapters', chapters, 'lines by source', dict(by))

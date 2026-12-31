@@ -1942,15 +1942,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:4, 4:5, 4:23, 4:24",
+"ref": "4:4, 4:5, 4:23, 4:24, 4:1-5",
 "status": "routed",
 "text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 39 (Ezra absent from corpus is that row's own recorded reason). (Only one honest tag; zero ENGINE-vocabulary ids are genuinely present — consistent w…"
-},
-{
-"kind": "anchor",
-"ref": "4:1-5",
-"status": "routed",
-"text": "None — the concept has no engine pack to extend; routed to backlog: opposition-to-gods-work (roster row 39; Ezra 4:1–5, 23–24 are the row's founding refs, already recorded there)."
 }
 ]
 },
@@ -4767,7 +4761,7 @@
 "kind": "anchor",
 "ref": "8:31",
 "status": "routed",
-"text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 32, whose recorded refs include Ezra 8 — kept as display tag; engine-side routed to backlog: deliverance (roster row 32)."
+"text": "corpus-blocked roster row 32, whose recorded refs include Ezra 8 — kept as display tag"
 }
 ],
 "wording": {
@@ -4994,7 +4988,7 @@
 {
 "kind": "anchor",
 "ref": "8:31",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`gods-protection` | Ezra 8:31 | “he delivered us from the hand of the enemy and the bandits by the way” | w0.6 — journey-protection register (the pack's lexicon already carries \"safe travel; traveling mercies\" with no j…"
 }
 ]
@@ -5471,12 +5465,12 @@
 {
 "kind": "anchor",
 "ref": "8:22",
-"status": "declined",
+"status": "proposed",
 "text": "`trusting-in-man` | Ezra 8:22 | “I was ashamed to ask of the king a band of soldiers and horsemen” | w0.5 — the inverse enactment of the pack's do-not-trust-horses-and-chariots register (Ps 33:16-17 / Isa 31:1 kin). NOT…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "trusting-in-man"
 }
 ],
@@ -6298,7 +6292,7 @@
 "kind": "anchor",
 "ref": "9:1, 9:2",
 "status": "routed",
-"text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 47 (its recorded refs include these verses); the register caveat is carried unchanged — covenant-national background text, never a direct template fo…"
+"text": "corpus-blocked roster row 47 (its recorded refs include these verses)"
 }
 ]
 },
@@ -7212,7 +7206,7 @@
 "kind": "anchor",
 "ref": "10:2",
 "status": "routed",
-"text": "t carried as at ch 9. Provenance: §11.1 adopted display id; roster row 47; engine-side routed to backlog: unequally-yoked (roster row 47)."
+"text": "roster row 47"
 }
 ]
 },

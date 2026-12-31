@@ -174,15 +174,24 @@ def in_chapter(text, ch, cap=6):
     return ', '.join(out[:cap]) or None
 SPLIT = re.compile(r'(?=\*\*(?:Already|Checked|Deliberately|Not proposed|NOT proposed)[^*]*\*\*)')
 NONE_HEAD = re.compile(r'^[\s\-*|>(\d.]*\**\s*(none\b|no\s|n/a|honest-and-empty\s*\**\s*[—–-]\s*none)', re.I)
-ALREADY = re.compile(r'already an? (?:engine |pack )?anchor|already anchor|already carr|already in the pack|no new proposals', re.I)
-DECLINED = re.compile(r'NOT proposed|not proposed|no action|considered and declined|deliberately NOT|NOT extended|not extended|none new|not urged|NOT added|not added|NOT applied|withheld|NOT routed|not routed')
-ROUTE = re.compile(r'\b(ROUTED|ROUTE|ROUTES)\b|\b[Rr]outed to (?:the )?(?:backlog|roster|corpus|row)|\b[Rr]outes? to (?:the )?(?:corpus-blocked|roster|backlog)|\b[Rr]oster row \d+')
-ROUTE_NEG = re.compile(r'NOT routed|not routed|NOT added|not added|withheld|deliberately NOT(?! proposed)')
+ALREADY = re.compile(r'already an? (?:engine |pack )?anchor\b|already anchored|already the pack|already in the pack|no new proposals|no (?:candidate|extension) needed', re.I)
+DECLINED = re.compile(r'NOT proposed|not proposed|no action|considered and declined|deliberately NOT|NOT extended|not extended|none new|not urged|NOT routed|not routed')
+WEIGHT = re.compile(r'\bw\s*=?\s*0?\.\d|\bweight\s*(?:of\s*)?0?\.\d|proposed weight|\|\s*(?:low|medium|medium-high|high)\b')
+QUOTED = re.compile(r'"[^"]{0,400}"|“[^”]{0,400}”')
+ROUTE = re.compile(r'\b(ROUTED|ROUTE|ROUTES)\b|\b[Rr]outed to (?:the )?(?:backlog|roster|corpus|row)|\b[Rr]outes? to (?:the )?(?:corpus-blocked|roster|backlog)|\b[Rr]oster row \d+|\b[Rr]outed, not duplicated')
+ROUTE_NEG = re.compile(r'NOT routed|not routed|NOT added|not added|withheld|deliberately NOT(?! proposed)|NOT tagged')
 def status_of(item, head, default):
-    """what the ledger said of one candidate: read from the words before it on the line and its own first words"""
-    near = head + ' ' + item[:240]
-    if ALREADY.search(near): return 'already-anchored'
-    if DECLINED.search(near): return 'declined'
+    """What the ledger said of one candidate. Words inside a Scripture quotation are not the ledger's verdict.
+    A label before the candidate ("Already anchored — no new proposals:") decides. Otherwise a candidate that carries
+    a proposed weight IS a proposal, whatever else its reason mentions (another passage the pack already anchors, a
+    display tag not applied); only words saying this passage needs nothing make it already-anchored or declined."""
+    h = QUOTED.sub('""', head)
+    if ALREADY.search(h): return 'already-anchored'
+    if DECLINED.search(h): return 'declined'
+    own = QUOTED.sub('""', item)[:260]
+    if WEIGHT.search(QUOTED.sub('""', item)): return default
+    if ALREADY.search(own): return 'already-anchored'
+    if DECLINED.search(own): return 'declined'
     return default
 ADDRX = re.compile(r'(?:^\s*(?:\d+\.\s*)?|[.;|:·]\s+|[;|:·])[\-*>\s]*\**\s*(ADD|DROP)\b\**\s*(?:\([^)]{0,260}\))?[\s*:|—–\-]{0,8}(?:`([a-z][a-z0-9-]*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)*))')
 TABRX = re.compile(r'\|\s*(add|drop)\s*\|\s*`([a-z0-9-]+)`', re.I)
@@ -214,20 +223,25 @@ def add_rows(book, ch, line, src, note=None):
         row(book, ch, 'add', 'declined', m.group(1), in_chapter(line[m.end():], ch), line[m.start():], src); n += 1
     return n
 def route_rows(book, ch, line, src, force=None):
-    """a statement that the sweep sent something to the corpus-blocked list: theme from the roster row when one is named"""
-    m = ROUTE.search(line)
-    tags = []
-    for r in re.findall(r'\brow\s+(\d+)', line):
-        if int(r) in ROW2ID and ROW2ID[int(r)] not in tags: tags.append(ROW2ID[int(r)])
-    if not tags:
-        after = [x for x in re.findall(ID_BT, line[m.end():m.end() + 160]) if x not in NOT_AN_ID]
-        before = [x for x in re.findall(ID_BT, line[:m.start()]) if x not in NOT_AN_ID]
-        pick = [x for x in after if x in NAME2ID or x in ALIAS] or [x for x in before[::-1] if x in NAME2ID or x in ALIAS] or after or before[::-1]
-        if pick: tags = [pick[0]]
-    if not tags: return 0
-    status = force or ('declined' if ROUTE_NEG.search(line) else 'routed')
-    for t in tags: row(book, ch, 'anchor', status, t, in_chapter(line, ch, cap=4), line[max(0, m.start() - 60):], src)
-    return len(tags)
+    """a statement that the sweep sent something to the corpus-blocked list: theme from the roster row when one is named.
+    A line that routes several things is cut at ';' so each theme keeps the verses of its own clause."""
+    n = 0
+    clauses = [c for c in re.split(r';\s+', line) if ROUTE.search(c) or re.search(r'\brow\s+\d+', c)] if len(re.findall(r'\brow\s+\d+', line)) > 1 else [line]
+    for clause in clauses or [line]:
+        m = ROUTE.search(clause) or re.search(r'\brow\s+\d+', clause)
+        tags = []
+        for r in re.findall(r'\brow\s+(\d+)', clause):
+            if int(r) in ROW2ID and ROW2ID[int(r)] not in tags: tags.append(ROW2ID[int(r)])
+        if not tags:
+            after = [x for x in re.findall(ID_BT, clause[m.end():m.end() + 160]) if x not in NOT_AN_ID]
+            before = [x for x in re.findall(ID_BT, clause[:m.start()]) if x not in NOT_AN_ID]
+            pick = [x for x in after if x in NAME2ID or x in ALIAS] or [x for x in before[::-1] if x in NAME2ID or x in ALIAS] or after or before[::-1]
+            if pick: tags = [pick[0]]
+        status = force or ('declined' if ROUTE_NEG.search(QUOTED.sub('""', clause)) else 'routed')
+        ref = in_chapter(clause, ch, cap=8) or in_chapter(line, ch, cap=8)
+        for t in tags:
+            row(book, ch, 'anchor', status, t, ref, clause[max(0, m.start() - 60):], src, from_routing=True); n += 1
+    return n
 def shaped(seg):
     """candidates written in one of the fixed layouts: [(position, tag, ref)]"""
     found = []
@@ -285,9 +299,11 @@ for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
             # a line of an anchor part that is written as a candidate stays a candidate, even if it also names a roster row
             if block == 'anchor' and not is_none and shaped(text): is_route = False
             # in a new-concept part only a line that BEGINS with the routing word is a routing; the rest propose a theme
-            if block == 'newconcept' and is_route and not re.search(r'\bROUTED\b|\bROUTE\b|^[\s\-*|>(]*\**\s*[Rr]outed\b', text) \
-               and re.match(r'[\s\-*|>]*\**\s*(?:[Pp]roposed[- ]id|`)', text): is_route = False
-            # ---- a statement that something was sent to the corpus-blocked list (anywhere in the chapter)
+            PROPOSAL = re.match(r'[\s\-*|>]*\**\s*(?:[Pp]roposed[- ]id:?\s*\**\s*)?(?:`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)+)(?=\**\s*(?:\||—|–|\(|:)))', text)
+            if PROPOSAL and (PROPOSAL.group(1) or PROPOSAL.group(2)) in NOT_AN_ID:
+                PROPOSAL = re.match(r'[\s\-*|>]*\**\s*(?:proposed-id|re-proposed)\s*\**:?\s*`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`()', text)
+            # in a new-concept part a line that begins with an id proposes a theme, even if it goes on to name a roster row
+            if block == 'newconcept' and PROPOSAL and not re.match(r'[\s\-*|>(]*\**\s*(ROUTED|ROUTE|Routed|routed)\b', text): is_route = False
             if is_route or block == 'routing':
                 # "None. (ROUTED to row 32: ...)" is a routing; "none for this chapter (checked: `x`, roster row 9)" is a no
                 if is_route: n = route_rows(book, ch, text_for_route, src, 'declined' if is_none and not re.search(r'ROUTED|\bROUTE\b|[Rr]outed to', text) else None)
@@ -301,13 +317,11 @@ for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
             if one_line: block = None
             if block == 'newconcept':
                 hd = text.lstrip(' -*|>')
-                if is_none: continue
-                cands = [x for x in re.findall(ID_BT, hd[:200]) if x not in NOT_AN_ID]
-                mm = re.match(r'\**\s*(?:[Pp]roposed[- ]id:?\s*)?\**\s*([a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b', hd)
-                pid = cands[0] if cands else (mm.group(1) if mm and mm.group(1) not in NOT_AN_ID else None)
-                if pid:
-                    newc.append({'book': book, 'chapter': ch, 'proposed_id': pid, 'theme': NAME2ID.get(pid), 'see_also': see_also(pid) if pid not in NAME2ID else [],
-                                 'ref': in_chapter(text, ch), 'text': clip(hd), 'source': src})
+                if is_none or not PROPOSAL: continue
+                if re.search(r'NOT re-proposed|not re-proposed|no action\b|NOT proposed|not proposed|live engine concepts?', QUOTED.sub('""', hd[:260])): continue
+                pid = PROPOSAL.group(1) or PROPOSAL.group(2)
+                newc.append({'book': book, 'chapter': ch, 'proposed_id': pid, 'theme': NAME2ID.get(pid), 'see_also': see_also(pid) if pid not in NAME2ID else [],
+                             'ref': in_chapter(text, ch), 'text': clip(hd), 'source': src})
                 continue
             if block != 'anchor' or is_none: continue
             # ---- passages proposed for a theme
@@ -341,6 +355,19 @@ for x in sweep:
     k = (x['book'], x['chapter'], x['kind'], x['tag']) if x['kind'] in ('add', 'drop') else (x['book'], x['chapter'], x['kind'], x['tag'], x['ref'], x['status'])
     if k not in seen: seen.add(k); uniq.append(x)
 sweep_repeats = len(sweep) - len(uniq); sweep = uniq
+merged = {}; keep = []
+for x in sweep:
+    if x.pop('from_routing', False):
+        k = (x['book'], x['chapter'], x['tag'], x['status'])
+        if k in merged:
+            have_ = [r for r in (merged[k]['ref'] or '').split(', ') if r]
+            for r in (x['ref'] or '').split(', '):
+                if r and r not in have_: have_.append(r)
+            merged[k]['ref'] = ', '.join(have_[:8]) or None
+            continue
+        merged[k] = x
+    keep.append(x)
+sweep = keep
 withref = {(x['book'], x['chapter'], x['tag']) for x in sweep if x['kind'] == 'anchor' and x['ref']}
 sweep = [x for x in sweep if not (x['kind'] == 'anchor' and x['status'] in ('routed', 'declined') and not x['ref'] and (x['book'], x['chapter'], x['tag']) in withref)]
 for x in sweep: per_book[slug(x['book'])][x['kind'] + '/' + x['status']] += 1

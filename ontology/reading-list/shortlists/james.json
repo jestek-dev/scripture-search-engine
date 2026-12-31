@@ -2505,12 +2505,12 @@
 {
 "kind": "anchor",
 "ref": "2:5",
-"status": "routed",
+"status": "declined",
 "text": "- ROUTED (corpus-blocked roster row 21, `gods-surprising-choice`): 2:5 \"Didn’t God choose those who are poor in this world to be rich in faith and heirs of the Kingdom\" matches that row's God-chooses-the-unlikely regist…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "gods-surprising-choice"
 },
 {

@@ -3,7 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "dominion-and-creation-care",
+"ref": "1:26, 1:28",
+"said": "dominion-and-creation-care | rationale: no id in the index or the adopted roster serves dominion-mandate / creation-stewardship queries; corpus-blocked roster row 16 `stewardship` is the entrusted-money/talents register…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -346,20 +354,6 @@
 },
 "strongest": "wording",
 "theme": "seasons-of-life"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "1:26, 1:28",
-"status": "declined",
-"text": "nion-mandate / creation-stewardship queries; corpus-blocked roster row 16 `stewardship` is the entrusted-money/talents register, a different register (noted to avoid duplication, not routed — this is not that theme) | a…"
-}
-]
-},
-"strongest": "sweep-not-proposed",
-"theme": "stewardship"
 },
 {
 "from": {
@@ -3276,7 +3270,15 @@
 },
 {
 "chapter": 6,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "nephilim-and-the-sons-of-god",
+"ref": "6:4, 6:1-2",
+"said": "nephilim-and-the-sons-of-god | rationale: heavy curiosity-register searches with no honest home in the concept index, the declines, or the corpus-blocked roster; a curiosity-register concept has precedent (roster row 50…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3597,20 +3599,6 @@
 },
 "strongest": "wording",
 "theme": "kindness"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "6:4, 6:1-2",
-"status": "routed",
-"text": "blocked roster; a curiosity-register concept has precedent (roster row 50, `leviathan-and-behemoth`). Any eventual gist must report the text's own words without adjudicating the contested identification of \"God's sons\"…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "leviathan-and-behemoth"
 },
 {
 "from": {
@@ -4729,7 +4717,7 @@
 "kind": "anchor",
 "ref": "8:20-21",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 1 `sacrifice-and-atonement`: Noah's burnt offerings and \"The LORD smelled the pleasant aroma.\" (8:20-21) touch that row's sacrifice territory; not tagged (a narrated offering without…"
+"text": "- ROUTED — corpus-blocked roster row 1 `sacrifice-and-atonement`: Noah's burnt offerings and \"The LORD smelled the pleasant aroma.\" (8:20-21) touch that row's sacrifice territory"
 }
 ]
 },
@@ -6714,7 +6702,7 @@
 "kind": "anchor",
 "ref": "14:14-16, 14:20",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: Abram's armed night rescue of Lot (14:14-16) and the delivered-your-enemies credit (14:20) are that row's rescue-narrative register; routed to row 32, no fresh cand…"
+"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: Abram's armed night rescue of Lot (14:14-16) and the delivered-your-enemies credit (14:20) are that row's rescue-narrative register"
 }
 ],
 "wording": {
@@ -8237,7 +8225,15 @@
 },
 {
 "chapter": 17,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "circumcision-covenant-sign",
+"ref": "17:10, 17:11",
+"said": "circumcision-covenant-sign | rationale: no id in the concept index or the adopted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 regi…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -8295,14 +8291,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "17:10, 17:11",
-"status": "routed",
-"text": "pted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 register and roster row 40 `gentile-inclusion` owns the NT must-Gentiles-circumci…"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -8318,7 +8306,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "circumcision-of-the-heart"
 },
 {
@@ -8416,20 +8404,6 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "17:10, 17:11",
-"status": "routed",
-"text": "pted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 register and roster row 40 `gentile-inclusion` owns the NT must-Gentiles-circumci…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -12428,7 +12402,7 @@
 {
 "kind": "anchor",
 "ref": "22:12",
-"status": "declined",
+"status": "proposed",
 "text": "- fear-of-the-lord | 22:12 | \"For now I know that you fear God, since you have not withheld your son, your only son, from me.\" | low — the pack's anchors are all wisdom/psalm sayings; this is the fear-of-God register de…"
 }
 ],
@@ -13103,15 +13077,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "23:4, 23:16, 23:20",
+"ref": "23:4, 23:16, 23:20, 23:3-20",
 "status": "routed",
 "text": ":20). Adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, which already lists Gen 23 among its blocked refs."
-},
-{
-"kind": "anchor",
-"ref": "23:3-20",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the cave of Machpelah purchase (23:3-20) is that row's burial-practice register, and the row already records Gen 23 among its corpus-blocked refs; \"cave of mac…"
 }
 ]
 },
@@ -18375,15 +18343,9 @@
 },
 {
 "kind": "anchor",
-"ref": "29:18, 29:20, 29:30",
+"ref": "29:18, 29:20, 29:30, 29:18-20",
 "status": "routed",
 "text": "tive. Adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 48, whose non-graphic celebration-register design note this narrative fits."
-},
-{
-"kind": "anchor",
-"ref": "29:18-20",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 48 `romantic-love-and-intimacy`: the Gen 29:18-20 love narrative is an engine-side anchor lead for that row's eventual pack (its Song of Solomon refs are corpus-blocked; this chapter…"
 }
 ]
 },
@@ -23624,7 +23586,7 @@
 {
 "kind": "anchor",
 "ref": "38:11, 14, 26",
-"status": "declined",
+"status": "proposed",
 "text": "- care-for-widows | 38:11, 14, 26 | \"Remain a widow in your father’s house, until Shelah, my son, is grown up\" (38:11) | low — curation call: the withheld-duty narrative shows the widow-justice register in the negative;…"
 }
 ],
@@ -28409,7 +28371,7 @@
 "kind": "anchor",
 "ref": "45:7",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: \"to save you alive by a great deliverance\" (45:7) is that row's rescue-narrative register in the text's own word; Gen 45:7 noted to row 32 as an additional anchor l…"
+"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: \"to save you alive by a great deliverance\" (45:7) is that row's rescue-narrative register in the text's own word"
 }
 ]
 },
@@ -29740,15 +29702,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "47:29-30",
+"ref": "47:29-30, 47:29-31",
 "status": "routed",
 "text": "ried; adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 47."
-},
-{
-"kind": "anchor",
-"ref": "47:29-31",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the burial charge (47:29-31) is that row's burial-practice register and the row already lists Gen 47 among its corpus-blocked refs — witnessing this ledger's c…"
 }
 ],
 "wording": {
@@ -30393,7 +30349,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "48:14, 48:19, 48:14-20",
+"ref": "48:14, 48:14-20",
 "status": "routed",
 "text": "- ROUTED — corpus-blocked roster row 21 `gods-surprising-choice`: the deliberate crossing of hands to set the younger before the firstborn — \"Israel stretched out his right hand, and laid it on Ephraim’s head, who was t…"
 }
@@ -30510,7 +30466,7 @@
 "kind": "anchor",
 "ref": "48:16",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 23 `redeemer`: \"the angel who has redeemed me from all evil\" (48:16) is redeemer vocabulary in Jacob's own testimony; noted to row 23 (whose Job texts are corpus-blocked) as a possib…"
+"text": "- ROUTED — corpus-blocked roster row 23 `redeemer`: \"the angel who has redeemed me from all evil\" (48:16) is redeemer vocabulary in Jacob's own testimony"
 }
 ]
 },
@@ -30912,15 +30868,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "49:29-30, 49:31, 49:33",
+"ref": "49:29-30, 49:31, 49:33, 49:29-32",
 "status": "routed",
 "text": "33) — adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 49."
-},
-{
-"kind": "anchor",
-"ref": "49:29-32",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the Machpelah burial charge (49:29-32) is that row's register and the row already lists Gen 49 — witnessing the ch 23/25/35/47 routings, not re-proposing."
 }
 ],
 "wording": {
@@ -31161,12 +31111,12 @@
 {
 "kind": "anchor",
 "ref": "49:10",
-"status": "proposed",
+"status": "declined",
 "text": "- messianic-prophecy | 49:10 | \"The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. The obedience of the peoples will be to him.\" | curation note only,…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "messianic-prophecy"
 },
 {
@@ -31717,15 +31667,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "50:2-3, 50:13, 50:26",
+"ref": "50:2-3, 50:13, 50:26, 50:1-14",
 "status": "routed",
 "text": "26) — adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 50."
-},
-{
-"kind": "anchor",
-"ref": "50:1-14",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the embalming, procession, Machpelah burial, and coffin-in-Egypt close (50:1-14, 26) are that row's register and the row already lists Gen 50 — witnessing the…"
 }
 ],
 "wording": {

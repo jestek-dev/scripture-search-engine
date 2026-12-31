@@ -2033,7 +2033,7 @@
 {
 "kind": "anchor",
 "ref": "3:1-8, 3:12-13, 3:22, 3:19-21",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- (`seasons-of-life` Eccl 3:1–8 w=1.0, `enjoying-gods-gifts` 3:12–13/3:22, `mortality` 3:19–21, `conscience` 3:11, `fear-of-the-lord` 3:14 — all already in their packs; no extension needed.)"
 }
 ],
@@ -8218,7 +8218,7 @@
 {
 "kind": "anchor",
 "ref": "12:13",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`obedience-to-the-word` | Eccl 12:13 | \"Fear God and keep his commandments; for this is the whole duty of man.\" | w=0.7 (pack has no Ecclesiastes anchor; `fear-of-the-lord` already anchors the verse at w=0.9 — both-regi…"
 }
 ],

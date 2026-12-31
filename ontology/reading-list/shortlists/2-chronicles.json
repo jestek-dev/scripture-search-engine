@@ -12638,7 +12638,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "20:3, 20:27, 20:29, 20:21",
+"ref": "20:3, 20:27, 20:29, 20:21, 20:15-24",
 "status": "routed",
 "text": "ain carried by `praise`, book doc Decisions #22 precedent). Routed to backlog: `deliverance` (roster row 32) — 20:15-24 (“see the salvation of the LORD”) is a core rescue-narrative text for the re-pin curator; recorded…"
 }
@@ -14163,7 +14163,7 @@
 {
 "kind": "anchor",
 "ref": "20:15-17",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`victory-in-christ` | 2 Chronicles 20:15-17 | “for the battle is not yours, but God’s” … “Set yourselves, stand still, and see the salvation of the LORD” | w0.75 — the pack’s lexicon already carries “the battle belongs…"
 }
 ],
@@ -17849,15 +17849,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "25:7, 25:10",
+"ref": "25:7, 25:10, 25:7-10, 25:16-17",
 "status": "routed",
 "text": "- KEEP `unequally-yoked` [adopted/roster row 47] — the one obeyed alliance warning: “don’t let the army of Israel go with you, for the LORD is not with Israel” (25:7), the mercenaries sent home at real cost (25:10)."
-},
-{
-"kind": "anchor",
-"ref": "25:7-10, 25:16-17",
-"status": "routed",
-"text": "routed to backlog: `unequally-yoked` (roster row 47) — 25:7-10 is the obeyed-warning narrative for that pack at re-pin. Routed to backlog: `counsel-and-advisers` (roster row 15) — 25:16-17 (“Have we made you one of the…"
 }
 ]
 },
@@ -20476,15 +20470,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "29:24, 29:23",
+"ref": "29:24, 29:23, 29:20-24, 29:5",
 "status": "routed",
 "text": "- KEEP `sacrifice-and-atonement` [adopted/roster row 1] — the restored house’s first act: sin offerings “to make atonement for all Israel; for the king commanded that the burnt offering and the sin offering should be ma…"
-},
-{
-"kind": "anchor",
-"ref": "29:20-24, 29:5",
-"status": "routed",
-"text": "routed to backlog: `sacrifice-and-atonement` (roster row 1) — the roster row’s own recorded reason names 2 Chr 29 among its blocked anchors; 29:20-24 is that pack’s narrative atonement text at re-pin; recorded here, not…"
 }
 ],
 "wording": {
@@ -27920,15 +27908,8 @@
 "tag": "exile-and-captivity"
 },
 {
-"ref": "36:20, 36:21",
+"ref": "36:20, 36:21, 36:17-21, 36:13",
 "said": "- KEEP `exile-and-captivity` [adopted/roster row 45] — the exile’s theological summary: “He carried those who had escaped from the sword away to Babylon, and they were servants to him and his sons until the reign of the…",
-"see_also": [],
-"source": "sweep-anchor-routed",
-"tag": "exile-and-captivity"
-},
-{
-"ref": "36:17-21, 36:13",
-"said": "routed to backlog: `exile-and-captivity` (roster row 45) — 36:17-21 is that row’s fullest OT summary text; the fold-vs-separate routing remains Jesse’s call, nothing prejudged here. `oaths-and-vows` stays off per the bo…",
 "see_also": [],
 "source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"

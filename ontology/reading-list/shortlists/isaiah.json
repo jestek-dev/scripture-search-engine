@@ -3061,7 +3061,7 @@
 {
 "kind": "anchor",
 "ref": "4:6",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`refuge-in-trouble` | Isaiah 4:6 | “for a refuge and for a shelter from storm and from rain” | w=0.6 — the pack's lexicon already carries “shelter in the storm”; this verse is its most literal OT wording (supporting wei…"
 }
 ],
@@ -26516,7 +26516,7 @@
 {
 "kind": "anchor",
 "ref": "38:5",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`god-sees-my-suffering` | Isaiah 38:5 | \"I have heard your prayer. I have seen your tears.\" | w=0.65. The pack's lexicon already carries \"God sees my tears\"; this verse is its OT statement."
 }
 ],
@@ -27980,6 +27980,7 @@
 }
 ]
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "god-reigns"
 },
@@ -28431,6 +28432,7 @@
 "wordings_matched": 2
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "hand",
 "theme": "providence"
 },
@@ -34935,6 +34937,7 @@
 "wordings_matched": 2
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "god-reigns"
 },
@@ -35296,7 +35299,7 @@
 {
 "kind": "anchor",
 "ref": "45:5-6",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`no-other-god` | Isaiah 45:5–6 | “I am the LORD, and there is no one else. Besides me, there is no God.” | w=0.8, editorial. Low priority — the pack already anchors 45:21-22 and is dense; this adds the refrain's first s…"
 }
 ],
@@ -35510,6 +35513,7 @@
 }
 ]
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "august",
 "theme": "providence"
 },
@@ -36766,7 +36770,7 @@
 "kind": "anchor",
 "ref": "47:4",
 "status": "routed",
-"text": "None. Routed to corpus-blocked backlog: God-as-Redeemer title material — “Our Redeemer, the LORD of Armies is his name, is the Holy One of Israel.” (47:4; recurring at 48:17; 54:5, 8; 59:20; 60:16; 63:16) — already on c…"
+"text": "63:16) — already on corpus-blocked roster, row 23 (`redeemer`, decide-alongside-`kinsman-redeemer` row 27)"
 }
 ]
 },
@@ -36869,7 +36873,7 @@
 "kind": "anchor",
 "ref": "47:4",
 "status": "routed",
-"text": "None. Routed to corpus-blocked backlog: God-as-Redeemer title material — “Our Redeemer, the LORD of Armies is his name, is the Holy One of Israel.” (47:4; recurring at 48:17; 54:5, 8; 59:20; 60:16; 63:16) — already on c…"
+"text": "63:16) — already on corpus-blocked roster, row 23 (`redeemer`, decide-alongside-`kinsman-redeemer` row 27)"
 }
 ],
 "wording": {
@@ -37124,8 +37128,8 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": "48:9, 48:11, 48:9-11, 48:20",
-"said": "ADD recorded above; no yields. Routed to corpus-blocked backlog (two rows): (1) the for-my-name's-sake register — “For my name’s sake, I will defer my anger” (48:9, with 48:11) — already on corpus-blocked roster, row 8…",
+"ref": "48:9-11, 48:20, 48:21",
+"said": "s!” (48:20, with 48:21) — already on corpus-blocked roster, row 45 (`exile-and-captivity`, Jesse's routing call pending): routed as new-exodus/departure witnesses.",
 "see_also": [],
 "source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"
@@ -37349,9 +37353,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "48:9, 48:11, 48:9-11, 48:20",
+"ref": "48:9, 48:11",
 "status": "routed",
-"text": "ADD recorded above; no yields. Routed to corpus-blocked backlog (two rows): (1) the for-my-name's-sake register — “For my name’s sake, I will defer my anger” (48:9, with 48:11) — already on corpus-blocked roster, row 8…"
+"text": "no yields. Routed to corpus-blocked backlog (two rows): (1) the for-my-name's-sake register — “For my name’s sake, I will defer my anger” (48:9, with 48:11) — already on corpus-blocked roster, row 8 (`gods-holy-name`"
 }
 ],
 "wording": {

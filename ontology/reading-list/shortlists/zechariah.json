@@ -708,12 +708,12 @@
 {
 "kind": "anchor",
 "ref": "2:11",
-"status": "routed",
-"text": "tag-apply/adopted-concepts.md: engine-built **no**; backlog roster row 40, DEFERRED-to-re-pin) considered for 2:11 \"Many nations shall join themselves to the LORD in that day, and shall be my people\" — NOT tagged: thin…"
+"status": "declined",
+"text": "backlog roster row 40, DEFERRED-to-re-pin) considered for 2:11 \"Many nations shall join themselves to the LORD in that day, and shall be my people\" — NOT tagged: thin single-verse in this chapter, and the substance is h…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "gentile-inclusion"
 },
 {
@@ -3373,9 +3373,15 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:20-23, 8:23",
+"ref": "8:20-23",
+"status": "declined",
+"text": "backlog roster row 40) considered for 8:20-23 — NOT tagged: register mismatch with the row's church-inclusion substance (the Gentiles-welcomed-without-the-law question"
+},
+{
+"kind": "anchor",
+"ref": "8:23",
 "status": "routed",
-"text": "le-inclusion` (adopted display id, engine-built no; backlog roster row 40) considered for 8:20-23 — NOT tagged: register mismatch with the row's church-inclusion substance (the Gentiles-welcomed-without-the-law question…"
+"text": "n 8th tag here would also pad to the hard ceiling. Evidence ROUTED to backlog row 40: \"ten men out of all the languages of the nations will take hold of the skirt of him who is a Jew, saying, ‘We will go with you, for w…"
 }
 ]
 },
@@ -4637,7 +4643,7 @@
 {
 "kind": "anchor",
 "ref": "9:11-12",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`refuge-in-trouble` — Zechariah 9:11-12 — \"Turn to the stronghold, you prisoners of hope!\" — proposed weight 0.7 — stronghold-in-distress register; pairs with the lexicon candidate below. Rides PR-beta. (messianic-proph…"
 }
 ]
@@ -7115,7 +7121,7 @@
 {
 "kind": "anchor",
 "ref": "13:7",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`messianic-prophecy` — Zechariah 13:7 — \"Strike the shepherd, and the sheep will be scattered\" — proposed weight 0.75 — attributed fact: Matthew 26:31 / Mark 14:27 quote it; span-sibling note: `shepherds-and-the-flock`…"
 }
 ]
@@ -7878,7 +7884,7 @@
 {
 "kind": "anchor",
 "ref": "14:8",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`living-water` — Zechariah 14:8 — \"living waters will go out from Jerusalem\" — proposed weight 0.8 — one of the three OT living-waters-from-the-sanctuary texts (pack already anchors Ezekiel 47:1-12 at 0.95). Rides PR-be…"
 }
 ],

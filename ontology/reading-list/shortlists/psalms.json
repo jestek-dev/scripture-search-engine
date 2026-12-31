@@ -8950,9 +8950,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "18:16, 18:19, 18:48, 18:50",
+"ref": "18:48, 18:50",
 "status": "routed",
-"text": "None. (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalm 18 IS the rescue narrative that row's register wants (superscription \"in the day that the LORD delivered him from the hand of all his enemies, and fro…"
+"text": "s own requested refs include 2 Sam 22, this psalm's double. ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 18:50 \"He gives great deliverance to his king, and shows loving kindness to his anointed, t…"
 }
 ]
 },
@@ -9449,7 +9449,7 @@
 {
 "kind": "anchor",
 "ref": "18:1",
-"status": "declined",
+"status": "proposed",
 "text": "`loving-god` | Psalms 18:1 | \"I love you, LORD, my strength.\" | w=0.7 — the declaration register (the pack's Ps 116:1 companion); display tag withheld as one clause, per the pass's own Ps 145 precedent."
 }
 ],
@@ -9931,9 +9931,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "18:16, 18:19, 18:48, 18:50",
+"ref": "18:48, 18:50",
 "status": "routed",
-"text": "None. (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalm 18 IS the rescue narrative that row's register wants (superscription \"in the day that the LORD delivered him from the hand of all his enemies, and fro…"
+"text": "s own requested refs include 2 Sam 22, this psalm's double. ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 18:50 \"He gives great deliverance to his king, and shows loving kindness to his anointed, t…"
 }
 ],
 "wording": {
@@ -14503,12 +14503,12 @@
 {
 "kind": "anchor",
 "ref": "25:2-3, 20",
-"status": "declined",
+"status": "proposed",
 "text": "`shame` | Psalms 25:2-3, 20 | \"My God, I have trusted in you. Don't let me be shamed.\" | w=0.5 — the not-put-to-shame register beside the pack's own Ps 34:5 anchor; display tag withheld (vindication-before-enemies, not…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "shame"
 },
 {
@@ -15152,7 +15152,7 @@
 {
 "kind": "anchor",
 "ref": "26:8",
-"status": "declined",
+"status": "proposed",
 "text": "`the-house-of-god` | Psalms 26:8 | \"LORD, I love the habitation of your house, the place where your glory dwells.\" | w=0.6 — the loving-God's-house register beside the pack's Ps 27:4 anchor; display tag withheld (one ve…"
 }
 ],
@@ -20883,7 +20883,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "34:7, 34:8, 34:5, 34:19",
+"ref": "34:7, 34:8, 34:5, 34:19, 34:4, 34:6, 34:17",
 "status": "routed",
 "text": "ed by `gods-protection` and `suffering-of-the-righteous`). (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalm 34 is a rescue-testimony witness: \"I sought the LORD, and he answered me, and delivered me from a…"
 }
@@ -35430,15 +35430,7 @@
 },
 {
 "chapter": 53,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "atheism-and-unbelief",
-"ref": "53:1, 53:5",
-"said": "CROSS-REF, not a new proposal — chunk 1's `atheism-and-unbelief` candidate (Psalms 14 entry above) already names Ps 53:1 as its doublet anchor (proposed w=0.9): \"The fool has said in his heart, 'There is no God.'\" (53:1…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -51885,9 +51877,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "78:70-72, 78:33, 78:35",
+"ref": "78:35",
 "status": "routed",
-"text": "Seam check: clean (`leadership` 78:70-72 w=0.75 — tagged). (ROUTED to corpus-blocked roster row 19: `vanity-of-life` — Psalms 78:33 \"Therefore he consumed their days in vanity, and their years in terror.\" — the judgment…"
+"text": "joins the row's Psalter refs. ROUTED to corpus-blocked roster row 23: `redeemer` — Psalms 78:35 \"They remembered that God was their rock, the Most High God, their redeemer.\" — an in-corpus \"their redeemer\" title witness…"
 }
 ],
 "wording": {
@@ -52502,7 +52494,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "78:70-72, 78:33, 78:35",
+"ref": "78:70-72, 78:33",
 "status": "routed",
 "text": "Seam check: clean (`leadership` 78:70-72 w=0.75 — tagged). (ROUTED to corpus-blocked roster row 19: `vanity-of-life` — Psalms 78:33 \"Therefore he consumed their days in vanity, and their years in terror.\" — the judgment…"
 }
@@ -58607,7 +58599,7 @@
 },
 {
 "kind": "anchor",
-"ref": "89:3-4, 89:38, 89:51, 89:47",
+"ref": "89:3-4",
 "status": "routed",
 "text": "None (no yield — 7 < ceiling). Seam check: clean. (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 89:3-4, 19-37, 49 is the Psalter home text for that row while 2 Sam 7 stays blocked (\"I have sworn t…"
 }
@@ -59868,9 +59860,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "89:3-4, 89:38, 89:51, 89:47",
+"ref": "89:38, 89:51",
 "status": "routed",
-"text": "None (no yield — 7 < ceiling). Seam check: clean. (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 89:3-4, 19-37, 49 is the Psalter home text for that row while 2 Sam 7 stays blocked (\"I have sworn t…"
+"text": "joins chunk 1's Ps 18:50 routing. ROUTED to corpus-blocked roster row 46: `the-lords-anointed` — Psalms 89:38 \"You have been angry with your anointed.\" and 89:51 \"they have mocked the footsteps of your anointed one.\" —…"
 }
 ],
 "wording": {
@@ -59955,9 +59947,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "89:3-4, 89:38, 89:51, 89:47",
+"ref": "89:47",
 "status": "routed",
-"text": "None (no yield — 7 < ceiling). Seam check: clean. (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 89:3-4, 19-37, 49 is the Psalter home text for that row while 2 Sam 7 stays blocked (\"I have sworn t…"
+"text": "joins the Pss 2, 18, 20, 28, 84 routings. ROUTED to corpus-blocked roster row 19: `vanity-of-life` — Psalms 89:47 \"Remember how short my time is, for what vanity you have created all the children of men!\" — an explicit…"
 }
 ],
 "wording": {
@@ -61298,7 +61290,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "91:9-12, 91:5-7, 91:14-16, 91:1-2",
+"ref": "91:9-12, 91:5-7, 91:14-16, 91:1-2, 91:4, 91:3, 91:14-15",
 "status": "routed",
 "text": "and carries `refuge-in-trouble`'s 91:1-2/91:4; all tagged. (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalms 91:3 \"For he will deliver you from the snare of the fowler, and from the deadly pestilence.\" and…"
 }
@@ -71998,9 +71990,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "106:45, 106:8, 106:30-31",
+"ref": "106:45",
 "status": "routed",
-"text": "8-verse history psalm; the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 7: `god-relents` — Psalms 106:45 \"He remembered for them his covenant, and repented according to the multitude of his lovin…"
+"text": "the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 7: `god-relents` — Psalms 106:45 \"He remembered for them his covenant, and repented according to the multitude of his loving kindnesses.\" — a stag…"
 }
 ]
 },
@@ -72062,9 +72054,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "106:45, 106:8, 106:30-31",
+"ref": "106:8",
 "status": "routed",
-"text": "8-verse history psalm; the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 7: `god-relents` — Psalms 106:45 \"He remembered for them his covenant, and repented according to the multitude of his lovin…"
+"text": "de, anchor proposed at Ps 110 below), not with god-relents. ROUTED to corpus-blocked roster row 8: `gods-holy-name` — Psalms 106:8, quoted above, is the acted-for-his-name's-sake witness — exactly the row's Ezekiel mint…"
 }
 ],
 "wording": {
@@ -73080,9 +73072,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "106:45, 106:8, 106:30-31",
+"ref": "106:30-31",
 "status": "routed",
-"text": "8-verse history psalm; the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 7: `god-relents` — Psalms 106:45 \"He remembered for them his covenant, and repented according to the multitude of his lovin…"
+"text": "s 23:3 and the Pss 31:3 (chunk 2), 79:9 (chunk 3) routings. ROUTED to corpus-blocked roster row 36: `zeal-for-god` — Psalms 106:30-31 \"Then Phinehas stood up and executed judgment, so the plague was stopped. That was cr…"
 }
 ]
 },
@@ -73470,7 +73462,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "107:6, 107:2",
+"ref": "107:6",
 "status": "routed",
 "text": "gap this chunk found (the §3 proposals close part of it). (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalm 107 IS the row's rescue-narrative register four times over on one refrain: \"Then they cried to the…"
 }
@@ -73920,9 +73912,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "107:6, 107:2",
+"ref": "107:2",
 "status": "routed",
-"text": "gap this chunk found (the §3 proposals close part of it). (ROUTED to corpus-blocked roster row 32: `deliverance` — Psalm 107 IS the row's rescue-narrative register four times over on one refrain: \"Then they cried to the…"
+"text": "joins the Pss 18, 34, 40, 54, 56, 68, 91, 116 routings. ROUTED to corpus-blocked roster row 23: `redeemer` — Psalms 107:2 \"Let the redeemed by the LORD say so, whom he has redeemed from the hand of the adversary,\" — the…"
 }
 ],
 "wording": {
@@ -80419,8 +80411,8 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": "119:89, 119:105, 119:160, 119:161",
-"said": "worthiness-of-scripture` 119:160 are anchored and tagged). (ROUTED to corpus-blocked roster row 4: `persecuted-for-gods-word` — Psalms 119:161 \"Princes have persecuted me without a cause, but my heart stands in awe of y…",
+"ref": "119:2, 119:10, 119:145",
+"said": "first Psalms feed to this row. ROUTED to corpus-blocked roster row 18: `wholehearted-devotion` — the psalm's whole-heart refrain: \"who seek him with their whole heart\" (119:2), \"With my whole heart I have sought you\" (1…",
 "see_also": [
 "loving-god"
 ],
@@ -81861,7 +81853,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "119:89, 119:105, 119:160, 119:161",
+"ref": "119:105, 119:160, 119:161, 119:23",
 "status": "routed",
 "text": "worthiness-of-scripture` 119:160 are anchored and tagged). (ROUTED to corpus-blocked roster row 4: `persecuted-for-gods-word` — Psalms 119:161 \"Princes have persecuted me without a cause, but my heart stands in awe of y…"
 }
@@ -87047,9 +87039,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "132:11-12, 132:12, 132:10",
+"ref": "132:11-12, 132:12",
 "status": "routed",
-"text": "enant psalm — notable; the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 132:11-12 \"The LORD has sworn to David in truth. He will not turn from it: \"I will set the…"
+"text": "the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 132:11-12 \"The LORD has sworn to David in truth. He will not turn from it: \"I will set the fruit of your body on y…"
 }
 ],
 "wording": {
@@ -87437,9 +87429,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "132:11-12, 132:12, 132:10",
+"ref": "132:10",
 "status": "routed",
-"text": "enant psalm — notable; the §3 proposals begin closing it). (ROUTED to corpus-blocked roster row 44: `davidic-covenant` — Psalms 132:11-12 \"The LORD has sworn to David in truth. He will not turn from it: \"I will set the…"
+"text": "oins the Ps 18:50 (chunk 1) and Ps 89 (chunk 3) routings.) (ROUTED to corpus-blocked roster row 46: `the-lords-anointed` — Psalms 132:10, 17 \"don't turn away the face of your anointed one.\" / \"I have ordained a lamp for…"
 }
 ],
 "wording": {
@@ -89128,7 +89120,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": "137:4, 137:1-4, 137:7",
+"ref": "137:4, 137:1-4",
 "said": "clean (`sojourners-and-strangers` 137:4 w=0.75 — tagged). (ROUTED to corpus-blocked roster row 45: `exile-and-captivity` — Psalms 137:1-4 \"By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zi…",
 "see_also": [],
 "source": "sweep-anchor-routed",
@@ -89195,9 +89187,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "137:4, 137:1-4, 137:7",
+"ref": "137:7",
 "status": "routed",
-"text": "clean (`sojourners-and-strangers` 137:4 w=0.75 — tagged). (ROUTED to corpus-blocked roster row 45: `exile-and-captivity` — Psalms 137:1-4 \"By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zi…"
+"text": "s-separate routing stays Jesse's call, nothing prejudged.) (ROUTED to corpus-blocked roster row 14: `gloating-over-downfall` — Psalms 137:7 \"Remember, LORD, against the children of Edom in the day of Jerusalem, who said…"
 }
 ]
 },
@@ -89376,7 +89368,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": "138:1, 138:4-5",
+"ref": "138:1",
 "said": "k: clean — inverse seam noted: no engine anchor on Ps 138. (ROUTED to corpus-blocked roster row 18: `wholehearted-devotion` — Psalms 138:1 \"I will give you thanks with my whole heart.\" — a whole-heart witness for that r…",
 "see_also": [
 "loving-god"
@@ -89482,9 +89474,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "138:1, 138:4-5",
+"ref": "138:4-5",
 "status": "routed",
-"text": "k: clean — inverse seam noted: no engine anchor on Ps 138. (ROUTED to corpus-blocked roster row 18: `wholehearted-devotion` — Psalms 138:1 \"I will give you thanks with my whole heart.\" — a whole-heart witness for that r…"
+"text": "the Ps 86 (chunk 3) and Pss 111, 119 (chunk 4) routings.) (ROUTED to corpus-blocked roster row 40: `gentile-inclusion` — Psalms 138:4-5 \"All the kings of the earth will give you thanks, LORD, for they have heard the wor…"
 }
 ]
 },
@@ -90218,7 +90210,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "139:23-24, 139:13-14, 139:7-10, 139:16",
+"ref": "139:7-10, 139:13-14, 139:16, 139:1",
 "status": "routed",
 "text": "139:13-14 w=0.88, `providence` 139:16 w=0.7 — all tagged). (ROUTED to corpus-blocked roster row 6: `god-looks-at-the-heart` — Psalms 139:1, 23-24 \"LORD, you have searched me, and you know me.\" / \"Search me, God, and kno…"
 }
@@ -90657,9 +90649,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "139:23-24, 139:13-14, 139:7-10, 139:16",
+"ref": "139:7-12",
 "status": "routed",
-"text": "139:13-14 w=0.88, `providence` 139:16 w=0.7 — all tagged). (ROUTED to corpus-blocked roster row 6: `god-looks-at-the-heart` — Psalms 139:1, 23-24 \"LORD, you have searched me, and you know me.\" / \"Search me, God, and kno…"
+"text": ", 33, 44 (chunk 2), 94 (chunk 4) routings.) (Corpus-blocked roster row 34 (`running-from-god`) needs NO routing: the row already records Ps 139:7-12 as its lone in-corpus witness — nothing new to supply"
 }
 ],
 "wording": {
@@ -91763,7 +91755,7 @@
 {
 "kind": "anchor",
 "ref": "142:1-4",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`lament` | Psalms 142:1-4 | \"I pour out my complaint before him. I tell him my troubles.\" | w=0.7 — the pack's own lexicon phrase \"pour out your heart to god\" names this register (its 62:8 anchor's twin); the §A.1 row a…"
 }
 ]

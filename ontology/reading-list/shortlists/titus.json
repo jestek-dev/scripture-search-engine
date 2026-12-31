@@ -573,7 +573,7 @@
 {
 "kind": "anchor",
 "ref": "1:5-9, 1:9, 1:16",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- No-duplicate check: `leadership` already anchors 1:5–9 (0.85); `giving-an-answer` already anchors 1:9 (0.5, with its own rehoming sub-call toward the corpus-blocked `contending-for-the-faith` row — noted, not disturbe…"
 }
 ]
@@ -928,15 +928,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:2, 1:9, 1:14, 1:8",
+"ref": "1:2, 1:9, 1:14, 1:8, 1:1",
 "status": "declined",
 "text": "in the greeting — routed), `legalism` (1:14, single verse — routed to the corpus-blocked roster), `truth` (register mismatch — checked, not routed), plus the book doc's standing non-uses (`good-works` ch-1 skip; `hospit…"
-},
-{
-"kind": "anchor",
-"ref": "1:1",
-"status": "declined",
-"text": "- **`truth` (roster row 42) checked, NOT routed:** the row waits on the what-is-truth register (John 18:37–38); Titus 1:1's \"the knowledge of the truth which is according to godliness\" is a different register — recorded…"
 }
 ],
 "wording": {

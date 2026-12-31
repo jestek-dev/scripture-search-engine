@@ -687,7 +687,7 @@
 {
 "kind": "anchor",
 "ref": "2:9-15",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- leadership | 2:9-15 | \"Please let a double portion of your spirit be on me.\" (2:9) | w0.6 — the pack's succession/mentoring register (2 Tim 2:2 already anchored) has no OT succession narrative; this is Scripture's ful…"
 }
 ]
@@ -10704,6 +10704,13 @@
 "said": "- ROUTED to backlog: `exile-and-captivity` (corpus-blocked roster row 45) — the FIRST deportation is this chapter's: \"Tiglath Pileser king of Assyria came and took Ijon\" and \"he carried them captive to Assyria\" (both 15…",
 "see_also": [],
 "source": "sweep-anchor-declined",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "15:29",
+"said": "15:29 is routed to row 45 as deportation-spine evidence for the eventual concept (whichever way Jesse's fold-vs-separate call goes). This is a routing note, not a decline-overturn.",
+"see_also": [],
+"source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"
 }
 ],

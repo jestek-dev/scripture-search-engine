@@ -421,15 +421,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:3",
-"status": "routed",
-"text": "; the concept's defining narrative — engine side is backlog roster row 34, ROUTED, not re-proposed |"
-},
-{
-"kind": "anchor",
 "ref": "1:3, 1:17",
 "status": "routed",
-"text": "- ROUTED: matches backlog row 34 (`running-from-god`) — query phrasings \"jonah runs from god\"; \"jonah and the whale\"; \"swallowed by a big fish\" belong to that row's territory; new evidence for its curator: \"But Jonah ro…"
+"text": "; the concept's defining narrative — engine side is backlog roster row 34, ROUTED, not re-proposed |"
 }
 ],
 "wording": {
@@ -1068,15 +1062,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:9, 3:10",
+"ref": "3:9, 3:10, 3:9-10",
 "status": "routed",
 "text": "- ROUTED: matches backlog row 7 (`god-relents`) — query phrasings \"does god change his mind\"; \"god relented\"; \"who knows whether god will relent\" belong to that row; new evidence for its curator: \"Who knows whether God…"
-},
-{
-"kind": "anchor",
-"ref": "3:9-10",
-"status": "routed",
-"text": "- ROUTED, not minted: god-relents material (3:9–10) → backlog roster row 7, per the route-don't-duplicate rule; recorded in (c)."
 }
 ],
 "wording": {

@@ -20,11 +20,14 @@ BOOKS = [b for (b,) in db.execute('select name from books order by id')]
 NCH = dict(db.execute('select b.name, max(v.chapter) from verses v join books b on b.id=v.book_id where v.translation_id=1 group by 1'))
 S = {(b, c): {'themes': {}, 'none': [], 'new': [], 'torrey': []} for b in BOOKS for c in range(1, NCH[b] + 1)}
 def T(b, c, theme): return S[(b, c)]['themes'].setdefault(theme, {})
+HELD_BY_ALIAS = {}
 def no_theme(b, c, tag, source, ref, said, also):
     e = {'tag': tag, 'source': source, 'ref': ref, 'said': said, 'see_also': also}
     if tag in HELD['tags']: e['held_subject'] = HELD['tags'][tag]
     S[(b, c)]['none'].append(e)
-    for t in also: T(b, c, t).setdefault('alias', []).append({'tag': tag, 'source': source, 'basis': ALIAS[tag]['basis']})
+    for t in also:
+        T(b, c, t).setdefault('alias', []).append({'tag': tag, 'source': source, 'basis': ALIAS[tag]['basis']})
+        if tag in HELD['tags']: HELD_BY_ALIAS[(b, c, t)] = HELD['tags'][tag]      # the hold follows the tag to the themes offered in its place
 for h in rows('hand-links.jsonl'):
     for c in range(h['chapter'], h['chapterEnd'] + 1): T(h['book'], c, h['theme']).setdefault('hand', []).append(h['ref'])
 for t in rows('august-tags.jsonl'):
@@ -58,7 +61,7 @@ NOTE = ('P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/b
         'touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), '
         'so an unmarked line is not thereby clear.')
 ORDER = ['hand', 'sweep', 'august', 'alias', 'wording']
-load = []; tiers = {k: 0 for k in ORDER}
+load = []; tiers = {k: 0 for k in ORDER}; held_lines = 0
 for b in BOOKS:
     chapters = []
     for c in range(1, NCH[b] + 1):
@@ -70,12 +73,14 @@ for b in BOOKS:
             else: strongest = src[0]
             e = {'theme': k, 'strongest': strongest, 'from': f}
             if k in HELD['themes']: e['held_subject'] = HELD['themes'][k]
+            elif (b, c, k) in HELD_BY_ALIAS: e['held_subject'] = HELD_BY_ALIAS[(b, c, k)]
+            if e.get('held_subject'): held_lines += 1
             themes.append(e); tiers[src[0]] += 1
         torrey = sorted(s['torrey'], key=lambda r: (r['verseStart'], r['verseEnd'], r['heading'], r['point']))
         chapters.append({'chapter': c, 'themes': themes, 'tags_with_no_theme': s['none'], 'new_themes_the_sweep_proposed': s['new'], 'torrey': torrey})
         load.append((len(themes) + len(torrey) + len(s['none']), '%s %d' % (b, c)))
     json.dump({'book': b, 'note': NOTE, 'chapters': chapters}, open(os.path.join(OUT, b.lower().replace(' ', '-') + '.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
 load.sort(); n = [x[0] for x in load]
-stats = {'chapters': len(n), 'lines_to_rule_on': sum(n), 'median_per_chapter': n[len(n) // 2], 'ninetieth_percentile': n[int(.9 * len(n))], 'heaviest': load[-3:], 'theme_lines_by_strongest_source': tiers}
+stats = {'chapters': len(n), 'lines_to_rule_on': sum(n), 'median_per_chapter': n[len(n) // 2], 'ninetieth_percentile': n[int(.9 * len(n))], 'heaviest': load[-3:], 'theme_lines_by_strongest_source': tiers, 'theme_lines_marked_held': held_lines, 'tag_lines_marked_held': sum(1 for v in S.values() for n in v['none'] if n.get('held_subject'))}
 json.dump(stats, open(os.path.join(X, 'SHORTLIST-LOAD.json'), 'w'), indent=1)
 print(stats)

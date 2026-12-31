@@ -6722,12 +6722,12 @@
 {
 "kind": "anchor",
 "ref": "15:14-16",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- hospitality | 15:14–16 | \"As you are, so the foreigner shall be before the LORD.\" (15:15) | low — the pack already anchors Leviticus 19:33–34's treat-the-stranger-as-native statute; register check (equal-standing stat…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "hospitality"
 },
 {
@@ -8946,9 +8946,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "18:19, 18:20",
-"status": "declined",
-"text": "date below; `inheritance` (§11.1 adopted id, corpus-blocked roster row 26) — the chapter's teaching is provision-in-place-of-land (\"You shall have no inheritance in their land,\" 18:20), carried by `gods-provision`; the…"
+"ref": "18:20, 18:19",
+"status": "routed",
+"text": "`inheritance` (§11.1 adopted id, corpus-blocked roster row 26) — the chapter's teaching is provision-in-place-of-land (\"You shall have no inheritance in their land,\" 18:20), carried by `gods-provision`"
 }
 ],
 "wording": {
@@ -9639,13 +9639,19 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "20:12, 20:29, 20:1",
+"ref": "20:29, 20:1",
 "status": "declined",
-"text": "rael\". `death-and-burial` (§11.1 adopted id, corpus-blocked roster row 22) — Miriam's burial notice (20:1) is one verse and Aaron's death scene is office-transfer narrative, below the burial-practice bar; noted against…"
+"text": "rael\". `death-and-burial` (§11.1 adopted id, corpus-blocked roster row 22) — Miriam's burial notice (20:1) is one verse and Aaron's death scene is office-transfer narrative, below the burial-practice bar"
+},
+{
+"kind": "anchor",
+"ref": "20:12, 20:29, 20:1",
+"status": "routed",
+"text": "noted against roster row 22, not proposed. `leadership` — the succession here is the priestly office itself, carried by `priesthood`"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -11739,7 +11745,7 @@
 {
 "kind": "anchor",
 "ref": "23:19",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- gods-faithfulness | 23:19 | \"Has he said, and he won't do it? Or has he spoken, and he won't make it good?\" | low — CAUTION for the curator: `gods-unchanging-nature` already anchors Numbers 23:19; one text feeding two…"
 }
 ]
@@ -13874,7 +13880,7 @@
 "kind": "anchor",
 "ref": "27:8-11, 27:11",
 "status": "routed",
-"text": "ildren of Israel\" (27:11). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked) owns the pack design; noted there, not duplicated."
+"text": "ildren of Israel\" (27:11). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked) owns the pack design"
 },
 {
 "kind": "anchor",
@@ -14856,15 +14862,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "29:7, 29:11",
+"ref": "29:7, 29:11, 29:7-11",
 "status": "routed",
 "text": "ing of atonement\" (29:11). §11.1 adopted id, corpus-blocked roster row 1 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 1 (`sacrifice-and-atonement`, SKIPPED-blo…"
-},
-{
-"kind": "anchor",
-"ref": "29:7-11",
-"status": "routed",
-"text": "y of Atonement offerings\" query family, 29:7–11, belongs to roster row 1's eventual `sacrifice-and-atonement` pack — its Lev 16 spine is that row's blocked core — and is noted there, not proposed here.)"
 }
 ],
 "wording": {
@@ -15148,7 +15148,7 @@
 {
 "kind": "anchor",
 "ref": "30:2",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- honesty | 30:2 | \"he shall not break his word. He shall do according to all that proceeds out of his mouth.\" | low — CAUTION for the curator: `oaths-and-vows` already anchors Numbers 30:2; one text feeding two packs w…"
 }
 ]
@@ -15825,9 +15825,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "31:19-24, 31:25-47, 31:8, 31:16",
-"status": "declined",
-"text": "and not added: `warfare` — §11.1 adopted id, corpus-blocked roster row 30; the row's register is the Deuteronomy conduct-of-war statutes, and this chapter is a single commanded campaign narrative whose statute material…"
+"ref": "31:2, 31:6, 31:21",
+"status": "routed",
+"text": "engine-side it belongs to roster row 1. `mortality` — \"Afterward you shall be gathered to your people.\" (31:2) is one clause. `priesthood` — Phinehas with the vessels (31:6) and Eleazar's statute (31:21) are supporting…"
 }
 ],
 "wording": {
@@ -15959,19 +15959,19 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "31:19-24, 31:25-47, 31:8, 31:16",
+"ref": "31:19-24, 31:25-47, 31:8, 31:16, 31:50, 31:2, 31:6, 31:21",
 "status": "declined",
-"text": "and not added: `warfare` — §11.1 adopted id, corpus-blocked roster row 30; the row's register is the Deuteronomy conduct-of-war statutes, and this chapter is a single commanded campaign narrative whose statute material…"
+"text": "and not added: `warfare` — §11.1 adopted id, corpus-blocked roster row 30"
 },
 {
 "kind": "anchor",
-"ref": "31:25-30",
-"status": "declined",
-"text": "concept; it stays raw feed, and the conduct-of-war register routes to roster row 30 as noted above.)"
+"ref": "31:25-47, 31:8, 31:16, 31:50",
+"status": "routed",
+"text": "spoil) is carried by `clean-and-unclean` and the summary — ROUTED: the war-conduct finding is noted to roster row 30 (`warfare`, SKIPPED-blocked, which also carries the bare-\"warfare\" lexicon-collision warning), not tag…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "warfare"
 },
 {
@@ -17067,7 +17067,7 @@
 "kind": "anchor",
 "ref": "34:1-12, 34:2",
 "status": "declined",
-"text": "p of Canaan in the Bible\" query family, 34:1–12, belongs to roster row 26's eventual `inheritance` pack — the tag-gaps row already carries Num 34:2, 13–18 — and is noted there, not proposed here.)"
+"text": "Engine-side anchor work for the borders material belongs to roster row 26's eventual pack.)"
 }
 ],
 "wording": {
@@ -17153,9 +17153,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "35:11, 35:13-14, 35:16-24, 35:31-32",
+"ref": "35:11, 35:13-14, 35:16-24, 35:31-32, 35:29",
 "status": "routed",
-"text": "your generations\" (35:29). §11.1 adopted id, corpus-blocked roster row 25 — legal as a display tag. ROUTED engine-side: roster row 25 (`cities-of-refuge`, SKIPPED-blocked — Num 35 among its blocked refs; the standing mi…"
+"text": "your generations\" (35:29). §11.1 adopted id, corpus-blocked roster row 25 — legal as a display tag. ROUTED engine-side: roster row 25 (`cities-of-refuge`, SKIPPED-blocked — Num 35 among its blocked refs"
 },
 {
 "kind": "anchor",

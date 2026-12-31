@@ -82,7 +82,7 @@
 {
 "kind": "anchor",
 "ref": "1:7",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`antichrist` ← 2 John 1:7 already exists in the pack — no candidate needed."
 }
 ],
@@ -711,8 +711,8 @@
 {
 "kind": "anchor",
 "ref": null,
-"status": "declined",
-"text": "- `truth` (adopted, corpus-blocked roster row 42) considered and NOT proposed: row 42's register is the what-is-truth question (John 18:37-38), which this letter does not carry; 2 John's truth material is the walk-pract…"
+"status": "routed",
+"text": "- `truth` (adopted, corpus-blocked roster row 42) considered and NOT proposed: row 42's register is the what-is-truth question (John 18:37-38), which this letter does not carry"
 }
 ],
 "wording": {

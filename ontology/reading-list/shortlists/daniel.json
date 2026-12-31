@@ -1531,7 +1531,7 @@
 {
 "kind": "anchor",
 "ref": "2:20-22",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- providence | 2:20-22 | \"He changes the times and the seasons. He removes kings and sets up kings.\" (2:21) | high — the pack's own lexicon already carries \"god rules over the nations\" and \"god is in control of governme…"
 }
 ],
@@ -2246,7 +2246,7 @@
 "kind": "anchor",
 "ref": "3:16-18",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 17 `courage`: Dan 3:16–18 is that row's own roadmap append (\"its roadmap appends (Dan 3; 6)\"); already on the corpus-blocked roster, row 17 — no duplicate candidate here."
+"text": "- ROUTED — corpus-blocked roster row 17 `courage`: Dan 3:16–18 is that row's own roadmap append (\"its roadmap appends (Dan 3"
 }
 ]
 },
@@ -2410,12 +2410,12 @@
 {
 "kind": "anchor",
 "ref": "3:16-18",
-"status": "declined",
+"status": "proposed",
 "text": "- governing-authorities | 3:16-18 | \"we have no need to answer you in this matter\" (3:16) | low-medium — enacted obey-God-rather-than-men alongside the pack's Acts 5:29; NOT applied as a display tag (see delta note). CO…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "governing-authorities"
 },
 {
@@ -2610,7 +2610,7 @@
 "kind": "anchor",
 "ref": null,
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 3 is among the row's recorded blocking refs; the display tag above stands (adopted vocabulary), but all engine-side anchor material for this id rout…"
+"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 3 is among the row's recorded blocking refs"
 }
 ],
 "wording": {
@@ -3415,6 +3415,7 @@
 "wordings_matched": 3
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "sweep",
 "theme": "god-reigns"
 },
@@ -4063,6 +4064,7 @@
 "wordings_matched": 1
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "sweep",
 "theme": "providence"
 },
@@ -5068,6 +5070,7 @@
 "wordings_matched": 3
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "god-reigns"
 },
@@ -5573,6 +5576,7 @@
 "wordings_matched": 1
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "august",
 "theme": "providence"
 },
@@ -5996,7 +6000,7 @@
 "kind": "anchor",
 "ref": null,
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 17 `courage`: Dan 6 is that row's own roadmap append; already on the corpus-blocked roster, row 17 — no duplicate candidate."
+"text": "- ROUTED — corpus-blocked roster row 17 `courage`: Dan 6 is that row's own roadmap append"
 }
 ]
 },
@@ -6050,7 +6054,7 @@
 "kind": "anchor",
 "ref": "6:16, 6:27",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: \"Your God whom you serve continually, he will deliver you.\" (6:16); \"He delivers and rescues.\" (6:27) — squarely that row's rescue-narrative register. Dan 6:16, 20,…"
+"text": "- ROUTED — corpus-blocked roster row 32 `deliverance`: \"Your God whom you serve continually, he will deliver you.\" (6:16)"
 }
 ],
 "wording": {
@@ -6326,12 +6330,12 @@
 {
 "kind": "anchor",
 "ref": "6:10",
-"status": "declined",
+"status": "proposed",
 "text": "- governing-authorities | 6:10 | \"When Daniel knew that the writing was signed\" (6:10) | low — companion to the Dan 3:16–18 candidate: quiet noncompliance with an unlawful decree; NOT applied as a display tag (same reas…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "governing-authorities"
 },
 {
@@ -6662,7 +6666,7 @@
 "kind": "anchor",
 "ref": null,
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 6 is among the row's recorded blocking refs; engine-side anchor material routes to row 4."
+"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 6 is among the row's recorded blocking refs"
 }
 ],
 "wording": {
@@ -10622,7 +10626,7 @@
 "kind": "anchor",
 "ref": "10:13",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 12 `spiritual-warfare`: Dan 10:13, 20–21 (and 12:1) are that row's own recorded blocking refs; the display tag above stands (adopted vocabulary), but all engine-side material routes…"
+"text": "- ROUTED — corpus-blocked roster row 12 `spiritual-warfare`: Dan 10:13, 20–21 (and 12:1) are that row's own recorded blocking refs"
 }
 ],
 "wording": {
@@ -12041,7 +12045,7 @@
 "kind": "anchor",
 "ref": "12:1",
 "status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 12 `spiritual-warfare`: 12:1 (Michael standing up) is among that row's recorded refs; per the application pass's recorded skip (daniel.md Decisions #37), no tag here — ch 10 is the c…"
+"text": "- ROUTED — corpus-blocked roster row 12 `spiritual-warfare`: 12:1 (Michael standing up) is among that row's recorded refs"
 }
 ]
 },

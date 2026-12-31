@@ -675,7 +675,7 @@
 {
 "kind": "anchor",
 "ref": "2:19",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`backsliding` | Jer 2:19 | \"Your own wickedness will correct you, and your backsliding will rebuke you\" | w=0.55 (pack already carries the national register via Judges 2:11-19 and Jer 31:22)"
 }
 ],
@@ -15983,7 +15983,7 @@
 {
 "kind": "anchor",
 "ref": "14:11-12",
-"status": "declined",
+"status": "proposed",
 "text": "`unanswered-prayer` | Jer 14:11-12 | \"When they fast, I will not hear their cry\" | w=0.7 — cross-note: corpus-blocked row 10 (`famine-of-hearing-gods-word`) defers a word-withheld vs prayer-shut-out lexicon-routing deci…"
 }
 ]
@@ -16311,9 +16311,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "15:10-18, 15:15, 15:20-21",
+"ref": "15:20-21",
 "status": "routed",
-"text": "es-my-suffering`'s entire anchor — same-verse restatement). ROUTED, not duplicated — engine-side persecution finding (15:15 \"Remember me, visit me, and avenge me of my persecutors\") is corpus-blocked roster row 4 materi…"
+"text": "and of the wicked\") is rescue-register material adjacent to row 32 (`deliverance`)"
 }
 ],
 "wording": {
@@ -16750,7 +16750,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "15:10-18, 15:15, 15:20-21",
+"ref": "15:15",
 "status": "routed",
 "text": "es-my-suffering`'s entire anchor — same-verse restatement). ROUTED, not duplicated — engine-side persecution finding (15:15 \"Remember me, visit me, and avenge me of my persecutors\") is corpus-blocked roster row 4 materi…"
 }
@@ -24331,7 +24331,7 @@
 {
 "kind": "anchor",
 "ref": "23:5-6",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`messianic-prophecy` | Jer 23:5-6 | \"I will raise to David a righteous Branch\" + the name \"The LORD our righteousness\" | w=0.9. The pack anchors Jer 33:14–16 (the restatement) but not this first Branch text; its lexicon…"
 }
 ]
@@ -33764,6 +33764,7 @@
 "wordings_matched": 2
 }
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "god-reigns"
 },
@@ -33794,12 +33795,12 @@
 {
 "kind": "anchor",
 "ref": "32:41",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`gods-love` | Jer 32:41 | \"Yes, I will rejoice over them to do them good, and I will plant them in this land assuredly with my whole heart and with my whole soul.\" | w=0.65. The pack's lexicon already carries 'god rejoi…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "gods-love"
 },
 {
@@ -34334,6 +34335,7 @@
 }
 ]
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "sweep",
 "theme": "providence"
 },
@@ -39218,9 +39220,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "38:9, 38:7-13, 38:1-6",
+"ref": "38:7-13",
 "status": "routed",
-"text": "ROUTED — Ebedmelech's advocacy (\"these men have done evil in all that they have done to Jeremiah the prophet\", 38:9; the rescue, 38:7–13) matches the corpus-blocked `courage` row's courage-to-do-the-right-thing register…"
+"text": "the-right-thing register (already on corpus-blocked roster, row 17)"
 }
 ]
 },
@@ -39675,9 +39677,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "38:9, 38:7-13, 38:1-6",
+"ref": "38:1-6",
 "status": "routed",
-"text": "ROUTED — Ebedmelech's advocacy (\"these men have done evil in all that they have done to Jeremiah the prophet\", 38:9; the rescue, 38:7–13) matches the corpus-blocked `courage` row's courage-to-do-the-right-thing register…"
+"text": "agged and not duplicated. 38:1–6 persecution material joins roster row 4 (`persecuted-for-gods-word`, which names Jer 38 already)."
 }
 ]
 },
@@ -46259,7 +46261,7 @@
 {
 "kind": "anchor",
 "ref": "49:11",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`care-for-widows` | Jeremiah 49:11 | \"Leave your fatherless children. I will preserve them alive. Let your widows trust in me.\" | w=0.75 — first-person divine pledge; the book doc's tag-gaps append already carries it wi…"
 }
 ],

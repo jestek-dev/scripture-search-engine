@@ -2817,6 +2817,14 @@
 "from": {
 "hand": [
 "Ezekiel 6:9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:9",
+"status": "routed",
+"text": "Routed, not duplicated: 6:9's lewd-heart unfaithfulness (\"play the prostitute after their idols\") belongs to `spiritual-adultery` — already on corpus-blocked roster, row 2 (the book doc's tag-gap append lists 6:9 there)…"
+}
 ]
 },
 "strongest": "hand",
@@ -4982,6 +4990,17 @@
 ],
 "source": "august",
 "tag": "new-heart"
+},
+{
+"ref": "11:19, 11:19-20",
+"said": "Routed, not duplicated: the stony-heart/heart-of-flesh promise (\"I will take the stony heart out of their flesh, and will give them a heart of flesh\" 11:19) is `new-heart` engine material — already on corpus-blocked ros…",
+"see_also": [
+"new-creation",
+"circumcision-of-the-heart",
+"covenant"
+],
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ],
 "themes": [
@@ -5016,6 +5035,11 @@
 "basis": "lexicon",
 "source": "august",
 "tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ]
 },
@@ -5028,6 +5052,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ]
@@ -5475,6 +5504,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ],
@@ -9344,6 +9378,14 @@
 ],
 "hand": [
 "Ezekiel 16:32"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:49, 16:32",
+"status": "routed",
+"text": "This sweep adds no candidate that would force a new yield. Routed, not duplicated: the allegory's register (\"Adulterous wife, who takes strangers instead of her husband!\" 16:32) is `spiritual-adultery` engine material —…"
+}
 ]
 },
 "strongest": "hand",
@@ -10420,6 +10462,17 @@
 ],
 "source": "august",
 "tag": "new-heart"
+},
+{
+"ref": "18:31, 18:30-32",
+"said": "Routed, not duplicated: \"make yourself a new heart and a new spirit\" (18:31) is `new-heart` engine material — already on corpus-blocked roster, row 38 (whose reason itself records that Ezek 18:31 sits inside `repentance…",
+"see_also": [
+"new-creation",
+"circumcision-of-the-heart",
+"covenant"
+],
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ],
 "themes": [
@@ -10472,6 +10525,11 @@
 "basis": "lexicon",
 "source": "august",
 "tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ]
 },
@@ -10484,6 +10542,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ]
@@ -10840,6 +10903,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ],
@@ -11897,6 +11965,14 @@
 "hand": [
 "Ezekiel 20:9",
 "Ezekiel 20:44"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:9, 20:44, 20:9-44, 20:3",
+"status": "routed",
+"text": "Routed, not duplicated: the name's-sake engine of the chapter (\"I worked for my name’s sake\" 20:9, 14, 22; verdict at 20:44) is `gods-holy-name` material — already on corpus-blocked roster, row 8 (which names Ezek 20:9-…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -15499,6 +15575,14 @@
 "reason": "the allegory's own register beside the `sin` tag's plain charges: two sisters who \"played the prostitute in Egypt... in their youth\" (23:3), Oholibah \"more corrupt in her lusting than she\" (23:11), and the covenant betr…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "23:35",
+"status": "routed",
+"text": "Routed, not duplicated: the two-sisters allegory (\"Because you have forgotten me and cast me behind your back\" 23:35) is `spiritual-adultery` engine material — already on corpus-blocked roster, row 2 (which names Ezek 2…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -15515,7 +15599,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "spiritual-adultery"
 },
 {
@@ -23814,7 +23898,7 @@
 {
 "kind": "anchor",
 "ref": "36:25",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`forgiveness-of-sins` | Ezekiel 36:25 | “I will sprinkle clean water on you, and you will be clean. I will cleanse you from all your filthiness and from all your idols.” | w=0.6 — the pack has no Ezekiel anchor; its lex…"
 }
 ]

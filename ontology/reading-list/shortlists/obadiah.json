@@ -283,15 +283,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "1:12",
+"ref": "1:12, 1:13, 1:14, 1:12-13, 1:12-14",
 "status": "routed",
 "text": "ed from this book); engine side is backlog row 14 — see (f) ROUTED |"
-},
-{
-"kind": "anchor",
-"ref": "1:12, 1:13, 1:14, 1:12-13",
-"status": "routed",
-"text": "- **ROUTED to backlog row 14 (`gloating-over-downfall`):** matches backlog row 14; new evidence: \"But don’t look down on your brother in the day of his disaster, and don’t rejoice over the children of Judah in the day o…"
 }
 ]
 },

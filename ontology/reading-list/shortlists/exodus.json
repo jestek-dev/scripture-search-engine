@@ -240,12 +240,12 @@
 {
 "kind": "anchor",
 "ref": "1:15-21",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- governing-authorities | 1:15–21 | \"But the midwives feared God, and didn't do what the king of Egypt commanded them\" (1:17) | medium — the pack's lexicon already carries \"obey god rather than men\" and \"civil disobedie…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "governing-authorities"
 },
 {
@@ -749,7 +749,7 @@
 {
 "kind": "anchor",
 "ref": "2:23-25",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- god-sees-my-suffering | 2:23–25 | \"God heard their groaning... God saw the children of Israel, and God understood.\" (2:24–25) | medium — the engine pack already anchors Exod 3:7; 2:23–25 is the narrative seam its \"doe…"
 }
 ],
@@ -1245,8 +1245,8 @@
 "chapter": 3,
 "new_themes_the_sweep_proposed": [
 {
-"listed_theme": "guidance",
-"proposed_id": "guidance",
+"listed_theme": null,
+"proposed_id": "calling-and-commission",
 "ref": "3:4, 3:10, 3:11-12",
 "said": "calling-and-commission | genuine gap: \"God's calling on my life\", \"feeling unqualified for God's call\", \"who am I to do this\" queries have no honest home — `guidance` is direction-seeking, `pastoral-strength-in-weakness…",
 "see_also": []
@@ -1908,7 +1908,7 @@
 {
 "kind": "anchor",
 "ref": "4:22-23",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- adoption-as-gods-children | 4:22–23 | \"Israel is my son, my firstborn\" (4:22) | low — the pack already anchors Deut 14:1's corporate OT sonship; a corporate-register note would be needed"
 }
 ],
@@ -3522,9 +3522,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:12, 6:30, 6:7, 6:9",
+"ref": "6:6-8",
 "status": "declined",
-"text": "outings: 6:6 \"I will redeem you with an outstretched arm\" → roster row 23 (`redeemer`, SKIPPED-blocked) — noted for that row's eventual curator as OT national-redemption vocabulary beside its Job register; 6:6–8 \"I will…"
+"text": "6:6–8 \"I will\" deliverance chain → roster row 32 (`deliverance`, SKIPPED-blocked)."
 }
 ]
 },
@@ -3689,9 +3689,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:12, 6:30, 6:7, 6:9",
+"ref": "6:9, 6:6",
 "status": "declined",
-"text": "outings: 6:6 \"I will redeem you with an outstretched arm\" → roster row 23 (`redeemer`, SKIPPED-blocked) — noted for that row's eventual curator as OT national-redemption vocabulary beside its Job register; 6:6–8 \"I will…"
+"text": "outings: 6:6 \"I will redeem you with an outstretched arm\" → roster row 23 (`redeemer`, SKIPPED-blocked) — noted for that row's eventual curator as OT national-redemption vocabulary beside its Job register"
 }
 ]
 },
@@ -5127,6 +5127,7 @@
 }
 ]
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "god-reigns"
 },
@@ -5470,6 +5471,7 @@
 }
 ]
 },
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "strongest": "alias",
 "theme": "providence"
 },
@@ -7483,7 +7485,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "12:14-20, 12:5-7, 12:14, 12:24-27",
+"ref": "12:14-20, 12:5-7, 12:14, 12:24-27, 12:42",
 "status": "declined",
 "text": "for you\"; 12:24–27; 12:42 \"a night to be much observed\") → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked) — noted as candidate refs for that row's eventual pack, not duplicated here."
 }
@@ -8182,9 +8184,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:19, 13:17-18, 13:3, 13:9",
+"ref": "13:16",
 "status": "declined",
-"text": "your hand, and for a memorial between your eyes\"; 13:16) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked); the firstborn-redemption vocabulary (13:13 \"you shall redeem all the firstborn of man among your s…"
+"text": "13:16) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked)"
 }
 ],
 "wording": {
@@ -8253,9 +8255,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:19, 13:17-18, 13:3, 13:9",
+"ref": "13:15",
 "status": "declined",
-"text": "your hand, and for a memorial between your eyes\"; 13:16) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked); the firstborn-redemption vocabulary (13:13 \"you shall redeem all the firstborn of man among your s…"
+"text": "13:15) → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked) — noted as candidate refs for those rows' eventual curators, not duplicated here."
 }
 ]
 },
@@ -10906,7 +10908,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "16:6, 16:12, 16:7, 16:10",
+"ref": "16:6, 16:12, 16:7, 16:10, 16:20, 16:28, 16:32, 16:33-34",
 "status": "declined",
 "text": "bread with which I fed you in the wilderness\"; 16:33–34) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked) — candidate refs noted, not duplicated."
 }
@@ -11414,7 +11416,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "17:2, 17:7, 17:4, 17:8-16",
+"ref": "17:2, 17:7, 17:4, 17:8-16, 17:14",
 "status": "declined",
 "text": "ked routings: 17:14 \"Write this for a memorial in a book\" → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked); Jethro-adjacent counsel material is ch 18's routing, not this chapter's."
 }
@@ -11647,7 +11649,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "18:23, 18:2-7, 18:12, 18:18",
+"ref": "18:23, 18:2-7, 18:12, 18:18, 18:19, 18:13-26",
 "status": "declined",
 "text": "I will give you counsel, and God be with you.\"; 18:13–26) → roster row 15 (`counsel-and-advisers`, DEFERRED) — the canonical human-advisers narrative, noted as candidate refs for that row's eventual pack (which the rost…"
 }
@@ -14373,9 +14375,9 @@
 },
 {
 "kind": "anchor",
-"ref": "21:23-25, 21:15, 21:17, 21:10-11",
+"ref": "21:13-14",
 "status": "declined",
-"text": "1:23–25, which the book doc’s motif line already records) → roster row 28 (`restitution`, SKIPPED-blocked, whose reason names Exod 21:18–22:15); the appointed refuge (21:13–14) → roster row 25 (`cities-of-refuge`, SKIPP…"
+"text": "the appointed refuge (21:13–14) → roster row 25 (`cities-of-refuge`, SKIPPED-blocked, root text"
 }
 ]
 },
@@ -14759,9 +14761,9 @@
 },
 {
 "kind": "anchor",
-"ref": "21:23-25, 21:15, 21:17, 21:10-11",
+"ref": "21:10-11, 21:18-36, 21:23-25, 21:18-22:15",
 "status": "declined",
-"text": "1:23–25, which the book doc’s motif line already records) → roster row 28 (`restitution`, SKIPPED-blocked, whose reason names Exod 21:18–22:15); the appointed refuge (21:13–14) → roster row 25 (`cities-of-refuge`, SKIPP…"
+"text": "1:23–25, which the book doc’s motif line already records) → roster row 28 (`restitution`, SKIPPED-blocked, whose reason names Exod 21:18–22:15)"
 }
 ]
 },
@@ -15478,7 +15480,7 @@
 },
 {
 "kind": "anchor",
-"ref": "22:21-27, 22:18, 22:20, 22:31",
+"ref": "22:21-27, 22:18, 22:20, 22:31, 22:27, 22:16-17, 22:1-15",
 "status": "declined",
 "text": "ching. Corpus-blocked routing: 22:1–15 repayment statutes → roster row 28 (`restitution`, SKIPPED-blocked) — candidate refs noted, not duplicated."
 }
@@ -17651,7 +17653,15 @@
 },
 {
 "chapter": 25,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "ark-of-the-covenant",
+"ref": "25:16, 25:22",
+"said": "ark-of-the-covenant | genuine gap: \"ark of the covenant meaning\", \"what was inside the ark of the covenant\", \"what is the mercy seat\" are search-scale artifact queries with no vocabulary home (no pack carries \"ark\" or \"…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -17794,19 +17804,13 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "25:16, 25:22",
-"status": "routed",
-"text": "ator cross-note: the mercy-seat/atonement register overlaps roster row 1 (`sacrifice-and-atonement` — Lev 16 is its day-of-atonement text); decide the boundary together, without NT propitiation read-back in any gist."
-},
-{
-"kind": "anchor",
-"ref": "25:8, 25:22, 25:16, 25:21-22",
+"ref": "25:8, 25:22, 25:16, 25:21-22, 25:17-22",
 "status": "declined",
 "text": "s-blocked routing: the mercy-seat query family (25:17–22) → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked, whose reason names Exod 29–30 alongside Lev 16) — noted for that row’s eventual curator alongside the…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -19029,7 +19033,7 @@
 "kind": "anchor",
 "ref": "29:46, 29:43, 29:10-37",
 "status": "declined",
-"text": "on the sacrifice\", \"pleasing aroma to the LORD meaning\") → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked, whose reason names Exod 29–30) — candidate refs noted for that row’s eventual curator, not duplicated.…"
+"text": "laying-on-of-hands, and atonement query families belong to roster row 1’s eventual pack; see Decisions record.)"
 }
 ],
 "wording": {
@@ -19446,9 +19450,9 @@
 },
 {
 "kind": "anchor",
-"ref": "30:1-10, 30:29, 30:30, 30:6",
+"ref": "30:1-10, 30:29, 30:30, 30:6, 30:36, 30:15, 30:10, 30:11-16",
 "status": "declined",
-"text": "ery families \"atonement money meaning\", \"half shekel tax\" → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked, whose reason names Exod 29–30) — candidate refs noted, not duplicated. Read-back bar honored (group-w…"
+"text": "nement` has no engine pack to extend; its Exod 30 refs ride roster row 1.)"
 }
 ],
 "wording": {
@@ -19743,7 +19747,7 @@
 },
 {
 "kind": "anchor",
-"ref": "31:13-15, 31:13, 31:3, 31:11",
+"ref": "31:13-15, 31:13, 31:3, 31:11, 31:1-11",
 "status": "declined",
 "text": "alel\", \"God and creativity\", \"is art a calling from God\") → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 31 and whose unresolved extension check the wisdom-from-god candidate above ser…"
 }
@@ -19805,9 +19809,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "31:13-15, 31:13, 31:3, 31:11",
+"ref": "31:3",
 "status": "declined",
-"text": "alel\", \"God and creativity\", \"is art a calling from God\") → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 31 and whose unresolved extension check the wisdom-from-god candidate above ser…"
+"text": "31:3's Spirit-filling-for-a-task → roster row 13 (`empowered-by-the-spirit`, DEFERRED) — noted as an OT candidate ref beside its Judges refrain, not duplicated here."
 }
 ]
 },
@@ -20811,7 +20815,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "32:1-6, 32:27, 32:26, 32:15-19",
+"ref": "32:14",
 "status": "declined",
 "text": "ORD turned away from the evil which he said he would do\") → roster row 7 (`god-relents`, SKIPPED-blocked) — the classic narrative relenting text, noted as a candidate ref for that row's eventual pack beside its Jer/Jona…"
 }
@@ -21367,9 +21371,9 @@
 },
 {
 "kind": "anchor",
-"ref": "32:1-6, 32:27, 32:26, 32:15-19",
+"ref": "32:30-33, 32:32-33",
 "status": "declined",
-"text": "ORD turned away from the evil which he said he would do\") → roster row 7 (`god-relents`, SKIPPED-blocked) — the classic narrative relenting text, noted as a candidate ref for that row's eventual pack beside its Jer/Jona…"
+"text": "32:30–33 (atonement sought, \"blot me out of your book\") → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked), where the tag already routes. Motif witnessed, not proposed: the blot-out-of-your-book exchange (32:32…"
 }
 ],
 "wording": {
@@ -21615,9 +21619,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "32:1-6, 32:27, 32:26, 32:15-19",
+"ref": "32:26-29, 32:29",
 "status": "declined",
-"text": "ORD turned away from the evil which he said he would do\") → roster row 7 (`god-relents`, SKIPPED-blocked) — the classic narrative relenting text, noted as a candidate ref for that row's eventual pack beside its Jer/Jona…"
+"text": "rd-zeal, \"Consecrate yourselves today to the LORD\" 32:29) → roster row 36 (`zeal-for-god`, SKIPPED-blocked) — same register as its Phinehas case"
 }
 ]
 },
@@ -22997,7 +23001,7 @@
 {
 "kind": "anchor",
 "ref": "34:6-7",
-"status": "already-anchored",
+"status": "proposed",
 "text": "- mercy | 34:6–7 | \"The LORD! The LORD, a merciful and gracious God\" (34:6) | low-medium — cross-note: slow-to-anger already anchors 34:6–7; the curator should decide one home or two rather than double-anchoring the for…"
 }
 ],
@@ -23916,7 +23920,7 @@
 },
 {
 "kind": "anchor",
-"ref": "35:10, 35:25-26, 35:1, 35:4",
+"ref": "35:10, 35:25-26, 35:1, 35:4, 35:29, 35:30-35",
 "status": "declined",
 "text": "and to teach; the wise-hearted women spinning, 35:25–26) → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 35–36) — candidate refs noted, not duplicated."
 }
@@ -25178,9 +25182,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "38:21-31, 38:22-23, 38:23, 38:8",
+"ref": "38:25-26",
 "status": "declined",
-"text": "e counted, according to the commandment of Moses,\" 38:21) → roster row 16 (`stewardship`, DEFERRED) — the accountable-handling-of-entrusted-resources register, noted as candidate refs for that row's eventual pack, not d…"
+"text": "for everyone who passed over to those who were counted\") → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked) — ch 30's atonement money materialized, noted beside the chs 29–30 refs already routed there."
 }
 ]
 },
@@ -25192,9 +25196,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "38:21-31, 38:22-23, 38:23, 38:8",
+"ref": "38:8, 38:21-31, 38:21",
 "status": "declined",
-"text": "e counted, according to the commandment of Moses,\" 38:21) → roster row 16 (`stewardship`, DEFERRED) — the accountable-handling-of-entrusted-resources register, noted as candidate refs for that row's eventual pack, not d…"
+"text": "nestly\", \"financial accountability in church\" — is real but routes to roster row 16 rather than a fresh mint; see Decisions record.)"
 }
 ]
 },
@@ -25885,7 +25889,7 @@
 "kind": "anchor",
 "ref": "40:9, 40:15",
 "status": "routed",
-"text": "ngine pack, adopted id, or roster row carries the practice (roster row 46 `the-lords-anointed` is the touch-not-the-king narrative register, a different theme; `messianic-prophecy` is the Christ-title; `holy-spirit` doe…"
+"text": "ngine pack, adopted id, or roster row carries the practice (roster row 46 `the-lords-anointed` is the touch-not-the-king narrative register, a different theme"
 }
 ],
 "wording": {

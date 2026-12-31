@@ -6625,7 +6625,7 @@
 "kind": "anchor",
 "ref": "6:14-18",
 "status": "routed",
-"text": "- ROUTED, not logged: \"unequally yoked\", \"marrying an unbeliever\", \"dating a non-believer\" belong to corpus-blocked roster row 47 (`unequally-yoked`, SKIPPED-blocked: 2 Cor 6:14-18 absent from fixture corpus; holiness/l…"
+"text": "- ROUTED, not logged: \"unequally yoked\", \"marrying an unbeliever\", \"dating a non-believer\" belong to corpus-blocked roster row 47 (`unequally-yoked`, SKIPPED-blocked: 2 Cor 6:14-18 absent from fixture corpus"
 }
 ],
 "wording": {
@@ -9573,15 +9573,7 @@
 },
 {
 "chapter": 10,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "boasting-in-the-lord",
-"ref": "10:12-18, 10:17",
-"said": "Feeds the `boasting-in-the-lord` candidate logged under ch. 11 (10:12–18 is the boundary-boasting argument; 10:17 the thesis).",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {

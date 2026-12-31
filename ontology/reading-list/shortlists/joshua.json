@@ -355,7 +355,7 @@
 {
 "kind": "anchor",
 "ref": "1:5",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`presence-of-god` | Joshua 1:5 | \"As I was with Moses, so I will be with you. I will not fail you nor forsake you.\" | w0.7 — the pack already anchors Hebrews 13:5, which quotes this very promise; the OT source text is a…"
 }
 ]
@@ -6507,7 +6507,7 @@
 {
 "kind": "anchor",
 "ref": "10:42",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`victory-in-christ` | Joshua 10:42 | \"because the LORD, the God of Israel, fought for Israel\" | w0.55 — the pack already carries the OT anchor Exodus 14:13-14 for its \"god fights for us\" / \"the battle belongs to the lor…"
 }
 ],
@@ -7556,7 +7556,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
-"ref": "14:8, 14:14, 14:9",
+"ref": "14:8, 14:14",
 "said": "Corpus-blocked routings: routed to backlog: `wholehearted-devotion` (roster row 18 — 14:8 \"I wholly followed the LORD my God\" and 14:14 \"because he followed the LORD, the God of Israel wholeheartedly\" are that design's…",
 "see_also": [
 "loving-god"
@@ -7832,9 +7832,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "14:8, 14:14, 14:9",
+"ref": "14:9",
 "status": "routed",
-"text": "Corpus-blocked routings: routed to backlog: `wholehearted-devotion` (roster row 18 — 14:8 \"I wholly followed the LORD my God\" and 14:14 \"because he followed the LORD, the God of Israel wholeheartedly\" are that design's…"
+"text": "routed to backlog: `inheritance` (roster row 26 — 14:9, 13-14 named territory)."
 }
 ],
 "wording": {
@@ -12031,7 +12031,7 @@
 "kind": "anchor",
 "ref": "24:26-27",
 "status": "routed",
-"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material); routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named i…"
+"text": "routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named in the row"
 }
 ]
 },
@@ -12673,7 +12673,7 @@
 "kind": "anchor",
 "ref": "24:26-27",
 "status": "routed",
-"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material); routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named i…"
+"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material)"
 }
 ]
 },

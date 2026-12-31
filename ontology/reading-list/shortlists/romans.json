@@ -2423,12 +2423,6 @@
 "ref": "2:29, 2:25-28, 2:25-29, 2:28-29",
 "status": "routed",
 "text": "t, not an aside. Engine-side this concept is corpus-blocked roster row 37, which itself records Rom 2:28-29 as in-corpus, unclaimed, and the natural NT keystone — this display tag is the ledger's counterpart to that rec…"
-},
-{
-"kind": "anchor",
-"ref": "2:25-29",
-"status": "routed",
-"text": "- Rom 2:25–29 → roster row 37 (`circumcision-of-the-heart`): engine work stays with that row (its read-together heart-design with `new-heart` / `hardness-of-heart` is deferred whole); only the display tag is applied her…"
 }
 ],
 "wording": {
@@ -6296,15 +6290,7 @@
 },
 {
 "chapter": 5,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": "peace-of-god",
-"proposed_id": "peace-of-god",
-"ref": "5:1",
-"said": "Prior-art tension noted (no action):** `peace-of-god.yaml` anchors Romans 5:1 engine-side, while romans.md Decision 14 deliberately declined the `peace-of-god` display tag on 5:1 (reconciliation-standing vs. Philippians…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -13506,15 +13492,9 @@
 },
 {
 "kind": "anchor",
-"ref": "9:24, 9:25, 9:30",
+"ref": "9:24, 9:25, 9:30, 9:24-26",
 "status": "routed",
 "text": "tained to righteousness\" (9:30). Engine-side the concept is roster row 40 — display tag only here. `nations-and-peoples` not co-applied: no origin-of-nations register in this chapter (Decisions D14)."
-},
-{
-"kind": "anchor",
-"ref": "9:24-26",
-"status": "routed",
-"text": "- Rom 9:24-26, 30 → roster row 40 (`gentile-inclusion`) — display tag applied above; engine work stays with the row (Gal 3:28 and Acts 13:47-48 are its recorded free anchors)."
 }
 ]
 },
@@ -14226,7 +14206,7 @@
 {
 "kind": "anchor",
 "ref": "9:27-29",
-"status": "declined",
+"status": "proposed",
 "text": "`remnant` ← Romans 9:27-29, weight 0.6 — \"it is the remnant who will be saved\" (9:27). The pack anchors Rom 11:4-5; ch. 9's Isaiah citations are a second Romans witness. Tag deliberately NOT applied on this chapter (quo…"
 }
 ],
@@ -16596,15 +16576,9 @@
 },
 {
 "kind": "anchor",
-"ref": "11:17, 11:11, 11:25",
+"ref": "11:17, 11:11, 11:25, 11:11-25",
 "status": "routed",
 "text": "fullness of the Gentiles has come in\" (11:25). Engine-side: roster row 40 (Decisions D19)."
-},
-{
-"kind": "anchor",
-"ref": "11:11-25",
-"status": "routed",
-"text": "**Routes to corpus-blocked:** Rom 11:11-25 → roster row 40 (`gentile-inclusion`) — display tag applied above; engine design stays with the row."
 }
 ]
 },
@@ -22231,15 +22205,9 @@
 },
 {
 "kind": "anchor",
-"ref": "15:9, 15:10, 15:12, 15:16",
+"ref": "15:9, 15:10, 15:12, 15:16, 15:8-12",
 "status": "routed",
 "text": "o the Gentiles\" (15:16). Substantial presence. Engine-side: roster row 40 (Decisions D27)."
-},
-{
-"kind": "anchor",
-"ref": "15:8-12",
-"status": "routed",
-"text": "**Routes to corpus-blocked:** Rom 15:8-12, 16 → roster row 40 (`gentile-inclusion`) — display tag applied above; engine design stays with the row."
 }
 ]
 },

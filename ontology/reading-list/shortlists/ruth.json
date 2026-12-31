@@ -1546,7 +1546,7 @@
 {
 "kind": "anchor",
 "ref": "3:10",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`kindness` | Ruth 3:10 | \"You have shown more kindness in the latter end than at the beginning\" | w0.65 — the pack's word used of the book's central human virtue; completes the Ruth kindness arc with 1:8 (already anchor…"
 }
 ],
@@ -1583,15 +1583,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "3:9, 3:12-13",
+"ref": "3:9, 3:12-13, 3:9-13",
 "status": "routed",
 "text": "ag-apply/adopted-concepts.md, line 106; also corpus-blocked roster row 27) — \"spread the corner of your garment over your servant; for you are a near kinsman\" (3:9): the formal appeal to the institution itself, with the…"
-},
-{
-"kind": "anchor",
-"ref": "3:9-13",
-"status": "routed",
-"text": "Corpus-blocked routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the lexicon/anchor material of 3:9–13 (\"spread the corner of your garment,\" \"what is a kinsman redeemer\") rides that row's eventual pack;…"
 }
 ],
 "wording": {
@@ -2148,7 +2142,7 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "4:4, 4:7-8, 4:5",
+"ref": "4:4, 4:7-8, 4:5, 4:1-10",
 "status": "routed",
 "text": "display id, engine-built: no (adopted-concepts.md line 106; roster row 27) — the institution enacted in full: \"If you will redeem it, redeem it\" (4:4), the sandal custom (4:7–8), and the duty \"to raise up the name of th…"
 },
@@ -2157,12 +2151,6 @@
 "ref": "4:5",
 "status": "declined",
 "text": "te only if curation scopes the redemption row narrow) rides roster row 27 with `kinsman-redeemer`; see routings. Genealogy-of-David queries are lookup-shaped (book doc motif 11 re-affirmed): no concept proposed."
-},
-{
-"kind": "anchor",
-"ref": "4:1-10, 4:7-8",
-"status": "routed",
-"text": "Corpus-blocked routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the gate transaction (4:1–10), the sandal custom (4:7–8), and the levirate either/or are that row's design material; not duplicated here."
 }
 ],
 "wording": {
