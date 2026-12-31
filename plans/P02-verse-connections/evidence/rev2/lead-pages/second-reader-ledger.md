@@ -330,3 +330,4 @@ Critic: the word-page critic (Opus), the same one as in the rounds before. Jesse
   - F5 (optional): move Numbers 30:9 up to row 25 of `divorced`. DECLINED: Jesse asked for "lowest priority on Numbers but still include".
 - **Scope of answer 7.** It governs `giving up`, the page it was asked about. On a page of one word, a verse that prints the word stays unless it is off for harm or a held subject. The critic checked every single-word page: seven verses that print the word are off, all for a recorded harm.
 - **Not checked here:** the size of the page table after the rebuild, and what the engine returns. The safety-fixes build does both.
+- **Corrected shape (same day, asked by the safety-fixes build; no ruling, row or reason changed):** `take my life` names the one verse left off (Psalms 56:6) and not the passage; the two forms no longer counted on `miscarriage` and `stillbirth` stand under `notCounted`, not `notForms`.

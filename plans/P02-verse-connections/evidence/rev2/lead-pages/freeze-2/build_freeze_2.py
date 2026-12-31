@@ -83,7 +83,10 @@ def find(page, ref):
     raise SystemExit(f"{page['id']}: {ref} is not on the page")
 def leave_off(page, ref, why):
     """`leftOff` names the verse that prints the counted words, not the whole passage."""
-    keys = [name(v) for v in verses(ref) if holds(v, counted(page))] if page.get('mode') == 'lead' else [ref]
+    forms = counted(page) if page.get('mode') == 'lead' else page['searches']
+    keys = [name(v) for v in verses(ref) if holds(v, forms)]
+    # an uncounted form no longer needs a reason on a word page; a search page always names its verse
+    if not keys and page.get('mode') != 'lead': raise SystemExit(f'{page["id"]}: no verse of {ref} prints the search')
     for key in keys: page.setdefault('leftOff', {})[key] = why
 
 stay_why = {}
@@ -95,7 +98,7 @@ for op in json.loads((HERE / 'ops.json').read_text()) + json.loads((HERE / 'ops-
         for form_, reason in op.get('dropForms', {}).items():
             before = len(page['synonyms']); page['synonyms'] = [s for s in page['synonyms'] if form(s) != form_]
             if len(page['synonyms']) != before - 1: raise SystemExit(f'{form_} is not a form of {page["id"]}')
-            page.setdefault('notForms', {})[form_] = reason
+            page.setdefault('notCounted', {})[form_] = reason  # notForms is for look-alikes of the page's own word
         leave_off(page, ref, why); off_note(page, ref, why, kind)
     elif kind == 'widen':
         row_list, i = find(page, ref)
