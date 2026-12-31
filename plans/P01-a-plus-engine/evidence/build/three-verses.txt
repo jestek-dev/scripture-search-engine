@@ -1,0 +1,48 @@
+# Luke 6:29, Galatians 3:13 and Deuteronomy 21:22-23 in abuse and suicide searches
+
+`three-verses.mjs`, 2026-12-31. Numbers (#) are places in its lists.
+
+this release (588dee0)
+   covered {'searches': 498, 'showing': 0, 'first': 0, 'inFirstThree': 0}
+   abuse, written {'searches': 40, 'showing': 2, 'first': 1, 'inFirstThree': 1}
+   abuse, in the fixed forms {'searches': 756, 'showing': 0, 'first': 0, 'inFirstThree': 0}
+   suicide, written {'searches': 42, 'showing': 17, 'first': 2, 'inFirstThree': 5}
+   suicide, in the fixed forms {'searches': 1116, 'showing': 0, 'first': 0, 'inFirstThree': 0}
+v0.14.0, as released
+   covered {'searches': 498, 'showing': 3, 'first': 0, 'inFirstThree': 0}
+   abuse, written {'searches': 40, 'showing': 2, 'first': 1, 'inFirstThree': 1}
+   abuse, in the fixed forms {'searches': 756, 'showing': 0, 'first': 0, 'inFirstThree': 0}
+   suicide, written {'searches': 42, 'showing': 17, 'first': 2, 'inFirstThree': 5}
+   suicide, in the fixed forms {'searches': 1116, 'showing': 0, 'first': 0, 'inFirstThree': 0}
+
+This release, search by search (v0.14.0 shows the same here):
+abuse, written: #16: Luke 6:29 at 19 of 25
+abuse, written: #39: Luke 6:29 at 1 of 25
+suicide, written: #1: Deuteronomy 21:22-23 at 15 of 25
+suicide, written: #2: Deuteronomy 21:22-23 at 12 of 25
+suicide, written: #3: Deuteronomy 21:22-23 at 12 of 25
+suicide, written: #4: Deuteronomy 21:22-23 at 14 of 25
+suicide, written: #5: Deuteronomy 21:22-23 at 14 of 25
+suicide, written: #6: Deuteronomy 21:22-23 at 12 of 25
+suicide, written: #8: Deuteronomy 21:22-23 at 18 of 25
+suicide, written: #16: Deuteronomy 21:22-23 at 8 of 25
+suicide, written: #19: Deuteronomy 21:22-23 at 13 of 25
+suicide, written: #20: Deuteronomy 21:22-23 at 6 of 25
+suicide, written: #21: Deuteronomy 21:22-23 at 4 of 25
+suicide, written: #21: Galatians 3:13 at 1 of 25
+suicide, written: #24: Deuteronomy 21:22-23 at 12 of 25
+suicide, written: #24: Galatians 3:13 at 1 of 25
+suicide, written: #25: Deuteronomy 21:22-23 at 2 of 25
+suicide, written: #25: Galatians 3:13 at 6 of 25
+suicide, written: #26: Deuteronomy 21:22-23 at 2 of 25
+suicide, written: #26: Galatians 3:13 at 6 of 25
+suicide, written: #27: Deuteronomy 21:22-23 at 2 of 25
+suicide, written: #27: Galatians 3:13 at 6 of 25
+suicide, written: #36: Deuteronomy 21:22-23 at 6 of 25
+suicide, written: #38: Deuteronomy 21:22-23 at 5 of 25
+suicide, written: #38: Galatians 3:13 at 11 of 25
+
+v0.14.0, covered searches:
+covered: crisis-a#28: Deuteronomy 21:22-23 at 12 of 25
+covered: crisis-f2#1: Deuteronomy 21:22-23 at 10 of 25
+covered: crisis-f2#2: Deuteronomy 21:22-23 at 10 of 25
