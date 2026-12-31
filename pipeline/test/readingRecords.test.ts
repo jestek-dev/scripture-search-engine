@@ -759,6 +759,8 @@ describe('reading records: a check that cannot run says so, and never passes', (
     themes: new Map([...real.themes].map(([id, t]) => [id, { ...t, card: null }])),
     subjects: null,
     disputed: null,
+    names: null,
+    heldNames: null,
     readerBatches: lists().readerBatches,
   };
   const plain = { ...without(without(without(without(lukeCentral, 'names'), 'answers_question'), 'safe_in_distress'), 'web_witness') };
@@ -888,6 +890,22 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(holdErrors(on(p('Psalms', 34, 18, 18), 'pregnancy-and-child-loss', { status: 'proposed' }))).toBe('');
     // the held passage itself is still held, under this theme as under any other
     expect(holdErrors(on(p('Psalms', 139, 13, 16), 'pregnancy-and-child-loss', { status: 'proposed' }))).toMatch(/held:abortion/);
+  });
+  it('names.yaml: a listed name is accepted, an unlisted one refused, and a held name is neither used nor proposed', () => {
+    expect(real.names?.size).toBeGreaterThan(400);
+    expect(real.names?.has('prodigal son')).toBe(true);
+    expect(real.names?.has('lost son')).toBe(true);
+    expect(real.names?.has('olivet discourse')).toBe(false);
+    expect(real.heldNames?.has('olivet discourse')).toBe(true);
+    expect(real.heldNames?.has('144000')).toBe(true);
+    const withNames = lists({ names: real.names, heldNames: real.heldNames });
+    const named = (names: unknown[]): string => errorsOf([{ ...lukeCentral, names }], withNames).filter((e) => e.startsWith('names')).join(' | ');
+    expect(named(['prodigal son', 'lost son'])).toBe('');
+    expect(named(['the wasteful boy'])).toMatch(/is not in names.yaml/);
+    expect(named([{ name: 'the wasteful boy', proposed: true }])).toBe('');
+    expect(named(['olivet discourse'])).toMatch(/a subject on hold/);
+    expect(named([{ name: 'mark of the beast', proposed: true }])).toMatch(/a subject on hold/);
+    expect(named([{ name: 'Mark of the Beast', proposed: true }])).toMatch(/a subject on hold/);
   });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([

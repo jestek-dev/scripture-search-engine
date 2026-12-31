@@ -143,6 +143,25 @@ export function loadLists(repo: string): Lists {
     }
     themes.set(t.id, { id: t.id, notShipped: t.status !== 'shipped', wordings, handLinks: hand.get(t.id) ?? [], card: cards.get(t.id) ?? null });
   }
+  // names.yaml (generated): the names people know passages by. A held name is neither used nor proposed.
+  const namesPath = join(list, 'names.yaml');
+  let names: Set<string> | null = null;
+  let heldNames: Set<string> | null = null;
+  if (existsSync(namesPath)) {
+    const doc = parse(readFileSync(namesPath, 'utf8')) as { names: { name: unknown; also?: unknown[]; passage: string; parallels?: string[]; held?: boolean }[] };
+    names = new Set();
+    heldNames = new Set();
+    const hasVerse = (b: string, c: number, v: number): boolean => text.has(`${b}\u0000${c}\u0000${v}`);
+    for (const n of doc.names) {
+      for (const ref of [n.passage, ...(n.parallels ?? [])]) parseRef(ref, books, hasVerse);
+      for (const x of [n.name, ...(n.also ?? [])]) {
+        const name = String(x);
+        if (!/^[a-z0-9]+( [a-z0-9]+)*$/.test(name)) throw new Error(`names.yaml: "${name}" is not plain lower case`);
+        if (names.has(name) || heldNames.has(name)) throw new Error(`names.yaml: the name "${name}" is given twice`);
+        (n.held === true ? heldNames : names).add(name);
+      }
+    }
+  }
   const torrey = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'))
     .filter((t) => !t.not_in_this_text)
     .map((t): TorreyRef => ({ heading: String(t.heading), book: String(t.book), chapter: Number(t.chapter), verseStart: Number(t.verseStart), verseEnd: Number(t.verseEnd) }));
@@ -159,7 +178,8 @@ export function loadLists(repo: string): Lists {
     // not built yet: each makes the validator report its checks as not applicable, with the reason
     speakers: null,
     questions: null,
-    names: null,
+    names,
+    heldNames,
     qualifies: null,
     expositionHas: null,
     readerBatches: new Map(),

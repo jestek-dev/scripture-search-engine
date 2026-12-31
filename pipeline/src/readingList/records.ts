@@ -106,6 +106,8 @@ export interface Lists {
   /** question id to its sample wordings */
   questions: ReadonlyMap<string, readonly string[]> | null;
   names: ReadonlySet<string> | null;
+  /** names of a subject on hold (names.yaml, `held: true`): a reader may neither use nor propose one */
+  heldNames?: ReadonlySet<string> | null;
   torrey: readonly TorreyRef[] | null;
   /**
    * Which Torrey headings have, as their own point, which themes (the source
@@ -750,8 +752,13 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!Array.isArray(r.names)) err('names', 'must be a list');
       else
         for (const n of r.names) {
-          if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) continue;
+          const heldName = (x: string): boolean => lists.heldNames?.has(normText(x).toLowerCase()) === true;
+          if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) {
+            if (heldName(n.name)) err('names', `"${n.name}" is a name of a subject on hold: it is neither used nor proposed`);
+            continue;
+          }
           if (!isStr(n)) err('names', 'each name is a name from names.yaml, or {name, proposed: true}');
+          else if (heldName(n)) err('names', `"${n}" is a name of a subject on hold: it is neither used nor proposed`);
           else if (!lists.names) na('names: from names.yaml', 'names.yaml is not built yet');
           else if (!lists.names.has(n)) err('names', `"${n}" is not in names.yaml; write {name, proposed: true} to propose it`);
         }
