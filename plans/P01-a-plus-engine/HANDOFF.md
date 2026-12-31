@@ -415,7 +415,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 **Next step:** unchanged: Jesse's answer on Torrey, then the outside audit.
 
-### 2026-12-31 00:15 Eastern: our Torrey references checked against the 1897 book
+### 2026-12-30 23:55 Eastern: our Torrey references checked against the 1897 book
 
 - **Jesse, 2026-12-30 23:47 Eastern, in the thread that looked for the file:** "go ahead for the public domain version". That thread staged the 1897 Revell scan from archive.org (not in copyright) and CCEL's marked-up copy in `/mnt/project-files/sources/torrey-1897/`, with checksums. Nothing of them is in this repository.
 - **Checked** (the result file as first pushed, in 85020c6, showed one miss: my own edit of the script had dropped an entry; run again, there is none)**:** all 21,002 references in `torrey-miller-topics.json` stand in the book under the same topic (`evidence/build/torrey-1897-check.py` and `.txt`; it fails when a reference is taken out of the copy). Every one of the 300 theme passages that cite Torrey covers a verse he names, and so do the nine Torrey warrants in `answers.yaml`. Seven of those nine are under the topic they name; the two parables are under "Parables", because this copy lost the heading "Parables of Christ", as `build_dataset.py` records.
