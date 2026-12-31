@@ -464,6 +464,52 @@ describe('register lint', () => {
   });
 });
 
+/** Amendment B1.4: what a page returns is held to the base commit through the page snapshot. */
+describe('the page snapshot against the base commit', () => {
+  const rows = (label: string) => [{ reference: 'Psalms 139:13-14', score: 2, reasons: [{ label, provenance: null }], verses: [] }];
+  const snapshotOf = (label = 'Chosen for this search') => ({
+    pages: { 'approved-page': rows('Chosen for this search'), 'own-page': rows('Chosen for this search'), 'lead-page': rows(label) },
+  });
+  const lintWith = (snapshot: Json | null, baseSnapshot: Json | null, edit: (state: ReturnType<typeof healthy>) => void = () => {}) => {
+    const state = healthy();
+    edit(state);
+    return lintRegister({ ...state, baseRegister: healthy().register, baseFrozen: healthy().frozen, normalize: normalizedPhrase, snapshot, baseSnapshot });
+  };
+
+  it('passes the first snapshot, as it passes the first register, and an unchanged one', () => {
+    expect(lintWith(snapshotOf(), null)).toEqual([]);
+    expect(lintWith(snapshotOf(), snapshotOf())).toEqual([]);
+    // Neither given: the snapshot is not part of this comparison.
+    expect(lint(() => {})).toEqual([]);
+  });
+
+  it('refuses a snapshot that was at the base commit and is gone, or is no longer one', () => {
+    for (const gone of [null, {}, { pages: [] }]) {
+      expect(lintWith(gone, snapshotOf()).join('\n')).toContain('eval/baselines/pages.snapshot.json is at the base commit and is now missing or is not a page snapshot');
+    }
+    // With no register at the base either, a snapshot there still may not vanish.
+    const state = healthy();
+    expect(lintRegister({ ...state, baseRegister: null, baseFrozen: state.frozen, normalize: normalizedPhrase, snapshot: null, baseSnapshot: snapshotOf() }).join('\n'))
+      .toContain('is now missing or is not a page snapshot');
+  });
+
+  it('refuses a page whose rows changed, though no field of the register did, until a changes line names it', () => {
+    const failure = 'page "lead-page": its rows in eval/baselines/pages.snapshot.json differ from the base commit without a new changes line {id: "lead-page", what: ["page"], reason}';
+    expect(lintWith(snapshotOf('Chosen for this search.'), snapshotOf())).toEqual([failure]);
+    // A line for another page, or one with no reason, does not answer for this one.
+    expect(lintWith(snapshotOf('Chosen for this search.'), snapshotOf(), (state) => {
+      state.register.changes.push({ id: 'own-page', what: ['page'], reason: 'its label was reworded' });
+    })).toEqual([failure]);
+    expect(lintWith(snapshotOf('Chosen for this search.'), snapshotOf(), (state) => {
+      state.register.changes.push({ id: 'lead-page', what: ['page'], reason: 'the label of its theme was reworded' });
+    })).toEqual([]);
+    // A page that lost its rows, and one whose rows appeared for an entry the base already had.
+    const without = { pages: { 'approved-page': snapshotOf().pages['approved-page'], 'own-page': snapshotOf().pages['own-page'] } };
+    expect(lintWith(without, snapshotOf())).toEqual([failure]);
+    expect(lintWith(snapshotOf(), without)).toEqual([failure]);
+  });
+});
+
 describe('the approved files', () => {
   // Until they are on main the lint has nothing to compare them with, so their bytes are pinned here.
   it.each([

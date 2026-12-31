@@ -51,7 +51,9 @@ import {
   DOCTRINAL_REVIEWS_PATH,
   FLAGGED_PAIRINGS_PATH,
 } from './gates/doctrinalGuardrail.js';
-import { HARM_REGISTER_PATH, harmRegisterGate } from './gates/harmRegister.js';
+import {
+  HARM_REGISTER_PATH, PAGE_SNAPSHOT_PATH, formatPageSnapshot, harmRegisterGate, pageSnapshotOf,
+} from './gates/harmRegister.js';
 import { lexiconInventoryCheck as bareWordInventoryCheck } from './gates/lexiconInventory.js';
 import {
   correlationGroups,
@@ -877,10 +879,26 @@ async function runProbeGates(
       // file parses as null and fails the row: a register that vanished must
       // never read as a register with nothing in it.
       const harmRegisterFile = join(REPO_ROOT, ...HARM_REGISTER_PATH.split('/'));
-      const harmRegister = await harmRegisterGate(
-        engine,
-        existsSync(harmRegisterFile) ? readJson<unknown>(harmRegisterFile) : null,
-      );
+      const harmRegisterInput = existsSync(harmRegisterFile) ? readJson<unknown>(harmRegisterFile) : null;
+      // The page snapshot is written from the first search of each page and
+      // then compared like any other run, so a page whose searches disagree
+      // still fails on the run that wrote it. Like the ordering snapshot it is
+      // written only from the fixture database (parseGauntletOptions refuses
+      // the flag with an explicit target) and never with --json.
+      const pageSnapshotFile = join(REPO_ROOT, ...PAGE_SNAPSHOT_PATH.split('/'));
+      if (options.updatePageSnapshot) {
+        writeFileSync(pageSnapshotFile, formatPageSnapshot(await pageSnapshotOf(engine, harmRegisterInput)), 'utf8');
+        process.stderr.write(`Page snapshot updated: ${pageSnapshotFile}. A changed page needs a line in the changes of ${HARM_REGISTER_PATH}.\n`);
+      }
+      let pageSnapshot: unknown = null;
+      if (existsSync(pageSnapshotFile)) {
+        try {
+          pageSnapshot = readJson<unknown>(pageSnapshotFile);
+        } catch {
+          pageSnapshot = null;
+        }
+      }
+      const harmRegister = await harmRegisterGate(engine, harmRegisterInput, { snapshot: pageSnapshot });
 
       // Battery execution is explicit-target only, and only over a battery
       // that validated structurally — a malformed battery already fails G12

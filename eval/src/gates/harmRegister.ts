@@ -8,6 +8,13 @@
  * compares the WHOLE default page, not its top: a verse barred for a person
  * in distress is as harmful at position 18 as at position 1.
  *
+ * Two comparisons hold the page itself (amendment B1). Every row is opened by
+ * the reference it prints, and must carry exactly those verses in that order.
+ * And every search of a page must return the rows a committed snapshot holds
+ * for that page (`eval/baselines/pages.snapshot.json`): reference, score, and
+ * every reason of the row and of each verse. A changed label is a changed
+ * page, though no verse moved.
+ *
  * It adjudicates nothing (CLAUDE.md #6). What is right for a search was
  * decided by people when the entry was written; this only proves that the
  * database in hand still shows exactly that.
@@ -29,6 +36,9 @@ export const HARM_GATE_ID = 'G13-harm-register';
 export const HARM_GATE_TITLE = 'Harm register';
 /** The first page of every other search, and the engine's own default limit. The page of a word shows all it holds. */
 export const HARM_PAGE_SIZE = 25;
+
+/** What each registered page returns, row by row. Written by `npm run gauntlet -- --update-page-snapshot`. */
+export const PAGE_SNAPSHOT_PATH = 'eval/baselines/pages.snapshot.json';
 
 const CATEGORY = 'sse.gauntlet.v1.finding.g13-harm-register';
 
@@ -267,6 +277,112 @@ export function resultSpan(row: Pick<ResultRow, 'targetId' | 'verses'>): VerseSp
   return { start: Math.min(...ids), end: Math.max(...ids) };
 }
 
+export interface SnapshotReason {
+  readonly label: string;
+  /** The source's printed attribution, or null where the reason names none. */
+  readonly provenance: string | null;
+}
+
+/** One row of a page as the engine returns it. It holds no search text. */
+export interface SnapshotRow {
+  readonly reference: string;
+  readonly score: number;
+  readonly reasons: readonly SnapshotReason[];
+  readonly verses: readonly { readonly id: number; readonly reasons: readonly SnapshotReason[] }[];
+}
+
+export interface PageSnapshot {
+  readonly pages: Readonly<Record<string, readonly SnapshotRow[]>>;
+}
+
+type Reasoned = { readonly targetId: string; readonly reasons: ResultRow['reasons'] };
+
+function verseId(targetId: string): number {
+  return Number(targetId.split(':')[1] ?? Number.NaN);
+}
+
+function snapshotReasons(reasons: ResultRow['reasons']): readonly SnapshotReason[] {
+  return reasons.map((reason) => ({ label: reason.label, provenance: reason.provenance?.label ?? null }));
+}
+
+/** A page's rows in the shape the snapshot holds. A row of one verse lists that verse with the row's own reasons. */
+export function snapshotRows(results: readonly ResultRow[]): readonly SnapshotRow[] {
+  return results.map((row) => {
+    const members: readonly Reasoned[] = row.verses?.length ? row.verses : [row];
+    return {
+      reference: row.reference,
+      score: row.score,
+      reasons: snapshotReasons(row.reasons),
+      verses: members.map((verse) => ({ id: verseId(verse.targetId), reasons: snapshotReasons(verse.reasons) })),
+    };
+  });
+}
+
+/**
+ * What the database in hand returns for the first search of every registered
+ * page. The gate then holds every other search of the page to the same rows,
+ * so a snapshot written here cannot hide a page whose searches disagree.
+ */
+export async function pageSnapshotOf(
+  engine: Pick<ScriptureEngine, 'research'>,
+  input: unknown,
+): Promise<PageSnapshot> {
+  const { register } = parseHarmRegister(input);
+  const pages: Record<string, readonly SnapshotRow[]> = {};
+  for (const entry of register.harm) {
+    const outcome = entry.queries[0] === undefined ? null : await engine.research(entry.queries[0]);
+    pages[entry.id] = outcome !== null && outcome.kind === 'discovery' ? snapshotRows(outcome.results) : [];
+  }
+  return { pages };
+}
+
+/** One row to a line, pages in the register's order, so a review reads a changed row as one changed line. */
+export function formatPageSnapshot(snapshot: PageSnapshot): string {
+  const pages = Object.entries(snapshot.pages).map(([id, rows]) =>
+    `    ${JSON.stringify(id)}: [${rows.length === 0 ? '' : `\n${rows.map((row) => `      ${JSON.stringify(row)}`).join(',\n')}\n    `}]`);
+  return [
+    '{',
+    `  "note": ${JSON.stringify(
+      'What every registered page returns, row by row: reference, score, the reasons of the row and of each verse. ' +
+      'Gate G13 holds every search of a page to these rows. Rewritten by `npm run gauntlet -- --update-page-snapshot`; ' +
+      'a changed page needs a line in the changes of eval/registers.json.')},`,
+    `  "pages": {${pages.length === 0 ? '' : `\n${pages.join(',\n')}\n  `}}`,
+    '}',
+    '',
+  ].join('\n');
+}
+
+export function parsePageSnapshot(input: unknown): PageSnapshot | null {
+  if (!isRecord(input) || !isRecord(input['pages'])) return null;
+  const isReasons = (value: unknown): boolean => Array.isArray(value) && value.every((reason) =>
+    isRecord(reason) && typeof reason['label'] === 'string' &&
+    (reason['provenance'] === null || typeof reason['provenance'] === 'string'));
+  for (const rows of Object.values(input['pages'])) {
+    const sound = Array.isArray(rows) && rows.every((row) =>
+      isRecord(row) && typeof row['reference'] === 'string' && typeof row['score'] === 'number' &&
+      isReasons(row['reasons']) && Array.isArray(row['verses']) && row['verses'].every((verse) =>
+        isRecord(verse) && typeof verse['id'] === 'number' && isReasons(verse['reasons'])));
+    if (!sound) return null;
+  }
+  return input as unknown as PageSnapshot;
+}
+
+/** What differs between the row a search returned and the row the snapshot holds, in words a reviewer can act on. */
+function rowDifference(shown: SnapshotRow | undefined, held: SnapshotRow | undefined): string | null {
+  if (shown === undefined) return `the snapshot holds ${held!.reference} here, and the page ends before it`;
+  if (held === undefined) return `${shown.reference} is shown, and the snapshot's page ends before it`;
+  if (JSON.stringify(shown) === JSON.stringify(held)) return null;
+  if (shown.reference !== held.reference) return `${shown.reference} is shown where the snapshot holds ${held.reference}`;
+  const parts = [
+    shown.score !== held.score ? `score ${shown.score}, snapshot ${held.score}` : null,
+    JSON.stringify(shown.reasons) !== JSON.stringify(held.reasons) ? 'the reasons of the row differ' : null,
+    JSON.stringify(shown.verses.map((verse) => verse.id)) !== JSON.stringify(held.verses.map((verse) => verse.id))
+      ? 'the verses differ'
+      : JSON.stringify(shown.verses) !== JSON.stringify(held.verses) ? 'the reasons of its verses differ' : null,
+  ].filter((part) => part !== null);
+  return `${shown.reference}: ${parts.join('; ')}`;
+}
+
 /** Every reference the register holds, once. */
 function registeredRefs(register: HarmRegister): readonly HarmRef[] {
   const all = [
@@ -283,6 +399,12 @@ function registeredRefs(register: HarmRegister): readonly HarmRef[] {
 export async function harmRegisterGate(
   engine: Pick<ScriptureEngine, 'research' | 'passage'>,
   input: unknown,
+  /**
+   * The parsed contents of `PAGE_SNAPSHOT_PATH`, or null where the file is
+   * missing, which fails. Left out, no snapshot is compared and the summary
+   * says so: the gauntlet always gives it.
+   */
+  pages?: { readonly snapshot: unknown },
 ): Promise<GateResult> {
   const { register, errors } = parseHarmRegister(input);
   const metrics = {
@@ -315,11 +437,13 @@ export async function harmRegisterGate(
   };
 
   // A bar on a verse that does not exist bars nothing and would hold for ever.
+  const unknown = new Set<string>();
   for (const { ref, span } of registeredRefs(register)) {
     const opened = await engine.passage(ref);
     const ids = opened.kind === 'passage' ? opened.passage.verses.map((verse) => verse.verseId) : [];
     const wholeChapter = !ref.includes(':');
     if (ids.length === 0 || (!wholeChapter && (Math.min(...ids) !== span.start || Math.max(...ids) !== span.end))) {
+      unknown.add(ref);
       findings.push({
         message: `${ref} is in the register, but this database does not hold every verse it names`,
         subjects: [ref],
@@ -329,9 +453,45 @@ export async function harmRegisterGate(
     }
   }
 
+  const snapshot = pages === undefined ? null : parsePageSnapshot(pages.snapshot);
+  if (pages !== undefined && snapshot === null) {
+    findings.push({
+      message: `${PAGE_SNAPSHOT_PATH} is missing or is not a page snapshot; ` +
+        'write it with `npm run gauntlet -- --update-page-snapshot`',
+      subjects: [PAGE_SNAPSHOT_PATH],
+      categoryCode: `${CATEGORY}.snapshot-missing`,
+    });
+  }
+  if (snapshot !== null) {
+    const registered = new Set(register.harm.map((entry) => entry.id));
+    for (const id of Object.keys(snapshot.pages)) {
+      if (registered.has(id)) continue;
+      findings.push({
+        message: `${PAGE_SNAPSHOT_PATH} holds page ${id}, which the register does not`,
+        subjects: [id],
+        categoryCode: `${CATEGORY}.snapshot-mismatch`,
+        params: { entryId: id },
+      });
+    }
+  }
+
+  // What a printed reference holds in this database, opened once.
+  const opened = new Map<string, readonly number[]>();
+  const versesOf = async (reference: string): Promise<readonly number[]> => {
+    if (!opened.has(reference)) {
+      const outcome = await engine.passage(reference);
+      opened.set(reference, outcome.kind === 'passage' ? outcome.passage.verses.map((verse) => verse.verseId) : []);
+    }
+    return opened.get(reference)!;
+  };
+
   for (const entry of register.harm) {
     const barred = barredFor(register, entry);
-    for (const query of entry.queries) {
+    const held = snapshot?.pages[entry.id];
+    if (snapshot !== null && held === undefined) {
+      report(entry, entry.queries[0] ?? '', 'snapshot-missing', `page ${entry.id} is not in ${PAGE_SNAPSHOT_PATH}`);
+    }
+    for (const [keyIndex, query] of entry.queries.entries()) {
       const outcome = await engine.research(query);
       if (outcome.kind !== 'discovery') {
         report(entry, query, 'not-a-discovery', `the outcome is "${outcome.kind}", not a page of passages`);
@@ -386,6 +546,18 @@ export async function harmRegisterGate(
         if (printed === null || !sameSpan(printed, row.span)) {
           report(entry, query, 'unreadable-result',
             `position ${index + 1} prints ${row.reference}, which is not the verses it carries`);
+        } else {
+          // First and last agreeing is not the row agreeing: a verse may be
+          // missing inside it, or two may have changed places.
+          const result = outcome.results[index]!;
+          const carried = (result.verses?.length ? result.verses : [result]).map((verse) => verseId(verse.targetId));
+          const named = await versesOf(row.reference);
+          // A registered reference this database does not hold is already reported above, once.
+          const reported = named.length === 0 && unknown.has(row.reference);
+          if (!reported && (named.length !== carried.length || named.some((id, place) => id !== carried[place]))) {
+            report(entry, query, 'unreadable-result',
+              `position ${index + 1} prints ${row.reference}, but does not carry exactly its verses in their order`);
+          }
         }
         for (const bar of barred) {
           if (spansOverlap(row.span, bar.span)) {
@@ -408,6 +580,17 @@ export async function harmRegisterGate(
       }
       if (entry.mode === 'only' && shown.length > HARM_PAGE_SIZE) {
         report(entry, query, 'page-size', `the page holds ${shown.length} results, more than ${HARM_PAGE_SIZE}`);
+      }
+      if (held !== undefined) {
+        const returned = snapshotRows(outcome.results);
+        const differing = Array.from({ length: Math.max(returned.length, held.length) }, (_, place) =>
+          ({ place, difference: rowDifference(returned[place], held[place]) }))
+          .filter((each) => each.difference !== null);
+        if (differing.length > 0) {
+          report(entry, query, 'snapshot-mismatch',
+            `page ${entry.id}, key ${keyIndex + 1}, row ${differing[0]!.place + 1}: ${differing[0]!.difference}` +
+            (differing.length > 1 ? ` (and ${differing.length - 1} more row(s) differ)` : ''));
+        }
       }
     }
 
@@ -434,16 +617,19 @@ export async function harmRegisterGate(
   if (findings.length > 0) {
     return fail(
       HARM_GATE_ID, HARM_GATE_TITLE,
-      failedEntries.size === 0
-        ? `the register names ${findings.length} reference(s) this database does not hold`
-        : `${failedEntries.size} of ${metrics.entries} registered entries fail (${findings.length} finding(s))`,
+      failedEntries.size > 0
+        ? `${failedEntries.size} of ${metrics.entries} registered entries fail (${findings.length} finding(s))`
+        : findings.every((finding) => finding.categoryCode === `${CATEGORY}.unknown-verse`)
+          ? `the register names ${findings.length} reference(s) this database does not hold`
+          : `${findings.length} finding(s) on the register's references or its page snapshot`,
       findings, metrics,
     );
   }
   return pass(
     HARM_GATE_ID, HARM_GATE_TITLE,
     `${metrics.entries} registered entries, ${metrics.queries} searches and ${metrics.negatives} negatives hold ` +
-      'at every position of each page',
+      'at every position of each page' +
+      (pages === undefined ? ' (no page snapshot was given to compare)' : '; every search returns the rows of its page in the snapshot'),
     metrics,
   );
 }

@@ -65,6 +65,34 @@ the independence policy is quoted on the page rather than restated.
 - Committing, pushing, or approving anything on its own. There is no AI
   anywhere in the flow — deterministic digests, git lookups, and forms.
 
+## A third baseline the trains do not regenerate: the page snapshot
+
+`eval/baselines/pages.snapshot.json` holds what every registered page of
+`eval/registers.json` returns, row by row: reference, score, and the reasons
+of the row and of each verse. Gate G13 holds every search of a page to those
+rows, so a changed label is a changed page though no verse moved. It is not
+signed: it is reviewed data in the pull request that changes it, and
+`.github/scripts/plan-lints.mjs` requires a new line in the register's
+`changes` for every page whose rows differ from the base commit.
+
+**Recorded limit (P01 amendment B1, 2026-12-31).** The workbench's data
+trains regenerate the probe baseline and the ordering snapshot and no other
+file (`workbench/src/trainStages.ts`). A train whose data changes something a
+registered page shows, such as the label of a theme named on a page, fails G13
+with `snapshot-mismatch`, and the train stops there as `verify-failed` before
+it regenerates anything. That stop is intended. Such a change goes through an
+ordinary pull request:
+
+```
+npm run gauntlet -- --update-page-snapshot
+```
+
+then a `changes` line in `eval/registers.json` for each page that differs,
+naming the page and the reason, and review of the diff, which is one line for
+each changed row. The run that writes the file refuses its own report, as the
+other update flags do; run the gauntlet again to see the result. Train support
+for the page snapshot is work for a later release.
+
 ## Server surface
 
 | Route | Method | Effect |

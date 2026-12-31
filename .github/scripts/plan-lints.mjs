@@ -35,6 +35,8 @@ export const REGISTER_PATH = 'eval/registers.json';
 export const ANSWERS_PATH = 'ontology/aliases/answers.yaml';
 export const RECORDS_PATH = 'docs/rulings/harm-register.yaml';
 export const APPROVED_DIRECTORY = 'ontology/aliases/approved';
+/** What every registered page returns, row by row; gate G13 compares each run with it. */
+export const SNAPSHOT_PATH = 'eval/baselines/pages.snapshot.json';
 export const FROZEN_PATHS = [
   'ontology/aliases/anchors-base.json',
   APPROVED_DIRECTORY,
@@ -80,9 +82,11 @@ const familyId = (name) => name.replace(/ \(new family\)$/, '');
  * @param input.answers / records        parsed YAML (null when the file is absent)
  * @param input.frozen / baseFrozen      Map of path to Buffer for every frozen file
  * @param input.normalize                the engine's normalizedPhrase
+ * @param input.snapshot / baseSnapshot  parsed page snapshots (null when the file is absent). Left
+ *                                       out together, the snapshot is not compared.
  * @returns failure messages; empty means pass
  */
-export function lintRegister({ register, baseRegister, answers, records, frozen, baseFrozen, normalize }) {
+export function lintRegister({ register, baseRegister, answers, records, frozen, baseFrozen, normalize, snapshot, baseSnapshot }) {
   const failures = [];
   const bad = (message) => failures.push(message);
 
@@ -213,7 +217,9 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
     if (current === undefined) bad(`frozen input ${path} is gone`);
     else if (!current.equals(content)) bad(`frozen input ${path} changed`);
   }
-  if (baseRegister !== null) compareWithBase(register, baseRegister, normalize, bad);
+  if (baseRegister !== null) compareWithBase(register, baseRegister, normalize, bad, { snapshot, baseSnapshot });
+  // With no register at the base the snapshot there, if any, has nothing to be compared through.
+  else if (isRecord(baseSnapshot) && !isRecord(snapshot)) bad(`${SNAPSHOT_PATH} is at the base commit and is now missing or is not a page snapshot`);
   return failures;
 }
 
@@ -393,7 +399,7 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
   if (read.length !== list(entry.passages).length) bad('covers a passage the entry does not show');
 }
 
-function compareWithBase(register, base, normalize, bad) {
+function compareWithBase(register, base, normalize, bad, { snapshot, baseSnapshot } = {}) {
   const line = (value) => JSON.stringify(canonical(value));
   for (const history of ['retired', 'changes']) {
     const now = list(register[history]).map(line);
@@ -440,6 +446,28 @@ function compareWithBase(register, base, normalize, bad) {
     for (const field of GUARDED_FIELDS) {
       if (!same(canonical(now[field]), canonical(old[field])) && !explained(old.id, field)) {
         bad(`"${old.id}": ${field} changed without a new changes line {id, what: ["${field}"], reason}`);
+      }
+    }
+  }
+  // What a page returns is part of the page. A label may change with no field
+  // of the register changing, so the snapshot's own rows are compared: the
+  // first snapshot passes as the first register does, a deleted one fails, and
+  // a page whose rows differ needs a new changes line naming it.
+  if (isRecord(baseSnapshot)) {
+    if (!isRecord(snapshot) || !isRecord(snapshot.pages)) {
+      bad(`${SNAPSHOT_PATH} is at the base commit and is now missing or is not a page snapshot`);
+    } else {
+      const before = isRecord(baseSnapshot.pages) ? baseSnapshot.pages : {};
+      const baseEntries = new Set(list(base.harm).map((entry) => entry.id));
+      for (const id of new Set([...Object.keys(before), ...Object.keys(snapshot.pages)])) {
+        if (same(before[id], snapshot.pages[id])) continue;
+        // A page new in this change has no earlier rows to differ from.
+        if (before[id] === undefined && !baseEntries.has(id)) continue;
+        const named = newChanges.some((value) => value.id === id && isText(value.reason))
+          || newRetired.some((value) => value.id === id && isText(value.reason));
+        if (!named) {
+          bad(`page "${id}": its rows in ${SNAPSHOT_PATH} differ from the base commit without a new changes line {id: "${id}", what: ["page"], reason}`);
+        }
       }
     }
   }
@@ -508,10 +536,15 @@ export function lintRepository(root, commit, normalize) {
     }
   }
   const baseRegister = fileAt(root, commit, REGISTER_PATH);
-  // A register or a frozen file deleted in one push must not come back weakened in the next.
-  const returned = [REGISTER_PATH, ...frozen.keys()].filter((path) =>
-    (path === REGISTER_PATH ? baseRegister === null : !baseFrozen.has(path))
+  const snapshot = text(SNAPSHOT_PATH);
+  const baseSnapshot = fileAt(root, commit, SNAPSHOT_PATH);
+  const absentAtBase = (path) => (path === REGISTER_PATH ? baseRegister === null
+    : path === SNAPSHOT_PATH ? baseSnapshot === null : !baseFrozen.has(path));
+  // A register, a page snapshot or a frozen file deleted in one push must not come back weakened in the next.
+  const returned = [REGISTER_PATH, ...(snapshot === null ? [] : [SNAPSHOT_PATH]), ...frozen.keys()].filter((path) =>
+    absentAtBase(path)
     && git(root, ['log', '-1', '--full-history', '--format=%H', commit, '--', path], 'utf8').trim() !== '');
+  const parsed = (content) => { try { return JSON.parse(content); } catch { return {}; } };
   if (returned.length > 0) {
     return returned.map((path) => `${path} is absent at the base commit but its history holds one; compare with the last commit that has it (--base)`);
   }
@@ -522,6 +555,9 @@ export function lintRepository(root, commit, normalize) {
     answers: yaml(ANSWERS_PATH),
     records: yaml(RECORDS_PATH),
     frozen, baseFrozen, normalize,
+    // Absent is null; a file that does not parse is an empty object, which is no snapshot.
+    snapshot: snapshot === null ? null : parsed(snapshot),
+    baseSnapshot: baseSnapshot === null ? null : parsed(baseSnapshot.toString('utf8')),
   });
 }
 

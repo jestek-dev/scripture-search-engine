@@ -4,6 +4,7 @@ export declare const REGISTER_PATH: string;
 export declare const ANSWERS_PATH: string;
 export declare const RECORDS_PATH: string;
 export declare const APPROVED_DIRECTORY: string;
+export declare const SNAPSHOT_PATH: string;
 export declare const FROZEN_PATHS: readonly string[];
 
 export declare function lintRegister(input: {
@@ -14,6 +15,9 @@ export declare function lintRegister(input: {
   frozen: ReadonlyMap<string, Buffer>;
   baseFrozen: ReadonlyMap<string, Buffer>;
   normalize: (text: string) => string;
+  /** The parsed page snapshot here and at the base (null when absent). Left out together, it is not compared. */
+  snapshot?: unknown;
+  baseSnapshot?: unknown;
 }): string[];
 
 export declare function typographicForms(query: string): string[];
