@@ -1,8 +1,13 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: AWAITING APPROVAL (Jesse). Nothing below is built. The pages part (B0) goes ahead under
-his standing approval and his answers of 2026-12-31; B1 to B8 change checks, engine code and
-release steps that rev 5 does not name, so they wait for his yes to this amendment.
+Status: AWAITING APPROVAL (Jesse). The pages part (B0) goes ahead under his standing approval
+and his answers of 2026-12-31. B1 to B8 change checks, engine code and release steps that rev 5
+does not name, so his yes to this amendment is what makes them final. **Building began on
+2026-12-31, 12:00 Eastern, before his yes, at the coordinator's request and under his answer 1,
+on the draft branch only; it is not approved by him.** Each part is its own commit (`P01-B<n>:`)
+and is reverted if he does not want it. Two things wait for his yes and are not built: the
+Torrey wording (B4.1, because it changes an existing test's expected value) and the governance
+note (B7).
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
 overall assessment); PASS in round 3 at e09e7ea; rounds in `CRITIC-LEDGER.md`.
 
@@ -21,8 +26,13 @@ build thread, each worded so that yes was the recommendation. Those that bind th
 
 **Answer 7 in full.** The question named 2 Kings 6:29 on `giving up`. Before he answered, the
 thread told him: "It also sets the rule for other verses that contain the searched words in a
-different meaning. Yes keeps such verses off, as the page does today." So his yes is general:
-Amendment A's second ground holds for the word itself as well as its synonyms.
+different meaning. Yes keeps such verses off, as the page does today." The question, the note
+and "the page" are all about `giving up`, so his yes is applied there in full. It is not carried
+to the single-word pages, where his own repeated words stand: "include everything that contains
+that word" (2026-12-29, 23:54 Eastern) and "scriptures that have words associated with that
+after, such as the worthless idols" (2026-12-29, 15:04 Eastern), which is a word in another
+sense that he asked to keep, low. (Corrected after the critic's PASS, on P02's objection; the
+passing text had said "on every word page".)
 
 ## Intent (added to the rev 5 intent sheet)
 
@@ -32,8 +42,9 @@ Amendment A's second ground holds for the word itself as well as its synonyms.
   exists; none replaces or loosens an existing check.
 - **Keep:** `ENGINE_VERSION` stays 0.15.0 and schema stays 10 (neither is released; the merge
   base is 0.14.0 and schema 9; B0 moves the layer fingerprint). The byte limit of
-  `curated_aliases` in `eval/budgets.json` is not raised. No existing test's expected value
-  changes; the two baselines are regenerated once, as rev 5 already says.
+  `curated_aliases` in `eval/budgets.json` is not raised. One existing test's expected value
+  changes, in B4.1, and only on his explicit yes; no other does. The two baselines are
+  regenerated once, as rev 5 already says.
 - **Out of scope, by his answer 2:** opening a page for a rewording of its search.
 
 ## Order
@@ -68,16 +79,19 @@ Owner: the P02 thread. Its critic's ruling is on `claude/project-thread-mak7f4` 
   is shown there without verse 9 (9). Galatians 6:9 stays third; fixture
   `do-not-lose-heart-give-up-phrasings` is not touched (10). The self-harm search of `crisis-b`
   may move to a page the critic proposes (11).
-- **Answer 7 replaces the ruling's test "a verse that prints the word stays, even in another
-  sense", on every word page.** P02's critic lists each follower that holds the searched words
-  in another meaning; each comes off with that reason in `leftOff`, or stays with a recorded
-  reason why it is not that case. Which verses are that case is the critic's ruling. Known
-  candidates on `giving up`: in the sense of dying, Genesis 25:8, 25:17, 35:29; John 19:30;
+- **Answer 7 on `giving up`.** There it replaces the ruling's test "a verse that prints the
+  word stays, even in another sense": P02's critic lists each follower of that page that holds
+  the searched words in another meaning; each comes off with that reason in `leftOff`, or stays
+  with a recorded reason why it is not that case. Which verses are that case is the critic's
+  ruling. Known candidates: in the sense of dying, Genesis 25:8, 25:17, 35:29; John 19:30;
   Mark 15:37; Job 13:19, 14:10; Jeremiah 15:9; Lamentations 1:19 (the ruling kept these with a
   "(died)" label, which is not built); in the sense of handing over or another, 1 Samuel 23:13,
   2 Samuel 24:9, Ezekiel 47:11, Matthew 27:58, Daniel 11:6, Acts 25:11 and 25:16, Micah 6:14,
-  Revelation 20:13. Because this narrows his "include everything that contains the word",
-  Jesse is told the full list, page by page, in the closing report.
+  Revelation 20:13. P02 reports the page goes from 79 rows to 47. Jesse is told the full list
+  in the closing report.
+- **On the single-word pages** his standing rule is unchanged: a verse that prints the word
+  stays, low, unless it is off for a recorded harm or a held subject; a synonym used in another
+  sense is not a match and is not counted.
 - Still owed by P02's critic before the freeze: a ruling on every other scripture finding in the
   two audits (Codex section 1, M1 to M8, and section 2; Google 15 and 16), each kept, changed or
   refused with a reason; the `leftOff` reasons the audits call inaccurate rewritten; and the
@@ -202,6 +216,10 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    Where the two are equal the label is unchanged. Done when: the four pages the audit names
    (`good-samaritan`, `the-fall`, `i-keep-sinning`, `give-me-strength`) print the cited verses,
    and the five equal ones are byte for byte as before (proof: tests; cloud; PASS).
+   **This changes one existing expected value and waits for Jesse's explicit yes:**
+   `eval/test/whole-search-pages.test.ts:150` sets up a page that shows Luke 6:27-28 where
+   Torrey cites Luke 6:27, and expects `...; named in Torrey's topical textbook under: Enemies`.
+   It becomes `...; includes Luke 6:27, named in Torrey's topical textbook under: Enemies`.
 2. **Opposite words.** A page may list `oppositeWords`. They count in the build's rule that
    every verse holding a listed form is shown or stands in `leftOff`. A verse that holds the
    word itself or a similar word is labelled as today; a verse counted only for an opposite word
@@ -213,8 +231,9 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    Done when: every label in the page snapshot that differs from the build at 573c456 is
    explained by B0's data, by its `oppositeWords`, or by point 1 (proof: a diff of the labels
    before and after with each difference attributed, filed in `evidence/build/`; cloud; PASS).
-3. No gloss label is built. By answer 7 a verse holding the words in another meaning is left
-   off, so there is nothing to gloss.
+3. No gloss label is built. On `giving up` the verses that hold the words in another meaning
+   come off (answer 7). On a single-word page a verse that prints the word in another sense
+   stays and says `Shared word: <word>`, which is true of it: the verse does share the word.
 
 Critic focus: every label on every page is true of its verse; nothing else moved.
 
