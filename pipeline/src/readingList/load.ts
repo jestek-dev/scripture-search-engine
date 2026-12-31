@@ -116,9 +116,11 @@ export function loadLists(repo: string): Lists {
   if (existsSync(themesPath)) {
     const doc = parse(readFileSync(themesPath, 'utf8')) as {
       themes: { id: string; status: string; accepts_connections: boolean; crisis: boolean; disputed_subjects?: string[]; held_as_theme?: string[]; held_nearby?: string[] }[];
-      subjects: { id: string; on_hold: boolean; readings: Record<string, string> | null }[];
+      subjects: { id: string; on_hold: boolean; readings: Record<string, string> | null; side_held_with?: string }[];
     };
-    subjects = new Map(doc.subjects.map((s) => [s.id, { id: s.id, onHold: s.on_hold === true, readings: Object.keys(s.readings ?? {}) }]));
+    subjects = new Map(doc.subjects.map((s) => [s.id, { id: s.id, onHold: s.on_hold === true, readings: Object.keys(s.readings ?? {}), ...(s.side_held_with ? { sideHeldWith: s.side_held_with } : {}) }]));
+    for (const s of subjects.values())
+      if (s.sideHeldWith !== undefined && (s.onHold || subjects.get(s.sideHeldWith)?.onHold !== true)) throw new Error(`themes.yaml: ${s.id}: side_held_with must stand on a disputed subject and name a subject on hold`);
     for (const t of doc.themes) {
       if (typeof t.accepts_connections !== 'boolean' || typeof t.crisis !== 'boolean') throw new Error(`themes.yaml: ${t.id} has no card fields`);
       for (const s of [...(t.disputed_subjects ?? []), ...(t.held_as_theme ?? []), ...(t.held_nearby ?? [])]) if (!subjects.has(s)) throw new Error(`themes.yaml: ${t.id} names the subject ${s}, which is not listed`);

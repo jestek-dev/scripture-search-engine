@@ -543,6 +543,14 @@
 },
 {
 "chapter": 2,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Daniel 2:44",
+"side": "postmillennial",
+"subject": "millennial-views"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -7309,6 +7317,14 @@
 },
 {
 "chapter": 7,
+"disputed_or_held_passages": [
+{
+"on_hold": true,
+"ref": "Daniel 7:24-25",
+"side": "hold-only",
+"subject": "held:end-times"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {

@@ -414,28 +414,32 @@ passages the readings appeal to. **It takes no side, decides nothing, and adds n
 The file's own header states what it is, the four rules that keep it short, and the allowed values of `side`.
 
 ```
-python3 plans/P02-verse-connections/build/6a/check_disputed.py .            # Problems: 0, faults refused 23 of 23
+python3 plans/P02-verse-connections/build/6a/check_disputed.py .            # Problems: 0, faults refused 27 of 27
 python3 plans/P02-verse-connections/build/6a/check_disputed.py . --links    # + the hand links no range covers
 python3 plans/P02-verse-connections/build/6a/build_themes.py . --check      # themes.yaml is current
 ```
 
-**What it holds.** 25 subjects, 490 ranges (435 on the disputed subjects, 55 on the held ones). Each disputed
+**What it holds.** 25 subjects, 493 ranges (435 on the disputed subjects, 58 on the held ones). Each disputed
 subject has a question and two to four named readings, each stated as those who hold it would state it; each range
 has the reading or readings that appeal to it and a one-line reason. Each held subject names no reading, and every
 range of it is `hold-only`.
 
-**What the check enforces** (`check_disputed.py`, D1 to D10): the subjects are exactly the plan's; a disputed subject
+**What the check enforces** (`check_disputed.py`, D1 to D11): the subjects are exactly the plan's; a disputed subject
 has a question and two or more stated readings, and a held subject none; every range is in the text (a verse this
 text leaves out may lie inside a range, never at its ends); every side is allowed where it stands; every reading has a
 range and every held subject has one; no two ranges of a subject overlap; every passage the plan names is held by a
 range of its subject, and a reason that says "the plan names" is true; a `not_listed` passage is not also listed;
-every range has a reason; and **every phrase a reason puts in quotation marks stands in the passage's own text**.
-The self-test plants 23 faults in a copy held in memory and requires each to be refused for its own reason.
+every range has a reason; **every phrase a reason puts in quotation marks stands in the passage's own text**; no
+subject carries a field the check does not know; and `side_held_with` stands only on a disputed subject and names a
+subject on hold. The self-test plants 27 faults in a copy held in memory and requires each to be refused for its own reason.
 `load.ts` reads the file again in TypeScript (`readDisputed`) and stops on the same faults; twelve tests plant them.
 
 **What it does once loaded.** `load.ts` gives the validator the subjects and ranges, and the cards from
 `themes.yaml`. A graded record that touches a range must carry the subject and a side; on a held range it must be
-`held` or carry Jesse's release. `build_shortlists.py` prints the ranges that touch a chapter on that chapter's
+`held` or carry Jesse's release. Two further rules came from the theological critic's first reading (choices 3 and
+7 below): a record that takes a side on `election` is held on any passage, and where a passage is listed under a
+disputed subject and a held one the label must be the disputed subject. Each has tests, and each test was shown to
+fail with the rule switched off. `build_shortlists.py` prints the ranges that touch a chapter on that chapter's
 shortlist, and `check_shortlists.py` (A11) checks every one against the file.
 
 **Where the plan was silent, or says something else, and what was chosen** (each is the preparation thread's
@@ -448,19 +452,30 @@ reading, open to correction):
 2. *A list of sides.* The plan allows a reading, `both` or `hold-only`. Seven subjects have three or four readings,
    where "both" has no meaning; there a range may carry a list of readings, and `both` is refused. `load.ts` turns
    a list into one range for each side, which is what the balance test counts.
-3. *A held subject names no reading.* The plan's worked example treats "election and free will" as ONE subject, on
-   hold, with named readings. The cards (Part 5) and this file use two: `election` (section 4's "Election:
-   Calvinism and Arminianism", disputed, with two readings and 27 ranges) and `held:free-will` (on hold, no reading,
-   13 ranges: those whose own words are about whether the human will or God's choice decides who comes to Christ).
-   The plan's own example comes out the same (a record on Romans 9:14-18 under `mercy` needs the label and is
-   held; a test proves it). The difference: a record on 2 Peter 3:9, 1 Timothy 2:3-6 or Ezekiel 33:11 carries the
-   election label and is **not** held; under the plan's one-subject model it would be. Nothing sided is shown
-   either way until Jesse approves the balance (Decision 15). For the other four held subjects no reading is named
-   at all: naming the sides of a subject he has held is his to do.
+3. *A held subject names no reading, and the hold on election falls on both readings alike.* The plan's worked
+   example treats "election and free will" as ONE subject, on hold, with named readings. The cards (Part 5) and
+   this file use two: `election` (section 4's "Election: Calvinism and Arminianism", disputed, two readings, 27
+   ranges) and `held:free-will` (on hold, no reading, 14 ranges: those whose own words are about whether the human
+   will or God's choice decides who comes to Christ). As first built, the hold then caught the chief texts of the
+   unconditional reading (Romans 9, Ephesians 1, John 6) and left the other reading's chief texts free (1 Timothy
+   2:3-6, 2 Peter 3:9, Ezekiel 18 and 33:11): once the balance was approved, new results would have leaned one way,
+   which is the engine taking a side by accident (critic's finding TD-1, a blocker). The rule now: `election`
+   carries `side_held_with: held:free-will`, and **a record that takes a side on election is held on any passage
+   while free will is on hold.** A record on an election passage that takes no side (`not-cited-for-a-side`) is
+   held only where the passage is also on the held list; so 2 Peter 3:9 and Ezekiel 33:11 may still speak of
+   God's mercy, and John 6:37 ("He who comes to me I will in no way throw out") may still answer a person who
+   fears being too far gone. The plan's own example comes out as the plan rules (Romans 9:14-18 under `mercy`
+   needs the label and is held). For the other four held subjects no reading is named at all: naming the sides of
+   a subject he has held is Jesse's to do.
 4. *How wide a held list is.* Every held range holds back every new record that touches it, whatever its theme,
    until Jesse has seen it. So the lists are short (the plan's word, Decision 7) and keep to passages whose own
    words speak to the subject. The cost is stated where it is paid: Genesis 1:27, Genesis 2:24, Matthew 24 whole,
-   Jeremiah 1:5, Luke 1:41-44 and 1 Corinthians 6:9-11 are held, though each is loved for other reasons. Passages
+   Jeremiah 1:5, Luke 1:41-44 and 1 Corinthians 6:9-11 are held, though each is loved for other reasons. Because
+   Matthew 19:4-6 and Mark 10:6-9 are held, any new record on the divorce sayings around them (Matthew 19:3-9, Mark
+   10:2-12) is held too; a record on Genesis 2:18 for the lonely must stop at verse 18, and a record on God's
+   presence in Psalm 139 must end at verse 12, or the hold catches it. The critic removed three holds that sat on
+   comfort: John 6:37-40 and John 1:12 (free will) and 1 Corinthians 15:51-52 (end times; it would have held
+   "Death is swallowed up in victory" by overlap). Passages
    weighed and left out are in each subject's `not_listed`, with the reason (Psalm 51:5, Joshua 24:15, the seals
    and trumpets of Revelation, Ezekiel 16:49-50, Galatians 3:28 among them), so a reviewer can overrule a choice
    without having to find it.
@@ -471,18 +486,45 @@ reading, open to correction):
    nothing and would sit on the gospel's best-known words.
 6. *Universal salvation is not a named reading* of the nature of hell: it denies point 9 of the shared core, and
    the plan rejects a connection that denies the core.
-7. *One label a record.* A passage may be listed under several subjects (Jeremiah 31:31-34 under three). The
-   validator asks for one `disputed_question`, which must be one of them; it does not ask for all.
+7. *One label a record, and it is the disputed subject.* A passage may be listed under several subjects
+   (Jeremiah 31:31-34 under three). The validator asks for one `disputed_question`, which must be one of them.
+   Where one of them is a held subject and another is disputed, the label must be the disputed one (critic's
+   finding TD-5): a held subject names no reading, so a record labelled with it could teach one side, be released,
+   and never meet the balance test. A held subject is the label only where the passage is listed under nothing
+   else. Readers are told: the label is the subject the record's own point speaks to, and `not-cited-for-a-side`
+   is true only if the record takes a side in none of the subjects the passage is listed under. No script can
+   check that sentence; the second reader does.
 8. *The timing of the gathering of the church* (1 Thessalonians 4:15-17) is not given readings under
    `millennial-views`; it is held by passage under `held:end-times`.
 
 **What the report shows.** For each reading, how many of its ranges a theme hand-links today. Every reading of
 every disputed subject has at least one hand-linked range, so no subject is one-sided by that count alone; the
-thinnest are `immersion` (1 of 6), `free-giving` (1 of 7), and `wider-grounds`, `memorial` and
-`literary-framework` (2 each). Whether a subject's hand links are balanced in what a person actually sees is Item
+thinnest are `immersion` (1 of 6), `free-giving` (1 of 7), and `memorial` (2 of 8) and `literary-framework`
+(2 of 5). Whether a subject's hand links are balanced in what a person actually sees is Item
 5's batch report, not this file.
 
 **What no script can check:** whether a reading is stated fairly; whether a passage is truly a main appeal of the
 side named; whether a held list is too wide or too narrow. Those are the theological critic's, and then Jesse's
 when he freezes the lists (Decision 7).
 
+**A listing never means a passage is fit to show.** Hebrews 6 and 10, the passages on hell, the submission texts,
+1 Corinthians 7:3-5, Matthew 5:38-39 and the divorce sayings can wound a person who is afraid, abused or ashamed.
+`safe_in_distress` is judged apart from the label, and the validator asks it only where a card has `crisis: true`,
+so the caution stands in the file's header as well.
+
+**For Jesse when he freezes the lists (the critic's notes; nothing here is decided for him).**
+
+- *First for release* among held passages, because people in need look for them: 1 Thessalonians 4:13-18;
+  1 Corinthians 6:11 ("but you were washed"); Matthew 23:37 and Luke 13:34 (Christ's longing over Jerusalem);
+  Psalm 139 read whole; Matthew 24:14, 24:35, 24:36 and 24:42-44; Mark 13:11 and 13:31; Luke 21:33. Held today but
+  reached through existing hand links, which the hold does not touch: Psalm 139:13-14, 1 Thessalonians 4:13-14 and
+  4:18, 1 Corinthians 15:54-57, Genesis 1:26-27, Romans 8:28 and 8:31-39.
+- *The nature of hell.* The nine-point core says "judgment; eternal states", so the file names two readings
+  (eternal conscious punishment; conditional immortality). He should know that The Gospel Coalition's Confessional
+  Statement, one of his three anchors, confesses "judgment and eternal conscious punishment in hell" (article 13,
+  read 2026-12-31); Lighthouse's statement speaks of judgment and does not name hell; The Village Church's page
+  could not be reached on that day (the critic reports "eternal punishment"). If he wants the second reading
+  dropped, the subject stops being a dispute and its ranges go.
+- *The pregnancy-and-child-loss theme* keeps a caution for the reader about the abortion debate and is **not**
+  held: only the five held passages are (Psalm 139:13-16 among them), under that theme as under any other. A test
+  proves a new comfort passage for a parent who has lost a baby is not frozen.

@@ -424,3 +424,58 @@ the code of the checks (they ran them); cards 289 to 294 outside the T critic's 
 **Part 5 state:** all four of the T critic's parts PASS; both card halves PASS. Open for Jesse, not for a critic: the
 T1-0 rule (a change to the plan, needed before the pilot's confirmation set); the 16 lines added to his six approved
 cards (reported to him); the shipped `loneliness` theme showing Psalm 68:6 whole.
+
+## Part 6a (the disputed and held passages), round 1
+
+Critic: T, the theological critic (agent a031f49a8941d1271, Opus, resumed with its history; it changed no file).
+Commit reviewed: f990dda. It read `disputed-passages.yaml` whole, the README section and the plan lines, ran
+`check_disputed.py . --links`, and read the hold rule in `records.ts`. Which side appeals to which passage is its
+knowledge of the literature, not a source it looked up.
+
+**Verdicts.** The 20 disputed subjects as a set: NOT PASS (13 subjects needed a change; gifts, baptism and
+salvation, the Supper, war, sabbath, tithing and capital punishment were sound with minors only).
+`held:sexual-ethics`, `held:abortion`, `held:gender-identity`: PASS. `held:end-times`: NOT PASS (TD-4).
+`held:free-will`: NOT PASS (TD-1, TD-2). README choices 1, 2, 4, 5, 6, 8: PASS; choices 3 and 7: NOT PASS.
+
+| id | severity | finding | outcome |
+|---|---|---|---|
+| TD-1 | blocker | the hold caught one side of election's chief texts and left the other's free | built: `side_held_with` on `election`; a record that takes a side is held on any passage (validator, loader, D11, tests, each mutation-tested) |
+| TD-2 | major | John 6:37-40 and John 1:12 held: comfort that cannot be reached another way | removed from the held list (John 1:12-13 narrowed to 1:13); both stay under election and perseverance |
+| TD-3 | major | `held:abortion` on the pregnancy-and-child-loss card freezes every new comfort passage | CONTESTED with evidence: at f990dda the card's mark is `held_nearby`, which `load.ts` does not carry; only the five held passages are held. A test now proves it. Sent back to the critic |
+| TD-4 | major | 1 Corinthians 15:51-52 held: catches 15:50-58 by overlap | removed; in `not_listed` with the reason |
+| TD-5 | major | a record could be labelled with a held subject, take a side, and never meet the balance test | built: where a disputed subject is listed too, the label must be the disputed one (validator, test, mutation-tested) |
+| TD-6 | major | Genesis 3:16 "an order confirmed" is not the complementarian reading and reads as a decree of rule | reworded as given |
+| TD-7, TD-8, TD-16, TD-37, TD-39 | major, minor | Israel and the church: the one-people reading had no room for a future turning of Israel; Acts 15 is both sides'; three proof texts missing; Matthew 21:43's hearers; a one-sided reason | reading and reasons reworded as given; Acts 15:13-18 both; Joshua 21:43-45, Hebrews 11:8-16, Romans 9:3-5 added |
+| TD-9 | major | healing: no fence against "sickness shows weak faith"; 3 John 1:2 is a prosperity proof text | subject note added; 3 John 1:2 to `not_listed` |
+| TD-10 | major (for Jesse) | an anchor confession rules out the conditional reading of hell | no edit; I read the TGC page myself (article 13: "judgment and eternal conscious punishment in hell"); Lighthouse names judgment only; The Village Church's page could not be reached. Written in the README for Jesse |
+| TD-11, TD-34 | major, minor | Proverbs 31:6-7 argues against abstinence and is dangerous; 1 Thessalonians 5 is about watchfulness | narrowed to 31:4-5; removed; both in `not_listed` |
+| TD-12 | major | Malachi 2:13-16 is also the wider-grounds reading's text | side and reason changed as given |
+| TD-13 | major | Romans 6:23 and Ezekiel 18:4 padded the conditional list against README choice 5 | removed; in `not_listed` |
+| TD-14 | major | Job 40 and 41 pressed into the creation dispute | removed; in `not_listed` |
+| TD-15, TD-31 | major, minor | Isaiah 65 and 11 are postmillennial texts too; Daniel 2:44; 2 Peter 3 | sides changed; Daniel 2:44 added. The reasons are my wording (sent to the critic) |
+| TD-17, TD-18, TD-19 | major | three readings stated in words their holders would not accept (perseverance, covenant continuity, election) | each reworded exactly as the critic gave it |
+| TD-20 | major | Acts 2:17 is the pouring side's chief argument | added. NOT as given: the critic's quotation ('poured out') is not in Acts 2:17 in this text; the reason quotes 'I will pour out my Spirit' (sent to the critic) |
+| TD-21, TD-22 | major, minor | polity: Matthew 16 is the papal argument; 1 Timothy 5:19-22; "in succession" | as given |
+| TD-23, TD-24, TD-27 | minor | three readings' wording | as given |
+| TD-25, TD-26 | minor | Acts 14:3 for Acts 2:22; the longer ending of Mark | as given |
+| TD-28 | minor | 1 Peter 1:1-2 is both readings' | both; the reason is my wording (sent to the critic) |
+| TD-29, TD-30 | minor | Hebrews 6:9 for Hebrews 12:25; James 5:19-20 both | as given |
+| TD-32, TD-33 | minor | parallels (Mark 14:25, Luke 22:18, Luke 6:1-5); John 6 for the memorial reading | added |
+| TD-35, TD-36 | minor | Ecclesiastes 3:8; 2 Samuel 12:13 | removed; in `not_listed` |
+| TD-38 | minor | the "promise of return" exclusion belongs on the tithing subject | subject note added, naming Malachi 3:10-12, Proverbs 3:9-10 and Luke 6:38 |
+| TD-40, TD-41 | minor | Revelation 17:8-13 and Daniel 7:24-25; the stated reason for the Revelation line | added; reasons rewritten; Revelation 19:11-21 given its own `not_listed` line |
+| TD-42 | minor | Psalm 106:37-38 and Proverbs 24:11-12 | in `not_listed` under abortion with the critic's words |
+| TD-43 | minor, optional | Deuteronomy 23:1 | added, hold-only |
+| TD-44, TD-45 | minor | the free-will note; Romans 11:5-7 and John 10:26 | note reworded; both added (both were already on the election list) |
+| TD-46 | minor | a listing never means fit to show | in the file's header and the README |
+
+The critic's rulings with no change asked: the holds on Genesis 2:24, Matthew 19:4-6, Mark 10:6-9 and on the whole
+Olivet discourse stand; the abortion and gender-identity lists are the right width; leaving out John 3:16 and
+Ephesians 2:8-9, universal salvation, and readings for the timing of the gathering are right. Its release-first
+list is in the README for Jesse.
+
+**Also found by me while applying:** `themes.yaml` carried a file name `null` for `youth` (six not-shipped themes
+have no file; the table kept the last). Fixed in `build_themes.py`: 14 file names, not 15. Nothing read the table.
+
+**After applying:** `check_disputed.py`: 25 subjects, 493 ranges, faults refused 27 of 27, Problems: 0.
+`build_themes.py --check`, `check_shortlists.py`, `check_cards.py`: Problems: 0. `tsc` clean; 206 tests pass.

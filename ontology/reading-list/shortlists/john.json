@@ -12,7 +12,7 @@
 },
 {
 "on_hold": true,
-"ref": "John 1:12-13",
+"ref": "John 1:13",
 "side": "hold-only",
 "subject": "held:free-will"
 }
@@ -7447,7 +7447,8 @@
 "ref": "John 6:47-58",
 "side": [
 "bodily-presence",
-"spiritual-presence"
+"spiritual-presence",
+"memorial"
 ],
 "subject": "christs-presence-in-the-supper"
 },
@@ -7459,12 +7460,6 @@
 "memorial"
 ],
 "subject": "christs-presence-in-the-supper"
-},
-{
-"on_hold": true,
-"ref": "John 6:37-40",
-"side": "hold-only",
-"subject": "held:free-will"
 },
 {
 "on_hold": true,
@@ -13188,6 +13183,12 @@
 "ref": "John 10:27-29",
 "side": "kept-to-the-end",
 "subject": "perseverance"
+},
+{
+"on_hold": true,
+"ref": "John 10:26",
+"side": "hold-only",
+"subject": "held:free-will"
 }
 ],
 "new_themes_the_sweep_proposed": [],

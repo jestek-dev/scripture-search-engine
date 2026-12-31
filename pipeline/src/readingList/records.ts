@@ -54,6 +54,9 @@ export interface Subject {
   onHold: boolean;
   /** the named readings: the allowed values of `side` */
   readings: readonly string[];
+  /** a subject on hold that this disputed subject touches: while that one is on hold, a record that takes a
+   *  side on this one is held, on any passage, so that the hold falls on every reading alike */
+  sideHeldWith?: string;
 }
 export interface DisputedRange {
   subject: string;
@@ -678,12 +681,21 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         if (subjects.size > 0) {
           if (r.disputed_question === undefined) err('disputed_question', `is required: ${hit.length ? 'the range overlaps a listed passage' : 'the theme\u2019s card names a disputed subject'} (${[...subjects].join(', ')}). The label follows the passage, whatever the theme`);
           else if (!subjects.has(String(r.disputed_question))) err('disputed_question', `must be the subject this passage or theme is listed under (${[...subjects].join(', ')})`);
+          else {
+            // A held subject names no reading. Where a disputed subject is listed too, the label is the disputed
+            // one: labelled with the held one, a record could take a side and never meet the balance test.
+            const open = [...subjects].filter((s) => lists.subjects!.get(s)?.onHold === false);
+            if (lists.subjects.get(String(r.disputed_question))?.onHold && open.length > 0)
+              err('disputed_question', `the label is the disputed subject (${open.join(', ')}), not the held one: a held subject names no reading, and a record labelled with it could take a side unseen`);
+          }
         }
         if (r.disputed_question !== undefined) {
           const subject = isStr(r.disputed_question) ? lists.subjects.get(r.disputed_question) : undefined;
           if (!subject) err('disputed_question', 'is not a listed disputed subject');
           if (r.side === undefined) err('side', 'is required with disputed_question');
           else if (subject && r.side !== NOT_CITED && !subject.readings.includes(String(r.side))) err('side', `must be one of the subject\u2019s named readings (${subject.readings.join(', ')}) or ${NOT_CITED}`);
+          // A record that takes a side on a disputed subject is held while the held subject it touches is on hold.
+          if (subject?.sideHeldWith && isStr(r.side) && r.side !== NOT_CITED && lists.subjects.get(subject.sideHeldWith)?.onHold) touchesHold = true;
         } else if (r.side !== undefined) err('side', 'is given only with disputed_question');
       }
       if (!theme?.card && labelled) na('disputed_question: required when the theme\u2019s card names a disputed subject', 'the theme cards are not built yet');

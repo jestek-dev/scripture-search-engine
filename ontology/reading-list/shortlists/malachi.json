@@ -536,7 +536,10 @@
 {
 "on_hold": false,
 "ref": "Malachi 2:13-16",
-"side": "permanence",
+"side": [
+"permanence",
+"wider-grounds"
+],
 "subject": "divorce-and-remarriage"
 }
 ],

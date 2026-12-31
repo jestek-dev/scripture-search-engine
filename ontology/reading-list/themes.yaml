@@ -9,6 +9,8 @@
 #             hold lies close by; a warning to the reader, and a record is held only by its passage.
 # subjects    the disputed subjects and the subjects on hold. A record's `side` is one of the subject's readings
 #             or `not-cited-for-a-side`. A subject on hold names no reading: a record that touches it is held.
+#             `side_held_with` names a subject on hold: while it is held, a record that takes a side on this
+#             subject is held too, on any passage.
 themes:
 - id: abiding-in-christ
   file: abiding-in-christ
@@ -2077,7 +2079,6 @@ file_names:
   pastoral-serious-illness: serious-illness-and-dying
   pastoral-sexual-purity: sexual-purity
   pastoral-strength-in-weakness: strength-in-weakness
-  null: youth
 subjects:
 - id: baptism-mode-or-subjects
   name: 'Baptism: mode or subjects'
@@ -2085,7 +2086,7 @@ subjects:
   question: Who is to be baptised, and how is the water to be applied?
   readings:
     believers-only: Baptism is for those who themselves profess faith.
-    believers-and-their-children: Baptism is for believers and for their children, as the sign of the covenant.
+    believers-and-their-children: Baptism is for believers and for their children also; many hold it as the sign of the covenant.
     immersion: Baptism is by immersion in water.
     pouring-or-sprinkling: Baptism may be given by pouring or sprinkling.
 - id: election
@@ -2093,15 +2094,16 @@ subjects:
   on_hold: false
   question: On what ground does God choose those who are saved, and can his grace be refused?
   readings:
-    unconditional-election: God chose particular persons for salvation by his own will alone, not for anything foreseen in them, and brings them to faith.
-    conditional-election: God chose those he foreknew would believe (or chose Christ and all who are in him by faith); his grace is offered to all and may be resisted.
+    unconditional-election: God chose particular persons for salvation by his own free mercy, not for anything foreseen in them, and his call brings them to faith.
+    conditional-election: God chose those he foreknew would believe (or chose Christ and all who are in him by faith); his grace enables all to answer and may be refused.
+  side_held_with: held:free-will
 - id: continuation-or-cessation-of-gifts
   name: Continuation or cessation of spiritual gifts
   on_hold: false
   question: Do the miraculous gifts of the Spirit (tongues, prophecy, healing) continue in the church today?
   readings:
     continuation: The gifts continue until Christ returns and are to be desired.
-    cessation: The sign gifts confirmed the apostles' witness and ceased with the apostolic age.
+    cessation: The sign gifts confirmed the apostles' witness and ceased with the apostolic age; God still heals and answers prayer as he wills.
 - id: gender-roles-in-church-and-home
   name: Gender roles in church and home
   on_hold: false
@@ -2122,7 +2124,7 @@ subjects:
   on_hold: false
   question: How is the church to be governed, and by whom?
   readings:
-    episcopal: Bishops, in succession from the apostles, oversee the elders and churches.
+    episcopal: Bishops oversee the elders and churches, an order many trace to the apostles.
     presbyterian: Elders govern, in the congregation and in wider courts that bind the churches.
     congregational: Each gathered church governs itself under Christ; its members hold the final say.
 - id: perseverance
@@ -2130,7 +2132,8 @@ subjects:
   on_hold: false
   question: Can one who has truly believed finally fall away and be lost?
   readings:
-    kept-to-the-end: Those truly born of God are kept by him and will not finally be lost; those who leave were never truly his.
+    kept-to-the-end: Those truly born of God are kept by him and will not finally be lost. Most who hold this say that a final departure shows a faith that was never real; some say God keeps even those
+      whose faith fails.
     may-fall-away: A true believer can turn from faith and be lost; the warnings are spoken to believers and mean what they say.
 - id: divorce-and-remarriage
   name: Divorce and remarriage
@@ -2152,7 +2155,7 @@ subjects:
   on_hold: false
   question: How far does the law given to Israel continue to bind the church?
   readings:
-    continuity: There is one covenant of grace; the moral law, summed up in the Ten Commandments, abides as the rule of life, and the old signs pass over into the new.
+    continuity: There is one covenant of grace. The law's ceremonies and Israel's civil laws are fulfilled in Christ; the moral law, summed up in the Ten Commandments, abides as the rule of life.
     discontinuity: The covenant made at Sinai has ended as a whole in Christ; believers are under the law of Christ and the new covenant.
 - id: baptism-and-salvation
   name: Baptism and salvation
@@ -2160,7 +2163,7 @@ subjects:
   question: Is water baptism the means by which God gives forgiveness and new birth, or the sign of a salvation received through faith?
   readings:
     baptism-as-means: God gives forgiveness and new birth in and through baptism, received in faith.
-    sign-of-faith: A person is saved through faith apart from the rite; baptism is its commanded sign and confession.
+    sign-of-faith: A person is saved through faith apart from the rite; baptism is its commanded sign (many say also its seal) and confession.
 - id: christs-presence-in-the-supper
   name: Christ's presence in the Supper
   on_hold: false
@@ -2212,7 +2215,7 @@ subjects:
   question: Do God's promises to Israel of land, nation and kingdom await a future fulfilment for Israel as a people, or are they fulfilled in Christ and his one people?
   readings:
     national-restoration: The promises to Israel stand for Israel as a people and will be kept to them.
-    one-people: The promises are fulfilled in Christ and inherited by his one people, Jew and Gentile together.
+    one-people: The promises are fulfilled in Christ and inherited by his one people, Jew and Gentile together; many who hold this also look for a great turning of Israel to Christ.
 - id: healing-promised-now
   name: Whether healing is promised to every believer now
   on_hold: false

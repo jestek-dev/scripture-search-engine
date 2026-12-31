@@ -1228,14 +1228,14 @@
 },
 {
 "on_hold": false,
-"ref": "Acts 2:16-18",
-"side": "continuation",
-"subject": "continuation-or-cessation-of-gifts"
+"ref": "Acts 2:17",
+"side": "pouring-or-sprinkling",
+"subject": "baptism-mode-or-subjects"
 },
 {
 "on_hold": false,
-"ref": "Acts 2:22",
-"side": "cessation",
+"ref": "Acts 2:16-18",
+"side": "continuation",
 "subject": "continuation-or-cessation-of-gifts"
 },
 {
@@ -22716,6 +22716,12 @@
 "disputed_or_held_passages": [
 {
 "on_hold": false,
+"ref": "Acts 14:3",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
 "ref": "Acts 14:23",
 "side": [
 "presbyterian",
@@ -23885,7 +23891,7 @@
 {
 "on_hold": false,
 "ref": "Acts 15:13-18",
-"side": "one-people",
+"side": "both",
 "subject": "israel-and-the-church"
 }
 ],

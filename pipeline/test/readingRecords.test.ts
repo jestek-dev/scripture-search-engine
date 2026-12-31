@@ -833,11 +833,50 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     const fields = fieldsOf([{ ...labelled, status: 'held' }], withReal);
     for (const f of ['disputed_question', 'side', 'status']) expect(fields).not.toContain(f);
   });
-  it('a side borrowed from another subject is refused; the held subject itself takes only not-cited-for-a-side', () => {
+  it('a side borrowed from another subject is refused, and a held subject takes no side', () => {
     expect(fieldsOf([{ ...bare, disputed_question: 'election', side: 'continuity', status: 'held' }], withReal)).toContain('side');
     expect(fieldsOf([{ ...bare, disputed_question: 'held:free-will', side: 'unconditional-election', status: 'held' }], withReal)).toContain('side');
-    const fields = fieldsOf([{ ...bare, disputed_question: 'held:free-will', side: 'not-cited-for-a-side', status: 'held' }], withReal);
-    for (const f of ['disputed_question', 'side', 'status']) expect(fields).not.toContain(f);
+  });
+  const on = (passage: Passage, theme: string, rest: Rec): Rec => ({ ...bare, passage, theme, id: recordId(passage, theme), ...rest });
+  const holdErrors = (r: Rec): string => errorsOf([r], withReal).filter((e) => /on hold|held|disputed|label/.test(e)).join(' | ');
+  it('where a passage is listed under a disputed subject and a held one, the label is the disputed subject', () => {
+    // Romans 9:14-18 is under election (disputed) and held:free-will (held)
+    const heldLabel = { ...bare, disputed_question: 'held:free-will', side: 'not-cited-for-a-side', status: 'held' };
+    expect(errorsOf([heldLabel], withReal).join(' ')).toMatch(/the label is the disputed subject \(election\)/);
+    expect(holdErrors({ ...bare, disputed_question: 'election', side: 'not-cited-for-a-side', status: 'held' })).toBe('');
+    // Jeremiah 1:5 is under a held subject only: the held label is the only one there is
+    const jer = on(p('Jeremiah', 1, 5, 5), 'mercy', { disputed_question: 'held:abortion', side: 'not-cited-for-a-side', status: 'held' });
+    expect(holdErrors(jer)).toBe('');
+    expect(holdErrors({ ...jer, status: 'proposed' })).toMatch(/on hold/);
+  });
+  it('a record that takes a side on election is held on any passage; one that takes none is held only on a held passage', () => {
+    expect(real.subjects?.get('election')?.sideHeldWith).toBe('held:free-will');
+    // 2 Peter 3:9 is an election passage that is NOT on the held list
+    const peter = p('2 Peter', 3, 9, 9);
+    expect((real.disputed ?? []).some((d) => d.subject === 'held:free-will' && d.passage.book === '2 Peter')).toBe(false);
+    for (const side of ['conditional-election', 'unconditional-election']) {
+      expect(holdErrors(on(peter, 'mercy', { disputed_question: 'election', side, status: 'proposed' }))).toMatch(/on hold/);
+      expect(holdErrors(on(peter, 'mercy', { disputed_question: 'election', side, status: 'held' }))).toBe('');
+    }
+    expect(holdErrors(on(peter, 'mercy', { disputed_question: 'election', side: 'not-cited-for-a-side', status: 'proposed' }))).toBe('');
+    // a release is written only on a record that is held: with a side it may carry one, with none it may not
+    const release = { who: 'jesse', date: '2027-01-02', citation: 'pull request 90' };
+    expect(errorsOf([on(peter, 'mercy', { disputed_question: 'election', side: 'not-cited-for-a-side', status: 'proposed', released_by: release })], withReal, { today: TODAY }).join(' ')).toMatch(/only on a record that touches a subject on hold/);
+    expect(errorsOf([on(peter, 'mercy', { disputed_question: 'election', side: 'conditional-election', status: 'proposed', released_by: release })], withReal, { today: TODAY }).join(' ')).not.toMatch(/only on a record that touches/);
+    // the same rule on the other reading's chief text, which is no longer held by passage
+    const john = p('John', 6, 37, 37);
+    expect((real.disputed ?? []).some((d) => d.subject === 'held:free-will' && d.passage.book === 'John' && d.passage.from.chapter === 6 && d.passage.from.verse === 37)).toBe(false);
+    expect(holdErrors(on(john, 'mercy', { disputed_question: 'election', side: 'unconditional-election', status: 'proposed' }))).toMatch(/on hold/);
+    expect(holdErrors(on(john, 'mercy', { disputed_question: 'election', side: 'not-cited-for-a-side', status: 'proposed' }))).toBe('');
+    expect(holdErrors(on(john, 'mercy', { disputed_question: 'perseverance', side: 'kept-to-the-end', status: 'proposed' }))).toBe('');
+    // and a passage that IS on the held list is held even with no side taken
+    expect(holdErrors(on(p('John', 6, 44, 44), 'mercy', { disputed_question: 'election', side: 'not-cited-for-a-side', status: 'proposed' }))).toMatch(/on hold/);
+  });
+  it('a held subject that is only near a theme holds nothing: a parent who has lost a baby is not frozen out', () => {
+    expect(real.themes.get('pregnancy-and-child-loss')?.card?.disputedSubjects).toBeUndefined();
+    expect(holdErrors(on(p('Psalms', 34, 18, 18), 'pregnancy-and-child-loss', { status: 'proposed' }))).toBe('');
+    // the held passage itself is still held, under this theme as under any other
+    expect(holdErrors(on(p('Psalms', 139, 13, 16), 'pregnancy-and-child-loss', { status: 'proposed' }))).toMatch(/held:abortion/);
   });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([

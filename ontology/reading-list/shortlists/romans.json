@@ -8031,12 +8031,6 @@
 "ref": "Romans 6:3-4",
 "side": "baptism-as-means",
 "subject": "baptism-and-salvation"
-},
-{
-"on_hold": false,
-"ref": "Romans 6:23",
-"side": "conditional-immortality",
-"subject": "nature-of-hell"
 }
 ],
 "new_themes_the_sweep_proposed": [],
@@ -13215,6 +13209,12 @@
 },
 {
 "on_hold": false,
+"ref": "Romans 9:3-5",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+},
+{
+"on_hold": false,
 "ref": "Romans 9:6-8",
 "side": "one-people",
 "subject": "israel-and-the-church"
@@ -16288,6 +16288,12 @@
 "ref": "Romans 11:1-32",
 "side": "both",
 "subject": "israel-and-the-church"
+},
+{
+"on_hold": true,
+"ref": "Romans 11:5-7",
+"side": "hold-only",
+"subject": "held:free-will"
 }
 ],
 "new_themes_the_sweep_proposed": [],

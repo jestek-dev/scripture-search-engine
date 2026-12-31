@@ -19,6 +19,8 @@ What is checked (each line of `Problems` names one of these):
   D9  every range has a reason
   D10 every phrase a reason puts in quotation marks stands in the range's own text (the text is the WEB;
       this file spells as Jesse's documents do, so baptised/baptized and the like are read as one word)
+  D11 `side_held_with` stands only on a disputed subject and names a subject of this file that is on hold
+      (a record that takes a side on the first is held while the second is on hold)
 
 Reports (for a person to read; they find nothing by themselves):
   the count of ranges for each reading, and how many of them a theme hand-links today (Item 5's balance counts
@@ -162,6 +164,13 @@ def check(doc, by_theme):
             ps.append((p, ref))
             if isinstance(why, str) and 'the plan names' in why and not any(pi == i and inside(parse(pr), p) for pi, pr in PLAN):
                 P.append(f'D7 {i}: {ref} says the plan names it, and the plan does not')
+        shw = s.get('side_held_with')
+        if shw is not None:
+            other = next((o for o in subs if o.get('id') == shw), None)
+            if held: P.append(f'D11 {i}: side_held_with is for a disputed subject; a held subject is held already')
+            elif other is None or other.get('on_hold') is not True: P.append(f'D11 {i}: side_held_with names {shw!r}, which is not a subject on hold in this file')
+        for k in s:
+            if k not in ('id', 'name', 'on_hold', 'question', 'readings', 'note', 'side_held_with', 'ranges', 'not_listed'): P.append(f'D1 {i}: unknown field {k!r}')
         if held and not ps: P.append(f'D5 {i}: a held subject has at least one range')
         for r in readings:
             if not got[r]: P.append(f'D5 {i}: reading {r} has no range')
@@ -210,6 +219,10 @@ FAULTS = {
     'a false "the plan names"': (lambda d: rng(d, 'alcohol', 'Proverbs 20:1').__setitem__('why', 'the plan names it'), 'D7 alcohol: Proverbs 20:1 says the plan names it'),
     'not_listed and listed at once': (lambda d: sub(d, 'alcohol')['not_listed'].append({'ref': 'Proverbs 20:1', 'why': 'planted fault here'}), 'D8 alcohol: Proverbs 20:1 is in not_listed'),
     'a quotation that is not in the passage': (lambda d: rng(d, 'alcohol', 'Proverbs 20:1').__setitem__('why', "'wine is a blessing'"), 'D10 alcohol: Proverbs 20:1'),
+    'side_held_with naming a subject that is not held': (lambda d: sub(d, 'election').__setitem__('side_held_with', 'perseverance'), "D11 election: side_held_with names 'perseverance'"),
+    'side_held_with naming no subject': (lambda d: sub(d, 'election').__setitem__('side_held_with', 'held:freewill'), "D11 election: side_held_with names 'held:freewill'"),
+    'side_held_with on a held subject': (lambda d: sub(d, 'held:abortion').__setitem__('side_held_with', 'held:free-will'), 'D11 held:abortion: side_held_with is for a disputed subject'),
+    'a field the checker does not know': (lambda d: sub(d, 'alcohol').__setitem__('side_held_by', 'held:free-will'), "D1 alcohol: unknown field 'side_held_by'"),
     'a range with no reason': (lambda d: rng(d, 'alcohol', 'Proverbs 20:1').__setitem__('why', ''), 'D9 alcohol: Proverbs 20:1'),
 }
 refused = 0
