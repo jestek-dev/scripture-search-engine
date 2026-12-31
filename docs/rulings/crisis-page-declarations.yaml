@@ -455,7 +455,7 @@ pages:
   W-miscarriage:
     themes: [pregnancy-and-child-loss]
     replacesTheme: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3 and 2 Corinthians 1:3-4 added. Psalm 56:8 closes the page.
-    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which tells a parent in mourning the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which a parent in mourning may read as saying the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
     negatives:
       - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
   W-stillbirth:
