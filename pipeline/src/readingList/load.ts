@@ -165,7 +165,7 @@ export function loadLists(repo: string): Lists {
   const torreyAll = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'));
   const torrey = torreyAll
     .filter((t) => !t.not_in_this_text)
-    .map((t): TorreyRef => ({ heading: String(t.heading), book: String(t.book), chapter: Number(t.chapter), verseStart: Number(t.verseStart), verseEnd: Number(t.verseEnd) }));
+    .map((t): TorreyRef => ({ heading: String(t.heading), point: String(t.point), book: String(t.book), chapter: Number(t.chapter), verseStart: Number(t.verseStart), verseEnd: Number(t.verseEnd) }));
 
   // torrey-headings.yaml (by hand): which themes each of Torrey's headings speaks to (the source test). Every
   // heading of the extract must be there once, so that a heading left out is an error here and never a silent

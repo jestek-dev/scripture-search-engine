@@ -514,3 +514,36 @@ the lists.
 
 - `names.yaml`: generated from the approved names by `build_names.py` (253 names, 15 held, 7 planted faults, Problems: 0); the loader reads it and the validator refuses an unlisted name, and a held name used or proposed. Tests added; not yet read by a critic.
 - `torrey-headings.yaml`: written by hand, 311 headings, 479 heading-theme pairs, 221 themes spoken to, 26 headings that speak to no theme (1,603 of 21,002 references), 48 open themes no heading reaches. `check_torrey_headings.py`: 10 planted faults, Problems: 0. Loader wired; 209 tests; mutation trials: a closed theme listed (the loader stops), `vengeance` added to "Jews, The" (the test fails). Sent to the theological critic for its first reading; outcome recorded below when it returns.
+
+### Torrey heading table, round 1 (theological critic a031f49a8941d1271, Opus; commit 2efb10e): NOT PASS
+
+One blocker, 18 majors, the rest minor. The critic read all 311 rows and Torrey's own points under about 80 headings. I checked its quotations against the extract before applying (Despair files Ahithophel and Judas; Sickness has 'Often sent as a punishment of sin'; Afflictions files 2 Samuel 12:14 and Job 4:8; Backsliding files Proverbs 24:16; Death of Saints files Psalm 116:15; Unbelief files Thomas and Zacharias; Perseverance files Hebrews 6:4 and John 15:6; all confirmed).
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| TH-1 | blocker | Despair to hope-in-despair, do-not-lose-heart: files two suicides and despair as judgment | removed; row empty with reason |
+| TH-2 | major | Sickness to prayer-for-healing, serious-illness-and-dying | removed; row empty |
+| TH-3 | major | Afflictions to three suffering themes: lets "your suffering is punishment" in by Torrey alone | removed; row empty |
+| TH-4 | major | Afflicted Saints to three themes for the crushed | removed; three kept |
+| TH-5, TH-6 | major | Affliction, Consolation Under and Death of Saints to grief-and-loss | removed |
+| TH-7 | major | Fear, Unholy to fear-not | removed; row empty |
+| TH-8 | major | Prayer, Answers To to unanswered-prayer | removed |
+| TH-9 | major | Backsliding to relapse-and-restoration | removed |
+| TH-10 | major | Children to waiting-for-a-child | removed |
+| TH-11 | major | Heathen, The to those-who-never-heard | removed |
+| TH-12 | major | Perseverance to assurance-of-salvation | removed |
+| TH-13 | major | Punishment of the Wicked to hell | removed |
+| TH-14 | major | Unbelief to hardness-of-heart | removed; row empty |
+| TH-15 | major | Excellency and Glory of the Church to zion-city-of-god (a side of Israel and the church) | removed |
+| TH-16 | major | three Spirit headings to empowered-by-the-spirit (the card is the Old Testament refrain only) | removed |
+| TH-17 | major | Christ, the King to davidic-covenant; Atonement to sacrifice-and-atonement | removed |
+| TH-18 | major | Favour of God to blessing (the card bars favour phrasing) | removed; row empty |
+| TH-19 to TH-25 | minor | shared passages, not the same subject (servant-of-the-lord, Offences Against the Holy Spirit, Blindness, Rebellion, Presumption, Forsaking God, Ingratitude, Theft, Malice, Hatred, Enemies to vengeance, Resignation to trust-in-god) | all removed |
+| TH-26 | major | the validator checks only the heading, so a harmful point passes unseen | BUILT: a Torrey source carries `point`; refused when absent or not one he files the range under; the message lists his points; only Torrey carries one. 3 mutation trials each fail a test |
+| TH-27 | minor | add T5: Torrey never witnesses a side | added to the header and README |
+| TH-28 | minor | extend T4; soften "never a wrong witness" | done |
+| TH-29 | minor | cautions on Riches, Liberality, Gifts of God, Tithe | added |
+
+Withdrawn by the critic itself: Ministers to watchman-and-warning stays (Ezekiel 3:17-18, 33:6-8 are there). Its ruling on my nine late additions: eight right, one (servant-of-the-lord) loosened the rule. Nothing kept against a finding.
+
+After round 1: 311 headings, 438 pairs (479 less 41), 206 themes spoken to, 39 empty rows (2,312 of 21,002 references), 63 open themes no heading reaches. `check_torrey_headings.py` Problems: 0; 210 tests.

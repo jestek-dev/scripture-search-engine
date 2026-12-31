@@ -73,6 +73,8 @@ export interface SpeakerRange {
 }
 export interface TorreyRef {
   heading: string;
+  /** Torrey's own line under the heading, as the extract has it ("Often sent as a punishment of sin") */
+  point: string;
   book: string;
   chapter: number;
   verseStart: number;
@@ -592,8 +594,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       else {
         if (shown && r.sources.length === 0) err('sources', 'a central or direct record needs a source from the closed list (rule 5); with none it is supporting');
         for (const s of r.sources) {
-          if (!isObj(s) || !isStr(s.id) || !isStr(s.locator) || Object.keys(s).some((k) => !['id', 'locator', 'sentence'].includes(k))) {
-            err('sources', 'each source is {id, locator} with, for an expositor, the sentence quoted');
+          if (!isObj(s) || !isStr(s.id) || !isStr(s.locator) || Object.keys(s).some((k) => !['id', 'locator', 'sentence', 'point'].includes(k))) {
+            err('sources', 'each source is {id, locator} with, for an expositor, the sentence quoted and, for Torrey, his point under the heading');
             continue;
           }
           const scope = Object.hasOwn(SOURCES, s.id) ? SOURCES[s.id] : undefined;
@@ -609,13 +611,20 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             err('sources', 'Psalms 111 to 119 are not among the admitted volumes of the Treasury of David');
           if (s.id === 'torrey') {
             if (!lists.torrey) na('sources: the Torrey locator resolves', 'the Torrey extract was not given to the validator');
-            else if (!lists.torrey.some((t) => t.heading === s.locator && overlaps(passage!, { book: t.book, from: { chapter: t.chapter, verse: t.verseStart }, to: { chapter: t.chapter, verse: t.verseEnd } })))
-              err('sources', `Torrey lists no verse of this range under the heading "${s.locator}"`);
+            else {
+              const under = lists.torrey.filter((t) => t.heading === s.locator && overlaps(passage!, { book: t.book, from: { chapter: t.chapter, verse: t.verseStart }, to: { chapter: t.chapter, verse: t.verseEnd } }));
+              if (under.length === 0) err('sources', `Torrey lists no verse of this range under the heading "${s.locator}"`);
+              // A heading can hold a point no theme should rest on ("Sickness": 'Often sent as a punishment of sin').
+              // The record states the point Torrey files the verse under, so that the second reader sees it.
+              else if (!isStr(s.point)) err('sources', `a Torrey source gives his point under the heading as well, one of: ${[...new Set(under.map((t) => t.point))].join(' | ')}`);
+              else if (!under.some((t) => t.point === s.point)) err('sources', `Torrey files no verse of this range under "${s.locator}" at the point "${s.point}"; his points here are: ${[...new Set(under.map((t) => t.point))].join(' | ')}`);
+            }
             if (shown && theme) {
               if (!lists.torreyThemes) na('sources: the Torrey heading\u2019s own point is the theme\u2019s', 'the table of Torrey headings and the themes they speak to is not written yet');
               else if (!lists.torreyThemes.get(s.locator)?.has(theme.id)) err('sources', `the point of Torrey\u2019s heading "${s.locator}" is not this theme\u2019s: it is no witness for it (the source test)`);
             }
           } else {
+            if (s.point !== undefined) err('sources', 'only a Torrey source carries a point');
             const at = /^(\d+):(\d+)$/.exec(s.locator);
             const ref = at ? { chapter: Number(at[1]), verse: Number(at[2]) } : null;
             if (!ref || !within({ book: passage.book, from: ref, to: ref }, passage)) err('sources', `the locator of "${s.id}" is the verse commented on, as chapter:verse, and it must be a verse of the range`);

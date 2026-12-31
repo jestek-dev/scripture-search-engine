@@ -21,20 +21,27 @@
 #   T3  A theme that takes no new passages (its card is closed) is never listed: no record could use it.
 #   T4  Where the heading's point and a theme's point pull apart for the person searching, the theme is left
 #       out and the reason given (Torrey's "Unbelief" is about unbelief as sin; the `doubt` theme is for the
-#       doubter who is answered, not rebuked).
+#       doubter who is answered, not rebuked). The same holds where a heading files God's punishment, or a
+#       promise with conditions, beside a comfort theme ("Sickness": 'Often sent as a punishment of sin').
+#   T5  Torrey witnesses the theme only, never a side of a disputed subject. His points take sides (gifts
+#       'temporary', punishment 'eternal', saints 'do not become' apostates). No record may cite a point of his
+#       as its reason for a side.
+# A `why` that begins TH-n records a finding of the theological critic (the ledger has the rounds).
 # The table is by heading, not by Torrey's sub-points: the sub-points in the extract are leaf lines without
 # their parents (11,549 of them), and cannot be mapped honestly. That loses some true witnesses under broad
-# headings; a reader then cites an expositor.
+# headings; a reader then cites an expositor. Because a heading can hold a point no theme should rest on, a
+# record that cites Torrey gives the POINT as well as the heading, the validator checks that Torrey files a
+# verse of the range under that heading and point, and the second reader sees the point.
 
 headings:
   - {heading: "Access to God", themes: [presence-of-god, mediator, jesus-the-only-way, priesthood, prayer]}
   - {heading: "Adoption", themes: [adoption-as-gods-children]}
   - {heading: "Affections, The", themes: [loving-god, thought-life]}
-  - {heading: "Afflicted Saints", themes: [suffering-of-the-righteous, god-of-all-comfort, refuge-in-trouble, near-to-the-brokenhearted, god-sees-my-suffering, hope-in-despair]}
+  - {heading: "Afflicted Saints", themes: [suffering-of-the-righteous, god-of-all-comfort, refuge-in-trouble], why: "TH-4: God as refuge and as comforter are named points; half the heading is duty under chastisement, so the themes for the crushed and the despairing are left out (T4)"}
   - {heading: "Afflicted, Duty Toward The", themes: [comforting-others, kindness]}
-  - {heading: "Affliction, Consolation Under", themes: [god-of-all-comfort, near-to-the-brokenhearted, holy-spirit-the-comforter, hope-in-despair, grief-and-loss, serious-illness-and-dying]}
+  - {heading: "Affliction, Consolation Under", themes: [god-of-all-comfort, near-to-the-brokenhearted, holy-spirit-the-comforter, hope-in-despair, serious-illness-and-dying], why: "TH-5: it has points 'To the sick' and 'In prospect of death' and none on bereavement; its mourners mourn for sin, so grief-and-loss is left out (T1)"}
   - {heading: "Affliction, Prayer Under", themes: [lament, prayer, god-sees-my-suffering]}
-  - {heading: "Afflictions", themes: [why-god-allows-suffering, suffering-of-the-righteous, the-lords-discipline]}
+  - {heading: "Afflictions", themes: [], why: "TH-3: its points include 'Sin visited with' (the death of David's child), 'Always less than we deserve' and the words of Job's friends; it would let 'your suffering is God's punishment' in by Torrey alone (T4)"}
   - {heading: "Afflictions Made Beneficial", themes: [testing, the-lords-discipline, why-god-allows-suffering]}
   - {heading: "Afflictions of the Wicked, The", themes: [divine-judgment]}
   - {heading: "Alliance and Society With the Enemies of God", themes: [unequally-yoked, love-not-the-world]}
@@ -43,19 +50,19 @@ headings:
   - {heading: "Angels", themes: [angels]}
   - {heading: "Anger", themes: [human-anger]}
   - {heading: "Anger of God, The", themes: [divine-judgment, slow-to-anger]}
-  - {heading: "Anointing of the Holy Spirit", themes: [holy-spirit, empowered-by-the-spirit]}
+  - {heading: "Anointing of the Holy Spirit", themes: [holy-spirit], why: "TH-16: empowered-by-the-spirit is the Old Testament refrain only and rules out New Testament passages"}
   - {heading: "Antichrist", themes: [antichrist]}
   - {heading: "Apostates", themes: [backsliding]}
   - {heading: "Apostles, The", themes: [], why: "an office; its points range over calling, witness, miracles and suffering, and no theme has the apostles as its subject"}
   - {heading: "Ascension of Christ, The", themes: [ascension]}
   - {heading: "Assurance", themes: [assurance-of-salvation]}
-  - {heading: "Atonement, The", themes: [the-cross, sacrifice-and-atonement]}
-  - {heading: "Backsliding", themes: [backsliding, relapse-and-restoration]}
+  - {heading: "Atonement, The", themes: [the-cross], why: "TH-17: the sacrifice-and-atonement card keeps Christ's atonement out of the Old Testament ritual; Leviticus 16 and 17 stand here under 'Typified', which rule 8 sends to an expositor"}
+  - {heading: "Backsliding", themes: [backsliding], why: "TH-9: it files Proverbs 24:16, which the relapse-and-restoration card rejects; the two cards are split on purpose"}
   - {heading: "Baptism", themes: [baptism]}
-  - {heading: "Baptism With the Holy Spirit", themes: [holy-spirit, empowered-by-the-spirit]}
+  - {heading: "Baptism With the Holy Spirit", themes: [holy-spirit], why: "TH-16: empowered-by-the-spirit is the Old Testament refrain only and rules out New Testament passages"}
   - {heading: "Blasphemy", themes: [gods-holy-name], why: "blasphemy-against-the-spirit takes no new passages (T3)"}
   - {heading: "Blessed, The", themes: [blessing]}
-  - {heading: "Blindness, Spiritual", themes: [hardness-of-heart, light-and-darkness, self-deception]}
+  - {heading: "Blindness, Spiritual", themes: [hardness-of-heart], why: "TH-21: light-and-darkness is John's claims about Christ and self-deception is another subject (T1)"}
   - {heading: "Boldness, Holy", themes: [boldness-in-witness, courage]}
   - {heading: "Bondage, Spiritual", themes: [freedom-from-bondage, sin]}
   - {heading: "Busy-Bodies", themes: [], why: "meddling in others' affairs; no theme has it as its subject"}
@@ -65,14 +72,14 @@ headings:
   - {heading: "Character of the Wicked", themes: [], why: "a list of traits (T2)"}
   - {heading: "Charity", themes: [loving-others]}
   - {heading: "Chastity", themes: [sexual-purity]}
-  - {heading: "Children", themes: [parenting, family-and-honoring-parents, youth, waiting-for-a-child]}
+  - {heading: "Children", themes: [parenting, family-and-honoring-parents, youth], why: "TH-10: its points include 'A reproach in Israel' and 'Often given in answer to prayer', the promise the waiting-for-a-child card forbids (T4)"}
   - {heading: "Children, Good", themes: [family-and-honoring-parents, youth]}
   - {heading: "Children, Wicked", themes: [family-and-honoring-parents]}
   - {heading: "Christ is God", themes: [deity-of-christ, honor-the-son, the-first-and-the-last]}
   - {heading: "Christ, Character Of", themes: [], why: "a list of traits (T2); no theme has the character of Christ as a whole for its subject"}
   - {heading: "Christ, the Head of the Church", themes: [supremacy-of-christ]}
   - {heading: "Christ, the High Priest", themes: [priesthood, mediator]}
-  - {heading: "Christ, the King", themes: [supremacy-of-christ, kingdom-of-heaven, davidic-covenant, god-reigns]}
+  - {heading: "Christ, the King", themes: [supremacy-of-christ, kingdom-of-heaven, god-reigns], why: "TH-17: the davidic-covenant card takes no messianic read-back, so it is left out"}
   - {heading: "Christ, the Mediator", themes: [mediator]}
   - {heading: "Christ, the Prophet", themes: [], why: "no theme has Christ's office as prophet for its subject"}
   - {heading: "Christ, the Shepherd", themes: [shepherds-and-the-flock]}
@@ -96,7 +103,7 @@ headings:
   - {heading: "Covenant, The", themes: [covenant]}
   - {heading: "Covetousness", themes: [covetousness, money-and-possessions]}
   - {heading: "Death of Christ, The", themes: [the-cross]}
-  - {heading: "Death of Saints, The", themes: [serious-illness-and-dying, grief-and-loss]}
+  - {heading: "Death of Saints, The", themes: [serious-illness-and-dying], why: "TH-6: it files Psalm 116:15 and 'Removes from coming evil', which the grief card rejects for the bereaved, so grief-and-loss is left out (T4)"}
   - {heading: "Death of the Wicked, The", themes: [divine-judgment]}
   - {heading: "Death, Eternal", themes: [hell]}
   - {heading: "Death, Natural", themes: [mortality]}
@@ -105,7 +112,7 @@ headings:
   - {heading: "Decision", themes: [putting-god-first, surrender-to-god, discipleship]}
   - {heading: "Delighting In God", themes: [joy-in-the-lord, hunger-for-god, loving-god]}
   - {heading: "Denial of Christ", themes: [], why: "no theme has the denying of Christ as its subject; Peter's denial is reached by name and by relapse-and-restoration's own links"}
-  - {heading: "Despair", themes: [hope-in-despair, do-not-lose-heart]}
+  - {heading: "Despair", themes: [], why: "TH-1: Torrey files here Ahithophel and Judas, who took their own lives, Cain, and despair as God's judgment on the wicked; the hope themes are for a person in despair and bar those accounts (T4)"}
   - {heading: "Devil, The", themes: [satan, resisting-the-devil, spiritual-warfare]}
   - {heading: "Devotedness to God", themes: [surrender-to-god, putting-god-first, loving-god]}
   - {heading: "Diligence", themes: [work-and-diligence, spiritual-growth, zeal-for-god]}
@@ -120,11 +127,11 @@ headings:
   - {heading: "Edification", themes: [spiritual-growth, spiritual-gifts]}
   - {heading: "Election", themes: [election-and-predestination]}
   - {heading: "Emblems of the Holy Spirit, The", themes: [holy-spirit, living-water]}
-  - {heading: "Enemies", themes: [loving-others, vengeance, gloating-over-downfall, deliverance]}
+  - {heading: "Enemies", themes: [loving-others, gloating-over-downfall, deliverance], why: "TH-24: vengeance is Torrey's 'Revenge', not this heading (T1)"}
   - {heading: "Envy", themes: [envy-and-jealousy]}
   - {heading: "Example of Christ, The", themes: [discipleship, servanthood, spiritual-growth]}
   - {heading: "Excellency and Glory of Christ, The", themes: [supremacy-of-christ]}
-  - {heading: "Excellency and Glory of the Church, The", themes: [zion-city-of-god, the-house-of-god]}
+  - {heading: "Excellency and Glory of the Church, The", themes: [the-house-of-god], why: "TH-15: Torrey reads the Zion psalms as the Church, one side of a disputed subject, so zion-city-of-god is left out (T5)"}
   - {heading: "Faith", themes: [faith, faith-and-works]}
   - {heading: "Faithfulness", themes: [stewardship, integrity]}
   - {heading: "Faithfulness of God, The", themes: [gods-faithfulness]}
@@ -132,16 +139,16 @@ headings:
   - {heading: "Families", themes: [parenting, family-and-honoring-parents, family-reconciliation]}
   - {heading: "Fasting", themes: [fasting]}
   - {heading: "Fatherless", themes: [justice-and-oppression, care-for-widows]}
-  - {heading: "Favour of God, The", themes: [blessing]}
+  - {heading: "Favour of God, The", themes: [], why: "TH-18: the blessing card allows no favour or increase phrasing, and the heading has 'Domestic blessings traced to' (DOCTRINAL-BASIS section 3)"}
   - {heading: "Fear, Godly", themes: [fear-of-the-lord]}
-  - {heading: "Fear, Unholy", themes: [fear-not], why: "pleasing-god-not-people (the fear of man) takes no new passages (T3)"}
+  - {heading: "Fear, Unholy", themes: [], why: "TH-7: mostly the terror of the wicked ('God mocks', Proverbs 1:26); the fear-not theme is for the frightened (T4); pleasing-god-not-people takes no new passages (T3)"}
   - {heading: "Flattery", themes: [taming-the-tongue, honesty]}
   - {heading: "Fools", themes: [], why: "a list of traits (T2)"}
   - {heading: "Forgetting God", themes: [remembrance-and-memorials]}
   - {heading: "Forgiveness of Injuries", themes: [forgiving-others]}
-  - {heading: "Forsaking God", themes: [backsliding, spiritual-adultery]}
+  - {heading: "Forsaking God", themes: [backsliding], why: "TH-22: spiritual-adultery is the marriage picture only (T1)"}
   - {heading: "Gift of the Holy Spirit, The", themes: [holy-spirit]}
-  - {heading: "Gifts of God, The", themes: [gods-provision, enjoying-gods-gifts, grace-not-earned]}
+  - {heading: "Gifts of God, The", themes: [gods-provision, enjoying-gods-gifts, grace-not-earned], why: "TH-29: God gives freely; nothing here is a return on giving or a promise of wealth (DOCTRINAL-BASIS section 3)"}
   - {heading: "Glorifying God", themes: [worship, praise]}
   - {heading: "Glory", themes: [heavenly-reward]}
   - {heading: "Glory of God, The", themes: [glory-of-god]}
@@ -152,12 +159,12 @@ headings:
   - {heading: "Grace", themes: [grace-not-earned]}
   - {heading: "Happiness of Saints In This Life", themes: [blessing, joy-in-the-lord, contentment]}
   - {heading: "Happiness of the Wicked, The", themes: [prosperity-of-the-wicked]}
-  - {heading: "Hatred", themes: [loving-others]}
+  - {heading: "Hatred", themes: [], why: "TH-24: the heading is hatred itself; love of others is Torrey's 'Love to Man' (T1)"}
   - {heading: "Hatred to Christ", themes: [suffering-for-christ]}
   - {heading: "Heart, Character of the Renewed", themes: [circumcision-of-the-heart, new-creation]}
   - {heading: "Heart, Character of the Unrenewed", themes: [hardness-of-heart, sin]}
   - {heading: "Heart, The", themes: [god-looks-at-the-heart, thought-life]}
-  - {heading: "Heathen, The", themes: [nations-and-peoples, those-who-never-heard, gentile-inclusion]}
+  - {heading: "Heathen, The", themes: [nations-and-peoples, gentile-inclusion], why: "TH-11: its points include 'Having no hope' and 'Will finally judge'; the those-who-never-heard card settles no one's destiny (T4)"}
   - {heading: "Heaven", themes: [], why: "no theme has heaven itself as its subject (the head word is still open); heavenly-reward is reached through Torrey's Reward of Saints"}
   - {heading: "Heedfulness", themes: [], why: "taking heed in many unrelated matters (T2)"}
   - {heading: "Hell", themes: [hell]}
@@ -179,7 +186,7 @@ headings:
   - {heading: "Ignorance of God", themes: [knowing-god]}
   - {heading: "Industry", themes: [work-and-diligence]}
   - {heading: "Indwelling of the Holy Spirit, The", themes: [holy-spirit, walking-by-the-spirit]}
-  - {heading: "Ingratitude", themes: [betrayal]}
+  - {heading: "Ingratitude", themes: [], why: "TH-23: Nabal and the chief butler; ingratitude is not betrayal (T1)"}
   - {heading: "Ingratitude to God", themes: [thanksgiving, remembrance-and-memorials]}
   - {heading: "Injustice", themes: [justice-and-oppression]}
   - {heading: "Inspiration of the Holy Spirit, The", themes: [trustworthiness-of-scripture, holy-spirit]}
@@ -194,7 +201,7 @@ headings:
   - {heading: "Kings", themes: [governing-authorities, praying-for-leaders, leadership, the-lords-anointed], why: "an office, with 170 points and a list of reigns (T2); listed only for the themes on rulers, ruling and the honour owed the king"}
   - {heading: "Language", themes: [nations-and-peoples, spiritual-gifts]}
   - {heading: "Law of God, The", themes: [obedience-to-the-word, delight-in-the-word, the-ten-commandments]}
-  - {heading: "Liberality", themes: [generosity]}
+  - {heading: "Liberality", themes: [generosity], why: "TH-29: its 'Promises to' are not a return on giving (DOCTRINAL-BASIS section 3)"}
   - {heading: "Liberty, Christian", themes: [freedom-from-bondage, disputable-matters]}
   - {heading: "Life, Eternal", themes: [salvation]}
   - {heading: "Life, Natural", themes: [mortality, the-breath-of-life]}
@@ -208,7 +215,7 @@ headings:
   - {heading: "Loving-Kindness of God, The", themes: [mercy, gods-love]}
   - {heading: "Lying", themes: [honesty]}
   - {heading: "Magistrates", themes: [governing-authorities, praying-for-leaders, justice-and-oppression]}
-  - {heading: "Malice", themes: [vengeance, gloating-over-downfall]}
+  - {heading: "Malice", themes: [], why: "TH-24: malice shares passages with vengeance and gloating and is not either subject (T1)"}
   - {heading: "Marriage", themes: [godly-marriage, marriage-divorce-teaching, unequally-yoked]}
   - {heading: "Martyrdom", themes: [suffering-for-christ, persecuted-for-gods-word]}
   - {heading: "Masters", themes: [bondservants-and-masters]}
@@ -229,7 +236,7 @@ headings:
   - {heading: "New Birth, The", themes: [new-creation]}
   - {heading: "Obedience to God", themes: [obedience-to-the-word]}
   - {heading: "Offence", themes: [disputable-matters]}
-  - {heading: "Offences Against the Holy Spirit", themes: [holy-spirit], why: "blasphemy-against-the-spirit takes no new passages (T3)"}
+  - {heading: "Offences Against the Holy Spirit", themes: [], why: "TH-20: it would let the unpardonable sin in by a side door after its own theme, blasphemy-against-the-spirit, was closed (T3)"}
   - {heading: "Offerings", themes: [sacrifice-and-atonement]}
   - {heading: "Parables of Christ", themes: [], why: "a list of the parables (T2); names.yaml locates them"}
   - {heading: "Pardon", themes: [forgiveness-of-sins]}
@@ -239,44 +246,44 @@ headings:
   - {heading: "Peace, Spiritual", themes: [peace-of-god]}
   - {heading: "Perfection", themes: [spiritual-growth, holiness]}
   - {heading: "Persecution", themes: [suffering-for-christ, persecuted-for-gods-word]}
-  - {heading: "Perseverance", themes: [do-not-lose-heart, assurance-of-salvation]}
+  - {heading: "Perseverance", themes: [do-not-lose-heart], why: "TH-12: it files Hebrews 6:4-6 and John 15:6 as warnings; a frightened believer must not meet those as assurance, and Torrey's 'Assurance' already serves that theme (T4)"}
   - {heading: "Pilgrims and Strangers", themes: [sojourners-and-strangers]}
   - {heading: "Poor, The", themes: [justice-and-oppression, generosity, good-news-for-the-poor, favoritism]}
   - {heading: "Power of Christ, The", themes: [supremacy-of-christ]}
   - {heading: "Power of God, The", themes: [], why: "no theme has God's power as its own subject; strength-in-weakness and creation are narrower and share only some of its passages (T1)"}
-  - {heading: "Power of the Holy Spirit, The", themes: [holy-spirit, empowered-by-the-spirit]}
+  - {heading: "Power of the Holy Spirit, The", themes: [holy-spirit], why: "TH-16: empowered-by-the-spirit is the Old Testament refrain only and rules out New Testament passages"}
   - {heading: "Praise", themes: [praise]}
   - {heading: "Prayer", themes: [prayer]}
-  - {heading: "Prayer, Answers To", themes: [prayer, asking-in-gods-will, unanswered-prayer]}
+  - {heading: "Prayer, Answers To", themes: [prayer, asking-in-gods-will], why: "TH-8: a dozen of its points say prayer is refused because the one praying is sinful, wavering or proud; that blames the person asking why, so unanswered-prayer is left out (T4)"}
   - {heading: "Prayer, Intercessory", themes: [prayer]}
   - {heading: "Prayer, Private", themes: [prayer]}
   - {heading: "Prayer, Public", themes: [prayer, gathering-together]}
   - {heading: "Prayer, Social and Family", themes: [prayer, gathering-together]}
   - {heading: "Preciousness of Christ", themes: [supremacy-of-christ, christ-the-cornerstone]}
-  - {heading: "Presumption", themes: [self-deception]}
+  - {heading: "Presumption", themes: [], why: "TH-22: presuming on God and deceiving oneself share passages and are not one subject (T1)"}
   - {heading: "Pride", themes: [humble-exaltation]}
   - {heading: "Privileges of Saints", themes: [identity-in-christ]}
   - {heading: "Procrastination", themes: [], why: "putting off the answer to God; no theme has it as its subject"}
   - {heading: "Promises of God, The", themes: [gods-faithfulness]}
-  - {heading: "Prophecies Respecting Christ", themes: [messianic-prophecy, servant-of-the-lord]}
+  - {heading: "Prophecies Respecting Christ", themes: [messianic-prophecy], why: "TH-19: the heading claims fulfilment; the servant-of-the-lord card describes the servant on the text's own terms, so it is left out (T1)"}
   - {heading: "Prophecy", themes: [trustworthiness-of-scripture, false-prophets]}
   - {heading: "Prophets", themes: [persecuted-for-gods-word, watchman-and-warning], why: "an office, with 119 points and a list of the prophets (T2); listed only for the themes on the prophet's charge and the prophet's suffering"}
   - {heading: "Protection", themes: [gods-protection, refuge-in-trouble]}
   - {heading: "Providence of God, The", themes: [providence, gods-provision]}
   - {heading: "Prudence", themes: [wisdom-from-god]}
-  - {heading: "Punishment of the Wicked, The", themes: [divine-judgment, hell]}
-  - {heading: "Rebellion Against God", themes: [hardness-of-heart]}
+  - {heading: "Punishment of the Wicked, The", themes: [divine-judgment], why: "TH-13: much of it is judgment in this life (sickness, famine, war), so it is no witness for hell; 'Hell' and 'Death, Eternal' are"}
+  - {heading: "Rebellion Against God", themes: [], why: "TH-22: rebellion and a hardened heart share passages and are not one subject (T1)"}
   - {heading: "Reconciliation With God", themes: [the-cross, salvation]}
   - {heading: "Redemption", themes: [redeemer, the-cross]}
   - {heading: "Repentance", themes: [repentance]}
   - {heading: "Reproof", themes: [receiving-correction, church-discipline]}
-  - {heading: "Resignation", themes: [surrender-to-god, trust-in-god]}
+  - {heading: "Resignation", themes: [surrender-to-god], why: "TH-25: it files Job's loss of his children as submission; trust-in-god is for one who needs to be held, not told to submit (T4)"}
   - {heading: "Resurrection of Christ, The", themes: [resurrection]}
   - {heading: "Resurrection, The", themes: [resurrection-of-the-dead]}
   - {heading: "Revenge", themes: [vengeance]}
   - {heading: "Reviling and Reproaching", themes: [slander-and-false-accusation, suffering-for-christ]}
   - {heading: "Reward of Saints, The", themes: [heavenly-reward]}
-  - {heading: "Riches", themes: [money-and-possessions]}
+  - {heading: "Riches", themes: [money-and-possessions], why: "TH-29: listed for the danger and the right use of riches; Deuteronomy 8:18 and Proverbs 10:22 stand here and are no promise of wealth (DOCTRINAL-BASIS section 3)"}
   - {heading: "Righteousness", themes: [integrity]}
   - {heading: "Righteousness Imputed", themes: [justification-by-faith]}
   - {heading: "Righteousness of God, The", themes: [], why: "no theme has God's righteousness as its own subject"}
@@ -296,7 +303,7 @@ headings:
   - {heading: "Self-Will and Stubbornness", themes: [hardness-of-heart]}
   - {heading: "Selfishness", themes: [loving-others, servanthood]}
   - {heading: "Servants", themes: [bondservants-and-masters]}
-  - {heading: "Sickness", themes: [prayer-for-healing, serious-illness-and-dying]}
+  - {heading: "Sickness", themes: [], why: "TH-2: its points include 'Often sent as a punishment of sin', 'Promises to heal' and 'Faith required in those healed'; the healing and illness themes bar any guarantee of healing and any verdict on the sick (T4)"}
   - {heading: "Simplicity", themes: [], why: "no theme has it as its subject"}
   - {heading: "Sin", themes: [sin]}
   - {heading: "Sincerity", themes: [integrity]}
@@ -309,8 +316,8 @@ headings:
   - {heading: "Swearing, Profane", themes: [oaths-and-vows]}
   - {heading: "Temptation", themes: [temptation]}
   - {heading: "Thanksgiving", themes: [thanksgiving]}
-  - {heading: "Theft", themes: [restitution]}
-  - {heading: "Tithe", themes: [tithing]}
+  - {heading: "Theft", themes: [], why: "TH-23: restitution is one point in it, not its subject (T1)"}
+  - {heading: "Tithe", themes: [tithing], why: "TH-29: the heading witnesses the practice; it is no promise of return and takes no side on whether the tithe binds the church (DOCTRINAL-BASIS section 3; T5)"}
   - {heading: "Titles and Names of Christ", themes: [the-first-and-the-last, i-am-sayings], why: "a list of titles (T2); listed only for the two themes that are themselves locators of a title Christ bears"}
   - {heading: "Titles and Names of Ministers", themes: [], why: "a list of titles (T2)"}
   - {heading: "Titles and Names of Saints", themes: [identity-in-christ]}
@@ -321,7 +328,7 @@ headings:
   - {heading: "Truth", themes: [truth, honesty]}
   - {heading: "Truth of God, The", themes: [gods-faithfulness, trustworthiness-of-scripture]}
   - {heading: "Types of Christ", themes: [], why: "a list of types (T2); a type Torrey proposes is typology a commentator proposes, which rule 8 holds to supporting at most and asks an expositor for"}
-  - {heading: "Unbelief", themes: [hardness-of-heart], why: "the heading treats unbelief as sin and names its punishment; the doubt theme is for the doubter who is answered, not rebuked, so it is left out (T4)"}
+  - {heading: "Unbelief", themes: [], why: "TH-14: the heading treats unbelief as sin and names its punishment, and files Thomas, Zacharias and Naaman; it is no witness for doubt (the doubter who is answered) nor for hardness-of-heart (T4)"}
   - {heading: "Union With Christ", themes: [abiding-in-christ, identity-in-christ]}
   - {heading: "Unity of God", themes: [no-other-god]}
   - {heading: "Uprightness", themes: [integrity]}

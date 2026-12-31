@@ -114,7 +114,7 @@ const lukeCentral = rec(LUKE15, 'repentance', {
   addressed_to: 'Pharisees and scribes who murmured that he receives sinners',
   reach: 'the lesson is drawn by Christ himself in 15:7 and 15:10',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Repentance' }],
+  sources: [{ id: 'torrey', locator: 'Repentance', point: 'The Prodigal Son.' }],
   sources_consulted: [{ id: 'mhc', not_used_because: 'agrees; Torrey already places the passage under the theme' }],
   web_witness: { url: 'https://example.org/luke-15', date: '2027-01-04', sentence: 'The parable is of repentance and the Father\u2019s welcome.' },
   claims_fulfilment: 'none',
@@ -139,7 +139,7 @@ const job8 = rec(p('Job', 8, 5, 6), 'seeking-god', {
   addressed_to: 'Job, by a friend who presumes his guilt',
   reach: 'a counsel the LORD says was not spoken rightly (Job 42:7)',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Seeking God' }],
+  sources: [{ id: 'torrey', locator: 'Seeking God', point: 'By prayer' }],
   must_not_answer: ['my child died'],
   origins: ['torrey'],
   status: 'proposed',
@@ -174,7 +174,7 @@ const rom9 = rec(ROM9, 'election-and-predestination', {
   scripture_treats_words_as: 'affirmed',
   mode: 'teaching',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Election' }],
+  sources: [{ id: 'torrey', locator: 'Election', point: 'Sovereign.' }],
   sources_consulted: [],
   test_search: 'election',
   disputed_question: 'election-and-free-will',
@@ -224,7 +224,7 @@ const jer31 = rec(p('Jeremiah', 31, 31, 34), 'forgiveness-of-sins', {
   addressed_to: 'the house of Israel and the house of Judah',
   reach: 'Hebrews 8:8-12 applies the promise to believers',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Pardon' }, { id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.' }],
+  sources: [{ id: 'torrey', locator: 'Pardon', point: 'Promised' }, { id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.' }],
   sources_consulted: [],
   claims_fulfilment: 'nt-cites',
   nt_link: 'Hebrews 8:8-12',
@@ -242,7 +242,7 @@ const john14 = rec(p('John', 14, 1, 3), 'god-of-all-comfort', {
   scripture_treats_words_as: 'affirmed',
   mode: 'teaching',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Affliction, Consolation Under' }],
+  sources: [{ id: 'torrey', locator: 'Affliction, Consolation Under', point: 'To the troubled in mind' }],
   sources_consulted: [],
   safe_in_distress: 'yes',
   test_search: 'comfort',
@@ -259,7 +259,7 @@ const rom9Mercy = rec(p('Romans', 9, 14, 18), 'mercy', {
   scripture_treats_words_as: 'affirmed',
   mode: 'teaching',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Mercy of God, The' }],
+  sources: [{ id: 'torrey', locator: 'Mercy of God, The', point: 'To whom he will.' }],
   sources_consulted: [],
   test_search: 'mercy',
   disputed_question: 'election-and-free-will',
@@ -310,7 +310,7 @@ describe('reading records: a bad example of every field', () => {
     ['reach', jer31, { reach: 7 }],
     ['polarity', lukeCentral, { polarity: 'comforts' }],
     ['sources', lukeCentral, { sources: [{ id: 'nave', locator: 'Repentance' }] }],
-    ['sources', lukeCentral, { sources: [{ id: 'torrey', locator: 'Music of the Spheres' }] }],
+    ['sources', lukeCentral, { sources: [{ id: 'torrey', locator: 'Music of the Spheres', point: 'Harmony' }] }],
     ['sources', lukeCentral, { sources: [{ id: 'kd', locator: '15:20', sentence: 'x' }] }],
     ['sources', jer31, { sources: [{ id: 'kd', locator: '31:34' }] }],
     ['sources_consulted', lukeCentral, { sources_consulted: [{ id: 'openbible-topics', not_used_because: 'visitor votes' }] }],
@@ -328,7 +328,7 @@ describe('reading records: a bad example of every field', () => {
     ['quotes', lukeCentral, { quotes: ['the'] }],
     ['why', lukeCentral, { why: 'The son returns. The father runs to him.' }],
     ['passage', lukeCentral, { passage: p('Luke', 1, 1, 53, 24) }],
-    ['sources', lukeCentral, { sources: [{ id: 'torrey', locator: 'Parables of Christ' }] }],
+    ['sources', lukeCentral, { sources: [{ id: 'torrey', locator: 'Parables of Christ', point: 'Prodigal son' }] }],
     ['addressed_to', job8, { addressed_to: undefined }],
     ['released_by', lukeCentral, { released_by: { who: 'jesse', date: '2027-02-01', citation: 'pull request 140' } }],
     ['safe_in_distress', john14, { safe_in_distress: 'probably' }],
@@ -395,7 +395,7 @@ describe('reading records: disputed subjects and subjects on hold', () => {
       addressed_to: 'the eleven disciples',
       reach: 'the command runs to the end of the age (28:20)',
       polarity: 'supports',
-      sources: [{ id: 'torrey', locator: 'Baptism' }],
+      sources: [{ id: 'torrey', locator: 'Baptism', point: 'Appointed an ordinance of the Christian church' }],
       sources_consulted: [],
       test_search: theme === 'baptism' ? 'baptism' : 'evangelism',
       origins: ['torrey'],
@@ -462,9 +462,9 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     expect(fieldsOf([{ ...job8, scripture_treats_words_as: 'affirmed' }], l)).toEqual(['scripture_treats_words_as']);
   });
   it('a Torrey heading whose point is not the theme\u2019s is no witness for it', () => {
-    const cry = rec(p('Psalms', 137, 8, 9), 'vengeance', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-psalms-07', quotes: ['he will be happy who repays you'], speakers: ['faithful-person'], sources: [{ id: 'torrey', locator: 'Jews, The' }], test_search: 'vengeance', safe_in_distress: undefined });
+    const cry = rec(p('Psalms', 137, 8, 9), 'vengeance', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-psalms-07', quotes: ['he will be happy who repays you'], speakers: ['faithful-person'], sources: [{ id: 'torrey', locator: 'Jews, The', point: 'None hated or oppressed, with impunity' }], test_search: 'vengeance', safe_in_distress: undefined });
     expect(errorsOf([cry]).join(' ')).toMatch(/is no witness for it/);
-    expect(errorsOf([{ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ' }] }]).join(' ')).toMatch(/is no witness for it/);
+    expect(errorsOf([{ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ', point: 'Prodigal son' }] }]).join(' ')).toMatch(/is no witness for it/);
   });
   it('an expositor\u2019s sentence is a sentence, and one that shares no word with the theme is flagged', () => {
     const one = (sentence: string) => validateRecords([{ ...jer31, sources: [{ id: 'kd', locator: '31:34', sentence }] }], lists());
@@ -582,7 +582,7 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
   it('typology that only a commentator proposes is supporting at most, and names the commentator', () => {
     const typology = { ...jer31, claims_fulfilment: 'commentator-typology', nt_link: undefined };
     expect(errorsOf([typology]).join(' ')).toMatch(/supporting at most/);
-    expect(errorsOf([{ ...typology, grade: 'supporting', sources: [{ id: 'torrey', locator: 'Pardon' }] }]).join(' ')).toMatch(/name the expositor/);
+    expect(errorsOf([{ ...typology, grade: 'supporting', sources: [{ id: 'torrey', locator: 'Pardon', point: 'Promised' }] }]).join(' ')).toMatch(/name the expositor/);
     expect(errorsOf([{ ...typology, grade: 'supporting' }])).toEqual([]);
   });
   it('a source is refused outside the books it covers', () => {
@@ -650,7 +650,7 @@ describe('reading records: across the file', () => {
     expect(errorsOf([cry, beside]).join(' ')).toMatch(/already rejected for this theme/);
   });
   it('a wider record over rejected ground is eligible only when the second reader records that the rejection was seen', () => {
-    const rejectedPart = rec(p('Luke', 15, 20, 24), 'repentance', { ...without(without(without(lukeCentral, 'id'), 'passage'), 'theme'), quotes: ['ran, fell on his neck, and kissed him'], status: 'rejected' });
+    const rejectedPart = rec(p('Luke', 15, 20, 24), 'repentance', { ...without(without(without(lukeCentral, 'id'), 'passage'), 'theme'), quotes: ['ran, fell on his neck, and kissed him'], sources: [{ id: 'torrey', locator: 'Repentance', point: 'Illustrated' }], status: 'rejected' });
     const two = (exceptions?: string[]): Review[] => [
       { record_id: String(lukeCentral.id), role: 'first-reader', grade: 'central' },
       { record_id: String(lukeCentral.id), role: 'second-reader', grade: 'central', ...(exceptions ? { exceptions } : {}) },
@@ -919,9 +919,21 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     const withTable = lists({ torreyThemes: real.torreyThemes });
     const witness = (r: Rec): string => errorsOf([r], withTable).filter((e) => /no witness/.test(e)).join(' | ');
     expect(witness(lukeCentral)).toBe('');
-    expect(witness({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ' }] })).toMatch(/is no witness for it/);
+    expect(witness({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ', point: 'Prodigal son' }] })).toMatch(/is no witness for it/);
     // without the table the check is reported as not run, never as passed
     expect(validateRecords([lukeCentral], lists({ torreyThemes: null })).notApplicable.map((n) => n.check).join(' ')).toMatch(/Torrey heading/);
+  });
+  it('a Torrey source gives his point under the heading, and the point must be one he files the verse under', () => {
+    const src = (r: Rec): string => errorsOf([r]).filter((e) => e.startsWith('sources')).join(' | ');
+    expect(src(lukeCentral)).toBe('');
+    // no point: refused, and the message lists the points Torrey has there, so the reader chooses knowingly
+    expect(src({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Repentance' }] })).toMatch(/gives his point under the heading as well, one of: .*The Prodigal Son\./);
+    // a point of the heading that he does not file this passage under
+    expect(src({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Repentance', point: 'Commanded to all by God' }] })).toMatch(/files no verse of this range under "Repentance" at the point/);
+    // Job 8:5-6 stands under "Seeking God" at "Prosperity.": the record must say so, and the second reader sees it
+    expect((real.torrey ?? []).some((t) => t.heading === 'Seeking God' && t.point === 'Prosperity.' && t.book === 'Job' && t.chapter === 8)).toBe(true);
+    // only Torrey carries a point
+    expect(src({ ...jer31, sources: [{ id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.', point: 'Promised' }] })).toMatch(/only a Torrey source carries a point/);
   });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([
