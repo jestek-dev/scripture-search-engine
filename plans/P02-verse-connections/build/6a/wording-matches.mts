@@ -1,0 +1,39 @@
+// P02 Item 6a, part 2: themes one of whose wordings shares ALL its key words with a chapter's text.
+//   npx tsx plans/P02-verse-connections/build/6a/wording-matches.mts <repo>
+// Uses the engine's own tokenizer (one tokenizer: CLAUDE.md rule 4). Writes ontology/reading-list/extracts/wording-matches.jsonl.
+// Offline preparation only; the engine build reads none of this.
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+const R = process.argv[2];
+const { significantWords } = await import(R + '/engine/src/tokenizer/index.ts');
+const YAML = createRequire(R + '/pipeline/package.json')('yaml');
+const themes = readdirSync(R + '/ontology/concepts').filter((f) => f.endsWith('.yaml')).sort()
+  .map((f) => YAML.parse(readFileSync(R + '/ontology/concepts/' + f, 'utf8')));
+const lex = themes.map((t: any) => ({
+  id: t.id as string,
+  w: (t.lexicon ?? []).map((x: any) => {
+    const text = typeof x === 'string' ? x : x.phrase ?? x.text ?? '';
+    return { text, words: significantWords(text) as string[] };
+  }).filter((a: any) => a.words.length),
+}));
+const V = JSON.parse(readFileSync(R + '/pipeline/fixtures/web-subset.json', 'utf8')).verses;
+const order: string[] = []; const chap = new Map<string, { book: string; chapter: number; all: Set<string>; verses: Set<string>[] }>();
+for (const v of V) {
+  const k = v.book_name + ' ' + v.chapter;
+  if (!chap.has(k)) { chap.set(k, { book: v.book_name, chapter: v.chapter, all: new Set(), verses: [] }); order.push(k); }
+  const s = significantWords(v.text) as string[]; const c = chap.get(k)!;
+  s.forEach((x) => c.all.add(x)); c.verses.push(new Set(s));
+}
+const out: string[] = []; let total = 0, oneVerse = 0;
+for (const k of order) {
+  const c = chap.get(k)!;
+  for (const l of lex) {
+    const hit = l.w.filter((w: any) => w.words.every((x: string) => c.all.has(x)));
+    if (!hit.length) continue;
+    const inOne = hit.some((w: any) => c.verses.some((u) => w.words.every((x: string) => u.has(x))));
+    total++; if (inOne) oneVerse++;
+    out.push(JSON.stringify({ book: c.book, chapter: c.chapter, theme: l.id, wordings: hit.slice(0, 3).map((w: any) => w.text), wordings_matched: hit.length, in_one_verse: inOne }));
+  }
+}
+writeFileSync(R + '/ontology/reading-list/extracts/wording-matches.jsonl', out.join('\n') + '\n');
+console.log('chapters', order.length, 'themes', lex.length, 'wording matches', total, 'with all key words in one verse', oneVerse);

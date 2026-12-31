@@ -1,0 +1,503 @@
+{
+"book": "Obadiah",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"august": [
+"1:7"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:7"
+}
+]
+},
+"theme": "betrayal"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"wealth"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"august": [
+"1:15–16"
+],
+"hand": [
+"Obadiah 1:15"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god will deliver you",
+"the lord delivered me"
+]
+}
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"august": [
+"1:15–16, 18"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"visions"
+]
+}
+},
+"theme": "dreams-and-visions"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"my brother and i dont speak"
+]
+}
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"no vision from the lord"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be not dismayed"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"august": [
+"1:12–14"
+],
+"hand": [
+"Obadiah 1:12-13"
+]
+},
+"theme": "gloating-over-downfall"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god looks at the heart",
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:21"
+}
+]
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace with all men"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"august": [
+"1:2–4"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2-4"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"pride"
+]
+}
+},
+"theme": "humble-exaltation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judge not"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom",
+"enter the kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"hearing and doing",
+"hearers and doers"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"peace among nations"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace i leave with you",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:17"
+}
+]
+},
+"theme": "remnant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"august": [
+"1:21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:17-21"
+}
+]
+},
+"theme": "restoration-of-israel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"returning to god as a nation"
+]
+}
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"august": [
+"1:3"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:3"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"deceiving yourselves"
+]
+}
+},
+"theme": "self-deception"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shame"
+]
+}
+},
+"theme": "shame"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:17"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion",
+"mount zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Obadiah.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Ambition",
+"point": "Punishment of",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Character of the Wicked",
+"point": "Proud",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Pride",
+"point": "Edom.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Pride",
+"point": "Self-deception.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Ambition",
+"point": "Punishment of",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Theft",
+"point": "Commit, under shelter of the night.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Deceit",
+"point": "Use, to themselves.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Malice",
+"point": "Punishment of",
+"verseEnd": 15,
+"verseStart": 10
+},
+{
+"heading": "Jews, The",
+"point": "None hated or oppressed, with impunity",
+"verseEnd": 16,
+"verseStart": 10
+},
+{
+"heading": "Heathen, The",
+"point": "The Church shall be avenged of",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Holiness",
+"point": "Promised to the Church",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

@@ -1,0 +1,1352 @@
+{
+"book": "Joel",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the vine and the branches"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"august": [
+"1:15"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:15"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"august": [
+"1:15; the devastation itself, 1:4–12, 16–20"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"august": [
+"1:14"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fasting",
+"when you fast"
+]
+}
+},
+"theme": "fasting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"God hears my cry"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"sanctify"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"august": [
+"1:14"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:8-14"
+}
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"number our days"
+]
+}
+},
+"theme": "mortality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"august": [
+"1:14"
+]
+},
+"theme": "prayer"
+},
+{
+"from": {
+"august": [
+"1:13–14"
+]
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Joel.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Parents",
+"point": "To tell them of God’s judgments.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Drunkenness",
+"point": "Punishment of",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Drunkenness",
+"point": "Punishment of",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Marriage",
+"point": "Contracted when young.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Judgments",
+"point": "Humiliation.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Sabbath, The",
+"point": "The Jews lay in, when in deep affliction",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Fasting",
+"point": "Judgments of God.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Ministers of the Lord",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [
+{
+"ref": "2:28–29",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"know i am saved",
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"august": [
+"2:31"
+],
+"hand": [
+"Joel 2:1-11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:30-31"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"great and terrible day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+"2:11; the advancing army and darkened skies, 2:1–11; \"the great and terrible day of the LORD,\" 2:31"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"august": [
+"2:28–29"
+],
+"hand": [
+"Joel 2:28"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dreams and visions",
+"dreams",
+"visions"
+]
+}
+},
+"theme": "dreams-and-visions"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jealous"
+]
+}
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"by their fruits you will know them"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no vision from the lord"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"hand": [
+"Joel 2:12-15"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fasting",
+"when you fast"
+]
+}
+},
+"theme": "fasting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"hand": [
+"Joel 2:13"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god relents",
+"god relented"
+]
+}
+},
+"theme": "god-relents"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"does God see me"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"will israel be saved"
+]
+}
+},
+"theme": "gods-plan-for-israel"
+},
+{
+"from": {
+"august": [
+"2:23–24, 26"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:23-26"
+}
+]
+},
+"theme": "gods-provision"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"bearing with one another"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy",
+"sanctify"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"hand": [
+"Joel 2:28-29"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"holy spirit",
+"pour out my spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness",
+"showing kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"pour out your heart to god"
+]
+}
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"loving god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"loving kindness",
+"be merciful"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"a new heart"
+]
+}
+},
+"theme": "new-creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"new heaven and new earth",
+"new heavens and a new earth",
+"new jerusalem"
+]
+}
+},
+"theme": "new-heaven-and-earth"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:27"
+}
+]
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"praise the lord",
+"praise"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the presence of god",
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god rules over the nations"
+]
+}
+},
+"theme": "providence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"fruit of the spirit"
+]
+}
+},
+"theme": "remembered-fruit-of-the-spirit"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:32"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remnant",
+"remnant of israel"
+]
+}
+},
+"theme": "remnant"
+},
+{
+"from": {
+"august": [
+"2:12–13; the solemn assembly, 2:15–17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:12-13"
+}
+]
+},
+"theme": "repentance"
+},
+{
+"from": {
+"august": [
+"2:18–27"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:25"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"restore me",
+"god will do a new thing"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"will god restore israel",
+"god will gather israel"
+]
+}
+},
+"theme": "restoration-of-israel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"run from god"
+]
+}
+},
+"theme": "running-from-god"
+},
+{
+"from": {
+"august": [
+"2:32"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:32"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how can i be saved",
+"no other name under heaven",
+"call on the name of the lord"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:13"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"slow to anger"
+]
+}
+},
+"theme": "slow-to-anger"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"as your days so your strength will be"
+]
+}
+},
+"theme": "strength-in-weakness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"when god doesnt answer"
+]
+}
+},
+"theme": "unanswered-prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"barren"
+]
+}
+},
+"theme": "waiting-for-a-child"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"blood on your hands"
+]
+}
+},
+"theme": "watchman-and-warning"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion",
+"city of god",
+"mount zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Access to God",
+"point": "Vouchsafed to repenting sinners",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Fasting",
+"point": "Judgments of God.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Fasting",
+"point": "Mourning.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Sins, National",
+"point": "Mourned over.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Anger of God, The",
+"point": "Is averted upon confession of sin and repentance",
+"verseEnd": 14,
+"verseStart": 12
+},
+{
+"heading": "Long-Suffering of God, The",
+"point": "An encouragement to repent",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Mercy of God, The",
+"point": "To returning backsliders.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Ministers",
+"point": "Pray for their people.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Sins, National",
+"point": "Mourn over.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Sins, National",
+"point": "Pray for forgiveness of.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Joy",
+"point": "For temporal blessings.",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Children of Zion",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Joy",
+"point": "For temporal blessings.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Inspiration of the Holy Spirit, The",
+"point": "Foretold",
+"verseEnd": 28,
+"verseStart": 28
+},
+{
+"heading": "Miraculous Gifts of the Holy Spirit",
+"point": "Foretold",
+"verseEnd": 28,
+"verseStart": 28
+},
+{
+"heading": "Prophecy",
+"point": "Gift of, promised",
+"verseEnd": 28,
+"verseStart": 28
+},
+{
+"heading": "Prophets",
+"point": "By dreams and visions.",
+"verseEnd": 28,
+"verseStart": 28
+},
+{
+"heading": "Prophets",
+"point": "Women sometimes endowed as",
+"verseEnd": 28,
+"verseStart": 28
+},
+{
+"heading": "Miraculous Gifts of the Holy Spirit",
+"point": "Foretold",
+"verseEnd": 29,
+"verseStart": 29
+},
+{
+"heading": "Christ is God",
+"point": "Invoked as Jehovah",
+"verseEnd": 32,
+"verseStart": 32
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"3:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:14"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+"3:12; the valley of decision, 3:13–14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:12-14"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of judgment"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judge not"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "3:18"
+}
+]
+},
+"theme": "living-water"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"swords into plowshares"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"august": [
+"3:21"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"draw near to god"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"august": [
+"3:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:16"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is our refuge",
+"refuge"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"august": [
+"3:18–20"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"restore me"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "3:1"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"will god restore israel",
+"god will gather israel"
+]
+}
+},
+"theme": "restoration-of-israel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"returning to god as a nation"
+]
+}
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"war in heaven"
+]
+}
+},
+"theme": "spiritual-warfare"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"blood on your hands"
+]
+}
+},
+"theme": "watchman-and-warning"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "3:16-17"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Titles and Names of the Church",
+"point": "God’s heritage",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Heathen, The",
+"point": "Punishes.",
+"verseEnd": 13,
+"verseStart": 11
+},
+{
+"heading": "Judgments",
+"point": "Desolation.",
+"verseEnd": 19,
+"verseStart": 19
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

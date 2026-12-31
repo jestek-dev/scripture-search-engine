@@ -1,0 +1,958 @@
+{
+"book": "Song of Solomon",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"comparing yourself"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"praise"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"rest for your souls",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"right in their own eyes"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"august": [
+"1:2"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:2"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"song of solomon"
+]
+}
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shepherd",
+"shepherd the flock"
+]
+}
+},
+"theme": "shepherds-and-the-flock"
+}
+],
+"torrey": [
+{
+"heading": "Preciousness of Christ",
+"point": "Name.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Love to Christ",
+"point": "A characteristic of saints",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Uprightness",
+"point": "Love Christ.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Love to Christ",
+"point": "With the soul.",
+"verseEnd": 7,
+"verseStart": 7
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"standing up for what is right"
+]
+}
+},
+"theme": "courage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"taste and see"
+]
+}
+},
+"theme": "hunger-for-god"
+},
+{
+"from": {
+"august": [
+null
+],
+"hand": [
+"Song of Solomon 2:7",
+"Song of Solomon 2:16",
+"Song of Solomon 2:3-4"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not awaken love"
+]
+}
+},
+"theme": "romantic-love-and-intimacy"
+}
+],
+"torrey": [
+{
+"heading": "Saints, Compared To",
+"point": "Lilies",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Delighting In God",
+"point": "Communion with God.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Preciousness of Christ",
+"point": "Illustrated",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Love of Christ, The",
+"point": "Is the banner over his saints",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Love to Christ",
+"point": "Ardent.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Excellency and Glory of the Church, The",
+"point": "Graces of character.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Dove",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Union With Christ",
+"point": "Have, in love.",
+"verseEnd": 16,
+"verseStart": 16
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"august": [
+"3:6–11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:11"
+}
+]
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no king in israel"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"august": [
+"3:1–4"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not awaken love"
+]
+}
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seek him with all your heart"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Love to Christ",
+"point": "Seeking him.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Seeking God",
+"point": "Earnest in.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Seeking God",
+"point": "Earnest in.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Marriage",
+"point": "Crowned with garlands.",
+"verseEnd": 11,
+"verseStart": 11
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"august": [
+"4:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:12"
+}
+]
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be kind"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"living water",
+"streams of living water"
+]
+}
+},
+"theme": "living-water"
+},
+{
+"from": {
+"august": [
+"4:1–16"
+],
+"hand": [
+"Song of Solomon 4:7"
+]
+},
+"theme": "romantic-love-and-intimacy"
+}
+],
+"torrey": [
+{
+"heading": "Love of Christ, The",
+"point": "To his church",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Love of Christ, The",
+"point": "To his church",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Spouse of Christ",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Saints, Compared To",
+"point": "Pomegranates",
+"verseEnd": 13,
+"verseStart": 13
+}
+]
+},
+{
+"chapter": 5,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"august": [
+"5:1"
+]
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"work at it with all your heart"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"august": [
+"5:10–16"
+]
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"washing feet"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Love of Christ, The",
+"point": "To his church",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Spouse of Christ",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Dove",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Love to Christ",
+"point": "His personal excellence is deserving of",
+"verseEnd": 16,
+"verseStart": 9
+},
+{
+"heading": "Excellency and Glory of Christ, The",
+"point": "Is incomparable",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Preciousness of Christ",
+"point": "To Saints",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Preciousness of Christ",
+"point": "Illustrated",
+"verseEnd": 16,
+"verseStart": 10
+},
+{
+"heading": "Christ, Character Of",
+"point": "Altogether lovely",
+"verseEnd": 16,
+"verseStart": 16
+}
+]
+},
+{
+"chapter": 6,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+}
+],
+"torrey": [
+{
+"heading": "Saints, Compared To",
+"point": "Vines",
+"verseEnd": 11,
+"verseStart": 11
+}
+]
+},
+{
+"chapter": 7,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"skillful work"
+]
+}
+},
+"theme": "craftsmanship-and-creativity"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"want to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"want to give up"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be kind"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"august": [
+"7:11–12"
+]
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Church, The",
+"point": "Loved by Christ",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Union With Christ",
+"point": "Have, in love.",
+"verseEnd": 10,
+"verseStart": 10
+}
+]
+},
+{
+"chapter": 8,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"wealth"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the flood"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jealousy"
+]
+}
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"august": [
+"8:10"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:6-7"
+}
+]
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"right in their own eyes"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"august": [
+"8:6–7"
+],
+"hand": [
+"Song of Solomon 8:6-7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not awaken love"
+]
+}
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Children",
+"point": "Mostly nursed by the mothers",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Love to Christ",
+"point": "Ardent.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Love of Christ, The",
+"point": "Unquenchable.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Love to Christ",
+"point": "Unquenchable.",
+"verseEnd": 7,
+"verseStart": 7
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

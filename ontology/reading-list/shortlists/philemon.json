@@ -1,0 +1,421 @@
+{
+"book": "Philemon",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"boldness"
+]
+}
+},
+"theme": "boldness-in-witness"
+},
+{
+"from": {
+"august": [
+"1:8–21"
+],
+"hand": [
+"Philemon 1:8-21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:8-21"
+}
+]
+},
+"theme": "bondservants-and-masters"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"christ is god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"august": [
+"1:15–16"
+],
+"hand": [
+"Philemon 1:15-18"
+]
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"august": [
+"1:17–18"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:17-18"
+}
+]
+},
+"theme": "forgiving-others"
+},
+{
+"from": {
+"august": [
+"1:20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:17"
+}
+]
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"comfort",
+"god of all comfort"
+]
+}
+},
+"theme": "god-of-all-comfort"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope",
+"confidence in what we hope for"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord",
+"knowledge of god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love the lord your god",
+"love god with all your heart"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:10-11"
+}
+]
+},
+"theme": "new-creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no god besides me"
+]
+}
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"obedience"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"prayer for my child"
+]
+}
+},
+"theme": "parenting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lords prayer",
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:15"
+}
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"confidence in what we hope for"
+]
+}
+},
+"theme": "remembered-faith-as-assurance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"thank you lord"
+]
+}
+},
+"theme": "thanksgiving"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"confidence"
+]
+}
+},
+"theme": "trust-in-god"
+}
+],
+"torrey": [
+{
+"heading": "Titles and Names of Ministers",
+"point": "Labourers",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "Philemon.",
+"verseEnd": 6,
+"verseStart": 1
+},
+{
+"heading": "Thanksgiving",
+"point": "Should be accompanied by intercession for others",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Faith",
+"point": "Works by love",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Love to Man",
+"point": "Philemon.",
+"verseEnd": 9,
+"verseStart": 7
+},
+{
+"heading": "Servants",
+"point": "Onesimus after his conversion.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Servants",
+"point": "Onesimus before his conversion.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Servants",
+"point": "To be profitable to them.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Masters",
+"point": "To esteem them highly, if saints.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Servants",
+"point": "Are brethren beloved in the Lord.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Joy",
+"point": "Saints should afford, to their minsters",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Prayer, Intercessory",
+"point": "Philemon.",
+"verseEnd": 22,
+"verseStart": 22
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

@@ -1,0 +1,1206 @@
+{
+"book": "Habakkuk",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"august": [
+"1:12"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"guilty"
+]
+}
+},
+"theme": "forgiveness-of-sins"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god is king",
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"God hears my cry"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god rejoices over you"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"take my life"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "1:2-4"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"august": [
+"1:12–17"
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:14-17"
+}
+]
+},
+"theme": "prosperity-of-the-wicked"
+},
+{
+"from": {
+"august": [
+"1:5–6"
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god works all things for good",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"everlasting life"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"as your days so your strength will be"
+]
+}
+},
+"theme": "strength-in-weakness"
+},
+{
+"from": {
+"august": [
+"1:13"
+],
+"hand": [
+"Habakkuk 1:13"
+]
+},
+"theme": "suffering-of-the-righteous"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"those who never heard",
+"what about those who never heard"
+]
+}
+},
+"theme": "those-who-never-heard"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"august": [
+"1:12–17"
+],
+"hand": [
+"Habakkuk 1:2-4"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"when god is silent",
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Habakkuk.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prayer, Private",
+"point": "Habakkuk.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Strife",
+"point": "Injustice.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Injustice",
+"point": "Judge with.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Strife",
+"point": "Injustice.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Heathen, The",
+"point": "Employed to chastise the Church",
+"verseEnd": 9,
+"verseStart": 5
+},
+{
+"heading": "Happiness of the Wicked, The",
+"point": "Sometimes a stumbling-block to saints",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Happiness of the Wicked, The",
+"point": "Successful oppression.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Happiness of the Wicked, The",
+"point": "Gluttony.",
+"verseEnd": 16,
+"verseStart": 16
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"standing up for what is right"
+]
+}
+},
+"theme": "courage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord delivered me"
+]
+}
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"august": [
+"2:16"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"visions"
+]
+}
+},
+"theme": "dreams-and-visions"
+},
+{
+"from": {
+"august": [
+"2:4"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:4"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"false teachers"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"no vision from the lord"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:14"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"cutting myself"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"august": [
+"2:16"
+]
+},
+"theme": "humble-exaltation"
+},
+{
+"from": {
+"august": [
+"2:20"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:18-19"
+}
+]
+},
+"theme": "idolatry"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "2:6-12"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remnant"
+]
+}
+},
+"theme": "remnant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"come to me all who are weary",
+"weary"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shame"
+]
+}
+},
+"theme": "shame"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"august": [
+"2:3"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:3"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"trust in the lord",
+"trust"
+]
+}
+},
+"theme": "trust-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"trusting in man"
+]
+}
+},
+"theme": "trusting-in-man"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"vanity of vanities"
+]
+}
+},
+"theme": "vanity-of-life"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"blood on your hands"
+]
+}
+},
+"theme": "watchman-and-warning"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+}
+],
+"torrey": [
+{
+"heading": "Watchfulness",
+"point": "Expected direction from God.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prophets",
+"point": "Written on tables and fixed up in some public place.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Visions",
+"point": "Often recorded for the benefit of the people",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Waiting Upon God",
+"point": "The fulfillment of His word.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Character of Saints",
+"point": "Just",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Justification Before God",
+"point": "Revealed under the Old Testament age.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Pride",
+"point": "The wicked.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Just, The",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Uprightness",
+"point": "Have not, in heart.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Ambition",
+"point": "Pride.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Covetousness",
+"point": "Is never satisfied",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Pride",
+"point": "The wicked.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Riches",
+"point": "Thick clay.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Riches",
+"point": "Increase, by oppression.",
+"verseEnd": 8,
+"verseStart": 6
+},
+{
+"heading": "Ambition",
+"point": "Covetousness.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Ambition",
+"point": "Covetousness.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Covetousness",
+"point": "Woe denounced against",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Ambition",
+"point": "Cruelty.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Church, The",
+"point": "Extent of, predicted",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Glory of God, The",
+"point": "The knowledge of, shall fill the earth",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Drunkenness",
+"point": "Those who encourage.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Idolatry",
+"point": "Dumb idols.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Idolatry",
+"point": "Molten images.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Idolatry",
+"point": "Teachers of lies.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Idolatry",
+"point": "Dumb Stones.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Idolatry",
+"point": "Woe denounced against",
+"verseEnd": 19,
+"verseStart": 19
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"old age",
+"strength in old age"
+]
+}
+},
+"theme": "aging-and-old-age"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+"3:13"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"by their fruits you will know them"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"hand": [
+"Habakkuk 3:3-4"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"august": [
+"3:17–18"
+],
+"hand": [
+"Habakkuk 3:17-18"
+]
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:2"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"praise the lord",
+"praise"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"august": [
+"3:2"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lords prayer",
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"secret place of the most high",
+"be still and know",
+"be still and know that i am god"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"those who wait for the LORD will renew their strength"
+]
+}
+},
+"theme": "remembered-wait-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"renew me"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"hand": [
+"Habakkuk 3:2"
+]
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"salvation"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lords anointed"
+]
+}
+},
+"theme": "the-lords-anointed"
+},
+{
+"from": {
+"august": [
+"3:19"
+]
+},
+"theme": "trust-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"bow down before him"
+]
+}
+},
+"theme": "worship"
+}
+],
+"torrey": [
+{
+"heading": "Affliction, Prayer Under",
+"point": "For mercy",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Anger of God, The",
+"point": "Removal of, should be prayed for",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Prophets",
+"point": "Sometimes received divine communications and uttered predictions under great bodily and mental excitement",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Salvation",
+"point": "Chariots.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Heathen, The",
+"point": "Punishes.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Poor, The",
+"point": "Devour.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Prophets",
+"point": "Sometimes received divine communications and uttered predictions under great bodily and mental excitement",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Joy",
+"point": "Under calamities.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Conduct, Christian",
+"point": "Rejoicing in God",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Joy",
+"point": "In God.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Joy",
+"point": "Under calamities.",
+"verseEnd": 18,
+"verseStart": 18
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

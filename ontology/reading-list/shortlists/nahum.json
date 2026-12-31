@@ -1,0 +1,715 @@
+{
+"book": "Nahum",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"feasts of the lord"
+]
+}
+},
+"theme": "appointed-feasts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+null
+],
+"hand": [
+"Nahum 1:2-6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2-6"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gods wrath",
+"the flood"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"visions"
+]
+}
+},
+"theme": "dreams-and-visions"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jealous"
+]
+}
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no vision from the lord"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"guilty"
+]
+}
+},
+"theme": "forgiveness-of-sins"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"image of god"
+]
+}
+},
+"theme": "image-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how many gods are there"
+]
+}
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"keep your vows"
+]
+}
+},
+"theme": "oaths-and-vows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"world peace"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace i leave with you",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the presence of god",
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"hand": [
+"Nahum 1:7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"refuge in trouble",
+"god is our refuge",
+"refuge"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"slow to anger"
+]
+}
+},
+"theme": "slow-to-anger"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord",
+"gods dwelling place"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"gods name",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"vengeance",
+"vengeance is mine"
+]
+}
+},
+"theme": "vengeance"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Nahum.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Anger of God, The",
+"point": "The wicked.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "God",
+"point": "Jealous.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Anger of God, The",
+"point": "Is slow",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Anger of God, The",
+"point": "The wicked.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Power of God, The",
+"point": "Great.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Providence of God, The",
+"point": "Ruling the elements.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Anger of God, The",
+"point": "Cannot be resisted",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Afflicted Saints",
+"point": "God is a refuge and strength to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Goodness of God, The",
+"point": "Is part of his character",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Afflictions",
+"point": "Tempered with mercy",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Christ, the Prophet",
+"point": "Foretold",
+"verseEnd": 15,
+"verseStart": 15
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the vine and the branches"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+null
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:11-13"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"back to my old ways"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+}
+],
+"torrey": [
+{
+"heading": "Idolatry",
+"point": "Huzzab.",
+"verseEnd": 7,
+"verseStart": 7
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+null
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the comforter",
+"comforter",
+"helper"
+]
+}
+},
+"theme": "holy-spirit-the-comforter"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "3:1"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"witchcraft"
+]
+}
+},
+"theme": "occult-and-divination"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"heal me Lord",
+"healing"
+]
+}
+},
+"theme": "prayer-for-healing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seek first the kingdom"
+]
+}
+},
+"theme": "putting-god-first"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seek the lord"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shame"
+]
+}
+},
+"theme": "shame"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shepherd",
+"the lord is my shepherd"
+]
+}
+},
+"theme": "shepherds-and-the-flock"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"when people lie about you"
+]
+}
+},
+"theme": "slander-and-false-accusation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"guard my mouth"
+]
+}
+},
+"theme": "taming-the-tongue"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"by his wounds we are healed",
+"with his stripes we are healed"
+]
+}
+},
+"theme": "the-cross"
+}
+],
+"torrey": [
+{
+"heading": "Lying",
+"point": "Ninevites.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Sins, National",
+"point": "Nineveh.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Theft",
+"point": "Woe denounced against",
+"verseEnd": 1,
+"verseStart": 1
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

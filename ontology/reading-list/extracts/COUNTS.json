@@ -1,0 +1,421 @@
+{
+ "august_chapters_whose_tag_line_says_none": [
+  "1 Chronicles 2",
+  "1 Chronicles 3",
+  "1 Chronicles 8",
+  "1 Chronicles 20",
+  "1 Chronicles 24",
+  "1 Samuel 21",
+  "1 Samuel 27",
+  "1 Samuel 29",
+  "2 Chronicles 27",
+  "Esther 1",
+  "Exodus 26",
+  "Exodus 27",
+  "Exodus 37",
+  "Exodus 38",
+  "Ezekiel 27",
+  "Jeremiah 41",
+  "Job 5",
+  "Job 8",
+  "Job 11",
+  "Job 15",
+  "Job 18",
+  "Job 20",
+  "Job 22",
+  "Job 25",
+  "Job 35",
+  "Joshua 12",
+  "Joshua 16",
+  "Joshua 19",
+  "Leviticus 3",
+  "Nehemiah 3",
+  "Nehemiah 11",
+  "Numbers 1",
+  "Numbers 2",
+  "Numbers 4",
+  "Numbers 33",
+  "Song of Solomon 6"
+ ],
+ "august_tag_lines_book_documents": 1139,
+ "august_tag_lines_genesis_pilot": 50,
+ "august_tag_lines_inside_a_chapter": 1139,
+ "august_tag_names": 301,
+ "august_tag_names_matching_no_theme_file": {
+  "confession-of-sin": 9,
+  "contending-for-the-faith": 1,
+  "death-of-a-believer": 2,
+  "end-times": 5,
+  "eternal-life": 3,
+  "exile-and-captivity": 7,
+  "false-teachers": 17,
+  "freedom-in-christ": 2,
+  "gentleness-of-christ": 2,
+  "gods-delight-in-his-people": 1,
+  "living-for-gods-glory": 2,
+  "new-birth": 1,
+  "new-heart": 3,
+  "outpouring-of-the-spirit": 6,
+  "sovereignty-of-god": 5,
+  "sowing-and-reaping": 7,
+  "speaking-in-tongues": 2,
+  "the-branch": 4,
+  "walking-in-truth": 1,
+  "wholehearted-devotion": 6
+ },
+ "august_tags": 5123,
+ "august_tags_genesis_pilot": 196,
+ "august_tags_matching_no_theme_file": 86,
+ "august_tags_on_files_whose_id_differs": 140,
+ "chapters": 1189,
+ "chapters_with_a_hand_link": 612,
+ "chapters_with_an_august_tag": 1153,
+ "files_whose_id_differs": 14,
+ "hand_links": 1821,
+ "sweep_adds": 401,
+ "sweep_anchor_candidates": 2102,
+ "sweep_anchor_candidates_routed_to_the_corpus_list": 145,
+ "sweep_anchor_lines_not_read": 23,
+ "sweep_books_with_an_add": 57,
+ "sweep_books_with_an_anchor_candidate": 65,
+ "sweep_by_book": {
+  "1-chronicles": [
+   3,
+   50,
+   50
+  ],
+  "1-corinthians": [
+   8,
+   37,
+   36
+  ],
+  "1-john": [
+   4,
+   5,
+   6
+  ],
+  "1-kings": [
+   7,
+   30,
+   31
+  ],
+  "1-peter": [
+   5,
+   12,
+   12
+  ],
+  "1-samuel": [
+   8,
+   29,
+   30
+  ],
+  "1-thessalonians": [
+   1,
+   14,
+   14
+  ],
+  "1-timothy": [
+   2,
+   31,
+   24
+  ],
+  "2-chronicles": [
+   6,
+   52,
+   52
+  ],
+  "2-corinthians": [
+   5,
+   22,
+   23
+  ],
+  "2-john": [
+   2,
+   5,
+   5
+  ],
+  "2-kings": [
+   13,
+   61,
+   63
+  ],
+  "2-peter": [
+   3,
+   16,
+   16
+  ],
+  "2-samuel": [
+   5,
+   22,
+   24
+  ],
+  "2-thessalonians": [
+   0,
+   15,
+   16
+  ],
+  "2-timothy": [
+   2,
+   35,
+   26
+  ],
+  "3-john": [
+   0,
+   0,
+   1
+  ],
+  "acts": [
+   23,
+   58,
+   58
+  ],
+  "amos": [
+   4,
+   18,
+   18
+  ],
+  "colossians": [
+   2,
+   10,
+   10
+  ],
+  "daniel": [
+   6,
+   31,
+   31
+  ],
+  "deuteronomy": [
+   16,
+   97,
+   100
+  ],
+  "ecclesiastes": [
+   4,
+   37,
+   37
+  ],
+  "ephesians": [
+   6,
+   19,
+   19
+  ],
+  "esther": [
+   0,
+   5,
+   13
+  ],
+  "exodus": [
+   11,
+   58,
+   59
+  ],
+  "ezekiel": [
+   5,
+   35,
+   40
+  ],
+  "ezra": [
+   0,
+   25,
+   26
+  ],
+  "galatians": [
+   3,
+   11,
+   11
+  ],
+  "genesis": [
+   37,
+   107,
+   108
+  ],
+  "habakkuk": [
+   3,
+   8,
+   8
+  ],
+  "haggai": [
+   1,
+   7,
+   7
+  ],
+  "hebrews": [
+   5,
+   13,
+   15
+  ],
+  "hosea": [
+   7,
+   31,
+   31
+  ],
+  "isaiah": [
+   16,
+   69,
+   79
+  ],
+  "james": [
+   2,
+   7,
+   7
+  ],
+  "jeremiah": [
+   17,
+   95,
+   97
+  ],
+  "job": [
+   2,
+   64,
+   36
+  ],
+  "joel": [
+   2,
+   16,
+   16
+  ],
+  "john": [
+   13,
+   48,
+   48
+  ],
+  "jonah": [
+   6,
+   10,
+   10
+  ],
+  "joshua": [
+   7,
+   29,
+   30
+  ],
+  "jude": [
+   1,
+   7,
+   4
+  ],
+  "judges": [
+   5,
+   28,
+   29
+  ],
+  "lamentations": [
+   1,
+   27,
+   22
+  ],
+  "leviticus": [
+   2,
+   45,
+   48
+  ],
+  "luke": [
+   15,
+   99,
+   99
+  ],
+  "malachi": [
+   4,
+   12,
+   11
+  ],
+  "mark": [
+   10,
+   57,
+   57
+  ],
+  "matthew": [
+   18,
+   81,
+   81
+  ],
+  "micah": [
+   6,
+   20,
+   20
+  ],
+  "nahum": [
+   0,
+   3,
+   3
+  ],
+  "nehemiah": [
+   2,
+   34,
+   34
+  ],
+  "numbers": [
+   6,
+   56,
+   56
+  ],
+  "obadiah": [
+   0,
+   7,
+   7
+  ],
+  "philemon": [
+   0,
+   5,
+   6
+  ],
+  "philippians": [
+   4,
+   14,
+   13
+  ],
+  "proverbs": [
+   7,
+   136,
+   137
+  ],
+  "psalms": [
+   25,
+   132,
+   149
+  ],
+  "revelation": [
+   16,
+   41,
+   41
+  ],
+  "romans": [
+   13,
+   38,
+   37
+  ],
+  "ruth": [
+   2,
+   12,
+   12
+  ],
+  "song-of-solomon": [
+   0,
+   4,
+   11
+  ],
+  "titus": [
+   0,
+   9,
+   10
+  ],
+  "zechariah": [
+   6,
+   32,
+   35
+  ],
+  "zephaniah": [
+   2,
+   10,
+   10
+  ]
+ },
+ "sweep_candidates": 2648,
+ "sweep_candidates_matching_no_theme_file": 16,
+ "sweep_repeats_dropped": 22,
+ "themes_not_shipped": 6,
+ "themes_shipped": 289,
+ "torrey_headings": 311,
+ "torrey_references": 20997,
+ "torrey_references_outside_the_text": 5
+}

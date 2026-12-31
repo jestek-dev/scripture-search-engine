@@ -1,0 +1,707 @@
+{
+"book": "Haggai",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the spirit of the lord came on him"
+]
+}
+},
+"theme": "empowered-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god withholding his word"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not",
+"spirit of fear"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is king",
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"filled with the spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"new heaven and new earth",
+"new heavens and a new earth"
+]
+}
+},
+"theme": "new-heaven-and-earth"
+},
+{
+"from": {
+"august": [
+"1:12–15"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"obey the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"august": [
+"1:13"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:13"
+}
+]
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"high priest"
+]
+}
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"august": [
+"1:9"
+],
+"hand": [
+"Haggai 1:2-11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2-11"
+}
+]
+},
+"theme": "putting-god-first"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"fruit of the spirit"
+]
+}
+},
+"theme": "remembered-fruit-of-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"august": [
+"1:12–14"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:12-14"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remnant"
+]
+}
+},
+"theme": "remnant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"1:14"
+],
+"hand": [
+"Haggai 1:3-9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"august": [
+"1:6, 9–11"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:5-11"
+}
+]
+},
+"theme": "the-lords-discipline"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Haggai.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Obedience to God",
+"point": "Zerubbabel.",
+"verseEnd": 12,
+"verseStart": 12
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"august": [
+"2:15–19"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "2:11-14"
+}
+]
+},
+"theme": "clean-and-unclean"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"covenant"
+]
+}
+},
+"theme": "covenant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"unclean spirits"
+]
+}
+},
+"theme": "deliverance-from-demons"
+},
+{
+"from": {
+"august": [
+"2:6–7, 21–22"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the spirit of the lord came on him"
+]
+}
+},
+"theme": "empowered-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"my brother and i dont speak"
+]
+}
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"august": [
+"2:3–5"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:4-5"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"2:11–14"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"holy spirit",
+"filled with the spirit",
+"be filled with the holy spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"peace among nations"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"ask and it will be given to you"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"august": [
+"2:4–5"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:4-5"
+}
+]
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"high priest"
+]
+}
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"august": [
+"2:19"
+],
+"hand": [
+"Haggai 2:15-19"
+]
+},
+"theme": "putting-god-first"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remnant"
+]
+}
+},
+"theme": "remnant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the seventh day"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"covenant with my eyes"
+]
+}
+},
+"theme": "sexual-purity"
+},
+{
+"from": {
+"august": [
+"2:3, 7–9"
+],
+"hand": [
+"Haggai 2:6-9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"greater is he who is in you"
+]
+}
+},
+"theme": "victory-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Gift of the Holy Spirit, The",
+"point": "Is permanent",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "His coming into the temple",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Desire of all nations",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Riches",
+"point": "To God belongs this world’s riches",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "His coming into the temple",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Sins, National",
+"point": "National worship.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Afflictions of the Wicked, The",
+"point": "Are ineffectual of themselves, for their conversion",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Election",
+"point": "Zerubbabel.",
+"verseEnd": 23,
+"verseStart": 23
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

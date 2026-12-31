@@ -1,0 +1,1339 @@
+{
+"book": "Ruth",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"hand": [
+"Ruth 1:3-5",
+"Ruth 1:20-21"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+]
+},
+"theme": "care-for-widows"
+},
+{
+"from": {
+"hand": [
+"Ruth 1:16-17"
+]
+},
+"theme": "caring-for-aging-parents"
+},
+{
+"from": {
+"august": [
+"1:16–17"
+]
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"wives"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"for his names sake",
+"for your names sake"
+]
+}
+},
+"theme": "gods-holy-name"
+},
+{
+"from": {
+"august": [
+"1:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:6"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"famine in the land",
+"famine"
+]
+}
+},
+"theme": "gods-provision"
+},
+{
+"from": {
+"august": [
+"1:3–5, 13, 20–21"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grieving"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"want to die"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judging others"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"hand": [
+"Ruth 1:8"
+]
+},
+"theme": "kindness"
+},
+{
+"from": {
+"august": [
+"1:13, 20–21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:20-21"
+}
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"august": [
+"1:8"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:16-17"
+}
+]
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"why do people die"
+]
+}
+},
+"theme": "mortality"
+},
+{
+"from": {
+"august": [
+"1:16–17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:16-17"
+}
+]
+},
+"theme": "oaths-and-vows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"call on the name of the lord"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Wives",
+"point": "Orpah and Ruth.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Wives",
+"point": "Orpah and Ruth.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Decision",
+"point": "Ruth.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Love to Man",
+"point": "Ruth.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Love to Man",
+"point": "Ruth.",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing",
+"bless my family",
+"fathers blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of refuge"
+]
+}
+},
+"theme": "cities-of-refuge"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"comfort one another"
+]
+}
+},
+"theme": "comforting-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"wealth"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"august": [
+"2:14–16"
+]
+},
+"theme": "generosity"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"comfort",
+"god of all comfort"
+]
+}
+},
+"theme": "god-of-all-comfort"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"being a good husband"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"august": [
+"2:14, 17–18"
+]
+},
+"theme": "gods-provision"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doing good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"2:8–10, 14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:8-10"
+}
+]
+},
+"theme": "hospitality"
+},
+{
+"from": {
+"august": [
+"2:2–3, 7–9, 15–16"
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:20"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"hand": [
+"Ruth 2:20"
+]
+},
+"theme": "kinsman-redeemer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord",
+"knowledge of god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"2:1, 3"
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"august": [
+"2:12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:12"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is our refuge",
+"refuge"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god will gather israel"
+]
+}
+},
+"theme": "restoration-of-israel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"he is risen"
+]
+}
+},
+"theme": "resurrection"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"august": [
+"2:6, 10, 21"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"living as a foreigner"
+]
+}
+},
+"theme": "sojourners-and-strangers"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"august": [
+"2:7, 17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:7"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Riches",
+"point": "Boaz.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Industry",
+"point": "Ruth.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Poor, The",
+"point": "Ruth.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Industry",
+"point": "Ruth.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Servants",
+"point": "Servants of Boaz.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Blessed, The",
+"point": "Who favour saints",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Poor, The",
+"point": "Boaz.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Liberality",
+"point": "Boaz.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Diligence",
+"point": "Ruth.",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed are the poor"
+]
+}
+},
+"theme": "good-news-for-the-poor"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"3:12–13"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"lying",
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"august": [
+"3:10"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:10"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"august": [
+"3:9, 12–13"
+],
+"hand": [
+"Ruth 3:9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"near kinsman"
+]
+}
+},
+"theme": "kinsman-redeemer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"3:10"
+]
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"august": [
+"3:13"
+]
+},
+"theme": "oaths-and-vows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seek the lord",
+"seek him with all your heart"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"washing feet"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"when people lie about you"
+]
+}
+},
+"theme": "slander-and-false-accusation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the beginning and the end"
+]
+}
+},
+"theme": "the-first-and-the-last"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lords anointed"
+]
+}
+},
+"theme": "the-lords-anointed"
+}
+],
+"torrey": [
+{
+"heading": "Chastity",
+"point": "Ruth.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Widows",
+"point": "When left childless, to be married by their husband’s nearest of kin.",
+"verseEnd": 13,
+"verseStart": 10
+},
+{
+"heading": "Chastity",
+"point": "Ruth.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Chastity",
+"point": "Boaz.",
+"verseEnd": 13,
+"verseStart": 13
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"old age"
+]
+}
+},
+"theme": "aging-and-old-age"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"4:11–13"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:11-12"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing",
+"fathers blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"august": [
+"4:5, 10, 14–15"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:14-15"
+}
+]
+},
+"theme": "care-for-widows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends",
+"a friend loves at all times"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"august": [
+"4:14"
+]
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"better off dead",
+"take my life"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord is my inheritance"
+]
+}
+},
+"theme": "inheritance"
+},
+{
+"from": {
+"august": [
+"4:1–10, 14"
+],
+"hand": [
+"Ruth 4:9-10",
+"Ruth 4:14"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"near kinsman",
+"boaz redeems ruth"
+]
+}
+},
+"theme": "kinsman-redeemer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love your neighbor"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"august": [
+"4:13, 17, 21–22"
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"august": [
+"4:13–17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:15"
+}
+]
+},
+"theme": "restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"you must be born again"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"witnessing",
+"be my witnesses"
+]
+}
+},
+"theme": "sharing-your-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"redeeming the time"
+]
+}
+},
+"theme": "stewardship-of-days"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"thought life"
+]
+}
+},
+"theme": "thought-life"
+}
+],
+"torrey": [
+{
+"heading": "Courts of Justice",
+"point": "All transfers of property made before.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Marriage",
+"point": "Contracted at the gate and before witnesses",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Courts of Justice",
+"point": "All transfers of property made before.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Widows",
+"point": "When left childless, to be married by their husband’s nearest of kin.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Widows",
+"point": "When left childless, to be married by their husband’s nearest of kin.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Marriage",
+"point": "Contracted at the gate and before witnesses",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Marriage",
+"point": "A benediction pronounced after",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Marriage",
+"point": "Contracted at the gate and before witnesses",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Marriage",
+"point": "A benediction pronounced after",
+"verseEnd": 12,
+"verseStart": 12
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

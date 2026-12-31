@@ -1,0 +1,2460 @@
+{
+"book": "Lamentations",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2"
+}
+]
+},
+"theme": "betrayal"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"widow"
+]
+}
+},
+"theme": "care-for-widows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"comfort those who mourn"
+]
+}
+},
+"theme": "comforting-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord delivered me"
+]
+}
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"unclean spirits"
+]
+}
+},
+"theme": "deliverance-from-demons"
+},
+{
+"from": {
+"august": [
+"1:12–15"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"comfort",
+"comfort in affliction"
+]
+}
+},
+"theme": "god-of-all-comfort"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"sorrow"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the comforter",
+"comforter"
+]
+}
+},
+"theme": "holy-spirit-the-comforter"
+},
+{
+"from": {
+"august": [
+"1:1–22"
+],
+"hand": [
+"Lamentations 1:12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:1-2"
+}
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"august": [
+"1:1–2, 17"
+]
+},
+"theme": "loneliness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"crushed spirit"
+]
+}
+},
+"theme": "near-to-the-brokenhearted"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hearing and doing",
+"hearers and doers"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"high priest",
+"great high priest"
+]
+}
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest for your souls",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"day of rest"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"every eye will see him"
+]
+}
+},
+"theme": "second-coming"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"seek the lord",
+"seek him with all your heart"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"deceiving yourselves"
+]
+}
+},
+"theme": "self-deception"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"august": [
+"1:20"
+]
+},
+"theme": "sin"
+},
+{
+"from": {
+"august": [
+"1:3"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"far from home"
+]
+}
+},
+"theme": "sojourners-and-strangers"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"as your days so your strength will be"
+]
+}
+},
+"theme": "strength-in-weakness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"many are the afflictions of the righteous"
+]
+}
+},
+"theme": "suffering-of-the-righteous"
+},
+{
+"from": {
+"august": [
+"1:21–22"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:21-22"
+}
+]
+},
+"theme": "vengeance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Widows",
+"point": "Zion in captivity.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Affliction, Consolation Under",
+"point": "Is sought in vain from the world",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Heathen, The",
+"point": "Employed to chastise the Church",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Jews, The",
+"point": "Persecuted.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Sabbath, The",
+"point": "Mock at.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Scorning and Mocking",
+"point": "God’s ordinances.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Anger of God, The",
+"point": "Is righteous",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Rebellion Against God",
+"point": "To be confessed.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Confession of Sin",
+"point": "Godly sorrow.",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Rebellion Against God",
+"point": "To be confessed.",
+"verseEnd": 20,
+"verseStart": 20
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"comfort those who mourn"
+]
+}
+},
+"theme": "comforting-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"standing up for what is right"
+]
+}
+},
+"theme": "courage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+"2:1–9, 17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:1-5"
+}
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"visions"
+]
+}
+},
+"theme": "dreams-and-visions"
+},
+{
+"from": {
+"august": [
+"2:14"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"false prophets"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"hand": [
+"Lamentations 2:9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"no vision from the lord"
+]
+}
+},
+"theme": "famine-of-hearing-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"rejoice when your enemy falls"
+]
+}
+},
+"theme": "gloating-over-downfall"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"comfort"
+]
+}
+},
+"theme": "god-of-all-comfort"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"should women cover their heads"
+]
+}
+},
+"theme": "head-coverings"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"august": [
+"2:1–22"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:18-19"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"lament",
+"how to lament"
+]
+}
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"river of life",
+"water of life"
+]
+}
+},
+"theme": "living-water"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"broken heart"
+]
+}
+},
+"theme": "near-to-the-brokenhearted"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"my words will not pass away"
+]
+}
+},
+"theme": "power-of-gods-word"
+},
+{
+"from": {
+"august": [
+"2:20–22"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"ask and it will be given to you"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"heal me Lord",
+"healing"
+]
+}
+},
+"theme": "prayer-for-healing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest for your souls",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"right in their own eyes",
+"no king in israel"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"sabbath",
+"remember the sabbath day",
+"sabbath rest"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"every eye will see him"
+]
+}
+},
+"theme": "second-coming"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"when people lie about you"
+]
+}
+},
+"theme": "slander-and-false-accusation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"by his wounds we are healed"
+]
+}
+},
+"theme": "the-cross"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"bow down before him",
+"we exalt you"
+]
+}
+},
+"theme": "worship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Sabbath, The",
+"point": "May be judicially deprived of.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Prophets",
+"point": "Frequently left without divine communication on account of sins of the people",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Sins, National",
+"point": "Cause the withdrawal of privileges",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Visions",
+"point": "The withholding of a great calamity",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Excellency and Glory of the Church, The",
+"point": "Sin obscures",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Excellency and Glory of the Church, The",
+"point": "Sin obscures",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In leading us to seek God in prayer",
+"verseEnd": 19,
+"verseStart": 17
+},
+{
+"heading": "Prayer",
+"point": "Lifting up the hands.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Anger of God, The",
+"point": "Manifested in terrors",
+"verseEnd": 22,
+"verseStart": 20
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god looks at the heart",
+"the lord looks at the heart",
+"god searches the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"august": [
+"3:59–63"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:58-60"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the God who sees me",
+"does God see me",
+"God hears my cry"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"august": [
+"3:32"
+],
+"hand": [
+"Lamentations 3:22-23"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:22-23"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"great is your faithfulness",
+"his mercies are new every morning",
+"faithfulness"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doing good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grief",
+"grieve with hope"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"complaining"
+]
+}
+},
+"theme": "grumbling-and-complaining"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hardness of heart"
+]
+}
+},
+"theme": "hardness-of-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"peace with all men"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"lying"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"august": [
+"3:21"
+],
+"hand": [
+"Lamentations 3:21-23"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:21-23"
+}
+]
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"august": [
+"3:25–26"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"living hope",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judge not"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:34-36"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"made right with god",
+"right with god"
+]
+}
+},
+"theme": "justification-by-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"august": [
+"3:1–66"
+],
+"hand": [
+"Lamentations 3:19-20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:19-20"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"pour out your heart to god"
+]
+}
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"light and darkness"
+]
+}
+},
+"theme": "light-and-darkness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"living water",
+"water of life",
+"streams of living water"
+]
+}
+},
+"theme": "living-water"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"loving god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy",
+"mercy and compassion",
+"loving kindness"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:55-57"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"broken heart"
+]
+}
+},
+"theme": "near-to-the-brokenhearted"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"a new heart",
+"heart of stone"
+]
+}
+},
+"theme": "new-creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"new heaven and new earth",
+"new heavens and a new earth"
+]
+}
+},
+"theme": "new-heaven-and-earth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"hearing and doing",
+"hearers and doers"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:55-56"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lords prayer",
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"hand": [
+"Lamentations 3:37-38"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:37-38"
+}
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god will redeem my soul"
+]
+}
+},
+"theme": "redeemer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again",
+"back to my old ways"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"work at it with all your heart",
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"remember what god has done"
+]
+}
+},
+"theme": "remembrance-and-memorials"
+},
+{
+"from": {
+"august": [
+"3:40–42"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:40-41"
+}
+]
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"hiding from god"
+]
+}
+},
+"theme": "running-from-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"plan of salvation",
+"no other name under heaven",
+"salvation"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"every eye will see him"
+]
+}
+},
+"theme": "second-coming"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"august": [
+"3:31–33, 39"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:31-33"
+}
+]
+},
+"theme": "the-lords-discipline"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"hand": [
+"Lamentations 3:25-26"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:25-26"
+}
+]
+},
+"theme": "trust-in-god"
+},
+{
+"from": {
+"hand": [
+"Lamentations 3:8",
+"Lamentations 3:44"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:8"
+}
+]
+},
+"theme": "unanswered-prayer"
+},
+{
+"from": {
+"august": [
+"3:58–66"
+],
+"hand": [
+"Lamentations 3:64-66"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:64-66"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"vengeance",
+"vengeance is mine"
+]
+}
+},
+"theme": "vengeance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"walking in the light",
+"walk in darkness"
+]
+}
+},
+"theme": "walking-in-the-light"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"bow down before him"
+]
+}
+},
+"theme": "worship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Judgments",
+"point": "Humiliation.",
+"verseEnd": 20,
+"verseStart": 1
+},
+{
+"heading": "Scorning and Mocking",
+"point": "Saints.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Despair",
+"point": "Saints sometimes tempted to",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In humbling us",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In humbling us",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Humility",
+"point": "Afflictions intended to produce",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Mercy of God, The",
+"point": "In long-suffering.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Faithfulness of God, The",
+"point": "Great.",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Mercy of God, The",
+"point": "New every morning.",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Privileges of Saints",
+"point": "Portion.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Goodness of God, The",
+"point": "To his Church.",
+"verseEnd": 25,
+"verseStart": 25
+},
+{
+"heading": "Seeking God",
+"point": "His favour.",
+"verseEnd": 25,
+"verseStart": 25
+},
+{
+"heading": "Waiting Upon God",
+"point": "Experience His goodness.",
+"verseEnd": 25,
+"verseStart": 25
+},
+{
+"heading": "Patience",
+"point": "Waiting for God’s salvation.",
+"verseEnd": 26,
+"verseStart": 26
+},
+{
+"heading": "Salvation",
+"point": "Hope for.",
+"verseEnd": 26,
+"verseStart": 26
+},
+{
+"heading": "Salvation",
+"point": "Wait for.",
+"verseEnd": 26,
+"verseStart": 26
+},
+{
+"heading": "Waiting Upon God",
+"point": "With resignation.",
+"verseEnd": 26,
+"verseStart": 26
+},
+{
+"heading": "Patience",
+"point": "Bearing the yoke.",
+"verseEnd": 27,
+"verseStart": 27
+},
+{
+"heading": "Afflictions",
+"point": "Tempered with mercy",
+"verseEnd": 32,
+"verseStart": 32
+},
+{
+"heading": "Mercy of God, The",
+"point": "Manifold.",
+"verseEnd": 32,
+"verseStart": 32
+},
+{
+"heading": "Afflictions",
+"point": "God does not willingly send",
+"verseEnd": 33,
+"verseStart": 33
+},
+{
+"heading": "Injustice",
+"point": "Approves not of.",
+"verseEnd": 35,
+"verseStart": 35
+},
+{
+"heading": "Injustice",
+"point": "Approves not of.",
+"verseEnd": 36,
+"verseStart": 36
+},
+{
+"heading": "Afflicted Saints",
+"point": "Should acknowledge the justice of their chastisements",
+"verseEnd": 39,
+"verseStart": 39
+},
+{
+"heading": "Anger of God, The",
+"point": "To be born with submission",
+"verseEnd": 39,
+"verseStart": 39
+},
+{
+"heading": "Murmuring",
+"point": "Unreasonableness of",
+"verseEnd": 39,
+"verseStart": 39
+},
+{
+"heading": "Punishment of the Wicked, The",
+"point": "Sin.",
+"verseEnd": 39,
+"verseStart": 39
+},
+{
+"heading": "Resignation",
+"point": "Our own sinfulness.",
+"verseEnd": 39,
+"verseStart": 39
+},
+{
+"heading": "Conversion",
+"point": "Self-examination.",
+"verseEnd": 40,
+"verseStart": 40
+},
+{
+"heading": "Self-Examination",
+"point": "With diligent search.",
+"verseEnd": 40,
+"verseStart": 40
+},
+{
+"heading": "Self-Examination",
+"point": "With purpose of amendment.",
+"verseEnd": 40,
+"verseStart": 40
+},
+{
+"heading": "Prayer",
+"point": "Lifting up the heart.",
+"verseEnd": 41,
+"verseStart": 41
+},
+{
+"heading": "Prayer",
+"point": "With the heart.",
+"verseEnd": 41,
+"verseStart": 41
+},
+{
+"heading": "Anger of God, The",
+"point": "To be born with submission",
+"verseEnd": 43,
+"verseStart": 43
+},
+{
+"heading": "Judgments",
+"point": "Sympathise with those under.",
+"verseEnd": 48,
+"verseStart": 48
+},
+{
+"heading": "Heart, Character of the Renewed",
+"point": "Sympathising",
+"verseEnd": 51,
+"verseStart": 51
+},
+{
+"heading": "Prayer, Answers To",
+"point": "Jeremiah.",
+"verseEnd": 55,
+"verseStart": 55
+},
+{
+"heading": "Prayer, Answers To",
+"point": "Jeremiah.",
+"verseEnd": 56,
+"verseStart": 56
+},
+{
+"heading": "Redemption",
+"point": "The life.",
+"verseEnd": 58,
+"verseStart": 58
+},
+{
+"heading": "Scorning and Mocking",
+"point": "Saints.",
+"verseEnd": 63,
+"verseStart": 63
+},
+{
+"heading": "Scorning and Mocking",
+"point": "Punishment for",
+"verseEnd": 66,
+"verseStart": 64
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"4:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:11"
+}
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"august": [
+"4:13"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"by their fruits you will know them"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"4:1–22"
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"breaking of bread"
+]
+}
+},
+"theme": "lords-supper"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"be still and know"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:22"
+}
+]
+},
+"theme": "restoration-of-israel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"sin offering"
+]
+}
+},
+"theme": "sacrifice-and-atonement"
+},
+{
+"from": {
+"august": [
+"4:13"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is sin",
+"sin"
+]
+}
+},
+"theme": "sin"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"touch not the lords anointed",
+"the lords anointed"
+]
+}
+},
+"theme": "the-lords-anointed"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "4:17"
+}
+]
+},
+"theme": "trusting-in-man"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"greater is he who is in you"
+]
+}
+},
+"theme": "victory-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"blood on your hands"
+]
+}
+},
+"theme": "watchman-and-warning"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Saints, Compared To",
+"point": "Gold",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Murder",
+"point": "Person and garments.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Murder",
+"point": "Person and garments.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Vanity",
+"point": "The help of man in",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Persecution",
+"point": "Active in.",
+"verseEnd": 19,
+"verseStart": 19
+}
+]
+},
+{
+"chapter": 5,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"widow",
+"widows and orphans"
+]
+}
+},
+"theme": "care-for-widows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord delivered me"
+]
+}
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:19"
+}
+]
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"famine"
+]
+}
+},
+"theme": "gods-provision"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord is my inheritance"
+]
+}
+},
+"theme": "inheritance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"august": [
+"5:1"
+]
+},
+"theme": "lament"
+},
+{
+"from": {
+"august": [
+"5:21"
+]
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"come to me all who are weary",
+"i will give you rest",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"august": [
+"5:21, grounded in the everlasting throne of 5:19"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:21"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"renew me"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"a time to mourn and a time to dance"
+]
+}
+},
+"theme": "seasons-of-life"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"forgets what he looks like"
+]
+}
+},
+"theme": "self-deception"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"august": [
+"5:16"
+]
+},
+"theme": "sin"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Affliction, Prayer Under",
+"point": "That God would consider our trouble",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Fatherless",
+"point": "A type of Zion in affliction",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Widows",
+"point": "A type of Zion in affliction",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Jews, The",
+"point": "Persecuted.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Judgments",
+"point": "Posterity of sinners.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Parents",
+"point": "Sins of, visited on their children",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Backsliding",
+"point": "Pray to be restored from",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Conversion",
+"point": "Pray for",
+"verseEnd": 21,
+"verseStart": 21
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

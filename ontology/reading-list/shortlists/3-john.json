@@ -1,0 +1,451 @@
+{
+"book": "3 John",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [
+{
+"ref": "1:3–4",
+"source": "august",
+"tag": "walking-in-truth"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"being content"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"my brother and i dont speak"
+]
+}
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"does God see me"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god is faithful"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"for his names sake",
+"for your names sake"
+]
+}
+},
+"theme": "gods-holy-name"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love",
+"god rejoices over you"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"good deeds",
+"doing good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"speak truth"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"august": [
+"1:5–8"
+],
+"hand": [
+"3 John 1:5-8"
+]
+},
+"theme": "hospitality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"1:9–10"
+]
+},
+"theme": "leadership"
+},
+{
+"from": {
+"august": [
+"1:6, 5"
+]
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the only true god"
+]
+}
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hearing and doing",
+"hearers and doers",
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace",
+"whatever is true"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how to pray"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"why do the wicked prosper"
+]
+}
+},
+"theme": "prosperity-of-the-wicked"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god works all things for good",
+"works for the good of those who love him",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"1:5–8"
+]
+},
+"theme": "supporting-gospel-workers"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"speak the truth in love"
+]
+}
+},
+"theme": "taming-the-tongue"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the name of god"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"greater is he who is in you"
+]
+}
+},
+"theme": "victory-in-christ"
+},
+{
+"from": {
+"hand": [
+"3 John 1:4"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"walking in truth"
+]
+}
+},
+"theme": "walking-in-the-light"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Joy",
+"point": "Have, in the faith and holiness of their people.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Faithfulness",
+"point": "Helping the brethren.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Hospitality",
+"point": "Gaius.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Missionary Work By Ministers",
+"point": "Aid those engaged in",
+"verseEnd": 8,
+"verseStart": 5
+},
+{
+"heading": "Heathen, The",
+"point": "Aid missions to",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Hospitality",
+"point": "Gaius.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "In aiding ministers in their labours",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Heathen, The",
+"point": "Aid missions to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Ambition",
+"point": "Diotrephes.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Presumption",
+"point": "Diotrephes.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Malice",
+"point": "Diotrephes.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Malice",
+"point": "Speak with.",
+"verseEnd": 10,
+"verseStart": 10
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

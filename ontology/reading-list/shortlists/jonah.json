@@ -1,0 +1,1053 @@
+{
+"book": "Jonah",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fasting",
+"when you fast"
+]
+}
+},
+"theme": "fasting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid",
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"august": [
+"1:14–16"
+],
+"hand": [
+"Jonah 1:14-16"
+]
+},
+"theme": "gods-compassion-for-outsiders"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"take my life"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"responsible before god"
+]
+}
+},
+"theme": "individual-responsibility"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord",
+"what does it mean to know god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"why do people die"
+]
+}
+},
+"theme": "mortality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing",
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the presence of god",
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"august": [
+"1:17"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:17"
+}
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"august": [
+"1:9–10"
+],
+"hand": [
+"Jonah 1:1-3",
+"Jonah 1:10"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"flee from god"
+]
+}
+},
+"theme": "running-from-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"1:15, 17"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:4-17"
+}
+]
+},
+"theme": "the-lords-discipline"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Jonah.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Disobedience to God",
+"point": "Jonah.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Sins, National",
+"point": "Testify against.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Disobedience to God",
+"point": "Jonah.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Missionary Work By Ministers",
+"point": "Guilt and danger of shrinking from",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Missionary Work By Ministers",
+"point": "Guilt and danger of shrinking from",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Vows",
+"point": "Of mariners who cast out Jonah.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Types of Christ",
+"point": "Jonah",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the flood"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god looks at the heart",
+"the lord looks at the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:2"
+}
+]
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"august": [
+"2:6"
+]
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:8"
+}
+]
+},
+"theme": "idolatry"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"water of life"
+]
+}
+},
+"theme": "living-water"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"august": [
+"2:7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how to pray",
+"the lords prayer",
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"august": [
+"2:9"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "2:9"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"salvation"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"august": [
+"2:9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"thanksgiving"
+]
+}
+},
+"theme": "thanksgiving"
+}
+],
+"torrey": [
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In leading us to seek God in prayer",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prayer, Private",
+"point": "Jonah.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prayer, Answers To",
+"point": "Jonah.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Afflictions",
+"point": "Often severe",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "Jonah.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Thanksgiving",
+"point": "Jonah.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Vows",
+"point": "Of Jonah.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Prayer, Answers To",
+"point": "Jonah.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Resurrection of Christ, The",
+"point": "Jonah.",
+"verseEnd": 10,
+"verseStart": 10
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"august": [
+"3:10"
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"august": [
+"3:5"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "3:5"
+}
+]
+},
+"theme": "faith"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "3:5-9"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fasting",
+"when you fast"
+]
+}
+},
+"theme": "fasting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god is king",
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"hand": [
+"Jonah 3:10"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god relents",
+"god relented"
+]
+}
+},
+"theme": "god-relents"
+},
+{
+"from": {
+"august": [
+"3:10"
+]
+},
+"theme": "gods-compassion-for-outsiders"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"3:1–3"
+]
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"august": [
+"3:10"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "3:5-10"
+}
+]
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Missionary Work By Ministers",
+"point": "Jonah.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Judgments",
+"point": "Humiliation.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Sabbath, The",
+"point": "By persons in affliction.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Sins, National",
+"point": "Repented of.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Fasting",
+"point": "Ninevites.",
+"verseEnd": 8,
+"verseStart": 5
+},
+{
+"heading": "Repentance",
+"point": "Nineveh.",
+"verseEnd": 8,
+"verseStart": 5
+},
+{
+"heading": "Judgments",
+"point": "Humiliation.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Sins, National",
+"point": "Punishment for, averted on repentance",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Sins, National",
+"point": "Turned from.",
+"verseEnd": 10,
+"verseStart": 10
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god will deliver you",
+"the lord delivered me"
+]
+}
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god relents",
+"god relented"
+]
+}
+},
+"theme": "god-relents"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"does God see me"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"august": [
+"4:2"
+],
+"hand": [
+"Jonah 4:10-11",
+"Jonah 4:2"
+]
+},
+"theme": "gods-compassion-for-outsiders"
+},
+{
+"from": {
+"august": [
+"4:10–11"
+]
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"take my life"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"made right with god",
+"right with god"
+]
+}
+},
+"theme": "justification-by-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"loving god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"loving kindness",
+"be merciful"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how to pray"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be still and know",
+"be still and know that i am god"
+]
+}
+},
+"theme": "refuge-in-trouble"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"flee from god"
+]
+}
+},
+"theme": "running-from-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "4:2"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"slow to anger"
+]
+}
+},
+"theme": "slow-to-anger"
+},
+{
+"from": {
+"august": [
+"4:4, 9–11"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "4:1-9"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"angry at god"
+]
+}
+},
+"theme": "wrestling-with-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Anger of God, The",
+"point": "Is slow",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Mercy of God, The",
+"point": "Is part of his character",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Anger",
+"point": "Jonah.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Murmuring",
+"point": "Jonah.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Murmuring",
+"point": "Jonah.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Mercy of God, The",
+"point": "Is part of his character",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Mercy of God, The",
+"point": "Is part of his character",
+"verseEnd": 11,
+"verseStart": 11
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

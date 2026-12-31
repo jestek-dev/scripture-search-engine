@@ -1,0 +1,469 @@
+{
+"book": "2 John",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [
+{
+"ref": "1:7, 10–11",
+"source": "august",
+"tag": "false-teachers"
+},
+{
+"ref": null,
+"source": "sweep-add",
+"tag": "walking-in-truth"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"hand": [
+"2 John 1:7"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"antichrist"
+]
+}
+},
+"theme": "antichrist"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god made the world",
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"christ is god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"1:8"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:8"
+}
+]
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"speak truth"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"august": [
+"1:7, 9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:7"
+}
+]
+},
+"theme": "incarnation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love not the world",
+"do not love the world"
+]
+}
+},
+"theme": "love-not-the-world"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love the lord your god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"august": [
+"1:5–6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:5-6"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"august": [
+"1:4, 6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:6"
+}
+]
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"world peace"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god will do a new thing"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"speak the truth in love"
+]
+}
+},
+"theme": "taming-the-tongue"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth",
+"jesus is the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:4"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"walk as Jesus walked",
+"walking in truth"
+]
+}
+},
+"theme": "walking-in-the-light"
+}
+],
+"torrey": [
+{
+"heading": "Truth",
+"point": "Abides continually with saints",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Antichrist",
+"point": "Deceit, a characteristic of",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Antichrist",
+"point": "Denies the incarnation of Christ",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Deceit",
+"point": "A characteristic of Antichrist",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Human Nature of Christ, The",
+"point": "Denied by Antichrist",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Reward of Saints, The",
+"point": "Be careful not to lose",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Reward of Saints, The",
+"point": "Diligence.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Reward of Saints, The",
+"point": "Is full",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Lead to fellowship with the Father and with the Son",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Union With Christ",
+"point": "His word abiding in us.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Alliance and Society With the Enemies of God",
+"point": "Involve saints in their guiltiness",
+"verseEnd": 11,
+"verseStart": 9
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Not to be received.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Doctrines, False",
+"point": "Not to be countenanced.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Joy",
+"point": "Communion of saints.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Election",
+"point": "Personal.",
+"verseEnd": 13,
+"verseStart": 13
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

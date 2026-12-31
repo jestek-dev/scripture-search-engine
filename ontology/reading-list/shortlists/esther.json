@@ -1,0 +1,1558 @@
+{
+"book": "Esther",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"law written on their hearts"
+]
+}
+},
+"theme": "conscience"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of judgment"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"wives"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be kind"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the golden rule"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hearing and doing",
+"hearers and doers",
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the seventh day"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"serving one another"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"those who never heard",
+"what about those who never heard"
+]
+}
+},
+"theme": "those-who-never-heard"
+}
+],
+"torrey": [
+{
+"heading": "Husbands",
+"point": "Ahasuerus.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Husbands",
+"point": "Ahasuerus.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Language",
+"point": "Ancient kingdoms often comprehended nations of different",
+"verseEnd": 22,
+"verseStart": 22
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [
+{
+"ref": "2:5–6",
+"source": "august",
+"tag": "exile-and-captivity"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"appointed feasts"
+]
+}
+},
+"theme": "appointed-feasts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"hearing and doing",
+"hearers and doers",
+"hear and obey"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the seventh day"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"august": [
+"2:5–6, 10, 20"
+]
+},
+"theme": "sojourners-and-strangers"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"serving with your gifts",
+"what are my gifts"
+]
+}
+},
+"theme": "spiritual-gifts"
+}
+],
+"torrey": [
+{
+"heading": "Adoption",
+"point": "Esther.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Fatherless",
+"point": "Esther.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Wives",
+"point": "Esther.",
+"verseEnd": 17,
+"verseStart": 15
+},
+{
+"heading": "Children, Good",
+"point": "Esther.",
+"verseEnd": 20,
+"verseStart": 20
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [
+{
+"ref": "3:8, 12–14",
+"source": "august",
+"tag": "exile-and-captivity"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up",
+"ready to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"keep my commandments"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"august": [
+"3:4, 6, 8–13"
+],
+"hand": [
+"Esther 3:6"
+]
+},
+"theme": "persecuted-for-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seek first the kingdom"
+]
+}
+},
+"theme": "putting-god-first"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"ten commandments",
+"the ten commandments"
+]
+}
+},
+"theme": "the-ten-commandments"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"bow down before him"
+]
+}
+},
+"theme": "worship"
+}
+],
+"torrey": [
+{
+"heading": "Anger",
+"point": "Haman.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Hatred",
+"point": "Haman.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Malice",
+"point": "Haman.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Pride",
+"point": "Haman.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Hatred",
+"point": "Haman.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Malice",
+"point": "Haman.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Slander",
+"point": "Haman.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Revenge",
+"point": "Haman.",
+"verseEnd": 15,
+"verseStart": 8
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"money"
+]
+}
+},
+"theme": "contentment"
+},
+{
+"from": {
+"august": [
+"4:11, 16"
+],
+"hand": [
+"Esther 4:16"
+]
+},
+"theme": "courage"
+},
+{
+"from": {
+"august": [
+"4:14"
+],
+"hand": [
+"Esther 4:14"
+]
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"august": [
+"4:3, 16"
+],
+"hand": [
+"Esther 4:15-16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:3"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fasting",
+"when you fast"
+]
+}
+},
+"theme": "fasting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grieving"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"show me the way to go"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"august": [
+"4:14"
+],
+"hand": [
+"Esther 4:14"
+]
+},
+"theme": "providence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"live according to the word"
+]
+}
+},
+"theme": "walking-in-the-light"
+}
+],
+"torrey": [
+{
+"heading": "Sabbath, The",
+"point": "With ashes on the head.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Sabbath, The",
+"point": "No one clothed in, allowed into the palaces of kings",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Fasting",
+"point": "Israel.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Judgments",
+"point": "Contrition.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Fasting",
+"point": "Approaching danger.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Fasting",
+"point": "Esther.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Fasting",
+"point": "Israel.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Self-Denial",
+"point": "Esther.",
+"verseEnd": 16,
+"verseStart": 16
+}
+]
+},
+{
+"chapter": 5,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"august": [
+"5:1–4"
+],
+"hand": [
+"Esther 5:1-2"
+]
+},
+"theme": "courage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"august": [
+"5:9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:9-13"
+}
+]
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the king of glory"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"being a good wife"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+}
+],
+"torrey": [
+{
+"heading": "Happiness of the Wicked, The",
+"point": "Haman.",
+"verseEnd": 11,
+"verseStart": 9
+},
+{
+"heading": "Riches",
+"point": "Haman.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Envy",
+"point": "Haman.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Happiness of the Wicked, The",
+"point": "Marred by jealousy",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Wives",
+"point": "Zeresh.",
+"verseEnd": 14,
+"verseStart": 14
+}
+]
+},
+{
+"chapter": 6,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"friends"
+]
+}
+},
+"theme": "friendship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"august": [
+"6:13"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:6"
+}
+]
+},
+"theme": "self-deception"
+}
+],
+"torrey": [
+{
+"heading": "Selfishness",
+"point": "Haman.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Jews, The",
+"point": "Enemies of, obliged to acknowledge them as divinely protected",
+"verseEnd": 13,
+"verseStart": 13
+}
+]
+},
+{
+"chapter": 7,
+"tags_with_no_theme": [
+{
+"ref": "7:9–10",
+"source": "august",
+"tag": "sowing-and-reaping"
+}
+],
+"themes": [
+{
+"from": {
+"august": [
+"7:3–6"
+],
+"hand": [
+"Esther 7:6"
+]
+},
+"theme": "courage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not be afraid"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+}
+],
+"torrey": [
+{
+"heading": "Fear, Unholy",
+"point": "Haman.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Death of the Wicked, The",
+"point": "Haman.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Punishment of the Wicked, The",
+"point": "Often brought about by their evil designs",
+"verseEnd": 10,
+"verseStart": 10
+}
+]
+},
+{
+"chapter": 8,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"standing up for what is right"
+]
+}
+},
+"theme": "courage"
+},
+{
+"from": {
+"august": [
+"8:8–14"
+]
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"ready to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"honor the son"
+]
+}
+},
+"theme": "honor-the-son"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing",
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"shout for joy"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"in your presence"
+]
+}
+},
+"theme": "presence-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"right in their own eyes"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+}
+],
+"torrey": []
+},
+{
+"chapter": 9,
+"tags_with_no_theme": [
+{
+"ref": "9:24–25",
+"source": "august",
+"tag": "sowing-and-reaping"
+}
+],
+"themes": [
+{
+"from": {
+"august": [
+"9:19–28, 31–32"
+],
+"hand": [
+"Esther 9:20-28"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:20-28"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"appointed feasts"
+]
+}
+},
+"theme": "appointed-feasts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"august": [
+"9:1, 16, 22"
+]
+},
+"theme": "deliverance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"want to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seventy times seven"
+]
+}
+},
+"theme": "forgiving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"where two or three gather"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"sorrow"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"peace with all men"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"want to give up"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"I know the plans I have for you"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kingdom"
+]
+}
+},
+"theme": "kingdom-of-heaven"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"number our days"
+]
+}
+},
+"theme": "mortality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doers of the word",
+"keep my commandments"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing",
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"failed again"
+]
+}
+},
+"theme": "relapse-and-restoration"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"august": [
+"9:26–28"
+]
+},
+"theme": "remembrance-and-memorials"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"day of rest"
+]
+}
+},
+"theme": "sabbath-rest"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"man of sorrows"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what are my gifts"
+]
+}
+},
+"theme": "spiritual-gifts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"ten commandments",
+"the ten commandments"
+]
+}
+},
+"theme": "the-ten-commandments"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"august": [
+"9:5, 15–16"
+]
+},
+"theme": "vengeance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"greater is he who is in you"
+]
+}
+},
+"theme": "victory-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"live according to the word"
+]
+}
+},
+"theme": "walking-in-the-light"
+}
+],
+"torrey": [
+{
+"heading": "Hatred",
+"point": "Enemies of the Jews.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Hatred",
+"point": "Enemies of the Jews.",
+"verseEnd": 5,
+"verseStart": 5
+}
+]
+},
+{
+"chapter": 10,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"august": [
+"10:2–3"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:3"
+}
+]
+},
+"theme": "leadership"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Peace",
+"point": "Mordecai.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Peace",
+"point": "Speak.",
+"verseEnd": 3,
+"verseStart": 3
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

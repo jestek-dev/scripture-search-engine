@@ -1,0 +1,5385 @@
+{
+"book": "1 Peter",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"remain in me"
+]
+}
+},
+"theme": "abiding-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"angels",
+"the angel of the lord"
+]
+}
+},
+"theme": "angels"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"falling away from the faith"
+]
+}
+},
+"theme": "backsliding"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing",
+"fathers blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"follow jesus"
+]
+}
+},
+"theme": "discipleship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up",
+"ready to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:1-2"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"chosen before the foundation of the world"
+]
+}
+},
+"theme": "election-and-predestination"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith without works",
+"faith and works",
+"dead faith"
+]
+}
+},
+"theme": "faith-and-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"test the spirits"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not",
+"spirit of fear"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god looks at the heart",
+"the lord looks at the heart",
+"god searches the heart"
+]
+}
+},
+"theme": "god-looks-at-the-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grieving"
+]
+}
+},
+"theme": "grief-and-loss"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"1:15–16"
+],
+"hand": [
+"1 Peter 1:15-16"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy",
+"sanctification"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"holy spirit",
+"power of the holy spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"spirit of truth"
+]
+}
+},
+"theme": "holy-spirit-the-comforter"
+},
+{
+"from": {
+"august": [
+"1:3, 13, 21"
+],
+"hand": [
+"1 Peter 1:3"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"living hope",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"hand": [
+"1 Peter 1:4"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"our inheritance in christ",
+"the lord is my inheritance"
+]
+}
+},
+"theme": "inheritance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"is jesus the only way",
+"the only way to heaven"
+]
+}
+},
+"theme": "jesus-the-only-way"
+},
+{
+"from": {
+"hand": [
+"1 Peter 1:8"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy of the lord",
+"joy",
+"joy unspeakable"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judging others"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be kind"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love not the world",
+"do not love the world"
+]
+}
+},
+"theme": "love-not-the-world"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love the lord your god",
+"love god with all your heart"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all flesh is grass"
+]
+}
+},
+"theme": "mortality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"even if an angel preaches"
+]
+}
+},
+"theme": "no-other-gospel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"obey the word",
+"obedience"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"raising children"
+]
+}
+},
+"theme": "parenting"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"world peace"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"august": [
+"1:23"
+],
+"hand": [
+"1 Peter 1:24-25"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"my words will not pass away"
+]
+}
+},
+"theme": "power-of-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"praise the lord",
+"praise"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god will redeem my soul"
+]
+}
+},
+"theme": "redeemer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god works all things for good",
+"works for the good of those who love him",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"work at it with all your heart"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"august": [
+"1:3, 21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:3"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the resurrection of jesus",
+"raised from the dead",
+"i am the resurrection and the life"
+]
+}
+},
+"theme": "resurrection"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"resurrection of the dead"
+]
+}
+},
+"theme": "resurrection-of-the-dead"
+},
+{
+"from": {
+"august": [
+"1:5, 9–10"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:8-9"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"salvation in christ",
+"salvation",
+"you must be born again"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"serving one another"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"hand": [
+"1 Peter 1:17"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"living as a foreigner"
+]
+}
+},
+"theme": "sojourners-and-strangers"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"redeeming the time"
+]
+}
+},
+"theme": "stewardship-of-days"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"hand": [
+"1 Peter 1:6-7"
+]
+},
+"theme": "suffering-for-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"august": [
+"1:6–7"
+],
+"hand": [
+"1 Peter 1:6-7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is testing me",
+"testing of your faith",
+"tested by fire"
+]
+}
+},
+"theme": "testing"
+},
+{
+"from": {
+"august": [
+"1:18–19"
+],
+"hand": [
+"1 Peter 1:18-19"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the blood of jesus",
+"the lamb of god"
+]
+}
+},
+"theme": "the-cross"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"set your mind on things above"
+]
+}
+},
+"theme": "thought-life"
+},
+{
+"from": {
+"hand": [
+"1 Peter 1:2"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"is the holy spirit a person"
+]
+}
+},
+"theme": "trinity"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth",
+"jesus is the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"what is the point of life"
+]
+}
+},
+"theme": "vanity-of-life"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"life in the spirit",
+"live by the spirit"
+]
+}
+},
+"theme": "walking-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"live according to the word"
+]
+}
+},
+"theme": "walking-in-the-light"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"blood on your hands"
+]
+}
+},
+"theme": "watchman-and-warning"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Pilgrims and Strangers",
+"point": "All saints are",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Election",
+"point": "According to the foreknowledge of God.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Election",
+"point": "Through sanctification of the Spirit.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Obedience to God",
+"point": "Saints elected to",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Sanctification",
+"point": "Saints elected to salvation through",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Hope",
+"point": "Lively.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Mercy of God, The",
+"point": "Abundant.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "New Birth, The",
+"point": "God.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "New Birth, The",
+"point": "The resurrection of Christ.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Praise",
+"point": "The hope of glory.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Resurrection of Christ, The",
+"point": "Begotten to a lively hope.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Election",
+"point": "The inheritance.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Heaven",
+"point": "Saints rewarded in",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Praise",
+"point": "The hope of glory.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Reward of Saints, The",
+"point": "Inheritance incorruptible.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Election",
+"point": "The inheritance.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Faith",
+"point": "Preservation.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Perseverance",
+"point": "Faith.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Power of God, The",
+"point": "Kept by, to salvation.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Protection",
+"point": "God is able to afford",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Salvation",
+"point": "Is through faith in Christ",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Salvation",
+"point": "Kept by the power of God to.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Complete the salvation of saints.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Last time.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Shall be preserved to",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Steadfastness",
+"point": "The power of God.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Afflictions",
+"point": "Of saints, are but temporary",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Faith",
+"point": "Often tried by affliction",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Joy",
+"point": "Under trials.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Temptation",
+"point": "Saints may be in heaviness through",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In trying our faith and obedience",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Conduct, Christian",
+"point": "Loving Christ",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Faith",
+"point": "Often tried by affliction",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Appearing of Jesus Christ.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Faith of, shall be found to praise at",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Temptation",
+"point": "Faith.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Conduct, Christian",
+"point": "Loving Christ",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Faith",
+"point": "Joy.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Glory",
+"point": "The joy of saints is full of",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Joy",
+"point": "Full of glory.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Joy",
+"point": "Unspeakable.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Love to Christ",
+"point": "Exhibited by saints",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Salvation",
+"point": "Receive, as the end of their faith.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Excellency and Glory of Christ, The",
+"point": "Followed his sufferings",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Grace",
+"point": "Foretold by the prophets",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Prophecy",
+"point": "Christ the great subject of",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Salvation",
+"point": "Searched into and exhibited by the prophets",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Atonement, The",
+"point": "Foreordained",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Excellency and Glory of Christ, The",
+"point": "Followed his sufferings",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Holy Spirit, the Personality Of",
+"point": "He spoke in, and by, the prophets",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Inspiration of the Holy Spirit, The",
+"point": "To reveal future events.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Prophecy",
+"point": "Christ the great subject of",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Titles and Names of the Holy Spirit",
+"point": "Spirit of Christ",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Angels",
+"point": "Know and delight in the gospel of Christ",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Holy Spirit, the Personality Of",
+"point": "He spoke in, and by, the prophets",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Prophecy",
+"point": "Is for the benefit of after ages",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Grace",
+"point": "Special manifestation of, at the second coming of Christ",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Hope",
+"point": "Should continue in.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Revelation of Jesus Christ.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Sobriety",
+"point": "Commanded",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Character of Saints",
+"point": "Obedient",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Ignorance of God",
+"point": "Sinful lusts.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Obedience to God",
+"point": "A characteristic of saints",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Saints, Compared To",
+"point": "Obedient children",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Obedient children",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Holiness",
+"point": "Exhort to.",
+"verseEnd": 16,
+"verseStart": 14
+},
+{
+"heading": "Conduct, Christian",
+"point": "Following God",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Example of Christ, The",
+"point": "Holiness.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Holiness",
+"point": "Should have their conversation in.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Holiness",
+"point": "The character of God, the standard of",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Holiness of God, The",
+"point": "Saints are commanded to imitate",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Conduct, Christian",
+"point": "Following God",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Example of Christ, The",
+"point": "Holiness.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Holiness",
+"point": "The character of God, the standard of",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Holiness of God, The",
+"point": "Saints are commanded to imitate",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Scriptures, The",
+"point": "Appealed to.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Access to God",
+"point": "In Prayer",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Justice of God, The",
+"point": "Without respect of persons.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Life, Natural",
+"point": "The fear of God.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Pilgrims and Strangers",
+"point": "Pass their sojourning in fear.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Atonement, The",
+"point": "Power of sin.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Parents",
+"point": "Instruct their children in evil.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Redemption",
+"point": "Corruptible things cannot purchase",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Redemption",
+"point": "Vain conversation.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Riches",
+"point": "Cannot redeem the soul",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Riches",
+"point": "Corruptible.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Vanity",
+"point": "The conduct of the ungodly is",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Atonement, The",
+"point": "Power of sin.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Christ, Character Of",
+"point": "Spotless",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Preciousness of Christ",
+"point": "Atonement.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Redemption",
+"point": "Is by the blood of Christ",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Atonement, The",
+"point": "Foreordained",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Excellency and Glory of Christ, The",
+"point": "Followed his resurrection",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Hope",
+"point": "In God",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Resurrection of Christ, The",
+"point": "Begotten to a lively hope.",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Heart, The",
+"point": "Love one another with a pure.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Love to Man",
+"point": "Be fervent in.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Love to Man",
+"point": "Purity of heart leads to",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Love to Man",
+"point": "Should be with a pure heart",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Sincerity",
+"point": "Our love to one another.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Truth",
+"point": "Is purifying",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "New Birth, The",
+"point": "The word of God.",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Scriptures, The",
+"point": "Regenerating.",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Death, Natural",
+"point": "Regard, as at hand",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Glory",
+"point": "Passes away.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Life, Natural",
+"point": "Grass.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Gospel, The",
+"point": "Is everlasting",
+"verseEnd": 25,
+"verseStart": 25
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the man of sin"
+]
+}
+},
+"theme": "antichrist"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"bondservants and masters",
+"work as unto your master"
+]
+}
+},
+"theme": "bondservants-and-masters"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"built his house on the rock"
+]
+}
+},
+"theme": "building-on-the-rock"
+},
+{
+"from": {
+"august": [
+"2:4–8"
+],
+"hand": [
+"1 Peter 2:4-7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"cornerstone",
+"christ the cornerstone",
+"the stone the builders rejected"
+]
+}
+},
+"theme": "christ-the-cornerstone"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"conscience"
+]
+}
+},
+"theme": "conscience"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"follow jesus"
+]
+}
+},
+"theme": "discipleship"
+},
+{
+"from": {
+"hand": [
+"1 Peter 2:1-2"
+]
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"free indeed",
+"freedom in christ",
+"called to freedom"
+]
+}
+},
+"theme": "freedom-from-bondage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"gods glory",
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is king",
+"the king of glory",
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"does God see me"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"gods mercy on other nations"
+]
+}
+},
+"theme": "gods-compassion-for-outsiders"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doing good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"hand": [
+"1 Peter 2:11-12"
+]
+},
+"theme": "honesty"
+},
+{
+"from": {
+"august": [
+"2:9–10"
+],
+"hand": [
+"1 Peter 2:9"
+]
+},
+"theme": "identity-in-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judging others"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"light and darkness"
+]
+}
+},
+"theme": "light-and-darkness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love the lord your god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy",
+"gods mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"where did the nations come from",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doers of the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"praise the lord",
+"praise"
+]
+}
+},
+"theme": "praise"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"heal me Lord",
+"healing"
+]
+}
+},
+"theme": "prayer-for-healing"
+},
+{
+"from": {
+"august": [
+"2:13–17"
+],
+"hand": [
+"1 Peter 2:13-17"
+]
+},
+"theme": "praying-for-leaders"
+},
+{
+"from": {
+"hand": [
+"1 Peter 2:5",
+"1 Peter 2:9"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"priesthood",
+"royal priesthood"
+]
+}
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"works for the good of those who love him"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"returning to god as a nation"
+]
+}
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"sin offering"
+]
+}
+},
+"theme": "sacrifice-and-atonement"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the return of christ"
+]
+}
+},
+"theme": "second-coming"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"suffering servant",
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:25"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shepherd",
+"the lord is my shepherd",
+"god as shepherd"
+]
+}
+},
+"theme": "shepherds-and-the-flock"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is sin",
+"sin"
+]
+}
+},
+"theme": "sin"
+},
+{
+"from": {
+"hand": [
+"1 Peter 2:23"
+]
+},
+"theme": "slander-and-false-accusation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:11"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"living as a foreigner"
+]
+}
+},
+"theme": "sojourners-and-strangers"
+},
+{
+"from": {
+"august": [
+"2:1–3"
+],
+"hand": [
+"1 Peter 2:2"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"grow in christ"
+]
+}
+},
+"theme": "spiritual-growth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"2:19–21"
+],
+"hand": [
+"1 Peter 2:19-20"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"suffering",
+"suffering for christ",
+"suffering unjustly"
+]
+}
+},
+"theme": "suffering-for-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"why do good people suffer"
+]
+}
+},
+"theme": "suffering-of-the-righteous"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"is christ supreme over all"
+]
+}
+},
+"theme": "supremacy-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"body and soul"
+]
+}
+},
+"theme": "the-breath-of-life"
+},
+{
+"from": {
+"august": [
+"2:24"
+],
+"hand": [
+"1 Peter 2:24"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus died for our sins",
+"by his wounds we are healed",
+"christ died for us"
+]
+}
+},
+"theme": "the-cross"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"one body in christ"
+]
+}
+},
+"theme": "unity-of-the-church"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"vengeance",
+"vengeance is mine"
+]
+}
+},
+"theme": "vengeance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"how long o lord"
+]
+}
+},
+"theme": "wrestling-with-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zion"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Deceit",
+"point": "Should lay aside, in seeking truth.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Envy",
+"point": "Hinders growth in grace",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Hypocrites",
+"point": "Spirit of, hinders growth in grace",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Malice",
+"point": "A hindrance to growth in grace",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Sincerity",
+"point": "Exhortations to",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Slander",
+"point": "Should lay aside.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Envy",
+"point": "Hinders growth in grace",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Life, Spiritual",
+"point": "Seek to grow in",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Malice",
+"point": "A hindrance to growth in grace",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "New Birth, The",
+"point": "All saints partake of",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Saints, Compared To",
+"point": "Babes",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Scriptures, The",
+"point": "Promoting growth in grace.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Scriptures, The",
+"point": "Word.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Simplicity",
+"point": "Exhortation to",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Sincerity",
+"point": "A characteristic of the doctrines of the gospel",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Church, The",
+"point": "Christ, the foundation-stone of",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Preciousness of Christ",
+"point": "To God",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Union With Christ",
+"point": "Foundation and building.",
+"verseEnd": 6,
+"verseStart": 4
+},
+{
+"heading": "Church, The",
+"point": "Christ, the foundation-stone of",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Saints, Compared To",
+"point": "Lively stones",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Holy priesthood",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Lively stones",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Spiritual house",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Types of Christ",
+"point": "Solomon",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Christ is God",
+"point": "As the object of faith",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Election",
+"point": "Of Christ, as Messiah",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Faith",
+"point": "Confidence.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Preciousness of Christ",
+"point": "As the corner-stone of the Church",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "Fulfilled.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Chief Corner-stone",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Character of the Wicked",
+"point": "Disobedient",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Faith",
+"point": "Christ is precious to those having.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Preciousness of Christ",
+"point": "To Saints",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "Fulfilled.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Riches",
+"point": "Examples of those truly rich",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Riches",
+"point": "The true riches",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Christ is God",
+"point": "As Jehovah of Hosts",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Offence",
+"point": "Christ, as the corner-stone.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "Fulfilled.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Scriptures, The",
+"point": "Stumble at.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Blindness, Spiritual",
+"point": "Saints are delivered from",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Call of God, The",
+"point": "Is from darkness",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Call of God, The",
+"point": "Praise God for",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "From their calling as saints",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Praise",
+"point": "Show forth.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Redemption",
+"point": "Are Zealous of good works.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Redemption",
+"point": "Are a peculiar people.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Chosen generation",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Holy nation",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Peculiar people",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Royal priesthood",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "People of God",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Pilgrims and Strangers",
+"point": "Should abstain from fleshly lusts.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Saints, Compared To",
+"point": "Strangers and pilgrims",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Self-Denial",
+"point": "Abstaining from fleshly lusts.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Self-Denial",
+"point": "Becomes strangers and pilgrims",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Warfare of Saints",
+"point": "The flesh.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Afflicted Saints",
+"point": "Should avoid sin",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Alliance and Society With the Enemies of God",
+"point": "Saints should be circumspect when unintentionally thrown into",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Conduct, Christian",
+"point": "Showing a good example",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Glorifying God",
+"point": "The holy example of saints may lead others to",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "In holy conduct",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "In their intercourse with the world",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Slander",
+"point": "Should give no occasion for.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Works, Good",
+"point": "Designed to lead others to glorify God.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Kings",
+"point": "Obeyed.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Magistrates",
+"point": "Subjection to their authority enjoined.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Magistrates",
+"point": "Purpose of their appointment",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Magistrates",
+"point": "Subjection to their authority enjoined.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of the Wicked",
+"point": "Evil doers",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Liberty, Christian",
+"point": "Not abuse.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Malice",
+"point": "Christian liberty not to be a cloak for",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Conduct, Christian",
+"point": "Fearing God",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Fear, Godly",
+"point": "Commanded",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Kings",
+"point": "Honoured.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Love to Man",
+"point": "Saints.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Masters",
+"point": "Authority of, established",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Servants",
+"point": "To be subject to them.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Servants",
+"point": "To be submissive even to the froward.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Conscience",
+"point": "Suffer patiently for",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Servants",
+"point": "For conscience towards God.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Servants",
+"point": "When patient under injury are acceptable to God",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Afflicted Saints",
+"point": "Should be patient",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In exercising our patience",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Patience",
+"point": "Suffering with, for well-doing, is acceptable with God",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Servants",
+"point": "When patient under injury are acceptable to God",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Holiness",
+"point": "An example of.",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Servants",
+"point": "Should follow Christ’s example",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Example of Christ, The",
+"point": "Being guileless.",
+"verseEnd": 22,
+"verseStart": 21
+},
+{
+"heading": "Afflicted Saints",
+"point": "Should imitate Christ",
+"verseEnd": 23,
+"verseStart": 21
+},
+{
+"heading": "Example of Christ, The",
+"point": "Suffering wrongfully.",
+"verseEnd": 23,
+"verseStart": 21
+},
+{
+"heading": "Meekness",
+"point": "Christ set an example of",
+"verseEnd": 23,
+"verseStart": 21
+},
+{
+"heading": "Conduct, Christian",
+"point": "Following the example of Christ",
+"verseEnd": 24,
+"verseStart": 21
+},
+{
+"heading": "Christ, Character Of",
+"point": "Guileless",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Deceit",
+"point": "Christ was perfectly free from",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Holiness",
+"point": "An example of.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Human Nature of Christ, The",
+"point": "Was without sin",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "Fulfilled.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Sincerity",
+"point": "Christ was an example of",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Revenge",
+"point": "Christ an example of forbearing",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Reviling and Reproaching",
+"point": "The conduct of Christ under",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Righteousness of God, The",
+"point": "Christ committed his cause to",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Strife",
+"point": "Christ, an example of avoiding",
+"verseEnd": 23,
+"verseStart": 23
+},
+{
+"heading": "Atonement, The",
+"point": "Effected by Christ alone",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Conduct, Christian",
+"point": "To righteousness.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Righteousness",
+"point": "Should live in.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Sin",
+"point": "Dead to.",
+"verseEnd": 24,
+"verseStart": 24
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Shepherd and Bishop of souls",
+"verseEnd": 25,
+"verseStart": 25
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"angels",
+"the angel of the lord"
+]
+}
+},
+"theme": "angels"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know i am saved",
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"3:20–21"
+],
+"hand": [
+"1 Peter 3:21"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"baptism"
+]
+}
+},
+"theme": "baptism"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord bless you and keep you"
+]
+}
+},
+"theme": "benediction"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gods blessing",
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"conscience"
+]
+}
+},
+"theme": "conscience"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"weaker brother"
+]
+}
+},
+"theme": "disputable-matters"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up",
+"ready to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"my brother and i dont speak"
+]
+}
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:14"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not",
+"spirit of fear"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"august": [
+"3:15, fixture-verified, with the good conscience of 3:16; the manner is part of the claim, not a garnish — the map’s caveat carried"
+],
+"hand": [
+"1 Peter 3:15"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"always be ready to give an answer",
+"give an answer for your hope"
+]
+}
+},
+"theme": "giving-an-answer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"does God see me"
+]
+}
+},
+"theme": "god-sees-my-suffering"
+},
+{
+"from": {
+"august": [
+"3:1–7"
+],
+"hand": [
+"1 Peter 3:7",
+"1 Peter 3:1-6"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"wives",
+"husbands love your wives"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"saved by grace",
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gods will for my life",
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"3:8–11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:8-9"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"live at peace with everyone"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy",
+"sanctify"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"holy spirit",
+"power of the holy spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no reason to live",
+"everyone would be better off without me"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope does not disappoint",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"humility"
+]
+}
+},
+"theme": "humble-exaltation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"is jesus the only way",
+"the only way to heaven"
+]
+}
+},
+"theme": "jesus-the-only-way"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"made right with god",
+"right with god"
+]
+}
+},
+"theme": "justification-by-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord",
+"knowledge of god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"water of life"
+]
+}
+},
+"theme": "living-water"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"loving god",
+"love the lord your god",
+"love god with all your heart"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"even if an angel preaches"
+]
+}
+},
+"theme": "no-other-gospel"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"doers of the word",
+"obey the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"power of gods word"
+]
+}
+},
+"theme": "power-of-gods-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lords prayer",
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the resurrection of jesus",
+"i am the resurrection and the life",
+"resurrection"
+]
+}
+},
+"theme": "resurrection"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"right in their own eyes",
+"everyone did what was right in his own eyes"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"waiting for the right person"
+]
+}
+},
+"theme": "romantic-love-and-intimacy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how can i be saved",
+"jesus saves"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"death"
+]
+}
+},
+"theme": "serious-illness-and-dying"
+},
+{
+"from": {
+"august": [
+"3:15–16"
+]
+},
+"theme": "sharing-your-faith"
+},
+{
+"from": {
+"hand": [
+"1 Peter 3:16"
+]
+},
+"theme": "slander-and-false-accusation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"3:14, 17"
+],
+"hand": [
+"1 Peter 3:17"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"suffering",
+"suffering for christ"
+]
+}
+},
+"theme": "suffering-for-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the righteous suffer"
+]
+}
+},
+"theme": "suffering-of-the-righteous"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the power of the tongue"
+]
+}
+},
+"theme": "taming-the-tongue"
+},
+{
+"from": {
+"august": [
+"3:18"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:18"
+}
+]
+},
+"theme": "the-cross"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"is the holy spirit a person"
+]
+}
+},
+"theme": "trinity"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"life in the spirit",
+"live by the spirit"
+]
+}
+},
+"theme": "walking-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"live according to the word"
+]
+}
+},
+"theme": "walking-in-the-light"
+}
+],
+"torrey": [
+{
+"heading": "Chastity",
+"point": "Advantages of",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "Women and children as well as men",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Wives",
+"point": "Duty of, to unbelieving husbands.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Wives",
+"point": "To be subject to them.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Conduct, Christian",
+"point": "Fulfilling domestic duties",
+"verseEnd": 7,
+"verseStart": 1
+},
+{
+"heading": "Chastity",
+"point": "Advantages of",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Wives",
+"point": "Duty of, to unbelieving husbands.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Wives",
+"point": "Not with ornaments.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Meekness",
+"point": "Precious in the sight of God",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Wives",
+"point": "With a meek and quiet spirit.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Holiness",
+"point": "Wives of Patriarchs.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Wives",
+"point": "With a meek and quiet spirit.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Wives",
+"point": "Sarah.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Grace",
+"point": "Are heirs of.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Husbands",
+"point": "To respect them.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Prayer",
+"point": "Avoid hindrances in",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Heirs of the grace of life",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Compassion and Sympathy",
+"point": "Exhortation to",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Love to Man",
+"point": "Enemies.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Revenge",
+"point": "Forbidden by our Lord",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Reviling and Reproaching",
+"point": "Forbidden",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Reviling and Reproaching",
+"point": "Return blessings for.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Deceit",
+"point": "Forbidden",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Peace",
+"point": "Necessary to the enjoyment of life",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Slander",
+"point": "Should keep their tongue from.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Peace",
+"point": "Necessary to the enjoyment of life",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Peace",
+"point": "Seek.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Righteousness",
+"point": "Are objects of God’s watchful care.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Righteousness",
+"point": "Have their prayers heard.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Life, Natural",
+"point": "Of saints, specially protected by God",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Happiness of Saints In This Life",
+"point": "Suffering for Christ.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Righteousness",
+"point": "Suffering for.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Fear, Godly",
+"point": "Exhibited in giving a reason for our hope.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Heart, The",
+"point": "Sanctify God in.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Hope",
+"point": "Be ready to give an answer concerning",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Meekness",
+"point": "Answer for their hope with.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "In giving a reason for their faith",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Conscience",
+"point": "Of saints, pure and good",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Slander",
+"point": "Should give no occasion for.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Access to God",
+"point": "Is by Christ",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Atonement, The",
+"point": "Made but once",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Atonement, The",
+"point": "Reconciliation to God effected by",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Holy Spirit, The, is God",
+"point": "As raising Christ from the dead",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Power of the Holy Spirit, The",
+"point": "Raising Christ from the dead.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Resurrection of Christ, The",
+"point": "The power of the Holy Spirit.",
+"verseEnd": 18,
+"verseStart": 18
+},
+{
+"heading": "Hell",
+"point": "Which Christ visited.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Baptism",
+"point": "Typified",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Baptism With the Holy Spirit",
+"point": "Renews and cleanses the soul",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Long-Suffering of God, The",
+"point": "The wicked.",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Repentance",
+"point": "The long-suffering of God.",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Types of Christ",
+"point": "Ark",
+"verseEnd": 20,
+"verseStart": 20
+},
+{
+"heading": "Baptism",
+"point": "Typified",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Baptism With the Holy Spirit",
+"point": "Renews and cleanses the soul",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Conscience",
+"point": "Of saints, pure and good",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Types of Christ",
+"point": "Ark",
+"verseEnd": 21,
+"verseStart": 21
+},
+{
+"heading": "Angels",
+"point": "Are of different orders",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Angels",
+"point": "Are subject to Christ",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Ascension of Christ, The",
+"point": "Was to supreme power and dignity",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Heaven",
+"point": "Is all-powerful in.",
+"verseEnd": 22,
+"verseStart": 22
+},
+{
+"heading": "Power of Christ, The",
+"point": "Supreme.",
+"verseEnd": 22,
+"verseStart": 22
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"august": [
+"4:5, 17–18"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:17"
+}
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"dont give up",
+"ready to give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"hand": [
+"1 Peter 4:3"
+]
+},
+"theme": "drunkenness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"test the spirits"
+]
+}
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "4:11"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is faithful"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"saved by grace",
+"gift of god",
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grumbling"
+]
+}
+},
+"theme": "grumbling-and-complaining"
+},
+{
+"from": {
+"august": [
+"4:9"
+],
+"hand": [
+"1 Peter 4:9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be hospitable"
+]
+}
+},
+"theme": "hospitality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"idolatry"
+]
+}
+},
+"theme": "idolatry"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"joy"
+]
+}
+},
+"theme": "joy-in-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"judge not",
+"judging others",
+"judge not lest you be judged"
+]
+}
+},
+"theme": "judging-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"give account of himself to god"
+]
+}
+},
+"theme": "judgment-seat-of-christ"
+},
+{
+"from": {
+"august": [
+"4:8"
+],
+"hand": [
+"1 Peter 4:8"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doers of the word",
+"obey the word"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"think about such things"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"prayer"
+]
+}
+},
+"theme": "prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i will give you rest",
+"rest for your souls",
+"rest"
+]
+}
+},
+"theme": "rest-for-the-weary"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"run from god"
+]
+}
+},
+"theme": "running-from-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how can i be saved"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"self controlled"
+]
+}
+},
+"theme": "self-control"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"serving one another"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"ashamed"
+]
+}
+},
+"theme": "shame"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is sin",
+"sin"
+]
+}
+},
+"theme": "sin"
+},
+{
+"from": {
+"august": [
+"4:10–11"
+],
+"hand": [
+"1 Peter 4:10-11"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gifts of the spirit",
+"serving with your gifts",
+"each has received a gift"
+]
+}
+},
+"theme": "spiritual-gifts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"august": [
+"4:12–16"
+],
+"hand": [
+"1 Peter 4:12-16"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"suffering",
+"why do christians suffer",
+"suffering for christ"
+]
+}
+},
+"theme": "suffering-for-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the righteous suffer"
+]
+}
+},
+"theme": "suffering-of-the-righteous"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"why does god test us",
+"god is testing me"
+]
+}
+},
+"theme": "testing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"think about these things"
+]
+}
+},
+"theme": "thought-life"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"walk in the spirit",
+"walking by the spirit",
+"live by the spirit"
+]
+}
+},
+"theme": "walking-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"walk as Jesus walked",
+"live according to the word"
+]
+}
+},
+"theme": "walking-in-the-light"
+},
+{
+"from": {
+"august": [
+"4:19, fixture-verified; caveat carried from the concept map: the chapter’s suffering is primarily persecution, bordering `suffering-for-christ` — kept because 4:19 states the principle for suffering in doing good generally"
+],
+"hand": [
+"1 Peter 4:19"
+]
+},
+"theme": "why-god-allows-suffering"
+}
+],
+"torrey": [
+{
+"heading": "Sin",
+"point": "Profess to have ceased from.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Devotedness to God",
+"point": "With our members.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Self-Denial",
+"point": "No longer living to lusts of men.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Amusements and Pleasures, Worldly",
+"point": "A characteristic of the wicked.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Amusements and Pleasures, Worldly",
+"point": "Shunned by the saints",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Chastity",
+"point": "Shun those devoid of",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Gluttony",
+"point": "Is inconsistent in saints",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Idolatry",
+"point": "Abominable.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Idolatry",
+"point": "Rites of, obscene and impure",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Amusements and Pleasures, Worldly",
+"point": "Abstinence from, seems strange to the wicked",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Slander",
+"point": "Saints exposed to",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Judgment, The",
+"point": "Quick and dead.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Devotedness to God",
+"point": "With our spirit.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Life, Spiritual",
+"point": "The word of God is the instrument of",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Prayer",
+"point": "Shortness of time a motive to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Prayer",
+"point": "Watchfulness.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Should be always considered as at hand",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Sobriety",
+"point": "Motives to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Sobriety",
+"point": "With prayer",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Watchfulness",
+"point": "Exhortations to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Watchfulness",
+"point": "With sobriety.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Love to Man",
+"point": "Be fervent in.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Love to Man",
+"point": "Covering the faults of others.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Hospitality",
+"point": "Commanded",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Gifts of God, The",
+"point": "To be used for mutual profit.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Grace",
+"point": "Manifold.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "As faithful stewards",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Stewards of the grace of God",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Glorifying God",
+"point": "Faithfulness.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Glorifying God",
+"point": "Is acceptable through Christ",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Ministers",
+"point": "According to the oracles of God.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "As faithful stewards",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Scriptures, The",
+"point": "Oracles of God.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Scriptures, The",
+"point": "The standard of teaching.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Afflictions",
+"point": "Of saints, end in joy and blessedness",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Excellency and Glory of Christ, The",
+"point": "Saints shall rejoice at the revelation of",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Happiness of Saints In This Life",
+"point": "Suffering for Christ.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Joy",
+"point": "Saints shall be presented to God with exceeding",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Joy",
+"point": "The coming of Christ will afford to saints, exceeding",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Persecution",
+"point": "Rejoice.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Afflictions",
+"point": "Of saints, end in joy and blessedness",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Blasphemy",
+"point": "Christ assailed with",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Gift of the Holy Spirit, The",
+"point": "Is permanent",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Glorifying God",
+"point": "Suffering for Christ.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Happiness of Saints In This Life",
+"point": "Suffering for Christ.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Holy Spirit, The, is God",
+"point": "As the Spirit of glory and of God",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Reviling and Reproaching",
+"point": "Happiness of enduring, for Christ’s sake",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of the Holy Spirit",
+"point": "Spirit of glory",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Busy-Bodies",
+"point": "Christians must not be",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Murder",
+"point": "Specially warned against.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Theft",
+"point": "Warned against.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Glorifying God",
+"point": "Suffering for Christ.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Persecution",
+"point": "Glorify God.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Gospel, The",
+"point": "Gospel of God.",
+"verseEnd": 17,
+"verseStart": 17
+},
+{
+"heading": "Faithfulness of God, The",
+"point": "Saints encouraged to depend on.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "God",
+"point": "Faithful.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Persecution",
+"point": "Commit themselves to God.",
+"verseEnd": 19,
+"verseStart": 19
+},
+{
+"heading": "Resignation",
+"point": "God’s faithfulness.",
+"verseEnd": 19,
+"verseStart": 19
+}
+]
+},
+{
+"chapter": 5,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"5:10–11, 14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:10-11"
+}
+]
+},
+"theme": "benediction"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"christ is god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is faithful"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"steadfast love of the lord",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"august": [
+"5:4"
+],
+"hand": [
+"1 Peter 5:4"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"crowns"
+]
+}
+},
+"theme": "heavenly-reward"
+},
+{
+"from": {
+"august": [
+"5:5–6"
+],
+"hand": [
+"1 Peter 5:6"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"humility",
+"humble yourselves",
+"god exalts the humble"
+]
+}
+},
+"theme": "humble-exaltation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god",
+"know the lord"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "5:1-4"
+}
+]
+},
+"theme": "leadership"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love not the world",
+"do not love the world"
+]
+}
+},
+"theme": "love-not-the-world"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love the lord your god"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the only true god"
+]
+}
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"world peace"
+]
+}
+},
+"theme": "peace-among-nations"
+},
+{
+"from": {
+"hand": [
+"1 Peter 5:7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"perfect peace",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"hand": [
+"1 Peter 5:7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"having cast all your care upon him",
+"all your care having cast upon him"
+]
+}
+},
+"theme": "remembered-cast-your-care"
+},
+{
+"from": {
+"august": [
+"5:8–9"
+],
+"hand": [
+"1 Peter 5:8-9"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"resist the devil",
+"the devil"
+]
+}
+},
+"theme": "resisting-the-devil"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"self controlled"
+]
+}
+},
+"theme": "self-control"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"witnessing",
+"be my witnesses"
+]
+}
+},
+"theme": "sharing-your-faith"
+},
+{
+"from": {
+"hand": [
+"1 Peter 5:2-3"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": null
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"shepherd",
+"the lord is my shepherd",
+"god as shepherd"
+]
+}
+},
+"theme": "shepherds-and-the-flock"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"faithful with little"
+]
+}
+},
+"theme": "stewardship"
+},
+{
+"from": {
+"august": [
+"5:9–10"
+],
+"hand": [
+"1 Peter 5:10"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"suffering",
+"suffering for christ"
+]
+}
+},
+"theme": "suffering-for-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"walk as Jesus walked"
+]
+}
+},
+"theme": "walking-in-the-light"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"witnesses to jesus",
+"testify about jesus"
+]
+}
+},
+"theme": "witness-testimony"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"we exalt you"
+]
+}
+},
+"theme": "worship"
+}
+],
+"torrey": [
+{
+"heading": "Titles and Names of Ministers",
+"point": "Elders",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Ministers",
+"point": "Feed the Church.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Ministers",
+"point": "Greedy of filthy lucre.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Ministers",
+"point": "Willing.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "Flock of God",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Ministers",
+"point": "Ensample to the flock.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Ministers",
+"point": "Lords over God’s heritage.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Titles and Names of the Church",
+"point": "God’s heritage",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Christ, the Shepherd",
+"point": "The chief",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Ministers",
+"point": "Are rewarded.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Reward of Saints, The",
+"point": "A crown of glory.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Shall receive a crown of glory at",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Chief Shepherd",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Character of Saints",
+"point": "Humble",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Children",
+"point": "Honour the aged.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Humility",
+"point": "Be clothed with.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Care, Overmuch",
+"point": "Should be cast on God",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Devil, The",
+"point": "A roaring lion.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Devil, The",
+"point": "Fierce and cruel.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Sobriety",
+"point": "Commanded",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Sobriety",
+"point": "Motives to",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Temptation",
+"point": "Watch against.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Titles and Names of the Devil",
+"point": "Adversary",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Warfare of Saints",
+"point": "The devil.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Warfare of Saints",
+"point": "With sobriety.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Warfare of Saints",
+"point": "With watchfulness.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Watchfulness",
+"point": "Incessant assaults of the devil.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Devil, The",
+"point": "Should resist.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Faith",
+"point": "Resist the devil.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Steadfastness",
+"point": "In keeping the faith.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Temptation",
+"point": "Resist, in faith.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Warfare of Saints",
+"point": "With steadfastness in the faith.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Afflictions",
+"point": "Of saints, are but temporary",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Call of God, The",
+"point": "To the eternal glory of Christ.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Glory",
+"point": "Inherited by saints.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Glory",
+"point": "Saints called to.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Grace",
+"point": "God is the God of all",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Perfection",
+"point": "Pray for",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Faithfulness",
+"point": "Silvanus.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Church, The",
+"point": "Elect",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Election",
+"point": "Of churches",
+"verseEnd": 13,
+"verseStart": 13
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

@@ -1,0 +1,1582 @@
+{
+"book": "Malachi",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:2-3"
+}
+]
+},
+"theme": "election-and-predestination"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "1:6-14"
+}
+]
+},
+"theme": "empty-worship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is king",
+"king of kings and lord of lords"
+]
+}
+},
+"theme": "god-reigns"
+},
+{
+"from": {
+"august": [
+null
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:2-3"
+}
+]
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"honor the son"
+]
+}
+},
+"theme": "honor-the-son"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"table of nations",
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:5-7"
+}
+]
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"calleth the things that are not as though they were",
+"calls the things that are not as though they were"
+]
+}
+},
+"theme": "remembered-calls-things-that-are-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"returning to god as a nation"
+]
+}
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no king in israel"
+]
+}
+},
+"theme": "right-in-their-own-eyes"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"call on the name of the lord"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor-routed",
+"ref": "1:11"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Prophets",
+"point": "Malachi.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Love of God, The",
+"point": "Election.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Love of God, The",
+"point": "Election.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Servants",
+"point": "To honour them.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Prayer, Answers To",
+"point": "Offer unworthy service to God.",
+"verseEnd": 9,
+"verseStart": 7
+},
+{
+"heading": "Offerings",
+"point": "Gave the worst they had as.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Offerings",
+"point": "Rejected in, because of sin.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Selfishness",
+"point": "God hates",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Selfishness",
+"point": "Serving God for reward.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Offerings",
+"point": "Incense.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Offerings",
+"point": "Gave the worst they had as.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Offerings",
+"point": "The best of their kind.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Vows",
+"point": "Of things corrupt or blemished an insult to God",
+"verseEnd": 14,
+"verseStart": 14
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"feasts of the lord"
+]
+}
+},
+"theme": "appointed-feasts"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"unfaithful wife"
+]
+}
+},
+"theme": "betrayal-and-marriage-crisis"
+},
+{
+"from": {
+"august": [
+null
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"covenant"
+]
+}
+},
+"theme": "covenant"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"delight in the word"
+]
+}
+},
+"theme": "delight-in-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"dont give up"
+]
+}
+},
+"theme": "do-not-lose-heart"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"the glory of the lord"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"godly wife",
+"being a good wife"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love",
+"god delights in you"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"holiness"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"spirit of truth"
+]
+}
+},
+"theme": "holy-spirit-the-comforter"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"take my life"
+]
+}
+},
+"theme": "hope-in-despair"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord",
+"knowledge of god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"love the lord your god",
+"love god with all your heart"
+]
+}
+},
+"theme": "loving-god"
+},
+{
+"from": {
+"hand": [
+"Malachi 2:13-16"
+]
+},
+"theme": "marriage-divorce-teaching"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"doers of the word",
+"keep my commandments",
+"if you love me keep my commandments"
+]
+}
+},
+"theme": "obedience-to-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "2:5-7"
+}
+]
+},
+"theme": "priesthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"i am the way the truth and the life"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"witnessing",
+"be my witnesses"
+]
+}
+},
+"theme": "sharing-your-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"unfaithful to god"
+]
+}
+},
+"theme": "spiritual-adultery"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"when god doesnt answer"
+]
+}
+},
+"theme": "unanswered-prayer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"walk in the spirit",
+"walking by the spirit",
+"life in the spirit"
+]
+}
+},
+"theme": "walking-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"walking in truth"
+]
+}
+},
+"theme": "walking-in-the-light"
+}
+],
+"torrey": [
+{
+"heading": "Glorifying God",
+"point": "Punishment for not",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Judgments",
+"point": "Cursing men’s blessings.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Marriage",
+"point": "A covenant relationship",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Jews, The",
+"point": "Had an ecclesiastical establishment",
+"verseEnd": 7,
+"verseStart": 4
+},
+{
+"heading": "Peace, Spiritual",
+"point": "Established by covenant",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Courts of Justice",
+"point": "Consisted subsequently of priests and Levites.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Ministers",
+"point": "Attend to their instructions.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Seeking God",
+"point": "His commandments.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Messengers of the Lord of hosts",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Offence",
+"point": "Priests.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Offence",
+"point": "Punishment for occasioning",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Offence",
+"point": "Punishment for occasioning",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Divorce",
+"point": "Often sought by the Jews",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Husbands",
+"point": "To be faithful to them.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Divorce",
+"point": "Jews condemned for love of",
+"verseEnd": 16,
+"verseStart": 14
+},
+{
+"heading": "Husbands",
+"point": "To be faithful to them.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Marriage",
+"point": "Raising up godly seed.",
+"verseEnd": 15,
+"verseStart": 15
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the lord bless you and keep you"
+]
+}
+},
+"theme": "benediction"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"blessed to be a blessing",
+"fathers blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"widow",
+"god of the fatherless"
+]
+}
+},
+"theme": "care-for-widows"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"covenant"
+]
+}
+},
+"theme": "covenant"
+},
+{
+"from": {
+"hand": [
+"Malachi 3:1-2"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the day of judgment"
+]
+}
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"hand": [
+"Malachi 3:16"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the fear of the lord",
+"fear of god",
+"fearing god"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"build each other up"
+]
+}
+},
+"theme": "gathering-together"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"for his names sake",
+"for your names sake"
+]
+}
+},
+"theme": "gods-holy-name"
+},
+{
+"from": {
+"hand": [
+"Malachi 3:6"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"i the lord do not change"
+]
+}
+},
+"theme": "gods-unchanging-nature"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"honor the son"
+]
+}
+},
+"theme": "honor-the-son"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the only way to heaven"
+]
+}
+},
+"theme": "jesus-the-only-way"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:5"
+}
+]
+},
+"theme": "justice-and-oppression"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:1"
+}
+]
+},
+"theme": "messianic-prophecy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"all nations"
+]
+}
+},
+"theme": "nations-and-peoples"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"fear of man"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "add",
+"ref": null
+},
+{
+"kind": "anchor",
+"ref": "3:14-15"
+}
+]
+},
+"theme": "prosperity-of-the-wicked"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"open rebuke"
+]
+}
+},
+"theme": "receiving-correction"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"justice for the oppressed"
+]
+}
+},
+"theme": "refuge-and-justice-for-the-oppressed"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"tempted"
+]
+}
+},
+"theme": "remembered-a-way-of-escape"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "3:7"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"return to the lord"
+]
+}
+},
+"theme": "repentance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"returning to god as a nation"
+]
+}
+},
+"theme": "revival-and-reformation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"no other name under heaven",
+"call on the name of the lord"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"seeking god",
+"seek the lord",
+"how to seek god"
+]
+}
+},
+"theme": "seeking-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"serve one another",
+"serving one another"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"witnessing",
+"be my witnesses"
+]
+}
+},
+"theme": "sharing-your-faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the word of god"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"hand": [
+"Malachi 3:2-3"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is testing me",
+"tested by fire",
+"the refiners fire"
+]
+}
+},
+"theme": "testing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the house of god",
+"house of the lord"
+]
+}
+},
+"theme": "the-house-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the name of god",
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"august": [
+null
+],
+"hand": [
+"Malachi 3:10",
+"Malachi 3:8"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"tithing",
+"tithe",
+"bring the whole tithe"
+]
+}
+},
+"theme": "tithing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Christ is God",
+"point": "As Jehovah, the Messenger of the covenant",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Covenant, The",
+"point": "Christ, the Messenger of",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "His being preceded by John the Baptist",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Prophecies Respecting Christ",
+"point": "His coming into the temple",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Seeking God",
+"point": "Christ.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Messenger of the covenant",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In purifying us",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Emblems of the Holy Spirit, The",
+"point": "Purifying.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Afflictions Made Beneficial",
+"point": "In purifying us",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Emblems of the Holy Spirit, The",
+"point": "Purifying.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Offerings",
+"point": "Offered in righteous.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Fatherless",
+"point": "Punish those who oppress.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Servants",
+"point": "Often oppressed and their wages kept back.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Swearing Falsely",
+"point": "Shall be judged on account of.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Theft",
+"point": "Brings a curse on those who commit it",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Theft",
+"point": "Includes fraud concerning wages",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Widows",
+"point": "Will witness against oppressors of.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Christ is God",
+"point": "As unchangeable",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Offerings",
+"point": "Defrauded God of.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Tithe",
+"point": "The Jews reproved for withholding",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Murmuring",
+"point": "The service of God.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Vanity",
+"point": "Count God’s service as.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Communion of Saints",
+"point": "God marks, with his approval",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Communion of Saints",
+"point": "In holy conversation",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Fear, Godly",
+"point": "A characteristic of saints",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Fear, Godly",
+"point": "Converse together of holy things.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Saints, Compared To",
+"point": "Jewels",
+"verseEnd": 17,
+"verseStart": 17
+}
+]
+},
+{
+"chapter": 4,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"hand": [
+"Malachi 4:1-5"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:1-5"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the day of the lord",
+"great and terrible day of the lord",
+"the great day of the lord"
+]
+}
+},
+"theme": "day-of-the-lord"
+},
+{
+"from": {
+"august": [
+null
+]
+},
+"theme": "divine-judgment"
+},
+{
+"from": {
+"hand": [
+"Malachi 4:5-6"
+]
+},
+"theme": "family-reconciliation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"fear not"
+]
+}
+},
+"theme": "fear-not"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the fear of the lord"
+]
+}
+},
+"theme": "fear-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "4:5-6"
+}
+]
+},
+"theme": "messianic-prophecy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"heal me Lord",
+"healing"
+]
+}
+},
+"theme": "prayer-for-healing"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"work at it with all your heart"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"the name of the lord"
+]
+}
+},
+"theme": "the-name-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Pride",
+"point": "Punished.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Wicked, The, Are Compared To",
+"point": "Stubble",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Righteousness",
+"point": "Is the Son of.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Saints, Compared To",
+"point": "Calves of the stall",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Titles and Names of Christ",
+"point": "Sun of righteousness",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Wicked, The, Are Compared To",
+"point": "Ashes under the feet",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Law of God, The",
+"point": "Should remember.",
+"verseEnd": 4,
+"verseStart": 4
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}

@@ -1,0 +1,2144 @@
+{
+"book": "Titus",
+"chapters": [
+{
+"chapter": 1,
+"tags_with_no_theme": [
+{
+"ref": "1:10–16",
+"source": "august",
+"tag": "false-teachers"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know that you have eternal life",
+"the lord knows those who are his"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"left the faith"
+]
+}
+},
+"theme": "backsliding"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"conscience"
+]
+}
+},
+"theme": "conscience"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"faith and works"
+]
+}
+},
+"theme": "faith-and-works"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:10-11"
+}
+]
+},
+"theme": "false-prophets"
+},
+{
+"from": {
+"hand": [
+"Titus 1:9"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:9"
+}
+]
+},
+"theme": "giving-an-answer"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"being a good husband",
+"being a good wife"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2"
+}
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god is faithful"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"hand": [
+"Titus 1:16"
+],
+"sweep": [
+{
+"kind": "anchor-routed",
+"ref": "1:16"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"good deeds"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gods will for my life",
+"the will of the lord"
+]
+}
+},
+"theme": "guidance"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"peace with all men"
+]
+}
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"do not lie"
+]
+}
+},
+"theme": "honesty"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hospitality",
+"given to hospitality"
+]
+}
+},
+"theme": "hospitality"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"knowing god",
+"know the lord",
+"knowledge of god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"august": [
+"1:5–9"
+],
+"hand": [
+"Titus 1:5-9"
+]
+},
+"theme": "leadership"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy",
+"gods mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how many gods are there",
+"the only true god"
+]
+}
+},
+"theme": "no-other-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"peace of god",
+"peace"
+]
+}
+},
+"theme": "peace-of-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god works all things for good",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"working for the Lord and not for men"
+]
+}
+},
+"theme": "remembered-work-as-for-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"eternal life"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"self controlled"
+]
+}
+},
+"theme": "self-control"
+},
+{
+"from": {
+"august": [
+"1:15"
+]
+},
+"theme": "self-deception"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"servant of the lord"
+]
+}
+},
+"theme": "servant-of-the-lord"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"faithful steward"
+]
+}
+},
+"theme": "stewardship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"deny yourself",
+"jesus is lord"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"set your mind on things above"
+]
+}
+},
+"theme": "thought-life"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"what is truth",
+"you will know the truth",
+"jesus is the truth"
+]
+}
+},
+"theme": "truth"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"city of god"
+]
+}
+},
+"theme": "zion-city-of-god"
+}
+],
+"torrey": [
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Are godly",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Election",
+"point": "Of God.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Apostles of Jesus Christ",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Servants of God",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Elect of God",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Truth",
+"point": "Is according to godliness",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Hope",
+"point": "Eternal life.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Hope",
+"point": "In God’s promises",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Life, Eternal",
+"point": "Have hope of.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Life, Eternal",
+"point": "Have promises of.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Promises of God, The",
+"point": "Eternal life.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Promises of God, The",
+"point": "God is faithful to",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Truth of God, The",
+"point": "Confide in.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Truth of God, The",
+"point": "Inviolable.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Discipline of the Church",
+"point": "Ordering its affairs.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Ministers",
+"point": "Titus.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Faithfulness",
+"point": "The children of ministers.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Anger",
+"point": "Be slow to",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Ministers",
+"point": "Blameless.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Ministers",
+"point": "Contentious.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Ministers",
+"point": "Given to wine.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Self-Will and Stubbornness",
+"point": "Be without.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Bishops",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Titles and Names of Ministers",
+"point": "Stewards of God",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Holiness",
+"point": "Possess.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Hospitality",
+"point": "Required in ministers",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Ministers",
+"point": "Holy.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Ministers",
+"point": "Hospitable.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Ministers",
+"point": "Sober, just, and temperate.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Sobriety",
+"point": "Ministers.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Hold steadfastly.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Ministers",
+"point": "Convince gainsayers.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Ministers",
+"point": "Exhort.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Steadfastness",
+"point": "Exhorted to.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Character of the Wicked",
+"point": "Unruly",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Ministers",
+"point": "Described.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Reproof",
+"point": "Of those who offend, a warning to others",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Doctrines, False",
+"point": "Covetous.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Ministers",
+"point": "Described.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Lying",
+"point": "Cretans.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Discipline of the Church",
+"point": "Maintaining sound doctrine.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Ministers",
+"point": "Rebuke.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Reproof",
+"point": "Of those who offend, a warning to others",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Reproof",
+"point": "Sharply, if necessary.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Conscience",
+"point": "Of the wicked, defiled",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Fall of Man, The",
+"point": "Defiled in conscience.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Fall of Man, The",
+"point": "Depraved in mind.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Unbelief",
+"point": "Defilement inseparable from",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Character of the Wicked",
+"point": "Reprobate",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Denial of Christ",
+"point": "In practice",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Disobedience to God",
+"point": "A characteristic of the wicked",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Ignorance of God",
+"point": "Living in sin.",
+"verseEnd": 16,
+"verseStart": 16
+},
+{
+"heading": "Works, Good",
+"point": "The wicked reprobate to.",
+"verseEnd": 16,
+"verseStart": 16
+}
+]
+},
+{
+"chapter": 2,
+"tags_with_no_theme": [],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"children of god"
+]
+}
+},
+"theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:2-3"
+}
+]
+},
+"theme": "aging-and-old-age"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"gods blessing",
+"blessed to be a blessing"
+]
+}
+},
+"theme": "blessing"
+},
+{
+"from": {
+"august": [
+"2:9–10"
+],
+"hand": [
+"Titus 2:9-10"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"work as unto your master"
+]
+}
+},
+"theme": "bondservants-and-masters"
+},
+{
+"from": {
+"august": [
+"2:13"
+],
+"hand": [
+"Titus 2:13"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"the word was god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"august": [
+"2:3–7"
+]
+},
+"theme": "discipleship"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"faith and works",
+"show me your faith"
+]
+}
+},
+"theme": "faith-and-works"
+},
+{
+"from": {
+"hand": [
+"Titus 2:11-12"
+]
+},
+"theme": "freedom-from-bondage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the glory of god",
+"gods glory",
+"show me your glory"
+]
+}
+},
+"theme": "glory-of-god"
+},
+{
+"from": {
+"august": [
+"2:4–5"
+],
+"hand": [
+"Titus 2:3-5"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"husbands",
+"wives",
+"husbands love your wives"
+]
+}
+},
+"theme": "godly-marriage"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"hand": [
+"Titus 2:14",
+"Titus 2:7"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"zealous for good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"august": [
+"2:11–12"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"integrity"
+]
+}
+},
+"theme": "integrity"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be kind"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"hand": [
+"Titus 2:13"
+]
+},
+"theme": "mormon-evangelism"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"people pleasing"
+]
+}
+},
+"theme": "pleasing-god-not-people"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"god works all things for good",
+"works for the good of those who love him",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"perseverance"
+]
+}
+},
+"theme": "remembered-joy-in-trials"
+},
+{
+"from": {
+"hand": [
+"Titus 2:11"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"salvation in christ",
+"salvation"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"august": [
+"2:13"
+],
+"hand": [
+"Titus 2:13"
+]
+},
+"theme": "second-coming"
+},
+{
+"from": {
+"august": [
+"2:12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:2-6"
+}
+]
+},
+"theme": "self-control"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"ashamed"
+]
+}
+},
+"theme": "shame"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"the word of god",
+"gods word"
+]
+}
+},
+"theme": "studying-the-word"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"deny yourself"
+]
+}
+},
+"theme": "surrender-to-god"
+},
+{
+"from": {
+"august": [
+"2:14"
+]
+},
+"theme": "the-cross"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work"
+]
+}
+},
+"theme": "work-and-diligence"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"zealous for god"
+]
+}
+},
+"theme": "zeal-for-god"
+}
+],
+"torrey": [
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Speak things which become.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Patience",
+"point": "Enjoined",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Sobriety",
+"point": "Aged men.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Holiness",
+"point": "Behaviour of aged women should be as becomes",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Holiness",
+"point": "The manifestation of God’s grace.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Slander",
+"point": "Women warned against",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Missionaries, All Christians Should Be As",
+"point": "Women and children as well as men",
+"verseEnd": 5,
+"verseStart": 3
+},
+{
+"heading": "Love to Man",
+"point": "Our families.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Parents",
+"point": "To love them.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Sobriety",
+"point": "Young women.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Wives",
+"point": "To love them.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Bring no reproach on",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Wives",
+"point": "To obey them.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Sobriety",
+"point": "Young men.",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Conduct, Christian",
+"point": "Showing a good example",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Hold, in sincerity.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Sincerity",
+"point": "Ministers should be examples of",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Works, Good",
+"point": "Be patterns of.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Servants",
+"point": "Not to answer them rudely.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Servants",
+"point": "To obey them.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Servants",
+"point": "To please them well in all things.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Conduct, Christian",
+"point": "Adorning the gospel",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "A faithful walk adorns",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Servants",
+"point": "Adorn the doctrine of God their Saviour in all things.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Servants",
+"point": "Not to defraud them.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Servants",
+"point": "Stealing.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Servants",
+"point": "To be faithful to them.",
+"verseEnd": 10,
+"verseStart": 10
+},
+{
+"heading": "Holiness",
+"point": "The manifestation of God’s grace.",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Salvation",
+"point": "Is of grace",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Sobriety",
+"point": "The gospel designed to teach",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Redemption",
+"point": "Wait for the completion of.",
+"verseEnd": 13,
+"verseStart": 11
+},
+{
+"heading": "Conduct, Christian",
+"point": "Soberly, righteously, and godly.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Doctrines of the Gospel, The",
+"point": "Lead to holiness",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Holiness",
+"point": "The manifestation of God’s grace.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Righteousness",
+"point": "Should live in.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Self-Denial",
+"point": "Denying ungodliness and worldly lusts.",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Sobriety",
+"point": "The gospel designed to teach",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Sobriety",
+"point": "We should live in",
+"verseEnd": 12,
+"verseStart": 12
+},
+{
+"heading": "Christ is God",
+"point": "As the Great God and Saviour",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Hope",
+"point": "Blessed.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Hope",
+"point": "Christ’s glorious appearing.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Hope",
+"point": "Should look for the object of.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Glorious appearing of the great God and our Saviour.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Second Coming of Christ, The",
+"point": "Look for.",
+"verseEnd": 13,
+"verseStart": 13
+},
+{
+"heading": "Atonement, The",
+"point": "Sanctification by",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Character of Saints",
+"point": "Zealous of good works",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Christ is God",
+"point": "As God, he redeems and purifies the Church to himself",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Redemption",
+"point": "All iniquity.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Redemption",
+"point": "Are Zealous of good works.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Redemption",
+"point": "Are a peculiar people.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Redemption",
+"point": "Purification.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Titles and Names of Saints",
+"point": "Peculiar people",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Works, Good",
+"point": "Are zealous of.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Zeal",
+"point": "In well-doing.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Ministers",
+"point": "Exhort.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Ministers",
+"point": "Rebuke.",
+"verseEnd": 15,
+"verseStart": 15
+},
+{
+"heading": "Reproof",
+"point": "With all authority.",
+"verseEnd": 15,
+"verseStart": 15
+}
+]
+},
+{
+"chapter": 3,
+"tags_with_no_theme": [
+{
+"ref": "3:5–6",
+"source": "august",
+"tag": "outpouring-of-the-spirit"
+}
+],
+"themes": [
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"know i am saved",
+"know that you have eternal life"
+]
+}
+},
+"theme": "assurance-of-salvation"
+},
+{
+"from": {
+"august": [
+"3:10–11"
+],
+"hand": [
+"Titus 3:10-11"
+]
+},
+"theme": "church-discipline"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"all things were made through him"
+]
+}
+},
+"theme": "creation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"jesus is god",
+"is jesus god",
+"christ is god"
+]
+}
+},
+"theme": "deity-of-christ"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"envy",
+"love does not envy"
+]
+}
+},
+"theme": "envy-and-jealousy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"faith",
+"what is faith",
+"how to have more faith"
+]
+}
+},
+"theme": "faith"
+},
+{
+"from": {
+"hand": [
+"Titus 3:8"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"faith and works",
+"show me your faith",
+"justified by works"
+]
+}
+},
+"theme": "faith-and-works"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god is faithful"
+]
+}
+},
+"theme": "gods-faithfulness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god loves you",
+"love"
+]
+}
+},
+"theme": "gods-love"
+},
+{
+"from": {
+"august": [
+"3:1, 8, 14"
+],
+"hand": [
+"Titus 3:14"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"doing good works"
+]
+}
+},
+"theme": "good-works"
+},
+{
+"from": {
+"august": [
+"3:1–2"
+],
+"hand": [
+"Titus 3:1-2"
+]
+},
+"theme": "governing-authorities"
+},
+{
+"from": {
+"august": [
+"3:5"
+],
+"hand": [
+"Titus 3:5"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"saved by grace",
+"saved not by works",
+"grace"
+]
+}
+},
+"theme": "grace-not-earned"
+},
+{
+"from": {
+"august": [
+"3:9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:2"
+}
+]
+},
+"theme": "harmony-with-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"be holy"
+]
+}
+},
+"theme": "holiness"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:5-6"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"holy spirit",
+"pour out my spirit"
+]
+}
+},
+"theme": "holy-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"hope in god",
+"living hope",
+"hope"
+]
+}
+},
+"theme": "hope-in-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"humility"
+]
+}
+},
+"theme": "humble-exaltation"
+},
+{
+"from": {
+"august": [
+"3:7"
+],
+"hand": [
+"Titus 3:5-7"
+],
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"justified by faith"
+]
+}
+},
+"theme": "justification-by-faith"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:4"
+}
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"kindness",
+"showing kindness"
+]
+}
+},
+"theme": "kindness"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"knowing god"
+]
+}
+},
+"theme": "knowing-god"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"love one another"
+]
+}
+},
+"theme": "loving-others"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"mercy"
+]
+}
+},
+"theme": "mercy"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"god works all things for good",
+"works for the good of those who love him",
+"all things god works for the good"
+]
+}
+},
+"theme": "remembered-all-things-for-good"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"renew me"
+]
+}
+},
+"theme": "restoration"
+},
+{
+"from": {
+"august": [
+"3:6"
+],
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"how can i be saved",
+"eternal life"
+]
+}
+},
+"theme": "salvation"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"deceiving yourselves"
+]
+}
+},
+"theme": "self-deception"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"serving one another"
+]
+}
+},
+"theme": "servanthood"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": false,
+"wordings": [
+"life in the spirit"
+]
+}
+},
+"theme": "walking-by-the-spirit"
+},
+{
+"from": {
+"wording": {
+"in_one_verse": true,
+"wordings": [
+"work",
+"diligent"
+]
+}
+},
+"theme": "work-and-diligence"
+}
+],
+"torrey": [
+{
+"heading": "Meekness",
+"point": "Urge, on their people.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Slander",
+"point": "Should be warned against.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Works, Good",
+"point": "Exhort to.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Works, Good",
+"point": "Should be ready to all.",
+"verseEnd": 1,
+"verseStart": 1
+},
+{
+"heading": "Meekness",
+"point": "Show to all men.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Meekness",
+"point": "Urge, on their people.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Slander",
+"point": "Should be warned against.",
+"verseEnd": 2,
+"verseStart": 2
+},
+{
+"heading": "Amusements and Pleasures, Worldly",
+"point": "A characteristic of the wicked.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Character of the Wicked",
+"point": "Disobedient",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Character of the Wicked",
+"point": "Envious",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Disobedience to God",
+"point": "A characteristic of the wicked",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Envy",
+"point": "Live in.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Fall of Man, The",
+"point": "In bondage to sin.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Fools",
+"point": "All men are, without the knowledge of God",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Hatred",
+"point": "Towards each other.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Malice",
+"point": "Live in.",
+"verseEnd": 3,
+"verseStart": 3
+},
+{
+"heading": "Love of God, The",
+"point": "Perishing sinners.",
+"verseEnd": 4,
+"verseStart": 4
+},
+{
+"heading": "Loving-Kindness of God, The",
+"point": "Is through Christ",
+"verseEnd": 6,
+"verseStart": 4
+},
+{
+"heading": "Love of God, The",
+"point": "Freeness of salvation.",
+"verseEnd": 7,
+"verseStart": 4
+},
+{
+"heading": "Baptism",
+"point": "Emblematic of the influences of the Holy Spirit",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Baptism With the Holy Spirit",
+"point": "Renews and cleanses the soul",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Mercy of God, The",
+"point": "In salvation.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "New Birth, The",
+"point": "Is of the mercy of God",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "New Birth, The",
+"point": "The Holy Spirit.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "New Birth, The",
+"point": "The washing of regeneration.",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Righteousness",
+"point": "No salvation by works of",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Salvation",
+"point": "Is not by works",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Salvation",
+"point": "Is of mercy",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Works, Good",
+"point": "Salvation unattainable by",
+"verseEnd": 5,
+"verseStart": 5
+},
+{
+"heading": "Baptism With the Holy Spirit",
+"point": "Is through Christ",
+"verseEnd": 6,
+"verseStart": 6
+},
+{
+"heading": "Grace",
+"point": "Justification.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Hope",
+"point": "Eternal life.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Justification Before God",
+"point": "Entitles to an inheritance.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Life, Eternal",
+"point": "Have hope of.",
+"verseEnd": 7,
+"verseStart": 7
+},
+{
+"heading": "Character of Saints",
+"point": "Zealous of good works",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Works, Good",
+"point": "Exhort to.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Works, Good",
+"point": "Should be careful to maintain.",
+"verseEnd": 8,
+"verseStart": 8
+},
+{
+"heading": "Doctrines, False",
+"point": "Unprofitable and vain",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Strife",
+"point": "Avoid questions that lead to.",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Vanity",
+"point": "Foolish questions, &c are",
+"verseEnd": 9,
+"verseStart": 9
+},
+{
+"heading": "Condemnation",
+"point": "Conscience testifies to the justice of",
+"verseEnd": 11,
+"verseStart": 11
+},
+{
+"heading": "Works, Good",
+"point": "Exhort to.",
+"verseEnd": 14,
+"verseStart": 14
+},
+{
+"heading": "Works, Good",
+"point": "Should be careful to maintain.",
+"verseEnd": 14,
+"verseStart": 14
+}
+]
+}
+],
+"note": "P02 chapter shortlists. Every line is a candidate a reader must rule on (yes with a grade, or a recorded no with a reason). Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand."
+}
