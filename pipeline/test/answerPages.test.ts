@@ -412,6 +412,9 @@ describe('compileAnswerPages', () => {
     ['an opposite word no verse holds', lead({ oppositeWords: [{ form: 'forlorn', why: 'x' }] }), /no verse holds the opposite word "forlorn"/],
     ['an opposite word with no reason', lead({ oppositeWords: ['wicked'] }), /oppositeWords must be a list of \{form, why\}/],
     ['an opposite word that is also a synonym', lead({ synonyms: [{ form: 'abandoned', why: 'x' }], oppositeWords: [{ form: 'abandoned', why: 'x' }] }), /given twice/],
+    ['an opposite word that stands inside a similar word', lead({ synonyms: [{ form: 'the lost abandoned', why: 'x' }], oppositeWords: [{ form: 'lost', why: 'x' }] }), /opposite word "lost" stands inside "the lost abandoned"/],
+    ['an opposite word that stands inside a form of the word', lead({ wordForms: ['hopeless', { form: 'hopeless works', why: 'x' }], oppositeWords: [{ form: 'works', why: 'x' }] }), /opposite word "works" stands inside "hopeless works"/],
+    ['an opposite word made of the key\'s own word', lead({ oppositeWords: [{ form: 'the hopeless', why: 'x' }] }), /cannot be listed as an opposite word/],
     ['a verse of an opposite word that is not accounted for', lead({ oppositeWords: [{ form: 'abandoned', why: 'x' }], leftOff: { 'Isaiah 41:29': 'why' } }), /verse 42006046 holds the word or a similar one/],
     ['a verse left off an only page that prints none of its searches', only({ leftOff: { 'Acts 4:11': 'why' } }), /Acts 4:11, which prints none of the page's searches/],
     ['a verse of a search neither shown nor left off', printed({ leftOff: {} }), /verse 42006045 prints the words of "ran to meet him", but is neither on the page nor in leftOff/],
@@ -619,6 +622,16 @@ describe('page rows in the database', () => {
     const crowdOnly = database();
     crowdOnly.exec("UPDATE concept_anchors SET source_id = 'openbible-topics' WHERE concept_id = 'hope-in-despair' AND start_verse_id = 19042011");
     expect(() => build(follower(19042010, 19042011), crowdOnly)).toThrow(/which it does not hold/);
+    // The passage inside it was read and named, and the engine finds it again: a second one there,
+    // even one that only crowd votes hold, would leave the label free to name the other.
+    for (const source of ['openbible-topics', 'editorial']) {
+      const second = database();
+      second.exec(`INSERT INTO concept_anchors SELECT concept_id, 19042010, 19042010, '${source}', 1, locator FROM concept_anchors WHERE concept_id = 'hope-in-despair' AND start_verse_id = 19042011 LIMIT 1`);
+      expect(() => build(follower(19042010, 19042011), second), source).toThrow(/theme 'hope-in-despair', and the theme holds 2 passages inside it/);
+      // Where the row is itself a passage of the theme, what else lies inside it changes nothing.
+      second.exec(`INSERT INTO concept_anchors SELECT concept_id, 19042010, 19042011, 'editorial', 1, locator FROM concept_anchors WHERE concept_id = 'hope-in-despair' AND start_verse_id = 19042011 LIMIT 1`);
+      expect(() => build(follower(19042010, 19042011), second), source).not.toThrow();
+    }
     // Another reviewed source holding it does not either: the row names the source it rests on.
     const moved = database();
     moved.exec("UPDATE concept_anchors SET source_id = 'torrey' WHERE concept_id = 'loving-others'");

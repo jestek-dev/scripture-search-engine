@@ -820,6 +820,14 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       }
       for (const synonym of synonyms) if (!holds(synonym)) bad(`no verse holds the synonym "${synonym}"`);
       for (const opposite of opposites) if (!holds(opposite)) bad(`no verse holds the opposite word "${opposite}"`);
+      // The engine takes the opposite forms out of a verse before it looks for the word and its
+      // synonyms, so that "futile" inside "not futile" is not read in its own sense. The reverse
+      // nesting would turn the label round: with "no hope" as a similar word and "hope" as an
+      // opposite, a verse that says "no hope" would be labelled "Opposite word: hope".
+      for (const opposite of opposites) {
+        const within = [...forms, ...synonyms].find((listed) => listed !== opposite && ` ${listed} `.includes(` ${opposite} `));
+        if (within !== undefined) bad(`opposite word "${opposite}" stands inside "${within}", which the page lists as its word or a similar one; a verse that holds "${within}" would then be labelled with the opposite of what it says`);
+      }
       const significant = (text: string): string[] => text.split(' ').filter((word) => significantWords(word).length > 0);
       for (const [index, form] of printed.entries()) {
         // Every word of the form is one of a key's, and none of that key's is missing: `enough` is not `not good enough`.
@@ -830,7 +838,9 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         const related = keys.includes(form) || keys.some((key) =>
           form.split(' ').length >= key.split(' ').length && covers(own, significant(key)) && covers(significant(key), own));
         if (index >= forms.length) {
-          if (related) bad(`${index >= forms.length + synonyms.length ? 'opposite word' : 'synonym'} "${form}" is plainly the key's own word; list it in wordForms`);
+          if (related) bad(index >= forms.length + synonyms.length
+            ? `opposite word "${form}" is the key's own word with nothing but small words added; it cannot be listed as an opposite word`
+            : `synonym "${form}" is plainly the key's own word; list it in wordForms`);
           continue;
         }
         if (!keys.includes(form) && !holds(form)) bad(`no verse holds the word form "${form}"`);

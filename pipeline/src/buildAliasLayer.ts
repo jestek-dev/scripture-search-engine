@@ -180,6 +180,13 @@ function assertCoherentPages(
     `SELECT 1 AS held FROM concept_anchors
      WHERE concept_id = ? AND start_verse_id >= ? AND end_verse_id <= ? AND source_id <> 'openbible-topics' LIMIT 1`,
   );
+  // Which passage that is was read and named when the page was made, and is not stored: the
+  // engine finds it again as the theme's passage inside the row. So there may be only one there,
+  // from any source, crowd votes included, or the label could name another than the one read.
+  const anchorsInside = database.prepare(
+    `SELECT DISTINCT start_verse_id, end_verse_id FROM concept_anchors
+     WHERE concept_id = ? AND start_verse_id >= ? AND end_verse_id <= ?`,
+  );
   for (const [key, all] of byKey) {
     const pages = all.filter((row) => row.page !== undefined);
     if (pages.length === 0) continue;
@@ -198,6 +205,12 @@ function assertCoherentPages(
       const holds = row.page!.kind === 'follow' ? anchorInside : anchor;
       if (theme !== null && holds.all(...[theme, row.startVerseId, row.endVerseId, ...(holds === anchor ? [null] : [])]).length === 0) {
         throw new Error(`buildAliasLayer: "${key}" names theme '${theme}' for ${row.startVerseId}-${row.endVerseId}, which it does not hold`);
+      }
+      if (theme !== null && row.page!.kind === 'follow' && anchor.all(theme, row.startVerseId, row.endVerseId, null).length === 0) {
+        const inside = anchorsInside.all(theme, row.startVerseId, row.endVerseId).length;
+        if (inside !== 1) {
+          throw new Error(`buildAliasLayer: "${key}" follows with ${row.startVerseId}-${row.endVerseId}, wider than any passage of theme '${theme}', and the theme holds ${inside} passages inside it; the label could not say which one was read`);
+        }
       }
       // A theme that has let a passage go no longer vouches for a page that rests on it.
       const { warrant, warrantConcept, warrantSource, warrantStartVerseId: from, warrantEndVerseId: to } = row.page!;

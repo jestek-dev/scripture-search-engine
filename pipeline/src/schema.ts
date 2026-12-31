@@ -318,10 +318,13 @@ CREATE INDEX idx_spelling_deletes_key ON spelling_deletes(delete_key);
  * its warrant: what admits the passage to that page (DOCTRINAL-BASIS 6.2c),
  * stored so that the result can say it and nothing has to derive it. 'follow'
  * is one word match a 'lead' page lets stand below its passages: locator lists the
- * forms of the word it prints, similar_words the synonyms of it.
+ * forms of the word it prints, similar_words the synonyms of it and, after
+ * them and each behind a '!', the words of the opposite meaning it prints.
  * same_subject says that both readers confirmed the warranting theme's subject
- * is the search's; theme_concept is the theme the result names, and is set
- * only where the passage equals an anchor of that theme.
+ * is the search's; theme_concept is the theme the result names. On a chosen
+ * passage it is set only where the passage equals an anchor of that theme; on
+ * a following one the passage may be wider than the theme's anchor, which then
+ * lies inside it.
  *
  * The CHECKs test NOT NULL explicitly, because SQLite passes a CHECK that
  * evaluates to NULL.

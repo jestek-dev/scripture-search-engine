@@ -309,17 +309,20 @@ export function pageChoiceEvidence(
 }
 
 /**
- * Why a verse stands below the chosen passages on a word's page (0.15.0): it
- * holds the word, in the form shown, or a very similar one, which is never
- * called shared: the reader did not type it. Weak, as every shared word is.
- */
-/**
  * How a follower of a word's page lists a word that means the opposite of the
  * searched one (`unharmed` on the page of being hurt): in `similar_words`,
  * behind this mark. The tokenizer never emits it and the list never splits on it.
  */
 export const OPPOSITE_WORD_MARK = '!';
 
+/**
+ * Why a verse stands below the chosen passages on a word's page (0.15.0): it
+ * holds the word, in the form shown ("Shared"); or a very similar one
+ * ("Similar"), which is never called shared: the reader did not type it; or,
+ * where it holds neither, a word the page lists as meaning the opposite
+ * ("Opposite"), so that a verse that says the reverse is not presented as
+ * agreeing. Weak, as every shared word is.
+ */
 export function pageWordEvidence(relation: 'Shared' | 'Similar' | 'Opposite', forms: readonly string[]): Evidence {
   const several = forms.length > 1 || forms[0]!.includes(' ');
   return {
