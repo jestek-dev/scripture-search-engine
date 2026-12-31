@@ -155,6 +155,10 @@ for name, n in (('hand links', len(hand)), ('August tags', len(tags)), ('sweep r
 # ---- A8: build everything again in a scratch directory and compare byte for byte. This is what catches an edit to
 # an extract or a shortlist that the sources do not support (a mark removed, a verdict flipped, rows deleted in step).
 import tempfile, subprocess, shutil, filecmp
+# The build reads the book order and the verses from the fixture database, a build product git does not hold.
+if not os.path.exists(os.path.join(R, 'pipeline', 'output', 'fixture.db')):
+    print('NOT APPLICABLE: pipeline/output/fixture.db is missing, so nothing could be rebuilt; run `npm run build:fixture --workspace pipeline` first (exit 2)')
+    sys.exit(1 if problems else 2)
 here = os.path.dirname(os.path.abspath(__file__)); tmp = tempfile.mkdtemp(prefix='reading-list-check-')
 rebuilt_wording = 'not run'
 try:

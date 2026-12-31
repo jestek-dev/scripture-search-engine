@@ -25,6 +25,7 @@ import yaml
 sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import duplicate_key_problems, load_yaml, open, plant as common_plant
+import pins
 
 REL_OUT = 'ontology/reading-list/questions.yaml'
 REL_HAND = 'ontology/reading-list/questions-by-hand.yaml'
@@ -227,6 +228,23 @@ def build(S):
         if not x['samples'] and not x['q'].get('also'):
             problems.append(f'Q9 {x["q"]["id"]}: no wording at all')
 
+    # Q17: a wording of a subject on hold may not slip under an open question, where a record could answer it or test with it
+    pinned = {t: s for s, ts in pins.HELD_TOPICS.items() for t in ts}
+    for x in questions:
+        under = x['q'].get('held') or x.get('waits_on')
+        for t in x['samples']:
+            if t in pinned and pinned[t] != under:
+                problems.append(f'Q17 "{t}" stands under {x["q"]["id"]}; pins.py holds it under {pinned[t]}, and only Jesse lifts a hold')
+            if under and t not in pinned:
+                problems.append(f'Q17 "{t}" is under {x["q"]["id"]}, which is held or waits, and is not written in pins.py')
+        if not under:
+            for w in x['samples'] + [str(a.get('wording', '')).lower().strip() for a in x['q'].get('also') or []]:
+                if w not in pinned and re.search(pins.HELD_WORDS, w):
+                    problems.append(f'Q17 "{w}" is about a subject on hold and stands under {x["q"]["id"]}, which is open')
+    for t in name_list + none_list:
+        if t in pinned or re.search(pins.HELD_WORDS, t):
+            problems.append(f'Q17 "{t}" is about a subject on hold and is ruled a name or none')
+
     readers = hand.get('readers') or {}
     first, second = readers.get('first') or {}, readers.get('second') or {}
     if not first.get('who'):
@@ -382,6 +400,9 @@ def faults(S):
     trial('a count of rows written as words', lambda T: T['hand']['readers']['second'].update(rows_confirmed=str(EXPECT_TOPICS)), 'Q10 the second reader confirmed')
     trial('a second reader with no name', lambda T: T['hand']['readers']['second'].update(who='x'), 'Q10 the second reader is not named')
     trial('a question held under a subject that is no longer on hold', lambda T: T['on_hold'].discard('held:end-times'), 'Q3')
+    trial('a held topic moved under an open question', lambda T: T['hand']['placed_by_second_reader'].setdefault('family.losing-a-child', []).append('abortion'), 'Q17 "abortion" stands under family.losing-a-child')
+    trial('a held wording added under an open question', lambda T: next(q for f in T['hand']['families'] for q in f['questions'] if q['id'] == 'family.losing-a-child').setdefault('also', []).append({'wording': 'is abortion murder', 'from': 'planted'}), 'Q17 "is abortion murder" is about a subject on hold')
+    trial('a held topic ruled a name', lambda T: T['hand']['placed_by_second_reader'].setdefault('name', []).append('armageddon'), 'Q17 "armageddon" is about a subject on hold')
     trial('a question id with a digit, which the loader refuses', lambda T: q0(T).update(id=q0(T)['id'] + '-2'), 'Q4')
     return out
 

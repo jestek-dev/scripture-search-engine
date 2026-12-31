@@ -23,6 +23,7 @@ check-names.py used), and reports what a reviewer should see:
       (an `also` it removes is there, one it adds is not, a new passage differs); an addition names its finding
       and a known section; a finding is written as in the ledger (NM-…, held-overlap); `held` is true or absent; a
       new note may not drop the guard caution an approved note carried
+  N8  the held names, their other names included, are exactly those written in pins.py
   N7  the names that are not held and touch a held range are exactly those written in pins.py
 """
 import json, os, re, sys
@@ -148,6 +149,11 @@ def build(src, held_ranges, bars=()):
         touch = {x[3:].split(':')[0] for x in R if x.startswith('N4')}
         for n in sorted(touch - set(pins.NAMES_ON_A_HELD_RANGE)): P.append(f'N7 {n}: touches a held range, is not held, and is not written in pins.py')
         for n in sorted(set(pins.NAMES_ON_A_HELD_RANGE) - touch): P.append(f'N7 {n}: is written in pins.py and touches no held range')
+        held_now = {x for e in out if e.get('held') for x in [e['name']] + e.get('also', [])}
+        for n in sorted(set(pins.HELD_NAMES) - held_now): P.append(f'N8 {n}: is on hold in pins.py and not here; only Jesse lifts a hold')
+        for n in sorted(held_now - set(pins.HELD_NAMES)): P.append(f'N8 {n}: is held here and is not written in pins.py')
+        for n in sorted(x for e in out if not e.get('held') for x in [e['name']] + e.get('also', []) if re.search(pins.HELD_WORDS, x) or any(f' {h} ' in f' {x} ' for h in pins.HELD_NAMES)):
+            P.append(f'N8 {n}: holds a name or word of a subject on hold and is not held')
     return {'names': out}, P, R
 
 def held_ranges():
@@ -206,6 +212,8 @@ if __name__ == '__main__':
         'a held name marked proposed': (lambda d: row(d, 'olivet discourse').__setitem__('status', 'proposed'), 'N3 olivet discourse: the HELD section and the held status must agree'),
         'an open name moved onto a held chapter': (lambda d: row(d, 'good samaritan').__setitem__('passage', 'Matthew 24:1-14'), 'N7 good samaritan: touches a held range'),
         'a name of pins.py moved off its passage': (lambda d: row(d, 'seven churches').__setitem__('passage', 'Revelation 2:1-29'), 'N7 seven churches: is written in pins.py'),
+        'a held name set free': (lambda d: row(d, 'antichrist').update(status='proposed', section='Teaching'), 'N8 antichrist: is on hold in pins.py'),
+        'an open name that holds a held one': (lambda d: row(d, 'good samaritan').__setitem__('also', ['the rapture of the church']), 'N8 the rapture of the church: holds a name or word'),
         'a status that is neither': (lambda d: row(d, 'good samaritan').__setitem__('status', 'approved'), 'N3 good samaritan: status must be'),
     }
     refused = 0

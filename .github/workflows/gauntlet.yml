@@ -73,8 +73,10 @@ jobs:
         # list is compared with its reviewed sha256 (list-pins.json). One OS
         # is enough: the lists are data, and no build output depends on them
         # (the step above). Exit 2 means a part could not run; it fails here.
+        # The rebuild reads the fixture database, which git does not hold.
         if: runner.os == 'Linux'
         run: |
+          npm run build:fixture --workspace pipeline
           python3 -m venv "$RUNNER_TEMP/lists"
           "$RUNNER_TEMP/lists/bin/pip" install --quiet -r plans/P02-verse-connections/build/6a/requirements.txt
           "$RUNNER_TEMP/lists/bin/python" -I plans/P02-verse-connections/build/6a/check_all.py .

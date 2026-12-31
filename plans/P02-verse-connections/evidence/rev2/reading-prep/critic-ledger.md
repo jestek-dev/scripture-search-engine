@@ -846,3 +846,15 @@ changed copies of the lists and looked for a wrong list that every check would p
 
 Found by me while repeating the critic's changes: `build_guards.py` and `build_names.py` wrote their list even when
 they had found a problem in it. They no longer do. Added beside the findings: `list-pins.json`.
+
+### Reading 2 (at 85c2555): PC-1 to PC-13 closed; NOT PASS on two new majors
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| PD-1 | major | the new CI step needs `pipeline/output/fixture.db`, which git does not hold and no step builds | the step builds it first; `check_shortlists.py` says it is missing and exits 2 |
+| PD-2 | major | `passage-notes.json` (the caution on Psalm 68:6) and `tag-aliases.json` could be emptied or misdirected with nothing to catch it | every file of the folder is pinned (18), and a file that is not is a problem |
+| PD-3 | minor | a held name or a held wording could be set free, caught by a pin's hash only | `HELD_NAMES` (N8), `HELD_TOPICS` and `HELD_WORDS` (Q17) in `pins.py`, compared both ways |
+| PD-4 | minor | a new affirmed row, the serpent named `eve`, one friend of Job corrected "by" another | every row is pinned (K9), the four speakers the rules name are pinned by range, `by` may not rest on words that are not affirmed (K4). The rest of the critic's list (sides of `alcohol`, a card's nearby hold, a crisis mark) is judgement and is held by the pins alone |
+| PD-5 | minor | the adversary's other names are written twice; "held, then open" untested | one test compares the two copies; one more fault for `readNames` |
+| PD-6 | minor | `pins.py` said a hold may be widened there; the check refuses it | sentence corrected |
+| PD-7 | minor | the spirits' words at Mark 5:9, 5:12 (and Matthew 8:31, Luke 8:30) had no row; "the olivet discourse" could be proposed | four rows added, for the theological critic; a proposed name that holds a held one is refused |

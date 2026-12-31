@@ -21,11 +21,13 @@
  * small, so each test says what it relies on.
  */
 
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists, readDisputed, readGuards, readNames, readQuestions, readSpeakers, readThemes, readTorreyHeadings, type DisputedDoc, type GuardsDoc, type NamesDoc, type QuestionsDoc, type ThemesDoc, type TorreyHeadingsDoc } from '../src/readingList/load.js';
+import { HIDDEN_ADVERSARY, loadLists, readDisputed, readGuards, readNames, readQuestions, readSpeakers, readThemes, readTorreyHeadings, type DisputedDoc, type GuardsDoc, type NamesDoc, type QuestionsDoc, type ThemesDoc, type TorreyHeadingsDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -937,6 +939,8 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(real.heldNames?.has('olivet discourse')).toBe(true);
     expect(real.heldNames?.has('144000')).toBe(true);
     const withNames = lists({ names: real.names, heldNames: real.heldNames });
+    for (const name of ['the olivet discourse', 'rapture of the church', 'The Mark of the Beast']) expect(errorsOf([{ ...lukeCentral, names: [{ name, proposed: true }] }], withNames).join(' ')).toMatch(/a name of a subject on hold/);
+    expect(errorsOf([{ ...lukeCentral, names: [{ name: 'the running father', proposed: true }] }], withNames)).toEqual([]);
     const named = (names: unknown[]): string => errorsOf([{ ...lukeCentral, names }], withNames).filter((e) => e.startsWith('names')).join(' | ');
     expect(named(['prodigal son', 'lost son'])).toBe('');
     expect(named(['the wasteful boy'])).toMatch(/is not in names.yaml/);
@@ -1505,6 +1509,7 @@ describe('reading records: a list that is present and wrong stops the run (PC-1,
       ['a parallel not in the text', (d) => (d.names![1]!.parallels = ['Mark 13:99']), /is not in the text/],
       ['a hold that is a word', (d) => (d.names![1]!.held = 'yes'), /held is true or false/],
       ['a capital', (d) => (d.names![0]!.name = 'Prodigal son'), /is not plain lower case/],
+      ['a held name given again as open', (d) => d.names!.push({ name: 'olivet discourse', passage: 'Matthew 24:1-51' }), /given twice/],
       ['a second name that repeats one', (d) => (d.names![1]!.also = ['lost son']), /given twice/],
     ]);
   });
@@ -1526,6 +1531,9 @@ describe('reading records: a list that is present and wrong stops the run (PC-1,
     const read = (speaker: string, treated: string): unknown => readSpeakers({ speakers: [{ range: 'Genesis 3:1', speaker, scripture_treats_words_as: treated }] }, real.books, hasVerse, (b, c) => real.lastVerse(b, c) ?? 0);
     expect(() => read('adversary', 'corrected')).not.toThrow();
     for (const name of ['serpent', 'the-serpent', 'satan', 'devil', 'a-demon', 'evil-spirit', 'tempter']) expect(() => read(name, 'affirmed')).toThrow(/another name for the adversary/);
+    // the same pattern is written in pins.py for the Python check: the two copies are one rule
+    const pins = readFileSync(join(REPO, 'plans', 'P02-verse-connections', 'build', '6a', 'pins.py'), 'utf8');
+    expect(/^HIDDEN_ADVERSARY = r'(.+)'$/m.exec(pins)?.[1]).toBe(HIDDEN_ADVERSARY.source);
     expect(() => readSpeakers({ speakers: [] }, real.books, hasVerse, () => 0)).toThrow(/no rows/);
   });
   it('speakers.yaml: the words the text itself corrects are never loaded as affirmed, whoever is named', () => {

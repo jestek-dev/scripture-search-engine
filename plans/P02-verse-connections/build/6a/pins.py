@@ -18,7 +18,8 @@ HELD = [
     'held:sexual-ethics', 'held:abortion', 'held:gender-identity', 'held:end-times', 'held:free-will',
 ]
 
-# Every range that is on hold, by subject. A range may be widened or split; no verse of these may leave its hold.
+# Every range that is on hold, by subject. A range may be split. No verse of these may leave its hold,
+# and a hold that is widened is written here as well.
 HELD_RANGES = {
     'held:sexual-ethics': [
         'Romans 1:24-27', 'Leviticus 18:22', 'Leviticus 20:13', '1 Corinthians 6:9-11', '1 Timothy 1:9-10',
@@ -71,8 +72,8 @@ NOT_AFFIRMED = {
     'doubtful': [
         'Genesis 4:13-14', 'Genesis 4:23-24', 'Genesis 16:6', 'Genesis 19:8', 'Judges 11:30-31', 'Judges 11:35',
         'Judges 11:36', 'Judges 17:13', 'Judges 19:24', '1 Samuel 28:15-19', '2 Samuel 13:20', '2 Samuel 14:14',
-        '2 Samuel 16:7-8', '1 Kings 17:18', 'Matthew 8:29', 'Mark 1:24', 'Mark 3:11', 'Mark 5:7', 'Luke 4:34',
-        'Luke 4:41', 'Luke 8:28', 'Mark 2:7', 'Luke 5:21', 'John 9:31', 'John 7:49', 'John 10:33', 'John 18:38',
+        '2 Samuel 16:7-8', '1 Kings 17:18', 'Matthew 8:29', 'Matthew 8:31', 'Mark 1:24', 'Mark 3:11', 'Mark 5:7',
+        'Mark 5:9', 'Mark 5:12', 'Luke 4:34', 'Luke 4:41', 'Luke 8:28', 'Luke 8:30', 'Mark 2:7', 'Luke 5:21', 'John 9:31', 'John 7:49', 'John 10:33', 'John 18:38',
         'John 19:7', 'Matthew 27:4', 'Matthew 27:25', 'Acts 5:35-39', 'Acts 16:17', 'Acts 19:15',
     ],
     'not-judged': [
@@ -105,3 +106,113 @@ NAMES_ON_A_HELD_RANGE = [
     'bread of life', 'prologue of john', 'woes to the pharisees', 'stoning of stephen', 'seven churches', 'creation story',
     'adam and eve', 'sodom and gomorrah',
 ]
+
+# Every range whose words the text owns. A row of speakers.yaml marked `affirmed` must be one of these: `affirmed` is
+# the one treatment with no cap, so a new one is weighed by the theological critic and written here too.
+AFFIRMED = [
+    'Genesis 3:14-19', 'Genesis 4:10-12', 'Exodus 14:13-14', 'Exodus 16:4-5', 'Exodus 32:7-8', 'Numbers 13:30',
+    'Numbers 14:27-35', 'Numbers 14:6-9', 'Numbers 23:7-10', 'Numbers 23:18-24', 'Numbers 24:3-9', 'Numbers 24:15-24',
+    'Deuteronomy 1:29-33', '1 Samuel 1:15-16', '1 Samuel 24:6', '1 Samuel 26:9-11', '2 Samuel 7:5-16',
+    '1 Chronicles 17:4-14', '1 Kings 22:17', '1 Kings 22:19-23', '2 Chronicles 18:16', '2 Chronicles 18:18-22',
+    '2 Kings 7:1', '2 Kings 19:21-22', '2 Kings 19:25-34', 'Job 1:8', 'Job 1:12', 'Job 2:3', 'Job 2:6', 'Job 2:10',
+    'Job 5:13', 'Job 42:7-8', 'Psalms 3:3-8', 'Psalms 10:14-18', 'Psalms 22:1-7', 'Psalms 22:9-21', 'Psalms 22:22-31',
+    'Psalms 41:10-12', 'Psalms 71:12-24', 'Psalms 73:15-28', 'Psalms 94:8-11', 'Proverbs 1:10', 'Proverbs 1:15-19',
+    'Proverbs 7:21-27', 'Proverbs 9:18', 'Proverbs 23:29-34', 'Isaiah 14:15', 'Isaiah 37:22-23', 'Isaiah 37:26-35',
+    'Isaiah 49:15-16', 'Jeremiah 28:15-16', 'Jeremiah 44:21-23', 'Jonah 4:4', 'Jonah 4:10-11', 'Malachi 3:16-18',
+    'Matthew 4:4', 'Matthew 4:7', 'Matthew 4:10', 'Luke 4:4', 'Luke 4:8', 'Luke 4:12', 'Mark 5:36', 'Luke 8:50',
+    'Luke 13:15-16', 'Mark 2:5', 'Mark 2:8-11', 'Luke 5:20', 'Luke 5:22-24', 'Luke 7:44-48', 'Luke 7:50',
+    'Luke 9:55-56', 'Matthew 16:23', 'Matthew 26:10-13', 'Mark 14:6-9', 'John 12:7-8', 'John 9:3-5', 'John 9:39',
+    'John 9:41', 'John 8:7', 'John 8:10-11', 'John 10:30', 'John 10:34-38', 'John 11:50', 'Matthew 27:46',
+    'Mark 15:34', 'Luke 23:40-42', 'Luke 23:34', 'Luke 23:43', 'Luke 23:46', 'Acts 8:20-23', 'Acts 15:7-11',
+    'Colossians 2:22-23',
+]
+
+# The four speakers a rule goes by the name of. Naming the serpent "eve" would step round the rule, so each of these
+# ranges must carry this speaker and no other.
+SPOKEN_BY = {
+    'adversary': [
+        'Genesis 3:1', 'Genesis 3:4-5', 'Job 1:7', 'Job 1:9-11', 'Job 2:2', 'Job 2:4-5', 'Matthew 4:3', 'Matthew 4:6',
+        'Matthew 4:9', 'Luke 4:3', 'Luke 4:6-7', 'Luke 4:9-11',
+    ],
+    'unclean-spirit': [
+        'Matthew 8:29', 'Matthew 8:31', 'Mark 1:24', 'Mark 3:11', 'Mark 5:7', 'Mark 5:9', 'Mark 5:12', 'Luke 4:34',
+        'Luke 4:41', 'Luke 8:28', 'Luke 8:30', 'Acts 16:17', 'Acts 19:15',
+    ],
+    'god': [
+        'Genesis 3:14-19', 'Genesis 4:10-12', 'Exodus 16:4-5', 'Exodus 32:7-8', 'Numbers 14:27-35', '2 Samuel 7:5-16',
+        '1 Chronicles 17:4-14', '2 Kings 19:21-22', '2 Kings 19:25-34', 'Job 1:8', 'Job 1:12', 'Job 2:3', 'Job 2:6',
+        'Job 42:7-8', 'Isaiah 37:22-23', 'Isaiah 37:26-35', 'Isaiah 49:15-16', 'Jonah 4:4', 'Jonah 4:10-11',
+    ],
+    'christ': [
+        'Matthew 4:4', 'Matthew 4:7', 'Matthew 4:10', 'Luke 4:4', 'Luke 4:8', 'Luke 4:12', 'Mark 5:36', 'Luke 8:50',
+        'Luke 13:15-16', 'Mark 2:5', 'Mark 2:8-11', 'Luke 5:20', 'Luke 5:22-24', 'Luke 7:44-48', 'Luke 7:50',
+        'Luke 9:55-56', 'Matthew 16:23', 'Matthew 26:10-13', 'Mark 14:6-9', 'John 12:7-8', 'John 9:3-5', 'John 9:39',
+        'John 9:41', 'John 8:7', 'John 8:10-11', 'John 10:30', 'John 10:34-38', 'Matthew 27:46', 'Mark 15:34',
+        'Luke 23:34', 'Luke 23:43', 'Luke 23:46',
+    ],
+}
+
+# The names of subjects on hold, their other names included: a reader may neither use nor propose one.
+HELD_NAMES = [
+    'olivet discourse', 'four horsemen', 'mark of the beast', 'millennium', 'thousand years', 'armageddon', 'rapture',
+    'seventy weeks', 'second coming', 'return of christ', 'antichrist', 'great tribulation',
+    'abomination of desolation', 'gog and magog', 'two witnesses', '144000', 'great white throne',
+    'man of lawlessness', 'man of sin',
+]
+
+# The real topics of the questions a reader may neither answer nor test with, by the subject that holds them: the held
+# questions, and the rest of the Sex and sexuality family, which waits on `held:sexual-ethics`. None may stand under an open question.
+HELD_TOPICS = {
+    'held:free-will': [
+        'being chosen', 'calvinism', 'chosen', 'depravity', 'elect', 'foreknowledge', 'free will', 'mans free will',
+        'predestined', 'predetermination', 'preordained', 'the freedom of god', 'total depravity',
+    ],
+    'held:abortion': [
+        'abortion', 'conception', 'designer babies', 'embryonic stem cell research', 'stem cell research',
+        'stem cells', 'the fetus being human', 'when life begins',
+    ],
+    'held:sexual-ethics': [
+        'abstinence', 'adulterers', 'adulteresses', 'adultery', 'adultery in the church', 'affairs', 'an adultress',
+        'animal molesters', 'being gay', 'bestiality', 'birth control', 'birth control pill', 'bisexuals', 'breast',
+        'celibacy', 'chastity', 'cheaters', 'cheating', 'cohabitation', 'commiting adultery', 'committing adultery',
+        'condoms', 'contraception', 'dating a married man', 'dating intimacy', 'effeminate', 'emotional affair',
+        'emotional affairs', 'emotional infidelity', 'extra marital affairs', 'eyes roam', 'family planning',
+        'fantasies', 'fantasizing', 'fidelity', 'fornication', 'fornicators', 'gay', 'gay marriages', 'gay people',
+        'gayness', 'gays', 'having a vasectomy', 'having an affair', 'homosexaulity', 'homosexual', 'homosexualism',
+        'homosexuality', 'homosexually', 'homosexuals', 'immorality', 'impure thoughts', 'impurity', 'infidelity',
+        'intimate relationships', 'lasciviousness', 'lesbian', 'lesbianism', 'lesbians', 'living together',
+        'living together not married', 'living together unmarried', 'loving a married man', 'lust', 'lusting',
+        'making out', 'man shall not lay with man', 'marital sex', 'marrying kin', 'masturbating', 'masturbation',
+        'men and women living together', 'men sleep with men', 'mixed bathing', 'naked', 'nakedness',
+        'naughty thoughts', 'necrophilia', 'nudity', 'one flesh', 'opposite sex', 'opposite sex naked', 'oral sex',
+        'petting', 'premarital', 'premarital relations', 'premarital sex', 'procreation', 'promiscuity', 'prostitute',
+        'prostitutes', 'prostitution', 'punishment for adultery', 'results of adultery', 'romance novels',
+        'seduction', 'self gratification', 'sex', 'sex and not married', 'sex before marrage', 'sex how often',
+        'sexual fantasies', 'sexual immorality', 'sexual impurity', 'sexuality', 'shacking up',
+        'sleeping with a woman', 'sodomy', 'soul ties', 'spilling your seed', 'sterilization', 'touching',
+        'touching yourself', 'tubal ligation', 'unclean thoughts', 'unfaithful', 'unfaithfulness',
+        'unmarried people living together', 'unmarried sex', 'vasectomies', 'vasectomy', 'virginity',
+        'what is sexual immorality', 'whore', 'whores', 'womanizer',
+    ],
+    'held:gender-identity': [
+        'gender', 'intersexed people', 'men wearing dresses', 'sex change',
+    ],
+    'held:end-times': [
+        '2012', '666', 'america', 'america in the end times', 'armageddon', 'china', 'coming',
+        'coming of jesus christ', 'current events', 'destruction of israel', 'dividing gods land', 'end',
+        'end of days', 'end of the world', 'end of time', 'end times', 'end-time people', 'eschatology', 'europe',
+        'faces in the last days', 'globalization', 'in the last days', 'iran', 'iran persia', 'iran threat',
+        'israel and the end times', 'israel becoming a state', 'israel in the last days', 'jesus return',
+        'jesus returning', 'jesus ruling in jerusalem', 'last days', 'mark of the beast', 'mayan calendar',
+        'new world order', 'north korea', 'nuclear war', 'russia', 'signs', 'signs of the end times',
+        'the apocalypse', 'the end', 'the end of days', 'the end of the earth', 'the end of the world',
+        'the end of time', 'the end time', 'the end times', 'the great tribulation', 'the last days',
+        'the millennium', 'the red moon', 'the sign of the times', 'the tribulation', 'the united states',
+        'the world ending', 'the year 2012', 'third temple', 'thousand years', 'times and seasons', 'ukraine', 'usa',
+        'warning before destruction', 'weather destroying the earth', 'weather in the last days',
+        'when the world will end', 'world events', 'world war 3', 'wormwood', 'ww3',
+    ],
+}
+
+# A wording with one of these words is about a subject on hold whatever else it says ("is abortion murder").
+HELD_WORDS = r'\b(abortions?|homosexual\w*|gays?|lesbian\w*|bisexual\w*|transgender\w*|transsexual\w*|rapture\w*|antichrists?|armageddon|predestin\w*|calvinis\w*|free will)\b'

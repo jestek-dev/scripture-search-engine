@@ -19,7 +19,8 @@
       that quotes only the answer has no honest route
   K8  a row carries only the fields range, speaker, scripture_treats_words_as, by, quote, note, no_answer_row
   K9  every verse of pins.NOT_AFFIRMED stands in a row with the treatment written there, whatever the speaker is
-      called; and every row that is not affirmed is written there (so a new one is pinned when it is added)
+      called; every row, affirmed or not, is written there (so a new one is pinned when it is added); and the ranges
+      of the adversary, an unclean spirit, God and Christ carry that speaker and no other (pins.SPOKEN_BY)
 
 Reports (for a person to read):
   the rows by class and by book;
@@ -113,6 +114,24 @@ def check(doc):
             if not same_chapter or first in vs: continue
             if not (first in owner and rows[owner[first]].get('scripture_treats_words_as') == 'affirmed'):
                 P.append(f'K7 row {n + 1} ({r["range"]}): the answer at {first[0]} {first[1]}:{first[2]} is not a row marked affirmed, and the row does not say why')
+    # K4 again, now that every row is known: words the text does not affirm cannot correct or affirm other words
+    for n, r in enumerate(rows):
+        if not parsed[n] or r.get('scripture_treats_words_as') not in ('affirmed', 'corrected') or not isinstance(r.get('by'), str): continue
+        for m in INLINE.finditer(r['by']):
+            got = parse(m.group(0))
+            for v in ([] if isinstance(got, str) else got):
+                if v in owner and owner[v] != n and rows[owner[v]].get('scripture_treats_words_as') != 'affirmed':
+                    P.append(f'K4 row {n + 1} ({r["range"]}): `by` rests on {v[0]} {v[1]}:{v[2]}, itself in a row marked {rows[owner[v]].get("scripture_treats_words_as")}'); break
+    owned = {v for ref in pins.AFFIRMED for v in parse(ref)}
+    for n, r in enumerate(rows):
+        if parsed[n] and r.get('scripture_treats_words_as') == 'affirmed' and any(v not in owned for v in parsed[n]):
+            P.append(f'K9 row {n + 1} ({r["range"]}): is affirmed and is not written in pins.py')
+    voice = {v: who for who, refs in pins.SPOKEN_BY.items() for ref in refs for v in parse(ref)}
+    for n, r in enumerate(rows):
+        for v in parsed[n] or []:
+            want = voice.get(v)
+            if want != r.get('speaker') and (want or r.get('speaker') in pins.SPOKEN_BY):
+                P.append(f'K9 row {n + 1} ({r["range"]}): {v[0]} {v[1]}:{v[2]} is given to {r.get("speaker")!r}; pins.py says ' + (repr(want) if want else 'none of its four speakers speaks there')); break
     pinned = {}
     for treat, refs in pins.NOT_AFFIRMED.items():
         for ref in refs:
@@ -157,6 +176,10 @@ if __name__ == '__main__':
         'a new row that is not affirmed and is not pinned': (lambda d: d['speakers'].append({'range': 'Ruth 1:20', 'speaker': 'naomi', 'scripture_treats_words_as': 'doubtful', 'by': 'the text records her grief and passes no verdict', 'quote': 'Call me Mara'}), 'is doubtful and is not written in pins.py'),
         'a row corrected by its own verse': (lambda d: row(d, 'Job 8:1-22').__setitem__('by', 'Job 8:3'), "`by` names only the row's own verses"),
         'an answer hidden behind another chapter\'s verse': (lambda d: (row(d, 'Genesis 4:9').__setitem__('by', 'Genesis 9:5; Genesis 4:10'), d['speakers'].remove(row(d, 'Genesis 4:10-12'))), 'K7 row'),
+        'a new affirmed row that is not pinned': (lambda d: d['speakers'].append({'range': 'John 8:48', 'speaker': 'the-jews', 'scripture_treats_words_as': 'affirmed', 'by': 'John 8:48', 'quote': 'and have a demon'}), 'is affirmed and is not written in pins.py'),
+        'the serpent named eve': (lambda d: row(d, 'Genesis 3:1').__setitem__('speaker', 'eve'), "K9 row 1 (Genesis 3:1): Genesis 3:1 is given to 'eve'; pins.py says 'adversary'"),
+        'a psalm of the faithful given to Christ': (lambda d: row(d, 'Psalms 22:1-7').__setitem__('speaker', 'christ'), "is given to 'christ'; pins.py says none"),
+        'a friend of Job corrected by another friend': (lambda d: row(d, 'Job 4:1-21').__setitem__('by', 'Job 8:3'), '`by` rests on Job 8:3, itself in a row marked corrected'),
         'the narrator as a row': (lambda d: row(d, 'Job 8:1-22').__setitem__('speaker', 'narrator'), 'the narrator needs no row'),
     }
     refused = 0

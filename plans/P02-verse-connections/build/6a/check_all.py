@@ -12,6 +12,7 @@ and the pin is then a line in the diff that a reviewer sees.
 A script that exits 2 could not run a part of its check. That is reported as NOT RUN and is not a pass.
 """
 import hashlib, json, os, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import open
@@ -20,9 +21,11 @@ REPO = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].star
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = os.path.join(REPO, 'ontology', 'reading-list')
 PINS = os.path.join(L, 'list-pins.json')
-PINNED = ['crisis-by-hand.json', 'disputed-by-theme.json', 'disputed-passages.yaml', 'guards-by-hand.yaml', 'guards.yaml',
-          'names-by-hand.yaml', 'names.yaml', 'questions-by-hand.yaml', 'questions.yaml', 'speakers.yaml',
-          'theme-ids.json', 'themes.yaml', 'torrey-headings.yaml']
+PINNED = ['cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'disputed-passages.yaml', 'draft-theme-additions.json',
+          'guards-by-hand.yaml', 'guards.yaml', 'held-marks.json', 'names-by-hand.yaml', 'names.yaml', 'passage-notes.json',
+          'questions-by-hand.yaml', 'questions.yaml', 'speakers.yaml', 'tag-aliases.json', 'theme-ids.json', 'themes.yaml',
+          'torrey-headings.yaml']
+NOT_LISTS = {'README.md', 'list-pins.json'}
 CHECKS = [('build_themes.py', '--check'), ('check_disputed.py',), ('check_speakers.py',), ('check_torrey_headings.py',),
           ('build_guards.py', '--check'), ('build_questions.py', '--check'), ('build_names.py', '--check'),
           ('check_cards.py',), ('check_shortlists.py',)]
@@ -46,10 +49,17 @@ for n in PINNED:
     if now.get(n) != pins.get(n) or n not in now:
         failed.append(n)
         print(f'PROBLEM {n}: ' + ('is missing' if n not in now else 'is not pinned' if n not in pins else 'differs from its pin: if the change was reviewed, run check_all.py --pin and commit both'))
+# every other file here must be pinned too, so that a new hand file cannot be left out without a word
+for n in sorted(set(f for f in os.listdir(L) if os.path.isfile(os.path.join(L, f))) - set(PINNED) - NOT_LISTS): failed.append(n); print(f'PROBLEM {n} is in the folder and check_all.py does not pin it')
 for n in sorted(set(pins) - set(PINNED)): failed.append(n); print(f'PROBLEM list-pins.json names {n}, which check_all.py does not pin')
-print(f'pins: {len(PINNED) - len(failed)} of {len(PINNED)} lists as reviewed')
-for name, *args in CHECKS:
-    r = subprocess.run([sys.executable, '-I', os.path.join(HERE, name), REPO, *args], capture_output=True, text=True, encoding='utf-8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+print(f'pins: {len(PINNED) - len(set(failed) & set(PINNED))} of {len(PINNED)} lists as reviewed')
+def run(check):
+    return subprocess.run([sys.executable, '-I', os.path.join(HERE, check[0]), REPO, *check[1:]], capture_output=True, text=True, encoding='utf-8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+
+
+# each check only reads the tree and works in its own temporary folder, so they can run side by side
+with ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as pool: results = list(pool.map(run, CHECKS))
+for (name, *args), r in zip(CHECKS, results):
     said = (r.stdout + r.stderr).strip().split('\n')
     # `Problems: 0` must be there as well: a script that stopped early with exit 0 checked nothing
     ok = r.returncode == 0 and any('Problems: 0' in x for x in said)

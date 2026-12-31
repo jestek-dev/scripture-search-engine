@@ -818,7 +818,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!Array.isArray(r.names)) err('names', 'must be a list');
       else
         for (const n of r.names) {
-          const heldName = (x: string): boolean => lists.heldNames?.has(normText(x).toLowerCase()) === true;
+          // "the olivet discourse" and "rapture of the church" are the held names in other words
+          const heldName = (x: string): boolean => [...(lists.heldNames ?? [])].some((h) => ` ${normText(x).toLowerCase()} `.includes(` ${h} `));
           if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) {
             // without the list a held name cannot be told from any other, so nothing is proposed unseen
             if (!lists.heldNames) na('names: a proposed name is not a name of a subject on hold', 'names.yaml is not built yet');

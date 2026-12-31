@@ -134,7 +134,7 @@ export function readGuards(doc: GuardsDoc, books: readonly string[], hasVerse: (
 }
 
 /** other names for the adversary or an unclean spirit; the same list as HIDDEN_ADVERSARY in build/6a/pins.py */
-const HIDDEN_ADVERSARY = /(^|-)(serpent|snake|satan|devil|devils|demon|demons|dragon|beast|tempter|accuser|lucifer|evil|spirit|spirits)(-|$)/;
+export const HIDDEN_ADVERSARY = /(^|-)(serpent|snake|satan|devil|devils|demon|demons|dragon|beast|tempter|accuser|lucifer|evil|spirit|spirits)(-|$)/;
 /**
  * speakers.yaml: every row says how the text treats the words; the adversary and an unclean spirit are never
  * affirmed, God and Christ always are; no verse has two rows. A list that is present and wrong stops the run.
