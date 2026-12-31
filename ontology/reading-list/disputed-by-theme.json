@@ -1,0 +1,312 @@
+{
+ "note": "Which themes touch a disputed subject (shown only under the plan's test, with a label) or a subject on hold (ids beginning held:). Hand-written; 'why' gives the ground for each. The list of subjects is DOCTRINAL-BASIS.md §4 as extended by DESIGN.md, plus the five subjects Jesse has on hold. A reader may propose an addition. Read with build_cards.py.",
+ "subjects": {
+  "baptism-mode-or-subjects": {
+   "name": "Baptism: mode or subjects",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "election": {
+   "name": "Election: Calvinism and Arminianism",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "continuation-or-cessation-of-gifts": {
+   "name": "Continuation or cessation of spiritual gifts",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "gender-roles-in-church-and-home": {
+   "name": "Gender roles in church and home",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "millennial-views": {
+   "name": "Millennial views",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "church-polity": {
+   "name": "Church polity and denominational structure",
+   "from": "DOCTRINAL-BASIS.md §4"
+  },
+  "perseverance": {
+   "name": "Perseverance",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "divorce-and-remarriage": {
+   "name": "Divorce and remarriage",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "alcohol": {
+   "name": "Alcohol",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "covenant-continuity": {
+   "name": "Covenant continuity",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "baptism-and-salvation": {
+   "name": "Baptism and salvation",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "christs-presence-in-the-supper": {
+   "name": "Christ's presence in the Supper",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "creation-days": {
+   "name": "Creation days",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "nature-of-hell": {
+   "name": "The nature of hell",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "war-and-peace": {
+   "name": "War and peace",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "sabbath": {
+   "name": "Sabbath",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "tithing": {
+   "name": "Tithing",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "israel-and-the-church": {
+   "name": "Israel and the church",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "healing-promised-now": {
+   "name": "Whether healing is promised to every believer now",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "capital-punishment": {
+   "name": "Capital punishment",
+   "from": "DESIGN.md, \"Disputed subjects\" (the extension of §4)"
+  },
+  "held:sexual-ethics": {
+   "name": "Sexual ethics",
+   "from": "on hold by Jesse (Decision list of 2026-12-29)",
+   "held": true
+  },
+  "held:abortion": {
+   "name": "Abortion",
+   "from": "on hold by Jesse (Decision list of 2026-12-29)",
+   "held": true
+  },
+  "held:gender-identity": {
+   "name": "Gender identity",
+   "from": "on hold by Jesse (Decision list of 2026-12-29)",
+   "held": true
+  },
+  "held:end-times": {
+   "name": "An end-times theme",
+   "from": "on hold by Jesse (Decision list of 2026-12-29)",
+   "held": true
+  },
+  "held:free-will": {
+   "name": "Free will",
+   "from": "on hold by Jesse (Decision list of 2026-12-29)",
+   "held": true
+  }
+ },
+ "themes": {
+  "antichrist": [
+   "millennial-views",
+   "held:end-times"
+  ],
+  "appointed-feasts": [
+   "covenant-continuity"
+  ],
+  "assurance-of-salvation": [
+   "perseverance"
+  ],
+  "backsliding": [
+   "perseverance"
+  ],
+  "baptism": [
+   "baptism-mode-or-subjects",
+   "baptism-and-salvation"
+  ],
+  "betrayal-and-marriage-crisis": [
+   "divorce-and-remarriage"
+  ],
+  "caught-up-together": [
+   "millennial-views",
+   "held:end-times"
+  ],
+  "church-discipline": [
+   "church-polity"
+  ],
+  "cities-of-refuge": [
+   "capital-punishment"
+  ],
+  "clean-and-unclean": [
+   "covenant-continuity"
+  ],
+  "covenant": [
+   "covenant-continuity"
+  ],
+  "creation": [
+   "creation-days"
+  ],
+  "davidic-covenant": [
+   "covenant-continuity",
+   "israel-and-the-church"
+  ],
+  "day-of-the-lord": [
+   "millennial-views",
+   "held:end-times"
+  ],
+  "dreams-and-visions": [
+   "continuation-or-cessation-of-gifts"
+  ],
+  "drunkenness": [
+   "alcohol"
+  ],
+  "election-and-predestination": [
+   "election",
+   "held:free-will"
+  ],
+  "gentile-inclusion": [
+   "covenant-continuity"
+  ],
+  "godly-marriage": [
+   "gender-roles-in-church-and-home"
+  ],
+  "gods-plan-for-israel": [
+   "election",
+   "israel-and-the-church"
+  ],
+  "governing-authorities": [
+   "war-and-peace",
+   "capital-punishment"
+  ],
+  "hardness-of-heart": [
+   "held:free-will",
+   "election"
+  ],
+  "head-coverings": [
+   "gender-roles-in-church-and-home"
+  ],
+  "hell": [
+   "nature-of-hell"
+  ],
+  "holy-spirit": [
+   "continuation-or-cessation-of-gifts"
+  ],
+  "image-of-god": [
+   "capital-punishment"
+  ],
+  "judgment-seat-of-christ": [
+   "millennial-views"
+  ],
+  "leadership": [
+   "church-polity",
+   "gender-roles-in-church-and-home"
+  ],
+  "lords-supper": [
+   "christs-presence-in-the-supper"
+  ],
+  "marriage-divorce-teaching": [
+   "divorce-and-remarriage"
+  ],
+  "men-and-women-in-the-church": [
+   "gender-roles-in-church-and-home"
+  ],
+  "peace-among-nations": [
+   "war-and-peace"
+  ],
+  "prayer-for-healing": [
+   "healing-promised-now"
+  ],
+  "pregnancy-and-child-loss": [
+   "held:abortion"
+  ],
+  "purpose-and-calling": [
+   "election",
+   "held:free-will"
+  ],
+  "remnant": [
+   "israel-and-the-church"
+  ],
+  "restitution": [
+   "capital-punishment"
+  ],
+  "restoration-of-israel": [
+   "israel-and-the-church",
+   "millennial-views"
+  ],
+  "sabbath-rest": [
+   "sabbath"
+  ],
+  "second-coming": [
+   "millennial-views",
+   "held:end-times"
+  ],
+  "sexual-purity": [
+   "held:sexual-ethics"
+  ],
+  "signs-and-wonders": [
+   "continuation-or-cessation-of-gifts"
+  ],
+  "spiritual-gifts": [
+   "continuation-or-cessation-of-gifts"
+  ],
+  "the-ten-commandments": [
+   "covenant-continuity",
+   "sabbath"
+  ],
+  "tithing": [
+   "tithing"
+  ],
+  "warfare": [
+   "war-and-peace"
+  ]
+ },
+ "why": {
+  "antichrist": "Revelation 13 and 2 Thessalonians 2",
+  "appointed-feasts": "whether the church keeps the feasts",
+  "assurance-of-salvation": "whether assurance can be lost is the perseverance question",
+  "backsliding": "anchors Hebrews 6:4-6 and 10:26-27, the texts of the perseverance question",
+  "baptism": "anchors Acts 2:38 and 1 Peter 3:21, the texts of the baptism-and-salvation question, and the theme is where mode and subjects are asked",
+  "betrayal-and-marriage-crisis": "anchors 1 Corinthians 7:15, the desertion text",
+  "caught-up-together": "the timing of 1 Thessalonians 4:16-17 divides the millennial views",
+  "church-discipline": "who acts for 'the church' in Matthew 18:15-17 depends on church order",
+  "cities-of-refuge": "Numbers 35 and the avenger of blood",
+  "clean-and-unclean": "whether the food laws bind the church",
+  "covenant": "how the covenants relate, and what of the law binds the church",
+  "creation": "anchors Genesis 1:1; the length of the days is asked under it",
+  "davidic-covenant": "how the throne promise is fulfilled divides covenant and dispensational readings",
+  "day-of-the-lord": "the timing of the day",
+  "dreams-and-visions": "its wordings ask whether God speaks through dreams now (Acts 2:17)",
+  "drunkenness": "whether drinking at all is permitted is asked under it",
+  "election-and-predestination": "the subject itself; free will is on hold",
+  "gentile-inclusion": "its wordings ask whether Christians must keep the law of Moses",
+  "godly-marriage": "anchors Ephesians 5:22-24, 1 Peter 3:1-6 and Titus 2:3-5",
+  "gods-plan-for-israel": "anchors Romans 9 to 11",
+  "governing-authorities": "anchors Romans 13:1-7 ('he does not bear the sword in vain')",
+  "hardness-of-heart": "anchors Exodus 7:13-14 and 14:4, Pharaoh's heart, a chief free-will text",
+  "head-coverings": "1 Corinthians 11:2-16; the file takes no position on modern practice",
+  "hell": "the subject itself",
+  "holy-spirit": "anchors Acts 1:4-5 and 2:1-4, the texts of the baptism-in-the-Spirit question",
+  "image-of-god": "anchors Genesis 9, where verse 6 is the chief capital-punishment text",
+  "judgment-seat-of-christ": "whether this judgment is separate from the last judgment divides the views; the file only locates the two passages",
+  "leadership": "anchors the elder lists (1 Timothy 3:1-7, Titus 1:5-9), read differently by church order and on who may hold office",
+  "lords-supper": "anchors 'this is my body' and 1 Corinthians 10:16",
+  "marriage-divorce-teaching": "the subject itself",
+  "men-and-women-in-the-church": "the subject itself",
+  "peace-among-nations": "swords into ploughshares, read by pacifist and just-war traditions alike",
+  "prayer-for-healing": "the subject itself",
+  "pregnancy-and-child-loss": "anchors Psalm 139:13-14, cited in the abortion debate; the theme is grief and takes no side",
+  "purpose-and-calling": "its own rules-out names a verse on election used to settle a disputed question",
+  "remnant": "anchors Romans 11:4-5",
+  "restitution": "anchors Leviticus 24:18-21 (life for life)",
+  "restoration-of-israel": "whether the regathering promises are for ethnic Israel in a future age",
+  "sabbath-rest": "the subject itself",
+  "second-coming": "the order of the last things; whether this is 'an end-times theme' on hold is an open question for Jesse",
+  "sexual-purity": "the subject of sexual ethics is on hold; this pastoral theme exists and is not widened",
+  "signs-and-wonders": "whether miracles of this kind continue",
+  "spiritual-gifts": "anchors Acts 2:1-4 and 1 Corinthians 14:1-5",
+  "the-ten-commandments": "the standing of the Decalogue, and of its fourth word, in the church",
+  "tithing": "the subject itself; the file reads Malachi 3:10 in its frame and takes no side",
+  "warfare": "the Old Testament war laws; the file adjudicates no ethic"
+ }
+}

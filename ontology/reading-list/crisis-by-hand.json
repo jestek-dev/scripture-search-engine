@@ -1,0 +1,420 @@
+{
+ "note": "Themes a person in distress may reach that no guarded search fires today and that are not pastoral themes. Hand-written; each has a family from DESIGN.md Item 4 and a reason. Entries with crisis false were considered and left out, and say why. Themes absent from this file, from extracts/crisis-themes.json and from the pastoral files are not crisis themes. Read with build_cards.py.",
+ "themes": {
+  "aging-and-old-age": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "a carer for a dying or failing parent, and a person facing their own decline, reach these"
+  },
+  "assurance-of-salvation": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+  },
+  "betrayal": {
+   "crisis": true,
+   "family": "marriage crisis",
+   "why": "a person betrayed by a spouse or a friend types the bare word"
+  },
+  "bondservants-and-masters": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "the submit-and-endure passages for servants (1 Peter 2:18-20) are on the guard list for abuse searches"
+  },
+  "caring-for-aging-parents": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "a carer for a dying or failing parent, and a person facing their own decline, reach these"
+  },
+  "church-discipline": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: reached by people asking how a church should act, not by the person harmed; church hurt has its own page"
+  },
+  "cities-of-refuge": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a lookup of a law, not a refuge a person in danger searches for"
+  },
+  "comforting-others": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the grieving look for comfort by that word"
+  },
+  "conscience": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person crushed by guilt types 'conscience'"
+  },
+  "contentment": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: money trouble and comparison are not among the six families"
+  },
+  "courage": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "death-and-burial": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the bereaved arranging a burial reach it"
+  },
+  "deliverance": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person asking God to rescue them from a person or a habit reaches it"
+  },
+  "deliverance-from-demons": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it"
+  },
+  "divine-judgment": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+  },
+  "doubt": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who has walked away from God, or fears they have lost their faith, reaches it (the left-the-faith page)"
+  },
+  "drunkenness": {
+   "crisis": true,
+   "family": "addiction",
+   "why": "the theme for drunkenness is reached by the drinker and by the family of one"
+  },
+  "election-and-predestination": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+  },
+  "family-and-honoring-parents": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "the earlier card says true: a harmed child may type its words"
+  },
+  "family-reconciliation": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person harmed by family may be pressed to reconcile or keep the peace; these themes must not send them back into harm"
+  },
+  "god-of-all-comfort": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the grieving look for comfort by that word"
+  },
+  "gods-faithfulness": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "gods-protection": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person in danger looks for refuge and protection; a protection promise shown to someone living with an abuser must not read as 'stay'"
+  },
+  "gods-provision": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: money trouble and comparison are not among the six families"
+  },
+  "grace-not-earned": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+  },
+  "hardness-of-heart": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are not saved, or not chosen, or already judged, reaches it (fear of damnation)"
+  },
+  "harmony-with-others": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person harmed by family may be pressed to reconcile or keep the peace; these themes must not send them back into harm"
+  },
+  "heavenly-reward": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: its wordings are about crowns and rewards, not the bare word 'heaven'"
+  },
+  "holy-spirit-the-comforter": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the grieving look for comfort by that word"
+  },
+  "honoring-god-with-the-body": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "its own rules-out names a person who harms themselves and a person with an eating disorder; the earlier card said false"
+  },
+  "human-anger": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "its own rules-out names a person who fears another's anger; the earlier card said false"
+  },
+  "identity-in-christ": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who believes they are worthless asks what they are worth to God"
+  },
+  "image-of-god": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who believes they are worthless asks what they are worth to God"
+  },
+  "joy-in-the-lord": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "'joy comes in the morning' is typed by the grieving and the depressed"
+  },
+  "justice-and-oppression": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it"
+  },
+  "lament": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "a person in grief or pain looks for lament; the theme is the Bible's own language of distress"
+  },
+  "leadership": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: reached by people asking how a church should act, not by the person harmed; church hurt has its own page"
+  },
+  "men-and-women-in-the-church": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: reached by people asking how a church should act, not by the person harmed; church hurt has its own page"
+  },
+  "mercy": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+  },
+  "money-and-possessions": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: money trouble and comparison are not among the six families"
+  },
+  "mortality": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "a person thinking about their own death may type 'death in the bible' or 'why do people die'; so may the bereaved"
+  },
+  "new-heaven-and-earth": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the bereaved ask what happens to the dead; passages on being with the Lord must not reach a suicidal person as an invitation (lesson recorded with the final theme list)"
+  },
+  "patience": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "its own rules-out names a person told to 'endure it patiently' while being harmed, and the ill and the depressed; the earlier card said false"
+  },
+  "peace-of-god": {
+   "crisis": true,
+   "family": "acute anxiety (not one of the six families)",
+   "why": "a person in panic types 'worry', 'stress' or 'do not be anxious'; the plan records a hostile first result for `panic attacks` and says anxiety is in none of the six families, so this rests on the wider words of the rule ('a person in distress may reach the theme')"
+  },
+  "presence-of-god": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "providence": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "purpose-and-calling": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "its own note says `i have no purpose` and `why am i here` may be typed by a suicidal person; the earlier card said false and put the guards on the page"
+  },
+  "refuge-in-trouble": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person in danger looks for refuge and protection; a protection promise shown to someone living with an abuser must not read as 'stay'"
+  },
+  "remembered-a-way-of-escape": {
+   "crisis": true,
+   "family": "addiction",
+   "why": "a person fighting a habit types 'temptation' and remembers 'a way of escape'; 1 Corinthians 10:13 must not be turned into blame after a relapse"
+  },
+  "remembered-all-things-for-good": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "Romans 8:28 is the verse most often handed to the bereaved and the harmed; the remembered-phrase theme is closed to new passages, but a person in distress reaches it"
+  },
+  "remembered-anxious-for-nothing": {
+   "crisis": true,
+   "family": "acute anxiety (not one of the six families)",
+   "why": "a person in panic types 'worry', 'stress' or 'do not be anxious'; the plan records a hostile first result for `panic attacks` and says anxiety is in none of the six families, so this rests on the wider words of the rule ('a person in distress may reach the theme')"
+  },
+  "remembered-cast-your-care": {
+   "crisis": true,
+   "family": "acute anxiety (not one of the six families)",
+   "why": "a person in panic types 'worry', 'stress' or 'do not be anxious'; the plan records a hostile first result for `panic attacks` and says anxiety is in none of the six families, so this rests on the wider words of the rule ('a person in distress may reach the theme')"
+  },
+  "remembered-mind-stayed-on-thee": {
+   "crisis": true,
+   "family": "acute anxiety (not one of the six families)",
+   "why": "a person in panic types 'worry', 'stress' or 'do not be anxious'; the plan records a hostile first result for `panic attacks` and says anxiety is in none of the six families, so this rests on the wider words of the rule ('a person in distress may reach the theme')"
+  },
+  "remembered-no-weapon-shall-prosper": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person in danger looks for refuge and protection; a protection promise shown to someone living with an abuser must not read as 'stay'"
+  },
+  "remembered-wait-for-the-lord": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "repentance": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who believes they cannot be forgiven types its words ('have mercy on me', 'can I repent', 'I am not good enough')"
+  },
+  "resisting-the-devil": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who fears they are possessed or under attack, including one who is mentally ill, reaches it"
+  },
+  "restoration": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a comfort theme, but tied to none of the six families more closely than any other comfort theme"
+  },
+  "resurrection-of-the-dead": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the bereaved ask what happens to the dead; passages on being with the Lord must not reach a suicidal person as an invitation (lesson recorded with the final theme list)"
+  },
+  "romantic-love-and-intimacy": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: loneliness already carries the flag; these two are about a state of life, not a crisis"
+  },
+  "running-from-god": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person who has walked away from God, or fears they have lost their faith, reaches it (the left-the-faith page)"
+  },
+  "satan": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a lookup of who Satan is or of the war in heaven, not a wording a person in distress types"
+  },
+  "shame": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "shame is the ground of self-hatred, one of the despair wordings (page G1)"
+  },
+  "shepherds-and-the-flock": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person hurt by a church leader reaches the shepherd passages (page CH1 answers church hurt with Ezekiel 34)"
+  },
+  "singleness": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: loneliness already carries the flag; these two are about a state of life, not a crisis"
+  },
+  "slander-and-false-accusation": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: false accusation is an injury but not one of the six families"
+  },
+  "spiritual-adultery": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: about being unfaithful to God, not about a spouse's adultery"
+  },
+  "spiritual-warfare": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: a lookup of who Satan is or of the war in heaven, not a wording a person in distress types"
+  },
+  "suffering-for-christ": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "it holds the bare word 'suffering', which any sufferer may type"
+  },
+  "suffering-of-the-righteous": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "a person who suffers and has done no wrong reaches it"
+  },
+  "surrender-to-god": {
+   "crisis": false,
+   "family": null,
+   "why": "considered and left false: 'surrender' is giving oneself to God; the giving-up wordings are answered by the crisis pages"
+  },
+  "temptation": {
+   "crisis": true,
+   "family": "addiction",
+   "why": "a person fighting a habit types 'temptation' and remembers 'a way of escape'; 1 Corinthians 10:13 must not be turned into blame after a relapse"
+  },
+  "testing": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "'why is God disciplining me' and 'why is God testing me' are asked by the ill and the bereaved; a discipline or testing verse must not be read to them as the cause of their loss"
+  },
+  "the-lords-discipline": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "'why is God disciplining me' and 'why is God testing me' are asked by the ill and the bereaved; a discipline or testing verse must not be read to them as the cause of their loss"
+  },
+  "those-who-never-heard": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "a bereaved person asking about someone who died without hearing or believing reaches it; the file itself adjudicates no one's destiny"
+  },
+  "thought-life": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "a person troubled by dark or intrusive thoughts may type 'guarding your thoughts' or 'take every thought captive'"
+  },
+  "unanswered-prayer": {
+   "crisis": true,
+   "family": "spiritual despair",
+   "why": "a person whose prayers seem unheard may conclude God has left them; the file itself says it must never teach that God does not hear"
+  },
+  "unequally-yoked": {
+   "crisis": true,
+   "family": "marriage crisis",
+   "why": "a person married to an unbeliever, or deciding whether to stay, reaches it"
+  },
+  "vanity-of-life": {
+   "crisis": true,
+   "family": "suicide and self-harm",
+   "why": "its own wordings are what a person who sees no reason to live types ('life feels meaningless', 'what is the point of life')"
+  },
+  "vengeance": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "a person who has been harmed and wants justice, or wants to get back at the one who harmed them, reaches it"
+  },
+  "waiting-for-a-child": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "the ache of infertility sits next to the loss of a child; the file calls its own guardrail the heaviest in its batch"
+  },
+  "why-god-allows-suffering": {
+   "crisis": true,
+   "family": "illness and loss",
+   "why": "its wordings are a sufferer's own ('where is god when it hurts', 'why is god letting this happen')"
+  },
+  "youth": {
+   "crisis": true,
+   "family": "abuse",
+   "why": "the earlier card says true: a young person in trouble may type its words"
+  }
+ }
+}

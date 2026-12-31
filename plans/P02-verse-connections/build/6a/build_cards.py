@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """P02 Item 6a, Done-when 2: the theme cards.
-    python3 -I plans/P02-verse-connections/build/6a/build_cards.py <repo> [--partial]
+    python3 -I plans/P02-verse-connections/build/6a/build_cards.py <repo> [--partial] [--check]
+--partial: themes with no judgment yet are skipped. --check: write nothing; fail if cards.jsonl differs from the build.
 Reads the hand-written judgments (ontology/reading-list/card-judgments/*.json: for each theme, one sentence on what
 it covers and one on what it leaves out, each with the line numbers of the theme file it is drawn from; the kinds of
 passage the file rules out; and how the file's word "narrow" is to be read), the theme files themselves, and three
@@ -9,7 +10,7 @@ reviewed). Writes ontology/reading-list/cards.jsonl, one card a line, and prints
 A card is refused when a sentence cites no line, cites a line that is blank or is not a comment, label or wording,
 or shares too few words with the lines it cites. Nothing here is read by the engine build."""
 import glob, hashlib, json, os, re, sys
-repo = sys.argv[1]; partial = '--partial' in sys.argv
+repo = sys.argv[1]; partial = '--partial' in sys.argv; check = '--check' in sys.argv
 RL = repo + '/ontology/reading-list/'
 problems = []
 def bad(tid, msg): problems.append(f'{tid}: {msg}')
@@ -26,6 +27,23 @@ def opt(name, default):
 fired = opt('extracts/crisis-themes.json', {'themes': {}})['themes']
 by_hand = opt('crisis-by-hand.json', {'themes': {}})['themes']
 disputed = opt('disputed-by-theme.json', {'subjects': {}, 'themes': {}})
+# the two hand lists name only themes on the list, give a reason for every entry, and do not repeat what a script
+# or a file name already settles
+FAMILIES = {'suicide and self-harm', 'abuse', 'marriage crisis', 'addiction', 'illness and loss', 'spiritual despair',
+            'acute anxiety (not one of the six families)'}
+_known = {t['id'] for t in ids}; _pastoral = {t['id'] for t in ids if (t.get('file') or '').startswith('pastoral-')}
+for k, v in by_hand.items():
+    if k not in _known: bad(k, 'crisis-by-hand.json names a theme that is not on the list')
+    if not isinstance(v.get('crisis'), bool): bad(k, 'crisis-by-hand.json: crisis must be true or false')
+    if not (v.get('why') or '').strip(): bad(k, 'crisis-by-hand.json: a reason is required')
+    if v.get('crisis') is True and v.get('family') not in FAMILIES: bad(k, 'crisis-by-hand.json: a crisis theme names its family')
+    if k in fired or k in _pastoral: bad(k, 'crisis-by-hand.json repeats a theme that a guarded search or its file name already marks')
+for k, v in disputed['themes'].items():
+    if k not in _known: bad(k, 'disputed-by-theme.json names a theme that is not on the list')
+    if not v or len(v) != len(set(v)): bad(k, 'disputed-by-theme.json: at least one subject, each once')
+    if not (disputed.get('why', {}).get(k) or '').strip(): bad(k, 'disputed-by-theme.json: a reason is required')
+for k in disputed.get('why', {}):
+    if k not in disputed['themes']: bad(k, 'disputed-by-theme.json gives a reason for a theme it does not list')
 
 STOP = set('the a an and or of to in for on with by is are it its this that not nor no from as at be which who whom whose their his her they them than into out up so but if when where what does do did has have had never only also each any all both own stays stay keeps keep theme themes passage passages register one two used here there'.split())
 def stems(text):
@@ -125,9 +143,15 @@ for t in ids:
                   'crisis': crisis, 'crisis_reason': cwhy, 'disputed_subjects': subj})
 for k in judg:
     if k not in {t['id'] for t in ids}: bad(k, 'is not an id on the theme list')
-if not partial or not problems:
-    with open(RL + 'cards.jsonl', 'w', encoding='utf8') as f:
-        for c in cards: f.write(json.dumps(c, ensure_ascii=False, sort_keys=True) + '\n')
+for c in cards:
+    for n in c['neighbours']:
+        if n['id'] not in _known: bad(c['id'], f"neighbour {n['id']} (line {n['line']}) is not a theme on the list")
+text = ''.join(json.dumps(c, ensure_ascii=False, sort_keys=True) + '\n' for c in cards)
+if check:
+    have = open(RL + 'cards.jsonl', encoding='utf8').read() if os.path.exists(RL + 'cards.jsonl') else None
+    if have != text: bad('cards.jsonl', 'differs from what the judgments, the theme files and the lists give; rebuild it')
+elif not partial or not problems:
+    with open(RL + 'cards.jsonl', 'w', encoding='utf8') as f: f.write(text)
 for p in problems: print(p)
 print(f'{len(cards)} cards of {len(ids)}; without a does-not-cover sentence: {sum(1 for c in cards if c["does_not_cover"] is None)}; '
       f'closed to new passages: {sum(1 for c in cards if not c["accepts_connections"])}; crisis: {sum(1 for c in cards if c["crisis"])}')

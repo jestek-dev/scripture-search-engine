@@ -250,3 +250,59 @@ it does.
   files, so today every record fails on its batch. That is the safe side;
   wiring them in belongs with the CI step.
 
+
+## The theme cards (Item 6a, "Done when" 2)
+
+`cards.jsonl` holds one card for each of the 295 themes: the 289 shipped themes and the six that are on the
+approved list but not shipped. A reader of the Bible works from the card, not from the theme file.
+
+| File | What it is | Made by |
+|---|---|---|
+| `card-judgments/01.json` to `20.json` | for each shipped theme: one sentence on what it covers, one on what it leaves out (or none, when the file says nothing on that), the kinds of passage the file rules out, and how the file's word "narrow" is read; every sentence with the line numbers of the theme file it is drawn from | hand, from reading each theme file |
+| `draft-themes/<id>.yaml`, `card-judgments/21.json` | the six not-shipped themes: the card agreed with Jesse, one statement to a line, and its judgment | `build_draft_themes.py` from `plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json`; nothing is reworded |
+| `extracts/crisis-themes.json` | the themes a guarded search fires today (engine 0.14.0) | `crisis-themes.mts` |
+| `crisis-by-hand.json` | themes a person in distress may reach that no guarded search fires: each with its family and a reason; also the themes considered and left out, with the reason | hand |
+| `disputed-by-theme.json` | which themes touch a disputed subject, or a subject on hold (ids beginning `held:`), and why | hand |
+| `cards.jsonl` | the cards | `build_cards.py` |
+
+Commands (from the repository root; all are in `plans/P02-verse-connections/build/6a/`):
+
+    python3 -I plans/P02-verse-connections/build/6a/build_draft_themes.py .   # the six draft files and 21.json
+    python3 -I plans/P02-verse-connections/build/6a/build_cards.py .          # writes cards.jsonl
+    python3 -I plans/P02-verse-connections/build/6a/check_cards.py .          # rebuilds, compares, and shows the checks fire
+    python3 -I plans/P02-verse-connections/build/6a/card_digest.py . 0 14     # a reading aid: prints theme files with line numbers
+
+**What a card holds.** `label`; `covers` and `does_not_cover` (text and cited lines); `rules_out` (kind of passage and
+cited lines); `neighbours` (the file's `related:` list, with line numbers); `anchors` (how many passages the file
+anchors); `single_passage`; `accepts_connections` with `accepts_note`; `crisis` with `crisis_reason`;
+`disputed_subjects`; and `file_sha256`, so that a card written against an older theme file is refused by the check.
+
+**What the build refuses.** A sentence with no cited line; a cited line that is blank or is not a comment, the label
+or a wording; a sentence that shares too few words with the lines it cites (60% for covers, 50% for does-not-cover,
+40% for a kind ruled out, counted on five-letter stems); a comment line using the word "narrow" that the judgment does
+not account for; a theme judged twice or not at all; a hand list naming a theme that is not on the list, giving no
+reason, or repeating what a script already settles; a neighbour that is not a theme.
+
+**Choices made where the plan is silent.**
+
+1. *Closed to new passages.* The plan closes the 16 remembered-phrase themes and "any theme its file calls deliberately
+   narrow". Theme files use "narrow" in three ways, so each use is read: closed when the narrowness is a choice about
+   what the theme claims and the file names no passage waiting (`truth`, `unequally-yoked`, `legalism`,
+   `gloating-over-downfall`, and others; `judgment-seat-of-christ` and `pleasing-god-not-people` say the same without
+   the word, recorded as `closed_by_design`); open when the word is about the corpus or the wording list, or the file
+   names passages waiting (`kindness`, `davidic-covenant`, and others); and `narrow_other` when the word is about another
+   theme. Each ruling carries its reason on the card.
+2. *No does-not-cover sentence.* 32 older theme files say nothing about what they leave out. Their cards say `null`
+   and do not invent a limit.
+3. *Crisis.* True for a theme a guarded search fires, for the 14 pastoral themes, and for the hand list. The hand
+   list leans to the safe side: the flag makes every strong connection to the theme answer "is this safe to show a
+   person in distress". Four of the six new themes are marked true although the earlier card said false, because
+   their own rules-out names a person in distress; four anxiety themes are marked true although the plan says anxiety
+   is in none of the six families, and say so.
+4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`, so that a reader sees both.
+5. *Cards do not import golden exclusions* (the plan's rule): `rules_out` comes only from the theme file's own words.
+
+**What no script can check.** Whether a sentence means what the cited lines mean, whether a crisis reason is right,
+and whether a theme touches a disputed subject. The word-overlap test only shows that a sentence is made of the
+file's words. Those three are for the critical reader, whose rounds are in
+`plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.

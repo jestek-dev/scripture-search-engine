@@ -1,0 +1,37 @@
+# DRAFT THEME, on the approved list but not shipped. The engine does not read this file.
+# Written from the card in plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json; the wording below is the card's own.
+# DECISION: Decision 16, agreed 2026-12-29
+# STATUS: listed, not shipped by wording
+#
+# COVERS: what a life is for; being made and saved for God's purpose; God's call to belong to
+#     Christ and to live worthily of it
+#
+# DOES NOT COVER: guidance for a particular decision (guidance keeps 'God's will for my life');
+#     who is chosen and how (election-and-predestination, and free will, which is on hold);
+#     spiritual gifts (spiritual-gifts); daily work (work-and-diligence)
+#
+# RULES OUT: a promise to the exiles in Babylon (Jeremiah 29:11) read as a promise of personal
+#     success
+# RULES OUT: 'calling' narrowed to church office
+# RULES OUT: a verse on election used to settle a disputed question
+# RULES OUT: taking a side on election
+#
+# NOTE: `i have no purpose` and `why am i here` may be typed by a suicidal person, so page PC1
+#     carries the guards of the suicide family
+#
+# CRISIS ON THE EARLIER CARD: false
+# PAGES THAT ANSWER ITS SEARCHES: PC1, PC2
+id: purpose-and-calling
+label: Purpose and calling
+# No wording is shipped: the theme is listed, not shipped by wording (DESIGN.md Item 9, rule 4).
+lexicon: []
+# No passage is anchored yet: the reading proposes them.
+anchors: []
+related:
+  - guidance
+  - providence
+  - remembered-all-things-for-good
+  - identity-in-christ
+  - good-works
+  - spiritual-gifts
+  - vanity-of-life

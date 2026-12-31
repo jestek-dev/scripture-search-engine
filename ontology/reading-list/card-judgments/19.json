@@ -199,6 +199,7 @@
    "The Ten Commandments, a lookup concept: the searcher wants the passage itself; the Decalogue.",
    [
     2,
+    3,
     7,
     9,
     10,
@@ -206,16 +207,15 @@
     15
    ]
   ],
-  "not": null,
-  "rules_out": [],
-  "closed_by_design": {
-   "lines": [
+  "not": [
+   "A lookup concept, not a theme of law-keeping: the searcher wants the passage itself, and Deuteronomy 5's parallel is not in the corpus yet (backlog).",
+   [
     2,
     3,
     4
-   ],
-   "why": "a lookup concept: the searcher wants the passage itself (a single-anchor pack; only Deuteronomy 5's parallel is named as waiting)"
-  }
+   ]
+  ],
+  "rules_out": []
  },
  "those-who-never-heard": {
   "covers": [

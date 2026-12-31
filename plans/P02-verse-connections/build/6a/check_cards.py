@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""P02 Item 6a, Done-when 2: checks the theme cards by building them again from their sources.
+    python3 -I plans/P02-verse-connections/build/6a/check_cards.py <repo>
+1. The six draft theme files and their judgments are what the agreed cards give (build_draft_themes.py --check).
+2. cards.jsonl is, byte for byte, what the judgments, the theme files and the three lists give (build_cards.py --check),
+   and the build itself reports no problem.
+3. Counts no build could get wrong silently: one card for every theme on the list, shipped and not shipped; every
+   remembered-phrase theme closed; every pastoral theme and every theme a guarded search fires marked crisis.
+4. The checks are shown to fire: on a scratch copy, each of the faults below must be refused.
+What no script here can check: whether a sentence says what the cited lines mean. The word-overlap test only shows
+that a sentence is made of the lines' own words; the meaning is for the critical reader.
+"""
+import json, os, shutil, subprocess, sys, tempfile
+repo = os.path.abspath(sys.argv[1]); here = os.path.dirname(os.path.abspath(__file__))
+problems = []
+def run(script, root, *args):
+    r = subprocess.run([sys.executable, '-I', os.path.join(here, script), root, *args], capture_output=True, text=True)
+    return r.returncode, r.stdout
+rc, out = run('build_draft_themes.py', repo, '--check')
+if rc: problems.append('draft themes: ' + out.strip().replace('\n', ' | '))
+rc, out = run('build_cards.py', repo, '--check')
+if rc: problems.append('cards: ' + out.strip().replace('\n', ' | ')[:600])
+RL = repo + '/ontology/reading-list/'
+ids = json.load(open(RL + 'theme-ids.json'))['themes']
+cards = {}
+for l in open(RL + 'cards.jsonl', encoding='utf8'):
+    c = json.loads(l)
+    if c['id'] in cards: problems.append(f"{c['id']}: two cards")
+    cards[c['id']] = c
+fired = json.load(open(RL + 'extracts/crisis-themes.json'))['themes']
+for t in ids:
+    c = cards.get(t['id'])
+    if c is None: problems.append(f"{t['id']}: no card"); continue
+    if c['shipped'] != (t.get('status') != 'not-shipped'): problems.append(f"{t['id']}: shipped flag is wrong")
+    if t['id'].startswith('remembered-') and c['accepts_connections']: problems.append(f"{t['id']}: a remembered-phrase theme is open")
+    if (t['id'] in fired or (t.get('file') or '').startswith('pastoral-')) and not c['crisis']: problems.append(f"{t['id']}: should be marked crisis")
+    if not c['covers'] or not c['covers']['lines']: problems.append(f"{t['id']}: covers cites no line")
+    if c['crisis'] and not c['crisis_reason']: problems.append(f"{t['id']}: crisis without a reason")
+    if not c['accepts_connections'] and not c['accepts_note']: problems.append(f"{t['id']}: closed without a reason")
+for k in cards:
+    if k not in {t['id'] for t in ids}: problems.append(f'{k}: a card for a theme not on the list')
+n_ship = sum(1 for t in ids if t.get('status') != 'not-shipped')
+
+# 4. the checks fire: copy what the builders read, break one thing at a time, and require a refusal
+def scratch():
+    d = tempfile.mkdtemp(prefix='cards-selftest-')
+    os.makedirs(d + '/ontology/reading-list/extracts'); os.makedirs(d + '/plans/P02-verse-connections/evidence/rev2/theme-list')
+    shutil.copytree(repo + '/ontology/concepts', d + '/ontology/concepts')
+    for x in ('card-judgments', 'draft-themes'): shutil.copytree(RL + x, d + '/ontology/reading-list/' + x)
+    for x in ('theme-ids.json', 'crisis-by-hand.json', 'disputed-by-theme.json', 'cards.jsonl', 'extracts/crisis-themes.json'):
+        shutil.copy(RL + x, d + '/ontology/reading-list/' + x)
+    shutil.copy(repo + '/plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json', d + '/plans/P02-verse-connections/evidence/rev2/theme-list/')
+    return d
+def edit_json(path, fn):
+    j = json.load(open(path)); fn(j); json.dump(j, open(path, 'w'), ensure_ascii=False)
+def f_blank_line(d):    # a sentence cites a line that holds no statement
+    edit_json(d + '/ontology/reading-list/card-judgments/01.json', lambda j: j['abiding-in-christ']['covers'].__setitem__(1, [9999]))
+def f_other_words(d):   # a sentence that is not made of the cited lines' words
+    edit_json(d + '/ontology/reading-list/card-judgments/01.json', lambda j: j['abiding-in-christ']['covers'].__setitem__(0, 'Tax collectors, shipwrecks and genealogies of the kings.'))
+def f_theme_changed(d): # the theme file changed after the card was written
+    open(d + '/ontology/concepts/worship.yaml', 'a').write('# a later edit\n')
+def f_missing(d):       # a theme loses its judgment
+    edit_json(d + '/ontology/reading-list/card-judgments/20.json', lambda j: j.pop('worship'))
+def f_narrow(d):        # a file's word "narrow" is left unread
+    edit_json(d + '/ontology/reading-list/card-judgments/19.json', lambda j: j['truth'].pop('narrow'))
+def f_card_edited(d):   # cards.jsonl edited by hand
+    p = d + '/ontology/reading-list/cards.jsonl'; s = open(p, encoding='utf8').read()
+    open(p, 'w', encoding='utf8').write(s.replace('"crisis": true', '"crisis": false', 1))
+def f_crisis_unknown(d):
+    edit_json(d + '/ontology/reading-list/crisis-by-hand.json', lambda j: j['themes'].__setitem__('no-such-theme', {'crisis': True, 'family': 'abuse', 'why': 'x'}))
+def f_crisis_no_reason(d):
+    edit_json(d + '/ontology/reading-list/crisis-by-hand.json', lambda j: j['themes']['lament'].__setitem__('why', ''))
+def f_subject_unknown(d):
+    edit_json(d + '/ontology/reading-list/disputed-by-theme.json', lambda j: j['themes']['hell'].append('a-subject-not-listed'))
+def f_draft_reworded(d):
+    p = d + '/ontology/reading-list/draft-themes/youth.yaml'; s = open(p, encoding='utf8').read()
+    open(p, 'w', encoding='utf8').write(s.replace('COVERS: ', 'COVERS: everything and ', 1))
+faults = [f_blank_line, f_other_words, f_theme_changed, f_missing, f_narrow, f_card_edited, f_crisis_unknown, f_crisis_no_reason, f_subject_unknown, f_draft_reworded]
+caught = 0
+for f in faults:
+    d = scratch()
+    try:
+        f(d)
+        a, _ = run('build_cards.py', d, '--check'); b, _ = run('build_draft_themes.py', d, '--check')
+        if a or b: caught += 1
+        else: problems.append(f'self-test: the fault {f.__name__} was not refused')
+    finally:
+        shutil.rmtree(d)
+d = scratch()
+try:
+    a, _ = run('build_cards.py', d, '--check'); b, _ = run('build_draft_themes.py', d, '--check')
+    if a or b: problems.append('self-test: an untouched copy is refused, so the refusals above prove nothing')
+finally:
+    shutil.rmtree(d)
+for p in problems: print(p)
+print(f'{len(cards)} cards ({n_ship} shipped themes, {len(ids) - n_ship} not shipped); crisis {sum(1 for c in cards.values() if c["crisis"])}; '
+      f'closed {sum(1 for c in cards.values() if not c["accepts_connections"])}; with a disputed or held subject {sum(1 for c in cards.values() if c["disputed_subjects"])}; '
+      f'faults refused {caught} of {len(faults)}')
+print(f'Problems: {len(problems)}')
+sys.exit(1 if problems else 0)

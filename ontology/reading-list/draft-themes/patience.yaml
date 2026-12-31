@@ -1,0 +1,33 @@
+# DRAFT THEME, on the approved list but not shipped. The engine does not read this file.
+# Written from the card in plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json; the wording below is the card's own.
+# DECISION: Decision 16, agreed 2026-12-29
+# STATUS: listed, not shipped by wording
+#
+# COVERS: patience as the Spirit's fruit: with people, in trouble, and in waiting for the Lord;
+#     God's patience with us
+#
+# DOES NOT COVER: joy in trials as such (remembered-joy-in-trials keeps James 1:2-4); waiting
+#     for the Lord as a remembered phrase (remembered-wait-for-the-lord); not losing heart
+#     (do-not-lose-heart)
+#
+# RULES OUT: 'endure it patiently' given to a person who is being harmed (1 Peter 2:20 is barred
+#     from abuse searches)
+# RULES OUT: patience preached as putting up with sin
+# RULES OUT: patience preached as putting up with abuse or injustice, or as a rebuke to the ill
+#     or the depressed
+#
+# CRISIS ON THE EARLIER CARD: false
+# PAGES THAT ANSWER ITS SEARCHES: PA1
+id: patience
+label: Patience
+# No wording is shipped: the theme is listed, not shipped by wording (DESIGN.md Item 9, rule 4).
+lexicon: []
+# No passage is anchored yet: the reading proposes them.
+anchors: []
+related:
+  - remembered-fruit-of-the-spirit
+  - remembered-wait-for-the-lord
+  - remembered-joy-in-trials
+  - do-not-lose-heart
+  - slow-to-anger
+  - loving-others

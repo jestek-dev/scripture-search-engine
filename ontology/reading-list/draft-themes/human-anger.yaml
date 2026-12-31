@@ -1,0 +1,34 @@
+# DRAFT THEME, on the approved list but not shipped. The engine does not read this file.
+# Written from the card in plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json; the wording below is the card's own.
+# DECISION: Decision 16, agreed 2026-12-29
+# STATUS: listed, not shipped by wording; its searches are answered by the pages below (Item 9,
+#     rule 4)
+#
+# COVERS: a person's own anger: being slow to it, what to do with it, putting it away, whether
+#     being angry is itself a sin
+#
+# DOES NOT COVER: God's anger and judgment (divine-judgment, slow-to-anger); anger at God
+#     (wrestling-with-god, approved page E4); 'God is angry with me' (approved page E3); revenge
+#     (vengeance)
+#
+# RULES OUT: a verse on God's wrath given to a person asking about their temper
+# RULES OUT: a narrative of someone's rage given as a model
+# RULES OUT: Jesus' anger used as a licence
+# RULES OUT: 'a gentle answer turns away wrath' (Proverbs 15:1) handed to someone who fears
+#     another person's anger
+#
+# CRISIS ON THE EARLIER CARD: false
+# PAGES THAT ANSWER ITS SEARCHES: AN1, AN2
+id: human-anger
+label: Anger
+# No wording is shipped: the theme is listed, not shipped by wording (DESIGN.md Item 9, rule 4).
+lexicon: []
+# No passage is anchored yet: the reading proposes them.
+anchors: []
+related:
+  - self-control
+  - forgiving-others
+  - vengeance
+  - taming-the-tongue
+  - harmony-with-others
+  - slow-to-anger

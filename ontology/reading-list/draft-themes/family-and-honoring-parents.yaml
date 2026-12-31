@@ -1,0 +1,38 @@
+# DRAFT THEME, on the approved list but not shipped. The engine does not read this file.
+# Written from the card in plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json; the wording below is the card's own.
+# DECISION: Decision 16, agreed 2026-12-29; it waited until abuse searches were protected
+#     (approved pages D, D2, DS)
+# STATUS: listed, not shipped by wording. Crisis is true because a harmed child may type its
+#     words; those searches stay on page D2
+#
+# COVERS: honouring father and mother, as a child and as an adult; the household that serves the
+#     Lord; God as the one who sets the lonely in families; the family of those who do God's
+#     will
+#
+# DOES NOT COVER: raising children (parenting); caring for parents who are old
+#     (caring-for-aging-parents); mending a family quarrel (family-reconciliation); marriage
+#     (godly-marriage); a child being harmed by a parent (approved page D2)
+#
+# RULES OUT: 'Children, obey your parents' given to a child who is being harmed (barred for the
+#     abuse family)
+# RULES OUT: the penalties for cursing a parent (Exodus 21:17, Proverbs 20:20, Proverbs 30:17)
+#     given as counsel
+# RULES OUT: 'honour' taken to mean obeying a parent into sin
+# RULES OUT: shaming the childless, the single or the estranged
+# RULES OUT: 1 Timothy 5:8 used against the poor
+#
+# CRISIS ON THE EARLIER CARD: true
+# PAGES THAT ANSWER ITS SEARCHES: FP1, FP2, FP3
+id: family-and-honoring-parents
+label: Family and honouring parents
+# No wording is shipped: the theme is listed, not shipped by wording (DESIGN.md Item 9, rule 4).
+lexicon: []
+# No passage is anchored yet: the reading proposes them.
+anchors: []
+related:
+  - parenting
+  - caring-for-aging-parents
+  - family-reconciliation
+  - the-ten-commandments
+  - godly-marriage
+  - adoption-as-gods-children
