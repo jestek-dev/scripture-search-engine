@@ -146,6 +146,10 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
       bad(`${DECLARATIONS_PATH} is not the file its reading record names (it is ${sha256}); a second reader reads the changed declarations, and ${DECLARATIONS_READING_PATH} is renewed with that reading`);
     } else if (reviewExists !== true) {
       bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which is not in the repository`);
+    } else if (!reading.review.endsWith('.md') || reading.review === DECLARATIONS_READING_PATH || reading.review === DECLARATIONS_PATH) {
+      // The record holds the digest itself, and so would any file that copies it: a reading is a
+      // written review, filed apart from the record and from what it read (B2-C9).
+      bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which is not a written reading (a .md file, apart from the record and the declarations)`);
     } else if (!isText(declarations.reviewText) || !declarations.reviewText.includes(sha256)) {
       // The digest says which bytes are meant; the reading must say it read those bytes (B2-C7).
       bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which does not name the declarations it read by their sha256 (${sha256})`);

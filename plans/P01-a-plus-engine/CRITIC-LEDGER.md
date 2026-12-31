@@ -1044,3 +1044,25 @@ Plan: `AMENDMENT-B.md`, approved by Jesse 2026-12-31 12:23 Eastern. Every critic
 
 **Amendment B, plan critic round 4** (a1caee390351daa0f, on the changes 3d38fd7 to 6c83e93; `amendment-b-plan-round4.md`): NOT PASS for the changed parts. Scores: intent 7, code truth 10, no regression 10, safeguards 10, executability 9, strength 10, consistency 7. **A30, major:** B4.4(b) was added to an approved item without Jesse's approval; it relaxes an existing refusal and four labels change. Outcome: asked of Jesse at 16:31 Eastern; revision 2 of the amendment marks it; kept built meanwhile, since it can be undone. A31 (minor): say the answer-7 reversal plainly in the closing report: taken. A32 to A35 (minors: "What needs Jesse", the third freeze in the amendment, a path for a no on B4.1, B4.2 against B4.4): fixed in revision 2. Its correction of me: he approved the text at ccac920, so c539c8d too came after the text he approved. The third freeze needed no new approval: his card answer is the approval.
 
+### Round 3, commit 12a3fa0 (same critics, resumed; reviews `b1-round3.md`, `b2-round3.md`, `b6-round3.md`)
+
+Only the items whose code changed after round 2. B3, B4, B5, B7 and B8 changed in words only (changelog, the answers record, the outside prompt) and are left to the sweep.
+
+| Item | Critic (Opus) | Verdict | Scores |
+|---|---|---|---|
+| B1 | a66d0f962bee9bdac | PASS: nothing open; one RELEASE check (the cross-leg job, after the signatures) | all 10 |
+| B2 | a1e6c08f7f810366e | PASS: 1 new minor (B2-C9) | 10, 10, 10, n/a, 9, 10 |
+| B6 | a2d6fa407ba3b5867 | PASS: nothing open | all 10 |
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| B1-C6 | blocker (round 2) | the CI regeneration step was red on every run | **closed.** The critic ran the workflow's own step scripts (unsigned: report for G2 and G8 only, no "identity changed"; verdict forced to ADMIT: exit 0; flags off, run killed, file missing, one score changed: the snapshot step exits 1). CI run 53045244842 on 12a3fa0, Linux and Windows: the step printed "Page snapshot updated" and a normal report; both byte-for-byte steps green; both uploaded page snapshots sha256 95fcf590..., the committed file's |
+| B1 suggestion | | `-nt` is true when the mark file is missing | taken after 12a3fa0: the step also requires the mark to exist |
+| B2-C6, C7, C8 | minor (round 2) | | closed; 17 edits of the real files against both bases, 17 variants of the freeze. "At most one reworded reason" (not taken): the critic does not hold it as a defect |
+| B2-D5 | (mine, disclosure) | | accepted by the critic: setup only, every expected message and value the same |
+| B2-C9 | minor | the reading record contains the digest, so it could name itself (or any file that copies the digest) as the reading and the lint passed with no reading filed | fixed after 12a3fa0: the reading must be a `.md` file and neither the record nor the declarations; three new test lines; with the check off, 2 tests fail. Not taken: "under `plans/` or `docs/`", because the existing fixtures file their reading under `reviews/` |
+| B2 suggestion | | the theme, mark and warrant checks run only when every passage of an approved page is plain text | not taken now: no page mixes the two, and the importer refuses an unknown field; noted for the next approved-file format |
+| B6-C8 to C11 | minor (round 2) | | closed; the critic drove the page again in its own clone (ordering snapshot edited after step 2: refused, `packet_changed (orderingSnapshotSha256)`; routes with one value only: 400). It does not hold out for required parameters |
+
+**Amendment B, plan critic round 5** (a1caee390351daa0f, revision 2 at 12a3fa0; `amendment-b-plan-round5.md`): **PASS on revision 2 as text**; no blocker, no major. Scores: intent 10, code truth 10, no regression 10, safeguards 9, executability 9, strength 10, consistency 9. It says plainly that this is not Jesse's approval: B4.4(b) stands between revision 2 and APPROVED and keeps B4 from closing; B4.1 and B7's wording are open with him too. A30 closed as a plan defect (approval pending); A31 to A35 closed. Keeping (b) built meanwhile: accepted as a disclosed departure, on two conditions (no signature or merge before his answer; silence is never a yes; nothing further built on it). New minors, all answered in the text after 12a3fa0: **A36** the "no" path for (b) left out most of the work and was called one commit (now written out in B4 point 4: a superseding freeze from P02, a reread, the rule and tests out, baselines and snapshot regenerated); **A37** nothing said what silence means (now in the Status block, B4 point 4, "What needs Jesse" and release step 3 of HANDOFF.md); **A38** status and review lines behind (first line and INDEX line reworded as the critic gave them; rounds 4 and 5 on the Review line; B7's sentence corrected: the approved text said his approval covered the wording, and he is asked again rather than rely on that).
+

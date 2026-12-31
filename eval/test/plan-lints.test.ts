@@ -598,6 +598,14 @@ describe('the themes of an approved page against the declarations', () => {
     expect(themed(() => {}, { ...renewed, reviewText: 'read' })).toMatch(/does not name the declarations it read by their sha256/);
   });
 
+  it('refuses the record, or any file that is no written review, as the reading (B2-C9)', () => {
+    const renewed = read({ I1: { themes: ['backsliding'] }, W1: {} });
+    for (const review of ['docs/rulings/crisis-page-declarations.reading.json', 'docs/rulings/crisis-page-declarations.yaml', 'reviews/reading.txt']) {
+      expect(themed(() => {}, { ...renewed, reading: { ...renewed.reading, review }, reviewText: `sha256 ${renewed.sha256}` }), review)
+        .toMatch(/which is not a written reading \(a \.md file, apart from the record and the declarations\)/);
+    }
+  });
+
   it('refuses a same-subject mark or another warrant on a chosen passage of an approved page (B2-C6)', () => {
     // A passage with no theme of its own, credited to a theme by the other route, with the record line beside it.
     expect(themed((s) => {
@@ -908,6 +916,9 @@ describe('register lint against a git history', () => {
       // B2-C7: a folder is no reading, and a reading that does not name these bytes is not theirs.
       [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: 'reviews' }), 'which is not in the repository'],
       ['reviews/reading.md', 'read', 'does not name the declarations it read by their sha256'],
+      // B2-C9: the record holds the digest, so it would pass as its own reading; so would any file that is no review.
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: DECLARATIONS_READING_PATH }), 'which is not a written reading'],
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: DECLARATIONS_PATH }), 'which is not a written reading'],
       [DECLARATIONS_PATH, null, 'is missing or declares no pages'],
       [DECLARATIONS_PATH, '{}', 'is missing or declares no pages'],
     ] as [string, string | null, string][]) {

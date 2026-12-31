@@ -188,7 +188,7 @@ jobs:
         if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
         shell: bash
         run: |
-          if [ ! eval/baselines/pages.snapshot.json -nt "$RUNNER_TEMP/before-regeneration" ]; then
+          if [ ! -f "$RUNNER_TEMP/before-regeneration" ] || [ ! eval/baselines/pages.snapshot.json -nt "$RUNNER_TEMP/before-regeneration" ]; then
             echo "::error::This run did not write eval/baselines/pages.snapshot.json, so there is nothing of this system's to compare."
             exit 1
           fi

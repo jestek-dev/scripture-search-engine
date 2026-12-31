@@ -1,7 +1,8 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), as put to him at commit
-ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). IN BUILD. Building had begun at
+Status: IN BUILD. Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
+ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). Rev 2 AWAITING APPROVAL: B4.4(b)
+only. B4.1 and the wording of B7 are also open with him. Building had begun at
 12:00 on the draft branch, at the coordinator's request under his answer 1; commits 21860a2 (B4
 opposite words) and f8aef24 (B3) predate his yes and are covered by it. Changed since the text
 he approved, and marked where they stand: answer 7 is applied to `giving up` only (P02's
@@ -16,12 +17,20 @@ test) 90 seconds before his yes, and not what he had been asked about; f1c5682 (
 the build. The plan critic reread them at 6c83e93: c539c8d is sound; B4.4(a) is a
 clarification inside what he approved; **B4.4(b) relaxes an existing refusal of the build and
 changes four labels, and needs his own yes** (asked in the thread on 2026-12-31, 16:31
-Eastern, with B4.1 and B7's wording). Until he answers, (b) stays built, because it can be
-undone: on no, both pages go back to Titus 2:11-12 with the theme label and (b) comes out.
+Eastern, with B4.1 and B7's wording). Until he answers, (b) stays built on the unreleased
+draft branch and nothing further is built on it. That is a disclosed departure from the rule
+that an affected item stops until its revision is approved; the plan critic accepted it in
+round 5 on two conditions, which bind: **no signature and no merge while B4.4(b) is
+unanswered, and silence is not a yes.** On no, both pages go back to Titus 2:11-12 with the
+theme label and (b) comes out; what that takes is written in B4 point 4 (it is more than one
+commit).
 This revision also records the third freeze (B0), gives B4.1 a path for a no, reconciles B4.2
 with B4.4, and rewrites "What needs Jesse". Nothing else changed.
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
-overall assessment); PASS in round 3 at e09e7ea; rounds in `CRITIC-LEDGER.md`.
+overall assessment); PASS in round 3 at e09e7ea; round 4 at 6c83e93 NOT PASS for the parts
+changed after his approval (A30 to A35); round 5 at 12a3fa0 PASS on revision 2 as text, which is
+the critic's verdict and not his approval (A36 to A38, minors, answered in this text); rounds in
+`CRITIC-LEDGER.md`.
 
 ## Why
 
@@ -271,8 +280,16 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    clarification of point 2 and is named to him in the closing report; **(b) awaits his yes**
    (asked 2026-12-31, 16:31 Eastern), because it relaxes a refusal the importer and the build
    made before and changes the four labels of Titus 2:11-12 on `crisis-w-addiction` and
-   `crisis-w-alcoholism`. On no, both pages return to 2:11-12 with the theme label, and (b)
-   comes out of the importer, the build and the engine. (a) An opposite form that holds a similar word inside it (`not futile`
+   `crisis-w-alcoholism`. **No signature and no merge while this is unanswered; silence is not
+   a yes.** On no, both pages return to 2:11-12 with the theme label, and (b) comes out. That
+   is not one commit (A36): the wider passage and its `themeRange` stand in the approved file
+   `ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json`, in
+   `ontology/aliases/answers.yaml`, the declarations, the harm register and
+   `eval/registers.json`, and the rule stands in the importer, `plan-lints.mjs`, three test
+   files, the changelog and the page snapshot. Approved files are never edited (B0), so a no
+   takes a new superseding freeze of the two pages from P02, a second reader's reread of the
+   declarations, the rule and its tests taken out, and the baselines, the page snapshot and
+   the measured files regenerated. (a) An opposite form that holds a similar word inside it (`not futile`
    holds `futile`) is labelled opposite: the word and its synonyms are looked for in what the
    opposite forms leave of the verse. (b) A follower wider than its theme's own passage (Titus
    2:11-14, where the theme holds 2:11-12) is written `{range, theme, themeRange}`; every verse
@@ -394,6 +411,9 @@ He approved amendment B to build on 2026-12-31 at 12:23 Eastern. Open with him n
 2. B4.4(b): yes or no to Titus 2:11-14 on `crisis-w-addiction` and `crisis-w-alcoholism`, which
    needed one build rule relaxed after his approval. Asked 16:31 Eastern.
 3. B7: the wording of the governance note. It is copy draft and stays a draft until he approves
-   it; his approval of the amendment did not cover the wording.
+   it. The text he approved said his approval covered the wording unless he said otherwise; he
+   is asked again rather than have the release rest on that.
+
+No signature and no merge while item 2 is unanswered. Silence is not a yes to any of the three.
 
 Then, his as before: the outside reread, signing, merging, the mint and the tag.
