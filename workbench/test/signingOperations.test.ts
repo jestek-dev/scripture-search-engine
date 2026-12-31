@@ -32,6 +32,7 @@ import {
   SigningOperationsError,
   absoluteLocalPathFindings,
   guardedRepositoryWriteTarget,
+  parseShownOrderingSnapshot,
   parseShownPacket,
   parseSigningForm,
   type SigningForm,
@@ -591,6 +592,53 @@ describe('the earlier baseline is the one this change replaces (merge base with 
       }
       // The form itself carries it beside the reviewer's fields, as it carries confirmDigest.
       expect(() => parseSigningForm({ ...FORM, shown, confirmDigest: 'x' })).not.toThrow();
+    });
+
+    it('catches an ordering snapshot edited after the packet was shown, its identity untouched (B6-C8)', async () => {
+      const { root } = scaffoldUnsignedMain();
+      const operations = operationsFor(root);
+      const packet = await operations.reviewPacket();
+      // Case 3: the notes name the packet of what nobody signed.
+      const FORM_NAMING = (shownNow: typeof packet): SigningForm => ({ ...FORM, reviewNotes: `${FORM.reviewNotes}\n\nPacket ${shownNow.shown.unsignedPacketSha256}.` });
+      expect(packet.shownOrderingSnapshotSha256).toBe(canonicalJsonSha256(at(root, 'HEAD', ORDERING_SNAPSHOT_PATH)));
+      const preview = await operations.preview(FORM_NAMING(packet), packet.shown, packet.shownOrderingSnapshotSha256);
+      // The same engine identity, another order: the packet and every earlier blob are as they were shown.
+      writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_B, 'X:1'));
+      expect((await operations.reviewPacket()).shown).toEqual(packet.shown);
+      const refused = await expectSigningError(operations.preview(FORM_NAMING(packet), packet.shown, packet.shownOrderingSnapshotSha256), 'packet_changed');
+      expect(refused.message).toContain('(orderingSnapshotSha256)');
+      await expectSigningError(operations.write(FORM_NAMING(packet), preview.confirmDigest, packet.shown, packet.shownOrderingSnapshotSha256), 'packet_changed');
+      // Generated again and read, it is what is shown now.
+      const now = await operations.reviewPacket();
+      expect(now.shownOrderingSnapshotSha256).not.toBe(packet.shownOrderingSnapshotSha256);
+      await operations.preview(FORM_NAMING(now), now.shown, now.shownOrderingSnapshotSha256);
+    });
+
+    it('reads the shown ordering digest strictly, and the form carries it', () => {
+      expect(parseShownOrderingSnapshot('a'.repeat(64))).toBe('a'.repeat(64));
+      for (const bad of [undefined, null, '', 'A'.repeat(64), 'a'.repeat(40), 7, {}]) {
+        try {
+          parseShownOrderingSnapshot(bad);
+          throw new Error(`accepted ${JSON.stringify(bad)}`);
+        } catch (error) {
+          expect(error, JSON.stringify(bad)).toBeInstanceOf(SigningOperationsError);
+          expect((error as SigningOperationsError).code).toBe('packet_not_shown');
+        }
+      }
+      expect(() => parseSigningForm({ ...FORM, shownOrderingSnapshotSha256: 'a'.repeat(64) })).not.toThrow();
+    });
+
+    it('is passed by both routes: the preview and the write read both and hand both on (B6-C9)', () => {
+      // `shown` is optional in preview() and write() so that the operations can be tested alone; the page's
+      // protection is the two routes passing it. A route that stopped doing so would sign unseen and no other test
+      // here would notice, so the routes are held to it as they are written.
+      const server = readFileSync(path.join(import.meta.dirname, '..', 'src', 'server.ts'), 'utf8');
+      const reads = "const shown = parseShownPacket(isPlainObject(body) ? body['shown'] : undefined);";
+      const readsOrdering = "const shownOrdering = parseShownOrderingSnapshot(isPlainObject(body) ? body['shownOrderingSnapshotSha256'] : undefined);";
+      expect(server.split(reads)).toHaveLength(3);
+      expect(server.split(readsOrdering)).toHaveLength(3);
+      expect(server.match(/signingOperations\.preview\(([^)]*)\)/g)).toEqual(['signingOperations.preview(form, shown, shownOrdering)']);
+      expect(server.match(/signingOperations\.write\(([^)]*)\)/g)).toEqual(['signingOperations.write(form, confirmDigest, shown, shownOrdering)']);
     });
   });
 

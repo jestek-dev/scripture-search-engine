@@ -86,6 +86,7 @@ import {
 import {
   SigningOperations,
   SigningOperationsError,
+  parseShownOrderingSnapshot,
   parseShownPacket,
   parseSigningForm,
 } from './signingOperations.js';
@@ -1198,7 +1199,8 @@ async function main(): Promise<void> {
             const form = parseSigningForm(body);
             // What step 2 showed on this page: the preview is refused where the comparison has changed since.
             const shown = parseShownPacket(isPlainObject(body) ? body['shown'] : undefined);
-            sendV2Success(response, 200, { preview: await signingOperations.preview(form, shown) });
+            const shownOrdering = parseShownOrderingSnapshot(isPlainObject(body) ? body['shownOrderingSnapshotSha256'] : undefined);
+            sendV2Success(response, 200, { preview: await signingOperations.preview(form, shown, shownOrdering) });
           }
         } catch (error) { sendSigningError(response, error); }
         return;
@@ -1225,7 +1227,8 @@ async function main(): Promise<void> {
           const form = parseSigningForm(body);
           const confirmDigest = isPlainObject(body) && typeof body['confirmDigest'] === 'string' ? body['confirmDigest'] : '';
           const shown = parseShownPacket(isPlainObject(body) ? body['shown'] : undefined);
-          sendV2Success(response, 201, { result: await signingOperations.write(form, confirmDigest, shown) });
+          const shownOrdering = parseShownOrderingSnapshot(isPlainObject(body) ? body['shownOrderingSnapshotSha256'] : undefined);
+          sendV2Success(response, 201, { result: await signingOperations.write(form, confirmDigest, shown, shownOrdering) });
         } catch (error) { sendSigningError(response, error); }
         finally {
           if (activeRepositoryMutation?.id === signingMutationId) activeRepositoryMutation = null;

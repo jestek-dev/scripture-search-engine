@@ -1,3 +1,7 @@
+NOTE, 2026-12-31T21:43Z: this evidence was made before 08de1b3 regenerated the baselines. The packet digest it shows (dafb7ad1...) is the
+one of that time; on the baselines as committed now the page shows 2b50f18e... (signing-dry-run.txt). Since then the page also sends back the
+digest of the ordering snapshot it showed (shownOrderingSnapshotSha256, B6-C8), which the requests below do not yet carry.
+
 P01 amendment B6, round 1 fixes: the sign page driven in a browser, and its routes asked directly.
 2026-12-31, cloud container, Chromium (Playwright), workbench on 127.0.0.1:8799 from this checkout.
 Nothing was written: the write button was not pressed, and `git status` after the run showed only

@@ -1,25 +1,13 @@
 P01 amendment B6: dry run of the signing page's packet on this branch. No approval and no review record was written.
-Run: 2026-12-31T18:13Z, cloud container, HEAD 6560e20, origin/main 86c59fd, merge base 86c59fd.
+Run: 2026-12-31T21:43Z, cloud container, working tree on 6c83e93 with the round-2 fixes (baselines as committed at 08de1b3), origin/main 86c59fd, merge base 86c59fd.
 
-1. The signing page's own code (npx tsx plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.mts):
-word page: crisis-t3: 4 verses hold the word (an eye for an eye, eye for an eye, eye for eye); 4 shown, 0 left off
-word page: crisis-w-hopeless: 0 verses hold the word (hopeless), 24 more hold a similar word (no hope, without hope, hope is lost, hope was lost, despair, despaired, hope of the wicked will perish, hope of the godless man will perish, hope perishes, destroy the hope, plucked my hope up, hope of the godless when he is cut off, hope that we would be saved was now taken away) or an opposite one (nor the hope of the poor perish, hope will not be cut off); 23 shown, 1 left off
-word page: crisis-w-giving-up: 42 verses hold the word (giving up, give up, gives up, give them up, can i give you up, give me up, gave up, given up, give israel up, gave them up, gave himself up, gave themselves up), 65 more hold a similar word (lose heart, faint, faints, fainted, fainting, faintness, faint hearted, discourage, discouraged, weary in doing); 42 shown, 65 left off
-word page: crisis-w-worthless: 16 verses hold the word (worthless), 19 more hold a similar word (useless, uselessness, unprofitable, profitable for nothing, good for nothing, of no value, of little value, of little worth, worth nothing, futile) or an opposite one (not futile); 34 shown, 1 left off
-word page: crisis-w-being-hurt: 26 verses hold the word (being hurt, hurt, hurts, hurting), 141 more hold a similar word (bruise, bruises, bruised, bruising, harm, harmed, harming, injures, injured, injury, injuries, wound, wounds, wounded, wounding) or an opposite one (unharmed); 147 shown, 20 left off
-word page: crisis-w-divorced: 19 verses hold the word (divorced, divorce, divorces), 9 more hold a similar word (put her away, puts away his wife, put away all the wives, put away their wives, her who is put away, she is cast off); 28 shown, 0 left off
-word page: crisis-w-divorce: 19 verses hold the word (divorce, divorced, divorces), 9 more hold a similar word (put her away, puts away his wife, put away all the wives, put away their wives, her who is put away, she is cast off); 28 shown, 0 left off
-word page: crisis-w-grief: 73 verses hold the word (grief, grieve, grieves, grieved, grieving), 194 more hold a similar word (sorrow, sorrows, sorrowful, sorrowing, mourn, mourns, mourned, mourning, mourner, mourners, mournfully); 249 shown, 18 left off
-word page: crisis-w-grieving: 73 verses hold the word (grieving, grieve, grieves, grieved, grief), 194 more hold a similar word (sorrow, sorrows, sorrowful, sorrowing, mourn, mourns, mourned, mourning, mourner, mourners, mournfully); 249 shown, 18 left off
-word page: crisis-w-addiction: 1 verses hold the word (addiction, addicted), 2 more hold a similar word (enslaved to much wine, given to wine); 3 shown, 0 left off
-word page: crisis-w-raped: 2 verses hold the word (raped), 7 more hold a similar word (ravished, forces her, forced her, forced his sister); 6 shown, 3 left off
-word page: crisis-w-miscarriage: 3 verses hold the word (miscarriage, miscarry, miscarrying), 1 more hold a similar word (untimely birth); 1 shown, 3 left off
-word page: crisis-w-stillbirth: 2 verses hold the word (stillbirth, stillborn), 1 more hold a similar word (untimely birth); 1 shown, 2 left off
-word page: crisis-w-depression: 0 verses hold the word (depression), 57 more hold a similar word (despair, despaired, crushed spirit, crushes the spirit, breaks the spirit, heaviness, heavy heart, mans heart weighs it down, overwhelm, overwhelmed, overwhelming, bowed down); 34 shown, 23 left off; set aside as another word: bow down in 25 verses; set aside as another word: bows down in 3 verses
-word page: crisis-w-depressed: 0 verses hold the word (depressed), 57 more hold a similar word (despair, despaired, crushed spirit, crushes the spirit, breaks the spirit, heaviness, heavy heart, mans heart weighs it down, overwhelm, overwhelmed, overwhelming, bowed down); 34 shown, 23 left off; set aside as another word: bow down in 25 verses; set aside as another word: bows down in 3 verses
-word page: crisis-w-alcoholism: 0 verses hold the word (alcoholism), 34 more hold a similar word (drunkard, drunkards, drunkenness, drunken with wine, drunken binges, stay long at the wine, follow strong drink, mighty to drink wine, reel with wine, fill ourselves with strong drink, drunk in the night, drink and to be drunken, wine is a mocker, addicted to much wine, given to wine, enslaved to much wine, drinker); 30 shown, 4 left off
-word page: crisis-w-suicide: 0 verses hold the word (suicide), 9 more hold a similar word (kill himself, hanged himself, fell on his sword, took his sword and fell on it, burned the kings house over him); 1 shown, 8 left off
-word page: crisis-w-suicidal: 0 verses hold the word (suicidal), 9 more hold a similar word (kill himself, hanged himself, fell on his sword, took his sword and fell on it, burned the kings house over him); 1 shown, 8 left off
+This run replaces the one of 2026-12-31T18:13Z (HEAD 6560e20), which gave packet digest dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce.
+The baselines were regenerated at 08de1b3 for the layer with the four searches, so the layer fingerprint line of each baseline moved and the
+packet's digest with it. The digest of the unsigned movement (0b41f753...), which the reviewer's notes must name, did not move: it runs between
+two files on main. If a page changes again before signing, this digest moves again: what must agree at signing is the page and the independent
+command below, on the same checkout.
+
+1. The signing page's own code (npx tsx plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.mts; the build's "word page:" lines left out):
 {
   "mergeBase": {
     "commit": "86c59fdd2a4036b49eedfeea6ed009088a36e66d",
@@ -49,7 +37,7 @@ word page: crisis-w-suicidal: 0 verses hold the word (suicidal), 9 more hold a s
       }
     }
   },
-  "packetSha256": "dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce",
+  "packetSha256": "2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49",
   "packetPath": "eval/.runs/signing-review-packet.md",
   "orderingChanged": 0,
   "orderingProbes": 25,
@@ -68,8 +56,8 @@ word page: crisis-w-suicidal: 0 verses hold the word (suicidal), 9 more hold a s
 2. eval's own tool, run by itself on the same base:
    git show 86c59fd:eval/baselines/probes.json > eval/.runs/probes-before.json
    npm run review-packet --workspace eval -- --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md
-   reviewPacketSha256: dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce
-   sha256 of the packet the page saved (eval/.runs/signing-review-packet.md): dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce
+   reviewPacketSha256: 2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49
+   sha256 of the packet the page saved (eval/.runs/signing-review-packet.md): 2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49
 
 3. What CI's provenance job compares with:
    git rev-parse 86c59fd:eval/baselines/probes.json            ca3bee3980f7511c3ae6384e8debc18d5e6f0489

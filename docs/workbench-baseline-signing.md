@@ -133,10 +133,11 @@ to the last signed baseline, when:
   digest for another engine identity, so that no last signed baseline differs
   from it and no unsigned movement could be shown (`prior_not_found`).
 
-Only a checkout with no remote at all, which is what the tests run and what a
-copy without git history is, has no main to have moved. It is case 1, and the
-page says in its own words that it compared with the last signed baseline for
-that reason.
+Only a git checkout with no remote at all, which is what the tests run, has no
+main to have moved. It is case 1, and the page says in its own words that it
+compared with the last signed baseline for that reason. A copy that is no git
+repository at all is not that case: the page refuses there (`git_unavailable`),
+because the earlier baselines are read from git.
 
 Nothing is rewritten after signing. The one-release script that renamed
 `priorProvenance` after the fact is gone.

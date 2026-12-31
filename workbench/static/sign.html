@@ -556,9 +556,11 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
       state.packetGenerated = true;
       // Sent back with the preview and the write: they are refused where the comparison has changed since this was shown.
       state.shown = packet.shown;
+      state.shownOrdering = packet.shownOrderingSnapshotSha256;
     } catch (error) {
       state.packetGenerated = false;
       state.shown = null;
+      state.shownOrdering = null;
       showError(container, error.message);
     } finally {
       button.disabled = state.status === null || state.status.verdict !== 'stale';
@@ -619,8 +621,9 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
     }
     container.appendChild(node('p', 'note-line', 'Building the three files and checking them against the gauntlet’s validators…'));
     try {
-      const data = await postJson('/api/v2/signing/preview', Object.assign({}, form, { shown: state.shown }));
-      state.preview = { form, confirmDigest: data.preview.confirmDigest, shown: state.shown };
+      const data = await postJson('/api/v2/signing/preview',
+        Object.assign({}, form, { shown: state.shown, shownOrderingSnapshotSha256: state.shownOrdering }));
+      state.preview = { form, confirmDigest: data.preview.confirmDigest, shown: state.shown, shownOrdering: state.shownOrdering };
       clear(container);
       container.appendChild(node('p', 'ok-line', 'These three files — and nothing else — will be written. Read them.'));
       for (const file of data.preview.files) {
@@ -640,7 +643,9 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
         confirm.disabled = true;
         try {
           const written = await postJson('/api/v2/signing/write',
-            Object.assign({}, state.preview.form, { confirmDigest: state.preview.confirmDigest, shown: state.preview.shown }));
+            Object.assign({}, state.preview.form, {
+              confirmDigest: state.preview.confirmDigest, shown: state.preview.shown, shownOrderingSnapshotSha256: state.preview.shownOrdering,
+            }));
           container.appendChild(node('p', 'ok-line', 'Written: ' + written.result.written.join(', ') + '. Now prove it (step 5), then commit it yourself (step 6).'));
           state.written = written.result;
           renderCommit();

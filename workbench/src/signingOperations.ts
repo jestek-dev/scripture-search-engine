@@ -211,9 +211,27 @@ export function parseShownPacket(input: unknown): ShownPacket {
   return shown as unknown as ShownPacket;
 }
 
+/**
+ * The `shownOrderingSnapshotSha256` member of a preview or write request: the
+ * digest of the ordering snapshot as the packet step showed it (B6-C8).
+ */
+export function parseShownOrderingSnapshot(input: unknown): string {
+  if (typeof input !== 'string' || !/^[0-9a-f]{64}$/.test(input)) {
+    fail('packet_not_shown', 'The request does not say which ordering snapshot was shown. Generate the review packet (step 2) on this page, read it, and preview again.', 400);
+  }
+  return input;
+}
+
 export interface ReviewPacketResult {
   /** Sent back unchanged with the preview and the write. */
   readonly shown: ShownPacket;
+  /**
+   * Sent back unchanged with the preview and the write, beside `shown`: the
+   * ordering snapshot as it stood in the working tree when its differences
+   * were shown. Without it a snapshot edited after step 2, its identity
+   * untouched, would be signed though the reviewer saw the earlier one.
+   */
+  readonly shownOrderingSnapshotSha256: string;
   readonly mergeBase: SigningMergeBase;
   readonly cases: { readonly probes: PriorCase; readonly ordering: PriorCase };
   /**
@@ -352,7 +370,7 @@ export function parseSigningForm(input: unknown): SigningForm {
     'rationaleProbes', 'rationaleOrdering', 'reviewNotes', 'reviewedAt',
   ]);
   for (const key of Object.keys(input)) {
-    if (!allowed.has(key) && key !== 'confirmDigest' && key !== 'shown') {
+    if (!allowed.has(key) && key !== 'confirmDigest' && key !== 'shown' && key !== 'shownOrderingSnapshotSha256') {
       fail('form_invalid', `Signing form contains an unsupported field: ${key}.`, 400);
     }
   }
@@ -737,12 +755,17 @@ export class SigningOperations {
   private async documentAt(commit: string, relativePath: string): Promise<PriorDocument | null> {
     let listed: string;
     try {
-      listed = await this.git(['ls-tree', '--format=%(objectname)', commit, '--', relativePath]);
+      // The plain listing, "<mode> <type> <object>\t<path>": every git prints it. `--format` came with git 2.36, and
+      // an older one (Ubuntu 22.04 ships 2.34) would be refused here for a reason that is not the real one (B6-C11).
+      listed = await this.git(['ls-tree', commit, '--', relativePath]);
     } catch {
       fail('merge_base_unreadable', `git could not list ${relativePath} at ${commit.slice(0, 7)}, so what that commit holds is unknown.`, 409);
     }
     if (listed === '') return null;
-    const blobSha1 = listed.split('\n')[0]!;
+    const blobSha1 = /^\d+ blob ([0-9a-f]{40,64})\t/.exec(listed.split('\n')[0]!)?.[1];
+    if (blobSha1 === undefined) {
+      fail('merge_base_unreadable', `${relativePath} at ${commit.slice(0, 7)} is not a file there, so what that commit holds is unknown.`, 409);
+    }
     try {
       return { blobSha1, document: JSON.parse(await this.git(['cat-file', 'blob', blobSha1])) as unknown };
     } catch {
@@ -855,18 +878,22 @@ export class SigningOperations {
       lastSignedProbesBlobSha1: probes.lastSigned?.blobSha1 ?? null,
       lastSignedOrderingBlobSha1: ordering.lastSigned?.blobSha1 ?? null,
     };
-    return { base, probes, ordering, priorSnapshot, priorLists, packet, packetSha256, unsignedPacket, unsignedPacketSha256, shown };
+    // The probe packet covers the probe baseline only: the ordering snapshot the reviewer was shown is held by its own digest.
+    const shownOrderingSnapshotSha256 = canonicalJsonSha256(inputs.snapshot);
+    return { base, probes, ordering, priorSnapshot, priorLists, packet, packetSha256, unsignedPacket, unsignedPacketSha256, shown, shownOrderingSnapshotSha256 };
   }
 
   /** Refuses when what would be signed now is not what the packet step showed. */
-  private refuseUnlessShown(shown: ShownPacket | undefined, now: ShownPacket): void {
-    if (shown === undefined) return;
-    const differing = SHOWN_FIELDS.map(([field]) => field).filter((field) => shown[field] !== now[field]);
+  private refuseUnlessShown(
+    shown: ShownPacket | undefined, now: ShownPacket, shownOrdering: string | undefined, orderingNow: string,
+  ): void {
+    const differing: string[] = shown === undefined ? [] : SHOWN_FIELDS.map(([field]) => field).filter((field) => shown[field] !== now[field]);
+    if (shownOrdering !== undefined && shownOrdering !== orderingNow) differing.push('orderingSnapshotSha256');
     if (differing.length > 0) {
       fail(
         'packet_changed',
         'The comparison has changed since the packet on this page was generated (' + differing.join(', ') + '): ' +
-          'origin/main moved, or a baseline was regenerated. Nothing is signed from a packet that was not shown. ' +
+          'origin/main moved, or a baseline or the ordering snapshot was regenerated or edited. Nothing is signed from a packet that was not shown. ' +
           'Generate the review packet again (step 2), read it, and preview again.',
         409,
       );
@@ -922,6 +949,7 @@ export class SigningOperations {
 
     return {
       shown: resolved.shown,
+      shownOrderingSnapshotSha256: resolved.shownOrderingSnapshotSha256,
       mergeBase: resolved.base,
       cases: { probes: probes.priorCase, ordering: ordering.priorCase },
       unsignedMovement: {
@@ -955,10 +983,12 @@ export class SigningOperations {
    * approvals — and validates the approvals with eval's own gate validators
    * before showing them. The returned confirmDigest must accompany the write.
    *
-   * `shown` is what the packet step returned. The HTTP routes always pass it;
-   * with it, a comparison that has changed since is refused.
+   * `shown` and `shownOrderingSnapshotSha256` are what the packet step
+   * returned. The HTTP routes always pass both (a test holds them to it);
+   * with them, a comparison or an ordering snapshot that has changed since is
+   * refused.
    */
-  async preview(form: SigningForm, shown?: ShownPacket): Promise<SigningPreview> {
+  async preview(form: SigningForm, shown?: ShownPacket, shownOrderingSnapshotSha256?: string): Promise<SigningPreview> {
     await this.refuseUnlessSignable();
     const inputs = await this.loadSigningInputs();
     const derived = await this.deriveIdentity().catch((error: unknown) => {
@@ -973,7 +1003,7 @@ export class SigningOperations {
     // Resolved again, by the same code as the packet step, and held to what that step showed:
     // the record cannot name another earlier baseline than the packet the reviewer read.
     const resolved = await this.resolvePriors(inputs);
-    this.refuseUnlessShown(shown, resolved.shown);
+    this.refuseUnlessShown(shown, resolved.shown, shownOrderingSnapshotSha256, resolved.shownOrderingSnapshotSha256);
     const { packetSha256 } = resolved;
     const priorProbes = resolved.probes.prior;
     const priorOrdering = resolved.ordering.prior;
@@ -1098,11 +1128,11 @@ export class SigningOperations {
    * exactly (the repository moved otherwise), and only then writes the three
    * files. Never commits; the returned next steps are for the human.
    */
-  async write(form: SigningForm, confirmDigest: string, shown?: ShownPacket): Promise<SigningWriteResult> {
+  async write(form: SigningForm, confirmDigest: string, shown?: ShownPacket, shownOrderingSnapshotSha256?: string): Promise<SigningWriteResult> {
     if (typeof confirmDigest !== 'string' || !/^[0-9a-f]{64}$/.test(confirmDigest)) {
       fail('form_invalid', 'A write needs the confirmDigest from the preview it is confirming.', 400);
     }
-    const preview = await this.preview(form, shown);
+    const preview = await this.preview(form, shown, shownOrderingSnapshotSha256);
     if (preview.confirmDigest !== confirmDigest) {
       fail('stale_preview', 'The repository changed since this preview was made. Re-preview and read the new diff before confirming.', 409);
     }
