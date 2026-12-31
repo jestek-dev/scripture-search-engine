@@ -18,7 +18,7 @@ import { pathToFileURL } from 'node:url';
 
 import { parse } from 'yaml';
 
-import { validateRecordFiles, type DisputedRange, type Lists, type Passage, type Subject, type ThemeCard, type ThemeEntry, type TorreyRef } from './records.js';
+import { validateRecordFiles, type DisputedRange, type Lists, type Passage, type SpeakerRange, type Subject, type ThemeCard, type ThemeEntry, type TorreyRef } from './records.js';
 
 interface SubsetVerse {
   book_name: string;
@@ -45,6 +45,45 @@ function parseRef(ref: string, books: readonly string[], hasVerse: (book: string
   for (const end of [from, to]) if (!hasVerse(book, end.chapter, end.verse)) throw new Error(`"${ref}": ${book} ${end.chapter}:${end.verse} is not in the text`);
   if (to.chapter < from.chapter || (to.chapter === from.chapter && to.verse < from.verse)) throw new Error(`"${ref}" ends before it begins`);
   return { book, from, to };
+}
+
+export interface SpeakersDoc {
+  speakers: { range?: unknown; speaker?: unknown; scripture_treats_words_as?: unknown }[];
+}
+
+/**
+ * speakers.yaml: every row says how the text treats the words; the adversary and an unclean spirit are never
+ * affirmed, God and Christ always are; no verse has two rows. A list that is present and wrong stops the run.
+ */
+export function readSpeakers(
+  doc: SpeakersDoc,
+  books: readonly string[],
+  hasVerse: (book: string, chapter: number, verse: number) => boolean,
+  lastVerse: (book: string, chapter: number) => number,
+): SpeakerRange[] {
+  const speakers: SpeakerRange[] = [];
+  const taken = new Map<string, string>();
+  for (const r of doc.speakers) {
+    if (typeof r.range !== 'string') throw new Error('speakers.yaml: a row has no range');
+    const passage = parseRef(r.range, books, hasVerse);
+    if (typeof r.speaker !== 'string' || !/^[a-z]+(-[a-z]+)*$/.test(r.speaker)) throw new Error(`speakers.yaml: ${r.range}: the speaker is not a lower-case name`);
+    if (r.speaker === 'narrator') throw new Error(`speakers.yaml: ${r.range}: the narrator needs no row`);
+    const treatedAs = r.scripture_treats_words_as;
+    if (treatedAs !== 'affirmed' && treatedAs !== 'corrected' && treatedAs !== 'not-judged') throw new Error(`speakers.yaml: ${r.range} does not say how the text treats these words`);
+    if ((r.speaker === 'adversary' || r.speaker === 'unclean-spirit') && treatedAs === 'affirmed') throw new Error(`speakers.yaml: ${r.range}: the words of ${r.speaker} are never affirmed`);
+    if ((r.speaker === 'god' || r.speaker === 'christ') && treatedAs !== 'affirmed') throw new Error(`speakers.yaml: ${r.range}: the words of ${r.speaker} are affirmed`);
+    for (let c = passage.from.chapter; c <= passage.to.chapter; c++) {
+      const first = c === passage.from.chapter ? passage.from.verse : 1;
+      const last = c === passage.to.chapter ? passage.to.verse : lastVerse(passage.book, c);
+      for (let v = first; v <= last; v++) {
+        const key = `${passage.book} ${c}:${v}`;
+        if (taken.has(key)) throw new Error(`speakers.yaml: ${key} is in two rows (${taken.get(key)} and ${r.range})`);
+        taken.set(key, r.range);
+      }
+    }
+    speakers.push({ speaker: r.speaker, passage, treatedAs });
+  }
+  return speakers;
 }
 
 export interface DisputedDoc {
@@ -162,6 +201,12 @@ export function loadLists(repo: string): Lists {
       }
     }
   }
+  // speakers.yaml (by hand): where WHO SPEAKS changes what the words can be used for.
+  const speakersPath = join(list, 'speakers.yaml');
+  const speakers = existsSync(speakersPath)
+    ? readSpeakers(parse(readFileSync(speakersPath, 'utf8')) as SpeakersDoc, books, (b, c, v) => text.has(`${b}\u0000${c}\u0000${v}`), (b, c) => counts.get(`${b}\u0000${c}`) ?? 0)
+    : null;
+
   const torreyAll = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'));
   const torrey = torreyAll
     .filter((t) => !t.not_in_this_text)
@@ -202,7 +247,7 @@ export function loadLists(repo: string): Lists {
     subjects,
     disputed,
     // not built yet: each makes the validator report its checks as not applicable, with the reason
-    speakers: null,
+    speakers,
     questions: null,
     names,
     heldNames,

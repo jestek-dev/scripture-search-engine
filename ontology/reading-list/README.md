@@ -595,3 +595,53 @@ hand links today and each unlisted pair with four or more in common. Neither is 
 7. *Prosperity.* "Riches", "Liberality", "Gifts of God, The" and "Tithe" keep their themes and each carries a
    caution: the heading holds a proof text of the prosperity teaching, and nothing there is a return on giving
    (DOCTRINAL-BASIS section 3). "Favour of God, The" speaks to no theme.
+
+## The speakers list (Item 5 "Done when" 4 and 5; Item 6a "Done when" 1)
+
+**`speakers.yaml`** (written by hand; checked by `plans/P02-verse-connections/build/6a/check_speakers.py`, K1 to K8,
+16 planted faults, and by the loader's `readSpeakers`, which stops on a wrong row). It names the places where who
+speaks changes what the words can be used for. Every row gives the range, the speaker, how the text treats the
+words (`affirmed`, `corrected`, `not-judged`), the verse that corrects or affirms them (or, for `not-judged`, why
+the text passes no verdict), and a few of the speaker's words, which the check finds in the range so that a wrong
+reference cannot pass. The file's header states what is listed (S1 to S6) and what is left out on purpose.
+
+Choices made here, for a reviewer to weigh:
+
+1. *The list is targeted, not exhaustive, and the cost is the reason.* The validator caps a record at supporting
+   when ANY verse of its range is a listed speaker's who is not affirmed, until the second reader records an
+   exception by name. Listing every opponent's line in the Gospels would put most Gospel narratives behind that
+   exception. So a line is listed when it could be lifted as teaching (S3), or is a taunt of abandonment or a
+   sentence of condemnation that a person in distress must never meet as Scripture's voice (S4), or belongs to the
+   adversary or an unclean spirit (S2), or is a sustained speech the text corrects or does not judge (S1). Ordinary
+   accusations and questions are the reader's to record with the fixed speaker `opponent`.
+2. *The faithful's laments are not rows.* The plan records them as laments and does not cap them. The exceptions
+   are three places where Job charges God with wrong, which God's answer names (Job 9:22-24, 19:6-7, 27:2; Job
+   40:8), Psalm 73:13-14 (corrected by 73:15-17), and Jonah's wish to die, which God himself disputes (Jonah 4:3,
+   4:8-9; 4:4, 4:9-11). Elijah's wish to die (1 Kings 19:4) is not a row: God answers it with food and rest and
+   disputes nothing. The harm such verses can do a person in crisis is the work of `safe_in_distress` and of
+   `guards.yaml`, not of this list.
+3. *Every answer that stands in the same chapter is a row marked affirmed* (K7), or the row says why not. That
+   gives a record which quotes only the answer its honest route ("the text affirms these words"): "I will not
+   forget you" (Isaiah 49:15-16) beside "The LORD has forsaken me" (49:14); Christ's three answers beside the
+   tempter's lines; Jeremiah beside Hananiah.
+4. *True words from a doubtful mouth.* Balaam's oracles, Caiaphas at John 11:50 (narrowed to that verse) and
+   Eliphaz at Job 5:13 are `affirmed`, each by the verse that owns them. The words of unclean spirits ("You are
+   the Son of God") are true and are `not-judged`, never a witness to rest on: Christ silences them.
+5. *A verse cannot be split.* Where a verse holds two speakers it is given to the one who is not affirmed and the
+   note says so (Job 1:7; Genesis 4:9). Where a teacher quotes an objector inside his own sentence there is no row
+   (Psalm 14:1; 1 Corinthians 15:32; Romans 6:1): that the reader's quotation is not the objector's words alone
+   rests on the two readers.
+6. *Not judged.* Elihu (the plan's own class), Jephthah's vow, the words at Endor, Shimei's curse, Gamaliel's
+   counsel, Pilate's question, the crowd at Matthew 27:25, the people's words at Hosea 6:1-3, the man born blind
+   at John 9:31, the scribes' premise at Mark 2:7. Each row says why the text passes no verdict.
+
+**Item 5 "Done when" 5.** `check_speakers.py --links` lists every existing hand link whose range takes in a verse
+of a row that is not affirmed: 22 links today. They are questions for Jesse, not changes, and most are honest uses
+(the temptation narratives under `temptation`, the adversary under `satan`). Four rest a theme on words the text
+does not judge and are worth his eye: Job 33:23-24 under `mediator`, Job 33:24 and 33:28 under `redeemer` (Elihu),
+and Hosea 6:3 under `knowing-god`.
+
+**Limits no script here can close.** The list's completeness is a judgement: a speaker it does not name passes as
+whatever the reader calls him. A row's reach is the list's own (a wrong verse number that still holds the quoted
+words would pass K5 only if the words stand there, so the usual error, an off-by-one, is caught; a row that is too
+wide is not).

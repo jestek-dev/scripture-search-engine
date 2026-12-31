@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists, readDisputed, type DisputedDoc } from '../src/readingList/load.js';
+import { loadLists, readDisputed, readSpeakers, type DisputedDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -33,6 +33,8 @@ const REPO = fileURLToPath(new URL('../..', import.meta.url));
 const real = loadLists(REPO);
 
 const p = (book: string, c1: number, v1: number, v2: number, c2 = c1): Passage => ({ book, from: { chapter: c1, verse: v1 }, to: { chapter: c2, verse: v2 } });
+const overlaps1 = (a: Passage, b: Passage): boolean =>
+  a.book === b.book && (a.from.chapter < b.to.chapter || (a.from.chapter === b.to.chapter && a.from.verse <= b.to.verse)) && (b.from.chapter < a.to.chapter || (b.from.chapter === a.to.chapter && b.from.verse <= a.to.verse));
 
 /** the real lists, with the not-yet-built ones stated for the tests */
 function lists(over: Partial<Lists> = {}): Lists {
@@ -762,6 +764,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
     names: null,
     heldNames: null,
     torreyThemes: null,
+    speakers: null,
     readerBatches: lists().readerBatches,
   };
   const plain = { ...without(without(without(without(lukeCentral, 'names'), 'answers_question'), 'safe_in_distress'), 'web_witness') };
@@ -946,6 +949,38 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(src({ ...jer31, sources: [{ id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.', point: 'Promised' }] })).toMatch(/only a Torrey source carries a point/);
     expect(src({ ...jer31, sources: [{ id: 'torrey', locator: 'Pardon', point: 'Promised' }, { id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.', other_points: ['Promised'] }] })).toMatch(/only a Torrey source carries a point/);
   });
+  it('speakers.yaml: a listed speaker is named and treated as the list says, and the answer beside him is affirmed', () => {
+    const rows = real.speakers ?? [];
+    expect(rows.length).toBeGreaterThan(150);
+    const at = (book: string, c: number, v: number): SpeakerRange | undefined => rows.find((x) => overlaps1(x.passage, p(book, c, v, v)));
+    expect(at('Job', 8, 5)).toMatchObject({ speaker: 'bildad', treatedAs: 'corrected' });
+    expect(at('Job', 5, 13)).toMatchObject({ speaker: 'eliphaz', treatedAs: 'affirmed' });
+    expect(at('Job', 34, 10)).toMatchObject({ speaker: 'elihu', treatedAs: 'not-judged' });
+    expect(at('Matthew', 4, 6)).toMatchObject({ speaker: 'adversary', treatedAs: 'corrected' });
+    expect(at('Matthew', 4, 7)).toMatchObject({ speaker: 'christ', treatedAs: 'affirmed' });
+    expect(at('John', 11, 50)).toMatchObject({ speaker: 'caiaphas', treatedAs: 'affirmed' });
+    expect(at('John', 11, 49)).toBeUndefined();
+    // no verse of the adversary or an unclean spirit is affirmed anywhere, and God and Christ are never anything else
+    for (const x of rows) {
+      if (x.speaker === 'adversary' || x.speaker === 'unclean-spirit') expect(x.treatedAs).not.toBe('affirmed');
+      if (x.speaker === 'god' || x.speaker === 'christ') expect(x.treatedAs).toBe('affirmed');
+    }
+    const withSpeakers = lists({ speakers: rows });
+    const about = (r: Rec, field: string): string => errorsOf([r], withSpeakers).filter((e) => e.startsWith(field)).join(' | ');
+    // Bildad, from the real list: named and corrected passes; called a faithful person, or affirmed, is refused
+    expect(about(job8, 'speakers')).toBe('');
+    expect(about({ ...job8, speakers: ['faithful-person'] }, 'speakers')).toMatch(/gives "bildad" as the speaker of quoted words/);
+    expect(about({ ...job8, scripture_treats_words_as: 'affirmed' }, 'scripture_treats_words_as')).toMatch(/records the words of "bildad" here as corrected/);
+    // "The LORD has forsaken me" (Isaiah 49:14) is Zion's and corrected; a shown record over it is cautioned, and one on the answer alone is not
+    const zion = { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-isaiah-02', sources: [], grade: 'supporting', speakers: ['zion', 'god'], scripture_treats_words_as: 'corrected', quotes: ['The LORD has forsaken me', 'I will not forget you'] };
+    const both = rec(p('Isaiah', 49, 14, 16), 'god-of-all-comfort', zion);
+    expect(about(both, 'speakers')).toBe('');
+    expect(about({ ...both, speakers: ['faithful-person', 'god'] }, 'speakers')).toMatch(/gives "zion" as the speaker of quoted words/);
+    const shown = validateRecords([{ ...both, grade: 'direct' }], withSpeakers);
+    expect(shown.cautions.map((c) => c.message).join(' ')).toMatch(/corrected, opposing or listed speaker/);
+    const answer = rec(p('Isaiah', 49, 15, 16), 'god-of-all-comfort', { ...zion, grade: 'direct', speakers: ['god'], scripture_treats_words_as: 'affirmed', quotes: ['I will not forget you'] });
+    expect(validateRecords([answer], withSpeakers).cautions.map((c) => c.message).join(' ')).not.toMatch(/listed speaker/);
+  });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([
       ['alcohol', { id: 'alcohol', onHold: false, readings: ['moderation', 'abstinence'] }],
@@ -966,6 +1001,23 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
       f(d);
       return d;
     };
+    it.each([
+      ['the adversary affirmed', { range: 'Matthew 4:6', speaker: 'adversary', scripture_treats_words_as: 'affirmed' }, /the words of adversary are never affirmed/],
+      ['an unclean spirit affirmed', { range: 'Mark 1:24', speaker: 'unclean-spirit', scripture_treats_words_as: 'affirmed' }, /the words of unclean-spirit are never affirmed/],
+      ['Christ corrected', { range: 'Matthew 4:7', speaker: 'christ', scripture_treats_words_as: 'corrected' }, /the words of christ are affirmed/],
+      ['a row that does not say how the words are treated', { range: 'Job 8:1-22', speaker: 'bildad' }, /does not say how the text treats these words/],
+      ['a speaker in capitals', { range: 'Job 8:1-22', speaker: 'Bildad', scripture_treats_words_as: 'corrected' }, /not a lower-case name/],
+      ['the narrator as a row', { range: 'Job 8:1', speaker: 'narrator', scripture_treats_words_as: 'affirmed' }, /the narrator needs no row/],
+      ['a verse that is not in the text', { range: 'Job 8:1-23', speaker: 'bildad', scripture_treats_words_as: 'corrected' }, /Job 8:23 is not in the text/],
+      ['a row with no range', { speaker: 'bildad', scripture_treats_words_as: 'corrected' }, /has no range/],
+    ])('speakers.yaml: %s', (_name, row, message) => {
+      expect(() => readSpeakers({ speakers: [row] }, real.books, hasVerse, (b, c) => real.lastVerse(b, c) ?? 0)).toThrow(message);
+    });
+    it('speakers.yaml: a verse cannot stand in two rows, also across a chapter break', () => {
+      const two = [{ range: 'Job 36:1-37:24', speaker: 'elihu', scripture_treats_words_as: 'not-judged' }, { range: 'Job 37:5', speaker: 'elihu', scripture_treats_words_as: 'not-judged' }];
+      expect(() => readSpeakers({ speakers: two }, real.books, hasVerse, (b, c) => real.lastVerse(b, c) ?? 0)).toThrow(/Job 37:5 is in two rows/);
+      expect(readSpeakers({ speakers: [two[0]!] }, real.books, hasVerse, (b, c) => real.lastVerse(b, c) ?? 0).length).toBe(1);
+    });
     it('reads a good list, one range for each side of a list, across a chapter break', () => {
       const ranges = readDisputed(good(), subjects, real.books, hasVerse);
       expect(ranges.length).toBe(6);

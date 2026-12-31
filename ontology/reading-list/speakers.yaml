@@ -1,0 +1,263 @@
+# Who is speaking, by chapter and verse (P02 Item 5's speaker list; Item 6a). Written by hand; checked by
+# plans/P02-verse-connections/build/6a/check_speakers.py and by a critic.
+#
+# WHAT THIS FILE IS FOR. The reading records the speaker of every unit. For most words a short fixed set is
+# enough (narrator, god, christ, prophet-or-apostle-teaching, faithful-person, opponent, adversary). This file
+# names the places where WHO SPEAKS changes what the words can be used for: words the text itself corrects, words
+# it reports and does not judge, and the adversary's. A record whose range takes in any verse listed here as
+# `corrected` or `not-judged` is supporting at most (rule 1) unless the second reader records an exception by
+# name; a record must name the listed speaker and treat the words as this file does. The list prompts a check.
+# It grades nothing and changes no search.
+#
+# WHAT IS LISTED.
+#   S1  The sustained speeches of speakers the text corrects or does not judge: Job's three friends (Job 42:7),
+#       Elihu (not judged), the Assyrian field commander and his king, Hananiah.
+#   S2  The adversary's words wherever he speaks, and the words of unclean spirits. Never `affirmed`, even where
+#       the words are true or quote Scripture (Matthew 4:6; Mark 1:24).
+#   S3  A saying of a speaker the text corrects or does not judge, where the saying states something about God,
+#       Christ, sin, suffering, salvation or how to live that could be lifted out as teaching ("who sinned, this
+#       man or his parents"; "Go, do all that is in your heart, for Yahweh is with you").
+#   S4  A taunt of abandonment or a sentence of condemnation from an enemy or mocker, which a person in distress
+#       must never meet as Scripture's own voice ("There is no help for him in God"; "He trusts in God. Let God
+#       deliver him now"), and words of despair that God himself disputes (Jonah 4).
+#   S5  Wherever a row is not `affirmed`, the verses of the one who answers are listed as `affirmed` when the
+#       answer stands in the same passage, Christ's and God's included. A record that quotes only the answer then
+#       has an honest route (the second reader's "the text affirms these words").
+#   S6  A few rows are `affirmed` to stop the opposite mistake: true words from a doubtful mouth that the text
+#       itself owns (Balaam's oracles, Numbers 23:5; Caiaphas, John 11:51; Eliphaz at Job 5:13, 1 Corinthians 3:19).
+#
+# WHAT IS NOT LISTED, ON PURPOSE.
+#   - The laments and prayers of the faithful: the Psalms (the imprecatory ones included), Job's own speeches,
+#     Jeremiah's, Elijah under the broom tree, Moses, Naomi, Habakkuk. The plan records them as laments and does
+#     not cap them. The only rows on Job's own words are the three places where he charges God with wrong, which
+#     God's answer names (Job 40:8), and Psalm 73:13-14, which the psalm itself corrects (73:15-17).
+#   - The Preacher's "under the sun" voice in Ecclesiastes (recorded by mode, rule 3), and people inside a parable
+#     (the speaker of a parable is Christ).
+#   - Ordinary dialogue and an opponent's questions and accusations that nobody would lift as teaching ("He has
+#     a demon"; "Why does he eat with sinners?"). The reader records these with the fixed speaker `opponent`.
+#   - A quoted voice that does not fill its verse: where a teacher quotes an objector inside his own sentence, the
+#     verse is the teacher's (Psalm 14:1 "There is no God"; Psalm 42:3; 1 Corinthians 15:32; Romans 6:1;
+#     2 Peter 3:4; Isaiah 40:27; Ezekiel 18:2). No row can split a verse. The reader's quotation must not be the
+#     objector's words alone; that rests on the two readers, not on this file.
+#
+# THE FIELDS. range: one book, chapter:verse or a span. speaker: a fixed speaker or a name in lower case.
+# scripture_treats_words_as: affirmed | corrected | not-judged. by: the verse or verses that correct or affirm the
+# words (required unless not-judged, where it says why the text passes no verdict). quote: a few of the speaker's
+# words as they stand in the range (World English Bible), so that a wrong reference cannot pass the check.
+# note: optional. A verse that holds two speakers is given to the one who is not affirmed, and the note says so.
+
+speakers:
+  # ---- Genesis
+  - {range: "Genesis 3:1", speaker: adversary, scripture_treats_words_as: corrected, by: "Genesis 3:14-15", quote: "Has God really said", note: "the serpent; Revelation 12:9 names him"}
+  - {range: "Genesis 3:4-5", speaker: adversary, scripture_treats_words_as: corrected, by: "Genesis 3:14-15", quote: "You won’t really die"}
+  - {range: "Genesis 3:14-19", speaker: god, scripture_treats_words_as: affirmed, by: "Genesis 3:14", quote: "I will put hostility between you and the woman"}
+  - {range: "Genesis 4:9", speaker: cain, scripture_treats_words_as: corrected, by: "Genesis 4:10", quote: "Am I my brother’s keeper", note: "the verse opens with Yahweh's question"}
+  - {range: "Genesis 4:10-12", speaker: god, scripture_treats_words_as: affirmed, by: "Genesis 4:10", quote: "The voice of your brother’s blood cries to me"}
+  - {range: "Genesis 4:13-14", speaker: cain, scripture_treats_words_as: not-judged, by: "the complaint of a man who has not repented; Yahweh answers it with a mark of protection (4:15) and does not call the words true or false", quote: "My punishment is greater than I can bear"}
+  - {range: "Genesis 4:23-24", speaker: lamech, scripture_treats_words_as: not-judged, by: "a boast of vengeance the text reports and does not commend; Christ turns its number to forgiveness (Matthew 18:22)", quote: "seventy-seven times"}
+
+  # ---- Exodus to Deuteronomy
+  - {range: "Exodus 5:2", speaker: pharaoh, scripture_treats_words_as: corrected, by: "Exodus 7:5", quote: "Who is the LORD, that I should listen to his voice"}
+  - {range: "Exodus 16:3", speaker: the-people, scripture_treats_words_as: corrected, by: "Exodus 16:4", quote: "We wish that we had died by the LORD’s hand"}
+  - {range: "Exodus 16:4-5", speaker: god, scripture_treats_words_as: affirmed, by: "Exodus 16:4", quote: "I will rain bread from the sky for you"}
+  - {range: "Numbers 13:31-33", speaker: the-ten-spies, scripture_treats_words_as: corrected, by: "Numbers 14:36-37", quote: "We aren’t able to go up against the people"}
+  - {range: "Numbers 13:30", speaker: caleb, scripture_treats_words_as: affirmed, by: "Numbers 14:24", quote: "Let’s go up at once, and possess it"}
+  - {range: "Numbers 14:2-4", speaker: the-people, scripture_treats_words_as: corrected, by: "Numbers 14:27-29", quote: "We wish that we had died in the land of Egypt"}
+  - {range: "Numbers 14:27-35", speaker: god, scripture_treats_words_as: affirmed, by: "Numbers 14:26", quote: "How long shall I bear with this evil congregation"}
+  - {range: "Numbers 14:6-9", speaker: joshua-and-caleb, scripture_treats_words_as: affirmed, by: "Numbers 14:30", quote: "the LORD is with us", note: "verse 6 is the narrator's"}
+  - {range: "Numbers 16:3", speaker: korah, scripture_treats_words_as: corrected, by: "Numbers 16:28-33", quote: "all the congregation are holy", no_answer_row: "the answer is the judgment itself (16:28-33), a narrative and not a saying a record would rest on"}
+  - {range: "Numbers 16:12-14", speaker: dathan-and-abiram, scripture_treats_words_as: corrected, by: "Numbers 16:28-33", quote: "We won’t come up", no_answer_row: "the answer is the judgment itself (16:28-33), a narrative and not a saying a record would rest on"}
+  - {range: "Numbers 23:7-10", speaker: balaam, scripture_treats_words_as: affirmed, by: "Numbers 23:5", quote: "How shall I curse whom God has not cursed"}
+  - {range: "Numbers 23:18-24", speaker: balaam, scripture_treats_words_as: affirmed, by: "Numbers 23:16", quote: "God is not a man, that he should lie"}
+  - {range: "Numbers 24:3-9", speaker: balaam, scripture_treats_words_as: affirmed, by: "Numbers 24:2", quote: "How goodly are your tents, Jacob"}
+  - {range: "Numbers 24:15-24", speaker: balaam, scripture_treats_words_as: affirmed, by: "Numbers 24:13", quote: "A star will come out of Jacob"}
+
+  # ---- Judges to Esther
+  - {range: "Judges 11:30-31", speaker: jephthah, scripture_treats_words_as: not-judged, by: "the text reports the vow and its keeping (11:39) and passes no verdict on either", quote: "it shall be the LORD’s, and I will offer it up for a burnt offering"}
+  - {range: "1 Samuel 26:8", speaker: abishai, scripture_treats_words_as: corrected, by: "1 Samuel 26:9-11", quote: "God has delivered up your enemy into your hand today"}
+  - {range: "1 Samuel 26:9-11", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "1 Samuel 26:23", quote: "Don’t destroy him", note: "David"}
+  - {range: "1 Samuel 28:15-19", speaker: the-one-saul-saw, scripture_treats_words_as: not-judged, by: "the text calls him Samuel and reports the words, which came to pass; it commends no part of the consulting (1 Chronicles 10:13-14), and 'you and your sons will be with me' says only that they would die", quote: "Tomorrow you and your sons will be with me", note: "verse 15 holds Saul's words also"}
+  - {range: "2 Samuel 1:6-10", speaker: amalekite, scripture_treats_words_as: corrected, by: "2 Samuel 1:14-16", quote: "So I stood beside him and killed him", note: "his account differs from 1 Samuel 31:4-5; David judges him by his own words", no_answer_row: "the answer is David's sentence on the man, a narrative judgment and not a saying to rest on"}
+  - {range: "2 Samuel 7:3", speaker: nathan, scripture_treats_words_as: corrected, by: "2 Samuel 7:5", quote: "Go, do all that is in your heart, for the LORD is with you"}
+  - {range: "2 Samuel 7:5-16", speaker: god, scripture_treats_words_as: affirmed, by: "2 Samuel 7:4", quote: "I will establish the throne of his kingdom forever", note: "the word of the LORD that came to Nathan that night"}
+  - {range: "1 Chronicles 17:2", speaker: nathan, scripture_treats_words_as: corrected, by: "1 Chronicles 17:4", quote: "Do all that is in your heart; for God is with you"}
+  - {range: "1 Chronicles 17:4-14", speaker: god, scripture_treats_words_as: affirmed, by: "1 Chronicles 17:3", quote: "I will establish his throne forever", note: "the word of God that came to Nathan that night"}
+  - {range: "2 Samuel 16:7-8", speaker: shimei, scripture_treats_words_as: not-judged, by: "David will not say whether Yahweh sent the curse (16:10-12); Shimei later owns that he sinned (19:19-20)", quote: "The LORD has returned on you all the blood of Saul’s house"}
+  - {range: "1 Kings 13:18", speaker: old-prophet, scripture_treats_words_as: corrected, by: "1 Kings 13:18", quote: "an angel spoke to me by the LORD’s word", note: "the verse itself says 'He lied to him'"}
+  - {range: "1 Kings 22:6", speaker: false-prophets, scripture_treats_words_as: corrected, by: "1 Kings 22:23", quote: "Go up; for the Lord will deliver it into the hand of the king", note: "the verse opens with the king's question"}
+  - {range: "1 Kings 22:11-12", speaker: false-prophets, scripture_treats_words_as: corrected, by: "1 Kings 22:23", quote: "Go up to Ramoth Gilead and prosper"}
+  - {range: "1 Kings 22:15", speaker: micaiah, scripture_treats_words_as: corrected, by: "1 Kings 22:17", quote: "Go up and prosper", note: "said in irony, as the king sees at once; the verse opens with the king's question"}
+  - {range: "1 Kings 22:17", speaker: micaiah, scripture_treats_words_as: affirmed, by: "1 Kings 22:34-37", quote: "as sheep that have no shepherd"}
+  - {range: "1 Kings 22:19-23", speaker: micaiah, scripture_treats_words_as: affirmed, by: "1 Kings 22:34-37", quote: "the LORD has put a lying spirit in the mouth of all these your prophets"}
+  - {range: "2 Chronicles 18:5", speaker: false-prophets, scripture_treats_words_as: corrected, by: "2 Chronicles 18:22", quote: "Go up, for God will deliver it into the hand of the king"}
+  - {range: "2 Chronicles 18:10-11", speaker: false-prophets, scripture_treats_words_as: corrected, by: "2 Chronicles 18:22", quote: "Go up to Ramoth Gilead, and prosper"}
+  - {range: "2 Chronicles 18:14", speaker: micaiah, scripture_treats_words_as: corrected, by: "2 Chronicles 18:16", quote: "Go up, and prosper", note: "said in irony; the verse opens with the king's question"}
+  - {range: "2 Chronicles 18:16", speaker: micaiah, scripture_treats_words_as: affirmed, by: "2 Chronicles 18:33-34", quote: "as sheep that have no shepherd"}
+  - {range: "2 Chronicles 18:18-22", speaker: micaiah, scripture_treats_words_as: affirmed, by: "2 Chronicles 18:33-34", quote: "the LORD has put a lying spirit in the mouth of these your prophets"}
+  - {range: "2 Kings 18:19-25", speaker: rabshakeh, scripture_treats_words_as: corrected, by: "2 Kings 19:6", quote: "The LORD said to me, ‘Go up against this land, and destroy it.’"}
+  - {range: "2 Kings 18:28-35", speaker: rabshakeh, scripture_treats_words_as: corrected, by: "2 Kings 19:6", quote: "Don’t let Hezekiah deceive you"}
+  - {range: "2 Kings 19:10-13", speaker: sennacherib, scripture_treats_words_as: corrected, by: "2 Kings 19:22-23", quote: "Don’t let your God in whom you trust deceive you"}
+  - {range: "2 Kings 19:21-34", speaker: god, scripture_treats_words_as: affirmed, by: "2 Kings 19:35", quote: "I will defend this city to save it", note: "the word of the LORD sent by Isaiah"}
+  - {range: "2 Chronicles 32:10-15", speaker: sennacherib, scripture_treats_words_as: corrected, by: "2 Chronicles 32:16-19", quote: "In whom do you trust", no_answer_row: "the answer is the narrator's verdict (32:16-19) and the deliverance (32:21), not a saying"}
+  - {range: "Esther 3:8-9", speaker: haman, scripture_treats_words_as: corrected, by: "Esther 7:9-10", quote: "it is not for the king’s profit to allow them to remain"}
+
+  # ---- Job
+  - {range: "Job 1:7", speaker: adversary, scripture_treats_words_as: corrected, by: "Job 2:3", quote: "From going back and forth on the earth", note: "the verse opens with Yahweh's question"}
+  - {range: "Job 1:8", speaker: god, scripture_treats_words_as: affirmed, by: "Job 1:8", quote: "Have you considered my servant, Job"}
+  - {range: "Job 1:9-11", speaker: adversary, scripture_treats_words_as: corrected, by: "Job 2:3", quote: "Does Job fear God for nothing"}
+  - {range: "Job 1:12", speaker: god, scripture_treats_words_as: affirmed, by: "Job 1:12", quote: "Only on himself don’t stretch out your hand"}
+  - {range: "Job 2:2", speaker: adversary, scripture_treats_words_as: corrected, by: "Job 2:3", quote: "From going back and forth on the earth", note: "the verse opens with Yahweh's question"}
+  - {range: "Job 2:3", speaker: god, scripture_treats_words_as: affirmed, by: "Job 2:3", quote: "He still maintains his integrity"}
+  - {range: "Job 2:4-5", speaker: adversary, scripture_treats_words_as: corrected, by: "Job 2:10", quote: "Skin for skin"}
+  - {range: "Job 2:6", speaker: god, scripture_treats_words_as: affirmed, by: "Job 2:6", quote: "Only spare his life"}
+  - {range: "Job 2:9", speaker: jobs-wife, scripture_treats_words_as: corrected, by: "Job 2:10", quote: "Renounce God, and die"}
+  - {range: "Job 2:10", speaker: job, scripture_treats_words_as: affirmed, by: "Job 2:10", quote: "Shall we receive good at the hand of God, and shall we not receive evil", note: "the verse itself says 'In all this Job didn’t sin with his lips'"}
+  - {range: "Job 4:1-21", speaker: eliphaz, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "who ever perished, being innocent"}
+  - {range: "Job 5:1-12", speaker: eliphaz, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "man is born to trouble"}
+  - {range: "Job 5:13", speaker: eliphaz, scripture_treats_words_as: affirmed, by: "1 Corinthians 3:19", quote: "He takes the wise in their own craftiness"}
+  - {range: "Job 5:14-27", speaker: eliphaz, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "happy is the man whom God corrects"}
+  - {range: "Job 8:1-22", speaker: bildad, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "If you want to seek God diligently"}
+  - {range: "Job 9:22-24", speaker: job, scripture_treats_words_as: corrected, by: "Job 40:8", quote: "He destroys the blameless and the wicked", note: "Job charges God with wrong; God's answer names it (40:8) and Job takes it back (42:3, 42:6). The plan's own example"}
+  - {range: "Job 11:1-20", speaker: zophar, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "God exacts of you less than your iniquity deserves"}
+  - {range: "Job 15:1-35", speaker: eliphaz, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "Your own mouth condemns you"}
+  - {range: "Job 18:1-21", speaker: bildad, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "the light of the wicked will be put out"}
+  - {range: "Job 19:6-7", speaker: job, scripture_treats_words_as: corrected, by: "Job 40:8", quote: "God has subverted me", note: "Job charges God with wrong (40:8; 42:3)"}
+  - {range: "Job 20:1-29", speaker: zophar, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "the triumphing of the wicked is short"}
+  - {range: "Job 22:1-30", speaker: eliphaz, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "Isn’t your wickedness great"}
+  - {range: "Job 25:1-6", speaker: bildad, scripture_treats_words_as: corrected, by: "Job 42:7", quote: "How then can man be just with God"}
+  - {range: "Job 27:2", speaker: job, scripture_treats_words_as: corrected, by: "Job 40:8", quote: "who has taken away my right", note: "Job charges God with wrong (40:8; 42:3)"}
+  - {range: "Job 32:6-22", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "I am young, and you are very old"}
+  - {range: "Job 33:1-33", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "God is greater than man"}
+  - {range: "Job 34:1-37", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "far be it from God, that he should do wickedness"}
+  - {range: "Job 35:1-16", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "who gives songs in the night"}
+  - {range: "Job 36:1-33", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "God is mighty, and doesn’t despise anyone"}
+  - {range: "Job 37:1-24", speaker: elihu, scripture_treats_words_as: not-judged, by: "God neither rebukes nor commends Elihu (42:7 names the three friends only)", quote: "stand still, and consider the wondrous works of God"}
+  - {range: "Job 42:7-8", speaker: god, scripture_treats_words_as: affirmed, by: "Job 42:7", quote: "you have not spoken of me the thing that is right, as my servant Job has"}
+
+  # ---- Psalms and Proverbs
+  - {range: "Psalms 3:2", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 3:3-4", quote: "There is no help for him in God"}
+  - {range: "Psalms 3:3-8", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 3:8", quote: "you, LORD, are a shield around me"}
+  - {range: "Psalms 10:6", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 10:14-16", quote: "I shall not be shaken"}
+  - {range: "Psalms 10:11", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 10:14", quote: "God has forgotten"}
+  - {range: "Psalms 10:14-18", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 10:17", quote: "you do see trouble and grief"}
+  - {range: "Psalms 22:8", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 22:24", quote: "He trusts in the LORD. Let him deliver him"}
+  - {range: "Psalms 22:22-31", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 22:24", quote: "he has not despised nor abhorred the affliction of the afflicted"}
+  - {range: "Psalms 71:11", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 71:20-21", quote: "God has forsaken him"}
+  - {range: "Psalms 71:12-24", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 71:20", quote: "will let me live"}
+  - {range: "Psalms 73:11", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 73:17-20", quote: "How does God know"}
+  - {range: "Psalms 73:13-14", speaker: faithful-person, scripture_treats_words_as: corrected, by: "Psalms 73:15-17", quote: "Surely I have cleansed my heart in vain", note: "the psalmist's own words, which the psalm itself corrects; the plan's own example"}
+  - {range: "Psalms 73:15-28", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 73:28", quote: "Whom do I have in heaven"}
+  - {range: "Psalms 94:7", speaker: opponent, scripture_treats_words_as: corrected, by: "Psalms 94:8-11", quote: "The LORD will not see"}
+  - {range: "Psalms 94:8-11", speaker: faithful-person, scripture_treats_words_as: affirmed, by: "Psalms 94:9", quote: "won’t he hear"}
+  - {range: "Proverbs 1:11-14", speaker: sinners, scripture_treats_words_as: corrected, by: "Proverbs 1:15-16", quote: "Come with us"}
+  - {range: "Proverbs 1:10", speaker: wisdom-teacher, scripture_treats_words_as: affirmed, by: "Proverbs 1:8", quote: "if sinners entice you, don’t consent"}
+  - {range: "Proverbs 1:15-19", speaker: wisdom-teacher, scripture_treats_words_as: affirmed, by: "Proverbs 1:8", quote: "don’t walk on the path with them"}
+  - {range: "Proverbs 7:14-20", speaker: adulteress, scripture_treats_words_as: corrected, by: "Proverbs 7:21-27", quote: "Come, let’s take our fill of loving until the morning"}
+  - {range: "Proverbs 7:21-27", speaker: wisdom-teacher, scripture_treats_words_as: affirmed, by: "Proverbs 7:1", quote: "Her house is the way to Sheol"}
+  - {range: "Proverbs 9:17", speaker: folly, scripture_treats_words_as: corrected, by: "Proverbs 9:18", quote: "Stolen water is sweet"}
+  - {range: "Proverbs 9:18", speaker: wisdom-teacher, scripture_treats_words_as: affirmed, by: "Proverbs 9:10", quote: "her guests are in the depths of Sheol"}
+  - {range: "Proverbs 23:35", speaker: drunkard, scripture_treats_words_as: corrected, by: "Proverbs 23:29-32", quote: "They hit me, and I was not hurt"}
+  - {range: "Proverbs 23:29-34", speaker: wisdom-teacher, scripture_treats_words_as: affirmed, by: "Proverbs 23:19", quote: "Who has woe"}
+
+  # ---- The prophets
+  - {range: "Isaiah 14:13-14", speaker: king-of-babylon, scripture_treats_words_as: corrected, by: "Isaiah 14:15", quote: "I will make myself like the Most High"}
+  - {range: "Isaiah 14:15", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Isaiah 14:4", quote: "you shall be brought down to Sheol"}
+  - {range: "Isaiah 36:4-10", speaker: rabshakeh, scripture_treats_words_as: corrected, by: "Isaiah 37:6", quote: "The LORD said to me, “Go up against this land, and destroy it.”"}
+  - {range: "Isaiah 36:13-20", speaker: rabshakeh, scripture_treats_words_as: corrected, by: "Isaiah 37:6", quote: "Don’t let Hezekiah deceive you"}
+  - {range: "Isaiah 37:10-13", speaker: sennacherib, scripture_treats_words_as: corrected, by: "Isaiah 37:23-24", quote: "Don’t let your God in whom you trust deceive you"}
+  - {range: "Isaiah 37:22-35", speaker: god, scripture_treats_words_as: affirmed, by: "Isaiah 37:36", quote: "I will defend this city to save it", note: "the word of the LORD sent by Isaiah"}
+  - {range: "Isaiah 49:14", speaker: zion, scripture_treats_words_as: corrected, by: "Isaiah 49:15-16", quote: "The LORD has forsaken me"}
+  - {range: "Isaiah 49:15-16", speaker: god, scripture_treats_words_as: affirmed, by: "Isaiah 49:15", quote: "I will not forget you"}
+  - {range: "Jeremiah 28:2-4", speaker: hananiah, scripture_treats_words_as: corrected, by: "Jeremiah 28:15-17", quote: "I have broken the yoke of the king of Babylon"}
+  - {range: "Jeremiah 28:11", speaker: hananiah, scripture_treats_words_as: corrected, by: "Jeremiah 28:15-17", quote: "Even so I will break the yoke of Nebuchadnezzar"}
+  - {range: "Jeremiah 28:15-16", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Jeremiah 28:17", quote: "you make this people trust in a lie", note: "Jeremiah"}
+  - {range: "Jeremiah 44:16-19", speaker: the-people, scripture_treats_words_as: corrected, by: "Jeremiah 44:22-23", quote: "since we stopped burning incense to the queen of the sky"}
+  - {range: "Jeremiah 44:21-23", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Jeremiah 44:29-30", quote: "Because you have burned incense", note: "Jeremiah"}
+  - {range: "Hosea 6:1-3", speaker: the-people, scripture_treats_words_as: not-judged, by: "the people's words of return; Yahweh's reply (6:4) calls their love a morning cloud, and expositors differ on whether the words are sincere or shallow, or the prophet's own call", quote: "Come! Let’s return to the LORD"}
+  - {range: "Jonah 4:3", speaker: jonah, scripture_treats_words_as: corrected, by: "Jonah 4:4", quote: "it is better for me to die than to live"}
+  - {range: "Jonah 4:4", speaker: god, scripture_treats_words_as: affirmed, by: "Jonah 4:4", quote: "Is it right for you to be angry"}
+  - {range: "Jonah 4:8-9", speaker: jonah, scripture_treats_words_as: corrected, by: "Jonah 4:10-11", quote: "It is better for me to die than to live", note: "verse 9 opens with God's question"}
+  - {range: "Jonah 4:10-11", speaker: god, scripture_treats_words_as: affirmed, by: "Jonah 4:10", quote: "Shouldn’t I be concerned for Nineveh"}
+  - {range: "Malachi 3:14-15", speaker: the-people, scripture_treats_words_as: corrected, by: "Malachi 3:16-18", quote: "It is vain to serve God"}
+  - {range: "Malachi 3:16-18", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Malachi 3:17", quote: "They shall be mine"}
+
+  # ---- The Gospels
+  - {range: "Matthew 4:3", speaker: adversary, scripture_treats_words_as: corrected, by: "Matthew 4:4", quote: "If you are the Son of God, command that these stones become bread"}
+  - {range: "Matthew 4:4", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 4:4", quote: "Man shall not live by bread alone"}
+  - {range: "Matthew 4:6", speaker: adversary, scripture_treats_words_as: corrected, by: "Matthew 4:7", quote: "He will command his angels concerning you", note: "he quotes Psalm 91:11-12; the words are Scripture and the use is the tempter's"}
+  - {range: "Matthew 4:7", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 4:7", quote: "You shall not test the Lord, your God"}
+  - {range: "Matthew 4:9", speaker: adversary, scripture_treats_words_as: corrected, by: "Matthew 4:10", quote: "I will give you all of these things, if you will fall down and worship me"}
+  - {range: "Matthew 4:10", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 4:10", quote: "You shall worship the Lord your God"}
+  - {range: "Luke 4:3", speaker: adversary, scripture_treats_words_as: corrected, by: "Luke 4:4", quote: "If you are the Son of God, command this stone to become bread"}
+  - {range: "Luke 4:4", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 4:4", quote: "Man shall not live by bread alone"}
+  - {range: "Luke 4:6-7", speaker: adversary, scripture_treats_words_as: corrected, by: "Luke 4:8", quote: "I will give you all this authority"}
+  - {range: "Luke 4:8", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 4:8", quote: "You shall worship the Lord your God"}
+  - {range: "Luke 4:9-11", speaker: adversary, scripture_treats_words_as: corrected, by: "Luke 4:12", quote: "cast yourself down from here", note: "he quotes Psalm 91:11-12; the words are Scripture and the use is the tempter's"}
+  - {range: "Luke 4:12", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 4:12", quote: "You shall not tempt the Lord your God"}
+  - {range: "Matthew 8:29", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from unclean spirits, whom Christ silences and drives out (Mark 1:25, 1:34; 3:12); never a witness to rest on", quote: "What do we have to do with you, Jesus, Son of God"}
+  - {range: "Mark 1:24", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from an unclean spirit, whom Christ silences (Mark 1:25); never a witness to rest on", quote: "I know who you are: the Holy One of God"}
+  - {range: "Mark 3:11", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from unclean spirits, whom Christ silences (Mark 3:12); never a witness to rest on", quote: "You are the Son of God"}
+  - {range: "Mark 5:7", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from an unclean spirit, whom Christ drives out (Mark 5:8); never a witness to rest on", quote: "Jesus, you Son of the Most High God"}
+  - {range: "Luke 4:34", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from an unclean spirit, whom Christ silences (Luke 4:35); never a witness to rest on", quote: "I know who you are: the Holy One of God"}
+  - {range: "Luke 4:41", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from demons, whom Christ rebukes and does not allow to speak (Luke 4:41); never a witness to rest on", quote: "You are the Christ, the Son of God"}
+  - {range: "Luke 8:28", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from an unclean spirit, whom Christ drives out (Luke 8:29); never a witness to rest on", quote: "Jesus, you Son of the Most High God"}
+  - {range: "Mark 2:7", speaker: opponent, scripture_treats_words_as: not-judged, by: "the scribes' charge of blasphemy is answered (2:8-11); their premise, that God alone forgives sins, the passage lets stand and uses", quote: "Who can forgive sins but God alone"}
+  - {range: "Mark 2:8-11", speaker: christ, scripture_treats_words_as: affirmed, by: "Mark 2:10", quote: "the Son of Man has authority on earth to forgive sins", note: "verse 8 opens in the narrator's words"}
+  - {range: "Luke 5:21", speaker: opponent, scripture_treats_words_as: not-judged, by: "the charge of blasphemy is answered (5:22-24); the premise, that God alone forgives sins, the passage lets stand and uses", quote: "Who can forgive sins, but God alone"}
+  - {range: "Luke 5:22-24", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 5:24", quote: "the Son of Man has authority on earth to forgive sins", note: "verse 22 opens in the narrator's words"}
+  - {range: "Luke 7:39", speaker: opponent, scripture_treats_words_as: corrected, by: "Luke 7:44-47", quote: "that she is a sinner"}
+  - {range: "Luke 7:44-50", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 7:47", quote: "Your sins are forgiven", note: "verse 49 holds the guests' question"}
+  - {range: "Luke 9:54", speaker: james-and-john, scripture_treats_words_as: corrected, by: "Luke 9:55", quote: "command fire to come down from the sky"}
+  - {range: "Luke 9:55-56", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 9:55", quote: "the Son of Man didn’t come to destroy men’s lives, but to save them", note: "both verses hold the narrator's words also"}
+  - {range: "Matthew 16:22", speaker: peter, scripture_treats_words_as: corrected, by: "Matthew 16:23", quote: "Far be it from you, Lord"}
+  - {range: "Matthew 16:23", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 16:23", quote: "Get behind me, Satan"}
+  - {range: "Matthew 26:8-9", speaker: disciples, scripture_treats_words_as: corrected, by: "Matthew 26:10", quote: "Why this waste"}
+  - {range: "Matthew 26:10-13", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 26:10", quote: "she has done a good work for me"}
+  - {range: "Mark 14:4-5", speaker: disciples, scripture_treats_words_as: corrected, by: "Mark 14:6", quote: "Why has this ointment been wasted", note: "Mark says 'some'"}
+  - {range: "Mark 14:6-9", speaker: christ, scripture_treats_words_as: affirmed, by: "Mark 14:6", quote: "She has done a good work for me"}
+  - {range: "John 12:5", speaker: judas, scripture_treats_words_as: corrected, by: "John 12:7-8", quote: "Why wasn’t this ointment sold for three hundred denarii and given to the poor"}
+  - {range: "John 12:7-8", speaker: christ, scripture_treats_words_as: affirmed, by: "John 12:7", quote: "you always have the poor with you"}
+  - {range: "Matthew 26:33", speaker: peter, scripture_treats_words_as: corrected, by: "Matthew 26:34", quote: "I will never be made to stumble"}
+  - {range: "Matthew 26:34", speaker: christ, scripture_treats_words_as: affirmed, by: "Matthew 26:75", quote: "before the rooster crows, you will deny me three times"}
+  - {range: "Matthew 26:35", speaker: peter, scripture_treats_words_as: corrected, by: "Matthew 26:34", quote: "Even if I must die with you, I will not deny you"}
+  - {range: "Mark 14:29", speaker: peter, scripture_treats_words_as: corrected, by: "Mark 14:30", quote: "Although all will be offended, yet I will not"}
+  - {range: "Mark 14:30", speaker: christ, scripture_treats_words_as: affirmed, by: "Mark 14:72", quote: "you will deny me three times"}
+  - {range: "Mark 14:31", speaker: peter, scripture_treats_words_as: corrected, by: "Mark 14:30", quote: "If I must die with you, I will not deny you"}
+  - {range: "Luke 22:33", speaker: peter, scripture_treats_words_as: corrected, by: "Luke 22:34", quote: "I am ready to go with you both to prison and to death"}
+  - {range: "Luke 22:31-32", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 22:32", quote: "I prayed for you, that your faith wouldn’t fail"}
+  - {range: "Luke 22:34", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 22:61", quote: "the rooster will by no means crow today until you deny that you know me three times"}
+  - {range: "John 13:37", speaker: peter, scripture_treats_words_as: corrected, by: "John 13:38", quote: "I will lay down my life for you"}
+  - {range: "John 13:38", speaker: christ, scripture_treats_words_as: affirmed, by: "John 18:27", quote: "the rooster won’t crow until you have denied me three times"}
+  - {range: "John 9:2", speaker: disciples, scripture_treats_words_as: corrected, by: "John 9:3", quote: "who sinned, this man or his parents"}
+  - {range: "John 9:3-5", speaker: christ, scripture_treats_words_as: affirmed, by: "John 9:3", quote: "This man didn’t sin, nor did his parents"}
+  - {range: "John 9:24", speaker: opponent, scripture_treats_words_as: corrected, by: "John 9:39-41", quote: "We know that this man is a sinner"}
+  - {range: "John 9:30-33", speaker: man-born-blind, scripture_treats_words_as: not-judged, by: "the man argues from what his judges grant; the text commends his faith (9:35-38) and nowhere makes 'God doesn’t listen to sinners' a rule about prayer (Luke 18:13-14)", quote: "We know that God doesn’t listen to sinners"}
+  - {range: "John 9:34", speaker: opponent, scripture_treats_words_as: corrected, by: "John 9:3", quote: "You were altogether born in sins"}
+  - {range: "John 9:39-41", speaker: christ, scripture_treats_words_as: affirmed, by: "John 9:39", quote: "that those who don’t see may see", note: "verse 40 holds the Pharisees' question"}
+  - {range: "John 10:33", speaker: opponent, scripture_treats_words_as: not-judged, by: "said as a charge; the text shows by it what his hearers understood him to claim (5:18) and Christ answers the charge of blasphemy (10:34-38)", quote: "because you, being a man, make yourself God"}
+  - {range: "John 10:34-38", speaker: christ, scripture_treats_words_as: affirmed, by: "John 10:36", quote: "the Father is in me, and I in the Father"}
+  - {range: "John 11:50", speaker: caiaphas, scripture_treats_words_as: affirmed, by: "John 11:51-52", quote: "it is advantageous for us that one man should die for the people", note: "narrowed to verse 50: 'You know nothing at all' (11:49) is not what the text affirms"}
+  - {range: "John 18:38", speaker: pilate, scripture_treats_words_as: not-judged, by: "a question he does not wait to have answered; the verse goes on to his finding no basis for a charge", quote: "What is truth"}
+  - {range: "John 19:7", speaker: opponent, scripture_treats_words_as: not-judged, by: "said as a charge; it shows what his accusers understood him to claim", quote: "he made himself the Son of God"}
+  - {range: "Matthew 27:4", speaker: judas, scripture_treats_words_as: not-judged, by: "remorse the text reports without calling it repentance; the priests' reply in the same verse is an opponent's and is never said to the reader", quote: "I have sinned in that I betrayed innocent blood", note: "the verse also holds the chief priests' reply"}
+  - {range: "Matthew 27:25", speaker: the-crowd, scripture_treats_words_as: not-judged, by: "the crowd's own words, which the text reports and nowhere turns into a sentence on a people (Luke 23:34; Acts 3:17-19)", quote: "May his blood be on us and on our children"}
+  - {range: "Matthew 27:40", speaker: opponent, scripture_treats_words_as: corrected, by: "Matthew 28:5-6", quote: "If you are the Son of God, come down from the cross"}
+  - {range: "Matthew 27:42-43", speaker: opponent, scripture_treats_words_as: corrected, by: "Matthew 28:5-6", quote: "He trusts in God. Let God deliver him now"}
+  - {range: "Matthew 27:46", speaker: christ, scripture_treats_words_as: affirmed, by: "Psalms 22:1", quote: "My God, my God, why have you forsaken me", note: "verse 46 opens in the narrator's words"}
+  - {range: "Mark 15:29-32", speaker: opponent, scripture_treats_words_as: corrected, by: "Mark 16:6", quote: "He saved others. He can’t save himself", note: "verses 29 and 31 open, and verse 32 closes, in the narrator's words"}
+  - {range: "Mark 15:34", speaker: christ, scripture_treats_words_as: affirmed, by: "Psalms 22:1", quote: "My God, my God, why have you forsaken me"}
+  - {range: "Luke 23:35-37", speaker: opponent, scripture_treats_words_as: corrected, by: "Luke 24:5-7", quote: "He saved others. Let him save himself"}
+  - {range: "Luke 23:39", speaker: opponent, scripture_treats_words_as: corrected, by: "Luke 23:40-41", quote: "If you are the Christ, save yourself and us"}
+  - {range: "Luke 23:40-42", speaker: penitent-criminal, scripture_treats_words_as: affirmed, by: "Luke 23:43", quote: "this man has done nothing wrong"}
+  - {range: "Luke 23:34", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 23:34", quote: "Father, forgive them, for they don’t know what they are doing", note: "the verse closes in the narrator's words"}
+  - {range: "Luke 23:43", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 23:43", quote: "today you will be with me in Paradise"}
+  - {range: "Luke 23:46", speaker: christ, scripture_treats_words_as: affirmed, by: "Luke 23:46", quote: "Father, into your hands I commit my spirit"}
+
+  # ---- Acts
+  - {range: "Acts 5:35-39", speaker: gamaliel, scripture_treats_words_as: not-judged, by: "a Pharisee's counsel to the council, which the text reports and does not call true; not everything that lasts is of God", quote: "if it is of God, you will not be able to overthrow it"}
+  - {range: "Acts 15:1", speaker: judaizers, scripture_treats_words_as: corrected, by: "Acts 15:10-11", quote: "Unless you are circumcised after the custom of Moses, you can’t be saved"}
+  - {range: "Acts 15:5", speaker: judaizers, scripture_treats_words_as: corrected, by: "Acts 15:10-11", quote: "It is necessary to circumcise them"}
+  - {range: "Acts 15:7-11", speaker: prophet-or-apostle-teaching, scripture_treats_words_as: affirmed, by: "Acts 15:28", quote: "we are saved through the grace of the Lord Jesus", note: "Peter; verse 7 opens in the narrator's words"}
+  - {range: "Acts 16:17", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "true words from a spirit of divination, which Paul silences and drives out (Acts 16:18); never a witness to rest on", quote: "These men are servants of the Most High God"}
+  - {range: "Acts 19:15", speaker: unclean-spirit, scripture_treats_words_as: not-judged, by: "the words of an evil spirit; the text reports them and what followed", quote: "Jesus I know, and Paul I know, but who are you"}
+  - {range: "Acts 28:4", speaker: islanders, scripture_treats_words_as: corrected, by: "Acts 28:5-6", quote: "No doubt this man is a murderer", no_answer_row: "the answer is what happened (28:5), told by the narrator"}

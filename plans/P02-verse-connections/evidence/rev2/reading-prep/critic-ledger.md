@@ -558,3 +558,7 @@ After round 1: 311 headings, 438 pairs (479 less 41), 206 themes spoken to, 39 e
 | TH-33, TH-34 | minor | two reasons claimed more than the cards say | reworded as given |
 
 **Torrey heading table state: PASS** (conditions applied). 311 headings, 435 pairs (479 less 44), 206 themes spoken to, 40 empty rows (2,352 of 21,002 references), 63 open themes no heading reaches. `check_torrey_headings.py` Problems: 0; 210 tests. Not read by the preparation critic as code yet (the loader block and the source check); it goes with the other Part 6b loaders. `names.yaml` has had no critic yet.
+
+## Part 6b: speakers.yaml (built 2026-12-31)
+
+First draft: 199 rows (95 corrected, 30 not judged, 74 affirmed answers), written by hand. `check_speakers.py`: K1 to K8, 16 planted faults, Problems: 0 (its first run found 20 quotations of mine that did not stand in this text, which prints "the LORD", and 33 answers with no row; all fixed before any critic). Loader `readSpeakers` wired; 220 tests; five mutation trials each fail a test. `--links`: 22 existing hand links take in a verse of a row that is not affirmed. Sent to the theological critic; rounds recorded below.
