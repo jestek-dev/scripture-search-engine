@@ -1,0 +1,166 @@
+book: Ezekiel
+chapter: 2
+units:
+  - [1, 2, "God bids Ezekiel stand, and the Spirit sets him on his feet"]
+  - [3, 5, "He is sent to rebels, who will know that a prophet was among them"]
+  - [6, 7, "Do not fear them; speak God's words whether they hear or refuse"]
+  - [8, 10, "Hear and do not rebel; eat the scroll of lament and woe"]
+records:
+  - at: 2:1-2
+    theme: empowered-by-the-spirit
+    grade: direct
+    quotes: ["The Spirit entered into me when he spoke to me, and set me on my feet"]
+    why: God tells the fallen prophet to stand, and the Spirit enters him and raises him to hear the commission he is about to receive.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:2", sentence: "God bade him stand up; but, because he had not strength of his own to recover his feet nor courage to face the vision, the Spirit entered into him and set him upon his feet."}
+    consulted: {kd: "agrees: power from God to stand and undertake the command"}
+    search: spirit of the lord in the old testament
+  - at: 2:3-5
+    theme: hardness-of-heart
+    grade: direct
+    quotes: ["The children are impudent and stiff-hearted."]
+    why: God describes the people he is sending Ezekiel to as stiff-hearted rebels, like their fathers, who may refuse to hear.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Heart, Character of the Unrenewed", point: "Stiff"}
+      - {id: kd, locator: "2:4", sentence: "This shamelessness springs from hardness of heart."}
+    consulted: {jfb: "agrees: God's name against the people's obstinacy"}
+    search: hardness of heart
+    safe: yes
+    not_for: ["is my heart hardened"]
+    label: [election, not-cited-for-a-side]
+  - at: 2:3-5
+    theme: sin
+    grade: direct
+    quotes: ["They and their fathers have transgressed against me even to this very day."]
+    why: God names Israel's sin as rebellion and transgression against himself, carried on from the fathers to the present day.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Heart, Character of the Unrenewed", point: "Stiff"}
+      - {id: kd, locator: "2:3", sentence: "Ezekiel, therefore, is not to be prevented by fear of them and their words from delivering a testimony against their sins."}
+    consulted: {clarke: "speaks of the warning given, not of sin itself"}
+    search: what is sin
+    question: god.sin
+    safe: yes
+  - at: 2:3-7
+    theme: watchman-and-warning
+    grade: direct
+    quotes: ["You shall speak my words to them, whether they will hear or whether they will refuse"]
+    why: Ezekiel must deliver God's words to rebels whether or not they listen, so that they will know a prophet has been among them.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, sent as prophet to rebellious Israel in exile
+    reach: A prophet's commission; it shows that faithfulness in speaking does not depend on the hearers, and gives no one leave to condemn
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prophets", point: "To be bold and undaunted."}
+      - {id: clarke, locator: "2:5", sentence: "That God in his mercy had given them due warning."}
+    consulted: {mhc: "agrees: he must deliver his message as he received it"}
+    search: responsibility to warn others
+    safe: no
+    unsafe_for: {abuse: "tells one who lives among scorpions to stay and not fear their words"}
+  - at: 2:6
+    theme: fear-not
+    grade: central
+    quotes: ["Don’t be afraid of their words, nor be dismayed at their looks"]
+    why: Three times God tells Ezekiel not to be afraid of the hostile people he must speak to, or of their words and looks.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, sent as prophet to rebellious Israel in exile
+    reach: Said for a prophet's task; it reaches those who meet hostility for speaking God's word
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:6", sentence: "Note, Those that will do any thing to purpose in the service of God must not be afraid of the face of man; for the fear of men will bring a snare, which will be very entangling to us in the work of God."}
+      - {id: clarke, locator: "2:6", sentence: "Though they be rebels, fear them not; I will sustain and preserve thee."}
+    consulted: {jfb: "agrees, and points to Luke 12:4"}
+    search: do not be afraid
+    safe: no
+    unsafe_for: {abuse: "tells one who lives among scorpions to stay and not fear their words"}
+  - at: 2:6-7
+    theme: boldness-in-witness
+    grade: direct
+    quotes: ["You shall speak my words to them"]
+    why: God commands Ezekiel to speak his words without fear to people who may well refuse them.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, sent as prophet to rebellious Israel in exile
+    reach: A prophet's commission, an example for those who speak God's word to unwilling hearers
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:6", sentence: "He must act in the discharge of this trust with an undaunted courage and resolution, and not be either driven off from his work or made to drive on heavily, by the difficulties and oppositions that he would be likely to meet with in it: Son of man, be not afraid of them, v. 6 ."}
+    consulted: {clarke: "agrees: fear must not make him suppress the message"}
+    search: speak the word with boldness
+  - at: 2:3-7
+    theme: persecuted-for-gods-word
+    grade: supporting
+    quotes: ["though briers and thorns are with you, and you dwell among scorpions"]
+    why: God warns the prophet that his hearers will be hostile, in words and looks; no persecution is narrated yet.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, sent as prophet to rebellious Israel in exile
+    reach: A prophet's commission; it describes what speaking God's word may meet
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:6-7
+    theme: do-not-lose-heart
+    grade: supporting
+    quotes: ["whether they will hear or whether they will refuse"]
+    why: Ezekiel is to keep speaking even if nobody listens; the command is about fear and faithfulness, not weariness.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, sent as prophet to rebellious Israel in exile
+    reach: An example for those whose faithful work meets refusal
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:8
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["hear what I tell you. Don’t be rebellious like that rebellious house."]
+    why: The prophet himself must hear and obey, unlike the people he is sent to, and take in what God gives him.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Ezekiel, before he is given the scroll
+    reach: Said to the prophet; those who speak God's word must first obey it themselves
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:8", sentence: "Note, Those that speak from God to others must be sure to hear from God themselves and be obedient to his voice: \" Be not thou rebellious; do not refuse to go on this errand, or to deliver it; do not fly off, as Jonah did, for fear of disobliging thy countrymen."}
+    consulted: {clarke: "applies it to receiving the word into the heart"}
+    search: hear and obey
+  - at: 2:8-3:3
+    theme: delight-in-the-word
+    grade: direct
+    quotes: ["It was as sweet as honey in my mouth."]
+    why: Ezekiel is told to eat the scroll and fill himself with God's words, and though they are words of woe he finds them sweet.
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: kd, locator: "2:8", sentence: "He is not merely to eat, i.e., take it into his mouth, but he is to fill his body and belly therewith, i.e., he is to receive into his innermost being the word of God presented to him, to change it, as it were, into sap and blood."}
+    consulted: {jfb: "agrees: digest the message until it is part of himself"}
+    search: delight in the word
+not_about:
+  adoption-as-gods-children: "'children of Israel' names the nation; nothing on adoption"
+  guidance: "a prophet's commission, not direction for a person's life"
+  nations-and-peoples: "one rebellious nation, Israel, not the origin of nations"
+words_only: [assurance-of-salvation, day-of-the-lord, deity-of-christ, god-looks-at-the-heart, knowing-god, studying-the-word, the-house-of-god]
+torrey_no:
+  "Sins, National @3": "Israel's rebellion is named; no return or relenting here"
+  "Reproof @3": "about the prophet's courage, not taking correction or church discipline"
+  "Reviling and Reproaching @6": "hostile looks and words, not false accusation or suffering for Christ"

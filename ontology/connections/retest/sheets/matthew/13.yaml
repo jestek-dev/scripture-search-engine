@@ -1,0 +1,529 @@
+book: Matthew
+chapter: 13
+units:
+  - [1, 9, "The farmer sows on four soils; whoever has ears, let him hear"]
+  - [10, 17, "Why parables: a people with calloused hearts, and disciples blessed to see"]
+  - [18, 23, "The sower explained: four hearers of the word, and one bears fruit"]
+  - [24, 30, "Weeds sown by an enemy grow among the wheat until the harvest"]
+  - [31, 33, "The mustard seed and the yeast: the Kingdom grows from small beginnings"]
+  - [34, 35, "Jesus speaks in parables, as was spoken through the prophet"]
+  - [36, 43, "The weeds explained: angels, the furnace, and the righteous shining"]
+  - [44, 46, "The treasure and the pearl: the Kingdom is worth everything"]
+  - [47, 50, "The dragnet: angels separate the wicked from the righteous at the end"]
+  - [51, 52, "The disciple as a householder with treasure new and old"]
+  - [53, 58, "Nazareth is offended by Jesus and does not believe"]
+records:
+  - at: 13:10-15
+    theme: hardness-of-heart
+    grade: central
+    quotes: ["for this people’s heart has grown callous", "they have closed their eyes"]
+    why: Asked why he speaks in parables, Christ answers with Isaiah's words about a people whose heart has grown callous and who have closed their own eyes.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Blindness, Spiritual", point: "Judicially inflicted"}
+      - {id: mhc, locator: "13:15", sentence: "A description of sinners' wilful blindness and hardness, which is their sin."}
+    search: hardened heart
+    safe: no
+    unsafe_for: {spiritual-despair: "someone afraid God has shut them out reads that it is not given to them to know"}
+    label: [election, not-cited-for-a-side]
+  - at: 13:10-17
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["to know the mysteries of the Kingdom of Heaven"]
+    why: Christ tells his disciples that they are given to know the mysteries of the Kingdom, while he explains why he uses parables.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 13:10-17
+    theme: election-and-predestination
+    grade: supporting
+    quotes: ["it is not given to them"]
+    why: Christ says that knowing the Kingdom's mysteries is given to the disciples and not to the crowd, whose own eyes are closed.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [election, not-cited-for-a-side]
+  - at: 13:13-15
+    theme: repentance
+    grade: supporting
+    quotes: ["and would turn again, and I would heal them"]
+    why: The words from Isaiah show what a closed heart misses, turning again to God and being healed by him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 13:16-17
+    theme: blessing
+    grade: direct
+    quotes: ["blessed are your eyes, for they see"]
+    why: Christ calls his disciples blessed because they see and hear what prophets and righteous men had longed for.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Blessed, The", point: "Who hear and keep the word of God"}
+      - {id: jfb, locator: "13:16", sentence: "But blessed are your eyes, for they see; and your cars, for they hear-- that is, \"Happy ye, whose eyes and ears, voluntarily and gladly opened, are drinking in the light divine.\""}
+    search: what does it mean to be blessed
+  - at: 13:18-23
+    theme: obedience-to-the-word
+    grade: central
+    quotes: ["this is he who hears the word and understands it, who most certainly bears fruit"]
+    why: Christ explains four ways of hearing the word, and only the one who hears it, understands it and bears fruit is good ground.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "13:23", sentence: "Let it be observed, that to hear, to understand, and to bring forth fruit, are the three grand evidences of a genuine believer."}
+    search: hearing and doing
+    names: ["parable of the sower"]
+  - at: 13:18-19
+    theme: satan
+    grade: direct
+    quotes: ["the evil one comes and snatches away that which has been sown in his heart"]
+    why: Christ says what the evil one does when the word is heard and not understood, he comes and snatches it away.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "Hinders the gospel"}
+      - {id: clarke, locator: "13:19", sentence: "It is worthy of remark, that the three evangelists should use each a different appellative of this mortal enemy of mankind; probably to show that the devil, with all his powers and properties, opposes every thing that tends to the salvation of the soul."}
+    search: the devil in the bible
+    safe: yes
+    names: ["parable of the sower"]
+  - at: 13:18-19
+    theme: resisting-the-devil
+    grade: supporting
+    quotes: ["the evil one comes and snatches away"]
+    why: Christ names the adversary who takes the word from the heart, but gives no command here to resist him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 13:20-21
+    theme: backsliding
+    grade: direct
+    quotes: ["but endures for a while", "immediately he stumbles"]
+    why: Christ describes a hearer who receives the word with joy but has no root, and who stumbles as soon as trouble comes because of it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "13:20", sentence: "They are not really attached to the gospel; and when they are tried and persecution comes, they fall --as the rootless grain withers before the scorching rays of the noon-day sun."}
+    search: falling away from the faith
+    safe: no
+    unsafe_for: {spiritual-despair: "tells someone who faltered under trouble that he had no root, and offers no way back"}
+    label: [perseverance, not-cited-for-a-side]
+    names: ["parable of the sower"]
+  - at: 13:20-21
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["When oppression or persecution arises because of the word"]
+    why: Christ says that oppression and persecution come because of the word, and that they show which hearers have no root.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 13:22
+    theme: money-and-possessions
+    grade: direct
+    quotes: ["the deceitfulness of riches choke the word"]
+    why: Christ warns that the deceitfulness of riches, with the cares of this age, can choke the word so that it bears no fruit.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Riches, point: "Deceitfulness of, chokes the word", other_points: ["Deceitful."]}
+      - {id: clarke, locator: "13:22", sentence: "The deceitfulness of riches - Which promise peace and pleasure, but can never give them."}
+    search: deceitfulness of riches
+    names: ["parable of the sower"]
+  - at: 13:22
+    theme: peace-of-god
+    grade: supporting
+    quotes: ["the cares of this age"]
+    why: Christ warns that the cares of this age can choke the word, but he gives no word of peace to the worried here.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+    not_for: ["worried"]
+  - at: 13:22
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["the cares of this age and the deceitfulness of riches"]
+    why: What this age worries about and prizes can crowd the word out of a hearer's life.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:24-30
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["The Kingdom of Heaven is like a man who sowed good seed in his field", "Let both grow together until the harvest"]
+    why: Christ likens the Kingdom to a field where an enemy's weeds stand among the wheat, and the two are parted only at the harvest.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "13:24", sentence: "Now the drift of the parable is, to represent to us the present and future state of the kingdom of heaven, the gospel church: Christ's care of it, the devil's enmity against it, the mixture that there is in it of good and bad in the other world."}
+    search: parables of the kingdom
+    label: [millennial-views, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:24-30
+    theme: why-god-allows-suffering
+    grade: direct
+    quotes: ["Where did these darnel weeds come from?", "An enemy has done this"]
+    why: The servants ask where the weeds came from and whether to pull them now; the master blames an enemy, and waits for the harvest to spare the wheat.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "13:29", sentence: "But he said, Nay - God judges quite otherwise than men of this mixture of good and evil in the world; he knows the good which he intends to produce from it, and how far his patience towards the wicked should extend, in order to their conversion, or the farther sanctification of the righteous."}
+    search: problem of evil
+    safe: no
+    unsafe_for: {abuse: "can be heard as telling her to leave the evildoer beside her until the judgment"}
+    names: ["wheat and the tares"]
+  - at: 13:24-30
+    theme: patience
+    grade: supporting
+    quotes: ["Let both grow together until the harvest"]
+    why: The master holds back his servants and waits for the harvest, for the sake of the wheat.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    not_for: ["how long should i put up with abuse"]
+  - at: 13:34-35
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["that it might be fulfilled which was spoken through the prophet", "I will open my mouth in parables"]
+    why: Matthew quotes a psalm of Asaph, whom he calls the prophet, and says it of Christ's teaching the crowds in parables.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+    consulted: {clarke: "traces the words to Psalm 78:2 and Asaph, called a prophet in Chronicles"}
+    search: old testament prophecies about christ
+  - at: 13:36-43
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["the good seeds are the children of the Kingdom", "they will gather out of his Kingdom all things that cause stumbling"]
+    why: Christ explains the weeds; the Son of Man clears his Kingdom of evil at the end of the age, and the righteous shine in their Father's Kingdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "13:38", sentence: "Now the drift of the parable is, to represent to us the present and future state of the kingdom of heaven, the gospel church: Christ's care of it, the devil's enmity against it, the mixture that there is in it of good and bad in the other world."}
+    search: kingdom of heaven meaning
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:36-43
+    theme: divine-judgment
+    grade: central
+    quotes: ["so will it be at the end of this age", "Then the righteous will shine like the sun"]
+    why: Christ says that at the end of the age his angels will gather out those who do iniquity for the fire, and the righteous will shine.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Judgment, The", point: "Final punishment of the wicked will succeed"}
+      - {id: barnes, locator: "13:36", sentence: "And the righteous, however much wickedness they may see, and however many hypocrites there may be in the church, should be cheered with the prospect that soon the just shall be separated from the unjust, and that they shall shine as the sun in the kingdom of their Father."}
+    search: the day of judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:36-43
+    theme: hell
+    grade: direct
+    quotes: ["will cast them into the furnace of fire", "weeping and gnashing of teeth"]
+    why: Christ names the furnace of fire, with weeping and gnashing of teeth, as the end of those who do iniquity.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Hell, point: "A furnace of fire."}
+    consulted: {barnes: "agrees that Christ speaks of hell here; his view of its nature is not used"}
+    search: weeping and gnashing of teeth
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:36-43
+    theme: angels
+    grade: direct
+    quotes: ["the reapers are angels", "The Son of Man will send out his angels"]
+    why: Christ says that the reapers are angels, whom he will send at the end of the age to gather evil out of his Kingdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Shall execute the purposes of Christ", other_points: ["Execute the purposes of God"]}
+    consulted: {jfb: "speaks of those gathered out, and adds nothing on the angels"}
+    search: angels in the bible
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:37-39
+    theme: satan
+    grade: direct
+    quotes: ["The enemy who sowed them is the devil"]
+    why: Christ names the devil as the enemy who sows evil in the world, against the Son of Man who sows good seed.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "Are the children of."}
+      - {id: mhc, locator: "13:39", sentence: "The enemy that sowed the tares is the devil; a sworn enemy to Christ and all that is good, to the glory of the good God, and the comfort and happiness of all good men."}
+    search: who is satan in the bible
+    safe: yes
+    not_for: ["am i a child of the devil"]
+    names: ["wheat and the tares"]
+  - at: 13:36-43
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["Then the righteous will shine like the sun in the Kingdom of their Father"]
+    why: Christ says that after the judgment the righteous will shine like the sun in their Father's Kingdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "13:36", sentence: "The wicked shall be punished, and the righteous rewarded."}
+    search: eternal reward
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["wheat and the tares"]
+  - at: 13:36-43
+    theme: second-coming
+    grade: supporting
+    quotes: ["The Son of Man will send out his angels"]
+    why: Christ tells what the Son of Man will do at the end of the age, without speaking of his return itself.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 13:40-43
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["in the Kingdom of their Father"]
+    why: Christ calls God the Father of the righteous who will shine in his Kingdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 13:44-46
+    theme: putting-god-first
+    grade: direct
+    quotes: ["he went and sold all that he had and bought it"]
+    why: Two men give up everything else for one find, and so Christ shows that the Kingdom is worth more than all a person has.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "13:45", sentence: "The meaning of this parable is the same with the other; and both were spoken to impress more forcibly this great truth on the souls of the people: - eternal salvation from sin and its consequences is the supreme good of man, should be sought after above all things, and prized beyond all that God has made."}
+    search: biblical priorities
+    names: ["hidden treasure", "pearl of great price"]
+  - at: 13:44-46
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["In his joy, he goes and sells all that he has"]
+    why: The man who finds the treasure gladly lets go of all he has, because the Kingdom is worth more to him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "13:45", sentence: "It is designed to represent the gospel as of more value than all other things, and to impress on us the duty of sacrificing all that we possess in order to obtain it."}
+    search: all to jesus i surrender
+    safe: yes
+    not_for: ["should i give all my money to the church"]
+    names: ["hidden treasure", "pearl of great price"]
+  - at: 13:44-46
+    theme: discipleship
+    grade: supporting
+    quotes: ["sold all that he had and bought it"]
+    why: The Kingdom costs the finder all he has, and he counts it gain, though following Jesus is not named.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:44
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["In his joy, he goes and sells all that he has"]
+    why: It is joy over the treasure of the Kingdom that moves the man to sell everything.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:47-50
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["the Kingdom of Heaven is like a dragnet that was cast into the sea"]
+    why: Christ likens the Kingdom to a net that gathers fish of every kind, which are sorted only at the end.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "13:47", sentence: "By the net may be understood the preaching of the Gospel of the kingdom, which keeps drawing men into the profession of Christianity, and into the fellowship of the visible Church of Christ."}
+    search: parables of the kingdom
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["parable of the net"]
+  - at: 13:47-50
+    theme: divine-judgment
+    grade: central
+    quotes: ["The angels will come and separate the wicked from among the righteous"]
+    why: As fishermen sort the good fish from the bad, so at the end the wicked will be separated from the righteous.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "13:47", sentence: "Our Saviour never fails to keep before our minds the great truth that there is to be a day of judgment, and that there will be a separation of the good and evil."}
+    search: the day of judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being thrown away and cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["parable of the net"]
+  - at: 13:47-50
+    theme: hell
+    grade: direct
+    quotes: ["will cast them into the furnace of fire"]
+    why: Christ says again that the wicked will be cast into the furnace of fire, where there is weeping and gnashing of teeth.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Hell, point: "A furnace of fire."}
+    consulted: {barnes: "agrees, and notes that the most striking accounts of hell are from Christ's lips"}
+    search: weeping and gnashing of teeth
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being thrown away and cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["parable of the net"]
+  - at: 13:47-50
+    theme: angels
+    grade: direct
+    quotes: ["The angels will come and separate the wicked from among the righteous"]
+    why: Christ gives the work of separating the wicked from the righteous at the end to the angels.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "13:49", sentence: "The angels of heaven shall come forth to do that which the angels of the churches could never do; they shall sever the wicked from among the just; and we need not ask how they will distinguish them when they have both their commission and their instructions from him that knows all men, and particularly knows them that are his, and them that are not, and we may be sure there shall be no mistake or blunder either way."}
+    search: angels in the bible
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure they are lost reads of being thrown away and cast into the furnace"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["parable of the net"]
+  - at: 13:51-52
+    theme: studying-the-word
+    grade: supporting
+    quotes: ["brings out of his treasure new and old things"]
+    why: A scribe trained for the Kingdom has a store of truth, new and old, to bring out for others.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:53-58
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["He didn’t do many mighty works there because of their unbelief"]
+    why: Nazareth admits his mighty works and still takes offence at him, and he does few there because they do not believe.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+    label: [healing-promised-now, not-cited-for-a-side]
+    not_for: ["why has god not healed me"]
+  - at: 13:53-58
+    theme: faith
+    grade: supporting
+    quotes: ["because of their unbelief"]
+    why: People who had known Jesus for years take offence at him and do not believe, for all they have seen and heard.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+    not_for: ["why has god not healed me"]
+  - at: 13:53-58
+    theme: incarnation
+    grade: supporting
+    quotes: ["his mother called Mary, and his brothers"]
+    why: His neighbours know him as the carpenter's son with a mother, brothers and sisters, a man who grew up among them.
+    speakers: [opponent]
+    treated: not-judged
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  creation: "The new and old things come from a householder's store, not from creation"
+  guidance: "The disciples say they have understood; no direction for life is asked or given"
+  kindness: "The good fish are sorted from the bad; nobody is told to be kind"
+  prayer-for-healing: "The healing is of a people who would turn to God, not of sickness"
+  resurrection: "The sun rises on the seed; no one is raised from the dead"
+  victory-in-christ: "The mustard seed grows greater than the herbs; no battle or victory is spoken of"
+  wisdom-from-god: "Nazareth wonders at Christ's own wisdom; no one is told to ask for it"
+  work-and-diligence: "The mighty works are miracles, not daily labour"
+words_only: [aging-and-old-age, ascension, assurance-of-salvation, benediction, day-of-the-lord, design-in-creation, do-not-lose-heart, false-prophets, family-reconciliation, good-works, harmony-with-others, honor-the-son, hope-in-despair, jesus-the-only-way, knowing-god, new-creation, new-heaven-and-earth, prosperity-of-the-wicked, seeking-god, servant-of-the-lord, sharing-your-faith, the-house-of-god]
+torrey_no:
+  "Devil, The @4": "the birds are explained in 13:19, where the record stands"
+  "Devil, The @25": "the enemy is named in 13:39, where the record stands"
+  "Devil, The @28": "the enemy is named in 13:39, where the record stands"
+  "Sabbath, The @16": "the eyes and ears that see and hear; the sabbath is not in view"
+  "Offence @21": "stumbling under persecution, not a dispute between believers"
+  "Compassion and Sympathy @27": "the servants ask about weeds; compassion is not spoken of"
+  "Compassion and Sympathy @33": "yeast hid in meal; compassion is not spoken of"
+  "Titles and Names of Saints @38": "a name for the good seed; nothing on a person's worth in Christ"
+  "Holiness of God, The @41": "evil is gathered out of the Kingdom; no call to be holy"
+  "Offence @41": "causes of stumbling judged at the end, not disputes between believers"
+  "Preciousness of Christ @44": "the treasure is the Kingdom; reading it as Christ is the commentator's step"
+  "Riches @45": "the pearl pictures the Kingdom's worth, not the danger of riches"
+  "Riches @46": "the pearl pictures the Kingdom's worth, not the danger of riches"
+  "Excellency and Glory of Christ, The @54": "Nazareth's wondering question, not teaching on Christ above all things"
+  "Offence @54": "offence at Christ's low station, not a dispute between believers"
+proposals:
+  - "A theme for the rejection of Christ by his own (Matthew 13:53-58; Luke 4:16-30; John 1:11): the main subject of 13:53-58 has no theme on the list"
+  - "A name: parable of the householder, Matthew 13:52"

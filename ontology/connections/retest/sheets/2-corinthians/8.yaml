@@ -1,0 +1,289 @@
+book: 2 Corinthians
+chapter: 8
+units:
+  - [1, 6, "Poor Macedonian churches gave freely, giving themselves to the Lord first; so Titus is urged to finish in Corinth"]
+  - [7, 12, "Abound in giving too: not by command, but as Christ became poor for you, and according to your means"]
+  - [13, 15, "Giving aims at equality among churches, each supplying the other's lack, as with the manna"]
+  - [16, 24, "Titus and two trusted brothers carry the gift, openly and above blame; receive them with proven love"]
+records:
+  - at: 8:1-5
+    theme: generosity
+    grade: central
+    quotes: ["they gave of their own accord", "their deep poverty abounded to the riches of their generosity"]
+    why: Paul holds up the Macedonian churches, who though afflicted and very poor gave freely and gladly, as a grace God had given them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Liberality, point: "Churches of Macedonia."}
+      - {id: barnes, locator: "8:2", sentence: "The sense is, their liberality was much greater than could be expected from persons so poor; and the object of the apostle is to excite the Corinthians to give liberally by their example."}
+    search: generosity
+    label: [tithing, free-giving]
+    not_for: ["should i give money i need for rent to the church", "sow a seed offering"]
+    question: money.tithing-and-giving
+  - at: 8:7-12
+    theme: generosity
+    grade: central
+    quotes: ["see that you also abound in this grace", "it is acceptable according to what you have, not according to what you don’t have"]
+    why: Paul urges the Corinthians to abound in giving, not under command but because Christ became poor for them, and says a ready gift is accepted according to what one has.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Liberality, point: "Christ set an example of", other_points: ["Abundantly.", "Willingly."]}
+      - {id: barnes, locator: "8:9", sentence: "It is to show the duty of giving liberally to the objects of benevolence, from the fact that the Lord Jesus was willing to become poor in order that he might benefit others."}
+    search: generosity
+    label: [tithing, free-giving]
+    not_for: ["will god make me rich if i give"]
+    question: money.tithing-and-giving
+  - at: 8:13-15
+    theme: generosity
+    grade: central
+    quotes: ["Your abundance at this present time supplies their lack"]
+    why: Giving is not meant to ease some by distressing others; those who have plenty now supply those who lack, so that there may be equality.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "8:15", sentence: "As God gave an equal portion of manna to all the Israelites, whether they could gather much or little; so Christians should promote by liberality an equality, so that none should need the necessaries of life while others have superfluities."}
+    search: generosity
+    label: [tithing, not-cited-for-a-side]
+    question: money.the-poor
+  - at: "8:9"
+    theme: grace-not-earned
+    grade: direct
+    quotes: ["For you know the grace of our Lord Jesus Christ", "yet for your sakes he became poor"]
+    why: The grace of the Lord Jesus is that he who was rich became poor for others' sake, so that they are made rich by what he gave up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "8:9", sentence: "9. ye know the grace-- the act of gratuitous love whereby the Lord emptied Himself of His previous heavenly glory ( Php 2:6 , 7 ) for your sakes. became poor-- Yet this is not demanded of you ( 2Co 8:14 ); but merely that, without impoverishing yourselves, you should relieve others with your abundance."}
+    search: grace
+    safe: yes
+    label: [tithing, not-cited-for-a-side]
+    not_for: ["does god want me to be rich", "god will make me rich"]
+  - at: "8:9"
+    theme: incarnation
+    grade: direct
+    quotes: ["though he was rich, yet for your sakes he became poor"]
+    why: The Lord Jesus Christ, who was rich, became poor for our sakes; he left what he had with the Father and took a poor man's life.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "8:9", sentence: "This, then, must refer to a state of antecedent riches before his assumption of human nature; and the expression is strikingly parallel to that in Php 2:6 , seq."}
+    consulted: {mhc: "agrees: he became man for us, and a poor man too"}
+    search: god became man
+    label: [tithing, not-cited-for-a-side]
+    not_for: ["does god want me to be rich"]
+    question: god.jesus
+  - at: "8:9"
+    theme: gods-love
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["yet for your sakes he became poor"]
+    why: Christ gave up his riches for our sakes, which shows his love, though the verse names it grace and uses it to urge giving.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+  - at: "8:9"
+    theme: servanthood
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["yet for your sakes he became poor"]
+    why: Christ's giving himself for others is held up as the pattern for the Corinthians' gift; serving one another is not itself what is said.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+  - at: 8:7-12
+    theme: loving-others
+    grade: direct
+    quotes: ["proving through the earnestness of others the sincerity also of your love"]
+    why: Paul does not command a gift; he puts their love to the proof, for love that is sincere shows itself in giving willingly from what one has.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Love to Man, point: "Be sincere in.", other_points: ["Provoke each other to."]}
+      - {id: barnes, locator: "8:8", sentence: "The most substantial evidence of that love is when we are willing to part with our property, or with whatever is valuable to us, to confer happiness and salvation on others."}
+    search: love one another
+    safe: yes
+    label: [tithing, not-cited-for-a-side]
+    not_for: ["he says i have to give him money to prove i love him"]
+  - at: "8:24"
+    theme: loving-others
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["show the proof of your love to them"]
+    why: The church is to show the messengers its love openly; the point is the finished gift and Paul's boast about them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the church at Corinth, about Titus and the two brothers sent with him
+    reach: an instance of the love in deed that all believers owe one another
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 8:4-5
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["first they gave their own selves to the Lord"]
+    why: Before they gave any money the Macedonian believers gave themselves to the Lord, and Paul holds this up as more than he had hoped for.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "8:5", sentence: "They solemnly, jointly, and unanimously, made a fresh surrender of themselves, and all they had, unto the Lord Jesus Christ."}
+    search: surrender to god
+    safe: yes
+    label: [tithing, not-cited-for-a-side]
+  - at: 8:1-2
+    theme: joy-in-the-lord
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["the abundance of their joy and their deep poverty"]
+    why: Joy overflowed in the Macedonians even under affliction and poverty; it is named as the spring of their giving, which is the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+  - at: "8:12"
+    theme: god-looks-at-the-heart
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["if the readiness is there, it is acceptable"]
+    why: A gift is accepted for the readiness behind it and not for its size; God's searching of the heart is implied, not stated.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+  - at: 8:13-15
+    theme: gods-provision
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he who gathered little had no lack"]
+    why: Paul quotes the manna story, where nobody lacked, to show churches supplying one another; the point is their sharing, not God's provision in itself.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: "8:16"
+    theme: thanksgiving
+    grade: direct
+    quotes: ["But thanks be to God, who puts the same earnest care for you into the heart of Titus"]
+    why: Paul thanks God for the care Titus has for the Corinthians, because it was God who put it into his heart.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Thanksgiving, point: "For the zeal exhibited by others."}
+      - {id: mhc, locator: "8:16", sentence: "This is mentioned with thankfulness to God ( v. 16 ), and it is cause of thankfulness if God hath put it into the hearts of any to do us or others any good."}
+    search: give thanks
+    safe: yes
+    question: emotions.gratitude
+  - at: 8:16-17
+    theme: providence
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["who puts the same earnest care for you into the heart of Titus", "he went out to you of his own accord"]
+    why: God put the care into Titus's heart, and Titus went of his own accord; this is said in passing while commending him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+  - at: 8:20-21
+    theme: integrity
+    grade: central
+    quotes: ["Having regard for honorable things, not only in the sight of the Lord, but also in the sight of men"]
+    why: Paul handles the churches' money so openly that no one can blame him, taking care to do what is honourable before the Lord and before people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "8:21", sentence: "The sentiment is, that we are to see to it beforehand, that all our conduct shall be comely or honest."}
+    consulted: {clarke: "agrees: clear in the sight of God and also in the sight of all men"}
+    search: integrity
+    question: character.integrity
+  - at: 8:19-21
+    theme: stewardship
+    grade: direct
+    quotes: ["We are avoiding this, that any man should blame us concerning this abundance which is administered by us"]
+    why: The gift is entrusted to Paul and to a brother the churches appointed, and they take care to handle it openly and without blame.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "8:20", sentence: "That is, I intend to prevent any blame from being cast upon me in regard to the management of these funds."}
+    search: stewardship
+  - at: 8:20-21
+    theme: honesty
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Having regard for honorable things"]
+    why: Paul's open handling of the gift guards against any suspicion of dishonesty, though truth-telling is not what he speaks of.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: "8:19"
+    theme: glory-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["to the glory of the Lord himself"]
+    why: The collection is carried out for the Lord's glory; that is its aim, named in passing while the brother is commended.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 8:23-24
+    theme: supporting-gospel-workers
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he is my partner and fellow worker for you", "show the proof of your love to them"]
+    why: The church is to welcome Paul's fellow worker and the churches' messengers with love, but they come for the collection, not for their own support.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the church at Corinth, about Titus and the two brothers sent with him
+    reach: an example of how a church receives those whom other churches send
+    polarity: supports
+not_about:
+  assurance-of-salvation: "What they know in verse 9 is Christ's grace, not that they are saved"
+  faith: One word in a list of the Corinthians' gifts; nothing is said of it
+  faith-and-works: Faith is only listed among their gifts; its tie to deeds is not discussed
+  good-news-for-the-poor: Aid for poor believers, not good news announced to the poor
+  guidance: "The will of God is why they gave themselves; no one is being guided"
+  knowing-god: They know a fact about Christ's grace; knowing God is not spoken of
+  new-creation: Verse 10 is about starting a collection a year ago, not being made new
+  praise: Verse 18 is churches' praise of a brother, not praise of God
+  trust-in-god: "The confidence in verse 22 is a brother's confidence in the Corinthians"
+words_only: [backsliding, creation, do-not-lose-heart, family-reconciliation, god-sees-my-suffering, jesus-the-only-way, loving-god, witness-testimony, deity-of-christ]
+torrey_no:
+  "Church, The @1": "the churches receive grace to give; their unity is not spoken of"
+  "Grace @1": the grace here is the gift of giving freely, not salvation unearned
+  "Missionaries, All Christians Should Be As @3": they gave relief to poor believers; telling the gospel is not in view
+  "Missionaries, All Christians Should Be As @5": they gave themselves to the Lord; telling the gospel is not in view
+  "Diligence @7": earnestness is one word in a list of their gifts; nothing is said of it
+  "Example of Christ, The @7": verse 7 names the Corinthians' own gifts; Christ's example comes at verse 9
+  "Faith @7": faith is one word in a list; nothing is said of it
+  "Ministers @7": their love to Paul is one item in a list, not a duty taught
+  "Sincerity @8": the sincerity is of their love, shown in giving; filed under loving-others
+  "Diligence @22": the brother's earnestness is part of his commendation, not teaching on work
+  "Sincerity @24": the proof is of their love to the messengers; filed under loving-others

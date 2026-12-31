@@ -1,0 +1,131 @@
+book: Psalms
+chapter: 124
+units:
+  - [1, 5, "Israel would have been swallowed up had the LORD not been on our side"]
+  - [6, 7, "Blessed be the LORD: the snare is broken and we have escaped"]
+  - [8, 8, "Our help is in the name of the LORD, the Maker of all"]
+records:
+  - at: 124:1-8
+    theme: deliverance
+    grade: central
+    quotes: ["The snare is broken, and we have escaped."]
+    why: Israel tells how enemies would have swallowed them alive, and says that they escaped only because the LORD was on their side.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "124:6", sentence: "Here the psalmist further magnifies the great deliverance God had lately wrought for them."}
+      - {id: clarke, locator: "124:1", sentence: "A thanksgiving of the godly for extraordinary deliverances, Psa 124:1-4 ."}
+    consulted: {jfb: "agrees: praise for past deliverance from foes"}
+    search: the lord delivered me
+    question: hardship.rescue-and-safety
+    safe: yes
+    not_for: ["why did god not protect me"]
+  - at: 124:1-8
+    theme: gods-protection
+    grade: direct
+    quotes: ["who has not given us as a prey to their teeth"]
+    why: The psalm confesses that only the LORD's being for his people kept their enemies from destroying them; it reports danger, not an untroubled life.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "124:6", sentence: "They could not be a prey to their teeth unless God gave them up, and therefore they were rescued, because God would not suffer them to be ruined."}
+    consulted: {jfb: "speaks of deliverance from foes, not of keeping"}
+    search: divine protection
+    safe: yes
+    not_for: ["why did god not protect me"]
+  - at: 124:6-8
+    theme: praise
+    grade: central
+    quotes: ["Blessed be the LORD, who has not given us as a prey to their teeth."]
+    why: Having told the danger, the rescued people bless the LORD for not handing them over and name him as their help.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Praise", point: "Deliverance."}
+      - {id: mhc, locator: "124:6", sentence: "And we are the more obliged to praise him because we had such a narrow escape."}
+    consulted: {kd: "agrees: verse 6 is the thanksgiving for the rescue"}
+    search: praise the lord
+  - at: 124:1-8
+    theme: thanksgiving
+    grade: direct
+    quotes: ["Blessed be the LORD, who has not given us as a prey"]
+    why: The whole psalm looks back on a rescue and gives the LORD the credit for it, though it never uses the word thanks.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: kd, locator: "124:6", sentence: "Psa 124:6-8 After the fact of the divine succour has been expressed, in Psa 124:6 follows the thanksgiving for it, and in Psa 124:7 the joyful shout of the rescued one."}
+      - {id: mhc, locator: "124:6", sentence: "We rob him of his due if we do not return thanks to him."}
+    consulted: {clarke: "agrees: calls the psalm a thanksgiving"}
+    search: thank you lord
+    safe: yes
+  - at: 124:8
+    theme: trust-in-god
+    grade: direct
+    quotes: ["Our help is in the LORD’s name"]
+    why: The psalm ends by confessing where God's people look for help from now on, to the LORD who made heaven and earth.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "124:8", sentence: "In him therefore let the church's friends put their confidence, and they shall not be put to confusion."}
+    consulted: {clarke: "agrees: their confidence in God, verse 8"}
+    search: trust in the lord
+    safe: yes
+  - at: 124:8
+    theme: refuge-in-trouble
+    grade: direct
+    quotes: ["Our help is in the LORD’s name, who made heaven and earth."]
+    why: Against enemies like floods and snares, the psalm says that help is found in the Maker of heaven and earth.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "124:8", sentence: "He thus places over against the great danger the omnipotent God, and drowns, as it were in an anthem, the wickedness of the whole world and of hell, just as a great fire consumes a little drop of water [Luther]."}
+    consulted: {mhc: "applies the verse to trusting God in like dangers"}
+    search: refuge in trouble
+    safe: yes
+  - at: 124:1-8
+    theme: victory-in-christ
+    grade: supporting
+    quotes: ["it had not been the LORD who was on our side"]
+    why: The LORD is on his people's side against those who rose up, but the psalm tells of escape from enemies, not of victory in Christ.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 124:8
+    theme: the-name-of-god
+    grade: supporting
+    quotes: ["Our help is in the LORD’s name"]
+    why: The LORD's name stands here for the LORD himself, the source of help; the verse is about help, not about the name.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 124:8
+    theme: creation
+    grade: supporting
+    quotes: ["who made heaven and earth"]
+    why: The LORD is named as Maker of heaven and earth, given as the ground for looking to him for help.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+    label: [creation-days, not-cited-for-a-side]
+not_about:
+  blessing: "Israel blesses the LORD here; no blessing is given to people"
+  guidance: "rescue from enemies; nothing about direction or God's will"
+  salvation: "rescue from human enemies, not salvation from sin"

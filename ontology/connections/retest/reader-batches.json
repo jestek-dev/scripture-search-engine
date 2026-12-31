@@ -1,0 +1,63 @@
+{
+ "note": "The register of the retest (P02 Item 8, Jesse 2026-12-31: \"Fix the grading, then test again\"): eight chapters drawn by lot before they were read (commit 375417b). Never admitted; these chapters are read again in the full reading.",
+ "batches": [
+  {
+   "id": "rb-retest-old",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Judges",
+     "from_chapter": 9,
+     "to_chapter": 9
+    },
+    {
+     "book": "Psalms",
+     "from_chapter": 124,
+     "to_chapter": 124
+    },
+    {
+     "book": "Ecclesiastes",
+     "from_chapter": 6,
+     "to_chapter": 6
+    },
+    {
+     "book": "Ezekiel",
+     "from_chapter": 2,
+     "to_chapter": 2
+    }
+   ]
+  },
+  {
+   "id": "rb-retest-matthew",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 2,
+     "to_chapter": 2
+    },
+    {
+     "book": "Matthew",
+     "from_chapter": 13,
+     "to_chapter": 13
+    }
+   ]
+  },
+  {
+   "id": "rb-retest-letters",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "2 Corinthians",
+     "from_chapter": 8,
+     "to_chapter": 8
+    },
+    {
+     "book": "Hebrews",
+     "from_chapter": 9,
+     "to_chapter": 9
+    }
+   ]
+  }
+ ]
+}

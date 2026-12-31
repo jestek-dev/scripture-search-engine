@@ -1,0 +1,474 @@
+book: Hebrews
+chapter: 9
+units:
+  - [1, 5, "The first covenant's earthly sanctuary, its two rooms and what stood in them"]
+  - [6, 10, "Priests served there daily and the high priest yearly, but those offerings could not cleanse the conscience"]
+  - [11, 14, "Christ the high priest entered once by his own blood, won eternal redemption, and cleanses the conscience"]
+  - [15, 22, "He is mediator of a new covenant; like the first, it is put in force by death and blood"]
+  - [23, 28, "Christ entered heaven for us, offered once to put away sin, and will appear again to save"]
+records:
+  - at: 9:1-5
+    theme: the-house-of-god
+    grade: direct
+    quotes: ["ordinances of divine service and an earthly sanctuary"]
+    why: The writer describes the tent of the first covenant, its Holy Place and its Holy of Holies, with the ark and the mercy seat.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:2", sentence: "And this tabernacle or dwelling may be called the first dwelling place which God had among men, to distinguish it from the second dwelling place, the temple built by Solomon; for tabernacle here is to be considered in its general sense, as implying a dwelling."}
+    search: gods dwelling place
+  - at: "9:24"
+    theme: the-house-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["holy places made with hands, which are representations of the true"]
+    why: The sanctuary made by hands was a copy of heaven itself; this is said to show where Christ has gone.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:6-10
+    theme: sacrifice-and-atonement
+    grade: central
+    quotes: ["once in the year, not without blood, which he offers for himself and for the errors of the people"]
+    why: The high priest entered once a year with blood for his own and the people's sins, yet these gifts and sacrifices could not make the worshipper's conscience perfect.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Offerings, point: "Could not make the offerer perfect", other_points: ["Brought to the place appointed of God."]}
+      - {id: clarke, locator: "9:7", sentence: "But into the second - That is, the holy of holies, or second part of the tabernacle, the high priest alone, once every year, that is, on one day in the year only, which was the day on which the general atonement was made."}
+    search: day of atonement
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+  - at: 9:18-22
+    theme: sacrifice-and-atonement
+    grade: central
+    quotes: ["nearly everything is cleansed with blood, and apart from shedding of blood there is no remission"]
+    why: Moses sprinkled the book, the people and the tabernacle with blood, for under the law nearly everything was cleansed so and there was no remission without it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:22", sentence: "And without shedding of blood is no remission - The apostle shows fully here what is one of his great objects in the whole of this epistle, viz. that there is no salvation but through the sacrificial death of Christ, and to prefigure this the law itself would not grant any remission of sin without the blood of a victim."}
+    search: why did god require sacrifices
+  - at: 9:9-10
+    theme: clean-and-unclean
+    grade: direct
+    quotes: ["fleshly ordinances, imposed until a time of reformation"]
+    why: Rules about foods, drinks and washings are named as ordinances of the body, laid down until a time of reformation, which could not make the conscience perfect.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:10", sentence: "A considerable part of those laws related to the distinction between clean and unclean beasts, and to such arrangements as were designed to keep them externally distinct from other nations."}
+    search: clean and unclean
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    question: god.law-and-the-christian
+  - at: 9:6-7
+    theme: priesthood
+    grade: direct
+    quotes: ["the priests go in continually into the first tabernacle"]
+    why: The priests served daily in the first room, but only the high priest entered the second, once a year and never without blood.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:6", sentence: "The ordinary priests went always into the first tabernacle, to accomplish the service of God."}
+    search: priests in the old testament
+    label: [church-polity, not-cited-for-a-side]
+  - at: 9:11-14
+    theme: priesthood
+    grade: central
+    quotes: ["But Christ having come as a high priest of the coming good things"]
+    why: Christ came as high priest and entered the true Holy Place once for all, with his own blood and not the blood of animals.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Christ, the High Priest", point: "Offered himself a sacrifice", other_points: ["Obtained redemption for us", "His sacrifice superior to all others"]}
+      - {id: mhc, locator: "9:12", sentence: "But our high priest entered into heaven once for all, and has obtained not a yearly respite, but eternal redemption, and so needs not to make an annual entrance."}
+    search: jesus our high priest
+    label: [church-polity, not-cited-for-a-side]
+    question: god.jesus
+  - at: 9:23-26
+    theme: priesthood
+    grade: central
+    quotes: ["as the high priest enters into the holy place year by year with blood not his own"]
+    why: The high priest went in every year with blood not his own; Christ has gone into heaven itself for us, having offered himself once.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Christ, the High Priest", point: "Offered sacrifice but once", other_points: ["His sacrifice superior to all others", "Intercedes", "Offered himself a sacrifice"]}
+      - {id: barnes, locator: "9:24", sentence: "As the Jewish high priest appeared before the shekinah, the symbol of the Divine Presence in the tabernacle, so Christ appears before God himself in our behalf in heaven."}
+    search: great high priest
+    label: [church-polity, not-cited-for-a-side]
+  - at: 9:11-14
+    theme: the-cross
+    grade: central
+    quotes: ["through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption"]
+    why: By his own blood, offering himself without defect to God, Christ obtained eternal redemption and cleanses the conscience, which the blood of animals could not do.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Redemption by", other_points: ["Typified"]}
+      - {id: barnes, locator: "9:12", sentence: "The doctrine in this verse is, that the blood of Christ is the means of redemption, or atones for sin."}
+    search: the blood of jesus
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+    question: god.jesus
+  - at: "9:15"
+    theme: the-cross
+    grade: direct
+    quotes: ["a death has occurred for the redemption of the transgressions that were under the first covenant"]
+    why: Christ's death redeems people from their transgressions, even those committed under the first covenant, so that the called receive what God promised.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Redemption, point: "Old Testament saints partakers of"}
+      - {id: barnes, locator: "9:15", sentence: "No sacrifice which men could offer would avail, but the blood of Christ would remove all that guilt."}
+    search: jesus died for our sins
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 9:18-22
+    theme: the-cross
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["apart from shedding of blood there is no remission"]
+    why: The verses tell of blood under Moses; the rule they end on is why Christ's own death is spoken of next.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 9:24-28
+    theme: the-cross
+    grade: central
+    quotes: ["he has been revealed to put away sin by the sacrifice of himself", "having been offered once to bear the sins of many"]
+    why: Christ was offered once, not again and again, to bear the sins of many and put sin away by the sacrifice of himself.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Made but once", other_points: ["Typified"]}
+      - {id: clarke, locator: "9:25", sentence: "Nor yet that he should offer himself often - The sacrifice of Christ is not like that of the Jewish high priest; his must be offered every year, Christ has offered himself once for all: and this sacrificial act has ever the same efficacy, his crucified body being still a powerful and infinitely meritorious sacrifice before the throne."}
+    search: christ died for us
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+    not_for: ["will god judge me if i kill myself"]
+  - at: 9:11-12
+    theme: redeemer
+    grade: direct
+    quotes: ["having obtained eternal redemption"]
+    why: Christ, by his own blood and once for all, obtained a redemption that is eternal and need not be repeated.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Redemption, point: "Eternal.", other_points: ["Is by the blood of Christ"]}
+      - {id: barnes, locator: "9:12", sentence: "The redemption which the Lord Jesus effected for his people is eternal ."}
+    search: my redeemer
+    safe: yes
+  - at: 9:13-14
+    theme: conscience
+    grade: direct
+    quotes: ["cleanse your conscience from dead works to serve the living God"]
+    why: Animal blood made the body ceremonially clean; the blood of Christ reaches the conscience itself and cleanses it, so that a person can serve God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Conscience, point: "The blood of Christ alone can purify"}
+      - {id: barnes, locator: "9:14", sentence: "The idea is, that this offering would take away whatever rendered the conscience defiled or sinful."}
+    search: conscience
+    safe: yes
+    not_for: ["i feel dirty after i was raped"]
+    question: emotions.guilt-and-the-past
+  - at: 9:13-14
+    theme: forgiveness-of-sins
+    grade: direct
+    quotes: ["how much more will the blood of Christ", "cleanse your conscience from dead works"]
+    why: What animal blood did for outward defilement, the blood of Christ does far more surely for the guilty conscience, washing it clean.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:14", sentence: "The idea in this verse is, that it is only the sacrifice made by Christ which can remove the stain of guilt from the soul."}
+    search: washed clean
+    safe: yes
+    not_for: ["i feel dirty after i was raped"]
+    question: emotions.guilt-and-the-past
+  - at: 9:22-26
+    theme: forgiveness-of-sins
+    grade: direct
+    quotes: ["apart from shedding of blood there is no remission", "to put away sin by the sacrifice of himself"]
+    why: Under the law there is no remission of sins without blood shed, and Christ has put sin away once, by the sacrifice of himself.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Pardon, point: "None without shedding of blood"}
+    consulted: {clarke: "agrees: no salvation but through Christ's sacrificial death, which the law prefigured"}
+    search: forgiveness of sins
+    safe: yes
+    question: god.repentance-and-forgiveness
+  - at: 9:15-20
+    theme: covenant
+    grade: central
+    quotes: ["he is the mediator of a new covenant", "even the first covenant has not been dedicated without blood"]
+    why: Christ mediates a new covenant, put in force by his death, as the first was dedicated with blood when Moses sprinkled the book and the people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Covenant, The", point: "Christ, the Mediator of", other_points: ["Ratified by the blood of Christ"]}
+      - {id: barnes, locator: "9:15", sentence: "The purposes of this were to be effected by the death of the Mediator himself; or this covenant was to be ratified in his blood."}
+    search: the new covenant
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: "9:15"
+    theme: mediator
+    grade: direct
+    quotes: ["For this reason he is the mediator of a new covenant"]
+    why: Because his blood cleanses the conscience, Christ is the mediator of a new covenant, whose death redeems those who had transgressed under the first.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Christ, the Mediator", point: "In virtue of his atonement"}
+      - {id: barnes, locator: "9:15", sentence: "He is the Mediator between God and man in respect to that new covenant which he has made, or the new dispensation by which men are to be saved."}
+    search: mediator in the bible
+  - at: "9:24"
+    theme: mediator
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["now to appear in the presence of God for us"]
+    why: Christ stands before God on our behalf; the verse says this of him as the high priest who has entered heaven.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:15-17
+    theme: inheritance
+    grade: direct
+    quotes: ["may receive the promise of the eternal inheritance"]
+    why: Christ died so that those who are called may receive the eternal inheritance God promised, as a will comes into force when its maker has died.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:15", sentence: "To qualify all those that are effectually called to receive the promise of an eternal inheritance."}
+    consulted: {barnes: "reads verses 16 and 17 of a covenant victim, not of a will"}
+    search: our inheritance in christ
+  - at: "9:15"
+    theme: heavenly-reward
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["the promise of the eternal inheritance"]
+    why: The called are promised an eternal inheritance; it is a gift that rests on Christ's death, and reward is not spoken of.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: "9:24"
+    theme: ascension
+    grade: direct
+    quotes: ["into heaven itself, now to appear in the presence of God for us"]
+    why: Christ has entered heaven itself, not a sanctuary made by hands, and appears there now before God for us.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Ascension of Christ, The", point: "To intercede"}
+      - {id: barnes, locator: "9:24", sentence: "He has gone to plead for our salvation; to present the merits of his blood as a permanent reason why we should be saved, Rom 8:34 ;"}
+    search: ascension
+  - at: 9:11-12
+    theme: ascension
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["entered in once for all into the Holy Place"]
+    why: Christ's entry into the true Holy Place is told to show how he won redemption; his being taken up is not itself described.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: "9:28"
+    theme: second-coming
+    grade: central
+    quotes: ["will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him"]
+    why: Christ, who was offered once to bear sins, will appear a second time to save those who are waiting for him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: those who are eagerly waiting for Christ
+    reach: said of all who wait for him; the letter's readers are counted among them
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Second Coming of Christ, The", point: "Complete the salvation of saints.", other_points: ["Is not to make atonement"]}
+      - {id: jfb, locator: "9:28", sentence: "At His second coming He shall have no more to do with sin. unto salvation-- to bring in completed salvation; redeeming then the body which is as yet subject to the bondage of corruption."}
+    search: the second coming
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: "9:28"
+    theme: salvation
+    grade: direct
+    quotes: ["to save those who are eagerly waiting for him"]
+    why: Christ bore the sins of many when he was offered once, and he will appear again to bring full salvation to those who wait for him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: those who are eagerly waiting for Christ
+    reach: said of all who wait for him; the letter's readers are counted among them
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:28", sentence: "This is salvation, and the very highest of which the human being is capable."}
+    search: jesus saves
+    safe: yes
+    label: [perseverance, not-cited-for-a-side]
+  - at: "9:28"
+    theme: hope-in-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["those who are eagerly waiting for him"]
+    why: Believers wait eagerly for Christ to appear and save them; the verse describes them so and says no more of their hope.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:27-28
+    theme: divine-judgment
+    grade: direct
+    quotes: ["it is appointed for men to die once, and after this, judgment"]
+    why: Everyone dies once and then faces judgment; beside that certainty stands Christ, offered once to bear sins and coming to save those who wait for him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Judgment, The", point: "All men."}
+      - {id: barnes, locator: "9:27", sentence: "Man is to be judged once, and but once."}
+    search: the day of judgment
+    safe: yes
+    label: [nature-of-hell, not-cited-for-a-side]
+    not_for: ["will god judge me if i kill myself", "did my son go to hell for suicide", "my dad died without believing"]
+    question: death.judgment-and-hell
+  - at: "9:24"
+    theme: presence-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["to appear in the presence of God for us"]
+    why: Christ is in God's presence for us; the verse is about where he has gone, not about our own nearness to God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:6-8
+    theme: presence-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["the way into the Holy Place wasn’t yet revealed"]
+    why: Only one man, once a year, could go in; the Spirit showed by this that the way in was not yet open to all.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: "9:8"
+    theme: holy-spirit
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["The Holy Spirit is indicating this"]
+    why: The Holy Spirit taught through the layout of the tabernacle; what he taught, not who he is, is the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 9:13-14
+    theme: holy-spirit
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["who through the eternal Spirit offered himself without defect to God"]
+    why: Christ offered himself through the eternal Spirit; this tells how the offering was made, while the subject is what his blood does.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 9:13-14
+    theme: trinity
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["who through the eternal Spirit offered himself without defect to God"]
+    why: Christ, the eternal Spirit and God are named together in one act, though some take the Spirit here as Christ's own.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:13-14
+    theme: worship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["to serve the living God"]
+    why: The conscience is cleansed so that a person may serve the living God; the service is the outcome, and the cleansing is the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:13-14
+    theme: holiness
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["sanctify to the cleanness of the flesh"]
+    why: The old rites set people apart outwardly and Christ's blood cleanses within; no call to live a holy life is given here.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+not_about:
+  creation: "Verse 11 says the greater tabernacle is not of this creation; creating is not discussed"
+  deity-of-christ: Christ offers himself and appears before God for us; his being God is not stated
+  mercy: The mercy seat is only named among the tabernacle's furniture
+  no-other-god: The "true" in verse 24 is the true sanctuary, not the one true God
+  serious-illness-and-dying: Death here puts a covenant or will in force; no dying person is comforted
+  spiritual-gifts: "The gifts in verse 9 are offerings at the altar, not gifts of the Spirit"
+  suffering-for-christ: "Verse 26 speaks of Christ's suffering, not of believers suffering for him"
+  victory-in-christ: The greater thing in verse 11 is the tabernacle; no victory is spoken of
+  work-and-diligence: Dead works are what the conscience is cleansed from, not labour
+excluded:
+  sin: Its card keeps the diagnosis and gives the remedy, spoken of here, to other themes
+link_enough:
+  mortality: "verse 28 turns to Christ's offering and return, not to why people die"
+words_only: [glory-of-god, grace-not-earned, guidance, hope-in-despair, jesus-the-only-way, living-water, loneliness, new-creation, restoration, suffering-of-the-righteous, surrender-to-god, walking-by-the-spirit, watchman-and-warning]
+torrey_no:
+  "Jews, The @1": worship under the first covenant, not God's plan for Israel or its return
+  "Jews, The @8": what the tabernacle signified, not God's plan for Israel or its return
+  "Ascension of Christ, The @7": the verse tells what the high priest did, and does not mention Christ
+  "Ascension of Christ, The @9": the verse says what the old offerings could not do, not that Christ ascended
+  "Atonement, The @7": the yearly rite itself; filed under sacrifice-and-atonement, not read back to the cross
+  "Covenant, The @11": verses 11 to 14 do not name the covenant; that begins at verse 15
+  "Church, The @12": redemption is obtained; the church as one body is not mentioned
+  "Death, Spiritual @14": dead works are what Christ's blood cleanses away; sin itself is not explained
+  "Sin @14": dead works are what Christ's blood cleanses away; sin itself is not explained
+  "Love of Christ, The @24": he appears for us; his love is not named
+proposals:
+  - "mediator: its card says Hebrews 9:15 is left with priesthood's register, yet no theme anchors it, and the verse says outright that Christ is the mediator of a new covenant. Graded direct for mediator; the card should settle it."

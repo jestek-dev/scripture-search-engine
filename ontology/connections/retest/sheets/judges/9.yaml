@@ -1,0 +1,173 @@
+book: Judges
+chapter: 9
+units:
+  - [1, 6, "Abimelech buys support with idol silver, murders his brothers, and is made king"]
+  - [7, 21, "Jotham's fable: the trees make the bramble king; his curse; he flees"]
+  - [22, 25, "God sets Abimelech and Shechem at odds, so that the bloodshed is answered"]
+  - [26, 41, "Shechem trusts Gaal, who boasts, fights and is driven out"]
+  - [42, 49, "Abimelech destroys Shechem and burns those hiding in the idol's house"]
+  - [50, 55, "At Thebez a woman drops a millstone on Abimelech, and he dies"]
+  - [56, 57, "The verdict: God repaid Abimelech and the men of Shechem"]
+records:
+  - at: 9:56-57
+    theme: divine-judgment
+    grade: central
+    quotes: ["Thus God repaid the wickedness of Abimelech"]
+    why: The narrator closes the story by saying that God himself repaid Abimelech for murdering his brothers, and repaid Shechem for its part.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Anger of God, The", point: "Abimelech."}
+      - {id: clarke, locator: "9:56", sentence: "Man's judgment may be avoided; but there is no escape from the judgments of God."}
+    consulted: {kd: "agrees: God recompensed them according to their doings"}
+    search: gods judgment on sin
+    safe: yes
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 9:22-24
+    theme: divine-judgment
+    grade: central
+    quotes: ["that the violence done to the seventy sons of Jerubbaal might come"]
+    why: After three years God turns the murderers against one another, so that the blood of the seventy brothers comes back on those who shed it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: kd, locator: "9:23", sentence: "This evil spirit God sent to punish the wickedness of Abimelech and the Shechemites."}
+    consulted: {clarke: "says God permitted the jealousies; adds nothing on judgment"}
+    search: gods judgment on sin
+    safe: no
+    unsafe_for: {spiritual-despair: "someone tormented in mind may hear that God sends evil spirits on them"}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 9:56-57
+    theme: sin
+    grade: direct
+    quotes: ["God repaid all the wickedness of the men of Shechem on their heads"]
+    why: The wickedness of Abimelech and of Shechem returns on their own heads, by God's act, which is the consequence the whole story was moving towards.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: clarke, locator: "9:56", sentence: "Thus God rendered, etc. - Both the fratricide Abimelech, and the unprincipled men of Shechem, had the iniquity visited upon them of which they had been guilty."}
+    consulted: {kd: "agrees: recompensed according to their doings"}
+    search: consequences of sin
+    question: character.sowing-and-reaping
+    safe: yes
+  - at: 9:22-24
+    theme: providence
+    grade: direct
+    quotes: ["Then God sent an evil spirit between Abimelech and the men of Shechem"]
+    why: Behind a quarrel that looks like politics the narrator shows God governing events, so that unpunished murder is answered.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "9:23", sentence: "Then God sent an evil spirit between Abimelech and the men of Shechem-- In the course of providence, jealousy, distrust, secret disaffection, and smothered rebellion appeared among his subjects disappointed and disgusted with his tyranny; and God permitted those disorders to punish the complicated crimes of the royal fratricide and idolatrous usurper."}
+    consulted: {kd: "reads a real evil spirit, sent by God to punish"}
+    search: god is in control of governments
+    safe: no
+    unsafe_for: {spiritual-despair: "someone tormented in mind may hear that God sends evil spirits on them"}
+    label: [election, not-cited-for-a-side]
+  - at: 9:56-57
+    theme: vengeance
+    grade: supporting
+    quotes: ["Thus God repaid the wickedness of Abimelech"]
+    why: God, not Jotham, repays the murder of the seventy brothers; the text shows this and does not draw a rule for the wronged.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 9:7-20
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["Then all the trees said to the bramble, ‘Come and reign over us.’"]
+    why: Jotham's fable and its application condemn a people who made a murderer their king, and warn that such a ruler will consume them.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Fatherless", point: "Jotham."}
+      - {id: clarke, locator: "9:14", sentence: "The bramble or thorn, which, however useful as a hedge, is dangerous to come near; and is here the emblem of an impious, cruel, and oppressive king."}
+    consulted: {kd: "agrees on the fable's aim at Abimelech"}
+    search: corrupt leaders
+    question: society.government
+    safe: yes
+  - at: 9:7-20
+    theme: leadership
+    grade: direct
+    quotes: ["Should I leave my sweetness, and my good fruit"]
+    why: In the fable the useful trees decline to rule and the worthless bramble accepts, a warning about who seeks power and whom a people chooses.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "9:9", sentence: "He hereby applauds the generous modesty of Gideon, and the other judges who were before him, and perhaps of the sons of Gideon, who had declined accepting the state and power of kings when they might have had them, and likewise shows that it is in general the temper of all wise and good men to decline preferment and to choose rather to be useful than to be great."}
+    consulted: {clarke: "agrees: those who seek power for themselves become tyrants"}
+    search: leadership in the bible
+    question: direction.leading
+    safe: yes
+    label: [church-polity, not-cited-for-a-side]
+  - at: 9:7-21
+    theme: courage
+    grade: supporting
+    quotes: ["he went and stood on the top of Mount Gerizim and lifted up his voice"]
+    why: The one surviving brother publicly tells the murderer's supporters the truth, then has to flee for his life; the text does not hold him up as a model.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:1-6
+    theme: betrayal
+    grade: supporting
+    quotes: ["killed his brothers the sons of Jerubbaal, being seventy persons"]
+    why: Abimelech turns on his father's house and kills his own brothers for the throne; the account is told for the seizure of power.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    because: not-the-main-subject
+  - at: 9:26-41
+    theme: trusting-in-man
+    grade: supporting
+    quotes: ["the men of Shechem put their trust in him"]
+    why: Shechem trusts the boaster Gaal, who is beaten and driven out, but the narrative does not draw the lesson.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 9:46-49
+    theme: idolatry
+    grade: supporting
+    quotes: ["they entered into the stronghold of the house of Elberith"]
+    why: Those who run to their idol's house for safety die in it; the account is told for Abimelech's violence and Shechem's end.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+not_about:
+  fear-not: "Jotham flees for fear; no one is told not to fear"
+  honesty: "scattered words; Zebul's craft is narrated, truthfulness is not taught"
+  refuge-in-trouble: "the bramble's false offer of shade, not refuge in God"
+  resurrection: "'risen up against my father's house' means revolt"
+  slander-and-false-accusation: "scattered words; no one here is falsely accused"
+  the-house-of-god: "the house is Baal Berith's temple, not the LORD's"
+  trust-in-god: "Shechem trusts Gaal, a man, not God"
+  truth: "'in truth' means in good faith, not what truth is"
+  watchman-and-warning: "blood lies on murderers, not on a watchman who kept silent"
+words_only: [cities-of-refuge, deity-of-christ, deliverance, fear-of-the-lord, gathering-together, god-looks-at-the-heart, god-reigns, god-sees-my-suffering, holy-spirit-the-comforter, honor-the-son, hope-in-despair, loving-god, new-creation, obedience-to-the-word, presence-of-god, remembrance-and-memorials, restoration-of-israel, salvation, studying-the-word, trinity, victory-in-christ, walking-by-the-spirit, zion-city-of-god]
+torrey_no:
+  "Idolatry @4": "the idol's silver only pays the hired men; a detail"
+proposals:
+  - "Jotham's fable (9:7-15) is a fable told by a man; the modes have no word for it except parable, which the rules keep for Christ. I wrote narrative."
+  - "9:54 should never be shown for suicide (already barred), nor 9:46-49 or 9:53-54 to anyone in distress."

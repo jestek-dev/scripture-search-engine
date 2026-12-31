@@ -1,0 +1,396 @@
+book: Matthew
+chapter: 2
+units:
+  - [1, 6, "Wise men seek the newborn King; the scribes answer Bethlehem from the prophet"]
+  - [7, 12, "Herod plots; the star leads the wise men to the child, and they worship him"]
+  - [13, 15, "Warned by an angel in a dream, Joseph takes the child to Egypt"]
+  - [16, 18, "Herod kills the boys of Bethlehem; Rachel weeps for her children"]
+  - [19, 23, "Herod dead, God directs the family home, and to Nazareth"]
+records:
+  - at: 2:1-6
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["for this is written through the prophet", "out of you shall come a governor"]
+    why: Asked where the Christ would be born, the chief priests and scribes answer Bethlehem from the prophet, and Matthew sets their answer beside the birth of Jesus there.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: barnes, locator: "2:5", sentence: "In that prophecy, both the place of his birth and the character of the Messiah are so clearly set forth, that there was no room to doubt."}
+    search: prophecies about jesus
+    names: ["wise men"]
+  - at: 2:4-6
+    theme: shepherds-and-the-flock
+    grade: direct
+    quotes: ["who shall shepherd my people, Israel"]
+    why: The prophet's words, quoted of the Christ, say what kind of ruler he will be, one who shepherds God's people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: Israel, through the prophet
+    reach: Matthew reads the words of Jesus, born in Bethlehem (2:1)
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "2:5", sentence: "The word rule here means to rule as a shepherd does his flock, in faithfulness and tenderness."}
+    search: good shepherd
+    safe: yes
+    label: [church-polity, not-cited-for-a-side]
+  - at: 2:1-12
+    theme: worship
+    grade: central
+    quotes: ["have come to worship him", "they fell down and worshiped him"]
+    why: Men from the east travel to worship the newborn King, and when they find the child they fall down, worship him and offer their gifts.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:11", sentence: "As the queen of the south, so the wise men of the east, will rise up in judgment against the men of that generation, and of this too, and will condemn them; for they came from a far country, to worship Christ; while the Jews, his kinsmen, would not stir a step, would not go to the next town to bid him welcome."}
+    search: bow down before him
+    names: ["wise men"]
+  - at: 2:9-12
+    theme: honor-the-son
+    grade: direct
+    quotes: ["they fell down and worshiped him"]
+    why: The wise men fall down before the child Jesus and worship him, and Matthew tells it with approval.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "2:11", sentence: "And when they were come into the house-- not the stable; for as soon as Bethlehem was emptied of its strangers, they would have no difficulty in finding a dwelling-house. they saw-- The received text has \"found\"; but here our translators rightly depart from it, for it has no authority. the young child with Mary his mother-- The blessed Babe is naturally mentioned first, then the mother; but Joseph, though doubtless present, is not noticed, as being but the head of the house. and fell down and worshipped him-- Clearly this was no civil homage to a petty Jewish king, whom these star-guided strangers came so far, and inquired so eagerly, and rejoiced with such exceeding joy, to pay, but a lofty spiritual homage."}
+    consulted: {barnes: "takes it as the honour paid to a king, not to God, so direct and not central"}
+    search: jesus received worship
+    names: ["wise men"]
+  - at: 2:9-12
+    theme: guidance
+    grade: direct
+    quotes: ["went before them until it came and stood over where the young child was", "Being warned in a dream not to return to Herod"]
+    why: God leads the wise men by the star to the very place where the child is, and by a dream turns them home another way.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "2:9", sentence: "God will guide those who are disposed to find the Saviour."}
+    search: guidance
+    safe: yes
+    not_for: ["is god sending me a sign"]
+    names: ["wise men"]
+  - at: 2:9-11
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["they rejoiced with exceedingly great joy"]
+    why: The wise men rejoice greatly when the star shows them they are being led to Christ.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:1-12
+    theme: seeking-god
+    grade: supporting
+    quotes: ["Where is he who is born King of the Jews?"]
+    why: The wise men come a long way looking for the newborn King in order to worship him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:1-12
+    theme: gentile-inclusion
+    grade: supporting
+    quotes: ["wise men from the east came to Jerusalem"]
+    why: Foreigners from the east come to worship Israel's King at his birth, though the text draws no lesson from it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 2:9-12
+    theme: generosity
+    grade: supporting
+    quotes: ["Opening their treasures, they offered to him gifts"]
+    why: The wise men open their treasures and give costly gifts to Christ as part of their worship.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [tithing, not-cited-for-a-side]
+  - at: 2:7-13
+    theme: honesty
+    grade: supporting
+    quotes: ["bring me word, so that I also may come and worship him", "Herod will seek the young child to destroy him"]
+    why: Herod says he wants to worship the child, and the angel's warning shows that he was lying to destroy him.
+    speakers: [opponent, angel]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: gods-protection
+    grade: direct
+    quotes: ["flee into Egypt, and stay there until I tell you", "Herod will seek the young child to destroy him"]
+    why: God warns Joseph of Herod's plan before it is carried out, and the child Jesus is taken to safety in Egypt.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:13", sentence: "God, who made Moab a shelter to his outcasts, makes Egypt a refuge for his Son."}
+    search: divine protection
+    safe: yes
+    not_for: ["why didnt god protect my child"]
+    names: ["flight to egypt"]
+  - at: 2:13-15
+    theme: refuge-and-justice-for-the-oppressed
+    grade: direct
+    quotes: ["Arise and take the young child and his mother, and flee into Egypt"]
+    why: God's own word to a family threatened by a violent man is to get up and flee, and to stay away while he is a danger.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:13", sentence: "We have here Christ's flight into Egypt to avoid the cruelty of Herod, and this was the effect of the wise men's enquiry after him; for, before that, the obscurity he lay in was his protection."}
+    search: not safe at home
+    safe: yes
+    names: ["flight to egypt"]
+  - at: 2:13-15
+    theme: angels
+    grade: direct
+    quotes: ["an angel of the Lord appeared to Joseph in a dream"]
+    why: An angel of the Lord brings Joseph God's warning and tells him where to take the child and how long to stay.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Communicate the will of God and Christ"}
+      - {id: mhc, locator: "2:13", sentence: "Joseph knew neither the danger the child was in, nor how to escape it; but God by an angel, tells him both in a dream, as before he directed him in like manner what to do, ch. i. 20 ."}
+    search: the angel of the lord
+    safe: yes
+    not_for: ["where was my guardian angel"]
+    names: ["flight to egypt"]
+  - at: 2:13-15
+    theme: dreams-and-visions
+    grade: direct
+    quotes: ["an angel of the Lord appeared to Joseph in a dream"]
+    why: God warns Joseph through an angel in a dream, and Joseph rises that night and goes.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:13", sentence: "Joseph knew neither the danger the child was in, nor how to escape it; but God by an angel, tells him both in a dream, as before he directed him in like manner what to do, ch. i. 20 ."}
+    search: god speaking through dreams
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    names: ["flight to egypt"]
+  - at: 2:13-15
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["that it might be fulfilled which was spoken by the Lord through the prophet", "Out of Egypt I called my son"]
+    why: Matthew quotes the Lord's word through the prophet, first said of Israel, and says it of Jesus in Egypt.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+    consulted: {barnes: "reads Hosea's words as fitted to the event, not as a prediction"}
+    search: old testament prophecies about christ
+    names: ["flight to egypt"]
+  - at: 2:12-15
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["He arose and took the young child and his mother by night"]
+    why: The wise men heed the warning they are given, and Joseph gets up that same night and does what the angel told him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["Herod will seek the young child to destroy him"]
+    why: Christ himself is hunted from infancy, and God's direction to his family is to escape.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: sojourners-and-strangers
+    grade: supporting
+    quotes: ["and departed into Egypt"]
+    why: Jesus and his family live for a time as foreigners in Egypt, driven from their home by a king.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:16-18
+    theme: grief-and-loss
+    grade: direct
+    quotes: ["lamentation, weeping and great mourning, Rachel weeping for her children"]
+    why: Matthew gives the mourning for Bethlehem's murdered boys in Jeremiah's words, a mother who will not be comforted because her children are gone.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: barnes, locator: "2:17", sentence: "The language and the image aptly and beautifully expressed the sorrows of the mothers in Bethlehem, when Herod slew their infant children."}
+    search: my child died
+    safe: no
+    unsafe_for: {illness-and-loss: "shows a bereaved parent children killed and a mother beyond comfort, with no comfort given"}
+    names: ["slaughter of the innocents"]
+  - at: 2:16-18
+    theme: pregnancy-and-child-loss
+    grade: direct
+    quotes: ["Rachel weeping for her children; she wouldn’t be comforted, because they are no more"]
+    why: The passage gives voice to mothers whose small children have been killed, and does not hush their weeping.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: clarke, locator: "2:18", sentence: "As if he had said, Bethlehem at this time resembled Rama; for as Rachel might be said to weep over her children, which were slaughtered or gone into captivity; so in Bethlehem, the mothers lamented bitterly their children, because they were slain."}
+    search: lost my child
+    safe: no
+    unsafe_for: {illness-and-loss: "shows a bereaved parent children killed and a mother beyond comfort, with no comfort given"}
+    label: ["held:abortion", not-cited-for-a-side]
+    names: ["slaughter of the innocents"]
+  - at: 2:16-18
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["killed all the male children who were in Bethlehem"]
+    why: A king who fears for his throne has the small boys of a whole town killed, and Matthew answers with the mothers' mourning.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "2:16", sentence: "Little children have always been taken under the special protection, not only of human laws, but of human nature; yet these are sacrificed to the rage of this tyrant, under whom, as under Nero, innocence is the least security."}
+    search: corrupt leaders
+    safe: no
+    unsafe_for: {illness-and-loss: "a parent who has lost a child reads of children killed, with no comfort given", abuse: "shows violence against children and no rescue for them"}
+    names: ["slaughter of the innocents"]
+  - at: 2:16-18
+    theme: lament
+    grade: supporting
+    quotes: ["A voice was heard in Ramah"]
+    why: The prophet's words of public mourning are heard over Bethlehem, though they are not spoken to God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 2:16-18
+    theme: human-anger
+    grade: supporting
+    quotes: ["was exceedingly angry, and sent out and killed"]
+    why: Herod's rage at being outwitted leads straight to the killing of children.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:16-18
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["that which was spoken by Jeremiah the prophet was fulfilled"]
+    why: Matthew quotes Jeremiah in the story of Jesus' birth, but of the mothers' mourning and not of Christ himself.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:19-23
+    theme: providence
+    grade: direct
+    quotes: ["those who sought the young child’s life are dead", "that it might be fulfilled which was spoken through the prophets"]
+    why: The king who hunted the child dies, and God brings Jesus home and to Nazareth, as Matthew says had been spoken through the prophets.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "2:23", sentence: "The evangelist evidently designed to state, that neither the sojourning at Nazareth, nor our Lord being called a Nazarene, were fortuitous events, but were wisely determined and provided for in the providence of God; and therefore foretold by inspired men, or fore-represented by significant institutions."}
+    search: gods unseen hand
+    safe: yes
+    label: [election, not-cited-for-a-side]
+    names: ["flight to egypt"]
+  - at: 2:19-23
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["spoken through the prophets that he will be called a Nazarene"]
+    why: Matthew says that Jesus' home in Nazareth answers to what the prophets had spoken of him, without naming one passage.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "2:23", sentence: "The best explanation of the origin of this name appears to be that which traces it to the word netzer in Is 11:1 --the small twig, sprout, or sucker, which the prophet there says, \"shall come forth from the stem (or rather, 'stump') of Jesse, the branch which should fructify from his roots.\""}
+    search: the branch prophecy
+    names: ["flight to egypt"]
+  - at: 2:19-21
+    theme: angels
+    grade: direct
+    quotes: ["an angel of the Lord appeared in a dream to Joseph in Egypt"]
+    why: An angel of the Lord tells Joseph that the danger is over and that he is to take the child home.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Communicate the will of God and Christ"}
+      - {id: mhc, locator: "2:19", sentence: "These orders were sent him by an angel."}
+    search: angels in the bible
+    safe: yes
+  - at: 2:19-23
+    theme: dreams-and-visions
+    grade: direct
+    quotes: ["appeared in a dream to Joseph in Egypt", "Being warned in a dream, he withdrew"]
+    why: Two more dreams direct Joseph, one calling him home from Egypt and one turning him aside to Galilee.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:19", sentence: "These orders Joseph received in a dream, probably, as those before, by the ministration of an angel."}
+    search: dreams in the bible
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 2:19-23
+    theme: guidance
+    grade: supporting
+    quotes: ["Being warned in a dream, he withdrew into the region of Galilee"]
+    why: God shows Joseph step by step when to return and where not to settle.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  comforting-others: "Rachel refuses comfort; nothing is said of how to comfort anyone"
+  fear-not: "Joseph fears Archelaus; no word tells him not to be afraid"
+  god-of-all-comfort: "Rachel will not be comforted; God's comfort is not spoken of"
+  god-reigns: "Jesus is born King of the Jews; the LORD's reign is not proclaimed"
+  hope-in-despair: "Herod's men sought the child's life; no one here despairs of living"
+  salvation: "Jesus is born; how a person is saved is not spoken of"
+  serious-illness-and-dying: "Herod's death only marks the time; no one faces dying with God"
+  spiritual-gifts: "Gold, frankincense and myrrh are given to Christ, not gifts of the Spirit"
+words_only: [jesus-the-only-way, repentance, second-coming, sharing-your-faith, surrender-to-god, the-house-of-god]
+torrey_no:
+  "Christ, the King @2": "the wise men ask for the King of the Jews; no announcement of the kingdom"
+  "Human Nature of Christ, The @2": "says only that he was born, not how, nor that God became man"
+  "Titles and Names of Christ @2": "King of the Jews is neither an I-am saying nor the First and Last"
+  "Titles and Names of Christ @6": "governor is neither an I-am saying nor the First and Last"
+  "Titles and Names of Christ @23": "Nazarene is neither an I-am saying nor the First and Last"
+  "Kings @11": "the gifts are brought to Christ in worship; nothing on rulers or duty to them"
+proposals:
+  - "A theme for Christ as King (King of the Jews, King of Israel): Matthew 2:1-6 has no fitting home, since god-reigns bars the New Testament register"
