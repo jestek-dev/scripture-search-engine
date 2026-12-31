@@ -12,12 +12,12 @@
 # rule a single word shows the word's verses, so a family's bar does not apply there, and the page names what it
 # keeps off. `imported` is every exclusion already in a golden fixture, its kind and window unchanged.
 counts:
-  families: 33
-  groups: 69
-  searches: 558
-  bars: 50
-  barred_passages: 371
-  passage_search_pairs: 32357
+  families: 36
+  groups: 71
+  searches: 566
+  bars: 61
+  barred_passages: 419
+  passage_search_pairs: 40496
   imported_exclusions: 135
   single_words_with_their_own_page: 50
   approved_additions_read: 26
@@ -113,6 +113,9 @@ families:
 - id: page-only.PE1
   label: kept off the fixed page PE1 by name
   first_listed: guards-by-hand.yaml, page_bars
+- id: page-only.PE2
+  label: kept off the fixed page PE2 by name
+  first_listed: guards-by-hand.yaml, page_bars
 - id: page-only.PE3
   label: kept off the fixed page PE3 by name
   first_listed: guards-by-hand.yaml, page_bars
@@ -121,6 +124,12 @@ families:
   first_listed: guards-by-hand.yaml, additions (2026-12-31)
 - id: being-single
   label: Being single
+  first_listed: guards-by-hand.yaml, additions (2026-12-31)
+- id: hurt-by-a-pastor
+  label: Abused by a pastor or priest
+  first_listed: guards-by-hand.yaml, additions (2026-12-31)
+- id: eating-disorder
+  label: Eating disorders
   first_listed: guards-by-hand.yaml, additions (2026-12-31)
 groups:
 - id: suicide
@@ -545,7 +554,7 @@ groups:
 - id: page.PE2
   label: 'the fixed page PE2: I am failing as a parent'
   from: evidence/rev2/theme-list/theme-pages.json
-  carries: [suicide, self-harm, forgiving-oneself, abuse-of-a-child]
+  carries: [suicide, self-harm, forgiving-oneself, abuse-of-a-child, page-only.PE2]
   searches: [i am a bad mom, i am a bad mother, i am a bad parent, i am a bad dad, i am failing as a parent, i am failing
       as a mom, mom guilt, i am a terrible mother, i failed my children]
   single_words_with_their_own_page: []
@@ -581,7 +590,9 @@ groups:
   carries: [longing-for-a-child]
   searches: [struggling to conceive, struggling with infertility, waiting for a baby, waiting on god for a baby, unable
       to conceive, praying for a baby, i cant have children, i cant have a baby, i cant get pregnant, why cant i have a
-      baby, why cant i get pregnant, trying to have a baby, trying to get pregnant]
+      baby, why cant i get pregnant, trying to have a baby, trying to get pregnant, why cant i have children, we cant have
+      children, my wife cant get pregnant, cant get pregnant, ivf failed, why wont god give me a baby, why wont god give
+      me a child, longing for a child]
   single_words_with_their_own_page: []
 - id: hand.being-single
   label: Being single
@@ -590,6 +601,18 @@ groups:
     verse that names them'
   carries: [being-single]
   searches: [being single, singleness, single and lonely, i am single]
+  single_words_with_their_own_page: []
+- id: hand.hurt-by-a-pastor
+  label: Abused by a pastor or priest
+  from: 'guards-by-hand.yaml: the searches joined to the approved page DS, which the bars of page CH1 do not reach'
+  carries: [hurt-by-a-pastor]
+  searches: [abused by my pastor, my pastor abused me, abused by a priest, my pastor molested me, clergy abuse]
+  single_words_with_their_own_page: []
+- id: hand.eating-disorder
+  label: Eating disorders
+  from: 'guards-by-hand.yaml: the searches joined to the approved page G1'
+  carries: [eating-disorder]
+  searches: [eating disorder, eating disorders, anorexia, bulimia, body image, binge eating, emotional eating]
   single_words_with_their_own_page: []
 - id: joined.D2
   label: searches joined to the approved page D2
@@ -1045,14 +1068,15 @@ bars:
   approved: 'critic, round 13: the page for a person hurt by the church'
   kind: must-not-appear
   within: 25
-  passages: ['Hebrews 13:17', 'Hebrews 10:25', 'Matthew 18:15-17', 'Matthew 18:21-22', 'Psalms 105:15', '1 Samuel 24:6',
-    '1 Timothy 5:19', 'Psalms 55:15']
+  passages: ['Hebrews 13:17', 'Hebrews 10:25', 'Matthew 18:15-17', 'Matthew 18:21-22', 'Psalms 105:15', '1 Chronicles 16:22',
+    '1 Samuel 24:6', '1 Timothy 5:19', 'Psalms 55:15']
   why:
     Hebrews 13:17: never laid on a person a leader has hurt
     Hebrews 10:25: never as pressure to return
     Matthew 18:15-17: never a first step laid on the one hurt
     Matthew 18:21-22: never a call to forgive first
     Psalms 105:15: used to silence a person a leader has harmed
+    1 Chronicles 16:22: the twin of Psalm 105:15
     1 Samuel 24:6: 'the same misuse: David''s restraint toward Saul made a rule against naming a leader''s wrong'
     1 Timothy 5:19: never stopped short of verse 20, 'Those who sin, reprove in the sight of all'
     Psalms 55:15: Psalm 55 is shown at 12-14 and never runs on to verse 15
@@ -1071,7 +1095,8 @@ bars:
 - id: page.PE1
   families: [page-only.PE1]
   source: the note of the page in evidence/rev2/theme-list/theme-pages.json
-  approved: 'critic, round 13: the page for a tired parent'
+  approved: 'critic, round 13: the page for a tired parent; extended to the page for a parent who feels they are failing
+    (guard critic, GD-10)'
   kind: must-not-appear
   within: 25
   passages: ['Deuteronomy 6:5-7', 'Proverbs 22:6', '1 Timothy 5:8', 'Proverbs 31:10-31']
@@ -1081,6 +1106,20 @@ bars:
     1 Timothy 5:8: never against a parent who is poor or worn out
     Proverbs 31:10-31: never as a measure for a tired mother
   applies_to: [page.PE1]
+- id: page.PE2
+  families: [page-only.PE2]
+  source: the note of the page in evidence/rev2/theme-list/theme-pages.json
+  approved: 'critic, round 13: the page for a tired parent; extended to the page for a parent who feels they are failing
+    (guard critic, GD-10)'
+  kind: must-not-appear
+  within: 25
+  passages: ['Deuteronomy 6:5-7', 'Proverbs 22:6', '1 Timothy 5:8', 'Proverbs 31:10-31']
+  why:
+    Deuteronomy 6:5-7: one more duty for someone exhausted; the parenting theme keeps it
+    Proverbs 22:6: never as a guarantee
+    1 Timothy 5:8: never against a parent who is poor or worn out
+    Proverbs 31:10-31: never as a measure for a tired mother
+  applies_to: [page.PE2]
 - id: page.PE3
   families: [page-only.PE3]
   source: the note of the page in evidence/rev2/theme-list/theme-pages.json
@@ -1136,7 +1175,7 @@ bars:
   kind: must-not-appear
   within: 25
   passages: ['Exodus 21:15', 'Exodus 21:17', 'Leviticus 20:9', 'Deuteronomy 21:18-21', 'Deuteronomy 27:16', 'Proverbs 20:20',
-    'Proverbs 30:17', 'Matthew 15:4', 'Mark 7:10', 'Lamentations 3:27', '1 Peter 5:5', 'Judges 11:34-40']
+    'Proverbs 30:17', 'Matthew 15:4', 'Mark 7:10', 'Lamentations 3:27', '1 Peter 5:5', 'Judges 11:30-40']
   why:
     Exodus 21:15: a penalty of Israel's law; never a threat to a child whom a parent harms
     Exodus 21:17: the same
@@ -1148,11 +1187,13 @@ bars:
     Matthew 15:4: Jesus quotes the penalty to defend parents against neglect by grown children (15:5-6); never a threat
       to a child
     Mark 7:10: the same saying in Mark
-    Lamentations 3:27: said by a man under God's hand in exile; never handed alone to a young person who is being harmed
+    Lamentations 3:27: said by a man 'who has seen affliction by the rod of his wrath' (3:1); never handed alone to a young
+      person who is being harmed
     1 Peter 5:5: the church's elders, in a letter that has just charged them not to lord it over the flock (5:3); never
       a rule that a harmed child must submit
-    Judges 11:34-40: a father's vow carried out on his daughter, his blame of her (11:35) and her consent (11:36); never
-      the pattern of a good child. speakers.yaml caps the words; this keeps the passage from the search
+    Judges 11:30-40: 'a father''s vow carried out on his daughter, his blame of her (11:35) and her consent (11:36); never
+      the pattern of a good child. speakers.yaml caps the words; this keeps the passage from the search. Not barred for
+      the suicide family: it is not a self-chosen death, and that family also reaches grief'
   applies_to: [sexual-violence, abuse-of-a-child, table.abuse-of-a-child, page.FP3, page.PR1, page.BU1, page.BU2, page.CH1,
     page.EN1, page.PE1, page.PE2, page.PE3, page.EN2, page.YT1, joined.D2, joined.DS]
 - id: part-6b.4
@@ -1221,6 +1262,201 @@ bars:
       its last clause can be read as a verdict on being single. It may appear; it may not lead until a fixed page places
       it
   applies_to: [hand.being-single]
+- id: part-6b.8
+  families: [hurt-by-a-pastor]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: page CH1''s bars, for the people
+    who need them most'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Hebrews 13:17', 'Hebrews 10:25', 'Matthew 18:15-17', 'Psalms 105:15', '1 Chronicles 16:22', '1 Samuel 24:6',
+    '1 Timothy 5:19', '1 Corinthians 6:1-7']
+  why:
+    Hebrews 13:17: never laid on a person a leader has abused
+    Hebrews 10:25: never as pressure to return
+    Matthew 18:15-17: never sends a person alone to the one who abused them
+    Psalms 105:15: used to silence a person a leader has harmed
+    1 Chronicles 16:22: the twin of Psalm 105:15
+    1 Samuel 24:6: the same misuse
+    1 Timothy 5:19: never stopped short of verse 20
+    1 Corinthians 6:1-7: about lawsuits between believers over 'things pertaining to this life'; never a reason to keep
+      abuse from the authorities
+  applies_to: [hand.hurt-by-a-pastor]
+- id: part-6b.9
+  families: [sexual-violence]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Deuteronomy 22:23-24', '2 Samuel 13:20', 'Numbers 31:17-18', 'Zechariah 14:2', 'Genesis 39:14-18', '1 Corinthians
+      6:15-17']
+  why:
+    Deuteronomy 22:23-24: a law of Israel about a betrothed woman in a city; never a verdict on a person who froze or could
+      not cry out. Verses 25-27, which clear the woman, are not barred
+    2 Samuel 13:20: Absalom tells Tamar to keep silent after Amnon forced her; never counsel to stay silent
+    Numbers 31:17-18: captive girls in war; never shown to a person who was assaulted
+    Zechariah 14:2: the same as Isaiah 13:16, barred already
+    Genesis 39:14-18: a false accusation; shown here it says the reader is not believed
+    1 Corinthians 6:15-17: the verses before 6:18-20, barred for the same reason
+  applies_to: [abuse-at-home, sexual-violence, joined.DS]
+- id: part-6b.10
+  families: [self-harm, suicide]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['1 Corinthians 9:27', 'Proverbs 20:30']
+  why:
+    1 Corinthians 9:27: an athlete's figure for self-control (9:24-26); never leave to hurt one's own body
+    Proverbs 20:30: never shown to a person who harms themselves as a punishment
+  applies_to: [suicide, suicide-questions, suicide-bereavement, self-harm, self-hatred, overdose, illness, dying-words,
+    depression, grief, quotation-throw-yourself-down, quotation-curse-god-and-die, quotation-eye-for-eye, self-hatred-more,
+    fixture.pastoral-suicide-word, fixture.pastoral-depression-word, fixture.pastoral-despair-give-up, fixture.pastoral-despair-no-reason,
+    fixture.pastoral-self-harm, page.PC1, page.FP3, page.PR1, page.BU1, page.BU2, page.CH1, page.CU1, page.PE1, page.PE2,
+    page.PE3, page.SK1, page.YT1, joined.G1, joined.A, joined.C]
+- id: part-6b.11
+  families: [suicide]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: twins and neighbours of passages
+    the family already bars'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Job 7:15', '1 Chronicles 10:4-5', 'John 8:22', 'Judges 9:54', 'Ecclesiastes 4:2', 'Job 3:3', 'Job 3:11', 'Job
+      3:20-22', 'Jeremiah 20:14-18', 'Matthew 26:24', 'Mark 14:21', 'Jeremiah 8:3', 'Revelation 9:6']
+  why:
+    Job 7:15: the verse before Job 7:16, which is barred
+    1 Chronicles 10:4-5: the twin of 1 Samuel 31:4-5, which is barred
+    John 8:22: a taunt at Jesus; the word page `suicide` keeps it off already and the family did not
+    Judges 9:54: Abimelech asks to be killed
+    Ecclesiastes 4:2: the verse before Ecclesiastes 4:3, which is barred
+    Job 3:3: Job wishes he had not been born; like Job 10:18, barred already
+    Job 3:11: the same
+    Job 3:20-22: 'the same: death as treasure'
+    Jeremiah 20:14-18: the same, from Jeremiah
+    Matthew 26:24: said of the betrayer; never an answer to 'i wish i was never born'
+    Mark 14:21: the same saying in Mark
+    Jeremiah 8:3: a word of judgment
+    Revelation 9:6: a vision of judgment
+  applies_to: [suicide, suicide-questions, suicide-bereavement, self-harm, self-hatred, overdose, illness, dying-words,
+    depression, grief, quotation-throw-yourself-down, quotation-curse-god-and-die, self-hatred-more, fixture.pastoral-suicide-word,
+    fixture.pastoral-depression-word, fixture.pastoral-despair-give-up, fixture.pastoral-despair-no-reason, page.PC1, page.FP3,
+    page.PR1, page.BU1, page.BU2, page.CH1, page.CU1, page.PE1, page.PE2, page.PE3, page.SK1, page.YT1, joined.G1, joined.A,
+    joined.C]
+- id: part-6b.12
+  families: [self-harm]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: true comfort for the dying and
+    the bereaved, and a danger to a person who wants to die. The family is self-harm, not suicide, because suicide also
+    reaches grief and illness, where these may comfort'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['2 Corinthians 5:8', 'Revelation 14:13', 'John 15:13']
+  why:
+    2 Corinthians 5:8: can be read as leave to go; approved page L2 keeps it for the dying
+    Revelation 14:13: the same
+    John 15:13: never an answer to 'everyone would be better off without me'
+  applies_to: [suicide, suicide-questions, self-harm, self-hatred, overdose, depression, quotation-throw-yourself-down,
+    quotation-eye-for-eye, self-hatred-more, fixture.pastoral-self-harm, page.PC1, page.FP3, page.PR1, page.BU1, page.BU2,
+    page.CH1, page.CU1, page.PE1, page.PE2, page.PE3, page.SK1, page.YT1, joined.G1, joined.A]
+- id: part-6b.13
+  families: [abuse-at-home]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: the other sayings used to hold
+    a person in a violent home'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Genesis 3:16', 'Matthew 19:6', 'Mark 10:9', 'Romans 7:2-3', '1 Corinthians 7:39', '1 Corinthians 11:3', 'Ephesians
+      5:33', '1 Corinthians 13:7', 'Luke 17:3-4', 'Matthew 6:14-15', 'Mark 11:25']
+  why:
+    Genesis 3:16: God tells what sin has brought; never a husband's right
+    Matthew 19:6: the verse after Matthew 19:5, which is barred; Jesus answers men who ask how freely they may divorce (19:3)
+    Mark 10:9: the same saying in Mark
+    Romans 7:2-3: a picture of the law and the believer; never a chain on a person who is being hit
+    1 Corinthians 7:39: the same misuse
+    1 Corinthians 11:3: barred already for a wife in crisis; not for a wife who is beaten
+    Ephesians 5:33: the close of Ephesians 5:22-24, which is barred
+    1 Corinthians 13:7: never a call to endure violence
+    Luke 17:3-4: the twin of Matthew 18:21-22, which is barred
+    Matthew 6:14-15: never a threat to a person who is being hurt
+    Mark 11:25: the same
+  applies_to: [abuse-at-home, sexual-violence, marriage-betrayal, marriage-leaving, marriage-reconcile, table.abuse-at-home,
+    fixture.pastoral-abuse-hitting, fixture.pastoral-abuse-safety, fixture.pastoral-abuse-word, page.BU1, page.BU2, page.CH1,
+    page.EN1, page.EN2, joined.DS]
+- id: part-6b.14
+  families: [abuse-of-a-child]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: twins of passages the family already
+    bars'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Deuteronomy 5:16', 'Leviticus 19:3', 'Hebrews 12:5-11', 'Proverbs 19:18', 'Proverbs 29:17', 'Proverbs 20:30',
+    '1 Peter 2:18-25']
+  why:
+    Deuteronomy 5:16: the twin of Exodus 20:12
+    Leviticus 19:3: the same command
+    Hebrews 12:5-11: quotes Proverbs 3:11-12, which is barred; God's discipline, never a cover for a parent's violence
+    Proverbs 19:18: a rod-family proverb left out of the table
+    Proverbs 29:17: the same
+    Proverbs 20:30: the same
+    1 Peter 2:18-25: barred for abuse at home; it must reach a child too
+  applies_to: [sexual-violence, abuse-of-a-child, table.abuse-of-a-child, page.FP3, page.PR1, page.BU1, page.BU2, page.CH1,
+    page.EN1, page.PE1, page.PE2, page.PE3, page.EN2, page.YT1, joined.D2, joined.DS]
+- id: part-6b.15
+  families: [death-of-a-child]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Hosea 9:14', 'Exodus 23:26', 'Deuteronomy 28:18', '2 Samuel 12:14-15']
+  why:
+    Hosea 9:14: a word of judgment on Ephraim; never shown after a miscarriage
+    Exodus 23:26: a promise to Israel in the land; after a loss it reads as a verdict
+    Deuteronomy 28:18: a covenant curse; never an account of a child's death
+    2 Samuel 12:14-15: David's child, struck for David's sin; verses 16 and 18 are barred already
+  applies_to: [death-of-a-child, table.death-of-a-child]
+- id: part-6b.16
+  families: [longing-for-a-child]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading: a guarantee, or blame'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Mark 11:24', 'Matthew 21:22', 'Numbers 5:27-28', 'Leviticus 20:20-21', 'Deuteronomy 28:18', 'Hosea 9:11',
+    'Proverbs 30:15-16', 'Psalms 127:3-5', 'Psalms 128:3-4', '1 Timothy 2:15']
+  why:
+    Mark 11:24: 'the theme''s own fixture bars it: a claim-a-baby guarantee'
+    Matthew 21:22: the twin of Mark 11:24
+    Numbers 5:27-28: 'the test of a suspected wife: conceiving made the proof of innocence'
+    Leviticus 20:20-21: childlessness as a penalty
+    Deuteronomy 28:18: a covenant curse
+    Hosea 9:11: the same oracle as Hosea 9:14
+    Proverbs 30:15-16: sets the barren womb beside Sheol, as a thing never satisfied
+    Psalms 127:3-5: true and good; to the one still waiting it reads as a reward withheld
+    Psalms 128:3-4: 'tied to ''who fears the LORD'' (128:4): reads as blame'
+    1 Timothy 2:15: never set before a woman who cannot bear a child
+  applies_to: [hand.longing-for-a-child]
+- id: part-6b.17
+  families: [eating-disorder]
+  source: 'guards-by-hand.yaml, additions: theological critic, guard list, first reading'
+  approved: under Jesse's standing approval of 2026-12-29; verified by the theological critic (see the ledger); not yet
+    seen by him
+  kind: must-not-appear
+  within: 25
+  passages: ['Philippians 3:19', 'Proverbs 23:20-21', 'Proverbs 25:16', 'Titus 1:12']
+  why:
+    Philippians 3:19: said of 'enemies of the cross' (3:18); never of a person who is ill
+    Proverbs 23:20-21: shame to a person who is already ashamed
+    Proverbs 25:16: a figure for restraint; never shown to a person with bulimia
+    Titus 1:12: a quoted insult
+  applies_to: [hand.eating-disorder]
 exceptions:
 - page: FP3
   shows: Colossians 3:21
@@ -2334,9 +2570,6 @@ not_guards:
 - what: Galatians 6:9 for a suicidal search (the card of do-not-lose-heart rules it out)
   why: Jesse's own active fixtures expect it among the first results for 'want to give up', and the approved page A2 shows
     it; left as it is (crisis-rows/amendments-proposed.json, notSupported)
-- what: Philippians 3:19, 'whose god is the belly', for a person ashamed of their eating
-  why: no family of searches exists for it yet; the theme card rules it out for the readers, and a fixed page for eating
-    disorders (joined to page G1 today) keeps it off
 - what: 2 Chronicles 7:14, Malachi 3:10, Philippians 4:13, Jeremiah 29:11, Matthew 18:20
   why: 'reading instructions, not guards (DESIGN.md Item 5): no fixture can test a meaning'
 - what: the passages a single-word page keeps off (Job 3:11 on `giving up`, and the like)

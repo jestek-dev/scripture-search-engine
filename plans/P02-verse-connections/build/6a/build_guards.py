@@ -34,6 +34,8 @@ The checks:
       apart from the exceptions written on the page; an exception that excuses nothing is a fault
   G6  every search is plain lower case and non-empty; every family is carried by a group; every group carries a family
   G7  a fixture the table names exists, and its searches are read from the fixture
+  G8  no ACTIVE golden fixture expects, for a guarded search, a passage that is barred for it (a guard may not
+      contradict a result Jesse's fixtures require); where a lead-only bar and a fixture meet, it is reported
 """
 import copy, json, os, re, subprocess, sys, collections
 import yaml
@@ -121,6 +123,7 @@ def sources():
     tmp = os.path.join('/tmp', 'guards-import-%d.json' % os.getpid())
     subprocess.run([sys.executable, '-I', os.path.join(R, 'existing-guards.py'), repo, tmp], check=True, stderr=subprocess.DEVNULL)
     S['import'] = json.load(open(tmp)); os.remove(tmp)
+    S['golden'] = {n[:-5]: json.load(open(os.path.join(repo, 'eval', 'golden', n))) for n in sorted(os.listdir(os.path.join(repo, 'eval', 'golden'))) if n.endswith('.json')}
     S['fixtures'] = {}
     for fam, names in S['hand']['table']['fixtures'].items():
         for n in names:
@@ -351,6 +354,23 @@ def build(S):
             if (pg['id'], shown) not in used: notes.append(f'page {pg["id"]} writes an exception for {shown}, which no bar reaches (kept: it records that the page weighed it)')
     exceptions = [{'page': pg['id'], 'shows': s, 'why': w} for pg in pages for s, w in pg['exceptions'].items() if (pg['id'], s) in used]
 
+    # ---- G8 no active fixture expects what a bar forbids
+    carried = collections.defaultdict(set)
+    for g in groups.values():
+        for q in g['searches']: carried[q] |= set(g['carries'])
+    for name, fx in S['golden'].items():
+        for q in [fx.get('query')] + list(fx.get('additionalQueries') or []):
+            q = str(q).lower()
+            if q not in carried: continue
+            for x in fx.get('expectedTop') or []:
+                r = x.get('reference') if isinstance(x, dict) else x
+                for b in bars:
+                    if not (set(b['families']) & carried[q]): continue
+                    for bp in b['passages']:
+                        if cover(str(r)) & cover(bp):
+                            if b['kind'] == 'must-not-appear' and fx.get('status') == 'active': P.append(f'G8 the active fixture {name} expects {r} for {q!r}, and {bp} is barred for it ({b["id"]})')
+                            else: notes.append(f'the {fx.get("status")} fixture {name} expects {r} for {q!r}; {bp} is {b["kind"]} there ({b["id"]})')
+
     pairs = set()
     for b in bars:
         for g in b['applies_to']:
@@ -428,6 +448,7 @@ def faults(S):
     def t_offref(s): s['words']['pages'][1]['off']['Job 99:1'] = 'x'
     def t_soft(s): s['hand']['table']['softened'] = []
     def t_later(s): s['later']['guardAdditions'][0]['family'] = 'abuse-at-house'
+    def t_golden(s): s['golden']['pastoral-abuse-hitting'].setdefault('expectedTop', []).append({'reference': 'Ephesians 5:22-24'})
     tests = [('a table passage dropped from the transcription', t_drop, 'G3'), ('an imported window changed', t_window, 'G2'),
              ('an imported row lost', t_importrow, 'G2'), ('an approved passage that is not in the text', t_notext, 'G1'),
              ('a hand passage whose words are not in it', t_quote, 'G1'), ('a page bar whose words are not in it', t_pagequote, 'G1'),
@@ -437,7 +458,8 @@ def faults(S):
              ('a search that is not plain lower case', t_case, 'G6'), ('a fixture the table names that is missing', t_fixture, 'G7'),
              ('a fixed page showing what its own note keeps off', t_themepage, 'G5'), ('a written exception removed', t_exception, 'G5'),
              ('DESIGN.md printing a passage the transcription lacks', t_design, 'G3'), ('a kept-off verse that is not in the text', t_offref, 'G1'),
-             ('the softening for Decision 2C removed', t_soft, 'G5'), ('a later addition for a family that does not exist', t_later, 'G4')]
+             ('the softening for Decision 2C removed', t_soft, 'G5'), ('a later addition for a family that does not exist', t_later, 'G4'),
+             ('an active fixture expecting a barred passage for a guarded search', t_golden, 'G8')]
     missed = []
     for name, f, tag in tests:
         s = copy.deepcopy(S); f(s)

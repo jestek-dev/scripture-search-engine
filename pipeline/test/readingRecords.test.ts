@@ -1316,6 +1316,13 @@ describe('guards.yaml: passages that must not answer certain searches', () => {
     expect(at('Galatians', 3, 13).some((g) => g.families.includes('suicide') && g.families.includes('bereaved-by-suicide'))).toBe(true);
     // what no row of speakers.yaml can cap: the angel's word to Hagar, never counsel to go back to harm
     expect(at('Genesis', 16, 9).flatMap((g) => g.families)).toEqual(expect.arrayContaining(['abuse-at-home', 'abuse-of-a-child']));
+    // the critic's reading: a person abused by a pastor gets the church-hurt bars; twins of barred verses are barred
+    expect(at('Hebrews', 13, 17).flatMap((g) => g.families)).toEqual(expect.arrayContaining(['hurt-by-a-pastor', 'page-only.CH1']));
+    expect(at('Job', 7, 15).some((g) => g.families.includes('suicide'))).toBe(true);
+    expect(at('1 Chronicles', 10, 4).some((g) => g.families.includes('suicide'))).toBe(true);
+    // Deuteronomy 22:25-27 clears the woman and stays free; 22:23-24 does not
+    expect(at('Deuteronomy', 22, 24).some((g) => g.families.includes('sexual-violence'))).toBe(true);
+    expect(at('Deuteronomy', 22, 26)).toEqual([]);
     // every row reaches at least one search
     for (const g of rows) expect(g.searches).toBeGreaterThan(0);
   });
