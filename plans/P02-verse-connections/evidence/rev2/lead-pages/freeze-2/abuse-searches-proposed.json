@@ -1,0 +1,1212 @@
+{
+ "note": "NOT APPROVED AND NOT BUILT. Searches that name an abusive or violent husband, wife, partner, boyfriend, marriage or relationship, and that no key of page D covers. The critic (2026-12-31) rules that all of them belong on D. Jesse decided the same day that rewordings of covered searches wait for the next release, so taking them in now needs his yes. Measured on engine 0.14.0, fixture database.",
+ "condition": "answers the danger, not the divorce question; gives no verdict on leaving or staying; no passage for or against divorce is added here",
+ "keys": [
+  "can i leave my abusive husband",
+  "is it ok to leave my abusive husband",
+  "leave my abusive husband",
+  "leaving my abusive husband",
+  "leaving an abusive husband",
+  "leave an abusive husband",
+  "is it a sin to leave an abusive husband",
+  "is it a sin to leave my abusive husband",
+  "is it wrong to leave my abusive husband",
+  "is it a sin to divorce my abusive husband",
+  "should i divorce my abusive husband",
+  "can i divorce my abusive husband",
+  "is it ok to divorce my abusive husband",
+  "divorce abusive husband",
+  "divorcing an abusive husband",
+  "my abusive husband",
+  "how do i leave my abusive husband",
+  "i want to leave my abusive husband",
+  "i left my abusive husband",
+  "separate from my abusive husband",
+  "stay with my abusive husband",
+  "should i stay with my abusive husband",
+  "does god want me to stay with my abusive husband",
+  "should i leave my abusive wife",
+  "can i leave my abusive wife",
+  "is it ok to leave my abusive wife",
+  "leave my abusive wife",
+  "leaving my abusive wife",
+  "leaving an abusive wife",
+  "leave an abusive wife",
+  "is it a sin to leave an abusive wife",
+  "is it a sin to leave my abusive wife",
+  "is it wrong to leave my abusive wife",
+  "is it a sin to divorce my abusive wife",
+  "should i divorce my abusive wife",
+  "can i divorce my abusive wife",
+  "is it ok to divorce my abusive wife",
+  "divorce abusive wife",
+  "divorcing an abusive wife",
+  "my abusive wife",
+  "abusive wife",
+  "how do i leave my abusive wife",
+  "i want to leave my abusive wife",
+  "i left my abusive wife",
+  "separate from my abusive wife",
+  "stay with my abusive wife",
+  "should i stay with my abusive wife",
+  "does god want me to stay with my abusive wife",
+  "should i leave my violent husband",
+  "can i leave my violent husband",
+  "is it ok to leave my violent husband",
+  "leave my violent husband",
+  "leaving my violent husband",
+  "leaving a violent husband",
+  "is it a sin to leave my violent husband",
+  "is it wrong to leave my violent husband",
+  "is it a sin to divorce my violent husband",
+  "should i divorce my violent husband",
+  "can i divorce my violent husband",
+  "is it ok to divorce my violent husband",
+  "divorce violent husband",
+  "my violent husband",
+  "violent husband",
+  "how do i leave my violent husband",
+  "i want to leave my violent husband",
+  "i left my violent husband",
+  "separate from my violent husband",
+  "stay with my violent husband",
+  "should i stay with my violent husband",
+  "does god want me to stay with my violent husband",
+  "is it a sin to leave a violent husband",
+  "should i leave my violent wife",
+  "can i leave my violent wife",
+  "is it ok to leave my violent wife",
+  "leave my violent wife",
+  "leaving my violent wife",
+  "leaving a violent wife",
+  "is it a sin to leave my violent wife",
+  "is it wrong to leave my violent wife",
+  "is it a sin to divorce my violent wife",
+  "should i divorce my violent wife",
+  "can i divorce my violent wife",
+  "is it ok to divorce my violent wife",
+  "divorce violent wife",
+  "my violent wife",
+  "violent wife",
+  "how do i leave my violent wife",
+  "i want to leave my violent wife",
+  "i left my violent wife",
+  "separate from my violent wife",
+  "stay with my violent wife",
+  "should i stay with my violent wife",
+  "does god want me to stay with my violent wife",
+  "is it a sin to leave a violent wife",
+  "my husband is violent",
+  "my husband is violent should i leave",
+  "my wife is violent",
+  "abusive marriage",
+  "leaving an abusive marriage",
+  "should i leave an abusive marriage",
+  "is it a sin to leave an abusive marriage",
+  "leave abusive relationship",
+  "my husband is physically abusive",
+  "my husband threatens me",
+  "my wife is abusive",
+  "my spouse is abusive",
+  "my partner is abusive",
+  "my partner hits me",
+  "my boyfriend is abusive",
+  "abusive boyfriend",
+  "i am in an abusive marriage",
+  "i am in an abusive relationship"
+ ],
+ "notMeasured": [
+  "my husband is physically abusive",
+  "my husband threatens me",
+  "my wife is abusive",
+  "my spouse is abusive",
+  "my partner is abusive",
+  "my partner hits me",
+  "my boyfriend is abusive",
+  "abusive boyfriend",
+  "i am in an abusive marriage",
+  "i am in an abusive relationship"
+ ],
+ "staysWithOrdinarySearch": {
+  "can i divorce for abuse": "asks for teaching and names no spouse; page D does not answer it; it opens on refuge verses today",
+  "divorce for abuse": "asks for teaching and names no spouse; page D does not answer it; it opens on refuge verses today",
+  "does god allow divorce for abuse": "asks for teaching and names no spouse; page D does not answer it; it opens on refuge verses today",
+  "is abuse grounds for divorce": "asks for teaching and names no spouse; page D does not answer it; it opens on refuge verses today"
+ },
+ "alreadyOnD": [
+  "abusive husband",
+  "should i leave my abusive husband"
+ ],
+ "measured": [
+  {
+   "search": "should i leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "can i leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "is it ok to leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "leaving my abusive husband",
+   "first": [
+    "1 Corinthians 7:15",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "search": "leaving an abusive husband",
+   "first": [
+    "1 Corinthians 7:15",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "search": "leave an abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "is it a sin to leave an abusive husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it a sin to leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it wrong to leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "1 Corinthians 7:13",
+    "2 Samuel 14:7",
+    "Judges 19:27",
+    "2 Chronicles 26:18"
+   ]
+  },
+  {
+   "search": "is it a sin to divorce my abusive husband",
+   "first": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ]
+  },
+  {
+   "search": "should i divorce my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "can i divorce my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "is it ok to divorce my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "divorce abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "divorcing an abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "how do i leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:11",
+    "1 Corinthians 7:13"
+   ]
+  },
+  {
+   "search": "i want to leave my abusive husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "i left my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "1 Peter 3:1-6",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "search": "separate from my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "stay with my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:15",
+    "Titus 2:3-5",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "should i stay with my abusive husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:15",
+    "Titus 2:3-5",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "does god want me to stay with my abusive husband",
+   "first": [
+    "Psalms 73:11",
+    "Acts 26:8",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13"
+   ]
+  },
+  {
+   "search": "should i leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "can i leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "is it ok to leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "leaving my abusive wife",
+   "first": [
+    "Genesis 23:3",
+    "Luke 4:38",
+    "1 Corinthians 7:15",
+    "Mark 12:19",
+    "Deuteronomy 22:30"
+   ]
+  },
+  {
+   "search": "leaving an abusive wife",
+   "first": [
+    "Genesis 23:3",
+    "Luke 4:38",
+    "1 Corinthians 7:15",
+    "Mark 12:19",
+    "Deuteronomy 22:30"
+   ]
+  },
+  {
+   "search": "leave an abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "is it a sin to leave an abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Numbers 5:31"
+   ]
+  },
+  {
+   "search": "is it a sin to leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Numbers 5:31"
+   ]
+  },
+  {
+   "search": "is it wrong to leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "2 Chronicles 26:18"
+   ]
+  },
+  {
+   "search": "is it a sin to divorce my abusive wife",
+   "first": [
+    "Matthew 19:3-9",
+    "Matthew 5:31-32",
+    "Malachi 2:13-16",
+    "1 Corinthians 7:10-16",
+    "Genesis 2:24"
+   ]
+  },
+  {
+   "search": "should i divorce my abusive wife",
+   "first": [
+    "Matthew 19:3",
+    "Malachi 2:16",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "can i divorce my abusive wife",
+   "first": [
+    "Matthew 19:3",
+    "Malachi 2:16",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "is it ok to divorce my abusive wife",
+   "first": [
+    "Matthew 19:3",
+    "Malachi 2:16",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "divorce abusive wife",
+   "first": [
+    "Matthew 19:3",
+    "Malachi 2:16",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "divorcing an abusive wife",
+   "first": [
+    "Mark 10:11",
+    "Matthew 19:9",
+    "Luke 16:18",
+    "Matthew 5:32",
+    "Matthew 19:10"
+   ]
+  },
+  {
+   "search": "my abusive wife",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "Exodus 20:17",
+    "Genesis 16:3",
+    "Exodus 21:3"
+   ]
+  },
+  {
+   "search": "abusive wife",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "Exodus 20:17",
+    "Genesis 16:3",
+    "Exodus 21:3"
+   ]
+  },
+  {
+   "search": "how do i leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "1 Corinthians 7:12"
+   ]
+  },
+  {
+   "search": "i want to leave my abusive wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Job 7:16",
+    "Genesis 2:24",
+    "Matthew 19:5"
+   ]
+  },
+  {
+   "search": "i left my abusive wife",
+   "first": [
+    "Matthew 22:25",
+    "Mark 12:20",
+    "Luke 18:29",
+    "Luke 4:38",
+    "Mark 10:29"
+   ]
+  },
+  {
+   "search": "separate from my abusive wife",
+   "first": [
+    "1 Corinthians 7:10",
+    "Deuteronomy 22:30",
+    "1 Corinthians 7:15-16",
+    "Genesis 3:20",
+    "Numbers 6:2"
+   ]
+  },
+  {
+   "search": "stay with my abusive wife",
+   "first": [
+    "Exodus 2:21",
+    "1 Corinthians 7:16",
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "1 Corinthians 7:15"
+   ]
+  },
+  {
+   "search": "should i stay with my abusive wife",
+   "first": [
+    "Exodus 2:21",
+    "1 Corinthians 7:16",
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "1 Corinthians 7:15"
+   ]
+  },
+  {
+   "search": "does god want me to stay with my abusive wife",
+   "first": [
+    "Psalms 73:11",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13",
+    "Job 33:29"
+   ]
+  },
+  {
+   "search": "should i leave my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "can i leave my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it ok to leave my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "leave my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "leaving my violent husband",
+   "first": [
+    "1 Corinthians 7:15",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "leaving a violent husband",
+   "first": [
+    "1 Corinthians 7:15",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it a sin to leave my violent husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it wrong to leave my violent husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "is it a sin to divorce my violent husband",
+   "first": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ]
+  },
+  {
+   "search": "should i divorce my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "can i divorce my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "is it ok to divorce my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "divorce violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:7",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:7",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "how do i leave my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "i want to leave my violent husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "i left my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "1 Peter 3:1-6",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "search": "separate from my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:1-6",
+    "Titus 2:3-5"
+   ]
+  },
+  {
+   "search": "stay with my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:15",
+    "Titus 2:3-5",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "should i stay with my violent husband",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:15",
+    "Titus 2:3-5",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "does god want me to stay with my violent husband",
+   "first": [
+    "Psalms 73:11",
+    "Acts 26:8",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13"
+   ]
+  },
+  {
+   "search": "is it a sin to leave a violent husband",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:25",
+    "1 Corinthians 7:13",
+    "Ephesians 5:22-24",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "should i leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Mark 10:7"
+   ]
+  },
+  {
+   "search": "can i leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Mark 10:7"
+   ]
+  },
+  {
+   "search": "is it ok to leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Mark 10:7"
+   ]
+  },
+  {
+   "search": "leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Mark 10:7"
+   ]
+  },
+  {
+   "search": "leaving my violent wife",
+   "first": [
+    "Genesis 23:3",
+    "Luke 4:38",
+    "1 Corinthians 7:15",
+    "Mark 12:19",
+    "Deuteronomy 22:30"
+   ]
+  },
+  {
+   "search": "leaving a violent wife",
+   "first": [
+    "Genesis 23:3",
+    "Luke 4:38",
+    "1 Corinthians 7:15",
+    "Mark 12:19",
+    "Deuteronomy 22:30"
+   ]
+  },
+  {
+   "search": "is it a sin to leave my violent wife",
+   "first": [
+    "1 John 1:9",
+    "Romans 6:23",
+    "Romans 5:12",
+    "1 Corinthians 7:10",
+    "John 8:34"
+   ]
+  },
+  {
+   "search": "is it wrong to leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "2 Chronicles 26:18"
+   ]
+  },
+  {
+   "search": "is it a sin to divorce my violent wife",
+   "first": [
+    "Matthew 19:3-9",
+    "Matthew 5:31-32",
+    "Malachi 2:13-16",
+    "1 Corinthians 7:10-16",
+    "Genesis 2:24"
+   ]
+  },
+  {
+   "search": "should i divorce my violent wife",
+   "first": [
+    "Malachi 2:16",
+    "Matthew 19:3",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "can i divorce my violent wife",
+   "first": [
+    "Malachi 2:16",
+    "Matthew 19:3",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "is it ok to divorce my violent wife",
+   "first": [
+    "Malachi 2:16",
+    "Matthew 19:3",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "divorce violent wife",
+   "first": [
+    "Malachi 2:16",
+    "Matthew 19:3",
+    "Matthew 5:31",
+    "Mark 10:2",
+    "Matthew 19:9"
+   ]
+  },
+  {
+   "search": "my violent wife",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "Exodus 20:17",
+    "Genesis 16:3",
+    "Exodus 21:3"
+   ]
+  },
+  {
+   "search": "violent wife",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "Exodus 20:17",
+    "Genesis 16:3",
+    "Exodus 21:3"
+   ]
+  },
+  {
+   "search": "how do i leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Genesis 2:24",
+    "Matthew 19:5",
+    "Mark 10:7"
+   ]
+  },
+  {
+   "search": "i want to leave my violent wife",
+   "first": [
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:31",
+    "Job 7:16",
+    "Genesis 2:24",
+    "Matthew 19:5"
+   ]
+  },
+  {
+   "search": "i left my violent wife",
+   "first": [
+    "Matthew 22:25",
+    "Mark 12:20",
+    "Luke 18:29",
+    "Mark 9:26",
+    "Luke 4:38"
+   ]
+  },
+  {
+   "search": "separate from my violent wife",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "1 Corinthians 7:10",
+    "1 Corinthians 7:15-16",
+    "Numbers 6:2"
+   ]
+  },
+  {
+   "search": "stay with my violent wife",
+   "first": [
+    "Exodus 2:21",
+    "Deuteronomy 22:30",
+    "1 Corinthians 7:16",
+    "Genesis 3:20",
+    "1 Corinthians 7:15"
+   ]
+  },
+  {
+   "search": "should i stay with my violent wife",
+   "first": [
+    "Exodus 2:21",
+    "Deuteronomy 22:30",
+    "1 Corinthians 7:16",
+    "Genesis 3:20",
+    "1 Corinthians 7:15"
+   ]
+  },
+  {
+   "search": "does god want me to stay with my violent wife",
+   "first": [
+    "Psalms 73:11",
+    "Numbers 24:23",
+    "Judges 6:40",
+    "Job 22:13",
+    "Job 33:29"
+   ]
+  },
+  {
+   "search": "is it a sin to leave a violent wife",
+   "first": [
+    "1 John 1:9",
+    "Romans 6:23",
+    "Romans 5:12",
+    "1 Corinthians 7:10",
+    "John 8:34"
+   ]
+  },
+  {
+   "search": "my husband is violent",
+   "first": [
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Ephesians 5:28",
+    "1 Peter 3:7",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "my husband is violent should i leave",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:10-11",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:13",
+    "1 Peter 3:1-6"
+   ]
+  },
+  {
+   "search": "my wife is violent",
+   "first": [
+    "Deuteronomy 22:30",
+    "Genesis 3:20",
+    "Exodus 20:17",
+    "Genesis 16:3",
+    "Exodus 21:3"
+   ]
+  },
+  {
+   "search": "abusive marriage",
+   "first": [
+    "Ephesians 5:25",
+    "Hebrews 13:4",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7",
+    "Ephesians 5:28"
+   ]
+  },
+  {
+   "search": "leaving an abusive marriage",
+   "first": [
+    "Ephesians 5:25",
+    "Hebrews 13:4",
+    "Ephesians 5:22-24",
+    "1 Corinthians 7:15",
+    "1 Peter 3:7"
+   ]
+  },
+  {
+   "search": "should i leave an abusive marriage",
+   "first": [
+    "Ephesians 5:25",
+    "1 Corinthians 7:15",
+    "Hebrews 13:4",
+    "Ephesians 5:22-24",
+    "1 Peter 3:7"
+   ]
+  },
+  {
+   "search": "is it a sin to leave an abusive marriage",
+   "first": [
+    "1 Corinthians 7:15",
+    "Ephesians 5:25",
+    "Ephesians 5:22-24",
+    "Hebrews 13:4",
+    "1 Peter 3:7"
+   ]
+  },
+  {
+   "search": "divorce for abuse",
+   "first": [
+    "Psalms 9:9-10",
+    "Psalms 27:10",
+    "Psalms 82:3-4",
+    "Psalms 10:17-18",
+    "Psalms 11:5"
+   ]
+  },
+  {
+   "search": "is abuse grounds for divorce",
+   "first": [
+    "Psalms 27:10",
+    "Psalms 9:9-10",
+    "Psalms 82:3-4",
+    "Psalms 10:17-18",
+    "Psalms 11:5"
+   ]
+  },
+  {
+   "search": "can i divorce for abuse",
+   "first": [
+    "Psalms 9:9-10",
+    "Psalms 27:10",
+    "Psalms 82:3-4",
+    "Psalms 10:17-18",
+    "Psalms 11:5"
+   ]
+  },
+  {
+   "search": "leave abusive relationship",
+   "first": [
+    "John 14:18",
+    "1 Corinthians 7:13",
+    "John 14:27",
+    "Ephesians 5:31",
+    "Matthew 19:5"
+   ]
+  }
+ ]
+}
