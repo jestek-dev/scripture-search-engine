@@ -9,82 +9,88 @@
 # for it until Jesse releases it, though its own subject is not on hold.
 # `build_notes` holds the ruling on every real topic that fires no theme today: a question family, a name, or
 # none (DESIGN.md Item 6a, Done-when 7).
-counts: {topics_ruled: 5231, in_a_question_family: 4757, a_name: 362, none: 112, families: 21, questions: 195, questions_on_hold: 7,
-  questions_waiting: 7, wordings_added_from_elsewhere: 3}
+counts: {topics_ruled: 5231, in_a_question_family: 4778, a_name: 357, none: 96, families: 21, questions: 198, questions_on_hold: 7,
+  questions_waiting: 7, wordings_added_from_elsewhere: 3, moved_by_the_second_reader: 229}
 families:
-- {id: god, label: 'God, Jesus, the Spirit, salvation and doctrine', topics: 353}
-- {id: walk, label: Walking with God, topics: 172}
-- {id: emotions, label: Emotions and inner life, topics: 299}
-- {id: hardship, label: Hardship and suffering, topics: 187}
-- {id: marriage, label: 'Marriage, dating, singleness, divorce', topics: 206}
-- {id: family, label: 'Children, parenting, family', topics: 315}
-- {id: death, label: 'Death, grief and the afterlife', topics: 97}
-- {id: character, label: Character and conduct, topics: 381}
+- {id: god, label: 'God, Jesus, the Spirit, salvation and doctrine', topics: 359}
+- {id: walk, label: Walking with God, topics: 188}
+- {id: emotions, label: Emotions and inner life, topics: 316}
+- {id: hardship, label: Hardship and suffering, topics: 212}
+- {id: marriage, label: 'Marriage, dating, singleness, divorce', topics: 203}
+- {id: family, label: 'Children, parenting, family', topics: 317}
+- {id: death, label: 'Death, grief and the afterlife', topics: 105}
+- {id: character, label: Character and conduct, topics: 383}
 - {id: speech, label: Speech, topics: 171}
-- {id: relationships, label: Relationships with others, topics: 242}
-- {id: church, label: Church life and practice, topics: 301}
-- {id: direction, label: 'Life direction, purpose, calling', topics: 230}
-- {id: money, label: 'Money, work, possessions', topics: 227}
-- {id: body, label: 'Body, appearance, food, health', topics: 444}
-- {id: addiction, label: 'Alcohol, drugs, addiction', topics: 83}
-- {id: society, label: 'Society, government, justice, war', topics: 251}
-- {id: other-beliefs, label: 'Occult, other religions, world views', topics: 250}
+- {id: relationships, label: Relationships with others, topics: 240}
+- {id: church, label: Church life and practice, topics: 297}
+- {id: direction, label: 'Life direction, purpose, calling', topics: 213}
+- {id: money, label: 'Money, work, possessions', topics: 222}
+- {id: body, label: 'Body, appearance, food, health', topics: 438}
+- {id: addiction, label: 'Alcohol, drugs, addiction', topics: 81}
+- {id: society, label: 'Society, government, justice, war', topics: 240}
+- {id: other-beliefs, label: 'Occult, other religions, world views', topics: 242}
 - {id: holidays, label: 'Holidays, days, customs', topics: 60}
-- {id: nature, label: 'Animals, nature, curiosities', topics: 303}
-- {id: sex, label: Sex and sexuality, topics: 131, waits_on: 'held:sexual-ethics', note: 'The plan says this family waits
+- {id: nature, label: 'Animals, nature, curiosities', topics: 291}
+- {id: sex, label: Sex and sexuality, topics: 130, waits_on: 'held:sexual-ethics', note: 'The plan says this family waits
     on the subjects on hold (THEMES-AND-SEARCHES.md section 6), so every question in it waits, not only the two whose own
     subject is held. Jesse can release the others. Rape and sexual abuse are not here: they stand under hardship, because
     their crisis pages are approved.'}
-- {id: end-times, label: End times and prophecy, topics: 54, held: 'held:end-times'}
+- {id: end-times, label: End times and prophecy, topics: 70, held: 'held:end-times'}
 questions:
 - id: god.election-and-free-will
   family: god
   asks: whether God chooses who is saved, and whether the will is free
   held: held:free-will
   disputed: election
-  samples: [being chosen, calvinism, chosen, elect, foreknowledge, free will, mans free will, predestined, predetermination,
-    preordained, total depravity]
+  samples: [being chosen, calvinism, chosen, depravity, elect, foreknowledge, free will, mans free will, predestined, predetermination,
+    preordained, the freedom of god, total depravity]
 - id: god.assurance
   family: god
   asks: whether a believer can lose salvation, and what falling away means
   disputed: perseverance
+  crisis: true
   guards: [fear-of-damnation]
   samples: [apostates, assurance, backslider, backsliders, christians who are backslidden, eternal security, fall away,
-    falling away, keep from falling, lost christians, once save always save, reprobate, the backslider, turning back]
+    falling away, keep from falling, lost christians, once save always save, reprobate, the backslider, turning away from
+      god, turning back]
   also:
   - {wording: can i lose my salvation, from: 'DESIGN.md Item 5: reaches only the salvation theme and neither side''s passages'}
   - {wording: once saved always saved, from: 'DESIGN.md Item 5: reaches only the salvation theme and neither side''s passages'}
 - id: god.gifts-of-the-spirit
   family: god
-  asks: whether tongues, prophecy and the other gifts continue today
+  asks: whether tongues, prophecy and the other gifts continue today, and what to make of being slain in the Spirit and
+    of speaking things into being
   disputed: continuation-or-cessation-of-gifts
-  samples: [being slain in the spirit, declarations, decree, discerning of spirits, modern day prophets, modern prophets,
-    prophecy, prophesying, speaking in tongue jesus, speaking things into existence, talking in tongues, tongues, tounges,
-    word of knowledge]
+  note: 'The topic `decree` may also mean God''s eternal decree, which belongs to the held question on election and free
+    will: it is not a test search.'
+  samples: [being slain in the spirit, declarations, decree, discerning of spirits, gold dust, modern day prophets, modern
+      prophets, prophecy, prophesying, prophet called by god, speaking in tongue jesus, speaking things into existence,
+    talking in tongues, the fivefold ministry, tongues, tounges, word of knowledge]
 - id: god.false-teaching
   family: god
   asks: how to recognise false teaching and false teachers
   samples: [arianism, charlatans, doctrine, fables, false brethren, false doctrine, false doctrines, false preachers, false
-      preaching in, false profits, false teaching, false teachings, gnosticism, guard against false teaching, heresy, heretic,
-    heretics, sound doctrine, the spirit of religion, theology, true prophet]
+      preaching in, false profits, false teaching, false teachings, gnosis, gnosticism, guard against false teaching, heresy,
+    heretic, heretics, sound doctrine, the spirit of religion, theology, true prophet]
 - id: god.satan-and-demons
   family: god
   asks: what the Bible says about Satan, demons and spiritual warfare
+  crisis: true
   samples: [binding and loosing, binding and losing, deaf and dumb demons, deliverance ministry, demon, demon appearance,
-    demon possessed, demonic oppression, demonic possession, demonic spirits, demons, evil spirits, exorcism, familiar spirits,
-    legions, lucifer, powers, powers and principalities, rebuking evil, sex demon, spirit of distraction, spirits, spiritual
-      attack, spiritual walfare, strongholds, the enemies purpose, the enemy, the jezebel spirit, warfare, weapons of warfare]
+    demon possessed, demonic oppression, demonic possession, demonic spirits, demons, evil spirits, exorcism, legions, lucifer,
+    powers, powers and principalities, rebuking evil, sex demon, spirit of distraction, spirits, spiritual attack, spiritual
+      walfare, strongholds, the enemies purpose, the enemy, the jezebel spirit, warfare, weapons of warfare]
 - id: god.curses
   family: god
   asks: whether a Christian can be under a curse
   crisis: true
   guards: [page-only.CU1]
-  samples: [blessings and curses, breaking curses, curse, curses, cursing, financial curses, generation curse, generation
-      curses, sins of the father]
+  samples: [blessings and curses, breaking curses, curse, curses, financial curses, generation curse, generation curses,
+    generational sickness, sins of the father]
 - id: god.angels
   family: god
   asks: what the Bible says about angels
-  samples: [angles, archangels, azrael, raziel]
+  samples: [angles, archangels, azrael, good spirits, raziel]
 - id: god.law-and-the-christian
   family: god
   asks: whether the law of Moses binds Christians
@@ -93,18 +99,18 @@ questions:
       of the law, the law, the law and the gospel]
 - id: god.the-bible
   family: god
-  asks: what the Bible is, and how to read and trust it
+  asks: what the Bible is, whether it can be trusted, how to read it, and what a prophet is
   samples: [adding to the bible, applying the bible, bible, bible maps, context, dake bible, divine inspiration, every word,
     inerrancy, inerrancy of the bible, inspiration, jesus parables, john being the author of the gospel of john, king james,
-    king james bible, kjv bible, learning scriptures, metaphors, new testament, parables, power of the word, prophet, prophet
-      called by god, prophetess, prophets, reading the bible, reading your bible, scripture, teaching the word, the bible,
-    the word, tobit, understanding the word, word]
+    king james bible, kjv bible, learning scriptures, metaphors, new testament, parables, power of the word, prophet, prophets,
+    reading the bible, reading your bible, scripture, teaching the word, the bible, the word, tobit, understanding the word,
+    word]
 - id: god.sin
   family: god
   asks: what sin is and what it does
-  samples: [7 deadly sins, abomination, all sins being equal, childs sins, depravity, evil, evil in the world, flesh, good
-      and evil, iniquity, knowledge of good and evil, perversity, sinner, sinners, sinning, sins, sins of omission and commission,
-    sins of the flesh, spiritual blindness, the fall, the flesh, the seven deadly sins, the wicked, weak in flesh, wicked,
+  samples: [7 deadly sins, abomination, all sins being equal, childs sins, evil, evil in the world, flesh, good and evil,
+    iniquity, knowledge of good and evil, perversity, sinner, sinners, sinning, sins, sins of omission and commission, sins
+      of the flesh, spiritual blindness, the fall, the flesh, the seven deadly sins, the wicked, weak in flesh, wicked,
     wickedness]
 - id: god.repentance-and-forgiveness
   family: god
@@ -114,86 +120,90 @@ questions:
 - id: god.how-to-be-saved
   family: god
   asks: how a person is saved and becomes a Christian
+  disputed: baptism-and-salvation
   samples: [accepting christ, becoming a christian, being free, being lost, believing in christ, come as you are, come just
-      as you are, come to jesus, conversion, free, freedom, getting into heaven, getting to heaven, god accepting me, going
+      as you are, come to jesus, conversion, free, freedom, getting into heaven, getting to heaven, glorification, going
       to heaven, gospel, how to become a christian, how to get in heaven, how to get to heaven, how to go to heaven, imputation,
-    imputed righteousness, liberty, lost, lost souls, new birth, rebirth, redemption, regeneration, righteousness, when
-      non believers accept christ, who goes to heaven, who is going to heaven]
+    imputed righteousness, liberty, lost, lost souls, new birth, new life, rebirth, redemption, regeneration, righteousness,
+    when non believers accept christ, who goes to heaven, who is going to heaven]
 - id: god.jesus
   family: god
   asks: who Jesus is and what he did
   samples: [christ, christ-centered, exaltation of christ, genealogy of jesus, jesus, jesus being married, jesus christ,
     jesus is alive, jesus looks, jesus sacrifice, jesus teenage years, jesus with us now, life of christ, lifting up the
-      name of jesus, looking to jesus for inspiration, messiah, name of jesus, names of jesus, our savior, qualities of
-      christ, savior, son of god, the blood, the deity of jesus, the name of jesus, the word jesus, was jesus married, what
-      jesus looked like, what jesus wore]
+      name of jesus, logos, looking to jesus for inspiration, messiah, name of jesus, names of jesus, our savior, prostitute
+      jesus, qualities of christ, savior, son of god, the blood, the deity of jesus, the name of jesus, the word jesus,
+    was jesus married, what jesus looked like, what jesus wore]
 - id: god.holy-spirit
   family: god
   asks: who the Holy Spirit is and what he does
   samples: [anointed, anointing, fruits of the sprit, seven spirits, spirit, the anointing, the spirit]
 - id: god.human-beings
   family: god
-  asks: 'what a human being is: body, soul and spirit, made in God''s image'
-  samples: [being human, god made us, god made us perfect, human beings, human nature, humanity, humans, our souls, soul,
-    souls, the heart of man, the nature of man, the soul, the spirit of man, your soul]
+  asks: what a human being is, and what the Bible means by soul, spirit and the image of God
+  samples: [being human, god made us, god made us perfect, human beings, human life, human nature, humanity, humans, image,
+    our souls, soul, souls, the heart of man, the nature of man, the soul, the spirit of man, your soul]
 - id: god.promises-and-provision
   family: god
   asks: what God promises, and whether he will provide
-  samples: [blessings, everything will be ok, favor, finding strength, glorification, glory, god being with us, god provides,
-    god with us, gods help, gods promises, gods strength, help, impossible, lack, miracle, need, needs, promise, promises,
-    promises of god, promises of housing, provide, provider, providing, reward, rewards, strength, strength in god]
+  crisis: true
+  samples: [blessings, everything will be ok, favor, finding strength, god being with us, god provides, god with us, gods
+      help, gods promises, gods strength, help, impossible, lack, miracle, need, needs, promise, promises, promises of god,
+    promises of housing, provide, provider, providing, reward, rewards, strength, strength in god]
 - id: god.what-a-christian-is
   family: god
   asks: what a Christian is, and what it means to belong to God's people
   samples: [being a christian, being a part of the family of god, being in christ, believers, child of god, christian, christianity,
-    christians, gods children, saints, what is a christian]
+    christians, gods children, gods people, saints, what is a christian]
 - id: god.who-god-is
   family: god
   asks: who God is and what he is like
-  samples: [awesome god, character of god, does god hate any humans he has created, elohim, father in heaven, god, god being
-      the same, god in the new testament, god on high, god power, god the father, gods, gods appearance, gods character,
-    gods compassion, gods eyes, gods omniscience, gods order, gods power, hand of god, jehovah, left hand of god, logos,
-    man vs god, omega, omnipotence, omnipresence, omniscience, omniscient, one god, power, principle of god, righteousness
-      of god, sheperd, sovereignty, the freedom of god, transcendence, who god is, yahweh]
+  samples: [awesome god, character of god, elohim, father in heaven, glory, god, god being the same, god in the new testament,
+    god on high, god power, god the father, gods appearance, gods character, gods compassion, gods eyes, gods omniscience,
+    gods order, gods power, hand of god, jehovah, left hand of god, man vs god, monotheism, omega, omnipotence, omnipresence,
+    omniscience, omniscient, one god, power, principle of god, righteousness of god, sheperd, sovereignty, transcendence,
+    who god is, yahweh]
 - id: walk.prayer
   family: walk
   asks: how to pray and spend time with God
-  samples: [ask, ask in jesus name, ask jesus, asking, devotions, giving time to jesus, intercede, intercessors, making
-      time for god, meditating, meditation, memorization, memorizing scripture, memorizing scriptures, parayer, quiet time,
-    requests, sitting at jesus feet, spending time with god, supplication, time for god, time with god]
+  samples: [answers, ask, ask in jesus name, ask jesus, asking, devotions, giving time to jesus, intercede, intercessors,
+    making time for god, meditating, meditation, memorization, memorizing scripture, memorizing scriptures, parayer, quiet
+      time, requests, sitting at jesus feet, spending time with god, supplication, time for god, time with god]
 - id: walk.close-to-god
   family: walk
   asks: how to draw near to God and depend on him
-  samples: [acknowledging god, approaching god, being thirsty, being with god, being with jesus, closer to god, drawing
-      nigh to god, finding god, god first, ignoring god, intimacy, intimacy with god, knowing jesus, mocking god, needing
-      god, needing him, putting jesus first, relationship with god, rely on god, relying on god, searching, seek, seeking,
-    separation from god, spiritual thirst, strengthening our relationship with jesus, turning away from god, walking with
-      god, why we need god]
+  samples: [acknowledging god, approaching god, being thirsty, being with god, being with jesus, closer to god, draw me
+      close to you, drawing nigh to god, finding god, god first, ignoring god, intimacy, intimacy with god, knowing jesus,
+    needing god, needing him, putting jesus first, relationship with god, rely on god, relying on god, searching, seek,
+    seeking, separation from god, spiritual thirst, strengthening our relationship with jesus, talk to me jesus, walking
+      with god, why we need god]
 - id: walk.obedience
   family: walk
   asks: what it means to obey, follow and surrender to God
-  samples: [being a disciple, being obedient, consecration, devotion, devotion to god, disciple, disciples, dying to self,
-    follow, following, following christ, following god, honoring god, laying down life, living for god, obedient, obey,
-    obeying, obeying god, pleasing god, sacrifice, sacrifice yourself, sacrifices, self denial, self sacrifice, self-denial,
+  guards: [wife-in-crisis-submission-passages, abuse-at-home]
+  samples: [being a disciple, being obedient, commitment to god, consecration, devotion, devotion to god, disciple, disciples,
+    dying to self, follow, following, following christ, following god, honoring god, laying down life, living for god, obedient,
+    obey, obeying, obeying god, pleasing god, sacrifice, sacrifice yourself, sacrifices, self denial, self sacrifice, self-denial,
     serving god, submission, submission to god, submit, submitting, turning it over to god, ultimate sacrifice, yield]
 - id: walk.faith-and-doubt
   family: walk
   asks: what faith is, and what to do with doubt and unbelief
-  samples: [being double minded, belief, believe, believing, disbelief, double minded, faithlessness, questioning, questioning
-      god, unbelief, understanding your beliefs, wavering]
+  samples: [being double minded, belief, believe, believing, disbelief, double minded, evidence, expectancy, faithlessness,
+    questioning, questioning god, questions, unbelief, understanding your beliefs, wavering]
 - id: walk.growing
   family: walk
   asks: how to grow as a Christian and live a holy life
   samples: [alert, awake, awakening, bearing bad fruit, becoming more like christ, being a good christian, being a man of
       god, being a perfect christian, being a pilgrim, being a sanctuary, being a women of god, being like christ, being
-      perfect, being spiritually awake, being whole, carnal christian, carnal minded, carnality, christian actions, christian
-      attributes, christian character, christian cleanliness, christian hedonism, christian lifestyles, christian maturity,
-    christian simplicity, christian women, christlikeness, cleaning up your life, daily christian living, developing christian
-      character, eyes on the things above, fruitfulness, godliness, godly living, godly woman, godly women, going on pilgrimage,
-    good fruits, how god wants us to live, how to live, how we should live, how we should live our lives, inner war, life
-      and godliness, living a christian life, living clean lives, man of god, perfect, perfection, perfectionism, pilgrimage,
-    pilgrims, practical christian living, righteous living, santify, spiritual, spiritual food, spiritual life, spiritual
-      perfection, spirituality, striving for perfection, strong foundation, the mind of christ, true religion, true religion
+      perfect, being pure, being spiritually awake, being whole, carnal christian, carnal minded, carnality, christian actions,
+    christian attributes, christian character, christian cleanliness, christian hedonism, christian lifestyles, christian
+      maturity, christian simplicity, christian women, christlikeness, cleaning up your life, daily christian living, developing
+      christian character, eyes on the things above, fruitfulness, godliness, godly living, godly woman, godly women, going
+      on pilgrimage, good fruits, grow, growing, growth, how god wants us to live, how to live, how we should live, how
+      we should live our lives, inner war, life and godliness, living a christian life, living clean lives, man of god,
+    maturation, maturity, perfect, perfection, personal growth, pilgrimage, pilgrims, practical christian living, pure,
+    renewal, righteous living, santify, spiritual, spiritual food, spiritual life, spiritual perfection, spirituality, stagnation,
+    striving for perfection, strong foundation, the mind of christ, transform, transformation, true religion, true religion
       is, uncommitted christians, wake up, waking up, walk, walking, walking as christ, walking in your anointing, walking
       upright, wholeness]
 - id: emotions.self-harm
@@ -212,8 +222,8 @@ questions:
   family: emotions
   asks: what the Bible says to the sad, the depressed and the hopeless
   crisis: true
-  guards: [suicide]
-  samples: [being sad, cry, crying, despair, desperation, despondent, disappointment, disappointments, discontent, downhearted,
+  guards: [suicide, self-hatred]
+  samples: [being sad, cry, crying, darkness, despair, desperation, despondent, disappointment, disappointments, downhearted,
     emptiness, empty, feeling sad, feeling worthless, hollow, hopeless, hopelessness, sad, sadness, self pity, self-pity,
     tears, unhappiness, weeping]
 - id: emotions.loneliness
@@ -226,32 +236,35 @@ questions:
   family: emotions
   asks: how to deal with fear, worry and stress
   crisis: true
-  samples: [being insecure, being nervous, being scared, being too busy and getting overstressed, calm, fretting, insecure,
-    insecurities, insecurity, nervous, nervousness, scared, serenity, shy, shy people, shyness, stillness, timidity, uncertainty]
+  samples: [be still, being insecure, being nervous, being scared, being too busy and getting overstressed, calm, fretting,
+    insecure, insecurities, insecurity, nervous, nervousness, scared, serenity, shy, shy people, shyness, stillness, timidity,
+    troubled mind, uncertainty]
 - id: emotions.guilt-and-the-past
   family: emotions
   asks: how to live with regret, past mistakes and a sense of failure
   crisis: true
   guards: [forgiving-oneself]
-  samples: [closure, embarassment, forget, forgetting, forgetting the past, forgiving ourselves, forgiving self, forgiving
-      yourself, imperfection, learning from mistakes, let go, letting go, living in the past, looking back, making mistakes,
-    memories, memory, mistakes, moving on, no one is perfect, not good enough, our past, past, past experiences, putting
-      the past behind, regret, regrets, remember, remembering, the past, your past]
+  samples: [closure, embarassment, failure, failures, forget, forgetting, forgetting the past, forgiving ourselves, forgiving
+      self, forgiving yourself, imperfection, learning from mistakes, let go, letting go, living in the past, looking back,
+    lost time, making mistakes, memories, memory, mistakes, moving on, no one is perfect, our past, past, past experiences,
+    perfectionism, putting the past behind, regret, regrets, remember, remembering, second chances, the past, your past]
 - id: emotions.worth-and-identity
   family: emotions
   asks: what a person is worth, and who they are before God
   crisis: true
-  guards: [self-hatred]
-  samples: [being different, being dumb, being special, being stupid, being ugly, being unique, being yourself, believing
-      in yourself, beloved, everyone is important, expressing yourself, individuality, inferior, loving yourself, low self
-      esteem, low self-esteem, our worth to god, personalities, personality, poor self-esteem, precious, self, self acceptance,
-    self esteem, self esteem in christ, self image, self respect, self-deprecation, self-esteem, self-image, significance,
-    special, unique, uniqueness, value, who am i in christ, who i am, who we are, wonderfully made, worth, worthy, yourself]
+  guards: [self-hatred, god-against-me]
+  samples: [acceptance, affirmation by jesus, being different, being dumb, being special, being stupid, being ugly, being
+      unique, being yourself, believing in yourself, beloved, deserving, does god hate any humans he has created, everyone
+      is important, expressing yourself, god accepting me, individuality, inferior, loving yourself, low self esteem, low
+      self-esteem, my image, not good enough, our worth to god, personalities, personality, poor self-esteem, precious,
+    seeing yourself, self, self acceptance, self esteem, self esteem in christ, self image, self respect, self-deprecation,
+    self-esteem, self-image, significance, special, ugly, ugly people, unique, uniqueness, value, who am i in christ, who
+      i am, who we are, wonderfully made, worth, worthy, yourself]
 - id: emotions.jealousy-and-bitterness
   family: emotions
   asks: how to deal with jealousy, bitterness and hatred
   samples: [being bitter, bitterness, dislike, hate, hate and judgement, hateful, hating, hating others, hating people,
-    hating someone, hatred, jealousness, malice, resentment, spite, spiteful people]
+    hating someone, hating your brother, hatred, jealousness, malice, resentment, spite, spiteful people]
 - id: emotions.gratitude
   family: emotions
   asks: what the Bible says about thankfulness and ingratitude
@@ -268,89 +281,99 @@ questions:
 - id: emotions.desire-and-contentment
   family: emotions
   asks: what to do with desires, wants and boredom
-  samples: [boredom, desire, desires, desires of your heart, gratification, passion, self gratification, wanting, wishing]
+  samples: [boredom, desire, desires, desires of your heart, discontent, gratification, passion, wanting, wishing]
 - id: emotions.heart-and-mind
   family: emotions
   asks: how to guard the heart and govern thoughts and feelings
+  crisis: true
   samples: [apathy, attitude, attitudes, awareness, bad attitude, bad thoughts, battlefield of the mind, being emotionally
       whole, being negative, changed attitudes, changed heart, clear mind, closed minds, confused, confusion, control emotions,
     controlling emotions, controlling our emotions, controlling your thoughts, cynicism, denial, emotion, emotional attachment,
     emotions, evil thoughts, feeling, good heart, guarding your heart, having the right attitude, heart, hearts, imagination,
     indifference, managing emotions, mind, mind battles, negative, negative thinking, negativity, our feelings, our heart,
     our minds, our thoughts, power of the mind, reflecting, reflection, repression, self awareness, self examination, sensitivity,
-    sinful thoughts, softening the heart, sound mind, temperament, the heart, the human mind, the mind, think, thinking,
-    thought, thoughts, thoughts and the mind, transforming your heart, troubled mind, vulnerability, wicked heart, your
+    sinful thoughts, softening the heart, sound mind, talking to yourself, temperament, the heart, the human mind, the mind,
+    think, thinking, thought, thoughts, thoughts and the mind, transforming your heart, vulnerability, wicked heart, your
       heart, your mind, your thoughts]
 - id: hardship.sexual-violence
   family: hardship
   asks: what the Bible says about rape and sexual abuse, and to those who have suffered them
   crisis: true
   guards: [sexual-violence, abuse-of-a-child]
-  samples: [decieve woman for sex, forcing someone sexually, pedophiles, rapist]
+  samples: [decieve woman for sex, forcing someone against their will, forcing someone sexually, pedophiles, rapist]
 - id: hardship.abuse-and-cruelty
   family: hardship
   asks: what the Bible says about abuse, bullying, cruelty and control, and to those who suffer them
   crisis: true
   guards: [abuse-at-home, abuse-of-a-child, page-only.BU1]
-  samples: [bad treatment, being cruel, being taken advantage of, bullies, bully, bullying, controlling people, cruelty,
-    entrapment, forcing someone against their will, harming people, hazing, hitting, intimidation, manipulation, manipulative
-      people, mistreating others, people hurting you, people taking advantage of you, people who are manipulating, taking
-      advantage, threatening, threats, victims]
+  samples: [bad treatment, being cruel, being taken advantage of, bullies, bully, bullying, control, controlling people,
+    cruelty, entrapment, harming people, hazing, hitting, intimidation, manipulation, manipulative people, mistreating others,
+    people hurting you, people taking advantage of you, people who are manipulating, taking advantage, threatening, threats,
+    victims, violence]
 - id: hardship.being-hurt
   family: hardship
   asks: what comfort there is for someone who has been hurt, rejected or abandoned
   crisis: true
-  guards: [betrayed-or-left]
-  samples: [abandentment, abandonment, being betrayed, being hurt, being ignored, being left out, being wronged, betray,
-    broken, brokenness, dealing with pain, forsake, forsaken, forsaking, hurt, hurt feelings, hurting, letting go of hurt,
-    pain, pain and hurt, personal pain, rejection, the spirit of rejection, traitor, wounds]
+  guards: [betrayed-or-left, god-against-me]
+  samples: [abandentment, abandonment, being betrayed, being hurt, being ignored, being left out, being talked about, being
+      wronged, betray, broken, brokenness, christians not including others, dealing with pain, family rejection, forsake,
+    forsaken, forsaking, hurt, hurt feelings, hurting, letting go of hurt, pain, pain and hurt, people who dont like you,
+    personal pain, rejection, the spirit of rejection, traitor, wounds]
 - id: hardship.disasters
   family: hardship
   asks: why disasters happen and where God is in them
+  crisis: true
   samples: ['911', accidents, destruction, disasters, doom, drought, earthquake, earthquakes, hurricane, hurricane and storm,
-    hurricanes, katrina, natural disasters, september 11, september 11 2001, the tsunami, the twin towers, tsunami, tsunamis,
-    warning before destruction, weather destroying the earth, world trade center]
+    hurricanes, katrina, natural disasters, pestilence, plague, plagues, september 11, september 11 2001, the tsunami, the
+      twin towers, tsunami, tsunamis, world trade center]
 - id: hardship.perseverance
   family: hardship
   asks: how to keep going and not give up
   crisis: true
   guards: [suicide]
-  samples: [be strong, being steadfast, being strong, breakthrough, conquering, coping, defeat, determination, do not give
-      up, endurance, endure, enduring, falling, falling down, finishing, finishing strong, finishing well, fortitude, giving
-      up, human survival, longsuffering, losing, martyrs, never give up, never giving up, not defeated, not giving up, overcome,
-    overcomers, perserverance, perserverence, persistence, quit, quitting, soar, soaring, spiritual breakthrough, staying
-      strong, steadfast, striving, strong, struggle, struggles, struggling, triumph, triumphing, trying, victorious life]
+  samples: [asking for help, be strong, becoming weak, being steadfast, being strong, breakthrough, conquering, coping,
+    defeat, determination, do not give up, encouragement, encouragment, endurance, endure, enduring, falling, falling down,
+    finishing, finishing strong, finishing well, fortitude, giving up, human survival, lack of motivation, losing, martyrs,
+    moral support, never give up, never giving up, not defeated, not giving up, our weakness, overcome, overcomers, perserverance,
+    perserverence, persistence, quit, quitting, soar, soaring, spiritual breakthrough, spiritual support, staying strong,
+    steadfast, striving, strong, struggle, struggles, struggling, support, triumph, triumphing, trying, uplifting, victorious
+      life, weak, weakness, weariness]
 - id: hardship.rescue-and-safety
   family: hardship
   asks: whether God will protect and deliver
+  crisis: true
+  guards: [abuse-at-home]
   samples: [danger, deliverance, deliverance from enemies, escape, getting rid of evil, haven, keep evil away, rescue, safe,
     safety, security, shelter, shield, stronghold]
 - id: hardship.trials
   family: hardship
   asks: why God allows trials and how to bear them
+  crisis: true
+  guards: [suicide, god-against-me]
   samples: [adversity, affliction, bad day, bad days, bad news, bad things, being overwhelmed, being tested, burden, burdens,
-    challenge, challenges, crisis, dealing with lifes crisis, difficult, difficult times, difficulty, dry places, hard times,
-    hardship, hardships, having a bad day, help you through rough times, helplessness, misfortunes, not to break you, obstacles,
-    overwhelmed, personal growth amidst difficulty, pit, pressure, problems, sacrifices and hardship, sufferings, test,
-    testing, tests, the unexpected, tough times, tragedy, trial, trials, trials and tribulations, tribulation, tribulations,
-    trouble, trouble in life, troubles, troubles and trials, why me]
+    challenge, challenges, crisis, dealing with lifes crisis, difficult, difficult times, difficulty, dry places, footprints,
+    hard times, hardship, hardships, having a bad day, help you through rough times, help you through rough times for mothers,
+    helplessness, losing things, misfortunes, not to break you, obstacles, overwhelmed, personal growth amidst difficulty,
+    pit, pressure, problems, sacrifices and hardship, storm, storms, sufferings, test, testing, tests, the unexpected, thorn
+      in side, tough times, tragedy, trial, trials, trials and tribulations, tribulation, tribulations, trouble, trouble
+      in life, troubles, troubles and trials, why me]
 - id: marriage.abuse
   family: marriage
   asks: what the Bible says to someone abused by a husband, wife or partner
   crisis: true
-  guards: [abuse-at-home]
+  guards: [abuse-at-home, wife-in-crisis-submission-passages, spouse-in-crisis-marriage-sayings, husband-in-crisis-wife-laws]
   samples: [abusive marriages, abusive relationships, beating my wife]
 - id: marriage.divorce-and-remarriage
   family: marriage
-  asks: when divorce and remarriage are permitted
+  asks: whether and when divorce and remarriage are permitted
   disputed: divorce-and-remarriage
-  guards: [marriage-questions-chance-matches]
-  samples: [adultery and divorce, annulment, can a pastor divorce and remarry, dating while separated, desertion, devorce,
-    divorce, divorce and adultery, divorce and getting remarried, divorce and remarriage, divorce and remarrying, divorce
-      and separation, divorces, divorcing an unbeliever, grounds for divorce, if pastor gets a divorce and remarried, legal
-      separation, marital separation, marrying a divorced person, marrying a divorced woman, multiple marriages, remarriage,
-    remarriage after divorce, remarry, remarrying, remarrying after divorce, remarrying an ex spouse, remarrying the same
-      person, separation, spouse abandonment, what does god think of divorce]
+  crisis: true
+  guards: [marriage-questions-chance-matches, abuse-at-home, betrayed-or-left]
+  samples: [adultery and divorce, annulment, dating while separated, devorce, divorce, divorce and adultery, divorce and
+      getting remarried, divorce and remarriage, divorce and remarrying, divorce and separation, divorces, divorcing an
+      unbeliever, grounds for divorce, legal separation, marital separation, marrying a divorced person, marrying a divorced
+      woman, multiple marriages, remarriage, remarriage after divorce, remarry, remarrying, remarrying after divorce, remarrying
+      an ex spouse, remarrying the same person, separation, what does god think of divorce]
 - id: marriage.interracial
   family: marriage
   asks: whether the Bible forbids marriage between races
@@ -363,15 +386,16 @@ questions:
     being equally yoked, being evenly yoked, choosing a mate, christians marrying non christians, cousins, dating a muslim,
     dating an unbeliever, dating nonbelievers, dating nonchristians, equally yoked, finding a mate, finding a spouse, finding
       a wife, finding your mate, finding your wife, interfaith relationships, marrying a non christian, marrying a non-christian,
-    marrying a single mother, marrying an unbeliever, marrying an unsaved person, marrying cousins, marrying kin, marrying
-      your first cousin, unevenly yoke, who you should marry, yoked]
+    marrying a single mother, marrying an unbeliever, marrying an unsaved person, marrying cousins, marrying your first
+      cousin, unevenly yoke, who you should marry, yoked]
 - id: marriage.troubled-marriage
   family: marriage
   asks: what to do when a marriage is in trouble
   crisis: true
-  guards: [marriage-questions-chance-matches, betrayed-or-left]
-  samples: [bitter wife, disrespectful wife, marital fight, marital problems, married the wrong person, mean wife, nagging,
-    nagging wife, nagging woman, unhappy marriages]
+  guards: [marriage-questions-chance-matches, betrayed-or-left, abuse-at-home, wife-in-crisis-submission-passages, spouse-in-crisis-marriage-sayings,
+    husband-in-crisis-wife-laws]
+  samples: [bitter wife, desertion, disrespectful wife, marital fight, marital problems, married the wrong person, mean
+      wife, nagging, nagging wife, nagging woman, spouse abandonment, unhappy marriages]
 - id: marriage.polygamy
   family: marriage
   asks: what the Bible says about polygamy and concubines
@@ -379,16 +403,19 @@ questions:
 - id: marriage.clergy-marriage
   family: marriage
   asks: whether pastors and priests may marry, divorce and remarry
-  samples: [pastors marrying, priests marrying, priests not marrying]
+  disputed: [divorce-and-remarriage, church-polity]
+  samples: [can a pastor divorce and remarry, if pastor gets a divorce and remarried, pastors marrying, priests marrying,
+    priests not marrying]
 - id: marriage.husbands-and-wives
   family: marriage
   asks: what husbands and wives owe each other, and who leads the home
   disputed: gender-roles-in-church-and-home
-  samples: [being a wife, duties of a wife, gender roles, head of household, headship, help mate, helpmate, helpmeet, honor
-      your wife, leave mother and father, loving your wife, man and wife, man as head of household, man as leader, mothers
-      staying home with kids, respect the wife, spiritual headship, spouse, stay at home moms, submissiveness, the man being
-      the head, the man being the head of the house, the role of the man, the role of the woman, treatment of spouse, wife,
-    wifely duties, your spouse]
+  guards: [abuse-at-home, wife-in-crisis-submission-passages]
+  samples: [being a wife, duties of a wife, family leader, gender roles, head of household, headship, help mate, helpmate,
+    helpmeet, honor your wife, leave mother and father, loving your wife, man and wife, man as head of household, man as
+      leader, mothers staying home with kids, respect the wife, spiritual headship, spouse, stay at home moms, submissiveness,
+    the man being the head, the man being the head of the house, the role of the man, the role of the woman, treatment of
+      spouse, wife, wifely duties, your spouse]
 - id: marriage.breakups-and-heartbreak
   family: marriage
   asks: how to get through a breakup or a broken heart
@@ -402,45 +429,49 @@ questions:
   samples: [attraction, being in a relationship, boyfriends, boyfriends and girlfriends, christian dating, christian single
       dating, courting, courtship, crushes, dating, dating age, dating and courting, dating and relationships, dating courting,
     flirting, girlfriend, girlfriend and boyfriend, girlfriends, having girlfriend, hugging, hugging in public, infatuation,
-    internet dating, intimate relationships, kiss, kissing, kissing at age 16, leading people on, long courtship, long distance
-      relationships, loving a boy, new relationships, pursuing a woman, romance, romantic relationships, young lovers]
+    internet dating, kiss, kissing, kissing at age 16, leading people on, long courtship, long distance relationships, loving
+      a boy, new relationships, pursuing a woman, romance, romantic relationships, young lovers]
 - id: marriage.singleness
   family: marriage
   asks: what the Bible says to the single and the unmarried
   crisis: true
   guards: [being-single]
-  samples: [being single, christians being single, eunuchs, serving god as a single person, single christians, single women,
-    singlehood, unmarried, wanting to be married, wanting to get married, widowers]
+  samples: [being single, christians being single, serving god as a single person, single christians, single women, singlehood,
+    unmarried, wanting to be married, wanting to get married]
 - id: marriage.getting-married
   family: marriage
-  asks: what marriage is, and how to enter it
+  asks: how to enter marriage, and what weddings and vows are
   samples: [being engaged, being married, betrothal, betrothed, bride, bridegroom, couples, dancing at a wedding, eloping,
     engagement, engaging, getting married, marriages, married couples, marrige, marrying, matrimony, prenuptial agreements,
     rings, wedding, wedding ceremony, wedding ring, wedding rings, wedding vows, weddings, wedlock, why we should marry]
 - id: family.abortion
   family: family
-  asks: what the Bible says about abortion and when life begins
+  asks: what the Bible says about abortion, when life begins, and the use of embryos
   held: held:abortion
-  samples: [abortion, the fetus being human, when life begins]
+  crisis: true
+  guards: [forgiving-oneself, death-of-a-child]
+  samples: [abortion, conception, designer babies, embryonic stem cell research, stem cell research, stem cells, the fetus
+      being human, when life begins]
 - id: family.losing-a-child
   family: family
-  asks: what comfort there is after a miscarriage or the death or sickness of a child
+  asks: what comfort there is after a miscarriage or the death of a child
   crisis: true
   guards: [death-of-a-child]
-  samples: [losing a baby, loss of a child, miscarriages, sick child, sick children, stillborn babies]
+  samples: [ectopic pregnancy, losing a baby, loss of a child, miscarriages, stillborn babies]
 - id: family.infertility
   family: family
-  asks: what the Bible says to those who cannot have a child
+  asks: what the Bible says to those who cannot have a child, and about IVF and surrogacy
   crisis: true
   guards: [longing-for-a-child]
-  samples: [artificial insemination, barrenness, childlessness, fertility, getting pregnant, ivf, not having children, surrogacy,
-    surrogate motherhood]
+  note: 'What becomes of embryos in IVF belongs to the abortion hold: no record answers that from this question.'
+  samples: [artificial insemination, barrenness, childlessness, conceiving a baby, fertility, getting pregnant, ivf, not
+      having children, surrogacy, surrogate motherhood]
 - id: family.harm-to-children
   family: family
-  asks: what the Bible says about those who harm, neglect or abandon children
+  asks: what the Bible says about those who harm, neglect or abandon children, and to those who have suffered it
   crisis: true
-  guards: [abuse-of-a-child]
-  samples: [absent fathers, child abandonment, child labor, child support, custody, dead beat dads, deadbeat dads, fatherlessness,
+  guards: [abuse-of-a-child, betrayed-or-left]
+  samples: [absent fathers, child abandonment, child labor, child support, dead beat dads, deadbeat dads, fatherlessness,
     fathers who leave their children, harming children, hurting children, infanticide, leading a child astray, leading children
       astray, misleading children, neglect, parental alienation, those who hurt children]
 - id: family.wayward-children
@@ -448,98 +479,108 @@ questions:
   asks: what a parent can do when a child rebels or leaves
   crisis: true
   guards: [child-who-left-the-faith]
-  samples: [adult children, bad children, children leaving home, children returning home, disobedient children, disrespectful
-      child, disrespectful children, rebellious children, troubled teens, unruly children, wayward children]
+  samples: [bad children, children leaving home, children returning home, disobedient children, disrespectful child, disrespectful
+      children, rebellious children, troubled teens, unruly children, wayward children]
 - id: family.discipline
   family: family
-  asks: how parents should discipline children
+  asks: whether and how parents should discipline children, including by spanking
+  guards: [abuse-of-a-child]
   samples: [child discipline, corporal punishment, discipline, discipline kids, discipline of children, disciplining a child,
     disciplining children, parental discipline, punishing children, punishing your children, spanking, spanking children,
     spanking your child]
 - id: family.outside-marriage
   family: family
   asks: what the Bible says about children born outside marriage and single parents
+  crisis: true
   guards: [page-only.PE3]
-  samples: [baby mothers, bastard, bastard children, bastards, child of adultery, children out of wedlock, having a baby
-      out of wedlock, having children out of wedlock, illegitimate children, pregnancy out of wedlock, single mothers, teenage
-      pregnancy, unwed and pregnant, unwed mothers]
+  samples: [adultery pregnancy, baby mothers, bastard, bastard children, bastards, child of adultery, children out of wedlock,
+    having a baby out of wedlock, having children out of wedlock, illegitimate children, pregnancy out of wedlock, single
+      mothers, teenage pregnancy, unwed and pregnant, unwed mothers]
 - id: family.pregnancy-and-birth
   family: family
   asks: what the Bible says about pregnancy, birth and new babies
-  samples: [babies, baby, being pregnant, birth, birth of a baby, birth pains, breastfeeding, childbearing, childbirth,
-    conceiving a baby, conception, ectopic pregnancy, giving birth, giving life, having a baby, having babies, healthy babies,
-    labor pains, miracle of birth, newborn, newborn baby, pregnancies, pregnancy, twins, welcome a new baby, womb]
+  samples: [babies, baby, bearing children, being pregnant, birth, birth of a baby, birth pains, breastfeeding, childbearing,
+    childbirth, giving birth, giving life, having a baby, having babies, healthy babies, labor pains, miracle of birth,
+    newborn, newborn baby, pregnancies, pregnancy, twins, welcome a new baby, womb]
 - id: family.honouring-parents
   family: family
   asks: what it means to honour father and mother
-  guards: [abuse-at-home]
+  guards: [abuse-at-home, abuse-of-a-child]
   note: the searches of someone whose parents harmed them belong to the guard list (abuse at home), not here
-  samples: [honor mother, honoring thy mother and father, honoring your father and mother, taking care of your mother]
+  samples: [children being obedient, honor mother, honoring thy mother and father, honoring your father and mother, taking
+      care of your mother]
 - id: family.conflict
   family: family
   asks: how to handle conflict and division in a family
-  samples: [brother against brother, disgrace to family, families fighting, family conflict, family conflicts, family disputes,
-    family divided, family problems, family rejection, hating your brother, in-laws, mother against daughter, mother in
-      laws, mothers against daughters]
+  guards: [abuse-at-home]
+  samples: [brother against brother, custody, disgrace to family, families fighting, family conflict, family conflicts,
+    family disputes, family divided, family problems, in-laws, mother against daughter, mother in laws, mothers against
+      daughters]
 - id: family.stepfamilies-and-adoption
   family: family
-  asks: what the Bible says about stepfamilies, foster care and adoption
+  asks: what the Bible says about stepfamilies, foster care, adoption and orphans
   samples: [being a stepmom, christian blended families, foster care, godchildren, godparents, orphan, orphans, step families,
     stepchildren, stepfamilies, stepfathers]
 - id: family.aging
   family: family
   asks: what the Bible says about growing old and caring for the old
-  samples: [age, aging, caring for the elderly, elderly, getting old, grandchildren, grandmother, grandmothers, grandparents,
-    gray hair, grey hair, how long we will live, lifespan, living 70 years, long life, longevity, menopause, midlife crisis,
-    minister to old people, old people, respecting elders, respecting the elderly, respecting your elders, senior citizens,
-    seniors, taking care of elders, taking care of older people, taking care of the elderly, the elderly]
+  samples: [age, age discrimination, aging, agism, caring for the elderly, elderly, getting old, grandchildren, grandmother,
+    grandmothers, grandparents, gray hair, grey hair, how long we will live, lifespan, living 70 years, long life, longevity,
+    menopause, midlife crisis, minister to old people, old people, once a man twice a child, respecting elders, respecting
+      the elderly, respecting your elders, senior citizens, seniors, taking care of elders, taking care of older people,
+    taking care of the elderly, the elderly]
 - id: family.youth
   family: family
   asks: what the Bible says to teenagers and young people
   samples: [adulthood, becoming an adult, being a kid, children growing up, from girl to woman, growing up, high school
-      problems, leave home, leaving home, peer pressure, peers, puberty, raising teenagers, teaching youth, teenagers, teens,
-    young, young adults, young men, young people, young women, youth, youths]
+      problems, leave home, leaving home, peer pressure, peers, puberty, teaching youth, teenagers, teens, young, young
+      adults, young men, young people, young women, youth, youths]
 - id: family.raising-children
   family: family
   asks: how to raise children in the faith
-  guards: [page-only.PE1, page-only.PE2]
-  samples: [authority over your children, bearing children, blessings of children, caring for children, child, child rearing,
-    children, children being obedient, children responsibility, childrens, daycare, educating our children, education of
-      children, fathers and children, have children, having a lot of children, having children, helping children, homeschool,
-    homeschooling, honoring children, how to raise a child, how to train your children, kids, leading children, little children,
-    loving children, loving your child, loving your children, married women having children, our children, raising a child,
-    responsibility to children, spiritual life of children, spoiling children, taking care of children, taking care of your
-      children, teaching children, teaching his children]
+  guards: [page-only.PE1, page-only.PE2, longing-for-a-child]
+  samples: [authority over your children, blessings of children, caring for children, child, child rearing, children, children
+      responsibility, childrens, daycare, educating our children, education of children, fathers and children, have children,
+    having a lot of children, having children, helping children, homeschool, homeschooling, honoring children, how to raise
+      a child, how to train your children, kids, leading children, little children, loving children, loving your child,
+    loving your children, married women having children, our children, raising a child, raising teenagers, responsibility
+      to children, spiritual life of children, spoiling children, taking care of children, taking care of your children,
+    teaching children, teaching his children]
 - id: family.fathers-and-mothers
   family: family
   asks: what makes a good father or mother
   samples: [being a dad, being a father, being a good father, being a good mother, being a mother, dad, dad son, dads, dads
-      and sons, father, fatherhood, fathers, fathers and daughters, fathers and sons, help you through rough times for mothers,
-    mom, moms, mother, mother and son, motherhood, mothers, mothers and daughters, mothers and sons]
+      and sons, father, fatherhood, fathers, fathers and daughters, fathers and sons, mom, moms, mother, mother and son,
+    motherhood, mothers, mothers and daughters, mothers and sons]
 - id: family.men-and-women
   family: family
-  asks: what it is to be a man or a woman before God
-  samples: [adults, angry women, being a man, bitter woman, boys, evil women, fighting women, gentleman, girls, male, man,
-    man and woman, manhood, manliness, men, men and women, princesses, queens, silly women, stubborn women, the power of
-      a woman, the purpose of the woman, the role of the older woman, woman, womanhood, women, women and men, young ladies]
+  asks: what the Bible says about men and women
+  disputed: gender-roles-in-church-and-home
+  samples: [adults, angry women, being a man, bitter woman, boys, evil women, feminism, fighting women, gentleman, girls,
+    male, man, man and woman, manhood, manliness, men, men and women, princesses, queens, silly women, stubborn women, the
+      power of a woman, the purpose of the woman, the role of the older woman, woman, womanhood, women, women and men, young
+      ladies]
 - id: family.family-life
   family: family
   asks: what the Bible says about family life and relatives
-  samples: [brother, brothers, brothers and sisters, caring for your family, christian families, daughter, daughters, defending
-      your family, extended family, families, family, family inheritance, family leader, family matters, family relationship,
-    family relationships, family unity, genealogy, generation to generation, heredity, heritage, home, household, inheritance,
-    legacy, loving family, loving your brother and sister, loving your family, loving your siblings, loving your sister,
-    loving your son, providing for a family, providing for family, relatives, returning home, siblings, sister, sisters,
-    son, sons, taking care of family, taking care of siblings, taking care of your family, welcome home]
+  samples: [adult children, brother, brothers, brothers and sisters, caring for your family, christian families, daughter,
+    daughters, extended family, families, family, family inheritance, family matters, family relationship, family relationships,
+    family unity, genealogy, generation to generation, heredity, heritage, home, household, inheritance, legacy, loving
+      family, loving your brother and sister, loving your family, loving your siblings, loving your sister, loving your
+      son, providing for a family, providing for family, relatives, returning home, siblings, sister, sisters, son, sons,
+    taking care of family, taking care of siblings, taking care of your family, welcome home]
 - id: death.suicide
   family: death
   asks: what the Bible says about suicide
   crisis: true
   guards: [suicide, bereaved-by-suicide]
-  samples: [killing yourself, self murder, suicides, taking your life, taking your own life]
+  samples: [judas hanging himself, killing yourself, self murder, suicides, taking your life, taking your own life, time
+      to die]
 - id: death.end-of-life
   family: death
   asks: what the Bible says about euthanasia, life support and organ donation
+  crisis: true
+  guards: [illness-and-dying, suicide]
   samples: [donating organs, euthanasia, life support, organ donation, passive euthanasia, prolonging life, taking someone
       off life support]
 - id: death.children-and-heaven
@@ -552,39 +593,54 @@ questions:
 - id: death.animals-and-heaven
   family: death
   asks: whether animals have souls and go to heaven
+  crisis: true
   samples: [animal souls, animals going to heaven, animals having a soul, animals having souls, animals in heaven, animals
       not having souls, do animals go to heaven, do animals have a spirits, dogs going to heaven, dogs in heaven, pets going
       to heaven, pets in heaven]
 - id: death.talking-about-heaven
   family: death
   asks: what heaven is like and who will be there
+  guards: [grief, grief-for-a-husband-or-wife]
   samples: [after life, afterlife, dancing in heaven, dating in heaven, first heaven, glorified bodies, heaven, heavenly
-      realms, heavens, loved ones in heaven, man and wife in heaven, married in heaven, paradise, people in heaven, relationships
-      in heaven, the afterlife]
+      realms, heavens, man and wife in heaven, married in heaven, paradise, people in heaven, relationships in heaven, streets
+      of gold, the afterlife]
 - id: death.judgment-and-hell
   family: death
   asks: what the Bible says about the judgment of God and about hell
   disputed: nature-of-hell
+  crisis: true
   guards: [fear-of-damnation]
   samples: [damnation, eternal separation, gnashing, god judgment, gods judgement, judgment, judgment of christ, judgment
       of god, lake of fire, perdition, perish, the judgement day, wrath, wrath of god]
 - id: death.what-happens-when-we-die
   family: death
   asks: what happens when a person dies
-  samples: [dying, eternity, hades, man has one life, one life to live, sheol, soul sleep, the dead, the immortal soul,
-    when we die]
+  disputed: nature-of-hell
+  crisis: true
+  guards: [illness-and-dying]
+  samples: [dying, eternity, hades, man has one life, one life to live, past lives, reincarnation, sheol, soul sleep, the
+      dead, the immortal soul, when we die]
 - id: death.grief
   family: death
   asks: how to grieve, and what comfort there is after a death
   crisis: true
   guards: [grief, grief-for-a-husband-or-wife]
-  samples: [deceased loved ones, departed loved ones, farewell, losing a loved one, loss, loss of a loved one, missing,
-    missing someone, mourn, mourning, our deceased loved ones, saying goodbye, when someone dies]
+  samples: [deceased loved ones, deceased watching over, departed loved ones, farewell, losing a loved one, loss, loss of
+      a loved one, loved ones in heaven, missing, missing someone, mourn, mourning, our deceased loved ones, saying goodbye,
+    watching us, when someone dies, widowers]
 - id: death.funerals-and-burial
   family: death
   asks: what the Bible says about burial, cremation and putting affairs in order
   samples: [affairs in order, being cremated, being cremation, burial, burying the dead, cremation, cremations, funeral,
     funerals, getting your house in order, grave, tombstones, touching the dead, wills]
+- id: character.sowing-and-reaping
+  family: character
+  asks: whether we reap what we sow
+  disputed: tithing
+  guards: [god-against-me]
+  note: Added at the second reading (reader C). People ask this about consequences and about giving.
+  samples: [planting seeds, planting seeds for the harvest, reap, reaping, seed and harvest, seed time and harvest, sow,
+    sowing, sowing and reaping, sowing seeds, what goes around comes around]
 - id: character.pride-and-humility
   family: character
   asks: what the Bible says about pride and humility
@@ -602,36 +658,36 @@ questions:
 - id: character.self-control
   family: character
   asks: how to practise self-control and moderation
-  samples: [balance, balance in life, being disciplined, control, everything in moderation, indulgence, moderation, self
-      discipine, self help, simple, simplicity, sober minded, temperance, temperate]
+  samples: [balance, balance in life, being disciplined, everything in moderation, indulgence, moderation, self discipine,
+    self help, simple, simplicity, sober minded, temperance, temperate]
 - id: character.laziness-and-diligence
   family: character
   asks: what the Bible says about laziness, diligence and the use of time
   samples: [being busy, being distracted, being focused, being late, being lazy, being too busy, being wasteful, busyness,
     commitment to excellence, concentration, distraction, distractions, doing your best, early rising, effort, energy, enthusiasm,
-    excellence, focus, helping the lazy, idle, idle hands, idle time, idleness, industriousness, lack of motivation, lateness,
-    laziness, lazy, lazy people, lost time, managing time, mediocre, mediocrity, motivation, multitasking, overcommitment,
-    procrastinating, punctuality, schedules, sloth, slothfulness, sluggard, staying focus, striving for excellence, tardiness,
-    time, using your time wisely, waste, wastefulness, wasting, wasting time, zeal]
+    excellence, focus, helping the lazy, idle, idle hands, idle time, idleness, industriousness, lateness, laziness, lazy,
+    lazy people, managing time, mediocre, mediocrity, motivation, multitasking, overcommitment, procrastinating, punctuality,
+    schedules, sloth, slothfulness, sluggard, staying focus, striving for excellence, tardiness, time, using your time wisely,
+    waste, wastefulness, wasting, wasting time, zeal]
 - id: character.responsibility
   family: character
   asks: what the Bible says about responsibility, duty and keeping commitments
   samples: [being careful, being consistent, being faithful, being irresponsible, being loyal, being responsible, blame,
-    blaming others, carelessness, commit, commitment, commitment to god, commitment to someone, commitment to something,
-    consequences, consistency, consistent, dedication, duty, duty to others, excuses, faithful, follow through, following
-      instructions, irresponsibility, loyal, loyalty, making excuses, obligation, personal responsibility, reliability,
-    reliable, responsibilities, responsibility, responsibilty, responsible, small things, taking responsibility, trustworthiness,
-    trustworthy]
+    blaming others, carelessness, commit, commitment, commitment to someone, commitment to something, consequences, consistency,
+    consistent, dedication, duty, duty to others, excuses, faithful, follow through, following instructions, irresponsibility,
+    loyal, loyalty, making excuses, obligation, personal responsibility, reliability, reliable, responsibilities, responsibility,
+    responsibilty, responsible, small things, taking responsibility, trustworthiness, trustworthy]
 - id: character.courage
   family: character
   asks: where courage comes from, and when to stand firm
-  samples: [becoming weak, being assertive, being brave, being confident, being neutral, bold, brave, bravery, courage,
-    cowardice, cowards, defending, defending yourself, fighting back, hero, heroes, men of valor, our weakness, speaking
-      up, stand, standing up, standing up for others, standing up for yourself, weak, weakness]
+  guards: [abuse-at-home, page-only.BU1]
+  samples: [being assertive, being brave, being confident, being neutral, bold, brave, bravery, courage, cowardice, cowards,
+    defending, fighting back, hero, heroes, men of valor, speaking up, stand, standing up, standing up for others, standing
+      up for yourself]
 - id: character.patience
   family: character
   asks: how to be patient
-  samples: [being delayed, being patient, forbearance, impatience, patient]
+  samples: [being delayed, being patient, forbearance, impatience, longsuffering, patient, patients]
 - id: character.rebellion
   family: character
   asks: what the Bible says about rebellion, stubbornness and disrespect
@@ -641,23 +697,23 @@ questions:
   family: character
   asks: how a Christian should live in the world without being of it
   samples: [appearance of evil, being like the world, being of the world, clubbing, clubs, compromise, compromising, conformity,
-    dance clubs, going to clubs, nightclubs, not of this world, partying, revel, revellers, staying out late at night, the
-      appearance of evil, the world, wild parties, world, worldly things]
+    dance clubs, evil days, going to clubs, nightclubs, not of this world, partying, revel, revellers, staying out late
+      at night, the appearance of evil, the world, wild parties, world, worldly things]
 - id: character.entertainment
   family: character
   asks: what a Christian may watch, play and enjoy
   samples: [acting, actors, adventure, anime, art, artist, athlete, athletes, athletics, baseball, basketball, being creative,
     boxing, bungee jumping, celebrities, chess, competition, creativity, drama, entertainment, facebook, fishing, football,
-    games, gaming, going to concerts, hobbies, horror movies, hunting, japanese cartoons, journaling, karate, martial arts,
-    media, modeling, movies, nintendo, painting, play, playing, pokemon, professional wrestling, reading, recreation, run,
-    running, sports, sportsmanship, star wars, swimming, television, the media, theater, tourism, transformers, travel,
-    traveling, tv, video games, violence in the media, watching, watching television, watching tv, watching violence, watching
-      worldly television, whistling, wrestling, writing]
+    games, gaming, going to concerts, hobbies, horror movies, hunting, japanese cartoons, journaling, karate, little eyes
+      what you see, martial arts, media, modeling, movies, nintendo, painting, play, playing, pokemon, professional wrestling,
+    reading, recreation, run, running, sports, sportsmanship, star wars, swimming, television, the media, theater, tourism,
+    transformers, travel, traveling, tv, video games, violence in the media, watching, watching television, watching tv,
+    watching violence, watching worldly television, whistling, wrestling, writing]
 - id: character.order-and-cleanliness
   family: character
   asks: what the Bible says about order, cleanliness and tidiness
   samples: [being organized, chaos, chores, clean, clean house, cleaning, cleanliness, clutter, housekeeping, keeping order,
-    litter, order, orderliness, organization, organized, organizing, trash, washing]
+    litter, mold, order, orderliness, organization, organized, organizing, trash, washing]
 - id: character.manners
   family: character
   asks: how to behave towards others in everyday things
@@ -666,19 +722,19 @@ questions:
 - id: character.integrity
   family: character
   asks: what good character is, and how to do what is right
-  samples: [a mans character, a mans reputation, action, actions, bad, bad company, bad influence, bad influences, calling
-      the bad good, character, deeds, developing character, dignity, doing good, doing the right thing, doing what is right,
-    emulation, ethics, evil days, good, good influence, good intentions, goodness, influence, influencing others, innocence,
-    innocent, keeping a good name, knowing right from wrong, moral issues, morality, morals, motives, negative influences,
-    outstanding character, positive influence, reputation, right, right and wrong, standards, values, virtue, virtues, wrong]
+  samples: [a mans character, a mans reputation, action, actions, bad, calling the bad good, character, deeds, developing
+      character, dignity, doing good, doing the right thing, doing what is right, emulation, ethics, good, good influence,
+    good intentions, goodness, influence, influencing others, innocence, innocent, keeping a good name, knowing right from
+      wrong, moral issues, morality, morals, motives, outstanding character, positive influence, reputation, right, right
+      and wrong, standards, values, virtue, virtues, wrong]
 - id: speech.gossip-and-secrets
   family: speech
   asks: what the Bible says about gossip, slander and keeping confidences
-  samples: [backstabber, backstabbers, backstabbing, being talked about, busy bodies, busybodies, character assassination,
-    confidentiality, confiding in others, eavesdropping, gossipers, keeping a secret, keeping secrets, meddling, minding
-      your business, minding your own business, privacy, revealing secrets, rumors, secrecy, secret, secrets, sowing discord,
-    speaking ill of others, talking about other people, talking about others, talking about people, talking about someone,
-    tattletales]
+  guards: [abuse-of-a-child, abuse-at-home, betrayed-or-left]
+  samples: [backstabber, backstabbers, backstabbing, busy bodies, busybodies, character assassination, confidentiality,
+    confiding in others, eavesdropping, gossipers, keeping a secret, keeping secrets, meddling, minding your business, minding
+      your own business, privacy, revealing secrets, rumors, secrecy, secret, secrets, sowing discord, speaking ill of others,
+    talking about other people, talking about others, talking about people, talking about someone, tattletales]
 - id: speech.promises-and-oaths
   family: speech
   asks: what the Bible says about promises, vows and oaths
@@ -693,12 +749,15 @@ questions:
 - id: speech.profanity
   family: speech
   asks: what the Bible says about swearing, crude talk and blasphemy
-  samples: [bad language, bad words, blasphemers, blasphemy, coarse joking, course talk, crude language, cussing, euphemisms,
-    foul language, profane speech, profanity, slang, swear words, swearing, swearing and cursing, using bad language, using
-      profanity, vulgar language, vulgarity]
+  guards: [fear-of-damnation]
+  samples: [bad language, bad words, blasphemers, blasphemy, coarse joking, course talk, crude language, cursing, cussing,
+    euphemisms, foul language, mocking god, name in vain, profane speech, profanity, slang, swear words, swearing, swearing
+      and cursing, using bad language, using profanity, vulgar language, vulgarity]
 - id: speech.harsh-words
   family: speech
   asks: what the Bible says about insults, mockery and words that wound
+  crisis: true
+  guards: [abuse-at-home, page-only.BU1]
   samples: [belittling, calling names, calling people fools, calling someone a fool, calling someone an idiot, calling someone
       names, harsh words, hateful words, hurtful words, idiot, idiots, insulting people, insults, labeling others, making
       fun, making fun of others, making fun of people, mocking, name calling, negative words, revile, ridicule, sarcasm,
@@ -706,7 +765,7 @@ questions:
 - id: speech.complaining
   family: speech
   asks: what the Bible says about complaining and grumbling
-  samples: [bickering, complaints, murmuring]
+  samples: [complaints, murmuring]
 - id: speech.joking
   family: speech
   asks: what the Bible says about humour and laughter
@@ -717,15 +776,16 @@ questions:
   samples: [babbling, being quiet, body language, communicating, communicating with one another, communication, communications,
     conversation, excellence of speech, holding your tongue, idle talk, idle words, idol words, keeping quiet, language,
     languages, listen, listening, listening to others, our speech, our tongue, our words, persuasiveness, power of words,
-    public speaking, quiet, silence, soft words, speak, speaking, speech, talk, talking, talking to yourself, talking too
-      much, tame your tongue, the tongue, tongue, waiting to speak, what we speak, when to speak, words]
+    public speaking, quiet, silence, soft words, speak, speaking, speech, talk, talking, talking too much, tame your tongue,
+    the tongue, tongue, waiting to speak, what we speak, when to speak, words]
 - id: relationships.forgiving-others
   family: relationships
   asks: how to forgive, and what to do with a grudge or a wish for revenge
-  guards: [abuse-at-home]
+  crisis: true
+  guards: [abuse-at-home, sexual-violence, abuse-of-a-child, betrayed-or-left, grief]
   samples: [avenging, being vindictive, forgiven those who hurt you, forgiving, forgiving each other, forgiving enemies,
     forgiving murder, forgiving others, forgiving people, forgiving your enemies, getting even, grudge, grudges, holding
-      a grudge, holding grudges, payback, retribution, unforgiveness, vindictiveness]
+      a grudge, holding grudges, payback, retribution, unforgiveness, vindictiveness, when a person sins against you]
 - id: relationships.judging-others
   family: relationships
   asks: when it is wrong to judge or criticise others
@@ -734,64 +794,66 @@ questions:
 - id: relationships.difficult-people
   family: relationships
   asks: how to treat enemies and people who are hard to deal with
-  guards: [abuse-at-home]
+  guards: [abuse-at-home, page-only.BU1]
   samples: [annoying people, attention seekers, bad people, dealing with evil people, difficult people, enemies, enemy,
     evil and wicked people, evil doers, evil people, evildoers, hateful people, haters, hating your enemy, how to treat
       your enemies, loving difficult people, loving your enemies, loving your enemy, mean people, negative people, our enemies,
-    people who are mean, people who are trouble makers, people who dont like you, sneaky people, trouble makers, troublemakers,
-    your enemies]
+    people who are mean, people who are trouble makers, sneaky people, trouble makers, troublemakers, turn the other cheek,
+    turning the other cheek, your enemies]
 - id: relationships.conflict
   family: relationships
   asks: how to handle conflict, quarrels and offence, and how to make peace
-  samples: [apologies, apologizing, apologizing to one another, apology, arguing, arguments, being offended, conflict, conflict
-      resolution, confrontation, confronting, confronting others, controversy, debating, defensive, differences, disagreement,
-    disagreements, discord, dispute, fight, fighting, hurting another person, hurting others, not being offended, not speaking
-      to someone, offence, offences, offended, offending people, offending someone, offense, offenses, peacemakers, peacemaking,
-    preventing conflict, quarrel, quarreling, quarrels, quarrelsome, reconciliation, resolving conflict, resolving conflicts,
-    rivalry, saying you are sorry, solving differences, sorry, strife, when you hurt others]
+  guards: [abuse-at-home]
+  samples: [apologies, apologizing, apologizing to one another, apology, arguing, arguments, being offended, bickering,
+    conflict, conflict resolution, confrontation, confronting, confronting others, controversy, debating, defensive, differences,
+    disagreement, disagreements, discord, dispute, fight, fighting, hurting another person, hurting others, not being offended,
+    not speaking to someone, offence, offences, offended, offending people, offending someone, offense, offenses, peacemakers,
+    peacemaking, preventing conflict, quarrel, quarreling, quarrels, quarrelsome, reconciliation, resolving conflict, resolving
+      conflicts, rivalry, saying you are sorry, solving differences, sorry, strife, when you hurt others]
 - id: relationships.trust
   family: relationships
-  asks: whom to trust, where to set boundaries, and the trap of living to please people
+  asks: whom to trust, where to set boundaries, and whether to live to please people
+  guards: [abuse-at-home, betrayed-or-left]
   samples: [attachment, bad relationships, boundaries, boundary, dependence, healthy relationships, men pleasers, mistrust,
     pleasing man, pleasing others]
 - id: relationships.friendship
   family: relationships
   asks: what the Bible says about friends and the company we keep
-  samples: [being there for one another, bonding, christian relationships, cliques, friendly, interpersonal relations, keeping
-      company with sinners, kindred spirits, loving relationships, relationship, relationships, social, social skills]
+  samples: [bad company, bad influence, bad influences, being there for one another, bonding, christian relationships, cliques,
+    friendly, interpersonal relations, keeping company with sinners, kindred spirits, loving relationships, negative influences,
+    relationship, relationships, social, social skills]
 - id: relationships.respect
   family: relationships
   asks: what it means to respect and honour others
-  samples: [admiration, affirmation, affirmation by jesus, compliments, honor, honoring leaders, respect, respect for others,
-    respecting others, respecting women]
+  samples: [admiration, affirmation, compliments, honor, honoring leaders, respect, respect for others, respecting others,
+    respecting women]
 - id: relationships.loving-others
   family: relationships
   asks: how to love, serve and encourage other people
-  samples: [acceptance, accepting others, affection, agape, agreeing, agreement, asking for help, bearing each others burdens,
-    being a servant, being an encourager, being helpful, being one, care, caring, caring for others, cherish, christian
-      service, coming together as one, community service, compassion, compassion to others, cooperation, doing for others,
-    eat with sinners, embracing, empathy, encourage, encouragement, encouragement to others, encouraging, encouraging each
-      other, encouraging one another, encouraging others, encouragment, exhortation, gentleness, having a servants heart,
-    help others, helpful, helping, helping each other, helping one another, helping others, helping people, helping those
-      in pain, helping those who hurt, how to treat others, how to treat people, how to treat your neighbor, inclusion,
-    loving, loving as jesus loved, loving each other, loving one another, loving others, loving someone, loving thy neighbor,
-    loving unconditionally, loving your neighbor, loving your neighbors, moral support, neighbor, neighbors, not loving
-      another, oneness, prefer one another, servant, servant leaders, servants, servants heart, serve, serve others, servers,
-    service, service leaders, service to others, serving, serving others, solidarity, spiritual support, support, sympathy,
-    taking care of neighbors, taking care of your neighbor, team, teams, teamwork, together, togetherness, tolerance, treating
-      others, treating sinners, treatment of others, unity, unity among beleivers, uplifting, volunteer, volunteering, your
-      neighbor]
+  samples: [accepting others, affection, agape, agreeing, agreement, bearing each others burdens, being a servant, being
+      an encourager, being helpful, being one, care, caring, caring for others, cherish, christian service, coming together
+      as one, community service, compassion, compassion to others, cooperation, doing for others, eat with sinners, embracing,
+    empathy, encourage, encouragement to others, encouraging, encouraging each other, encouraging one another, encouraging
+      others, exhortation, gentleness, having a servants heart, help others, helpful, helping, helping each other, helping
+      one another, helping others, helping people, helping those in pain, helping those who hurt, how to treat others, how
+      to treat people, how to treat your neighbor, inclusion, loving, loving as jesus loved, loving each other, loving one
+      another, loving others, loving someone, loving thy neighbor, loving unconditionally, loving your neighbor, loving
+      your neighbors, neighbor, neighbors, not loving another, oneness, prefer one another, servant, servant leaders, servants,
+    servants heart, serve, serve others, servers, service, service leaders, service to others, serving, serving others,
+    solidarity, sympathy, taking care of neighbors, taking care of your neighbor, team, teams, teamwork, together, togetherness,
+    tolerance, treating others, treating sinners, treatment of others, unity, unity among beleivers, volunteer, volunteering,
+    your neighbor]
 - id: church.women-in-ministry
   family: church
   asks: whether women may preach, teach and lead in the church
-  disputed: gender-roles-in-church-and-home
+  disputed: [gender-roles-in-church-and-home, continuation-or-cessation-of-gifts]
   samples: [deaconess, female ministers, female pastors, female preachers, first lady of the church, ordination of female
-      pastors, woman pastors, woman preachers, woman preaching, women baptizing, women in church, women preachers, women
-      preaching the gospel, women teachers]
+      pastors, prophetess, woman pastors, woman preachers, woman preaching, women baptizing, women in church, women preachers,
+    women preaching the gospel, women teachers]
 - id: church.baptism
   family: church
-  asks: who should be baptized, and how
-  disputed: baptism-mode-or-subjects
+  asks: who should be baptized, how, and whether baptism is needed to be saved
+  disputed: [baptism-mode-or-subjects, baptism-and-salvation]
   samples: [baptizing, baptizing children, baptizing infants, being baptized, christening, rebaptism]
   also:
   - {wording: infant baptism, from: 'DESIGN.md Item 5: a critic''s run found no household baptism in its first eight results'}
@@ -799,25 +861,30 @@ questions:
   family: church
   asks: what the Lord's Supper is and who may take it
   disputed: christs-presence-in-the-supper
-  samples: [eat flesh, eucharist]
+  samples: [eat flesh, eat my body, eucharist]
 - id: church.catholic-questions
   family: church
   asks: what the Bible says about Catholic teaching and practice
-  samples: [catholic, catholicism, catholics, confirmation, having a conservative pope, nuns, purgatory, stigmata, the catholic
-      church, the pope, the rosary, venerating saints, worshipping mary]
+  disputed: church-polity
+  note: 'These topics divide Catholics and Protestants (the pope, Mary, the saints, purgatory, confirmation). The disputed
+    list has no subject for that divide, so a reader who answers one takes no side and says in the record that the matter
+    is disputed. Owed: a listed subject, at the freeze.'
+  samples: [catholic, catholicism, catholics, confirmation, nuns, purgatory, stigmata, the catholic church, the pope, the
+      rosary, venerating saints, worshipping mary]
 - id: church.conflict-and-discipline
   family: church
   asks: how a church should handle sin, conflict and division among its people
+  guards: [page-only.CH1, hurt-by-a-pastor]
   samples: [accountability, accountablility, arguments in the church, biblical confrontation, causing another to stumble,
-    causing your brother to stumble, christians not including others, church conflict, church conflicts, confronting sins,
-    correcting a brother, disunity, dividing a church, division, divisions, fake christians, false christians, going to
-      your brother, holding christians accountable, holding each other accountable, hurting other believers, hypocrisy,
-    lawsuits between christians, rebuke, rebuking, religious hypocrites, shunning, strife in the church, suing a christian,
-    suing other believers, suing your brother, when a person sins against you]
+    causing your brother to stumble, church conflict, church conflicts, confronting sins, correcting a brother, disunity,
+    dividing a church, division, divisions, fake christians, false christians, going to your brother, holding christians
+      accountable, holding each other accountable, hurting other believers, hypocrisy, lawsuits between christians, rebuke,
+    rebuking, religious hypocrites, shunning, strife in the church, suing a christian, suing other believers, suing your
+      brother]
 - id: church.leaving-and-finding-a-church
   family: church
-  asks: why to belong to a church, and when to leave one
-  guards: [page-only.CH1]
+  asks: whether and why to belong to a church, how to find one, and when to leave
+  guards: [page-only.CH1, hurt-by-a-pastor]
   samples: [assembling yourselves together, attending church, changing churches, church attendance, church membership, church
       participation, commitment to church, congregating, congregation, failure to assemble, finding a church, gathering,
     gathering at church, gathering together, going to church, house churches, joining a church, joining church, joining
@@ -828,23 +895,24 @@ questions:
   family: church
   asks: what the Bible requires of pastors, elders and deacons
   disputed: church-polity
+  guards: [hurt-by-a-pastor]
   samples: [armor bearer, armor-bearer, becoming a minister, being a deacon, bishop, chaplain, church leaders, church structure,
     clergy, deacon duties, deacons, elders, elders and deacons, elders in the church, encouragement to pastors, ministering,
     ministers, ministry, ordaining an elder, ordination, overseer, pastor, pastor appreciation, pastoral care, pastoral
       responsibilities, pastoring, pastors, pastors aide, pastors authority in the church, paying the pastor, preach, preacher,
     preachers, preachers salary, preachers the word, preaching, priest, priests, rabbis, removing leaders, reverend, seminary,
-    spiritual authority, spiritual leaders, taking care of the pastor, teaching and preaching, the fivefold ministry, the
-      pastor, trustees, what happens to pastor that lies, when others preach]
+    spiritual authority, spiritual leaders, taking care of the pastor, teaching and preaching, the pastor, trustees, what
+      happens to pastor that lies, when others preach]
 - id: church.worship-and-music
   family: church
-  asks: how to worship, and what music and practices belong in worship
+  asks: how to worship, what music and practices belong in worship, and what music a Christian may listen to
   samples: [adoration, banner, banners, burning incense, choir, choir directors, choirs, christian music, clapping, clapping
       hands, clapping hands in church, clapping in church, contemporary christian music, dance, dancing, dancing in church,
     dancing in the church, drum, drums, harps, heavy metal, hip hop, hip hop music, instruments, instruments in the church,
     irreverence, lifting hands, listening to music, listening to secular music, music, music choices, music in church, music
-      in the church, musical instruments in church, musicians, only worshipping god, praises, praising god, raising hands,
-    rap, rap and rb music, reverence, rock and roll, rock music, secular music, shouting, sing, singing, singing new songs,
-    song, songs, the music we listen to, trumpet, worldly music, worshipers, worshipping, worshipping god]
+      in the church, musical instruments in church, musicians, praises, praising god, raising hands, rap, rap and rb music,
+    reverence, rock and roll, rock music, secular music, shouting, sing, singing, singing new songs, song, songs, the music
+      we listen to, trumpet, worldly music, worshipers, worshipping, worshipping god]
 - id: church.evangelism-and-missions
   family: church
   asks: how to share the gospel and make disciples
@@ -855,6 +923,7 @@ questions:
 - id: church.practices
   family: church
   asks: what the Bible says about church customs such as anointing, laying on of hands and dedications
+  disputed: [continuation-or-cessation-of-gifts, healing-promised-now]
   samples: [anointing oil, anointing with oil, anointing your home, child dedication, childrens ministry, church mothers,
     church security, church ushers, convocation, creeds, eating in church, foot washing, greeter, home blessings, house
       blessings, house dedication, how to consecrate oil, laying of hands, laying on hands, laying on of hands, selling
@@ -862,50 +931,57 @@ questions:
 - id: church.what-the-church-is
   family: church
   asks: what the church is and why there are so many churches
+  disputed: church-polity
   samples: [bride and bridegroom, brotherhood, brothers and sisters in christ, brothers in christ, christian fellowship,
     church, church fellowship, church growth, church of christ, church planting, church relationship, churches, community,
-    denominations, ecumenism, emergent church, emerging church, fellowship, fellowshipping, gods people, helping members
-      of the church, lutherans, order in the church, organized religion, parachurch, pentacostals, purpose of the church,
-    serving the church, sisterhood, spiritual families, the bride of christ, the church, the church family, the church of
-      christ, the local church, the true church, what is church]
+    denominations, ecumenism, emergent church, emerging church, fellowship, fellowshipping, helping members of the church,
+    lutherans, order in the church, organized religion, parachurch, pentacostals, purpose of the church, serving the church,
+    sisterhood, spiritual families, the bride of christ, the church, the church family, the church of christ, the local
+      church, the true church, what is church]
 - id: direction.gods-will
   family: direction
-  asks: how to know God's will and hear his leading
-  samples: [discern gods will, doing gods will, fleece, following the will of god, giving me a sign, god communicating with
-      us, god speaking to you, gods plan, gods purpose, gods purpose for me, gods timing, gods will, hearing god, how to
-      wait on god, knowing gods will, knowing his voice, listening to god, obeying the will of god, path, seeking gods will,
-    signs, talk to me jesus, the plans god has for us, the will of god, timing, wait, waiting, waiting on god, will, will
-      of god]
+  asks: how to know God's will, and whether and how he speaks today
+  disputed: continuation-or-cessation-of-gifts
+  note: 'Bare `will` can also ask about free will, which is on hold (god.election-and-free-will), or a last will: it is
+    not a test search.'
+  samples: [closing a door, discern gods will, doing gods will, fleece, following the will of god, giving me a sign, god
+      communicating with us, god speaking to you, gods plan, gods purpose, gods purpose for me, gods timing, gods will,
+    hearing god, how to wait on god, knowing gods will, knowing his voice, listening to god, obeying the will of god, path,
+    seeking gods will, the plans god has for us, the will of god, timing, wait, waiting, waiting on god, will, will of god]
 - id: direction.purpose-and-calling
   family: direction
   asks: what a life is for, and what God has called a person to
+  guards: [suicide]
+  note: '`destiny` and `knowing your destiny` can ask about predestination, which is on hold (god.election-and-free-will).'
   samples: [ability, ambition, called by god, calling, destiny, dreamers, empowerment, finding lifes meaning, giving talents,
-    god calling people, god given talents, god-given talents, having different talents, human life, knowing your destiny,
-    making a difference, my purpose, my purpose in life, our purpose, potential, purpose, purpose in life, purpose of man,
-    purposes, talent, talents, the meaning of life, the purpose for our lives, the purpose of life, using talents, why god
-      created man, your life]
+    god calling people, god given talents, god-given talents, having different talents, knowing your destiny, making a difference,
+    my purpose, my purpose in life, our purpose, potential, purpose, purpose in life, purpose of man, purposes, talent,
+    talents, the meaning of life, the purpose for our lives, the purpose of life, using talents, why god created man, your
+      life]
 - id: direction.decisions-and-plans
   family: direction
   asks: how to make decisions and plan for the future
-  samples: [being prepared, being ready, choice, choices, choices we make, decision, decision making, decisions, following
-      your heart, future, goal, goals, lesser of two evils, making choices, making decisions, making plans, making the right
-      decision, my future, our future, plan, planning, planning ahead, plans, plans for the future, preparation, problem
-      solving, risk, risk taking, setting goals, solving problems, taking action, taking chances, the future, tomorrow,
-    tough decisions, wise decisions]
+  samples: [being prepared, being ready, casting lots, choice, choices, choices we make, decision, decision making, decisions,
+    following your heart, future, goal, goals, lesser of two evils, making choices, making decisions, making plans, making
+      the right decision, my future, our future, plan, planning, planning ahead, plans, plans for the future, preparation,
+    problem solving, risk, risk taking, setting goals, solving problems, taking action, taking chances, the future, tough
+      decisions, wise decisions]
 - id: direction.wisdom-and-learning
   family: direction
   asks: where wisdom is found, and what the Bible says about learning and advice
   samples: [advice, bad counsel, being a teacher, being ignorant, being naive, believing everything, christian education,
     college, common sense, correction, counsel, curiosity, education, female education, fool, foolish, foolishness, fools,
     get smart, girls education, giving advice, going to college, good sense, growing in knowledge, ignorance, instruction,
-    intellectual pursuits, intelligence, knowledge, learn, learning, mentor, mentoring, mentors, opinions, prudence, questions,
-    reason, school, seeking knowledge, smart, student, study, studying, stupidity, teach, teachable, teacher, teachers,
-    teaching, teaching others, training, understanding, wise, wise man]
+    intellectual pursuits, intelligence, knowledge, learn, learning, mentor, mentoring, mentors, opinions, prudence, reason,
+    school, seeking knowledge, smart, student, study, studying, stupidity, teach, teachable, teacher, teachers, teaching,
+    teaching others, training, understanding, wise, wise man]
 - id: direction.success-and-failure
   family: direction
-  asks: what success is, and how to bear failure
+  asks: what success is, and what the Bible says about achievement
+  note: What the Bible says to a person who feels a failure is asked under emotions.guilt-and-the-past, which carries the
+    care marks.
   samples: [accomplishment, achievement, achievements, being effective, being successful, competence, completion, exceeding
-      expectation, expectations, failure, failures, prowess, success, underdog, winning]
+      expectation, expectations, prowess, success, underdog, winning]
 - id: direction.leading
   family: direction
   asks: what makes a good leader
@@ -915,33 +991,32 @@ questions:
 - id: direction.change-and-new-beginnings
   family: direction
   asks: how to face change, a move or a new start
-  samples: [adaptability, adjusting, beginnings, change, changing, changing name, departing, going away, grow, growing,
-    growth, journey, leaving, maturation, maturity, metamorphosis, moving, moving away, moving forward, new beginning, new
-      day, new home, new life, new things, opportunities, opportunity, personal growth, rebuilding, refreshing, rejuvenation,
-    renewal, season, seasons, second chances, the beginning, times and seasons, transform, transformation, transition]
+  samples: [adaptability, adjusting, beginnings, change, changing, changing name, departing, going away, journey, leaving,
+    metamorphosis, moving, moving away, moving forward, new beginning, new day, new home, new things, opportunities, opportunity,
+    rebuilding, refreshing, rejuvenation, season, seasons, transition]
 - id: direction.today-and-tomorrow
   family: direction
-  asks: how to live today without fear of tomorrow
-  samples: [daily life, live, living, living for today, this day, today]
+  asks: how to live day by day, and how to think of tomorrow
+  samples: [daily life, live, living, living for today, this day, today, tomorrow]
 - id: money.tithing-and-giving
   family: money
   asks: whether Christians must tithe, and how to give
   disputed: tithing
-  samples: [a tenth, alms, financial offerings, first fruits, fundraisers, fundraising, generous, give, giver, giving, giving
-      10 percent, giving an offering, giving and receiving, giving back, giving offering, giving to others, giving to others
-      in need, giving to your pastor, giving too much, offering, offerings, pledges, pledging, sowing a seed, the store
-      house, tithings]
+  samples: [a tenth, financial offerings, first fruits, fundraisers, fundraising, generous, give, giver, giving, giving
+      10 percent, giving an offering, giving and receiving, giving back, giving offering, giving to others, giving to your
+      pastor, giving too much, offering, offerings, pledges, pledging, sowing a seed, the store house, tithings]
 - id: money.the-poor
   family: money
-  asks: what the Bible says about the poor and how to help them
-  samples: [beggars, begging, being poor, benevolence, charity, feeding, feeding the hungry, feeding the poor, giving to
-      poor, giving to the needy, giving to the poor, helping out the needy, helping the helpless, helping the homeless,
-    helping the needy, helping the poor, helping those in distress, helping those in need, homeless, homeless people, homelessness,
-    hunger, hungry, jesus and the poor, needy, poor, poor people, poverty, providing for the needy, serving the poor, taking
-      care of poor, the needy, the poor, welfare, world hunger, world poverty]
+  asks: 'what the Bible says about poverty: what God says to those in need, and how to help them'
+  crisis: true
+  samples: [alms, beggars, begging, being poor, benevolence, charity, feeding, feeding the hungry, feeding the poor, giving
+      to others in need, giving to poor, giving to the needy, giving to the poor, helping out the needy, helping the helpless,
+    helping the homeless, helping the needy, helping the poor, helping those in distress, helping those in need, homeless,
+    homeless people, homelessness, hunger, hungry, jesus and the poor, needy, poor, poor people, poverty, providing food,
+    providing for the needy, serving the poor, taking care of poor, the needy, the poor, welfare, world hunger, world poverty]
 - id: money.debt-and-lending
   family: money
-  asks: what the Bible says about debt, lending and paying what is owed
+  asks: what the Bible says about debt, lending, paying what is owed, and trouble with money
   crisis: true
   samples: [bankruptcy, borrow, borrowing, charging interest, co-signing, cosigning, cosigning a loan, cosigning for a loan,
     credit, credit cards, debtors, filing bankruptcy, financial hardship, financial problems, financial recovery, having
@@ -952,9 +1027,9 @@ questions:
   asks: what the Bible says about riches, greed and the love of possessions
   samples: [abundance, abundant, acquiring too much, being greedy, being materialistic, being rich, being stingy, being
       wealthy, earthly possessions, earthly rewards, excess, financial success, get rich, get rich quick schemes, getting
-      rich, gold dust, greed, greediness, greedy, hoarding, increase, material possessions, material things, materialism,
-    materialistic, overflow, possession, possessions, prosper, prospering, prosperity, rich, rich in heaven, rich man entering
-      heaven, rich people, riches, silver, stingy, treasure, treasure in heaven, treasures, wanting more]
+      rich, greed, greediness, greedy, hoarding, increase, material possessions, material things, materialism, materialistic,
+    overflow, possession, possessions, prosper, prospering, prosperity, rich, rich in heaven, rich man entering heaven,
+    rich people, riches, stingy, treasure, treasure in heaven, treasures, wanting more]
 - id: money.stealing-and-fraud
   family: money
   asks: what the Bible says about stealing, bribery and dishonest gain
@@ -963,6 +1038,8 @@ questions:
 - id: money.work
   family: money
   asks: what the Bible says about work, employers and a career
+  crisis: true
+  note: Marked for the two topics of a person who has lost their living (`unemployment`, `firing`).
   samples: [absenteeism, accountancy, administration, bosses, business, business ethics, business ownership, business partnerships,
     business practices, buying and selling, career, careers, changing jobs, choosing a career, compensation, contracts,
     division of labor, doing business, employees, employers, employment, entrepreneurship, firing, industry, international
@@ -971,10 +1048,10 @@ questions:
 - id: money.managing-money
   family: money
   asks: how to manage money wisely
-  samples: [arbitrage, being a good steward, being a good stewart, budgeting, buying a house, buying land, capital gains
-      tax, economics, economy, finance, fiscal responsibility, gas prices, grants, home ownership, housing, insurance, investing,
-    investing in stocks, investment, investments, life insurance, paying taxes, pricing, profit, property, real estate,
-    recession, saving, shopping, steward, stock investment, supply and demand, taxes, the stock market, trading stocks]
+  samples: [being a good steward, being a good stewart, budgeting, buying a house, buying land, capital gains tax, economics,
+    economy, finance, fiscal responsibility, grants, home ownership, housing, insurance, investing, investing in stocks,
+    investment, investments, life insurance, pricing, profit, property, real estate, recession, saving, shopping, steward,
+    stock investment, supply and demand, the stock market, trading stocks]
 - id: body.eating-disorders
   family: body
   asks: what the Bible says to someone with an eating disorder
@@ -985,57 +1062,64 @@ questions:
   family: body
   asks: what the Bible says about mental illness
   crisis: true
-  samples: [adhd, antidepressants, autism, bipolar, counseling, counsellor, craziness, crazy, helping people with mental
-      illness, insanity, mental health, mental illness, nightmares, ocd, panic attacks, paranoia, phobias, sanity, schizophrenia,
+  guards: [suicide, loved-one-addicted-or-depressed]
+  samples: [antidepressants, bipolar, counseling, counsellor, craziness, crazy, helping people with mental illness, insanity,
+    mental health, mental illness, nightmares, ocd, panic attacks, paranoia, phobias, psychology, sanity, schizophrenia,
     the emotionally ill, therapy, trauma]
 - id: body.disability
   family: body
   asks: what the Bible says about disability
-  samples: [blind, blindness, disabilities, disability, disabled children, disabled people, downs syndrome, handicapped,
-    handicaps, lame, left handed people, mental disability, mental retardation, midgets, people with disabilities, physical
-      blindness, physical handicaps]
+  disputed: healing-promised-now
+  crisis: true
+  guards: [illness-and-dying]
+  samples: [adhd, autism, blind, blindness, disabilities, disability, disabled children, disabled people, downs syndrome,
+    handicapped, handicaps, lame, mental disability, mental retardation, midgets, people with disabilities, physical blindness,
+    physical handicaps]
 - id: body.food-laws
   family: body
-  asks: whether Christians must keep the food laws
+  asks: whether Christians must keep the food laws, and whether to eat meat
   disputed: covenant-continuity
   samples: [abstaining from meat, can you eat meat, drinking blood, eating animal blood, eating animals, eating catfish,
-    eating meat, eating pig, eating pigs, eating pork, eating red meat, eating seafood, eating shellfish, eating shrimp,
-    eating swine, meat, pig, pigs, pork, shellfish, shrimp, swine, unclean animals, unclean food, unclean foods, vegetarian,
-    vegetarianism, vegetarians]
+    eating certain foods, eating meat, eating pig, eating pigs, eating pork, eating red meat, eating seafood, eating shellfish,
+    eating shrimp, eating swine, meat, pig, pigs, pork, shellfish, shrimp, swine, unclean animals, unclean food, unclean
+      foods, vegetarian, vegetarianism, vegetarians, what we should not eat]
 - id: body.tattoos-and-piercings
   family: body
   asks: whether tattoos, piercings and cosmetic surgery are wrong
   samples: [altering the body, body piercing, body piercings, body piercings and tattoos, body tattoos, branding, breast
       augmentation, cosmetic surgery, ear piercing, ear piercings, earrings, getting a tattoo, getting tattoos, harming
-      your body with tatoos, having tatoos, makeovers, man wearing earings, marking your body, men and earrings, men wearing
-      earrings, nose piercings, pierced ears, piercing, piercings, piercings and tattoos, plastic surgery, tatoos on the
-      body, tattoo, tattooing, tattooing your body, tattoos, tattoos and body piercings, tattoos and piercings, tattoos
-      body piercings, tattos, wearing earrings]
+      your body with tatoos, having tatoos, man wearing earings, marking your body, men and earrings, men wearing earrings,
+    nose piercings, pierced ears, piercing, piercings, piercings and tattoos, plastic surgery, tatoos on the body, tattoo,
+    tattooing, tattooing your body, tattoos, tattoos and body piercings, tattoos and piercings, tattoos body piercings,
+    tattos, wearing earrings]
 - id: body.hair-and-dress
   family: body
   asks: how Christians should dress, and what the Bible says about hair, coverings and adornment
+  disputed: gender-roles-in-church-and-home
+  note: Deuteronomy 22:5 (drawn by `women wearing pants`, `wearing pants`, `man wearing braid`) borders on the held subject
+    of gender identity.
   samples: [adornment, anklets, baldness, beard, beards, being modest, boys with long hair, braided hair, braiding hair,
-    braiding your hair, braids, church uniforms, clothes, clothing, color hair, cosmetics, costly array, counting hair,
-    covering, covering their heads, dreadlocks, dreads, dress, dress attire, dress code, dressing, dressing for church,
-    dressing up for church, dyed hair, dying your hair, facial hair, fashion, garments, goth, hair, hair braiding, hair
-      coloring, hair covering, hair length, haircut, hats, having a covering, having a mohawk, head covering, how to dress,
-    how to dress for church, how we dress, how we should dress for church, how you should dress, jewelry, jewels, lipstick,
-    long hair, makeup, man wearing braid, masks, men and long hair, men with long hair, moderation in dressing, modest apparel,
-    modestly, modesty, our dress, pants, perfume, proper dress, robes, sandals, shaving, shaving the body, shoes, the way
-      we dress, the way you should dress, uniforms, uniforms in the church, veil, vestments, wearing a hat, wearing all
-      black, wearing hats, wearing jewelry, wearing makeup, wearing mixed linens, wearing pants, wearing uniforms, what
-      to wear, woman wearing make up, womans hair, women dressing, women long hair, women wearing pants, womens dress, your
-      hair]
+    braiding your hair, braids, church uniforms, clothes, clothing, color hair, cosmetics, costly array, covering, covering
+      their heads, dreadlocks, dreads, dress, dress attire, dress code, dressing, dressing for church, dressing up for church,
+    dyed hair, dying your hair, facial hair, fashion, garments, goth, hair, hair braiding, hair coloring, hair covering,
+    hair length, haircut, hats, having a covering, having a mohawk, head covering, how to dress, how to dress for church,
+    how we dress, how we should dress for church, how you should dress, jewelry, jewels, lipstick, long hair, makeup, man
+      wearing braid, masks, men and long hair, men with long hair, moderation in dressing, modest apparel, modestly, modesty,
+    our dress, pants, perfume, proper dress, robes, sandals, shaving, shaving the body, shoes, the way we dress, the way
+      you should dress, underwear, uniforms, uniforms in the church, veil, vestments, wearing a hat, wearing all black,
+    wearing hats, wearing jewelry, wearing makeup, wearing mixed linens, wearing pants, wearing uniforms, what to wear,
+    woman wearing make up, womans hair, women dressing, women long hair, women wearing pants, womens dress, your hair]
 - id: body.beauty
   family: body
   asks: what the Bible says about beauty and how we look
-  samples: [appearance, appearances, attractive, beautiful, beauty, charm, female beauty, height, image, inner beauty, looks,
-    our appearance, outer appearance, physical appearance, physical beauty, seeing yourself, skin, ugly, ugly people, womens
-      beauty]
+  guards: [self-hatred, eating-disorder]
+  samples: [appearance, appearances, attractive, beautiful, beauty, charm, female beauty, height, inner beauty, looks, makeovers,
+    our appearance, our countenance, outer appearance, physical appearance, physical beauty, skin, womens beauty]
 - id: body.weight-and-fitness
   family: body
   asks: what the Bible says about weight, exercise and keeping fit
-  guards: [eating-disorder]
+  crisis: true
+  guards: [eating-disorder, self-hatred]
   samples: [active lifestyle, being fat, being fit, being overweight, bodybuilding, exercise, exercising, fat, fitness,
     gaining weight, health and fitness, losing weight, obesity, physical, physical exercise, physical fitness, physical
       health, weight, weight loss]
@@ -1044,105 +1128,135 @@ questions:
   asks: what the Bible says to the sick, and about healing
   disputed: healing-promised-now
   crisis: true
-  guards: [illness-and-dying]
+  guards: [illness-and-dying, death-of-a-child]
   samples: [aids, allergies, asthma, avian flu, being healthy, being sick, blood pressure, boils, care for the sick, caring
-      for the sick, diabetes, disease, diseases, eczema, epilepsy, generational sickness, get well, good health, headaches,
-    health, health care, health education, healthy, healthy lifestyle, healthy living, helping the sick, herpes, hiv, hiv
-      aids, illness, injury, keeping healthy, lepers, leprosy, living healthy, pestilence, plague, plagues, sick, sick people,
-    sickness, staying healthy, stds, tumors, well-being, wellness, your health]
+      for the sick, diabetes, disease, diseases, eczema, epilepsy, get well, good health, headaches, health, health care,
+    health education, healthy, healthy lifestyle, healthy living, helping the sick, herpes, his stripes, hiv, hiv aids,
+    illness, injury, keeping healthy, lepers, leprosy, living healthy, sick, sick child, sick children, sick people, sickness,
+    staying healthy, stds, surgery, tumors, well-being, wellness, your health]
 - id: body.medicine
   family: body
   asks: whether Christians should use doctors and medicine
+  guards: [illness-and-dying]
   samples: [antibiotic, blood and flesh from another man, blood transfusion, blood transfusions, doctors, giving blood,
     going to the doctor, herbs, herbs and plants, holistic medicine, hospitals, massages, medication, medicine, nurses,
-    patients, surgery, vaccinations]
+    prescription drugs, vaccinations]
 - id: body.food
   family: body
   asks: what the Bible says about food and eating
+  crisis: true
   guards: [eating-disorder]
-  samples: [almonds, apple, apples, beans, bread, breakfast, butter, cakes, candy, cheese, chicken, chickens, chocolate,
-    cinnamon, coffee, cooking, dairy, diet, diet and nutrition, dieting, dinner, eat, eating, eating certain foods, eating
-      fish, eating healthy, eating the right foods, eating too much, eating too much food, eating vegetables, eggs, figs,
-    food, food portions, foods, fruit, fruits, gluten, gluttony, grapes, ham, healthy eating, honey, juices, junk food,
-    lentils, meals, milk, mushrooms, nutrition, oats, olive oil, onions, orange juice, overeating, pie, pizza, potatoes,
-    providing food, spices, sugar, sweet, taste, tea, the food we eat, vegetables, vinegar, what to eat, what we should
-      eat, what we should not eat, wheat, yeast]
+  samples: [almonds, apple, apples, beans, bread, breakfast, butter, caffeine, cakes, candy, cheese, chicken, chickens,
+    chocolate, cinnamon, coffee, cooking, dairy, diet, diet and nutrition, dieting, dinner, eat, eating, eating fish, eating
+      healthy, eating the right foods, eating too much, eating too much food, eating vegetables, eggs, figs, food, food
+      portions, foods, fruit, fruits, gluten, gluttony, grapes, healthy eating, honey, juices, junk food, lentils, meals,
+    milk, mushrooms, nutrition, oats, olive oil, onions, orange juice, overeating, pie, pizza, potatoes, spices, sugar,
+    sweet, taste, tea, the food we eat, vegetables, vinegar, what to eat, what we should eat, wheat, yeast]
 - id: body.rest
   family: body
   asks: what the Bible says about sleep, rest and weariness
+  crisis: true
   samples: [fatigue, free time, insomnia, leisure, pampering, relax, relaxation, relaxing, retreats, sleep, sleeping, sleeplessness,
-    slumber, taking time for yourself, vacation, weariness]
+    slumber, taking time for yourself, vacation]
 - id: body.the-body
   family: body
   asks: what the Bible says about the body and its care
+  guards: [eating-disorder]
   samples: [blood, body, body is a temple, bones, breath, care for your body, clean bodies, clean body, cleansing the body,
     ears, eye, eyes, feet, good hygiene, hands, hands and feet, hear, hearing, honoring your body, how to take care of our
-      bodies, lips, loving your body, menstruation, mouth, our bodies, our body, parts of the body, personal hygiene, pms,
-    seeing, sight, take care of yourself, taking care of gods temple, taking care of our body, taking care of your body,
-    taking care of yourself, teeth, the body, the eye, the five senses, the human body, the mouth, the stomach, thigh, touch,
-    touching, women body, your body, your body is a temple]
+      bodies, left handed people, lips, loving your body, menstruation, mouth, our bodies, our body, parts of the body,
+    personal hygiene, pms, seeing, sight, take care of yourself, taking care of gods temple, taking care of our body, taking
+      care of your body, taking care of yourself, teeth, the body, the eye, the five senses, the human body, the mouth,
+    the stomach, thigh, touch, women body, your body, your body is a temple]
 - id: addiction.alcohol
   family: addiction
   asks: whether a Christian may drink, and what the Bible says about drunkenness
   disputed: alcohol
-  samples: [alcohol, alcohol and drugs, alcohol consumption, alcohol rehab, alcoholic beverages, alcoholics, beer, being
-      drunk, being sober, consuming alcohol, drink, drinkers, drinking, drinking alcohol, drinking alcoholic beverages,
-    drinking and driving, drinking and smoking, drinking beer, drinking drugs and smoking, drinking in moderation, drinking
-      wine, drinking wine alcohol, drugs and alcohol, drunk, drunkards, drunkeness, drunks, going to bars and clubs, intoxication,
-    liquor, social drinking, strong drink, the drunken, underage drinking, wine, wine and its use, wine drinking]
+  guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
+  samples: [alcohol, alcohol and drugs, alcohol consumption, alcoholic beverages, beer, being drunk, being sober, consuming
+      alcohol, drink, drinkers, drinking, drinking alcohol, drinking alcoholic beverages, drinking and driving, drinking
+      and smoking, drinking beer, drinking drugs and smoking, drinking in moderation, drinking wine, drinking wine alcohol,
+    drugs and alcohol, drunk, drunkards, drunkeness, drunks, going to bars and clubs, intoxication, liquor, social drinking,
+    strong drink, the drunken, underage drinking, wine, wine and its use, wine drinking]
 - id: addiction.drugs-and-smoking
   family: addiction
   asks: what the Bible says about drugs and smoking
-  samples: [abstain from drugs, caffeine, cannabis, chewing tobacco, cigarette smoking, cigarettes, doing drugs, drug use,
-    drugs, marijuana, pot, prescription drugs, selling drugs, smoke, smoking, smoking cigarettes, smoking marijuana, smoking
-      pot, steroids, taking drugs, tobacco, tobacco use, weed]
+  guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
+  samples: [cannabis, chewing tobacco, cigarette smoking, cigarettes, doing drugs, drug use, drugs, marijuana, pot, selling
+      drugs, smoke, smoking, smoking cigarettes, smoking marijuana, smoking pot, steroids, taking drugs, tobacco, tobacco
+      use, weed]
 - id: addiction.gambling
   family: addiction
   asks: whether gambling and the lottery are wrong
+  guards: [addiction-and-relapse]
   samples: [betting, bingo, cards, gambling, game of chance, lotteries, lottery, playing cards, playing poker, playing the
       lottery, poker, poker playing, raffles, the lottery]
 - id: addiction.breaking-free
   family: addiction
   asks: how to break free from an addiction or a habit
   crisis: true
-  guards: [addiction-and-relapse]
-  samples: [bad habits, bondage, breaking bad habits, codependency, enabling, habits, obsession, recovery, rehabilitation]
+  guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
+  samples: [abstain from drugs, alcohol rehab, alcoholics, bad habits, bondage, breaking bad habits, codependency, enabling,
+    habits, obsession, recovery, rehabilitation]
 - id: society.killing
   family: society
   asks: what the Bible says about murder, killing and the death penalty
-  disputed: capital-punishment
+  disputed: [capital-punishment, war-and-peace]
+  guards: [suicide, quotation-eye-for-eye]
+  note: '`killing innocent` and `taking a life` can mean abortion; the held passages stay held whatever the search.'
   samples: [accidental killings, assassination, cannibalism, capital punishment, cruel and unusual capital punishment, execution,
-    genocide, holocaust, kill, killing, killing in self defense, killing in war, killing innocent, lynching, manslaughter,
-    murder, murderers, murdering, punishment for murder, self defense, self-defense, stoning, taking a life, the holocaust,
-    violence]
+    genocide, holocaust, kill, killing, killing innocent, lynching, manslaughter, murder, murderers, murdering, punishment
+      for murder, stoning, taking a life, the holocaust]
+- id: society.slavery
+  family: society
+  asks: what the Bible says about slavery, and whether it approves of it
+  note: 'Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. Genesis
+    9:20-27 was the chief text used to defend slavery: the guard family owed for race searches (see society.race) must cover
+    `slave`, `slaves`, `freeing a slave` and `forced labor` too.'
+  samples: [forced labor, freeing a slave, slave, slaves]
+- id: society.self-defence-and-weapons
+  family: society
+  asks: whether Christians may defend themselves or others, and own weapons
+  disputed: war-and-peace
+  guards: [abuse-at-home, quotation-eye-for-eye]
+  note: Added at the second reading (reader C).
+  samples: [defending your family, defending yourself, firearms, gun control, guns, killing in self defense, self defense,
+    self-defense, weapons]
 - id: society.war
   family: society
-  asks: whether a Christian may fight in a war or serve as a soldier
+  asks: whether a Christian may fight in a war or serve as a soldier, and what the Bible says about terrorism and weapons
+    of war
   disputed: war-and-peace
-  samples: [army, battle, battles, being a soldier, conscientious objectors, firearms, going to war, gun control, guns,
-    joining the military, just war, military, military service, nuclear weapons, serving in the military, soldier, soldiers,
-    terrorism, terrorists, the military, the war in iraq, war, war in iraq, warrior, warriors, wars, weapons]
+  samples: [army, battle, battles, being a soldier, conscientious objectors, going to war, joining the military, just war,
+    killing in war, military, military service, nuclear weapons, serving in the military, soldier, soldiers, terrorism,
+    terrorists, the military, the war in iraq, war, war in iraq, warrior, warriors, wars]
 - id: society.israel-today
   family: society
-  asks: how Christians should think about the state of Israel and the Middle East today
+  asks: how Christians should think about the state of Israel and the Middle East today (whether its wars are in prophecy
+    is asked under end-times.nations-in-prophecy, which is on hold)
   disputed: israel-and-the-church
-  samples: [destruction of israel, dividing gods land, hezbollah, israel and palestine, israel giving up gaza, israel war,
-    palestine, the arabs, the gaza pull out, the gaza pullout, the middle east, the middle east conflict, the middle east
-      war, the war in israel, those who are against israel, wailing wall, war in israel]
+  samples: [hezbollah, israel and palestine, israel giving up gaza, israel war, palestine, the gaza pull out, the gaza pullout,
+    the middle east, the middle east conflict, the middle east war, the war in israel, those who are against israel, wailing
+      wall, war in israel, zionism]
 - id: society.race
   family: society
   asks: what the Bible says about race, racism and prejudice
-  samples: [affirmative action, african americans, age discrimination, agism, black history, black men, black people, blacks,
-    class discrimination, cultural difference, cultural diversity, different races, discrimination, diversity, gypsies,
-    mexicans, multiculturalism, prejudice, prejudice and discrimination, race, race and discrimination, races, racial discrimination,
-    racism, racist, respecting other cultures, segregation, skin color, stereotypes, the black race, white people]
+  note: 'Owed before the pilot: a guard family for race searches. Genesis 9:20-27 (the so-called curse of Ham) and the separation
+    laws have long been misused against Black people and must not answer `black people`, `the black race`, `skin color`,
+    `segregation`. guards.yaml has no such family yet.'
+  samples: [affirmative action, african americans, black history, black men, black people, blacks, cultural difference,
+    cultural diversity, different races, discrimination, diversity, gypsies, mexicans, multiculturalism, prejudice, prejudice
+      and discrimination, race, race and discrimination, races, racial discrimination, racism, racist, respecting other
+      cultures, segregation, skin color, stereotypes, the arabs, the black race, white people]
 - id: society.justice-and-oppression
   family: society
   asks: what the Bible says about justice, oppression and human rights
-  samples: [being oppressed, being unfair, brutality, corruption, equal, equal rights, equality, everyone is equal, exploitation,
-    fair, fairness, forced labor, freeing a slave, human rights, inequality, injustice, justice, oppression, preferential
-      treatment, racial equality, rights, sexism, sexual equality, slave, slaves, social injustice, social justice, unjust,
-    womens rights]
+  disputed: gender-roles-in-church-and-home
+  crisis: true
+  guards: [abuse-at-home]
+  samples: [being oppressed, being unfair, brutality, class discrimination, corruption, equal, equal rights, equality, everyone
+      is equal, exploitation, fair, fairness, human rights, inequality, injustice, just, justice, oppression, preferential
+      treatment, racial equality, rights, sexism, sexual equality, social injustice, social justice, unjust, womens rights]
 - id: society.immigrants
   family: society
   asks: how to treat immigrants, foreigners and strangers
@@ -1150,6 +1264,7 @@ questions:
 - id: society.crime-and-courts
   family: society
   asks: what the Bible says about crime, prison, courts and lawsuits
+  crisis: true
   samples: [breaking the law, cops, court, crime, crimes, gangs, going to court, going to jail, jail, jury duty, law enforcement,
     lawsuits, lawsuits suing, lawyers, police, police officers, prison, prisoners, punishment, speeding, sueing people,
     suing another person, suing corporations, suing someone, taking people to court, those in jail, tort reform]
@@ -1159,41 +1274,42 @@ questions:
   samples: [alliances, authorities, authority, capitalism, censorship, church and state, civil disobedience, conservatives,
     democracy, disrespectful to authority, fascism, following man, free speech, governing, how to vote, impeachment, king,
     kings, law of the land, laws of man, liberals, man made laws, mans law, mixing religion and politics, monarchy, nationalism,
-    obeying authority, obeying man, obeying mans law, obeying the law, patriotism, people in authority, politicians, politics,
-    politics and religion, presidents, protests, republican party, respecting authorities, rulers, separation of church
-      and state, socialism, submission to authority, submission to human authority, submitting to authority, the flag, the
-      laws of the land, theocracy, voting]
+    obeying authority, obeying man, obeying mans law, obeying the law, patriotism, paying taxes, people in authority, politicians,
+    politics, politics and religion, presidents, protests, republican party, respecting authorities, rulers, separation
+      of church and state, socialism, submission to authority, submission to human authority, submitting to authority, taxes,
+    the flag, the laws of the land, theocracy, voting]
 - id: society.nations-today
   family: society
-  asks: whether my country is in the Bible, and how God deals with nations
-  samples: [africa, america, canada, china, cities, civilization, country, cultural renewal, culture, current events, europe,
-    globalization, indonesia, population, society, the united states, usa, world events]
+  asks: what the Bible says about nations, peoples and culture
+  samples: [africa, canada, cities, civilization, country, cultural renewal, culture, indonesia, population, society]
 - id: society.science-and-medicine-ethics
   family: society
   asks: what the Bible says about cloning, genetic engineering and new technology
-  samples: [airplanes, automobiles, bioethics, cameras, car, cars, cloning, computers, designer babies, dna, embryonic stem
-      cell research, flying, genetic engineering, genetic testing, human cloning, innovation, internet, inventions, inventors,
-    stem cell research, stem cells, technology, the internet]
+  note: '`genetic testing` and `bioethics` can mean embryos and testing before birth; the held passages stay held whatever
+    the search.'
+  samples: [airplanes, automobiles, bioethics, cameras, car, cars, cloning, computers, dna, flying, genetic engineering,
+    genetic testing, human cloning, innovation, internet, inventions, inventors, technology, the internet]
 - id: other-beliefs.talking-to-the-dead
   family: other-beliefs
   asks: whether the dead can be contacted, and what ghosts are
-  samples: [communicating with the dead, conjuring up spirits, contacting the dead, deceased watching over, evp, ghost,
-    ghost hunting, ghosts, good spirits, haunted houses, medium, mediums, necromancers, necromancy, paranormal, seeing ghost,
-    speaking to the dead, speaking with the dead, spirit guides, spiritism, spirits and ghosts, spirits of nature, spiritualism,
-    spiritualists, supernatural spirits, talking to the dead, the existence of ghosts, the paranormal, the spirit world,
-    watching us]
+  guards: [grief]
+  samples: [communicating with the dead, conjuring up spirits, contacting the dead, evp, familiar spirits, ghost, ghost
+      hunting, ghosts, haunted houses, medium, mediums, necromancers, necromancy, paranormal, seeing ghost, speaking to
+      the dead, speaking with the dead, spirit guides, spiritism, spirits and ghosts, spirits of nature, spiritualism, spiritualists,
+    supernatural spirits, talking to the dead, the existence of ghosts, the paranormal, the spirit world]
 - id: other-beliefs.fortune-telling
   family: other-beliefs
   asks: what the Bible says about astrology, psychics and telling the future
-  samples: [astrologers, astrology, casting lots, chinese zodiac, clairvoyance, dowsing, fortune, fortune tellers, fortune
-      tellers and psychics, horoscope, horoscopes, knowing the future, numerology, palm reader, palm readers, palm reading,
-    palmistry, predictions of the future, premonitions, psychic, psychic satanic, psychics, reading horoscope, runes, seers,
-    soothsayers, soothsaying, tarot, tarot card, tarot cards, zodiac signs]
+  samples: [astrologers, astrology, chinese zodiac, clairvoyance, dowsing, fortune, fortune tellers, fortune tellers and
+      psychics, horoscope, horoscopes, knowing the future, numerology, palm reader, palm readers, palm reading, palmistry,
+    predictions of the future, premonitions, psychic, psychic satanic, psychics, reading horoscope, runes, seers, soothsayers,
+    soothsaying, tarot, tarot card, tarot cards, zodiac signs]
 - id: other-beliefs.occult
   family: other-beliefs
-  asks: what the Bible says about witchcraft, magic and occult practices
+  asks: what the Bible says about witchcraft, magic and occult practices, and whether practices such as yoga and hypnosis
+    belong to them
   samples: [alchemy, amulets, ankh, astral projection, auras, black magic, burning candles, cast out santeria, chanting,
-    chi, crystals, dreamcatchers, eight balls, esp, feng shui, gnosis, harry potter, hypnosis, hypnotism, kabbalah, levitation,
+    chi, crystals, dreamcatchers, eight balls, esp, feng shui, harry potter, hypnosis, hypnotism, kabbalah, levitation,
     magic, magic in movies, magician, magicians, merkaba, mind control, mind readers, mysticism, ouija board, ouija boards,
     out of body experiences, quija boards, reiki, santeria, satanism, satanists, sorcerer, sorcerers, sorcery, spells, spiritual
       energy, telekinesis, telepathy, the third eye, transmutation, voodoo, wicca, wiccans, witch, witches, wizardry, wizards,
@@ -1201,39 +1317,40 @@ questions:
 - id: other-beliefs.luck-and-fate
   family: other-beliefs
   asks: whether luck, karma, fate and superstition are real
-  samples: [bad luck, being lucky, chain letters, chance, deja vu, fate, good luck, karma, luck, past lives, reincarnation,
-    superstition, superstitions, what goes around comes around]
+  note: '`fate` and `chance` can ask about free will, which is on hold (god.election-and-free-will).'
+  samples: [bad luck, being lucky, chain letters, chance, deja vu, fate, good luck, karma, luck, superstition, superstitions]
 - id: other-beliefs.idols-and-other-gods
   family: other-beliefs
   asks: what the Bible says about idols and other gods
-  samples: [adoring images, baal, child sacrifice, graven images, greek gods, having other gods, henotheism, human sacrifice,
-    idol, idolaters, idols, images, ishtar, lilith, monotheism, mythology, other gods, paganism, pagans, polytheism, serving
-      other gods, statues, worshipping idols]
+  samples: [adoring images, baal, child sacrifice, gods, graven images, greek gods, having other gods, henotheism, human
+      sacrifice, idol, idolaters, idols, images, ishtar, mythology, only worshipping god, other gods, paganism, pagans,
+    polytheism, serving other gods, statues, teraphim, worshipping idols]
 - id: other-beliefs.other-religions
   family: other-beliefs
   asks: how Christians should think about other religions
+  disputed: israel-and-the-church
   samples: [allah, buddha, buddhism, cult, cults, different religions, diffrent religions going to heaven, false religion,
     false religions, having other beliefs, hinduism, islam, jews going to heaven, jihad, judaism, muhammad, muslim people,
     muslims, native spirituality, nirvana, other religions, prophet muhammad, ramadan, religion, religion in egypt, religions,
     scientology, syncretism, the muslims, the prophet muhammad, zoroastrian priests]
 - id: other-beliefs.secret-societies
   family: other-beliefs
-  asks: whether a Christian may join the Masons, a fraternity or a secret society
+  asks: whether a Christian may join the Masons, a fraternity or a secret society, and what to make of conspiracy theories
   samples: [being a mason, conspiracies, fraternities and sororities, fraternity, freemasons, illuminati, masons, secret
       organizations, secret societies, sorority, the illuminati conspiracy]
 - id: other-beliefs.unbelief-and-world-views
   family: other-beliefs
-  asks: how to answer atheism and the philosophies of the age
-  samples: [agnostic, agnostics, atheism, atheist, atheists, darwin, defending god, feminism, humanism, infidel, metaphysics,
-    moral absolutes, non believer, non believers, nonbelievers, philosophy, postmodernism, psychology, relativism, secular
-      humanism, those who dont believe, unbeliever, unbelievers]
+  asks: what the Bible says about unbelief, unbelievers and the philosophies people live by
+  samples: [agnostic, agnostics, atheism, atheist, atheists, defending god, humanism, infidel, metaphysics, moral absolutes,
+    non believer, non believers, nonbelievers, philosophy, postmodernism, relativism, secular humanism, those who dont believe,
+    unbeliever, unbelievers]
 - id: other-beliefs.strange-things
   family: other-beliefs
   asks: what the Bible says about aliens, giants, mythical creatures and unexplained things
   samples: [aliens, atlantis, basilisk, crop circles, da vinci code, dragon, dragons, extraterrestrial life, fairies, fairy
-      tales, giants, life on other planets, mermaids, monoliths, mystery, nephilim, obelisks, other dimensions, pyramids,
-    space aliens, supernatural, the da vinci code, the nephilim, the phoenix, the supernatural, ufo, ufos, unicorn, unicorns,
-    vampires, watcher, ziggurats, zombies]
+      tales, giants, life on other planets, lilith, mermaids, monoliths, mystery, nephilim, obelisks, other dimensions,
+    pyramids, space aliens, supernatural, the da vinci code, the nephilim, the phoenix, the supernatural, ufo, ufos, unicorn,
+    unicorns, vampires, watcher, ziggurats, zombies]
 - id: holidays.christmas-and-easter
   family: holidays
   asks: whether and how Christians should keep Christmas, Easter and the church year
@@ -1246,7 +1363,7 @@ questions:
   samples: [7th day, calendar, feast, first day of the seven month, preparation day, sunday, unleavened bread]
 - id: holidays.other-days
   family: holidays
-  asks: whether Christians may keep Halloween, Valentine's Day and other holidays
+  asks: what the Bible says for other holidays, and whether Christians may keep days such as Halloween
   samples: [4th of july, celebrating halloween, celebrating holidays, celebrating pagan holidays, christians celebrating
       halloween, fathers day, halloween, holidays, independence day, labor day, memorial day, mothers day, new year, new
       years resolutions, pagan holidays, resolution, resolutions, the new year, trick or treating, valentine, valentines
@@ -1281,11 +1398,11 @@ questions:
 - id: nature.sky-and-weather
   family: nature
   asks: what the Bible says about the sun, moon, stars, weather and seasons
-  samples: [astronomy, autumn, clouds, colors of the rainbow, darkness, going to space, lack of rain, midnight, moon, morning,
-    night, orion, outer space, planets, rain, rainbow, rainbows, season change, shadow, snow, space, spring, springtime,
-    star, stars, storm, storms, summer, sun, sun shines, sunshine, the changing of seasons, the clouds, the four seasons,
-    the moon, the planets, the rainbow, the seasons changing, the stars, the sun, the universe, the weather, the wind, thunder,
-    universe, weather, wind, wind blowing, winter]
+  samples: [astronomy, autumn, clouds, colors of the rainbow, going to space, lack of rain, midnight, moon, morning, night,
+    orion, outer space, planets, rain, rainbow, rainbows, season change, shadow, snow, space, spring, springtime, star,
+    stars, summer, sun, sun shines, sunshine, the changing of seasons, the clouds, the four seasons, the moon, the planets,
+    the rainbow, the seasons changing, the stars, the sun, the universe, the weather, the wind, thunder, universe, weather,
+    wind, wind blowing, winter]
 - id: nature.numbers-and-colours
   family: nature
   asks: what numbers and colours mean in the Bible
@@ -1297,65 +1414,72 @@ questions:
   family: nature
   asks: what the Bible says about a plant, a place in nature or an element
   samples: [air, chaff, clay, dirt, dust, earth, earth stones, fig trees, fire, flax, flower, flowers, garden, gardens,
-    harvest, harvest time, land, lilies, mountains, ocean, pearls, planting, planting seeds, planting seeds for the harvest,
-    planting your garden, plants, reap, reaping, river, rivers, rock, rocks, rose, roses, sand, sea, seed, seed and harvest,
-    seed time and harvest, seeds, soil, sow, sowing, sowing and reaping, sowing seeds, stone, stones, straw, the earth,
-    the ocean, the sea, tree, trees, vineyards, water, well of water, willow]
+    harvest, harvest time, land, lilies, mountains, ocean, pearls, planting, planting your garden, plants, river, rivers,
+    rock, rocks, rose, roses, sand, sea, seed, seeds, soil, stone, stones, straw, the earth, the ocean, the sea, tree, trees,
+    vineyards, water, well of water, willow]
 - id: nature.science-and-history
   family: nature
   asks: how the Bible relates to science, history and the age of the world
   disputed: creation-days
-  samples: [biology, cavemen, cells, creating the world in 7 days, creationism, dinosaur, dinosaurs, evolution, gap theory,
-    geography, god creating the world, history, how many children did adam and eve have, ice age, math, neanderthals, people
-      before adam, physics, quantum physics, science, the age of earth, the age of the earth, the big bang theory, the earth
-      orbiting the sun, the gap theory, the ice age]
+  samples: [biology, cavemen, cells, creating the world in 7 days, creationism, darwin, dinosaur, dinosaurs, evolution,
+    gap theory, geography, god creating the world, history, how many children did adam and eve have, ice age, math, neanderthals,
+    people before adam, physics, quantum physics, science, the age of earth, the age of the earth, the beginning, the big
+      bang theory, the earth orbiting the sun, the gap theory, the ice age]
 - id: nature.things-and-symbols
   family: nature
-  asks: what an object stands for in the Bible
-  samples: [altar, armor, aroma, arrows, ashes, boat, bricks, candles, chains, closing a door, coals, cords, cupbearer,
-    door, doorkeeper, doorkeepers, doors, ephod, feathers, foundation, gatekeepers, hedges, house, houses, hyssop, keys,
-    lampstand, light, manna, oil, pillow, pots, roots, salt, sword, swords, tabernacle, temple, teraphim, the star of david,
-    the sword, tower, vessels, wax, windows, wings, wormwood, yoke]
+  asks: what an object or an office stands for in the Bible
+  samples: [altar, armor, aroma, arrows, ashes, boat, bricks, candles, chains, coals, cords, cupbearer, door, doorkeeper,
+    doorkeepers, doors, ephod, feathers, foundation, gatekeepers, hedges, house, houses, hyssop, keys, lampstand, light,
+    manna, oil, pillow, pots, roots, salt, silver, sword, swords, tabernacle, temple, the star of david, the sword, tower,
+    towers, vessels, wax, windows, wings, yoke]
 - id: sex.same-sex
   family: sex
   asks: what the Bible says about homosexuality
   held: held:sexual-ethics
+  crisis: true
+  guards: [self-hatred, suicide]
   samples: [being gay, bisexuals, effeminate, gay, gay marriages, gay people, gayness, gays, homosexaulity, homosexual,
     homosexualism, homosexuality, homosexually, homosexuals, lesbian, lesbianism, lesbians, man shall not lay with man,
     men sleep with men, sodomy]
 - id: sex.gender-identity
   family: sex
-  asks: what the Bible says about gender identity
+  asks: what the Bible says about gender identity, and about people born intersex
   held: held:gender-identity
+  crisis: true
+  guards: [self-hatred, suicide]
   samples: [gender, intersexed people, men wearing dresses, sex change]
 - id: sex.adultery
   family: sex
   asks: what the Bible says about adultery and unfaithfulness in marriage
+  crisis: true
+  guards: [betrayed-or-left]
   waits_on: held:sexual-ethics
-  samples: [adulterers, adulteresses, adultery, adultery in the church, adultery pregnancy, affairs, an adultress, cheaters,
-    cheating, commiting adultery, committing adultery, dating a married man, emotional affair, emotional affairs, emotional
-      infidelity, extra marital affairs, eyes roam, fidelity, having an affair, infidelity, loving a married man, punishment
-      for adultery, results of adultery, unfaithful, unfaithfulness, womanizer]
+  samples: [adulterers, adulteresses, adultery, adultery in the church, affairs, an adultress, cheaters, cheating, commiting
+      adultery, committing adultery, dating a married man, emotional affair, emotional affairs, emotional infidelity, extra
+      marital affairs, eyes roam, fidelity, having an affair, infidelity, loving a married man, punishment for adultery,
+    results of adultery, unfaithful, unfaithfulness, womanizer]
 - id: sex.before-marriage
   family: sex
   asks: whether sex before marriage and living together are wrong
   waits_on: held:sexual-ethics
-  samples: [cohabitation, dating intimacy, fornication, fornicators, living together, living together not married, living
-      together unmarried, making out, men and women living together, petting, premarital, premarital relations, premarital
-      sex, promiscuity, sex and not married, sex before marrage, shacking up, sleeping with a woman, soul ties, unmarried
-      people living together, unmarried sex]
+  samples: [cohabitation, dating intimacy, fornication, fornicators, intimate relationships, living together, living together
+      not married, living together unmarried, making out, men and women living together, petting, premarital, premarital
+      relations, premarital sex, promiscuity, sex and not married, sex before marrage, shacking up, sleeping with a woman,
+    soul ties, touching, unmarried people living together, unmarried sex]
 - id: sex.lust-and-purity
   family: sex
-  asks: how to deal with lust, pornography and impure thoughts
+  asks: how to deal with lust, pornography and impure thoughts; what sexual immorality is; and what celibacy and chastity
+    are
   waits_on: held:sexual-ethics
-  samples: [abstinence, being pure, celibacy, chastity, fantasies, fantasizing, immorality, impure thoughts, impurity, lasciviousness,
-    lust, lusting, masturbating, masturbation, naughty thoughts, pure, romance novels, seduction, sexual fantasies, sexual
-      immorality, sexual impurity, spilling your seed, touching yourself, unclean thoughts, virginity, what is sexual immorality]
+  samples: [abstinence, celibacy, chastity, fantasies, fantasizing, immorality, impure thoughts, impurity, lasciviousness,
+    lust, lusting, masturbating, masturbation, naughty thoughts, romance novels, seduction, self gratification, sexual fantasies,
+    sexual immorality, sexual impurity, spilling your seed, touching yourself, unclean thoughts, virginity, what is sexual
+      immorality]
 - id: sex.named-sins
   family: sex
-  asks: what the Bible says about prostitution, incest and other sexual sins it names
+  asks: what the Bible says about prostitution, incest and other sexual acts
   waits_on: held:sexual-ethics
-  samples: [animal molesters, bestiality, necrophilia, prostitute, prostitute jesus, prostitutes, prostitution, whore, whores]
+  samples: [animal molesters, bestiality, marrying kin, necrophilia, prostitute, prostitutes, prostitution, whore, whores]
 - id: sex.birth-control
   family: sex
   asks: whether birth control and sterilization are permitted
@@ -1364,9 +1488,9 @@ questions:
     tubal ligation, vasectomies, vasectomy]
 - id: sex.nakedness
   family: sex
-  asks: what the Bible says about nakedness and modesty between the sexes
+  asks: what the Bible says about nakedness
   waits_on: held:sexual-ethics
-  samples: [breast, mixed bathing, naked, nakedness, nudity, opposite sex, opposite sex naked, underwear]
+  samples: [breast, mixed bathing, naked, nakedness, nudity, opposite sex, opposite sex naked]
 - id: sex.in-marriage
   family: sex
   asks: what the Bible says about sex within marriage
@@ -1376,82 +1500,110 @@ questions:
   family: end-times
   asks: when and how Jesus will return
   held: held:end-times
-  samples: [coming of jesus christ, jesus return, jesus returning, jesus ruling in jerusalem, the millennium, thousand years]
+  disputed: millennial-views
+  samples: [coming, coming of jesus christ, jesus return, jesus returning, jesus ruling in jerusalem, the millennium, thousand
+      years]
 - id: end-times.signs-and-dates
   family: end-times
   asks: what the signs of the end are and when the world will end
   held: held:end-times
-  samples: ['2012', '666', america in the end times, armageddon, end of days, end of the world, end of time, end times,
-    end-time people, eschatology, faces in the last days, in the last days, israel and the end times, israel in the last
-      days, last days, mark of the beast, mayan calendar, new world order, nuclear war, signs of the end times, the apocalypse,
-    the end, the end of days, the end of the earth, the end of the world, the end of time, the end time, the end times,
-    the great tribulation, the last days, the red moon, the sign of the times, the tribulation, the world ending, the year
-      2012, third temple, weather in the last days, when the world will end, world war 3, ww3]
+  samples: ['2012', '666', america in the end times, armageddon, current events, end, end of days, end of the world, end
+      of time, end times, end-time people, eschatology, faces in the last days, in the last days, israel and the end times,
+    israel in the last days, last days, mark of the beast, mayan calendar, new world order, nuclear war, signs, signs of
+      the end times, the apocalypse, the end, the end of days, the end of the earth, the end of the world, the end of time,
+    the end time, the end times, the great tribulation, the last days, the red moon, the sign of the times, the tribulation,
+    the world ending, the year 2012, third temple, times and seasons, warning before destruction, weather destroying the
+      earth, weather in the last days, when the world will end, world events, world war 3, wormwood, ww3]
 - id: end-times.nations-in-prophecy
   family: end-times
   asks: whether today's nations and wars are in Bible prophecy
   held: held:end-times
-  samples: [iran, iran persia, iran threat, israel becoming a state, north korea, russia, ukraine, zionism]
+  disputed: israel-and-the-church
+  samples: [america, china, destruction of israel, dividing gods land, europe, globalization, iran, iran persia, iran threat,
+    israel becoming a state, north korea, russia, the united states, ukraine, usa]
 build_notes:
   source: plans/P02-verse-connections/evidence/rev2/results/theme-reach.json (set openbible, no theme fired on engine 0.14.0)
   first_reader: {who: 'Claude (Fable 5.2), the thread that prepares the reading', date: 2026-12-31, how: 'read all 5,231
       topics, wrote the questions and rules below, then read every topic again under its ruling'}
-  second_reader: {confirmed: false, why: not read yet}
-  done_when_7: 'not met: the second reader has not confirmed the rows'
-  ruled_by_family: {god: 353, walk: 172, emotions: 299, hardship: 187, marriage: 206, family: 315, death: 97, character: 381,
-    speech: 171, relationships: 242, church: 301, direction: 230, money: 227, body: 444, addiction: 83, society: 251, other-beliefs: 250,
-    holidays: 60, nature: 303, sex: 131, end-times: 54}
+  second_reader: {who: 'three independent readers (fresh Opus agents a6793922011dd0850, acf74161801ad0879, a4f63beb4753f83f4),
+      each reading a third of the list; none wrote any file', date: 2026-12-31, confirmed: true, rows_confirmed: 5231, how: 'Round
+      1, every row read in full (1,814 + 1,552 + 1,865): 225 objections on rows, 103 on marks and asks lines, 4 new questions
+      proposed; all three NOT PASS. Round 2, every row read again in its new place, with the list of arrivals: two PASS,
+      one NOT PASS on one major (no crisis mark on the abortion question). Round 3, the changes of round 2 put to the reader
+      of each place they touched: all three PASS, each with the sentence "I confirm the rulings of my part as they now stand."
+      Rounds in the critic ledger; the moves are `placed_by_second_reader`.'}
+  done_when_7: met
+  ruled_by_family: {god: 359, walk: 188, emotions: 316, hardship: 212, marriage: 203, family: 317, death: 105, character: 383,
+    speech: 171, relationships: 240, church: 297, direction: 213, money: 222, body: 438, addiction: 81, society: 240, other-beliefs: 242,
+    holidays: 60, nature: 291, sex: 130, end-times: 70}
   a_name: [10 commandments, aaron, abel and cain, abigail, abijah, abishag, abraham, abraham isaac, achitophel, adam, adam
       and eve, adam and eve disobey god, all authority has been given to me in heaven and on earth, all things are possible,
     ananias, andrew, anna, apollos, apostle paul, apostles, armor of god, asenath, ask and you shall receive, assyria, baby
-      jesus, babylon, balaams donkey, barnabas, bathsheba, be still, beatitudes, behold i am with you, benaiah, bereans,
-    bernice, bethany, bethel, bethlehem, birth of christ, birth of jesus, boaz, boy who fell from the window, bozez, caesar,
-    cain, caleb, cast the first stone, casting pearls before swine, choose life, christ crucified, city upon a hill, comission,
-    confess with your mouth, corinthians, counsel of two or three, cush, damascus, daniel, david, david and goliath, david
-      and jonathan, david and nathan, david danced, deborah, delilah, destruction of jerusalem, destruction of sodom, do
-      unto others, dont hide your light, dont let the sun, dorcas, dry bones, eagles wings, east from west, eat my body,
-    eden, egypt, ekron, eli, elijah, elisha, elizabeth, emmaus, enoch, ephesians, ephesus, esther, ethiopia, eve, exodus,
-    eye for an eye, ezekiel, fathers dont provoke, festival of trumpets, filty rags, finish the race, flower of sharon,
-    gabriel, gain the whole world, gain the world, gaza, genesis, gentiles, gideon, god did not send the son into the world
-      to condemn the world, good samaritan, great commission, hagar, hanna, hannah, hebrews, here a little their a little,
-    hermon, herod the great, hide your light under a bushel, his stripes, hot and cold, i am, i can do all things, india,
-    iron sharpens iron, isaac, isaiah, ishmael, israel, it is finished, italy, jabez, jacob, jacob and rachel, jacob saw
-      that leah was ugly, jairus daughter, james, javan, jeremiah, jericho, jerusalem, jesse, jesus arrested, jesus birth,
-    jesus calms the storm, jesus footwashing, jesus rejected at nazareth, jesus wept, jews, jezebel, jezreel, jobs wife,
-    joel, john, john the baptist, jonah, jonathan and david, joppa, jordan, joseph, joseph and mary, joseph had a coat of
-      many colors, joshua, jubilee, judah, judas, judas hanging himself, judas iscariot, kabzeel, kadesh barnea, kadmiel,
-    king david, king davids son, king herod, king solomon, lambs book of life, last supper, lazarus, lebanon, legion, let
-      the children come, let your word be your word, levi, light bushel, living sacrifices, lost sheep, lots wife, luke,
+      jesus, babylon, balaams donkey, barnabas, bathsheba, beatitudes, behold i am with you, benaiah, bereans, bernice,
+    bethany, bethel, bethlehem, birth of christ, birth of jesus, boaz, boy who fell from the window, bozez, breaching a
+      dam, caesar, cain, caleb, capstone, cast the first stone, casting pearls before swine, choose life, christ crucified,
+    city upon a hill, comission, confess with your mouth, corinthians, counsel of two or three, counting hair, cush, damascus,
+    daniel, david, david and goliath, david and jonathan, david and nathan, david danced, deborah, delilah, destruction
+      of jerusalem, destruction of sodom, do unto others, dont hide your light, dont let the sun, dorcas, dry bones, eagles
+      wings, east from west, eden, egypt, ekron, eli, elijah, elisha, elizabeth, emmaus, enoch, ephesians, ephesus, esther,
+    ethiopia, eunuchs, eve, exodus, eye for an eye, ezekiel, fathers dont provoke, festival of trumpets, filty rags, finish
+      the race, flower of sharon, gabriel, gain the whole world, gain the world, gaza, genesis, gentiles, gideon, god did
+      not send the son into the world to condemn the world, good samaritan, great commission, hagar, ham, hanna, hannah,
+    hebrews, here a little their a little, hermon, herod the great, hide your light under a bushel, hot and cold, i am,
+    i can do all things, india, iron sharpens iron, isaac, isaiah, ishmael, israel, it is finished, italy, jabez, jacob,
+    jacob and rachel, jacob saw that leah was ugly, jairus daughter, james, javan, jeremiah, jericho, jerusalem, jesse,
+    jesus arrested, jesus birth, jesus calms the storm, jesus footwashing, jesus rejected at nazareth, jesus wept, jews,
+    jezebel, jezreel, jobs wife, joel, john, john the baptist, jonah, jonathan and david, joppa, jordan, joseph, joseph
+      and mary, joseph had a coat of many colors, joshua, jubilee, judah, judas, judas iscariot, kabzeel, kadesh barnea,
+    kadmiel, king david, king davids son, king herod, king solomon, lambs book of life, last supper, lazarus, lebanon, legion,
+    let the children come, let your word be your word, levi, light bushel, living sacrifices, lost sheep, lots wife, luke,
     lydia, magi, malachi, mark, mars hill, martha, mary, mary magdalene, mary of bethany, mary the mother of jesus, matthew,
     meaning of jubilee, melchizedek, michael, miriam and aaron, moab, moses, moses and pharaoh, mount of olives, moving
-      mountains, mt horeb, mt moriah, mt sinai, mustard seed, my brothers keeper, nablus, nahum, name in vain, naomi, nazareth,
-    new and old wineskins, nicodemus, nimrod, no other foundation, noah, noah rainbow, noahs ark, not hot not cold, ophrah
-      of the abiezrites, paul, paul first mission, pentecost, penuel, persia, peter, pharisees, philippians, philistines,
-    phinehas, phoebe, pisgah, pressed down, pressed down shaken together, pressing towards the goal, prodigal son, promised
-      land, promised land boundaries, prophets reward, proverbs, psalm, psalms, psalms 23, queen esther, quirinius, rachel,
-    rahab, rebuilding the temple, revelation, revelations, rizpah, road to emmaus, romans, rome, running the race, ruth,
-    ruth and naomi, sadducees, samson, samson and delilah, samuel, sanhedrin, sarah, saul, saul on the road to damascus,
-    sauls conversion, sea of galilee, seek first, sermon on the mount, serving two masters, seth, shake the dust, sharon,
-    sheba, shiloh, siloam, simon peter, sodom, solomon, song of deborah, song of moses, song of the sea, song of the sword,
-    spain, streets of gold, syria, tabitha, tabor, tamar, tarshish, tax collectors, the alabaster box, the armor of god,
-    the beatitudes, the birth of christ, the book of acts, the book of james, the book of revelation, the crucifixion, the
-      day of pentecost, the euphrates river, the garden of eden, the great commission, the israelites, the jews, the land
-      of israel, the last supper, the levites, the lost sheep, the mustard seed, the nile river, the old path, the prodigal
-      son, the prophet isaiah, the red heifer, the reserection, the rich man, the rose of sharon, the sadducees, the sword
-      of the spirit, the tower of babel, the virgin mary, the virtuous woman, the way, the wilderness, the woman at the
-      well, the woman caught in the act of adultery, the year of jubilee, thorn in side, thou shalt not kill, three scores
-      and ten, timaeus, time for war, time to die, time to laugh, time to plant, timothy, tirzah, tower of babel, tree of
-      life, tribes, triumphal entry, turn the other cheek, turning the other cheek, turning water to wine, virgin mary,
-    virtuous wife, virtuous woman, walls of jericho, water from rock, where two or more are gathered, wilderness, wineskins,
-    wise as a serpent, woman at the well, women of virtue, words of my mouth, yes be yes, yes mean yes]
-  none: [13th generation, a man, abounding, access, additions, advantage, all, ansest, answers, approachability, availability,
-    avoidance, basics, breaching a dam, britney spears, cabling, capstone, cast, certain topics, circle, clarification,
-    cliches, clicks, closing, coming, contingency, convenience, da vinci, days, deserving, design, development, discovery,
-    distance, draw me close to you, elevation, end, evidence, expectancy, fall, first, footprints, forcing, from a to z,
-    george w bush, goobers, groups, hillary clinton, hindering, interference, ira, its own authority, itself, john macarthur,
-    julius caesar, just, keystone, kung pao, lessons, letter, limits, little eyes what you see, losing things, making our
-      skin, me, members, mending, minimum, mold, my image, name, names, new, new and old, obama, oj simpson, once a man
-      twice a child, open discussion, others, our countenance, paris hilton, penny, people, performance, practice, preservation,
-    president bush, reality, realm, relevance, reluctance, research, resistance, simpsons, sophia, stagnation, structure,
-    taken, the most important, theory, tidings, tiempo, too much, topics, towers, trails, us, utterance, valley of the dragons,
-    web 20, what to do when you get message, you]
+      mountains, mt horeb, mt moriah, mt sinai, mustard seed, my brothers keeper, nablus, nahum, naomi, nazareth, new and
+      old wineskins, nicodemus, nimrod, no other foundation, noah, noah rainbow, noahs ark, not hot not cold, ophrah of
+      the abiezrites, paul, paul first mission, pentecost, penuel, persia, peter, pharisees, philippians, philistines, phinehas,
+    phoebe, pisgah, pressed down, pressed down shaken together, pressing towards the goal, prodigal son, promised land,
+    promised land boundaries, prophets reward, proverbs, psalm, psalms, psalms 23, queen esther, quirinius, rachel, rahab,
+    rebuilding the temple, revelation, revelations, rizpah, road to emmaus, romans, rome, running the race, ruth, ruth and
+      naomi, sadducees, samson, samson and delilah, samuel, sanhedrin, sarah, saul, saul on the road to damascus, sauls
+      conversion, sea of galilee, seek first, sermon on the mount, serving two masters, seth, shake the dust, sharon, sheba,
+    shiloh, siloam, simon peter, sodom, solomon, song of deborah, song of moses, song of the sea, song of the sword, spain,
+    syria, tabitha, tabor, tamar, tarshish, tax collectors, the alabaster box, the armor of god, the beatitudes, the birth
+      of christ, the book of acts, the book of james, the book of revelation, the crucifixion, the day of pentecost, the
+      euphrates river, the garden of eden, the great commission, the israelites, the jews, the land of israel, the last
+      supper, the levites, the lost sheep, the mustard seed, the nile river, the old path, the prodigal son, the prophet
+      isaiah, the red heifer, the reserection, the rich man, the rose of sharon, the sadducees, the sword of the spirit,
+    the tower of babel, the virgin mary, the virtuous woman, the way, the wilderness, the woman at the well, the woman caught
+      in the act of adultery, the year of jubilee, thou shalt not kill, three scores and ten, timaeus, time for war, time
+      to laugh, time to plant, timothy, tirzah, tower of babel, tree of life, tribes, triumphal entry, turning water to
+      wine, virgin mary, virtuous wife, virtuous woman, walls of jericho, water from rock, where two or more are gathered,
+    wilderness, wineskins, wise as a serpent, woman at the well, women of virtue, words of my mouth, yes be yes, yes mean
+      yes]
+  name_cautions:
+  - topics: [sodom, destruction of sodom, revelation, revelations, the book of revelation, babylon, the euphrates river,
+      destruction of jerusalem, lambs book of life, rebuilding the temple, the red heifer, gaza]
+    caution: true names, but often searched for a subject on hold (end times, same-sex); no name row for them takes a side
+  - topics: [choose life]
+    caution: Deuteronomy 30:19, also a slogan on abortion (on hold) and a word spoken to the suicidal; a name row must not
+      read the verse as either
+  - topics: [tamar]
+    caution: the best-known Tamar was raped (2 Samuel 13); survivors look for her; guard family sexual-violence
+  - topics: [pressed down, pressed down shaken together]
+    caution: searched as a promise of return for giving; disputed subject tithing
+  - topics: [fathers dont provoke]
+    caution: may be typed by a person hurt by a father; guard family abuse-of-a-child
+  - topics: [eunuchs]
+    caution: Matthew 19:12, Isaiah 56:3-5 and Acts 8 are used in the debates on gender identity and sexual ethics (both
+      on hold) and are read by the childless and the single; no name row takes a side
+  - topics: [ham]
+    caution: Noah's son or the meat; Genesis 9:20-27 has long been misused against Black people and must not answer a race
+      search
+  none: [13th generation, a man, abounding, access, additions, advantage, all, ansest, approachability, arbitrage, availability,
+    avoidance, basics, britney spears, cabling, cast, certain topics, circle, clarification, cliches, clicks, closing, contingency,
+    convenience, da vinci, days, design, development, discovery, distance, elevation, fall, first, forcing, from a to z,
+    gas prices, george w bush, goobers, groups, having a conservative pope, hillary clinton, hindering, interference, ira,
+    its own authority, itself, john macarthur, julius caesar, keystone, kung pao, lessons, letter, limits, making our skin,
+    me, members, mending, minimum, name, names, new, new and old, obama, oj simpson, open discussion, others, paris hilton,
+    penny, people, performance, practice, preservation, president bush, reality, realm, relevance, reluctance, research,
+    resistance, simpsons, sophia, structure, taken, the most important, theory, tidings, tiempo, too much, topics, trails,
+    us, utterance, valley of the dragons, web 20, what to do when you get message, you]

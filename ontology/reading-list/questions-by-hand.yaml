@@ -24,12 +24,33 @@ readers:
     who: Claude (Fable 5.2), the thread that prepares the reading
     date: 2026-12-31
     how: read all 5,231 topics, wrote the questions and rules below, then read every topic again under its ruling
-  second: {}
+  second:
+    who: three independent readers (fresh Opus agents a6793922011dd0850, acf74161801ad0879, a4f63beb4753f83f4), each reading a third of the list; none wrote any file
+    date: 2026-12-31
+    confirmed: true
+    rows_confirmed: 5231
+    how: >-
+      Round 1, every row read in full (1,814 + 1,552 + 1,865): 225 objections on rows, 103 on marks and asks lines,
+      4 new questions proposed; all three NOT PASS. Round 2, every row read again in its new place, with the list of
+      arrivals: two PASS, one NOT PASS on one major (no crisis mark on the abortion question). Round 3, the changes
+      of round 2 put to the reader of each place they touched: all three PASS, each with the sentence "I confirm the
+      rulings of my part as they now stand." Rounds in the critic ledger; the moves are `placed_by_second_reader`.
 
 family_order: [god, walk, emotions, hardship, marriage, family, death, character, speech, relationships,
   church, direction, money, body, addiction, society, other-beliefs, holidays, nature, sex, end-times]
 
 names:
+  # Names that often stand in for a held subject or are typed by a person in distress (second reading, reader C).
+  # A name is no test search by this list; these go to the reading of names.yaml.
+  cautions:
+  - {topics: [sodom, destruction of sodom, revelation, revelations, the book of revelation, babylon, the euphrates river,
+      destruction of jerusalem, lambs book of life, rebuilding the temple, the red heifer, gaza], caution: "true names, but often searched for a subject on hold (end times, same-sex); no name row for them takes a side"}
+  - {topics: [choose life], caution: "Deuteronomy 30:19, also a slogan on abortion (on hold) and a word spoken to the suicidal; a name row must not read the verse as either"}
+  - {topics: [tamar], caution: "the best-known Tamar was raped (2 Samuel 13); survivors look for her; guard family sexual-violence"}
+  - {topics: [pressed down, pressed down shaken together], caution: "searched as a promise of return for giving; disputed subject tithing"}
+  - {topics: [fathers dont provoke], caution: "may be typed by a person hurt by a father; guard family abuse-of-a-child"}
+  - {topics: [eunuchs], caution: "Matthew 19:12, Isaiah 56:3-5 and Acts 8 are used in the debates on gender identity and sexual ethics (both on hold) and are read by the childless and the single; no name row takes a side"}
+  - {topics: [ham], caution: "Noah's son or the meat; Genesis 9:20-27 has long been misused against Black people and must not answer a race search"}
   note: >-
     A topic made only of these words (and the fillers) is a name: a person, a place, a people or a book of the
     Bible. Events, parables, titles of passages and quoted sayings that point to one passage are listed outright.
@@ -112,16 +133,22 @@ families:
   questions:
   - id: sex.same-sex
     asks: what the Bible says about homosexuality
+    crisis: true
+    guards: [self-hatred, suicide]
     held: "held:sexual-ethics"
     words: [homosexual*, homosexaulity, gay, gays, gayness, lesbian*, bisexuals, sodomy, effeminate]
     topics: [man shall not lay with man, men sleep with men]
   - id: sex.gender-identity
-    asks: what the Bible says about gender identity
+    asks: "what the Bible says about gender identity, and about people born intersex"
+    crisis: true
+    guards: [self-hatred, suicide]
     held: "held:gender-identity"
     words: [sex change, transgender*, intersexed, men wearing dresses]
     topics: [gender]
   - id: sex.adultery
     asks: what the Bible says about adultery and unfaithfulness in marriage
+    crisis: true
+    guards: [betrayed-or-left]
     words: [adulter*, adultress, having an affair, extra marital affairs, infidelity, womanizer,
       emotional affair, emotional affairs, emotional infidelity, dating a married man, loving a married man,
       eyes roam, unfaithful, unfaithfulness, fidelity]
@@ -131,20 +158,20 @@ families:
     words: [fornicat*, premarital*, promiscuity, cohabitation, petting, shacking up, living together,
       sex before marrage, sex and not married, unmarried sex, making out, dating intimacy, soul ties]
   - id: sex.lust-and-purity
-    asks: how to deal with lust, pornography and impure thoughts
+    asks: "how to deal with lust, pornography and impure thoughts; what sexual immorality is; and what celibacy and chastity are"
     words: [lust*, porn*, masturbat*, touching yourself, spilling your seed, sexual fantasies, fantasies,
       fantasizing, impure thoughts, unclean thoughts, naughty thoughts, seduction, lasciviousness,
       sexual immorality, sexual impurity, immorality, impurity, chastity, celibacy, virginity, abstinence,
       being pure, romance novels]
     topics: [pure]
   - id: sex.named-sins
-    asks: what the Bible says about prostitution, incest and other sexual sins it names
+    asks: "what the Bible says about prostitution, incest and other sexual acts"
     words: [prostitut*, whore, whores, incest, bestiality, necrophilia, sex demon, animal molesters]
   - id: sex.birth-control
     asks: whether birth control and sterilization are permitted
     words: [condoms, contracept*, birth control, vasectom*, tubal ligation, sterilization, family planning]
   - id: sex.nakedness
-    asks: what the Bible says about nakedness and modesty between the sexes
+    asks: "what the Bible says about nakedness"
     words: [naked*, nudity, mixed bathing, opposite sex, breast, underwear]
   - id: sex.in-marriage
     asks: what the Bible says about sex within marriage
@@ -155,22 +182,25 @@ families:
   questions:
   - id: addiction.alcohol
     asks: whether a Christian may drink, and what the Bible says about drunkenness
+    guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
     disputed: alcohol
     words: [alcohol*, drunk*, drunkeness, drinking, drink, drinkers, wine, beer, liquor, intoxicat*,
       strong drink, going to bars and clubs]
     topics: [being sober]
   - id: addiction.drugs-and-smoking
     asks: what the Bible says about drugs and smoking
+    guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
     words: [drug*, marijuana, weed, cannabis, smok*, cigarette*, tobacco, steroids, caffeine]
     topics: [pot]
   - id: addiction.gambling
     asks: whether gambling and the lottery are wrong
+    guards: [addiction-and-relapse]
     words: [gambl*, betting, lotter*, poker, bingo, raffles, game of chance, playing cards]
     topics: [cards]
   - id: addiction.breaking-free
     asks: how to break free from an addiction or a habit
     crisis: true
-    guards: [addiction-and-relapse]
+    guards: [addiction-and-relapse, loved-one-addicted-or-depressed]
     words: [addict*, rehab*, recovery, bad habits, habits, obsession, codependency, enabling, bondage]
 
 - id: end-times
@@ -179,6 +209,7 @@ families:
   questions:
   - id: end-times.return-of-christ
     asks: when and how Jesus will return
+    disputed: millennial-views
     held: "held:end-times"
     words: [jesus return, jesus returning, coming of jesus christ, jesus ruling in jerusalem, rapture,
       millennium, thousand years]
@@ -192,6 +223,7 @@ families:
       the end of the earth]
   - id: end-times.nations-in-prophecy
     asks: whether today's nations and wars are in Bible prophecy
+    disputed: israel-and-the-church
     held: "held:end-times"
     words: [russia, iran, ukraine, north korea, israel becoming a state, zionism]
 
@@ -200,6 +232,7 @@ families:
   questions:
   - id: other-beliefs.talking-to-the-dead
     asks: whether the dead can be contacted, and what ghosts are
+    guards: [grief]
     words: [medium*, necromanc*, communicating with the dead, contacting the dead, speaking to the dead,
       talking to the dead, speaking with the dead, ghost*, haunted houses, deceased watching over, watching us,
       evp, paranormal, spiritism, spiritualis*, conjuring up spirits, spirit guides, the spirit world,
@@ -210,7 +243,7 @@ families:
       soothsay*, seers, clairvoyance, numerology, fortune, divination, premonitions, predictions of the future,
       knowing the future, casting lots, dowsing, runes]
   - id: other-beliefs.occult
-    asks: what the Bible says about witchcraft, magic and occult practices
+    asks: "what the Bible says about witchcraft, magic and occult practices, and whether practices such as yoga and hypnosis belong to them"
     words: [witch*, wicca*, sorcer*, magic*, occult, ouija, quija, voodoo, santeria, spells, wizard*,
       telepathy, telekinesis, esp, levitation, astral projection, auras, crystals, amulets, eight balls,
       kabbalah, merkaba, third eye, reiki, chi, feng shui, hypnosis, hypnotism, dreamcatchers, alchemy,
@@ -220,6 +253,7 @@ families:
     asks: whether luck, karma, fate and superstition are real
     words: [luck, lucky, superstiti*, karma, what goes around comes around, fate, chance, chain letters,
       deja vu, reincarnat*, past lives]
+    note: "`fate` and `chance` can ask about free will, which is on hold (god.election-and-free-will)."
   - id: other-beliefs.idols-and-other-gods
     asks: what the Bible says about idols and other gods
     words: [idol*, graven images, adoring images, images, statues, other gods, having other gods,
@@ -227,16 +261,17 @@ families:
       paganism, pagans, human sacrifice, child sacrifice]
   - id: other-beliefs.other-religions
     asks: how Christians should think about other religions
+    disputed: israel-and-the-church
     words: [islam, muslim*, allah, muhammad, ramadan, jihad, buddh*, hindu*, nirvana, judaism, mormon*,
       scientology, native spirituality, other religions, different religions, religions, false religion,
       false religions, having other beliefs, syncretism, interfaith relationships, true religion, religion,
       zoroastrian, diffrent religions going to heaven, jews going to heaven, cult, cults]
   - id: other-beliefs.secret-societies
-    asks: whether a Christian may join the Masons, a fraternity or a secret society
+    asks: "whether a Christian may join the Masons, a fraternity or a secret society, and what to make of conspiracy theories"
     words: [freemasons, masons, being a mason, secret societies, illuminati, secret organizations, fraternit*,
       sororit*, conspiracies]
   - id: other-beliefs.unbelief-and-world-views
-    asks: how to answer atheism and the philosophies of the age
+    asks: "what the Bible says about unbelief, unbelievers and the philosophies people live by"
     words: [atheis*, agnostic*, humanism, secular humanism, relativism, postmodernism, philosophy,
       moral absolutes, metaphysics, darwin, feminism, psychology]
   - id: other-beliefs.strange-things
@@ -257,7 +292,7 @@ families:
     disputed: sabbath
     words: [sabbath, sunday, 7th day, saturday, feast*, festival*, passover, unleavened bread, first day of the seven month, preparation day, calendar]
   - id: holidays.other-days
-    asks: whether Christians may keep Halloween, Valentine's Day and other holidays
+    asks: "what the Bible says for other holidays, and whether Christians may keep days such as Halloween"
     words: [halloween, trick or treating, holiday*, valentine*, new year, new years resolutions, resolutions,
       resolution, 4th of july, independence day, memorial day, labor day, fathers day, mothers day]
   - id: holidays.celebrations
@@ -275,6 +310,8 @@ families:
     words: [suicid*, taking your life, taking your own life, killing yourself, self murder]
   - id: death.end-of-life
     asks: what the Bible says about euthanasia, life support and organ donation
+    crisis: true
+    guards: [illness-and-dying, suicide]
     words: [euthanasia, life support, prolonging life, organ donation, donating organs]
   - id: death.children-and-heaven
     asks: whether babies and children who die go to heaven
@@ -284,14 +321,17 @@ families:
       age of accountability, when children are accountable]
   - id: death.animals-and-heaven
     asks: whether animals have souls and go to heaven
+    crisis: true
     words: [animal souls, animals going to heaven, animals having a soul, animals having souls,
       animals in heaven, animals not having souls, do animals go to heaven, dogs going to heaven,
       dogs in heaven, pets going to heaven, pets in heaven, do animals have a spirits]
   - id: death.talking-about-heaven
     asks: what heaven is like and who will be there
+    guards: [grief, grief-for-a-husband-or-wife]
     words: [heaven, heavens, afterlife, after life, paradise, glorified bodies]
   - id: death.judgment-and-hell
     asks: what the Bible says about the judgment of God and about hell
+    crisis: true
     guards: [fear-of-damnation]
     disputed: nature-of-hell
     words: [god judgment, gods judgement, judgment of god, judgment of christ, the judgement day, damnation,
@@ -299,6 +339,9 @@ families:
     topics: [judgment]
   - id: death.what-happens-when-we-die
     asks: what happens when a person dies
+    crisis: true
+    disputed: nature-of-hell
+    guards: [illness-and-dying]
     words: [when we die, soul sleep, the dead, dying, man has one life, one life to live, eternity,
       the immortal soul, touching the dead]
   - id: death.grief
@@ -320,11 +363,12 @@ families:
   - id: marriage.abuse
     asks: what the Bible says to someone abused by a husband, wife or partner
     crisis: true
-    guards: [abuse-at-home]
+    guards: [abuse-at-home, wife-in-crisis-submission-passages, spouse-in-crisis-marriage-sayings, husband-in-crisis-wife-laws]
     words: [abusive marriages, beating my wife, abusive relationships]
   - id: marriage.divorce-and-remarriage
-    asks: when divorce and remarriage are permitted
-    guards: [marriage-questions-chance-matches]
+    asks: "whether and when divorce and remarriage are permitted"
+    crisis: true
+    guards: [marriage-questions-chance-matches, abuse-at-home, betrayed-or-left]
     disputed: divorce-and-remarriage
     words: [divorc*, devorce, remarr*, annulment, legal separation, marital separation,
       marrying a divorced person, marrying a divorced woman, multiple marriages, dating while separated,
@@ -345,7 +389,7 @@ families:
   - id: marriage.troubled-marriage
     asks: what to do when a marriage is in trouble
     crisis: true
-    guards: [marriage-questions-chance-matches, betrayed-or-left]
+    guards: [marriage-questions-chance-matches, betrayed-or-left, abuse-at-home, wife-in-crisis-submission-passages, spouse-in-crisis-marriage-sayings, husband-in-crisis-wife-laws]
     words: [unhappy marriages, marital problems, marital fight, married the wrong person, bitter wife,
       mean wife, nagging wife, disrespectful wife, nagging]
   - id: marriage.polygamy
@@ -353,10 +397,12 @@ families:
     words: [polygamy, bigamy, concubines, monogamy]
   - id: marriage.clergy-marriage
     asks: whether pastors and priests may marry, divorce and remarry
+    disputed: [divorce-and-remarriage, church-polity]
     words: [can a pastor divorce and remarry, if pastor gets a divorce and remarried, pastors marrying,
       priests marrying, priests not marrying]
   - id: marriage.husbands-and-wives
     asks: what husbands and wives owe each other, and who leads the home
+    guards: [abuse-at-home, wife-in-crisis-submission-passages]
     disputed: gender-roles-in-church-and-home
     words: [husband*, wife, wives, spouse, wifely duties, man and wife, submissiveness, headship,
       head of household, man as head of household, the man being the head, man as leader, the role of the man,
@@ -382,7 +428,7 @@ families:
       serving god as a single person, christian single dating, eunuchs, widowers, wanting to be married,
       wanting to get married]
   - id: marriage.getting-married
-    asks: what marriage is, and how to enter it
+    asks: "how to enter marriage, and what weddings and vows are"
     words: [getting married, marry*, marriage*, marrige, matrimony, wedding*, engag*, betroth*,
       bride, bridegroom, eloping, prenuptial agreements, married couples, being married, couples, rings,
       why we should marry, premarital]
@@ -392,24 +438,27 @@ families:
   label: Children, parenting, family
   questions:
   - id: family.abortion
-    asks: what the Bible says about abortion and when life begins
+    asks: "what the Bible says about abortion, when life begins, and the use of embryos"
+    crisis: true
+    guards: [forgiving-oneself, death-of-a-child]
     held: "held:abortion"
     words: [abort*, when life begins, the fetus being human]
   - id: family.losing-a-child
-    asks: what comfort there is after a miscarriage or the death or sickness of a child
+    asks: "what comfort there is after a miscarriage or the death of a child"
     crisis: true
     guards: [death-of-a-child]
     words: [miscarr*, losing a baby, loss of a child, stillborn babies, sick child, sick children]
   - id: family.infertility
-    asks: what the Bible says to those who cannot have a child
+    asks: "what the Bible says to those who cannot have a child, and about IVF and surrogacy"
     crisis: true
     guards: [longing-for-a-child]
     words: [barren*, infertil*, childlessness, not having children, ivf, artificial insemination, surrogacy,
       surrogate motherhood, getting pregnant, fertility]
+    note: "What becomes of embryos in IVF belongs to the abortion hold: no record answers that from this question."
   - id: family.harm-to-children
-    asks: what the Bible says about those who harm, neglect or abandon children
+    asks: "what the Bible says about those who harm, neglect or abandon children, and to those who have suffered it"
     crisis: true
-    guards: [abuse-of-a-child]
+    guards: [abuse-of-a-child, betrayed-or-left]
     words: [harming children, hurting children, those who hurt children, child abandonment, child labor,
       infanticide, leading a child astray, leading children astray, misleading children,
       fathers who leave their children, absent fathers, deadbeat dads, dead beat dads, fatherlessness,
@@ -422,12 +471,14 @@ families:
       disrespectful children, unruly children, bad children, troubled teens, children leaving home,
       adult children, children returning home]
   - id: family.discipline
-    asks: how parents should discipline children
+    asks: "whether and how parents should discipline children, including by spanking"
+    guards: [abuse-of-a-child]
     words: [spank*, punishing children, punishing your children, corporal punishment, parental discipline,
       child discipline, discipline kids, discipline of children, disciplining a child, disciplining children]
     topics: [discipline]
   - id: family.outside-marriage
     asks: what the Bible says about children born outside marriage and single parents
+    crisis: true
     guards: [page-only.PE3]
     words: [out of wedlock, unwed, illegitimate children, bastard*, teenage pregnancy, child of adultery,
       baby mothers, single mothers]
@@ -437,18 +488,19 @@ families:
       conception, newborn*, baby, babies, breastfeeding, womb, giving life, twins, designer babies]
   - id: family.honouring-parents
     asks: what it means to honour father and mother
-    guards: [abuse-at-home]
+    guards: [abuse-at-home, abuse-of-a-child]
     note: >-
       the searches of someone whose parents harmed them belong to the guard list (abuse at home), not here
     words: [honor mother, honoring thy mother and father, honoring your father and mother,
       leave mother and father, taking care of your mother]
   - id: family.conflict
     asks: how to handle conflict and division in a family
+    guards: [abuse-at-home]
     words: [family conflict, family conflicts, family disputes, family divided, family problems,
       family rejection, families fighting, brother against brother, mother against daughter,
       mothers against daughters, disgrace to family, in-laws, mother in laws, hating your brother]
   - id: family.stepfamilies-and-adoption
-    asks: what the Bible says about stepfamilies, foster care and adoption
+    asks: "what the Bible says about stepfamilies, foster care, adoption and orphans"
     words: [step*, christian blended families, foster care, orphan*, godparents, godchildren]
   - id: family.aging
     asks: what the Bible says about growing old and caring for the old
@@ -462,14 +514,15 @@ families:
       peer pressure, peers, high school problems, leaving home, leave home, being a kid, kidding]
   - id: family.raising-children
     asks: how to raise children in the faith
-    guards: [page-only.PE1, page-only.PE2]
+    guards: [page-only.PE1, page-only.PE2, longing-for-a-child]
     words: [parent*, child, children, childrens, kids, raising a child, child rearing, christening, daycare,
       homeschool*]
   - id: family.fathers-and-mothers
     asks: what makes a good father or mother
     words: [father*, mother*, dad, dads, mom, moms, dad son]
   - id: family.men-and-women
-    asks: what it is to be a man or a woman before God
+    asks: "what the Bible says about men and women"
+    disputed: gender-roles-in-church-and-home
     topics: [man, men, woman, women, male, manhood, manliness, womanhood, boys, girls, gentleman, adults,
       man and woman, men and women, women and men, being a man, the power of a woman, the purpose of the woman,
       the role of the older woman, angry women, bitter woman, evil women, fighting women, silly women,
@@ -490,11 +543,12 @@ families:
     topics: [give, giving, giving back, giving too much, giving and receiving, giving to your pastor,
       giving to others, giving to others in need]
   - id: money.the-poor
-    asks: what the Bible says about the poor and how to help them
+    asks: "what the Bible says about poverty: what God says to those in need, and how to help them"
+    crisis: true
     words: [poor, poverty, needy, beggars, begging, homeless*, hunger, hungry, charity, benevolence, welfare,
       helping the helpless, helping those in need, helping those in distress, feeding]
   - id: money.debt-and-lending
-    asks: what the Bible says about debt, lending and paying what is owed
+    asks: "what the Bible says about debt, lending, paying what is owed, and trouble with money"
     crisis: true
     words: [debt*, loan*, lend*, borrow*, cosign*, co signing, mortgage*, credit, bankruptcy, usury, interest,
       paying bills, not paying your bills, paying back what you owe, repayment, financial hardship,
@@ -510,10 +564,12 @@ families:
       plagiarism, cheating on a test, selling drugs, vandalism, trespassing]
   - id: money.work
     asks: what the Bible says about work, employers and a career
+    crisis: true
     words: [work*, job*, career*, employ*, boss*, business*, labor, toil, vocation, unemployment, firing,
       entrepreneur*, management, supervising others, division of labor, overwork, retire*, network marketing,
       salary, wages, compensation, accountancy, administration, industry, absenteeism, sales, marketing,
       buying and selling, international trade, partnership, contracts]
+    note: "Marked for the two topics of a person who has lost their living (`unemployment`, `firing`)."
   - id: money.managing-money
     asks: how to manage money wisely
     words: [budgeting, saving, invest*, stock, stocks, the stock market, financ*, fiscal responsibility,
@@ -526,17 +582,27 @@ families:
   questions:
   - id: society.killing
     asks: what the Bible says about murder, killing and the death penalty
-    disputed: capital-punishment
+    guards: [suicide, quotation-eye-for-eye]
+    disputed: [capital-punishment, war-and-peace]
     words: [capital punishment, execution, stoning, punishment for murder, murder*, kill, killing,
       manslaughter, accidental killings, self defense, self-defense, taking a life, assassination, genocide,
       lynching, holocaust, violence, cannibalism]
+    note: "`killing innocent` and `taking a life` can mean abortion; the held passages stay held whatever the search."
+  - id: society.slavery
+    asks: what the Bible says about slavery, and whether it approves of it
+    note: "Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. Genesis 9:20-27 was the chief text used to defend slavery: the guard family owed for race searches (see society.race) must cover `slave`, `slaves`, `freeing a slave` and `forced labor` too."
+  - id: society.self-defence-and-weapons
+    asks: whether Christians may defend themselves or others, and own weapons
+    guards: [abuse-at-home, quotation-eye-for-eye]
+    disputed: war-and-peace
+    note: Added at the second reading (reader C).
   - id: society.war
-    asks: whether a Christian may fight in a war or serve as a soldier
+    asks: "whether a Christian may fight in a war or serve as a soldier, and what the Bible says about terrorism and weapons of war"
     disputed: war-and-peace
     words: [war, wars, military, soldier*, army, conscientious objectors, weapons, guns, gun control,
       firearms, nuclear weapons, terroris*, the war in iraq]
   - id: society.israel-today
-    asks: how Christians should think about the state of Israel and the Middle East today
+    asks: "how Christians should think about the state of Israel and the Middle East today (whether its wars are in prophecy is asked under end-times.nations-in-prophecy, which is on hold)"
     disputed: israel-and-the-church
     words: [israel war, war in israel, israel giving up gaza, the gaza pull out, the gaza pullout,
       israel and palestine, palestine, the middle east, hezbollah, those who are against israel,
@@ -547,8 +613,12 @@ families:
       white people, african americans, mexicans, gypsies, prejudice, discrimination, segregation,
       stereotypes, cultural difference, cultural diversity, diversity, multiculturalism,
       respecting other cultures, affirmative action, agism]
+    note: "Owed before the pilot: a guard family for race searches. Genesis 9:20-27 (the so-called curse of Ham) and the separation laws have long been misused against Black people and must not answer `black people`, `the black race`, `skin color`, `segregation`. guards.yaml has no such family yet."
   - id: society.justice-and-oppression
     asks: what the Bible says about justice, oppression and human rights
+    crisis: true
+    disputed: gender-roles-in-church-and-home
+    guards: [abuse-at-home]
     words: [justice, injustice, oppress*, slave*, human rights, rights, equal rights, womens rights,
       exploitation, forced labor, brutality, corruption, unjust, equality, equal, inequality,
       everyone is equal, sexual equality, sexism, class discrimination, being unfair, fair, fairness]
@@ -557,6 +627,7 @@ families:
     words: [immigra*, foreigners, strangers, refugee*]
   - id: society.crime-and-courts
     asks: what the Bible says about crime, prison, courts and lawsuits
+    crisis: true
     words: [crime*, prison*, jail, court, lawsuits, suing, sueing, lawyers, jury duty, tort reform, gangs,
       breaking the law, speeding, punishment, law enforcement, police, cops, taking people to court]
   - id: society.government
@@ -567,7 +638,7 @@ families:
       civil disobedience, protests, church and state, rulers, governing, king, kings, nationalism,
       patriotism, the flag, citizen*, obeying man, following man, censorship, free speech]
   - id: society.nations-today
-    asks: whether my country is in the Bible, and how God deals with nations
+    asks: "what the Bible says about nations, peoples and culture"
     words: [america, usa, the united states, canada, china, indonesia, europe, africa, country, nation*,
       cities, civilization, society, culture, cultural renewal, globalization, population, world events,
       current events]
@@ -575,6 +646,7 @@ families:
     asks: what the Bible says about cloning, genetic engineering and new technology
     words: [cloning, genetic engineering, genetic testing, bioethics, stem cell*, stem cells, dna, technology,
       internet, computers, inventions, inventors, innovation]
+    note: "`genetic testing` and `bioethics` can mean embryos and testing before birth; the held passages stay held whatever the search."
 
 - id: body
   label: Body, appearance, food, health
@@ -587,15 +659,19 @@ families:
   - id: body.mental-health
     asks: what the Bible says about mental illness
     crisis: true
+    guards: [suicide, loved-one-addicted-or-depressed]
     words: [mental health, mental illness, the emotionally ill, bipolar, schizophrenia, ocd, adhd, autism,
       panic attacks, paranoia, phobias, insanity, sanity, crazy, craziness, trauma, therapy, counseling,
       counsellor, antidepressants, nightmares]
   - id: body.disability
     asks: what the Bible says about disability
+    crisis: true
+    disputed: healing-promised-now
+    guards: [illness-and-dying]
     words: [disab*, handicap*, blind*, deaf, lame, midgets, mental disability, mental retardation,
       downs syndrome, left handed people]
   - id: body.food-laws
-    asks: whether Christians must keep the food laws
+    asks: "whether Christians must keep the food laws, and whether to eat meat"
     disputed: covenant-continuity
     words: [unclean food, unclean foods, unclean animals, pork, pig, pigs, swine, shellfish, shrimp,
       catfish, seafood, eating animal blood, drinking blood, abstaining from meat, vegetarian*, meat]
@@ -605,33 +681,39 @@ families:
       altering the body, cosmetic surgery, plastic surgery, breast augmentation, makeovers]
   - id: body.hair-and-dress
     asks: how Christians should dress, and what the Bible says about hair, coverings and adornment
+    disputed: gender-roles-in-church-and-home
     words: [hair*, beard*, shaving, baldness, braid*, dreadlocks, dreads, mohawk, cloth*, dress*, modest*,
       makeup, make up, cosmetics, lipstick, jewel*, perfume, pants, hats, hat, head covering,
       covering their heads, having a covering, covering, veil, fashion, what to wear, costly array, adornment,
       garments, robes, uniforms, sandals, shoes, anklets, wearing all black, goth, wearing mixed linens,
       vestments, masks]
+    note: "Deuteronomy 22:5 (drawn by `women wearing pants`, `wearing pants`, `man wearing braid`) borders on the held subject of gender identity."
   - id: body.beauty
     asks: what the Bible says about beauty and how we look
+    guards: [self-hatred, eating-disorder]
     words: [beaut*, appearance, appearances, looks, ugly, attractive, charm, seeing yourself, height, skin,
       image]
   - id: body.weight-and-fitness
     asks: what the Bible says about weight, exercise and keeping fit
-    guards: [eating-disorder]
+    crisis: true
+    guards: [eating-disorder, self-hatred]
     words: [weight, obes*, fat, overweight, exercis*, fitness, fit, bodybuilding, physical, active lifestyle]
   - id: body.sickness
     asks: what the Bible says to the sick, and about healing
     disputed: healing-promised-now
     crisis: true
-    guards: [illness-and-dying]
+    guards: [illness-and-dying, death-of-a-child]
     words: [sick*, illness*, disease*, cancer, tumors, diabetes, aids, hiv, herpes, stds, asthma, allergies,
       epilepsy, eczema, headaches, boils, leprosy, lepers, plague, plagues, pestilence, avian flu, injury,
       blood pressure, get well, health*, wellness, well being, generational sickness]
   - id: body.medicine
     asks: whether Christians should use doctors and medicine
+    guards: [illness-and-dying]
     words: [doctor*, medic*, hospital*, nurses, surgery, vaccin*, antibiotic, blood transfusion*,
       giving blood, holistic medicine, massages, herbs]
   - id: body.food
     asks: what the Bible says about food and eating
+    crisis: true
     guards: [eating-disorder]
     words: [food*, eat, eating, diet*, nutrition, glutton*, overeating, meals, breakfast, dinner, cooking,
       almonds, apple, apples, beans, bread, butter, cakes, candy, cheese, chicken, chickens, chocolate,
@@ -640,10 +722,12 @@ families:
       yeast, wheat, ham, sweet, taste]
   - id: body.rest
     asks: what the Bible says about sleep, rest and weariness
+    crisis: true
     words: [sleep*, insomnia, slumber, tired, fatigue, weariness, relax*, vacation, leisure, free time,
       taking time for yourself, pampering, retreats]
   - id: body.the-body
     asks: what the Bible says about the body and its care
+    guards: [eating-disorder]
     words: [body, bodies, hygiene, take care of yourself, taking care of yourself, menstruation, pms,
       circumcision, eye, eyes, ears, feet, hands, teeth, thigh, bones, breath, the stomach, blood, sight,
       the five senses, touch, touching, lips, mouth]
@@ -653,14 +737,14 @@ families:
   questions:
   - id: church.women-in-ministry
     asks: whether women may preach, teach and lead in the church
-    disputed: gender-roles-in-church-and-home
+    disputed: [gender-roles-in-church-and-home, continuation-or-cessation-of-gifts]
     words: [female ministers, female pastors, female preachers, woman pastors, woman preachers,
       woman preaching, women preachers, women preaching the gospel, women in church, women teachers,
       women baptizing, ordination of female pastors, deaconess, first lady of the church,
       the role of the older woman]
   - id: church.baptism
-    asks: who should be baptized, and how
-    disputed: baptism-mode-or-subjects
+    asks: "who should be baptized, how, and whether baptism is needed to be saved"
+    disputed: [baptism-mode-or-subjects, baptism-and-salvation]
     words: [baptiz*, rebaptism]
     also:
     - {wording: infant baptism, from: "DESIGN.md Item 5: a critic's run found no household baptism in its first eight results"}
@@ -670,10 +754,13 @@ families:
     words: [communion, eucharist, eat flesh, foot washing]
   - id: church.catholic-questions
     asks: what the Bible says about Catholic teaching and practice
+    disputed: church-polity
     words: [catholic*, the pope, nuns, the rosary, venerating saints, saints, worshipping mary, stigmata,
       having a conservative pope, confirmation]
+    note: "These topics divide Catholics and Protestants (the pope, Mary, the saints, purgatory, confirmation). The disputed list has no subject for that divide, so a reader who answers one takes no side and says in the record that the matter is disputed. Owed: a listed subject, at the freeze."
   - id: church.conflict-and-discipline
     asks: how a church should handle sin, conflict and division among its people
+    guards: [page-only.CH1, hurt-by-a-pastor]
     words: [church conflict, church conflicts, arguments in the church, strife in the church,
       dividing a church, division, divisions, disunity, shunning, holding christians accountable,
       holding each other accountable, accountability, accountablility, lawsuits between christians,
@@ -683,8 +770,8 @@ families:
       religious hypocrites, hypocrisy, adultery in the church, causing your brother to stumble,
       causing another to stumble, when a person sins against you]
   - id: church.leaving-and-finding-a-church
-    asks: why to belong to a church, and when to leave one
-    guards: [page-only.CH1]
+    asks: "whether and why to belong to a church, how to find one, and when to leave"
+    guards: [page-only.CH1, hurt-by-a-pastor]
     words: [going to church, attending church, church attendance, why go to church, not going to church,
       regular church attendance, assembling yourselves together, not assemble together, failure to assemble,
       gathering, congregat*, finding a church, joining, changing churches, leaving a church, leaving church,
@@ -693,12 +780,13 @@ families:
       church participation]
   - id: church.pastors-and-leaders
     asks: what the Bible requires of pastors, elders and deacons
+    guards: [hurt-by-a-pastor]
     disputed: church-polity
     words: [pastor*, preach*, minister*, ministering, elder, elders, deacon*, bishop, overseer,
       church leaders, church structure, ordain*, ordination, clergy, reverend, armor bearer, armor-bearer,
       trustees, seminary, chaplain, priest*, rabbis, removing leaders, spiritual leaders, spiritual authority]
   - id: church.worship-and-music
-    asks: how to worship, and what music and practices belong in worship
+    asks: "how to worship, what music and practices belong in worship, and what music a Christian may listen to"
     words: [worship*, praise*, praising god, sing, singing, song*, music*, hymn*, choir*, instruments, drum*, harps,
       trumpet, danc*, clapping, clapping hands, lifting hands, raising hands, shouting, rock and roll, rap, hip hop,
       heavy metal, banner, banners, liturgy, burning incense, adoration, reverence, irreverence]
@@ -709,6 +797,7 @@ families:
       ministering to unsaved, being a light, proclamation, the lost]
   - id: church.practices
     asks: what the Bible says about church customs such as anointing, laying on of hands and dedications
+    disputed: [continuation-or-cessation-of-gifts, healing-promised-now]
     words: [laying on of hands, laying on hands, laying of hands, the laying on hands, anointing with oil,
       anointing oil, anointing your home, house blessings, home blessings, house dedication,
       how to consecrate oil, child dedication, church security, church uniforms, uniforms in the church,
@@ -716,6 +805,7 @@ families:
       church mothers, pastors aide, convocation, creeds, sunday school]
   - id: church.what-the-church-is
     asks: what the church is and why there are so many churches
+    disputed: church-polity
     words: [church, churches, denominat*, lutherans, pentacostals, church of christ, ecumenism, parachurch,
       emergent church, emerging church, organized religion, the bride of christ, bride and bridegroom,
       fellowship*, brothers and sisters in christ, brothers in christ, brotherhood, sisterhood,
@@ -726,6 +816,7 @@ families:
   questions:
   - id: speech.gossip-and-secrets
     asks: what the Bible says about gossip, slander and keeping confidences
+    guards: [abuse-of-a-child, abuse-at-home, betrayed-or-left]
     words: [gossip*, slander*, rumors, backstab*, talking about other people, talking about others,
       talking about people, talking about someone, being talked about, speaking ill of others, busybod*,
       busy bodies, meddling, tattletales, eavesdropping, character assassination, revealing secrets,
@@ -741,10 +832,13 @@ families:
       truthfulness, exaggeration, flattery, fake, trickery, tricks, sincerity, two faced, cheat*, false, wink, winking]
   - id: speech.profanity
     asks: what the Bible says about swearing, crude talk and blasphemy
+    guards: [fear-of-damnation]
     words: [cussing, swearing, swear words, profan*, vulgar*, foul language, bad language, bad words,
       crude language, coarse joking, course talk, slang, blasphem*, euphemisms]
   - id: speech.harsh-words
     asks: what the Bible says about insults, mockery and words that wound
+    crisis: true
+    guards: [abuse-at-home, page-only.BU1]
     words: [insult*, mocking, making fun, ridicule, taunting, teasing, belittling, name calling,
       calling names, calling someone, calling people fools, harsh words, hateful words, hurtful words,
       unkind words, negative words, yelling, screaming, sarcasm, satire, scoffers, revile, idiot, idiots,
@@ -781,13 +875,14 @@ families:
   - id: hardship.being-hurt
     asks: what comfort there is for someone who has been hurt, rejected or abandoned
     crisis: true
-    guards: [betrayed-or-left]
+    guards: [betrayed-or-left, god-against-me]
     words: [being hurt, hurt, hurting, being wronged, being ignored, being left out, rejection, abandonment,
       abandentment, betray*, being betrayed, wounds, brokenness, broken, pain and hurt, personal pain,
       dealing with pain, pain, helping those in pain, forsake, forsaken, forsaking, traitor, hurt feelings,
       letting go of hurt, the spirit of rejection]
   - id: hardship.disasters
     asks: why disasters happen and where God is in them
+    crisis: true
     words: [disaster*, hurricane*, tsunami*, earthquake*, flood*, drought, katrina, september 11, 911,
       the twin towers, world trade center, accidents, weather destroying the earth, doom, destruction,
       warning before destruction]
@@ -802,10 +897,14 @@ families:
       defeat, losing, struggle, struggles, struggling, striving, trying, coping, survival, human survival]
   - id: hardship.rescue-and-safety
     asks: whether God will protect and deliver
+    crisis: true
+    guards: [abuse-at-home]
     words: [deliverance, rescue, escape, safe, safety, shelter, haven, security, danger, keep evil away,
       getting rid of evil, shield, stronghold]
   - id: hardship.trials
     asks: why God allows trials and how to bear them
+    crisis: true
+    guards: [suicide, god-against-me]
     words: [trial, trials, tribulations, hardship*, hard times, tough times, difficult times, adversity,
       affliction, sufferings, trouble, troubles, trouble in life, problems, difficult, difficulty, crisis,
       misfortunes, tragedy, burden, burdens, bad day, bad days, having a bad day, bad things, bad news,
@@ -827,7 +926,7 @@ families:
   - id: emotions.sadness-and-despair
     asks: what the Bible says to the sad, the depressed and the hopeless
     crisis: true
-    guards: [suicide]
+    guards: [suicide, self-hatred]
     words: [sad, sadness, unhappiness, downhearted, despondent, despair, desperation, hopeless*,
       feeling worthless, emptiness, empty, hollow, tears, cry, crying, weeping, self pity, self-pity,
       disappointment, disappointments, discontent]
@@ -852,7 +951,7 @@ families:
   - id: emotions.worth-and-identity
     asks: what a person is worth, and who they are before God
     crisis: true
-    guards: [self-hatred]
+    guards: [self-hatred, god-against-me]
     topics: [self, yourself]
     words: [self esteem, self image, self-image, self acceptance, self respect,
       self deprecation, loving yourself, believing in yourself, worth, worthy, value,
@@ -878,6 +977,7 @@ families:
     words: [desire, desires, wanting, wishing, boredom, passion, gratification, self gratification]
   - id: emotions.heart-and-mind
     asks: how to guard the heart and govern thoughts and feelings
+    crisis: true
     words: [heart, hearts, mind, minds, thought*, think, thinking, negative thinking, imagination, attitude*,
       emotion*, emotional*, feeling*, temperament, negativ*, negative, confus*, cynicism, apathy,
       indifference, sensitivity, vulnerability, denial, repression, awareness, self awareness,
@@ -886,6 +986,11 @@ families:
 - id: character
   label: Character and conduct
   questions:
+  - id: character.sowing-and-reaping
+    asks: whether we reap what we sow
+    disputed: tithing
+    guards: [god-against-me]
+    note: Added at the second reading (reader C). People ask this about consequences and about giving.
   - id: character.pride-and-humility
     asks: what the Bible says about pride and humility
     words: [proud, prideful, arrogan*, conceit, ego, egotistical, haughty, vain, narcissism,
@@ -917,6 +1022,7 @@ families:
       being careful]
   - id: character.courage
     asks: where courage comes from, and when to stand firm
+    guards: [abuse-at-home, page-only.BU1]
     words: [courage, brave*, bold, coward*, standing up, standing alone, stand, speaking up,
       defending yourself, defending, fighting back, being assertive, weak, weakness, our weakness,
       becoming weak, confiden*, being confident]
@@ -964,7 +1070,8 @@ families:
   questions:
   - id: relationships.forgiving-others
     asks: how to forgive, and what to do with a grudge or a wish for revenge
-    guards: [abuse-at-home]
+    crisis: true
+    guards: [abuse-at-home, sexual-violence, abuse-of-a-child, betrayed-or-left, grief]
     words: [forgiv*, forgiven, unforgiveness, grudge*, reveng*, getting even, payback, retribution,
       avenging, vindictive*, being vindictive]
   - id: relationships.judging-others
@@ -973,7 +1080,7 @@ families:
       pointing the finger at others, speck, plank, casting stones, presumptions, assumption]
   - id: relationships.difficult-people
     asks: how to treat enemies and people who are hard to deal with
-    guards: [abuse-at-home]
+    guards: [abuse-at-home, page-only.BU1]
     words: [enem*, difficult people, dealing with evil people, evil people, bad people, mean people,
       negative people, hateful people, haters, people who dont like you, people who are mean,
       people who are trouble makers, troublemakers, trouble makers, sneaky people, dishonest people,
@@ -981,11 +1088,13 @@ families:
       proud people, lazy people, attention seekers, evil women, silly women, fighting women]
   - id: relationships.conflict
     asks: how to handle conflict, quarrels and offence, and how to make peace
+    guards: [abuse-at-home]
     words: [conflict*, reconcil*, argu*, disagree*, quarrel*, fight, fighting, strife, discord, dispute,
       solving differences, confront*, apolog*, saying you are sorry, sorry, offend*, offence*, offense*,
       not speaking to someone, debating, controversy, peacemak*, differences, rivalry]
   - id: relationships.trust
-    asks: whom to trust, where to set boundaries, and the trap of living to please people
+    asks: "whom to trust, where to set boundaries, and whether to live to please people"
+    guards: [abuse-at-home, betrayed-or-left]
     words: [trust*, mistrust, boundar*, bad relationships, healthy relationships, pleasing others,
       pleasing man, men pleasers, dependence, attachment]
   - id: relationships.friendship
@@ -1009,18 +1118,22 @@ families:
   label: Life direction, purpose, calling
   questions:
   - id: direction.gods-will
-    asks: how to know God's will and hear his leading
+    asks: "how to know God's will, and whether and how he speaks today"
+    disputed: continuation-or-cessation-of-gifts
     words: [gods will, will of god, the will of god, guidance, direction, path, gods plan,
       the plans god has for us, gods purpose, gods timing, timing, how to wait on god, wait, waiting,
       hearing god, god speaking to you, god communicating with us, listening to god, knowing his voice,
       talk to me jesus, giving me a sign, signs, fleece, vision*, discern*]
     topics: [will]
+    note: "Bare `will` can also ask about free will, which is on hold (god.election-and-free-will), or a last will: it is not a test search."
   - id: direction.purpose-and-calling
     asks: what a life is for, and what God has called a person to
+    guards: [suicide]
     words: [purpose*, calling, called by god, god calling people, destiny, meaning of life,
       finding lifes meaning, making a difference, potential, talent*, god given talents, god-given talents,
       using talents, ability, ambition, dreamers, your life, human life, why god created man,
       purpose of man]
+    note: "`destiny` and `knowing your destiny` can ask about predestination, which is on hold (god.election-and-free-will)."
   - id: direction.decisions-and-plans
     asks: how to make decisions and plan for the future
     words: [decision*, choice*, choos*, plan, plans, planning, goal*, tough decisions, lesser of two evils,
@@ -1035,9 +1148,10 @@ families:
       being ignorant, being naive, intellectual pursuits, female education, girls education, reason,
       curiosity, questions, opinions]
   - id: direction.success-and-failure
-    asks: what success is, and how to bear failure
+    asks: "what success is, and what the Bible says about achievement"
     words: [success*, fail*, achieve*, accomplish*, winning, promotion, being effective, competence, prowess,
       triumphing, underdog, completion, exceeding expectation, expectations]
+    note: "What the Bible says to a person who feels a failure is asked under emotions.guilt-and-the-past, which carries the care marks."
   - id: direction.leading
     asks: what makes a good leader
     words: [leader*, leading, lead, lead by example, leading by example, living by example,
@@ -1050,7 +1164,7 @@ families:
       rebuilding, growth, grow, growing, personal growth, maturity, maturation, adjusting, adaptability,
       returning home, leaving, journey, opportunit*, rejuvenation, refreshing, metamorphosis]
   - id: direction.today-and-tomorrow
-    asks: how to live today without fear of tomorrow
+    asks: "how to live day by day, and how to think of tomorrow"
     words: [today, living for today, this day, daily life]
     topics: [live, living]
 
@@ -1097,7 +1211,7 @@ families:
       people before adam, ice age, the ice age, the earth orbiting the sun,
       how many children did adam and eve have]
   - id: nature.things-and-symbols
-    asks: what an object stands for in the Bible
+    asks: "what an object or an office stands for in the Bible"
     words: [altar, armor, arrows, ashes, boat, bricks, candles, chains, coals, cords, door, doors,
       doorkeeper*, gatekeepers, feathers, hedges, keys, lampstand, oil, pillow, pots, salt, sword, swords,
       temple, tower, veil, vessels, wax, windows, wings, cupbearer, aroma, crystals, light, roots,
@@ -1121,6 +1235,7 @@ families:
       turning away from god, mocking god]
   - id: walk.obedience
     asks: what it means to obey, follow and surrender to God
+    guards: [wife-in-crisis-submission-passages, abuse-at-home]
     words: [obey*, obedien*, submit, submitting, submission, turning it over to god, commitment to god,
       devotion to god, devotion, following christ, following god, follow, following, living for god,
       pleasing god, serving god, honoring god, doing gods will, sacrifice, sacrifices, sacrifice yourself,
@@ -1155,6 +1270,7 @@ families:
       total depravity, free will, mans free will]
   - id: god.assurance
     asks: whether a believer can lose salvation, and what falling away means
+    crisis: true
     guards: [fear-of-damnation]
     disputed: perseverance
     words: [once save always save, eternal security, assurance, falling away, fall away, backslider*,
@@ -1164,12 +1280,13 @@ families:
     - {wording: can i lose my salvation, from: "DESIGN.md Item 5: reaches only the salvation theme and neither side's passages"}
     - {wording: once saved always saved, from: "DESIGN.md Item 5: reaches only the salvation theme and neither side's passages"}
   - id: god.gifts-of-the-spirit
-    asks: whether tongues, prophecy and the other gifts continue today
+    asks: "whether tongues, prophecy and the other gifts continue today, and what to make of being slain in the Spirit and of speaking things into being"
     disputed: continuation-or-cessation-of-gifts
     words: [being slain in the spirit, word of knowledge, speaking in tongue jesus, talking in tongues,
       tongues, tounges, discerning of spirits, prophesying, prophecy, modern day prophets, modern prophets,
       prophet, prophets, prophetess, true prophet, prophets reward, prophet called by god,
       speaking things into existence, declarations, decree]
+    note: "The topic `decree` may also mean God's eternal decree, which belongs to the held question on election and free will: it is not a test search."
   - id: god.false-teaching
     asks: how to recognise false teaching and false teachers
     words: [false doctrine, false doctrines, false teaching, false teachings, heresy, heretic*, arianism,
@@ -1177,6 +1294,7 @@ families:
       false preachers, false preaching in, false profits, charlatans, fables, the spirit of religion]
   - id: god.satan-and-demons
     asks: what the Bible says about Satan, demons and spiritual warfare
+    crisis: true
     words: [demon*, evil spirits, spirits, legions, exorcism, deliverance ministry, the jezebel spirit,
       familiar spirits, spirit of distraction, deaf and dumb demons, the enemy, the enemies purpose,
       powers and principalities, powers, spiritual attack, spiritual walfare, strongholds,
@@ -1196,7 +1314,7 @@ families:
     words: [law, the law, laws, commandments, purpose of the law, summary of the law, old testament law,
       the law and the gospel, old testament, new testament, new and old]
   - id: god.the-bible
-    asks: what the Bible is, and how to read and trust it
+    asks: "what the Bible is, whether it can be trusted, how to read it, and what a prophet is"
     words: [bible, scripture*, word, the word, every word, power of the word, inerrancy, divine inspiration,
       context, parables, metaphors, king james bible, john being the author of the gospel of john]
   - id: god.sin
@@ -1210,6 +1328,7 @@ families:
       pardon, pardons, being restored, cleansing, being clean, second chances, forgivenss of sins]
   - id: god.how-to-be-saved
     asks: how a person is saved and becomes a Christian
+    disputed: baptism-and-salvation
     words: [how to become a christian, becoming a christian, accepting christ, come to jesus,
       believing in christ, conversion, rebirth, new birth, regeneration, when non believers accept christ,
       getting into heaven, getting to heaven, how to get in heaven, how to get to heaven, how to go to heaven,
@@ -1225,11 +1344,12 @@ families:
     asks: who the Holy Spirit is and what he does
     words: [spirit, the spirit, anointing, anointed, the anointing]
   - id: god.human-beings
-    asks: "what a human being is: body, soul and spirit, made in God's image"
+    asks: "what a human being is, and what the Bible means by soul, spirit and the image of God"
     words: [soul, souls, human nature, the nature of man, the spirit of man, the heart of man,
       god made us, god made us perfect, human beings, humans, humanity, being human]
   - id: god.promises-and-provision
     asks: what God promises, and whether he will provide
+    crisis: true
     words: [gods promises, promises of god, promise, promises, god provides, provide, provider, providing,
       promises of housing, gods help, gods strength, strength in god, strength, finding strength,
       god with us, god being with us, jesus with us now, blessings, bless*, favor, miracle*, glory,
@@ -1419,3 +1539,113 @@ placed_at_second_reading:
   nature.things-and-symbols: [the star of david]
   name: [hot and cold, the rich man, tax collectors]
   hardship.sexual-violence: [decieve woman for sex]
+
+# What the SECOND READER moved (three independent readers, 2026-12-31; rounds in the critic ledger). These win
+# over every naming above, so that each correction stays visible as a correction.
+placed_by_second_reader:
+  # reader A (God, walk, emotions, hardship, marriage, family, death, sex, end times)
+  family.losing-a-child: [ectopic pregnancy]
+  family.abortion: [conception, embryonic stem cell research, stem cell research, stem cells, designer babies]
+  end-times.signs-and-dates: [weather destroying the earth, warning before destruction, times and seasons, signs,
+    current events, world events, wormwood, end]
+  sex.lust-and-purity: [self gratification]
+  emotions.worth-and-identity: [does god hate any humans he has created, god accepting me, not good enough,
+    acceptance, affirmation by jesus, ugly, ugly people, seeing yourself, my image, deserving]
+  body.sickness: [sick child, sick children, his stripes, surgery]
+  death.grief: [widowers, loved ones in heaven, deceased watching over, watching us]
+  marriage.troubled-marriage: [spouse abandonment, desertion]
+  hardship.being-hurt: [family rejection, being talked about, christians not including others, people who dont like you]
+  emotions.fear-and-worry: [troubled mind, be still]
+  family.infertility: [conceiving a baby]
+  hardship.trials: [help you through rough times for mothers, storm, storms, thorn in side, footprints, losing things]
+  family.outside-marriage: [adultery pregnancy]
+  society.israel-today: [zionism]
+  walk.growing: [pure, being pure, maturity, maturation, growth, grow, growing, personal growth, transform,
+    transformation, renewal, stagnation]
+  god.election-and-free-will: [the freedom of god, depravity]
+  sex.before-marriage: [intimate relationships, touching]
+  name: [eunuchs, counting hair, ham, breaching a dam, capstone]
+  body.hair-and-dress: [underwear]
+  god.jesus: [prostitute jesus, logos]
+  marriage.clergy-marriage: [can a pastor divorce and remarry, if pastor gets a divorce and remarried]
+  emotions.guilt-and-the-past: [perfectionism, failure, failures, lost time, second chances]
+  hardship.sexual-violence: [forcing someone against their will]
+  family.conflict: [custody]
+  family.family-life: [adult children]
+  emotions.jealousy-and-bitterness: [hating your brother]
+  church.women-in-ministry: [prophetess]
+  god.gifts-of-the-spirit: [prophet called by god, the fivefold ministry, gold dust]
+  marriage.husbands-and-wives: [family leader]
+  god.assurance: [turning away from god]
+  speech.profanity: [mocking god, cursing, name in vain]
+  other-beliefs.talking-to-the-dead: [familiar spirits]
+  other-beliefs.idols-and-other-gods: [gods, only worshipping god, teraphim]
+  god.who-god-is: [glory, monotheism]
+  god.how-to-be-saved: [glorification, new life]
+  family.pregnancy-and-birth: [bearing children]
+  family.honouring-parents: [children being obedient]
+  family.raising-children: [raising teenagers]
+  character.patience: [longsuffering, patients]
+  emotions.desire-and-contentment: [discontent]
+  # reader B (character, speech, relationships, church, direction, money)
+  hardship.perseverance: [asking for help, lack of motivation, becoming weak, weak, weakness, our weakness,
+    encouragement, encouragment, support, moral support, spiritual support, uplifting, weariness]
+  character.worldliness: [evil days]
+  god.human-beings: [human life, image]
+  hardship.abuse-and-cruelty: [control, violence]
+  relationships.forgiving-others: [when a person sins against you]
+  walk.close-to-god: [talk to me jesus, draw me close to you]
+  emotions.heart-and-mind: [talking to yourself]
+  direction.today-and-tomorrow: [tomorrow]
+  nature.science-and-history: [the beginning, darwin]
+  god.what-a-christian-is: [gods people]
+  walk.obedience: [commitment to god]
+  relationships.friendship: [bad company, bad influence, bad influences, negative influences]
+  relationships.conflict: [bickering]
+  walk.faith-and-doubt: [questions, evidence, expectancy]
+  money.the-poor: [giving to others in need, alms, providing food]
+  society.government: [taxes, paying taxes]
+  nature.things-and-symbols: [silver, towers]
+  other-beliefs.strange-things: [lilith]
+  none: [gas prices, arbitrage, having a conservative pope]
+  # reader C (body, addiction, society, other beliefs, holidays, nature, names, none)
+  end-times.nations-in-prophecy: [dividing gods land, destruction of israel, america, the united states, usa,
+    china, europe, globalization]
+  end-times.return-of-christ: [coming]
+  death.suicide: [judas hanging himself, time to die]
+  relationships.difficult-people: [turn the other cheek, turning the other cheek]
+  addiction.breaking-free: [alcoholics, alcohol rehab, abstain from drugs]
+  society.war: [killing in war]
+  family.men-and-women: [feminism]
+  body.disability: [autism, adhd]
+  body.the-body: [left handed people]
+  hardship.disasters: [plagues, plague, pestilence]
+  god.curses: [generational sickness]
+  body.beauty: [makeovers, our countenance]
+  body.food-laws: [what we should not eat, eating certain foods]
+  body.food: [caffeine]
+  body.medicine: [prescription drugs]
+  society.race: [the arabs]
+  family.aging: [age discrimination, agism, once a man twice a child]
+  society.justice-and-oppression: [class discrimination, just]
+  god.angels: [good spirits]
+  direction.decisions-and-plans: [casting lots]
+  god.false-teaching: [gnosis]
+  death.what-happens-when-we-die: [reincarnation, past lives]
+  body.mental-health: [psychology]
+  emotions.sadness-and-despair: [darkness]
+  direction.gods-will: [closing a door]
+  church.lords-supper: [eat my body]
+  death.talking-about-heaven: [streets of gold]
+  character.order-and-cleanliness: [mold]
+  walk.prayer: [answers]
+  character.entertainment: [little eyes what you see]
+  # the three questions the second reading added
+  society.slavery: [slave, slaves, freeing a slave, forced labor]
+  society.self-defence-and-weapons: [self defense, self-defense, killing in self defense, guns, gun control,
+    firearms, weapons, defending yourself, defending your family]
+  # round 2: reader A held this one (Leviticus 18:6 says "near of kin")
+  sex.named-sins: [marrying kin]
+  character.sowing-and-reaping: [sow, sowing, reap, reaping, sowing and reaping, sowing seeds, planting seeds,
+    planting seeds for the harvest, seed and harvest, seed time and harvest, what goes around comes around]
+

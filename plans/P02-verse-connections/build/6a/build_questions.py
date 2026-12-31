@@ -99,6 +99,8 @@ def build(S):
 
     # the claimants, in file order: names first where named outright, then each question
     explicit = {}          # topic -> where
+    second_seen = {}
+
     def claim(t, where):
         t = str(t).lower().strip()
         if t in explicit and explicit[t] != where:
@@ -138,9 +140,15 @@ def build(S):
             qids.add(qid)
             if not str(q.get('asks', '')).strip():
                 problems.append(f'Q5 {qid}: no `asks` line')
-            for key in ('held', 'disputed'):
-                if q.get(key) and q[key] not in S['subjects']:
-                    problems.append(f'Q3 {qid}: {key} names no subject of disputed-passages.yaml: {q[key]}')
+            # `disputed` may name one subject or several; `held` names one
+            dis = q.get('disputed') or []
+            dis = dis if isinstance(dis, list) else [dis]
+            for key, vals in (('held', [q['held']] if q.get('held') else []), ('disputed', dis)):
+                for v in vals:
+                    if v not in S['subjects']:
+                        problems.append(f'Q3 {qid}: {key} names no subject of disputed-passages.yaml: {v}')
+            if len(set(dis)) != len(dis):
+                problems.append(f'Q3 {qid}: a disputed subject is named twice')
             for g in q.get('guards') or []:
                 if g not in S['guard_families']:
                     problems.append(f'Q13 {qid}: guards names no family of guards.yaml: {g}')
@@ -148,7 +156,7 @@ def build(S):
                 problems.append(f'Q13 {qid}: crisis is true or absent')
             if q.get('held') and not str(q['held']).startswith('held:'):
                 problems.append(f'Q3 {qid}: held must name a held subject')
-            if q.get('disputed') and str(q['disputed']).startswith('held:'):
+            if any(str(v).startswith('held:') for v in dis):
                 problems.append(f'Q3 {qid}: a held subject goes under `held`, not `disputed`')
             for t in q.get('topics') or []:
                 claim(t, qid)
@@ -161,14 +169,28 @@ def build(S):
             problems.append(f'Q4 placed_by_hand names no question: {where}')
         for t in ts or []:
             claim(t, where)
+    # The second reader's corrections win over every earlier naming (so each stays visible as a correction);
+    # one that changes nothing is refused, so the list cannot fill with rows that only look like work.
+    moved = 0
+    for where, ts in (hand.get('placed_by_second_reader') or {}).items():
+        if where not in qids and where not in ('name', 'none'):
+            problems.append(f'Q4 placed_by_second_reader names no question: {where}')
+        for t in ts or []:
+            t = str(t).lower().strip()
+            if t in second_seen:
+                problems.append(f'Q2 "{t}" is placed twice by the second reader: {second_seen[t]} and {where}')
+            second_seen[t] = where
+    explicit_before = dict(explicit)
+    for t, where in second_seen.items():
+        explicit[t] = where
     for t, where in explicit.items():
         if t not in tset:
             problems.append(f'Q6 "{t}" ({where}) is named outright but is not one of the topics')
 
     by_id = {x['q']['id']: x for x in questions}
     name_list, none_list, left = [], [], []
-    for t in topics:
-        where = explicit.get(t)
+    def by_rule(t, named):
+        where = named.get(t)
         if where is None:
             ws = words_of(t)
             core = [w for w in ws if w not in name_fill]
@@ -179,6 +201,12 @@ def build(S):
                     if holds(ws, x['comp']):
                         where = x['q']['id']
                         break
+        return where
+    for t, where in second_seen.items():
+        if t in tset and by_rule(t, explicit_before) == where:
+            problems.append(f'Q15 the second reader places "{t}" under {where}, where it already stood')
+    for t in topics:
+        where = by_rule(t, explicit)
         if where is None:
             left.append(t)
         elif where == 'name':
@@ -251,6 +279,7 @@ def build(S):
             'questions_on_hold': sum(1 for r in out_q if r.get('held')),
             'questions_waiting': sum(1 for r in out_q if r.get('waits_on')),
             'wordings_added_from_elsewhere': len(seen_also),
+            'moved_by_the_second_reader': len(second_seen),
         },
         'families': [dict({'id': f['id'], 'label': f['label'], 'topics': fam_counts.get(f['id'], 0)},
                           **({'held': f['held']} if f.get('held') else {}),
@@ -265,6 +294,7 @@ def build(S):
                             'not met: ' + ('topics without a ruling' if left else 'the second reader has not confirmed the rows')),
             'ruled_by_family': {f['id']: fam_counts.get(f['id'], 0) for f in fams},
             'a_name': name_list,
+            'name_cautions': names.get('cautions') or [],
             'none': none_list,
         },
     }
@@ -327,6 +357,20 @@ def faults(S):
     trial('a topic nothing claims', unruled, 'Q7')
     trial('a placement under a question that does not exist',
           lambda T: T['hand'].setdefault('placed_by_hand', {}).update({'zz.nothing': [T['topics'][0]]}), 'Q4')
+    def second(T, where, t):
+        T['hand'].setdefault('placed_by_second_reader', {}).setdefault(where, []).append(t)
+    def same_place(T):
+        d, _, _ = build(T)
+        q = d['questions'][0]
+        second(T, q['id'], q['samples'][0])
+    trial('a second-reader placement that changes nothing', same_place, 'Q15')
+    def twice(T):
+        second(T, 'name', T['topics'][0]); second(T, 'none', T['topics'][0])
+    trial('a topic the second reader places twice', twice, 'Q2')
+    trial('a second-reader placement under a question that does not exist', lambda T: second(T, 'zz.nothing', T['topics'][0]), 'Q4')
+    trial('a second-reader placement of something that is not a topic', lambda T: second(T, 'none', 'zzz not a topic'), 'Q6')
+    trial('a disputed list that names no subject', lambda T: q0(T).update(disputed=['alcohol', 'no-such-subject']), 'Q3')
+    trial('a disputed subject named twice', lambda T: q0(T).update(disputed=['alcohol', 'alcohol']), 'Q3')
     trial('an added wording with no source', lambda T: q0(T).setdefault('also', []).append({'wording': 'zz yy'}), 'Q8')
     def also_topic(T):
         q0(T).setdefault('also', []).append({'wording': T['topics'][0], 'from': 'x'})
