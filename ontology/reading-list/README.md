@@ -601,7 +601,7 @@ hand links today and each unlisted pair with four or more in common. Neither is 
 
 **`speakers.yaml`** (written by hand; checked by `plans/P02-verse-connections/build/6a/check_speakers.py`, K1 to K8,
 19 planted faults, and by the loader's `readSpeakers`, which stops on a wrong row). It names the places where who
-speaks changes what the words can be used for: 236 rows. Every row gives the range, the speaker, how the text
+speaks changes what the words can be used for: 239 rows. Every row gives the range, the speaker, how the text
 treats the words, the verse that corrects or affirms them (or a sentence saying why the text passes no verdict), and
 a few of the speaker's words, which the check finds in the range so that a wrong reference cannot pass. The file's
 header states the four treatments, what is listed (S1 to S6) and what is left out on purpose.
@@ -612,7 +612,7 @@ path, step 7):
 | Treatment | Rows | What it means | Effect on a record whose range takes in such a verse |
 |---|---|---|---|
 | `corrected` | 107 | the text itself corrects the words | supporting at most (rule 1), unless the second reader records an exception by name |
-| `doubtful` | 30 | reported, corrected nowhere in so many words, but an enemy's, an unclean spirit's, a mocker's, or a saying nobody may rest a theme on | the same cap as `corrected` (the plan's "corrected or doubtful") |
+| `doubtful` | 33 | reported, corrected nowhere in so many words, but an enemy's, an unclean spirit's, a mocker's, or a saying nobody may rest a theme on | the same cap as `corrected` (the plan's "corrected or doubtful") |
 | `not-judged` | 7 | the plan's third class: Elihu, and the people's words at Hosea 6:1-3 | direct at most, with a listed source; no exception needed |
 | `affirmed` | 92 | the text owns the words; mostly the answers that stand beside a capped row | none |
 
@@ -628,7 +628,16 @@ Jephthah's vow is `doubtful`, not `not-judged` (the critic's second reading): To
 LORD calls the burning of sons and daughters an abomination (Deuteronomy 12:31). His words to his daughter (11:35,
 "you are one of those who trouble me") and her consent (11:36) are rows too: Torrey files 11:36 under "Children,
 Good", which the heading table sends to `family-and-honoring-parents` and `youth`, and a child harmed at home must
-never be shown it as the pattern of a good child. The rows do not decide whether she died.
+never be shown it as the pattern of a good child. The rows do not decide whether she died. Three sayings of the
+same kind, each handing a woman over to harm, are rows for the same reason: Abram of Hagar (Genesis 16:6, which
+Torrey files under "Servants" at "To be submissive even to the froward"), Lot (Genesis 19:8) and the host at
+Gibeah (Judges 19:24).
+
+*What this list cannot do, carried to `guards.yaml` and to `safe_in_distress`.* A row can cap only a speaker the
+text does not stand behind. It cannot touch Genesis 16:9 ("Return to your mistress, and submit yourself under
+her hands"), because the LORD's angel speaks: a person who has fled abuse must never be shown it as counsel to go
+back, and that is a guard. The same holds for words at a self-chosen death (Judges 16:30, 1 Samuel 31:4,
+2 Samuel 17:23) and for Genesis 30:1-2 before someone longing for a child.
 
 Choices made here, for a reviewer to weigh:
 

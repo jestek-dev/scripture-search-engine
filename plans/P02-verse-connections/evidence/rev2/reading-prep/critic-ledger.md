@@ -598,3 +598,13 @@ The critic compared every round-1 row by script, read the capping code, and ran 
 | SP-16 | minor | the definition of `doubtful` must not shame the speaker | sentence added to the header and the README |
 
 After round 2: 236 rows (107 corrected, 30 doubtful, 7 not-judged, 92 affirmed). `check_speakers.py`: 19 planted faults, Problems: 0; 26 hand links; 223 tests.
+
+### speakers.yaml, round 3 (same critic, commit 30e07e3): PASS, no blocker or major
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| SP-17 | minor, optional | three sayings that hand a woman over to harm had no row (Genesis 16:6, 19:8; Judges 19:24); Torrey files Genesis 16:6 under "Servants" at "To be submissive even to the froward" | three `doubtful` rows added as given (quotations and the Torrey filing checked by me) |
+
+The critic's list of what this file cannot protect, carried to `guards.yaml` (the next list) and recorded in the README: Genesis 16:9 for someone who has fled abuse (the angel speaks, so no row can cap it; Torrey files it at the same point as 16:6); words at a self-chosen death (Judges 16:30, which Torrey files under "Miracles Wrought Through Servants of God" and "Types of Christ"; 1 Samuel 31:4; 2 Samuel 17:23); Genesis 30:1-2 for someone longing for a child.
+
+Final state: 239 rows (107 corrected, 33 doubtful, 7 not-judged, 92 affirmed). `check_speakers.py`: 19 planted faults, Problems: 0; 223 tests.
