@@ -1,9 +1,10 @@
 {
- "note": "Marks put on shortlist lines so a reader sees at once that a candidate touches a subject Jesse has on hold (Decision 13: homosexuality and sexual ethics, abortion, gender identity, an end-times theme, free will). A mark never takes a side and never removes a candidate: it says that any record written for the line is `held` and waits for Jesse. This file holds only the marks that can be made by THEME or by TAG NAME. Marks by passage (Matthew 24, Revelation 20, Romans 9, Genesis 1:27 and the like) come from `disputed-passages.yaml`, which is not written yet; until it is, a reader must not assume an unmarked line is clear.",
+ "note": "Marks put on shortlist lines so a reader sees at once that a candidate touches a subject Jesse has on hold (Decision 13: homosexuality and sexual ethics, abortion, gender identity, an end-times theme, free will). A mark never takes a side and never removes a candidate: it says that any record written for the line is `held` and waits for Jesse. This file holds only the marks that can be made by THEME or by TAG NAME. Marks by passage (Matthew 24, Revelation 20, Romans 9, Genesis 1:27 and the like) come from `disputed-passages.yaml`, which is not written yet; until it is, a reader must not assume an unmarked line is clear. How 'an end-times theme' is read here: the hold is on the unshipped `end-times` theme (one of the two rows left open in August). The shipped themes second-coming, day-of-the-lord, caught-up-together and antichrist were admitted in August and are not held as themes; the passages the end-times dispute turns on are held by passage, which waits for `disputed-passages.yaml`. No book that contains such passages is to be read before that file exists.",
  "themes": {
   "election-and-predestination": "free will and election"
  },
  "tags": {
-  "end-times": "an end-times theme"
+  "end-times": "an end-times theme",
+  "sovereignty-of-god": "free will and election (the tag is used where God hardens or chooses)"
  }
 }

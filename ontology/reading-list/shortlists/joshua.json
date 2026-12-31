@@ -32,8 +32,8 @@
 {
 "kind": "anchor",
 "ref": "1:9",
-"status": "routed",
-"text": "routings: None. (`courage` (roster row 17) deliberately NOT routed: the roster row itself records that Joshua 1:9 is `fear-not`'s divine-comfort register and \"precisely NOT this gap\".)"
+"status": "declined",
+"text": "Corpus-blocked routings: None. (`courage` (roster row 17) deliberately NOT routed: the roster row itself records that Joshua 1:9 is `fear-not`'s divine-comfort register and \"precisely NOT this gap\".)"
 }
 ],
 "wording": {
@@ -355,7 +355,7 @@
 {
 "kind": "anchor",
 "ref": "1:5",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`presence-of-god` | Joshua 1:5 | \"As I was with Moses, so I will be with you. I will not fail you nor forsake you.\" | w0.7 — the pack already anchors Hebrews 13:5, which quotes this very promise; the OT source text is a…"
 }
 ]
@@ -668,8 +668,8 @@
 {
 "kind": "anchor",
 "ref": "2:24",
-"status": "routed",
-"text": "routings: None. (`deliverance` (roster row 32) NOT routed: 2:24 \"Truly the LORD has delivered all the land into our hands\" is the give-into-hand conquest idiom, not the rescue-narrative register that row documents.)"
+"status": "declined",
+"text": "Corpus-blocked routings: None. (`deliverance` (roster row 32) NOT routed: 2:24 \"Truly the LORD has delivered all the land into our hands\" is the give-into-hand conquest idiom, not the rescue-narrative register that row…"
 }
 ],
 "wording": {
@@ -2293,6 +2293,14 @@
 "hand": [
 "Joshua 4:6-7",
 "Joshua 4:21-24"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — Joshua 4 is named there as the memorial-practice spine; any anchor/lexicon work on that id rides PR-β, not this ledger)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -5062,12 +5070,12 @@
 {
 "kind": "anchor",
 "ref": "9:14",
-"status": "routed",
-"text": "routings: None. (`counsel-and-advisers` (roster row 15) NOT routed: 9:14 is failure to consult the LORD, not the human-advisers register that row documents.)"
+"status": "declined",
+"text": "Corpus-blocked routings: None. (`counsel-and-advisers` (roster row 15) NOT routed: 9:14 is failure to consult the LORD, not the human-advisers register that row documents.)"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "counsel-and-advisers"
 },
 {
@@ -6499,7 +6507,7 @@
 {
 "kind": "anchor",
 "ref": "10:42",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`victory-in-christ` | Joshua 10:42 | \"because the LORD, the God of Israel, fought for Israel\" | w0.55 — the pack already carries the OT anchor Exodus 14:13-14 for its \"god fights for us\" / \"the battle belongs to the lor…"
 }
 ],
@@ -6802,7 +6810,7 @@
 "kind": "anchor",
 "ref": "11:23",
 "status": "routed",
-"text": "routings: routed to backlog: `inheritance` (roster row 26 — Joshua's dense text chs 13-21 is named there; 11:23 rides the same design; engine-side anchor/lexicon work on that id rides PR-β)."
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — Joshua's dense text chs 13-21 is named there; 11:23 rides the same design; engine-side anchor/lexicon work on that id rides PR-β)."
 }
 ],
 "wording": {
@@ -7343,7 +7351,7 @@
 "kind": "anchor",
 "ref": "13:14, 13:33",
 "status": "routed",
-"text": "routings: routed to backlog: `inheritance` (roster row 26 — \"Joshua's dense text (chs 13-21)\" is named in the row; 13:14 and 13:33, \"The LORD, the God of Israel, is their inheritance\", are keystone anchor material for t…"
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — \"Joshua's dense text (chs 13-21)\" is named in the row; 13:14 and 13:33, \"The LORD, the God of Israel, is their inheritance\", are keystone anchor…"
 }
 ],
 "wording": {
@@ -7546,7 +7554,17 @@
 {
 "chapter": 14,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "14:8, 14:14, 14:9",
+"said": "Corpus-blocked routings: routed to backlog: `wholehearted-devotion` (roster row 18 — 14:8 \"I wholly followed the LORD my God\" and 14:14 \"because he followed the LORD, the God of Israel wholeheartedly\" are that design's…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+],
 "themes": [
 {
 "from": {
@@ -7816,7 +7834,7 @@
 "kind": "anchor",
 "ref": "14:8, 14:14, 14:9",
 "status": "routed",
-"text": "routings: routed to backlog: `wholehearted-devotion` (roster row 18 — 14:8 \"I wholly followed the LORD my God\" and 14:14 \"because he followed the LORD, the God of Israel wholeheartedly\" are that design's Joshua witnesse…"
+"text": "Corpus-blocked routings: routed to backlog: `wholehearted-devotion` (roster row 18 — 14:8 \"I wholly followed the LORD my God\" and 14:14 \"because he followed the LORD, the God of Israel wholeheartedly\" are that design's…"
 }
 ],
 "wording": {
@@ -7875,6 +7893,13 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -7890,7 +7915,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "alias",
 "theme": "loving-god"
 },
 {
@@ -8467,7 +8492,7 @@
 "kind": "anchor",
 "ref": "17:3-6",
 "status": "routed",
-"text": "routings: routed to backlog: `inheritance` (roster row 26 — 17:3-6, the daughters' inheritance \"among the brothers of their father\", is in-scope material for that design at PR-β; the display tag stays off this chapter p…"
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — 17:3-6, the daughters' inheritance \"among the brothers of their father\", is in-scope material for that design at PR-β; the display tag stays off…"
 }
 ],
 "wording": {
@@ -8745,7 +8770,7 @@
 "kind": "anchor",
 "ref": "18:2-3",
 "status": "routed",
-"text": "routings: routed to backlog: `inheritance` (roster row 26 — 18:2-3, 10 named territory)."
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — 18:2-3, 10 named territory)."
 }
 ],
 "wording": {
@@ -8954,6 +8979,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — chs 13-21 named territory; the display tag stays off per the book doc's Decisions #18 presence-bar call, upheld)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -8971,7 +9004,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -9033,6 +9066,20 @@
 ],
 "hand": [
 "Joshua 20:2-3"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "declined",
+"text": "al searchers to a legal institution) re-checked and upheld; roster row 25 carries the identical misroute WARNING."
+},
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "Corpus-blocked routings: routed to backlog: `cities-of-refuge` (roster row 25 — Joshua 20 is the row's named lead text; the standing misroute WARNING against refuge-in-trouble/pastoral-refuge-and-justice and the lexicon…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -9427,7 +9474,7 @@
 "kind": "anchor",
 "ref": "21:43-45",
 "status": "routed",
-"text": "routings: routed to backlog: `inheritance` (roster row 26 — 21:43-45 named territory for that design)."
+"text": "Corpus-blocked routings: routed to backlog: `inheritance` (roster row 26 — 21:43-45 named territory for that design)."
 }
 ],
 "wording": {
@@ -11978,9 +12025,17 @@
 "cites": "24:29–33",
 "reason": "after the vow \"We will serve the LORD our God\" (24:24), three burials in the promised land close the book: Joshua, dead at a hundred ten, at Timnathserah; Joseph's bones carried up from Egypt, at Shechem; Eleazar, in th…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "24:26-27",
+"status": "routed",
+"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material); routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named i…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -12618,7 +12673,7 @@
 "kind": "anchor",
 "ref": "24:26-27",
 "status": "routed",
-"text": "routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material); routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named in the row; the…"
+"text": "Corpus-blocked routings: routed to backlog: `remembrance-and-memorials` (roster row 33 — the 24:26-27 witness stone is that design's material); routed to backlog: `death-and-burial` (roster row 22 — \"Josh 24\" is named i…"
 }
 ]
 },

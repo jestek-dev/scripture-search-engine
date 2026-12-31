@@ -1084,7 +1084,7 @@
 {
 "kind": "anchor",
 "ref": "1:11-13",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`salvation` | John 1:11–13 | “He came to his own, and those who were his own didn’t receive him. But as many as received him, to them he gave the right to become God’s children” | low — engine already anchors Jn 1:12; p…"
 }
 ],
@@ -2509,8 +2509,7 @@
 "ref": "3:15–16, 36",
 "said": "the gift named over the lifted-up Son: whoever believes “should not perish, but have eternal life” (3:15–16, 36)",
 "see_also": [
-"salvation",
-"assurance-of-salvation"
+"salvation"
 ],
 "source": "august",
 "tag": "eternal-life"
@@ -2540,13 +2539,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "august",
-"tag": "eternal-life"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -2571,7 +2563,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "alias",
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -7378,8 +7370,7 @@
 "ref": "6:27, 40, 47, 54, 68",
 "said": "the discourse's promised gift, from “the food which remains to eternal life” to Peter's “You have the words of eternal life” (6:27, 40, 47, 54, 68)",
 "see_also": [
-"salvation",
-"assurance-of-salvation"
+"salvation"
 ],
 "source": "august",
 "tag": "eternal-life"
@@ -7429,13 +7420,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "august",
-"tag": "eternal-life"
-}
-],
 "august": [
 {
 "cites": "6:37–40",
@@ -7634,7 +7618,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "6:37, 6:44, 6:65, 6:37-40",
+"ref": "6:37, 6:44, 6:65",
 "status": "proposed",
 "text": "— the discourse's divine-initiative thread, taught three times over: “All those whom the Father gives me will come to me.” (6:37), “No one can come to me unless the Father who sent me draws him; and I will raise him up…"
 },
@@ -11054,7 +11038,7 @@
 {
 "kind": "anchor",
 "ref": "8:44",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`satan` | John 8:44 — already an engine anchor on main (Jn 8:44); recorded as checked, no extension needed."
 }
 ],
@@ -13769,6 +13753,14 @@
 ],
 "hand": [
 "John 10:11-16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:10, 10:13, 10:1",
+"status": "routed",
+"text": "- ROUTE (corpus-blocked, re-open note — bad-shepherds register of `shepherds-and-the-flock`): John 10 evidence for that register — “The thief only comes to steal, kill, and destroy.” (10:10), “The hired hand flees becau…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -23343,7 +23335,7 @@
 {
 "kind": "anchor",
 "ref": "16:33",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`victory-in-christ` | John 16:33 | “In the world you have trouble; but cheer up! I have overcome the world.” | strong — the pack has NO gospel/acts anchors and its lexicon already carries \"overcome the world\"; this is t…"
 }
 ],
@@ -23691,8 +23683,7 @@
 "ref": "17:2–3",
 "said": "defined on Jesus' lips: eternal life is knowing “the only true God, and him whom you sent, Jesus Christ” (17:2–3)",
 "see_also": [
-"salvation",
-"assurance-of-salvation"
+"salvation"
 ],
 "source": "august",
 "tag": "eternal-life"
@@ -23701,13 +23692,6 @@
 "themes": [
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "august",
-"tag": "eternal-life"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -23726,7 +23710,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "alias",
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -24167,7 +24151,7 @@
 {
 "kind": "anchor",
 "ref": "17:3",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`no-other-god` | John 17:3 | “the only true God” | moderate — the pack's lexicon already carries \"the only true god\" with no anchor for it to land on."
 }
 ],
@@ -24345,6 +24329,14 @@
 "from": {
 "hand": [
 "John 17:17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:17, 17:19",
+"status": "routed",
+"text": "- ROUTE (corpus-blocked row 42, `truth`): John 17's what-is-truth evidence — “Sanctify them in your truth. Your word is truth.” (17:17), “that they themselves also may be sanctified in truth.” (17:19) — routed to the bl…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -24799,7 +24791,7 @@
 {
 "kind": "anchor",
 "ref": "18:2-5",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`betrayal` | John 18:2–5 | “Now Judas, who betrayed him, also knew the place” (18:2) | low — the pack already anchors the arrest via Lk 22:47-48; add only if the curator wants John's account addressable."
 }
 ],
@@ -25459,6 +25451,14 @@
 "hand": [
 "John 18:37-38"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "18:37, 18:38",
+"status": "routed",
+"text": "- ROUTE (corpus-blocked row 42, `truth`): John 18's what-is-truth evidence — “that I should testify to the truth. Everyone who is of the truth listens to my voice.” (18:37) and Pilate's “What is truth?” (18:38) — routed…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -25684,6 +25684,14 @@
 ],
 "hand": [
 "John 19:38-42"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:40, 19:38-39, 19:41-42",
+"status": "routed",
+"text": "- ROUTE (corpus-blocked row 22, `death-and-burial`): John 19's burial evidence — “bound it in linen cloths with the spices, as the custom of the Jews is to bury.” (19:40), Joseph of Arimathaea and Nicodemus with “a mixt…"
+}
 ]
 },
 "strongest": "hand",
@@ -28576,6 +28584,14 @@
 ],
 "hand": [
 "John 21:15-17"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:15-17",
+"status": "routed",
+"text": "- ROUTE (corpus-blocked re-open note, `shepherds-and-the-flock` registers): John 21's under-shepherd charge — “Feed my lambs.” / “Tend my sheep.” / “Feed my sheep.” (21:15–17) — routed to the engine-pack-backlog re-open…"
+}
 ]
 },
 "strongest": "hand",

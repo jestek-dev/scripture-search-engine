@@ -4,7 +4,15 @@
 {
 "chapter": 1,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "1:3",
+"said": "he sojourners row, and the exile-vs-separate-id question is roster row 45 (see routing note below).",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
+}
+],
 "themes": [
 {
 "from": {
@@ -334,7 +342,7 @@
 {
 "kind": "anchor",
 "ref": "1:1-2",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`lament` | Lam 1:1-2 | \"How the city sits solitary, that was full of people!\" | w=0.8 (pack already anchors Lam 1:12 at 0.7 and Lam 3:19-20 at 1.0; the book's signature opening is the stronger city-lament anchor)."
 }
 ]
@@ -756,7 +764,7 @@
 {
 "kind": "anchor",
 "ref": "1:21-22",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`vengeance` | Lam 1:21-22 | \"Let all their wickedness come before you. Do to them as you have done to me for all my transgressions.\" | w=0.55 (pack already anchors Lam 3:64-66 at 0.75; this is the communal parallel — mo…"
 }
 ]
@@ -873,7 +881,15 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "when-god-feels-against-you",
+"ref": "2:4-5, 2:17",
+"said": "Proposed id `when-god-feels-against-you` (CHECK-FIRST: lexicon extension of `wrestling-with-god` before any mint) | rationale: \"when it feels like God is against me\" / \"God has become my enemy\" is a real pastoral query…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1821,7 +1837,22 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": "unanswered-prayer",
+"proposed_id": "unanswered-prayer",
+"ref": null,
+"said": "(`unanswered-prayer`, `lament`) are both live engine concepts at this SHA with Lamentations 3",
+"see_also": []
+},
+{
+"listed_theme": null,
+"proposed_id": "when-god-feels-against-you",
+"ref": null,
+"said": "anchors already in place. (The `when-god-feels-against-you` check-first candidate is carried",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1892,6 +1923,20 @@
 },
 "strongest": "wording",
 "theme": "do-not-lose-heart"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:8, 3:44",
+"status": "declined",
+"text": "outing decision is recorded as deferred with corpus-blocked roster row 10 (`famine-of-hearing-gods-word`) \"to be settled across both rows together\" — this candidate rides that joint decision; route with row 10, do not s…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "famine-of-hearing-gods-word"
 },
 {
 "from": {
@@ -2832,7 +2877,7 @@
 {
 "kind": "anchor",
 "ref": "3:40-41",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`repentance` | Lam 3:40-41 | \"Let us search and try our ways, and turn again to the LORD.\" | w=0.7 — the self-examination register; pack lexicon already carries \"return to the lord\" but no Lamentations anchor."
 }
 ]
@@ -3027,7 +3072,7 @@
 {
 "kind": "anchor",
 "ref": "3:8, 3:44, 3:22-23, 3:21-23",
-"status": "proposed",
+"status": "declined",
 "text": "- Already engine data at this SHA (verified; no action needed — listed so the refinement pass doesn't re-propose them): `unanswered-prayer` anchors Lam 3:8 (w=0.9) and Lam 3:44 (w=0.8) — the Decisions #14 display yield…"
 }
 ]
@@ -3942,15 +3987,7 @@
 },
 {
 "chapter": 5,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "re-proposed",
-"ref": null,
-"said": "re-proposed.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {

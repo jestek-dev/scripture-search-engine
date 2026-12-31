@@ -609,7 +609,7 @@
 "kind": "anchor",
 "ref": "1:18-25, 1:23, 1:18",
 "status": "routed",
-"text": "ROUTE (roster row 49, virgin-birth): Matt 1:18–25 is the row's Matthew half — \"Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel\" (1:23); \"before they came together…"
+"text": "- Corpus-blocked ROUTE (roster row 49, virgin-birth): Matt 1:18–25 is the row's Matthew half — \"Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel\" (1:23); \"before t…"
 }
 ],
 "wording": {
@@ -8598,7 +8598,7 @@
 {
 "kind": "anchor",
 "ref": "8:12",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- hell | Matthew 8:12 | \"thrown out into the outer darkness. There will be weeping and gnashing of teeth.\" | 0.45 — both phrases are already in the pack's lexicon (\"outer darkness\", \"weeping and gnashing of teeth\"); thi…"
 }
 ],
@@ -12598,12 +12598,12 @@
 {
 "kind": "anchor",
 "ref": "11:2-6",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- giving-an-answer | Matthew 11:2-6 | \"Go and tell John the things which you hear and see: the blind receive their sight, the lame walk...\" (11:4–5) | 0.5 — the pack already anchors the Lukan parallel (Lk 7:19-22); the…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "giving-an-answer"
 },
 {
@@ -13622,13 +13622,6 @@
 "see_also": [],
 "source": "august",
 "tag": "gentleness-of-christ"
-},
-{
-"ref": "12:31-32",
-"said": "ROUTE (roster row 11, blasphemy-against-the-spirit): Matt 12:31–32 is the row's Matthean text — \"every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven men. Whoever speak…",
-"see_also": [],
-"source": "sweep-anchor-routed",
-"tag": "unpardonable-sin"
 }
 ],
 "themes": [
@@ -13702,6 +13695,14 @@
 ],
 "hand": [
 "Matthew 12:31-32"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:31-32",
+"status": "routed",
+"text": "- Corpus-blocked ROUTE (roster row 11, blasphemy-against-the-spirit): Matt 12:31–32 is the row's Matthean text — \"every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven m…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -14395,14 +14396,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "12:7",
-"status": "routed",
-"text": "- `mercy` on 12:7 remains skipped (tag-application pass: single verse inside the Sabbath dispute)."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -14438,7 +14431,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "mercy"
 },
 {
@@ -14864,12 +14857,6 @@
 "ref": "12:18-21",
 "status": "proposed",
 "text": "- servant-of-the-lord | Matthew 12:18-21 | \"Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased.\" (12:18) | 0.55 — the pack (\"suffering servant; servant songs\") has NO Gospel/Acts anchors;…"
-},
-{
-"kind": "anchor",
-"ref": "12:18-21",
-"status": "routed",
-"text": "- `servant-of-the-lord` considered as a display tag for 12:18–21 and yielded as same-unit duplication — `gentleness-of-christ` already carries that citation on this chapter in the register the book doc's critic settled;…"
 }
 ],
 "wording": {
@@ -16147,7 +16134,7 @@
 {
 "kind": "anchor",
 "ref": "13:22",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- money-and-possessions | Matthew 13:22 | \"the cares of this age and the deceitfulness of riches choke the word\" | 0.45 — \"deceitfulness of riches\" is already in the pack's lexicon; the pack anchors the Mark parallel (M…"
 }
 ],
@@ -19383,7 +19370,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "16:24-26, 16:25-26, 16:24, 16:26",
+"ref": "16:24-26, 16:25-26",
 "status": "proposed",
 "text": "— 16:24–26 is the pack's own engine anchor (Mt 16:25-26) and a distinct register beside `surrender-to-god` per the adopted list's register-split precedent (surrender = the self-denial posture; discipleship = the call to…"
 }
@@ -29405,7 +29392,16 @@
 {
 "chapter": 24,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "24:3, 24:15, 24:14",
+"said": "- Corpus-blocked ROUTE (roster row 5, end-times): Matt 24 is Gospel-side evidence for the blocked row — the disciples' question \"What is the sign of your coming, and of the end of the age?\" (24:3), \"the abomination of d…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -29520,20 +29516,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "24:31, 24:40-41",
-"status": "routed",
-"text": "- `caught-up-together` remains withheld from 24:31 and 24:40–41 (drafter B item 6 stands): equating the gathering / \"one will be taken and one will be left\" with the 1 Thessalonians 4 catching-up imports a debated escha…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "caught-up-together"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -29621,14 +29603,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "24:13",
-"status": "routed",
-"text": "- `do-not-lose-heart` considered for 24:13 and yielded as thin-single-verse (the \"endure to the end\" lexicon lead is already recorded at ch. 10)."
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -29652,7 +29626,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "do-not-lose-heart"
 },
 {
@@ -30373,12 +30347,6 @@
 "ref": "24:36-41",
 "status": "proposed",
 "text": "- second-coming | Matthew 24:36-41 | \"But no one knows of that day and hour, not even the angels of heaven, but my Father only. As the days of Noah were, so will the coming of the Son of Man be.\" (24:36–37) | widen towa…"
-},
-{
-"kind": "anchor",
-"ref": "24:3, 24:15, 24:14",
-"status": "routed",
-"text": "ROUTE (roster row 5, end-times): Matt 24 is Gospel-side evidence for the blocked row — the disciples' question \"What is the sign of your coming, and of the end of the age?\" (24:3), \"the abomination of desolation, which…"
 }
 ],
 "wording": {
@@ -30443,14 +30411,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "24:14, 24:31",
-"status": "routed",
-"text": "- `sharing-your-faith` considered for 24:14 and yielded as thin-single-verse; `angels` on 24:31 remains skipped (carried inside `second-coming`, per the tag-application pass)."
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -30466,7 +30426,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "sharing-your-faith"
 },
 {
@@ -30991,18 +30951,7 @@
 {
 "chapter": 25,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [
-{
-"ref": "25:46",
-"said": "- `eternal-life` (adopted display id) considered for 25:46 and yielded as thin-single-verse.",
-"see_also": [
-"salvation",
-"assurance-of-salvation"
-],
-"source": "sweep-anchor-routed",
-"tag": "eternal-life"
-}
-],
+"tags_with_no_theme": [],
 "themes": [
 {
 "from": {
@@ -31056,13 +31005,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "sweep-anchor-routed",
-"tag": "eternal-life"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -31090,7 +31032,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "alias",
+"strongest": "wording",
 "theme": "assurance-of-salvation"
 },
 {
@@ -31475,14 +31417,6 @@
 "hand": [
 "Matthew 25:35"
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "25:35",
-"status": "routed",
-"text": "- `hospitality` considered for 25:35 (\"I was a stranger and you took me in\" — already the pack's engine anchor) and yielded as thin — one clause among the six deeds, carried by `generosity`."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -31558,14 +31492,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "25:1",
-"status": "routed",
-"text": "- `kingdom-of-heaven` considered for 25:1 and yielded as a framing clause."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -31591,7 +31517,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "kingdom-of-heaven"
 },
 {
@@ -31698,13 +31624,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "sweep-anchor-routed",
-"tag": "eternal-life"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -31722,7 +31641,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "alias",
+"strongest": "wording",
 "theme": "salvation"
 },
 {
@@ -31847,7 +31766,7 @@
 "kind": "anchor",
 "ref": "25:14-30, 25:14, 25:21, 25:26",
 "status": "routed",
-"text": "ROUTE (roster row 16, stewardship): Matt 25:14–30 is the row's lead text — \"a man going into another country, who called his own servants and entrusted his goods to them\" (25:14), \"You have been faithful over a few thin…"
+"text": "- Corpus-blocked ROUTE (roster row 16, stewardship): Matt 25:14–30 is the row's lead text — \"a man going into another country, who called his own servants and entrusted his goods to them\" (25:14), \"You have been faithfu…"
 }
 ],
 "wording": {
@@ -35084,6 +35003,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "27:57-61, 27:59-60",
+"status": "routed",
+"text": "- Corpus-blocked ROUTE (roster row 22, death-and-burial): the roster's Gospels note names Luke 23 / John 19; Matt 27:57–61 is parallel burial evidence for the same row — \"Joseph took the body and wrapped it in a clean l…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "death-and-burial"
+},
+{
+"from": {
 "august": [
 {
 "cites": "27:40, 43, 54",
@@ -35248,14 +35181,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "27:19",
-"status": "routed",
-"text": "- `dreams-and-visions` considered for 27:19 (Pilate's wife's dream) and yielded as thin-single-verse."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -35281,7 +35206,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "dreams-and-visions"
 },
 {
@@ -35307,14 +35232,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "27:18",
-"status": "routed",
-"text": "- `envy-and-jealousy` considered for 27:18 (\"because of envy they had delivered him up\") and yielded as thin-single-verse."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -35331,7 +35248,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "envy-and-jealousy"
 },
 {
@@ -35743,20 +35660,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "27:57-61, 27:59-60",
-"status": "routed",
-"text": "ROUTE (roster row 22, death-and-burial): the roster's Gospels note names Luke 23 / John 19; Matt 27:57–61 is parallel burial evidence for the same row — \"Joseph took the body and wrapped it in a clean linen cloth and la…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "mortality"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -36082,14 +35985,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "27:52-53",
-"status": "routed",
-"text": "- 27:52–53 (opened tombs, raised saints) noted as a curiosity passage served by word search; deliberately NOT attached to `resurrection-of-the-dead` — the passage's interpretation is debated and attaching it would adjud…"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -36113,7 +36008,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "resurrection-of-the-dead"
 },
 {
@@ -36269,20 +36164,6 @@
 },
 "strongest": "august",
 "theme": "sin"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "27:12-14",
-"status": "routed",
-"text": "- `slander-and-false-accusation` considered for 27:12–14 (\"When he was accused by the chief priests and elders, he answered nothing.\") and yielded as thin — a continuation of the ch. 26 false-witness scene already route…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "slander-and-false-accusation"
 },
 {
 "from": {

@@ -1829,7 +1829,7 @@
 {
 "kind": "anchor",
 "ref": "2:18",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`resisting-the-devil` — 1 Thessalonians 2:18, \"but Satan hindered us\" — Satan obstructing gospel work (the pack's lexicon already carries bare \"satan\"); proposed weight 0.4."
 }
 ],
@@ -3399,8 +3399,8 @@
 "ref": "4:13-18",
 "said": "- `death-of-a-believer` *(adopted, display-only — pack-mint note, not an extension)*: if this id is ever packed, 1 Thessalonians 4:13-18 is a natural keystone and IS in the fixture corpus (1 Th 4 witnessed in `web-subse…",
 "see_also": [
-"resurrection-of-the-dead",
-"mortality"
+"grief-and-loss",
+"resurrection-of-the-dead"
 ],
 "source": "sweep-anchor-proposed",
 "tag": "death-of-a-believer"
@@ -3673,6 +3673,13 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "sweep-anchor-proposed",
+"tag": "death-of-a-believer"
+}
+],
 "august": [
 {
 "cites": "4:18",
@@ -3968,19 +3975,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "judgement",
-"source": "sweep-anchor-proposed",
-"tag": "death-of-a-believer"
-}
-]
-},
-"strongest": "alias",
-"theme": "mortality"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -4060,7 +4054,7 @@
 "from": {
 "alias": [
 {
-"basis": "judgement",
+"basis": "ledger",
 "source": "sweep-anchor-proposed",
 "tag": "death-of-a-believer"
 }
@@ -4520,7 +4514,16 @@
 {
 "chapter": 5,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "5:1-3, 5:2",
+"said": "pe/merge question is an open Jesse question (corpus-blocked roster row 5 / flagged-items list) — this add is end-times-adjacent and is flagged CONTINGENT on that ruling rather than decided here. Routed to the per-verse…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -4599,6 +4602,14 @@
 "from": {
 "hand": [
 "1 Thessalonians 5:1-3"
+],
+"sweep": [
+{
+"kind": "add",
+"ref": "5:1-3, 5:2",
+"status": "declined",
+"text": "CONTINGENT ADD (not applied): `day-of-the-lord` — 5:1–3 is the engine pack's own weight-1.0 keystone anchor (\"the day of the Lord comes like a thief in the night\", 5:2, with the suddenness teaching of 5:1–3), and under…"
+}
 ],
 "wording": {
 "in_one_verse": true,

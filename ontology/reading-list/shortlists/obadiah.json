@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. (Checked: gloating → backlog row 14; edom/oracle-against-a-nation → `divine-judgment` + `nations-and-peoples` per the Jeremiah oracles-against-the-nations routing, declines.md §3.5; pride → `hum…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -289,6 +281,12 @@
 "Obadiah 1:12-13"
 ],
 "sweep": [
+{
+"kind": "anchor",
+"ref": "1:12",
+"status": "routed",
+"text": "ed from this book); engine side is backlog row 14 — see (f) ROUTED |"
+},
 {
 "kind": "anchor",
 "ref": "1:12, 1:13, 1:14, 1:12-13",

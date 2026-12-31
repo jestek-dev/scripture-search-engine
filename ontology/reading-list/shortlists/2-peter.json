@@ -3058,7 +3058,16 @@
 {
 "chapter": 3,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": null,
+"said": "The `end-times` ↔ `day-of-the-lord` merge question (§1(e), roster row 5) is NOTED as untouched: the `day-of-the-lord` add here uses the batch-1 engine id only and pre-judges nothing about the deferred `end-times` design…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {

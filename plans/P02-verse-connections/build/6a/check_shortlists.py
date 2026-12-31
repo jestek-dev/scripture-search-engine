@@ -15,6 +15,9 @@ not with the extract builder's):
      A6 wording matches: the count equals the figure the plan records (31,478); the content is not re-derived here
         (it needs the engine tokenizer; rebuild with wording-matches.mts and compare with git diff).
      A7 every count in COUNTS.json that can be recounted from an extract file agrees with the file.
+     A3b-d the same census for arrow and dash layouts, for routings to a numbered roster row, for "proposed id" lines.
+     A8 everything is built again in a scratch directory and compared byte for byte with the committed files
+        (the wording file too, when tsx is here; otherwise that part reports NOT APPLICABLE with the reason).
   B. extracts -> shortlists, both ways, with content (reason, verdict, verses, wording), and 1,189 chapters.
   C. every theme on a shortlist is a listed theme; every see_also is a listed theme.
 """
@@ -65,6 +68,41 @@ for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
         if m and (m.group(1) in files or m.group(1) in ids) and (b, int(m.group(2))) in CHAPTERS:
             census += 1
             if int(m.group(2)) not in have[(b, m.group(1))]: bad('A3 %s:%d %s | %s:… is in the ledger and not in the extract' % (os.path.basename(p), i, m.group(1), m.group(2)))
+# Lines read by hand and found to be no proposal, with the reason. Keep this list short and reasoned.
+EXEMPT = [('colossians.md', '**E1. Ch 1', 'an audit note that discusses what the pack already anchors'),
+          ('revelation.md', '- **Routed items (whole book):**', 'a whole-book summary; each routing is also written in its chapter')]
+# ---- A3b: the same census for the layouts with an arrow or a dash instead of a pipe
+census2 = 0
+ROWS = {}
+for l in open(H + '/bible-rollout/engine-pack-backlog.md', errors='ignore'):
+    m = re.match(r'^\|\s*(\d+)\s*\|\s*`?([a-z][a-z0-9-]*)`?\s*\|', l)
+    if m and re.match(r'[a-z]', m.group(2)): ROWS.setdefault(int(m.group(1)), m.group(2))
+anybook = collections.defaultdict(set)
+for x in sweep: anybook[x['book']].add(x['tag'])
+routes = 0; newids = 0; newhave = collections.defaultdict(set)
+for n in newc: newhave[n['book']].add(n['proposed_id'])
+for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
+    b = BYSLUG.get(os.path.basename(p)[:-3])
+    if not b: continue
+    for i, l in enumerate(open(p, errors='ignore'), 1):
+        none_line = bool(re.match(r'[\s\-*|>(\d.]*(?:\**[A-Za-z -]*candidates:?\**:?)?\s*\**\s*(None\b|none\b|No\s|honest-and-empty)', l)) \
+            or bool(re.search(r'[Cc]onsidered and declined|NOT proposed|not proposed|deliberately NOT|\bterm:|queries:|NOT added|not added|yielded at the ceiling|stays off', l)) \
+            or any(os.path.basename(p) == f and l.startswith(t) for f, t, _ in EXEMPT)
+        for m in re.finditer(r'`([a-z][a-z0-9-]*)`\*{0,2}\s*[←→—–]\s*\*{0,2}(?:(?:[1-3]\s)?[A-Z][A-Za-z.]+(?:\sof\s[A-Z][a-z]+)?\s+)?(\d+):\d', l):
+            ch = int(m.group(2))
+            if (b, ch) not in CHAPTERS or not (m.group(1) in files or m.group(1) in ids): continue
+            census2 += 1
+            if ch not in have[(b, m.group(1))] and not none_line: bad('A3b %s:%d `%s` … %s:… is in the ledger and not in the extract' % (os.path.basename(p), i, m.group(1), ch))
+        # A3c: a statement that routes something to a numbered roster row
+        if re.search(r'\bROUTED?\b', l) and not re.search(r'NOT routed|not routed', l):
+            for r in re.findall(r'\brow\s+(\d+)', l):
+                if int(r) in ROWS:
+                    routes += 1
+                    if ROWS[int(r)] not in anybook[b]: bad('A3c %s:%d routes to row %s (%s), which the extract never names for this book' % (os.path.basename(p), i, r, ROWS[int(r)]))
+        # A3d: a new theme the sweep proposed by the words "proposed id"
+        for m in re.finditer(r'[Pp]roposed[- ]id:?\s*\**\s*`([a-z][a-z0-9]*(?:-[a-z0-9]+)+)`', l):
+            newids += 1
+            if m.group(1) not in newhave[b] and m.group(1) not in ids and m.group(1) not in files: bad('A3d %s:%d proposes `%s`, which sweep-new-concepts.jsonl does not hold for this book' % (os.path.basename(p), i, m.group(1)))
 # ---- A4
 OWN = {'Torah': (76, 'Genesis Exodus Leviticus Numbers Deuteronomy'.split()), 'History': (55, ['Joshua', 'Judges', 'Ruth', '1 Samuel', '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles', 'Ezra', 'Nehemiah', 'Esther']),
        'Wisdom': (37, ['Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Solomon']), 'Major prophets': (41, ['Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel']),
@@ -86,6 +124,35 @@ for key, n in (('hand_links', len(hand)), ('august_tags', len(tags)), ('sweep_ro
     if C[key] != n: bad('A7 COUNTS.json says %s = %s, the file holds %d' % (key, C[key], n))
 for name, n in (('hand links', len(hand)), ('August tags', len(tags)), ('sweep rows', len(sweep)), ('Torrey references', len(torrey))):
     if n < 1000: bad('A7 only %d %s' % (n, name))
+
+# ---- A8: build everything again in a scratch directory and compare byte for byte. This is what catches an edit to
+# an extract or a shortlist that the sources do not support (a mark removed, a verdict flipped, rows deleted in step).
+import tempfile, subprocess, shutil, filecmp
+here = os.path.dirname(os.path.abspath(__file__)); tmp = tempfile.mkdtemp(prefix='reading-list-check-')
+rebuilt_wording = 'not run'
+try:
+    r1 = subprocess.run([sys.executable, '-I', os.path.join(here, 'build_extracts.py'), R, tmp], capture_output=True, text=True)
+    if r1.returncode != 0: bad('A8 build_extracts.py failed in the scratch build: ' + r1.stdout[-300:] + r1.stderr[-300:])
+    npx = shutil.which('npx')
+    if npx and '--no-wording' not in sys.argv:
+        r2 = subprocess.run([npx, 'tsx', os.path.join(here, 'wording-matches.mts'), os.path.abspath(R), os.path.join(tmp, 'extracts', 'wording-matches.jsonl')], capture_output=True, text=True, cwd=os.path.abspath(R))
+        if r2.returncode == 0: rebuilt_wording = 'rebuilt with the engine tokenizer and compared'
+        else: bad('A8 wording-matches.mts failed in the scratch build: ' + r2.stderr[-300:])
+    if rebuilt_wording == 'not run':
+        rebuilt_wording = 'NOT APPLICABLE: no tsx here (or --no-wording); the committed wording file was copied, so its content is unchecked'
+        shutil.copy(os.path.join(L, 'extracts', 'wording-matches.jsonl'), os.path.join(tmp, 'extracts', 'wording-matches.jsonl'))
+    r3 = subprocess.run([sys.executable, '-I', os.path.join(here, 'build_shortlists.py'), R, tmp], capture_output=True, text=True)
+    if r3.returncode != 0: bad('A8 build_shortlists.py failed in the scratch build: ' + r3.stderr[-300:])
+    compared = 0
+    for sub in ('', 'extracts', 'shortlists'):
+        mine = {f for f in os.listdir(os.path.join(L, sub)) if os.path.isfile(os.path.join(L, sub, f))} - ({'README.md', 'tag-aliases.json', 'held-marks.json'} if not sub else set())
+        theirs = {f for f in os.listdir(os.path.join(tmp, sub)) if os.path.isfile(os.path.join(tmp, sub, f))} if os.path.isdir(os.path.join(tmp, sub)) else set()
+        for f in sorted(mine | theirs):
+            compared += 1
+            if f not in mine or f not in theirs: bad('A8 %s is %s' % (os.path.join(sub, f), 'not rebuilt by the scripts' if f in mine else 'built by the scripts and not committed'))
+            elif not filecmp.cmp(os.path.join(L, sub, f), os.path.join(tmp, sub, f), shallow=False): bad('A8 %s differs from what the scripts build from the sources' % os.path.join(sub, f))
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
 
 # ---- B
 def J(x): return json.dumps(x, sort_keys=True, ensure_ascii=False)
@@ -133,6 +200,8 @@ for k in got:
     if k not in want: bad('B in a shortlist with no extract line behind it: %s' % str(k)[:200])
 by = collections.Counter(k[0] for k in got.elements())
 print('A3 census: %d "`id` | verse" pairs in the ledgers, %d on lines the ledger marks as no proposal' % (census, exempt))
+print('A3b census: %d "`id` ← verse" and "`id` — verse" pairs; A3c: %d routings to a numbered row; A3d: %d "proposed id" lines' % (census2, routes, newids))
+print('A8 rebuild: %d files compared byte for byte; wording matches: %s' % (compared, rebuilt_wording))
 print('A4 ADDs, extract/sweep own total:', '; '.join(addline))
 print('B chapters', chapters, 'lines by source', dict(by))
 print('Problems:', len(problems))

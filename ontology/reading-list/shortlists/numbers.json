@@ -1078,9 +1078,15 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "5:7, 5:8, 5:5-10",
+"ref": "5:7, 5:8",
 "status": "proposed",
 "text": "— WEB quote: \"he shall confess his sin which he has done; and he shall make restitution for his guilt in full, add to it the fifth part of it\" (5:7; the no-kinsman provision, 5:8) — a whole restitution statute is this s…"
+},
+{
+"kind": "anchor",
+"ref": "5:7, 5:8, 5:5-10",
+"status": "routed",
+"text": "titution` is a CONVENTIONS §11.1 adopted id (corpus-blocked roster row 28), legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to corpus-blocked roster row 28 (`restitution`, SKIPPE…"
 }
 ],
 "wording": {
@@ -2284,6 +2290,14 @@
 "reason": "the Levites' installation is atonement-shaped: offerings made in atonement for and by the Levites, whose sanctuary service shields Israel from plague (8:12, 19, 21) (This chapter was honest-and-empty against the 2026-08…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:12, 8:19",
+"status": "routed",
+"text": "will be no plague\" (8:19). §11.1 adopted id, corpus-blocked roster row 1 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to corpus-blocked roster row 1 (`sacrifice-and-atonemen…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2311,7 +2325,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -6708,12 +6722,12 @@
 {
 "kind": "anchor",
 "ref": "15:14-16",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- hospitality | 15:14–16 | \"As you are, so the foreigner shall be before the LORD.\" (15:15) | low — the pack already anchors Leviticus 19:33–34's treat-the-stranger-as-native statute; register check (equal-standing stat…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "hospitality"
 },
 {
@@ -6977,6 +6991,14 @@
 ],
 "hand": [
 "Numbers 15:25"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:22-29",
+"status": "routed",
+"text": "ath the pardon (15:22–29). §11.1 adopted id, corpus-blocked roster row 1 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 1 (`sacrifice-and-atonement`, SKIPPED-blo…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -8142,6 +8164,14 @@
 "reason": "Aaron's incense atonement between the dead and the living: he makes atonement in the midst of the plague, and \"He stood between the dead and the living; and the plague was stayed\" (16:46–48)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:47-48",
+"status": "routed",
+"text": "ue was stayed\" (16:47–48). §11.1 adopted id, corpus-blocked roster row 1 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 1 (`sacrifice-and-atonement`, SKIPPED-blo…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -8165,7 +8195,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -8913,6 +8943,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "18:19, 18:20",
+"status": "declined",
+"text": "date below; `inheritance` (§11.1 adopted id, corpus-blocked roster row 26) — the chapter's teaching is provision-in-place-of-land (\"You shall have no inheritance in their land,\" 18:20), carried by `gods-provision`; the…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -8932,7 +8970,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -9595,6 +9633,20 @@
 },
 "strongest": "wording",
 "theme": "assurance-of-salvation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:12, 20:29, 20:1",
+"status": "declined",
+"text": "rael\". `death-and-burial` (§11.1 adopted id, corpus-blocked roster row 22) — Miriam's burial notice (20:1) is one verse and Aaron's death scene is office-transfer narrative, below the burial-practice bar; noted against…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "death-and-burial"
 },
 {
 "from": {
@@ -11687,7 +11739,7 @@
 {
 "kind": "anchor",
 "ref": "23:19",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- gods-faithfulness | 23:19 | \"Has he said, and he won't do it? Or has he spoken, and he won't make it good?\" | low — CAUTION for the curator: `gods-unchanging-nature` already anchors Numbers 23:19; one text feeding two…"
 }
 ]
@@ -13278,6 +13330,14 @@
 ],
 "hand": [
 "Numbers 25:10-13"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:11, 25:13, 25:7-13",
+"status": "routed",
+"text": "ildren of Israel\" (25:13). §11.1 adopted id, corpus-blocked roster row 36 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 36 (`zeal-for-god`, SKIPPED-blocked — Nu…"
+}
 ]
 },
 "strongest": "hand",
@@ -13443,6 +13503,14 @@
 "reason": "the census turns to allotment: the land divided by lot and by family, \"to the more... more inheritance, and to the fewer... less\" (26:52–56)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:54, 26:52-56",
+"status": "routed",
+"text": "and by family (26:52–56). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 26 (`inheritance`, SKIPPED-blocked — its…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -13458,7 +13526,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -13800,6 +13868,20 @@
 ],
 "hand": [
 "Numbers 27:7-8"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "27:8-11, 27:11",
+"status": "routed",
+"text": "ildren of Israel\" (27:11). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked) owns the pack design; noted there, not duplicated."
+},
+{
+"kind": "anchor",
+"ref": "27:1-11",
+"status": "declined",
+"text": "women's inheritance in the Bible\" query family is served by roster row 26's eventual `inheritance` pack — the tag-gaps row already carries Num 27:1–11 with the daughters-inheriting note — and by the tags above; not a fr…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -14388,6 +14470,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "28:22, 28:9-10",
+"status": "declined",
+"text": "by `worship`; engine-side the atonement register belongs to roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked — its blocked refs already include Numbers), noted there, not duplicated. `sabbath-rest` — 28:9–10 pre…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -14414,7 +14504,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -14763,6 +14853,20 @@
 "reason": "the tenth day's atonement rites: Israel must do no work and \"afflict your souls,\" with a goat offered \"in addition to the sin offering of atonement\" (29:7–11)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "29:7, 29:11",
+"status": "routed",
+"text": "ing of atonement\" (29:11). §11.1 adopted id, corpus-blocked roster row 1 — legal as a display tag. ROUTED engine-side: any pack/anchor work on this finding belongs to roster row 1 (`sacrifice-and-atonement`, SKIPPED-blo…"
+},
+{
+"kind": "anchor",
+"ref": "29:7-11",
+"status": "routed",
+"text": "y of Atonement offerings\" query family, 29:7–11, belongs to roster row 1's eventual `sacrifice-and-atonement` pack — its Lev 16 spine is that row's blocked core — and is noted there, not proposed here.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -14791,7 +14895,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -15044,7 +15148,7 @@
 {
 "kind": "anchor",
 "ref": "30:2",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- honesty | 30:2 | \"he shall not break his word. He shall do according to all that proceeds out of his mouth.\" | low — CAUTION for the curator: `oaths-and-vows` already anchors Numbers 30:2; one text feeding two packs w…"
 }
 ]
@@ -15718,6 +15822,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "31:19-24, 31:25-47, 31:8, 31:16",
+"status": "declined",
+"text": "and not added: `warfare` — §11.1 adopted id, corpus-blocked roster row 30; the row's register is the Deuteronomy conduct-of-war statutes, and this chapter is a single commanded campaign narrative whose statute material…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -15733,7 +15845,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -15841,6 +15953,26 @@
 },
 "strongest": "sweep",
 "theme": "vengeance"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "31:19-24, 31:25-47, 31:8, 31:16",
+"status": "declined",
+"text": "and not added: `warfare` — §11.1 adopted id, corpus-blocked roster row 30; the row's register is the Deuteronomy conduct-of-war statutes, and this chapter is a single commanded campaign narrative whose statute material…"
+},
+{
+"kind": "anchor",
+"ref": "31:25-30",
+"status": "declined",
+"text": "concept; it stays raw feed, and the conduct-of-war register routes to roster row 30 as noted above.)"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "warfare"
 },
 {
 "from": {
@@ -16162,6 +16294,12 @@
 "ref": "32:18, 32:32, 32:22, 32:33",
 "status": "proposed",
 "text": "— WEB quote: \"We will not return to our houses until the children of Israel have all received their inheritance.\" (32:18); \"We will pass over armed before the LORD into the land of Canaan, and the possession of our inhe…"
+},
+{
+"kind": "anchor",
+"ref": "32:18, 32:32, 32:22, 32:33",
+"status": "routed",
+"text": "the 2026-08-25 worklist). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked — its blocked refs already include Num 26–36) owns the…"
 }
 ],
 "wording": {
@@ -16738,6 +16876,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "33:2, 33:1-2",
+"status": "routed",
+"text": "None genuinely new. (ROUTED: the written journey record — \"Moses wrote the starting points of their journeys by the commandment of the LORD.\" (33:2) — matches the memorial-record register of corpus-blocked roster row 33…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "remembrance-and-memorials"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -16904,6 +17056,20 @@
 "reason": "the inheritance drawn on the map before a single tribe crosses into it: \"this is the land that shall fall to you for an inheritance,\" with a named prince from each tribe appointed to divide it (34:2, 13–18) (This chapte…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "34:2, 34:13, 34:17",
+"status": "routed",
+"text": "the son of Nun.\" (34:17). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked — Num 26–36 already among its blocked refs) owns the p…"
+},
+{
+"kind": "anchor",
+"ref": "34:1-12, 34:2",
+"status": "declined",
+"text": "p of Canaan in the Bible\" query family, 34:1–12, belongs to roster row 26's eventual `inheritance` pack — the tag-gaps row already carries Num 34:2, 13–18 — and is noted there, not proposed here.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -16921,7 +17087,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -16983,6 +17149,20 @@
 ],
 "hand": [
 "Numbers 35:11-12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "35:11, 35:13-14, 35:16-24, 35:31-32",
+"status": "routed",
+"text": "your generations\" (35:29). §11.1 adopted id, corpus-blocked roster row 25 — legal as a display tag. ROUTED engine-side: roster row 25 (`cities-of-refuge`, SKIPPED-blocked — Num 35 among its blocked refs; the standing mi…"
+},
+{
+"kind": "anchor",
+"ref": "35:9-34",
+"status": "declined",
+"text": "/ \"cities of refuge in the Bible\" query families belong to roster row 25's eventual pack — the tag-gaps `cities-of-refuge` append already carries Num 35:9–34 with the either/or lexicon flag — and are noted there, not pr…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -17729,6 +17909,20 @@
 "reason": "the closing case law binds inheritance to the father's tribe, so that \"no inheritance of the children of Israel move from tribe to tribe\" (36:1–12)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "36:7, 36:5, 36:6",
+"status": "routed",
+"text": "of their father.\" (36:6). §11.1 adopted id, corpus-blocked roster row 26 — legal as a display tag. ROUTED engine-side: roster row 26 (`inheritance`, SKIPPED-blocked — its blocked refs already include Num 36) owns the pa…"
+},
+{
+"kind": "anchor",
+"ref": "36:1-12",
+"status": "declined",
+"text": "daughters of Zelophehad marriage\" query family is served by roster row 26's eventual `inheritance` pack — the tag-gaps row carries Num 36:1–12 with the daughters-inheriting note from ch 27 — and by the tags above; not p…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -17746,7 +17940,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {

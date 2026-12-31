@@ -1966,6 +1966,14 @@
 "hand": [
 "Job 3:8"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:8",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 50: `leviathan-and-behemoth` — Job 3:8 \"who are ready to rouse up leviathan\" is a single passing allusion, already a recorded display skip in book-doc pass #16; noted for the r…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -5434,6 +5442,14 @@
 ],
 "hand": [
 "Job 9:32-35"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:32-35",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 24: `mediator` — Job 9:32-35, \"For he is not a man, as I am, that I should answer him … There is no umpire between us, that might lay his hand on us both.\" — the row's own mint…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -9996,6 +10012,14 @@
 ],
 "hand": [
 "Job 16:19-21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:19-21",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 24: `mediator` — Job 16:19-21, \"Even now, behold, my witness is in heaven. He who vouches for me is on high. … that he would maintain the right of a man with God, of a son of m…"
+}
 ]
 },
 "strongest": "hand",
@@ -11218,6 +11242,14 @@
 ],
 "hand": [
 "Job 19:25-27"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:25-27",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 23: `redeemer` — Job 19:25-27, \"But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth. After my skin is destroyed, then I will see God in my fl…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -14849,6 +14881,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:12-13",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 50: `leviathan-and-behemoth` — Job 26:12-13, \"he strikes through Rahab\" and \"His hand has pierced the swift serpent\", are adjacent sea-monster imagery for that row's curator, m…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "leviathan-and-behemoth"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -17202,6 +17248,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "31:29, 31:30",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 14: `gloating-over-downfall` — Job 31:29, \"If I have rejoiced at the destruction of him who hated me, or lifted up myself when evil found him\" — the row's lone in-corpus witnes…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gloating-over-downfall"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -17462,7 +17522,7 @@
 {
 "kind": "anchor",
 "ref": "31:16-22",
-"status": "proposed",
+"status": "declined",
 "text": "`justice-and-oppression` | Job 31:16-22 | \"If I have withheld the poor from their desire, or have caused the eyes of the widow to fail\" | w=0.5 — personal-obligation register; third Job proposal for this pack (with 24:2…"
 }
 ]
@@ -18631,6 +18691,14 @@
 ],
 "hand": [
 "Job 33:23-24"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "33:23-24, 33:24, 33:28",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 24: `mediator` — Job 33:23-24, \"an angel, an interpreter, one among a thousand\" and \"Deliver him from going down to the pit, I have found a ransom.\" — the row's third witness t…"
+}
 ]
 },
 "strongest": "hand",
@@ -18775,6 +18843,14 @@
 "hand": [
 "Job 33:24",
 "Job 33:28"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "33:23-24, 33:24, 33:28",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 24: `mediator` — Job 33:23-24, \"an angel, an interpreter, one among a thousand\" and \"Deliver him from going down to the pit, I have found a ransom.\" — the row's third witness t…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -22512,6 +22588,14 @@
 "hand": [
 "Job 40:15"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "40:15-24",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 50: `leviathan-and-behemoth` — Job 40:15-24, \"See now behemoth, which I made as well as you.\" with \"He is the chief of the ways of God.\" — the named pair's first text, confirme…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -22741,6 +22825,14 @@
 "hand": [
 "Job 41:1",
 "Job 41:33-34"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "41:1-34",
+"status": "routed",
+"text": "None. (ROUTED to corpus-blocked roster row 50: `leviathan-and-behemoth` — Job 41:1-34, \"Can you draw out Leviathan with a fish hook\" … \"On earth there is not his equal, that is made without fear.\" — the row's whole-chap…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -22995,6 +23087,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "42:15",
+"status": "routed",
+"text": "the cap-full declines above each carry their own reason). (ROUTED to corpus-blocked roster row 26: `inheritance` — Job 42:15, \"Their father gave them an inheritance among their brothers.\" — minor cross-ref only for that…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -23010,7 +23110,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {

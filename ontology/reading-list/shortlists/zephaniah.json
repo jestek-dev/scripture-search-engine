@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "1:5",
-"said": "honest-and-empty — none. (Checked: astral worship (1:5) → `idolatry` (the `occult-and-divination` astrology register is divination practice, not host-of-heaven worship); syncretistic double-oath (1:5) → `idolatry`; sett…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -727,15 +719,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "2:15, 2:8, 2:8-10",
-"said": "honest-and-empty — none. (Checked: nation-oracles → `divine-judgment` + `nations-and-peoples` per the Jeremiah oracles-against-the-nations routing (declines.md §3.5); Nineveh's self-deification (\"I am, and there is no o…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -850,6 +834,20 @@
 },
 "strongest": "august",
 "theme": "divine-judgment"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:3, 2:13-14",
+"status": "routed",
+"text": "`god-relents` (§11.1 adopted id, engine-built: no; backlog roster row 7) checked against 2:3's \"It may be\": the row's register is God relenting from announced judgment on repentance (Jonah 3–4, Joel 2:13-14 class) — 2:3…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "god-relents"
 },
 {
 "from": {
@@ -1414,15 +1412,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "3:3-4, 3:2, 3:9-10",
-"said": "honest-and-empty — none. (Checked: purified-lips universal worship → `nations-and-peoples`; corrupt princes/judges/prophets/priests (3:3–4) → `justice-and-oppression` + `leadership` registers, and the display-tag questi…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "3:14–17",
@@ -1679,6 +1669,20 @@
 },
 "strongest": "wording",
 "theme": "fear-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:3-4, 3:2, 3:9-10",
+"status": "declined",
+"text": "ile-inclusion` (§11.1 adopted id, engine-built: no; backlog roster row 40) checked against 3:9-10: the row's register is Gentiles-welcomed-without-the-law (Acts 10–15 church question), while 3:9-10 is the prophets' univ…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gentile-inclusion"
 },
 {
 "from": {

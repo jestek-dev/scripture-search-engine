@@ -57,6 +57,14 @@
 ],
 "hand": [
 "Philemon 1:8-21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "ack, not a roster row; no other register matches) — nothing routed to the roster."
+}
 ]
 },
 "strongest": "hand",
@@ -193,7 +201,7 @@
 {
 "kind": "anchor",
 "ref": "1:17, 1:20, 1:8-21, 1:15-18",
-"status": "declined",
+"status": "already-anchored",
 "text": "- **Considered, not proposed:** `friendship` (1:17/1:20 — too thin for an anchor; the display tag carries it); `bondservants-and-masters` and `family-reconciliation` already anchor the letter (1:8–21 at 0.95; 1:15–18 at…"
 }
 ]

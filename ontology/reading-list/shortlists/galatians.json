@@ -1345,6 +1345,12 @@
 "ref": "2:3, 2:7, 2:9, 2:14",
 "status": "proposed",
 "text": "(adopted id, §11.3) — the chapter's two scenes both turn on Gentile believers received without circumcision: \"not even Titus, who was with me, being a Greek, was compelled to be circumcised\" (2:3); Paul \"entrusted with…"
+},
+{
+"kind": "anchor",
+"ref": "2:3, 2:7-9, 2:11-14",
+"status": "routed",
+"text": "none. Gentile-inclusion engine-side is corpus-blocked — ROUTE: corpus-blocked roster row 40 (`gentile-inclusion`, DEFERRED-to-re-pin; row already notes Gal 3:28 free/in-corpus). This chapter adds supporting evidence for…"
 }
 ]
 },
@@ -1496,7 +1502,7 @@
 {
 "kind": "anchor",
 "ref": "2:16",
-"status": "proposed",
+"status": "declined",
 "text": "`justification-by-faith` — Galatians 2:16 NOT proposed as new: the pack's own comment already records Gal 2:16 riding the re-pin (\"Rom 3:28, Rom 4:5, Gal 2:16 … re-verified\"). Noted only, so curation sees the sweep conf…"
 }
 ],
@@ -2487,6 +2493,12 @@
 "ref": "3:8, 3:14, 3:28",
 "status": "proposed",
 "text": "(adopted id, §11.3) — the argument's stated goal is the nations brought in by faith: \"The Scripture, foreseeing that God would justify the Gentiles by faith, preached the Good News beforehand to Abraham\" (3:8); \"that th…"
+},
+{
+"kind": "anchor",
+"ref": "3:8, 3:14, 3:28",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 40 (`gentile-inclusion`): Gal 3:8, 3:14 join the row's already-noted free-and-in-corpus Gal 3:28 as the letter's in-argument evidence."
 }
 ]
 },
@@ -2625,6 +2637,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:18, 3:29",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 26 (`inheritance`): \"For if the inheritance is of the law, it is no more of promise\" (3:18); \"then you are Abraham’s offspring and heirs according to promise\" (3:29) — NT in-Christ inhe…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -2640,7 +2660,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -3961,6 +3981,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:1-2, 4:7, 4:30",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 26 (`inheritance`): the heir-under-guardians frame (4:1–2 \"so long as the heir is a child, he is no different from a bondservant\"; 4:7 \"an heir of God through Christ\"; 4:30 \"will not in…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "inheritance"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -4955,7 +4989,7 @@
 {
 "kind": "anchor",
 "ref": "5:1, 5:13",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- `pastoral-freedom-from-bondage` — no action: the pack already anchors Gal 5:1 and 5:13 (noted so curation does not double-add; the display-tag removal of 2026-08-23, Decisions 5 in the book doc, stands untouched — reg…"
 }
 ],
@@ -5309,6 +5343,12 @@
 "ref": "5:2, 5:3, 5:4, 5:6, 5:1-12",
 "status": "proposed",
 "text": "(adopted id) — the chapter's opening charge IS the anti-legalism teaching, named as such by no sitting tag: \"if you receive circumcision, Christ will profit you nothing\" (5:2); every man who receives circumcision \"is a…"
+},
+{
+"kind": "anchor",
+"ref": "5:1-12, 5:2-4, 5:6",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 43 (`legalism`, SKIPPED-blocked, Col 2:16-23 absent): Galatians 5:1–12 (esp. 5:2–4, 5:6) is the strongest Pauline evidence set for that row's eventual pack, and Gal 5 IS in the fixture…"
 }
 ]
 },

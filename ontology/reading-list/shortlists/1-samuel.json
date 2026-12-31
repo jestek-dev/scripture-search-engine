@@ -4267,6 +4267,14 @@
 "hand": [
 "1 Samuel 7:10-11"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:3, 7:8-11",
+"status": "routed",
+"text": "- routed to backlog: `deliverance` (roster row 32; the row’s requested refs include 1 Sam 7) — in-chapter evidence 7:3, 7:8–11, 14 as above."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -4632,6 +4640,14 @@
 ],
 "hand": [
 "1 Samuel 7:12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:12",
+"status": "routed",
+"text": "- routed to backlog: `remembrance-and-memorials` (roster row 33; the row already names 1 Sam 7:12 Ebenezer) — this chapter’s find adds the query family “what does Ebenezer mean” / “here I raise my Ebenezer” / “rememberi…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -5665,6 +5681,14 @@
 "from": {
 "hand": [
 "1 Samuel 9:21"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:21",
+"status": "routed",
+"text": "- routed to backlog: `gods-surprising-choice` (roster row 21; the row names 1 Sam 9:21) — in-chapter evidence: “Am I not a Benjamite, of the smallest of the tribes of Israel? And my family the least of all the families…"
+}
 ]
 },
 "strongest": "hand",
@@ -6137,6 +6161,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:6",
+"status": "routed",
+"text": "- routed to backlog: `empowered-by-the-spirit` (roster row 13) — 1 Sam 10:6, 10 (“the Spirit of God came mightily on him”) extends the row’s Spirit-came-mightily refrain beyond its recorded Judges refs; noted for the ro…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -6163,7 +6195,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -6652,6 +6684,14 @@
 "reason": "the term's first defining scene: oil poured on Saul's head with the question \"Hasn't the LORD anointed you to be prince over his inheritance?\" (10:1)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:1",
+"status": "routed",
+"text": "- routed to backlog: `the-lords-anointed` (roster row 46) — 10:1 is the phrase’s first defining scene; the row’s recorded refs are 1 Sam 24; 26 (+ 2 Sam) — 10:1 and 16:13 belong on the row as the anointing scenes its gu…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -6678,7 +6718,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "the-lords-anointed"
 },
 {
@@ -6927,13 +6967,29 @@
 "cites": "11:11, 13",
 "reason": "the siege of Jabesh Gilead broken and the day claimed for God alone: \"No man shall be put to death today; for today the LORD has rescued Israel\" (11:11, 13)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:9",
+"status": "routed",
+"text": "- routed to backlog: `deliverance` (roster row 32) — in-chapter evidence 11:9, 11, 13 as above."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:6",
+"status": "routed",
+"text": "- routed to backlog: `empowered-by-the-spirit` (roster row 13) — “God’s Spirit came mightily on Saul when he heard those words” (11:6); extends the row’s refrain list."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -6960,7 +7016,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -8438,6 +8494,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "13:14",
+"status": "routed",
+"text": "- routed to backlog: `god-looks-at-the-heart` (roster row 6) — “The LORD has sought for himself a man after his own heart” (13:14) is the query family “man after God’s own heart” / “what does a man after God’s own heart…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -8463,7 +8527,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "god-looks-at-the-heart"
 },
 {
@@ -9001,6 +9065,14 @@
 "reason": "the plain rescue register in creed and verdict: \"there is no restraint on the LORD to save by many or by few,\" and \"So the LORD saved Israel that day\" (14:6, 23)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "14:6",
+"status": "routed",
+"text": "- routed to backlog: `deliverance` (roster row 32) — in-chapter evidence 14:6, 23, 45 as above."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -9029,7 +9101,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -10339,6 +10411,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:11, 15:35, 15:29",
+"status": "routed",
+"text": "- routed to backlog: `god-relents` (roster row 7) — “It grieves me that I have set up Saul to be king” (15:11) and “The LORD grieved that he had made Saul king over Israel” (15:35), held beside 15:29, are exactly the ro…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -10355,7 +10435,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "god-relents"
 },
 {
@@ -10663,7 +10743,7 @@
 {
 "kind": "anchor",
 "ref": "15:24",
-"status": "proposed",
+"status": "declined",
 "text": "`pleasing-god-not-people` | 1 Samuel 15:24 | “because I feared the people and obeyed their voice” | w0.6 — the fear-of-man register’s classic narrative proof-text, beside the pack’s Prov 29:25 anchor. TAG considered and…"
 }
 ],
@@ -11397,6 +11477,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:13, 16:14, 16:20",
+"status": "routed",
+"text": "- routed to backlog: `empowered-by-the-spirit` (roster row 13) — “the LORD’s Spirit came mightily on David from that day forward” (16:13), with the counter-verse “the LORD’s Spirit departed from Saul” (16:14) noted for…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -11427,7 +11515,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -11461,6 +11549,14 @@
 ],
 "hand": [
 "1 Samuel 16:7"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:7",
+"status": "routed",
+"text": "- routed to backlog: `god-looks-at-the-heart` (roster row 6; keystone 1 Sam 16:7, which the row records as currently living as an `identity-in-christ` anchor) — this sweep re-affirms 16:7 as the row’s keystone; the one-…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -11608,6 +11704,14 @@
 "from": {
 "hand": [
 "1 Samuel 16:11-12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:7, 16:6-13",
+"status": "routed",
+"text": "- routed to backlog: `gods-surprising-choice` (roster row 21; the row names 1 Sam 16:7) — in-chapter evidence 16:6–13 (the unchosen seven, the youngest fetched from the sheep)."
+}
 ]
 },
 "strongest": "hand",
@@ -11893,6 +11997,14 @@
 "hand": [
 "1 Samuel 16:13"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:13",
+"status": "routed",
+"text": "- routed to backlog: `the-lords-anointed` (roster row 46) — 16:13 belongs with 10:1 as the anointing scenes for the row’s guard design (see the ch-10 routing)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -12167,6 +12279,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:32, 17:34-37",
+"status": "routed",
+"text": "- routed to backlog: `courage` (roster row 17) — “Let no man’s heart fail because of him. Your servant will go and fight with this Philistine” (17:32) and 17:34–37 are natural candidate refs for the row’s courage-to-act…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "courage"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -12195,6 +12321,14 @@
 ],
 "hand": [
 "1 Samuel 17:37"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:37",
+"status": "routed",
+"text": "- routed to backlog: `deliverance` (roster row 32) — in-chapter evidence 17:37, 46–47 as above."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -12918,7 +13052,7 @@
 {
 "kind": "anchor",
 "ref": "17:45-47",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`victory-in-christ` | 1 Samuel 17:45-47 | “for the battle is the LORD’s, and he will give you into our hand” (17:47) | w0.8 — the pack’s own lexicon carries the bare phrase “the battle belongs to the lord” and it alread…"
 }
 ],
@@ -13925,6 +14059,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:20-23",
+"status": "routed",
+"text": "- routed to backlog: `empowered-by-the-spirit` (roster row 13) — 19:20–23 (“God’s Spirit came on Saul’s messengers”) extends the Spirit-came refrain family; noted with the caveat that here the Spirit disarms pursuers ra…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -13941,7 +14083,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -17584,6 +17726,14 @@
 "hand": [
 "1 Samuel 24:6"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "24:6",
+"status": "routed",
+"text": "- routed to backlog: `the-lords-anointed` (roster row 46; the row’s recorded refs include 1 Sam 24) — in-chapter evidence 24:6, 10 as above; the row’s misapplication-guard design note stands."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -17844,6 +17994,20 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:1",
+"status": "routed",
+"text": "- routed to backlog: `death-and-burial` (roster row 22) — “Samuel died; and all Israel gathered themselves together and mourned for him, and buried him at his house at Ramah” (25:1); the 2026-08-25 pass skipped the disp…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "death-and-burial"
 },
 {
 "from": {
@@ -19603,6 +19767,14 @@
 "hand": [
 "1 Samuel 26:9-11"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:9-11",
+"status": "routed",
+"text": "- routed to backlog: `the-lords-anointed` (roster row 46; the row’s recorded refs include 1 Sam 26) — in-chapter evidence 26:9–11, 16, 23 as above."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -21163,6 +21335,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "30:23, 30:8",
+"status": "routed",
+"text": "- routed to backlog: `deliverance` (roster row 32) — “who has preserved us, and delivered the troop that came against us into our hand” (30:23) and the recover-all rescue arc (30:8, 18–19); candidate refs for the row be…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -21190,7 +21370,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -21478,6 +21658,14 @@
 ],
 "hand": [
 "1 Samuel 31:11-13"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "31:11-13",
+"status": "routed",
+"text": "- routed to backlog: `death-and-burial` (roster row 22; the row records 1 Sam 31:11-13 as its ONLY in-corpus ref) — this sweep re-affirms 31:11–13 as the row’s standing witness; with 25:1 (routed at that chapter) the bo…"
+}
 ]
 },
 "strongest": "hand",

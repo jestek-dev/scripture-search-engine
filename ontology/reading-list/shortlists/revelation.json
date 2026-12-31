@@ -744,6 +744,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:9",
+"status": "routed",
+"text": "- none proposed. ROUTED: John’s exile “because of God’s Word and the testimony of Jesus Christ” (1:9) is candidate material for `persecuted-for-gods-word` — corpus-blocked roster row 4; recorded against that row, not du…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -1881,7 +1895,7 @@
 {
 "kind": "anchor",
 "ref": "2:10",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`heavenly-reward` — Revelation 2:10 — “Be faithful to death, and I will give you the crown of life.” — proposed weight 0.9 (the pack’s lexicon already carries “crown of life”; this is that phrase’s source text, beside t…"
 }
 ],
@@ -7953,7 +7967,16 @@
 {
 "chapter": 11,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "11:2, 11:3",
+"said": "- none proposed. ROUTED: the chapter’s time-bounded end-pattern material — “They will tread the holy city under foot for forty-two months” (11:2); “they will prophesy one thousand two hundred sixty days” (11:3) — is can…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -9438,6 +9461,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:7-12, 12:13",
+"status": "routed",
+"text": "- none proposed. ROUTED: the chapter’s unseen-conflict material (12:7-12, 17) is the very text corpus-blocked roster row 12 (`spiritual-warfare`) records as blocked (“Rev 12:7-12 all absent”); recorded against that row,…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -9662,6 +9699,14 @@
 "hand": [
 "Revelation 12:7-8",
 "Revelation 12:11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:7-12, 12:13",
+"status": "routed",
+"text": "- none proposed. ROUTED: the chapter’s unseen-conflict material (12:7-12, 17) is the very text corpus-blocked roster row 12 (`spiritual-warfare`) records as blocked (“Rev 12:7-12 all absent”); recorded against that row,…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -9948,7 +9993,16 @@
 {
 "chapter": 13,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "13:5",
+"said": "- none proposed. ROUTED: the chapter’s bounded end-pattern clock — “Authority to make war for forty-two months was given to him” (13:5) — joins chapter 11’s forty-two-months material on corpus-blocked roster row 5 (`end…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -10520,8 +10574,8 @@
 "ref": "14:13",
 "said": "— “Blessed are the dead who die in the Lord from now on” (14:13), with the Spirit’s answer, “that they may rest from their labors, for their works follow with them” (14:13). The adopted id (display-only; not engine-buil…",
 "see_also": [
-"resurrection-of-the-dead",
-"mortality"
+"grief-and-loss",
+"resurrection-of-the-dead"
 ],
 "source": "sweep-add-proposed",
 "tag": "death-of-a-believer"
@@ -10955,6 +11009,19 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "sweep-add-proposed",
+"tag": "death-of-a-believer"
+}
+]
+},
+"strongest": "alias",
+"theme": "grief-and-loss"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -11166,13 +11233,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "judgement",
-"source": "sweep-add-proposed",
-"tag": "death-of-a-believer"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -11188,7 +11248,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "alias",
+"strongest": "wording",
 "theme": "mortality"
 },
 {
@@ -11418,7 +11478,7 @@
 "from": {
 "alias": [
 {
-"basis": "judgement",
+"basis": "ledger",
 "source": "sweep-add-proposed",
 "tag": "death-of-a-believer"
 }

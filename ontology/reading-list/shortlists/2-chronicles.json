@@ -2439,6 +2439,20 @@
 "reason": "the promise to David prayed back to God at the dedication: “There shall not fail you a man in my sight to sit on the throne of Israel” (6:16–17), closing with “Remember your loving kindnesses to David your servant” (6:4…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:16, 6:42",
+"status": "routed",
+"text": "- KEEP `davidic-covenant` [adopted/roster row 44] — “There shall not fail you a man in my sight to sit on the throne of Israel” (6:16), closing “Remember your loving kindnesses to David your servant.” (6:42)."
+},
+{
+"kind": "anchor",
+"ref": "6:16-17, 6:32-33",
+"status": "declined",
+"text": "routed to backlog: `davidic-covenant` (roster row 44) — 6:16-17, 42 are temple-side promise texts for that pack when PR-β lands; recorded here, not duplicated as a new proposal. `nations-and-peoples` considered and NOT…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -2454,7 +2468,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -3971,6 +3985,14 @@
 "from": {
 "hand": [
 "2 Chronicles 7:17-18"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:14, 7:1-3, 7:17-18",
+"status": "routed",
+"text": "se; declined at ceiling; anchor-extension candidate above). Routed to backlog: `davidic-covenant` (roster row 44) — 7:17-18 (“then I will establish the throne of your kingdom, according as I covenanted with David your f…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -6367,6 +6389,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:6-15, 10:6, 10:8, 10:13",
+"status": "declined",
+"text": "routed to backlog: `counsel-and-advisers` (roster row 15) — 2 Chr 10:6-15 is the counsel-narrative twin of the roster’s named 1 Kgs 12:6-15 signature text: “King Rehoboam took counsel with the old men” (10:6), “But he a…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "counsel-and-advisers"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -7296,6 +7332,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:7, 12:6",
+"status": "routed",
+"text": "routed to backlog: `god-relents` (roster row 7) — 12:7 (“When the LORD saw that they humbled themselves, the LORD’s word came to Shemaiah, saying, ‘They have humbled themselves. I will not destroy them’”) is a wrath-rel…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "god-relents"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -7761,6 +7811,20 @@
 "reason": "Abijah’s sermon opens on the promise by name: “the LORD, the God of Israel, gave the kingdom over Israel to David forever, even to him and to his sons by a covenant of salt” (13:5) — the covenant-of-salt phrasing search…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "13:5",
+"status": "routed",
+"text": "- KEEP `davidic-covenant` [adopted/roster row 44] — the sermon’s ground: “gave the kingdom over Israel to David forever… by a covenant of salt” (13:5, shared verse with `covenant`, the promise’s specific register per th…"
+},
+{
+"kind": "anchor",
+"ref": "13:5, 13:9-11",
+"status": "declined",
+"text": "routed to backlog: `davidic-covenant` (roster row 44) — 13:5 (“a covenant of salt”) is a stress-text for that pack at re-pin. `priesthood` considered and NOT added — 13:9-11 states the Aaronic office’s legitimacy inside…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -7778,7 +7842,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -8353,6 +8417,20 @@
 "themes": [
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "14:11-13, 14:14",
+"status": "routed",
+"text": "routed to backlog: `deliverance` (roster row 32) — 14:11-13 is a rescue-narrative text for that pack’s re-pin curator (“Help us, LORD our God” answered by rout); recorded here, not duplicated as a new proposal. `fear-of…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "deliverance"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -8876,7 +8954,17 @@
 {
 "chapter": 15,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "15:12, 15:8, 15:16",
+"said": "routed to backlog: `wholehearted-devotion` (roster row 18) — 15:12, 15 (“with all their heart and with all their soul”; “sworn with all their heart and sought him with their whole desire”) are whole-heart texts for that…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+],
 "themes": [
 {
 "from": {
@@ -9166,6 +9254,19 @@
 },
 "strongest": "august",
 "theme": "joy-in-the-lord"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+]
+},
+"strongest": "alias",
+"theme": "loving-god"
 },
 {
 "from": {
@@ -9780,7 +9881,17 @@
 {
 "chapter": 16,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "16:9, 16:10",
+"said": "routed to backlog: `wholehearted-devotion` (roster row 18) — 16:9 (“them whose heart is perfect toward him”) joins the whole-heart texts for that row at re-pin. `receiving-correction` considered and NOT added — Asa rage…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-declined",
+"tag": "wholehearted-devotion"
+}
+],
 "themes": [
 {
 "from": {
@@ -9942,6 +10053,19 @@
 },
 "strongest": "wording",
 "theme": "kindness"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-declined",
+"tag": "wholehearted-devotion"
+}
+]
+},
+"strongest": "alias",
+"theme": "loving-god"
 },
 {
 "from": {
@@ -12203,9 +12327,23 @@
 "cites": "19:2",
 "reason": "the seer’s question is the alliance teaching’s OT statement: “Should you help the wicked, and love those who hate the LORD? Because of this, wrath is on you from before the LORD” (19:2) — a political-military alliance,…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:2",
+"status": "routed",
+"text": "- KEEP `unequally-yoked` [adopted/roster row 47] — “Should you help the wicked, and love those who hate the LORD? Because of this, wrath is on you from before the LORD.” (19:2) — political-military alliance register, ke…"
+},
+{
+"kind": "anchor",
+"ref": "19:2, 19:7",
+"status": "declined",
+"text": "routed to backlog: `unequally-yoked` (roster row 47) — 19:2 is the OT verdict text for that pack at re-pin. `favoritism` display tag considered and NOT added — 19:7 is one verse inside the judges’ charge; carried as an…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "unequally-yoked"
 },
 {
@@ -12494,6 +12632,20 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:3, 20:27, 20:29, 20:21",
+"status": "routed",
+"text": "ain carried by `praise`, book doc Decisions #22 precedent). Routed to backlog: `deliverance` (roster row 32) — 20:15-24 (“see the salvation of the LORD”) is a core rescue-narrative text for the re-pin curator; recorded…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "deliverance"
 },
 {
 "from": {
@@ -13992,9 +14144,17 @@
 "cites": "20:35–37",
 "reason": "the reign’s closing shadow: the shipping venture with wicked Ahaziah of Israel is prophesied against and the ships are wrecked before they can sail (20:35–37) — a political-commercial alliance, not marriage, per the sha…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:37",
+"status": "routed",
+"text": "- KEEP `unequally-yoked` [adopted/roster row 47] — “Because you have joined yourself with Ahaziah, the LORD has destroyed your works.” (20:37); the ships wrecked before they can sail."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "unequally-yoked"
 },
 {
@@ -14003,7 +14163,7 @@
 {
 "kind": "anchor",
 "ref": "20:15-17",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`victory-in-christ` | 2 Chronicles 20:15-17 | “for the battle is not yours, but God’s” … “Set yourselves, stand still, and see the salvation of the LORD” | w0.75 — the pack’s lexicon already carries “the battle belongs…"
 }
 ],
@@ -14285,6 +14445,14 @@
 "reason": "the promise operating as history’s counterweight in the book’s darkest dynastic hour: for all Jehoram’s evil, “the LORD would not destroy David’s house, because of the covenant that he had made with David” — “a lamp to…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:7",
+"status": "routed",
+"text": "- KEEP `davidic-covenant` [adopted/roster row 44] — the same 21:7 lamp-promise in its specific register (shared verse noted, per the book doc)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -14302,7 +14470,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -14740,6 +14908,20 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "22:3-5, 22:10-12, 22:11-12",
+"status": "routed",
+"text": "routed to backlog: `counsel-and-advisers` (roster row 15) — 22:3-5 (“his mother was his counselor in acting wickedly”; “they were his counselors after the death of his father, to his destruction”; “He also followed thei…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "counsel-and-advisers"
+},
 {
 "from": {
 "august": [
@@ -15340,6 +15522,14 @@
 "reason": "the coup’s stated warrant is the promise: “Behold, the king’s son must reign, as the LORD has spoken concerning the sons of David” (23:3) — the hidden heir crowned because the word to David stands (added 2026-08-25 from…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "23:3",
+"status": "routed",
+"text": "- KEEP `davidic-covenant` [adopted/roster row 44] — the coup’s warrant: “Behold, the king’s son must reign, as the LORD has spoken concerning the sons of David.” (23:3)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -15357,7 +15547,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -16858,6 +17048,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:7-10, 25:16-17",
+"status": "routed",
+"text": "routed to backlog: `unequally-yoked` (roster row 47) — 25:7-10 is the obeyed-warning narrative for that pack at re-pin. Routed to backlog: `counsel-and-advisers` (roster row 15) — 25:16-17 (“Have we made you one of the…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "counsel-and-advisers"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -17641,9 +17845,23 @@
 "cites": "25:7–10",
 "reason": "the one obeyed warning among the book’s alliance narratives: the hired Israelite army sent home at real cost at the man of God’s word, “the LORD is not with Israel,” with “The LORD is able to give you much more than thi…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:7, 25:10",
+"status": "routed",
+"text": "- KEEP `unequally-yoked` [adopted/roster row 47] — the one obeyed alliance warning: “don’t let the army of Israel go with you, for the LORD is not with Israel” (25:7), the mercenaries sent home at real cost (25:10)."
+},
+{
+"kind": "anchor",
+"ref": "25:7-10, 25:16-17",
+"status": "routed",
+"text": "routed to backlog: `unequally-yoked` (roster row 47) — 25:7-10 is the obeyed-warning narrative for that pack at re-pin. Routed to backlog: `counsel-and-advisers` (roster row 15) — 25:16-17 (“Have we made you one of the…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "unequally-yoked"
 },
 {
@@ -20255,6 +20473,20 @@
 "reason": "the restored house’s first act is atonement for the whole nation: the sin offerings commanded “to make atonement for all Israel,” with hands laid on the goats (29:21–24) (added 2026-08-25; see Decisions #30)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "29:24, 29:23",
+"status": "routed",
+"text": "- KEEP `sacrifice-and-atonement` [adopted/roster row 1] — the restored house’s first act: sin offerings “to make atonement for all Israel; for the king commanded that the burnt offering and the sin offering should be ma…"
+},
+{
+"kind": "anchor",
+"ref": "29:20-24, 29:5",
+"status": "routed",
+"text": "routed to backlog: `sacrifice-and-atonement` (roster row 1) — the roster row’s own recorded reason names 2 Chr 29 among its blocked anchors; 29:20-24 is that pack’s narrative atonement text at re-pin; recorded here, not…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -20293,7 +20525,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -21928,7 +22160,17 @@
 {
 "chapter": 31,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "31:21",
+"said": "routed to backlog: `wholehearted-devotion` (roster row 18) — 31:21 (“he did it with all his heart and prospered”) joins that row’s whole-heart texts at re-pin. `seeking-god` stays off per the book doc Decisions #30 (31:…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+],
 "themes": [
 {
 "from": {
@@ -22305,6 +22547,19 @@
 },
 "strongest": "wording",
 "theme": "justification-by-faith"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+]
+},
+"strongest": "alias",
+"theme": "loving-god"
 },
 {
 "from": {
@@ -23138,6 +23393,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "32:21, 32:21-22",
+"status": "routed",
+"text": "eatment lives on the 2 Kings 20 parallel; no new evidence). Routed to backlog: `deliverance` (roster row 32) — 32:21-22 (“Thus the LORD saved Hezekiah and the inhabitants of Jerusalem”) joins that row’s rescue-narrative…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -23169,7 +23432,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -24685,7 +24948,15 @@
 {
 "chapter": 33,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "33:11, 33:13",
+"said": "routed to backlog: `exile-and-captivity` (roster row 45, Jesse-gated routing — nothing prejudged) — 33:11 (Manasseh’s personal captivity, “bound him with fetters, and carried him to Babylon”) is recorded for that row’s…",
+"see_also": [],
+"source": "sweep-anchor-declined",
+"tag": "exile-and-captivity"
+}
+],
 "themes": [
 {
 "from": {
@@ -27631,13 +27902,35 @@
 },
 {
 "chapter": 36,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "rejecting-gods-messengers",
+"ref": "36:15-16, 36:15, 36:16",
+"said": "Proposed id: `rejecting-gods-messengers` | Rationale: the persistent-warnings-refused theme is genuinely present across the book (16:10 Hanani imprisoned; 18:23-26 Micaiah struck and jailed; 24:19-21 prophets refused an…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [
 {
 "ref": "36:17–21",
 "said": "the exile’s fullest theological summary: the survivors carried to Babylon as servants “until the land had enjoyed its Sabbaths… to fulfill seventy years,” as Jeremiah had said (36:17–21) (added 2026-08-25 from the Jesse…",
 "see_also": [],
 "source": "august",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "36:20, 36:21",
+"said": "- KEEP `exile-and-captivity` [adopted/roster row 45] — the exile’s theological summary: “He carried those who had escaped from the sword away to Babylon, and they were servants to him and his sons until the reign of the…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "36:17-21, 36:13",
+"said": "routed to backlog: `exile-and-captivity` (roster row 45) — 36:17-21 is that row’s fullest OT summary text; the fold-vs-separate routing remains Jesse’s call, nothing prejudged here. `oaths-and-vows` stays off per the bo…",
+"see_also": [],
+"source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"
 }
 ],

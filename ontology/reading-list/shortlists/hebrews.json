@@ -75,12 +75,12 @@
 {
 "kind": "anchor",
 "ref": "1:3",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`ascension` — Hebrews 1:3 — \"sat down on the right hand of the Majesty on high\" — proposed weight 0.7. The pack's anchors (Acts 1/2/7, Luke 24, Eph 4) carry no Hebrews text; its lexicon already carries \"seated at the ri…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "ascension"
 },
 {
@@ -7595,7 +7595,19 @@
 {
 "chapter": 8,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "8:10",
+"said": "- `new-heart` → ROUTED to corpus-blocked roster row 38 — Heb 8:10 \"I will put my laws into their mind; I will also write them on their heart.\" The roster itself assigns the quoted Jer 31:33 to `covenant`'s anchors; reco…",
+"see_also": [
+"new-creation",
+"circumcision-of-the-heart",
+"covenant"
+],
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
+}
+],
 "themes": [
 {
 "from": {
@@ -7621,6 +7633,26 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
+}
+]
+},
+"strongest": "alias",
+"theme": "circumcision-of-the-heart"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
+}
+],
 "august": [
 {
 "cites": "8:10",
@@ -7633,12 +7665,6 @@
 "ref": "8:8-12",
 "status": "proposed",
 "text": "`covenant` — Hebrews 8:8-12 — \"I will make a new covenant with the house of Israel and with the house of Judah\" — proposed weight 0.9. The NT quotation site of the pack's Jeremiah 31:31-34 keystone (record the span-sibl…"
-},
-{
-"kind": "anchor",
-"ref": "8:10",
-"status": "routed",
-"text": "- `new-heart` → ROUTED to corpus-blocked roster row 38 — Heb 8:10 \"I will put my laws into their mind; I will also write them on their heart.\" The roster itself assigns the quoted Jer 31:33 to `covenant`'s anchors; reco…"
 }
 ],
 "wording": {
@@ -7902,6 +7928,13 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -7917,7 +7950,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "alias",
 "theme": "new-creation"
 },
 {

@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "1:11, 1:16",
-"said": "honest-and-empty — none. (Checked: violence/injustice → `justice-and-oppression`; theodicy → `suffering-of-the-righteous` + `why-god-allows-suffering` + `prosperity-of-the-wicked`, all live; Babylon's self-worship, \"who…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -635,15 +627,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "2:2, 2:5",
-"said": "honest-and-empty — none. (Checked: \"write the vision, and make it plain\" (2:2) — quote-retrieval need, served lexically once the corpus lands, and `dreams-and-visions` would be the register home if fixtures ever show a…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1195,6 +1179,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:13",
+"status": "routed",
+"text": "anity-of-life` (§11.1 adopted id, engine-built: no; backlog roster row 19) checked against 2:13 (\"the nations weary themselves for vanity\"): the word is labor-for-nothing under judgment, not the row's Ecclesiastes hebel…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1211,7 +1203,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "vanity-of-life"
 },
 {
@@ -1416,15 +1408,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "3:19",
-"said": "honest-and-empty — none. (Checked: trust-amid-loss → `joy-in-the-lord` + `trust-in-god`, both live and both anchored here; theophany → `glory-of-god`; \"He makes my feet like deer’s feet\" (3:19) — quote-retrieval, in cor…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {

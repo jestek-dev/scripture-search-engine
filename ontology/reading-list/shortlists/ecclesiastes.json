@@ -6174,7 +6174,7 @@
 {
 "kind": "anchor",
 "ref": "9:7-9",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- (`enjoying-gods-gifts` Eccl 9:7-9 already in the pack.)"
 }
 ]
@@ -7131,7 +7131,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "10:5, 10:6, 10:16, 10:17, 10:4-7, 10:16-17",
+"ref": null,
 "status": "proposed",
 "text": "— the chapter's political proverbs teach rule's effect on a land in the pack's Prov 28:2 register (already a `leadership` anchor): \"There is an evil which I have seen under the sun, the sort of error which proceeds from…"
 },
@@ -8218,7 +8218,7 @@
 {
 "kind": "anchor",
 "ref": "12:13",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`obedience-to-the-word` | Eccl 12:13 | \"Fear God and keep his commandments; for this is the whole duty of man.\" | w=0.7 (pack has no Ecclesiastes anchor; `fear-of-the-lord` already anchors the verse at w=0.9 — both-regi…"
 }
 ],

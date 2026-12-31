@@ -336,7 +336,7 @@
 "kind": "anchor",
 "ref": "1:26-29",
 "status": "routed",
-"text": "corpus-blocked roster:** `gods-surprising-choice` engine work → roster row 21 (DEFERRED; the standing one-design ruling — decide with `god-looks-at-the-heart` + `humble-exaltation` together — binds, and the roster alrea…"
+"text": "**Routes to corpus-blocked roster:** `gods-surprising-choice` engine work → roster row 21 (DEFERRED; the standing one-design ruling — decide with `god-looks-at-the-heart` + `humble-exaltation` together — binds, and the…"
 }
 ],
 "wording": {
@@ -434,7 +434,7 @@
 "sweep": [
 {
 "kind": "drop",
-"ref": "1:10-12, 1:10",
+"ref": "1:10-12",
 "status": "proposed",
 "text": "— yield class: broad-duplicating-specific. The justification's whole substance (\"that there be no divisions among you\", 1:10-12) is intra-assembly faction division, which is the register `unity-of-the-church` was design…"
 }
@@ -494,9 +494,17 @@
 "cites": "1:26–29",
 "reason": "God chose the foolish, weak, and lowly to put to shame the wise and strong, \"that no flesh should boast before God\" (1:26–29)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:27, 1:28, 1:26, 1:26-29",
+"status": "routed",
+"text": "le and shaming boasting) genuinely both apply. Engine-side: ROUTED, not proposed — see routes below."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "humble-exaltation"
 },
 {
@@ -4379,7 +4387,7 @@
 "kind": "anchor",
 "ref": "4:1-2",
 "status": "routed",
-"text": "corpus-blocked roster:** the stewardship language of 4:1-2 — \"stewards of God’s mysteries\" / \"it is required of stewards that they be found faithful\" (4:1-2; exact WEB: \"Here, moreover, it is required of stewards that t…"
+"text": "**Routes to corpus-blocked roster:** the stewardship language of 4:1-2 — \"stewards of God’s mysteries\" / \"it is required of stewards that they be found faithful\" (4:1-2; exact WEB: \"Here, moreover, it is required of ste…"
 }
 ],
 "wording": {
@@ -7503,8 +7511,8 @@
 {
 "kind": "anchor",
 "ref": "7:10-16",
-"status": "routed",
-"text": "corpus-blocked roster:** none for this chapter. (Checked: `unequally-yoked`, roster row 47, is the 2 Cor 6:14-18 register — the mixed-marriage material here is already served by `pastoral-marriage-divorce-teaching`'s 7:…"
+"status": "declined",
+"text": "**Routes to corpus-blocked roster:** none for this chapter. (Checked: `unequally-yoked`, roster row 47, is the 2 Cor 6:14-18 register — the mixed-marriage material here is already served by `pastoral-marriage-divorce-te…"
 }
 ]
 },
@@ -8989,8 +8997,8 @@
 {
 "kind": "anchor",
 "ref": "9:17",
-"status": "routed",
-"text": "corpus-blocked roster:** none for this chapter. (Checked row 16 `stewardship`: 9:17's \"I have a stewardship entrusted to me\" is one clause inside the preaching-rights argument — noted here only; not routed as a witness,…"
+"status": "declined",
+"text": "**Routes to corpus-blocked roster:** none for this chapter. (Checked row 16 `stewardship`: 9:17's \"I have a stewardship entrusted to me\" is one clause inside the preaching-rights argument — noted here only; not routed a…"
 }
 ],
 "wording": {
@@ -11037,9 +11045,15 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "11:21",
+"status": "declined",
+"text": "men-in-the-church` is the 1 Tim 2:8-15 row, corpus-blocked (roster row 41), whose re-pin curator \"may still fold this row in.\" Adding it here would pre-empt that recorded design. Routed — see below. `drunkenness` — \"One…"
+},
+{
+"kind": "anchor",
 "ref": "11:2-16, 11:3-12",
 "status": "routed",
-"text": "corpus-blocked roster:** the 11:2-16 men-and-women material beyond the covering question → roster row 41 (`men-and-women-in-the-church`, SKIPPED-blocked; 1 Tim 2:8-15 absent from corpus; two-row design vs `head-covering…"
+"text": "**Routes to corpus-blocked roster:** the 11:2-16 men-and-women material beyond the covering question → roster row 41 (`men-and-women-in-the-church`, SKIPPED-blocked; 1 Tim 2:8-15 absent from corpus; two-row design vs `h…"
 }
 ]
 },
@@ -13848,8 +13862,14 @@
 {
 "kind": "anchor",
 "ref": "14:34-35",
+"status": "declined",
+"text": "the adopted id's engine row is 1 Tim 2 and corpus-blocked (roster row 41), the recorded two-row design routes 1 Cor material narrowly, and two verses inside the ordering-of-speech argument sit below the chapter presence…"
+},
+{
+"kind": "anchor",
+"ref": "14:34-35",
 "status": "routed",
-"text": "corpus-blocked roster:** 14:34-35 (wives quiet in the assemblies) → roster row 41 (`men-and-women-in-the-church`, SKIPPED-blocked) as a second 1 Corinthians witness note for that row's re-pin curator (with the same desc…"
+"text": "**Routes to corpus-blocked roster:** 14:34-35 (wives quiet in the assemblies) → roster row 41 (`men-and-women-in-the-church`, SKIPPED-blocked) as a second 1 Corinthians witness note for that row's re-pin curator (with t…"
 }
 ]
 },
@@ -16870,7 +16890,7 @@
 "kind": "anchor",
 "ref": "16:13",
 "status": "routed",
-"text": "corpus-blocked roster:** 16:13 → roster row 17 (`courage`, DEFERRED — the row's whole case is corpus-blocked, and it records that in-corpus courage texts are `fear-not`'s divine-comfort register, \"precisely NOT this gap…"
+"text": "**Routes to corpus-blocked roster:** 16:13 → roster row 17 (`courage`, DEFERRED — the row's whole case is corpus-blocked, and it records that in-corpus courage texts are `fear-not`'s divine-comfort register, \"precisely…"
 }
 ]
 },

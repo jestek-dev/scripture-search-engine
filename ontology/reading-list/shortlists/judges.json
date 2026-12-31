@@ -548,7 +548,7 @@
 {
 "kind": "anchor",
 "ref": "2:11-19",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- Note: `backsliding` needs no extension — Judges 2:11-19 is already an anchor in the pack (w0.8)."
 }
 ]
@@ -615,6 +615,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:16, 2:4-5",
+"status": "routed",
+"text": "exact span `gods-faithfulness` quotes; also corpus-blocked, routed to backlog: `deliverance` (roster row 32)) and `lament` (2:4–5 Bochim weeping — one scene in a chapter at the ceiling; yield class: thin single-scene be…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -641,7 +649,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -1548,6 +1556,14 @@
 "hand": [
 "Judges 3:9"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:9, 3:15, 3:31",
+"status": "routed",
+"text": "liverance` (adopted display id; corpus-blocked, engine-side routed to backlog: `deliverance` (roster row 32)) — “the LORD raised up a savior to the children of Israel, who saved them” (3:9), “the LORD raised up a savior…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1599,6 +1615,14 @@
 ],
 "hand": [
 "Judges 3:10"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:10",
+"status": "routed",
+"text": "- KEEP `empowered-by-the-spirit` (adopted display id; routed to backlog: `empowered-by-the-spirit` (roster row 13)) — “The LORD’s Spirit came on him, and he judged Israel; and he went out to war” (3:10)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -1725,9 +1749,17 @@
 "cites": "3:15–16, 21, 31",
 "reason": "rescue through unlikely instruments: a left-handed man with a homemade sword hidden on his right thigh, and an ox goad in Shamgar's hand (3:15–16, 21, 31)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:15-16, 3:31",
+"status": "routed",
+"text": "- KEEP `gods-surprising-choice` (adopted display id; routed to backlog: `gods-surprising-choice` (roster row 21)) — rescue through unlikely instruments: “Ehud the son of Gera, the Benjamite, a left-handed man” with a ho…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "gods-surprising-choice"
 },
 {
@@ -2206,6 +2238,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:5-6",
+"status": "routed",
+"text": "s.”) matches the corpus-blocked `unequally-yoked` concept — routed to backlog: `unequally-yoked` (roster row 47), not tagged and not proposed fresh (two verses; also below the presence bar for a display tag). No existin…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "unequally-yoked"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -2324,6 +2370,14 @@
 "reason": "twenty years of mighty oppression ended by God the rescuer: \"the LORD has delivered Sisera into your hand,\" the army thrown into confusion before Barak, and Jabin subdued (4:14–16, 23–24)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:15, 4:14",
+"status": "routed",
+"text": "- KEEP `deliverance` (adopted display id; routed to backlog: `deliverance` (roster row 32)) — the rescue is God's own act: “The LORD confused Sisera, all his chariots, and all his army, with the edge of the sword before…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2349,7 +2403,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -2512,6 +2566,14 @@
 ],
 "hand": [
 "Judges 4:9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:9, 4:21",
+"status": "routed",
+"text": "- KEEP `gods-surprising-choice` (adopted display id; routed to backlog: `gods-surprising-choice` (roster row 21)) — the honor goes to unlikely hands as foretold: “the LORD will sell Sisera into a woman’s hand” (4:9), an…"
+}
 ]
 },
 "strongest": "hand",
@@ -3509,7 +3571,7 @@
 "new_themes_the_sweep_proposed": [
 {
 "listed_theme": null,
-"proposed_id": "proposed-id",
+"proposed_id": "asking-god-for-a-sign",
 "ref": "6:17, 6:36-40",
 "said": "proposed-id `asking-god-for-a-sign` | rationale: a real lay search intent (“asking God for a sign”, “is it OK to ask God for a sign”, “how do I know it’s God speaking”) with no vocabulary home — `doubt` is unbelief-shap…",
 "see_also": []
@@ -3802,7 +3864,7 @@
 "sweep": [
 {
 "kind": "drop",
-"ref": "6:23",
+"ref": null,
 "status": "proposed",
 "text": "— §11.6 forced yield, NOT a presence-bar failure: with `angels` clearing the bar the chapter has nine honest candidates against the hard ceiling of 8; `fear-not`'s in-chapter substance is a single verse — “Peace be to y…"
 },
@@ -3945,6 +4007,14 @@
 ],
 "hand": [
 "Judges 6:15"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:15, 6:12",
+"status": "routed",
+"text": "- KEEP `gods-surprising-choice` (adopted display id; routed to backlog: `gods-surprising-choice` (roster row 21)) — God calls the self-described least: “my family is the poorest in Manasseh, and I am the least in my fat…"
+}
 ]
 },
 "strongest": "hand",
@@ -4563,6 +4633,14 @@
 "reason": "a rout God alone works: \"God has delivered Midian into his hand,\" and the LORD sets every Midianite's sword against his fellow while the three hundred stand holding torches and trumpets (7:14–15, 22)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:22, 7:14",
+"status": "routed",
+"text": "- KEEP `deliverance` (adopted display id; routed to backlog: `deliverance` (roster row 32)) — a rout God alone works: “the LORD set every man’s sword against his fellow and against all the army” (7:22, with 7:14)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -4592,7 +4670,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -4755,6 +4833,14 @@
 ],
 "hand": [
 "Judges 7:2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:7, 7:2-6, 7:2-7",
+"status": "routed",
+"text": "- KEEP `gods-surprising-choice` (adopted display id; routed to backlog: `gods-surprising-choice` (roster row 21)) — the army cut from thousands to three hundred so the victory cannot be claimed: “I will save you by the…"
+}
 ]
 },
 "strongest": "hand",
@@ -5852,7 +5938,7 @@
 "new_themes_the_sweep_proposed": [
 {
 "listed_theme": null,
-"proposed_id": "proposed-id",
+"proposed_id": "evil-spirit-from-god",
 "ref": "9:23",
 "said": "proposed-id `evil-spirit-from-god` | rationale: a real, recurring lay question (“why did God send an evil spirit”, “evil spirit from the LORD”, “does God use evil spirits”) with no vocabulary home — `satan` is a differe…",
 "see_also": []
@@ -6823,6 +6909,14 @@
 "reason": "the rescuer-register in full exchange: Israel pleads \"We have sinned! Do to us whatever seems good to you; only deliver us,\" and once the idols are gone \"his soul was grieved for the misery of Israel\" — the turn toward…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:11, 10:12, 10:15",
+"status": "routed",
+"text": "- KEEP `deliverance` (adopted display id; routed to backlog: `deliverance` (roster row 32)) — the rescuer-register in full exchange: “Didn’t I save you from the Egyptians …?” (10:11), “you cried to me, and I saved you o…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -6848,7 +6942,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -7328,6 +7422,14 @@
 "hand": [
 "Judges 11:29"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:29, 11:32",
+"status": "routed",
+"text": "- KEEP `empowered-by-the-spirit` (adopted display id; routed to backlog: `empowered-by-the-spirit` (roster row 13)) — “Then the LORD’s Spirit came on Jephthah” (11:29), and “the LORD delivered them into his hand.” (11:3…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -7422,9 +7524,17 @@
 "cites": "11:1–11",
 "reason": "the deliverer is the outcast: a prostitute's son driven out by his half-brothers is begged back by the very elders who expelled him and made head over Gilead, sealed \"before the LORD in Mizpah\" (11:1–11)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:1, 11:2, 11:8, 11:11",
+"status": "routed",
+"text": "- KEEP `gods-surprising-choice` (adopted display id; routed to backlog: `gods-surprising-choice` (roster row 21)) — the deliverer is the outcast: “He was the son of a prostitute.” (11:1), “they drove Jephthah out” (11:2…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "gods-surprising-choice"
 },
 {
@@ -8996,6 +9106,14 @@
 "hand": [
 "Judges 14:6"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "14:6, 14:19",
+"status": "routed",
+"text": "- KEEP `empowered-by-the-spirit` (adopted display id; routed to backlog: `empowered-by-the-spirit` (roster row 13)) — twice in power: “The LORD’s Spirit came mightily on him, and he tore him as he would have torn a youn…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -9438,6 +9556,14 @@
 "reason": "the victor names his victory God's gift: \"You have given this great deliverance... and now shall I die of thirst...?\" — and God answers with water at En Hakkore (15:18–19)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:18",
+"status": "routed",
+"text": "- KEEP `deliverance` (adopted display id; routed to backlog: `deliverance` (roster row 32)) — the victor names his victory God's gift: “You have given this great deliverance by the hand of your servant; and now shall I…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -9461,7 +9587,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -9494,6 +9620,14 @@
 ],
 "hand": [
 "Judges 15:14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:14, 15:15",
+"status": "routed",
+"text": "- KEEP `empowered-by-the-spirit` (adopted display id; routed to backlog: `empowered-by-the-spirit` (roster row 13)) — bound and handed over, Samson is loosed as “the LORD’s Spirit came mightily on him, and the ropes tha…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -10979,6 +11113,14 @@
 ],
 "hand": [
 "Judges 17:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:6",
+"status": "routed",
+"text": "- KEEP `right-in-their-own-eyes` (adopted display id; routed to backlog: `right-in-their-own-eyes` (roster row 20)) — the refrain stated here in full: “In those days there was no king in Israel. Everyone did that which…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -13892,6 +14034,14 @@
 ],
 "hand": [
 "Judges 21:25"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:25",
+"status": "routed",
+"text": "- KEEP `right-in-their-own-eyes` (adopted display id; routed to backlog: `right-in-their-own-eyes` (roster row 20)) — the book signs off with its diagnosis in full: “In those days there was no king in Israel. Everyone d…"
+}
 ],
 "wording": {
 "in_one_verse": true,

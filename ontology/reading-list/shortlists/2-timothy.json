@@ -474,7 +474,7 @@
 {
 "kind": "anchor",
 "ref": "1:9",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`grace-not-earned` → 2 Tim 1:9 (0.75)."
 }
 ],
@@ -1611,7 +1611,7 @@
 {
 "kind": "anchor",
 "ref": "2:19",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`assurance-of-salvation` → 2:19 (0.7);"
 }
 ],
@@ -1758,7 +1758,7 @@
 {
 "kind": "anchor",
 "ref": "2:2",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`discipleship` → 2:2 (0.95);"
 }
 ]
@@ -2118,7 +2118,7 @@
 {
 "kind": "anchor",
 "ref": "2:24",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`harmony-with-others` → 2:24 (0.75);"
 }
 ],
@@ -2641,7 +2641,7 @@
 {
 "kind": "anchor",
 "ref": "2:3-5",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`self-control` → 2:3-5 (0.7);"
 }
 ]
@@ -2774,7 +2774,7 @@
 {
 "kind": "anchor",
 "ref": "2:15",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`studying-the-word` → 2:15 (1.0);"
 }
 ],
@@ -2823,7 +2823,7 @@
 {
 "kind": "anchor",
 "ref": "2:12",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`suffering-for-christ` → 2:12 (0.7);"
 }
 ],
@@ -3510,6 +3510,22 @@
 ],
 "source": "august",
 "tag": "false-teachers"
+},
+{
+"held_subject": "an end-times theme",
+"ref": "3:15, 3:16, 3:12, 3:11",
+"said": "end-times` display tag stands as prior art; its engine side routes to corpus-blocked roster row 5 (see §2). The `trustworthiness-of-scripture`/`studying-the-word` both-tags split (reliability vs. engagement) stands per…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+},
+{
+"held_subject": "an end-times theme",
+"ref": "3:1-5",
+"said": "route, don't duplicate):** `end-times` engine material → **roster row 5** (2 Tim 3:1-5 is among that row's own blocked refs; the merge-or-two-ids question vs `day-of-the-lord` is Jesse's flagged call — nothing prejudged…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
 }
 ],
 "themes": [
@@ -3582,20 +3598,6 @@
 },
 "strongest": "wording",
 "theme": "contentment"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "3:1-5",
-"status": "routed",
-"text": "`end-times` engine material → **roster row 5** (2 Tim 3:1-5 is among that row's own blocked refs; the merge-or-two-ids question vs `day-of-the-lord` is Jesse's flagged call — nothing prejudged here). Lexicon phrasings r…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "day-of-the-lord"
 },
 {
 "from": {
@@ -4819,7 +4821,7 @@
 {
 "held_subject": "an end-times theme",
 "ref": "4:3-4",
-"said": "`end-times` engine material on 4:3-4 → **roster row 5**, same route as ch. 3.",
+"said": "corpus-blocked):** `end-times` engine material on 4:3-4 → **roster row 5**, same route as ch. 3.",
 "see_also": [],
 "source": "sweep-anchor-routed",
 "tag": "end-times"
@@ -5144,7 +5146,7 @@
 {
 "kind": "anchor",
 "ref": "4:16-18",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`gods-faithfulness` — 4:16-18 substance noted for that pack via the lexicon rows below (its anchor set already leads with Lam 3:22-23/2 Tim 2:13; a 4:17 anchor is folded into the `loneliness`/`presence-of-god` one-desig…"
 }
 ]

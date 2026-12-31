@@ -38,6 +38,14 @@
 "reason": "the manual's first offering carries the system's purpose: hand laid on the head, blood and fire at the altar, \"and it shall be accepted for him to make atonement for him\" (1:3–9)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:4",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1): \"it shall be accepted for him to make atonement for him\" (1:4) is the burnt-offering law's stated purpose. Display tag only; engine-side materia…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -54,7 +62,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -331,6 +339,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:17",
+"status": "routed",
+"text": "ning\" — is offering-system material matching corpus-blocked roster row 1 `sacrifice-and-atonement`: ROUTED, not minted. 3:17's \"you shall eat neither fat nor blood\" is a motif, not a searchable concept gap.)"
+}
+]
+},
+"strongest": "sweep",
+"theme": "sacrifice-and-atonement"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -596,6 +618,14 @@
 "reason": "the sin offering itself, graded by who sinned — bull, goat, or lamb, hand on the head, blood applied, fat burned — the appointed ritual remedy behind the refrain (4:3–35)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:4-35",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1): the sin offering itself — hand on the head, blood applied, fat burned (4:4–35). Engine-side material routes to roster row 1."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -635,7 +665,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -803,7 +833,7 @@
 "tag": "confession-of-sin"
 },
 {
-"ref": "5:5",
+"ref": null,
 "said": "— the id exists in neither the engine vocabulary (concept-index.md @ e762d1c) nor the 50-row corpus-blocked roster, so it is outside the sweep's legal exact-id universe; the substance is not a vocabulary gap — `forgiven…",
 "see_also": [
 "forgiveness-of-sins",
@@ -1151,6 +1181,14 @@
 "reason": "the trespass offering's repair clause: restitution of the loss in the holy thing with a fifth part added (5:16)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:16",
+"status": "routed",
+"text": "- KEEP `restitution` — adopted display id (corpus-blocked roster row 28): \"He shall make restitution for that which he has done wrong regarding the holy thing, and shall add a fifth part to it\" (5:16). Engine-side mater…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1177,7 +1215,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "restitution"
 },
 {
@@ -1186,6 +1224,20 @@
 {
 "cites": "5:5–13",
 "reason": "the sin offering bent to the offerer's means — lamb, birds, or flour — with the same atonement and forgiveness at the end (5:5–13)"
+}
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:6-13",
+"status": "routed",
+"text": "- KEEP `sacrifice-and-atonement` — adopted display id (roster row 1): the offering scaled to the offerer's means — lamb, birds, or flour (5:6–13)."
+},
+{
+"kind": "anchor",
+"ref": "5:7",
+"status": "routed",
+"text": "he can’t afford a lamb,\" 5:7 — is offering-system material, ROUTED to roster row 1.)"
 }
 ],
 "wording": {
@@ -1217,7 +1269,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -1609,6 +1661,14 @@
 ],
 "hand": [
 "Leviticus 6:4-5"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:5",
+"status": "routed",
+"text": "- KEEP `restitution` — adopted display id (corpus-blocked roster row 28): \"he shall restore it in full, and shall add a fifth part more to it\" (6:5), the neighbor repaid before the ram is offered. Engine-side material r…"
+}
 ]
 },
 "strongest": "hand",
@@ -1642,6 +1702,14 @@
 {
 "cites": "6:6–7",
 "reason": "the ram of the trespass offering completes the repair — restitution first, then atonement, \"and he will be forgiven\" (6:6–7)"
+}
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:6-7",
+"status": "routed",
+"text": "- KEEP `sacrifice-and-atonement` — adopted display id (roster row 1): restitution first, then the ram of the trespass offering and atonement (6:6–7)."
 }
 ],
 "wording": {
@@ -1683,7 +1751,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -2904,6 +2972,14 @@
 "reason": "sin, burnt, meal, and peace offerings for priest and people — atonement made in God's appointed way, answered by his glory and fire (9:7–24)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:7",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1): \"make atonement for yourself, and for the people\" (9:7). Engine-side material routes to roster row 1."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2941,7 +3017,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -4000,6 +4076,20 @@
 "reason": "the season closed by offering: the priest offers the burnt and sin offerings to \"make atonement for her; then she shall be cleansed,\" scaled down for the poor mother (12:6–8). (This chapter was honest-and-empty against…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:7, 12:8",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1): the season closed by offering — \"He shall offer it before the LORD, and make atonement for her; then she shall be cleansed from the fountain of…"
+},
+{
+"kind": "anchor",
+"ref": "12:8, 12:3",
+"status": "routed",
+"text": "cannot afford a lamb,\" 12:8 — is offering-system material, ROUTED to roster row 1. The eighth-day circumcision, 12:3, is a single-verse mention here; its teaching home is the Genesis 17 covenant material, not a Leviticu…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -4037,7 +4127,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -4630,6 +4720,20 @@
 "reason": "cleansing completed by the eighth-day offerings, blood and oil on ear, thumb, and toe: \"The priest shall make atonement for him, and he shall be clean\" (14:10–20, 53). (This chapter was honest-and-empty against the 2026…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "14:20, 14:18-19",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1): cleansing completed by the eighth-day offerings, blood and oil on ear, thumb, and toe — \"The priest shall make atonement for him, and he shall b…"
+},
+{
+"kind": "anchor",
+"ref": "14:22",
+"status": "routed",
+"text": "he is able to afford,\" 14:22 — is offering-system material, ROUTED to roster row 1.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -4667,7 +4771,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -5486,9 +5590,15 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "16:34",
+"status": "routed",
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1, which names Lev 16 as a distinctive anchor): the bull, the slain goat's blood on the mercy seat, the sent-away goat — \"an everlasting statute for…"
+},
+{
+"kind": "anchor",
 "ref": "16:8-10",
-"status": "proposed",
-"text": "(Engine-side scapegoat/Day-of-Atonement anchor material — 16:8–10, 20–22, 30, 34 — matches corpus-blocked roster row 1 `sacrifice-and-atonement`, which names Lev 16: ROUTED there, not proposed fresh.)"
+"status": "routed",
+"text": "material — 16:8–10, 20–22, 30, 34 — matches corpus-blocked roster row 1 `sacrifice-and-atonement`, which names Lev 16: ROUTED there, not proposed fresh.)"
 }
 ],
 "wording": {
@@ -6009,7 +6119,7 @@
 "kind": "anchor",
 "ref": "17:11",
 "status": "routed",
-"text": "- None. (17:11 — the \"life is in the blood\" anchor — is roster row 1's own named territory: ROUTED, not proposed fresh.)"
+"text": "crifice-and-atonement` — adopted display id (corpus-blocked roster row 1, which names Lev 17:11 as a distinctive anchor): the system's own rationale verse — \"For the life of the flesh is in the blood. I have given it to…"
 }
 ],
 "wording": {
@@ -6722,7 +6832,7 @@
 {
 "kind": "anchor",
 "ref": "19:15, 19:33-34, 19:3, 19:4",
-"status": "proposed",
+"status": "already-anchored",
 "text": "(`favoritism` (19:15), `hospitality` (19:33–34), `sabbath-rest` (19:3), `idolatry` (19:4), and `the-name-of-god` (19:12) already carry these verses in their anchor lists — no extensions needed.)"
 }
 ],
@@ -9142,8 +9252,8 @@
 {
 "kind": "anchor",
 "ref": "22:32",
-"status": "proposed",
-"text": "- (Engine-side material for 22:32's sanctified-name register — \"I will be made holy among the children of Israel\" — matches corpus-blocked roster row 8 `gods-holy-name`, whose recorded decision keeps it a separate regis…"
+"status": "routed",
+"text": "holy among the children of Israel\" — matches corpus-blocked roster row 8 `gods-holy-name`, whose recorded decision keeps it a separate register from `the-name-of-god`: ROUTED to row 8, not proposed as a `the-name-of-god…"
 }
 ]
 },
@@ -10316,6 +10426,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "own territory; Day-of-Atonement query families were already ROUTED to corpus-blocked roster row 1 at this ledger's ch 16 entry.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -10344,7 +10462,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -10860,9 +10978,15 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "24:17-21, 24:20, 24:18",
+"status": "routed",
+"text": "- KEEP `restitution` — adopted display id (corpus-blocked roster row 28, whose refs name Lev 24:17–21): the measured laws of injury — \"fracture for fracture, eye for eye, tooth for tooth\" (24:20) — and making good a kil…"
+},
+{
+"kind": "anchor",
 "ref": "24:17-21",
 "status": "routed",
-"text": "- (Engine-side eye-for-eye material — 24:17–21 — matches corpus-blocked roster row 28 `restitution`, whose refs name these verses: ROUTED, not proposed fresh. No `lords-supper` showbread anchor — book-doc Decisions #25'…"
+"text": "de eye-for-eye material — 24:17–21 — matches corpus-blocked roster row 28 `restitution`, whose refs name these verses: ROUTED, not proposed fresh. No `lords-supper` showbread anchor — book-doc Decisions #25's read-back…"
 }
 ]
 },
@@ -11615,9 +11739,21 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "25:25, 25:47-55",
+"status": "routed",
+"text": "EEP `kinsman-redeemer` — adopted display id (corpus-blocked roster row 27, whose refs name Lev 25): \"then his kinsman who is next to him shall come, and redeem that which his brother has sold\" (25:25), and the redemptio…"
+},
+{
+"kind": "anchor",
 "ref": "25:8-13",
 "status": "routed",
-"text": "(Engine-side redemption/Jubilee material — 25:8–13, 23–34, 47–55 — matches corpus-blocked roster row 27 `kinsman-redeemer`: ROUTED there, not proposed fresh.)"
+"text": "e material — 25:8–13, 23–34, 47–55 — matches corpus-blocked roster row 27 `kinsman-redeemer`: ROUTED there, not proposed fresh.)"
+},
+{
+"kind": "anchor",
+"ref": "25:10",
+"status": "routed",
+"text": "nd to all its inhabitants\" (25:10) — matches corpus-blocked roster row 27 `kinsman-redeemer`'s Lev 25 territory: ROUTED, not minted; the row's future curator should weigh whether Jubilee needs its own lexicon rows there…"
 }
 ]
 },
@@ -12282,6 +12418,20 @@
 ],
 "source": "august",
 "tag": "confession-of-sin"
+},
+{
+"ref": "26:41",
+"said": "cumcised heart is humbled\" (26:41) — matches corpus-blocked roster row 37 `circumcision-of-the-heart` (Deut 30:6; 10:16 register): ROUTED to row 37, not proposed fresh. Engine-side exile material — see Decisions record…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "26:33, 26:40-45, 26:33-45",
+"said": "nd-captivity` (adopted id, engine-built: no; corpus-blocked roster row 45) considered and yielded at the hard ceiling: genuinely present — \"I will scatter you among the nations, and I will draw out the sword after you\"…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -12323,8 +12473,8 @@
 {
 "kind": "anchor",
 "ref": "26:41",
-"status": "proposed",
-"text": "(Engine-side heart-circumcision material — \"if then their uncircumcised heart is humbled\" (26:41) — matches corpus-blocked roster row 37 `circumcision-of-the-heart` (Deut 30:6; 10:16 register): ROUTED to row 37, not pro…"
+"status": "routed",
+"text": "cumcised heart is humbled\" (26:41) — matches corpus-blocked roster row 37 `circumcision-of-the-heart` (Deut 30:6; 10:16 register): ROUTED to row 37, not proposed fresh. Engine-side exile material — see Decisions record…"
 }
 ]
 },

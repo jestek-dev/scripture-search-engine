@@ -766,6 +766,14 @@
 ],
 "source": "august",
 "tag": "false-teachers"
+},
+{
+"held_subject": "an end-times theme",
+"ref": "2:18",
+"said": "es\" / \"By this we know that it is the final hour.\" (2:18) — ROUTED to corpus-blocked roster row 5 (`end-times`, DEFERRED; merge-question with `day-of-the-lord` is Jesse's call). Not duplicated as a candidate here; 1 Joh…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
 }
 ],
 "themes": [
@@ -4713,8 +4721,7 @@
 "ref": "5:11, 5:13, 5:20",
 "said": "(adopted display id) — the chapter's own purpose statement and refrain: \"The testimony is this: that God gave to us eternal life, and this life is in his Son.\" (5:11); \"that you may know that you have eternal life\" (5:1…",
 "see_also": [
-"salvation",
-"assurance-of-salvation"
+"salvation"
 ],
 "source": "sweep-add-proposed",
 "tag": "eternal-life"
@@ -4760,13 +4767,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "lexicon",
-"source": "sweep-add-proposed",
-"tag": "eternal-life"
-}
-],
 "august": [
 {
 "cites": "5:12–13",
@@ -4797,6 +4797,20 @@
 },
 "strongest": "hand",
 "theme": "assurance-of-salvation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:16-17",
+"status": "routed",
+"text": "concerning this.\") serves \"unforgivable sin\" queries and is ROUTED to corpus-blocked roster row 11 (`blasphemy-against-the-spirit`, SKIPPED-blocked; the pending fixture `unpardonable-sin` remains the measured-gap record…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "blasphemy-against-the-spirit"
 },
 {
 "from": {

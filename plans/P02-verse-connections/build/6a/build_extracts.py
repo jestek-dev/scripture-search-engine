@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """P02 Item 6a, parts 1 and 2: the theme list (ids, file names) and the extracts a chapter shortlist is built from.
 
-  python3 -I plans/P02-verse-connections/build/6a/build_extracts.py <repo>
+  python3 -I plans/P02-verse-connections/build/6a/build_extracts.py <repo> [<output dir>]
 
 Reads only files in the repository. Writes, under ontology/reading-list/:
   theme-ids.json                    every theme a reader may use: id, file name, label, shipped or not-shipped
@@ -20,7 +20,8 @@ import sys, os, re, json, glob, sqlite3, collections, ast
 import yaml
 
 R = sys.argv[1]
-OUT = os.path.join(R, 'ontology', 'reading-list')
+HANDWRITTEN = os.path.join(R, 'ontology', 'reading-list')        # tag-aliases.json, held-marks.json live here
+OUT = sys.argv[2] if len(sys.argv) > 2 else HANDWRITTEN             # a second argument writes elsewhere (used by the check)
 H = os.path.join(R, 'project-handoff', 'project-files', 'research')
 os.makedirs(os.path.join(OUT, 'extracts'), exist_ok=True)
 db = sqlite3.connect('file:%s/pipeline/output/fixture.db?mode=ro' % R, uri=True)
@@ -63,7 +64,7 @@ json.dump({'note': 'The theme ids a reader may use (P02 Item 6a). 289 shipped th
 
 # Tag names that match no theme: a hand-written table says which listed theme, if any, a reader should also weigh.
 ALIAS = {}
-ap = os.path.join(OUT, 'tag-aliases.json')
+ap = os.path.join(HANDWRITTEN, 'tag-aliases.json')
 if os.path.exists(ap):
     for tag, a in json.load(open(ap))['aliases'].items():
         for t in a.get('see_also', []):
@@ -172,24 +173,72 @@ def in_chapter(text, ch, cap=6):
         if first_chapter(r) == ch and r not in out: out.append(r)
     return ', '.join(out[:cap]) or None
 SPLIT = re.compile(r'(?=\*\*(?:Already|Checked|Deliberately|Not proposed|NOT proposed)[^*]*\*\*)')
-def head_status(head, default):
-    low = head.lower()
-    if re.search(r'corpus-blocked|routed|roster row|backlog row', low): return 'routed'
-    if re.match(r'[\s\-*|>(\d.]*\**\s*(none\b|no\s|n/a)', low): return None
-    if re.search(r'already anchor|already carr|already in the pack|no new proposals', low): return 'already-anchored'
-    if re.search(r'not proposed|not urged|declined|not applied|considered and', low): return 'declined'
+NONE_HEAD = re.compile(r'^[\s\-*|>(\d.]*\**\s*(none\b|no\s|n/a|honest-and-empty\s*\**\s*[—–-]\s*none)', re.I)
+ALREADY = re.compile(r'already an? (?:engine |pack )?anchor|already anchor|already carr|already in the pack|no new proposals', re.I)
+DECLINED = re.compile(r'NOT proposed|not proposed|no action|considered and declined|deliberately NOT|NOT extended|not extended|none new|not urged|NOT added|not added|NOT applied|withheld|NOT routed|not routed')
+ROUTE = re.compile(r'\b(ROUTED|ROUTE|ROUTES)\b|\b[Rr]outed to (?:the )?(?:backlog|roster|corpus|row)|\b[Rr]outes? to (?:the )?(?:corpus-blocked|roster|backlog)|\b[Rr]oster row \d+')
+ROUTE_NEG = re.compile(r'NOT routed|not routed|NOT added|not added|withheld|deliberately NOT(?! proposed)')
+def status_of(item, head, default):
+    """what the ledger said of one candidate: read from the words before it on the line and its own first words"""
+    near = head + ' ' + item[:240]
+    if ALREADY.search(near): return 'already-anchored'
+    if DECLINED.search(near): return 'declined'
     return default
-ADDRX = re.compile(r'(?:^\s*(?:\d+\.\s*)?|[;|:·]\s*)[\-*>\s]*\**\s*(ADD|DROP)\b\**\s*(?:\([^)]{0,260}\))?[\s*:|—–\-]{0,8}(?:`([a-z][a-z0-9-]*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)*))')
+ADDRX = re.compile(r'(?:^\s*(?:\d+\.\s*)?|[.;|:·]\s+|[;|:·])[\-*>\s]*\**\s*(ADD|DROP)\b\**\s*(?:\([^)]{0,260}\))?[\s*:|—–\-]{0,8}(?:`([a-z][a-z0-9-]*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)*))')
 TABRX = re.compile(r'\|\s*(add|drop)\s*\|\s*`([a-z0-9-]+)`', re.I)
+NOT_AN_ID = {'honest-and-empty', 'proposed-id', 're-proposed', 'none', 'id'}
 ROW2ID = {}
 for l in open(H + '/bible-rollout/engine-pack-backlog.md', errors='ignore'):
     m = re.match(r'^\|\s*(\d+)\s*\|\s*`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?\s*\|', l)
     if m: ROW2ID.setdefault(int(m.group(1)), set()).add(m.group(2))
 ROW2ID = {k: next(iter(v)) for k, v in ROW2ID.items() if len(v) == 1}
 sweep = []; newc = []; unread = []; corrections = []; per_book = collections.defaultdict(collections.Counter)
-def row(book, ch, kind, status, tag, ref, text, src, section=None):
+def row(book, ch, kind, status, tag, ref, text, src, **more):
     sweep.append({'book': book, 'chapter': ch, 'kind': kind, 'status': status, 'tag': tag, 'theme': NAME2ID.get(tag),
-                  'see_also': see_also(tag) if tag not in NAME2ID else [], 'ref': ref, 'text': clip(text), 'source': src, **({'ledger_section': section} if section else {})})
+                  'see_also': see_also(tag) if tag not in NAME2ID else [], 'ref': ref, 'text': clip(text), 'source': src, **{k: v for k, v in more.items() if v}})
+def add_rows(book, ch, line, src, note=None):
+    n = 0
+    for m in ADDRX.finditer(line):
+        tag = m.group(2) or m.group(3)
+        if not m.group(2) and tag not in NAME2ID and '-' not in tag: continue
+        if tag in NOT_AN_ID: continue
+        rest = re.split(r';\s*\**(?:KEEP|ADD|DROP)\b|\.\s+(?:ADD|DROP)\b', line[m.end():])[0]
+        own = re.split(ID_BT, rest)[0] if len(re.split(ID_BT, rest)[0]) > 20 else rest     # the ADD's own sentence, not the next theme's
+        row(book, ch, m.group(1).lower(), 'proposed', tag, in_chapter(own, ch), rest, src); n += 1
+        if note is not None: note.append('%s %d %s %s' % (book, ch, m.group(1), tag))
+    for m in TABRX.finditer(line):
+        rest = line[m.end():]
+        row(book, ch, m.group(1).lower(), 'proposed', m.group(2), in_chapter(rest, ch), rest, src); n += 1
+    # an ADD the sweep wrote down and did not apply ("CONTINGENT ADD (not applied): `x`")
+    for m in re.finditer(r'\b(?:CONTINGENT|CONDITIONAL)\s+ADD\b[^`]{0,40}' + ID_BT, line):
+        row(book, ch, 'add', 'declined', m.group(1), in_chapter(line[m.end():], ch), line[m.start():], src); n += 1
+    return n
+def route_rows(book, ch, line, src, force=None):
+    """a statement that the sweep sent something to the corpus-blocked list: theme from the roster row when one is named"""
+    m = ROUTE.search(line)
+    tags = []
+    for r in re.findall(r'\brow\s+(\d+)', line):
+        if int(r) in ROW2ID and ROW2ID[int(r)] not in tags: tags.append(ROW2ID[int(r)])
+    if not tags:
+        after = [x for x in re.findall(ID_BT, line[m.end():m.end() + 160]) if x not in NOT_AN_ID]
+        before = [x for x in re.findall(ID_BT, line[:m.start()]) if x not in NOT_AN_ID]
+        pick = [x for x in after if x in NAME2ID or x in ALIAS] or [x for x in before[::-1] if x in NAME2ID or x in ALIAS] or after or before[::-1]
+        if pick: tags = [pick[0]]
+    if not tags: return 0
+    status = force or ('declined' if ROUTE_NEG.search(line) else 'routed')
+    for t in tags: row(book, ch, 'anchor', status, t, in_chapter(line, ch, cap=4), line[max(0, m.start() - 60):], src)
+    return len(tags)
+def shaped(seg):
+    """candidates written in one of the fixed layouts: [(position, tag, ref)]"""
+    found = []
+    for rx in (P1, P2, P3):
+        for mm in rx.finditer(seg): found.append((mm.start(), mm.group(1), mm.group(2)))
+    for mm in P4.finditer(seg): found.append((mm.start(), mm.group(2), mm.group(1)))
+    mm = PB.match(seg)
+    if mm and (mm.group(1) in NAME2ID or (mm.group(2) == '|' and '-' in mm.group(1))) and mm.group(1) not in NOT_AN_ID: found.append((mm.start(), mm.group(1), mm.group(3)))
+    found = [f for f in found if f[1] not in NOT_AN_ID]
+    found.sort(); seen = set()
+    return [f for f in found if not (f[0] in seen or seen.add(f[0]))]
 for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     s = os.path.basename(path)[:-3]
     if s not in BYSLUG: problems.append('sweep file with no book: ' + s); continue
@@ -199,100 +248,101 @@ for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     CORR2 = re.compile(r'\b(ADD|DROP)\b\**\s*[—–-]\s*(?:%s)\s+(\d+):\s*\**`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?' % names)
     for ch, buf in chapters_of(path, book):
         if ch is None:
-            # corrections written after the chapter sections: "Exodus 9: ADD sovereignty-of-god", "ADD — Numbers 5: `confession-of-sin`"
+            # corrections written after the chapter sections: "Exodus 9: ADD sovereignty-of-god", "ADD — Numbers 5: `confession-of-sin`",
+            # or a heading that names the chapter and then "Disposition: ADD `x`"
             ctx = None
             for line in buf:
                 mc = re.search(r'(?:%s)\s+(\d+)\b' % names, line)
                 if mc and (book, int(mc.group(1))) in LAST and (line.startswith('#') or line.lstrip().startswith(('**', '- **'))): ctx = int(mc.group(1))
-                if ctx and not CORR1.search(line) and not CORR2.search(line):
-                    for m in ADDRX.finditer(line):
-                        tag = m.group(2) or m.group(3)
-                        if not m.group(2) and tag not in NAME2ID and '-' not in tag: continue
-                        row(book, ctx, m.group(1).lower(), 'proposed', tag, in_chapter(line[m.end():m.end() + 400], ctx), line[m.end():], src + ' (correction)'); corrections.append('%s %d %s %s' % (book, ctx, m.group(1), tag))
+                hit = False
                 for m in CORR1.finditer(line):
-                    c = int(m.group(1))
+                    c = int(m.group(1)); hit = True
                     if (book, c) in LAST: row(book, c, m.group(2).lower(), 'proposed', m.group(3), in_chapter(line[m.end():m.end() + 400], c), line[m.end():], src + ' (correction)')
                 for m in CORR2.finditer(line):
-                    c = int(m.group(2))
+                    c = int(m.group(2)); hit = True
                     if (book, c) in LAST: row(book, c, m.group(1).lower(), 'proposed', m.group(3), in_chapter(line[m.end():m.end() + 400], c), line[m.end():], src + ' (correction)')
+                if ctx and not hit: add_rows(book, ctx, line, src + ' (correction)', corrections)
             continue
-        block = None; default = 'proposed'
+        block = None; blocked_then = False
         for line in buf:
-            # ---- changes to the chapter's tags
-            for m in ADDRX.finditer(line):
-                tag = m.group(2) or m.group(3)
-                if not m.group(2) and tag not in NAME2ID and '-' not in tag: continue
-                rest = re.split(r';\s*\**(?:KEEP|ADD|DROP)\b', line[m.end():])[0]
-                row(book, ch, m.group(1).lower(), 'proposed', tag, in_chapter(rest, ch), rest, src)
-            for m in TABRX.finditer(line):
-                rest = line[m.end():]
-                row(book, ch, m.group(1).lower(), 'proposed', m.group(2), in_chapter(rest, ch), rest, src)
+            add_rows(book, ch, line, src)
             # ---- which part of the chapter's entry is this
-            m = LABEL.match(line); text = line
+            m = LABEL.match(line); text = line; one_line = False; full = line
             if m:
                 name = m.group(1).lower()
                 block = 'anchor' if 'anchor' in name else 'newconcept' if 'new' in name else 'routing' if name.startswith(('routing', 'route', 'corpus-blocked')) else None
-                default = 'routed' if (block == 'routing' or 'corpus-blocked' in line.lower()[:m.end() + 40]) else 'proposed'
+                blocked_then = block == 'anchor' and 'corpus-blocked' in line.lower()
                 text = line[m.end():]
+                colon = text.find(':')
+                if 0 <= colon < 70 and not VT.search(text[:colon]): text = text[colon + 1:]
                 text = re.sub(r'^\s*\([^)]*\)', '', text).lstrip(' :*—–-')
+                one_line = block == 'routing' and not line.startswith('#')
             if not text.strip(): continue
-            routed_line = bool(re.match(r'[\s\-*|>(]*\**\s*(ROUTED|Routed|CORPUS-BLOCKED)\b', text))
-            if block == 'newconcept' and not routed_line:
+            is_none = bool(NONE_HEAD.match(text))
+            if block == 'routing' and m: text_for_route = full
+            else: text_for_route = text
+            is_route = bool(ROUTE.search(text_for_route))
+            # a line of an anchor part that is written as a candidate stays a candidate, even if it also names a roster row
+            if block == 'anchor' and not is_none and shaped(text): is_route = False
+            # in a new-concept part only a line that BEGINS with the routing word is a routing; the rest propose a theme
+            if block == 'newconcept' and is_route and not re.search(r'\bROUTED\b|\bROUTE\b|^[\s\-*|>(]*\**\s*[Rr]outed\b', text) \
+               and re.match(r'[\s\-*|>]*\**\s*(?:[Pp]roposed[- ]id|`)', text): is_route = False
+            # ---- a statement that something was sent to the corpus-blocked list (anywhere in the chapter)
+            if is_route or block == 'routing':
+                # "None. (ROUTED to row 32: ...)" is a routing; "none for this chapter (checked: `x`, roster row 9)" is a no
+                if is_route: n = route_rows(book, ch, text_for_route, src, 'declined' if is_none and not re.search(r'ROUTED|\bROUTE\b|[Rr]outed to', text) else None)
+                else:
+                    ids_ = [x for x in re.findall(ID_BT, text) if x in NAME2ID or x in ALIAS]
+                    n = 0
+                    for t in ids_[:1]:
+                        row(book, ch, 'anchor', 'declined' if ROUTE_NEG.search(text) else 'routed', t, in_chapter(text, ch, cap=4), text, src); n += 1
+                if one_line: block = None
+                if n or block != 'anchor': continue
+            if one_line: block = None
+            if block == 'newconcept':
                 hd = text.lstrip(' -*|>')
-                if re.match(r'\**\s*(none\b|no\s|n/a)', hd, re.I): continue
-                mm = re.match(r'\**\s*' + ID_BT, hd) or re.match(r'\**\s*([a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b', hd)
-                if mm:
-                    pid = mm.group(1)
+                if is_none: continue
+                cands = [x for x in re.findall(ID_BT, hd[:200]) if x not in NOT_AN_ID]
+                mm = re.match(r'\**\s*(?:[Pp]roposed[- ]id:?\s*)?\**\s*([a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b', hd)
+                pid = cands[0] if cands else (mm.group(1) if mm and mm.group(1) not in NOT_AN_ID else None)
+                if pid:
                     newc.append({'book': book, 'chapter': ch, 'proposed_id': pid, 'theme': NAME2ID.get(pid), 'see_also': see_also(pid) if pid not in NAME2ID else [],
                                  'ref': in_chapter(text, ch), 'text': clip(hd), 'source': src})
                 continue
-            if block not in ('anchor', 'routing') and not routed_line: continue
-            # ---- passages
+            if block != 'anchor' or is_none: continue
+            # ---- passages proposed for a theme
             for seg in SPLIT.split(text):
                 if not seg.strip(): continue
-                found = []      # (position, tag, ref)
-                for rx in (P1, P2, P3):
-                    for mm in rx.finditer(seg): found.append((mm.start(), mm.group(1), mm.group(2)))
-                for mm in P4.finditer(seg): found.append((mm.start(), mm.group(2), mm.group(1)))
-                mm = PB.match(seg)
-                if mm and (mm.group(1) in NAME2ID or (mm.group(2) == '|' and '-' in mm.group(1))): found.append((mm.start(), mm.group(1), mm.group(3)))
-                found.sort(); seen = set(); found = [f for f in found if not (f[0] in seen or seen.add(f[0]))]
+                found = shaped(seg)      # (position, tag, ref)
                 first_id = re.search(ID_BT, seg)
                 head = seg[:min([f[0] for f in found] + ([first_id.start()] if first_id else []) + [90])]
-                status = head_status(head, default)
-                if routed_line or block == 'routing': status = 'routed' if status is not None or routed_line else None
-                if status is None: continue
                 if not found:
                     # no fixed layout: the first theme named, with the chapter's verses named in the item
-                    bt = [x for x in re.findall(ID_BT, seg)]
+                    bt = [x for x in re.findall(ID_BT, seg) if x not in NOT_AN_ID]
                     known = [x for x in bt if x in NAME2ID] or bt
                     ref = in_chapter(seg, ch, cap=4)
                     if not known:
                         mb = re.match(r'[\s\-*|>]*([a-z][a-z0-9]*(?:-[a-z0-9]+)*)\s*\|', seg)
                         if mb and mb.group(1) in NAME2ID: known = [mb.group(1)]
-                    if not known and status == 'routed':
-                        mr = re.search(r'\brow\s+(\d+)', seg)
-                        if mr and int(mr.group(1)) in ROW2ID: known = [ROW2ID[int(mr.group(1))]]
                     if known and ref: found = [(0, known[0], ref)]
-                    elif VT.search(seg) and block == 'anchor': unread.append('%s %d [no theme found]: %s' % (book, ch, clip(seg, 130)))
+                    elif VT.search(seg): unread.append('%s %d [no theme found]: %s' % (book, ch, clip(seg, 130)))
                 for i, (pos, tag, ref) in enumerate(found):
-                    ref = norm_ref(ref)
-                    if first_chapter(ref) != ch:
-                        alt = in_chapter(seg[pos:found[i + 1][0] if i + 1 < len(found) else len(seg)], ch, cap=4)
-                        if not alt:
-                            other = first_chapter(ref)
-                            if (book, other) in LAST:    # the ledger lists it under this chapter; it is filed where the verse is
-                                row(book, other, 'anchor', status, tag, ref, seg[pos:found[i + 1][0] if i + 1 < len(found) else len(seg)], src, section=ch)
-                            else: unread.append('%s %d [verse of another chapter]: `%s` %s' % (book, ch, tag, ref))
-                            continue
-                        ref = alt
                     end = found[i + 1][0] if i + 1 < len(found) else len(seg)
-                    row(book, ch, 'anchor', status, tag, ref, seg[pos:end], src)
+                    item = seg[pos:end]; ref = norm_ref(ref); section = None; filed = ch
+                    if first_chapter(ref) != ch:
+                        alt = in_chapter(item, ch, cap=4)
+                        if alt: ref = alt
+                        elif (book, first_chapter(ref)) in LAST: filed, section = first_chapter(ref), ch      # filed where the verse is
+                        else:
+                            unread.append('%s %d [verse of another chapter]: `%s` %s' % (book, ch, tag, ref)); continue
+                    row(book, filed, 'anchor', status_of(item, head if i == 0 else '', 'proposed'), tag, ref, item, src, ledger_section=section, corpus_blocked_then=blocked_then)
 seen = set(); uniq = []
 for x in sweep:
     k = (x['book'], x['chapter'], x['kind'], x['tag']) if x['kind'] in ('add', 'drop') else (x['book'], x['chapter'], x['kind'], x['tag'], x['ref'], x['status'])
     if k not in seen: seen.add(k); uniq.append(x)
 sweep_repeats = len(sweep) - len(uniq); sweep = uniq
+withref = {(x['book'], x['chapter'], x['tag']) for x in sweep if x['kind'] == 'anchor' and x['ref']}
+sweep = [x for x in sweep if not (x['kind'] == 'anchor' and x['status'] in ('routed', 'declined') and not x['ref'] and (x['book'], x['chapter'], x['tag']) in withref)]
 for x in sweep: per_book[slug(x['book'])][x['kind'] + '/' + x['status']] += 1
 dump('sweep-candidates.jsonl', sweep)
 dump('sweep-new-concepts.jsonl', newc)
@@ -329,7 +379,7 @@ counts = {'chapters': len(LAST), 'themes_shipped': len(themes), 'themes_not_ship
           'august_tags_matching_no_theme_with_a_see_also': sum(1 for t in tags if t['theme'] is None and t['see_also']),
           'august_tags_on_files_whose_id_differs': sum(1 for t in tags if t['theme'] and t['tag'] != t['theme']), 'chapters_with_an_august_tag': len(set((t['book'], t['chapter']) for t in tags)),
           'sweep_rows': len(sweep), 'sweep_repeats_dropped': sweep_repeats, 'sweep_by_kind_and_status': dict(sorted(kinds.items())),
-          'sweep_rows_matching_no_theme': sum(1 for x in sweep if x['theme'] is None), 'sweep_lines_not_read': len(unread), 'sweep_new_concepts': len(newc), 'sweep_adds_read_from_corrections_by_context': corrections, 'sweep_rows_filed_under_another_chapter_than_the_ledger_section': sum(1 for x in sweep if x.get('ledger_section')),
+          'sweep_rows_matching_no_theme': sum(1 for x in sweep if x['theme'] is None), 'sweep_lines_not_read': len(unread), 'sweep_new_concepts': len(newc), 'sweep_adds_read_from_corrections_by_context': corrections, 'sweep_rows_filed_under_another_chapter_than_the_ledger_section': sum(1 for x in sweep if x.get('ledger_section')), 'sweep_proposed_rows_under_a_corpus_blocked_heading': sum(1 for x in sweep if x.get('corpus_blocked_then')),
           'sweep_by_book': {b: dict(sorted(c.items())) for b, c in sorted(per_book.items())},
           'torrey_headings': len(T), 'torrey_references': len(torrey), 'torrey_references_moved_to_romans_14': remapped, 'torrey_references_outside_the_text': outside,
           'torrey_references_to_a_verse_this_text_omits': absent}

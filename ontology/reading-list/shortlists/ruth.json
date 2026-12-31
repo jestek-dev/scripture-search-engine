@@ -873,7 +873,7 @@
 {
 "kind": "anchor",
 "ref": "2:8-10",
-"status": "routed",
+"status": "proposed",
 "text": "`hospitality` | Ruth 2:8-10 | \"stay here close to my maidens\" | w0.55 — a foreigner welcomed, protected, and watered; complements the pack's Lev 19:33-34 command anchor with a narrative exemplar."
 }
 ]
@@ -899,7 +899,7 @@
 {
 "kind": "anchor",
 "ref": "2:20",
-"status": "routed",
+"status": "proposed",
 "text": "`kindness` | Ruth 2:20 | \"who has not abandoned his kindness to the living and to the dead\" | w0.7 — the book's hesed statement; the pack's Ruth anchors are 1:8 and (proposed, ch. 3 block) 3:10, and 2:20 is the stronges…"
 }
 ],
@@ -932,7 +932,7 @@
 "kind": "anchor",
 "ref": "2:20",
 "status": "routed",
-"text": "routings: routed to backlog: `kinsman-redeemer` (roster row 27, which already carries Ruth 2–4) — the recognition verse \"The man is a close relative to us, one of our near kinsmen\" (2:20) is that row's material; not dup…"
+"text": "Corpus-blocked routings: routed to backlog: `kinsman-redeemer` (roster row 27, which already carries Ruth 2–4) — the recognition verse \"The man is a close relative to us, one of our near kinsmen\" (2:20) is that row's ma…"
 }
 ]
 },
@@ -999,7 +999,7 @@
 {
 "kind": "anchor",
 "ref": "2:12",
-"status": "routed",
+"status": "proposed",
 "text": "`refuge-in-trouble` | Ruth 2:12 | \"under whose wings you have come to take refuge\" | w0.6 — the classic under-his-wings narrative text; pairs with the lexicon row below (the pack anchors Ps 91:4 but its lexicon lacks th…"
 }
 ],
@@ -1261,7 +1261,7 @@
 {
 "kind": "anchor",
 "ref": "2:7",
-"status": "routed",
+"status": "proposed",
 "text": "`work-and-diligence` | Ruth 2:7 | \"has continued even from the morning until now\" | w0.5 — the pack is anchor-thin (4 anchors, no narrative exemplar); low priority."
 }
 ],
@@ -1546,7 +1546,7 @@
 {
 "kind": "anchor",
 "ref": "3:10",
-"status": "routed",
+"status": "already-anchored",
 "text": "`kindness` | Ruth 3:10 | \"You have shown more kindness in the latter end than at the beginning\" | w0.65 — the pack's word used of the book's central human virtue; completes the Ruth kindness arc with 1:8 (already anchor…"
 }
 ],
@@ -1583,9 +1583,15 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "3:9, 3:12-13",
+"status": "routed",
+"text": "ag-apply/adopted-concepts.md, line 106; also corpus-blocked roster row 27) — \"spread the corner of your garment over your servant; for you are a near kinsman\" (3:9): the formal appeal to the institution itself, with the…"
+},
+{
+"kind": "anchor",
 "ref": "3:9-13",
 "status": "routed",
-"text": "routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the lexicon/anchor material of 3:9–13 (\"spread the corner of your garment,\" \"what is a kinsman redeemer\") rides that row's eventual pack; not duplicated…"
+"text": "Corpus-blocked routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the lexicon/anchor material of 3:9–13 (\"spread the corner of your garment,\" \"what is a kinsman redeemer\") rides that row's eventual pack;…"
 }
 ],
 "wording": {
@@ -1900,7 +1906,7 @@
 {
 "kind": "anchor",
 "ref": "4:11-12",
-"status": "routed",
+"status": "proposed",
 "text": "`blessing` | Ruth 4:11-12 | \"May the LORD make the woman who has come into your house like Rachel and like Leah\" | w0.5 — the marriage-blessing register (pairs with the lexicon row below)."
 }
 ],
@@ -1943,7 +1949,7 @@
 {
 "kind": "anchor",
 "ref": "4:14-15",
-"status": "routed",
+"status": "proposed",
 "text": "`care-for-widows` | Ruth 4:14-15 | \"Blessed be the LORD, who has not left you today without a near kinsman\" | w0.7 — completes the pack's Ruth arc: it currently anchors only ch. 1 (the plight); ch. 4 is the provision it…"
 }
 ]
@@ -2142,9 +2148,21 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "4:4, 4:7-8, 4:5",
+"status": "routed",
+"text": "display id, engine-built: no (adopted-concepts.md line 106; roster row 27) — the institution enacted in full: \"If you will redeem it, redeem it\" (4:4), the sandal custom (4:7–8), and the duty \"to raise up the name of th…"
+},
+{
+"kind": "anchor",
+"ref": "4:5",
+"status": "declined",
+"text": "te only if curation scopes the redemption row narrow) rides roster row 27 with `kinsman-redeemer`; see routings. Genealogy-of-David queries are lookup-shaped (book doc motif 11 re-affirmed): no concept proposed."
+},
+{
+"kind": "anchor",
 "ref": "4:1-10, 4:7-8",
 "status": "routed",
-"text": "routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the gate transaction (4:1–10), the sandal custom (4:7–8), and the levirate either/or are that row's design material; not duplicated here."
+"text": "Corpus-blocked routings: routed to backlog: `kinsman-redeemer` (roster row 27) — the gate transaction (4:1–10), the sandal custom (4:7–8), and the levirate either/or are that row's design material; not duplicated here."
 }
 ],
 "wording": {
@@ -2243,7 +2261,7 @@
 {
 "kind": "anchor",
 "ref": "4:15",
-"status": "routed",
+"status": "proposed",
 "text": "`restoration` | Ruth 4:15 | \"He shall be to you a restorer of life\" | w0.55 — narrative restorer-of-life text beside the pack's Ps 23:3 \"restore my soul\" register."
 }
 ]

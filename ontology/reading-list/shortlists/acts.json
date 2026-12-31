@@ -15545,14 +15545,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "10:47-48",
-"status": "routed",
-"text": "- `baptism` considered for 10:47-48 and NOT added: two closing verses; thin at ceiling; the household-baptism register is tagged on chs. 2, 8, 16, 19."
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -15579,21 +15571,13 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "baptism"
 },
 {
 "from": {
 "hand": [
 "Acts 10:9-16"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "10:9-16",
-"status": "routed",
-"text": "- `clean-and-unclean` considered as a display tag for 10:9-16, 28 and NOT added: chapter at hard ceiling after the `favoritism` add; the pack's own Ac 10:9-16 engine anchor already serves the vision's searches, and `dre…"
-}
 ]
 },
 "strongest": "hand",
@@ -16015,7 +15999,7 @@
 "kind": "anchor",
 "ref": "10:15, 10:28, 10:45, 10:47",
 "status": "routed",
-"text": "ROUTE (roster row 40, `gentile-inclusion`): Acts 10 is the row's primary evidence — “What God has cleansed, you must not call unclean.” (10:15); “God has shown me that I shouldn’t call any man unholy or unclean.” (10:28…"
+"text": "- CORPUS-BLOCKED ROUTE (roster row 40, `gentile-inclusion`): Acts 10 is the row's primary evidence — “What God has cleansed, you must not call unclean.” (10:15); “God has shown me that I shouldn’t call any man unholy or…"
 }
 ]
 },
@@ -16223,20 +16207,6 @@
 },
 "strongest": "wording",
 "theme": "honor-the-son"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "10:23, 10:30, 10:43",
-"status": "routed",
-"text": "- `hospitality` (10:23), `fasting` (10:30), `messianic-prophecy` (10:43) each considered and NOT added: thin-single-verse."
-}
-]
-},
-"strongest": "sweep",
-"theme": "hospitality"
 },
 {
 "from": {
@@ -16831,14 +16801,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "10:40-41",
-"status": "routed",
-"text": "- `resurrection` considered for 10:40-41 and NOT added: witness-report inside the sermon; theme-witness-with-caveat at ceiling."
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -16862,7 +16824,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "resurrection"
 },
 {
@@ -17807,20 +17769,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "11:23, 11:19-26",
-"status": "routed",
-"text": "- Barnabas's exhortation (11:23, “with purpose of heart they should remain near to the Lord”) considered for `comforting-others`/`gathering-together` and NOT added: one verse; thin-single-verse. Noted as evidence for th…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "comforting-others"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -18089,7 +18037,7 @@
 "kind": "anchor",
 "ref": "11:3, 11:17, 11:18",
 "status": "routed",
-"text": "ROUTE (roster row 40, `gentile-inclusion`): Acts 11 evidence — “You went in to uncircumcised men and ate with them!” (11:3); “If then God gave to them the same gift as us when we believed in the Lord Jesus Christ, who w…"
+"text": "- CORPUS-BLOCKED ROUTE (roster row 40, `gentile-inclusion`): Acts 11 evidence — “You went in to uncircumcised men and ate with them!” (11:3); “If then God gave to them the same gift as us when we believed in the Lord Je…"
 }
 ]
 },
@@ -18148,14 +18096,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "11:28-30",
-"status": "routed",
-"text": "- Famine material (11:28-30) checked against declines §3.1: famine/scarcity is covered by the `gods-provision` lexicon extension (PR #41) — the chapter depicts church relief, not God's-provision teaching, so no tag and…"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -18172,7 +18112,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "gods-provision"
 },
 {
@@ -24109,7 +24049,7 @@
 "kind": "anchor",
 "ref": "15:1, 15:9, 15:28",
 "status": "routed",
-"text": "ROUTE (roster row 40, `gentile-inclusion`): Acts 15 is the row's council evidence — “Unless you are circumcised after the custom of Moses, you can’t be saved.” (15:1); “He made no distinction between us and them, cleans…"
+"text": "- CORPUS-BLOCKED ROUTE (roster row 40, `gentile-inclusion`): Acts 15 is the row's council evidence — “Unless you are circumcised after the custom of Moses, you can’t be saved.” (15:1); “He made no distinction between us…"
 }
 ],
 "wording": {
@@ -24470,7 +24410,7 @@
 "kind": "anchor",
 "ref": "15:1, 15:5, 15:10",
 "status": "routed",
-"text": "ROUTE (roster row 43, `legalism`): Acts 15:1, 5, 10 is live legalism evidence — “It is necessary to circumcise them, and to command them to keep the law of Moses.” (15:5); “why do you tempt God, that you should put a yo…"
+"text": "- CORPUS-BLOCKED ROUTE (roster row 43, `legalism`): Acts 15:1, 5, 10 is live legalism evidence — “It is necessary to circumcise them, and to command them to keep the law of Moses.” (15:5); “why do you tempt God, that yo…"
 }
 ]
 },
@@ -25026,20 +24966,6 @@
 },
 "strongest": "wording",
 "theme": "seeking-god"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "15:20",
-"status": "routed",
-"text": "- `sexual-purity` considered for the abstain-list mentions (15:20, 29) and NOT added: list items without teaching substance; thin."
-}
-]
-},
-"strongest": "sweep",
-"theme": "sexual-purity"
 },
 {
 "from": {
@@ -28076,7 +28002,7 @@
 {
 "kind": "anchor",
 "ref": "17:26-27",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`seeking-god` | Acts 17:26-27 | “that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us.” | mid weight — with a curation flag: 17:26-28 already anc…"
 }
 ],

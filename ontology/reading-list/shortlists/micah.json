@@ -3,16 +3,16 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
+"new_themes_the_sweep_proposed": [],
+"tags_with_no_theme": [
 {
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
 "ref": "1:16",
-"said": "honest-and-empty — none. Captivity note 1:16 (\"for they have gone into captivity\") checked against the vocabulary and roster: ROUTED as supplementary evidence to backlog row 45 (`exile-and-captivity`) — see Micah 4 (d),…",
-"see_also": []
+"said": "into captivity\") checked against the vocabulary and roster: ROUTED as supplementary evidence to backlog row 45 (`exile-and-captivity`) — see Micah 4 (d), where the main match is logged.",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
-"tags_with_no_theme": [],
 "themes": [
 {
 "from": {
@@ -628,15 +628,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "2:13",
-"said": "honest-and-empty — none. The Breaker figure (2:13, \"He who breaks open the way goes up before them\") checked: no existing id fits, and it is not a plausible lay search register at pack scale; not proposed.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1222,15 +1214,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "3:8",
-"said": "honest-and-empty — none. Micah 3:8 (\"But as for me, I am full of power by the LORD’s Spirit, and of judgment, and of might\") ROUTED: matches backlog row 13 (`empowered-by-the-spirit`); new evidence: \"I am full of power…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1348,6 +1332,20 @@
 },
 "strongest": "wording",
 "theme": "dreams-and-visions"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:8",
+"status": "routed",
+"text": "power by the LORD’s Spirit, and of judgment, and of might\") ROUTED: matches backlog row 13 (`empowered-by-the-spirit`); new evidence: \"I am full of power by the LORD’s Spirit\" (3:8) — a prophet-empowerment witness outsi…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "empowered-by-the-spirit"
 },
 {
 "from": {
@@ -1847,16 +1845,16 @@
 },
 {
 "chapter": 4,
-"new_themes_the_sweep_proposed": [
+"new_themes_the_sweep_proposed": [],
+"tags_with_no_theme": [
 {
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none new. Three ROUTED matches:",
-"see_also": []
+"ref": "4:9-10, 4:10",
+"said": "- Micah 4:9-10 ROUTED: matches backlog row 45 (`exile-and-captivity`, Jesse's routing call pending) — new evidence: \"for now you will go out of the city, and will dwell in the field, and will come even to Babylon. There…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
-"tags_with_no_theme": [],
 "themes": [
 {
 "from": {
@@ -1976,6 +1974,20 @@
 },
 "strongest": "wording",
 "theme": "fear-not"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:11",
+"status": "routed",
+"text": "- Micah 4:11 ROUTED: matches backlog row 14 (`gloating-over-downfall`, BORDERLINE, decide with Theme G vengeance) — new evidence: \"Now many nations have assembled against you, that say, “Let her be defiled, and let our…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gloating-over-downfall"
 },
 {
 "from": {
@@ -2173,7 +2185,7 @@
 {
 "kind": "anchor",
 "ref": "4:1-2",
-"status": "proposed",
+"status": "declined",
 "text": "- `nations-and-peoples` — deliberately NOT proposed for Micah 4:1-2 despite being the Isa 2:2-4 twin (that pack anchors Isa 2:2-4): the identical Micah span is row 29's defining text; the extension-vs-row decision belon…"
 }
 ],
@@ -2229,6 +2241,14 @@
 ],
 "hand": [
 "Micah 4:1-4"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:1-4, 4:3, 4:4",
+"status": "routed",
+"text": "- Micah 4:1-4 ROUTED: matches backlog row 29 (`peace-among-nations`) — the roster's own note says \"the row IS those two texts (Mic 4:1-4; Isa 2:2-4)\"; new evidence for the row's curator: \"Nation will not lift up sword a…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -2444,7 +2464,7 @@
 {
 "kind": "anchor",
 "ref": "4:1-4, 4:7, 4:8",
-"status": "proposed",
+"status": "declined",
 "text": "- `zion-city-of-god` — deliberately NOT proposed as an anchor despite the tag add: the chapter's strongest Zion spans (4:1-4) are backlog row 29's defining text (routed, see (d)), and 4:7 is claimed above for god-reigns…"
 }
 ],
@@ -2500,15 +2520,7 @@
 },
 {
 "chapter": 5,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "5:5",
-"said": "honest-and-empty — none. 5:5's \"He will be our peace\" checked against `peace-of-god` (inner-peace register — no) and row 29 (nations-at-peace — no; this is the ruler's person): carried by `gods-protection` prior art; no…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3300,15 +3312,7 @@
 },
 {
 "chapter": 6,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "6:1-2, 6:7",
-"said": "honest-and-empty — none. The covenant-lawsuit form (6:1-2, \"the LORD has a case against his people\") checked: no existing id fits and \"God's lawsuit\" is not a plausible lay search register at pack scale; described in th…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4243,15 +4247,7 @@
 },
 {
 "chapter": 7,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "7:18",
-"said": "honest-and-empty — none. \"Who is a God like you\" (7:18) checked against `no-other-god` (polemic register — the chapter's question is doxological wonder at pardon, carried by `forgiveness-of-sins`) and `the-name-of-god`…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {

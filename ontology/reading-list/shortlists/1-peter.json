@@ -6950,6 +6950,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "- ROUTED (corpus-blocked roster row 26, `inheritance`): 1 Peter 1:4's \"incorruptible and undefiled inheritance\" (ch 1 territory, noted here with ch 4's routing ledger for the book) is the row's own recorded NT in-Christ…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "inheritance"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [

@@ -3,7 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "calling-and-commission",
+"ref": "1:4-10, 1:5, 1:9",
+"said": "proposed id `calling-and-commission` — God's call and commissioning of a person. Rationale: \"God's calling\" queries have no honest home: `guidance` owns direction-for-my-life phrasings, `discipleship` owns follow-Jesus…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -667,7 +675,7 @@
 {
 "kind": "anchor",
 "ref": "2:19",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`backsliding` | Jer 2:19 | \"Your own wickedness will correct you, and your backsliding will rebuke you\" | w=0.55 (pack already carries the national register via Judges 2:11-19 and Jer 31:22)"
 }
 ],
@@ -15975,7 +15983,7 @@
 {
 "kind": "anchor",
 "ref": "14:11-12",
-"status": "proposed",
+"status": "declined",
 "text": "`unanswered-prayer` | Jer 14:11-12 | \"When they fast, I will not hear their cry\" | w=0.7 — cross-note: corpus-blocked row 10 (`famine-of-hearing-gods-word`) defers a word-withheld vs prayer-shut-out lexicon-routing deci…"
 }
 ]
@@ -16300,6 +16308,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:10-18, 15:15, 15:20-21",
+"status": "routed",
+"text": "es-my-suffering`'s entire anchor — same-verse restatement). ROUTED, not duplicated — engine-side persecution finding (15:15 \"Remember me, visit me, and avenge me of my persecutors\") is corpus-blocked roster row 4 materi…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -16326,7 +16342,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -16728,6 +16744,20 @@
 },
 "strongest": "wording",
 "theme": "obedience-to-the-word"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:10-18, 15:15, 15:20-21",
+"status": "routed",
+"text": "es-my-suffering`'s entire anchor — same-verse restatement). ROUTED, not duplicated — engine-side persecution finding (15:15 \"Remember me, visit me, and avenge me of my persecutors\") is corpus-blocked roster row 4 materi…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
@@ -19459,7 +19489,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "17:5-6, 17:5, 17:7-8",
+"ref": "17:5-6, 17:5",
 "status": "proposed",
 "text": "(engine id; also adopted list, engine-built: yes) — the chapter is the pack's minting text: its keystone anchor is Jeremiah 17:5-6 at w=1.0, and the substance is stated in God's own words: \"Cursed is the man who trusts…"
 }
@@ -19963,6 +19993,14 @@
 ],
 "hand": [
 "Jeremiah 18:7-10"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "18:7-10, 18:8",
+"status": "routed",
+"text": "ster, row 7 (Jer 18:7–10 is that row's named blocking ref). ROUTED to the expansion thread's queue; no engine candidate emitted here."
+}
 ]
 },
 "strongest": "hand",
@@ -20237,9 +20275,17 @@
 "cites": "18:18–23",
 "reason": "the establishment's plot against the prophet for his word — to \"strike him with the tongue\" (18:18) — answered by his raw prayer against those who dug a pit for his soul (18:18–23)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "18:18",
+"status": "routed",
+"text": "ith the tongue\") — already on corpus-blocked roster, row 4. ROUTED; no duplicate candidate."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "persecuted-for-gods-word"
 },
 {
@@ -21428,6 +21474,14 @@
 ],
 "hand": [
 "Jeremiah 20:1-2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:1-2, 20:7-10",
+"status": "routed",
+"text": "ocked roster, row 4 (Jer 20 is a named blocking ref there). ROUTED."
+}
 ]
 },
 "strongest": "hand",
@@ -23770,7 +23824,8 @@
 "ref": "23:5–6",
 "said": "the Branch-title text: God will \"raise to David a righteous Branch\" bearing the name \"The LORD our righteousness\" (23:5–6); the messianic reading is the summary's signposted historic reading, and this tag adjudicates no…",
 "see_also": [
-"messianic-prophecy"
+"messianic-prophecy",
+"davidic-covenant"
 ],
 "source": "august",
 "tag": "the-branch"
@@ -23816,6 +23871,19 @@
 },
 "strongest": "wording",
 "theme": "courage"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "the-branch"
+}
+]
+},
+"strongest": "alias",
+"theme": "davidic-covenant"
 },
 {
 "from": {
@@ -24263,7 +24331,7 @@
 {
 "kind": "anchor",
 "ref": "23:5-6",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`messianic-prophecy` | Jer 23:5-6 | \"I will raise to David a righteous Branch\" + the name \"The LORD our righteousness\" | w=0.9. The pack anchors Jer 33:14–16 (the restatement) but not this first Branch text; its lexicon…"
 }
 ]
@@ -26501,6 +26569,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:12-15",
+"status": "routed",
+"text": "'courage to do the right thing' register of corpus-blocked roster row 17 (whose recorded case is Esther/Nehemiah material). ROUTED as an additional in-book witness for that row's queue; no candidate minted here."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -26516,7 +26592,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "courage"
 },
 {
@@ -26692,6 +26768,14 @@
 ],
 "hand": [
 "Jeremiah 26:3"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:3, 26:19, 26:3-19",
+"status": "routed",
+"text": "ster, row 7 (Jer 26:3–19 is that row's named blocking ref). ROUTED."
+}
 ],
 "wording": {
 "in_one_verse": false,
@@ -26941,6 +27025,14 @@
 ],
 "hand": [
 "Jeremiah 26:8-9"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:8, 26:20-23",
+"status": "routed",
+"text": "pus-blocked roster, row 4 (Jer 26 is a named blocking ref). ROUTED."
+}
 ]
 },
 "strongest": "hand",
@@ -29475,6 +29567,20 @@
 },
 "strongest": "wording",
 "theme": "peace-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "29:26, 29:27, 29:24-32",
+"status": "routed",
+"text": "ke demand 29:27) — already on corpus-blocked roster, row 4. ROUTED as additional in-book refs for that row's queue (the row's named Jeremiah refs are chs 20/26/37–38; 29:24–32 extends the set)."
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
@@ -32508,7 +32614,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "31:8-11, 31:4, 31:8, 31:10",
+"ref": "31:8-11",
 "status": "proposed",
 "text": "(engine id; the pack's w=1.0 anchor is Jer 31:8-11) — distinct verses from `restoration`'s justification (31:4, 13, 25): \"Behold, I will bring them from the north country, and gather them from the uttermost parts of the…"
 }
@@ -33229,6 +33335,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "ref": "32:27",
 "said": "the exchange that frames the chapter: \"There is nothing too hard for you\" prayed (32:17), and answered in God's own words — \"Behold, I am the LORD, the God of all flesh. Is there anything too hard for me?\" (32:27)",
 "see_also": [
@@ -33687,12 +33794,12 @@
 {
 "kind": "anchor",
 "ref": "32:41",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`gods-love` | Jer 32:41 | \"Yes, I will rejoice over them to do them good, and I will plant them in this land assuredly with my whole heart and with my whole soul.\" | w=0.65. The pack's lexicon already carries 'god rejoi…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "gods-love"
 },
 {
@@ -34059,6 +34166,20 @@
 },
 "strongest": "wording",
 "theme": "obedience-to-the-word"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "32:2, 32:3",
+"status": "routed",
+"text": "ty's fall, 32:3) — already on corpus-blocked roster, row 4. ROUTED as additional in-book refs (the row names chs 37–38; the court-of-the-guard imprisonment begins here)."
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
@@ -34846,7 +34967,8 @@
 "ref": "33:14–16",
 "said": "the pledge to perform the good word: \"I will cause a Branch of righteousness to grow up to David. He will execute justice and righteousness in the land,\" with the city named \"The LORD our righteousness\" (33:14–16); the…",
 "see_also": [
-"messianic-prophecy"
+"messianic-prophecy",
+"davidic-covenant"
 ],
 "source": "august",
 "tag": "the-branch"
@@ -34941,6 +35063,13 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "the-branch"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -34967,7 +35096,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "alias",
 "theme": "davidic-covenant"
 },
 {
@@ -35639,6 +35768,20 @@
 },
 "strongest": "wording",
 "theme": "peace-of-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "33:1",
+"status": "routed",
+"text": "he guard\", 33:1) — already on corpus-blocked roster, row 4. ROUTED (continuation of the 32:2 imprisonment refs)."
+}
+]
+},
+"strongest": "sweep",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
@@ -39528,6 +39671,14 @@
 ],
 "hand": [
 "Jeremiah 38:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "38:9, 38:7-13, 38:1-6",
+"status": "routed",
+"text": "ROUTED — Ebedmelech's advocacy (\"these men have done evil in all that they have done to Jeremiah the prophet\", 38:9; the rescue, 38:7–13) matches the corpus-blocked `courage` row's courage-to-do-the-right-thing register…"
+}
 ]
 },
 "strongest": "hand",
@@ -44976,7 +45127,15 @@
 },
 {
 "chapter": 48,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "gods-grief-in-judgment",
+"ref": "48:31, 48:36",
+"said": "proposed id `gods-grief-in-judgment` — the judge grieving over his own sentence, a register no current id carries (`lament` is the human practice; `slow-to-anger` is God's patience before judging; `mercy` doesn't carry…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -46100,7 +46259,7 @@
 {
 "kind": "anchor",
 "ref": "49:11",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`care-for-widows` | Jeremiah 49:11 | \"Leave your fatherless children. I will preserve them alive. Let your widows trust in me.\" | w=0.75 — first-person divine pledge; the book doc's tag-gaps append already carries it wi…"
 }
 ],
@@ -47720,6 +47879,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "50:6, 50:17, 50:34",
+"status": "routed",
+"text": "ROUTED — bad-shepherds material (\"My people have been lost sheep. Their shepherds have caused them to go astray.\" 50:6; \"Israel is a hunted sheep.\" 50:17) joins the corpus-blocked roster's recorded re-open note on the `…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -47752,7 +47919,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "redeemer"
 },
 {
@@ -48067,14 +48234,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "50:6, 50:17, 50:34",
-"status": "routed",
-"text": "ROUTED — bad-shepherds material (\"My people have been lost sheep. Their shepherds have caused them to go astray.\" 50:6; \"Israel is a hunted sheep.\" 50:17) joins the corpus-blocked roster's recorded re-open note on the `…"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -48108,7 +48267,7 @@
 "wordings_matched": 4
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "shepherds-and-the-flock"
 },
 {

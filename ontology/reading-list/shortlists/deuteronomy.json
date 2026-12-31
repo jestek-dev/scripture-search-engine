@@ -961,6 +961,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "ref": null,
 "said": "— WEB quote: \"But Sihon king of Heshbon would",
 "see_also": [
@@ -2764,6 +2765,14 @@
 ],
 "hand": [
 "Deuteronomy 4:41-43"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:41-43",
+"status": "routed",
+"text": "Bezer, Ramoth, and Golan set apart (4:41–43; corpus-blocked roster row 25 id, display tag only)."
+}
 ]
 },
 "strongest": "hand",
@@ -5241,6 +5250,18 @@
 "ref": "5:5, 5:27, 5:28",
 "status": "proposed",
 "text": "— WEB quote: \"I stood between the LORD and you at that time, to show you the LORD’s word\" (5:5); \"Go near, and hear all that the LORD our God shall say, and tell us all that the LORD our God tells you; and we will hear…"
+},
+{
+"kind": "anchor",
+"ref": "5:5, 5:27, 5:28",
+"status": "routed",
+"text": "a mediator\" / \"go-between with God\" queries. Corpus-blocked roster row 24 id — display tag only; engine finding ROUTED to that row (see New-concept section)."
+},
+{
+"kind": "anchor",
+"ref": "5:5",
+"status": "routed",
+"text": "None. (The mediator theme matches corpus-blocked roster row 24 `mediator` — ROUTED, not duplicated: Deut 5:5, 23–31 noted as candidate refs for that row's eventual pack, a narrative complement to its Job umpire-longing…"
 }
 ]
 },
@@ -5953,8 +5974,8 @@
 "chapter": 6,
 "new_themes_the_sweep_proposed": [
 {
-"listed_theme": null,
-"proposed_id": "testing-god",
+"listed_theme": "testing",
+"proposed_id": "testing",
 "ref": "6:16",
 "said": "testing-god | putting-God-to-the-test has no vocabulary home: `testing` is the God-tests-us register, `temptation` the being-tempted register; not in the index, the declines, or the corpus-blocked roster | anchor: Deut…",
 "see_also": []
@@ -6453,6 +6474,20 @@
 },
 "strongest": "wording",
 "theme": "remembered-a-way-of-escape"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:10-12, 6:14-15",
+"status": "routed",
+"text": "2's forgetting-in-prosperity warning matches corpus-blocked roster row 33's recorded BORDERLINE forgetting-in-prosperity extension flag — ROUTED as a note to that row, not proposed fresh. `idolatry` on 6:14–15 stays ski…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "remembrance-and-memorials"
 },
 {
 "from": {
@@ -7112,6 +7147,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:7, 7:1-5",
+"status": "declined",
+"text": "cated: 7:7 \"for you were the fewest of all peoples\" matches roster row 21 `gods-surprising-choice` — candidate ref for that row's standing one-design decision; the conquest commands 7:1–5, 16, 22–26 sit adjacent to rost…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gods-surprising-choice"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -7681,6 +7730,20 @@
 },
 "strongest": "wording",
 "theme": "waiting-for-a-child"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:7, 7:1-5",
+"status": "declined",
+"text": "cated: 7:7 \"for you were the fewest of all peoples\" matches roster row 21 `gods-surprising-choice` — candidate ref for that row's standing one-design decision; the conquest commands 7:1–5, 16, 22–26 sit adjacent to rost…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "warfare"
 }
 ],
 "torrey": [
@@ -8388,6 +8451,20 @@
 ],
 "hand": [
 "Deuteronomy 8:11-14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:2",
+"status": "routed",
+"text": "t you forget the LORD your God\" (8:2, 11–18; corpus-blocked roster row 33 id, display tag only — ch 8 is already in that row's recorded spine)."
+},
+{
+"kind": "anchor",
+"ref": "8:11-18",
+"status": "declined",
+"text": "None. (Roster row 33's BORDERLINE forgetting-in-prosperity extension flag is anchored by this chapter (8:11–18) — noted for that row, not proposed fresh. `humble-exaltation` considered as a tag and withheld on the prese…"
+}
 ],
 "wording": {
 "in_one_verse": false,
@@ -9853,6 +9930,14 @@
 ],
 "hand": [
 "Deuteronomy 10:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:16",
+"status": "routed",
+"text": "herefore the foreskin of your heart\" (10:16; corpus-blocked roster row 37 id, display tag only)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -11438,9 +11523,17 @@
 "cites": "11:2–7",
 "reason": "obedience argued from eyewitness memory: their own eyes, not their children's, saw Egypt's overthrow, the Red Sea, and the earth swallowing Dathan and Abiram (11:2–7)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:7, 11:2-6",
+"status": "routed",
+"text": "great work which he did\" (11:7, with 11:2–6; corpus-blocked roster row 33 id, display tag only — ch 11 is already among that row's recorded refs)."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -12192,12 +12285,12 @@
 {
 "kind": "anchor",
 "ref": "12:32",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- no-other-gospel | 12:32 | \"Whatever thing I command you, that you shall observe to do. You shall not add to it, nor take away from it.\" | medium (pack already anchors the Deut 4:2 parallel; 12:32 is the law code's own…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "no-other-gospel"
 },
 {
@@ -12340,6 +12433,20 @@
 "from": {
 "hand": [
 "Deuteronomy 12:8"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:8",
+"status": "routed",
+"text": "n whatever is right in his own eyes\" matches corpus-blocked roster row 20 `right-in-their-own-eyes` — ROUTED, not duplicated: Deut 12:8 noted as a candidate ref beside that row's Judges refs; a single verse here, so no…"
+},
+{
+"kind": "anchor",
+"ref": "12:6, 12:8",
+"status": "routed",
+"text": "ch-12 skip); `right-in-their-own-eyes` (12:8 single verse — routed to roster row 20 above)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -14352,15 +14459,7 @@
 },
 {
 "chapter": 15,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "year-of-release-and-jubilee",
-"ref": "15:1-2",
-"said": "year-of-release-and-jubilee | the sabbatical-release institution has no vocabulary home: \"year of jubilee meaning\", \"sabbath year in the bible\", \"debt forgiveness in the bible\" are real queries; `justice-and-oppression`…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -14727,6 +14826,20 @@
 },
 "strongest": "august",
 "theme": "justice-and-oppression"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:1-2",
+"status": "routed",
+"text": "elf; not in the concept index, the declines, or the roster (roster row 27's Lev 25 note is the kinsman-redeemer register, not this) | anchor: Deut 15:1–2 — \"At the end of every seven years, you shall cancel debts.\" … \"b…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "kinsman-redeemer"
 },
 {
 "from": {
@@ -17821,6 +17934,20 @@
 "hand": [
 "Deuteronomy 19:2-4"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:1-13",
+"status": "routed",
+"text": "is neighbor, lies in wait for him\" (19:1–13; corpus-blocked roster row 25 id, display tag only)."
+},
+{
+"kind": "anchor",
+"ref": "19:1-13, 19:21, 19:16-21",
+"status": "declined",
+"text": ", noted not duplicated: the cities-of-refuge institution is roster row 25 — Deut 19:1–13 is already among that row's recorded blocking refs, nothing new to add; 19:21's \"life for life, eye for eye, tooth for tooth, hand…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -18279,6 +18406,20 @@
 },
 "strongest": "august",
 "theme": "refuge-and-justice-for-the-oppressed"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:1-13, 19:21, 19:16-21",
+"status": "declined",
+"text": ", noted not duplicated: the cities-of-refuge institution is roster row 25 — Deut 19:1–13 is already among that row's recorded blocking refs, nothing new to add; 19:21's \"life for life, eye for eye, tooth for tooth, hand…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "restitution"
 },
 {
 "from": {
@@ -19315,6 +19456,20 @@
 "Deuteronomy 20:10-12",
 "Deuteronomy 20:1-4",
 "Deuteronomy 20:19-20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:10, 20:16, 20:19",
+"status": "routed",
+"text": "hat it should be besieged by you?\" (20:19). (Corpus-blocked roster row 30 id, display tag only; register care per book doc #46/#60 stands — described without softening and without endorsement.)"
+},
+{
+"kind": "anchor",
+"ref": "20:1-20",
+"status": "routed",
+"text": "None. (The war-law institution matches corpus-blocked roster row 30 `warfare` — ROUTED, not duplicated: Deut 20:1–20 is already that row's leading blocking ref; nothing new to add.)"
+}
 ]
 },
 "strongest": "hand",
@@ -19561,6 +19716,20 @@
 "reason": "burial commanded the same day for the executed man hung on a tree, \"for he who is hanged is accursed of God,\" and the land must not be defiled (21:22–23)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:22-23",
+"status": "routed",
+"text": "who is hanged is accursed of God\" (21:22–23; corpus-blocked roster row 22 id, display tag only)."
+},
+{
+"kind": "anchor",
+"ref": "21:1-9, 21:10-14, 21:15-17, 21:22-23",
+"status": "declined",
+"text": "ter routings, noted not duplicated: 21:1–9 is already among roster row 1 `sacrifice-and-atonement`'s recorded blocking refs; 21:10–14 among row 30 `warfare`'s; 21:15–17 rides row 26 `inheritance`'s Deut refs via the tag…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -19576,7 +19745,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -19920,6 +20089,20 @@
 "reason": "the firstborn's double portion protected against favoritism: \"the right of the firstborn is his\" (21:15–17)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:17, 21:15-16",
+"status": "routed",
+"text": "he firstborn is his.\" (21:17, with 21:15–16; corpus-blocked roster row 26 id, display tag only)."
+},
+{
+"kind": "anchor",
+"ref": "21:1-9, 21:10-14, 21:15-17, 21:22-23",
+"status": "declined",
+"text": "ter routings, noted not duplicated: 21:1–9 is already among roster row 1 `sacrifice-and-atonement`'s recorded blocking refs; 21:10–14 among row 30 `warfare`'s; 21:15–17 rides row 26 `inheritance`'s Deut refs via the tag…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -19937,7 +20120,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "inheritance"
 },
 {
@@ -20131,9 +20314,23 @@
 "cites": "21:1–9",
 "reason": "the unsolved-murder rite: a heifer's neck broken in an untilled valley, hands washed over it, and innocent blood put away from Israel (21:1–9)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:1-9",
+"status": "routed",
+"text": "ed over it, innocent blood put away (21:1–9; corpus-blocked roster row 1 id, display tag only; OT-rite register per book doc #60 stands)."
+},
+{
+"kind": "anchor",
+"ref": "21:1-9, 21:10-14, 21:15-17, 21:22-23",
+"status": "declined",
+"text": "ter routings, noted not duplicated: 21:1–9 is already among roster row 1 `sacrifice-and-atonement`'s recorded blocking refs; 21:10–14 among row 30 `warfare`'s; 21:15–17 rides row 26 `inheritance`'s Deut refs via the tag…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -20298,9 +20495,23 @@
 "cites": "21:10–14",
 "reason": "the captive-wife law stated as the text states it: a full month to mourn her parents before marriage, and if later rejected, freed outright, \"because you have humbled her\" (21:10–14)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:10-14",
+"status": "routed",
+"text": "e, because you have humbled her.\" (21:10–14; corpus-blocked roster row 30 id, display tag only; descriptive register per book doc #60 stands)."
+},
+{
+"kind": "anchor",
+"ref": "21:1-9, 21:10-14, 21:15-17, 21:22-23",
+"status": "declined",
+"text": "ter routings, noted not duplicated: 21:1–9 is already among roster row 1 `sacrifice-and-atonement`'s recorded blocking refs; 21:10–14 among row 30 `warfare`'s; 21:15–17 rides row 26 `inheritance`'s Deut refs via the tag…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "warfare"
 },
 {
@@ -20753,6 +20964,20 @@
 },
 "strongest": "wording",
 "theme": "no-other-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "22:5, 22:1-3",
+"status": "declined",
+"text": "-to-him duty (\"you shall restore it to him\") is adjacent to roster row 28 `restitution`'s Exodus property-law territory — Deut 22:1–3 noted as candidate refs for that row's curator if its scope covers lost-property rest…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "restitution"
 },
 {
 "from": {
@@ -21606,9 +21831,23 @@
 "cites": "23:9–14",
 "reason": "the war camp's discipline: washing and sanitation required, \"for the LORD your God walks in the middle of your camp... therefore your camp shall be holy\" (23:9–14)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "23:9-14",
+"status": "routed",
+"text": "ired because God walks in the camp (23:9–14; corpus-blocked roster row 30 id, display tag only)."
+},
+{
+"kind": "anchor",
+"ref": "23:9-14",
+"status": "declined",
+"text": "ot duplicated: the camp-purity law 23:9–14 is already among roster row 30 `warfare`'s recorded blocking refs; nothing new to add.)"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "warfare"
 }
 ],
@@ -22337,6 +22576,20 @@
 "from": {
 "hand": [
 "Deuteronomy 24:5"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "24:5",
+"status": "declined",
+"text": "licated: the newlywed's war exemption 24:5 is already among roster row 30 `warfare`'s recorded blocking refs — the 2026-08-25 pass's skip of a ch-24 `warfare` tag on it stands; nothing new to add.)"
+},
+{
+"kind": "anchor",
+"ref": "24:5, 24:17, 24:7",
+"status": "routed",
+"text": "are` (24:5 single exemption verse — the pass's skip stands, routed to roster row 30 above); `care-for-widows` (the widow appears in pledge and gleaning clauses (24:17, 19–21) carried by `justice-and-oppression`/`generos…"
+}
 ]
 },
 "strongest": "hand",
@@ -22833,6 +23086,20 @@
 ],
 "hand": [
 "Deuteronomy 25:5-6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:5-10",
+"status": "routed",
+"text": "ame \"not be blotted out of Israel\" (25:5–10; corpus-blocked roster row 27 id, display tag only; the levirate either/or flag stands — if curation scopes the row to property/person redemption, these refs become a separate…"
+},
+{
+"kind": "anchor",
+"ref": "25:5-10, 25:17-19",
+"status": "declined",
+"text": "o roster routings, noted not duplicated: 25:5–10 is already roster row 27 `kinsman-redeemer`'s recorded Deut ref, with the either/or flag carried whole; 25:17–19 is already among row 30 `warfare`'s blocking refs. Nothin…"
+}
 ]
 },
 "strongest": "hand",
@@ -23113,6 +23380,20 @@
 ],
 "hand": [
 "Deuteronomy 25:17-19"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:17-19",
+"status": "routed",
+"text": "r the sky. You shall not forget.\" (25:17–19; corpus-blocked roster row 30 id, display tag only; descriptive register per book doc #60 stands)."
+},
+{
+"kind": "anchor",
+"ref": "25:5-10, 25:17-19",
+"status": "declined",
+"text": "o roster routings, noted not duplicated: 25:5–10 is already roster row 27 `kinsman-redeemer`'s recorded Deut ref, with the either/or flag carried whole; 25:17–19 is already among row 30 `warfare`'s blocking refs. Nothin…"
+}
 ]
 },
 "strongest": "hand",
@@ -23697,6 +23978,18 @@
 "ref": "26:5, 26:8, 26:1-10",
 "status": "proposed",
 "text": "— WEB quote: \"My father was a Syrian ready to perish.\" (26:5); \"The LORD brought us out of Egypt with a mighty hand, with an outstretched arm, with great terror, with signs, and with wonders\" (26:8) — the firstfruits li…"
+},
+{
+"kind": "anchor",
+"ref": "26:5, 26:8, 26:1-10",
+"status": "routed",
+"text": "ster in commanded liturgical form (26:1–10). Corpus-blocked roster row 33 id, display tag only; engine finding ROUTED to that row (see New-concept section). Not considered in the book doc's 2026-08-25 pass (its recorded…"
+},
+{
+"kind": "anchor",
+"ref": "26:1-11, 26:5-10",
+"status": "declined",
+"text": "noted not duplicated: the firstfruits creed 26:1–11 matches roster row 33 `remembrance-and-memorials`' remembering-and-retelling register — Deut 26:5–10 noted as candidate refs for that row's curator, a liturgical compl…"
 }
 ]
 },
@@ -24694,6 +24987,20 @@
 "said": "— WEB quote: \"The LORD will bring you, and your king whom you will set over yourselves, to a nation that you have not known\" (28:36); \"The LORD will scatter you among all peoples, from one end of the earth to the other…",
 "see_also": [],
 "source": "sweep-add-proposed",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "28:36, 28:64, 28:41, 28:63-68",
+"said": "§11.1 id (engine-built: no) — display tag only; engine work routes to corpus-blocked roster row 45, whose fold-vs-separate routing remains Jesse's call (this tag prejudges nothing). Not on the 2026-08-25 tag-apply workl…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "28:36-37",
+"said": "s 28:36–37, 41, 49–68 are candidate refs for corpus-blocked roster row 45 `exile-and-captivity`, whose Jesse-call routing flag — fold into `sojourners-and-strangers` vs separate id — travels intact; tagged above as adop…",
+"see_also": [],
+"source": "sweep-anchor-declined",
 "tag": "exile-and-captivity"
 }
 ],
@@ -28047,6 +28354,14 @@
 "hand": [
 "Deuteronomy 30:6"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "30:6",
+"status": "routed",
+"text": "th all your soul, that you may live.\" (30:6; corpus-blocked roster row 37 id, display tag only — Deut 30:6 is already among that row's recorded blocking refs)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -28964,6 +29279,20 @@
 },
 "strongest": "sweep",
 "theme": "backsliding"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "31:6-8",
+"status": "declined",
+"text": "nd courageous\" charges are the divine-comfort register that roster row 17 `courage`'s own recorded reason says is precisely NOT its gap — courage-to-do-right; the texts stay with `fear-not` and nothing is added to that…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "courage"
 },
 {
 "from": {
@@ -30991,6 +31320,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "32:8, 32:7, 32:36, 32:48-52",
+"status": "routed",
+"text": "memorials` (32:7 \"Remember the days of old\" — single verse; roster row 33's spine already carries this book's remember-discipline refs); `mercy` (32:36's compassion clause — carried inside `divine-judgment`'s justificat…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -31007,7 +31344,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -31054,6 +31391,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "32:43",
+"status": "declined",
+"text": "se \"will make atonement for his land and for his people\" is roster row 1 `sacrifice-and-atonement` territory, and the 2026-08-25 pass's recorded skip — single clause at the song's end — stands; nothing new to add.)"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -31080,7 +31425,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -32825,6 +33170,14 @@
 ],
 "hand": [
 "Deuteronomy 34:5-6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "34:5-8",
+"status": "routed",
+"text": "to this day,\" wept for thirty days (34:5–8; corpus-blocked roster row 22 id, display tag only — Deut 34 is already among that row's recorded refs)."
+}
 ]
 },
 "strongest": "hand",

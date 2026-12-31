@@ -11,6 +11,13 @@
 "see_also": [],
 "source": "august",
 "tag": "exile-and-captivity"
+},
+{
+"ref": "1:11",
+"said": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 45, whose fold-vs-separate routing is reserved for Jesse — kept as prior-art display tag, nothing prejudged.",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -135,7 +142,7 @@
 {
 "kind": "anchor",
 "ref": "1:1",
-"status": "routed",
+"status": "proposed",
 "text": "`gods-faithfulness` | Ezra 1:1 | “that the LORD’s word by Jeremiah’s mouth might be accomplished” | w0.6 — promise-kept register."
 }
 ]
@@ -222,7 +229,7 @@
 {
 "kind": "anchor",
 "ref": "1:1",
-"status": "routed",
+"status": "proposed",
 "text": "`providence` | Ezra 1:1 | “the LORD stirred up the spirit of Cyrus king of Persia” | w0.75 — the OT's plainest God-moves-an-emperor narrative statement; sibling of the pack's Esther 4:14 anchor."
 }
 ]
@@ -242,7 +249,7 @@
 {
 "kind": "anchor",
 "ref": "1:1-5",
-"status": "routed",
+"status": "proposed",
 "text": "`restoration-of-israel` | Ezra 1:1-5 | “rose up to build the LORD’s house which is in Jerusalem” (1:5) | w0.6 — the return narrated; the pack currently has no post-exilic narrative anchor."
 }
 ]
@@ -422,7 +429,7 @@
 {
 "kind": "anchor",
 "ref": "2:68-69",
-"status": "routed",
+"status": "proposed",
 "text": "`generosity` | Ezra 2:68-69 | “offered willingly for God’s house to set it up in its place” (2:68) | w0.45."
 }
 ]
@@ -529,7 +536,7 @@
 {
 "kind": "anchor",
 "ref": "2:61-63",
-"status": "routed",
+"status": "proposed",
 "text": "`priesthood` | Ezra 2:61-63 | “deemed disqualified and removed from the priesthood” (2:62) | w0.5 — the genealogical-qualification register, present nowhere in the pack's establishment/high-priest anchors."
 }
 ],
@@ -1252,7 +1259,7 @@
 {
 "kind": "anchor",
 "ref": "3:10-11",
-"status": "routed",
+"status": "proposed",
 "text": "`praise` | Ezra 3:10-11 | “All the people shouted with a great shout, when they praised the LORD” | w0.6."
 }
 ],
@@ -1463,7 +1470,7 @@
 {
 "kind": "anchor",
 "ref": "3:11",
-"status": "routed",
+"status": "proposed",
 "text": "`thanksgiving` | Ezra 3:11 | “For he is good, for his loving kindness endures forever toward Israel.” | w0.7 — the give-thanks refrain in narrative use; the pack has no OT-narrative witness of the formula."
 }
 ],
@@ -1935,6 +1942,12 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "4:4, 4:5, 4:23, 4:24",
+"status": "routed",
+"text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 39 (Ezra absent from corpus is that row's own recorded reason). (Only one honest tag; zero ENGINE-vocabulary ids are genuinely present — consistent w…"
+},
+{
+"kind": "anchor",
 "ref": "4:1-5",
 "status": "routed",
 "text": "None — the concept has no engine pack to extend; routed to backlog: opposition-to-gods-work (roster row 39; Ezra 4:1–5, 23–24 are the row's founding refs, already recorded there)."
@@ -2341,7 +2354,7 @@
 {
 "kind": "anchor",
 "ref": "5:5",
-"status": "routed",
+"status": "proposed",
 "text": "`gods-protection` | Ezra 5:5 | “the eye of their God was on the elders of the Jews” | w0.5 — narrated protection (Genesis-pilot precedent: Gen 7's “the LORD shut him in” accepted narrated keeping; book doc Decisions #9)."
 }
 ]
@@ -2464,7 +2477,7 @@
 {
 "kind": "anchor",
 "ref": "5:1-2",
-"status": "routed",
+"status": "proposed",
 "text": "`revival-and-reformation` | Ezra 5:1-2 | “rose up and began to build God’s house” | w0.6 — the prophets-restart-the-work register; siblings of the pack's Neh 8 / 2 Kgs 23 anchors, and the narrative referent of its Hagga…"
 }
 ]
@@ -2907,7 +2920,7 @@
 {
 "kind": "anchor",
 "ref": "6:22",
-"status": "routed",
+"status": "proposed",
 "text": "`joy-in-the-lord` | Ezra 6:22 | “because the LORD had made them joyful” | w0.6 — God-sourced joy stated in so many words."
 }
 ],
@@ -3082,7 +3095,7 @@
 {
 "kind": "anchor",
 "ref": "6:19-22",
-"status": "routed",
+"status": "proposed",
 "text": "`passover` | Ezra 6:19-22 | “The children of the captivity kept the Passover on the fourteenth day of the first month.” | w0.6 — the pack has no post-exilic narrative witness."
 }
 ],
@@ -3158,7 +3171,7 @@
 {
 "kind": "anchor",
 "ref": "6:10",
-"status": "routed",
+"status": "proposed",
 "text": "`praying-for-leaders` | Ezra 6:10 | “pray for the life of the king and of his sons” | w0.55 — an OT witness for a pack whose anchors are Jer 29:7 + NT."
 }
 ],
@@ -3192,7 +3205,7 @@
 {
 "kind": "anchor",
 "ref": "6:22",
-"status": "routed",
+"status": "proposed",
 "text": "`providence` | Ezra 6:22 | “had turned the heart of the king of Assyria to them” | w0.65 — second witness of the ch-1 stirred-spirit register."
 }
 ]
@@ -4016,7 +4029,7 @@
 {
 "kind": "anchor",
 "ref": "7:26",
-"status": "routed",
+"status": "proposed",
 "text": "`governing-authorities` | Ezra 7:26 | “the law of your God and the law of the king” | w0.45 — modest confidence, matching the display tag's own caveat."
 }
 ]
@@ -4248,7 +4261,7 @@
 {
 "kind": "anchor",
 "ref": "7:27",
-"status": "routed",
+"status": "proposed",
 "text": "`providence` | Ezra 7:27 | “who has put such a thing as this in the king’s heart” | w0.6."
 }
 ]
@@ -4462,7 +4475,7 @@
 {
 "kind": "anchor",
 "ref": "7:10",
-"status": "routed",
+"status": "proposed",
 "text": "`studying-the-word` | Ezra 7:10 | “For Ezra had set his heart to seek the LORD’s law, and to do it, and to teach statutes and ordinances in Israel.” | w0.85 — flagged as this book's strongest single engine-facing candid…"
 }
 ],
@@ -4749,6 +4762,14 @@
 "hand": [
 "Ezra 8:31"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:31",
+"status": "routed",
+"text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 32, whose recorded refs include Ezra 8 — kept as display tag; engine-side routed to backlog: deliverance (roster row 32)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -4973,7 +4994,7 @@
 {
 "kind": "anchor",
 "ref": "8:31",
-"status": "routed",
+"status": "already-anchored",
 "text": "`gods-protection` | Ezra 8:31 | “he delivered us from the hand of the enemy and the bandits by the way” | w0.6 — journey-protection register (the pack's lexicon already carries \"safe travel; traveling mercies\" with no j…"
 }
 ]
@@ -5436,7 +5457,7 @@
 {
 "kind": "anchor",
 "ref": "8:22",
-"status": "routed",
+"status": "proposed",
 "text": "`trust-in-god` | Ezra 8:22 | “The hand of our God is on all those who seek him, for good” | w0.6 — trust enacted at cost, a narrative anchor for a proverb-heavy pack."
 }
 ]
@@ -5450,12 +5471,12 @@
 {
 "kind": "anchor",
 "ref": "8:22",
-"status": "routed",
+"status": "declined",
 "text": "`trusting-in-man` | Ezra 8:22 | “I was ashamed to ask of the king a band of soldiers and horsemen” | w0.5 — the inverse enactment of the pack's do-not-trust-horses-and-chariots register (Ps 33:16-17 / Isa 31:1 kin). NOT…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "trusting-in-man"
 }
 ],
@@ -5529,6 +5550,13 @@
 ],
 "source": "august",
 "tag": "confession-of-sin"
+},
+{
+"ref": "9:8, 9:6, 9:9",
+"said": "recital — and the exile-routing question is Jesse-gated at roster row 45, nothing prejudged).",
+"see_also": [],
+"source": "sweep-anchor-declined",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -5666,7 +5694,7 @@
 {
 "kind": "anchor",
 "ref": "9:6",
-"status": "routed",
+"status": "proposed",
 "text": "`forgiveness-of-sins` | Ezra 9:6 | “our iniquities have increased over our head, and our guiltiness has grown up to the heavens” | w0.45 — the confession facet that pack's lexicon already claims (\"confession of sin\"); t…"
 }
 ],
@@ -6010,7 +6038,7 @@
 {
 "kind": "anchor",
 "ref": "9:8",
-"status": "routed",
+"status": "proposed",
 "text": "`remnant` | Ezra 9:8 | “to leave us a remnant to escape” | w0.65 (second in-chapter witness 9:15) — the pack has no post-exilic prayed-by-the-remnant witness."
 }
 ],
@@ -6194,7 +6222,7 @@
 {
 "kind": "anchor",
 "ref": "9:13",
-"status": "routed",
+"status": "proposed",
 "text": "`slow-to-anger` | Ezra 9:13 | “have punished us less than our iniquities deserve” | w0.5 — the pack's God's-patience register (Neh 9:17 is already its anchor; Ezra 9:13 is the sibling text)."
 }
 ]
@@ -6264,6 +6292,14 @@
 ],
 "hand": [
 "Ezra 9:1-2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:1, 9:2",
+"status": "routed",
+"text": "id (adopted-concepts.md, engine-built: no); corpus-blocked roster row 47 (its recorded refs include these verses); the register caveat is carried unchanged — covenant-national background text, never a direct template fo…"
+}
 ]
 },
 "strongest": "hand",
@@ -6478,6 +6514,20 @@
 },
 "strongest": "wording",
 "theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:3, 10:4",
+"status": "routed",
+"text": "single clause, below the presence bar as a tag; recorded as routed to backlog: courage (roster row 17) as a thin additional witness only (that row's case is Esther/Nehemiah). Pastoral-register ruling re-confirmed: no `p…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "courage"
 },
 {
 "from": {
@@ -6847,7 +6897,7 @@
 {
 "kind": "anchor",
 "ref": "10:5",
-"status": "routed",
+"status": "proposed",
 "text": "`oaths-and-vows` | Ezra 10:5 | “made the chiefs of the priests, the Levites, and all Israel to swear that they would do according to this word. So they swore.” | w0.5 — a narrative oath-in-force witness for a pack whose…"
 }
 ]
@@ -6964,7 +7014,7 @@
 {
 "kind": "anchor",
 "ref": "10:11",
-"status": "routed",
+"status": "proposed",
 "text": "`repentance` | Ezra 10:11 | “make confession to the LORD, the God of your fathers and do his pleasure. Separate yourselves” | w0.45 — CAVEAT carried into any pack note: the anchor marks confession-and-turning language o…"
 }
 ]
@@ -7156,9 +7206,17 @@
 "cites": "10:2–3, 10–11, 44",
 "reason": "the crisis named and its remedy narrated: “We have trespassed against our God, and have married foreign women of the peoples of the land. Yet now there is hope for Israel concerning this thing” — resolved “to put away a…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:2",
+"status": "routed",
+"text": "t carried as at ch 9. Provenance: §11.1 adopted display id; roster row 47; engine-side routed to backlog: unequally-yoked (roster row 47)."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "unequally-yoked"
 },
 {

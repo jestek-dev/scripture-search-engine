@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. Checked: polluted-offerings material → `empty-worship` (add above); honor-of-the-name → `the-name-of-god` (add above); Jacob/Esau choice → `election-and-predestination` anchor candidate (b); no…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -540,15 +532,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. Checked: marriage-treachery → existing `pastoral-marriage-divorce-teaching` + `covenant`; corrupt-clergy → `priesthood` (add above) + the declines' recorded ruling that Malachi indicts corrupt p…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1153,6 +1137,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:11",
+"status": "declined",
+"text": "piritual-adultery` (adopted, engine-built: no; ALSO backlog roster row 2) considered for 2:11 (\"has married the daughter of a foreign god\") — NOT added and NOT routed: the verse depicts literal intermarriage as covenant…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1170,7 +1162,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "spiritual-adultery"
 },
 {
@@ -2502,29 +2494,22 @@
 },
 {
 "chapter": 4,
-"new_themes_the_sweep_proposed": [
+"new_themes_the_sweep_proposed": [],
+"tags_with_no_theme": [
 {
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "4:4",
-"said": "honest-and-empty — none. Checked: the day material → `day-of-the-lord` (admitted); the Elijah-forerunner material is barred from tag rationales (prose signpost) and engine-served via the day-of-the-lord rider; \"remember…",
-"see_also": []
+"held_subject": "an end-times theme",
+"ref": null,
+"said": "ncepts.md): `end-times` (adopted, engine-built: no; backlog roster row 5) considered for the coming-day material and NOT added — the chapter's substance is the day-of-the-LORD phrase family, carried by the engine-built…",
+"see_also": [],
+"source": "sweep-anchor-declined",
+"tag": "end-times"
 }
 ],
-"tags_with_no_theme": [],
 "themes": [
 {
 "from": {
 "hand": [
 "Malachi 4:1-5"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "4:1-5, 4:5-6, 4:5",
-"status": "proposed",
-"text": "- honest-and-empty — none. Verified: `day-of-the-lord` already anchors Mal 4:1-5 (0.85 rider) and `family-reconciliation` already anchors Mal 4:5-6 (0.7 rider) — the chapter's two engine-worthy spans are claimed; `messi…"
-}
 ],
 "wording": {
 "in_one_verse": true,

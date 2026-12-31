@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -20,7 +12,7 @@
 {
 "kind": "anchor",
 "ref": "1:10",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`adoption-as-gods-children` — Hosea 1:10 — \"they will be called ‘sons of the living God.’\" — proposed weight 0.60 — OT sonship register the pack already carries (Deut 14:1); attributed NT citation: Romans 9:26 quotes th…"
 }
 ],
@@ -337,6 +329,14 @@
 "hand": [
 "Hosea 1:2"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:2",
+"status": "routed",
+"text": "he LORD\" | 1:2 | adopted display id, prior art; engine side ROUTED to backlog row 2 (see f) |"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -535,15 +535,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1328,6 +1320,20 @@
 "hand": [
 "Hosea 2:2"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:5",
+"status": "routed",
+"text": "my wool and my flax\" | 2:5 | adopted display id, prior art; ROUTED to backlog row 2 (see f) |"
+},
+{
+"kind": "anchor",
+"ref": "2:5, 2:13",
+"status": "routed",
+"text": "- `spiritual-adultery` ROUTED to backlog row 2; new evidence: \"For their mother has played the prostitute\" (2:5) with the days-of-the-Baals indictment (2:13) — the row's fullest single chapter."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -1492,15 +1498,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1524,6 +1522,20 @@
 },
 "strongest": "wording",
 "theme": "adoption-as-gods-children"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:5",
+"status": "routed",
+"text": "- \"David their king\" (3:5) ROUTED to backlog row 44 (`davidic-covenant`, DEFERRED-to-re-pin) as new evidence: \"the children of Israel shall return and seek the LORD their God, and David their king\" (3:5) — a prophets-si…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "davidic-covenant"
 },
 {
 "from": {
@@ -1806,6 +1818,14 @@
 ],
 "hand": [
 "Hosea 3:1"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:1",
+"status": "routed",
+"text": "turn to other gods\" | 3:1 | adopted display id, prior art; ROUTED to backlog row 2 (see f) |"
+}
 ]
 },
 "strongest": "hand",
@@ -1853,15 +1873,7 @@
 },
 {
 "chapter": 4,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -2174,14 +2186,6 @@
 "hand": [
 "Hosea 4:6"
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "4:6, 4:1",
-"status": "proposed",
-"text": "- honest-and-empty — none. (`knowing-god`'s 4:6 anchor already exists; 4:1's \"no knowledge of God in the land\" is adjacent to the same claim and adding it would double-fire one argument.)"
-}
-],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2399,6 +2403,14 @@
 ],
 "hand": [
 "Hosea 4:12"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:12",
+"status": "routed",
+"text": "as led them astray\" | 4:12 | adopted display id, prior art; ROUTED to backlog row 2 (see f) |"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -2733,15 +2745,7 @@
 },
 {
 "chapter": 5,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "5:6, 5:15",
-"said": "honest-and-empty — none. (God's judicial withdrawal — \"He has withdrawn himself from them,\" 5:6; \"I will go and return to my place,\" 5:15 — was weighed as a possible gap and NOT proposed: `wrestling-with-god` already ca…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3155,6 +3159,14 @@
 "reason": "the same diagnosis in the marriage register: \"the spirit of prostitution is within them\" (5:4), an unfaithfulness that seeking with flocks and herds cannot undo (5:6–7)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:4",
+"status": "routed",
+"text": "tion is within them\" | 5:4 | adopted display id, prior art; ROUTED to backlog row 2 (see f) |"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -3170,7 +3182,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "spiritual-adultery"
 },
 {
@@ -3303,15 +3315,7 @@
 },
 {
 "chapter": 6,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3484,14 +3488,6 @@
 ],
 "hand": [
 "Hosea 6:3"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "6:3, 6:6",
-"status": "already-anchored",
-"text": "- honest-and-empty — none (6:3 and 6:6 already anchored by `knowing-god` and `mercy` respectively; nothing else clears the bar)."
-}
 ],
 "wording": {
 "in_one_verse": true,
@@ -3889,15 +3885,7 @@
 },
 {
 "chapter": 7,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4398,15 +4386,7 @@
 },
 {
 "chapter": 8,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "8:7",
@@ -4753,7 +4733,7 @@
 {
 "kind": "anchor",
 "ref": "8:7",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`sin` — Hosea 8:7 — \"For they sow the wind, and they will reap the whirlwind.\" — proposed weight 0.70 — the harvest-law proverb; the pack already carries the register (Gal 6:7-8 anchor; \"reap what you sow\" lexicon), and…"
 }
 ],
@@ -4857,15 +4837,7 @@
 },
 {
 "chapter": 9,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "9:3, 9:17",
@@ -5295,6 +5267,14 @@
 "reason": "harvest joy itself named as unfaithfulness to God: \"You love the wages of a prostitute at every grain threshing floor\" (9:1), for \"you were unfaithful to your God\" (9:1)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:1",
+"status": "routed",
+"text": "in threshing floor.\" | 9:1 | adopted display id, prior art; ROUTED to backlog row 2 (see f) |"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -5312,7 +5292,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "spiritual-adultery"
 },
 {
@@ -5352,15 +5332,7 @@
 },
 {
 "chapter": 10,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "10:13",
@@ -5986,15 +5958,7 @@
 },
 {
 "chapter": 11,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -6570,15 +6534,7 @@
 },
 {
 "chapter": 12,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -7077,15 +7033,7 @@
 },
 {
 "chapter": 13,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -7664,15 +7612,7 @@
 },
 {
 "chapter": 14,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {

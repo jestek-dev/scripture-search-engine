@@ -345,6 +345,13 @@
 "see_also": [],
 "source": "august",
 "tag": "exile-and-captivity"
+},
+{
+"ref": null,
+"said": "engine-facing side routed to backlog: exile-and-captivity (roster row 45 — the",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -656,6 +663,13 @@
 "see_also": [],
 "source": "august",
 "tag": "exile-and-captivity"
+},
+{
+"ref": null,
+"said": "(roster row 45).",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -782,6 +796,20 @@
 ],
 "hand": [
 "Esther 3:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "persecuted-for-gods-word (roster row 4 — Esther is named among that row's blocking refs;"
+},
+{
+"kind": "anchor",
+"ref": null,
+"status": "declined",
+"text": "None — the chapter's persecution material is roster row 4's own"
+}
 ]
 },
 "strongest": "hand",
@@ -1015,6 +1043,14 @@
 ],
 "hand": [
 "Esther 4:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "what is right\") — not proposed as a fresh row; routed to backlog: courage (roster row 17),"
+}
 ]
 },
 "strongest": "hand",
@@ -1030,6 +1066,14 @@
 ],
 "hand": [
 "Esther 4:14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:14",
+"status": "routed",
+"text": "backlog: deliverance (roster row 32 — Esth 4:14 is among that row's requested refs; the"
+}
 ]
 },
 "strongest": "hand",
@@ -1310,6 +1354,14 @@
 ],
 "hand": [
 "Esther 5:1-2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "5:1-2",
+"status": "routed",
+"text": "nothing but an invitation. Routed to backlog: courage (roster row 17 — Esth 5:1-2 is in"
+}
 ]
 },
 "strongest": "hand",
@@ -1638,6 +1690,14 @@
 ],
 "hand": [
 "Esther 7:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:6",
+"status": "routed",
+"text": "wicked Haman!\" (7:6). Routed to backlog: courage (roster row 17 — Esth 7:6 is in that"
+}
 ]
 },
 "strongest": "hand",
@@ -1782,9 +1842,17 @@
 "cites": "8:8–14",
 "reason": "the way through an irreversible decree: the counter-decree grants the Jews of every city “to gather themselves together and to defend their lives,” carried out by couriers on swift royal horses (8:8–14) — deliverance ar…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "from the current vocabulary.) Routed to backlog: deliverance (roster row 32)."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -1829,6 +1897,20 @@
 },
 "strongest": "wording",
 "theme": "fear-not"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "finding recorded on roster row 40 also noted). Checked, not tagged."
+}
+]
+},
+"strongest": "sweep",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -2092,9 +2174,17 @@
 "cites": "9:1, 16, 22",
 "reason": "the rescue realized, agent unnamed: “the opposite happened, that the Jews conquered those who hated them” (9:1), and the days are kept “as the days in which the Jews had rest from their enemies” (9:1, 16, 22)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "backlog: deliverance (roster row 32)."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -2439,9 +2529,17 @@
 "cites": "9:26–28",
 "reason": "a feast, not a stone, as the memorial: the days bound on every generation so that they “should be remembered and kept throughout every generation” and their memory never perish (9:26–28). (Until 2026-08-25 this line rea…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "memory never to perish. Routed to backlog: remembrance-and-memorials (roster row 33 —"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "remembrance-and-memorials"
 },
 {

@@ -273,7 +273,7 @@
 {
 "kind": "anchor",
 "ref": "1:4-5, 1:11, 1:4",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- `election-and-predestination` — no action: pack already anchors Eph 1:4-5 (keystone) and Eph 1:11; the corpus-blocked file's flagged item 2 records 1 Thess 1:4 / 2 Thess 2:13-14 riding the re-pin (those books belong t…"
 }
 ]
@@ -367,7 +367,7 @@
 {
 "kind": "anchor",
 "ref": "1:7",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- `forgiveness-of-sins` — no action: pack already anchors Eph 1:7."
 }
 ],
@@ -720,6 +720,14 @@
 "from": {
 "hand": [
 "Ephesians 1:13-14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:11, 1:14, 1:18, 1:11-14",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 26 (`inheritance`): the chapter's threefold inheritance vocabulary — \"We were also assigned an inheritance in him\" (1:11), \"a pledge of our inheritance\" (1:14), \"the riches of the glory…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -2322,6 +2330,12 @@
 "ref": "2:11, 2:13, 2:19, 2:11-19",
 "status": "proposed",
 "text": "(adopted id, §11.3) — the second half of the chapter is the Gentiles-brought-near teaching itself: \"once you, the Gentiles in the flesh\" (2:11), \"you who once were far off are made near in the blood of Christ\" (2:13), \"…"
+},
+{
+"kind": "anchor",
+"ref": "2:11-19, 2:14-16",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 40 (`gentile-inclusion`, DEFERRED-to-re-pin): Eph 2:11–19 is a top-strength evidence set for the eventual pack and — unlike the row's blocked Acts 10–11/15 core texts — is ENTIRELY in t…"
 }
 ]
 },
@@ -3931,6 +3945,12 @@
 "ref": "3:6, 3:3-9, 3:8, 3:1-13",
 "status": "proposed",
 "text": "(adopted id, §11.3) — the revealed mystery IS the Gentiles' inclusion, stated as the chapter's teaching center: \"that the Gentiles are fellow heirs and fellow members of the body, and fellow partakers of his promise in…"
+},
+{
+"kind": "anchor",
+"ref": "3:3-9, 3:6",
+"status": "declined",
+"text": "sion (3:6), routed with the ch-2 evidence to corpus-blocked roster row 40; a standalone mystery id would be a synonym row."
 }
 ]
 },
@@ -3980,7 +4000,7 @@
 {
 "kind": "anchor",
 "ref": "3:17-19",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- `gods-love` — no action: pack already anchors Eph 3:17-19."
 }
 ],
@@ -10176,6 +10196,20 @@
 },
 "strongest": "wording",
 "theme": "singleness"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:10-18, 6:11-12",
+"status": "routed",
+"text": "- ROUTE corpus-blocked roster row 12 (`spiritual-warfare`, DEFERRED): Eph 6:10–18 is in-corpus evidence for the eventual two-register design (vs `deliverance-from-demons`), alongside the row's recorded lexicon fact that…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "spiritual-warfare"
 },
 {
 "from": {

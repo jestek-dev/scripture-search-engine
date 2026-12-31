@@ -47,6 +47,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "he corpus-blocked `blasphemy-against-the-spirit` territory (roster row 11); scope the term to the 2 Kings 1 register or leave to full-corpus lexical retrieval."
+}
+]
+},
+"strongest": "sweep",
+"theme": "blasphemy-against-the-spirit"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -233,7 +247,7 @@
 {
 "kind": "anchor",
 "ref": "1:2-4",
-"status": "routed",
+"status": "proposed",
 "text": "- occult-and-divination | 1:2-4 | \"Go, inquire of Baal Zebub, the god of Ekron, whether I will recover from this sickness.\" (1:2) with the indictment \"Is it because there is no God in Israel that you go to inquire of Ba…"
 }
 ]
@@ -673,7 +687,7 @@
 {
 "kind": "anchor",
 "ref": "2:9-15",
-"status": "routed",
+"status": "already-anchored",
 "text": "- leadership | 2:9-15 | \"Please let a double portion of your spirit be on me.\" (2:9) | w0.6 — the pack's succession/mentoring register (2 Tim 2:2 already anchored) has no OT succession narrative; this is Scripture's ful…"
 }
 ]
@@ -1003,7 +1017,7 @@
 {
 "kind": "anchor",
 "ref": "2:19-22",
-"status": "routed",
+"status": "proposed",
 "text": "- signs-and-wonders | 2:19-22 | \"I have healed these waters. There shall not be from there any more death or barren wasteland.\" (2:21) | w0.5 — an OT miracle-of-mercy anchor for a pack whose anchors are all NT."
 }
 ]
@@ -1364,7 +1378,7 @@
 {
 "kind": "anchor",
 "ref": "3:11-19",
-"status": "routed",
+"status": "proposed",
 "text": "- guidance | 3:11-19 | \"Isn’t there a prophet of the LORD here, that we may inquire of the LORD by him?\" (3:11) | w0.5 — an inquire-of-the-LORD narrative anchor; the pack's anchors are all didactic/poetic."
 }
 ],
@@ -1693,7 +1707,7 @@
 {
 "kind": "anchor",
 "ref": "4:1-7",
-"status": "routed",
+"status": "proposed",
 "text": "- care-for-widows | 4:1-7 | \"Your servant my husband is dead. You know that your servant feared the LORD. Now the creditor has come to take for himself my two children to be slaves.\" (4:1) | w0.75"
 }
 ]
@@ -2013,7 +2027,7 @@
 {
 "kind": "anchor",
 "ref": "4:42-44",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-provision | 4:42-44 | \"They will eat, and will have some left over.\" (4:43) | w0.65 — the OT feeding-multiplication text that prefigures the pack's Matt 6 register at narrative scale."
 }
 ],
@@ -2355,7 +2369,7 @@
 {
 "kind": "anchor",
 "ref": "4:18-37",
-"status": "routed",
+"status": "proposed",
 "text": "- pastoral-pregnancy-and-child-loss | 4:18-37 | \"he sat on her knees until noon, and then died\" (4:20) | w0.35 LOW, WITH CAUTION — the chapter ends in the child restored, which a bereaved searcher may find painful (\"why…"
 }
 ]
@@ -2686,7 +2700,7 @@
 {
 "kind": "anchor",
 "ref": "4:14-17",
-"status": "routed",
+"status": "proposed",
 "text": "- waiting-for-a-child | 4:14-17 | \"At this season next year, you will embrace a son.\" (4:16) | w0.7 — the pack's OT barrenness anchors (Hannah, Sarah, Rebekah, Rachel) would gain the Shunammite; note her hope-put-away r…"
 }
 ]
@@ -3045,7 +3059,7 @@
 {
 "kind": "anchor",
 "ref": "5:9-14",
-"status": "routed",
+"status": "proposed",
 "text": "- humble-exaltation | 5:9-14 | \"Behold, I thought, ‘He will surely come out to me\" (5:11) | w0.55 — the humbling-before-blessing arc in narrative."
 }
 ]
@@ -3116,7 +3130,7 @@
 {
 "kind": "anchor",
 "ref": "5:15-17",
-"status": "routed",
+"status": "proposed",
 "text": "- no-other-god | 5:15-17 | \"See now, I know that there is no God in all the earth, but in Israel.\" (5:15) | w0.7 — a Gentile-confession narrative anchor; the pack's anchors are all declarative texts."
 }
 ]
@@ -3136,7 +3150,7 @@
 {
 "kind": "anchor",
 "ref": "5:10-14",
-"status": "routed",
+"status": "proposed",
 "text": "- obedience-to-the-word | 5:10-14 | \"How much rather then, when he says to you, ‘Wash, and be clean’?\" (5:13) | w0.6"
 }
 ],
@@ -3201,7 +3215,7 @@
 {
 "kind": "anchor",
 "ref": "5:10-14",
-"status": "routed",
+"status": "proposed",
 "text": "- pastoral-prayer-for-healing | 5:10-14 | \"Go and wash in the Jordan seven times, and your flesh shall come again to you, and you shall be clean.\" (5:10) | w0.5 — the book doc's motif #12 flagged Naaman for this pack's…"
 }
 ],
@@ -3879,7 +3893,7 @@
 {
 "kind": "anchor",
 "ref": "6:17",
-"status": "routed",
+"status": "proposed",
 "text": "- angels | 6:17 | \"behold, the mountain was full of horses and chariots of fire around Elisha\" | w0.75 — the angel-armies register (\"angel armies\" searchers) has no anchor in the pack."
 }
 ]
@@ -4018,7 +4032,7 @@
 {
 "kind": "anchor",
 "ref": "6:16",
-"status": "routed",
+"status": "proposed",
 "text": "- fear-not | 6:16 | \"Don’t be afraid, for those who are with us are more than those who are with them.\" | w0.6"
 }
 ],
@@ -4160,7 +4174,7 @@
 {
 "kind": "anchor",
 "ref": "6:15-17",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-protection | 6:15-17 | \"Don’t be afraid, for those who are with us are more than those who are with them.\" (6:16) | w0.85 — a famous protection text; the pack's anchors are Psalms/Isaiah only."
 }
 ]
@@ -4262,7 +4276,7 @@
 {
 "kind": "anchor",
 "ref": "6:21-23",
-"status": "routed",
+"status": "proposed",
 "text": "- loving-others | 6:21-23 | \"Set bread and water before them, that they may eat and drink, then go to their master.\" (6:22) | w0.5 — narrative counterpart to the pack's love-your-enemies anchors (Matt 5:44); offered to…"
 }
 ]
@@ -4962,7 +4976,7 @@
 {
 "kind": "anchor",
 "ref": "7:16-20",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-faithfulness | 7:16-20 | \"So a seah of fine flour was sold for a shekel, and two measures of barley for a shekel, according to the LORD’s word.\" (7:16) | w0.5 — the word-fulfilled register (see the lexicon row be…"
 }
 ]
@@ -4982,7 +4996,7 @@
 {
 "kind": "anchor",
 "ref": "7:1-2, 16",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-provision | 7:1-2, 16 | \"Tomorrow about this time a seah of fine flour will be sold for a shekel\" (7:1) | w0.5 — a provision-against-all-odds narrative anchor."
 }
 ],
@@ -5949,7 +5963,7 @@
 {
 "kind": "anchor",
 "ref": "8:1-6",
-"status": "routed",
+"status": "proposed",
 "text": "- providence | 8:1-6 | \"As he was telling the king how he had restored to life him who was dead, behold, the woman whose son he had restored to life begged the king for her house and for her land.\" (8:5) | w0.6 — narrat…"
 }
 ]
@@ -6474,7 +6488,7 @@
 {
 "kind": "anchor",
 "ref": "9:25-26, 30-37",
-"status": "routed",
+"status": "proposed",
 "text": "- divine-judgment | 9:25-26, 30-37 | \"‘and I will repay you in this plot of ground,’ says the LORD\" (9:26) | w0.5 — prophecy-executed narrative anchor."
 }
 ]
@@ -7122,7 +7136,7 @@
 {
 "kind": "anchor",
 "ref": "9:7",
-"status": "routed",
+"status": "proposed",
 "text": "- vengeance | 9:7 | \"that I may avenge the blood of my servants the prophets\" | w0.4 LOW, WITH CAVEAT — the pack teaches the vengeance-is-the-LORD's principle (Rom 12/Deut 32); 9:7+9:26 (\"I will repay\") is that principl…"
 }
 ]
@@ -7622,7 +7636,7 @@
 {
 "kind": "anchor",
 "ref": "10:10",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-faithfulness | 10:10 | \"Know now that nothing will fall to the earth of the LORD’s word, which the LORD spoke concerning Ahab’s house.\" | w0.5 — the word-fulfilled register (pairs with the ch. 7 lexicon row; moti…"
 }
 ]
@@ -8308,7 +8322,7 @@
 {
 "kind": "anchor",
 "ref": "11:17",
-"status": "routed",
+"status": "proposed",
 "text": "- covenant | 11:17 | \"Jehoiada made a covenant between the LORD and the king and the people, that they should be the LORD’s people\" | w0.6 — a people-renewal covenant anchor; the pack's narrative anchors are Genesis/Exo…"
 }
 ],
@@ -8523,7 +8537,7 @@
 {
 "kind": "anchor",
 "ref": "11:17-18",
-"status": "routed",
+"status": "proposed",
 "text": "- revival-and-reformation | 11:17-18 | \"All the people of the land went to the house of Baal, and broke it down.\" (11:18) | w0.5 — the pack anchors 2 Kings 23:1-3 already; this is the same pattern's first instance."
 }
 ]
@@ -8794,7 +8808,7 @@
 {
 "kind": "anchor",
 "ref": "12:4, 9-10",
-"status": "routed",
+"status": "proposed",
 "text": "- generosity | 12:4, 9-10 | \"all the money that it comes into any man’s heart to bring into the LORD’s house\" (12:4) | w0.5 — freewill-giving narrative anchor."
 }
 ]
@@ -8912,7 +8926,7 @@
 {
 "kind": "anchor",
 "ref": "12:15",
-"status": "routed",
+"status": "proposed",
 "text": "- honesty | 12:15 | \"Moreover they didn’t demand an accounting from the men into whose hand they delivered the money to give to those who did the work; for they dealt faithfully.\" | w0.6 — a positive trustworthiness nar…"
 }
 ]
@@ -9165,7 +9179,7 @@
 {
 "kind": "anchor",
 "ref": "12:4-15",
-"status": "routed",
+"status": "proposed",
 "text": "- the-house-of-god | 12:4-15 | \"they shall repair the damage to the house, wherever any damage is found\" (12:5) | w0.5"
 }
 ],
@@ -9514,7 +9528,7 @@
 {
 "kind": "anchor",
 "ref": "13:22-23",
-"status": "routed",
+"status": "proposed",
 "text": "- mercy | 13:22-23 | \"But the LORD was gracious to them, and had compassion on them, and favored them because of his covenant with Abraham, Isaac, and Jacob\" (13:23) | w0.6"
 }
 ]
@@ -9534,7 +9548,7 @@
 {
 "kind": "anchor",
 "ref": "13:4-5",
-"status": "routed",
+"status": "proposed",
 "text": "- prayer | 13:4-5 | \"Jehoahaz begged the LORD, and the LORD listened to him\" (13:4) | w0.55 — a heard-prayer narrative from an undeserving petitioner."
 }
 ]
@@ -10066,7 +10080,7 @@
 {
 "kind": "anchor",
 "ref": "14:26-27",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-faithfulness | 14:26-27 | \"For the LORD saw the affliction of Israel, that it was very bitter for all\" (14:26) | w0.5"
 }
 ]
@@ -10174,7 +10188,7 @@
 {
 "kind": "anchor",
 "ref": "14:8-14",
-"status": "routed",
+"status": "proposed",
 "text": "- humble-exaltation | 14:8-14 | \"You have indeed struck Edom, and your heart has lifted you up.\" (14:10) | w0.55 — the pride-before-fall narrative edge (Genesis 11 precedent per the book doc's Decisions 9)."
 }
 ]
@@ -10194,7 +10208,7 @@
 {
 "kind": "anchor",
 "ref": "14:5-6",
-"status": "routed",
+"status": "proposed",
 "text": "- individual-responsibility | 14:5-6 | \"but the children of the murderers he didn’t put to death, according to that which is written in the book of the law of Moses\" (14:6) | w0.75 — the canonical narrative enactment of…"
 }
 ]
@@ -10689,7 +10703,7 @@
 "ref": "15:29",
 "said": "- ROUTED to backlog: `exile-and-captivity` (corpus-blocked roster row 45) — the FIRST deportation is this chapter's: \"Tiglath Pileser king of Assyria came and took Ijon\" and \"he carried them captive to Assyria\" (both 15…",
 "see_also": [],
-"source": "sweep-anchor-routed",
+"source": "sweep-anchor-declined",
 "tag": "exile-and-captivity"
 }
 ],
@@ -10842,7 +10856,7 @@
 {
 "kind": "anchor",
 "ref": "15:12",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-faithfulness | 15:12 | \"This was the LORD’s word which he spoke to Jehu, saying, “Your sons to the fourth generation shall sit on the throne of Israel.” So it came to pass.\" | w0.5 — the word-fulfilled register a…"
 }
 ]
@@ -11403,7 +11417,7 @@
 {
 "kind": "anchor",
 "ref": "16:3-4",
-"status": "routed",
+"status": "proposed",
 "text": "- idolatry | 16:3-4 | \"even made his son to pass through the fire, according to the abominations of the nations\" (16:3) | w0.6"
 }
 ]
@@ -11647,7 +11661,7 @@
 {
 "kind": "anchor",
 "ref": "16:7-9",
-"status": "routed",
+"status": "proposed",
 "text": "- trusting-in-man | 16:7-9 | \"I am your servant and your son. Come up and save me out of the hand of the king of Syria\" (16:7) | w0.55, WITH CAVEAT — classic exposition text for reliance-on-powers instead of the LORD (t…"
 }
 ]
@@ -11706,6 +11720,13 @@
 "said": "deportation as a theological event with the narrator’s own why: “So Israel was carried away out of their own land to Assyria to this day” (17:6, 22–23)",
 "see_also": [],
 "source": "august",
+"tag": "exile-and-captivity"
+},
+{
+"ref": "17:6",
+"said": "- ROUTED to backlog: `exile-and-captivity` (corpus-blocked roster row 45) — 17:6, 22-23 are the row's deportation-spine texts; the display tag above uses the adopted id per §11.1, while the ENGINE-side disposition (fold…",
+"see_also": [],
+"source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"
 }
 ],
@@ -11900,7 +11921,7 @@
 {
 "kind": "anchor",
 "ref": "17:18-23",
-"status": "routed",
+"status": "proposed",
 "text": "- divine-judgment | 17:18-23 | \"Therefore the LORD was very angry with Israel, and removed them out of his sight.\" (17:18) | w0.6"
 }
 ]
@@ -11964,7 +11985,7 @@
 {
 "kind": "anchor",
 "ref": "17:36-39",
-"status": "routed",
+"status": "proposed",
 "text": "- fear-of-the-lord | 17:36-39 | \"But you shall fear the LORD your God, and he will deliver you out of the hand of all your enemies.\" (17:39) | w0.55"
 }
 ],
@@ -12136,7 +12157,7 @@
 {
 "kind": "anchor",
 "ref": "17:13-14",
-"status": "routed",
+"status": "proposed",
 "text": "- hardness-of-heart | 17:13-14 | \"Notwithstanding, they would not listen, but hardened their neck like the neck of their fathers who didn’t believe in the LORD their God.\" (17:14) | w0.65 — the stiff-necked national reg…"
 }
 ]
@@ -12156,7 +12177,7 @@
 {
 "kind": "anchor",
 "ref": "17:29-33",
-"status": "routed",
+"status": "proposed",
 "text": "- idolatry | 17:29-33 | \"They feared the LORD, and also served their own gods\" (17:33) | w0.7 — the syncretism text; serves the can-you-serve-God-and-something-else query family (see lexicon row)."
 }
 ],
@@ -12461,20 +12482,6 @@
 },
 "strongest": "august",
 "theme": "sin"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "17:6",
-"status": "routed",
-"text": "- ROUTED to backlog: `exile-and-captivity` (corpus-blocked roster row 45) — 17:6, 22-23 are the row's deportation-spine texts; the display tag above uses the adopted id per §11.1, while the ENGINE-side disposition (fold…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "sojourners-and-strangers"
 },
 {
 "from": {
@@ -13282,7 +13289,7 @@
 {
 "kind": "anchor",
 "ref": "18:7",
-"status": "routed",
+"status": "proposed",
 "text": "- presence-of-god | 18:7 | \"The LORD was with him. Wherever he went, he prospered.\" | w0.5 — the God-with-him narrative formula; offered to curation (prosperity-gospel guardrail: the gist must record presence, not techn…"
 }
 ]
@@ -13302,7 +13309,7 @@
 {
 "kind": "anchor",
 "ref": "18:3-6",
-"status": "routed",
+"status": "proposed",
 "text": "- revival-and-reformation | 18:3-6 | \"He removed the high places, broke the pillars, and cut down the Asherah.\" (18:4) | w0.6 — Hezekiah's reform beside the pack's existing Josiah anchor (2 Kings 23:1-3)."
 }
 ]
@@ -13544,7 +13551,7 @@
 {
 "kind": "anchor",
 "ref": "18:5-7",
-"status": "routed",
+"status": "proposed",
 "text": "- trust-in-god | 18:5-7 | \"He trusted in the LORD, the God of Israel, so that after him was no one like him among all the kings of Judah\" (18:5) | w0.8 — Scripture's flagship trusted-in-the-LORD narrative commendation;…"
 }
 ],
@@ -13597,7 +13604,7 @@
 {
 "kind": "anchor",
 "ref": "18:21",
-"status": "routed",
+"status": "proposed",
 "text": "- trusting-in-man | 18:21 | \"you trust in the staff of this bruised reed, even in Egypt. If a man leans on it, it will go into his hand and pierce it.\" | w0.6, WITH CAVEAT — sibling text to the pack's Ezek 29:6-7 anchor…"
 }
 ],
@@ -13796,7 +13803,7 @@
 {
 "kind": "anchor",
 "ref": "19:35",
-"status": "routed",
+"status": "proposed",
 "text": "- angels | 19:35 | \"That night, the LORD’s angel went out and struck one hundred eighty-five thousand in the camp of the Assyrians.\" | w0.65"
 }
 ],
@@ -14153,7 +14160,7 @@
 {
 "kind": "anchor",
 "ref": "19:32-35",
-"status": "routed",
+"status": "proposed",
 "text": "- gods-protection | 19:32-35 | \"For I will defend this city to save it, for my own sake and for my servant David’s sake.\" (19:34) | w0.7"
 }
 ]
@@ -14401,7 +14408,7 @@
 {
 "kind": "anchor",
 "ref": "19:15, 19",
-"status": "routed",
+"status": "proposed",
 "text": "- no-other-god | 19:15, 19 | \"you are the God, even you alone, of all the kingdoms of the earth\" (19:15) | w0.75"
 }
 ]
@@ -14484,7 +14491,7 @@
 {
 "kind": "anchor",
 "ref": "19:14-19",
-"status": "routed",
+"status": "proposed",
 "text": "- prayer | 19:14-19 | \"Hezekiah went up to the LORD’s house, and spread it before the LORD.\" (19:14) | w0.7 — the spread-the-letter prayer narrative (see lexicon row)."
 }
 ],
@@ -14640,7 +14647,7 @@
 {
 "kind": "anchor",
 "ref": "19:30-31",
-"status": "routed",
+"status": "proposed",
 "text": "- remnant | 19:30-31 | \"For out of Jerusalem a remnant will go out, and out of Mount Zion those who shall escape. The LORD’s zeal will perform this.\" (19:31) | w0.7 — the pack's remnant anchors lack this narrative-crisi…"
 }
 ],
@@ -15618,7 +15625,7 @@
 {
 "kind": "anchor",
 "ref": "20:2-5",
-"status": "routed",
+"status": "proposed",
 "text": "- prayer | 20:2-5 | \"Then he turned his face to the wall, and prayed to the LORD\" (20:2) | w0.55"
 }
 ],
@@ -15672,7 +15679,7 @@
 {
 "kind": "anchor",
 "ref": "20:1-7",
-"status": "routed",
+"status": "proposed",
 "text": "- pastoral-prayer-for-healing | 20:1-7 | \"I have heard your prayer. I have seen your tears. Behold, I will heal you.\" (20:5) | w0.65 — with the pack's no-guarantee register guard carried into the gist (one king's story)."
 }
 ],
@@ -15831,7 +15838,7 @@
 {
 "kind": "anchor",
 "ref": "20:8-11",
-"status": "routed",
+"status": "proposed",
 "text": "- signs-and-wonders | 20:8-11 | \"This will be the sign to you from the LORD, that the LORD will do the thing that he has spoken\" (20:9) | w0.55"
 }
 ]
@@ -16157,7 +16164,7 @@
 {
 "kind": "anchor",
 "ref": "21:12-13",
-"status": "routed",
+"status": "proposed",
 "text": "- divine-judgment | 21:12-13 | \"I will wipe Jerusalem as a man wipes a dish, wiping it and turning it upside down\" (21:13) | w0.6"
 }
 ]
@@ -16322,7 +16329,7 @@
 {
 "kind": "anchor",
 "ref": "21:3-7",
-"status": "routed",
+"status": "proposed",
 "text": "- idolatry | 21:3-7 | \"He built altars in the LORD’s house, of which the LORD said, “I will put my name in Jerusalem.”\" (21:4) | w0.65"
 }
 ],
@@ -16398,7 +16405,7 @@
 {
 "kind": "anchor",
 "ref": "21:16",
-"status": "routed",
+"status": "proposed",
 "text": "- justice-and-oppression | 21:16 | \"Moreover Manasseh shed innocent blood very much, until he had filled Jerusalem from one end to another\" | w0.6 — innocent-blood national-guilt register (motif #10; see lexicon row)."
 }
 ]
@@ -16468,7 +16475,7 @@
 {
 "kind": "anchor",
 "ref": "21:6",
-"status": "routed",
+"status": "proposed",
 "text": "- occult-and-divination | 21:6 | \"practiced sorcery, used enchantments, and dealt with those who had familiar spirits and with wizards\" | w0.7 — the royal-sponsorship register; pairs with the pack's Deut 18 prohibition…"
 }
 ]
@@ -17355,7 +17362,7 @@
 {
 "kind": "anchor",
 "ref": "22:11, 18-19",
-"status": "routed",
+"status": "proposed",
 "text": "- repentance | 22:11, 18-19 | \"because your heart was tender, and you humbled yourself before the LORD\" (22:19) | w0.65 — response-to-the-word repentance narrative."
 }
 ]
@@ -17396,7 +17403,7 @@
 {
 "kind": "anchor",
 "ref": "22:8-20",
-"status": "routed",
+"status": "proposed",
 "text": "- revival-and-reformation | 22:8-20 | \"great is the LORD’s wrath that is kindled against us, because our fathers have not listened to the words of this book\" (22:13) | w0.55 — the discovery stage of the pack's existing…"
 }
 ]
@@ -17470,7 +17477,7 @@
 {
 "kind": "anchor",
 "ref": "22:8-13",
-"status": "routed",
+"status": "proposed",
 "text": "- studying-the-word | 22:8-13 | \"I have found the book of the law in the LORD’s house.\" (22:8) | w0.55 — with the register caveat (narrative of recovery, not practice-instruction) carried into the gist."
 }
 ],
@@ -17677,7 +17684,17 @@
 {
 "chapter": 23,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "23:3, 23:25",
+"said": "- ROUTED to backlog: `wholehearted-devotion` (corpus-blocked roster row 18) — 23:3 (\"with all his heart and all his soul\") and 23:25 (\"with all his heart, and with all his soul, and with all his might\") are exactly that…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
+}
+],
 "themes": [
 {
 "from": {
@@ -17793,7 +17810,7 @@
 {
 "kind": "anchor",
 "ref": "23:1-3",
-"status": "routed",
+"status": "proposed",
 "text": "- covenant | 23:1-3 | \"and all the people agreed to the covenant\" (23:3) | w0.6"
 }
 ],
@@ -18139,16 +18156,15 @@
 },
 {
 "from": {
-"sweep": [
+"alias": [
 {
-"kind": "anchor",
-"ref": "23:3, 23:25",
-"status": "routed",
-"text": "- ROUTED to backlog: `wholehearted-devotion` (corpus-blocked roster row 18) — 23:3 (\"with all his heart and all his soul\") and 23:25 (\"with all his heart, and with all his soul, and with all his might\") are exactly that…"
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "alias",
 "theme": "loving-god"
 },
 {
@@ -18227,7 +18243,7 @@
 {
 "kind": "anchor",
 "ref": "23:21-23",
-"status": "routed",
+"status": "proposed",
 "text": "- passover | 23:21-23 | \"Keep the Passover to the LORD your God, as it is written in this book of the covenant.\" (23:21) | w0.6 — the pack's only historical-books witness would be the greatest kept Passover."
 }
 ],
@@ -18408,7 +18424,7 @@
 {
 "kind": "anchor",
 "ref": "23:1-3, 23:1-25, 23:21-25, 23:25",
-"status": "routed",
+"status": "proposed",
 "text": "- revival-and-reformation | extend the pack's existing 2 Kings 23:1-3 anchor to 23:1-25, or add 23:21-25 | \"There was no king like him before him, who turned to the LORD with all his heart, and with all his soul, and wi…"
 }
 ]
@@ -18768,7 +18784,7 @@
 {
 "kind": "anchor",
 "ref": "24:2-4, 20",
-"status": "routed",
+"status": "proposed",
 "text": "- divine-judgment | 24:2-4, 20 | \"Surely at the commandment of the LORD this came on Judah, to remove them out of his sight for the sins of Manasseh\" (24:3) | w0.6 — the narrator's own theology of the fall."
 }
 ]
@@ -18864,7 +18880,7 @@
 {
 "kind": "anchor",
 "ref": "24:4",
-"status": "routed",
+"status": "proposed",
 "text": "- justice-and-oppression | 24:4 | \"and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and the LORD would not pardon\" | w0.55 — pairs with 21:16 (the ch. 21 lexicon row's second an…"
 }
 ]

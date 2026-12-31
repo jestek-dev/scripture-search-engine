@@ -79,159 +79,216 @@
  "sweep_by_book": {
   "1-chronicles": {
    "add/proposed": 3,
-   "anchor/routed": 67
+   "anchor/already-anchored": 3,
+   "anchor/declined": 1,
+   "anchor/proposed": 47,
+   "anchor/routed": 17
   },
   "1-corinthians": {
    "add/proposed": 8,
+   "anchor/declined": 4,
    "anchor/proposed": 35,
-   "anchor/routed": 7,
+   "anchor/routed": 6,
    "drop/proposed": 1
   },
   "1-john": {
    "add/proposed": 4,
-   "anchor/proposed": 5
+   "anchor/proposed": 5,
+   "anchor/routed": 2
   },
   "1-kings": {
    "add/proposed": 7,
-   "anchor/proposed": 31,
+   "anchor/already-anchored": 1,
+   "anchor/declined": 2,
+   "anchor/proposed": 30,
+   "anchor/routed": 14,
    "drop/proposed": 1
   },
   "1-peter": {
    "add/proposed": 5,
    "anchor/proposed": 12,
-   "anchor/routed": 1
+   "anchor/routed": 2
   },
   "1-samuel": {
    "add/proposed": 8,
-   "anchor/proposed": 29
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 27,
+   "anchor/routed": 22
   },
   "1-thessalonians": {
+   "add/declined": 1,
    "add/proposed": 1,
-   "anchor/proposed": 14
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 13,
+   "anchor/routed": 1
   },
   "1-timothy": {
    "add/proposed": 2,
-   "anchor/already-anchored": 7,
-   "anchor/proposed": 21,
-   "anchor/routed": 2
+   "anchor/already-anchored": 3,
+   "anchor/declined": 1,
+   "anchor/proposed": 25,
+   "anchor/routed": 4
   },
   "2-chronicles": {
    "add/proposed": 6,
-   "anchor/proposed": 52
+   "anchor/already-anchored": 1,
+   "anchor/declined": 6,
+   "anchor/proposed": 51,
+   "anchor/routed": 21
   },
   "2-corinthians": {
    "add/proposed": 5,
+   "anchor/declined": 1,
    "anchor/proposed": 21,
    "anchor/routed": 1
   },
   "2-john": {
    "add/proposed": 2,
    "anchor/declined": 2,
-   "anchor/proposed": 4
+   "anchor/proposed": 5
   },
   "2-kings": {
    "add/proposed": 11,
-   "anchor/routed": 75
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 62,
+   "anchor/routed": 12
   },
   "2-peter": {
    "add/proposed": 3,
-   "anchor/proposed": 16
+   "anchor/proposed": 16,
+   "anchor/routed": 1
   },
   "2-samuel": {
    "add/proposed": 5,
-   "anchor/proposed": 22
+   "anchor/declined": 4,
+   "anchor/proposed": 22,
+   "anchor/routed": 6
   },
   "2-thessalonians": {
-   "anchor/proposed": 15
+   "anchor/already-anchored": 3,
+   "anchor/proposed": 12,
+   "anchor/routed": 2
   },
   "2-timothy": {
    "add/proposed": 2,
-   "anchor/already-anchored": 12,
-   "anchor/proposed": 22,
-   "anchor/routed": 2
+   "anchor/already-anchored": 4,
+   "anchor/proposed": 30,
+   "anchor/routed": 3
   },
   "acts": {
    "add/proposed": 23,
-   "anchor/proposed": 58,
-   "anchor/routed": 11
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 57,
+   "anchor/routed": 4
   },
   "amos": {
    "add/proposed": 4,
-   "anchor/proposed": 18,
-   "anchor/routed": 8
+   "anchor/declined": 1,
+   "anchor/proposed": 17,
+   "anchor/routed": 7
   },
   "colossians": {
    "add/proposed": 2,
-   "anchor/proposed": 10
+   "anchor/declined": 2,
+   "anchor/proposed": 10,
+   "anchor/routed": 2
   },
   "daniel": {
    "add/proposed": 2,
-   "anchor/proposed": 33,
-   "anchor/routed": 8
+   "anchor/already-anchored": 1,
+   "anchor/declined": 2,
+   "anchor/proposed": 30,
+   "anchor/routed": 12
   },
   "deuteronomy": {
    "add/proposed": 17,
-   "anchor/proposed": 100
+   "anchor/already-anchored": 1,
+   "anchor/declined": 18,
+   "anchor/proposed": 99,
+   "anchor/routed": 26
   },
   "ecclesiastes": {
    "add/proposed": 4,
-   "anchor/proposed": 33,
+   "anchor/already-anchored": 2,
+   "anchor/proposed": 31,
    "anchor/routed": 4
   },
   "ephesians": {
    "add/proposed": 6,
-   "anchor/already-anchored": 4,
-   "anchor/proposed": 15
+   "anchor/already-anchored": 7,
+   "anchor/declined": 1,
+   "anchor/proposed": 12,
+   "anchor/routed": 3
   },
   "esther": {
-   "anchor/proposed": 5
+   "anchor/declined": 1,
+   "anchor/proposed": 5,
+   "anchor/routed": 11
   },
   "exodus": {
    "add/proposed": 12,
-   "anchor/proposed": 59
+   "anchor/already-anchored": 4,
+   "anchor/declined": 27,
+   "anchor/proposed": 55,
+   "anchor/routed": 11
   },
   "ezekiel": {
    "add/proposed": 5,
-   "anchor/proposed": 41,
-   "anchor/routed": 4
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 40,
+   "anchor/routed": 10
   },
   "ezra": {
-   "anchor/routed": 25
+   "anchor/already-anchored": 1,
+   "anchor/declined": 2,
+   "anchor/proposed": 22,
+   "anchor/routed": 7
   },
   "galatians": {
    "add/proposed": 3,
-   "anchor/proposed": 11
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 9,
+   "anchor/routed": 5
   },
   "genesis": {
    "add/proposed": 37,
-   "anchor/proposed": 107,
-   "anchor/routed": 14,
+   "anchor/declined": 6,
+   "anchor/proposed": 104,
+   "anchor/routed": 24,
    "drop/proposed": 5
   },
   "habakkuk": {
    "add/proposed": 3,
-   "anchor/proposed": 8
+   "anchor/proposed": 8,
+   "anchor/routed": 1
   },
   "haggai": {
    "add/proposed": 1,
-   "anchor/proposed": 7,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 6,
    "drop/proposed": 1
   },
   "hebrews": {
    "add/proposed": 5,
-   "anchor/proposed": 13,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 12,
    "anchor/routed": 10
   },
   "hosea": {
    "add/proposed": 7,
-   "anchor/already-anchored": 1,
-   "anchor/proposed": 29,
-   "anchor/routed": 4
+   "anchor/already-anchored": 2,
+   "anchor/proposed": 26,
+   "anchor/routed": 12
   },
   "isaiah": {
    "add/proposed": 16,
-   "anchor/proposed": 69,
-   "anchor/routed": 4
+   "anchor/already-anchored": 3,
+   "anchor/declined": 1,
+   "anchor/proposed": 66,
+   "anchor/routed": 18
   },
   "james": {
    "add/proposed": 2,
@@ -240,32 +297,41 @@
   },
   "jeremiah": {
    "add/proposed": 17,
-   "anchor/proposed": 95,
-   "anchor/routed": 11,
+   "anchor/already-anchored": 4,
+   "anchor/declined": 1,
+   "anchor/proposed": 90,
+   "anchor/routed": 23,
    "drop/proposed": 1
   },
   "job": {
    "add/proposed": 1,
-   "anchor/proposed": 43
+   "anchor/declined": 1,
+   "anchor/proposed": 42,
+   "anchor/routed": 11
   },
   "joel": {
    "add/proposed": 2,
-   "anchor/proposed": 16,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 15,
    "anchor/routed": 1
   },
   "john": {
    "add/proposed": 9,
-   "anchor/proposed": 48
+   "anchor/already-anchored": 5,
+   "anchor/proposed": 43,
+   "anchor/routed": 5
   },
   "jonah": {
    "add/proposed": 3,
    "anchor/proposed": 10,
-   "anchor/routed": 4
+   "anchor/routed": 8
   },
   "joshua": {
    "add/proposed": 7,
-   "anchor/proposed": 29,
-   "anchor/routed": 10
+   "anchor/already-anchored": 2,
+   "anchor/declined": 4,
+   "anchor/proposed": 27,
+   "anchor/routed": 12
   },
   "jude": {
    "add/proposed": 1,
@@ -274,88 +340,122 @@
   },
   "judges": {
    "add/proposed": 5,
-   "anchor/proposed": 28,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 27,
+   "anchor/routed": 18,
    "drop/proposed": 1
   },
   "lamentations": {
    "add/proposed": 1,
-   "anchor/proposed": 17
+   "anchor/already-anchored": 3,
+   "anchor/declined": 2,
+   "anchor/proposed": 13,
+   "anchor/routed": 1
   },
   "leviticus": {
    "add/proposed": 2,
-   "anchor/proposed": 43,
-   "anchor/routed": 3,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 39,
+   "anchor/routed": 26,
    "drop/proposed": 1
   },
   "luke": {
    "add/proposed": 9,
-   "anchor/proposed": 99,
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 98,
    "anchor/routed": 11
   },
   "malachi": {
    "add/proposed": 4,
-   "anchor/proposed": 10
+   "anchor/declined": 2,
+   "anchor/proposed": 9
   },
   "mark": {
    "add/proposed": 10,
-   "anchor/proposed": 57
+   "anchor/already-anchored": 3,
+   "anchor/declined": 1,
+   "anchor/proposed": 54,
+   "anchor/routed": 3
   },
   "matthew": {
    "add/proposed": 18,
-   "anchor/proposed": 81,
-   "anchor/routed": 17
+   "anchor/already-anchored": 3,
+   "anchor/proposed": 78,
+   "anchor/routed": 5
   },
   "micah": {
    "add/proposed": 6,
-   "anchor/proposed": 20
+   "anchor/declined": 2,
+   "anchor/proposed": 18,
+   "anchor/routed": 5
   },
   "nahum": {
-   "anchor/proposed": 3
+   "anchor/declined": 1,
+   "anchor/proposed": 1
   },
   "nehemiah": {
    "add/proposed": 2,
-   "anchor/proposed": 34
+   "anchor/already-anchored": 2,
+   "anchor/declined": 4,
+   "anchor/proposed": 31,
+   "anchor/routed": 13
   },
   "numbers": {
    "add/proposed": 8,
-   "anchor/proposed": 55
+   "anchor/already-anchored": 3,
+   "anchor/declined": 10,
+   "anchor/proposed": 52,
+   "anchor/routed": 14
   },
   "obadiah": {
    "anchor/proposed": 7,
-   "anchor/routed": 1
+   "anchor/routed": 2
   },
   "philemon": {
-   "anchor/declined": 1,
-   "anchor/proposed": 3
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 3,
+   "anchor/routed": 1
   },
   "philippians": {
    "add/proposed": 4,
-   "anchor/proposed": 13,
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 12,
    "drop/proposed": 1
   },
   "proverbs": {
    "add/proposed": 7,
-   "anchor/proposed": 117,
-   "anchor/routed": 18
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 115,
+   "anchor/routed": 20
   },
   "psalms": {
    "add/proposed": 25,
-   "anchor/proposed": 190
+   "anchor/already-anchored": 1,
+   "anchor/declined": 6,
+   "anchor/proposed": 186,
+   "anchor/routed": 65,
+   "drop/proposed": 1
   },
   "revelation": {
    "add/proposed": 16,
-   "anchor/proposed": 41
+   "anchor/already-anchored": 1,
+   "anchor/proposed": 40,
+   "anchor/routed": 5
   },
   "romans": {
    "add/proposed": 13,
-   "anchor/declined": 1,
-   "anchor/proposed": 36,
-   "anchor/routed": 10
+   "anchor/declined": 3,
+   "anchor/proposed": 35,
+   "anchor/routed": 14
   },
   "ruth": {
    "add/proposed": 1,
-   "anchor/proposed": 4,
-   "anchor/routed": 11
+   "anchor/already-anchored": 1,
+   "anchor/declined": 1,
+   "anchor/proposed": 11,
+   "anchor/routed": 5
   },
   "song-of-solomon": {
    "add/proposed": 1,
@@ -363,32 +463,40 @@
    "anchor/routed": 8
   },
   "titus": {
-   "anchor/proposed": 10,
-   "anchor/routed": 6
+   "anchor/already-anchored": 1,
+   "anchor/declined": 3,
+   "anchor/proposed": 9,
+   "anchor/routed": 5
   },
   "zechariah": {
    "add/proposed": 6,
-   "anchor/proposed": 31
+   "anchor/already-anchored": 3,
+   "anchor/proposed": 27,
+   "anchor/routed": 2
   },
   "zephaniah": {
    "add/proposed": 2,
-   "anchor/proposed": 10
+   "anchor/declined": 1,
+   "anchor/proposed": 10,
+   "anchor/routed": 1
   }
  },
  "sweep_by_kind_and_status": {
+  "add/declined": 1,
   "add/proposed": 401,
-  "anchor/already-anchored": 24,
-  "anchor/declined": 4,
-  "anchor/proposed": 2082,
-  "anchor/routed": 361,
-  "drop/proposed": 12
+  "anchor/already-anchored": 83,
+  "anchor/declined": 129,
+  "anchor/proposed": 2141,
+  "anchor/routed": 568,
+  "drop/proposed": 13
  },
- "sweep_lines_not_read": 18,
- "sweep_new_concepts": 101,
- "sweep_repeats_dropped": 19,
- "sweep_rows": 2884,
+ "sweep_lines_not_read": 15,
+ "sweep_new_concepts": 45,
+ "sweep_proposed_rows_under_a_corpus_blocked_heading": 145,
+ "sweep_repeats_dropped": 37,
+ "sweep_rows": 3336,
  "sweep_rows_filed_under_another_chapter_than_the_ledger_section": 1,
- "sweep_rows_matching_no_theme": 35,
+ "sweep_rows_matching_no_theme": 83,
  "themes_not_shipped": 6,
  "themes_shipped": 289,
  "torrey_headings": 311,

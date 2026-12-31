@@ -2817,14 +2817,6 @@
 "from": {
 "hand": [
 "Ezekiel 6:9"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "6:9",
-"status": "routed",
-"text": "Routed, not duplicated: 6:9's lewd-heart unfaithfulness (\"play the prostitute after their idols\") belongs to `spiritual-adultery` — already on corpus-blocked roster, row 2 (the book doc's tag-gap append lists 6:9 there)…"
-}
 ]
 },
 "strongest": "hand",
@@ -4985,19 +4977,10 @@
 "said": "the promise in its first statement: \"I will put a new spirit within them. I will take the stony heart out of their flesh, and will give them a heart of flesh\" (11:19–20)",
 "see_also": [
 "new-creation",
-"circumcision-of-the-heart"
+"circumcision-of-the-heart",
+"covenant"
 ],
 "source": "august",
-"tag": "new-heart"
-},
-{
-"ref": "11:19, 11:19-20",
-"said": "Routed, not duplicated: the stony-heart/heart-of-flesh promise (\"I will take the stony heart out of their flesh, and will give them a heart of flesh\" 11:19) is `new-heart` engine material — already on corpus-blocked ros…",
-"see_also": [
-"new-creation",
-"circumcision-of-the-heart"
-],
-"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ],
@@ -5033,16 +5016,24 @@
 "basis": "lexicon",
 "source": "august",
 "tag": "new-heart"
-},
-{
-"basis": "lexicon",
-"source": "sweep-anchor-routed",
-"tag": "new-heart"
 }
 ]
 },
 "strongest": "alias",
 "theme": "circumcision-of-the-heart"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "new-heart"
+}
+]
+},
+"strongest": "alias",
+"theme": "covenant"
 },
 {
 "from": {
@@ -5484,11 +5475,6 @@
 {
 "basis": "lexicon",
 "source": "august",
-"tag": "new-heart"
-},
-{
-"basis": "lexicon",
-"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ],
@@ -10429,7 +10415,8 @@
 "said": "the commanded instance of the heart God elsewhere promises: \"make yourself a new heart and a new spirit\" (18:31), inside the closing appeal to turn and live",
 "see_also": [
 "new-creation",
-"circumcision-of-the-heart"
+"circumcision-of-the-heart",
+"covenant"
 ],
 "source": "august",
 "tag": "new-heart"
@@ -10490,6 +10477,19 @@
 },
 "strongest": "alias",
 "theme": "circumcision-of-the-heart"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "new-heart"
+}
+]
+},
+"strongest": "alias",
+"theme": "covenant"
 },
 {
 "from": {
@@ -10990,14 +10990,6 @@
 ],
 "hand": [
 "Ezekiel 18:30-32"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "18:31, 18:30-32",
-"status": "routed",
-"text": "Routed, not duplicated: \"make yourself a new heart and a new spirit\" (18:31) is `new-heart` engine material — already on corpus-blocked roster, row 38 (whose reason itself records that Ezek 18:31 sits inside `repentance…"
-}
 ],
 "wording": {
 "in_one_verse": true,
@@ -15507,14 +15499,6 @@
 "reason": "the allegory's own register beside the `sin` tag's plain charges: two sisters who \"played the prostitute in Egypt... in their youth\" (23:3), Oholibah \"more corrupt in her lusting than she\" (23:11), and the covenant betr…"
 }
 ],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "23:35",
-"status": "routed",
-"text": "Routed, not duplicated: the two-sisters allegory (\"Because you have forgotten me and cast me behind your back\" 23:35) is `spiritual-adultery` engine material — already on corpus-blocked roster, row 2 (which names Ezek 2…"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -15531,7 +15515,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "august",
 "theme": "spiritual-adultery"
 },
 {
@@ -16565,6 +16549,14 @@
 ],
 "hand": [
 "Ezekiel 25:6"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:3",
+"status": "routed",
+"text": "- `gloating-over-downfall` engine-side findings (25:3, 6) ROUTED: already on corpus-blocked roster, row 14 (the row's recorded reason itself cites Ezek 25:3, 6) — no duplicate candidate emitted."
+}
 ]
 },
 "strongest": "hand",
@@ -17101,9 +17093,17 @@
 "cites": "26:3",
 "reason": "the sin that draws the sentence: Tyre's \"Aha! She is broken! She who was the gateway of the peoples has been returned to me. I will be replenished, now that she is laid waste\" (26:2), answered directly with \"Behold, I a…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "26:2",
+"status": "routed",
+"text": "- `gloating-over-downfall` engine-side finding (26:2) ROUTED: already on corpus-blocked roster, row 14 (26:2 is cited in the row's reason)."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "gloating-over-downfall"
 },
 {
@@ -17642,7 +17642,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "27:2, 27:32, 27:1-36",
+"ref": "27:2, 27:32",
 "status": "proposed",
 "text": "(engine id, concept-inventory.md) — the chapter IS a commanded lamentation, start to finish: “take up a lamentation over Tyre” (27:2), performed and taught to the mourners — “In their wailing they will take up a lamenta…"
 }
@@ -22774,6 +22774,14 @@
 "hand": [
 "Ezekiel 34:11-16"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "34:2-10",
+"status": "routed",
+"text": "21) — so the bad-shepherds engine-side finding (34:2–10) is ROUTED to the expansion thread's queue under that re-open note, not emitted as a candidate here."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -23081,6 +23089,12 @@
 "ref": "35:12, 35:15",
 "status": "proposed",
 "text": "(adopted id, adopted-concepts-canonical.md, engine-built: no) — Edom's rejoicing over Israel's fall is the chapter's named charge and measure of its sentence: the insults “They have been laid desolate. They have been gi…"
+},
+{
+"kind": "anchor",
+"ref": "35:12, 35:15",
+"status": "routed",
+"text": "- `gloating-over-downfall` engine-side findings (35:12, 15) ROUTED: already on corpus-blocked roster, row 14 — 35:15 extends the row's Ezekiel refs (25:3, 6; 26:2), noted for the expansion queue, no duplicate candidate."
 }
 ]
 },
@@ -23467,7 +23481,8 @@
 "said": "the promise's defining text: \"I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh\" (36:26)",
 "see_also": [
 "new-creation",
-"circumcision-of-the-heart"
+"circumcision-of-the-heart",
+"covenant"
 ],
 "source": "august",
 "tag": "new-heart"
@@ -23481,6 +23496,17 @@
 ],
 "source": "august",
 "tag": "outpouring-of-the-spirit"
+},
+{
+"ref": "36:25-27",
+"said": "- `new-heart` engine-side findings (36:25–27) ROUTED: already on corpus-blocked roster, row 38 (the row cites Ezek 36:25–27 as blocked refs; the one-or-two design with `circumcision-of-the-heart` is reserved to the re-p…",
+"see_also": [
+"new-creation",
+"circumcision-of-the-heart",
+"covenant"
+],
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ],
 "themes": [
@@ -23568,6 +23594,11 @@
 "basis": "lexicon",
 "source": "august",
 "tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
 }
 ]
 },
@@ -23576,6 +23607,18 @@
 },
 {
 "from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "new-heart"
+}
+],
 "august": [
 {
 "cites": "36:28",
@@ -23771,7 +23814,7 @@
 {
 "kind": "anchor",
 "ref": "36:25",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`forgiveness-of-sins` | Ezekiel 36:25 | “I will sprinkle clean water on you, and you will be clean. I will cleanse you from all your filthiness and from all your idols.” | w=0.6 — the pack has no Ezekiel anchor; its lex…"
 }
 ]
@@ -23812,6 +23855,14 @@
 ],
 "hand": [
 "Ezekiel 36:22-23"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "36:20-23",
+"status": "routed",
+"text": "- `gods-holy-name` engine-side findings (36:20–23) ROUTED: already on corpus-blocked roster, row 8 (the row cites Ezek 36:20–23)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -24171,6 +24222,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "new-heart"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "new-heart"
 }
 ],
@@ -25608,6 +25664,14 @@
 "see_also": [],
 "source": "sweep-add-proposed",
 "tag": "end-times"
+},
+{
+"held_subject": "an end-times theme",
+"ref": "38:8, 38:16",
+"said": "- `end-times` engine-side findings ROUTED: already on corpus-blocked roster, row 5 (the row is the Daniel-minted `end-times` theme; its merge-or-two-ids question with `day-of-the-lord` is explicitly Jesse's call and sur…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
 }
 ],
 "themes": [
@@ -26419,6 +26483,14 @@
 "from": {
 "hand": [
 "Ezekiel 39:7"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "39:7, 39:25",
+"status": "routed",
+"text": "le Israel.”; 39:25 — “I will be jealous for my holy name.”) ROUTED: already on corpus-blocked roster, row 8 (the row cites Ezek 39:7, 25)."
+}
 ],
 "wording": {
 "in_one_verse": false,
@@ -28112,6 +28184,14 @@
 "reason": "the altar ordinance: \"Seven days shall they make atonement for the altar\" (43:18–26), until from the eighth day onward \"I will accept you\" (43:27) — Old Testament ritual carried on its own terms"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "43:18-27",
+"status": "routed",
+"text": "- `sacrifice-and-atonement` engine-side findings (43:18–27) ROUTED: already on corpus-blocked roster, row 1 (the row's reason names Ezek 43/45 among the blocked anchors). Display tag stands; nothing duplicated."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -28151,7 +28231,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -29649,6 +29729,14 @@
 "reason": "the offerings the prince provides and the yearly cleansing of the sanctuary are for one stated end, \"to make atonement for the house of Israel\" (45:17), with the yearly cleansing of the sanctuary and the seven-day Passo…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "45:15-20",
+"status": "routed",
+"text": "- `sacrifice-and-atonement` engine-side findings (45:15–20) ROUTED: already on corpus-blocked roster, row 1 (the row names Ezek 45 among blocked anchors)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -29688,7 +29776,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {

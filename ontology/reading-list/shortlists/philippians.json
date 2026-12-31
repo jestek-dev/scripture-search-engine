@@ -9,8 +9,8 @@
 "ref": "1:21–23",
 "said": "the keynote weighing of life against death: \"to live is Christ, and to die is gain,\" and \"to depart and be with Christ\" is far better (1:21–23)",
 "see_also": [
-"resurrection-of-the-dead",
-"mortality"
+"grief-and-loss",
+"resurrection-of-the-dead"
 ],
 "source": "august",
 "tag": "death-of-a-believer"
@@ -509,7 +509,7 @@
 {
 "kind": "anchor",
 "ref": "1:6",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`gods-faithfulness` ← **Philippians 1:6**, weight 0.8 — \"being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.\" CURATOR NOTE — triple-claim check: 1:6 i…"
 }
 ]
@@ -597,6 +597,19 @@
 },
 "strongest": "wording",
 "theme": "grace-not-earned"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "ledger",
+"source": "august",
+"tag": "death-of-a-believer"
+}
+]
+},
+"strongest": "alias",
+"theme": "grief-and-loss"
 },
 {
 "from": {
@@ -963,19 +976,6 @@
 },
 {
 "from": {
-"alias": [
-{
-"basis": "judgement",
-"source": "august",
-"tag": "death-of-a-believer"
-}
-]
-},
-"strongest": "alias",
-"theme": "mortality"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -1333,7 +1333,7 @@
 "from": {
 "alias": [
 {
-"basis": "judgement",
+"basis": "ledger",
 "source": "august",
 "tag": "death-of-a-believer"
 }
@@ -4616,6 +4616,20 @@
 },
 "strongest": "sweep",
 "theme": "knowing-god"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:2-9, 3:2, 3:9",
+"status": "declined",
+"text": "s corpus-blocked: **route, don't duplicate — corpus-blocked roster row 43** (`legalism`, minting text Col 2:16–23). Philippians 3:2–9 recorded there as supplementary Pauline material for the eventual pack: \"beware of th…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "legalism"
 },
 {
 "from": {

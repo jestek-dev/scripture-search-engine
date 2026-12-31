@@ -3,7 +3,15 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "gods-goodness",
+"ref": "1:7, 1:17",
+"said": "proposed id `gods-goodness` — evidence: \"The LORD is good, a stronghold in the day of trouble; and he knows those who take refuge in him.\" (1:7) — \"God is good\" / \"the Lord is good\" are heavy lay queries with NO lexicon…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -89,14 +97,6 @@
 ],
 "hand": [
 "Nahum 1:2-6"
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "1:2-6, 1:7",
-"status": "proposed",
-"text": "- honest-and-empty — none, deliberately, on the one main-witnessed chapter: `divine-judgment` (Nah 1:2–6) and `refuge-in-trouble` (Nah 1:7) already anchor this chapter, and the two remaining natural extensions are BLOCK…"
-}
 ],
 "wording": {
 "in_one_verse": true,
@@ -661,15 +661,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -812,20 +804,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "2:11-13, 2:2",
-"status": "proposed",
-"text": "- honest-and-empty — none. `justice-and-oppression` @ Nah 2:11–13 checked: the tyrant-predation register is already carried by its Prov 28:15–16 (the roaring-lion wicked ruler) and Isa 10:1–2 anchors; a Nahum 2 anchor w…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "justice-and-oppression"
-},
-{
-"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -877,15 +855,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -948,6 +918,20 @@
 },
 "strongest": "august",
 "theme": "divine-judgment"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:19",
+"status": "declined",
+"text": "- Backlog roster row 14 (`gloating-over-downfall`) checked for 3:19 (\"All who hear the report of you clap their hands over you\") and NOT routed: that row's texts CONDEMN gloating over a fallen enemy (Prov 24:17–18; Obad…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gloating-over-downfall"
 },
 {
 "from": {

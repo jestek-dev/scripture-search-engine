@@ -1170,7 +1170,16 @@
 {
 "chapter": 2,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "2:1-12",
+"said": "ellion, man of sin, restrainer, 2:1–12), but the id sits on roster row 5 (DEFERRED, corpus-blocked) with an OPEN Jesse question: merge-or-two-ids vs `day-of-the-lord` (flagged item 1). Routed: corpus-blocked roster row…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -1966,7 +1975,7 @@
 {
 "kind": "anchor",
 "ref": "2:13-14",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`salvation` — 2 Thessalonians 2:13-14, \"God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth\" (2:13) — proposed weight 0.4, dual note: `election-and-predestination`…"
 }
 ],
@@ -2018,7 +2027,7 @@
 {
 "kind": "anchor",
 "ref": "2:1-12",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- `second-coming` deliberately NOT extended here: the pack already carries nine anchors, and pointing return-of-Christ queries at the man-of-sin passage would repeat the misroute the book doc's Decisions 6 guards agains…"
 }
 ]
@@ -2176,6 +2185,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:10, 2:13",
+"status": "routed",
+"text": "(2:13) are real truth-register material, but the id sits on roster row 42 (DEFERRED-to-re-pin; the what-is-truth register waits for its John 17–18 texts). Routed: corpus-blocked roster row 42, refs noted for that row's…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2210,7 +2227,7 @@
 "wordings_matched": 3
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "truth"
 },
 {
@@ -2668,7 +2685,7 @@
 {
 "kind": "anchor",
 "ref": "3:13",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`do-not-lose-heart` — 2 Thessalonians 3:13, \"But you, brothers, don’t be weary in doing what is right.\" — the phrase family its lexicon already carries; proposed weight 0.5."
 }
 ],

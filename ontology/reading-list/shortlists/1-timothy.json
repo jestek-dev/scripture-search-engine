@@ -557,6 +557,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:5, 1:7-11, 1:20, 1:16",
+"status": "declined",
+"text": "hers, not the rule-keeping-piety register of corpus-blocked roster row 43 — observation noted for that row's curator, no proposal); `satan` (1:20 single verse, no teaching about Satan); `eternal-life` (1:16 single phras…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "legalism"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -1714,9 +1728,15 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "2:5-6, 2:1, 2:4, 2:5",
+"ref": "2:5-6, 2:1, 2:4",
 "status": "proposed",
 "text": "** (adopted display id) — the chapter states the concept's namesake text, load-bearing to its argument: \"For there is one God and one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for…"
+},
+{
+"kind": "anchor",
+"ref": "2:5-6, 2:1, 2:4, 2:5",
+"status": "routed",
+"text": "ty register; this one the mediator/go-between register that roster row 24 documents — 1 Tim 2:5 is that row's own named NT ref). Display-only until the row unblocks. Chapter moves to 7 tags."
 },
 {
 "kind": "anchor",
@@ -1785,6 +1805,12 @@
 "ref": "2:8-15",
 "status": "routed",
 "text": "- `men-and-women-in-the-church` → **roster row 41** (1 Tim 2:8–15 is the row's own blocked text; two-row design vs head-coverings already DECIDED, recorded in the head-coverings pack; fold stays open at re-pin). No new…"
+},
+{
+"kind": "anchor",
+"ref": "2:1-8, 2:8-15",
+"status": "routed",
+"text": "ed for the per-verse refinement pass — and specifically: if roster row 41 unblocks, the 2:8–15 paragraph should be verse-scoped there rather than chapter-tagged."
 }
 ]
 },
@@ -2851,7 +2877,7 @@
 {
 "kind": "anchor",
 "ref": "3:1-7",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`leadership` → 1 Tim 3:1-7 already anchored (0.9, corpus-blocked rider)."
 }
 ]
@@ -4636,7 +4662,7 @@
 {
 "kind": "anchor",
 "ref": "5:4",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`caring-for-aging-parents` → 1 Tim 5:4 + 5:8 already named in that pack's header as corpus-deferred re-pin candidates;"
 }
 ]
@@ -5559,7 +5585,7 @@
 {
 "kind": "anchor",
 "ref": "5:17-18",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`supporting-gospel-workers` → 1 Tim 5:17-18 anchored (0.75); `leadership`'s honoring-leaders register carried by its 1 Thess 5:12-13 anchor."
 }
 ]
@@ -6048,7 +6074,7 @@
 {
 "kind": "anchor",
 "ref": "6:1-2",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`bondservants-and-masters` → 1 Tim 6:1-2 (0.9);"
 }
 ],
@@ -6409,7 +6435,7 @@
 {
 "kind": "anchor",
 "ref": "6:15",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`god-reigns` → 1 Tim 6:15 (0.8);"
 }
 ],
@@ -7227,7 +7253,7 @@
 {
 "kind": "anchor",
 "ref": "6:12",
-"status": "already-anchored",
+"status": "proposed",
 "text": "`victory-in-christ` → 1 Tim 6:12 (0.65)."
 }
 ],

@@ -1388,6 +1388,14 @@
 "reason": "the promise quoted at the succession as the dynasty's ground: the throne stands \"If your children are careful of their way\" — the word the LORD spoke concerning David's house (2:2–4)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:4",
+"status": "routed",
+"text": "shall not fail you... a man on the throne of Israel\" (2:4). Routed to backlog: davidic-covenant (roster row 44) — engine-side material rides PR-β, not re-proposed here."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1406,7 +1414,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -1440,6 +1448,14 @@
 "reason": "the formula that will govern both books of Kings begins: David \"slept with his fathers, and was buried\" in David's city, forty years a king (2:10–12)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:10",
+"status": "routed",
+"text": "with his fathers, and was buried in David’s city.\" (2:10). Routed to backlog: death-and-burial (roster row 22)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1457,7 +1473,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -5577,6 +5593,15 @@
 ],
 "source": "sweep-drop-proposed",
 "tag": "wholehearted-devotion"
+},
+{
+"ref": "8:61",
+"said": "d\" (8:61) — the thin-single-verse class in the yield order. Routed to backlog: wholehearted-devotion (roster row 18; 8:61 is that row's own first-listed ref, and the roster records its design resolution as a loving-god/…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ],
 "themes": [
@@ -5775,6 +5800,14 @@
 "reason": "the promise prayed back at the dedication: \"who has kept with your servant David my father that which you promised him,\" asking that the rest of the word be kept as well (8:24–26)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:25",
+"status": "routed",
+"text": "t David my father that which you have promised him\" (8:25). Routed to backlog: davidic-covenant (roster row 44)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -5801,7 +5834,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -6114,6 +6147,14 @@
 "from": {
 "hand": [
 "1 Kings 8:39"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:39",
+"status": "routed",
+"text": "ven you only, know the hearts of all the children of men\" — routed to backlog: god-looks-at-the-heart (roster row 6; the one-design ruling with gods-surprising-choice/humble-exaltation binds there). Not a tag candidate…"
+}
 ]
 },
 "strongest": "hand",
@@ -6549,6 +6590,11 @@
 {
 "basis": "lexicon",
 "source": "sweep-drop-proposed",
+"tag": "wholehearted-devotion"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "wholehearted-devotion"
 }
 ],
@@ -7656,6 +7702,14 @@
 "reason": "the promise restated to Solomon personally with its condition: \"I will establish the throne of your kingdom over Israel forever,\" \"as I promised to David your father\" (9:4–5)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:5",
+"status": "routed",
+"text": "Israel forever, as I promised to David your father\" (9:5). Routed to backlog: davidic-covenant (roster row 44)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -7674,7 +7728,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -8668,6 +8722,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "declined",
+"text": "ations substance (the register-mismatch finding recorded on roster row 40's extension check points the same way); does not clear the bar."
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gentile-inclusion"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -9188,6 +9256,15 @@
 ],
 "source": "august",
 "tag": "wholehearted-devotion"
+},
+{
+"ref": "11:4",
+"said": "LORD his God, as the heart of David his father was\" (11:4). Routed to backlog: wholehearted-devotion (roster row 18; 11:4 is among that row's own listed refs).",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ],
 "themes": [
@@ -9318,6 +9395,14 @@
 "reason": "the promise under stress, measured out inside the judgment: one tribe kept back \"that David my servant may have a lamp always before me in Jerusalem\" (11:12–13, 32, 36)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "11:32, 11:13",
+"status": "routed",
+"text": "t’s sake and for Jerusalem’s sake\" (11:32, with 11:13, 36). Routed to backlog: davidic-covenant (roster row 44)."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -9333,7 +9418,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "davidic-covenant"
 },
 {
@@ -9709,6 +9794,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "wholehearted-devotion"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "wholehearted-devotion"
 }
 ],
@@ -10557,6 +10647,14 @@
 ],
 "hand": [
 "1 Kings 12:8"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "12:8, 12:13-14, 12:6-15",
+"status": "routed",
+"text": ":8; refused again at 12:13-14), and a kingdom torn over it. Routed to backlog: counsel-and-advisers (roster row 15 — 1 Kgs 12:6-15 is that row's own signature text; the \"multitude of counselors\" hijack finding is record…"
+}
 ]
 },
 "strongest": "hand",
@@ -11648,6 +11746,14 @@
 "reason": "a burial the narrative makes pointed: the old prophet buries the man of God in his own grave, mourns \"Alas, my brother!\", and asks to be laid beside his bones (13:29–31)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "13:30, 13:31",
+"status": "routed",
+"text": "other!”\" (13:30), \"Lay my bones beside his bones.\" (13:31). Routed to backlog: death-and-burial (roster row 22 — 1 Kgs 13 is among that row's own blocked refs)."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -11663,7 +11769,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -12432,6 +12538,14 @@
 "reason": "the one member of Jeroboam's house to reach a grave: the child mourned by all Israel, \"because in him there is found some good thing toward the LORD\" (14:12–13, 17–18)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "14:13",
+"status": "routed",
+"text": "im there is found some good thing toward the LORD\" (14:13). Routed to backlog: death-and-burial (roster row 22)."
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -12447,7 +12561,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -13232,6 +13346,15 @@
 ],
 "source": "august",
 "tag": "wholehearted-devotion"
+},
+{
+"ref": "15:3, 15:14",
+"said": "art of Asa was perfect with the LORD all his days\" (15:14). Routed to backlog: wholehearted-devotion (roster row 18; 15:3, 14 are among that row's own listed refs).",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ],
 "themes": [
@@ -13276,6 +13399,20 @@
 },
 "strongest": "wording",
 "theme": "creation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:18-19, 15:4, 15:4-5",
+"status": "declined",
+"text": "justification and the refs are already on the roster row — routed to backlog: davidic-covenant (roster row 44) as a ref note (15:4-5), not added as a fourth tag."
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "davidic-covenant"
 },
 {
 "from": {
@@ -13510,6 +13647,11 @@
 {
 "basis": "lexicon",
 "source": "august",
+"tag": "wholehearted-devotion"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
 "tag": "wholehearted-devotion"
 }
 ]
@@ -15459,6 +15601,15 @@
 ],
 "source": "august",
 "tag": "wholehearted-devotion"
+},
+{
+"ref": "18:21",
+"said": ": \"How long will you waver between the two sides?\" (18:21). Routed to backlog: wholehearted-devotion (roster row 18 — which itself records 18:21 as in-corpus but \"owned by idolatry\"; the divided-heart register rides tha…",
+"see_also": [
+"loving-god"
+],
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ],
 "themes": [
@@ -16069,6 +16220,11 @@
 "basis": "lexicon",
 "source": "august",
 "tag": "wholehearted-devotion"
+},
+{
+"basis": "lexicon",
+"source": "sweep-anchor-routed",
+"tag": "wholehearted-devotion"
 }
 ],
 "wording": {
@@ -16162,12 +16318,12 @@
 {
 "kind": "anchor",
 "ref": "18:39",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- no-other-god | 1 Kings 18:39 | \"When all the people saw it, they fell on their faces. They said, “The LORD, he is God! The LORD, he is God!”\" (18:39) | 0.65 — the pack already anchors 1 Kgs 8:60; the Carmel confession…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "no-other-god"
 },
 {
@@ -17644,6 +17800,14 @@
 "reason": "the plain rescue register with its stated purpose clause, twice: \"Behold, I will deliver it into your hand today. Then you will know that I am the LORD\" — the second time expressly answering the god-of-the-hills slander…"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "20:13",
+"status": "routed",
+"text": "rescue register with its purpose clause, twice (20:13, 28). Routed to backlog: deliverance (roster row 32 — 1 Kgs 20 is among that row's own requested refs; the row's measured \"god will deliver you\" misroute finding is…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -17672,7 +17836,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {

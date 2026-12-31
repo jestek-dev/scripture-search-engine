@@ -14,6 +14,13 @@
 ],
 "source": "august",
 "tag": "confession-of-sin"
+},
+{
+"ref": "1:11, 1:5, 1:2-3",
+"said": "fication already quotes. `exile-and-captivity` (adopted id, roster row 45) on 1:2-3 left off per the application pass's reasoning — `remnant` is the specific phrase witness on identical verses; the refs are ROUTED to ba…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -992,6 +999,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:10, 2:2-5",
+"status": "routed",
+"text": "`opposition-to-gods-work` (adopted id, roster row 39) on 2:10, 19 re-checked and left off — two in-scene verses; the book's homes are chs 4 and 6 (application-pass skip upheld); the 2:10, 19 evidence is ROUTED to backlo…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "courage"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1271,6 +1292,14 @@
 "from": {
 "hand": [
 "Nehemiah 2:19-20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:10, 2:2-5",
+"status": "routed",
+"text": "`opposition-to-gods-work` (adopted id, roster row 39) on 2:10, 19 re-checked and left off — two in-scene verses; the book's homes are chs 4 and 6 (application-pass skip upheld); the 2:10, 19 evidence is ROUTED to backlo…"
+}
 ]
 },
 "strongest": "hand",
@@ -2246,6 +2275,14 @@
 ],
 "hand": [
 "Nehemiah 4:1-3"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:2, 4:3, 4:8, 4:12",
+"status": "routed",
+"text": "sition-to-gods-work` (adopted display id, engine-built: no; roster row 39) — the escalating playbook: “What are these feeble Jews doing?” (4:2), the fox-joke (4:3), then “they all conspired together to come and fight ag…"
+}
 ]
 },
 "strongest": "hand",
@@ -2490,7 +2527,7 @@
 {
 "kind": "anchor",
 "ref": "4:20",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`victory-in-christ` | Nehemiah 4:20 | “Our God will fight for us.” | w0.6 — the pack's lexicon already carries \"god fights for us\" / \"the battle belongs to the lord\" and anchors Exodus 14:13-14 in exactly this God-fight…"
 }
 ],
@@ -3656,6 +3693,20 @@
 ],
 "hand": [
 "Nehemiah 6:11"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:11, 6:9",
+"status": "routed",
+"text": "- KEEP `courage` (adopted display id, engine-built: no; roster row 17) — “Should a man like me flee? Who is there that, being such as I, would go into the temple to save his life? I will not go in.” (6:11); the prayer-e…"
+},
+{
+"kind": "anchor",
+"ref": "6:9-13",
+"status": "declined",
+"text": "is a governor-builder, not a bearer of God's word as such; roster row 4 not routed to — no new register evidence). Roster routing: the ch 6 courage material (6:9-13) is already the recorded case on backlog roster row 17…"
+}
 ]
 },
 "strongest": "hand",
@@ -4044,6 +4095,20 @@
 "hand": [
 "Nehemiah 6:9"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:2, 6:5-7, 6:10-13, 6:19",
+"status": "routed",
+"text": "sition-to-gods-work` (adopted display id, engine-built: no; roster row 39) — the full playbook against one man: “But they intended to harm me.” (6:2), the open letter (6:5-7), the hired prophet (6:10-13), and after the…"
+},
+{
+"kind": "anchor",
+"ref": "6:9-13",
+"status": "declined",
+"text": "is a governor-builder, not a bearer of God's word as such; roster row 4 not routed to — no new register evidence). Roster routing: the ch 6 courage material (6:9-13) is already the recorded case on backlog roster row 17…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -4062,6 +4127,20 @@
 },
 "strongest": "hand",
 "theme": "opposition-to-gods-work"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:9-13",
+"status": "declined",
+"text": "is a governor-builder, not a bearer of God's word as such; roster row 4 not routed to — no new register evidence). Roster routing: the ch 6 courage material (6:9-13) is already the recorded case on backlog roster row 17…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "persecuted-for-gods-word"
 },
 {
 "from": {
@@ -4426,7 +4505,15 @@
 {
 "chapter": 7,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"ref": "7:5, 7:2, 7:3, 7:6",
+"said": "“who went up out of the captivity”) — roster heading verse; ROUTED to backlog: `exile-and-captivity` (roster row 45, already carrying Neh 7:6 via the book doc's tag-gap item 2). No drops.",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
+}
+],
 "themes": [
 {
 "from": {
@@ -5735,6 +5822,13 @@
 ],
 "source": "august",
 "tag": "confession-of-sin"
+},
+{
+"ref": "9:17, 9:10, 9:36-37, 9:27",
+"said": "d-captivity` on 9:36-37 (“Behold, we are servants today”) — ROUTED to backlog: `exile-and-captivity` (roster row 45; refs already ride the book doc's tag-gap item 2). The “saviors who saved them” deliverance material (9…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "exile-and-captivity"
 }
 ],
 "themes": [
@@ -6061,6 +6155,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "9:17, 9:10, 9:36-37, 9:27",
+"status": "routed",
+"text": "d-captivity` on 9:36-37 (“Behold, we are servants today”) — ROUTED to backlog: `exile-and-captivity` (roster row 45; refs already ride the book doc's tag-gap item 2). The “saviors who saved them” deliverance material (9…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -6084,7 +6186,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -7291,7 +7393,7 @@
 {
 "kind": "anchor",
 "ref": "9:31",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`slow-to-anger` | Nehemiah 9:31 | “Nevertheless in your manifold mercies you didn’t make a full end of them, nor forsake them; for you are a gracious and merciful God.” | w0.6 — the pack already anchors Neh 9:17 (w0.8);…"
 }
 ],
@@ -8367,6 +8469,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:29, 10:31, 10:30, 10:33",
+"status": "routed",
+"text": "d` on 10:30 (one pledge verse in the term list — the ref is ROUTED to backlog: `unequally-yoked` (roster row 47), where Neh 10:30 already rides via tag-gaps append 1q). 10:33's “the sin offerings to make atonement for I…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -8392,7 +8502,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -8562,6 +8672,20 @@
 },
 "strongest": "sweep",
 "theme": "tithing"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "10:29, 10:31, 10:30, 10:33",
+"status": "routed",
+"text": "d` on 10:30 (one pledge verse in the term list — the ref is ROUTED to backlog: `unequally-yoked` (roster row 47), where Neh 10:30 already rides via tag-gaps append 1q). 10:33's “the sin offerings to make atonement for I…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "unequally-yoked"
 },
 {
 "from": {
@@ -10389,7 +10513,7 @@
 {
 "kind": "anchor",
 "ref": "13:10-12",
-"status": "proposed",
+"status": "declined",
 "text": "`tithing` | Nehemiah 13:10-12 | “Then all Judah brought the tithe of the grain, the new wine, and the oil to the treasuries.” (13:12) | w0.55 — withheld tithes and their restoration; kin to the pack's Malachi 3:8-10 reg…"
 }
 ],
@@ -10431,6 +10555,20 @@
 ],
 "hand": [
 "Nehemiah 13:26-27"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "13:26",
+"status": "routed",
+"text": "EP `unequally-yoked` (adopted display id, engine-built: no; roster row 47) — the intermarriage pledge confronted at its breach, pressed with the Solomon argument: “Nevertheless foreign women caused even him to sin.” (13…"
+},
+{
+"kind": "anchor",
+"ref": "13:1-3, 13:25, 13:22, 13:23-27",
+"status": "routed",
+"text": "routing: the intermarriage refs (13:23-27, with 10:30) are ROUTED to backlog: `unequally-yoked` (roster row 47, already carrying them via tag-gaps append 1q). The imprecatory prayers (13:29) stay reported-not-endorsed p…"
+}
 ]
 },
 "strongest": "hand",

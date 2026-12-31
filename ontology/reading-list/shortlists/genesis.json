@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "dominion-and-creation-care",
-"ref": "1:26, 1:28",
-"said": "dominion-and-creation-care | rationale: no id in the index or the adopted roster serves dominion-mandate / creation-stewardship queries; corpus-blocked roster row 16 `stewardship` is the entrusted-money/talents register…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -354,6 +346,20 @@
 },
 "strongest": "wording",
 "theme": "seasons-of-life"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:26, 1:28",
+"status": "declined",
+"text": "nion-mandate / creation-stewardship queries; corpus-blocked roster row 16 `stewardship` is the entrusted-money/talents register, a different register (noted to avoid duplication, not routed — this is not that theme) | a…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "stewardship"
 },
 {
 "from": {
@@ -3270,15 +3276,7 @@
 },
 {
 "chapter": 6,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "nephilim-and-the-sons-of-god",
-"ref": "6:4, 6:1-2",
-"said": "nephilim-and-the-sons-of-god | rationale: heavy curiosity-register searches with no honest home in the concept index, the declines, or the corpus-blocked roster; a curiosity-register concept has precedent (roster row 50…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3599,6 +3597,20 @@
 },
 "strongest": "wording",
 "theme": "kindness"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "6:4, 6:1-2",
+"status": "routed",
+"text": "blocked roster; a curiosity-register concept has precedent (roster row 50, `leviathan-and-behemoth`). Any eventual gist must report the text's own words without adjudicating the contested identification of \"God's sons\"…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "leviathan-and-behemoth"
 },
 {
 "from": {
@@ -5438,6 +5450,20 @@
 },
 "strongest": "wording",
 "theme": "gathering-together"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "declined",
+"text": "- None. (`gentile-inclusion`, roster row 40, was checked and is not present — its church-inclusion register would be a later-revelation read-back on this genealogy; no routing owed since nothing here matches the row's t…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -8211,15 +8237,7 @@
 },
 {
 "chapter": 17,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "circumcision-covenant-sign",
-"ref": "17:10, 17:11",
-"said": "circumcision-covenant-sign | rationale: no id in the concept index or the adopted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 regi…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -8277,6 +8295,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:10, 17:11",
+"status": "routed",
+"text": "pted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 register and roster row 40 `gentile-inclusion` owns the NT must-Gentiles-circumci…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -8292,7 +8318,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "circumcision-of-the-heart"
 },
 {
@@ -8390,6 +8416,20 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:10, 17:11",
+"status": "routed",
+"text": "pted list serves plain circumcision queries; corpus-blocked roster row 37 `circumcision-of-the-heart` is the inward Deut 30:6/Rom 2:28-29 register and roster row 40 `gentile-inclusion` owns the NT must-Gentiles-circumci…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -12388,7 +12428,7 @@
 {
 "kind": "anchor",
 "ref": "22:12",
-"status": "proposed",
+"status": "declined",
 "text": "- fear-of-the-lord | 22:12 | \"For now I know that you fear God, since you have not withheld your son, your only son, from me.\" | low — the pack's anchors are all wisdom/psalm sayings; this is the fear-of-God register de…"
 }
 ],
@@ -12828,7 +12868,7 @@
 {
 "kind": "anchor",
 "ref": "22:8, 13",
-"status": "proposed",
+"status": "declined",
 "text": "- the-cross | 22:8, 13 | \"God will provide himself the lamb for a burnt offering\" (22:8); \"offered him up for a burnt offering instead of his son\" (22:13) | curation note only, NOT a tag and NOT proposed as an applied a…"
 }
 ],
@@ -13061,6 +13101,12 @@
 }
 ],
 "sweep": [
+{
+"kind": "anchor",
+"ref": "23:4, 23:16, 23:20",
+"status": "routed",
+"text": ":20). Adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, which already lists Gen 23 among its blocked refs."
+},
 {
 "kind": "anchor",
 "ref": "23:3-20",
@@ -14732,9 +14778,17 @@
 "cites": "25:7–10",
 "reason": "Abraham dies at one hundred seventy-five, old and full of years, and Isaac and Ishmael bury him in the cave of Machpelah beside Sarah (25:7–10)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:8, 25:9-10, 25:17",
+"status": "routed",
+"text": ":17). Adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, which already lists Gen 25 among its blocked refs."
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "death-and-burial"
 },
 {
@@ -14921,6 +14975,20 @@
 },
 "strongest": "wording",
 "theme": "incarnation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "25:31, 25:34",
+"status": "declined",
+"text": "st, or the roster serves birthright queries; corpus-blocked roster row 26 `inheritance` is adjacent but is the Joshua land-allotment (and NT in-Christ) register, noted to avoid duplication, not routed — Esau's despised…"
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "inheritance"
 },
 {
 "from": {
@@ -18304,6 +18372,12 @@
 "ref": "29:18, 29:20, 29:30",
 "status": "proposed",
 "text": "— WEB quote: \"Jacob loved Rachel. He said, “I will serve you seven years for Rachel, your younger daughter.”\" (29:18; \"They seemed to him but a few days, for the love he had for her.\", 29:20; \"he loved also Rachel more…"
+},
+{
+"kind": "anchor",
+"ref": "29:18, 29:20, 29:30",
+"status": "routed",
+"text": "tive. Adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 48, whose non-graphic celebration-register design note this narrative fits."
 },
 {
 "kind": "anchor",
@@ -22393,6 +22467,12 @@
 "ref": "35:19-20, 35:8, 35:29",
 "status": "proposed",
 "text": "— WEB quote: \"Rachel died, and was buried on the way to Ephrath (also called Bethlehem). Jacob set up a pillar on her grave.\" (35:19-20; Deborah's burial, 35:8; \"Esau and Jacob, his sons, buried him.\", 35:29) — three bu…"
+},
+{
+"kind": "anchor",
+"ref": "35:19-20, 35:8, 35:29",
+"status": "routed",
+"text": "kers; adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22 (Gen 35 noted to that row as an additional anchor lead beside its listed Gen 23/25/47/49/50 refs)."
 }
 ]
 },
@@ -22527,7 +22607,7 @@
 "sweep": [
 {
 "kind": "drop",
-"ref": "35:5, 35:3",
+"ref": "35:5",
 "status": "proposed",
 "text": "— \"a terror of God was on the cities that were around them, and they didn’t pursue the sons of Jacob.\" (35:5) is the tag's whole in-chapter ground: one verse of enacted shielding, the same thin single-verse shape this l…"
 },
@@ -23544,7 +23624,7 @@
 {
 "kind": "anchor",
 "ref": "38:11, 14, 26",
-"status": "proposed",
+"status": "declined",
 "text": "- care-for-widows | 38:11, 14, 26 | \"Remain a widow in your father’s house, until Shelah, my son, is grown up\" (38:11) | low — curation call: the withheld-duty narrative shows the widow-justice register in the negative;…"
 }
 ],
@@ -29660,6 +29740,12 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "47:29-30",
+"status": "routed",
+"text": "ried; adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 47."
+},
+{
+"kind": "anchor",
 "ref": "47:29-31",
 "status": "routed",
 "text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the burial charge (47:29-31) is that row's burial-practice register and the row already lists Gen 47 among its corpus-blocked refs — witnessing this ledger's c…"
@@ -30826,6 +30912,12 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "49:29-30, 49:31, 49:33",
+"status": "routed",
+"text": "33) — adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 49."
+},
+{
+"kind": "anchor",
 "ref": "49:29-32",
 "status": "routed",
 "text": "- ROUTED — corpus-blocked roster row 22 `death-and-burial`: the Machpelah burial charge (49:29-32) is that row's register and the row already lists Gen 49 — witnessing the ch 23/25/35/47 routings, not re-proposing."
@@ -31623,6 +31715,12 @@
 "Genesis 50:24-26"
 ],
 "sweep": [
+{
+"kind": "anchor",
+"ref": "50:2-3, 50:13, 50:26",
+"status": "routed",
+"text": "26) — adopted §11.1 id (engine-built: no); engine-side work routes to corpus-blocked roster row 22, whose listed refs already include Gen 50."
+},
 {
 "kind": "anchor",
 "ref": "50:1-14",

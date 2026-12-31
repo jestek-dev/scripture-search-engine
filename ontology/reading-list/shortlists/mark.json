@@ -454,7 +454,7 @@
 {
 "kind": "anchor",
 "ref": "1:8-11",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`holy-spirit` | Mark 1:8–11 | \"I baptized you in water, but he will baptize you in the Holy Spirit.\" (1:8); \"the Spirit descending on him like a dove\" (1:10) | proposed weight 0.6 — the pack already anchors John's telli…"
 }
 ],
@@ -1018,7 +1018,7 @@
 {
 "kind": "anchor",
 "ref": "1:12-13",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- (`temptation` Mark 1:12–13 is already an engine anchor — no extension needed.)"
 }
 ],
@@ -2361,6 +2361,14 @@
 "hand": [
 "Mark 3:28-30"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:28-29, 3:30",
+"status": "routed",
+"text": "1. ROUTED, not duplicated: `blasphemy-against-the-spirit` engine evidence → corpus-blocked roster row 11 (its own note already asks the Gospels sweep to route Mark 3 here). Evidence for that row: \"all sins of the descen…"
+}
+],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -2426,6 +2434,14 @@
 "reason": "unclean spirits falling down before him crying, “You are the Son of God!”, and the Beelzebul charge answered with the divided kingdom and the bound strong man (3:11–12, 22–27)"
 }
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:1-6, 3:31-35, 3:28-30, 3:11-12",
+"status": "routed",
+"text": "inst-the-spirit` (3:28–30 — adopted display id; engine side ROUTED, see Decisions 1), `deliverance-from-demons` (3:11–12, 22–27)."
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -2455,7 +2471,7 @@
 "wordings_matched": 2
 }
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "deliverance-from-demons"
 },
 {
@@ -6783,6 +6799,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "7:24-30, 7:27, 7:28, 7:29",
+"status": "declined",
+"text": "ing. Theme-witness-with-caveat; honest-and-empty preferred. ROUTED as supplementary evidence to corpus-blocked roster row 40 (`gentile-inclusion` — primary evidence remains Acts 10–11/15 per that row)."
+}
+]
+},
+"strongest": "sweep-not-proposed",
+"theme": "gentile-inclusion"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -11027,7 +11057,7 @@
 {
 "kind": "anchor",
 "ref": "10:42-45",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- (`servanthood` Mk 10:42-45 is already an engine anchor.)"
 }
 ],
@@ -17718,6 +17748,20 @@
 },
 "strongest": "wording",
 "theme": "creation"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:43, 15:46",
+"status": "routed",
+"text": "1. ROUTED, not duplicated: burial evidence → corpus-blocked roster row 22 (`death-and-burial`, whose note asks the Gospels sweep to route Luke 23 / John 19 burial texts). Mark's parallel is equally strong and is recorde…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "death-and-burial"
 },
 {
 "from": {

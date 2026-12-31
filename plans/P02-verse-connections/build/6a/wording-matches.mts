@@ -39,5 +39,5 @@ for (const k of order) {
     out.push(JSON.stringify({ book: c.book, chapter: c.chapter, theme: l.id, wordings: hit.slice(0, 3).map((w: any) => ({ ...w, verses: w.verses.slice(0, 4) })), wordings_matched: hit.length, in_one_verse: inOne }));
   }
 }
-writeFileSync(R + '/ontology/reading-list/extracts/wording-matches.jsonl', out.join('\n') + '\n');
+writeFileSync(process.argv[3] ?? R + '/ontology/reading-list/extracts/wording-matches.jsonl', out.join('\n') + '\n');
 console.log('chapters', order.length, 'themes', lex.length, 'wording matches', total, 'with all key words in one verse', oneVerse);

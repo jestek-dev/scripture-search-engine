@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """P02 Item 6a, part 3: one shortlist per chapter, from the extracts in ontology/reading-list/extracts/.
 
-  python3 -I plans/P02-verse-connections/build/6a/build_shortlists.py <repo>
+  python3 -I plans/P02-verse-connections/build/6a/build_shortlists.py <repo> [<output dir>]
 
 Writes ontology/reading-list/shortlists/<book>.json: for each chapter, every theme some source names for it, with
 what each source said in its own words; the tags that name no listed theme; themes the sweep proposed that are not
@@ -9,7 +9,8 @@ on the list; and Torrey's references as heading plus verse. A reader rules on ev
 theme and every Torrey line of a chapter. The engine build reads none of this.
 """
 import sys, os, json, sqlite3
-R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); X = os.path.join(L, 'extracts'); OUT = os.path.join(L, 'shortlists')
+R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); D = sys.argv[2] if len(sys.argv) > 2 else L
+X = os.path.join(D, 'extracts'); OUT = os.path.join(D, 'shortlists')     # hand-written files are always read from the repository
 os.makedirs(OUT, exist_ok=True)
 def rows(name): return [json.loads(l) for l in open(os.path.join(X, name)) if l.strip()]
 HELD = json.load(open(os.path.join(L, 'held-marks.json')))

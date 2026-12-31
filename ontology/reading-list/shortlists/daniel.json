@@ -1531,7 +1531,7 @@
 {
 "kind": "anchor",
 "ref": "2:20-22",
-"status": "proposed",
+"status": "already-anchored",
 "text": "- providence | 2:20-22 | \"He changes the times and the seasons. He removes kings and sets up kings.\" (2:21) | high — the pack's own lexicon already carries \"god rules over the nations\" and \"god is in control of governme…"
 }
 ],
@@ -2410,12 +2410,12 @@
 {
 "kind": "anchor",
 "ref": "3:16-18",
-"status": "proposed",
+"status": "declined",
 "text": "- governing-authorities | 3:16-18 | \"we have no need to answer you in this matter\" (3:16) | low-medium — enacted obey-God-rather-than-men alongside the pack's Acts 5:29; NOT applied as a display tag (see delta note). CO…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "governing-authorities"
 },
 {
@@ -2604,6 +2604,14 @@
 ],
 "hand": [
 "Daniel 3:19-20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 3 is among the row's recorded blocking refs; the display tag above stands (adopted vocabulary), but all engine-side anchor material for this id rout…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -2966,6 +2974,7 @@
 ],
 "tags_with_no_theme": [
 {
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "ref": "4:17, 25, 32",
 "said": "the chapter's taught doctrine, distinct from `providence`'s event-steering register: God's active rule over the world's governments, stated as the lesson the living must learn — \"the Most High rules in the kingdom of me…",
 "see_also": [
@@ -4637,6 +4646,7 @@
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
+"held_subject": "free will and election (the tag is used where God hardens or chooses)",
 "ref": "5:22",
 "said": "Daniel's sermon teaches the rule-over-kingdoms doctrine outright: the Most High humbled Nebuchadnezzar \"until he knew that the Most High God rules in the kingdom of men, and that he sets up over it whomever he will\" (5:…",
 "see_also": [
@@ -5981,6 +5991,20 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "- ROUTED — corpus-blocked roster row 17 `courage`: Dan 6 is that row's own roadmap append; already on the corpus-blocked roster, row 17 — no duplicate candidate."
+}
+]
+},
+"strongest": "sweep",
+"theme": "courage"
+},
+{
+"from": {
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -6302,12 +6326,12 @@
 {
 "kind": "anchor",
 "ref": "6:10",
-"status": "proposed",
+"status": "declined",
 "text": "- governing-authorities | 6:10 | \"When Daniel knew that the writing was signed\" (6:10) | low — companion to the Dan 3:16–18 candidate: quiet noncompliance with an unlawful decree; NOT applied as a display tag (same reas…"
 }
 ]
 },
-"strongest": "sweep",
+"strongest": "sweep-not-proposed",
 "theme": "governing-authorities"
 },
 {
@@ -6632,6 +6656,14 @@
 ],
 "hand": [
 "Daniel 6:16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "- ROUTED — corpus-blocked roster row 4 `persecuted-for-gods-word`: Dan 6 is among the row's recorded blocking refs; engine-side anchor material routes to row 4."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -7274,7 +7306,16 @@
 {
 "chapter": 7,
 "new_themes_the_sweep_proposed": [],
-"tags_with_no_theme": [],
+"tags_with_no_theme": [
+{
+"held_subject": "an end-times theme",
+"ref": "7:25",
+"said": "is an open question with Jesse project-wide (corpus-blocked roster row 5 carries the explicit Jesse gate). Flagged for the scope ruling rather than resolved either way; no tag applied.",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
+}
+],
 "themes": [
 {
 "from": {
@@ -7860,6 +7901,14 @@
 "see_also": [],
 "source": "august",
 "tag": "end-times"
+},
+{
+"held_subject": "an end-times theme",
+"ref": "8:17",
+"said": "- ROUTED — corpus-blocked roster row 5 `end-times`: the display tag above stands (adopted vocabulary), but all engine-side material for this id (8:17, 19, 26) routes to row 5, which also carries the explicit Jesse gate…",
+"see_also": [],
+"source": "sweep-anchor-routed",
+"tag": "end-times"
 }
 ],
 "themes": [
@@ -7874,20 +7923,6 @@
 },
 "strongest": "august",
 "theme": "angels"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "8:17",
-"status": "routed",
-"text": "- ROUTED — corpus-blocked roster row 5 `end-times`: the display tag above stands (adopted vocabulary), but all engine-side material for this id (8:17, 19, 26) routes to row 5, which also carries the explicit Jesse gate…"
-}
-]
-},
-"strongest": "sweep",
-"theme": "day-of-the-lord"
 },
 {
 "from": {
@@ -11297,7 +11332,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "11:33, 11:32, 11:32-35, 11:35",
+"ref": "11:33, 11:32, 11:32-35",
 "status": "proposed",
 "text": "(adopted id, log 1770) — WEB quote: \"Those who are wise among the people will instruct many; yet they will fall by the sword and by flame, by captivity and by plunder, many days.\" (11:33; with 11:32, \"but the people who…"
 },

@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. Checked: sent-storm/sea material has no concept home but is carried here by `providence` + `the-lords-discipline` (refuge-in-trouble's storm register is the shelter-seeker's, not the sent storm)…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -179,6 +171,14 @@
 ],
 "hand": [
 "Jonah 1:14-16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "1:14, 1:16",
+"status": "routed",
+"text": "ailors end fearing the LORD (1:16) — engine side is backlog roster row 9, ROUTED |"
+}
 ]
 },
 "strongest": "hand",
@@ -421,6 +421,12 @@
 "sweep": [
 {
 "kind": "anchor",
+"ref": "1:3",
+"status": "routed",
+"text": "; the concept's defining narrative — engine side is backlog roster row 34, ROUTED, not re-proposed |"
+},
+{
+"kind": "anchor",
 "ref": "1:3, 1:17",
 "status": "routed",
 "text": "- ROUTED: matches backlog row 34 (`running-from-god`) — query phrasings \"jonah runs from god\"; \"jonah and the whale\"; \"swallowed by a big fish\" belong to that row's territory; new evidence for its curator: \"But Jonah ro…"
@@ -558,15 +564,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -915,15 +913,7 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. `revival-and-reformation` checked and declined for the citywide turning: its register is renewal among God's own people (\"if my people humble themselves\"); Nineveh is a pagan city, and the subst…",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1128,9 +1118,17 @@
 "cites": "3:10",
 "reason": "God's mercy enacted on a pagan city: \"God saw their works, that they turned from their evil way\" (3:10), and he relents of \"the disaster which he said he would do to them\" (3:10)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:10",
+"status": "routed",
+"text": "id); mercy enacted on a pagan city — engine side is backlog roster row 9, ROUTED |"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "gods-compassion-for-outsiders"
 },
 {
@@ -1338,15 +1336,7 @@
 },
 {
 "chapter": 4,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none. Anger-at-God phrasings checked: `wrestling-with-god` lexicon already carries \"angry at god\" and \"arguing with god\" — covered, no row.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1504,6 +1494,14 @@
 "hand": [
 "Jonah 4:10-11",
 "Jonah 4:2"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "4:11",
+"status": "routed",
+"text": "lay id); the theme's defining text — engine side is backlog roster row 9, ROUTED |"
+}
 ]
 },
 "strongest": "hand",

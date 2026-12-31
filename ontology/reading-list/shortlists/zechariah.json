@@ -3,15 +3,7 @@
 "chapters": [
 {
 "chapter": 1,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "1:14",
-"said": "honest-and-empty — none. (God's jealousy for Zion, 1:14, is a recorded decline — see (e)/(f).)",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -621,15 +613,7 @@
 },
 {
 "chapter": 2,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "2:11",
-"said": "honest-and-empty — none. 2:11's nations-joined-to-the-LORD evidence is ROUTED — see (f).",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -717,6 +701,20 @@
 },
 "strongest": "august",
 "theme": "dreams-and-visions"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "2:11",
+"status": "routed",
+"text": "tag-apply/adopted-concepts.md: engine-built **no**; backlog roster row 40, DEFERRED-to-re-pin) considered for 2:11 \"Many nations shall join themselves to the LORD in that day, and shall be my people\" — NOT tagged: thin…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -999,21 +997,14 @@
 },
 {
 "chapter": 3,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "3:8",
 "said": "the title's first appearance: God will bring his servant \"the Branch\" (3:8), spoken over Joshua and his fellow priests as \"men who are a sign\" — the messianic reading is signposted in this doc's prose as a later frame",
 "see_also": [
-"messianic-prophecy"
+"messianic-prophecy",
+"davidic-covenant"
 ],
 "source": "august",
 "tag": "the-branch"
@@ -1103,6 +1094,19 @@
 },
 "strongest": "wording",
 "theme": "courage"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "the-branch"
+}
+]
+},
+"strongest": "alias",
+"theme": "davidic-covenant"
 },
 {
 "from": {
@@ -1374,15 +1378,7 @@
 },
 {
 "chapter": 4,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1752,15 +1748,7 @@
 },
 {
 "chapter": 5,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -1827,17 +1815,9 @@
 "cites": "5:3–4",
 "reason": "the curse that hunts sin into the sinner's own house: \"it will enter into the house of the thief, and into the house of him who swears falsely by my name... and will destroy it\" (5:3–4)"
 }
-],
-"sweep": [
-{
-"kind": "anchor",
-"ref": "5:3-4",
-"status": "proposed",
-"text": "- honest-and-empty — none. (`divine-judgment` already carries 11 anchors; 5:3-4 adds no distinctive query neighborhood.)"
-}
 ]
 },
-"strongest": "sweep",
+"strongest": "august",
 "theme": "divine-judgment"
 },
 {
@@ -1986,21 +1966,14 @@
 },
 {
 "chapter": 6,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
 "ref": "6:12–13",
 "said": "the crowning sign-act's centerpiece, the title's fullest text: \"Behold, the man whose name is the Branch!... He will build the LORD's temple. He will bear the glory, and will sit and rule on his throne. He will be a pri…",
 "see_also": [
-"messianic-prophecy"
+"messianic-prophecy",
+"davidic-covenant"
 ],
 "source": "august",
 "tag": "the-branch"
@@ -2061,6 +2034,19 @@
 },
 "strongest": "wording",
 "theme": "assurance-of-salvation"
+},
+{
+"from": {
+"alias": [
+{
+"basis": "lexicon",
+"source": "august",
+"tag": "the-branch"
+}
+]
+},
+"strongest": "alias",
+"theme": "davidic-covenant"
 },
 {
 "from": {
@@ -2504,15 +2490,7 @@
 },
 {
 "chapter": 7,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3080,15 +3058,7 @@
 },
 {
 "chapter": 8,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": "8:20-23",
-"said": "honest-and-empty — none. 8:20-23's evidence is ROUTED — see (f).",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -3397,6 +3367,20 @@
 },
 "strongest": "wording",
 "theme": "gathering-together"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "8:20-23, 8:23",
+"status": "routed",
+"text": "le-inclusion` (adopted display id, engine-built no; backlog roster row 40) considered for 8:20-23 — NOT tagged: register mismatch with the row's church-inclusion substance (the Gentiles-welcomed-without-the-law question…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "gentile-inclusion"
 },
 {
 "from": {
@@ -4147,15 +4131,7 @@
 },
 {
 "chapter": 9,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -4661,7 +4637,7 @@
 {
 "kind": "anchor",
 "ref": "9:11-12",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`refuge-in-trouble` — Zechariah 9:11-12 — \"Turn to the stronghold, you prisoners of hope!\" — proposed weight 0.7 — stronghold-in-distress register; pairs with the lexicon candidate below. Rides PR-beta. (messianic-proph…"
 }
 ]
@@ -5105,15 +5081,7 @@
 },
 {
 "chapter": 10,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -5636,15 +5604,7 @@
 },
 {
 "chapter": 11,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -6319,15 +6279,7 @@
 },
 {
 "chapter": 12,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -6950,15 +6902,7 @@
 },
 {
 "chapter": 13,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -7171,7 +7115,7 @@
 {
 "kind": "anchor",
 "ref": "13:7",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`messianic-prophecy` — Zechariah 13:7 — \"Strike the shepherd, and the sheep will be scattered\" — proposed weight 0.75 — attributed fact: Matthew 26:31 / Mark 14:27 quote it; span-sibling note: `shepherds-and-the-flock`…"
 }
 ]
@@ -7631,15 +7575,7 @@
 },
 {
 "chapter": 14,
-"new_themes_the_sweep_proposed": [
-{
-"listed_theme": null,
-"proposed_id": "honest-and-empty",
-"ref": null,
-"said": "honest-and-empty — none.",
-"see_also": []
-}
-],
+"new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -7942,7 +7878,7 @@
 {
 "kind": "anchor",
 "ref": "14:8",
-"status": "proposed",
+"status": "already-anchored",
 "text": "`living-water` — Zechariah 14:8 — \"living waters will go out from Jerusalem\" — proposed weight 0.8 — one of the three OT living-waters-from-the-sanctuary texts (pack already anchors Ezekiel 47:1-12 at 0.95). Rides PR-be…"
 }
 ],

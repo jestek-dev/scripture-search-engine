@@ -357,6 +357,14 @@
 "hand": [
 "2 Samuel 1:14-16"
 ],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "`the-lords-anointed` engine-side material routed to backlog: `the-lords-anointed` (roster row 46 — SKIPPED-blocked; 2 Sam 1 is among that row's own blocking refs); the display KEEP stands under CONVENTIONS §11.1. No yie…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -1360,6 +1368,20 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "3:31-32",
+"status": "routed",
+"text": "; also 4:12's burial of Ishbosheth's head in Abner's grave) routed to backlog: `death-and-burial` (roster row 22 — SKIPPED-blocked; additional 2 Samuel refs for that row's curator, not a fresh proposal). `pastoral-grief…"
+}
+]
+},
+"strongest": "sweep",
+"theme": "death-and-burial"
 },
 {
 "from": {
@@ -4202,6 +4224,14 @@
 ],
 "hand": [
 "2 Samuel 7:12-16"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": null,
+"status": "declined",
+"text": "nt\" / \"throne established forever\" phrasings are carried by roster row 44's own covenant-extension check (see Decisions)."
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -10548,9 +10578,17 @@
 "cites": "15:12, 31–37",
 "reason": "the counsel-war opens: David’s own counselor joins the revolt, David prays against his word — \"LORD, please turn the counsel of Ahithophel into foolishness\" — and plants Hushai to defeat it from inside (15:12, 31–37)"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "15:12",
+"status": "routed",
+"text": "`counsel-and-advisers` engine-side material routed to backlog: `counsel-and-advisers` (roster row 15 — DEFERRED; the row already records 2 Sam 17 among the only honest in-corpus answers for the human-advisers register;…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "counsel-and-advisers"
 },
 {
@@ -11652,9 +11690,17 @@
 "cites": "16:20–23",
 "reason": "how counsel was then esteemed, in the narrator’s own measure: Ahithophel’s word was \"as if a man inquired at the inner sanctuary of God\" — and his first counsel to Absalom is taken (16:20–23). (The first tag was this ch…"
 }
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "16:20-23, 16:3-4",
+"status": "declined",
+"text": "`counsel-and-advisers` routing as at ch. 15 (roster row 15; 16:20–23 sibling refs). Ziba's misrepresentation of Mephibosheth (16:3–4) deliberately NOT used to justify the slander ADD — the chapter itself passes no verdi…"
+}
 ]
 },
-"strongest": "august",
+"strongest": "sweep",
 "theme": "counsel-and-advisers"
 },
 {
@@ -12417,6 +12463,14 @@
 ],
 "hand": [
 "2 Samuel 17:14"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "17:23",
+"status": "routed",
+"text": "`counsel-and-advisers` routing as at ch. 15 (roster row 15 — the row's own text already names 2 Sam 17 as the register's only honest in-corpus witness; nothing new to add beyond confirming it). Ahithophel's suicide (17:…"
+}
 ]
 },
 "strongest": "hand",
@@ -14753,6 +14807,14 @@
 },
 {
 "from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "19:21",
+"status": "declined",
+"text": "material at 19:21 (\"because he cursed the LORD’s anointed\") routed to backlog: `the-lords-anointed` (roster row 46 — 2 Sam 19 is among that row's own blocking refs); NOT added as a display tag here, consistent with the…"
+}
+],
 "wording": {
 "in_one_verse": true,
 "wordings": [
@@ -14770,7 +14832,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "wording",
+"strongest": "sweep",
 "theme": "the-lords-anointed"
 },
 {
@@ -15510,6 +15572,20 @@
 },
 "strongest": "wording",
 "theme": "day-of-the-lord"
+},
+{
+"from": {
+"sweep": [
+{
+"kind": "anchor",
+"ref": "21:12-14",
+"status": "routed",
+"text": "n's bones gathered and buried in the family tomb, 21:12–14) routed to backlog: `death-and-burial` (roster row 22 — additional refs for that row's curator). No yields."
+}
+]
+},
+"strongest": "sweep",
+"theme": "death-and-burial"
 },
 {
 "from": {
@@ -16367,6 +16443,14 @@
 ],
 "hand": [
 "2 Samuel 22:17-20"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "22:33-40",
+"status": "declined",
+"text": "`deliverance` engine-side material routed to backlog: `deliverance` (roster row 32 — SKIPPED-blocked; 2 Sam 22 is among that row's own requested refs). Display KEEP stands under §11.1. `no-other-god` considered and not…"
+}
 ],
 "wording": {
 "in_one_verse": true,
@@ -17384,6 +17468,14 @@
 ],
 "hand": [
 "2 Samuel 23:5"
+],
+"sweep": [
+{
+"kind": "anchor",
+"ref": "23:5, 23:39",
+"status": "routed",
+"text": "`davidic-covenant` routing as at ch. 7 (roster row 44; 23:5 is a sibling ref for that row's curator). Uriah's roster listing (23:39) stays off `sojourners-and-strangers` per the 2026-08-25 pass's recorded skip (a list-i…"
+}
 ],
 "wording": {
 "in_one_verse": false,
