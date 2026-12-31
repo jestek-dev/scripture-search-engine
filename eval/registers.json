@@ -4732,6 +4732,16 @@
         "Matthew 11:28-29",
         "Lamentations 3:21-23",
         "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "who is a god like you who pardons iniquity",
+          "mustLead": "Micah 7:18"
+        },
+        {
+          "query": "if your right hand causes you to stumble cut it off",
+          "mustLead": "Matthew 5:30"
+        }
       ]
     }
   ],

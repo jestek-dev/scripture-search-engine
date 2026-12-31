@@ -157,7 +157,7 @@ entries:
       position: 1
       why: A wish that God would kill the wicked stands first, by two half phrases meeting across a sentence end ('kill the wicked. Get away from me')
     removes: Psalms 73:3 (where the same psalm begins its complaint) and Psalms 37:1, and Jeremiah 12:1 and Job 21:7, which ask the same question as Habakkuk 1:13.
-    subject: Three passages ask or answer this very question; the fourth says what the person wronged may leave to God.
+    subject: Four passages ask or answer this very question; the fifth says what the person wronged may leave to God.
     readers:
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
@@ -202,7 +202,7 @@ entries:
     declarations:
       - key: the wicked get away with it
         kind: replacesTheme
-        reason: On this wording the theme's page has Psalms 139:19 above its own passages. This page keeps two of the theme's passages, the first widened to its answer, and adds the prophet's same question (Habakkuk 1:13) and what the person wronged may leave to God (Romans 12:19-21).
+        reason: On this wording the theme's page has Psalms 139:19 above its own passages. This page keeps three of the theme's passages, two of them widened (73:16-17 to 73:12-20, and 73:26 to 73:21-26), and adds the prophet's same question (Habakkuk 1:13) and what the person wronged may leave to God (Romans 12:19-21).
         reader: P01 second reader (agent a881c6dc9c1c6188e)
     changed:
       - date: 2026-12-31
@@ -510,7 +510,7 @@ entries:
         speaker: Joseph
         kind: testimony
         extent: anchor as held
-      - extent: 'Verses 3-4 are added: verse 5 alone says "he" and "our" without saying who suffers or that he was despised and carried our pain'
+      - extent: "Verses 3-4 are added: verse 5 alone does not say that he was despised and carried our suffering. The servant is named at 52:13, outside the row"
         kind: prophecy, fulfilled in Jesus
         point: "God's own servant enters the suffering: despised, bearing our pain, wounded for our wrongs, and by his wounds we are healed"
         range: Isaiah 53:3-5
@@ -1781,15 +1781,15 @@ entries:
     declarations:
       - key: my husband cheated on me
         kind: replacesTheme
-        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added, and with Isaiah 54:5-6 read from verse 4.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: my husband is cheating on me
         kind: replacesTheme
-        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added, and with Isaiah 54:5-6 read from verse 4.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: my husband had an affair
         kind: replacesTheme
-        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added.
+        reason: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added, and with Isaiah 54:5-6 read from verse 4.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-j2
     title: My wife was unfaithful
@@ -3202,11 +3202,11 @@ entries:
     declarations:
       - key: take my life
         kind: replacesTheme
-        reason: The page is that of the other searches of page A, with the one passage that prints these words after the chosen ones.
+        reason: The page is that of the other searches of page A. The one verse that prints these words (Psalm 56:6) is left off, as another meaning.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: take my life
         kind: notAQuotation
-        reason: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of their own. The passage stands last and is read to verse 9, where God has counted the tears and is for him.
+        reason: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of their own. So the verse is not shown.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-a2-i-have-no-hope
     title: Ready to give up, empty, without hope, with the verses that print this search's words
@@ -3757,7 +3757,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
+    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown, except Isaiah 13:16 and Zechariah 14:2, left off for harm (an oracle of judgment a survivor may read as God's punishment of her; a verse saying God gathered the attackers, in a passage on the end times), and Song of Solomon 4:9, another sense. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
     themes:
       - range: Psalms 10:14
         concept: refuge-and-justice-for-the-oppressed
@@ -3811,7 +3811,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which tells a parent in mourning the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
     themes:
       - range: Psalms 34:18
         concept: pregnancy-and-child-loss
@@ -3865,7 +3865,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Psalm 58:8.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Psalm 58:8. "Born at the wrong time" is no longer counted (another sense, Paul of himself), so 1 Corinthians 15:8 is not shown.
     themes:
       - range: Psalms 34:18
         concept: pregnancy-and-child-loss
@@ -4220,7 +4220,7 @@ entries:
       sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Page E3 without Romans 8:1-2 and John 9:2-3, and with Matthew 11:28-29 from page B, which answered this search before (critic, 2026-12-31, reading of the built pages, F1)
     condition: meets a living person in fear with mercy; neither tells them they will be condemned nor tells them they will not (Decision 2B, which page B carried for this search)
-    note: This search stood on page B until 2026-12-31. Jesse agreed that day (answer 11) that the critic may move it to a page with mercy passages, and the critic drew this page for it. It keeps the condition page B carried for this search (Decision 2B) and shows neither Romans 8:1-2 nor John 9:2-3, for the reasons the approved page gives.
+    note: This search stood on page B until 2026-12-31. Jesse agreed that day (answer 11) that the critic may move it to a page with mercy passages, and the critic drew this page for it. It keeps the condition page B carried for this search (Decision 2B) and shows neither Romans 8:1-2 nor John 9:2-3, for the reasons the approved page gives. Page B leaves off Lamentations 3:21-23 and Psalm 34:18 because, after a death by suicide, each can be read as an answer of no to the question about hell. Here the person asking is alive, and both speak of mercy today to one who can still turn to God, so they are shown.
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)

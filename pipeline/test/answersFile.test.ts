@@ -1,5 +1,7 @@
 /** The structure of `ontology/aliases/answers.yaml`: a malformed page is an error, never a page with less in it. */
 
+import { readFileSync } from 'node:fs';
+
 import { describe, expect, it } from 'vitest';
 
 import { stringify } from 'yaml';
@@ -70,5 +72,19 @@ describe('parseAnswersFile', () => {
     expect(parseAnswersFile('').errors).toHaveLength(1);
     expect(parse({}).errors).toHaveLength(1);
     expect(parse([page], { hymns: [] }).errors.join()).toMatch(/unknown field "hymns"/);
+  });
+});
+
+describe('the pages file of this repository', () => {
+  const real = parseAnswersFile(readFileSync(new URL('../../ontology/aliases/answers.yaml', import.meta.url), 'utf8'));
+
+  it('reads Psalm 73 through on the page it was split for: nothing stands between the two rows', () => {
+    // The critic of the passages asked for Psalms 73:12-26. A row holds at most twelve verses, so it is two rows,
+    // and the critic found the split sound on one condition: 73:21-26 ("For my soul was grieved") follows 73:12-20 directly.
+    expect(real.errors).toEqual([]);
+    const ranges = real.entries.find((entry) => entry.id === 'the-wicked-get-away')!.passages.map((each) => each.range);
+    const first = ranges.indexOf('Psalms 73:12-20');
+    expect(first).toBeGreaterThanOrEqual(0);
+    expect(ranges[first + 1]).toBe('Psalms 73:21-26');
   });
 });

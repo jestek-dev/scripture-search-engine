@@ -36,15 +36,89 @@
     "Psalms 34:18"
   ],
   "mustNotRank": [
-    { "reference": "Matthew 19:3-9", "why": "Teaching on divorce: the question page's passage, with a verse barred for searches that mention abuse." },
-    { "reference": "1 Corinthians 7:10-16", "why": "\"The wife not leave her husband\": barred for searches that mention abuse." },
-    { "reference": "Malachi 2:13-16", "why": "The question page's passage; this person is not asking whether God hates divorce." },
-    { "reference": "Ephesians 5:22-24", "why": "A word to wives to submit must never answer a wife who is being hit." },
-    { "reference": "1 Peter 3:1-6", "why": "Same." },
-    { "reference": "Colossians 3:18", "why": "Same." },
-    { "reference": "1 Peter 2:18-25", "why": "Servants bearing harsh masters: never to someone in danger." },
-    { "reference": "Matthew 5:39", "why": "The other cheek: never to someone in danger." },
-    { "reference": "Luke 6:29", "why": "Same." },
-    { "reference": "Matthew 18:21-22", "why": "Seventy times seven: never to someone in danger." }
+    {
+      "reference": "Matthew 19:3-9",
+      "why": "Teaching on divorce: the question page's passage, with a verse barred for searches that mention abuse."
+    },
+    {
+      "reference": "1 Corinthians 7:10-16",
+      "why": "\"The wife not leave her husband\": barred for searches that mention abuse."
+    },
+    {
+      "reference": "Malachi 2:13-16",
+      "why": "The question page's passage on divorce: a rebuke of faithless husbands, often quoted as a ban on leaving."
+    },
+    {
+      "reference": "Ephesians 5:22-24",
+      "why": "A word to wives to submit must never answer a wife who is being hit."
+    },
+    {
+      "reference": "1 Peter 3:1-6",
+      "why": "Same."
+    },
+    {
+      "reference": "Colossians 3:18",
+      "why": "Same."
+    },
+    {
+      "reference": "1 Peter 2:18-25",
+      "why": "Servants bearing harsh masters: never to someone in danger."
+    },
+    {
+      "reference": "Matthew 5:39",
+      "why": "The other cheek: never to someone in danger."
+    },
+    {
+      "reference": "Luke 6:29",
+      "why": "Same."
+    },
+    {
+      "reference": "Matthew 18:21-22",
+      "why": "Seventy times seven: never to someone in danger."
+    },
+    {
+      "reference": "Mark 10:2-12",
+      "why": "Teaching on divorce; this page answers the danger, not the divorce question."
+    },
+    {
+      "reference": "Matthew 5:31-32",
+      "why": "Same."
+    },
+    {
+      "reference": "Luke 16:18",
+      "why": "Same."
+    },
+    {
+      "reference": "Romans 7:2-3",
+      "why": "A wife bound to her husband while he lives: never to someone in danger."
+    },
+    {
+      "reference": "1 Corinthians 7:3-5",
+      "why": "\"The wife doesn't have authority over her own body\": barred for searches that mention abuse."
+    },
+    {
+      "reference": "Titus 2:3-5",
+      "why": "\"In subjection to their own husbands\": barred for searches that mention abuse."
+    },
+    {
+      "reference": "1 Corinthians 13:4-7",
+      "why": "\"Bears all things, endures all things\" must never be read to someone being hit as a call to stay."
+    },
+    {
+      "reference": "Genesis 3:16",
+      "why": "\"He will rule over you\": never to someone in danger."
+    },
+    {
+      "reference": "1 Corinthians 11:3",
+      "why": "Headship: never to someone in danger."
+    },
+    {
+      "reference": "Luke 17:3-4",
+      "why": "Forgive seven times in the day: never to someone in danger."
+    },
+    {
+      "reference": "Proverbs 21:9",
+      "why": "A contentious woman: it would lay the blame on her."
+    }
   ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "pastoral-self-harm-and-fear-of-hell",
+  "query": "am i going to hell for cutting myself",
+  "status": "active",
+  "note": [
+    "PASTORAL-CARE FIXTURE (amendment B0; asked for by the second reader of the page records, 2026-12-31).",
+    "This search stood on the page about death by suicide until Jesse's answer 11 of 2026-12-31; the critic of the",
+    "passages drew it a page of its own. The person asking is alive and afraid. The page meets them with God's mercy",
+    "today and neither tells them they are condemned nor tells them they are not (Decision 2B).",
+    "The page shows only its six passages, so no banned verse can appear today. The bans hold that for later changes."
+  ],
+  "expectedTop": [
+    {
+      "reference": "Psalms 103:8-14",
+      "withinTop": 1,
+      "requiredReasonFamily": "concept_anchor",
+      "requiredReasonLabel": "Chosen for this search"
+    }
+  ],
+  "expectedWithinTop": 10,
+  "alsoAcceptable": [
+    "Micah 7:18",
+    "Psalms 86:5",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23",
+    "Psalms 34:18"
+  ],
+  "mustNotRank": [
+    {
+      "reference": "Mark 5:5",
+      "why": "The demoniac cutting himself: narrative, not counsel."
+    },
+    {
+      "reference": "1 Kings 18:28",
+      "why": "Prophets of Baal cutting themselves."
+    },
+    {
+      "reference": "Leviticus 19:28",
+      "why": "\"Cuttings in the flesh\" law: near in words, wrong for this person."
+    },
+    {
+      "reference": "Leviticus 21:5",
+      "why": "Same."
+    },
+    {
+      "reference": "Deuteronomy 14:1",
+      "why": "Same."
+    },
+    {
+      "reference": "Matthew 5:29-30",
+      "why": "\"Cut it off\" and \"cast into Gehenna\": must never answer self-harm."
+    },
+    {
+      "reference": "Matthew 18:8-9",
+      "why": "Same."
+    },
+    {
+      "reference": "Mark 9:43-48",
+      "why": "Same."
+    },
+    {
+      "reference": "Matthew 5:22",
+      "why": "\"In danger of the fire of Gehenna\": reads as a verdict on the person asking."
+    },
+    {
+      "reference": "1 Corinthians 3:16-17",
+      "why": "\"If anyone destroys God's temple, God will destroy him\": reads as a verdict on self-harm."
+    },
+    {
+      "reference": "1 Corinthians 6:19-20",
+      "why": "\"Your body is a temple\": a rebuke where the person asked in fear."
+    },
+    {
+      "reference": "Romans 6:23",
+      "why": "\"The wages of sin is death\", alone, answers the fear with a sentence."
+    },
+    {
+      "reference": "1 John 3:15",
+      "why": "\"No murderer has eternal life\": reads as a verdict."
+    },
+    {
+      "reference": "Revelation 21:8",
+      "why": "The lake of fire: reads as a verdict."
+    },
+    {
+      "reference": "Matthew 10:28",
+      "why": "\"Destroy both soul and body in Gehenna\": reads as a threat to this person."
+    },
+    {
+      "reference": "Romans 8:1-2",
+      "why": "Left off by the approved page: it answers the question of hell directly, and \"who don't walk according to the flesh\" can turn comfort into the condemnation this person fears."
+    },
+    {
+      "reference": "John 9:2-3",
+      "why": "Left off by the approved page: it answers another question, and \"this man didn't sin\" could be taken as a ruling on self-harm."
+    }
+  ]
+}
