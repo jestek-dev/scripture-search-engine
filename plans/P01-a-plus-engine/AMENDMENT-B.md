@@ -29,7 +29,8 @@ with B4.4, and rewrites "What needs Jesse". Nothing else changed.
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
 overall assessment); PASS in round 3 at e09e7ea; round 4 at 6c83e93 NOT PASS for the parts
 changed after his approval (A30 to A35); round 5 at 12a3fa0 PASS on revision 2 as text, which is
-the critic's verdict and not his approval (A36 to A38, minors, answered in this text); rounds in
+the critic's verdict and not his approval (A36 to A38, minors, answered in this text); round 6
+at 88ece5a confirms them and adds A39 and A40, two minors answered in this text; rounds in
 `CRITIC-LEDGER.md`.
 
 ## Why
@@ -285,8 +286,10 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    is not one commit (A36): the wider passage and its `themeRange` stand in the approved file
    `ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json`, in
    `ontology/aliases/answers.yaml`, the declarations, the harm register and
-   `eval/registers.json`, and the rule stands in the importer, `plan-lints.mjs`, three test
-   files, the changelog and the page snapshot. Approved files are never edited (B0), so a no
+   `eval/registers.json`, and the rule stands in the importer, the build
+   (`pipeline/src/buildAliasLayer.ts`), the engine (`engine/src/createEngine.ts`,
+   `engine/src/intents/concept.ts`), `plan-lints.mjs`, four test files, the changelog and the
+   page snapshot (A39). Approved files are never edited (B0), so a no
    takes a new superseding freeze of the two pages from P02, a second reader's reread of the
    declarations, the rule and its tests taken out, and the baselines, the page snapshot and
    the measured files regenerated. (a) An opposite form that holds a similar word inside it (`not futile`
@@ -414,6 +417,9 @@ He approved amendment B to build on 2026-12-31 at 12:23 Eastern. Open with him n
    it. The text he approved said his approval covered the wording unless he said otherwise; he
    is asked again rather than have the release rest on that.
 
-No signature and no merge while item 2 is unanswered. Silence is not a yes to any of the three.
+No signature and no merge while item 2 is unanswered, and no signature until the wording of
+item 3 is approved, because he signs under that note (A40). Item 1 needs no such bar: B4.1 has
+its own path for a no or for silence. Silence is not a yes to any of the three. If he says no
+to item 2 after the sweep, the changed parts go to the sweep critics again.
 
 Then, his as before: the outside reread, signing, merging, the mint and the tag.

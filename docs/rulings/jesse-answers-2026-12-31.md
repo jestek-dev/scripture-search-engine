@@ -1,4 +1,4 @@
-# Jesse's eleven answers of 2026-12-31 (0.15.0, after the two outside audits)
+# Jesse's answers of 2026-12-31: eleven at 11:41 Eastern and a twelfth at 15:07 (0.15.0, after the two outside audits)
 
 A record, not a rule. It says what was asked, what he answered, which reader's
 doubt each answer settles, and where the answer is built. Nothing here is read
@@ -105,6 +105,21 @@ rest wait and are listed as a known gap.
 
 ## What is still his
 
-The wording of the exception in question 3; one existing test line for the
-Torrey wording; the outside reread, the signatures, the merge, the mint and the
-tag.
+Asked together on 2026-12-31 at 16:31 Eastern, and unanswered when this was
+written: the wording of the exception in question 3; one existing test line for
+the Torrey wording; and whether Titus 2:11-14 stays on `crisis-w-addiction` and
+`crisis-w-alcoholism`, where the topic list holds 2:11-12 (it needed one build
+rule relaxed after he approved the plan; on a no both pages return to 2:11-12).
+No signature and no merge while the Titus question or the wording is open;
+silence is not a yes. Then the outside reread, the signatures, the merge, the
+mint and the tag.
+
+## Where the verse-by-verse reasons are
+
+The passages thread's critic ruled twice on the audits' verses. The first
+ruling is named above. The second, which gives every named finding a change or
+a refusal with its reason (why 1 Samuel 23:13 stays, for one), is on that
+thread's branch at commit 62ef488 as
+`plans/P02-verse-connections/evidence/rev2/lead-pages/critic-ruling-2-outside-audits-2026-12-31.md`;
+a copy as it stood at its commit 81a071a is filed here beside the audits:
+`plans/P01-a-plus-engine/evidence/build/reviews/outside-audits/p02-critic-ruling-2-outside-audits-2026-12-31.md`.

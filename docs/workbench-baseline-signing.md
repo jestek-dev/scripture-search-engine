@@ -39,7 +39,10 @@ the independence policy is quoted on the page rather than restated.
    explicit confirm click writes:
    - `docs/reviews/<date>-j39-baseline-signing.md` — the reviewer's text,
      byte-for-byte (absolute local paths are refused before writing, the
-     same patterns the docs-governance guard enforces after);
+     same patterns the docs-governance guard enforces after). The name
+     holds only the date: a second signing on the same date replaces the
+     first record in the working tree, so commit the first before signing
+     again;
    - `eval/baselines/probes.approval.json` — schema v2, including
      `reviewPacketSha256`;
    - `eval/baselines/ordering.snapshot.approval.json` — schema v2,
