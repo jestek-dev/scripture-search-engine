@@ -172,7 +172,7 @@ try:
     HAND = {'': {'README.md', 'tag-aliases.json', 'held-marks.json', 'passage-notes.json',
                  'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json',
                  'disputed-passages.yaml', 'themes.yaml', 'names.yaml', 'torrey-headings.yaml', 'speakers.yaml',
-                 'guards.yaml', 'guards-by-hand.yaml'},
+                 'guards.yaml', 'guards-by-hand.yaml', 'questions.yaml', 'questions-by-hand.yaml'},
             'extracts': {'crisis-themes.json'}}
     compared = 0
     for sub in ('', 'extracts', 'shortlists'):

@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists, readDisputed, readGuards, readSpeakers, type DisputedDoc, type GuardsDoc } from '../src/readingList/load.js';
+import { loadLists, readDisputed, readGuards, readQuestions, readSpeakers, type DisputedDoc, type GuardsDoc, type QuestionsDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -923,6 +923,60 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(named(['olivet discourse'])).toMatch(/a subject on hold/);
     expect(named([{ name: 'mark of the beast', proposed: true }])).toMatch(/a subject on hold/);
     expect(named([{ name: 'Mark of the Beast', proposed: true }])).toMatch(/a subject on hold/);
+  });
+  it('questions.yaml: a listed wording may test and a listed question may be answered, but never one on hold', () => {
+    expect(real.questions?.size).toBeGreaterThan(150);
+    expect(real.questions?.get('family.family-life')).toContain('returning home');
+    // the added wordings the plan names stand beside the sorted topics
+    expect(real.questions?.get('god.assurance')).toContain('once saved always saved');
+    expect(real.questions?.get('church.baptism')).toContain('infant baptism');
+    // on hold by its own subject, and waiting with its family; the crisis question beside them is not on hold
+    expect(real.heldQuestions?.has('sex.same-sex')).toBe(true);
+    expect(real.heldQuestions?.has('end-times.signs-and-dates')).toBe(true);
+    expect(real.heldQuestions?.has('family.abortion')).toBe(true);
+    expect(real.heldQuestions?.has('god.election-and-free-will')).toBe(true);
+    expect(real.heldQuestions?.has('sex.adultery')).toBe(true);
+    expect(real.heldQuestions?.has('hardship.sexual-violence')).toBe(false);
+    expect(real.heldQuestions?.has('death.suicide')).toBe(false);
+    const withQuestions = lists({ questions: real.questions, heldQuestions: real.heldQuestions });
+    const of = (field: string, over: Rec): string => errorsOf([{ ...lukeCentral, ...over }], withQuestions).filter((e) => e.startsWith(field)).join(' | ');
+    expect(of('test_search', { test_search: 'returning home' })).toBe('');
+    expect(of('test_search', { test_search: 'Returning  Home' })).toBe('');
+    expect(of('test_search', { test_search: 'a search nobody listed' })).toMatch(/own wordings or a wording in questions.yaml/);
+    expect(of('test_search', { test_search: 'homosexuality' })).toMatch(/sex\.same-sex, a question on hold/);
+    expect(of('test_search', { test_search: 'end times' })).toMatch(/a question on hold/);
+    expect(of('test_search', { test_search: 'adultery' })).toMatch(/sex\.adultery, a question on hold/);
+    expect(of('answers_question', { answers_question: 'family.family-life' })).toBe('');
+    expect(of('answers_question', { answers_question: 'hardship.sexual-violence' })).toBe('');
+    expect(of('answers_question', { answers_question: 'family.no-such-question' })).toMatch(/is not a question id/);
+    expect(of('answers_question', { answers_question: 'sex.same-sex' })).toMatch(/a question on hold/);
+    expect(of('answers_question', { answers_question: 'sex.adultery' })).toMatch(/a question on hold/);
+    expect(of('answers_question', { answers_question: 'family.abortion' })).toMatch(/a question on hold/);
+    // a theme's own wording is still a test search, whatever the questions list holds
+    expect(of('test_search', { test_search: 'repentance' })).toBe('');
+  });
+  it('questions.yaml is refused when it would mislead: an id twice, no wording, a wording under two questions, a hold that names nothing', () => {
+    const subjects = new Map([
+      ['held:end-times', { id: 'held:end-times', onHold: true, readings: [] }],
+      ['alcohol', { id: 'alcohol', onHold: false, readings: ['a', 'b'] }],
+    ]);
+    const q = (over: Record<string, unknown> = {}): Record<string, unknown> => ({ id: 'walk.prayer', samples: ['how to pray'], ...over });
+    const read = (questions: unknown[]): unknown => readQuestions({ questions } as QuestionsDoc, subjects);
+    expect(readQuestions({ questions: [q(), q({ id: 'walk.fasting', samples: ['fasting'], also: [{ wording: 'when to fast', from: 'x' }], held: 'held:end-times' })] } as QuestionsDoc, subjects)).toEqual({
+      questions: new Map([['walk.prayer', ['how to pray']], ['walk.fasting', ['fasting', 'when to fast']]]),
+      held: new Set(['walk.fasting']),
+    });
+    expect(readQuestions({ questions: [q({ waits_on: 'held:end-times' })] } as QuestionsDoc, subjects).held.has('walk.prayer')).toBe(true);
+    expect(() => read([])).toThrow(/no questions/);
+    expect(() => read([q(), q()])).toThrow(/given twice/);
+    expect(() => read([q({ id: 'Prayer' })])).toThrow(/not a question id/);
+    expect(() => read([q({ samples: [] })])).toThrow(/has no wording/);
+    expect(() => read([q({ samples: ['How to pray'] })])).toThrow(/not plain lower case/);
+    expect(() => read([q(), q({ id: 'walk.fasting' })])).toThrow(/stands under walk.prayer and walk.fasting/);
+    expect(() => read([q({ held: 'alcohol' })])).toThrow(/not a subject on hold/);
+    expect(() => read([q({ held: 'held:nothing' })])).toThrow(/not a subject on hold/);
+    expect(() => read([q({ waits_on: 'alcohol' })])).toThrow(/not a subject on hold/);
+    expect(() => read([q({ held: true })])).toThrow(/must name a subject on hold/);
   });
   it('torrey-headings.yaml: every heading is there, and a heading is a witness only for a theme it speaks to', () => {
     expect(real.torreyThemes?.size).toBe(new Set((real.torrey ?? []).map((t) => t.heading)).size);
