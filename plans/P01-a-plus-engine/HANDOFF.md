@@ -18,15 +18,16 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 
 | Item | Tier | Status |
 |---|---|---|
-| B0. The pages (P02's freeze 17416f8) | data | BUILT (391b594); second reader PASS round 2 (28d6d8e, c22076e) and round 3 on the declarations (b8b6b4a) |
-| B1. Page gate compares the whole result | High | IN PROGRESS: round 1 NOT PASS (3 majors, 2 minors), fixed in c907800, round 2 owed |
-| B2. Lint on an approved page | High | IN PROGRESS: round 1 NOT PASS (2 majors, 3 minors), fixed in b8b6b4a and f997104, round 2 owed |
-| B3. Result limit | Normal | PASSED (round 1, b8e1d55); its four minors fixed in 46aafc8, shown to the same critic |
-| B4. Labels | High | IN PROGRESS: round 1 NOT PASS (2 majors, 4 minors), fixed in c97ecab but for B4-C3 (P02's data, sent to it); B4.1 waits for Jesse's yes on one test value; round 2 owed |
-| B5. Damaged release database refused | Low | PASSED (round 1, b8e1d55) |
-| B6. Signing page | High | IN PROGRESS: round 1 NOT PASS (2 majors, 5 minors), fixed in 6158656, round 2 owed |
-| B7. Who signs this release | Low | PASSED (round 1, b8e1d55) as COPY DRAFT; the wording is Jesse's (RELEASE proof open) |
-| B8. Release steps | Low | IN PROGRESS: round 1 NOT PASS (1 blocker, 2 majors, 5 minors), fixed in 63cabe8, round 2 owed |
+| B0. The pages (P02's second freeze 17416f8 and third freeze 81a071a) | data | BUILT (391b594; third freeze db44e06); second reader PASS round 2 (28d6d8e, c22076e), round 3 (b8b6b4a) and round 4 on the declarations (db44e06); the third freeze's script and rows read by the B2 and B4 critics in round 2 |
+| B1. Page gate compares the whole result | High | IN PROGRESS: round 2 (6c83e93) NOT PASS, one new blocker B1-C6 (my fix for C5 left the CI regeneration step red on every run); fixed in 551ebcb; round 3 owed. All five round-1 findings closed |
+| B2. Lint on an approved page | High | PASSED (round 2, 6c83e93); its three new minors fixed in 8b154ce but for one part of B2-C8 (not taken, reason in the ledger), shown to the same critic |
+| B3. Result limit | Normal | PASSED (round 1, b8e1d55; round 2, 6c83e93); one new minor (changelog wording) fixed |
+| B4. Labels | High | UNVERIFIED for B4.1 alone (round 2, 6c83e93): everything built passes, no blocker or major; B4.1 waits for Jesse's yes on one test value, and the critic cannot write PASS until it is built or he drops it. B4-C3 open, accepted by the critic for this release. B4.4(b) waits for Jesse's yes (plan critic A30) |
+| B5. Damaged release database refused | Low | PASSED (round 1, b8e1d55; rechecked round 2, 6c83e93, on a full database) |
+| B6. Signing page | High | PASSED (round 2, 6c83e93); its four new minors fixed, shown to the same critic |
+| B7. Who signs this release | Low | PASSED (round 1; unchanged in round 2) as COPY DRAFT; the wording is Jesse's (RELEASE proof open) |
+| B8. Release steps | Low | PASSED (round 2, 6c83e93); its four minors fixed |
+| Amendment B itself, revision 2 | | NOT PASS in the plan critic's round 4 (one major, A30: B4.4(b) needs Jesse's yes; five minors); revision 2 written; round 5 owed; Jesse asked at 16:31 Eastern |
 | Sweep of amendment B | | not started: after every item has passed or stopped |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
@@ -42,7 +43,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 8. How often a near wording still misses its page (`engine/CHANGELOG.md`, 0.15.0). The crisis ones are with the P02 thread.
 9. The page table holds 1,040,384 of its 1,048,576 bytes (`eval/budgets.json`). The next page needs a larger limit.
 
-**Since amendment B (2026-12-31), waiting on Jesse:** (a) one existing test value for the Torrey wording (B4-D1); (b) the wording of the signing exception (B7). **Answered:** in the P02 thread, 15:07 Eastern, on searches about leaving or divorcing a violent spouse: "Only four now, no limit change". The four are on page D (third freeze, db44e06); the other 108 wait for the next release; the limit in `eval/budgets.json` is unchanged. **To be told plainly, not asked:** Proverbs 27:12 on page D also shows on these four searches, and P02 rewords the page's record note in its next freeze (R4-1, log entry of 15:55 Eastern). Items 3, 4 and 9 above are settled or overtaken: he signs (answer 3); the opposite label is built (B4); **the page table holds 1,044,480 of 1,048,576 bytes on the full build, 4,096 free: no further search fits in this release.**
+**Since amendment B (2026-12-31), waiting on Jesse, asked together in the thread at 16:31 Eastern as three yes or no lines:** (a) one existing test value for the Torrey wording (B4-D1; first asked 12:24); (b) B4.4(b): keep Titus 2:11-14 on `crisis-w-addiction` and `crisis-w-alcoholism`, which needed one build rule relaxed after his approval (plan critic A30; on no, both pages return to 2:11-12); (c) the wording of the signing exception (B7). **Answered:** in the P02 thread, 15:07 Eastern, on searches about leaving or divorcing a violent spouse: "Only four now, no limit change". The four are on page D (third freeze, db44e06); the other 108 wait for the next release; the limit in `eval/budgets.json` is unchanged. **To be told plainly in the closing report, not asked:** Proverbs 27:12 on page D also shows on these four searches, and P02 rewords the page's record note in its next freeze (R4-1); answer 7 was narrowed to `giving up` after the text he approved, so some verses stay on single-word pages that the approved text would have taken off (A31); the changed test setups (B1-D1, B1-D2, B2-D1, B2-D2, B0-D1, B2-D5). Items 3, 4 and 9 above are settled or overtaken: he signs (answer 3); the opposite label is built (B4); **the page table holds 1,044,480 of 1,048,576 bytes on the full build, 4,096 free: no further search fits in this release.**
 
 ## Jesse's steps to release 0.15.0
 
@@ -68,7 +69,7 @@ npm run build:engine
    - `verify`, on both systems, by three steps and no others:
      - `Unit tests`: one test only, in `eval/test/gauntlet-machine-report.test.ts`, which waits for the signatures. Any other failing test is a fault.
      - `Admission gauntlet and baseline approval`: skipped while that test is red; when it runs it is red too (G2 and G8) until the signatures.
-     - `Regenerate ordering snapshot and page snapshot on this OS`: red by design, because that run ends with exit code 1 whether or not it rewrote a file.
+     - `Regenerate ordering snapshot and page snapshot on this OS`: red until the signatures, because that run is a whole gauntlet and its verdict is REJECT for G2 and G8. Once signed it is green when it rewrites no file. (For some hours on 2026-12-31 a step before it removed the committed page snapshot, which made this step red on every run, signed or not: B1-C6, found by the B1 critic in round 2 and taken out.)
    - Inside `verify`, the two steps `Committed ordering snapshot matches this OS byte-for-byte` and `Committed page snapshot matches this OS byte-for-byte` **must be green on both systems**. They run after a red step too, and are the proof before signing that Linux and Windows give the committed bytes (run 53017545779 on b8e1d55: both green on both, and the two uploaded page snapshots have the same SHA-256 as the committed file).
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` are skipped until `verify` is green, so they first run after the signatures (step 3). They must be green then, before the merge.
    - `battery (full artifact) — cross-leg agreement` is red while the battery's build is.
@@ -96,7 +97,17 @@ npm run build:engine
    npm run compile-universe --workspace sweep
    npm run select-seeds --workspace sweep
    ```
-   and commit `sweep/universe/`. After the last page change, also `node eval/scripts/measure-harm.mjs ... --write yes` (the whole command is in the log entry of 2026-12-31 15:55 Eastern) and the changed-results file. Then every suite, `npm test`, before anything is said to be green.
+   and commit `sweep/universe/`. After the last page change, also the two measured files (B8-C11: the commands whole, with named inputs):
+   ```sh
+   # OLD_ENGINE: the `dist` folder of the published engine 0.14.0 (the npm package of that version, unpacked)
+   # OLD_DB:     a full build from sources of main at 86c59fd (in a worktree of that commit)
+   # NEW_DB:     a full build from sources of this branch
+   node eval/scripts/measure-harm.mjs --old "$OLD_ENGINE" --old-db "$OLD_DB" --new engine/dist --new-db "$NEW_DB" --write yes
+   node eval/scripts/changed-results.mjs --old "$OLD_ENGINE" --old-db "$OLD_DB" --new engine/dist --new-db "$NEW_DB" \
+     --queries plans/P01-a-plus-engine/evidence/queries-all.txt --expect registered \
+     > plans/P01-a-plus-engine/evidence/build/item5-changed-results.txt
+   ```
+   and commit `docs/rulings/harm-measurements.json`, `docs/rulings/harm-candidates.md` if it changed, and the changed-results file. Then every suite, `npm test`, and `npm run typecheck`, before anything is said to be green.
 
    **Then sign:**
    ```sh

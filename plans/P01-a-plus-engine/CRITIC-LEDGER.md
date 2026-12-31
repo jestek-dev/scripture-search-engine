@@ -1009,3 +1009,38 @@ Plan: `AMENDMENT-B.md`, approved by Jesse 2026-12-31 12:23 Eastern. Every critic
 **Second reader of the declarations, round 4** (a881c6dc9c1c6188e, Opus, reads only; after P02's third freeze, working tree before db44e06): PASS on the declarations at sha256 8ded82c5..., which gained one entry in their list of approved files and nothing else. Review: `evidence/build/reviews/amendment-b/declarations-round4.md`. R4-1 (major, not in the declarations; for P02's critic and Jesse): Proverbs 27:12 on page D against the page's new record note. **Outcome:** P02's critic ruled the verse stays on all four searches and the note is reworded in P02's next freeze; the note is a record no searcher sees; told to Jesse plainly in the closing report; open on the wording only. R4-2 (minor, a stale note in the older fixture): fixed in db44e06. R4-3 (minor, optional, which of P02's ledgers the reader line names): not taken, as the reader advised.
 
 **P02's third freeze** (its 81a071a, its critic round 13 PASS, in its own ledger): reviewed here as part of B0 in round 2 by the B2 critic (the freeze script and the lint) and the B4 critic (the rows on the built database).
+
+### Round 2, commit 6c83e93 (same critics, resumed; reviews `*-round2.md`)
+
+| Item | Critic | Verdict | Scores |
+|---|---|---|---|
+| B1 | a66d0f962bee9bdac | NOT PASS: 1 new blocker (B1-C6); C1 to C5 closed | plan 10, intent 10, correctness 5, security 10, evidence 10, strength 5 |
+| B2 | a1e6c08f7f810366e | PASS: 3 new minors | 10, 10, 9, n/a, 9, 10 |
+| B3 | aa62c7990975b9d82 | PASS: 1 new minor; no second version bump needed (330 outcomes compared with b8e1d55, 0 different) | 10, 10, 10, 10, 10, 10, documentation 9 |
+| B4 | a912ae7a39e24d934 | UNVERIFIED for B4.1 alone; everything built passes; 1 new minor | plan n/a (10 for what is built), 10, 9, 10, 10, 10 |
+| B5 | a4840a1aa977b8dd4 | PASS (rechecked on a full database it built itself, sha256 a5b25245...) | all 10 |
+| B6 | a2d6fa407ba3b5867 | PASS: 4 new minors | 10, 10, 9, 10, 9, 9 |
+| B7 | a4840a1aa977b8dd4 | PASS (unchanged) | 10, 10, 10, n/a, 10, 10 |
+| B8 | a4840a1aa977b8dd4 | PASS: 4 minors | 9, 9, 9, 10, 9, 10 |
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| B1-C6 | blocker | my fix for C5 removed the committed page snapshot before the CI regeneration run; the gauntlet then always ends "identity changed", exit 1, so `verify` would stay red after the signatures (seen in CI run 53036676744) | fixed 551ebcb: a time mark instead; the byte-for-byte step requires the file newer than the mark. Checked by hand here; to be seen in CI on the pushed commit. HANDOFF line corrected |
+| B2-C6 | minor | a same-subject mark or a false approval could be put on an approved passage | fixed 8b154ce |
+| B2-C7 | minor | the reading record was not tied to the reading it names | fixed 8b154ce: a file whose text names the sha256 |
+| B2-C8 | minor | the four-searches freeze accepted a third page, any number of reworded reasons, a missing `cameOff` | fixed 8b154ce but for "at most one reworded reason": an existing test (db44e06) expects that a reason may be reworded; not changed without Jesse; the source bytes are pinned by sha256 |
+| B2-D5 | (mine, disclosure) | the lint tests' healthy fixture and reading now carry what the stricter lint requires | setup only, no expected value; named to Jesse |
+| B3-C5 | minor | the changelog said the whole options object is fixed at creation | fixed (changelog) |
+| B4-C3 | minor | carried: negated similar words labelled two ways | accepted by the critic for this release; its note that the rule does not explain 1 Corinthians 15:10 passed to the P02 thread |
+| B4-C7 | minor | the changelog promises the "includes" line on two chosen passages that rightly carry none | fixed (changelog) |
+| B4 suggestion | | the rows script should fail on a silent verse in a chosen or theme row | taken; 0 differences on the full database |
+| B6-C8 | minor | an ordering snapshot edited after step 2, identity untouched, was signed unseen | fixed: `shownOrderingSnapshotSha256` beside `shown` (not a field of it: two existing tests give `shown`'s exact fields) |
+| B6-C9 | minor | the routes could stop passing `shown` and no test noticed | fixed: a test holds both routes, as written, to it |
+| B6-C10 / B8-C9 | minor | the filed dry-run digest was older than the baselines | fixed: dry run again (2b50f18e...), older evidence dated |
+| B6-C11 | minor | `git ls-tree --format` needs git 2.36 | fixed: plain listing |
+| B8-C5 | minor | the answers record's rewording figures were from before the third freeze | fixed |
+| B8-C10 | minor | the outside reread was not sent to the four new searches | fixed: the prompt names the file, the four keys of `crisis-d`, Proverbs 27:12 and the 15:07 answer |
+| B8-C11 | minor | the regeneration commands pointed at the builder's paths | fixed: both commands whole in the release steps |
+
+**Amendment B, plan critic round 4** (a1caee390351daa0f, on the changes 3d38fd7 to 6c83e93; `amendment-b-plan-round4.md`): NOT PASS for the changed parts. Scores: intent 7, code truth 10, no regression 10, safeguards 10, executability 9, strength 10, consistency 7. **A30, major:** B4.4(b) was added to an approved item without Jesse's approval; it relaxes an existing refusal and four labels change. Outcome: asked of Jesse at 16:31 Eastern; revision 2 of the amendment marks it; kept built meanwhile, since it can be undone. A31 (minor): say the answer-7 reversal plainly in the closing report: taken. A32 to A35 (minors: "What needs Jesse", the third freeze in the amendment, a path for a no on B4.1, B4.2 against B4.4): fixed in revision 2. Its correction of me: he approved the text at ccac920, so c539c8d too came after the text he approved. The third freeze needed no new approval: his card answer is the approval.
+
