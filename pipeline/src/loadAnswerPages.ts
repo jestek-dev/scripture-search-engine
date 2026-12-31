@@ -45,7 +45,11 @@ export function readPageReferences(root = REPO_ROOT): Pick<AnswerPageInputs, 'ba
 export function pageReport({ wordPages, excused }: Pick<ReturnType<typeof compileAnswerPages>, 'wordPages' | 'excused'>): readonly string[] {
   return [
     ...wordPages.map((page) => {
-      const similar = page.synonyms.length === 0 ? '' : `, ${page.holding - page.holdingWord} more hold a similar word (${page.synonyms.join(', ')})`;
+      const opposites = page.opposites ?? [];
+      const similar = page.synonyms.length + opposites.length === 0 ? ''
+        : opposites.length === 0
+          ? `, ${page.holding - page.holdingWord} more hold a similar word (${page.synonyms.join(', ')})`
+          : `, ${page.holding - page.holdingWord} more hold a similar word (${page.synonyms.join(', ')}) or an opposite one (${opposites.join(', ')})`;
       const others = Object.entries(page.notForms).map(([word, verses]) => `; set aside as another word: ${word} in ${verses} verses`).join('');
       return `word page: ${page.id}: ${page.holdingWord} verses hold the word (${page.forms.join(', ')})${similar}; ${page.shown} shown, ${page.leftOff} left off${others}`;
     }),

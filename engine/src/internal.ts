@@ -53,6 +53,7 @@ export {
   aliasConceptEvidence,
   aliasPassageEvidence,
   dedupeConceptAnchors,
+  OPPOSITE_WORD_MARK,
   PASSAGE_TERM_PMI_HALF_SATURATION,
   sourceLabel,
 } from './intents/concept.js';

@@ -40,6 +40,7 @@ import {
   crossReferenceEvidence,
   dedupeConceptAnchors,
   isThinBareWordConceptCue,
+  OPPOSITE_WORD_MARK,
   PAGE_CHOICE_LABEL,
   pageChoiceEvidence,
   pageWordEvidence,
@@ -1028,15 +1029,22 @@ function pageEvidence(
     return [...theme, pageChoiceEvidence(alias, wider)];
   }
   const text = ` ${normalizedPhrase(verse.text)} `;
-  const held = (listed: string | null): string[] =>
-    (listed ?? '').split(', ').filter((form) => form !== '' && text.includes(` ${form} `));
-  const own = held(alias.locator);
-  // The searched word itself says enough; a synonym speaks only where it stands alone.
-  const similar = own.length > 0 ? [] : held(page.similarWords);
+  const held = (listed: readonly string[]): string[] => listed.filter((form) => text.includes(` ${form} `));
+  const list = (listed: string | null): string[] => (listed ?? '').split(', ').filter((form) => form !== '');
+  const others = list(page.similarWords);
+  const own = held(list(alias.locator));
+  // The searched word itself says enough; a synonym speaks only where it stands
+  // alone, and a word of the opposite meaning only where neither stands.
+  const similar = own.length > 0 ? [] : held(others.filter((form) => !form.startsWith(OPPOSITE_WORD_MARK)));
+  const opposite =
+    own.length > 0 || similar.length > 0
+      ? []
+      : held(others.filter((form) => form.startsWith(OPPOSITE_WORD_MARK)).map((form) => form.slice(OPPOSITE_WORD_MARK.length)));
   return [
     ...theme,
     ...(own.length > 0 ? [pageWordEvidence('Shared', own)] : []),
     ...(similar.length > 0 ? [pageWordEvidence('Similar', similar)] : []),
+    ...(opposite.length > 0 ? [pageWordEvidence('Opposite', opposite)] : []),
   ];
 }
 

@@ -24,6 +24,7 @@ const ONLY = "how should i treat my neighbor's dog";
 const MIXED = 'a page of the other cases';
 const WORD = 'worthless';
 const NUMBER = 'no hope at 45';
+const OPPOSITE = 'a page with opposite words';
 const THEMES = 'a page of two themes';
 const LONG = 'a page longer than the limit';
 /** More rows than one statement reads. */
@@ -98,6 +99,13 @@ beforeAll(async () => {
     ['Psalms 22:6', { similar_words: 'despised, scorned' }],
   ]);
   writePage(db, NUMBER, 'only', [['Psalms 34:18', maintainer()]]);
+  // Words of the opposite meaning stand in similar_words behind '!'.
+  writePage(db, OPPOSITE, 'lead', [['Psalms 34:18', maintainer()]], [
+    ['Daniel 3:25', { similar_words: '!unharmed' }],
+    ['Psalms 22:6', { similar_words: 'despised, !worm' }],
+    ['Acts 4:11', { locator: 'worthless', similar_words: 'stone, !builders' }],
+    ['Psalms 119:36-37', { similar_words: '!gain, !revive me, !absent' }],
+  ]);
   // Two themes named on one page, and the first passage held by both of them.
   writePage(db, THEMES, 'only', [
     ['2 Corinthians 1:3-4', maintainer({ theme_concept: 'god-of-all-comfort' })],
@@ -236,6 +244,17 @@ describe("a word's page", () => {
     expect(follows[2]!.verses!.map((verse) => [verse.reference, verse.reasons.length])).toEqual([['Psalms 119:36', 0], ['Psalms 119:37', 1]]);
     // A synonym is never called shared: nobody typed it. It is named only where the word itself is missing, and only if the verse holds it.
     expect(said(follows[3]!)).toEqual([['Similar word: despised', 10, null]]);
+  });
+
+  it('calls a word of the opposite meaning opposite, and only where neither the word nor a synonym stands', async () => {
+    const follows = (await search(OPPOSITE)).results.slice(1);
+    expect(follows.map((row) => row.reference)).toEqual(['Daniel 3:25', 'Psalms 22:6', 'Acts 4:11', 'Psalms 119:36-37']);
+    expect(said(follows[0]!)).toEqual([['Opposite word: unharmed', 10, null]]);
+    expect(said(follows[1]!)).toEqual([['Similar word: despised', 10, null]]);
+    expect(said(follows[2]!)).toEqual([['Shared word: worthless', 10, null]]);
+    // Each verse says only what it holds; a listed word no verse of the row holds is not named.
+    expect(follows[3]!.verses!.map((verse) => verse.reasons.map((reason) => reason.label))).toEqual([['Opposite word: gain'], ['Opposite words: revive me']]);
+    expect(JSON.stringify(follows)).not.toContain('!');
   });
 
   it('never shows a verse the page does not name, though the search alone would lead with it', async () => {

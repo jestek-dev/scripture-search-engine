@@ -308,7 +308,14 @@ export function pageChoiceEvidence(alias: CuratedAliasRow, heldAnchor: string | 
  * holds the word, in the form shown, or a very similar one, which is never
  * called shared: the reader did not type it. Weak, as every shared word is.
  */
-export function pageWordEvidence(relation: 'Shared' | 'Similar', forms: readonly string[]): Evidence {
+/**
+ * How a follower of a word's page lists a word that means the opposite of the
+ * searched one (`unharmed` on the page of being hurt): in `similar_words`,
+ * behind this mark. The tokenizer never emits it and the list never splits on it.
+ */
+export const OPPOSITE_WORD_MARK = '!';
+
+export function pageWordEvidence(relation: 'Shared' | 'Similar' | 'Opposite', forms: readonly string[]): Evidence {
   const several = forms.length > 1 || forms[0]!.includes(' ');
   return {
     family: 'token_overlap',

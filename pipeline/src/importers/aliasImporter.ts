@@ -15,7 +15,7 @@
 import { parse as parseYaml } from 'yaml';
 
 import {
-  damerauLevenshtein, editDistanceBudget, normalizedPhrase, referenceShape, significantWords,
+  damerauLevenshtein, editDistanceBudget, normalizedPhrase, OPPOSITE_WORD_MARK, referenceShape, significantWords,
 } from '@jestek-dev/scripture-engine/internal';
 import { bookAliasRows, findBook } from '../books.js';
 import { makeVerseId } from '../verseId.js';
@@ -66,7 +66,10 @@ export interface AliasPageFields {
   /** Both readers confirmed that the warranting theme's subject is the search's. */
   readonly sameSubject: boolean;
   readonly themeConcept: string | null;
-  /** A follower of a word's page: the synonyms of the word it prints, as `locator` lists the word's own forms. */
+  /**
+   * A follower of a word's page: the synonyms of the word it prints, as `locator` lists the word's own forms, and
+   * after them the words of the opposite meaning it prints, each behind `OPPOSITE_WORD_MARK`.
+   */
   readonly similarWords: string | null;
 }
 
@@ -348,6 +351,12 @@ export interface AnswerEntrySource {
   readonly wordForms: readonly AnswerWordForm[];
   /** Other words that say very nearly the same thing, each with the reason; their verses are accounted for like the word's own. */
   readonly synonyms: readonly Required<AnswerWordForm>[];
+  /**
+   * Words that mean the opposite of the word (`unharmed` on the page of being hurt), each with the reason their
+   * verses belong on the page. Their verses are accounted for like a synonym's, and the result says "Opposite word".
+   * Absent where the page lists none.
+   */
+  readonly oppositeWords?: readonly Required<AnswerWordForm>[];
   /** Printed words that look like a form of the word and are another word, each with the reason. */
   readonly notForms: Readonly<Record<string, string>>;
   /** Verses that hold the word (or, on an `only` page, the exact words of a search) and are not shown, each with the reason. */
@@ -365,7 +374,7 @@ export interface AnswerEntrySource {
 
 const ANSWER_ENTRY_FIELDS = new Set([
   'id', 'mode', 'oneWord', 'keys', 'passages', 'follow', 'wordForms', 'leftOff', 'replacesTheme', 'quotes', 'notAQuotation',
-  'asWord', 'asSentence', 'notForms', 'synonyms',
+  'asWord', 'asSentence', 'notForms', 'synonyms', 'oppositeWords',
 ]);
 
 function isPlainRecord(value: unknown): value is Record<string, unknown> {
@@ -427,6 +436,12 @@ export function parseAnswersFile(contents: string): {
       if (isPlainRecord(each) && isText(each['form']) && isText(each['why']) && Object.keys(each).length === 2) {
         synonyms.push({ form: each['form'], why: each['why'] });
       } else errors.push(`${where}: synonyms must be a list of {form, why}`);
+    }
+    const oppositeWords: Required<AnswerWordForm>[] = [];
+    for (const each of Array.isArray(raw['oppositeWords'] ?? []) ? (raw['oppositeWords'] ?? []) as unknown[] : [null]) {
+      if (isPlainRecord(each) && isText(each['form']) && isText(each['why']) && Object.keys(each).length === 2) {
+        oppositeWords.push({ form: each['form'], why: each['why'] });
+      } else errors.push(`${where}: oppositeWords must be a list of {form, why}`);
     }
     const follow: AnswerFollowSource[] = [];
     for (const each of Array.isArray(raw['follow'] ?? []) ? (raw['follow'] ?? []) as unknown[] : [null]) {
@@ -493,7 +508,7 @@ export function parseAnswersFile(contents: string): {
     if (!Array.isArray(raw['passages']) || raw['passages'].length === 0) errors.push(`${where}: has no passages`);
     if (errors.length > before) continue;
     entries.push({
-      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms, synonyms,
+      id: raw['id'], mode: raw['mode'] as 'only' | 'lead', keys, passages, follow, wordForms, synonyms, ...(oppositeWords.length > 0 ? { oppositeWords } : {}),
       leftOff: leftOff as Record<string, string>, notForms: notForms as Record<string, string>, oneWord: raw['oneWord'] === true, replacesTheme, quotes, notAQuotation, asWord, asSentence,
     });
   }
@@ -635,6 +650,8 @@ export interface WordPageCount {
   readonly id: string;
   readonly forms: readonly string[];
   readonly synonyms: readonly string[];
+  /** Words of the opposite meaning the page counts; absent where it counts none. */
+  readonly opposites?: readonly string[];
   /** Words set aside as other words, each with the number of verses that hold it. */
   readonly notForms: Readonly<Record<string, number>>;
   /** The verses that hold a form or a synonym, and those of them that hold the word itself. */
@@ -747,7 +764,9 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
     // A word's page: every verse that holds the word is shown, or left off for a stated reason.
     const forms = entry.wordForms.map((each) => normalizedPhrase(each.form));
     const synonyms = entry.synonyms.map((each) => normalizedPhrase(each.form));
-    const printed = [...forms, ...synonyms];
+    // A word of the opposite meaning is found and accounted for exactly as a synonym is; only what the result says of it differs.
+    const opposites = (entry.oppositeWords ?? []).map((each) => normalizedPhrase(each.form));
+    const printed = [...forms, ...synonyms, ...opposites];
     const holds = (form: string): boolean => versesHolding([form]).length > 0;
     const holding = versesHolding(printed);
     const printedIn = (span: Range, some: readonly string[]): string[] => some.filter((form) =>
@@ -793,6 +812,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         if (!key.includes(' ') && asWord !== undefined) bad(`asWord names "${entry.keys[index]}", which is one word`);
       }
       for (const synonym of synonyms) if (!holds(synonym)) bad(`no verse holds the synonym "${synonym}"`);
+      for (const opposite of opposites) if (!holds(opposite)) bad(`no verse holds the opposite word "${opposite}"`);
       const significant = (text: string): string[] => text.split(' ').filter((word) => significantWords(word).length > 0);
       for (const [index, form] of printed.entries()) {
         // Every word of the form is one of a key's, and none of that key's is missing: `enough` is not `not good enough`.
@@ -803,7 +823,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
         const related = keys.includes(form) || keys.some((key) =>
           form.split(' ').length >= key.split(' ').length && covers(own, significant(key)) && covers(significant(key), own));
         if (index >= forms.length) {
-          if (related) bad(`synonym "${form}" is plainly the key's own word; list it in wordForms`);
+          if (related) bad(`${index >= forms.length + synonyms.length ? 'opposite word' : 'synonym'} "${form}" is plainly the key's own word; list it in wordForms`);
           continue;
         }
         if (!keys.includes(form) && !holds(form)) bad(`no verse holds the word form "${form}"`);
@@ -824,7 +844,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
             if (printed.includes(found)) continue;
             if (others.has(found)) others.get(found)!.add(verseId);
             else if (!printed.some((each) => words.includes(` ${each} `))) {
-              bad(`verse ${verseId} holds "${found}", a form of "${form}" that ${forms.includes(form) ? 'wordForms does' : 'synonyms do'} not list; list it, or give it in notForms with why it is another word`);
+              bad(`verse ${verseId} holds "${found}", a form of "${form}" that ${forms.includes(form) ? 'wordForms does' : opposites.includes(form) ? 'oppositeWords do' : 'synonyms do'} not list; list it, or give it in notForms with why it is another word`);
             }
           }
         }
@@ -841,7 +861,7 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
       const inside = (group: readonly (Range | null)[]): number => holding.filter(({ verseId }) =>
         group.some((span) => span !== null && verseId >= span.start && verseId <= span.end)).length;
       wordPages.push({
-        id: entry.id, forms, synonyms, notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, holdingWord: holding.filter((verse) => forms.some((form) => verse.words.includes(` ${form} `))).length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
+        id: entry.id, forms, synonyms, ...(opposites.length > 0 ? { opposites } : {}), notForms: Object.fromEntries([...others].map(([word, met]) => [word, met.size])), holding: holding.length, holdingWord: holding.filter((verse) => forms.some((form) => verse.words.includes(` ${form} `))).length, shown: inside([...spans, ...follows]), leftOff: inside(left.map((each) => each.span)),
       });
       for (const { verseId } of holding) {
         if (!accounted.some((span) => span !== null && verseId >= span.start && verseId <= span.end)) {
@@ -1005,7 +1025,8 @@ export function compileAnswerPages(input: AnswerPageInputs): CompiledAliases & {
           page: {
             kind: 'follow', mode: entry.mode, ordinal: index + 1, warrant: null, warrantConcept: null, warrantStartVerseId: null,
             warrantEndVerseId: null, warrantSource: null, warrantLocator: null, sameSubject: false, themeConcept: entry.follow[index]!.theme ?? null,
-            similarWords: span === null ? null : printedIn(span, synonyms).join(', ') || null,
+            similarWords: span === null ? null
+              : [...printedIn(span, synonyms), ...printedIn(span, opposites).map((form) => `${OPPOSITE_WORD_MARK}${form}`)].join(', ') || null,
           },
         });
       }

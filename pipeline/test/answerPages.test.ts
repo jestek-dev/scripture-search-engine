@@ -144,6 +144,21 @@ describe('compileAnswerPages', () => {
     expect(refused(printed({ quotes: undefined, leftOff: undefined, notAQuotation: { 'ran to meet him': 'why neither is meant' } }))).toBe('');
   });
 
+  it('stores a word of the opposite meaning behind its mark, after the synonyms, and accounts for its verses', () => {
+    const { rows, errors, wordPages, excused } = compileAnswerPages(inputs([lead({
+      synonyms: [{ form: 'abandoned', why: 'left without hope' }], oppositeWords: [{ form: 'works', why: 'what the hopeless lack' }],
+      follow: ['Acts 4:11', 'Romans 12:12', 'Luke 6:46', 'Isaiah 41:29'], leftOff: {},
+    })]));
+    expect(errors).toEqual([]);
+    expect(rows.slice(1).map((row) => [row.startVerseId, row.locator, row.page!.similarWords])).toEqual([
+      [44004011, 'hopeless', null], [45012012, 'hopelessness', null], [42006046, '', 'abandoned'], [23041029, 'hopeless, hopelessness', '!works'],
+    ]);
+    expect(wordPages[0]).toMatchObject({ synonyms: ['abandoned'], opposites: ['works'], holding: 5, holdingWord: 4, shown: 5, leftOff: 0 });
+    expect(pageReport({ wordPages, excused })).toEqual([
+      'word page: lead-page: 4 verses hold the word (hopeless, hopelessness), 1 more hold a similar word (abandoned) or an opposite one (works); 5 shown, 0 left off',
+    ]);
+  });
+
   it("says apart which of the word's forms a follower holds and which synonyms", () => {
     const { rows, errors, wordPages, excused } = compileAnswerPages(inputs([lead({
       synonyms: [{ form: 'abandoned', why: 'left without hope' }, { form: 'works', why: 'stands in for one' }], follow: ['Acts 4:11', 'Romans 12:12', 'Luke 6:46', 'Isaiah 41:29'], leftOff: {},
@@ -375,6 +390,11 @@ describe('compileAnswerPages', () => {
     ['a verse both shown and left off', lead({ leftOff: { 'Isaiah 41:29': 'why', 'Acts 4:11': 'why' } }), /Acts 4:11, which the page shows/],
     ['word forms on an only page', only({ wordForms: ['enemy'] }), /nothing that follows/],
     ['synonyms on an only page', only({ synonyms: [{ form: 'wicked', why: 'x' }] }), /nothing that follows/],
+    ['opposite words on an only page', only({ oppositeWords: [{ form: 'wicked', why: 'x' }] }), /nothing that follows/],
+    ['an opposite word no verse holds', lead({ oppositeWords: [{ form: 'forlorn', why: 'x' }] }), /no verse holds the opposite word "forlorn"/],
+    ['an opposite word with no reason', lead({ oppositeWords: ['wicked'] }), /oppositeWords must be a list of \{form, why\}/],
+    ['an opposite word that is also a synonym', lead({ synonyms: [{ form: 'abandoned', why: 'x' }], oppositeWords: [{ form: 'abandoned', why: 'x' }] }), /given twice/],
+    ['a verse of an opposite word that is not accounted for', lead({ oppositeWords: [{ form: 'abandoned', why: 'x' }], leftOff: { 'Isaiah 41:29': 'why' } }), /verse 42006046 holds the word or a similar one/],
     ['a verse left off an only page that prints none of its searches', only({ leftOff: { 'Acts 4:11': 'why' } }), /Acts 4:11, which prints none of the page's searches/],
     ['a verse of a search neither shown nor left off', printed({ leftOff: {} }), /verse 42006045 prints the words of "ran to meet him", but is neither on the page nor in leftOff/],
     ['a verse of a search both shown and left off', printed({ leftOff: { 'Luke 6:45': 'why', 'Luke 15:20': 'why' } }), /Luke 15:20, which the page shows/],
