@@ -138,14 +138,20 @@ jobs:
           path: eval/.runs/gauntlet-report.json
           if-no-files-found: error
 
-      - name: Remove the committed page snapshot, so that only this run's is compared
-        # If the run below died before it wrote the file, the comparison two
-        # steps on would hold the committed file against itself and be green,
-        # and that file would be uploaded as this system's. With the file
-        # removed, a run that wrote nothing leaves a deletion, which is red.
+      - name: Mark the time before the snapshots are regenerated
+        # The comparison two steps on must hold this run's page snapshot, not
+        # the committed file against itself: if the run below died before it
+        # wrote the file, a plain difference would be green. The run always
+        # writes the file when asked, so the file must be newer than this mark.
+        # The committed file is NOT removed first: the gauntlet refuses a
+        # report and a success exit when the working tree is not the same at
+        # its end as at its start, and a removed file that the run puts back
+        # is such a change, on every run, signed or not.
         if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
         shell: bash
-        run: rm -f eval/baselines/pages.snapshot.json
+        run: |
+          touch "$RUNNER_TEMP/before-regeneration"
+          sleep 2
 
       - name: Regenerate ordering snapshot and page snapshot on this OS
         # One run rewrites both files in place. The page snapshot
@@ -176,8 +182,17 @@ jobs:
         # What every registered page returns on this OS is what the reviewed
         # file holds. After a red step too, as above: a difference between
         # platforms must be seen before the baselines are signed.
+        #
+        # First that this run wrote the file at all (see the mark above), then
+        # that what it wrote is what is committed.
         if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
-        run: git diff --exit-code -- eval/baselines/pages.snapshot.json
+        shell: bash
+        run: |
+          if [ ! eval/baselines/pages.snapshot.json -nt "$RUNNER_TEMP/before-regeneration" ]; then
+            echo "::error::This run did not write eval/baselines/pages.snapshot.json, so there is nothing of this system's to compare."
+            exit 1
+          fi
+          git diff --exit-code -- eval/baselines/pages.snapshot.json
 
       - name: Upload ordering snapshot
         uses: actions/upload-artifact@v4
