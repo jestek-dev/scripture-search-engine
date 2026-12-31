@@ -154,24 +154,34 @@ records:
     safe: yes
   - at: 52:8-9
     theme: praise
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["Together they sing", "Sing together, you waste places of Jerusalem"]
-    why: Watchmen and ruins sing together because the LORD comes back and redeems; the song is the answer to the news, and the news is the point.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
+    was: not-the-main-subject
+    why: "The watchmen of Zion sing together at the LORD's return, and even the ruins of Jerusalem are told to break out in joyful song because he has redeemed her."
+    sources: [{"id": "mhc", "locator": "52:9", "sentence": "Note, Those that share in mercies ought to join in praises."}, {"id": "mhc", "locator": "52:8", "sentence": "These watchmen stand upon their watch-tower, waiting for an answer to their prayers ( Hab. ii. 1 ); and therefore when the good news comes they have it first, and the longer they have continued and the more importunate they have been in praying for it the more will they be elevated when it comes: They shall lift up the voice, with the voice together shall they sing in concert, to invite others to join with them in their praises."}]
+    search: "shout for joy"
+    safe: yes
+    quotes: ["Break out into joy! Sing together, you waste places of Jerusalem"]
+    to: "Jerusalem in ruins, whose people were in exile"
+    reach: "The song answers what God did for Zion; Henry draws from it that all who share in mercies should join in praise."
   - at: 52:9
     theme: god-of-all-comfort
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["for the LORD has comforted his people"]
-    why: The LORD's comfort to a ruined city is a deed, her redemption, and it is given as the reason her ruins should sing.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
+    was: not-the-main-subject
+    why: "The ruins of Jerusalem are told to sing because the LORD has comforted his people, and the comfort is that he has redeemed the city."
+    sources: [{"id": "mhc", "locator": "52:9", "sentence": "He has redeemed Jerusalem (the inhabitants of Jerusalem that were sold into the hands of their enemies) and thereby he has comforted his people that were in sorrow."}]
+    search: "comfort in affliction"
+    safe: yes
+    quotes: ["for the LORD has comforted his people. He has redeemed Jerusalem."]
+    to: "Jerusalem in ruins, whose people were in exile"
+    reach: "Comfort given to a whole people by a deed of God; it shows him as one who comforts, and does not promise that a private trouble will be undone."
   - at: 52:7
     theme: peace-of-god
     grade: supporting

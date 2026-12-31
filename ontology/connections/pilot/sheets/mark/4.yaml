@@ -48,14 +48,18 @@ records:
     because: not-the-main-subject
   - at: 4:14-15
     theme: satan
-    grade: supporting
-    quotes: ["Satan comes and takes away the word"]
-    why: In explaining the parable Jesus says that Satan at once takes the word from some who have heard it.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: parable
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Explaining the parable of the sower, Jesus says what Satan does to some who hear: he comes at once and takes away the word sown in them."
+    sources: [{"id": "mhc", "locator": "4:15", "sentence": "Fifthly, The devil is very busy about loose, careless hearers, as the fowls of the air go about the seed that lies above ground; when the heart, like the highway, is unploughed, unhumbled, when it lies common, to be trodden on by every passenger, as theirs that are great company-keepers, then the devil is like the fowls; he comes swiftly, and carries away the word ere we are aware."}]
+    search: "satan in the bible"
+    safe: yes
+    quotes: ["immediately Satan comes and takes away the word which has been sown in them"]
+    not_for: ["is satan attacking my mind"]
   - at: 4:16-17
     theme: backsliding
     grade: direct
@@ -83,14 +87,17 @@ records:
     because: not-the-main-subject
   - at: 4:18-19
     theme: love-not-the-world
-    grade: supporting
-    quotes: ["the lusts of other things entering in choke the word"]
-    why: Jesus says the cares of this age, the deceit of riches and desires for other things choke the word in some who have heard it.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: parable
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Jesus says that the cares of this age, the deceitfulness of riches and desires for other things choke the word in some who have heard it."
+    sources: [{"id": "mhc", "locator": "4:19", "sentence": "Many a good lesson of humility, charity, self-denial, and heavenly-mindedness, is choked and lost by that prevailing complacency in the world, which they are apt to have, on whom it smiles."}, {"id": "mhc", "locator": "4:19", "sentence": "Eighthly, Many are hindered from profiting by the word of God, by their abundance of the world."}]
+    search: "worldliness"
+    safe: yes
+    quotes: ["the cares of this age, and the deceitfulness of riches, and the lusts of other things entering in choke the word"]
   - at: 4:14-20
     theme: spiritual-growth
     grade: supporting

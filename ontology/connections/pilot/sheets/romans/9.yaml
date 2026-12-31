@@ -195,15 +195,19 @@ records:
     label: [election, not-cited-for-a-side]
   - at: 9:30-32
     theme: gentile-inclusion
-    grade: supporting
-    quotes: ["the Gentiles, who didn’t follow after righteousness, attained to righteousness"]
-    why: Gentiles who had not pursued righteousness received it by faith, without the works of the law.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [election, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Gentiles who had not followed after righteousness received it, the righteousness that is by faith and not by works of the law."
+    sources: [{"id": "mhc", "locator": "9:30", "sentence": "How they attained to righteousness, notwithstanding: By faith; not by being proselyted to the Jewish religion, and submitting to the ceremonial law, but by embracing Christ, and believing in Christ, and submitting to the gospel."}]
+    search: "gentiles in the bible"
+    safe: yes
+    quotes: ["the Gentiles, who didn’t follow after righteousness, attained to righteousness, even the righteousness which is of faith"]
+    not_for: ["has god rejected the jews"]
   - at: 9:24-26
     theme: gods-love
     grade: supporting
@@ -325,15 +329,18 @@ records:
     because: not-the-main-subject
   - at: 9:5
     theme: incarnation
-    grade: supporting
-    quotes: ["from whom is Christ as concerning the flesh"]
-    why: The Christ who is God over all was born, in his human descent, of the people of Israel.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [israel-and-the-church, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Paul says that Christ came from Israel as concerning the flesh, and that he is over all, God, blessed forever."
+    sources: [{"id": "clarke", "locator": "9:5", "sentence": "Here the apostle most distinctly points out the twofold nature of our Lord - his eternal Godhead and his humanity; and all the transpositions of particles, and alterations of points in the universe, will not explain away this doctrine."}, {"id": "clarke", "locator": "9:5", "sentence": "And of whom, as concerning the flesh Christ came - These ancestors were the more renowned, as being the progenitors of the human nature of the Messiah."}]
+    search: "god became man"
+    safe: yes
+    quotes: ["from whom is Christ as concerning the flesh, who is over all, God, blessed forever"]
   - at: 9:3-5
     theme: covenant
     grade: supporting

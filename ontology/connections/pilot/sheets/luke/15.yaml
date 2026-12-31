@@ -227,14 +227,18 @@ records:
     because: not-the-main-subject
   - at: 15:17-24
     theme: grace-not-earned
-    grade: supporting
-    quotes: ["Make me as one of your hired servants"]
-    why: The son means to ask for a hired servant's place, and his father gives him a robe, a ring and a feast instead.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: parable
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "The son says he is not worthy to be called a son and thinks to ask for a servant's place; his father runs to him and gives him robe, ring and feast."
+    sources: [{"id": "barnes", "locator": "15:19", "sentence": "They are assured that God will treat them kindly--that whatever he gives them will be more than they deserve, and they are therefore willing to be in his hands."}, {"id": "mhc", "locator": "15:22", "sentence": "We have here the parable of the prodigal son, the scope of which is the same with those before, to show how pleasing to God the conversion of sinners is, of great sinners, and how ready he is to receive and entertain such, upon their repentance; but the circumstances of the parable do much more largely and fully set forth the riches of gospel grace than those did, and it has been, and will be while the world stands, of unspeakable use to poor sinners, both to direct and to encourage them in repenting and returning to God."}]
+    search: "unmerited favor"
+    safe: yes
+    quotes: ["I am no longer worthy to be called your son", "Bring out the best robe and put it on him"]
+    not_for: ["my child died", "grief", "should i go back to someone who hurt me"]
   - at: 15:3-7
     theme: salvation
     grade: supporting

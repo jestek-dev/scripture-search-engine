@@ -271,14 +271,18 @@ records:
     safe: yes
   - at: 14:35-41
     theme: unanswered-prayer
-    grade: supporting
-    quotes: ["Please remove this cup from me", "The hour has come"]
-    why: Jesus asks three times for the hour to pass from him, and the hour comes all the same.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Three times Jesus asks his Father that the cup and the hour may pass from him, yielding to his Father's will, and the hour comes all the same."
+    sources: [{"id": "mhc", "locator": "14:39", "sentence": "Though the answers to our prayers do not come quickly, yet we must renew our requests, and continue instant in prayer; for the vision is for an appointed time, and at the end it shall speak, and not lie, Hab. ii. 3 ."}, {"id": "mhc", "locator": "14:39", "sentence": "Paul, when he was buffeted by a messenger of Satan, besought the Lord thrice, as Christ did here, before he obtained an answer of peace, 2 Cor. xii. 7, 8 ."}]
+    search: "when god doesnt answer"
+    safe: yes
+    quotes: ["Please remove this cup from me. However, not what I desire, but what you desire.", "The hour has come."]
+    not_for: ["does god not hear me"]
   - at: 14:32-36
     theme: serious-illness-and-dying
     grade: supporting
@@ -397,14 +401,17 @@ records:
     because: not-the-main-subject
   - at: 14:61-62
     theme: witness-testimony
-    grade: supporting
-    quotes: ["I am. You will see the Son of Man"]
-    why: When the false witnesses have failed, Jesus himself testifies before the high priest that he is the Christ.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Asked by the high priest whether he is the Christ, the Son of the Blessed, Jesus himself testifies, \"I am,\" and says they will see the Son of Man at God's right hand."
+    sources: [{"id": "jfb", "locator": "14:62", "sentence": "At this moment, and by this speech, did He \"witness the good confession\" emphatically and properly, as the apostle says in 1Ti 6:13 ."}]
+    search: "testify about jesus"
+    safe: yes
+    quotes: ["Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power"]
   - at: 14:66-72
     theme: repentance
     grade: supporting

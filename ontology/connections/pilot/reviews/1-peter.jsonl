@@ -167,3 +167,10 @@
 {"record_id":"1-peter/3.22-3.22/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ has gone into heaven and is at God's right hand"}
 {"record_id":"1-peter/3.22-3.22/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"1-peter/3.22-3.22/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Angels, authorities and powers are made subject to the exalted Christ"}
+{"record_id":"1-peter/2.2-2.3/hunger-for-god","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Long for it like newborns, having tasted that the Lord is gracious","safe":"yes"}
+{"record_id":"1-peter/2.4-2.5/identity-in-christ","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Tells believers what they are in Christ: living stones, a holy priesthood","safe":"yes"}
+{"record_id":"1-peter/2.12-2.12/slander-and-false-accusation","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"How to answer being called evildoers: let good works be seen","safe":"yes"}
+{"record_id":"1-peter/2.25-2.25/repentance","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Straying sheep have now returned to the Shepherd of their souls","safe":"yes"}
+{"record_id":"1-peter/3.10-3.10/honesty","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Keep your lips from speaking deceit: half the verse's command","safe":"yes"}
+{"record_id":"1-peter/3.15-3.16/sharing-your-faith","role":"third-reader","model":"claude-opus-5-6","grade":"central","reason":"Be ready to give everyone a reason for your hope, humbly","safe":"yes"}
+{"record_id":"1-peter/3.18-3.18/salvation","role":"third-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ suffered once for sins to bring us to God: the saving work","safe":"yes"}

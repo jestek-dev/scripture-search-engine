@@ -129,26 +129,32 @@ records:
     label: [election, not-cited-for-a-side]
   - at: "2:5-6"
     theme: redeemer
-    grade: supporting
+    grade: direct
     quotes: ["who gave himself as a ransom for all"]
-    why: "The one who sets people free pays with himself; Paul calls Christ's giving of himself a ransom."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [election, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Christ Jesus, the one mediator between God and people, gave himself as a ransom for all: the price of setting them free."
+    sources: [{"id": "mhc", "locator": "2:6", "sentence": "Observe, The death of Christ was a ransom, a counter-price."}]
+    search: "my redeemer"
+    safe: yes
   - at: "2:5"
     theme: no-other-god
-    grade: supporting
+    grade: direct
     quotes: ["For there is one God"]
-    why: "Paul's ground for praying for everyone is that there is one God over them all."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [election, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "There is one God, and one mediator between God and people, the man Christ Jesus."
+    sources: [{"id": "mhc", "locator": "2:5", "sentence": "There is one God ( v. 5 ), and one only, there is no other, there can be no other, for there can be but one infinite."}, {"id": "torrey", "locator": "Unity of God", "point": "Apostles."}]
+    search: "how many gods are there"
+    safe: yes
   - at: "2:5"
     theme: incarnation
     grade: supporting

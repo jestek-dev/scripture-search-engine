@@ -75,14 +75,17 @@ records:
     label: [healing-promised-now, not-cited-for-a-side]
   - at: 15:27-28
     theme: servant-of-the-lord
-    grade: supporting
-    quotes: ["He was counted with transgressors"]
-    why: Jesus is crucified between two robbers, and the text cites Isaiah's words about the servant counted with transgressors.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Jesus is crucified between two robbers; verse 28, which many old manuscripts lack, quotes Isaiah 53:12 of him, and in Luke 22:37 Jesus says those words of himself."
+    sources: [{"id": "mhc", "locator": "15:28", "sentence": "In that famous prediction of Christ's sufferings ( Isa. liii. 12 ), it was foretold that he should be numbered with the transgressors, because he was made sin for us."}, {"id": "barnes", "locator": "15:28", "sentence": "This passage of Scripture is found in Isa 53:12 ."}]
+    search: "suffering servant"
+    safe: yes
+    quotes: ["The Scripture was fulfilled which says, “He was counted with transgressors.”"]
   - at: 15:33-39
     theme: lament
     grade: supporting
@@ -128,14 +131,17 @@ records:
     question: god.jesus
   - at: 15:37-39
     theme: witness-testimony
-    grade: supporting
+    grade: direct
     quotes: ["Truly this man was the Son of God!"]
-    why: A Roman centurion who watched Jesus die bears witness that he was the Son of God.
     speakers: [faithful-person]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "The centurion who stood facing Jesus and saw how he died says, \"Truly this man was the Son of God!\""
+    sources: [{"id": "mhc", "locator": "15:39", "sentence": "The centurion who commanded the detachment which had the oversight of the execution was convinced, and confessed that this Jesus was the Son of God, v. 39 ."}]
+    search: "witnesses to jesus"
+    safe: yes
   - at: 15:40-41
     theme: discipleship
     grade: supporting

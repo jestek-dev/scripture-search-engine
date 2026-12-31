@@ -186,16 +186,19 @@ records:
     because: not-the-main-subject
   - at: "3:10"
     theme: honesty
-    grade: supporting
-    quotes: ["his lips from speaking deceit"]
-    why: "Lips are to be kept from deceit; the psalm names it as part of a good life."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: wisdom-saying
+    polarity: supports
+    was: not-the-main-subject
+    why: "Whoever would love life is to keep his lips from speaking deceit."
+    sources: [{"id": "mhc", "locator": "3:10", "sentence": "Good people under the Old and new Testament were obliged to the same moral duties; to refrain the tongue from evil, and the lips from guile, was a duty in David's time as well as now."}, {"id": "torrey", "locator": "Deceit", "point": "Forbidden"}]
+    search: "do not lie"
+    safe: yes
     to: "Israel, in Psalm 34"
     reach: "quoted by Peter for all believers"
-    polarity: supports
-    because: not-the-main-subject
+    quotes: ["let him keep his tongue from evil and his lips from speaking deceit"]
   - at: "3:12"
     theme: prayer
     grade: supporting
@@ -280,16 +283,20 @@ records:
     search: "always be ready to give an answer"
   - at: "3:15-16"
     theme: sharing-your-faith
-    grade: supporting
-    quotes: ["everyone who asks you a reason concerning the hope that is in you"]
-    why: "When people ask about a believer's hope, the believer is to be ready to tell them, gently."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "Believers are always to be ready to tell anyone who asks the reason for their hope, with humility."
+    sources: [{"id": "barnes", "locator": "3:15", "sentence": "If any man, therefore, asks us candidly and respectfully by what reasons we have been led to embrace the gospel, and on what grounds we regard it as true, we are under obligation to state those grounds in the best manner that we are able."}, {"id": "torrey", "locator": "Missionaries, All Christians Should Be As", "point": "In giving a reason for their faith"}]
+    search: "how to share the gospel"
+    safe: yes
     to: "believers scattered through Asia Minor, living among people who spoke ill of them"
     reach: "said to all of them together: \"all of you\" (3:8)"
-    polarity: supports
-    because: not-the-main-subject
+    question: "church.evangelism-and-missions"
+    quotes: ["Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear"]
   - at: "3:15"
     theme: hope-in-god
     grade: supporting
@@ -375,15 +382,18 @@ records:
     because: not-the-main-subject
   - at: "3:18"
     theme: salvation
-    grade: supporting
+    grade: direct
     quotes: ["the righteous for the unrighteous, that he might bring you to God"]
-    why: "Christ suffered for sins so that the unrighteous might be brought to God."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [perseverance, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Christ, the righteous one, suffered once for sins, for the unrighteous, to bring them to God."
+    sources: [{"id": "barnes", "locator": "3:18", "sentence": "That his death might be the means of reconciling sinners to God."}]
+    search: "jesus saves"
+    safe: yes
   - at: "3:18"
     theme: holy-spirit
     grade: supporting

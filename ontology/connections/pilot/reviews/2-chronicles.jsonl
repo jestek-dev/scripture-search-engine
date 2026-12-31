@@ -49,3 +49,8 @@
 {"record_id":"2-chronicles/7.19-7.22/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Ruin follows forsaking God; the sin in view is idolatry specifically"}
 {"record_id":"2-chronicles/7.19-7.22/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"2-chronicles/7.19-7.22/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The house is cast off as part of the judgment on idolatry"}
+{"record_id":"2-chronicles/7.1-7.3/the-house-of-god","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God takes possession of his house; told as glory, but for the dwelling","safe":"yes"}
+{"record_id":"2-chronicles/7.3-7.3/thanksgiving","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"They gave thanks, and the words of their thanks are quoted","safe":"yes"}
+{"record_id":"2-chronicles/7.8-7.10/appointed-feasts","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The feast kept seven days, then the solemn assembly, is what is told","safe":"yes"}
+{"record_id":"2-chronicles/7.17-7.18/covenant","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God confirms to Solomon the throne he covenanted with David, with its condition","safe":"yes"}
+{"record_id":"2-chronicles/7.17-7.18/obedience-to-the-word","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Doing all God commanded is the stated condition of the promise to Solomon","safe":"yes"}

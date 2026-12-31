@@ -189,3 +189,16 @@
 {"record_id":"james/5.19-5.20/church-discipline","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Restoring a wandering believer, by \"someone\"; no church procedure given","safe":"yes"}
 {"record_id":"james/5.19-5.20/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"james/5.19-5.20/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Turning a sinner from his error saves a soul from death","safe":"yes"}
+{"record_id":"james/1.2-1.4/spiritual-growth","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Trials work endurance until believers are mature and complete, which is growth to maturity","safe":"yes"}
+{"record_id":"james/1.10-1.11/mortality","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Like grass and its flower, the rich man himself fades and passes away","safe":"yes"}
+{"record_id":"james/1.12-1.12/blessing","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"A beatitude: says who is blessed and what the Lord promises him","safe":"yes"}
+{"record_id":"james/1.19-1.20/self-control","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Restraint of speech and temper is what both verses command","safe":"yes"}
+{"record_id":"james/1.21-1.21/power-of-gods-word","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"States what the implanted word is able to do: save your souls","safe":"yes"}
+{"record_id":"james/1.25-1.27/good-works","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Being a doer of the work, shown in caring for orphans and widows","safe":"yes"}
+{"record_id":"james/1.26-1.26/self-deception","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The man who thinks himself religious deceives his own heart","safe":"yes"}
+{"record_id":"james/1.27-1.27/holiness","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Keeping oneself unstained by the world is half of pure religion here","safe":"yes"}
+{"record_id":"james/4.8-4.8/holiness","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Cleanse your hands, purify your hearts: a call to purity before God","safe":"yes"}
+{"record_id":"james/5.4-5.4/god-sees-my-suffering","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The defrauded workers' cries have entered the Lord's ears","safe":"yes"}
+{"record_id":"james/5.11-5.11/mercy","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Job's story ends in this: the Lord is full of compassion and mercy","safe":"yes"}
+{"record_id":"james/5.12-5.12/honesty","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Plain yes and no, without oaths: truthful speech commanded","safe":"yes"}
+{"record_id":"james/5.19-5.20/repentance","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"A sinner is turned back from his error, saved from death, sins covered","safe":"yes"}

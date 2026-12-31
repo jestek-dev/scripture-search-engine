@@ -66,14 +66,17 @@ records:
     polarity: supports
   - at: 9:2-8
     theme: witness-testimony
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["a voice came out of the cloud"]
-    why: The Father bears witness aloud, before three men, that Jesus is his beloved Son.
+    grade: direct
     speakers: [narrator, god]
     treated: affirmed
     mode: narrative
     polarity: supports
+    was: not-the-main-subject
+    why: "Before Peter, James and John a voice from the cloud says who Jesus is, God's beloved Son, and tells them to listen to him."
+    sources: [{"id": "mhc", "locator": "9:7", "sentence": "The voice that came from heaven, was an attestation of Christ's mediatorship, v. 7 ."}, {"id": "mhc", "locator": "9:2", "sentence": "The witnesses of it were Peter, James, and John; these were the three that were to bear record on earth, answering to Moses, Elias, and the voice from heaven, the three that were to bear record from above."}]
+    search: "testify about jesus"
+    safe: yes
+    quotes: ["a voice came out of the cloud, “This is my beloved Son. Listen to him.”"]
   - at: 9:9-10
     theme: resurrection
     grade: direct
@@ -90,14 +93,17 @@ records:
     safe: yes
   - at: 9:11-13
     theme: messianic-prophecy
-    grade: supporting
-    because: not-the-main-subject
+    grade: direct
     quotes: ["How is it written about the Son of Man, that he should suffer many things and be despised?"]
-    why: Asked about Elijah, Jesus says the Scriptures also foretold that the Son of Man would suffer and be despised.
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: supports
+    was: not-the-main-subject
+    why: "Asked about Elijah, Jesus says it is also written of the Son of Man that he should suffer many things and be despised."
+    sources: [{"id": "mhc", "locator": "9:12", "sentence": "\"It is indeed prophesied that Elias will come, and will restore all things, and set them to rights; and (though you will not understand it) it is also prophesied of the Son of man, that he must suffer many things, and be set at nought, must be a reproach of men, and despised of the people: and though the scribes do not tell you so, the scriptures do, and you have as much reason to expect that as the other, and should not make so strange of it; but as to Elias, I tell you he is come; and if you consider a little, you will understand whom I mean, it is one to whom they have done whatsoever they listed;"}]
+    search: "prophecies about jesus"
+    safe: yes
   - at: 9:14-29
     theme: deliverance-from-demons
     grade: central

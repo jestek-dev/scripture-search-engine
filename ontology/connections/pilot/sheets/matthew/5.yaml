@@ -90,16 +90,20 @@ records:
     because: not-the-main-subject
   - at: 5:5
     theme: inheritance
-    grade: supporting
-    quotes: ["they shall inherit the earth"]
-    why: Christ promises the gentle that they will inherit the earth, in the words of Psalm 37:11; his point is who is blessed.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: promise
-    to: the disciples who came to him, with the crowds listening
-    reach: said of all who are gentle
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Christ calls the gentle blessed and promises that they shall inherit the earth, in the words of Psalm 37:11."
+    sources: [{"id": "barnes", "locator": "5:5", "sentence": "When our Saviour promises it here, he means that the meek shall be received into his kingdom, and partake of its blessings here, and of the glories of the heavenly Canaan hereafter."}, {"id": "jfb", "locator": "5:5", "sentence": "Blessed are the meek: for they shall inherit the earth-- This promise to the meek is but a repetition of Psa 37:11 ; only the word which our Evangelist renders \"the meek,\" after the Septuagint, is the same which we have found so often translated \"the poor,\" showing how closely allied these two features of character are."}]
+    search: "inheritance in the bible"
+    safe: yes
+    quotes: ["Blessed are the gentle, for they shall inherit the earth."]
+    to: "his disciples, with the crowds listening"
+    reach: "Said of all who are gentle before God; it is not a promise of property or wealth now."
+    not_for: ["how to get rich", "should i stay with someone who hurts me"]
   - at: 5:4
     theme: grief-and-loss
     grade: supporting

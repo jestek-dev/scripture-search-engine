@@ -183,8 +183,9 @@ describe('two readings become one record', () => {
   });
   it('one exception: a blind third reader who agrees that it is strong and safe raises it to direct, never central', () => {
     const third = (g: string, more: Obj = {}): Obj => ({ role: 'third-reader', grade: g, safe: 'yes', ...more });
-    expect(after('central', [{ grade: 'supporting' }, third('central')])).toMatchObject({ r: { grade: 'direct', status: 'proposed' }, errors: [] });
-    for (const no of [[third('direct', { safe: 'no' })], [third('direct', { safe: undefined })], [third('direct'), third('supporting')], [third('direct'), { grade: 'supporting', row_check: 'lower' }]]) expect(after('central', [{ grade: 'supporting' }, ...no]).r.grade).toBe('supporting');
+    expect(after('central', [{ grade: 'supporting' }, third('central')]).r.grade).toBe('supporting'); // the second reader's objection stands
+    expect(after('central', [{ grade: 'supporting' }, third('central', { critic_answers: 'the card names tyrant rulers, and so does the text' })])).toMatchObject({ r: { grade: 'direct', status: 'proposed' }, errors: [] });
+    expect(after('central', [{ grade: 'supporting' }, third('central', { critic_answers: ' ' })]).r.grade).toBe('supporting');
     expect(after('central', [{ grade: 'not-about' }, third('direct')]).r.status).toBe('rejected');
     expect(after('central', [{ grade: 'doubt' }, third('direct')]).r.status).toBe('rejected');
     expect(after('supporting', [{ grade: 'direct' }, third('direct')]).errors).toHaveLength(1); // the sheet does not say so
@@ -196,6 +197,7 @@ describe('two readings become one record', () => {
     expect(raised('direct', third('direct'))).toMatchObject({ r: { grade: 'direct' }, errors: [] });
     expect(raised('supporting', third('direct'), third('central')).errors).toHaveLength(1); // two against two is not agreement
     expect(raised('direct').errors).toHaveLength(1); // no blind third reader
+    for (const no of [[third('direct', { safe: 'no' })], [third('direct', { safe: undefined })], [third('direct'), third('supporting')], [third('direct'), { grade: 'supporting', row_check: 'lower' }], [third('not-about')]]) expect(raised('direct', ...no).errors).toHaveLength(1);
   });
   it('refuses a review of an older sheet, or of a record that is not there', () => {
     expect(settle([{ id: 'x', grade: 'direct', status: 'proposed' }], [{ record_id: 'x', role: 'first-reader', grade: 'central' }])).toHaveLength(1);

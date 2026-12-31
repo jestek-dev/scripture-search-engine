@@ -181,16 +181,19 @@ records:
     because: not-the-main-subject
   - at: "6:17"
     theme: power-of-gods-word
-    grade: supporting
+    grade: direct
     quotes: ["the sword of the Spirit, which is the word of God"]
-    why: "God's word is the Spirit's own sword, the weapon a believer is given against the evil one."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "God's word is called the sword of the Spirit, and believers are told to take it up with the rest of God's armor."
+    sources: [{"id": "mhc", "locator": "6:17", "sentence": "It is called the sword of the Spirit, because it is of the Spirit's inditing and he renders it efficacious and powerful, and sharper than a two-edged sword."}, {"id": "torrey", "locator": "Scriptures, The", "point": "Sword of the Spirit.", "other_points": ["Used against our spiritual enemies."]}]
+    search: "power of gods word"
+    safe: yes
     to: "the believers at Ephesus"
     reach: "written to the whole church, and asked for all the saints"
-    polarity: supports
-    because: not-the-main-subject
   - at: "6:17-18"
     theme: holy-spirit
     grade: supporting
@@ -252,16 +255,19 @@ records:
     search: "supporting missionaries"
   - at: "6:19-20"
     theme: sharing-your-faith
-    grade: supporting
+    grade: direct
     quotes: ["to make known with boldness the mystery of the Good News", "an ambassador in chains"]
-    why: "Even an apostle needs prayer to find the words and to speak the good news as he should."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "Paul, Christ's ambassador in chains, asks for prayer that he may find the words and make the Good News known boldly, as he should."
+    sources: [{"id": "barnes", "locator": "6:20", "sentence": "Paul felt that the gospel ought always to be spoken with plainness, and without the fear of man."}, {"id": "torrey", "locator": "Missionary Work By Ministers", "point": "To be prayed for."}]
+    search: "ambassadors for christ"
+    safe: yes
     to: "the church at Ephesus, asked by Paul in prison"
     reach: "a request any witness to Christ may make of fellow believers"
-    polarity: supports
-    because: not-the-main-subject
   - at: "6:19-20"
     theme: suffering-for-christ
     grade: supporting

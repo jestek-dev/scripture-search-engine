@@ -96,15 +96,18 @@ records:
     question: other-beliefs.strange-things
   - at: 40:15-24
     theme: creation
-    grade: supporting
-    quotes: ["which I made as well as you"]
-    why: God says he made behemoth just as he made Job; the rest describes the creature and its strength.
+    grade: direct
     speakers: [god]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [creation-days, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "God points Job to behemoth, a creature of great strength that he made just as he made Job, and calls him the chief of his ways."
+    sources: [{"id": "mhc", "locator": "40:15", "sentence": "He made this vast animal, which is so fearfully and wonderfully made; it is the work of his hands, the contrivance of his wisdom, the production of his power; it is behemoth which I made, v. 15 ."}]
+    search: "creation"
+    safe: yes
+    quotes: ["See now behemoth, which I made as well as you", "He is the chief of the ways of God"]
 not_about:
   guidance: "only the words 'the LORD answered'; no direction is sought or given"
 words_only: [justification-by-faith, unanswered-prayer]

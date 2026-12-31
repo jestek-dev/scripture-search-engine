@@ -13,14 +13,17 @@ units:
 records:
   - at: 7:3-5
     theme: self-deception
-    grade: supporting
-    quotes: ["don’t consider the beam that is in your own eye"]
-    why: Christ pictures a man who sees his brother's speck and does not notice his own beam; judging others is the subject.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: warns
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Christ asks why a man sees the speck in his brother's eye and does not consider the beam in his own: he is blind to his own greater fault."
+    sources: [{"id": "clarke", "locator": "7:3", "sentence": "On one side, self-love blinds us to ourselves; and, on the other, envy and malice give us piercing eyes in respect of others."}, {"id": "mhc", "locator": "7:3", "sentence": "They are under the guilt and dominion of very great sins, and yet are not aware of it, but justify themselves, as if they needed no repentance nor reformation; it is as strange that a man can be in such a sinful, miserable condition, and not be aware of it, as that a man should have a beam in him eye, and not consider it; but the god of this world so artfully blinds their minds, that notwithstanding, with great assurance, they say, We see."}, {"id": "torrey", "locator": "Hypocrites", "point": "Censorious."}]
+    search: "self deception"
+    safe: yes
+    quotes: ["don’t consider the beam that is in your own eye"]
   - at: 7:7-11
     theme: prayer
     grade: central

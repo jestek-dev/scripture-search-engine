@@ -66,16 +66,19 @@ records:
     because: not-the-main-subject
   - at: "5:1-2"
     theme: discipleship
-    grade: supporting
-    quotes: ["Be therefore imitators of God"]
-    why: "To follow Christ is to copy him, and the thing to copy here is his love."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "God's children are to copy their Father, and to walk in love as Christ loved us and gave himself up for us."
+    sources: [{"id": "mhc", "locator": "5:2", "sentence": "Here the apostle directs us to the example of Christ, whom Christians are obliged to imitate, and in whom we have an instance of the most free and generous love that ever was, that great love wherewith he hath loved us."}, {"id": "torrey", "locator": "Example of Christ, The", "point": "Love."}]
+    search: "follow jesus"
+    safe: yes
     to: "the saints at Ephesus"
     reach: "written to all who believe; the letter's rule for a new life"
-    polarity: supports
-    because: not-the-main-subject
+    quotes: ["Be therefore imitators of God, as beloved children", "Walk in love, even as Christ also loved us"]
   - at: "5:3-8"
     theme: sexual-purity
     grade: central

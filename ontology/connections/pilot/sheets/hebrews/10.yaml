@@ -106,14 +106,17 @@ records:
     label: [church-polity, not-cited-for-a-side]
   - at: "10:12-13"
     theme: ascension
-    grade: supporting
-    quotes: ["sat down on the right hand of God"]
-    why: "After his one sacrifice Christ sat down at God's right hand, where he waits until his enemies are put under his feet."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "When Christ had offered his one sacrifice for sins, he sat down at the right hand of God, and there he waits until his enemies are put under his feet."
+    sources: [{"id": "mhc", "locator": "10:12", "sentence": "To what honour Christ, as man and Mediator, is exalted—to the right hand of God, the seat of power, interest, and activity: the giving hand; all the favours that God bestows on his people are handed to them by Christ: the receiving hand; all the duties that God accepts from men are presented by Christ: the working hand; all that pertains to the kingdoms of providence and grace is administered by Christ; and therefore this is the highest post of honour."}, {"id": "torrey", "locator": "Ascension of Christ, The", "point": "When he had atoned for sin"}]
+    search: "seated at the right hand"
+    safe: yes
+    quotes: ["when he had offered one sacrifice for sins forever, sat down on the right hand of God"]
   - at: "10:15-18"
     theme: forgiveness-of-sins
     grade: central
@@ -243,15 +246,19 @@ records:
     because: not-the-main-subject
   - at: "10:19-23"
     theme: assurance-of-salvation
-    grade: supporting
-    quotes: ["boldness to enter into the holy place by the blood of Jesus", "in fullness of faith"]
-    why: "Believers may come to God boldly and in full trust, resting on Jesus' blood and on the God who keeps his promise."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [perseverance, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Believers may come to God boldly and in full trust, because of Jesus' blood and because the God who promised is faithful."
+    sources: [{"id": "mhc", "locator": "10:19", "sentence": "This blood, being sprinkled on the conscience, chases away slavish fear, and gives the believer assurance both of his safety and his welcome into the divine presence."}, {"id": "jfb", "locator": "10:22", "sentence": "\"in truth, and with a perfect heart\"; a heart thoroughly imbued with \"the truth\" ( He 10:26 ). full assurance-- ( He 6:11 ); with no doubt as to our acceptance when coming to God by the blood of Christ."}, {"id": "torrey", "locator": "Assurance", "point": "Produced by faith"}]
+    search: "assurance of salvation"
+    safe: yes
+    quotes: ["boldness to enter into the holy place by the blood of Jesus", "in fullness of faith", "he who promised is faithful"]
+    not_for: ["can i lose my salvation", "once saved always saved"]
   - at: "10:23"
     theme: hope-in-god
     grade: direct

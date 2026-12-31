@@ -477,14 +477,19 @@ Jesse chose this on 2026-12-31 ("Fix the grading, then test again"). Readers
 do not settle anything; this is written so that everyone knows it.
 
 1. **The lower grade stands**, as before, with one exception.
-2. **The exception.** Where one reader wrote supporting for "not the main
-   subject" and another wrote direct or central, a third reader grades the
-   pair blind, in a paper that mixes such pairs with weak and strong ones.
-   All grades are of the same range. If the third grade is direct or central
-   too, the record becomes **direct**, never central, and only when a listed
-   source ties it (the test of steps 4 to 6), no cap of the ten rules stands
-   against it, its safety has been asked and the answer is yes, and its row
-   has passed the detail check. If any of these fails, supporting stands.
+2. **The exception.** Where the FIRST reader wrote supporting for "not the
+   main subject" and the second wrote direct or central, a third reader
+   grades the pair blind, in a paper that mixes such pairs with weak and
+   strong ones. All grades are of the same range. If the third grade is
+   direct or central too, the record becomes **direct**, never central, and
+   only when a listed source ties it (the test of steps 4 to 6), no cap of
+   the ten rules stands against it, its safety has been asked and the answer
+   is yes, and its row has passed the detail check. If any of these fails,
+   supporting stands. A supporting grade from a second or third reader
+   always stands, unless the theological critic answers that reader's reason
+   from the verse's own words. (The retest was settled before this last
+   sentence was written: three of the four grades it would have kept were
+   right.)
 3. **The trial's own records** marked supporting for "not the main subject"
    are graded again by a fresh reader. One is raised only when every reader
    who did not write it says direct or central, at least one of them under
@@ -512,3 +517,19 @@ do not settle anything; this is written so that everyone knows it.
    one held back is only lower). Every one graded lower goes to the critic,
    and raised records are reported apart. The reading passes only if (a), (b) and (c) are all
    within it. All three are fixed before the retest is read.
+
+## 11. Added after the retest (2026-12-31), for the next reading
+
+1. **Words the oldest manuscripts lack.** What rule 3 says of the end of
+   Mark 16 holds for every verse. A connection that rests on such words says
+   so in its `why` and names a sure parallel, or it is supporting. Found so
+   far: Mark 6:11 (the sentence on Sodom), Mark 10:21 ("taking up the
+   cross"), Mark 15:28, 1 Peter 3:8 ("courteous").
+2. **`why` keeps to the text.** Every claim in it stands in the range or in a
+   verse it names. What only the commentator says stays in his sentence.
+3. **Safety is judged with the search.** Ask what a person who types exactly
+   these words would see first. A single word ("love", "hope") needs the
+   strictest answer: Ephesians 5:25 is not what someone looking for God's
+   love, perhaps from a violent marriage, should meet first.
+4. **A reason that says "not named", "not mentioned" or "implied"** is a
+   supporting grade, whatever letter stands before it.

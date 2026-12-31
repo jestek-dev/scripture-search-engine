@@ -203,14 +203,17 @@ records:
     because: not-the-main-subject
   - at: 6:10
     theme: servanthood
-    grade: supporting
-    quotes: ["in that you served the saints, and still do serve them"]
-    why: The readers served God's people and still do, and God counts it as love toward his own name.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "God does not forget the love his people show toward his name when they serve one another, as these readers had done and were still doing."
+    sources: [{"id": "barnes", "locator": "6:10", "sentence": "The meaning here is, that by their kindness in ministering to the wants of the saints, they had given full evidence of true piety."}]
+    search: "serving one another"
+    safe: yes
+    quotes: ["the labor of love which you showed toward his name, in that you served the saints, and still do serve them"]
   - at: 6:10-12
     theme: work-and-diligence
     grade: supporting
@@ -368,14 +371,17 @@ records:
     because: not-the-main-subject
   - at: 6:19-20
     theme: ascension
-    grade: supporting
+    grade: direct
     quotes: ["where as a forerunner Jesus entered for us"]
-    why: Jesus has already entered within the veil, the presence of God, going ahead of his people.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Jesus has gone in ahead of his people and for them, within the veil, which Hebrews 9:24 explains as heaven itself, as their high priest for ever."
+    sources: [{"id": "mhc", "locator": "6:20", "sentence": "As he is the forerunner of his people, gone within the veil, to prepare a place for them, and to assure them that they shall follow him; he is the earnest and first fruits of believers, both in his resurrection and in his ascension."}, {"id": "barnes", "locator": "6:20", "sentence": "The meaning here is, that Jesus went first into the heavenly sanctuary."}, {"id": "torrey", "locator": "Ascension of Christ, The", "point": "As the forerunner of his people", "other_points": ["Typified"]}]
+    search: "why did jesus leave"
+    safe: yes
 not_about:
   deity-of-christ: calls him Son of God in passing and makes no claim about his deity
   gods-love: the love in 6:10 is the readers' love, not God's

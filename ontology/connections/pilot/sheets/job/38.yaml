@@ -73,14 +73,17 @@ records:
     search: the world was made with wisdom
   - at: 38:31-33
     theme: design-in-creation
-    grade: supporting
-    quotes: ["Do you know the laws of the heavens?"]
-    why: The stars keep their seasons under laws Job neither knows nor set; the point pressed is his smallness, and the ordered sky is what shows it.
+    grade: direct
     speakers: [god]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "God asks Job whether he can lead out the constellations in their season or knows the laws of the heavens: their order is God's, not man's."
+    sources: [{"id": "mhc", "locator": "38:32", "sentence": "God, who calls the stars by their names ( Ps. cxlvii. 4 ), calls them forth in their respective seasons, appointing them the time of their rising and setting."}]
+    search: "order in creation"
+    safe: yes
+    quotes: ["Can you lead the constellations out in their season?", "Do you know the laws of the heavens?"]
   - at: 38:4-7
     theme: angels
     grade: supporting

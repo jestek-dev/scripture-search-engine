@@ -154,34 +154,45 @@ records:
     not_for: ["anorexia"]
   - at: 109:21-26
     theme: mercy
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["because your loving kindness is good", "Save me according to your loving kindness"]
-    why: The plea opens and closes on God's loving kindness as its ground; David urges that God is good and that he himself is needy.
+    grade: direct
     speakers: [faithful-person]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
+    was: not-the-main-subject
+    why: "David, poor and wounded in heart, asks God to deliver and save him, and gives God's good loving kindness as his reason at the start and at the end."
+    sources: [{"id": "mhc", "locator": "109:26", "sentence": "Save me, not according to my merit, for I have none to pretend to, but according to thy mercy; let that be the fountain, the reason, the measure, of my salvation.\""}]
+    search: "loving kindness"
+    safe: yes
+    quotes: ["because your loving kindness is good, deliver me", "Save me according to your loving kindness"]
+    not_for: ["eating disorder"]
   - at: 109:21
     theme: gods-holy-name
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["for your name’s sake"]
-    why: David asks God to act for him for the sake of God's own name, as a ground for a personal rescue.
+    grade: direct
     speakers: [faithful-person]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
+    was: not-the-main-subject
+    why: "David asks God to deal with him and deliver him for the sake of God's own name, because his loving kindness is good."
+    sources: [{"id": "mhc", "locator": "109:21", "sentence": "He pleads God's glory, the honour of his name:— Do for me, for thy name's sake ( v. 21 ), especially the honour of his goodness, by which he has proclaimed his name: \" Deliver me, because thy mercy is good; it is what thou thyself dost delight in, and it is what I do depend upon."}, {"id": "treasury-of-david-04", "locator": "109:21", "sentence": "My cause, therefore, becomes thine, it will be to thy glory to declare thyself on my side, lest the impious should take occasion from my sufferings to blaspheme thy holy name, as if thou hadst not the power to deliver, or wert utterly indifferent to those who, renouncing all human help, have put their confidence in thee. — Jean Baptiste Massillon."}]
+    search: "for your names sake"
+    safe: yes
+    quotes: ["But deal with me, GOD the Lord, for your name’s sake"]
   - at: 109:21-31
     theme: near-to-the-brokenhearted
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["My heart is wounded within me", "he will stand at the right hand of the needy"]
-    why: A man whose heart is pierced brings it to God and ends sure that God stands beside the needy; the psalm asks for rescue more than for comfort.
+    grade: direct
     speakers: [faithful-person]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
+    was: not-the-main-subject
+    why: "A man poor, needy and wounded in heart cries to God for help, and ends sure that God will stand at the right hand of the needy to save him."
+    sources: [{"id": "mhc", "locator": "109:22", "sentence": "He was troubled in mind ( v. 22 ): My heart is wounded within me, not only broken with outward troubles, which sometimes prostrate and sink the spirits, but wounded with a sense of guilt; and a wounded spirit who can bear? who can heal?"}, {"id": "mhc", "locator": "109:31", "sentence": "He promises himself that he shall have cause to praise God ( v. 31 ): He shall stand at the right hand of the poor, night to him, a present help; he shall stand at his right hand as his patron and advocate to plead his cause against his accusers and to bring him off, to save him from those that condemn his soul and would execute their sentence if they could."}]
+    search: "broken heart"
+    safe: yes
+    quotes: ["My heart is wounded within me", "For he will stand at the right hand of the needy"]
+    not_for: ["eating disorder", "how to get back at people who hurt me"]
   - at: 109:21-25
     theme: fasting
     grade: supporting

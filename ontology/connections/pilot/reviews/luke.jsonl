@@ -41,3 +41,4 @@
 {"record_id":"luke/15.25-15.32/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Anger keeps him outside; handling anger is not what the father teaches"}
 {"record_id":"luke/15.25-15.32/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"luke/15.25-15.32/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Gladness over a brother found, not joy in the Lord as such"}
+{"record_id":"luke/15.17-15.24/grace-not-earned","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Unworthy and ready to be a servant, he is embraced and restored as a son.","safe":"yes"}

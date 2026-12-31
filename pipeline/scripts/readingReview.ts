@@ -128,7 +128,7 @@ function votes(r: Obj, a: Obj, third: readonly Obj[], was: ReadonlySet<string>, 
   return [
     { record_id: id, role: 'first-reader', model, grade: was.has(id) ? 'supporting' : r.grade },
     { record_id: id, role: 'second-reader', model, grade: a.g === 'excluded' ? 'not-about' : str(a.g), reason: a.r, ...(a.s !== undefined ? { safe: a.s } : {}), ...(a.for !== undefined ? { unsafe_for: a.for } : {}) },
-    ...third.map((x) => ({ record_id: id, role: 'third-reader', model, grade: x.grade === 'excluded' ? 'not-about' : x.grade, reason: x.reason, ...(x.safe !== undefined ? { safe: x.safe } : {}) })),
+    ...third.map((x) => ({ record_id: id, role: 'third-reader', model, grade: x.grade === 'excluded' ? 'not-about' : x.grade, reason: x.reason, ...(x.safe !== undefined ? { safe: x.safe } : {}), ...(x.critic_answers !== undefined ? { critic_answers: x.critic_answers } : {}) })),
   ];
 }
 const stillShown = (vs: readonly Obj[]): boolean => raisedByThird(vs as unknown as Review[]) || vs.filter((v) => v.role !== 'third-reader').every((v) => v.grade === 'central' || v.grade === 'direct');

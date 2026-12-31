@@ -210,16 +210,20 @@ records:
     polarity: supports
   - at: 10:21-22
     theme: discipleship
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["come, follow me, taking up the cross"]
-    why: The invitation to follow Jesus comes with a cost, and this man goes away sorrowful.
+    grade: direct
     speakers: [christ, narrator]
     treated: affirmed
     mode: command
-    to: one rich man
-    reach: The call to follow is given to all in Mark 8:34; the command to sell everything was his.
     polarity: supports
+    was: not-the-main-subject
+    why: "Jesus calls a man he loves to follow him and names what it will cost him, and the man goes away sorrowful because he has great possessions."
+    sources: [{"id": "mhc", "locator": "10:22", "sentence": "He was sad at that saying; was sorry that he could not be a follower of Christ upon any easier terms than leaving all to follow him; that he could not lay hold on eternal life, and keep hold of his temporal possessions too."}]
+    search: "cost of discipleship"
+    safe: yes
+    quotes: ["come, follow me", "he went away sorrowful, for he was one who had great possessions"]
+    to: "one rich man who asked how to inherit eternal life"
+    reach: "The call to follow is given to all in Mark 8:34; the command to sell everything was his."
+    not_for: ["should i give away all my money"]
   - at: 10:21-22
     theme: generosity
     grade: supporting
@@ -391,14 +395,18 @@ records:
     polarity: supports
   - at: 10:35-40
     theme: asking-in-gods-will
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["You don’t know what you are asking."]
-    why: James and John ask Jesus for whatever they want, and he tells them they do not know what they ask and that it is not theirs to claim.
+    grade: direct
     speakers: [christ, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
+    was: not-the-main-subject
+    why: "James and John ask Jesus to do whatever they ask; he says they do not know what they are asking, and that those places are not his to give."
+    sources: [{"id": "mhc", "locator": "10:35", "sentence": "He hath said, Ask, and it shall be given you; and it is a commendable faith to ask for the great things he has promised; but it was a culpable presumption in these disciples to make such a boundless demand upon their Master;"}, {"id": "mhc", "locator": "10:35", "sentence": "We had much better leave it to him to do for us what he sees fit, and he will do more than we can desire, Eph. iii. 20 ."}]
+    search: "ask amiss"
+    safe: yes
+    quotes: ["we want you to do for us whatever we will ask", "You don’t know what you are asking."]
+    not_for: ["why doesnt god answer my prayers"]
   - at: 10:46-52
     theme: mercy
     grade: direct

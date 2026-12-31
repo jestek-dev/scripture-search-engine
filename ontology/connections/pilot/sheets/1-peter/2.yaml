@@ -63,16 +63,19 @@ records:
     because: not-the-main-subject
   - at: "2:2-3"
     theme: hunger-for-god
-    grade: supporting
-    quotes: ["long for the pure spiritual milk", "if indeed you have tasted that the Lord is gracious"]
-    why: "Those who have tasted that the Lord is gracious are to long, as babies do, for more of what he gives."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "Those who have tasted that the Lord is gracious are to long for the pure spiritual milk as newborn babies do, and to grow by it."
+    sources: [{"id": "barnes", "locator": "2:3", "sentence": "The apostle did not mean to express any doubt on the subject, but to state that, since they had had an experimental acquaintance with the grace of God, they should desire to increase more and more in the knowledge and love of him, On the use of the word taste , Heb 6:4 ."}]
+    search: "taste and see"
+    safe: yes
     to: "believers scattered through Asia Minor, living among people who spoke ill of them"
     reach: "said to all whom Peter calls God's people (2:10)"
-    polarity: supports
-    because: not-the-main-subject
+    quotes: ["as newborn babies, long for the pure spiritual milk", "if indeed you have tasted that the Lord is gracious"]
   - at: "2:4-8"
     theme: christ-the-cornerstone
     grade: central
@@ -115,15 +118,18 @@ records:
     because: not-the-main-subject
   - at: "2:4-5"
     theme: identity-in-christ
-    grade: supporting
-    quotes: ["You also as living stones"]
-    why: "Whoever comes to Christ, the living stone, becomes a living stone and part of a holy priesthood."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [church-polity, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Those who come to Christ, the living stone, are themselves living stones, built into God's house, and a holy priesthood."
+    sources: [{"id": "mhc", "locator": "2:5", "sentence": "The apostle speaks here of the generality of Christians, and tells them they are a holy priesthood; they are all select persons, sacred to God, serviceable to others, well endowed with heavenly gifts and graces, and well employed."}, {"id": "torrey", "locator": "Titles and Names of Saints", "point": "Lively stones", "other_points": ["Holy priesthood"]}]
+    search: "identity in christ"
+    safe: yes
+    quotes: ["You also as living stones are built up as a spiritual house, to be a holy priesthood"]
   - at: "2:6-8"
     theme: messianic-prophecy
     grade: direct
@@ -307,16 +313,19 @@ records:
     because: not-the-main-subject
   - at: "2:12"
     theme: slander-and-false-accusation
-    grade: supporting
+    grade: direct
     quotes: ["in that of which they speak against you as evildoers"]
-    why: "Believers were being called evildoers; Peter's answer is conduct so good that it speaks for itself."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
+    polarity: supports
+    was: not-the-main-subject
+    why: "When believers are spoken against as evildoers, their answer is good conduct that their accusers can see for themselves."
+    sources: [{"id": "barnes", "locator": "2:12", "sentence": "The meaning of Peter is, that while they charged these things on Christians, whether from ignorance or malice, they ought so to live as that a more full acquaintance with them, and a closer inspection of their conduct, would disarm their prejudices, and show that their charges were entirely unfounded."}, {"id": "torrey", "locator": "Slander", "point": "Should give no occasion for."}]
+    search: "falsely accused"
+    safe: yes
     to: "believers scattered through Asia Minor, living among people who spoke ill of them"
     reach: "said to all whom Peter calls God's people (2:10)"
-    polarity: supports
-    because: not-the-main-subject
   - at: "2:15"
     theme: guidance
     grade: supporting
@@ -548,15 +557,18 @@ records:
     label: [church-polity, not-cited-for-a-side]
   - at: "2:25"
     theme: repentance
-    grade: supporting
-    quotes: ["you were going astray like sheep; but now you have returned"]
-    why: "Coming to faith is described as straying sheep returning to their shepherd."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [baptism-and-salvation, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "People who were straying like sheep have now returned to Christ, the Shepherd and Overseer of their souls."
+    sources: [{"id": "mhc", "locator": "2:25", "sentence": "This return is from all their errors and wanderings, to Christ, who is the true careful shepherd, that loves his sheep, and laid down his life for them, who is the most vigilant pastor, and bishop, or overseer of souls."}]
+    search: "return to the lord"
+    safe: yes
+    quotes: ["you were going astray like sheep; but now you have returned to the Shepherd and Overseer of your souls"]
 not_about:
   fear-not: "commands the fear of God, not freedom from fear"
   gathering-together: "God builds believers into a house; their meeting is not named"

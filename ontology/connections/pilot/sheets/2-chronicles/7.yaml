@@ -36,14 +36,17 @@ records:
     search: bow down before him
   - at: 7:3
     theme: thanksgiving
-    grade: supporting
-    quotes: ["For he is good, for his loving kindness endures forever!"]
-    why: Israel gives thanks in the words of the psalms, for the LORD is good and his loving kindness lasts; the thanks is part of their worship.
+    grade: direct
     speakers: [faithful-person]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "All Israel bows down and gives thanks to the LORD, and their words of thanks are given: he is good, and his loving kindness endures forever."
+    sources: [{"id": "mhc", "locator": "7:3", "sentence": "With thankfulness to acknowledge the goodness of God; even when the fire of the Lord came down they praised him, saying, He is good, for his mercy endureth for ever."}]
+    search: "give thanks"
+    safe: yes
+    quotes: ["gave thanks to the LORD, saying, “For he is good, for his loving kindness endures forever!”"]
   - at: 7:6
     theme: thanksgiving
     grade: supporting
@@ -86,14 +89,17 @@ records:
     because: not-the-main-subject
   - at: 7:1-3
     theme: the-house-of-god
-    grade: supporting
-    quotes: ["filled the LORD’s house"]
-    why: The new temple is filled by the LORD, who so receives it as his house; the verses are first about his glory.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Fire comes down from heaven and the LORD's glory fills the LORD's house, so that the priests cannot enter it."
+    sources: [{"id": "jfb", "locator": "7:1", "sentence": "The preternatural stream of fire kindled the mass of flesh, and was a token of the divine acceptance of Solomon's prayer (see on Le 9:24 ; 1Ki 18:38 ). the glory of the Lord filled the house-- The cloud, which was the symbol of God's presence and majesty, filled the interior of the temple ( Ex 40:35 )."}, {"id": "clarke", "locator": "7:1", "sentence": "The fire came down - The cloud had come down before, now the fire consumes the sacrifice, showing that both the house and the sacrifices were accepted by the Lord."}]
+    search: "house of the lord"
+    safe: yes
+    quotes: ["the LORD’s glory filled the LORD’s house"]
   - at: 7:4-7
     theme: sacrifice-and-atonement
     grade: supporting
@@ -106,15 +112,18 @@ records:
     because: not-the-main-subject
   - at: 7:8-10
     theme: appointed-feasts
-    grade: supporting
-    quotes: ["So Solomon held the feast at that time for seven days"]
-    why: In the seventh month all Israel keeps the seven-day feast after the dedication; the feast is told as part of that event and not explained.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
     label: [covenant-continuity, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "Solomon and all Israel keep the feast of the seventh month, which Leviticus 23:34-36 calls the feast of booths, for seven days, with a solemn assembly on the eighth, and go home glad."
+    sources: [{"id": "jfb", "locator": "7:10", "sentence": "10. on the three and twentieth day of the seventh month-- This was the last day of the feast of tabernacles."}, {"id": "mhc", "locator": "7:9", "sentence": "They kept the feast of the dedication of the altar seven days, from the second to the ninth; the tenth day was the day of atonement, when they were to afflict their souls for sin, and that was not unseasonable in the midst of their rejoicings; on the fifteenth day began the feast of tabernacles, which continued to the twenty-second, and they did not separate till the twenty-third."}]
+    search: "feast of tabernacles"
+    safe: yes
+    quotes: ["So Solomon held the feast at that time for seven days", "On the eighth day, they held a solemn assembly"]
   - at: 7:10
     theme: joy-in-the-lord
     grade: supporting
@@ -308,29 +317,37 @@ records:
     because: not-the-main-subject
   - at: 7:17-18
     theme: covenant
-    grade: supporting
-    quotes: ["according as I covenanted with David your father"]
-    why: God ties Solomon's throne to the covenant he made with David; the covenant is recalled as the ground, and is not made or explained here.
+    grade: direct
     speakers: [god]
     treated: affirmed
     mode: promise
-    to: Solomon, if he walks as David walked
-    reach: A promise to David's house; it is not made to a reader's family.
     polarity: supports
-    because: not-the-main-subject
     label: [covenant-continuity, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "God tells Solomon that he will establish his throne as he covenanted with David, if Solomon walks before him as David walked."
+    sources: [{"id": "mhc", "locator": "7:18", "sentence": "If he hoped for the benefit of God's covenant with David, he must imitate the example of David."}]
+    search: "covenant in the bible"
+    safe: yes
+    quotes: ["then I will establish the throne of your kingdom, according as I covenanted with David your father"]
+    to: "Solomon, king of David's house, on condition that he walks before God as David did"
+    reach: "A promise to David's royal house, not to a reader's family; it shows today how God renewed the covenant with David, and its condition."
+    not_for: ["god will make my family successful"]
   - at: 7:17-18
     theme: obedience-to-the-word
-    grade: supporting
-    quotes: ["do according to all that I have commanded you"]
-    why: Solomon's throne is promised on the condition that he keeps what God commanded; obedience is the term set, and the throne is the subject.
+    grade: direct
     speakers: [god]
     treated: affirmed
     mode: promise
-    to: Solomon
-    reach: The condition belongs to his throne; it is not a promise of success for obeying.
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "God asks Solomon to walk before him and do all that he has commanded, and makes the promise about his throne depend on it."
+    sources: [{"id": "mhc", "locator": "7:17", "sentence": "He promised to perpetuate Solomon's kingdom, upon condition that he persevered in his duty, v. 17, 18 ."}]
+    search: "keep my commandments"
+    safe: yes
+    quotes: ["do according to all that I have commanded you, and will keep my statutes and my ordinances"]
+    to: "Solomon, as king of Israel"
+    reach: "The throne and its condition were his; a reader can learn that God looks for his word to be done, but is promised no success in return."
+    not_for: ["if i obey god will he bless me with success"]
 not_about:
   day-of-the-lord: an ordinary date and feast days; not the prophets' day
   forgiving-others: God forgives his people here; nobody is told to forgive another

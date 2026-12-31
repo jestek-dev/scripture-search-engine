@@ -55,15 +55,19 @@ records:
     question: church.evangelism-and-missions
   - at: 6:10-11
     theme: divine-judgment
-    grade: supporting
+    grade: direct
     quotes: ["it will be more tolerable for Sodom and Gomorrah in the day of judgment than for that city"]
-    why: Jesus tells the twelve that a town which refuses them and will not hear faces a heavier day of judgment than Sodom.
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: warns
-    because: not-the-main-subject
     label: [nature-of-hell, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "Jesus says that a town which will not receive or hear his messengers will fare worse in the day of judgment than Sodom and Gomorrah; many old manuscripts lack that sentence here, and Matthew 10:15 has it."
+    sources: [{"id": "mhc", "locator": "6:11", "sentence": "That dust, like the dust of Egypt ( Exod. ix. 9 ), shall turn into a plague to them; and their condemnation in the great day, will be more intolerable than that of Sodom: for the angels were sent to Sodom, and were abused there; yet that would not bring on so great a guilt and so great a ruin as the contempt and abuse of the apostles of Christ, who bring with them the offers of gospel grace."}]
+    search: "the day of judgment"
+    safe: yes
+    not_for: ["my family member died without believing"]
   - at: 6:12-13
     theme: repentance
     grade: supporting

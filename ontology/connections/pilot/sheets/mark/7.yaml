@@ -247,15 +247,19 @@ records:
     not_for: ["why has god not healed me"]
   - at: 7:31-37
     theme: prayer-for-healing
-    grade: supporting
-    quotes: ["They begged him to lay his hand on him"]
-    why: Friends bring a deaf man and beg Jesus to lay his hand on him, and Jesus heals him.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
     label: [healing-promised-now, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "People bring a deaf man to Jesus and beg him to lay his hand on him; Jesus takes him aside, looks up to heaven, and heals him."
+    sources: [{"id": "mhc", "locator": "7:32", "sentence": "They that brought this poor man to Christ, besought him that he would put his hand upon him, as the prophets did upon those whom they blessed in the name of the Lord."}, {"id": "barnes", "locator": "7:34", "sentence": "To lift up the eyes to heaven is an act imploring aid from God, and denotes an attitude of prayer, Ps 121:1,2, Mk 6:41, Jn 11:41 ."}]
+    search: "healing for the sick"
+    safe: yes
+    quotes: ["They begged him to lay his hand on him", "Looking up to heaven, he sighed"]
+    not_for: ["why has god not healed me", "will god heal me", "my child is dying"]
 not_about:
   deity-of-christ: The word of God here is Moses' command, not a title of Jesus
   guidance: The woman calls Jesus Lord; no one seeks direction

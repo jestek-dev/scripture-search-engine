@@ -125,16 +125,20 @@ records:
     because: not-the-main-subject
   - at: 9:10
     theme: stewardship-of-days
-    grade: supporting
-    quotes: ["Whatever your hand finds to do, do it with your might"]
-    why: Work is to be done while there is life to do it in; the verse is about working with one's might, and the shortness of time is its reason.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: command
-    to: anyone still among the living
-    reach: General counsel for a lifetime.
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "The Preacher says to do with all your might the work your hand finds now, because no work can be done in Sheol, where everyone is going."
+    sources: [{"id": "mhc", "locator": "9:10", "sentence": "We must up and be doing now with all possible diligence, because our doing-time will be done shortly and we know not how soon."}, {"id": "mhc", "locator": "9:10", "sentence": "What good we have an opportunity of doing we must do while we have the opportunity, and do it with our might, with care, vigour, and resolution, whatever difficulties and discouragements we may meet with in it."}]
+    search: "make the best use of the time"
+    safe: yes
+    quotes: ["Whatever your hand finds to do, do it with your might"]
+    to: "anyone still among the living"
+    reach: "General counsel for a lifetime: the time to do good is while we live."
+    not_for: ["life after death", "what happens when we die"]
   - at: 9:11-12
     theme: providence
     grade: supporting

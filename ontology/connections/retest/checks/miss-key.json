@@ -1,0 +1,1774 @@
+{
+"found": [
+{
+"at": "Judges 9:23-24",
+"theme": "divine-judgment",
+"g": "central",
+"r": "God sets killer and accomplices against each other so the blood of seventy brothers comes on them.",
+"source": "kd 9:23: This evil spirit God sent to punish the wickedness of Abimelech and the Shechemites.",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"judges/9.22-9.24/divine-judgment"
+]
+},
+{
+"at": "Judges 9:23-24",
+"theme": "providence",
+"g": "direct",
+"r": "Behind a political falling-out the narrator shows God directing events to answer for murder.",
+"source": "jfb 9:23: In the course of providence, jealousy, distrust, secret disaffection, and smothered rebellion appeared among his subjects disappointed and disgusted with his tyranny; and God permitted those disorders to punish the complicated crimes of the royal fratricide and idolatrous usurper.",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"judges/9.22-9.24/providence"
+]
+},
+{
+"at": "Judges 9:56-57",
+"theme": "divine-judgment",
+"g": "central",
+"r": "The narrator's verdict on the whole account: God repaid Abimelech's and Shechem's wickedness.",
+"source": "Torrey Anger of God, The @56; clarke 9:56: Man's judgment may be avoided; but there is no escape from the judgments of God.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"judges/9.56-9.57/divine-judgment"
+]
+},
+{
+"at": "Judges 9:56-57",
+"theme": "sin",
+"g": "direct",
+"r": "Wickedness comes back on the heads of those who did it: sin's consequence stated outright.",
+"source": "clarke 9:56: Both the fratricide Abimelech, and the unprincipled men of Shechem, had the iniquity visited upon them of which they had been guilty.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"judges/9.56-9.57/sin"
+]
+},
+{
+"at": "Judges 9:7-20",
+"theme": "leadership",
+"g": "direct",
+"r": "Jotham's fable: the fruitful trees decline to rule, the worthless bramble accepts and brings fire on its people.",
+"source": "clarke 9:15: The condensed moral of the whole fable is this: Weak, worthless, and wicked men, will ever be foremost to thrust themselves into power; and, in the end, to bring ruin upon themselves, and on the unhappy people over whom they preside.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"judges/9.7-9.20/leadership"
+]
+},
+{
+"at": "Judges 9:7-20",
+"theme": "justice-and-oppression",
+"g": "direct",
+"r": "Jotham charges Shechem with crowning a murderer and warns that the tyrant's rule will consume them.",
+"source": "clarke 9:14: The bramble or thorn, which, however useful as a hedge, is dangerous to come near; and is here the emblem of an impious, cruel, and oppressive king.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"judges/9.7-9.20/justice-and-oppression"
+]
+},
+{
+"at": "Psalms 124:1-8",
+"theme": "deliverance",
+"g": "central",
+"r": "Israel tells how the LORD rescued them: not swallowed, not swept away, the snare broken.",
+"source": "mhc 124:6: Here the psalmist further magnifies the great deliverance God had lately wrought for them.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"psalms/124.1-124.8/deliverance"
+]
+},
+{
+"at": "Psalms 124:1-8",
+"theme": "thanksgiving",
+"g": "direct",
+"r": "The whole psalm is Israel's thanks for rescue, called for in verse 1 and voiced in verse 6.",
+"source": "clarke 124:1: A thanksgiving of the godly for extraordinary deliverances, Psa 124:1-4 .",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"psalms/124.1-124.8/thanksgiving"
+]
+},
+{
+"at": "Psalms 124:6-7",
+"theme": "praise",
+"g": "direct",
+"r": "\"Blessed be the LORD\": he is praised for not giving his people up as prey.",
+"source": "Torrey Praise @6: Deliverance.",
+"state": "settled-strong",
+"records": [
+"psalms/124.6-124.8/praise"
+]
+},
+{
+"at": "Psalms 124:1-5",
+"theme": "gods-protection",
+"g": "direct",
+"r": "Only the LORD at their side kept Israel from being swallowed by angry enemies.",
+"source": "mhc 124:1: God was on our side; he took our part, espoused our cause, and appeared for us.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"psalms/124.1-124.8/gods-protection"
+]
+},
+{
+"at": "Psalms 124:8",
+"theme": "trust-in-god",
+"g": "direct",
+"r": "The psalm's closing confession: our help is in the name of the LORD, Maker of heaven and earth.",
+"source": "mhc 124:8: In him therefore let the church's friends put their confidence, and they shall not be put to confusion.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"psalms/124.8-124.8/trust-in-god"
+]
+},
+{
+"at": "Ecclesiastes 6:1-2",
+"theme": "vanity-of-life",
+"g": "central",
+"r": "A man given everything he desires cannot enjoy it; the Preacher calls this vanity and an evil disease.",
+"source": "Torrey Vanity @2: Unblessed riches are",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"ecclesiastes/6.1-6.2/vanity-of-life"
+]
+},
+{
+"at": "Ecclesiastes 6:7-12",
+"theme": "vanity-of-life",
+"g": "central",
+"r": "Labor never fills the appetite, desire chases wind, and a vain life passes like a shadow.",
+"source": "Torrey Vanity @12: The days of man are; mhc 6:12: If all the comforts of life be vanity, life itself can have no great reality in it to constitute a happiness for us.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"ecclesiastes/6.7-6.9/vanity-of-life",
+"ecclesiastes/6.10-6.12/vanity-of-life"
+]
+},
+{
+"at": "Ecclesiastes 6:1-2",
+"theme": "enjoying-gods-gifts",
+"g": "direct",
+"r": "God may give wealth without the power to enjoy it, so enjoyment itself is his to give.",
+"source": "clarke 6:2: It is worthy of remark, that it belongs to God as much to give the power to enjoy as it does to give the earthly blessings.",
+"state": "lower",
+"records": [
+"ecclesiastes/6.1-6.2/enjoying-gods-gifts"
+]
+},
+{
+"at": "Ecclesiastes 6:1-2",
+"theme": "money-and-possessions",
+"g": "direct",
+"r": "Riches, wealth and honor leave a man empty, and a stranger consumes them.",
+"source": "clarke 6:2: A man may possess much earthly goods, and yet enjoy nothing of them.",
+"state": "lower",
+"records": [
+"ecclesiastes/6.1-6.2/money-and-possessions"
+]
+},
+{
+"at": "Ecclesiastes 6:7-9",
+"theme": "contentment",
+"g": "direct",
+"r": "The appetite is never filled; what the eyes see is better than wandering desire.",
+"source": "mhc 6:9: He is much happier that is always content, though he has ever so little, than he that is always coveting, though he has ever so much.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"ecclesiastes/6.7-6.9/contentment"
+]
+},
+{
+"at": "Ecclesiastes 6:10",
+"theme": "providence",
+"g": "direct",
+"r": "What is was named long ago, and man cannot contend with one mightier than he.",
+"source": "mhc 6:10: Our lot, whatever it is, is that which is appointed us by the counsel of God, which cannot be altered, and it is therefore our wisdom to reconcile ourselves to it and cheerfully to acquiesce in it ( v. 10 ): That which has been, or (as some read it) that which is, and so likewise that which shall be, is named already; it is already determined in the divine foreknowledge, and all our care and pains cannot make it otherwise than as it is fixed.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"ecclesiastes/6.10-6.12/providence"
+]
+},
+{
+"at": "Ecclesiastes 6:12",
+"theme": "mortality",
+"g": "direct",
+"r": "Man spends his few vain days like a shadow and cannot learn what comes after him.",
+"source": "Torrey Life, Natural @12: A shadow.; mhc 6:12: It is to be reckoned by days; it is but a vain life, and we spend it as a shadow, so little is there in it substantial, so fleeting, so uncertain, so transitory is it, and so little in it to be fond of or to be depended on.",
+"safe": "no",
+"state": "lower",
+"records": [
+"ecclesiastes/6.10-6.12/mortality"
+]
+},
+{
+"at": "Ezekiel 2:6",
+"theme": "fear-not",
+"g": "central",
+"r": "God tells his prophet three times not to fear hostile people, their words or their looks.",
+"source": "kd 2:6: Ezekiel, therefore, is not to be prevented by fear of them and their words from delivering a testimony against their sins.",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"ezekiel/2.6-2.6/fear-not"
+]
+},
+{
+"at": "Ezekiel 2:6-7",
+"theme": "boldness-in-witness",
+"g": "direct",
+"r": "He must speak God's words without fear, whether they hear or refuse.",
+"source": "mhc 2:6: Note, Those that will do any thing to purpose in the service of God must not be afraid of the face of man; for the fear of men will bring a snare, which will be very entangling to us in the work of God.",
+"state": "unsafe",
+"records": [
+"ezekiel/2.6-2.7/boldness-in-witness"
+]
+},
+{
+"at": "Ezekiel 2:3-7",
+"theme": "watchman-and-warning",
+"g": "direct",
+"r": "Sent to rebels to deliver God's word whether they hear or not, so they know a prophet came.",
+"source": "clarke 2:5: That God in his mercy had given them due warning.; Torrey Prophets @6: To be bold and undaunted.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"ezekiel/2.3-2.7/watchman-and-warning"
+]
+},
+{
+"at": "Ezekiel 2:3-5",
+"theme": "hardness-of-heart",
+"g": "direct",
+"r": "God describes his people as rebels, impudent and stiff-hearted, as their fathers were.",
+"source": "Torrey Heart, Character of the Unrenewed @4: Stiff; kd 2:4: This shamelessness springs from hardness of heart.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"ezekiel/2.3-2.5/hardness-of-heart"
+]
+},
+{
+"at": "Ezekiel 2:8",
+"theme": "obedience-to-the-word",
+"g": "direct",
+"r": "God commands the prophet to hear and do what he says, unlike the rebellious house.",
+"source": "mhc 2:8: Note, Those that speak from God to others must be sure to hear from God themselves and be obedient to his voice: \" Be not thou rebellious; do not refuse to go on this errand, or to deliver it; do not fly off, as Jonah did, for fear of disobliging thy countrymen.",
+"state": "settled-strong",
+"records": [
+"ezekiel/2.8-2.8/obedience-to-the-word"
+]
+},
+{
+"at": "Ezekiel 2:1-2",
+"theme": "empowered-by-the-spirit",
+"g": "direct",
+"r": "God says stand, and the Spirit enters Ezekiel and sets him on his feet for his commission.",
+"source": "mhc 2:2: God bade him stand up; but, because he had not strength of his own to recover his feet nor courage to face the vision, the Spirit entered into him and set him upon his feet.",
+"state": "settled-strong",
+"records": [
+"ezekiel/2.1-2.2/empowered-by-the-spirit"
+]
+},
+{
+"at": "2 Corinthians 8:1-5",
+"theme": "generosity",
+"g": "central",
+"r": "Poor and afflicted Macedonians beg to give, freely and beyond their means, themselves first to the Lord.",
+"source": "Torrey Liberality @1: Churches of Macedonia.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.1-8.5/generosity"
+]
+},
+{
+"at": "2 Corinthians 8:7-9",
+"theme": "generosity",
+"g": "central",
+"r": "Paul urges them to abound in giving and grounds it in Christ, who became poor for them.",
+"source": "Torrey Liberality @9: Christ set an example of; Torrey Liberality @7: Abundantly.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.7-8.12/generosity"
+]
+},
+{
+"at": "2 Corinthians 8:10-15",
+"theme": "generosity",
+"g": "central",
+"r": "Finish the gift willingly, by what you have, so one's plenty meets another's need.",
+"source": "Torrey Liberality @12: Willingly.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.7-8.12/generosity",
+"2-corinthians/8.13-8.15/generosity"
+]
+},
+{
+"at": "2 Corinthians 8:9",
+"theme": "incarnation",
+"g": "direct",
+"r": "Christ, though rich, became poor for our sakes: his coming down stated in one sentence.",
+"source": "Torrey Humility of Christ, The @9: Poverty.; barnes 8:9: It implies (1.) his pre-existence, for he became poor.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.9-8.9/incarnation"
+]
+},
+{
+"at": "2 Corinthians 8:9",
+"theme": "grace-not-earned",
+"g": "direct",
+"r": "The grace of Christ defined: he took our poverty so that we might receive his riches.",
+"source": "jfb 8:9: ye know the grace-- the act of gratuitous love whereby the Lord emptied Himself of His previous heavenly glory ( Php 2:6 , 7 ) for your sakes.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.9-8.9/grace-not-earned"
+]
+},
+{
+"at": "2 Corinthians 8:5",
+"theme": "surrender-to-god",
+"g": "direct",
+"r": "Before giving money they gave their own selves to the Lord.",
+"source": "mhc 8:5: They solemnly, jointly, and unanimously, made a fresh surrender of themselves, and all they had, unto the Lord Jesus Christ.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.4-8.5/surrender-to-god"
+]
+},
+{
+"at": "2 Corinthians 8:8",
+"theme": "loving-others",
+"g": "direct",
+"r": "Giving is not commanded; it proves whether their love is sincere.",
+"source": "Torrey Love to Man @8: Be sincere in.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"2-corinthians/8.7-8.12/loving-others"
+]
+},
+{
+"at": "2 Corinthians 8:24",
+"theme": "loving-others",
+"g": "direct",
+"r": "A closing command: show the proof of your love openly, before the churches.",
+"source": "barnes 8:24: The sincerity of our love should be tested, and will be, by our readiness to deny ourselves to do good to others, 2Cor 8:8 .",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.24-8.24/loving-others"
+]
+},
+{
+"at": "2 Corinthians 8:16",
+"theme": "thanksgiving",
+"g": "direct",
+"r": "Paul thanks God for putting the same care for them into Titus's heart.",
+"source": "Torrey Thanksgiving @16: For the zeal exhibited by others.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"2-corinthians/8.16-8.16/thanksgiving"
+]
+},
+{
+"at": "2 Corinthians 8:18-21",
+"theme": "stewardship",
+"g": "direct",
+"r": "Paul has a church-appointed companion help carry the gift, so its handling is beyond blame.",
+"source": "barnes 8:20: That is, I intend to prevent any blame from being cast upon me in regard to the management of these funds.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.19-8.21/stewardship"
+]
+},
+{
+"at": "2 Corinthians 8:20-21",
+"theme": "integrity",
+"g": "direct",
+"r": "He takes care to do what is honorable in the sight of the Lord and of men.",
+"source": "clarke 8:21: Providing for honest things - Taking care to act so as not only to be clear in the sight of God, but also to be clear in the sight of all men; avoiding even the appearance of evil.",
+"state": "settled-strong",
+"records": [
+"2-corinthians/8.20-8.21/integrity"
+]
+},
+{
+"at": "Matthew 2:4-6",
+"theme": "messianic-prophecy",
+"g": "central",
+"r": "Asked where the Christ is to be born, the scribes answer from Micah: Bethlehem",
+"source": "barnes 2:5: In that prophecy, both the place of his birth and the character of the Messiah are so clearly set forth, that there was no room to doubt.",
+"state": "settled-strong",
+"records": [
+"matthew/2.1-2.6/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 2:13-15",
+"theme": "messianic-prophecy",
+"g": "central",
+"r": "Matthew says the stay in Egypt fulfilled what the Lord spoke: Out of Egypt I called my son",
+"source": "Torrey Prophecies Respecting Christ @15 (Fulfilled)",
+"state": "settled-strong",
+"records": [
+"matthew/2.13-2.15/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 2:16-18",
+"theme": "messianic-prophecy",
+"g": "direct",
+"r": "Matthew cites Jeremiah's weeping Rachel as fulfilled in the killing around Christ's birth",
+"source": "Torrey Prophecies Respecting Christ @16 (Fulfilled, to v18)",
+"state": "lower",
+"records": [
+"matthew/2.16-2.18/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 2:22-23",
+"theme": "messianic-prophecy",
+"g": "direct",
+"r": "Matthew gives the reason for Nazareth: the prophets' word that he will be called a Nazarene",
+"source": "barnes 2:23: And this was the same as had been predicted by the prophets.",
+"state": "settled-strong",
+"records": [
+"matthew/2.19-2.23/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 2:6",
+"theme": "shepherds-and-the-flock",
+"g": "direct",
+"r": "The promised ruler from Bethlehem will shepherd God's people Israel; the figure is part of the promise",
+"source": "clarke 2:6: That is as a shepherd feeds his flock.",
+"state": "lower",
+"records": [
+"matthew/2.4-2.6/shepherds-and-the-flock"
+]
+},
+{
+"at": "Matthew 2:1-12",
+"theme": "worship",
+"g": "direct",
+"r": "The wise men come to worship him, and the account ends with them bowing and giving gifts",
+"source": "mhc 2:11: It will be the wisdom of the wisest of men, and by this it will appear they know Christ, and understand themselves and their true interests, if they be humble, faithful worshippers of the Lord Jesus.",
+"state": "settled-strong",
+"records": [
+"matthew/2.1-2.12/worship"
+]
+},
+{
+"at": "Matthew 2:9-12",
+"theme": "honor-the-son",
+"g": "direct",
+"r": "The child Jesus himself is bowed down to and worshiped, and the text welcomes it",
+"source": "mhc 2:11: He is thy Lord, and worship thou him.",
+"state": "settled-strong",
+"records": [
+"matthew/2.9-2.12/honor-the-son"
+]
+},
+{
+"at": "Matthew 2:12-15",
+"theme": "dreams-and-visions",
+"g": "direct",
+"r": "God warns the wise men, then Joseph, in dreams; each dream decides what happens next",
+"source": "mhc 2:13: Joseph knew neither the danger the child was in, nor how to escape it; but God by an angel, tells him both in a dream, as before he directed him in like manner what to do, ch. i. 20 .",
+"state": "settled-strong",
+"records": [
+"matthew/2.13-2.15/dreams-and-visions"
+]
+},
+{
+"at": "Matthew 2:19-23",
+"theme": "dreams-and-visions",
+"g": "direct",
+"r": "Two more dreams bring the family home and turn them aside to Galilee",
+"source": "mhc 2:19: These orders Joseph received in a dream, probably, as those before, by the ministration of an angel.",
+"state": "settled-strong",
+"records": [
+"matthew/2.19-2.23/dreams-and-visions"
+]
+},
+{
+"at": "Matthew 2:13-15",
+"theme": "angels",
+"g": "direct",
+"r": "An angel of the Lord brings God's warning and command that save the child",
+"source": "Torrey Angels @13 (Communicate the will of God and Christ)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/2.13-2.15/angels"
+]
+},
+{
+"at": "Matthew 2:19-21",
+"theme": "angels",
+"g": "direct",
+"r": "The angel of the Lord returns with God's word that it is time to go home",
+"source": "Torrey Angels @20 (Communicate the will of God and Christ)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/2.19-2.21/angels"
+]
+},
+{
+"at": "Matthew 2:13-15",
+"theme": "gods-protection",
+"g": "direct",
+"r": "Told for how God kept the child from Herod by warning Joseph to flee",
+"source": "mhc 2:13: God foresees his people's distresses, and provides against them beforehand.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/2.13-2.15/gods-protection"
+]
+},
+{
+"at": "Matthew 2:16-18",
+"theme": "grief-and-loss",
+"g": "direct",
+"r": "Mothers weep for murdered children and refuse comfort; Scripture's own word names the grief",
+"source": "mhc 2:17: Then was the cry in Ramah heard to Bethlehem (for those two cities, the one in Judah's lot, and the other in Benjamin's, were not far asunder); but now the prophecy is again fulfilled in the great sorrow that was for the death of these infants.",
+"safe": "no",
+"state": "unsafe",
+"records": [
+"matthew/2.16-2.18/grief-and-loss"
+]
+},
+{
+"at": "Matthew 2:16-18",
+"theme": "pregnancy-and-child-loss",
+"g": "direct",
+"r": "Rachel weeps for her children because they are no more; the loss of little ones is the subject",
+"source": "clarke 2:18: As if he had said, Bethlehem at this time resembled Rama; for as Rachel might be said to weep over her children, which were slaughtered or gone into captivity; so in Bethlehem, the mothers lamented bitterly their children, because they were slain.",
+"safe": "no",
+"state": "unsafe",
+"records": [
+"matthew/2.16-2.18/pregnancy-and-child-loss"
+]
+},
+{
+"at": "Matthew 13:10-11",
+"theme": "kingdom-of-heaven",
+"g": "direct",
+"r": "Christ says the mysteries of the Kingdom are given to his disciples to know",
+"source": "barnes 13:11: Thus the mysteries of the kingdom do not mean any doctrines incomprehensible in themselves considered, but simply doctrines about the preaching of the gospel , and the establishment of the new kingdom of the Messiah which had not been understood, and which were as yet concealed from the great body of the Jews.",
+"state": "lower",
+"records": [
+"matthew/13.10-13.17/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 13:13-15",
+"theme": "hardness-of-heart",
+"g": "central",
+"r": "Why he speaks in parables: this people's heart has grown callous and they have closed their eyes",
+"source": "Torrey Blindness, Spiritual @14 (Judicially inflicted)",
+"safe": "no",
+"state": "unsafe",
+"records": [
+"matthew/13.10-13.15/hardness-of-heart"
+]
+},
+{
+"at": "Matthew 13:16-17",
+"theme": "blessing",
+"g": "direct",
+"r": "Christ calls the disciples' eyes and ears blessed, for they see what prophets longed to see",
+"source": "Torrey Blessed, The @16 (Who hear and keep the word of God)",
+"state": "settled-strong",
+"records": [
+"matthew/13.16-13.17/blessing"
+]
+},
+{
+"at": "Matthew 13:18-23",
+"theme": "obedience-to-the-word",
+"g": "central",
+"r": "Christ explains four ways of hearing the word; the good ground hears, understands and bears fruit",
+"source": "clarke 13:23: Let it be observed, that to hear, to understand, and to bring forth fruit, are the three grand evidences of a genuine believer.",
+"state": "settled-strong",
+"records": [
+"matthew/13.18-13.23/obedience-to-the-word"
+]
+},
+{
+"at": "Matthew 13:18-19",
+"theme": "satan",
+"g": "direct",
+"r": "The evil one snatches away the word sown in the heart: a whole statement of what he does",
+"source": "Torrey Devil, The @19 (Hinders the gospel)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/13.18-13.19/satan"
+]
+},
+{
+"at": "Matthew 13:20-21",
+"theme": "backsliding",
+"g": "direct",
+"r": "The rootless hearer receives the word with joy, endures a while, then stumbles under persecution",
+"source": "barnes 13:20: They are not really attached to the gospel; and when they are tried and persecution comes, they fall --as the rootless grain withers before the scorching rays of the noon-day sun.",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"matthew/13.20-13.21/backsliding"
+]
+},
+{
+"at": "Matthew 13:22",
+"theme": "money-and-possessions",
+"g": "direct",
+"r": "The deceitfulness of riches, with the cares of this age, chokes the word",
+"source": "Torrey Riches @22 (Deceitfulness of, chokes the word)",
+"state": "settled-strong",
+"records": [
+"matthew/13.22-13.22/money-and-possessions"
+]
+},
+{
+"at": "Matthew 13:24-30",
+"theme": "kingdom-of-heaven",
+"g": "central",
+"r": "Kingdom parable: good seed and weeds grow together until the harvest",
+"source": "mhc 13:24: Now the drift of the parable is, to represent to us the present and future state of the kingdom of heaven, the gospel church: Christ's care of it, the devil's enmity against it, the mixture that there is in it of good and bad in the other world.",
+"state": "settled-strong",
+"records": [
+"matthew/13.24-13.30/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 13:24-30",
+"theme": "why-god-allows-suffering",
+"g": "direct",
+"r": "Where did the weeds come from, and why leave them? An enemy did this; wait until harvest",
+"source": "clarke 13:29: But he said, Nay - God judges quite otherwise than men of this mixture of good and evil in the world; he knows the good which he intends to produce from it, and how far his patience towards the wicked should extend, in order to their conversion, or the farther sanctification of the righteous.",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"matthew/13.24-13.30/why-god-allows-suffering"
+]
+},
+{
+"at": "Matthew 13:34-35",
+"theme": "messianic-prophecy",
+"g": "central",
+"r": "Matthew says Christ's teaching in parables fulfilled the prophet's word, quoting Psalm 78",
+"source": "Torrey Prophecies Respecting Christ @35 (Fulfilled)",
+"state": "settled-strong",
+"records": [
+"matthew/13.34-13.35/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 13:36-43",
+"theme": "kingdom-of-heaven",
+"g": "central",
+"r": "Christ explains: children of the Kingdom, evil gathered out of it, the righteous shining in it",
+"source": "mhc 13:43: Secondly, The honour in reserve for them is, that they shall shine forth as the sun in that kingdom.",
+"state": "settled-strong",
+"records": [
+"matthew/13.36-13.43/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 13:37-39",
+"theme": "satan",
+"g": "direct",
+"r": "Christ names the enemy who sows the weeds: the devil, the evil one",
+"source": "Torrey Devil, The @38 (Are the children of); mhc 13:39: The enemy that sowed the tares is the devil; a sworn enemy to Christ and all that is good, to the glory of the good God, and the comfort and happiness of all good men.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/13.37-13.39/satan"
+]
+},
+{
+"at": "Matthew 13:40-43",
+"theme": "divine-judgment",
+"g": "central",
+"r": "At the end of the age the Son of Man removes evildoers and the righteous shine",
+"source": "Torrey Judgment, The @40 (Final punishment of the wicked will succeed)",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"matthew/13.36-13.43/divine-judgment"
+]
+},
+{
+"at": "Matthew 13:40-43",
+"theme": "hell",
+"g": "direct",
+"r": "Christ says evildoers will be cast into the furnace of fire, with weeping and gnashing of teeth",
+"source": "Torrey Hell @42 (A furnace of fire)",
+"safe": "yes",
+"state": "unsafe",
+"records": [
+"matthew/13.36-13.43/hell"
+]
+},
+{
+"at": "Matthew 13:39-42",
+"theme": "angels",
+"g": "direct",
+"r": "The reapers are angels, sent by the Son of Man to gather out all evil",
+"source": "Torrey Angels @41 (Shall execute the purposes of Christ)",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/13.36-13.43/angels"
+]
+},
+{
+"at": "Matthew 13:43",
+"theme": "heavenly-reward",
+"g": "direct",
+"r": "A whole promise: the righteous will shine like the sun in their Father's Kingdom",
+"source": "mhc 13:43: Secondly, The honour in reserve for them is, that they shall shine forth as the sun in that kingdom.",
+"state": "lower",
+"records": [
+"matthew/13.36-13.43/heavenly-reward"
+]
+},
+{
+"at": "Matthew 13:44-46",
+"theme": "surrender-to-god",
+"g": "direct",
+"r": "Both men sell all they have for the one thing worth more",
+"source": "mhc 13:44: Those who would have a saving interest in Christ, must be willing to part with all for him, leave all to follow him.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/13.44-13.46/surrender-to-god"
+]
+},
+{
+"at": "Matthew 13:44-46",
+"theme": "putting-god-first",
+"g": "direct",
+"r": "The Kingdom is worth more than everything else one owns, and is chosen above it",
+"source": "clarke 13:44: As our only treasure, and value it above all the riches in the world.",
+"state": "settled-strong",
+"records": [
+"matthew/13.44-13.46/putting-god-first"
+]
+},
+{
+"at": "Matthew 13:47-50",
+"theme": "kingdom-of-heaven",
+"g": "central",
+"r": "Kingdom parable: the net gathers every kind, and the sorting comes at the end",
+"source": "clarke 13:47: By the net may be understood the preaching of the Gospel of the kingdom, which keeps drawing men into the profession of Christianity, and into the fellowship of the visible Church of Christ.",
+"state": "unsafe",
+"records": [
+"matthew/13.47-13.50/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 13:47-50",
+"theme": "divine-judgment",
+"g": "central",
+"r": "Christ explains the net as the final separation of the wicked from the righteous",
+"source": "barnes 13:47: Our Saviour never fails to keep before our minds the great truth that there is to be a day of judgment, and that there will be a separation of the good and evil.",
+"safe": "no",
+"state": "unsafe",
+"records": [
+"matthew/13.47-13.50/divine-judgment"
+]
+},
+{
+"at": "Matthew 13:47-50",
+"theme": "hell",
+"g": "direct",
+"r": "The wicked are cast into the furnace of fire: how the parable's explanation ends",
+"source": "Torrey Hell @50 (A furnace of fire)",
+"safe": "no",
+"state": "unsafe",
+"records": [
+"matthew/13.47-13.50/hell"
+]
+},
+{
+"at": "Matthew 13:47-50",
+"theme": "angels",
+"g": "direct",
+"r": "Angels will come and separate the wicked from the righteous at the end",
+"source": "mhc 13:49: The angels of heaven shall come forth to do that which the angels of the churches could never do; they shall sever the wicked from among the just; and we need not ask how they will distinguish them when they have both their commission and their instructions from him that knows all men, and particularly knows them that are his, and them that are not, and we may be sure there shall be no mistake or blunder either way.",
+"safe": "no",
+"state": "lower",
+"records": [
+"matthew/13.47-13.50/angels"
+]
+},
+{
+"at": "Hebrews 9:1-5",
+"theme": "the-house-of-god",
+"g": "direct",
+"r": "Describes the earthly sanctuary: Holy Place, Holy of Holies, ark and mercy seat",
+"source": "barnes 9:1: The object is to describe the tabernacle in which the service of God was celebrated under the former dispensation, and to show that it had a reference to what was future, and was only an imperfect representation of the reality.",
+"state": "settled-strong",
+"records": [
+"hebrews/9.1-9.5/the-house-of-god"
+]
+},
+{
+"at": "Hebrews 9:6-7",
+"theme": "priesthood",
+"g": "direct",
+"r": "What the priests did daily, and what the high priest alone did once a year",
+"source": "mhc 9:6: The ordinary priests went always into the first tabernacle, to accomplish the service of God.",
+"state": "settled-strong",
+"records": [
+"hebrews/9.6-9.7/priesthood"
+]
+},
+{
+"at": "Hebrews 9:6-10",
+"theme": "sacrifice-and-atonement",
+"g": "central",
+"r": "The yearly entry with blood for sins, and what such sacrifices could not do",
+"source": "Torrey Offerings @9 (Could not make the offerer perfect)",
+"state": "settled-strong",
+"records": [
+"hebrews/9.6-9.10/sacrifice-and-atonement"
+]
+},
+{
+"at": "Hebrews 9:9-10",
+"theme": "clean-and-unclean",
+"g": "direct",
+"r": "Foods, drinks and washings were outward ordinances, imposed until a time of reformation",
+"source": "barnes 9:10: A considerable part of those laws related to the distinction between clean and unclean beasts, and to such arrangements as were designed to keep them externally distinct from other nations.",
+"state": "settled-strong",
+"records": [
+"hebrews/9.9-9.10/clean-and-unclean"
+]
+},
+{
+"at": "Hebrews 9:11-14",
+"theme": "priesthood",
+"g": "central",
+"r": "Christ came as high priest and entered the true Holy Place once for all",
+"source": "Torrey Christ, the High Priest @12 (Obtained redemption for us)",
+"state": "settled-strong",
+"records": [
+"hebrews/9.11-9.14/priesthood"
+]
+},
+{
+"at": "Hebrews 9:11-14",
+"theme": "the-cross",
+"g": "central",
+"r": "Through his own blood, offering himself, Christ obtained eternal redemption and cleanses us",
+"source": "Torrey Atonement, The @12 (Redemption by)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.11-9.14/the-cross"
+]
+},
+{
+"at": "Hebrews 9:11-12",
+"theme": "redeemer",
+"g": "direct",
+"r": "Christ obtained eternal redemption through his own blood",
+"source": "Torrey Redemption @12 (Is by the blood of Christ)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.11-9.12/redeemer"
+]
+},
+{
+"at": "Hebrews 9:13-14",
+"theme": "conscience",
+"g": "direct",
+"r": "The blood of Christ cleanses the conscience, which the old rites could not reach",
+"source": "Torrey Conscience @14 (The blood of Christ alone can purify)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.13-9.14/conscience"
+]
+},
+{
+"at": "Hebrews 9:13-14",
+"theme": "forgiveness-of-sins",
+"g": "direct",
+"r": "The guilty conscience is truly washed clean by Christ's blood",
+"source": "barnes 9:14: But he provides for giving peace to the guilty conscience by shedding his blood that it may be forgiven, and by revealing a God of mercy who is willing to receive the offender into favour, and to treat him as though he had never sinned.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.13-9.14/forgiveness-of-sins"
+]
+},
+{
+"at": "Hebrews 9:15",
+"theme": "mediator",
+"g": "direct",
+"r": "He is the mediator of a new covenant, by his death",
+"source": "Torrey Christ, the Mediator @15 (In virtue of his atonement)",
+"state": "lower",
+"records": [
+"hebrews/9.15-9.15/mediator"
+]
+},
+{
+"at": "Hebrews 9:15",
+"theme": "inheritance",
+"g": "direct",
+"r": "Christ died so that the called may receive the promised eternal inheritance",
+"source": "mhc 9:15: To qualify all those that are effectually called to receive the promise of an eternal inheritance.",
+"state": "settled-strong",
+"records": [
+"hebrews/9.15-9.17/inheritance"
+]
+},
+{
+"at": "Hebrews 9:15-22",
+"theme": "covenant",
+"g": "central",
+"r": "Christ mediates the new covenant by his death, as the first was dedicated with blood",
+"source": "Torrey Covenant, The @15 (Christ, the Mediator of)",
+"state": "settled-strong",
+"records": [
+"hebrews/9.15-9.20/covenant"
+]
+},
+{
+"at": "Hebrews 9:18-22",
+"theme": "sacrifice-and-atonement",
+"g": "direct",
+"r": "Moses sprinkles blood on book, people and tabernacle; under the law nearly all is cleansed so",
+"source": "jfb 9:22: The pouring out of the blood on the altar is the main part of the sacrifice ( Le 17:11 ), and it could not have place apart from the previous shedding of the blood in the slaying.",
+"state": "settled-strong",
+"records": [
+"hebrews/9.18-9.22/sacrifice-and-atonement"
+]
+},
+{
+"at": "Hebrews 9:22",
+"theme": "forgiveness-of-sins",
+"g": "direct",
+"r": "A complete statement: apart from shedding of blood there is no remission",
+"source": "Torrey Pardon @22 (None without shedding of blood)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.22-9.26/forgiveness-of-sins"
+]
+},
+{
+"at": "Hebrews 9:24",
+"theme": "ascension",
+"g": "direct",
+"r": "Christ has entered heaven itself, now to appear before God for us",
+"source": "Torrey Ascension of Christ, The @24 (To intercede)",
+"state": "settled-strong",
+"records": [
+"hebrews/9.24-9.24/ascension"
+]
+},
+{
+"at": "Hebrews 9:24-26",
+"theme": "priesthood",
+"g": "central",
+"r": "Unlike the yearly high priest, Christ entered heaven for us and offered himself once",
+"source": "Torrey Christ, the High Priest @26 (Offered himself a sacrifice)",
+"state": "settled-strong",
+"records": [
+"hebrews/9.23-9.26/priesthood"
+]
+},
+{
+"at": "Hebrews 9:24-28",
+"theme": "the-cross",
+"g": "central",
+"r": "Once, by sacrificing himself, Christ put away sin and bore the sins of many",
+"source": "Torrey Atonement, The @24 (Made but once, to v28)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.24-9.28/the-cross"
+]
+},
+{
+"at": "Hebrews 9:27-28",
+"theme": "divine-judgment",
+"g": "direct",
+"r": "All die once and then face judgment; Christ, who bore sins, comes to save",
+"source": "Torrey Judgment, The @27 (All men)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.27-9.28/divine-judgment"
+]
+},
+{
+"at": "Hebrews 9:28",
+"theme": "second-coming",
+"g": "central",
+"r": "Christ will appear a second time, to save those eagerly waiting for him",
+"source": "Torrey Second Coming of Christ, The @28 (Complete the salvation of saints)",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"hebrews/9.28-9.28/second-coming"
+]
+}
+],
+"items": [
+{
+"ref": "2 Corinthians 8:24",
+"theme": "loving-others",
+"kind": "settled",
+"record": "2-corinthians/8.24-8.24/loving-others",
+"id": "m1-001"
+},
+{
+"ref": "2 Corinthians 8:4-5",
+"theme": "surrender-to-god",
+"kind": "settled",
+"record": "2-corinthians/8.4-8.5/surrender-to-god",
+"id": "m1-002"
+},
+{
+"ref": "2 Corinthians 8:16",
+"theme": "thanksgiving",
+"kind": "found-lower",
+"found": 32,
+"id": "m1-003"
+},
+{
+"ref": "2 Corinthians 8:20-21",
+"theme": "integrity",
+"kind": "settled",
+"record": "2-corinthians/8.20-8.21/integrity",
+"id": "m1-004"
+},
+{
+"ref": "2 Corinthians 8:12",
+"theme": "god-looks-at-the-heart",
+"kind": "weak",
+"record": "2-corinthians/8.12-8.12/god-looks-at-the-heart",
+"id": "m1-005"
+},
+{
+"ref": "2 Corinthians 8:20-21",
+"theme": "honesty",
+"kind": "weak",
+"record": "2-corinthians/8.20-8.21/honesty",
+"id": "m1-006"
+},
+{
+"ref": "2 Corinthians 8:8",
+"theme": "loving-others",
+"kind": "found-lower",
+"found": 30,
+"id": "m1-007"
+},
+{
+"ref": "2 Corinthians 8:13-15",
+"theme": "generosity",
+"kind": "settled",
+"record": "2-corinthians/8.13-8.15/generosity",
+"id": "m1-008"
+},
+{
+"ref": "2 Corinthians 8:7-12",
+"theme": "generosity",
+"kind": "settled",
+"record": "2-corinthians/8.7-8.12/generosity",
+"id": "m1-009"
+},
+{
+"ref": "2 Corinthians 8:9",
+"theme": "incarnation",
+"kind": "settled",
+"record": "2-corinthians/8.9-8.9/incarnation",
+"id": "m1-010"
+},
+{
+"ref": "Ecclesiastes 6:10-12",
+"theme": "wrestling-with-god",
+"kind": "weak",
+"record": "ecclesiastes/6.10-6.12/wrestling-with-god",
+"id": "m1-011"
+},
+{
+"ref": "Ecclesiastes 6:7-9",
+"theme": "contentment",
+"kind": "settled",
+"record": "ecclesiastes/6.7-6.9/contentment",
+"id": "m1-012"
+},
+{
+"ref": "Ecclesiastes 6:12",
+"theme": "mortality",
+"kind": "found-lower",
+"found": 17,
+"id": "m1-013"
+},
+{
+"ref": "Ecclesiastes 6:1-2",
+"theme": "enjoying-gods-gifts",
+"kind": "found-lower",
+"found": 13,
+"id": "m1-014"
+},
+{
+"ref": "Ecclesiastes 6:7-9",
+"theme": "vanity-of-life",
+"kind": "settled",
+"record": "ecclesiastes/6.7-6.9/vanity-of-life",
+"id": "m1-015"
+},
+{
+"ref": "Ecclesiastes 6:3-6",
+"theme": "mortality",
+"kind": "weak",
+"record": "ecclesiastes/6.3-6.6/mortality",
+"id": "m1-016"
+},
+{
+"ref": "Ecclesiastes 6:1-2",
+"theme": "money-and-possessions",
+"kind": "found-lower",
+"found": 14,
+"id": "m1-017"
+},
+{
+"ref": "Ecclesiastes 6:10",
+"theme": "providence",
+"kind": "found-lower",
+"found": 16,
+"id": "m1-018"
+},
+{
+"ref": "Ezekiel 2:3-5",
+"theme": "hardness-of-heart",
+"kind": "settled",
+"record": "ezekiel/2.3-2.5/hardness-of-heart",
+"id": "m1-019"
+},
+{
+"ref": "Ezekiel 2:3-7",
+"theme": "watchman-and-warning",
+"kind": "found-lower",
+"found": 20,
+"id": "m1-020"
+},
+{
+"ref": "Ezekiel 2:8",
+"theme": "obedience-to-the-word",
+"kind": "settled",
+"record": "ezekiel/2.8-2.8/obedience-to-the-word",
+"id": "m1-021"
+},
+{
+"ref": "Ezekiel 2:8-3:3",
+"theme": "delight-in-the-word",
+"kind": "settled",
+"record": "ezekiel/2.8-3.3/delight-in-the-word",
+"id": "m1-022"
+},
+{
+"ref": "Ezekiel 2:1-2",
+"theme": "empowered-by-the-spirit",
+"kind": "settled",
+"record": "ezekiel/2.1-2.2/empowered-by-the-spirit",
+"id": "m1-023"
+},
+{
+"ref": "Ezekiel 2:6-7",
+"theme": "do-not-lose-heart",
+"kind": "weak",
+"record": "ezekiel/2.6-2.7/do-not-lose-heart",
+"id": "m1-024"
+},
+{
+"ref": "Hebrews 9:24-28",
+"theme": "the-cross",
+"kind": "settled",
+"record": "hebrews/9.24-9.28/the-cross",
+"id": "m1-025"
+},
+{
+"ref": "Hebrews 9:24",
+"theme": "ascension",
+"kind": "settled",
+"record": "hebrews/9.24-9.24/ascension",
+"id": "m1-026"
+},
+{
+"ref": "Hebrews 9:24",
+"theme": "presence-of-god",
+"kind": "weak",
+"record": "hebrews/9.24-9.24/presence-of-god",
+"id": "m1-027"
+},
+{
+"ref": "Hebrews 9:15-20",
+"theme": "covenant",
+"kind": "settled",
+"record": "hebrews/9.15-9.20/covenant",
+"id": "m1-028"
+},
+{
+"ref": "Hebrews 9:18-22",
+"theme": "sacrifice-and-atonement",
+"kind": "settled",
+"record": "hebrews/9.18-9.22/sacrifice-and-atonement",
+"id": "m1-029"
+},
+{
+"ref": "Hebrews 9:9-10",
+"theme": "clean-and-unclean",
+"kind": "settled",
+"record": "hebrews/9.9-9.10/clean-and-unclean",
+"id": "m1-030"
+},
+{
+"ref": "Hebrews 9:6-8",
+"theme": "presence-of-god",
+"kind": "weak",
+"record": "hebrews/9.6-9.8/presence-of-god",
+"id": "m1-031"
+},
+{
+"ref": "Hebrews 9:11-14",
+"theme": "priesthood",
+"kind": "settled",
+"record": "hebrews/9.11-9.14/priesthood",
+"id": "m1-032"
+},
+{
+"ref": "Hebrews 9:15",
+"theme": "mediator",
+"kind": "found-lower",
+"found": 80,
+"id": "m1-033"
+},
+{
+"ref": "Hebrews 9:15-17",
+"theme": "inheritance",
+"kind": "settled",
+"record": "hebrews/9.15-9.17/inheritance",
+"id": "m1-034"
+},
+{
+"ref": "Hebrews 9:24",
+"theme": "the-house-of-god",
+"kind": "weak",
+"record": "hebrews/9.24-9.24/the-house-of-god",
+"id": "m1-035"
+},
+{
+"ref": "Hebrews 9:1-5",
+"theme": "the-house-of-god",
+"kind": "settled",
+"record": "hebrews/9.1-9.5/the-house-of-god",
+"id": "m1-036"
+},
+{
+"ref": "Hebrews 9:13-14",
+"theme": "trinity",
+"kind": "weak",
+"record": "hebrews/9.13-9.14/trinity",
+"id": "m1-037"
+},
+{
+"ref": "Hebrews 9:28",
+"theme": "second-coming",
+"kind": "settled",
+"record": "hebrews/9.28-9.28/second-coming",
+"id": "m1-038"
+},
+{
+"ref": "Hebrews 9:15",
+"theme": "the-cross",
+"kind": "settled",
+"record": "hebrews/9.15-9.15/the-cross",
+"id": "m1-039"
+},
+{
+"ref": "Hebrews 9:6-7",
+"theme": "priesthood",
+"kind": "settled",
+"record": "hebrews/9.6-9.7/priesthood",
+"id": "m1-040"
+},
+{
+"ref": "Hebrews 9:28",
+"theme": "salvation",
+"kind": "settled",
+"record": "hebrews/9.28-9.28/salvation",
+"id": "m1-041"
+},
+{
+"ref": "Hebrews 9:11-14",
+"theme": "the-cross",
+"kind": "settled",
+"record": "hebrews/9.11-9.14/the-cross",
+"id": "m1-042"
+},
+{
+"ref": "Hebrews 9:13-14",
+"theme": "conscience",
+"kind": "settled",
+"record": "hebrews/9.13-9.14/conscience",
+"id": "m1-043"
+},
+{
+"ref": "Hebrews 9:13-14",
+"theme": "worship",
+"kind": "weak",
+"record": "hebrews/9.13-9.14/worship",
+"id": "m1-044"
+},
+{
+"ref": "Hebrews 9:27-28",
+"theme": "divine-judgment",
+"kind": "settled",
+"record": "hebrews/9.27-9.28/divine-judgment",
+"id": "m1-045"
+},
+{
+"ref": "Hebrews 9:6-10",
+"theme": "sacrifice-and-atonement",
+"kind": "settled",
+"record": "hebrews/9.6-9.10/sacrifice-and-atonement",
+"id": "m1-046"
+},
+{
+"ref": "Hebrews 9:22-26",
+"theme": "forgiveness-of-sins",
+"kind": "settled",
+"record": "hebrews/9.22-9.26/forgiveness-of-sins",
+"id": "m1-047"
+},
+{
+"ref": "Hebrews 9:28",
+"theme": "hope-in-god",
+"kind": "weak",
+"record": "hebrews/9.28-9.28/hope-in-god",
+"id": "m1-048"
+},
+{
+"ref": "Judges 9:7-20",
+"theme": "justice-and-oppression",
+"kind": "settled",
+"record": "judges/9.7-9.20/justice-and-oppression",
+"id": "m2-001"
+},
+{
+"ref": "Judges 9:7-20",
+"theme": "leadership",
+"kind": "settled",
+"record": "judges/9.7-9.20/leadership",
+"id": "m2-002"
+},
+{
+"ref": "Judges 9:46-49",
+"theme": "idolatry",
+"kind": "weak",
+"record": "judges/9.46-9.49/idolatry",
+"id": "m2-003"
+},
+{
+"ref": "Judges 9:56-57",
+"theme": "vengeance",
+"kind": "settled",
+"record": "judges/9.56-9.57/vengeance",
+"id": "m2-004"
+},
+{
+"ref": "Judges 9:56-57",
+"theme": "sin",
+"kind": "settled",
+"record": "judges/9.56-9.57/sin",
+"id": "m2-005"
+},
+{
+"ref": "Judges 9:26-41",
+"theme": "trusting-in-man",
+"kind": "weak",
+"record": "judges/9.26-9.41/trusting-in-man",
+"id": "m2-006"
+},
+{
+"ref": "Judges 9:1-6",
+"theme": "betrayal",
+"kind": "weak",
+"record": "judges/9.1-9.6/betrayal",
+"id": "m2-007"
+},
+{
+"ref": "Matthew 2:9-11",
+"theme": "joy-in-the-lord",
+"kind": "weak",
+"record": "matthew/2.9-2.11/joy-in-the-lord",
+"id": "m2-008"
+},
+{
+"ref": "Matthew 2:9-12",
+"theme": "guidance",
+"kind": "weak",
+"record": "matthew/2.9-2.12/guidance",
+"id": "m2-009"
+},
+{
+"ref": "Matthew 2:1-12",
+"theme": "seeking-god",
+"kind": "weak",
+"record": "matthew/2.1-2.12/seeking-god",
+"id": "m2-010"
+},
+{
+"ref": "Matthew 2:19-21",
+"theme": "angels",
+"kind": "settled",
+"record": "matthew/2.19-2.21/angels",
+"id": "m2-011"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "sojourners-and-strangers",
+"kind": "weak",
+"record": "matthew/2.13-2.15/sojourners-and-strangers",
+"id": "m2-012"
+},
+{
+"ref": "Matthew 2:6",
+"theme": "shepherds-and-the-flock",
+"kind": "found-lower",
+"found": 39,
+"id": "m2-013"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "dreams-and-visions",
+"kind": "settled",
+"record": "matthew/2.13-2.15/dreams-and-visions",
+"id": "m2-014"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "messianic-prophecy",
+"kind": "settled",
+"record": "matthew/2.13-2.15/messianic-prophecy",
+"id": "m2-015"
+},
+{
+"ref": "Matthew 2:19-23",
+"theme": "messianic-prophecy",
+"kind": "settled",
+"record": "matthew/2.19-2.23/messianic-prophecy",
+"id": "m2-016"
+},
+{
+"ref": "Matthew 2:9-12",
+"theme": "honor-the-son",
+"kind": "settled",
+"record": "matthew/2.9-2.12/honor-the-son",
+"id": "m2-017"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "suffering-for-christ",
+"kind": "weak",
+"record": "matthew/2.13-2.15/suffering-for-christ",
+"id": "m2-018"
+},
+{
+"ref": "Matthew 2:16-18",
+"theme": "messianic-prophecy",
+"kind": "found-lower",
+"found": 37,
+"id": "m2-019"
+},
+{
+"ref": "Matthew 2:19-23",
+"theme": "providence",
+"kind": "settled",
+"record": "matthew/2.19-2.23/providence",
+"id": "m2-020"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "gods-protection",
+"kind": "settled",
+"record": "matthew/2.13-2.15/gods-protection",
+"id": "m2-021"
+},
+{
+"ref": "Matthew 2:1-12",
+"theme": "worship",
+"kind": "settled",
+"record": "matthew/2.1-2.12/worship",
+"id": "m2-022"
+},
+{
+"ref": "Matthew 2:16-18",
+"theme": "human-anger",
+"kind": "weak",
+"record": "matthew/2.16-2.18/human-anger",
+"id": "m2-023"
+},
+{
+"ref": "Matthew 2:9-12",
+"theme": "generosity",
+"kind": "weak",
+"record": "matthew/2.9-2.12/generosity",
+"id": "m2-024"
+},
+{
+"ref": "Matthew 2:1-6",
+"theme": "messianic-prophecy",
+"kind": "settled",
+"record": "matthew/2.1-2.6/messianic-prophecy",
+"id": "m2-025"
+},
+{
+"ref": "Matthew 2:13-15",
+"theme": "refuge-and-justice-for-the-oppressed",
+"kind": "settled",
+"record": "matthew/2.13-2.15/refuge-and-justice-for-the-oppressed",
+"id": "m2-026"
+},
+{
+"ref": "Matthew 2:19-23",
+"theme": "dreams-and-visions",
+"kind": "settled",
+"record": "matthew/2.19-2.23/dreams-and-visions",
+"id": "m2-027"
+},
+{
+"ref": "Matthew 13:16-17",
+"theme": "blessing",
+"kind": "settled",
+"record": "matthew/13.16-13.17/blessing",
+"id": "m2-028"
+},
+{
+"ref": "Matthew 13:22",
+"theme": "love-not-the-world",
+"kind": "settled",
+"record": "matthew/13.22-13.22/love-not-the-world",
+"id": "m2-029"
+},
+{
+"ref": "Matthew 13:18-19",
+"theme": "satan",
+"kind": "settled",
+"record": "matthew/13.18-13.19/satan",
+"id": "m2-030"
+},
+{
+"ref": "Matthew 13:53-58",
+"theme": "faith",
+"kind": "weak",
+"record": "matthew/13.53-13.58/faith",
+"id": "m2-031"
+},
+{
+"ref": "Matthew 13:51-52",
+"theme": "studying-the-word",
+"kind": "weak",
+"record": "matthew/13.51-13.52/studying-the-word",
+"id": "m2-032"
+},
+{
+"ref": "Matthew 13:39-42",
+"theme": "angels",
+"kind": "found-lower",
+"found": 63,
+"id": "m2-033"
+},
+{
+"ref": "Matthew 13:36-43",
+"theme": "second-coming",
+"kind": "weak",
+"record": "matthew/13.36-13.43/second-coming",
+"id": "m2-034"
+},
+{
+"ref": "Matthew 13:34-35",
+"theme": "messianic-prophecy",
+"kind": "settled",
+"record": "matthew/13.34-13.35/messianic-prophecy",
+"id": "m2-035"
+},
+{
+"ref": "Matthew 13:44-46",
+"theme": "surrender-to-god",
+"kind": "settled",
+"record": "matthew/13.44-13.46/surrender-to-god",
+"id": "m2-036"
+},
+{
+"ref": "Matthew 13:24-30",
+"theme": "patience",
+"kind": "weak",
+"record": "matthew/13.24-13.30/patience",
+"id": "m2-037"
+},
+{
+"ref": "Matthew 13:10-17",
+"theme": "election-and-predestination",
+"kind": "weak",
+"record": "matthew/13.10-13.17/election-and-predestination",
+"id": "m2-038"
+},
+{
+"ref": "Matthew 13:44",
+"theme": "joy-in-the-lord",
+"kind": "weak",
+"record": "matthew/13.44-13.44/joy-in-the-lord",
+"id": "m2-039"
+},
+{
+"ref": "Matthew 13:22",
+"theme": "money-and-possessions",
+"kind": "settled",
+"record": "matthew/13.22-13.22/money-and-possessions",
+"id": "m2-040"
+},
+{
+"ref": "Matthew 13:24-30",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/13.24-13.30/kingdom-of-heaven",
+"id": "m2-041"
+},
+{
+"ref": "Matthew 13:47-50",
+"theme": "angels",
+"kind": "found-lower",
+"found": 70,
+"id": "m2-042"
+},
+{
+"ref": "Matthew 13:53-58",
+"theme": "signs-and-wonders",
+"kind": "weak",
+"record": "matthew/13.53-13.58/signs-and-wonders",
+"id": "m2-043"
+},
+{
+"ref": "Matthew 13:10-11",
+"theme": "kingdom-of-heaven",
+"kind": "found-lower",
+"found": 49,
+"id": "m2-044"
+},
+{
+"ref": "Matthew 13:37-39",
+"theme": "satan",
+"kind": "settled",
+"record": "matthew/13.37-13.39/satan",
+"id": "m2-045"
+},
+{
+"ref": "Matthew 13:40-43",
+"theme": "adoption-as-gods-children",
+"kind": "weak",
+"record": "matthew/13.40-13.43/adoption-as-gods-children",
+"id": "m2-046"
+},
+{
+"ref": "Matthew 13:44-46",
+"theme": "putting-god-first",
+"kind": "settled",
+"record": "matthew/13.44-13.46/putting-god-first",
+"id": "m2-047"
+},
+{
+"ref": "Matthew 13:18-23",
+"theme": "obedience-to-the-word",
+"kind": "settled",
+"record": "matthew/13.18-13.23/obedience-to-the-word",
+"id": "m2-048"
+},
+{
+"ref": "Matthew 13:43",
+"theme": "heavenly-reward",
+"kind": "found-lower",
+"found": 64,
+"id": "m2-049"
+},
+{
+"ref": "Psalms 124:6-8",
+"theme": "praise",
+"kind": "settled",
+"record": "psalms/124.6-124.8/praise",
+"id": "m2-050"
+},
+{
+"ref": "Psalms 124:1-8",
+"theme": "thanksgiving",
+"kind": "settled",
+"record": "psalms/124.1-124.8/thanksgiving",
+"id": "m2-051"
+},
+{
+"ref": "Psalms 124:8",
+"theme": "refuge-in-trouble",
+"kind": "settled",
+"record": "psalms/124.8-124.8/refuge-in-trouble",
+"id": "m2-052"
+},
+{
+"ref": "Psalms 124:8",
+"theme": "trust-in-god",
+"kind": "settled",
+"record": "psalms/124.8-124.8/trust-in-god",
+"id": "m2-053"
+},
+{
+"ref": "Psalms 124:1-8",
+"theme": "gods-protection",
+"kind": "settled",
+"record": "psalms/124.1-124.8/gods-protection",
+"id": "m2-054"
+},
+{
+"ref": "Psalms 124:1-8",
+"theme": "victory-in-christ",
+"kind": "weak",
+"record": "psalms/124.1-124.8/victory-in-christ",
+"id": "m2-055"
+},
+{
+"ref": "Psalms 124:1-8",
+"theme": "deliverance",
+"kind": "settled",
+"record": "psalms/124.1-124.8/deliverance",
+"id": "m2-056"
+}
+]
+}

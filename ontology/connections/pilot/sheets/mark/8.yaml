@@ -108,15 +108,19 @@ records:
     because: not-the-main-subject
   - at: 8:14-21
     theme: hardness-of-heart
-    grade: supporting
-    quotes: ["Is your heart still hardened"]
-    why: Jesus asks his own disciples whether their hearts are still hardened, since they saw the loaves and do not understand.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: warns
-    because: not-the-main-subject
     label: [election, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "Jesus asks his own disciples whether their hearts are still hardened, because they saw the loaves multiplied and still do not understand."
+    sources: [{"id": "mhc", "locator": "8:17", "sentence": "Have ye your hearts yet hardened, so as that nothing will make any impression upon them, or bring them to compliance with your Master's designs?"}, {"id": "jfb", "locator": "8:17", "sentence": "17. have ye your heart yet hardened?-- How strong an expression to use of true-hearted disciples!"}]
+    search: "is my heart hardened"
+    safe: yes
+    quotes: ["Is your heart still hardened?"]
+    not_for: ["have i committed the unforgivable sin", "has god given up on me"]
   - at: 8:17-21
     theme: remembrance-and-memorials
     grade: supporting
@@ -145,15 +149,19 @@ records:
     consulted: {"clarke": "doubts whether Christ applied the spittle; 8:23 says he did"}
   - at: 8:22-26
     theme: prayer-for-healing
-    grade: supporting
-    quotes: ["They brought a blind man to him and begged him to touch him"]
-    why: Friends bring a blind man and beg Jesus to touch him, and Jesus restores his sight, not all at once.
+    grade: direct
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
     label: [healing-promised-now, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "People bring a blind man to Jesus and beg him to touch him; Jesus lays his hands on him twice, and his sight is restored."
+    sources: [{"id": "mhc", "locator": "8:22", "sentence": "Here is a blind man brought to Christ by his friends, with a desire that he would touch him, v. 22 ."}, {"id": "barnes", "locator": "8:22", "sentence": "That is, to heal him; for they believed that his touch would restore his sight."}]
+    search: "healing for the sick"
+    safe: yes
+    quotes: ["They brought a blind man to him and begged him to touch him", "was restored, and saw everyone clearly"]
+    not_for: ["why has god not healed me", "will god heal me", "my child is dying"]
   - at: 8:27-30
     theme: witness-testimony
     grade: direct
@@ -281,14 +289,17 @@ records:
     because: not-the-main-subject
   - at: 8:36-37
     theme: love-not-the-world
-    grade: supporting
-    quotes: ["For what does it profit a man to gain the whole world and forfeit his life"]
-    why: Jesus sets the whole world on one side and a person's life on the other, and says the world is not worth it.
+    grade: direct
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: warns
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Jesus asks what good it does a man to gain the whole world and forfeit his life, since nothing he owns can buy it back."
+    sources: [{"id": "mhc", "locator": "8:36", "sentence": "\" As the happiness of heaven with Christ, is enough to countervail the loss of life itself for Christ, so the gain of all the world in sin, is not sufficient to countervail the ruin of the soul by sin."}]
+    search: "do not love the world"
+    safe: yes
+    quotes: ["For what does it profit a man to gain the whole world and forfeit his life?"]
   - at: "8:38"
     theme: second-coming
     grade: supporting

@@ -199,15 +199,19 @@ records:
     label: [israel-and-the-church, not-cited-for-a-side]
   - at: 11:11-15
     theme: providence
-    grade: supporting
-    quotes: ["by their fall salvation has come to the Gentiles"]
-    why: "God turned Israel's stumble to the good of the world, and means Israel's own good through it."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [israel-and-the-church, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Paul asks whether Israel stumbled in order to fall and answers, may it never be: by their fall salvation has come to the Gentiles, and Paul looks for still greater good from their fullness and their acceptance."
+    sources: [{"id": "barnes", "locator": "11:15", "sentence": "If the casting them off--an event so little likely, apparently, to produce any good effect--was nevertheless overruled so as to produce important benefits in the spread of the gospel, how much more may we expect will be accomplished by their conversion and return--an event fitted in itself to produce an important influence on mankind."}]
+    search: "providence"
+    safe: yes
+    quotes: ["did they stumble that they might fall? May it never be!", "by their fall salvation has come to the Gentiles"]
+    not_for: ["has god rejected the jews"]
   - at: 11:33-36
     theme: providence
     grade: direct
@@ -240,14 +244,17 @@ records:
     search: praise
   - at: 11:33-36
     theme: glory-of-god
-    grade: supporting
-    quotes: ["To him be the glory for ever!"]
-    why: "All things are from God and for God, and so the glory is his for ever."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "All things come from God, through God and to God, and so Paul ends by giving him the glory for ever."
+    sources: [{"id": "barnes", "locator": "11:36", "sentence": "He has formed, and he upholds, and he directs all things for his glory."}]
+    search: "the glory of god"
+    safe: yes
+    quotes: ["For of him and through him and to him are all things. To him be the glory for ever!"]
   - at: 11:33-36
     theme: creation
     grade: supporting

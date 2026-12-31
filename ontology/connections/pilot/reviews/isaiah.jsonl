@@ -61,3 +61,5 @@
 {"record_id":"isaiah/53.11-53.11/justification-by-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Righteous servant justifies many by bearing iniquities; faith itself is not named","safe":"yes"}
 {"record_id":"isaiah/53.12-53.12/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"isaiah/53.12-53.12/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He made intercession for transgressors: one closing clause, not teaching on prayer"}
+{"record_id":"isaiah/52.8-52.9/praise","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Watchmen and ruins are called to sing together for God's redemption","safe":"yes"}
+{"record_id":"isaiah/52.9-52.9/god-of-all-comfort","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The LORD has comforted his people is the reason for the song","safe":"yes"}

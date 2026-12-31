@@ -69,16 +69,20 @@ records:
     because: not-the-main-subject
   - at: 1:4
     theme: mortality
-    grade: supporting
+    grade: direct
     quotes: ["One generation goes, and another generation comes"]
-    why: People pass away generation after generation while the earth they lived on stays; it is the first proof of vanity, not a teaching on death itself.
     speakers: [narrator]
     treated: affirmed
     mode: wisdom-saying
-    to: people in general
-    reach: True of every generation.
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "One generation of people passes away and another takes its place, while the earth they lived on remains."
+    sources: [{"id": "mhc", "locator": "1:4", "sentence": "We continue in the world but for one generation, which is continually passing away to make room for another, and we are passing with it."}, {"id": "jfb", "locator": "1:4", "sentence": "While the earth remains the same, the generations of men are ever changing; what lasting profit, then, can there be from the toils of one whose sojourn on earth, as an individual, is so brief?"}]
+    search: "life is short"
+    safe: yes
+    to: "people in general"
+    reach: "True of every generation, ours too; it says that we pass on, and does not give the hope that answers it."
+    not_for: ["is life worth living", "my mother died"]
 not_about:
   abiding-in-christ: the earth "remains"; nothing on union with Christ
   god-looks-at-the-heart: the Preacher searches the world; God does not search him

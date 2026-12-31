@@ -54,14 +54,17 @@ records:
     because: not-the-main-subject
   - at: 5:4
     theme: god-sees-my-suffering
-    grade: supporting
-    quotes: ["have entered into the ears of the Lord of Armies"]
-    why: The cries of cheated labourers have reached the Lord's ears; it is said to accuse those who robbed them.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "The cries of workers cheated of their wages have reached the ears of the Lord of Armies."
+    sources: [{"id": "barnes", "locator": "5:4", "sentence": "It may be added, that the cry of the oppressed and the wronged is going up constantly from all parts of the earth, and is always heard by God."}]
+    search: "God hears my cry"
+    safe: yes
+    quotes: ["the cries of those who reaped have entered into the ears of the Lord of Armies"]
   - at: 5:7-9
     theme: second-coming
     grade: direct
@@ -156,14 +159,18 @@ records:
     because: not-the-main-subject
   - at: 5:11
     theme: mercy
-    grade: supporting
+    grade: direct
     quotes: ["the Lord is full of compassion and mercy"]
-    why: The outcome of Job's story shows a Lord full of compassion and mercy; the verse is about perseverance under trial.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "James says that Job's story, seen to its end, shows the Lord to be full of compassion and mercy."
+    sources: [{"id": "barnes", "locator": "5:11", "sentence": "As he showed deep compassion in the case of Job, we have equal reason to suppose that he will in our own."}]
+    search: "mercy and compassion"
+    safe: yes
+    not_for: ["why has god not healed me", "my husband beats me", "my child died"]
   - at: 5:11
     theme: blessing
     grade: supporting
@@ -176,16 +183,19 @@ records:
     because: not-the-main-subject
   - at: 5:12
     theme: honesty
-    grade: supporting
+    grade: direct
     quotes: ["let your “yes” be “yes”, and your “no”, “no”"]
-    why: A plain yes or no that can be trusted is to take the place of oaths; the command is about swearing.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
-    to: James's brothers
-    reach: Christ says the same to all his disciples (Matthew 5:34-37)
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "A believer's plain yes or no is to be true enough that no oath is needed to back it."
+    sources: [{"id": "mhc", "locator": "5:12", "sentence": "Let it be known that your keep to truth, and are firm to your word, and by this means you will find there is no need to swear to what you say."}]
+    search: "telling the truth"
+    safe: yes
+    to: "James's brothers"
+    reach: "Christ says the same to all his disciples (Matthew 5:34-37)"
   - at: 5:13
     theme: praise
     grade: supporting
@@ -287,15 +297,19 @@ records:
     not_for: ["is it my fault my son left the faith"]
   - at: 5:19-20
     theme: repentance
-    grade: supporting
-    quotes: ["he who turns a sinner from the error of his way"]
-    why: A sinner is turned from the error of his way; the verses speak to the one who goes after him.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
     label: [perseverance, not-cited-for-a-side]
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "If someone wanders from the truth and another turns him back from the error of his way, a soul is saved from death and many sins are covered."
+    sources: [{"id": "barnes", "locator": "5:19", "sentence": "This does not mean convert him as a sinner , or regenerate him , but turn him from the error of his way; bring him back from his wanderings; re-establish him in the truth, and in the practice of virtue and religion."}, {"id": "torrey", "locator": "Conversion", "point": "Encouragement for leading sinners to"}]
+    search: "turn from sin"
+    safe: yes
+    quotes: ["he who turns a sinner from the error of his way will save a soul from death"]
+    not_for: ["my son left the faith"]
   - at: 5:19-20
     theme: church-discipline
     grade: supporting

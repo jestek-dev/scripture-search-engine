@@ -70,14 +70,17 @@ records:
     safe: yes
   - at: 10:6-10
     theme: faith
-    grade: supporting
-    quotes: ["believe in your heart that God raised him from the dead"]
-    why: "The righteousness of faith does not climb to heaven or go down to the abyss; its word is near, and the heart believes that God raised Jesus."
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Paul calls his message the word of faith: with the heart one believes that God raised Jesus from the dead, resulting in righteousness, and with the mouth one confesses that Jesus is Lord."
+    sources: [{"id": "barnes", "locator": "10:10", "sentence": "Not with the understanding merely, but with such a faith as shall be sincere, and shall influence the life."}]
+    search: "what is faith"
+    safe: yes
+    quotes: ["believe in your heart that God raised him from the dead", "For with the heart one believes resulting in righteousness"]
   - at: 10:11-13
     theme: gentile-inclusion
     grade: direct
@@ -132,14 +135,18 @@ records:
     because: not-the-main-subject
   - at: 10:14-15
     theme: supporting-gospel-workers
-    grade: supporting
+    grade: direct
     quotes: ["And how will they preach unless they are sent?"]
-    why: "Those who preach the good news must first be sent."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "People cannot believe a message they have not heard, or hear it without a preacher, and no one can preach unless sent; Paul does not say here who sends or supports them."
+    sources: [{"id": "mhc", "locator": "10:15", "sentence": "They cannot preach except they be sent, except they be both commissioned and in some measure qualified for their preaching work."}, {"id": "barnes", "locator": "10:15", "sentence": "The word \" how \" does not refer to the manner of preaching, but to the fact that there would be no preachers at all unless they were sent forth."}, {"id": "torrey", "locator": "Missionary Work By Ministers", "point": "Required", "other_points": ["Excellency of"]}]
+    search: "sending out missionaries"
+    safe: yes
+    question: "church.evangelism-and-missions"
   - at: 10:8-10
     theme: sharing-your-faith
     grade: supporting

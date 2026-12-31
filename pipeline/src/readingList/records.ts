@@ -288,12 +288,15 @@ export interface Review {
   safe?: string;
   /** set on a review of the finished row (`fix`, `lower`, `drop`, `unsafe`), which is no grade of its own */
   row_check?: string;
+  /** on a third reader's review: the theological critic's answer to another reader's supporting grade */
+  critic_answers?: string;
 }
 
 /**
- * The one exception to "the lower grade stands" (READERS-RULES section 10): one supporting grade for "not the main
- * subject" is outvoted when every other reader, a blind third reader among them, says central or direct and the third
- * says safe. Two supporting grades are never outvoted here. The record is then direct, never central. A doubt, a "not
+ * The one exception to "the lower grade stands" (READERS-RULES section 10): the first reader's supporting grade
+ * for "not the main subject" is outvoted when every other reader, a blind third reader among them, says central or
+ * direct and the third says safe. A supporting grade from any other reader stands (in the retest three of four such
+ * grades, outvoted, were right), unless the critic has answered it from the verse's own words (`critic_answers`). The record is then direct, never central. A doubt, a "not
  * about", a "not safe" or a failed row still wins.
  */
 export function raisedByThird(mine: readonly Review[]): boolean {
@@ -304,7 +307,8 @@ export function raisedByThird(mine: readonly Review[]): boolean {
     third.length > 0 &&
     third.every((v) => strong(v) && v.safe === 'yes') &&
     votes.filter(strong).length >= 2 &&
-    votes.filter((v) => v.grade === 'supporting').length === 1 &&
+    votes.some((v) => v.grade === 'supporting') &&
+    (votes.every((v) => v.grade !== 'supporting' || v.role === 'first-reader') || third.some((v) => (v.critic_answers ?? '').trim() !== '')) &&
     mine.every((v) => (strong(v) || v.grade === 'supporting') && v.safe !== 'no') &&
     mine.every((v) => v.row_check === undefined || v.row_check === 'fix')
   );

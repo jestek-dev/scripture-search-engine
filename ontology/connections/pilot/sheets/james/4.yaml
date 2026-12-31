@@ -127,16 +127,20 @@ records:
     search: how to seek god
   - at: 4:8
     theme: holiness
-    grade: supporting
-    quotes: ["Cleanse your hands, you sinners. Purify your hearts"]
-    why: Clean hands and pure hearts are asked of those who come near to God, one step in a call to repent.
+    grade: direct
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
-    to: double-minded believers
-    reach: said to the church
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Those who come near to God are to have clean hands and pure hearts: to put away what they do wrong and stop being divided within."
+    sources: [{"id": "clarke", "locator": "4:8", "sentence": "Purify your hearts - Separate yourselves from the world, and consecrate yourselves to God: this is the true notion of sanctification."}]
+    search: "clean hands and a pure heart"
+    safe: yes
+    to: "double-minded believers"
+    reach: "said to the church"
+    quotes: ["Cleanse your hands, you sinners. Purify your hearts, you double-minded"]
+    not_for: ["i feel dirty because i was abused"]
   - at: 4:8-10
     theme: repentance
     grade: central
