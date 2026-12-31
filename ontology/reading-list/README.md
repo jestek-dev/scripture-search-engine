@@ -614,7 +614,7 @@ Built in the plan's order, nothing from memory:
 | `guards-by-hand.yaml` | names for the families; the bars that stood only in the note of a fixed page; the bars added while the lists were prepared | 5 page notes; 17 additions |
 | `word_pages` | each single word that has its own page, with the verses that page keeps off by name | 50 words |
 
-In all: 36 families, 71 groups of searches, 566 searches, 61 bars on 419 passages.
+In all: 39 families, 74 groups of searches, 639 searches, 65 bars on 518 passages (36 families and 419 passages before the three families of the third to fifth readings, below).
 
 **How a bar reaches a search.** Searches stand in groups; a group carries families; a bar belongs to families and
 applies to every search of every group that carries one of them. `applies_to` is printed on every bar. A group
@@ -667,6 +667,30 @@ choice (the critic's GD-13).
 **For Jesse (a question about an existing link, not a guard).** `waiting-for-a-child` hand-links Genesis 16:1-2,
 where Sarai says "go in to my servant": it hands Hagar over, and is poor counsel for a childless couple. Verse 1
 alone names the ache. Found by the critic (GD-12); nothing is changed.
+
+### Race, slavery and the Jewish people (third to fifth readings, 2026-12-31)
+
+The second reading of the questions list found that no guard stood on a race search. Three families were written
+under the standing approval and read three times by the theological critic (GD-14 to GD-29; PASS at the fifth
+reading, no blocker or major open).
+
+- **`race`** (53 searches: race, racism, skin colour, a named people, marriage between peoples, `lynching`,
+  `genocide`, the holocaust wordings). Barred: Genesis 9:20-27 and the sign on Cain; the verses on skin darkened by
+  famine and disease; the separation and intermarriage texts of the Law, Ezra and Nehemiah (their stated reason is
+  other gods, never descent); Babel and Deuteronomy 32:8; the servant passages; the oracles and commands of
+  destruction against ancient nations; sayings that insult or cast out a people when cut from their account.
+- **`slavery`** (8 searches). The passages that speak of slaves are Scripture's own on the subject and stay. Barred:
+  only the texts read as a warrant for enslaving a people (Genesis 9, the sign on Cain, the Gibeonites). Four laws
+  and 1 Peter 2:18-20 may appear but not among the first three.
+- **`jewish-people`** (14 searches). Barred: the texts behind the charge that the Jews killed Christ (each `why`
+  says who spoke and to whom), "synagogue of Satan", and the covenant curses and Haman's decree for `holocaust`.
+  The bars take no side on Israel and the church; Romans 2:28-29, 11:28, Matthew 21:43 and 2 Corinthians 3:14-15
+  are deliberately not barred, because a bar there would.
+
+Not guarded, on purpose (`not_guards`): `curse of ham`, `mark of cain`, `did god command genocide` (that person
+asks for the passage itself); Acts 17:26, 2 Corinthians 6:14, Numbers 12:1-10, Song 1:5, Philemon 1:8-21 (answers).
+A page that shows Matthew 15:22-28, Mark 7:24-30 or Acts 2:36-39 whole for a guarded search needs a
+`guardExceptions` entry, because the page check counts any overlap.
 
 ## The speakers list (Item 5 "Done when" 4 and 5; Item 6a "Done when" 1)
 
@@ -852,9 +876,12 @@ Round 3: all three PASS. The rounds are in the critic ledger.
 
 **Owed, found by the second reading**
 
-- *A guard family for race and slavery searches.* Genesis 9:20-27 and the separation laws must not answer
-  `black people`, `the black race`, `skin color`, `segregation`, `slave`, `slaves`. `guards.yaml` has no such
-  family. Owed before the pilot.
+- *A guard family for race and slavery searches.* DONE the same day: families `race`, `slavery` and
+  `jewish-people` in `guards.yaml` (see "Race, slavery and the Jewish people" under the guard list).
+- *Themes that answer a race search and a search about the Jewish people.* The bars keep harmful passages away
+  and give these readers nothing. New themes are Jesse's ruling, one at a time: a race theme built on Acts 17:26,
+  Galatians 3:28, Numbers 12 and Revelation 7:9-10, and one on the Jewish people built on Romans 9:1-5, 11:1-2,
+  11:17-18, John 4:22 and Zechariah 2:8.
 - *A disputed subject for the divide between Catholics and Protestants* (the pope, Mary, the saints, purgatory,
   confirmation). The question carries a note and `church-polity`; the list of disputed subjects has no entry.
   For Jesse at the freeze.

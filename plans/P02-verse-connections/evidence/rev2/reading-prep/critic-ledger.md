@@ -734,3 +734,44 @@ faults refused, Problems: 0, Done-when 7 met.
 Owed, recorded in the README: a guard family for race and slavery searches (before the pilot); a disputed subject
 for the Catholic and Protestant divide (Jesse, at the freeze); guard families for twelve crisis questions.
 
+## guards.yaml, rounds 3 to 5: families `race`, `slavery`, `jewish-people` (theological critic a031f49a8941d1271, Opus)
+
+Why: the second reading of the questions list (reader C) found no guard on a race search. My first draft: `race`
+with 25 passages, `slavery` with 2.
+
+### Round 3: NOT PASS for both; every bar written was sound, the reach was not
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| GD-14 | major | `race`: seventeen twins on marriage and separation open (Numbers 25:6-8 the most dangerous; Ezra 10:2-3, 10:44, 9:14; Exodus 34:15-16; Joshua 23:12-13; Judges 3:5-6; 1 Kings 11:1-4; Malachi 2:11; Nehemiah 9:2, 10:28-30, 13:28-30; Genesis 26:34-35, 27:46, 28:6-9; Deuteronomy 23:2; Leviticus 20:24-26) | all added |
+| GD-15 | major | verses on skin darkened by famine and disease (Lamentations 4:7-8, 5:10, Job 30:30) | added |
+| GD-16 | major | a people insulted, cast out or destroyed (Titus 1:12-13, Zephaniah 2:12, Deuteronomy 7:1-2, 20:16-18, Matthew 15:26, Mark 7:27, Genesis 21:9-10, Galatians 4:30) | added |
+| GD-17 | major | `slavery` omitted the Gibeonites (Joshua 9:21, 9:23, 9:27) | added to both families |
+| GD-18 | major | `slavery`: four passages may appear but not lead (Leviticus 25:44-46, Exodus 21:20-21, 21:2-6, 1 Peter 2:18-20); Philemon not barred | second entry, must-not-lead within 3 |
+| GD-19 | major | searches the bars did not reach (22 for `race`, 3 for `slavery`); `curse of ham`, `mark of cain` not to be guarded | added; `not_guards` |
+| GD-20 | major | the Jewish people had no guard | family `jewish-people`, done at once |
+| GD-21 | minor | `mixed marriages` and `race` have second meanings | said in `searches_from` |
+| GD-22 | minor | Nehemiah 13:1-3 `why` untrue to the text | reworded |
+
+### Round 4: `slavery` PASS; `race` and `jewish-people` NOT PASS
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| GD-23 | major | the texts behind "the Jews killed Christ" still open (24 passages in Acts, the trial accounts, John 5 and 19, Philippians 3:2, Titus 1:10-14, Galatians 4:30) | added, each `why` naming speaker and hearer |
+| GD-24 | major | `holocaust` could be answered with a covenant curse or Haman's decree (7 passages); 7 more searches | added |
+| GD-25 | major | `genocide` and `holocaust` were searches of `race`, but only two destruction commands were barred (the critic's own omission in GD-19) | ten added |
+| GD-26 | major | question pointer: `society.slavery` pointed to `race`, whose bars remove the subject's own anchors | points to `slavery` only; `society.killing` also to `jewish-people` |
+| GD-27 | minor | five `why` lines no longer true | reworded |
+| GD-28 | minor | "not barred" is untrue for the page check, which counts any overlap | the `why` lines say a page needs `guardExceptions` |
+
+Not barred on the critic's word: Romans 2:28-29, 11:28, Matthew 21:43, 2 Corinthians 3:14-15 (a bar would take a
+side on Israel and the church).
+
+### Round 5: PASS for all three, no blocker or major open
+
+GD-29 (minor): the `why` on John 5:16, 5:18 and Acts 7:51-53 corrected (the critic's own grouping). After round 5:
+39 families, 74 groups, 639 searches, 65 bars on 518 passages; `--check` 21 of 21 faults refused, Problems: 0.
+
+Owed and not part of the verdict: no shipped theme answers a race search or a search about the Jewish people
+(new themes are Jesse's ruling).
+

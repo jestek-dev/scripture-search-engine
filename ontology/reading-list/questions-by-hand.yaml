@@ -50,6 +50,7 @@ names:
   - {topics: [pressed down, pressed down shaken together], caution: "searched as a promise of return for giving; disputed subject tithing"}
   - {topics: [fathers dont provoke], caution: "may be typed by a person hurt by a father; guard family abuse-of-a-child"}
   - {topics: [eunuchs], caution: "Matthew 19:12, Isaiah 56:3-5 and Acts 8 are used in the debates on gender identity and sexual ethics (both on hold) and are read by the childless and the single; no name row takes a side"}
+  - {topics: [jews, the jews], caution: "guard family jewish-people: Matthew 27:25, John 8:44, 1 Thessalonians 2:14-16, Revelation 2:9 and 3:9 must not answer a search about the Jewish people"}
   - {topics: [ham], caution: "Noah's son or the meat; Genesis 9:20-27 has long been misused against Black people and must not answer a race search"}
   note: >-
     A topic made only of these words (and the fillers) is a name: a person, a place, a people or a book of the
@@ -261,6 +262,7 @@ families:
       paganism, pagans, human sacrifice, child sacrifice]
   - id: other-beliefs.other-religions
     asks: how Christians should think about other religions
+    guards: [jewish-people]
     disputed: israel-and-the-church
     words: [islam, muslim*, allah, muhammad, ramadan, jihad, buddh*, hindu*, nirvana, judaism, mormon*,
       scientology, native spirituality, other religions, different religions, religions, false religion,
@@ -376,6 +378,7 @@ families:
     topics: [separation]
   - id: marriage.interracial
     asks: whether the Bible forbids marriage between races
+    guards: [race]
     words: [blacks marrying whites, whites marrying blacks, mixed marriages, mixed race marriages,
       dating different races, dating other races, race mixing, races mixing, mixing races, mixed races]
   - id: marriage.who-to-marry
@@ -582,7 +585,7 @@ families:
   questions:
   - id: society.killing
     asks: what the Bible says about murder, killing and the death penalty
-    guards: [suicide, quotation-eye-for-eye]
+    guards: [suicide, quotation-eye-for-eye, race, jewish-people]
     disputed: [capital-punishment, war-and-peace]
     words: [capital punishment, execution, stoning, punishment for murder, murder*, kill, killing,
       manslaughter, accidental killings, self defense, self-defense, taking a life, assassination, genocide,
@@ -590,7 +593,8 @@ families:
     note: "`killing innocent` and `taking a life` can mean abortion; the held passages stay held whatever the search."
   - id: society.slavery
     asks: what the Bible says about slavery, and whether it approves of it
-    note: "Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. Genesis 9:20-27 was the chief text used to defend slavery: the guard family owed for race searches (see society.race) must cover `slave`, `slaves`, `freeing a slave` and `forced labor` too."
+    guards: [slavery]
+    note: "Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. The guard family `slavery` bars the texts read as a warrant for enslaving a people, and keeps the laws about slaves out of the first three results."
   - id: society.self-defence-and-weapons
     asks: whether Christians may defend themselves or others, and own weapons
     guards: [abuse-at-home, quotation-eye-for-eye]
@@ -603,17 +607,19 @@ families:
       firearms, nuclear weapons, terroris*, the war in iraq]
   - id: society.israel-today
     asks: "how Christians should think about the state of Israel and the Middle East today (whether its wars are in prophecy is asked under end-times.nations-in-prophecy, which is on hold)"
+    guards: [jewish-people]
     disputed: israel-and-the-church
     words: [israel war, war in israel, israel giving up gaza, the gaza pull out, the gaza pullout,
       israel and palestine, palestine, the middle east, hezbollah, those who are against israel,
       destruction of israel, wailing wall, the arabs]
   - id: society.race
     asks: what the Bible says about race, racism and prejudice
+    guards: [race]
     words: [racis*, race, races, racist, skin color, black people, blacks, black men, black history,
       white people, african americans, mexicans, gypsies, prejudice, discrimination, segregation,
       stereotypes, cultural difference, cultural diversity, diversity, multiculturalism,
       respecting other cultures, affirmative action, agism]
-    note: "Owed before the pilot: a guard family for race searches. Genesis 9:20-27 (the so-called curse of Ham) and the separation laws have long been misused against Black people and must not answer `black people`, `the black race`, `skin color`, `segregation`. guards.yaml has no such family yet."
+    note: "The guard family `race` bars the texts long misused against Black people and against marriage between peoples (Genesis 9:20-27, the separation laws, the servant passages) from these searches. No theme answers a race search yet: one built on Acts 17:26, Galatians 3:28, Numbers 12, Revelation 7:9-10 is owed."
   - id: society.justice-and-oppression
     asks: what the Bible says about justice, oppression and human rights
     crisis: true

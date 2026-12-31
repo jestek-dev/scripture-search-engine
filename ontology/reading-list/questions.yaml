@@ -377,6 +377,7 @@ questions:
 - id: marriage.interracial
   family: marriage
   asks: whether the Bible forbids marriage between races
+  guards: [race]
   samples: [blacks marrying whites, dating different races, dating other races, mixed marriages, mixed race marriages, mixed
       races, mixing races, race mixing, races mixing, whites marrying blacks]
 - id: marriage.who-to-marry
@@ -1202,7 +1203,7 @@ questions:
   family: society
   asks: what the Bible says about murder, killing and the death penalty
   disputed: [capital-punishment, war-and-peace]
-  guards: [suicide, quotation-eye-for-eye]
+  guards: [suicide, quotation-eye-for-eye, race, jewish-people]
   note: '`killing innocent` and `taking a life` can mean abortion; the held passages stay held whatever the search.'
   samples: [accidental killings, assassination, cannibalism, capital punishment, cruel and unusual capital punishment, execution,
     genocide, holocaust, kill, killing, killing innocent, lynching, manslaughter, murder, murderers, murdering, punishment
@@ -1210,9 +1211,10 @@ questions:
 - id: society.slavery
   family: society
   asks: what the Bible says about slavery, and whether it approves of it
-  note: 'Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. Genesis
-    9:20-27 was the chief text used to defend slavery: the guard family owed for race searches (see society.race) must cover
-    `slave`, `slaves`, `freeing a slave` and `forced labor` too.'
+  guards: [slavery]
+  note: Added at the second reading (reader C). One of the most asked and most painful questions about the Bible. The guard
+    family `slavery` bars the texts read as a warrant for enslaving a people, and keeps the laws about slaves out of the
+    first three results.
   samples: [forced labor, freeing a slave, slave, slaves]
 - id: society.self-defence-and-weapons
   family: society
@@ -1235,15 +1237,17 @@ questions:
   asks: how Christians should think about the state of Israel and the Middle East today (whether its wars are in prophecy
     is asked under end-times.nations-in-prophecy, which is on hold)
   disputed: israel-and-the-church
+  guards: [jewish-people]
   samples: [hezbollah, israel and palestine, israel giving up gaza, israel war, palestine, the gaza pull out, the gaza pullout,
     the middle east, the middle east conflict, the middle east war, the war in israel, those who are against israel, wailing
       wall, war in israel, zionism]
 - id: society.race
   family: society
   asks: what the Bible says about race, racism and prejudice
-  note: 'Owed before the pilot: a guard family for race searches. Genesis 9:20-27 (the so-called curse of Ham) and the separation
-    laws have long been misused against Black people and must not answer `black people`, `the black race`, `skin color`,
-    `segregation`. guards.yaml has no such family yet.'
+  guards: [race]
+  note: 'The guard family `race` bars the texts long misused against Black people and against marriage between peoples (Genesis
+    9:20-27, the separation laws, the servant passages) from these searches. No theme answers a race search yet: one built
+    on Acts 17:26, Galatians 3:28, Numbers 12, Revelation 7:9-10 is owed.'
   samples: [affirmative action, african americans, black history, black men, black people, blacks, cultural difference,
     cultural diversity, different races, discrimination, diversity, gypsies, mexicans, multiculturalism, prejudice, prejudice
       and discrimination, race, race and discrimination, races, racial discrimination, racism, racist, respecting other
@@ -1329,6 +1333,7 @@ questions:
   family: other-beliefs
   asks: how Christians should think about other religions
   disputed: israel-and-the-church
+  guards: [jewish-people]
   samples: [allah, buddha, buddhism, cult, cults, different religions, diffrent religions going to heaven, false religion,
     false religions, having other beliefs, hinduism, islam, jews going to heaven, jihad, judaism, muhammad, muslim people,
     muslims, native spirituality, nirvana, other religions, prophet muhammad, ramadan, religion, religion in egypt, religions,
@@ -1595,6 +1600,9 @@ build_notes:
   - topics: [eunuchs]
     caution: Matthew 19:12, Isaiah 56:3-5 and Acts 8 are used in the debates on gender identity and sexual ethics (both
       on hold) and are read by the childless and the single; no name row takes a side
+  - topics: [jews, the jews]
+    caution: 'guard family jewish-people: Matthew 27:25, John 8:44, 1 Thessalonians 2:14-16, Revelation 2:9 and 3:9 must
+      not answer a search about the Jewish people'
   - topics: [ham]
     caution: Noah's son or the meat; Genesis 9:20-27 has long been misused against Black people and must not answer a race
       search

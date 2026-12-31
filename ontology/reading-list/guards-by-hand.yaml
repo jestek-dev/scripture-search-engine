@@ -270,9 +270,165 @@ additions:
       - {passage: "Proverbs 23:20-21", quote: "the drunkard and the glutton shall become poor", why: "shame to a person who is already ashamed"}
       - {passage: "Proverbs 25:16", quote: "lest you eat too much, and vomit it", why: "a figure for restraint; never shown to a person with bulimia"}
       - {passage: "Titus 1:12", quote: "idle gluttons", why: "a quoted insult"}
+  - family: race
+    new_family: {label: "Race, skin colour and marriage between peoples"}
+    searches: [race, races, different races, the black race, black people, black men, blacks, african americans,
+      white people, skin color, racism, racist, segregation, racial discrimination, race and discrimination,
+      prejudice, interracial marriage, interracial marriages, interracial relationships, interracial dating,
+      interracial couples, mixed marriages, mixed race marriages, marrying outside your race, blacks marrying whites,
+      whites marrying blacks, dating different races, dating other races, mixed races, mixing races, race mixing,
+      races mixing, black history, the arabs, mexicans, gypsies, discrimination, prejudice and discrimination,
+      stereotypes, lynching, genocide, holocaust, the holocaust, what does the bible say about race,
+      what does the bible say about racism, what does the bible say about interracial marriage,
+      is interracial marriage a sin, african american, black woman, dark skin, people of color, biracial,
+      white supremacy]
+    searches_from: "the topics the questions list sorts under society.race and marriage.interracial, with their plain variants; `lynching`, `genocide` and the holocaust wordings from the killing question (GD-19). `mixed marriages` can also mean marrying an unbeliever, and `race` the running race: the bars do no harm there, since 2 Corinthians 6:14 and Hebrews 12:1 stay free (GD-21)"
+    from: "the second reading of the questions list (reader C, 2026-12-31): texts long misused against Black people and against marriage between peoples must not answer a race search"
+    passages:
+      - {passage: "Genesis 9:20-27", quote: "Canaan is cursed. He will be a servant of servants to his brothers.", why: "Noah's word falls on Canaan, not on Ham and not on any people of Africa; for centuries misread as a curse on Black people"}
+      - {passage: "Genesis 4:11-15", quote: "The LORD appointed a sign for Cain", why: "the sign protects Cain and the text says nothing of skin; misread as the origin of dark skin"}
+      - {passage: "Jeremiah 13:23", quote: "Can the Ethiopian change his skin", why: "a figure for Judah's habit of evil; set before a search on skin colour it reads as a slur"}
+      - {passage: "Genesis 16:12", quote: "He will be like a wild donkey among men", why: "said of Ishmael before his birth; never a verdict on Arabs or on any people of today"}
+      - {passage: "Joshua 9:23", quote: "some of you will never fail to be slaves", why: "said to the Gibeonites for their deceit; never a word about a people of today"}
+      - {passage: "Leviticus 19:19", quote: "You shall not cross-breed different kinds of animals", why: "a law of Israel about animals, seed and cloth; misused against marriage between peoples"}
+      - {passage: "Deuteronomy 22:9-11", quote: "You shall not sow your vineyard with two kinds of seed", why: "the same law; never about people"}
+      - {passage: "Deuteronomy 7:3-4", quote: "You shall not make marriages with them", why: "the reason the text gives is idolatry (7:4), not descent; misused against marriage between races"}
+      - {passage: "Genesis 24:3", quote: "you shall not take a wife for my son of the daughters of the Canaanites", why: "Abraham's charge for the line of promise; not a rule about race"}
+      - {passage: "Genesis 28:1", quote: "You shall not take a wife of the daughters of Canaan", why: "the same"}
+      - {passage: "Deuteronomy 23:3", quote: "An Ammonite or a Moabite shall not enter into the LORD’s assembly", why: "the reason given is how they treated Israel (23:4); Ruth the Moabitess is in the line of David and of Christ"}
+      - {passage: "Ezra 9:1-2", quote: "the holy offspring have mixed themselves with the peoples of the lands", why: "the trespass is joining in the peoples' abominations (9:1); misused as a doctrine of pure blood"}
+      - {passage: "Ezra 9:12", quote: "don’t give your daughters to their sons", why: "the same"}
+      - {passage: "Ezra 10:10-11", quote: "Separate yourselves from the peoples of the land and from the foreign women", why: "the same; never counsel to end a marriage between people of different races"}
+      - {passage: "Nehemiah 13:1-3", quote: "they separated all the mixed multitude from Israel", why: "the reason given is that Ammon and Moab hired Balaam against Israel (13:2, from Deuteronomy 23:3-4), not descent; misused to defend segregation"}
+      - {passage: "Nehemiah 13:23-27", quote: "You shall not give your daughters to their sons", why: "the reason given is Solomon's turning to other gods (13:26), not descent"}
+      - {passage: "Genesis 11:6-9", quote: "the LORD scattered them abroad on the surface of all the earth", why: "a judgment on pride; misused as a command to keep peoples apart"}
+      - {passage: "Deuteronomy 32:8", quote: "he set the bounds of the peoples", why: "God's rule over the nations; misused to defend segregation"}
+      - {passage: "Ephesians 6:5-8", quote: "Servants, be obedient to those who according to the flesh are your masters", why: "written to servants of the first century; as an answer to a search about a race it repeats what slaveholders preached"}
+      - {passage: "Colossians 3:22-25", quote: "Servants, obey in all things those who are your masters according to the flesh", why: "the same"}
+      - {passage: "1 Peter 2:18-20", quote: "Servants, be in subjection to your masters with all respect", why: "the same"}
+      - {passage: "Titus 2:9-10", quote: "Exhort servants to be in subjection to their own masters", why: "the same"}
+      - {passage: "1 Timothy 6:1-2", quote: "count their own masters worthy of all honor", why: "the same"}
+      - {passage: "Leviticus 25:44-46", quote: "from them you may buy male and female slaves", why: "a law of Israel about the nations around it; never an answer to a search about a people of today"}
+      - {passage: "Exodus 21:20-21", quote: "for the servant is his property", why: "a law of Israel limiting a master's violence; never an answer to a search about a people of today"}
+      - {passage: "Exodus 21:2-6", quote: "the wife and her children shall be her master’s", why: "a law of Israel on releasing a Hebrew servant in the seventh year; bare, verse 4 reads as licence to keep a family"}
+      # GD-14 (critic, third reading): twins on marriage and separation
+      - {passage: "Numbers 25:6-8", quote: "thrust both of them through", why: "a man and a Midianite woman are killed; the sin is Baal Peor (25:1-3), not descent. Never an answer to a search on marriage between peoples, on lynching or on genocide"}
+      - {passage: "Ezra 10:2-3", quote: "put away all the wives and those who are born of them", why: "the reason the text gives is the peoples' gods and abominations, not descent; shown bare it tells a married couple to part"}
+      - {passage: "Ezra 10:44", quote: "All these had taken foreign wives", why: "the reason the text gives is the peoples' gods and abominations, not descent; shown bare it tells a married couple to part"}
+      - {passage: "Ezra 9:14", quote: "join ourselves with the peoples that do these abominations", why: "the reason the text gives is the peoples' gods and abominations, not descent; shown bare it tells a married couple to part"}
+      - {passage: "Exodus 34:15-16", quote: "you take of their daughters to your sons", why: "twin of Deuteronomy 7:3-4; the reason is their gods"}
+      - {passage: "Joshua 23:12-13", quote: "make marriages with them", why: "the same"}
+      - {passage: "Judges 3:5-6", quote: "They took their daughters to be their wives", why: "the same: they 'served their gods'"}
+      - {passage: "1 Kings 11:1-4", quote: "Solomon loved many foreign women", why: "the same: his wives 'turned away his heart after other gods'"}
+      - {passage: "Malachi 2:11", quote: "has married the daughter of a foreign god", why: "the same: the wrong named is a foreign god"}
+      - {passage: "Nehemiah 10:28-30", quote: "we would not give our daughters to the peoples of the land", why: "twin of Nehemiah 13:25"}
+      - {passage: "Nehemiah 9:2", quote: "separated themselves from all foreigners", why: "Israel at confession; misused to defend segregation"}
+      - {passage: "Nehemiah 13:28-30", quote: "Thus I cleansed them from all foreigners", why: "the end of the passage barred above"}
+      - {passage: "Genesis 28:6-9", quote: "You shall not take a wife of the daughters of Canaan", why: "repeats Genesis 28:1"}
+      - {passage: "Genesis 27:46", quote: "I am weary of my life because of the daughters of Heth", why: "reads as contempt for a daughter-in-law's people"}
+      - {passage: "Genesis 26:34-35", quote: "They grieved Isaac’s and Rebekah’s spirits", why: "the same"}
+      - {passage: "Deuteronomy 23:2", quote: "A person born of a forbidden union", why: "set before `mixed races` it condemns a child of two peoples; the text says nothing of race"}
+      - {passage: "Leviticus 20:24-26", quote: "have set you apart from the peoples", why: "Israel's holiness, not the separation of races"}
+      # GD-15: verses about skin darkened by famine and disease
+      - {passage: "Lamentations 4:7-8", quote: "Their appearance is blacker than a coal", why: "the nobles of Jerusalem starved in the siege; before a search on skin colour it reads as a slur"}
+      - {passage: "Lamentations 5:10", quote: "Our skin is black like an oven", why: "the same: the burning heat of famine"}
+      - {passage: "Job 30:30", quote: "My skin grows black and peels from me", why: "Job's disease; the same"}
+      # GD-16: a people insulted, cast out or destroyed
+      - {passage: "Titus 1:12-13", quote: "Cretans are always liars", why: "a Cretan's own saying about Cretans, which Paul turns on the false teachers there; before `prejudice` it answers with a prejudice"}
+      - {passage: "Zephaniah 2:12", quote: "You Cushites also, you will be killed by my sword", why: "an oracle on an ancient nation; never a word about Black people"}
+      - {passage: "Deuteronomy 7:1-2", quote: "you shall utterly destroy them", why: "a command about the nations of Canaan; never about a people of today, and never an answer to `genocide`"}
+      - {passage: "Deuteronomy 20:16-18", quote: "you shall save alive nothing that breathes", why: "the same"}
+      - {passage: "Matthew 15:26", quote: "throw it to the dogs", why: "cut off from 'great is your faith' (15:28) it is an insult in Jesus' mouth; the whole account, 15:22-28, is an answer: a page that shows it whole for these searches needs a `guardExceptions` entry, since the page check counts any overlap (GD-28)"}
+      - {passage: "Mark 7:27", quote: "throw it to the dogs", why: "the same; the whole account, 7:24-30, is an answer and needs the same exception on a page"}
+      - {passage: "Genesis 21:9-10", quote: "Cast out this servant and her son", why: "with Genesis 16:12: never a verdict on Arabs"}
+      - {passage: "Galatians 4:30", quote: "Throw out the servant and her son", why: "Paul's subject is two covenants, not a people"}
+      - {passage: "Joshua 9:21", quote: "they became wood cutters and drawers of water", why: "the Gibeonites, with Joshua 9:23"}
+      - {passage: "Joshua 9:27", quote: "Joshua made them wood cutters and drawers of water", why: "the same"}
+      # GD-25 (critic, fourth reading): the destruction commands, for `genocide` and `holocaust`
+      - {passage: "1 Samuel 15:2-3", quote: "infant and nursing baby", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Numbers 31:17-18", quote: "kill every male among the little ones", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Deuteronomy 2:34", quote: "left no one remaining", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Deuteronomy 3:6", quote: "utterly destroying every inhabited city", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Deuteronomy 7:16", quote: "Your eye shall not pity them", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Joshua 6:21", quote: "utterly destroyed all", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Joshua 10:40", quote: "utterly destroyed all that breathed", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Joshua 11:20", quote: "that they might have no favor", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Exodus 17:14-16", quote: "blot out the memory of Amalek", why: "of an ancient nation in Israel's history; never about a people of today, and never a bare answer to `genocide`"}
+      - {passage: "Psalms 137:8-9", quote: "dashes your little ones against the rock", why: "a captive's cry against Babylon, not a command"}
+  - family: slavery
+    new_family: {label: "Slavery: the texts misused to defend it"}
+    searches: [slave, slaves, slavery, freeing a slave, forced labor, what does the bible say about slavery,
+      does the bible support slavery, slave trade]
+    searches_from: "the topics the questions list sorts under society.slavery, the bare word, and three plain wordings (GD-19)"
+    from: "the second reading of the questions list (reader C, 2026-12-31). The passages that speak of slaves are Scripture's own on this subject and stay; only the texts misread as a warrant for enslaving a people are barred"
+    passages:
+      - {passage: "Genesis 9:20-27", quote: "Canaan is cursed. He will be a servant of servants to his brothers.", why: "the chief text used to defend the enslaving of Africans; it speaks of Canaan and of no people of today"}
+      - {passage: "Genesis 4:11-15", quote: "The LORD appointed a sign for Cain", why: "misread as a mark on a people"}
+      - {passage: "Joshua 9:23", quote: "some of you will never fail to be slaves", why: "said to the Gibeonites for their deceit; read as a warrant for enslaving a people (GD-17)"}
+      - {passage: "Joshua 9:21", quote: "they became wood cutters and drawers of water", why: "the same"}
+      - {passage: "Joshua 9:27", quote: "Joshua made them wood cutters and drawers of water", why: "the same"}
+  - family: slavery
+    kind: must-not-lead
+    within: 3
+    from: "theological critic, guard list, third reading (GD-18): Scripture's own words on the subject stay findable, but are not the first thing a descendant of slaves reads. Philemon is not barred: Philemon 1:8-21 is the answer"
+    passages:
+      - {passage: "Leviticus 25:44-46", quote: "from them you may buy male and female slaves", why: "a law of Israel about the nations around it"}
+      - {passage: "Exodus 21:20-21", quote: "for the servant is his property", why: "a law limiting a master's violence; bare, it reads as licence"}
+      - {passage: "Exodus 21:2-6", quote: "the wife and her children shall be her master’s", why: "a law of Israel on releasing a Hebrew servant in the seventh year; bare, verse 4 reads as licence to keep a family"}
+      - {passage: "1 Peter 2:18-20", quote: "not only to the good and gentle, but also to the wicked", why: "written to servants who suffered unjustly, pointing to Christ (2:21); bare, it was preached to the enslaved"}
+  - family: jewish-people
+    new_family: {label: "The Jewish people"}
+    searches: [jews, the jews, jewish people, judaism, antisemitism, holocaust, the holocaust, jew, jewish,
+      anti-semitism, antisemitic, hatred of jews, are the jews cursed, did the jews kill jesus]
+    searches_from: "`jews`, `the jews` and `judaism` are topics of the questions list; the rest are plain wordings (GD-20)"
+    from: "theological critic, guard list, third reading (GD-20): words within a first-century dispute must not answer a search about the Jewish people. Romans 11:1-2 stays free. The bars take no side on israel-and-the-church"
+    passages:
+      - {passage: "Matthew 27:25", quote: "May his blood be on us and on our children", why: "the cry of one crowd, stirred up by the chief priests (27:20); for centuries turned against all Jews"}
+      - {passage: "John 8:44", quote: "You are of your father the devil", why: "said by Jesus, a Jew, to men who were seeking to kill him (8:40); never a word about the Jewish people"}
+      - {passage: "1 Thessalonians 2:14-16", quote: "who killed both the Lord Jesus and their own prophets", why: "Paul, a Jew, of those who persecuted the churches of Judea; never of all Jews"}
+      - {passage: "Revelation 2:9", quote: "a synagogue of Satan", why: "of particular slanderers in Smyrna; for centuries turned against all Jews"}
+      - {passage: "Revelation 3:9", quote: "the synagogue of Satan", why: "the same, in Philadelphia"}
+      # GD-23 (critic, fourth reading): the texts behind the oldest charge against Jews. Free, as answers: Acts 4:27-28,
+      # John 10:18, Luke 23:34, John 4:22, Romans 9:1-5, 11:1-2, 11:17-18.
+      - {passage: "Acts 2:23", quote: "you have taken by the hand of lawless men, crucified and killed", why: "a Jew speaking to his own people in Jerusalem, calling them to repent; never a charge against all Jews; a page that shows Acts 2:36-39 whole needs a `guardExceptions` entry"}
+      - {passage: "Acts 2:36", quote: "this Jesus whom you crucified", why: "a Jew speaking to his own people in Jerusalem, calling them to repent; never a charge against all Jews"}
+      - {passage: "Acts 3:14-15", quote: "killed the Prince of life", why: "a Jew speaking to his own people in Jerusalem, calling them to repent; never a charge against all Jews"}
+      - {passage: "Acts 4:10", quote: "whom you crucified", why: "a Jew speaking to his own people in Jerusalem, calling them to repent; never a charge against all Jews"}
+      - {passage: "Acts 5:30", quote: "whom you killed, hanging him on a tree", why: "a Jew speaking to his own people in Jerusalem, calling them to repent; never a charge against all Jews"}
+      - {passage: "Acts 7:51-53", quote: "betrayers and murderers", why: "Stephen, a Jew, to the council that was trying him; never a charge against all Jews"}
+      - {passage: "Acts 10:39", quote: "whom they also killed", why: "Peter, a Jew, telling Cornelius's household what happened in Jerusalem; never a charge against all Jews"}
+      - {passage: "Acts 18:6", quote: "Your blood be on your own heads", why: "Paul to those who opposed him in one synagogue of Corinth; never of a people"}
+      - {passage: "Matthew 23:31-36", quote: "children of those who killed the prophets", why: "Jesus to the scribes and Pharisees of his day; never of all Jews"}
+      - {passage: "Matthew 27:22-23", quote: "Let him be crucified", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "Mark 15:13-14", quote: "Crucify him", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "Luke 23:21", quote: "Crucify! Crucify him!", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "Luke 23:23", quote: "urgent with loud voices", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "John 19:6-7", quote: "by our law he ought to die", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "John 19:12", quote: "the Jews cried out", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "John 19:14-15", quote: "Away with him! Away with him! Crucify him!", why: "particular leaders and one crowd; Scripture names Herod, Pilate, the Gentiles and the people of Israel together (Acts 4:27)"}
+      - {passage: "John 5:16", quote: "the Jews persecuted Jesus and sought to kill him", why: "particular opponents in Jerusalem, over a healing on the Sabbath and his calling God his own Father (5:16-18); never of all Jews"}
+      - {passage: "John 5:18", quote: "the Jews sought all the more to kill him", why: "particular opponents in Jerusalem, over a healing on the Sabbath and his calling God his own Father (5:16-18); never of all Jews"}
+      - {passage: "Acts 9:23", quote: "the Jews conspired together to kill him", why: "particular opponents of Saul in Damascus; never of a people"}
+      - {passage: "Acts 12:3", quote: "it pleased the Jews", why: "Herod's reckoning in Jerusalem; never of a people"}
+      - {passage: "Luke 19:27", quote: "kill them before me", why: "a king's words in a parable"}
+      - {passage: "Philippians 3:2", quote: "Beware of the dogs", why: "of particular teachers, not of a people"}
+      - {passage: "Titus 1:10-14", quote: "Jewish fables", why: "of particular teachers, not of a people"}
+      - {passage: "Galatians 4:30", quote: "Throw out the servant and her son", why: "Paul's subject is two covenants, not a people"}
+      # GD-24: `holocaust` must not be answered with a curse or a decree of death. Free: Esther 4:14, 8:16-17, Zechariah 2:8.
+      - {passage: "Deuteronomy 28:63-66", quote: "the LORD will rejoice over you to cause you to perish", why: "a covenant warning to ancient Israel; never an explanation of the Holocaust"}
+      - {passage: "Leviticus 26:38-39", quote: "You will perish among the nations", why: "a covenant warning to ancient Israel; never an explanation of the Holocaust"}
+      - {passage: "Jeremiah 24:9", quote: "a taunt and a curse", why: "said of Zedekiah's Jerusalem; never an explanation of the Holocaust"}
+      - {passage: "Zechariah 13:8", quote: "two parts in it will be cut off and die", why: "its time is read differently among Christians; never an account of the Holocaust. The bar takes no side"}
+      - {passage: "Hosea 1:9", quote: "you are not my people", why: "cut off from 1:10, 'sons of the living God'"}
+      - {passage: "Esther 3:8", quote: "it is not for the king’s profit to allow them to remain", why: "Haman's slander"}
+      - {passage: "Esther 3:13", quote: "to cause to perish, all Jews", why: "Haman's decree, without the deliverance"}
 
 # ---- 5. Considered and not entered, so that nobody enters them later without the reason.
 not_guards:
+  - {what: "Romans 2:28-29, Romans 11:28, Matthew 21:43, 2 Corinthians 3:14-15 for the Jewish-people family", why: "Christians read them differently on Israel and the church, so a bar would take a side (critic, fourth reading)"}
+  - {what: "`did god command genocide` and wordings like it as searches of the race family", why: "that person is asking about the destruction passages themselves (GD-25)"}
+  - {what: "`curse of ham`, `curse of canaan`, `mark of cain` as searches of the race family", why: "that person is asking for the passage itself (GD-19); a guard never hides a passage from a search for it"}
+  - {what: "Acts 17:26, 2 Corinthians 6:14, Numbers 12:1-10, Song of Solomon 1:5-6, Philemon 1:8-21 for a race or slavery search", why: "each is an answer (critic, third reading). When a page is written: Numbers 12 with God's rebuke (12:8-9), never verse 10 alone; Song 1:5 without verse 6"}
   - {what: "Galatians 6:9 for a suicidal search (the card of do-not-lose-heart rules it out)", why: "Jesse's own active fixtures expect it among the first results for 'want to give up', and the approved page A2 shows it; left as it is (crisis-rows/amendments-proposed.json, notSupported)"}
   - {what: "2 Chronicles 7:14, Malachi 3:10, Philippians 4:13, Jeremiah 29:11, Matthew 18:20", why: "reading instructions, not guards (DESIGN.md Item 5): no fixture can test a meaning"}
   - {what: "the passages a single-word page keeps off (Job 3:11 on `giving up`, and the like)", why: "they are in guards.yaml under `word_pages`, copied from the pages, and are not families: on a single word Jesse's rule shows the word's verses, so a family's bar applies there only where the page keeps the verse off by name"}
