@@ -38,11 +38,15 @@ Amendment A's second ground holds for the word itself as well as its synonyms.
 
 ## Order
 
-B0 (new freeze taken in), B4, B2, B1.1, B3, B6, B7, B8; then, once and in this order: the two
-baselines and the page snapshot (B1.2) regenerated; B5's check on the full database built from
-sources; the item critic's reread of the changed pages; both sweep critics on the whole branch
-against 86c59fd, including the one-time read of B2.4; CI. Then his release steps, which begin
-with the outside reread (below).
+B4's code first (the importer refuses a field it does not know, so `oppositeWords` cannot be
+taken in before it), then B0 (new freeze taken in), B2, B1.1, B3, B6, B7, B8. The commits
+between B0 and B2.1 are not expected to be green; the item is reviewed at its last commit.
+Then, once and in this order: the two baselines and the page snapshot (B1.2) regenerated; the
+full database built from sources, B5's check on it, and `evidence/build/item5-changed-results.txt`
+regenerated on it (it compares the old layer and is what the signer is sent to); the item
+critic's reread of the changed pages; both sweep critics on the whole branch against 86c59fd,
+including the one-time read of B2.4; CI. Then his release steps, which begin with the outside
+reread (below).
 
 **Line 5.5 (an outside reader has audited the rows).** Both audits read 041e4d3 and B0 changes
 rows after it. 5.5 is met by a targeted outside reread: one outside model reads the pages B0
@@ -64,11 +68,16 @@ Owner: the P02 thread. Its critic's ruling is on `claude/project-thread-mak7f4` 
   is shown there without verse 9 (9). Galatians 6:9 stays third; fixture
   `do-not-lose-heart-give-up-phrasings` is not touched (10). The self-harm search of `crisis-b`
   may move to a page the critic proposes (11).
-- **Answer 7 overrides the ruling's lines that keep a verse with a "(died)" label.** These hold
-  the words of `giving up` in the sense of dying and come off, each with that reason in
-  `leftOff`: Genesis 25:8, 25:17, 35:29; John 19:30; Mark 15:37; Job 13:19, 14:10; Jeremiah
-  15:9; Lamentations 1:19. P02's critic may keep one only by recording why it is not that case.
-  Jesse is told the list in the closing report.
+- **Answer 7 replaces the ruling's test "a verse that prints the word stays, even in another
+  sense", on every word page.** P02's critic lists each follower that holds the searched words
+  in another meaning; each comes off with that reason in `leftOff`, or stays with a recorded
+  reason why it is not that case. Which verses are that case is the critic's ruling. Known
+  candidates on `giving up`: in the sense of dying, Genesis 25:8, 25:17, 35:29; John 19:30;
+  Mark 15:37; Job 13:19, 14:10; Jeremiah 15:9; Lamentations 1:19 (the ruling kept these with a
+  "(died)" label, which is not built); in the sense of handing over or another, 1 Samuel 23:13,
+  2 Samuel 24:9, Ezekiel 47:11, Matthew 27:58, Daniel 11:6, Acts 25:11 and 25:16, Micah 6:14,
+  Revelation 20:13. Because this narrows his "include everything that contains the word",
+  Jesse is told the full list, page by page, in the closing report.
 - Still owed by P02's critic before the freeze: a ruling on every other scripture finding in the
   two audits (Codex section 1, M1 to M8, and section 2; Google 15 and 16), each kept, changed or
   refused with a reason; the `leftOff` reasons the audits call inaccurate rewritten; and the
@@ -126,9 +135,10 @@ Today G13 compares the first and last verse of each row, and asks only that a re
    Done when: tests for the three cases (proof: `eval/test/plan-lints.test.ts`; cloud; PASS).
 5. **Recorded limit.** The workbench's data trains regenerate two baseline files and no others
    (`workbench/src/trainStages.ts`). A later train that changes a theme label shown on a page
-   will fail G13 until someone runs `--update-page-snapshot` by hand and adds the `changes`
-   line. That is the intended stop; train support is for the next release and is written into
-   `docs/workbench-baseline-signing.md` as a known step.
+   will fail G13, and the train stops there as `verify-failed` before it regenerates anything.
+   Such a change goes through an ordinary pull request, with `--update-page-snapshot` and the
+   `changes` line. That is the intended stop; train support is for the next release and the
+   limit is written into `docs/workbench-baseline-signing.md`.
 
 Critic focus: the check cannot pass on a damaged row; the snapshot cannot be regenerated around
 a difference on one platform only; no existing G13 finding is removed.
@@ -151,12 +161,15 @@ Touches: `.github/scripts/plan-lints.mjs`, `eval/test/plan-lints.test.ts`. Depen
 4. **What the lint still does not hold against `main` on this first release, and what stands in
    for it:** a page's conditions, its negatives, its own bars, and the 20 pages measured here
    (Codex section 3; Google 11.2 for bars on one page; family bars are already held). From the
-   next release the lint compares them with the register on `main`; a test here shows that with
-   a base that holds the register, removing the condition of `crisis-h` and a bar of
-   `treating-an-enemy` fails. For this release both sweep critics read the final
-   `eval/registers.json` and `pages.snapshot.json` whole, against the approved files, the
-   ruling, the plan and the audits' mutation tables; their review names both files' sha256; the
-   log and the signing statement name that review; a change to either file after it reopens it.
+   next release the lint compares them with the register on `main`: a removal with no line in
+   `changes` fails (a test here shows it for the condition of `crisis-h` and a bar of
+   `treating-an-enemy`, with a base that holds the register); a removal with such a line
+   passes the lint and is seen in the pull request. For this release both sweep critics read,
+   whole, the final `eval/registers.json`, `pages.snapshot.json`,
+   `docs/rulings/harm-register.yaml` (the measurements and the prose) and
+   `ontology/aliases/answers.yaml`, against the approved files, the ruling, the plan and the
+   audits' mutation tables; their review names the four files' sha256; the log and the signing
+   statement name that review; a change to any of the four after it reopens it.
    Done when: the review is filed with the hashes and they match the files at the commit Jesse
    signs (proof: review file; `sha256sum`; this branch; PASS).
 
@@ -208,9 +221,11 @@ Critic focus: every label on every page is true of its verse; nothing else moved
 ## B5. A release database with damaged pages is refused (Item 4). Tier Low
 
 The release check already runs the gauntlet, and G13 with it, on the release database
-(`eval/scripts/checkReleaseDatabase.mjs`). With B1 that comparison is whole. Added here: one
-test that a release database with one changed label, and one with one page's rows deleted,
-fails the check (proof: `eval/test/release-report.test.ts`; cloud; PASS).
+(`eval/scripts/checkReleaseDatabase.mjs`). With B1 that comparison is whole. Added here: a
+test that a database with one changed label, and one with one page's rows deleted,
+fails. The test runs the real G13 gate on a copy of the fixture database, not a stand-in, and
+asserts the finding (`snapshot-mismatch`; `passage-order` or `snapshot-mismatch`) (proof:
+`eval/test/harm-register.test.ts`; cloud; PASS).
 The engine itself still cannot tell a missing page from an unregistered search; it does no I/O,
 and the descriptor's hash is what binds an app to an accepted database. Recorded, not changed.
 
@@ -221,7 +236,10 @@ Touches: `workbench/src/signingOperations.ts`, `workbench/test/signingOperations
 HANDOFF steps.
 
 The sign page today takes the earlier baseline from the last signed one. CI's provenance check
-requires the record to name the baseline at the merge base. Three cases, each tested:
+requires the record to name the baseline at the merge base. The page shows which commit it
+takes as the merge base with `origin/main`, so a stale local `origin/main` is seen. The case is
+decided for each of the two baseline files by itself. "Signed" means the approval committed at
+the merge base binds the baseline committed there. Three cases, each tested:
 
 1. The baseline at the merge base with `origin/main` is the same file as the current one (the
    usual train: merged first, signed once). Nothing changes: the last signed baseline is the
@@ -229,9 +247,10 @@ requires the record to name the baseline at the merge base. Three cases, each te
 2. It differs and is itself signed. The merge-base baseline is the earlier one for the packet
    and for both records.
 3. It differs and is not signed (this release: `main` at 86c59fd holds a baseline nobody
-   signed). As case 2, and the page also shows a second packet, from the last signed baseline
-   to the merge-base one, with its digest, so that movement nobody signed is in front of the
-   reviewer. The reviewer's statement names that digest.
+   signed). As case 2, with the engine identity in the record taken from the merge-base
+   baseline, and the page also shows the movement nobody signed, from the last signed baseline
+   to the merge-base one: a second probe packet with its digest, and the ordering difference.
+   The reviewer's statement names that digest.
 
 Nothing is rewritten after signing; the script is deleted.
 Done when: tests for the three cases; in cases 2 and 3 the packet's digest matches the approval
@@ -249,12 +268,15 @@ Jesse has decided to sign this release himself (answer 3). COPY DRAFT of a dated
 under those points, for this release only:
 
 > **Exception for 0.15.0 (Jesse, 2026-12-31).** Jesse signs the two baselines of 0.15.0
-> himself. He wrote none of its code or data. He did decide these of its verse placements, and
-> his statement says so: Ecclesiastes 6:3-5, Job 21:10, Judges 20:4-5, 2 Kings 6:29,
-> Deuteronomy 21:18-21, 1 Corinthians 6:10-11, Galatians 6:9. The second pair of eyes for this
-> release is the reviews it carries and his statement names: the filed reviews of readers who
-> did not write the change, the two outside audits, and the outside reread. This exception does
-> not reach later baselines or rank-metric approvals.
+> himself. He wrote none of its code or data files. He did decide or approve verse placements
+> in it, and his statement says so. They are recorded in full in the `jesseAnswers`,
+> `approvals` and `amended` fields of the files in `ontology/aliases/approved/` and in
+> `docs/rulings/`; among them are his answers of 2026-12-31 on Ecclesiastes 6:3-5, Job 21:10,
+> Judges 20:4-5, 2 Kings 6:29, Deuteronomy 21:18-21, 1 Corinthians 6:10-11, Galatians 6:9 and
+> the search moved from page `crisis-b`. The second pair of eyes for this release is the
+> reviews it carries and his statement names: the filed reviews of readers who did not write
+> the change, the two outside audits, and the outside reread. This exception does not reach
+> later baselines or rank-metric approvals.
 
 `workbench/static/sign.html` quotes point 2; a line under the quotation points to the
 exception. Done when: the document and the page read so, and the approvals' statements name the

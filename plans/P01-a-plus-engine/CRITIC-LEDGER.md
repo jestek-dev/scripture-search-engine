@@ -930,3 +930,18 @@ It measured (read-only): fixture and full database return the same rows for all 
 | A16 | minor | re-dating the descriptor could repeat for ever | no extension is prepared |
 | A17 | minor | only Maskil checked | stated: only Maskil's web app calls the engine |
 | A18 | minor | loose wording (verse-level reasons; which label wins; the every-verse rule) | stated |
+
+**Round 2.** Same critic, commit 49e0097. NOT PASS by two new majors; both blockers closed; A1 to A18 closed or lowered. Scores: intent 7, code truth 7, no regression 9, safeguards 9, executability 9, strength 9, consistency 7.
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| A19 | major | answer 7 declared general but applied only to the verses in the sense of dying; the handing-over verses on `giving up` were left to a critic whose written test is the opposite | fixed: answer 7 replaces that test on every word page; candidates listed; the critic rules which are that case; Jesse is told the full list |
+| A20 | major | B7's draft listed seven verse decisions as if they were all of his | fixed: says he decided or approved placements and points to the full record |
+| A21 | minor | B2.4's read did not cover the measurements and prose it was said to cover | fixed: four files read and hashed |
+| A22 | minor | later protection overstated | fixed: a removal with a `changes` line passes the lint |
+| A23 | minor | the changed-results list goes stale after B0 | fixed: regenerated in "Order" |
+| A24 | minor | the workaround in B1.5 does not work inside a train | fixed: an ordinary pull request |
+| A25 | minor | B5's proof used a stand-in gauntlet | fixed: the real gate on a database copy |
+| A26 | minor | B6: per-file case, what "signed" means, ordering movement in case 3 | fixed |
+| A27 | minor | the merge-base commit no longer shown | fixed |
+| A28 | minor | B0's data cannot build before B4's code | fixed: order changed; intermediate commits not expected green |
