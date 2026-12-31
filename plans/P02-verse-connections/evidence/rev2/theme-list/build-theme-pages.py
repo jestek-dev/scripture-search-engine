@@ -36,6 +36,29 @@ for a_ in json.load(open(os.path.join(_here, '..', 'crisis-rows', 'pages.json'))
     fam = a_['family'].replace(' (new family)', '')
     for g_ in set([fam] + (a_.get('groups') or [])):
         if g_ in BARRED: BARRED[g_] += [b for b in a_['passages'] if re.match(r'^(.+?) (\d+):(\d+)(?:-(\d+))?$', b)]
+# bars ruled after Release A froze (later-set/changes.json), e.g. Luke 6:29 and Galatians 3:13 from the critic's round 13
+for a_ in json.load(open(os.path.join(_here, '..', 'later-set', 'changes.json'))).get('guardAdditions', []):
+    for g_ in set([a_['family']] + (a_.get('groups') or [])):
+        if g_ in BARRED: BARRED[g_] += list(a_['passages'])
+# no search may be answered twice: not by two pages here, and not by a page here and an approved crisis page
+_seen = {}
+def _walk(o, src):
+    if isinstance(o, dict):
+        for k_ in ('searches', 'qs', 'wordings'):
+            if isinstance(o.get(k_), list):
+                for q_ in o[k_]:
+                    if isinstance(q_, str): _seen.setdefault(q_.lower(), []).append('%s:%s' % (src, o.get('id') or o.get('page') or ''))
+        for v_ in o.values(): _walk(v_, src)
+    elif isinstance(o, list):
+        for v_ in o: _walk(v_, src)
+for f_ in ('crisis-rows/pages-amended.json', 'crisis-rows-2/pages-amended.json', 'crisis-rows-3/pages.json'):
+    _walk(json.load(open(os.path.join(_here, '..', f_))), f_.split('/')[0])
+for pid_, p_ in PAGES.items():
+    for q_ in p_.get('searches', []): _seen.setdefault(q_.lower(), []).append('here:' + pid_)
+for j_ in JOINS: _seen.setdefault(j_['search'].lower(), []).append('here:join to ' + j_['page'])
+for q_, where_ in sorted(_seen.items()):
+    if len(where_) > 1 and any(x.startswith('here:') for x in where_) and len(set(where_)) > 1:
+        problems.append('search "%s" is answered twice: %s' % (q_, ', '.join(where_)))
 out = {'note': 'Theme work before the freeze (DESIGN.md Item 9). Not built. Chosen passages and orders are verified by the separate critical reader (second-reader-ledger.md).',
        'themes': THEMES, 'pages': [], 'wordPages': [], 'joins': JOINS, 'leftAlone': LEFT}
 

@@ -46,6 +46,31 @@
   "Luke 15:20-24 joins approved page G1 and so `worthless` and `not good enough`",
   "Isaiah 54:4-6 replaces 54:5-6 on approved pages J1 and J3",
   "Luke 10:17-20 is kept on `being hurt`, hard, with the reason it differs from Mark 16:18",
-  "Job 11:20 is kept off `hopeless` too, following his ruling on `giving up`"
+  "Job 11:20 is kept off `hopeless` too, following his ruling on `giving up`",
+  "Round 13 (2026-12-31): Luke 6:29 barred from abuse searches as Matthew 5:39 already is; Galatians 3:13 barred by rule from suicide and bereaved-by-suicide searches, with an exception for the curse page."
+ ],
+ "guardAdditions": [
+  {
+   "family": "abuse-at-home",
+   "passages": [
+    "Luke 6:29"
+   ],
+   "why": "the twin of Matthew 5:39, which the family already bars: 'To him who strikes you on the cheek, offer also the other'. Found by the critic in round 13 (2026-12-31): barred nowhere until now.",
+   "round": 13
+  },
+  {
+   "family": "suicide",
+   "groups": [
+    "suicide",
+    "suicide-questions",
+    "suicide-bereavement",
+    "bereaved-by-suicide"
+   ],
+   "passages": [
+    "Galatians 3:13"
+   ],
+   "why": "quotes 'Cursed is everyone who hangs on a tree'; must never reach a suicide search or someone bereaved by suicide. The rule stood only in notes until round 13. One written exception: page CU1 (am i cursed), where Galatians 3:13-14 stands second under Romans 8:1-2.",
+   "round": 13
+  }
  ]
 }

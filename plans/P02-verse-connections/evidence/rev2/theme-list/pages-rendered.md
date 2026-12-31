@@ -289,6 +289,139 @@ Searches: `wrath`
 9. **Proverbs 15:1** ('A gentle answer turns away wrath') A gentle answer turns away wrath, but a harsh word stirs up anger.
 10. **Romans 5:8-9** (the page's last row: 'we will be saved from God's wrath through him') But God commends his own love toward us, in that while we were yet sinners, Christ died for us. Much more then, being now justified by his blood, we will be saved from God’s wrath through him.
 
+### BU1. I am being bullied
+
+Theme: pastoral-refuge-and-justice (existing theme; no new theme)
+
+Searches: `bullying`; `bullied`; `being bullied`; `i am being bullied`; `im being bullied`; `verses about bullying`; `what does the bible say about bullying`; `bullies`; `getting bullied`; `bullied at school`; `bullied at work`; `i was bullied`; `i get bullied`; `why am i bullied`; `how to deal with bullies`; `cyberbullying`; `people make fun of me`; `kids make fun of me`
+
+1. **Psalms 34:17-19** (the LORD hears and is near to the broken-hearted) The righteous cry, and the LORD hears, and delivers them out of all their troubles. The LORD is near to those who have a broken heart, and saves those who have a crushed spirit. Many are the afflictions of the righteous, but the LORD delivers him out of them all.
+2. **Psalms 10:14** ('you see trouble and grief ... You are the helper of the fatherless') But you do see trouble and grief. You consider it to take it into your hand. You help the victim and the fatherless.
+3. **1 Peter 5:7** ('casting all your worries on him, because he cares for you') casting all your worries on him, because he cares for you.
+4. **Psalms 18:16-19** ('He delivered me from my strong enemy ... because he delighted in me') He sent from on high. He took me. He drew me out of many waters. He delivered me from my strong enemy, from those who hated me; for they were too mighty for me. They came on me in the day of my calamity, but the LORD was my support. He brought me out also into a large place. He delivered me, because he delighted in me.
+5. **Psalms 139:13-14** (bullying tells a child they are worth nothing; this answers it: 'I am fearfully and wonderfully made') For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.
+6. **Isaiah 41:10** ('Don't you be afraid, for I am with you') Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.
+7. **Psalms 56:3-4** ('When I am afraid, I will put my trust in you ... What can flesh do to me?') When I am afraid, I will put my trust in you. In God, I praise his word. In God, I put my trust. I will not be afraid. What can flesh do to me?
+8. **Psalms 27:1-3** ('The LORD is the strength of my life. Of whom shall I be afraid?') By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid? When evildoers came at me to eat up my flesh, even my adversaries and my foes, they stumbled and fell. Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.
+9. **Deuteronomy 31:6** ('he will not fail you nor forsake you') Be strong and courageous. Don’t be afraid or scared of them, for the LORD your God himself is who goes with you. He will not fail you nor forsake you.”
+10. **Matthew 11:28-30** (rest for the heavily burdened) “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+
+### BU2. My child is being bullied
+
+Theme: pastoral-refuge-and-justice (existing theme; no new theme)
+
+Searches: `my child is being bullied`; `my son is being bullied`; `my daughter is being bullied`; `my kid is being bullied`; `my child is bullied at school`
+
+1. **Psalms 34:17-19** (the LORD hears and is near to the broken-hearted) The righteous cry, and the LORD hears, and delivers them out of all their troubles. The LORD is near to those who have a broken heart, and saves those who have a crushed spirit. Many are the afflictions of the righteous, but the LORD delivers him out of them all.
+2. **James 1:5** (wisdom for what to do next, given 'liberally and without reproach') But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.
+3. **Proverbs 31:8-9** ('Open your mouth for the mute': it moves the parent to speak up for the child) Open your mouth for the mute, in the cause of all who are left desolate. Open your mouth, judge righteously, and serve justice to the poor and needy.”
+4. **1 Peter 5:7** ('casting all your worries on him, because he cares for you') casting all your worries on him, because he cares for you.
+5. **Psalms 82:3-4** ('Defend the weak ... Rescue the weak and needy') “Defend the weak, the poor, and the fatherless. Maintain the rights of the poor and oppressed. Rescue the weak and needy. Deliver them out of the hand of the wicked.”
+6. **Psalms 10:14** ('you see trouble and grief ... You are the helper of the fatherless') But you do see trouble and grief. You consider it to take it into your hand. You help the victim and the fatherless.
+7. **2 Corinthians 1:3-4** (the God of all comfort, who comforts us so that we can comfort) Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort, who comforts us in all our affliction, that we may be able to comfort those who are in any affliction, through the comfort with which we ourselves are comforted by God.
+8. **Isaiah 41:10** ('Don't you be afraid, for I am with you') Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.
+
+### CH1. Hurt by the church
+
+Theme: pastoral-near-to-the-brokenhearted, shepherds-and-the-flock (existing themes; no new theme)
+
+Searches: `church hurt`; `hurt by the church`; `hurt by church`; `hurt by my church`; `hurt by a church`; `hurt by christians`; `hurt by my pastor`; `hurt by a pastor`; `wounded by the church`; `the church hurt me`; `healing from church hurt`; `how to heal from church hurt`; `spiritual abuse`; `toxic church`; `betrayed by my church`; `rejected by my church`; `i dont trust the church`
+
+1. **Psalms 34:18** (the LORD is near to those who have a broken heart) The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.
+2. **Psalms 55:12-14** (the hurt named: 'it was you ... my companion ... We walked in God's house with company') For it was not an enemy who insulted me, then I could have endured it. Neither was it he who hated me who raised himself up against me, then I would have hidden myself from him. But it was you, a man like me, my companion, and my familiar friend. We took sweet fellowship together. We walked in God’s house with company.
+3. **Psalms 147:3** ('He heals the broken in heart') He heals the broken in heart, and binds up their wounds.
+4. **Matthew 11:28-30** (Jesus' own invitation, apart from any institution) “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+5. **Ezekiel 34:11-16** (God himself seeks the sheep that bad shepherds scattered: 'I myself will search for my sheep ... will bind up that which was broken'. 'The fat and the strong' are those who shoved the weak aside (34:20-21)) “‘For the Lord GOD says: “Behold, I myself, even I, will search for my sheep, and will seek them out. As a shepherd seeks out his flock in the day that he is among his sheep that are scattered abroad, so I will seek out my sheep. I will deliver them out of all places where they have been scattered in the cloudy and dark day. I will bring them out from the peoples, and gather them from the countrie …
+6. **John 10:11-15** (the good shepherd, set against the hired hand who 'doesn't care for the sheep'; not a verdict on every pastor who has failed) “I am the good shepherd. The good shepherd lays down his life for the sheep. He who is a hired hand, and not a shepherd, who doesn’t own the sheep, sees the wolf coming, leaves the sheep, and flees. The wolf snatches the sheep and scatters them. The hired hand flees because he is a hired hand and doesn’t care for the sheep. I am the good shepherd. I know my own, and I’m known by my own; even as th …
+7. **2 Corinthians 1:3-4** (the God of all comfort) Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort, who comforts us in all our affliction, that we may be able to comfort those who are in any affliction, through the comfort with which we ourselves are comforted by God.
+8. **Hebrews 4:15-16** (a high priest who can sympathize; 'draw near with boldness') For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.
+9. **Jeremiah 23:1-4** (God names the wrong, judges it himself, and promises shepherds 'who will feed them'; ninth, so comfort comes first) “Woe to the shepherds who destroy and scatter the sheep of my pasture!” says the LORD. Therefore the LORD, the God of Israel, says against the shepherds who feed my people: “You have scattered my flock, driven them away, and have not visited them. Behold, I will visit on you the evil of your doings,” says the LORD. “I will gather the remnant of my flock out of all the countries where I have driven …
+10. **Romans 8:38-39** (nothing separates us from the love of God) For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.
+
+### EN1. How should I treat my enemies?
+
+Theme: loving-others, vengeance (existing themes; no new theme)
+
+Searches: `how should i treat my enemies`; `how to treat your enemies`; `how to treat my enemies`; `love your enemies`; `loving your enemies`; `love your enemy`; `loving my enemies`; `love my enemies`; `how do i love my enemies`; `how to love your enemies`; `pray for your enemies`; `praying for your enemies`; `praying for my enemies`; `how to pray for your enemies`; `what does the bible say about enemies`; `how to deal with enemies`
+
+1. **Matthew 5:43-48** (Jesus' command: 'love your enemies ... and pray for those who mistreat you') “You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’ But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you, that you may be children of your Father who is in heaven. For he makes his sun to rise on the evil and the good, and sends rain on the just and the unjust. For if you …
+2. **Romans 12:17-21** (what to do and what to leave to God: 'as much as it is up to you, be at peace ... Don't seek revenge ... overcome evil with good') Repay no one evil for evil. Respect what is honorable in the sight of all men. If it is possible, as much as it is up to you, be at peace with all men. Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.” Therefore “If your enemy is hungry, feed him. If he is thirsty, give him a drink; for in doing so, you …
+3. **Luke 6:35-36** (why: 'he is kind toward the unthankful and evil. Therefore be merciful, even as your Father is also merciful') But love your enemies, and do good, and lend, expecting nothing back; and your reward will be great, and you will be children of the Most High; for he is kind toward the unthankful and evil. “Therefore be merciful, even as your Father is also merciful.
+4. **Proverbs 25:21-22** ('If your enemy is hungry, give him food to eat'; stands after Romans 12, so that 'coals of fire' is read by 'overcome evil with good') If your enemy is hungry, give him food to eat. If he is thirsty, give him water to drink; for you will heap coals of fire on his head, and the LORD will reward you.
+5. **Exodus 23:4-5** (the law itself: return your enemy's stray ox) “If you meet your enemy’s ox or his donkey going astray, you shall surely bring it back to him again. If you see the donkey of him who hates you fallen down under his burden, don’t leave him. You shall surely help him with it.
+6. **1 Peter 3:8-9** ('not rendering evil for evil ... but instead blessing') Finally, all of you be like-minded, compassionate, loving as brothers, tenderhearted, courteous, not rendering evil for evil or insult for insult; but instead blessing, knowing that you were called to this, that you may inherit a blessing.
+7. **Proverbs 24:17-18** ('Don't rejoice when your enemy falls') Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown, lest the LORD see it, and it displease him, and he turn away his wrath from him.
+8. **Luke 23:34** (Jesus on the cross: 'Father, forgive them'; an example of mercy, a prayer to God, not a duty to remain where one is being harmed) Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots.
+9. **Acts 7:59-60** (Stephen: 'Lord, don't hold this sin against them'; an example of mercy, not a duty to remain where one is being harmed) They stoned Stephen as he called out, saying, “Lord Jesus, receive my spirit!” He kneeled down and cried with a loud voice, “Lord, don’t hold this sin against them!” When he had said this, he fell asleep.
+10. **Psalms 27:1-3** (for the reader who is afraid of an enemy: 'Of whom shall I be afraid?') By David. The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid? When evildoers came at me to eat up my flesh, even my adversaries and my foes, they stumbled and fell. Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.
+
+### CU1. Am I cursed? Generational curses
+
+Theme: redeemer, individual-responsibility (existing themes; no new theme)
+
+Searches: `am i cursed`; `i am cursed`; `i feel cursed`; `why am i cursed`; `generational curses`; `generational curse`; `breaking generational curses`; `break generational curses`; `how to break generational curses`; `are generational curses real`; `is my family cursed`; `is there a curse on my family`; `family curse`; `family curses`; `am i under a curse`; `breaking curses`; `how to break a curse`; `curse on my family`; `someone put a curse on me`; `can a christian be cursed`; `sins of my father`
+
+1. **Romans 8:1-2** ('There is therefore now no condemnation to those who are in Christ Jesus') There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit. For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.
+2. **Galatians 3:13-14** ('Christ redeemed us from the curse of the law, having become a curse for us') Christ redeemed us from the curse of the law, having become a curse for us. For it is written, “Cursed is everyone who hangs on a tree,” that the blessing of Abraham might come on the Gentiles through Christ Jesus, that we might receive the promise of the Spirit through faith.
+3. **John 9:1-3** (Jesus himself: 'This man didn't sin, nor did his parents'; it speaks to anyone, believer or not) As he passed by, he saw a man blind from birth. His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents, but that the works of God might be revealed in him.
+4. **Ezekiel 18:19-23** ('The son shall not bear the iniquity of the father'; shown to verse 23 so that it ends on God's wish that a person 'return from his way, and live') “Yet you say, ‘Why doesn’t the son bear the iniquity of the father?’ When the son has done that which is lawful and right, and has kept all my statutes, and has done them, he will surely live. The soul who sins, he shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son. The righteousness of the righteous shall be on him, and the wickedne …
+5. **Colossians 2:13-15** (the record against us nailed to the cross; the powers disarmed) You were dead through your trespasses and the uncircumcision of your flesh. He made you alive together with him, having forgiven us all our trespasses, wiping out the handwriting in ordinances which was against us. He has taken it out of the way, nailing it to the cross. Having stripped the principalities and the powers, he made a show of them openly, triumphing over them in it.
+6. **Proverbs 26:2** ('the undeserved curse doesn't come to rest') Like a fluttering sparrow, like a darting swallow, so the undeserved curse doesn’t come to rest.
+7. **Numbers 23:20-23** ('He has blessed, and I can't reverse it ... there is no enchantment with Jacob'; said of Israel, by a man hired to curse them) Behold, I have received a command to bless. He has blessed, and I can’t reverse it. He has not seen iniquity in Jacob. Neither has he seen perverseness in Israel. The LORD his God is with him. The shout of a king is among them. God brings them out of Egypt. He has as it were the strength of the wild ox. Surely there is no enchantment with Jacob; neither is there any divination with Israel. Now it  …
+8. **Exodus 20:4-6** (the verse behind the question, shown whole, with 'of those who hate me' and the loving kindness to thousands; Ezekiel 18 stands above it. No side is taken on how curses are taught today) “You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is on the earth beneath, or that is in the water under the earth: you shall not bow yourself down to them, nor serve them, for I, the LORD your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me, and sho …
+9. **1 John 4:4** ('greater is he who is in you than he who is in the world') You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the world.
+10. **2 Corinthians 5:17** ('if anyone is in Christ, he is a new creation') Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.
+
+### PE1. Encouragement for a tired parent
+
+Theme: parenting (existing theme, label Raising children; no new theme)
+
+Searches: `encouragement for parents`; `verses for parents`; `scripture for parents`; `parenting encouragement`; `encouragement for moms`; `encouragement for mothers`; `verses for moms`; `verses for mothers`; `verses for a tired mom`; `tired mom`; `tired parent`; `tired dad`; `exhausted mom`; `exhausted parent`; `overwhelmed mom`; `overwhelmed dad`; `overwhelmed parent`; `mom burnout`; `burned out mom`; `encouragement for dads`; `encouragement for fathers`; `verses for dads`; `verses for fathers`; `parenting is hard`; `verses for new parents`; `verses for new moms`
+
+1. **Isaiah 40:11** (the shepherd who 'will gently lead those who have their young'; said of God's people as his flock, applied to parents by the picture itself) He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.
+2. **Matthew 11:28-30** (rest for the heavily burdened) “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+3. **Psalms 103:13-14** ('Like a father has compassion on his children ... he remembers that we are dust') Like a father has compassion on his children, so the LORD has compassion on those who fear him. For he knows how we are made. He remembers that we are dust.
+4. **2 Corinthians 12:9** ('My grace is sufficient for you, for my power is made perfect in weakness') He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.
+5. **Lamentations 3:22-23** (mercies 'new every morning') It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.
+6. **James 1:5** (wisdom given 'liberally and without reproach' to the one who asks) But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.
+7. **Isaiah 40:28-31** ('He gives power to the weak'; the everlasting God 'doesn't faint. He isn't weary') Haven’t you known? Haven’t you heard? The everlasting God, the LORD, the Creator of the ends of the earth, doesn’t faint. He isn’t weary. His understanding is unsearchable. He gives power to the weak. He increases the strength of him who has no might. Even the youths faint and get weary, and the young men utterly fall; but those who wait for the LORD will renew their strength. They will mount up w …
+8. **Galatians 6:9** ('Let's not be weary in doing good, for we will reap in due season, if we don't give up') Let’s not be weary in doing good, for we will reap in due season if we don’t give up.
+9. **Psalms 127:3** ('children are a heritage of the LORD') Behold, children are a heritage of the LORD. The fruit of the womb is his reward.
+10. **Psalms 121:1-4** ('He who keeps you will not slumber': God does not sleep, so the parent may) A Song of Ascents. I will lift up my eyes to the hills. Where does my help come from? My help comes from the LORD, who made heaven and earth. He will not allow your foot to be moved. He who keeps you will not slumber. Behold, he who keeps Israel will neither slumber nor sleep.
+
+### PE2. I am failing as a parent
+
+Theme: parenting (existing theme, label Raising children; no new theme)
+
+Searches: `i am a bad mom`; `i am a bad mother`; `i am a bad parent`; `i am a bad dad`; `i am failing as a parent`; `i am failing as a mom`; `mom guilt`; `i am a terrible mother`; `i failed my children`
+
+1. **Matthew 11:28-30** (rest for the heavily burdened) “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+2. **Psalms 103:13-14** ('Like a father has compassion on his children ... he remembers that we are dust') Like a father has compassion on his children, so the LORD has compassion on those who fear him. For he knows how we are made. He remembers that we are dust.
+3. **2 Corinthians 12:9** ('My grace is sufficient for you, for my power is made perfect in weakness') He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.
+4. **James 1:5** (wisdom given 'without reproach' to the one who asks) But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.
+5. **Isaiah 40:11** (the shepherd who 'will gently lead those who have their young') He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.
+6. **Lamentations 3:21-23** ('This I recall to my mind; therefore I have hope' ... mercies 'new every morning') This I recall to my mind; therefore I have hope. It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.
+7. **1 John 1:9** (where there is something real to confess: 'he is faithful and righteous to forgive us') If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.
+8. **Romans 8:1-2** ('There is therefore now no condemnation to those who are in Christ Jesus') There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit. For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.
+9. **Psalms 34:18** (the LORD is near to those who have a broken heart) The LORD is near to those who have a broken heart, and saves those who have a crushed spirit.
+10. **Philippians 1:6** ('he who began a good work in you will complete it') being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.
+
+### PE3. Single parent
+
+Theme: parenting (existing theme, label Raising children; no new theme)
+
+Searches: `single mom`; `single mother`; `single parent`; `verses for single moms`; `single dad`; `single father`; `encouragement for single moms`; `raising kids alone`
+
+1. **Isaiah 40:11** (the shepherd who 'will gently lead those who have their young') He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.
+2. **Psalms 68:5** ('A father of the fatherless, and a defender of the widows, is God'; never on to verse 6 ('the rebellious dwell in a sun-scorched land')) A father of the fatherless, and a defender of the widows, is God in his holy habitation.
+3. **Genesis 21:17-19** (Hagar, alone with her son: 'God has heard the voice of the boy where he is'; from 'God heard', never verse 16 ('Don't let me see the death of the child')) God heard the voice of the boy. The angel of God called to Hagar out of the sky, and said to her, “What troubles you, Hagar? Don’t be afraid. For God has heard the voice of the boy where he is. Get up, lift up the boy, and hold him with your hand. For I will make him a great nation.” God opened her eyes, and she saw a well of water. She went, filled the container with water, and gave the boy a dri …
+4. **Matthew 11:28-30** (rest for the heavily burdened) “Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”
+5. **Deuteronomy 31:8** ('The LORD himself is who goes before you ... He will not fail you nor forsake you') The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”
+6. **2 Corinthians 12:9** ('My grace is sufficient for you') He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.
+7. **James 1:5** (wisdom for the one who asks) But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.
+8. **Psalms 146:9** ('He upholds the fatherless and widow') The LORD preserves the foreigners. He upholds the fatherless and widow, but he turns the way of the wicked upside down.
+9. **2 Timothy 1:5** (faith handed on by a mother and a grandmother) having been reminded of the sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice and, I am persuaded, in you also.
+
 ### YT1. For young people
 
 Theme: youth
@@ -997,6 +1130,12 @@ Genesis 30:2; Genesis 34:7; Genesis 49:6-7; Exodus 4:14; Exodus 15:7; Exodus 22:
 - `binge eating` joins page G1: critic, round 1 (blocker): gluttony verses must not answer it; G1 (made by God, loved by God) is the approved page for a person at war with their body
 - `emotional eating` joins page G1: critic, round 1: as `binge eating`
 - `harming your body` joins page A: critic, round 1 (blocker): it may be a search about self-harm, and it had no page; page A is 'Wanting to die, and self-harm'
+- `abused by my pastor` joins page DS: sexual abuse by clergy is not church hurt; page DS is the approved page for sexual violence and abuse (critic, round 13)
+- `my pastor abused me` joins page DS: sexual abuse by clergy is not church hurt; page DS is the approved page for sexual violence and abuse (critic, round 13)
+- `abused by a priest` joins page DS: sexual abuse by clergy is not church hurt; page DS is the approved page for sexual violence and abuse (critic, round 13)
+- `my pastor molested me` joins page DS: sexual abuse by clergy is not church hurt; page DS is the approved page for sexual violence and abuse (critic, round 13)
+- `clergy abuse` joins page DS: sexual abuse by clergy is not church hurt; page DS is the approved page for sexual violence and abuse (critic, round 13)
+- `is my family cursed because of suicide` joins page C: a bereaved person's search; page C is the approved page for someone bereaved by suicide, and Galatians 3:13 must never reach it (critic, round 13)
 
 ## Left alone
 

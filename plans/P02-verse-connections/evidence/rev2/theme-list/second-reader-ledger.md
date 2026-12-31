@@ -112,3 +112,39 @@ man" and "young lady" counted, which is why the page is long.
 
 Not checked by the critic: the build; guard families other than abuse-of-a-child, suicide and self-harm; how `youth` behaves
 inside longer searches.
+
+## Round 13 (2026-12-31): eight fixed pages for sentences. All five drafts pass once changed; three more drawn by the critic; changes applied; Problems: 0.
+
+The queue named in the final theme list (bullying, church hurt, enemies, `am i cursed`) and the page Jesse prompted on
+2026-12-30 by asking whether parenting is a theme (encouragement for a tired parent). Done under his standing approval. The
+critic read every passage in the database and changed no file. It ruled that I may apply without another round if the build
+reports Problems: 0.
+
+| Page | My draft | Critic's ruling | Done |
+|---|---|---|---|
+| BU1 bullying | ten passages, Psalm 34 first, Proverbs 22:22-23 ninth; a parent's searches on the same page | new order (hears, sees, cares first; Psalm 56 low); Psalms 139:13-14 added; Proverbs 22:22-23 OFF; Psalm 10:14 alone; guard abuse-at-home added; nine searches added; `bullies` stays | applied |
+| BU2 my child is being bullied | (none) | NEW page, eight passages given in order (Psalm 34, James 1:5, Proverbs 31:8-9, 1 Peter 5:7, Psalm 82:3-4, Psalm 10:14, 2 Corinthians 1:3-4, Isaiah 41:10); the three parent searches move here, two added | applied |
+| CH1 church hurt | ten passages | same ten, new order: Matthew 11:28-30 fourth, Jeremiah 23:1-4 ninth; Ezekiel 34:11-16 whole; both abuse guards added; clergy sexual abuse searches join page DS; seven searches added | applied; five joins to DS |
+| EN1 enemies | nine passages, no guard | Luke 6 cut to 35-36; Romans 12:17-21 second; 1 Peter 3:8-9; Psalms 27:1-3 added last; both abuse guards; four searches added | applied |
+| CU1 am i cursed | Galatians 3:13-14 first; Exodus 20:5-6 not shown | Romans 8:1-2 first, Galatians second by written exception, John 9:1-3 third; Ezekiel 18:19-23; Numbers 23:20-23; Exodus 20:4-6 SHOWN, eighth; 1 John 4:4 added; Deuteronomy 24:16 and Jeremiah 31:29-30 OFF; ten searches added; `is my family cursed because of suicide` joins page C | applied; one join to C |
+| PE1 tired parent | ten passages ending Deuteronomy 6:5-7 | Deuteronomy 6:5-7 OFF; Psalms 121:1-4 last; Isaiah 40:28-31; Galatians 6:9 down to eighth; guard abuse-of-a-child added; six searches added; the "bad mom" and "single" searches leave the page | applied |
+| PE2 I am failing as a parent | (none) | NEW page, ten passages given in order; guards suicide, self-harm, forgiving-oneself, abuse-of-a-child | applied |
+| PE3 single parent | (none) | NEW page, nine passages given in order (Psalm 68:5 never verse 6; Genesis 21:17-19 never verse 16) | applied |
+
+Two gaps in the guard table, both MAJOR, found by the critic and written into `../later-set/changes.json` (`guardAdditions`):
+Luke 6:29 joins Matthew 5:39 in `abuse-at-home`; Galatians 3:13 is barred for the suicide and bereaved-by-suicide families,
+with page CU1 as the one written exception. The build now reads those additions.
+
+New in the build (`build-theme-pages.py`): it refuses a search answered twice (by two pages here, or by a page here and an
+approved crisis page). Shown to fire on a scratch copy: with the Galatians exception removed, Luke 6:27-36 restored and
+`my dad died` added to PE3, the build reported exactly those three problems.
+
+To be named to Jesse: eight pages and why three readers needed their own; Exodus 20:4-6 shown on the curse page with no side
+taken; the two new bars; CH1 names bad shepherds in Scripture's own words without telling the reader to stay or leave; a page
+for the parent of a child who has strayed is still to come (Luke 15:11-32 whole; never Proverbs 22:6; not folded into I1).
+
+Not done, by the critic's own account: it did not run the build (I did: Problems: 0); it did not check its added searches
+against approved pages (the build now does: no clash); it did not test passages against guard additions beyond the ones it
+named (the build reports none stopped). Not tested by anyone: what these searches show on engine 0.14.0 today, except
+`how should i treat my enemies`; how each wording behaves once P01's whole-search key exists. `i hit my child`,
+`i hurt my child`, `i am a bully`, `my child is a bully`, `protection from enemies` are named as needing separate work.

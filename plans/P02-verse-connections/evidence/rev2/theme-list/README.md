@@ -32,3 +32,9 @@ set, not to the release that froze 8c3e214.
 
 Not yet done: the takeover test of each new wording on both databases (Item 4(c)); fixtures; the hand-over
 to the build thread; Jesse's approval of the final theme list.
+
+**Added 2026-12-31, round 13:** eight fixed pages for sentences (BU1, BU2, CH1, EN1, CU1, PE1, PE2, PE3), drawn under
+Jesse's standing approval and verified by the critic. 23 pages now. They belong to the later set, not Release A. Two new
+bars live in `../later-set/changes.json` (`guardAdditions`) and the build reads them; the build also refuses a search
+answered twice. Rebuild: `python3 -I build-theme-pages.py <repo>` (Problems: 0), then
+`python3 -I render-theme-pages.py <repo> > pages-rendered.md`.
