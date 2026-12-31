@@ -331,3 +331,10 @@ Critic: the word-page critic (Opus), the same one as in the rounds before. Jesse
 - **Scope of answer 7.** It governs `giving up`, the page it was asked about. On a page of one word, a verse that prints the word stays unless it is off for harm or a held subject. The critic checked every single-word page: seven verses that print the word are off, all for a recorded harm.
 - **Not checked here:** the size of the page table after the rebuild, and what the engine returns. The safety-fixes build does both.
 - **Corrected shape (same day, asked by the safety-fixes build; no ruling, row or reason changed):** `take my life` names the one verse left off (Psalms 56:6) and not the passage; the two forms no longer counted on `miscarriage` and `stillbirth` stand under `notCounted`, not `notForms`.
+
+## Round 13 (2026-12-31): freeze 3, four divorce searches on page D
+
+- Jesse, 15:07 ET, on a card: "Only four now, no limit change". `freeze-3/pages.json` (built by `freeze-3/build_freeze_3.py` from freeze 2 at its hash) puts `should i / can i / is it ok to divorce my abusive husband` and `divorce abusive husband` on page D. No passage moves. The other 108 searches of `freeze-2/abuse-searches-proposed.json` wait for the next release and are a known gap.
+- Two texts corrected: the reason that keeps 1 Peter 2:24, and the title of `take my life`.
+- **Labels, rule (critic agrees):** "Opposite word" is used only where the printed form itself is the opposite of the word searched; where the verse denies the word in other words around it, the label names the word that stands there. For the next freeze the critic lists every such row; the build's reviewer named sixteen, and the critic at least five more on `being hurt` (Romans 13:10, 1 Samuel 25:7, Jeremiah 39:12, Acts 18:10, 16:28).
+- Critic: PASS.
