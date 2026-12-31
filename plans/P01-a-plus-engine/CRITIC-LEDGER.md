@@ -947,3 +947,65 @@ It measured (read-only): fixture and full database return the same rows for all 
 | A28 | minor | B0's data cannot build before B4's code | fixed: order changed; intermediate commits not expected green |
 
 **Round 3.** Same critic, commit e09e7ea. **PASS.** No blocker, no major. Scores: intent 10, code truth 9, no regression 10, safeguards 10, executability 10, strength 10, consistency 10. One minor, A29 (the changed-results list was described as fuller than it is), fixed in the next commit. Not verified by it: Windows and live CI; the page table's size after B0 and B4; fixture and full-database equality on the new data; that only Maskil calls the engine; the verses (P02's critic). Its two points to tell Jesse plainly: answer 7 may take more verses off the word pages; the outside reread is a new step for him before he signs.
+
+## Amendment B, build reviews (2026-12-31)
+
+Plan: `AMENDMENT-B.md`, approved by Jesse 2026-12-31 12:23 Eastern. Every critic is a fresh Opus subagent in its own clone or worktree under /tmp, never the shared checkout. Reviews are filed in `evidence/build/reviews/amendment-b/`.
+
+### Round 1, commit b8e1d55 (base 86c59fd)
+
+| Item | Tier | Critic | Verdict | Scores (plan, intent, correctness, security, evidence, strength) |
+|---|---|---|---|---|
+| B1 | High | a66d0f962bee9bdac | NOT PASS: 3 majors, 2 minors | 7, 10, 7, 10, 7, 9 |
+| B2 | High | a1e6c08f7f810366e | NOT PASS: 2 majors, 3 minors | 7, 10, 7, n/a, 7, 7 |
+| B3 | Normal | aa62c7990975b9d82 | PASS: 4 minors | 10, 10, 9, 10, 9, 9 |
+| B4 | High | a912ae7a39e24d934 | NOT PASS: 2 majors, 4 minors; B4.1 open on Jesse | 7, 9, 7, 10, 7, 9 |
+| B5 | Low (batch) | a4840a1aa977b8dd4 | PASS | 10, 10, 10, 10, 10, 10 |
+| B6 | High | a2d6fa407ba3b5867 | NOT PASS: 2 majors, 5 minors | 7, 7, 7, 10, 7, 9 |
+| B7 | Low (batch) | a4840a1aa977b8dd4 | PASS (its RELEASE proof, Jesse's word on the wording, stays open) | 10, 10, 10, n/a, 10 |
+| B8 | Low (batch) | a4840a1aa977b8dd4 | NOT PASS: 1 blocker, 2 majors, 5 minors | 7, 7, 5, 10, 5, 9 |
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| B1-C1 | major | a row with wrong or blank Scripture text passes G13: the snapshot dropped the excerpt | fixed c907800: each verse's text by digest, the whole row by digest; tests on the seeded engine and the fixture database |
+| B1-C2 | major | G13 reports a plain pass when no snapshot is compared, and nothing tests that the gauntlet supplies one | fixed c907800: `harmRegisterForRun` reads register and snapshot itself, is the only caller outside tests (tested), and throws if a pass does not say pages were compared |
+| B1-C3 | major | the lint's snapshot rule tested only as a function, not as CI runs it | fixed c907800: temporary git repositories (first snapshot, changed rows, deleted, deleted then returned); two mutations of the script each turn tests red |
+| B1-C4 | minor | the lint accepts lines that do not explain the changed rows | fixed c907800: a changed page needs a line of kind `page`; `retired` answers only for a page gone from the register |
+| B1-C5 | minor | the CI difference step is green when nothing was regenerated | fixed c907800: the workflow removes the committed snapshot before the regenerate step |
+| B2-C1 | major | the theme check compares nothing on real data (approved pages carry passages as plain strings) | fixed b8b6b4a: themes compared with the declarations, which are held by sha256 to a second reader's filed reading; real-file mutation fails the lint |
+| B2-C2 | major | the newest approved file is held by nothing on this release | fixed b8b6b4a: pinned by sha256 in the lint's tests, and a test that every approved file is pinned |
+| B2-C3 | minor | the test named in point 4 is not there | fixed b8b6b4a: tests on the repository's own files |
+| B2-C4 | minor | the stay check switches itself off when no table is readable | fixed b8b6b4a: an approved page keeping stay lines with no approved table fails; a table that is no list fails |
+| B2-C5 | minor | the route for an honest change is not in the README | fixed b8b6b4a: three bullets in `ontology/aliases/README.md` |
+| B2-D3 | (mine) | b8b6b4a left `plan-lints.d.mts` without the new exports, so the repository type check failed | fixed f997104; found by the workbench test that launches the type check |
+| B3-C1 | minor | the limit is checked once and read again from the app's object | fixed 46aafc8: kept in a constant; test |
+| B3-C2 | minor | the message misleads for some non-numbers and can throw a TypeError | fixed 46aafc8: named by kind |
+| B3-C3 | minor | no test of null, undefined or 25 on a ranked search | fixed 46aafc8 |
+| B3-C4 | minor | CONSUMERS.md silent on the throw | fixed 46aafc8 |
+| B4-C1 | major | the label diff B4.2 names as its proof was not filed | fixed c97ecab: `evidence/build/amendment-b/label-diff.txt` with its two scripts; every change attributed, PASS |
+| B4-C2 | major | an opposite form inside a listed similar word is accepted, and the verse then gets the reverse label | fixed c97ecab: the importer refuses it |
+| B4-C3 | minor | negated similar words labelled two ways | P02's data: sent to the P02 thread for its critic's rule; nothing changed here; open, named to Jesse |
+| B4-C4 | minor | the engine works the theme range out again from any source | fixed c97ecab: the build refuses a wider follower unless exactly one passage of the theme, from any source, lies inside it |
+| B4-C5 | minor | three descriptions no longer match the code | fixed c97ecab |
+| B4-C6 | minor | wrong advice in the importer's message | fixed c97ecab |
+| B6-C1 | major | the page can sign a packet the reviewer was never shown | fixed 6158656: `shown` digests sent back with preview and write; `packet_changed`, `packet_not_shown`. (The commit message calls it a blocker; the review says major.) |
+| B6-C2 | major | where main's file cannot be established the code silently takes case 1 | fixed 6158656: refusals `merge_base_unavailable`, `merge_base_unreadable`, `bootstrap_unsupported`; case 1 only with no remote at all, and the page says why |
+| B6-C3 | minor | an approval binding main's digest for the wrong engine gives an empty unsigned movement | fixed 6158656: `prior_not_found` |
+| B6-C4 | minor | the second packet tells the reviewer to bind the wrong values | fixed 6158656: a line above it on the page |
+| B6-C5 | minor | wrong refusal text in a shallow clone | fixed 6158656 |
+| B6-C6 | minor | older descriptions contradict the new rule | fixed 6158656 |
+| B6-C7 | minor | ordering-only unsigned movement untested, and the doc overstates it | fixed 6158656: test through the write; doc and page say there is no digest to name |
+| B8-C1 | blocker | two red sweep tests nobody reported (the universe files were stale after a fixture was added) | fixed 63cabe8: `sweep/universe` regenerated. Cause: I had not run the sweep suite before the log entry |
+| B8-C2 | major | step 2 demands, before signing, a check that cannot run before signing | fixed 63cabe8 |
+| B8-C3 | major | the record of Jesse's answers misstates what was asked and done | fixed 63cabe8 |
+| B8-C4 to C8 | minor | regeneration note; rewording figures (now 268, 57, 112); harm measurements stale; deadline wording; prerequisites | fixed 63cabe8 |
+
+**Second reader of the declarations, round 3** (a881c6dc9c1c6188e, Opus, reads only): PASS on the declarations at sha256 4a06a6f8..., all 77 pages, 63 theme lists, 116 theme and passage pairs. Three minors in my notes (R3-1 page K1; R3-2 pages D and DS; R3-3 pages W-grief and W-grieving); its corrected text, sha256 7955918d..., was taken byte for byte (b8b6b4a) and is what `crisis-page-declarations.reading.json` names. Filed as `declarations-round3.md`.
+
+**Disclosed by the B4 critic:** against its instructions it ran `npm view` on the engine's package name, which sent that name (already public on npm) to the public registry. Nothing else left the container.
+
+**Not taken (B2 critic's suggestions, not defects):** the lint's failure messages print the search wording; comparing `warrant.maintainer`.
+
+**Second reader of the declarations, round 4** (a881c6dc9c1c6188e, Opus, reads only; after P02's third freeze, working tree before db44e06): PASS on the declarations at sha256 8ded82c5..., which gained one entry in their list of approved files and nothing else. Review: `evidence/build/reviews/amendment-b/declarations-round4.md`. R4-1 (major, not in the declarations; for P02's critic and Jesse): Proverbs 27:12 on page D against the page's new record note. **Outcome:** P02's critic ruled the verse stays on all four searches and the note is reworded in P02's next freeze; the note is a record no searcher sees; told to Jesse plainly in the closing report; open on the wording only. R4-2 (minor, a stale note in the older fixture): fixed in db44e06. R4-3 (minor, optional, which of P02's ledgers the reader line names): not taken, as the reader advised.
+
+**P02's third freeze** (its 81a071a, its critic round 13 PASS, in its own ledger): reviewed here as part of B0 in round 2 by the B2 critic (the freeze script and the lint) and the B4 critic (the rows on the built database).
