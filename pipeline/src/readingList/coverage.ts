@@ -216,18 +216,21 @@ export interface CalibrationEntry {
   highestAllowed: string;
 }
 
-/**
- * `registered`: reader batch id to its check batch (from the register).
- * `key`: the calibration passages with their fixed outcomes; without it no verdict can be checked.
- * Only `opts.build === 'scratch'` accepts the pilot's file, which is scratch-only.
- */
-export function validateBatchResult(
-  raw: unknown,
-  registered: ReadonlyMap<string, string>,
-  ctx: BatchContext,
-  key: ReadonlyMap<string, CalibrationEntry> | null,
-  opts: { build?: 'scratch' | 'real' } = {},
-): ResultReport {
+/** What the result file is checked AGAINST. None of it is taken from the file itself. */
+export interface ResultInputs {
+  /** reader batch id to its check batch (from the register) */
+  registered: ReadonlyMap<string, string>;
+  /** the calibration passages with their fixed outcomes; null: no verdict can be checked */
+  key: ReadonlyMap<string, CalibrationEntry> | null;
+  /** the ids of the batch's central and direct records, counted from the record files; null: no verdict can be checked */
+  shown: ReadonlySet<string> | null;
+  /** the ids of records whose review carries an exception (rule 1, a rejection seen): every one goes to the outside family */
+  excepted: ReadonlySet<string>;
+}
+
+/** Only `opts.build === 'scratch'` accepts the pilot's file, which is scratch-only. */
+export function validateBatchResult(raw: unknown, ctx: BatchContext, inputs: ResultInputs, opts: { build?: 'scratch' | 'real' } = {}): ResultReport {
+  const { registered, key } = inputs;
   const errors: Issue[] = [];
   const label = isObj(raw) && isStr(raw.check_batch) ? raw.check_batch : 'result file';
   const err = (field: string, message: string): void => void errors.push({ record: label, field, message });
@@ -313,13 +316,19 @@ export function validateBatchResult(
   // 3. the sealed sample read by a different model family
   const out = raw.outside_family;
   const count = (x: unknown): x is number => isInt(x) && x >= 0;
-  if (!isObj(out) || !isStr(out.seed) || !isStr(out.model_family) || !Array.isArray(out.records) || !out.records.every(isStr) || !count(out.available) || !count(out.confirmed_misuse) || !count(out.other_confirmed_errors) || !Array.isArray(out.objections))
-    err('outside_family', 'is {seed, model_family, records, available, confirmed_misuse, other_confirmed_errors, objections: [{record, ruled_by, upheld}]}, with counts of zero or more');
+  if (!inputs.shown) err('outside_family', 'the batch\u2019s central and direct records were not given: the sample cannot be checked against them, so no verdict can be');
+  else if (!isObj(out) || !isStr(out.seed) || !isStr(out.model_family) || !isStr(out.reader_family) || !Array.isArray(out.records) || !out.records.every(isStr) || !count(out.confirmed_misuse) || !count(out.other_confirmed_errors) || !Array.isArray(out.objections))
+    err('outside_family', 'is {seed, reader_family, model_family, records, confirmed_misuse, other_confirmed_errors, objections: [{record, ruled_by, upheld}]}, with counts of zero or more');
   else {
-    const want = Math.min(300, out.available);
+    if (out.model_family.trim().toLowerCase() === out.reader_family.trim().toLowerCase()) err('outside_family', 'the outside family is the readers\u2019 own: the sealed sample goes to a different model family');
+    // 300 drawn by seed, or all of them if there are fewer; and every record carrying an exception, drawn or not
+    const want = Math.min(300, inputs.shown.size);
     const read = new Set(out.records as string[]);
     if (read.size !== out.records.length) err('outside_family', 'lists a record twice');
-    if (read.size !== want) err('outside_family', `read ${read.size} records; ${want} are required (300, or all of them if there are fewer)`);
+    for (const id of read) if (!inputs.shown.has(id)) err('outside_family', `"${id}" is not a central or direct record of this batch`);
+    const owed = [...inputs.excepted].filter((id) => inputs.shown!.has(id));
+    for (const id of owed) if (!read.has(id)) err('outside_family', `"${id}" carries a second reader\u2019s exception and must be in the sample`);
+    if (read.size < want || read.size > want + owed.length) err('outside_family', `read ${read.size} records; ${want} are required (300, or all of them if there are fewer), and the ${owed.length} that carry an exception`);
     let upheld = 0;
     for (const o of out.objections) {
       if (!isObj(o) || !isStr(o.record) || !isStr(o.ruled_by) || typeof o.upheld !== 'boolean') err('outside_family', 'each objection is {record, ruled_by, upheld}: who ruled on it is recorded');

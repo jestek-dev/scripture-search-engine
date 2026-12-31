@@ -18,7 +18,7 @@ import { pathToFileURL } from 'node:url';
 
 import { parse } from 'yaml';
 
-import { validateRecords, type Lists, type Passage, type ThemeEntry, type TorreyRef } from './records.js';
+import { validateRecordFiles, type Lists, type Passage, type ThemeEntry, type TorreyRef } from './records.js';
 
 interface SubsetVerse {
   book_name: string;
@@ -102,12 +102,16 @@ function main(repo: string, previousDir?: string): number {
   }
   const lists = loadLists(repo);
   let problems = 0;
-  for (const f of files.sort()) {
-    const before = previousDir ? (existsSync(join(previousDir, f)) ? jsonl(join(previousDir, f)) : []) : undefined;
-    const report = validateRecords(jsonl(join(dir, f)), lists, { previous: before, today: new Date().toISOString().slice(0, 10) });
-    for (const e of report.errors) console.log(`${f}: ${e.record}: ${e.field}: ${e.message}`);
-    for (const c of report.cautions) console.log(`${f}: CAUTION ${c.record}: ${c.field}: ${c.message}`);
-    for (const n of report.notApplicable) console.log(`${f}: NOT APPLICABLE (${n.records.length} records): ${n.check}: ${n.reason}`);
+  // The reading's files are one set, and the pilot's are another: pilot records are stored apart and validated on their own.
+  const isPilot = (f: string): boolean => /(^|[\\/])pilot[\\/]/.test(f);
+  for (const [name, group] of [['the reading', files.filter((f) => !isPilot(f))], ['the pilot', files.filter(isPilot)]] as const) {
+    if (group.length === 0) continue;
+    const now = new Map(group.sort().map((f) => [f, jsonl(join(dir, f))]));
+    const before = previousDir ? group.flatMap((f) => (existsSync(join(previousDir, f)) ? jsonl(join(previousDir, f)) : [])) : undefined;
+    const report = validateRecordFiles(now, lists, { previous: before, today: new Date().toISOString().slice(0, 10) });
+    for (const e of report.errors) console.log(`${name}: ${e.record}: ${e.field}: ${e.message}`);
+    for (const c of report.cautions) console.log(`${name}: CAUTION ${c.record}: ${c.field}: ${c.message}`);
+    for (const n of report.notApplicable) console.log(`${name}: NOT APPLICABLE (${n.records.length} records): ${n.check}: ${n.reason}`);
     problems += report.errors.length;
   }
   console.log(`Problems: ${problems}`);

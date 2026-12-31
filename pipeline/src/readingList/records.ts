@@ -154,6 +154,13 @@ export const FULFILMENTS = ['none', 'nt-cites', 'nt-echoes', 'messianic-promise'
 export const NOT_CITED = 'not-cited-for-a-side';
 /** written by the second reader on its review when rule 1's exception holds: the theme is about that speaker or event */
 export const RULE_1_EXCEPTION = 'rule-1-theme-is-about-the-speaker';
+/**
+ * The other way a doubtful speaker's words may be shown: the text itself affirms them (Caiaphas in John 11:49-52,
+ * affirmed by the narrator in 11:51). Written `rule-1-the-text-affirms-these-words: John 11:51`, naming the verse.
+ */
+export const RULE_1_AFFIRMED = 'rule-1-the-text-affirms-these-words';
+/** written `rejection-seen: <id of the rejected record>` when a wider record takes in ground already rejected */
+export const REJECTION_SEEN = 'rejection-seen';
 export const REVIEW_ROLES = ['first-reader', 'second-reader', 'third-reader', 'outside-family'] as const;
 /** the longest chapter of the Bible (Psalm 119); no record is longer */
 export const LONGEST_RECORD = 176;
@@ -345,6 +352,32 @@ export function parseRef(s: string, lists: Lists): Passage | null {
   return versesOf(p, lists) ? p : null;
 }
 
+/** does the sentence use a word of the theme's id or wordings (compared on the first five letters, so "repents" meets "repentance")? */
+function sharesWording(sentence: string, theme: ThemeEntry): boolean {
+  const words = (x: string): string[] => x.toLowerCase().split(/[^a-z]+/).filter((w) => w.length >= 4);
+  const stems = new Set([...words(theme.id.replace(/-/g, ' ')), ...theme.wordings.flatMap(words)].map((w) => w.slice(0, 5)));
+  return words(sentence).some((w) => stems.has(w.slice(0, 5)));
+}
+
+/**
+ * The record files of the reading are validated AS ONE SET, so that a range rejected in one file cannot be written
+ * again in another, and each file `<book>.jsonl` holds that book's records only.
+ */
+export function validateRecordFiles(files: ReadonlyMap<string, readonly unknown[]>, lists: Lists, opts: Options = {}): Report {
+  const all: unknown[] = [];
+  const misfiled: Issue[] = [];
+  for (const [name, records] of files) {
+    const base = name.replace(/^.*[\\/]/, '').replace(/\.jsonl$/, '');
+    records.forEach((r, i) => {
+      all.push(r);
+      const book = isObj(r) && isObj(r.passage) && isStr(r.passage.book) ? r.passage.book : null;
+      if (book === null || slug(book) !== base) misfiled.push({ record: isObj(r) && isStr(r.id) ? r.id : `${name}#${i}`, field: 'passage', message: `is in ${name}; a record is filed in its own book\u2019s file` });
+    });
+  }
+  const report = validateRecords(all, lists, opts);
+  return { ...report, errors: [...misfiled, ...report.errors] };
+}
+
 // --------------------------------------------------------------- validator
 
 export function validateRecords(records: readonly unknown[], lists: Lists, opts: Options = {}): Report {
@@ -353,7 +386,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
   const naMap = new Map<string, NotApplicable>();
   const naByRecord = new Map<string, string[]>();
   const seen = new Map<string, number>();
-  const graded: { id: string; theme: string; passage: Passage }[] = [];
+  const graded: { id: string; theme: string; passage: Passage; quoted: VerseRef[]; eligible: boolean }[] = [];
   const rejected: { id: string; theme: string; passage: Passage }[] = [];
   if (opts.reviews)
     for (const v of opts.reviews) {
@@ -446,8 +479,9 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (grade && grade !== 'not-about') for (const f of ['quotes', 'speakers', 'scripture_treats_words_as', 'mode', 'polarity']) need(f, 'on a supporting, direct or central record');
     if (shown) for (const f of ['sources', 'sources_consulted', 'test_search']) need(f, 'on a central or direct record');
     // a rejected record is kept as history and does not stand in the way of the right range (Psalm 137:8-9 rejected, Psalm 137 whole written)
-    if (passage && grade && status !== 'rejected') graded.push({ id: label, theme: String(r.theme), passage });
-    if (passage && grade && status === 'rejected') rejected.push({ id: label, theme: String(r.theme), passage });
+    const entry = { id: label, theme: String(r.theme), passage: passage!, quoted: [] as VerseRef[], eligible: status === 'eligible' };
+    if (passage && grade && status !== 'rejected') graded.push(entry);
+    if (passage && grade && status === 'rejected') rejected.push(entry);
     if (!opts.previous) na('status: allowed transitions', 'no previous version of the file was given');
     if (grade === 'not-about' && Array.isArray(r.origins) && r.origins.every((o) => o === 'reading'))
       err('origins', 'a not-about record is written only when a source, an August tag or a sweep entry proposed the connection; any other "no" is a line in the coverage log');
@@ -482,6 +516,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
           const end = at + normText(q).length;
           if (wordCount(q) < 3 && !parts.includes(normText(q))) err('quotes', `"${q}" is too short to carry a theme: quote at least three words, or a whole verse`);
           quoteVerses.push(verses.filter((_, i) => starts[i]! < end && starts[i]! + parts[i]!.length > at));
+          entry.quoted.push(...quoteVerses[quoteVerses.length - 1]!);
         }
       }
     }
@@ -523,7 +558,15 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (said.includes('adversary') && r.scripture_treats_words_as === 'affirmed') err('scripture_treats_words_as', 'the text never stands behind the adversary\u2019s use of words, even where he quotes Scripture (Matthew 4:6)');
     // Rule 1: a corrected or doubtful speaker is supporting, unless the theme is about that speaker or event. The
     // script cannot know the exception, so it asks for the second reader's word before such a record can be shown.
-    const doubtfulSpeaker = r.scripture_treats_words_as === 'corrected' || said.some((x) => x === 'adversary' || x === 'opponent' || !(FIXED_SPEAKERS as readonly string[]).includes(x));
+    // Doubtful: words the text corrects; the adversary or an opponent; and ANY verse of the range that speakers.yaml
+    // gives to a listed speaker, unless the list itself says the text affirms that speaker there. The range is what
+    // is shown, so quoting the narrator beside Bildad's verses does not take his verses out of it.
+    const listedHere = lists.speakers && passage ? lists.speakers.filter((x) => overlaps(x.passage, passage!)) : [];
+    const doubtfulSpeaker =
+      r.scripture_treats_words_as === 'corrected' ||
+      said.some((x) => x === 'adversary' || x === 'opponent') ||
+      listedHere.some((x) => x.treatedAs !== 'affirmed') ||
+      said.some((x) => !(FIXED_SPEAKERS as readonly string[]).includes(x) && !listedHere.some((y) => y.speaker === x && y.treatedAs === 'affirmed'));
     const needsRule1 = shown && doubtfulSpeaker;
     if (needsRule1) caution('grade', 'the words are a corrected, opposing or listed speaker\u2019s: supporting, unless the theme is about that speaker or event (rule 1). The record cannot be eligible until the second reader records that exception on its review');
     if (grade && grade !== 'not-about' && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);
@@ -564,6 +607,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             const ref = at ? { chapter: Number(at[1]), verse: Number(at[2]) } : null;
             if (!ref || !within({ book: passage.book, from: ref, to: ref }, passage)) err('sources', `the locator of "${s.id}" is the verse commented on, as chapter:verse, and it must be a verse of the range`);
             if (!isStr(s.sentence)) err('sources', `"${s.id}" is an expositor: the record quotes the sentence in which it says what the passage is about`);
+            else if (wordCount(s.sentence) < 5) err('sources', `the sentence quoted from "${s.id}" is too short to say what the passage is about: quote the sentence, five words at least`);
+            else if (shown && theme && !sharesWording(s.sentence, theme)) caution('sources', `the sentence quoted from "${s.id}" shares no word with the theme or its wordings; the second reader confirms it says the passage is about the theme`);
             else if (ref) {
               if (!lists.expositionHas) na('sources: the expositor\u2019s sentence is found at its locator', 'the exposition texts were not given to the validator');
               else if (!lists.expositionHas(s.id, passage.book, ref, s.sentence)) err('sources', `the sentence quoted from "${s.id}" is not found in its comment on ${s.locator}`);
@@ -703,8 +748,19 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         if (first && second) {
           if (rank(grade) !== Math.max(rank(first), rank(second))) err('grade', `must be the lower of the two readers\u2019 grades (${first}, ${second})`);
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
-        if (needsRule1 && status === 'eligible' && !mine.some((v) => v.role === 'second-reader' && v.exceptions?.includes(RULE_1_EXCEPTION)))
-          err('status', `a corrected, opposing or listed speaker\u2019s words cannot be eligible unless the second reader\u2019s review records "${RULE_1_EXCEPTION}"`);
+        // the text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it corrects)
+        const mayBeAffirmed = r.scripture_treats_words_as === 'affirmed' && !said.includes('adversary');
+        const excepted = mine.some(
+          (v) =>
+            v.role === 'second-reader' &&
+            (v.exceptions ?? []).some((x) => {
+              if (x === RULE_1_EXCEPTION) return true;
+              const m = new RegExp(`^${RULE_1_AFFIRMED}:\\s*(.+)$`).exec(x);
+              return !!m && mayBeAffirmed && parseRef(m[1]!, lists) !== null;
+            }),
+        );
+        if (needsRule1 && status === 'eligible' && !excepted)
+          err('status', `a corrected, opposing or listed speaker\u2019s words cannot be eligible unless the second reader\u2019s review records "${RULE_1_EXCEPTION}", or "${RULE_1_AFFIRMED}: <the verse that affirms them>" where the text affirms them`);
       }
     }
 
@@ -732,11 +788,22 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (a.theme === b.theme && a.id !== b.id && overlaps(a.passage, b.passage)) errors.push({ record: b.id, field: 'id', message: `overlaps another graded record of the same theme (${a.id})` });
     }
 
-  // ---- a rejection is not undone by writing the same range, a part of it, or a range beside it
+  // ---- a rejection is not undone by writing the same range, a part of it, or a range beside it. A wider range that
+  // takes in the whole rejected one may be written (the cry with its lament), but not if all it quotes is the rejected
+  // ground, and it cannot be eligible until the second reader records that the rejection was seen.
   for (const g of graded)
-    for (const x of rejected)
-      if (g.theme === x.theme && overlaps(g.passage, x.passage) && !(within(x.passage, g.passage) && recordId(g.passage, g.theme) !== recordId(x.passage, x.theme)))
-        errors.push({ record: g.id, field: 'id', message: `covers ground already rejected for this theme (${x.id}); only a wider range that takes in the whole of the rejected one may be written` });
+    for (const x of rejected) {
+      if (g.theme !== x.theme || !overlaps(g.passage, x.passage)) continue;
+      const wider = within(x.passage, g.passage) && recordId(g.passage, g.theme) !== recordId(x.passage, x.theme);
+      const inRejected = (v: VerseRef): boolean => within({ book: g.passage.book, from: v, to: v }, x.passage);
+      if (!wider) errors.push({ record: g.id, field: 'id', message: `covers ground already rejected for this theme (${x.id}); only a wider range that takes in the whole of the rejected one may be written` });
+      else if (g.quoted.length > 0 && g.quoted.every(inRejected)) errors.push({ record: g.id, field: 'quotes', message: `every word quoted lies in the range already rejected for this theme (${x.id}): the wider range adds nothing to what was rejected` });
+      else {
+        cautions.push({ record: g.id, field: 'id', message: `takes in a range already rejected for this theme (${x.id}); the second reader records "${REJECTION_SEEN}: ${x.id}" before it can be eligible` });
+        const seenIt = (opts.reviews ?? []).some((v) => v.record_id === g.id && v.role === 'second-reader' && (v.exceptions ?? []).includes(`${REJECTION_SEEN}: ${x.id}`));
+        if (g.eligible && !seenIt) errors.push({ record: g.id, field: 'status', message: `takes in a range already rejected for this theme (${x.id}) and cannot be eligible until the second reader\u2019s review records "${REJECTION_SEEN}: ${x.id}"` });
+      }
+    }
 
   // ---- status transitions against the previous version of the file
   if (opts.previous) {

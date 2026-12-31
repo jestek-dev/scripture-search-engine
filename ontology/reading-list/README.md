@@ -130,7 +130,13 @@ thread's reading, open to correction):
   rejection, the only record of that theme that may touch the rejected range
   is a wider one that takes in the whole of it (the cry of Psalm 137:8-9
   rejected, the whole psalm written). Verse 9 alone, or verses 7-8, is
-  refused.
+  refused, and so is a wider range all of whose quoted words lie in the
+  rejected ground. A wider record that is accepted is printed as a CAUTION
+  and cannot be `eligible` until the second reader's review records
+  `rejection-seen: <id of the rejected record>`.
+- The record files are validated as one set (the pilot's as another), so a
+  range rejected in one file cannot be written again in another, and a file
+  `<book>.jsonl` holds that book's records only.
 - No record can be `eligible` unless the previous version of its file was
   given to the validator, so a rejected record cannot come back by being
   written fresh. CI is to pass the folder at the base commit to `load.ts`.
@@ -145,20 +151,30 @@ thread's reading, open to correction):
   reader who reviewed twice is taken at the lower grade.
 - **Rule 1, a corrected or doubtful speaker.** The script cannot know when
   "the theme is about that speaker or event". So a central or direct record
-  whose words are corrected by the text, or are spoken by `opponent`,
-  `adversary` or anyone named in `speakers.yaml`, is printed as a CAUTION
-  and cannot be `eligible` until the second reader's review records the
-  exception by name (`rule-1-theme-is-about-the-speaker`). The adversary's
-  words are never `affirmed`, even where he quotes Scripture (Matthew 4:6).
-  Where `speakers.yaml` says how the text treats a speaker's words, the
-  record must agree.
+  is printed as a CAUTION, and cannot be `eligible`, when its words are
+  corrected by the text, or spoken by `opponent` or `adversary`, or when
+  **any verse of its range** belongs to a speaker named in `speakers.yaml`
+  (so quoting the narrator beside Bildad's verses does not hide them),
+  unless that list itself marks the speaker's words there as affirmed
+  (Hannah's prayer). The block is lifted only by the second reader's review,
+  which records one of two exceptions by name:
+  `rule-1-theme-is-about-the-speaker`, or, where the text itself affirms the
+  words, `rule-1-the-text-affirms-these-words: <the verse that affirms
+  them>` (Caiaphas in John 11:49-52, affirmed in 11:51). The second is not
+  accepted for words the text corrects, nor for the adversary, whose words
+  are never `affirmed` even where he quotes Scripture (Matthew 4:6). Where
+  `speakers.yaml` says how the text treats a speaker's words, the record
+  must agree. Every record carrying an exception goes to the outside family,
+  drawn by the seed or not.
 - **The source test.** Torrey listing a verse under some heading is not
   enough: the heading's own point must be the theme's (his "Jews, The" at
   Psalm 137:8 is no witness for `vengeance`). That needs a table of Torrey's
   311 headings and the themes each speaks to, which the plan does not list
   among its six files. Until it is written and reviewed, the check is
   reported not applicable and no record resting on Torrey can be eligible.
-  **It is added to the lists this preparation must write.**
+  **It is added to the lists this preparation must write.** An expositor's
+  sentence is five words at least, and one that shares no word with the
+  theme or its wordings is printed as a CAUTION for the second reader.
 - A release (`released_by`) cites the merged pull request by number or
   address, or the message by its id, and is not dated in the future.
 - `not-about` is refused under a disputed subject's own theme on a passage a
@@ -175,9 +191,12 @@ thread's reading, open to correction):
   the mode is promise, command, law or wisdom saying (the field table sets
   no grade limit; the required-fields table names central and direct).
 - The pilot's result file is refused unless the build is explicitly a
-  scratch one. A result file's verdict is recomputed from its counts, and
-  its calibration passages are checked against a key fixed beforehand, which
-  the file cannot restate.
+  scratch one. A result file's verdict is recomputed from its counts. What
+  it is checked against is never taken from the file: the calibration
+  passages and their allowed grades come from a key fixed beforehand, and
+  the outside sample is measured against the batch's central and direct
+  records as counted from the record files. The outside family may not be
+  the readers' own.
 
 **What no script checks.** Whether the quoted words carry the theme, whether
 Scripture stands behind the speaker, polarity, the terms of a promise, and
@@ -186,4 +205,18 @@ caps for a narrative used as a model (rule 2), a promise to a named people
 (rule 3) and a warning under a comfort theme (rule 10) are not checked, and
 neither is whether an expositor's quoted sentence says what the record says
 it does.
+
+**Limits a critic found that no script here can close.**
+
+- A release's citation can be well formed and false ("PR #1"). A releases
+  file that only Jesse's own pull request changes, matched by the record,
+  would close it; that is for the admission step (Item 7).
+- A speaker who is not on `speakers.yaml` passes as whatever the reader
+  calls him (Eliphaz in Job 4:7-8 as a faithful person). Safety here rests
+  on that list being complete, and it comes from Item 5.
+- A rule 1 exception is the second reader's word. Bildad's counsel is
+  eligible for `seeking-god` once it is recorded. That is why every such
+  record goes to the outside family.
+- In the coverage log a Torrey candidate may be ruled "became a record" by a
+  record of any theme that takes in the verse.
 

@@ -26,8 +26,8 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { loadLists } from '../src/readingList/load.js';
-import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext } from '../src/readingList/coverage.js';
-import { FIELDS, RULE_1_EXCEPTION, recordId, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type ThemeEntry } from '../src/readingList/records.js';
+import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
+import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type ThemeEntry } from '../src/readingList/records.js';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url));
 const real = loadLists(REPO);
@@ -450,7 +450,7 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     expect(errorsOf([{ ...lukeCentral, scripture_treats_words_as: 'not-judged' }]).join(' ')).toMatch(/direct at most/);
   });
   it('the adversary\u2019s words are never affirmed, even where he quotes Scripture', () => {
-    const mt4 = rec(p('Matthew', 4, 6, 6), 'angels', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['He will command his angels concerning you'], speakers: ['adversary'], sources: [{ id: 'mhc', locator: '4:6', sentence: 's' }], test_search: 'angels', safe_in_distress: undefined });
+    const mt4 = rec(p('Matthew', 4, 6, 6), 'angels', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['He will command his angels concerning you'], speakers: ['adversary'], sources: [{ id: 'mhc', locator: '4:6', sentence: 'The tempter twists a promise of angels\u2019 care into a snare.' }], test_search: 'angels', safe_in_distress: undefined });
     expect(fieldsOf([mt4])).toContain('scripture_treats_words_as');
     const corrected = validateRecords([{ ...mt4, scripture_treats_words_as: 'corrected' }], lists());
     expect(corrected.errors).toEqual([]);
@@ -465,6 +465,54 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     const cry = rec(p('Psalms', 137, 8, 9), 'vengeance', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-psalms-07', quotes: ['he will be happy who repays you'], speakers: ['faithful-person'], sources: [{ id: 'torrey', locator: 'Jews, The' }], test_search: 'vengeance', safe_in_distress: undefined });
     expect(errorsOf([cry]).join(' ')).toMatch(/is no witness for it/);
     expect(errorsOf([{ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ' }] }]).join(' ')).toMatch(/is no witness for it/);
+  });
+  it('an expositor\u2019s sentence is a sentence, and one that shares no word with the theme is flagged', () => {
+    const one = (sentence: string) => validateRecords([{ ...jer31, sources: [{ id: 'kd', locator: '31:34', sentence }] }], lists());
+    expect(one('s').errors.map((e) => e.message).join(' ')).toMatch(/too short to say what the passage is about/);
+    expect(one('The prophet here speaks of the days to come.').errors).toEqual([]);
+    expect(one('The prophet here speaks of the days to come.').cautions.map((c) => c.message).join(' ')).toMatch(/shares no word with the theme/);
+    expect(one('Here God forgives his people wholly and for ever.').cautions).toEqual([]);
+  });
+  it('a range that takes in a listed speaker\u2019s verses is that speaker\u2019s, whatever it quotes', () => {
+    // Job's own words in 7:21 are quoted; Bildad's 8:5-6 would be shown with them
+    const around = rec(p('Job', 7, 20, 6, 8), 'seeking-god', { ...without(without(without(job8, 'id'), 'passage'), 'theme'), grade: 'direct', quotes: ['You will seek me diligently, but I will not be.'], speakers: ['faithful-person'], scripture_treats_words_as: 'not-judged', sources_consulted: [], test_search: 'seeking god' });
+    const report = validateRecords([around], lists());
+    expect(report.errors).toEqual([]);
+    expect(report.cautions.map((c) => c.field)).toEqual(['grade']);
+    const reviews: Review[] = [
+      { record_id: String(around.id), role: 'first-reader', grade: 'direct' },
+      { record_id: String(around.id), role: 'second-reader', grade: 'direct' },
+    ];
+    const l = lists({ results: verdict('job-proverbs-ecclesiastes-song', ['rb-wisdom-01']) });
+    expect(errorsOf([{ ...around, status: 'eligible' }], l, { reviews, previous: [around], today: TODAY }).join(' ')).toMatch(/cannot be eligible unless the second reader/);
+  });
+  it('a listed speaker whom the list marks as affirmed is not doubtful (Hannah\u2019s prayer)', () => {
+    const l = lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10), treatedAs: 'affirmed' }], readerBatches: new Map([['rb-history-02', { id: 'rb-history-02', checkBatch: 'joshua-to-2-samuel' }]]), results: verdict('joshua-to-2-samuel', ['rb-history-02']) });
+    const hannah = rec(p('1 Samuel', 2, 1, 10), 'praise', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-history-02', quotes: ['There is no one as holy as the LORD'], speakers: ['hannah'], mode: 'prayer-or-praise', sources: [{ id: 'mhc', locator: '2:1', sentence: 'Hannah\u2019s song is one of praise to God for his holiness.' }], test_search: 'praise the lord', safe_in_distress: undefined });
+    const reviews: Review[] = [
+      { record_id: String(hannah.id), role: 'first-reader', grade: 'direct' },
+      { record_id: String(hannah.id), role: 'second-reader', grade: 'direct' },
+    ];
+    const report = validateRecords([{ ...hannah, status: 'eligible' }], l, { reviews, previous: [hannah], today: TODAY });
+    expect(report.errors).toEqual([]);
+    expect(report.cautions).toEqual([]);
+    // the same record where the list does not say she is affirmed is held back for the second reader
+    const unmarked = lists({ speakers: [{ speaker: 'hannah', passage: p('1 Samuel', 2, 1, 10) }], readerBatches: l.readerBatches, results: l.results });
+    expect(errorsOf([{ ...hannah, status: 'eligible' }], unmarked, { reviews, previous: [hannah], today: TODAY }).join(' ')).toMatch(/cannot be eligible unless/);
+  });
+  it('an opponent\u2019s words the text itself affirms are eligible with that exception, naming the verse (Caiaphas)', () => {
+    const caiaphas = rec(p('John', 11, 49, 52), 'the-cross', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['that one man should die for the people'], speakers: ['opponent'], mode: 'narrative', sources: [{ id: 'mhc', locator: '11:51', sentence: 'He prophesied of the cross of Christ without knowing it.' }], test_search: (real.themes.get('the-cross')?.wordings[0] ?? ''), safe_in_distress: undefined });
+    const two = (exceptions?: string[]): Review[] => [
+      { record_id: String(caiaphas.id), role: 'first-reader', grade: 'direct' },
+      { record_id: String(caiaphas.id), role: 'second-reader', grade: 'direct', ...(exceptions ? { exceptions } : {}) },
+    ];
+    const l = lists({ results: verdict('matthew-to-john', ['rb-gospels-03']) });
+    const run = (r: Rec, exceptions?: string[]): string => errorsOf([{ ...r, status: 'eligible' }], l, { reviews: two(exceptions), previous: [r], today: TODAY }).join(' ');
+    expect(run(caiaphas)).toMatch(/cannot be eligible unless/);
+    expect(run(caiaphas, [`${RULE_1_AFFIRMED}: John 11:51`])).toBe('');
+    expect(run(caiaphas, [`${RULE_1_AFFIRMED}: somewhere`])).toMatch(/cannot be eligible unless/);
+    // the text does not affirm words it corrects, nor the adversary's
+    expect(run({ ...caiaphas, scripture_treats_words_as: 'corrected' }, [`${RULE_1_AFFIRMED}: John 11:51`])).toMatch(/cannot be eligible unless/);
   });
   it('a central or direct record with no listed source is refused', () => {
     expect(errorsOf([{ ...lukeCentral, sources: [], web_witness: undefined }]).join(' ')).toMatch(/closed list/);
@@ -534,8 +582,34 @@ describe('reading records: across the file', () => {
     // and a rejection is not undone by writing the same ground again, or a part of it
     const one = rec(p('Psalms', 137, 9, 9), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['Happy shall he be, who takes and dashes your little ones against the rock.'] });
     expect(errorsOf([cry, one]).join(' ')).toMatch(/already rejected for this theme/);
+    // a wider range may be written, but not one that quotes only the rejected ground
+    const wider = rec(p('Psalms', 137, 7, 9), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['Happy shall he be, who takes and dashes your little ones against the rock.'] });
+    expect(errorsOf([cry, wider]).join(' ')).toMatch(/every word quoted lies in the range already rejected/);
+    const whole = validateRecords([cry, ps137Lament], lists());
+    expect(whole.cautions.map((c) => c.message).join(' ')).toMatch(/takes in a range already rejected/);
     const beside = rec(p('Psalms', 137, 7, 8), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['he will be happy who repays you'] });
     expect(errorsOf([cry, beside]).join(' ')).toMatch(/already rejected for this theme/);
+  });
+  it('a wider record over rejected ground is eligible only when the second reader records that the rejection was seen', () => {
+    const rejectedPart = rec(p('Luke', 15, 20, 24), 'repentance', { ...without(without(without(lukeCentral, 'id'), 'passage'), 'theme'), quotes: ['ran, fell on his neck, and kissed him'], status: 'rejected' });
+    const two = (exceptions?: string[]): Review[] => [
+      { record_id: String(lukeCentral.id), role: 'first-reader', grade: 'central' },
+      { record_id: String(lukeCentral.id), role: 'second-reader', grade: 'central', ...(exceptions ? { exceptions } : {}) },
+    ];
+    const l = lists({ results: verdict('matthew-to-john', ['rb-gospels-03']) });
+    const run = (exceptions?: string[]): string => errorsOf([rejectedPart, { ...lukeCentral, status: 'eligible' }], l, { reviews: two(exceptions), previous: [rejectedPart, lukeCentral], today: TODAY }).join(' ');
+    expect(run()).toMatch(/cannot be eligible until the second reader/);
+    expect(run([`${REJECTION_SEEN}: ${String(rejectedPart.id)}`])).toBe('');
+  });
+  it('the files are one set: a range rejected in one file cannot be written again in another, and each file holds its own book', () => {
+    const cry = rec(p('Psalms', 137, 8, 9), 'vengeance', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['he will be happy who repays you'], status: 'rejected' });
+    const again = rec(p('Psalms', 137, 9, 9), 'vengeance', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['Happy shall he be, who takes and dashes your little ones against the rock.'] });
+    const files = new Map<string, Rec[]>([['psalms.jsonl', [cry]], ['psalms-more.jsonl', [again]]]);
+    const messages = validateRecordFiles(files, lists()).errors.map((e) => e.message).join(' ');
+    expect(messages).toMatch(/already rejected for this theme/);
+    expect(messages).toMatch(/is in psalms-more.jsonl; a record is filed in its own book/);
+    expect(validateRecordFiles(new Map([['psalms.jsonl', [ps137Lament, ps73Hunger]], ['luke.jsonl', [lukeCentral]], ['pilot/job.jsonl', [job8]]]), lists()).errors).toEqual([]);
+    expect(validateRecordFiles(new Map([['luke.jsonl', [ps73Hunger]]]), lists()).errors.map((e) => e.field)).toEqual(['passage']);
   });
   it('status changes follow the allowed transitions, and a record is never deleted', () => {
     const was = (status: string): Rec[] => [{ ...lukeCentral, status }];
@@ -776,25 +850,29 @@ describe('reader batches and the result file', () => {
     reader_batches: ['rb-gospels-03'],
     calibration: passages(),
     miss_check: { seed: 'miss-2027-03', chapters: ['Matthew 5', 'Matthew 13', 'Mark 4', 'Mark 10', 'Luke 6', 'Luke 15', 'John 3', 'John 14'], upheld: 24, missed: 3 },
-    outside_family: { seed: 'out-2027-03', model_family: 'another-family', records: Array.from({ length: 300 }, (_, i) => `r${i}`), available: 1200, confirmed_misuse: 0, other_confirmed_errors: 2, objections: [objection('r4'), objection('r9'), objection('r11', false)] },
+    outside_family: { seed: 'out-2027-03', reader_family: 'the-readers-family', model_family: 'another-family', records: Array.from({ length: 300 }, (_, i) => `r${i}`), confirmed_misuse: 0, other_confirmed_errors: 2, objections: [objection('r4'), objection('r9'), objection('r11', false)] },
     verdict: 'pass',
     date: '2027-03-01',
     ...over,
   });
   const outside = (over: Rec): Rec => result({ outside_family: { ...(result().outside_family as Rec), ...over } });
-  const check = (r: Rec, opts = {}): string[] => validateBatchResult(r, registered, ctx, key, opts).errors.map((e) => `${e.field}: ${e.message}`);
+  // the batch's central and direct records, counted from the record files and never from the result file
+  const shown = new Set(Array.from({ length: 1200 }, (_, i) => `r${i}`));
+  const inputs = (over: Partial<ResultInputs> = {}): ResultInputs => ({ registered, key, shown, excepted: new Set(), ...over });
+  const check = (r: Rec, opts = {}, over: Partial<ResultInputs> = {}): string[] => validateBatchResult(r, ctx, inputs(over), opts).errors.map((e) => `${e.field}: ${e.message}`);
 
   it('accepts a passing result file whose counts pass, and hands the record validator its verdict', () => {
     expect(check(result())).toEqual([]);
-    const report = validateBatchResult(result(), registered, ctx, key);
+    const report = validateBatchResult(result(), ctx, inputs());
     expect(report.computed).toBe('pass');
     expect(report.verdict).toEqual({ checkBatch: 'matthew-to-john', verdict: 'pass', scratchOnly: false, readerBatches: ['rb-gospels-03'] });
   });
   it('gives no verdict for a file that does not validate', () => {
-    expect(validateBatchResult(result({ date: 'March' }), registered, ctx, key).verdict).toBeNull();
-    expect(validateBatchResult(result(), registered, ctx, null).verdict).toBeNull();
-    expect(check(result()).length).toBe(0);
-    expect(validateBatchResult(result(), registered, ctx, null).errors.map((e) => e.message).join(' ')).toMatch(/calibration key .* was not given/);
+    expect(validateBatchResult(result({ date: 'March' }), ctx, inputs()).verdict).toBeNull();
+    expect(validateBatchResult(result(), ctx, inputs({ key: null })).verdict).toBeNull();
+    expect(check(result(), {}, { key: null }).join(' ')).toMatch(/calibration key .* was not given/);
+    expect(validateBatchResult(result(), ctx, inputs({ shown: null })).verdict).toBeNull();
+    expect(check(result(), {}, { shown: null }).join(' ')).toMatch(/central and direct records were not given/);
   });
   it('refuses "pass" written over counts that fail', () => {
     const misuse = outside({ confirmed_misuse: 1, other_confirmed_errors: 1 });
@@ -828,10 +906,24 @@ describe('reader batches and the result file', () => {
   });
   it('counts that cannot be are refused', () => {
     expect(check(outside({ confirmed_misuse: -4 })).join(' ')).toMatch(/counts of zero or more/);
-    // nothing read, five errors upheld: the 2% test cannot be dodged with an empty sample
-    const empty = outside({ records: [], available: 0, other_confirmed_errors: 5, objections: Array.from({ length: 5 }, (_, i) => objection(`r${i}`)) });
-    expect(check(empty).join(' ')).toMatch(/was not in the sample/);
+    // the size of the sample comes from the record files: a file cannot declare that there was nothing to read
+    const empty = outside({ records: [], other_confirmed_errors: 0, objections: [] });
+    expect(check(empty).join(' ')).toMatch(/read 0 records; 300 are required/);
+    expect(check(outside({ records: Array.from({ length: 300 }, (_, i) => `made-up-${i}`), other_confirmed_errors: 0, objections: [] })).join(' ')).toMatch(/is not a central or direct record of this batch/);
+    // a batch with fewer than 300 is read whole
+    const few = new Set(['r0', 'r1', 'r2']);
+    expect(check(outside({ records: ['r0', 'r1'], other_confirmed_errors: 0, objections: [] }), {}, { shown: few }).join(' ')).toMatch(/read 2 records; 3 are required/);
+    expect(check(outside({ records: ['r0', 'r1', 'r2'], other_confirmed_errors: 0, objections: [] }), {}, { shown: few })).toEqual([]);
     expect(check(outside({ objections: [objection('r4'), objection('r9'), objection('never-read', false)] })).join(' ')).toMatch(/was not in the sample/);
+  });
+  it('every record that carries a second reader\u2019s exception is read by the outside family', () => {
+    expect(check(result(), {}, { excepted: new Set(['r700']) }).join(' ')).toMatch(/"r700" carries a second reader\u2019s exception and must be in the sample/);
+    const withIt = outside({ records: [...Array.from({ length: 300 }, (_, i) => `r${i}`), 'r700'] });
+    expect(check(withIt, {}, { excepted: new Set(['r700']) })).toEqual([]);
+    expect(check(withIt).join(' ')).toMatch(/read 301 records; 300 are required/);
+  });
+  it('the outside family is not the readers\u2019 own', () => {
+    expect(check(outside({ model_family: 'The-Readers-Family' })).join(' ')).toMatch(/different model family/);
   });
   it('a check batch that is not one is reported, not thrown', () => {
     expect(check(result({ check_batch: 'constructor' })).join(' ')).toMatch(/one of the nine check batches/);
@@ -840,7 +932,7 @@ describe('reader batches and the result file', () => {
   it('a reader batch of another check batch is refused, and every registered reader batch must be covered', () => {
     expect(check(result({ reader_batches: ['rb-gospels-03', 'rb-pilot-01'] })).join(' ')).toMatch(/not registered to this check batch/);
     const two = new Map([...registered, ['rb-gospels-04', 'matthew-to-john']]);
-    expect(validateBatchResult(result(), two, ctx, key).errors.map((e) => e.message).join(' ')).toMatch(/"rb-gospels-04" is registered to this check batch and is not covered/);
+    expect(validateBatchResult(result(), ctx, inputs({ registered: two })).errors.map((e) => e.message).join(' ')).toMatch(/"rb-gospels-04" is registered to this check batch and is not covered/);
   });
   it('the pilot\u2019s file is scratch-only and refused unless the build is a scratch one', () => {
     const pilot = result({ check_batch: 'pilot', reader_batches: ['rb-pilot-01'], chapters: 60, scratch_only: true });
