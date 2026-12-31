@@ -656,6 +656,15 @@ same). The fixtures of Item 5 "Done when" 2 (a new 25-row fixture for each row, 
 today) are not written: they are gate work for the build, and this file is what they will be generated from.
 P01's own guard table for Release A is on its branch and was not compared here.
 
+**Where a bar meets a hand link.** `--report` lists every existing hand link a bar written here takes in; the
+theme keeps its link, and the bar is only for the searches named. Three bars meet a hand link whose theme claims
+the same search by its own wording: Deuteronomy 24:16 and Jeremiah 31:29-30 (`generational curses`),
+Deuteronomy 6:5-7 and Proverbs 22:6 (`parenting is hard`, `parenting encouragement`), and 1 Corinthians 13:7
+(`love your enemies`). Each search has a fixed page that leaves the passage out on purpose; the theme keeps its
+link for every other search. If one of those pages is ever withdrawn, look at its bar again: without its page,
+`love your enemies` would fall back to the theme, and the bar would then remove a passage the theme shows by
+choice (the critic's GD-13).
+
 **For Jesse (a question about an existing link, not a guard).** `waiting-for-a-child` hand-links Genesis 16:1-2,
 where Sarai says "go in to my servant": it hands Hagar over, and is poor counsel for a childless couple. Verse 1
 alone names the ache. Found by the critic (GD-12); nothing is changed.

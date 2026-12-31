@@ -633,3 +633,11 @@ The critic built its rows in a scratch copy (Problems 0, no approved page or fix
 | GD-12 | for Jesse | `waiting-for-a-child` hand-links Genesis 16:1-2 ("go in to my servant") | recorded in the README; nothing changed |
 
 After round 1: 36 families, 71 groups, 566 searches, 61 bars on 419 passages; 21 planted faults refused; Problems: 0; 226 tests.
+
+### guards.yaml, round 2 (same critic, commit cea97c2): PASS, no blocker or major
+
+The critic confirmed GD-1 to GD-12 as entered, ran `--check` (21 of 21 faults refused, Problems 0), and went through the hand links the new bars take in.
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| GD-13 | minor | three bars meet a hand link whose theme claims the same search by its wording (CU1, PE1, EN1); none needs a change, but each rests on its fixed page | recorded in the README, with the warning to look again if a page is withdrawn |
