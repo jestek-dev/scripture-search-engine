@@ -60,6 +60,13 @@ jobs:
       - name: Unit tests
         run: npm test
 
+      - name: Reading lists change no build output
+        # P02 Item 6a "Done when" 5: the fixture database is byte-identical
+        # with and without ontology/connections/ and ontology/reading-list/.
+        # Exit 2 means the comparison could not run and says why; it is a
+        # failure here, never a pass (gate discipline).
+        run: npm run check:reading-list-inert --workspace pipeline
+
       - name: Workbench browser workflow
         run: npm run test:browser --workspace workbench
 

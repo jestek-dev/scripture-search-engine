@@ -3,8 +3,20 @@
 Offline working files. **The engine build reads none of this**: it reads
 `ontology/concepts/` and `ontology/aliases/` only. Nothing here reaches a
 search result until a later, separate admission step that Jesse approves.
-(The proof the plan asks for, two builds compared byte for byte, has not been
-run yet.)
+The proof the plan asks for (Item 6a "Done when" 5) is
+`npm run check:reading-list-inert --workspace pipeline`: it builds the fixture
+database with this folder in place and again with it moved aside, and compares
+the bytes. Run 2026-12-31: identical (sha256 `02f1c56a…`). The script also
+takes away one alias file the build does read and sees the bytes change, so the
+comparison is shown able to fail; if it cannot run it says "not applicable"
+with the reason and exits 2, never a pass. It is a step of the `verify` job in
+`.github/workflows/gauntlet.yml` (written on this branch; it has not run in CI
+yet, because nothing here is merged or in a pull request). Its limits: it
+compares the fixture build, which reads the same two folders by the same code
+as the release build (`buildArtifact.ts` reads `ontology/concepts` and
+`ontology/aliases` only) but is not the release build, which needs the pinned
+sources; and `ontology/connections/` does not exist yet, so only this folder
+was compared, and the script says so.
 
 | File | What it is | Built by |
 |---|---|---|
@@ -86,8 +98,8 @@ Known limits, stated so nobody takes more from this than is there:
   cannot catch a verdict or a verse that the reader script itself gets wrong
   outside the "`id` | verse" layout. That is what the critic's readings were
   for.
-- None of these checks is run by CI yet, and the check that the engine build
-  is byte-identical with and without this folder has not been run.
+- None of the Python checks is run by CI yet. The byte-identical build check is a CI step (see the top of this
+  file); it has not yet run there.
 
 ## The record validator (Item 6a, "Done when" 4, 6 and 8)
 
