@@ -227,6 +227,24 @@ describe('the freeze of the four searches', () => {
     expect(freeze((pages) => { pages['stay'][0]['why'] = ' '; })).toThrow(/lacks its reason/);
     expect(freeze((pages) => { pages['stay'][0]['why'] = 'reworded'; })).not.toThrow();
   });
+
+  it('takes its two pages and no third, and each changes only what was corrected on it (B2-C8)', () => {
+    // A third page that stands, with only its title and condition rewritten.
+    expect(freeze((pages) => {
+      const other = structuredClone((earlier().at(-1)!['pages'] as Fields[]).find((each) => each['id'] !== 'D' && each['id'] !== 'A-take-my-life')!);
+      const stands = [...earlier()].reverse().flatMap((file) => (file['pages'] as Fields[]).map((each) => [file['approved'], each] as [string, Fields]))
+        .find(([, each]) => each['id'] === other['id'])!;
+      pages['pages'].push({ ...other, title: 'another title', condition: 'another condition', supersedes: `${stands[0]} ${other['id']}` });
+    })).toThrow(/is not one of the two pages of this freeze \(D and A-take-my-life\)/);
+    expect(freeze((pages) => { pages['pages'] = pages['pages'].filter((each: Fields) => each['id'] !== 'A-take-my-life'); })).toThrow(/page A-take-my-life of this freeze is not given/);
+    // The title-corrected page changes its title and nothing else; the card's page keeps its title.
+    expect(freeze((pages) => { page(pages, 'A-take-my-life')['condition'] = 'a new condition'; })).toThrow(/page A-take-my-life changes its condition/);
+    expect(freeze((pages) => { page(pages, 'D')['title'] = 'another title'; })).toThrow(/page D changes its title/);
+    // The table that says nothing came off must be there, and empty.
+    expect(freeze((pages) => { delete pages['cameOff']; })).toThrow(/do not say that none came off/);
+    expect(freeze((pages) => { pages['cameOff'] = 3; })).toThrow(/do not say that none came off/);
+    expect(freeze((pages) => { pages['cameOff'] = []; })).toThrow(/do not say that none came off/);
+  });
 });
 
 describe('the measuring of the rulings', () => {

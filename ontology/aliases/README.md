@@ -155,8 +155,11 @@ word study. A sentence or a question gets an `only` page.
   holds exactly that passage in `anchors-base.json`). The lint compares the answers with it
   both ways, and holds the declarations to the bytes a second reader read:
   `docs/rulings/crisis-page-declarations.reading.json` gives their sha256 and the filed
-  reading. After any change to the declarations a second reader reads them again and that
-  record is renewed; until then the lint is red.
+  reading. The reading is a file, and its text names that sha256: a renewed digest beside
+  an old reading is refused. After any change to the declarations a second reader reads
+  them again and that record is renewed; until then the lint is red. Nothing else may
+  credit such a passage: the lint refuses a same-subject mark on it, and a warrant that is
+  not exactly the approval of the page claimed.
 - **Every file under `approved/` is pinned** by its sha256 in
   `eval/test/plan-lints.test.ts` ("the approved files") until it is on `main`, where the
   lint itself refuses a change to it. A new approved file needs its line there.

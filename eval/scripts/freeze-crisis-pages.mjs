@@ -103,6 +103,9 @@ export const FOUR_SEARCHES = Object.freeze({
   ]),
 });
 
+/** The one other page of that freeze: its title was corrected, and nothing else of it changes. */
+const TITLE_CORRECTED_PAGE = 'A-take-my-life';
+
 /** Short names for the families the second set states as sentences, by the start of the sentence. */
 const FAMILY_NAMES = {
   'a wife whose husband is ill,': 'wife-in-trouble-submission',
@@ -412,9 +415,18 @@ export function fourSearchesSet({ pages }, source, earlier) {
     throw new Error(`the four-searches pages were built from another file than the one approved ${before.approved}`);
   }
   if (!Array.isArray(pages.guardAdditions) || pages.guardAdditions.length !== 0) throw new Error('the four-searches pages add guard families, which the card did not ask');
-  if (Object.keys(pages.cameOff ?? {}).length !== 0) throw new Error('the four-searches pages take verses off, which the card did not ask');
+  // Present and empty: a table left out, or one that is no table, is not "nothing came off".
+  if (pages.cameOff === null || typeof pages.cameOff !== 'object' || Array.isArray(pages.cameOff) || Object.keys(pages.cameOff).length !== 0) {
+    throw new Error('the four-searches pages take verses off, or do not say that none came off, which the card did not ask');
+  }
   const standing = standingPages(earlier);
-  const MAY_DIFFER = new Set(['title', 'searches', 'joined', 'condition', 'supersedes']);
+  // The two pages of this freeze and what each may change: the card's page gains its searches and a condition, and
+  // one other page has its title corrected. No third page, and nothing else on these two (B2-C8).
+  const MAY_DIFFER = new Map([
+    [FOUR_SEARCHES.page, new Set(['searches', 'joined', 'condition', 'supersedes'])],
+    // Its searches are held below with every page's: none lost, none reordered, none added but the four on the card's page.
+    [TITLE_CORRECTED_PAGE, new Set(['title', 'searches', 'supersedes'])],
+  ]);
   const added = [];
   const ids = new Set();
   for (const page of pages.pages) {
@@ -422,8 +434,9 @@ export function fourSearchesSet({ pages }, source, earlier) {
     ids.add(page.id);
     const was = standing.get(page.id);
     if (was === undefined || was.name !== page.supersedes) throw new Error(`page ${page.id} names ${page.supersedes ?? 'no page'} as the one it replaces, and ${was?.name ?? 'none'} stands`);
+    if (!MAY_DIFFER.has(page.id)) throw new Error(`page ${page.id} is not one of the two pages of this freeze (${[...MAY_DIFFER.keys()].join(' and ')})`);
     for (const key of new Set([...Object.keys(page), ...Object.keys(was.page)])) {
-      if (!MAY_DIFFER.has(key) && JSON.stringify(page[key]) !== JSON.stringify(was.page[key])) {
+      if (!MAY_DIFFER.get(page.id).has(key) && JSON.stringify(page[key]) !== JSON.stringify(was.page[key])) {
         throw new Error(`page ${page.id} changes its ${key}, which the card did not ask`);
       }
     }
@@ -432,6 +445,7 @@ export function fourSearchesSet({ pages }, source, earlier) {
     if (JSON.stringify(page.searches.slice(0, was.page.searches.length)) !== JSON.stringify(was.page.searches)) throw new Error(`page ${page.id} reorders its searches`);
     for (const search of page.searches.slice(was.page.searches.length)) added.push([page.id, search]);
   }
+  for (const id of MAY_DIFFER.keys()) if (!ids.has(id)) throw new Error(`page ${id} of this freeze is not given`);
   const allowed = FOUR_SEARCHES.searches.map((search) => [FOUR_SEARCHES.page, search]);
   if (JSON.stringify(added) !== JSON.stringify(allowed)) {
     throw new Error(`the searches added are not the four of the card on page ${FOUR_SEARCHES.page}: ${JSON.stringify(added)}`);

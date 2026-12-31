@@ -25,7 +25,7 @@
 
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -89,7 +89,7 @@ const familyId = (name) => name.replace(/ \(new family\)$/, '');
  * @param input.normalize                the engine's normalizedPhrase
  * @param input.snapshot / baseSnapshot  parsed page snapshots (null when the file is absent). Left
  *                                       out together, the snapshot is not compared.
- * @param input.declarations             {parsed, sha256, reading, reviewExists} of the declarations
+ * @param input.declarations             {parsed, sha256, reading, reviewExists, reviewText} of the declarations
  *                                       (parsed and sha256 null when the file is absent; reading the
  *                                       parsed reading record, null when absent). Left out, the themes
  *                                       of approved pages are not compared with them.
@@ -146,6 +146,9 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
       bad(`${DECLARATIONS_PATH} is not the file its reading record names (it is ${sha256}); a second reader reads the changed declarations, and ${DECLARATIONS_READING_PATH} is renewed with that reading`);
     } else if (reviewExists !== true) {
       bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which is not in the repository`);
+    } else if (!isText(declarations.reviewText) || !declarations.reviewText.includes(sha256)) {
+      // The digest says which bytes are meant; the reading must say it read those bytes (B2-C7).
+      bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which does not name the declarations it read by their sha256 (${sha256})`);
     } else {
       let anchors = [];
       try { anchors = list(JSON.parse(frozen.get(ANCHORS_PATH)?.toString('utf8') ?? '[]')).filter(isRecord); } catch { bad(`${ANCHORS_PATH} is not JSON`); }
@@ -402,6 +405,13 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
               if (named !== themeOf(range)) {
                 bad(`claims page ${page}, but ${range} ${named === null ? 'names no theme' : `names theme "${named}"`} where the declarations as read give ${themeOf(range) === null ? 'none' : `"${themeOf(range)}"`}`);
               }
+              // Nothing else may credit the passage: a same-subject mark and an anchor warrant name a
+              // theme by another route, and a maintainer warrant that is not this page's approval
+              // says he approved what he did not (B2-C6).
+              if (isRecord(written)) {
+                if (written.sameSubject !== undefined) bad(`claims page ${page}, but ${range} carries a same-subject mark, which no approved page states`);
+                if (!same(written.warrant, { maintainer: { approved: date, page } })) bad(`claims page ${page}, but the warrant of ${range} is not that page's approval and nothing else`);
+              }
             }
           }
         }
@@ -625,10 +635,18 @@ export function lintRepository(root, commit, normalize) {
       // The bytes as git holds them: a checkout that rewrites line endings must not read as a changed file.
       sha256: declarationsText === null ? null : createHash('sha256').update(declarationsText.replaceAll('\r\n', '\n'), 'utf8').digest('hex'),
       reading,
-      reviewExists: reading !== null && typeof reading === 'object' && typeof reading.review === 'string'
-        && !reading.review.includes('..') && existsSync(join(root, reading.review)),
+      // A file, not a folder; and its text, so that the reading can be held to the digest it names.
+      ...reviewOf(root, reading),
     },
   });
+}
+
+/** Whether the reading the record names is a file of the repository, and its text. */
+function reviewOf(root, reading) {
+  const named = reading !== null && typeof reading === 'object' && typeof reading.review === 'string' && !reading.review.includes('..')
+    ? join(root, reading.review) : null;
+  const isFile = named !== null && existsSync(named) && statSync(named).isFile();
+  return { reviewExists: isFile, reviewText: isFile ? readFileSync(named, 'utf8') : null };
 }
 
 async function main(argv) {

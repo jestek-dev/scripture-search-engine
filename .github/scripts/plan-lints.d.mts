@@ -23,15 +23,16 @@ export declare function lintRegister(input: {
   baseSnapshot?: unknown;
   /**
    * The page declarations and the record of their second reading: the parsed file, the sha256 of its bytes with LF
-   * line endings (both null when the file is absent), the parsed reading record (null when absent), and whether the
-   * review it names is in the repository. Left out, the themes of approved pages are not compared with them;
-   * `lintRepository` always gives it.
+   * line endings (both null when the file is absent), the parsed reading record (null when absent), whether the
+   * review it names is a file of the repository, and that file's text (null when it is none), which must name the
+   * sha256. Left out, the themes of approved pages are not compared with them; `lintRepository` always gives it.
    */
   declarations?: {
     parsed: unknown;
     sha256: string | null;
     reading: unknown;
     reviewExists: boolean;
+    reviewText: string | null;
   };
 }): string[];
 

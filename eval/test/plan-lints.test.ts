@@ -76,7 +76,8 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
       answers: [
         {
           id: 'approved-page', mode: 'only', keys: ['my son left'],
-          passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'].map((range) => ({ range })),
+          // Each chosen passage of an approved page carries that page's approval as its warrant, and nothing else (B2-C6).
+          passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'].map((range) => ({ range, warrant: { maintainer: { approved: '2026-12-29', page: 'I1' } } })),
           replacesTheme: { 'my son left': ['backsliding'] },
         },
         {
@@ -84,7 +85,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
           passages: [{ range: 'Matthew 5:43-48' }, { range: 'Romans 12:19-21' }],
         },
         {
-          id: 'lead-page', mode: 'lead', keys: ['worthless'], passages: [{ range: 'Psalms 139:13-14' }], follow: ['Acts 4:11'],
+          id: 'lead-page', mode: 'lead', keys: ['worthless'], passages: [{ range: 'Psalms 139:13-14', warrant: { maintainer: { approved: '2026-12-29', page: 'W1' } } }], follow: ['Acts 4:11'],
           wordForms: ['worthless', { form: 'useless', why: 'the same word' }], synonyms: [{ form: 'vain', why: 'very nearly it' }], leftOff: { 'Proverbs 6:12': 'as he saw it' },
         },
       ],
@@ -539,13 +540,18 @@ describe('the themes of an approved page against the declarations', () => {
   const read = (pages: Json) => {
     const text = JSON.stringify({ pages });
     const sha256 = createHash('sha256').update(text).digest('hex');
-    return { parsed: { pages }, sha256, reading: { sha256, reader: 'second reader', review: 'reviews/reading.md' }, reviewExists: true };
+    return {
+      parsed: { pages }, sha256, reading: { sha256, reader: 'second reader', review: 'reviews/reading.md' },
+      reviewExists: true, reviewText: `read: the declarations at sha256 ${sha256}`,
+    };
   };
+  /** The warrant every chosen passage of the approved page I1 carries: that page's approval and nothing else. */
+  const OWN = { maintainer: { approved: '2026-12-29', page: 'I1' } };
   /** The approved page I1 with the theme of its first passage declared, held at the base and named in the answer and the record. */
   const themed = (edit: (state: ReturnType<typeof healthy>) => void = () => {}, declarations: Json = read({ I1: { themes: ['backsliding'] }, W1: {} })) => {
     const state = healthy();
     state.frozen.set(ANCHORS, Buffer.from(JSON.stringify([{ concept: 'backsliding', range: 'Luke 15:11-32' }, { concept: 'grief', range: 'Luke 15:4-7' }])));
-    answer(state, 'approved-page').passages[0] = { range: 'Luke 15:11-32', theme: 'backsliding' };
+    answer(state, 'approved-page').passages[0] = { range: 'Luke 15:11-32', warrant: OWN, theme: 'backsliding' };
     record(state, 'approved-page').themes = [{ range: 'Luke 15:11-32', concept: 'backsliding', readers: ['session one', 'session two'] }];
     const base = { register: structuredClone(state.register), frozen: new Map(state.frozen) };
     edit(state);
@@ -559,16 +565,16 @@ describe('the themes of an approved page against the declarations', () => {
   it('refuses a theme dropped, changed or added in the answer and its record together', () => {
     // Google's finding 11.1: the theme goes from the answer and from the record in one change.
     expect(themed((s) => {
-      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32' };
+      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32', warrant: OWN };
       record(s, 'approved-page').themes = [];
     })).toMatch(/"approved-page": its record claims page I1, but Luke 15:11-32 names no theme where the declarations as read give "backsliding"/);
     expect(themed((s) => {
-      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32', theme: 'grief' };
+      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32', warrant: OWN, theme: 'grief' };
       record(s, 'approved-page').themes = [{ range: 'Luke 15:11-32', concept: 'grief', readers: ['session one', 'session two'] }];
     })).toMatch(/Luke 15:11-32 names theme "grief" where the declarations as read give "backsliding"/);
     // A theme the declarations do not give the page, though the base holds that passage for it.
     expect(themed((s) => {
-      answer(s, 'approved-page').passages[1] = { range: 'Luke 15:4-7', theme: 'grief' };
+      answer(s, 'approved-page').passages[1] = { range: 'Luke 15:4-7', warrant: OWN, theme: 'grief' };
       record(s, 'approved-page').themes.push({ range: 'Luke 15:4-7', concept: 'grief', readers: ['session one', 'session two'] });
     })).toMatch(/Luke 15:4-7 names theme "grief" where the declarations as read give none/);
   });
@@ -579,9 +585,33 @@ describe('the themes of an approved page against the declarations', () => {
     expect(themed(() => {}, { ...changed, reading: read({ I1: { themes: ['backsliding'] }, W1: {} }).reading }))
       .toMatch(/crisis-page-declarations\.yaml is not the file its reading record names/);
     expect(themed(() => {}, read({ W1: {} }))).toMatch(/claims page I1, which docs\/rulings\/crisis-page-declarations\.yaml does not declare/);
-    expect(themed(() => {}, { parsed: null, sha256: null, reading: null, reviewExists: false })).toMatch(/is missing or declares no pages/);
-    expect(themed(() => {}, { ...read({ I1: { themes: ['backsliding'] }, W1: {} }), reviewExists: false })).toMatch(/which is not in the repository/);
+    expect(themed(() => {}, { parsed: null, sha256: null, reading: null, reviewExists: false, reviewText: null })).toMatch(/is missing or declares no pages/);
+    expect(themed(() => {}, { ...read({ I1: { themes: ['backsliding'] }, W1: {} }), reviewExists: false, reviewText: null })).toMatch(/which is not in the repository/);
     expect(themed(() => {}, { ...read({ I1: { themes: ['backsliding'] }, W1: {} }), reading: { sha256: 'x' } })).toMatch(/must say which declarations were read/);
+  });
+
+  it('refuses a reading that does not name the declarations it read (B2-C7)', () => {
+    // The digest in the record was renewed and the reading left as it was: the reader named there never saw these bytes.
+    const renewed = read({ I1: { themes: ['backsliding'] }, W1: {} });
+    expect(themed(() => {}, { ...renewed, reviewText: `read: the declarations at sha256 ${read({ I1: {}, W1: {} }).sha256}` }))
+      .toMatch(/names the reading reviews\/reading\.md, which does not name the declarations it read by their sha256/);
+    expect(themed(() => {}, { ...renewed, reviewText: 'read' })).toMatch(/does not name the declarations it read by their sha256/);
+  });
+
+  it('refuses a same-subject mark or another warrant on a chosen passage of an approved page (B2-C6)', () => {
+    // A passage with no theme of its own, credited to a theme by the other route, with the record line beside it.
+    expect(themed((s) => {
+      answer(s, 'approved-page').passages[1] = { range: 'Luke 15:4-7', sameSubject: true, warrant: { anchor: { concept: 'grief', range: 'Luke 15:4-7' } } };
+      record(s, 'approved-page').themes.push({ range: 'Luke 15:4-7', concept: 'grief', readers: ['session one', 'session two'] });
+    })).toMatch(/claims page I1, but Luke 15:4-7 carries a same-subject mark, which no approved page states/);
+    // A false approval: another day, another page, or something added beside it.
+    for (const warrant of [
+      { maintainer: { approved: '2026-12-30', page: 'I1' } }, { maintainer: { approved: '2026-12-29', page: 'W1' } },
+      { ...OWN, anchor: { concept: 'grief', range: 'Luke 15:4-7' } }, undefined,
+    ]) {
+      expect(themed((s) => { answer(s, 'approved-page').passages[1] = { range: 'Luke 15:4-7', warrant }; }))
+        .toMatch(/claims page I1, but the warrant of Luke 15:4-7 is not that page's approval and nothing else/);
+    }
   });
 });
 
@@ -601,7 +631,7 @@ describe('the lint on the repository\'s own files', () => {
       frozen, snapshot: JSON.parse(text(SNAPSHOT_PATH)) as Json,
       declarations: {
         parsed: parseYaml(text(DECLARATIONS_PATH)) as Json, sha256: createHash('sha256').update(text(DECLARATIONS_PATH), 'utf8').digest('hex'),
-        reading, reviewExists: true,
+        reading, reviewExists: true, reviewText: text(reading.review),
       },
     };
   };
@@ -743,10 +773,9 @@ describe('register lint against a git history', () => {
         // The declarations as a second reader read them, and the record of that reading (B2-C1).
         const declarations = JSON.stringify({ pages: { I1: {}, W1: {} } });
         write(DECLARATIONS_PATH, declarations);
-        write('reviews/reading.md', 'read');
-        write(DECLARATIONS_READING_PATH, JSON.stringify({
-          sha256: createHash('sha256').update(declarations).digest('hex'), reader: 'second reader', review: 'reviews/reading.md',
-        }));
+        const read = createHash('sha256').update(declarations).digest('hex');
+        write('reviews/reading.md', `read: the declarations at sha256 ${read}`);
+        write(DECLARATIONS_READING_PATH, JSON.stringify({ sha256: read, reader: 'second reader', review: 'reviews/reading.md' }));
       }
       git('add', '-A');
       git('commit', '-q', '-m', message);
@@ -876,6 +905,9 @@ describe('register lint against a git history', () => {
       [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader' }), 'must say which declarations were read'],
       [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: 'reviews/absent.md' }), 'which is not in the repository'],
       [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: '../outside.md' }), 'which is not in the repository'],
+      // B2-C7: a folder is no reading, and a reading that does not name these bytes is not theirs.
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: 'reviews' }), 'which is not in the repository'],
+      ['reviews/reading.md', 'read', 'does not name the declarations it read by their sha256'],
       [DECLARATIONS_PATH, null, 'is missing or declares no pages'],
       [DECLARATIONS_PATH, '{}', 'is missing or declares no pages'],
     ] as [string, string | null, string][]) {
