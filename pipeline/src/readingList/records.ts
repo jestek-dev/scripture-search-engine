@@ -758,16 +758,17 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
         // The text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it
         // corrects). That claim is not taken from the record or the review: speakers.yaml must itself mark a quoted
-        // verse's speaker as affirmed there. And where the range takes in verses of a speaker the list does not mark
-        // as affirmed, every quoted verse must be an affirmed speaker's (Job's answer in 2:10 beside his wife's 2:9),
-        // so the narrator's verse beside Bildad's does not carry Bildad's in.
+        // verse's speaker as affirmed there, and every quotation must be an affirmed speaker's (Job's answer in 2:10
+        // beside his wife's 2:9). So the narrator's verse beside Bildad's does not carry Bildad's in, and an unlisted
+        // opponent's words do not ride in beside an affirmed speaker's (the council's John 11:48 beside Caiaphas's
+        // 11:50; the devil's Matthew 4:6 beside Christ's 4:7).
         const affirmedRows = listedHere.filter((x) => x.treatedAs === 'affirmed');
         const inAffirmedRow = (vs: readonly VerseRef[]): boolean => vs.length > 0 && vs.every((v) => affirmedRows.some((x) => overlaps(x.passage, { book: passage!.book, from: v, to: v })));
         const mayBeAffirmed =
           r.scripture_treats_words_as === 'affirmed' &&
           !said.includes('adversary') &&
-          quoteVerses.some(inAffirmedRow) &&
-          (listedHere.every((x) => x.treatedAs === 'affirmed') || quoteVerses.every(inAffirmedRow));
+          quoteVerses.length > 0 &&
+          quoteVerses.every(inAffirmedRow);
         const excepted = mine.some(
           (v) =>
             v.role === 'second-reader' &&

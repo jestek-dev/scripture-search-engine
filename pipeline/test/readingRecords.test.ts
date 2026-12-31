@@ -534,6 +534,15 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
       // the general exception is still the second reader's word
       expect(run(pharisees, lists({ ...gospels, speakers: [] }), [RULE_1_EXCEPTION])).toBe('');
     });
+    it('an unlisted opponent\u2019s words do not ride in beside an affirmed speaker\u2019s', () => {
+      const council = { ...rec(p('John', 11, 47, 50), 'the-cross', without(without(without(caiaphas, 'id'), 'passage'), 'theme')), quotes: ['the Romans will come and take away both our place and our nation', 'that one man should die for the people'], sources: [{ id: 'mhc', locator: '11:50', sentence: 'He prophesied of the cross of Christ without knowing it.' }] };
+      expect(validateRecords([council], listed).errors).toEqual([]);
+      expect(run(council, listed, [`${RULE_1_AFFIRMED}: John 11:51`])).toMatch(/cannot be eligible unless/);
+      const l = lists({ ...gospels, speakers: [{ speaker: 'christ-answering', passage: p('Matthew', 4, 7, 7), treatedAs: 'affirmed' }] });
+      const pinnacle = rec(p('Matthew', 4, 5, 7), 'gods-protection', { ...base, quotes: ['He will command his angels concerning you', 'You shall not test the Lord, your God.'], speakers: ['opponent', 'christ-answering'], mode: 'narrative', sources: [{ id: 'mhc', locator: '4:6', sentence: 'The promise of God\u2019s protection is quoted here.' }], test_search: (real.themes.get('gods-protection')?.wordings[0] ?? ''), safe_in_distress: undefined });
+      expect(validateRecords([pinnacle], l).errors).toEqual([]);
+      expect(run(pinnacle, l, [`${RULE_1_AFFIRMED}: Matthew 4:7`])).toMatch(/cannot be eligible unless/);
+    });
     it('the narrator\u2019s verse beside a corrected speaker\u2019s does not carry his verses in', () => {
       const l = lists({ ...wisdom, speakers: [{ speaker: 'bildad', passage: p('Job', 8, 2, 22), treatedAs: 'corrected' }] });
       const beside = rec(p('Job', 8, 1, 6), 'seeking-god', { ...base, batch: 'rb-wisdom-01', quotes: ['Then Bildad the Shuhite answered,'], speakers: ['narrator'], mode: 'narrative', sources: [{ id: 'kd', locator: '8:5', sentence: 'Bildad counsels Job to seek God with his whole heart.' }], test_search: 'seeking god', safe_in_distress: undefined });

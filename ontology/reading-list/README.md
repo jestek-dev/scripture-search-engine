@@ -160,16 +160,17 @@ thread's reading, open to correction):
   unless that list itself marks the speaker's words there as affirmed
   (Hannah's prayer). The block is lifted only by the second reader's review,
   which records one of two exceptions by name:
-  `rule-1-theme-is-about-the-speaker`, or, where the text itself affirms the
+  `rule-1-theme-is-about-the-speaker` (the plan's words are "that speaker
+  or event": Matthew 4:1-11 under `temptation` is an honest use, the
+  temptation being the event), or, where the text itself affirms the
   words, `rule-1-the-text-affirms-these-words: <the verse that affirms
   them>` (Caiaphas in John 11:49-52, affirmed in 11:51). The second does
   not rest on the record's or the review's say-so: `speakers.yaml` must
-  itself mark the speaker of a quoted verse as affirmed there, and where
-  the range takes in verses of a speaker the list does not mark as affirmed,
-  every quoted verse must be an affirmed speaker's (Job's answer in 2:10
-  beside his wife's words in 2:9). So an opponent the list does not name,
-  or the narrator's verse beside Bildad's, cannot use it, whatever verse is
-  cited. It is not accepted for words the text corrects, nor for the
+  itself mark the speaker of every quoted verse as affirmed there (Job's
+  answer in 2:10 beside his wife's words in 2:9). So an opponent the list
+  does not name, the narrator's verse beside Bildad's, or the council's
+  words in John 11:48 beside Caiaphas's in 11:50, cannot use it, whatever
+  verse is cited. It is not accepted for words the text corrects, nor for the
   adversary, whose words are never `affirmed` even where he quotes Scripture
   (Matthew 4:6). Every row of `speakers.yaml` must say how the text treats
   the words (a row that does not is refused), and the record must agree
@@ -236,6 +237,15 @@ it does.
 - Two family names that share no word pass as different families whatever
   they are. Jesse hands the sealed sample over himself (Decision 11), and
   that is the guard.
+- A row's reach is the list's own responsibility. With Caiaphas marked
+  affirmed at John 11:49-50, "You know nothing at all" (11:49) passes with
+  no caution.
+- **A requirement on `speakers.yaml` that follows from all this:** wherever
+  it names a speaker who is not affirmed, it also lists the verses of the
+  one who answers, Christ's and God's included (Matthew 4:4, 4:7 and 4:10
+  beside the devil's lines). Without those rows a sound record quoting only
+  the answer has no honest route, and readers would be pushed to misuse the
+  theme-is-about exception.
 - `load.ts` does not yet read the register of reader batches or the result
   files, so today every record fails on its batch. That is the safe side;
   wiring them in belongs with the CI step.
