@@ -1,0 +1,611 @@
+{
+ "gods-provision": {
+  "covers": [
+   "God provides needs: provision, 'God will provide', daily bread, 'my God shall supply all your needs'; the honest God-provides-needs frame.",
+   [
+    13,
+    14,
+    15,
+    27,
+    31,
+    32,
+    33,
+    34
+   ]
+  ],
+  "not": [
+   "Not wealth-claim frames: money, finances and wealth live in the separate contentment concept, and this concept speaks no material-frame keyword.",
+   [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  ],
+  "rules_out": [
+   [
+    "Philippians 4:19 as an unconditional wealth guarantee: a promise of needs met, NEEDS not riches",
+    [
+     13,
+     14,
+     68,
+     69,
+     70,
+     72,
+     73
+    ]
+   ],
+   [
+    "Romans 13:14, 'make no provision for the flesh': the word in its opposite frame",
+    [
+     3,
+     4,
+     5
+    ]
+   ]
+  ]
+ },
+ "gods-surprising-choice": {
+  "covers": [
+   "God's use of weak and unlikely instruments: God chooses the weak, God uses unlikely and ordinary people, God chose the foolish things.",
+   [
+    12,
+    13,
+    38,
+    39,
+    40,
+    41
+   ]
+  ],
+  "not": [
+   "Not divine scrutiny (god-looks-at-the-heart), the pride and humility reversal (humble-exaltation), or grace in felt weakness (strength-in-weakness); it adjudicates nothing about calling or office.",
+   [
+    11,
+    14,
+    24,
+    25,
+    26,
+    33,
+    34
+   ]
+  ],
+  "rules_out": [
+   [
+    "1 Samuel 16:7 (god-looks-at-the-heart's) and the 2 Corinthians 12 my-weakness register (strength-in-weakness)",
+    [
+     20,
+     21,
+     24,
+     25
+    ]
+   ],
+   [
+    "deliverance narratives beyond Judges 7:2",
+    [
+     22,
+     23,
+     24
+    ]
+   ]
+  ]
+ },
+ "gods-unchanging-nature": {
+  "covers": [
+   "God is eternally and unchangeably God: from everlasting, not a man, without variation; 'does God change', 'I the LORD do not change'.",
+   [
+    3,
+    4,
+    20,
+    23,
+    25
+   ]
+  ],
+  "not": [
+   "The engine reports what the texts teach and never argues; Hebrews 13:8 is left out, and Numbers 23:19 is not a treatise on divine embodiment.",
+   [
+    5,
+    14,
+    15,
+    57,
+    58,
+    59
+   ]
+  ],
+  "rules_out": [
+   [
+    "Hebrews 13:8, 'the same yesterday today and forever': not a map anchor here",
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    "Numbers 23:19 read as a treatise on divine embodiment: its contextual point is God's reliability of word",
+    [
+     57,
+     58,
+     59,
+     60
+    ]
+   ]
+  ]
+ },
+ "good-news-for-the-poor": {
+  "covers": [
+   "The good-news register: God's favor announced to the poor, on Luke's own texts; 'good news to the poor', 'blessed are the poor'.",
+   [
+    8,
+    9,
+    10,
+    25,
+    27,
+    29
+   ]
+  ],
+  "not": [
+   "Not the oppression and justice register (justice-and-oppression keeps it); the pack reports Luke's announcement and does not turn it into an economics.",
+   [
+    6,
+    7,
+    8,
+    21,
+    22,
+    23
+   ]
+  ],
+  "rules_out": [
+   [
+    "Luke's justice-shaped refs, partitioned to the Micah row",
+    [
+     10,
+     11
+    ]
+   ],
+   [
+    "a passage used to turn Luke's announcement into an economics",
+    [
+     21,
+     22,
+     23
+    ]
+   ]
+  ]
+ },
+ "good-works": {
+  "covers": [
+   "Good works and good deeds on plain queries: Titus makes good works its refrain, always downstream of grace; 'zealous for good works'.",
+   [
+    16,
+    17,
+    20,
+    21,
+    49,
+    52,
+    53
+   ]
+  ],
+  "not": [
+   "Not the James faith-without-works debate (faith-and-works); the gist is grace-first and carries no works-salvation framing.",
+   [
+    14,
+    15,
+    22,
+    23
+   ]
+  ],
+  "rules_out": [
+   [
+    "any works-salvation framing",
+    [
+     22,
+     23
+    ]
+   ],
+   [
+    "Titus 3:8 and Matthew 5:16 (faith-and-works'), Ephesians 2:10 (identity-in-christ's), Galatians 6:9-10 (do-not-lose-heart's), 1 Peter 2:12 (honesty's), Hebrews 10:24 (gathering-together's), Titus 2:9-10 and 3:1-2",
+    [
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   ]
+  ]
+ },
+ "governing-authorities": {
+  "covers": [
+   "The believer-and-state query family: should Christians pay taxes, render to Caesar, obey God rather than men; both poles stated as the texts state them.",
+   [
+    7,
+    8,
+    17,
+    18,
+    28,
+    43,
+    45,
+    47
+   ]
+  ],
+  "not": [
+   "The phrases 'government' and 'governing authorities' stay with praying-for-leaders; the pack adjudicates no modern application.",
+   [
+    11,
+    12,
+    15,
+    16,
+    30,
+    31
+   ]
+  ],
+  "rules_out": [
+   [
+    "1 Peter 2:13-17, praying-for-leaders' alone",
+    [
+     21
+    ]
+   ],
+   [
+    "a passage used to adjudicate a modern application",
+    [
+     28,
+     30,
+     31
+    ]
+   ]
+  ]
+ },
+ "grace-not-earned": {
+  "covers": [
+   "Grace, not earned: saved by grace, saved not by works, the gift of God, nothing to boast about, unmerited favor.",
+   [
+    2,
+    4,
+    9,
+    10,
+    11,
+    12
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "grumbling-and-complaining": {
+  "covers": [
+   "Complaint AGAINST God and his leaders: the wilderness register, 1 Corinthians 10:10's own subject; grumbling, complaining, murmuring in the wilderness.",
+   [
+    8,
+    9,
+    10,
+    30,
+    32,
+    33,
+    36
+   ]
+  ],
+  "not": [
+   "Not lament, which is complaint brought TO God in faith (wrestling-with-god carries that register today).",
+   [
+    10,
+    11,
+    12
+   ]
+  ],
+  "rules_out": [
+   [
+    "the lament psalms' complaint vocabulary (Psalm 88; 13; Lamentations 3): the other register",
+    [
+     12,
+     13,
+     14
+    ]
+   ]
+  ]
+ },
+ "guidance": {
+  "covers": [
+   "God's guidance: guidance, direction for my life, God's will for my life, 'guide me', 'direct my steps'.",
+   [
+    3,
+    20,
+    24,
+    25,
+    28,
+    29,
+    30,
+    32
+   ]
+  ],
+  "not": [
+   "Proverbs 3:5-6 is deliberately not anchored here (trust-in-god's), and guidance is a promise to God's people, not private oracle-on-demand.",
+   [
+    8,
+    9,
+    46,
+    47
+   ]
+  ],
+  "rules_out": [
+   [
+    "Proverbs 3:5-6, the anchor of trust-in-god",
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   [
+    "a passage presented as private oracle-on-demand (Isaiah 30:21 is in context a promise to returned Israel after discipline)",
+    [
+     45,
+     46,
+     47
+    ]
+   ],
+   [
+    "God's own counsels and decrees, a different sense",
+    [
+     5,
+     6
+    ]
+   ]
+  ]
+ },
+ "hardness-of-heart": {
+  "covers": [
+   "The hardened heart: Pharaoh hardened his heart, 'do not harden your hearts', and the self-examination query 'is my heart hardened'; the text carries both directions.",
+   [
+    6,
+    7,
+    8,
+    9,
+    10,
+    40,
+    41,
+    43,
+    44
+   ]
+  ],
+  "not": [
+   "It describes both directions (Pharaoh hardens his own heart and the LORD hardens it) and adjudicates neither; not repentance's turning register nor sin's wages-diagnosis register.",
+   [
+    8,
+    9,
+    10,
+    11,
+    16,
+    17
+   ]
+  ],
+  "rules_out": [
+   [
+    "Romans 6:23 as the answer to 'hardened heart': the wrong text",
+    [
+     17,
+     18
+    ]
+   ],
+   [
+    "Romans 2:5 (inside divine-judgment's span) and Matthew 19:8 (inside the divorce teaching's span)",
+    [
+     24,
+     25,
+     26,
+     27
+    ]
+   ],
+   [
+    "a reading that adjudicates between the two directions",
+    [
+     8,
+     10,
+     11
+    ]
+   ]
+  ]
+ },
+ "harmony-with-others": {
+  "covers": [
+   "The peaceable-relations register: living at peace with everyone, keeping unity, refusing quarrels, bearing with one another.",
+   [
+    8,
+    9,
+    14,
+    16,
+    20,
+    21
+   ]
+  ],
+  "not": [
+   "Deliberately distinct from loving-others (the love command itself) and forgiving-others (repair after offense).",
+   [
+    7,
+    8
+   ]
+  ],
+  "rules_out": [],
+  "narrow_other": [
+   52
+  ]
+ },
+ "head-coverings": {
+  "covers": [
+   "The one-passage lookup: head coverings, should women cover their heads, praying with head covered; the whole pericope is one anchor.",
+   [
+    7,
+    8,
+    9,
+    14,
+    15,
+    27,
+    29,
+    31,
+    32
+   ]
+  ],
+  "not": [
+   "Kept separate from men-and-women-in-the-church (1 Timothy 2:8-15); inside 1 Corinthians 11, lords-supper keeps 11:23-26 and 11:28.",
+   [
+    7,
+    9,
+    10,
+    18
+   ]
+  ],
+  "rules_out": [
+   [
+    "1 Corinthians 11:23-26 and 11:28, lords-supper's",
+    [
+     18
+    ]
+   ],
+   [
+    "any passage beyond the one pericope: there is nothing else for the query to land on",
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    "a passage used to take a position on modern practice: describe and route, never adjudicate (gender roles are a named non-criterion)",
+    [
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    7,
+    14
+   ],
+   "accepts": false,
+   "why": "the file calls it a narrow one-passage design: the whole pericope is one anchor and there is nothing else for the query to land on"
+  }
+ },
+ "heavenly-reward": {
+  "covers": [
+   "The believer's reward: crowns and rewards as one promise family (crown of life, rewards in heaven, eternal reward); every anchor's reward is explicitly eschatological.",
+   [
+    2,
+    3,
+    8,
+    9,
+    11,
+    13,
+    14,
+    16
+   ]
+  ],
+  "not": [
+   "Not Christ presenting the church spotless (Ephesians 5:27 is his sanctifying work, not believer reward); 1 Peter 5:2-3 address elders' motives and are not anchored.",
+   [
+    3,
+    4,
+    32
+   ]
+  ],
+  "rules_out": [
+   [
+    "Ephesians 5:27, rejected as a lead",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "a reward that is not explicitly eschatological (a material frame)",
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   [
+    "1 Peter 5:2-3, elders' motives",
+    [
+     31,
+     32
+    ]
+   ]
+  ]
+ },
+ "hell": {
+  "covers": [
+   "Locates the passages where Scripture itself names the referent: hell, Gehenna, Hades, unquenchable fire, outer darkness.",
+   [
+    9,
+    10,
+    11,
+    31,
+    37,
+    41,
+    42,
+    43
+   ]
+  ],
+  "not": [
+   "The concept adjudicates nothing: no nature-of-hell position (duration or annihilation debates) is encoded.",
+   [
+    8,
+    9,
+    11,
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to encode a position in the duration or annihilation debates",
+    [
+     11,
+     12,
+     13
+    ]
+   ],
+   [
+    "the 'cut it off' sayings (Mark 9:43-48, Matthew 18:8-9) routed into a self-harm search",
+    [
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   ]
+  ],
+  "narrow_other": [
+   50
+  ]
+ },
+ "holiness": {
+  "covers": [
+   "Called to be holy: be holy, set apart, pursue holiness, sanctified, sanctification, and purity as the general call to holiness.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    23
+   ]
+  ],
+  "not": [
+   "sexual-purity keeps its multi-word phrases; the bare word purity belongs to the general call to holiness.",
+   [
+    13,
+    14
+   ]
+  ],
+  "rules_out": []
+ }
+}
