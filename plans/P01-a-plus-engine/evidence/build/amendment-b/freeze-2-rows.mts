@@ -22,10 +22,15 @@ for (const page of file.pages) {
     const rows = outcome.kind === 'discovery' ? outcome.results : [];
     counts.add(rows.length);
     if (index === 0) first = rows;
-    // A row says why it is shown; in a passage of several verses at least one verse says so too. A verse of a wider
-    // passage that does not itself hold the word or the theme's passage rightly carries no reason of its own (B4.4).
+    // A row says why it is shown; in a passage of several verses at least one verse says so too. In a following row a
+    // verse that does not itself hold the word or the theme's passage is context and rightly carries no reason of its
+    // own (so it was before amendment B too). In a row chosen for the search, or shown for a theme, every verse says
+    // why: a silent verse there is a fault (B4 critic, round 2).
+    const chosen = (row: any) => row.reasons.some((reason: any) => reason.label.startsWith('Chosen for this search') || reason.label.startsWith('Theme:'));
     const bare = rows.filter((row: any) => row.reasons.length === 0 || ((row.verses ?? []).length > 0 && row.verses.every((verse: any) => verse.reasons.length === 0)));
+    const silent = rows.filter((row: any) => chosen(row) && (row.verses ?? []).some((verse: any) => verse.reasons.length === 0));
     if (bare.length > 0) { wrong += 1; console.log(`  ${page.id} key ${index + 1}: ${bare.length} rows give no reason, or no verse of them does; first ${bare[0].reference}`); }
+    if (silent.length > 0) { wrong += 1; console.log(`  ${page.id} key ${index + 1}: ${silent.length} chosen or theme rows hold a verse with no reason; first ${silent[0].reference}`); }
   }
   const stated = file.rowCounts[page.id].after;
   const ok = counts.size === 1 && counts.has(stated);

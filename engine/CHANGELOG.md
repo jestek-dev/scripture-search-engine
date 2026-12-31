@@ -56,16 +56,21 @@ version cannot ship.
   where the verse holds neither the word nor a similar one, and it wins over a
   similar word it contains (`not futile` over `futile`). 0.15.0 was never
   released with these verses labelled `Similar word`.
-- **A chosen passage wider than its theme's own passage says so.** The source
-  line of `Chosen for this search` then reads `…; includes Titus 2:11-12 from
-  the theme: Freedom from bondage` on every verse of the row, and no verse of
-  that row carries a separate `Theme: …` reason.
+- **A passage that names a theme and is wider than that theme's own passage
+  says so.** This holds for a chosen passage and for a following one. The
+  source line of `Chosen for this search` then reads `…; includes Titus 2:11-12
+  from the theme: Freedom from bondage` on every verse of the row, and no verse
+  of that row carries a separate `Theme: …` reason. A chosen passage that rests
+  on the maintainer's approval alone names no theme and carries no such line,
+  whatever a theme holds inside it (Titus 2:11-14 on `crisis-k1`, Isaiah 54:4-6
+  on `crisis-j1`).
 - **`rankOptions.limit` must be a whole number of zero or more, or left out.**
   `createEngine` throws a `RangeError` for anything else (`-1` used to drop the
   last row of a page). `null` from a plain JavaScript app means the default;
   zero returns no results.
-  The limit is read once, when the engine is created: an app that writes to
-  its options object afterwards changes nothing.
+  The limit is read once, when the engine is created: an app that writes a new
+  limit to its options object afterwards changes nothing. (The other rank
+  options are still read on each call.)
 - `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
   search with no page returns what 0.14.0 returned.
 - **Schema acceptance is now v1–v10.** v10 adds the page columns to
