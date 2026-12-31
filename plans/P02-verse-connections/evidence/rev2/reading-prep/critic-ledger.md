@@ -416,7 +416,7 @@ round; they are applied (above) and were not sent back.
   second-coming beside caught-up-together on 1 Thessalonians 4:16-17 (the file names only caught-up-together, and the
   card is held to the file's words).
 - A count corrected: `card_registers.py` printed 32 sentences when I read it and 30 after the `covenant` and
-  `christ-the-cornerstone` fixes; 29 after F1r4-1.
+  `christ-the-cornerstone` fixes.
 
 **What no critic read in this part:** whole theme files at rounds 3 and 4 (cited lines and their surroundings only);
 the code of the checks (they ran them); cards 289 to 294 outside the T critic's reading of the six new themes.
