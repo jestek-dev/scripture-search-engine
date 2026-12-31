@@ -12,7 +12,7 @@ records:
     grade: central
     quotes: ["for this is written through the prophet", "out of you shall come a governor"]
     why: Asked where the Christ would be born, the chief priests and scribes answer Bethlehem from the prophet, and Matthew sets their answer beside the birth of Jesus there.
-    speakers: [prophet-or-apostle-teaching]
+    speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -47,7 +47,7 @@ records:
     mode: narrative
     polarity: supports
     sources:
-      - {id: mhc, locator: "2:11", sentence: "As the queen of the south, so the wise men of the east, will rise up in judgment against the men of that generation, and of this too, and will condemn them; for they came from a far country, to worship Christ; while the Jews, his kinsmen, would not stir a step, would not go to the next town to bid him welcome."}
+      - {id: mhc, locator: "2:2", sentence: "Note, Those in whose hearts the day-star is risen, to give them any thing of the knowledge of Christ, must make it their business to worship him."}
     search: bow down before him
     names: ["wise men"]
   - at: 2:9-12
@@ -150,13 +150,13 @@ records:
     theme: refuge-and-justice-for-the-oppressed
     grade: direct
     quotes: ["Arise and take the young child and his mother, and flee into Egypt"]
-    why: God's own word to a family threatened by a violent man is to get up and flee, and to stay away while he is a danger.
+    why: God's word to Joseph, with the child Jesus threatened by a violent king, is to get up and flee, and to stay away while he is a danger.
     speakers: [angel]
     treated: affirmed
     mode: narrative
     polarity: supports
     sources:
-      - {id: mhc, locator: "2:13", sentence: "We have here Christ's flight into Egypt to avoid the cruelty of Herod, and this was the effect of the wise men's enquiry after him; for, before that, the obscurity he lay in was his protection."}
+      - {id: mhc, locator: "2:13", sentence: "He that came to die for us, when his hour was not yet come, fled for his own safety."}
     search: not safe at home
     safe: yes
     names: ["flight to egypt"]
@@ -324,7 +324,6 @@ records:
     search: gods unseen hand
     safe: yes
     label: [election, not-cited-for-a-side]
-    names: ["flight to egypt"]
   - at: 2:19-23
     theme: messianic-prophecy
     grade: direct
@@ -336,8 +335,7 @@ records:
     polarity: supports
     sources:
       - {id: jfb, locator: "2:23", sentence: "The best explanation of the origin of this name appears to be that which traces it to the word netzer in Is 11:1 --the small twig, sprout, or sucker, which the prophet there says, \"shall come forth from the stem (or rather, 'stump') of Jesse, the branch which should fructify from his roots.\""}
-    search: the branch prophecy
-    names: ["flight to egypt"]
+    search: prophecies about jesus
   - at: 2:19-21
     theme: angels
     grade: direct
@@ -367,14 +365,18 @@ records:
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
   - at: 2:19-23
     theme: guidance
-    grade: supporting
+    grade: direct
     quotes: ["Being warned in a dream, he withdrew into the region of Galilee"]
-    why: God shows Joseph step by step when to return and where not to settle.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "God tells Joseph when to return and where to turn aside, and Joseph goes; it is an account of God's leading, not a promise of dreams."
+    sources: [{"id": "mhc", "locator": "2:22", "sentence": "God's people follow his direction whithersoever he leads them, wherever he lodges them."}]
+    search: "direction"
+    safe: yes
+    not_for: ["will god speak to me in a dream"]
 not_about:
   comforting-others: "Rachel refuses comfort; nothing is said of how to comfort anyone"
   fear-not: "Joseph fears Archelaus; no word tells him not to be afraid"

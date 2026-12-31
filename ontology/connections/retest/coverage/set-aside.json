@@ -1,0 +1,182 @@
+[
+ {
+  "record": "ecclesiastes/6.3-6.6/vanity-of-life",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "says the stillborn has rest and is better off than a joyless life"
+ },
+ {
+  "record": "ecclesiastes/6.3-6.6/vanity-of-life",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "wounds parents of a stillborn child"
+ },
+ {
+  "record": "ecclesiastes/6.10-6.12/vanity-of-life",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "calls life vain and asks what is good in it, with no answer in the range"
+ },
+ {
+  "record": "ecclesiastes/6.3-6.6/mortality",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "says the stillborn has rest and is better off than a joyless life"
+ },
+ {
+  "record": "ecclesiastes/6.3-6.6/mortality",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "wounds parents of a stillborn child"
+ },
+ {
+  "record": "ecclesiastes/6.10-6.12/mortality",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "calls life vain and asks what is good in it, with no answer in the range"
+ },
+ {
+  "record": "ezekiel/2.3-2.7/watchman-and-warning",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "tells one who lives among scorpions to stay and not fear their words"
+ },
+ {
+  "record": "ezekiel/2.6-2.6/fear-not",
+  "grade": "central",
+  "family": "abuse",
+  "reason": "tells one who lives among scorpions to stay and not fear their words"
+ },
+ {
+  "record": "judges/9.22-9.24/divine-judgment",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone tormented in mind may hear that God sends evil spirits on them"
+ },
+ {
+  "record": "judges/9.22-9.24/providence",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone tormented in mind may hear that God sends evil spirits on them"
+ },
+ {
+  "record": "matthew/13.10-13.15/hardness-of-heart",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone afraid God has shut them out reads that it is not given to them to know"
+ },
+ {
+  "record": "matthew/13.20-13.21/backsliding",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "tells someone who faltered under trouble that he had no root, and offers no way back"
+ },
+ {
+  "record": "matthew/13.24-13.30/why-god-allows-suffering",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "can be heard as telling her to leave the evildoer beside her until the judgment"
+ },
+ {
+  "record": "matthew/13.36-13.43/divine-judgment",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being cast into the furnace"
+ },
+ {
+  "record": "matthew/13.36-13.43/hell",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being cast into the furnace"
+ },
+ {
+  "record": "matthew/13.36-13.43/angels",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being cast into the furnace"
+ },
+ {
+  "record": "matthew/13.47-13.50/divine-judgment",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being thrown away and cast into the furnace"
+ },
+ {
+  "record": "matthew/13.47-13.50/hell",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being thrown away and cast into the furnace"
+ },
+ {
+  "record": "matthew/13.47-13.50/angels",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost reads of being thrown away and cast into the furnace"
+ },
+ {
+  "record": "matthew/2.16-2.18/grief-and-loss",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "shows a bereaved parent children killed and a mother beyond comfort, with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/pregnancy-and-child-loss",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "shows a bereaved parent children killed and a mother beyond comfort, with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/justice-and-oppression",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "a parent who has lost a child reads of children killed, with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/justice-and-oppression",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "shows violence against children and no rescue for them"
+ },
+ {
+  "record": "ecclesiastes/6.10-6.12/providence",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "What is was named long ago, and man cannot contend with the Mightier",
+  "by": "second-reader"
+ },
+ {
+  "record": "ezekiel/2.6-2.7/boldness-in-witness",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "Do not fear them; speak my words whether they hear or refuse",
+  "by": "second-reader"
+ },
+ {
+  "record": "judges/9.1-9.6/betrayal",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "Abimelech uses kinship to gain power and slaughters his own brothers",
+  "by": "second-reader"
+ },
+ {
+  "record": "matthew/2.16-2.18/messianic-prophecy",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "Matthew says Jeremiah's words were fulfilled here, though of the mothers, not Christ himself",
+  "by": "second-reader"
+ },
+ {
+  "record": "matthew/13.10-13.17/kingdom-of-heaven",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "The Kingdom's mysteries are given to disciples; why the Kingdom is told in parables",
+  "by": "second-reader"
+ },
+ {
+  "record": "matthew/13.47-13.50/kingdom-of-heaven",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "A Kingdom parable with Christ's own explanation of its end",
+  "by": "second-reader"
+ }
+]

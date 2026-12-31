@@ -74,15 +74,18 @@ records:
     label: [election, not-cited-for-a-side]
   - at: 9:56-57
     theme: vengeance
-    grade: supporting
+    grade: direct
     quotes: ["Thus God repaid the wickedness of Abimelech"]
-    why: God, not Jotham, repays the murder of the seventy brothers; the text shows this and does not draw a rule for the wronged.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
     label: [war-and-peace, not-cited-for-a-side]
+    was: not-the-main-subject
+    sources: [{"id": "kd", "locator": "9:56", "sentence": "In Jdg 9:56, Jdg 9:57, the historian closes this account with the remark, that in this manner God recompensed Abimelech and the citizens of Shechem, who had supported him in the murder of his brothers (Jdg 9:2), according to their doings."}]
+    why: "God himself repaid the murder of the seventy brothers, and Jotham's curse came on the men of Shechem."
+    search: "vengeance"
+    safe: yes
   - at: 9:7-20
     theme: justice-and-oppression
     grade: direct
@@ -93,7 +96,6 @@ records:
     mode: narrative
     polarity: warns
     sources:
-      - {id: torrey, locator: "Fatherless", point: "Jotham."}
       - {id: clarke, locator: "9:14", sentence: "The bramble or thorn, which, however useful as a hedge, is dangerous to come near; and is here the emblem of an impious, cruel, and oppressive king."}
     consulted: {kd: "agrees on the fable's aim at Abimelech"}
     search: corrupt leaders

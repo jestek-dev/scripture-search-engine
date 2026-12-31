@@ -1,0 +1,71 @@
+{"record_id":"hebrews/9.1-9.5/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.1-9.5/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Describes the earthly sanctuary and its rooms; God's dwelling there is not itself stated","safe":"yes"}
+{"record_id":"hebrews/9.6-9.8/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.6-9.8/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Says the way into God's presence was not yet open; closeness is lacking"}
+{"record_id":"hebrews/9.6-9.7/priesthood","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.6-9.7/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Describes the priests' continual service and the high priest's yearly entry","safe":"yes"}
+{"record_id":"hebrews/9.6-9.10/sacrifice-and-atonement","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.6-9.10/sacrifice-and-atonement","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The yearly blood offering described, and the limit of what those sacrifices could do","safe":"yes"}
+{"record_id":"hebrews/9.8-9.8/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.8-9.8/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Spirit is named as the one showing this; access is the point"}
+{"record_id":"hebrews/9.9-9.10/clean-and-unclean","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.9-9.10/clean-and-unclean","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Foods and washings appear in parenthesis; the point is offerings cannot perfect the conscience"}
+{"record_id":"hebrews/9.9-9.10/clean-and-unclean","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Says what foods, drinks and washings were: outward ordinances, unable to perfect the conscience","safe":"yes"}
+{"record_id":"hebrews/9.9-9.10/clean-and-unclean","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"fix","reason":"quotes: 'fleshly ordinances' does not carry clean and unclean; quote 'with foods and drinks and various washings' (9:10)"}
+{"record_id":"hebrews/9.11-9.12/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.11-9.12/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Entry into the heavenly sanctuary implies ascension; his blood and redemption are the point"}
+{"record_id":"hebrews/9.11-9.14/priesthood","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.11-9.14/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ comes as high priest, entering once for all with his own blood","safe":"yes"}
+{"record_id":"hebrews/9.11-9.12/redeemer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.11-9.12/redeemer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"By his own blood he obtained eternal redemption: the outcome the sentence declares","safe":"yes"}
+{"record_id":"hebrews/9.11-9.14/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.11-9.14/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ's own blood, offered to God, obtains redemption and cleanses","safe":"yes"}
+{"record_id":"hebrews/9.13-9.14/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.13-9.14/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Declares that Christ's blood cleanses the conscience, though not the conscience as moral law","safe":"yes"}
+{"record_id":"hebrews/9.13-9.14/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.13-9.14/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ's blood cleanses the guilty conscience, which outward rites could not","safe":"yes"}
+{"record_id":"hebrews/9.13-9.14/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.13-9.14/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sanctify describes the old rites; the main claim is a cleansed conscience"}
+{"record_id":"hebrews/9.13-9.14/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.13-9.14/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Through the eternal Spirit tells how Christ offered himself; it is not the subject"}
+{"record_id":"hebrews/9.13-9.14/trinity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.13-9.14/trinity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ, Spirit and God appear together, but the sentence is about cleansing"}
+{"record_id":"hebrews/9.13-9.14/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.13-9.14/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Serving the living God is the stated aim of cleansing, not the main statement"}
+{"record_id":"hebrews/9.15-9.20/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.15-9.20/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Mediator, death and blood: how the new and first covenants are put in force","safe":"yes"}
+{"record_id":"hebrews/9.15-9.15/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.15-9.15/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Eternal inheritance is promised to the called; reward or crown is not spoken of"}
+{"record_id":"hebrews/9.15-9.17/inheritance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.15-9.17/inheritance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The called receive the eternal inheritance, explained by a will and a death","safe":"yes"}
+{"record_id":"hebrews/9.15-9.15/mediator","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.15-9.15/mediator","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Card says Hebrews 9:15 is not claimed here, left with priesthood's register"}
+{"record_id":"hebrews/9.15-9.15/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.15-9.15/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"His death occurred for redemption of transgressions, the ground of the new covenant","safe":"yes"}
+{"record_id":"hebrews/9.18-9.22/sacrifice-and-atonement","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.18-9.22/sacrifice-and-atonement","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Moses' sprinkled blood and the law's rule: no remission without shed blood","safe":"yes"}
+{"record_id":"hebrews/9.18-9.22/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.18-9.22/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Speaks of blood under Moses; Christ's own death is not in the range"}
+{"record_id":"hebrews/9.22-9.26/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.22-9.26/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Remission needs blood, and Christ put away sin by sacrificing himself","safe":"yes"}
+{"record_id":"hebrews/9.23-9.26/priesthood","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.23-9.26/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ's one priestly entry and offering set against the high priest's yearly one","safe":"yes"}
+{"record_id":"hebrews/9.23-9.26/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"quotes: the only words quoted describe the old high priest; for 'great high priest' add 'into heaven itself, now to appear in the presence of God for us' (9:24)"}
+{"record_id":"hebrews/9.24-9.24/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.24-9.24/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ has entered heaven itself, now appearing before God for us","safe":"yes"}
+{"record_id":"hebrews/9.24-9.24/mediator","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.24-9.24/mediator","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Appearing before God for us implies a go-between; the entry is the statement"}
+{"record_id":"hebrews/9.24-9.24/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.24-9.24/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ is in God's presence for us; our own nearness is not stated"}
+{"record_id":"hebrews/9.24-9.28/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.24-9.28/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ offered once to put away sin and bear the sins of many","safe":"yes"}
+{"record_id":"hebrews/9.24-9.24/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.24-9.24/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Earthly holy places are the foil; Christ's entry into heaven is the point"}
+{"record_id":"hebrews/9.27-9.28/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.27-9.28/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Death once, then judgment, stated plainly, though it serves the comparison with Christ","safe":"yes"}
+{"record_id":"hebrews/9.28-9.28/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/9.28-9.28/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Eager waiting names hope's posture; Christ's offering and return are the statement"}
+{"record_id":"hebrews/9.28-9.28/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/9.28-9.28/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ bore sins and will appear to save those who wait for him","safe":"yes"}
+{"record_id":"hebrews/9.28-9.28/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/9.28-9.28/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ will appear a second time to save those waiting for him","safe":"yes"}

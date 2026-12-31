@@ -166,14 +166,19 @@ records:
     not_for: ["worried"]
   - at: 13:22
     theme: love-not-the-world
-    grade: supporting
+    grade: direct
     quotes: ["the cares of this age and the deceitfulness of riches"]
-    why: What this age worries about and prizes can crowd the word out of a hearer's life.
     speakers: [christ]
     treated: affirmed
     mode: parable
     polarity: supports
-    because: not-the-main-subject
+    was: not-the-main-subject
+    why: "Christ warns that what this age worries about and prizes can crowd the word out of a hearer's life."
+    to: "the disciples, to whom he explains the parable"
+    reach: "a warning for everyone who hears the word"
+    sources: [{"id": "mhc", "locator": "13:22", "sentence": "Care for another world would quicken the springing of this seed, but care for this world chokes it."}]
+    search: "worldliness"
+    safe: yes
   - at: 13:24-30
     theme: kingdom-of-heaven
     grade: central

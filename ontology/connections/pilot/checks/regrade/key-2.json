@@ -1,0 +1,1262 @@
+[
+{
+"id": "h1-001",
+"record": "2-chronicles/7.1-7.3/presence-of-god",
+"kind": "ask"
+},
+{
+"id": "h1-002",
+"record": "2-chronicles/7.3-7.3/mercy",
+"kind": "ask"
+},
+{
+"id": "h1-003",
+"record": "2-chronicles/7.6-7.6/praise",
+"kind": "ask"
+},
+{
+"id": "h1-004",
+"record": "2-chronicles/7.10-7.10/joy-in-the-lord",
+"kind": "weak"
+},
+{
+"id": "h1-005",
+"record": "job/6.14-6.14/kindness",
+"kind": "strong"
+},
+{
+"id": "h1-006",
+"record": "job/6.24-6.25/receiving-correction",
+"kind": "ask"
+},
+{
+"id": "h1-007",
+"record": "job/6.28-6.30/honesty",
+"kind": "ask"
+},
+{
+"id": "h1-008",
+"record": "job/7.21-7.21/forgiveness-of-sins",
+"kind": "weak"
+},
+{
+"id": "h1-009",
+"record": "job/8.8-8.9/mortality",
+"kind": "weak"
+},
+{
+"id": "h1-010",
+"record": "job/38.16-38.18/mortality",
+"kind": "not-about"
+},
+{
+"id": "h1-011",
+"record": "job/42.7-42.9/mediator",
+"kind": "ask"
+},
+{
+"id": "h1-012",
+"record": "job/42.7-42.9/comforting-others",
+"kind": "weak"
+},
+{
+"id": "h1-013",
+"record": "job/42.7-42.9/sacrifice-and-atonement",
+"kind": "ask"
+},
+{
+"id": "h1-014",
+"record": "job/42.13-42.15/parenting",
+"kind": "not-about"
+},
+{
+"id": "h1-015",
+"record": "job/42.16-42.17/aging-and-old-age",
+"kind": "ask"
+},
+{
+"id": "h1-016",
+"record": "psalms/109.4-109.5/prayer",
+"kind": "weak"
+},
+{
+"id": "h1-017",
+"record": "psalms/109.16-109.19/sin",
+"kind": "ask"
+},
+{
+"id": "h1-018",
+"record": "psalms/109.16-109.20/divine-judgment",
+"kind": "ask"
+},
+{
+"id": "h1-019",
+"record": "psalms/109.21-109.25/fasting",
+"kind": "weak"
+},
+{
+"id": "h1-020",
+"record": "psalms/109.26-109.31/slander-and-false-accusation",
+"kind": "ask"
+},
+{
+"id": "h1-021",
+"record": "ecclesiastes/1.16-1.18/wisdom-from-god",
+"kind": "not-about"
+},
+{
+"id": "h1-022",
+"record": "ecclesiastes/2.1-2.11/love-not-the-world",
+"kind": "ask"
+},
+{
+"id": "h1-023",
+"record": "ecclesiastes/2.4-2.11/money-and-possessions",
+"kind": "ask"
+},
+{
+"id": "h1-024",
+"record": "ecclesiastes/2.13-2.14/wisdom-from-god",
+"kind": "weak"
+},
+{
+"id": "h1-025",
+"record": "ecclesiastes/2.26-2.26/wisdom-from-god",
+"kind": "ask"
+},
+{
+"id": "h1-026",
+"record": "ecclesiastes/3.9-3.13/work-and-diligence",
+"kind": "ask"
+},
+{
+"id": "h1-027",
+"record": "ecclesiastes/9.3-9.3/sin",
+"kind": "ask"
+},
+{
+"id": "h1-028",
+"record": "ecclesiastes/9.7-9.7/joy-in-the-lord",
+"kind": "weak"
+},
+{
+"id": "h1-029",
+"record": "ecclesiastes/9.10-9.10/mortality",
+"kind": "ask"
+},
+{
+"id": "h1-030",
+"record": "ecclesiastes/9.11-9.12/providence",
+"kind": "not-about"
+},
+{
+"id": "h1-031",
+"record": "ecclesiastes/9.18-9.18/sin",
+"kind": "ask"
+},
+{
+"id": "h1-032",
+"record": "isaiah/52.1-52.12/restoration-of-israel",
+"kind": "strong"
+},
+{
+"id": "h1-033",
+"record": "isaiah/52.5-52.6/the-name-of-god",
+"kind": "ask"
+},
+{
+"id": "h1-034",
+"record": "isaiah/52.10-52.10/nations-and-peoples",
+"kind": "ask"
+},
+{
+"id": "h1-035",
+"record": "isaiah/52.11-52.12/gods-protection",
+"kind": "ask"
+},
+{
+"id": "h1-036",
+"record": "isaiah/52.13-52.15/nations-and-peoples",
+"kind": "ask"
+},
+{
+"id": "h1-037",
+"record": "isaiah/52.13-52.15/humble-exaltation",
+"kind": "ask"
+},
+{
+"id": "h1-038",
+"record": "isaiah/53.3-53.12/humble-exaltation",
+"kind": "ask"
+},
+{
+"id": "h1-039",
+"record": "isaiah/53.3-53.9/suffering-of-the-righteous",
+"kind": "ask"
+},
+{
+"id": "h1-040",
+"record": "isaiah/53.6-53.6/sin",
+"kind": "strong"
+},
+{
+"id": "h1-041",
+"record": "isaiah/53.9-53.9/honesty",
+"kind": "weak"
+},
+{
+"id": "h1-042",
+"record": "isaiah/53.10-53.12/resurrection",
+"kind": "ask"
+},
+{
+"id": "h1-043",
+"record": "matthew/5.3-5.3/good-news-for-the-poor",
+"kind": "ask"
+},
+{
+"id": "h1-044",
+"record": "matthew/5.9-5.9/harmony-with-others",
+"kind": "strong"
+},
+{
+"id": "h1-045",
+"record": "matthew/5.9-5.9/adoption-as-gods-children",
+"kind": "ask"
+},
+{
+"id": "h1-046",
+"record": "matthew/5.13-5.16/identity-in-christ",
+"kind": "weak"
+},
+{
+"id": "h1-047",
+"record": "matthew/5.14-5.16/glory-of-god",
+"kind": "ask"
+},
+{
+"id": "h1-048",
+"record": "matthew/5.21-5.22/taming-the-tongue",
+"kind": "ask"
+},
+{
+"id": "h1-049",
+"record": "matthew/5.27-5.28/thought-life",
+"kind": "ask"
+},
+{
+"id": "h1-050",
+"record": "matthew/5.43-5.48/holiness",
+"kind": "weak"
+},
+{
+"id": "h1-051",
+"record": "matthew/6.1-6.4/generosity",
+"kind": "strong"
+},
+{
+"id": "h1-052",
+"record": "matthew/6.1-6.4/good-works",
+"kind": "ask"
+},
+{
+"id": "h1-053",
+"record": "matthew/6.7-6.8/empty-worship",
+"kind": "ask"
+},
+{
+"id": "h1-054",
+"record": "matthew/6.9-6.10/kingdom-of-heaven",
+"kind": "ask"
+},
+{
+"id": "h1-055",
+"record": "matthew/6.10-6.10/surrender-to-god",
+"kind": "ask"
+},
+{
+"id": "h1-056",
+"record": "matthew/6.13-6.13/glory-of-god",
+"kind": "ask"
+},
+{
+"id": "h1-057",
+"record": "matthew/6.13-6.13/deliverance",
+"kind": "ask"
+},
+{
+"id": "h1-058",
+"record": "matthew/6.13-6.13/resisting-the-devil",
+"kind": "ask"
+},
+{
+"id": "h1-059",
+"record": "matthew/6.16-6.18/god-looks-at-the-heart",
+"kind": "ask"
+},
+{
+"id": "h1-060",
+"record": "matthew/6.24-6.24/surrender-to-god",
+"kind": "ask"
+},
+{
+"id": "h1-061",
+"record": "matthew/6.26-6.26/identity-in-christ",
+"kind": "ask"
+},
+{
+"id": "h1-062",
+"record": "matthew/6.26-6.26/gods-love",
+"kind": "weak"
+},
+{
+"id": "h1-063",
+"record": "matthew/7.7-7.11/gods-provision",
+"kind": "ask"
+},
+{
+"id": "h1-064",
+"record": "matthew/7.13-7.14/hell",
+"kind": "weak"
+},
+{
+"id": "h1-065",
+"record": "matthew/24.1-24.2/the-house-of-god",
+"kind": "ask"
+},
+{
+"id": "h1-066",
+"record": "matthew/24.6-24.8/providence",
+"kind": "weak"
+},
+{
+"id": "h1-067",
+"record": "matthew/24.9-24.13/do-not-lose-heart",
+"kind": "weak"
+},
+{
+"id": "h1-068",
+"record": "matthew/24.11-24.11/false-prophets",
+"kind": "strong"
+},
+{
+"id": "h1-069",
+"record": "matthew/24.20-24.20/prayer",
+"kind": "ask"
+},
+{
+"id": "h1-070",
+"record": "matthew/24.21-24.22/election-and-predestination",
+"kind": "weak"
+},
+{
+"id": "h1-071",
+"record": "matthew/24.23-24.26/signs-and-wonders",
+"kind": "ask"
+},
+{
+"id": "h1-072",
+"record": "matthew/24.29-24.31/angels",
+"kind": "ask"
+},
+{
+"id": "h1-073",
+"record": "matthew/24.37-24.41/divine-judgment",
+"kind": "ask"
+},
+{
+"id": "h1-074",
+"record": "matthew/24.45-24.47/blessing",
+"kind": "ask"
+},
+{
+"id": "h1-075",
+"record": "matthew/24.45-24.51/leadership",
+"kind": "ask"
+},
+{
+"id": "h1-076",
+"record": "mark/1.4-1.5/forgiveness-of-sins",
+"kind": "ask"
+},
+{
+"id": "h1-077",
+"record": "mark/1.9-1.11/holy-spirit",
+"kind": "ask"
+},
+{
+"id": "h1-078",
+"record": "mark/1.12-1.13/resisting-the-devil",
+"kind": "ask"
+},
+{
+"id": "h1-079",
+"record": "mark/1.16-1.18/sharing-your-faith",
+"kind": "ask"
+},
+{
+"id": "h1-080",
+"record": "mark/2.3-2.12/signs-and-wonders",
+"kind": "strong"
+},
+{
+"id": "h1-081",
+"record": "mark/2.23-2.28/sabbath-rest",
+"kind": "strong"
+},
+{
+"id": "h1-082",
+"record": "mark/2.23-2.28/deity-of-christ",
+"kind": "ask"
+},
+{
+"id": "h1-083",
+"record": "mark/3.1-3.6/prayer-for-healing",
+"kind": "ask"
+},
+{
+"id": "h1-084",
+"record": "mark/3.1-3.6/opposition-to-gods-work",
+"kind": "ask"
+},
+{
+"id": "h1-085",
+"record": "mark/3.13-3.15/sharing-your-faith",
+"kind": "ask"
+},
+{
+"id": "h1-086",
+"record": "mark/3.22-3.27/victory-in-christ",
+"kind": "ask"
+},
+{
+"id": "h1-087",
+"record": "mark/3.22-3.27/resisting-the-devil",
+"kind": "ask"
+},
+{
+"id": "h1-088",
+"record": "mark/3.28-3.30/divine-judgment",
+"kind": "weak"
+},
+{
+"id": "h1-089",
+"record": "mark/4.26-4.29/spiritual-growth",
+"kind": "weak"
+},
+{
+"id": "h1-090",
+"record": "mark/4.35-4.41/signs-and-wonders",
+"kind": "strong"
+},
+{
+"id": "h1-091",
+"record": "mark/4.35-4.41/deliverance",
+"kind": "ask"
+},
+{
+"id": "h1-092",
+"record": "mark/5.18-5.20/mercy",
+"kind": "ask"
+},
+{
+"id": "h1-093",
+"record": "mark/5.35-5.43/grief-and-loss",
+"kind": "weak"
+},
+{
+"id": "h1-094",
+"record": "mark/6.7-6.13/sharing-your-faith",
+"kind": "strong"
+},
+{
+"id": "h1-095",
+"record": "mark/6.12-6.13/repentance",
+"kind": "ask"
+},
+{
+"id": "h1-096",
+"record": "mark/6.12-6.13/prayer-for-healing",
+"kind": "ask"
+},
+{
+"id": "h1-097",
+"record": "mark/7.9-7.13/trustworthiness-of-scripture",
+"kind": "weak"
+},
+{
+"id": "h1-098",
+"record": "mark/7.20-7.23/sin",
+"kind": "strong"
+},
+{
+"id": "h1-099",
+"record": "mark/8.17-8.21/remembrance-and-memorials",
+"kind": "ask"
+},
+{
+"id": "h1-100",
+"record": "mark/8.22-8.26/signs-and-wonders",
+"kind": "strong"
+},
+{
+"id": "h1-101",
+"record": "mark/8.31-8.33/resurrection",
+"kind": "ask"
+},
+{
+"id": "h1-102",
+"record": "mark/9.7-9.8/honor-the-son",
+"kind": "ask"
+},
+{
+"id": "h1-103",
+"record": "mark/9.17-9.27/parenting",
+"kind": "weak"
+},
+{
+"id": "h1-104",
+"record": "mark/9.36-9.37/hospitality",
+"kind": "ask"
+},
+{
+"id": "h1-105",
+"record": "mark/9.41-9.41/good-works",
+"kind": "ask"
+},
+{
+"id": "h1-106",
+"record": "mark/9.43-9.48/discipleship",
+"kind": "weak"
+},
+{
+"id": "h1-107",
+"record": "mark/10.6-10.6/creation",
+"kind": "ask"
+},
+{
+"id": "h1-108",
+"record": "mark/10.13-10.16/blessing",
+"kind": "ask"
+},
+{
+"id": "h1-109",
+"record": "mark/10.21-10.22/generosity",
+"kind": "ask"
+},
+{
+"id": "h1-110",
+"record": "mark/10.26-10.27/grace-not-earned",
+"kind": "ask"
+},
+{
+"id": "h1-111",
+"record": "mark/10.32-10.34/resurrection",
+"kind": "ask"
+},
+{
+"id": "h1-112",
+"record": "mark/10.35-10.45/humble-exaltation",
+"kind": "ask"
+},
+{
+"id": "h1-113",
+"record": "mark/10.38-10.40/suffering-for-christ",
+"kind": "ask"
+},
+{
+"id": "h1-114",
+"record": "mark/10.45-10.45/servant-of-the-lord",
+"kind": "ask"
+},
+{
+"id": "h1-115",
+"record": "mark/11.7-11.10/messianic-prophecy",
+"kind": "ask"
+},
+{
+"id": "h1-116",
+"record": "mark/11.9-11.10/kingdom-of-heaven",
+"kind": "ask"
+},
+{
+"id": "h1-117",
+"record": "mark/11.15-11.17/empty-worship",
+"kind": "ask"
+},
+{
+"id": "h1-118",
+"record": "mark/11.15-11.17/prayer",
+"kind": "ask"
+},
+{
+"id": "h1-119",
+"record": "mark/12.1-12.11/the-cross",
+"kind": "ask"
+},
+{
+"id": "h1-120",
+"record": "mark/12.1-12.9/persecuted-for-gods-word",
+"kind": "ask"
+},
+{
+"id": "h1-121",
+"record": "mark/12.18-12.27/resurrection",
+"kind": "ask"
+},
+{
+"id": "h1-122",
+"record": "mark/12.24-12.27/studying-the-word",
+"kind": "ask"
+},
+{
+"id": "h1-123",
+"record": "mark/12.28-12.34/no-other-god",
+"kind": "ask"
+},
+{
+"id": "h1-124",
+"record": "mark/12.32-12.34/kingdom-of-heaven",
+"kind": "ask"
+},
+{
+"id": "h1-125",
+"record": "mark/12.32-12.34/empty-worship",
+"kind": "weak"
+},
+{
+"id": "h1-126",
+"record": "mark/12.35-12.37/holy-spirit",
+"kind": "weak"
+},
+{
+"id": "h1-127",
+"record": "mark/12.35-12.37/supremacy-of-christ",
+"kind": "ask"
+},
+{
+"id": "h1-128",
+"record": "mark/12.38-12.44/care-for-widows",
+"kind": "weak"
+},
+{
+"id": "h1-129",
+"record": "mark/12.38-12.40/justice-and-oppression",
+"kind": "ask"
+},
+{
+"id": "h1-130",
+"record": "mark/12.38-12.40/divine-judgment",
+"kind": "ask"
+},
+{
+"id": "h1-131",
+"record": "mark/12.38-12.40/humble-exaltation",
+"kind": "weak"
+},
+{
+"id": "h2-001",
+"record": "mark/13.7-13.8/fear-not",
+"kind": "ask"
+},
+{
+"id": "h2-002",
+"record": "mark/13.11-13.11/peace-of-god",
+"kind": "ask"
+},
+{
+"id": "h2-003",
+"record": "mark/13.19-13.20/providence",
+"kind": "ask"
+},
+{
+"id": "h2-004",
+"record": "mark/14.3-14.9/good-works",
+"kind": "ask"
+},
+{
+"id": "h2-005",
+"record": "mark/14.3-14.9/death-and-burial",
+"kind": "ask"
+},
+{
+"id": "h2-006",
+"record": "mark/14.23-14.24/covenant",
+"kind": "strong"
+},
+{
+"id": "h2-007",
+"record": "mark/14.25-14.25/kingdom-of-heaven",
+"kind": "ask"
+},
+{
+"id": "h2-008",
+"record": "mark/14.27-14.28/shepherds-and-the-flock",
+"kind": "ask"
+},
+{
+"id": "h2-009",
+"record": "mark/14.27-14.28/resurrection",
+"kind": "ask"
+},
+{
+"id": "h2-010",
+"record": "mark/14.43-14.46/betrayal",
+"kind": "strong"
+},
+{
+"id": "h2-011",
+"record": "mark/14.43-14.45/betrayal-and-marriage-crisis",
+"kind": "not-about"
+},
+{
+"id": "h2-012",
+"record": "mark/14.48-14.50/messianic-prophecy",
+"kind": "ask"
+},
+{
+"id": "h2-013",
+"record": "mark/14.48-14.50/loneliness",
+"kind": "weak"
+},
+{
+"id": "h2-014",
+"record": "mark/14.53-14.65/justice-and-oppression",
+"kind": "ask"
+},
+{
+"id": "h2-015",
+"record": "mark/14.61-14.62/second-coming",
+"kind": "ask"
+},
+{
+"id": "h2-016",
+"record": "mark/14.61-14.62/ascension",
+"kind": "ask"
+},
+{
+"id": "h2-017",
+"record": "mark/15.2-15.5/slander-and-false-accusation",
+"kind": "ask"
+},
+{
+"id": "h2-018",
+"record": "mark/15.10-15.10/envy-and-jealousy",
+"kind": "ask"
+},
+{
+"id": "h2-019",
+"record": "mark/15.33-15.39/lament",
+"kind": "ask"
+},
+{
+"id": "h2-020",
+"record": "mark/15.33-15.37/messianic-prophecy",
+"kind": "ask"
+},
+{
+"id": "h2-021",
+"record": "mark/15.44-15.47/resurrection",
+"kind": "not-about"
+},
+{
+"id": "h2-022",
+"record": "mark/16.14-16.14/hardness-of-heart",
+"kind": "ask"
+},
+{
+"id": "h2-023",
+"record": "mark/16.15-16.16/divine-judgment",
+"kind": "ask"
+},
+{
+"id": "h2-024",
+"record": "mark/16.15-16.16/faith",
+"kind": "ask"
+},
+{
+"id": "h2-025",
+"record": "mark/16.17-16.17/deliverance-from-demons",
+"kind": "ask"
+},
+{
+"id": "h2-026",
+"record": "mark/16.19-16.19/supremacy-of-christ",
+"kind": "ask"
+},
+{
+"id": "h2-027",
+"record": "luke/15.3-15.7/salvation",
+"kind": "ask"
+},
+{
+"id": "h2-028",
+"record": "luke/15.13-15.24/running-from-god",
+"kind": "ask"
+},
+{
+"id": "h2-029",
+"record": "luke/15.13-15.24/sin",
+"kind": "ask"
+},
+{
+"id": "h2-030",
+"record": "luke/15.25-15.32/grumbling-and-complaining",
+"kind": "ask"
+},
+{
+"id": "h2-031",
+"record": "luke/15.25-15.32/human-anger",
+"kind": "ask"
+},
+{
+"id": "h2-032",
+"record": "romans/9.1-9.3/loving-others",
+"kind": "weak"
+},
+{
+"id": "h2-033",
+"record": "romans/9.24-9.26/gods-love",
+"kind": "ask"
+},
+{
+"id": "h2-034",
+"record": "romans/9.30-9.33/faith",
+"kind": "ask"
+},
+{
+"id": "h2-035",
+"record": "romans/9.30-9.33/justification-by-faith",
+"kind": "strong"
+},
+{
+"id": "h2-036",
+"record": "romans/9.30-9.33/salvation",
+"kind": "ask"
+},
+{
+"id": "h2-037",
+"record": "romans/9.31-9.33/messianic-prophecy",
+"kind": "ask"
+},
+{
+"id": "h2-038",
+"record": "romans/9.31-9.33/christ-the-cornerstone",
+"kind": "strong"
+},
+{
+"id": "h2-039",
+"record": "romans/10.1-10.4/grace-not-earned",
+"kind": "ask"
+},
+{
+"id": "h2-040",
+"record": "romans/10.1-10.4/faith-and-works",
+"kind": "ask"
+},
+{
+"id": "h2-041",
+"record": "romans/10.1-10.1/prayer",
+"kind": "ask"
+},
+{
+"id": "h2-042",
+"record": "romans/10.8-10.10/resurrection",
+"kind": "ask"
+},
+{
+"id": "h2-043",
+"record": "romans/10.8-10.10/surrender-to-god",
+"kind": "ask"
+},
+{
+"id": "h2-044",
+"record": "romans/10.11-10.13/favoritism",
+"kind": "ask"
+},
+{
+"id": "h2-045",
+"record": "romans/10.14-10.18/those-who-never-heard",
+"kind": "ask"
+},
+{
+"id": "h2-046",
+"record": "romans/10.16-10.17/power-of-gods-word",
+"kind": "ask"
+},
+{
+"id": "h2-047",
+"record": "romans/10.20-10.21/slow-to-anger",
+"kind": "ask"
+},
+{
+"id": "h2-048",
+"record": "romans/11.5-11.6/justification-by-faith",
+"kind": "weak"
+},
+{
+"id": "h2-049",
+"record": "romans/11.25-11.27/hardness-of-heart",
+"kind": "ask"
+},
+{
+"id": "h2-050",
+"record": "romans/11.25-11.27/salvation",
+"kind": "ask"
+},
+{
+"id": "h2-051",
+"record": "romans/11.26-11.27/forgiveness-of-sins",
+"kind": "ask"
+},
+{
+"id": "h2-052",
+"record": "romans/11.26-11.27/messianic-prophecy",
+"kind": "ask"
+},
+{
+"id": "h2-053",
+"record": "romans/11.26-11.27/covenant",
+"kind": "ask"
+},
+{
+"id": "h2-054",
+"record": "romans/11.28-11.29/gods-unchanging-nature",
+"kind": "ask"
+},
+{
+"id": "h2-055",
+"record": "1-corinthians/11.8-11.12/creation",
+"kind": "weak"
+},
+{
+"id": "h2-056",
+"record": "1-corinthians/11.23-11.24/thanksgiving",
+"kind": "weak"
+},
+{
+"id": "h2-057",
+"record": "1-corinthians/14.23-14.25/presence-of-god",
+"kind": "ask"
+},
+{
+"id": "h2-058",
+"record": "ephesians/5.1-5.2/gods-love",
+"kind": "ask"
+},
+{
+"id": "h2-059",
+"record": "ephesians/5.5-5.5/idolatry",
+"kind": "weak"
+},
+{
+"id": "h2-060",
+"record": "ephesians/5.8-5.8/identity-in-christ",
+"kind": "strong"
+},
+{
+"id": "h2-061",
+"record": "ephesians/5.8-5.14/walking-in-the-light",
+"kind": "strong"
+},
+{
+"id": "h2-062",
+"record": "ephesians/5.14-5.14/light-and-darkness",
+"kind": "ask"
+},
+{
+"id": "h2-063",
+"record": "ephesians/5.14-5.14/repentance",
+"kind": "ask"
+},
+{
+"id": "h2-064",
+"record": "ephesians/5.15-5.17/wisdom-from-god",
+"kind": "ask"
+},
+{
+"id": "h2-065",
+"record": "ephesians/5.21-5.33/unity-of-the-church",
+"kind": "weak"
+},
+{
+"id": "h2-066",
+"record": "ephesians/5.25-5.27/the-cross",
+"kind": "ask"
+},
+{
+"id": "h2-067",
+"record": "ephesians/5.25-5.27/baptism",
+"kind": "weak"
+},
+{
+"id": "h2-068",
+"record": "ephesians/6.10-6.11/strength-in-weakness",
+"kind": "ask"
+},
+{
+"id": "h2-069",
+"record": "ephesians/6.13-6.17/victory-in-christ",
+"kind": "ask"
+},
+{
+"id": "h2-070",
+"record": "ephesians/6.23-6.23/peace-of-god",
+"kind": "weak"
+},
+{
+"id": "h2-071",
+"record": "ephesians/6.24-6.24/loving-god",
+"kind": "ask"
+},
+{
+"id": "h2-072",
+"record": "1-timothy/2.5-2.5/incarnation",
+"kind": "weak"
+},
+{
+"id": "h2-073",
+"record": "1-timothy/2.8-2.8/prayer",
+"kind": "strong"
+},
+{
+"id": "h2-074",
+"record": "hebrews/6.10-6.12/work-and-diligence",
+"kind": "ask"
+},
+{
+"id": "h2-075",
+"record": "hebrews/6.10-6.10/loving-others",
+"kind": "ask"
+},
+{
+"id": "h2-076",
+"record": "hebrews/6.11-6.12/faith",
+"kind": "ask"
+},
+{
+"id": "h2-077",
+"record": "hebrews/6.17-6.20/hope-in-despair",
+"kind": "weak"
+},
+{
+"id": "h2-078",
+"record": "hebrews/6.17-6.18/god-of-all-comfort",
+"kind": "ask"
+},
+{
+"id": "h2-079",
+"record": "hebrews/10.15-10.17/trustworthiness-of-scripture",
+"kind": "weak"
+},
+{
+"id": "h2-080",
+"record": "hebrews/10.19-10.22/jesus-the-only-way",
+"kind": "ask"
+},
+{
+"id": "h2-081",
+"record": "hebrews/10.23-10.23/do-not-lose-heart",
+"kind": "ask"
+},
+{
+"id": "h2-082",
+"record": "hebrews/10.24-10.25/day-of-the-lord",
+"kind": "weak"
+},
+{
+"id": "h2-083",
+"record": "hebrews/10.32-10.34/loving-others",
+"kind": "weak"
+},
+{
+"id": "h2-084",
+"record": "james/1.12-1.12/do-not-lose-heart",
+"kind": "strong"
+},
+{
+"id": "h2-085",
+"record": "james/1.17-1.17/gods-provision",
+"kind": "ask"
+},
+{
+"id": "h2-086",
+"record": "james/1.17-1.18/grace-not-earned",
+"kind": "weak"
+},
+{
+"id": "h2-087",
+"record": "james/1.21-1.25/studying-the-word",
+"kind": "ask"
+},
+{
+"id": "h2-088",
+"record": "james/1.22-1.25/blessing",
+"kind": "weak"
+},
+{
+"id": "h2-089",
+"record": "james/1.25-1.25/freedom-from-bondage",
+"kind": "weak"
+},
+{
+"id": "h2-090",
+"record": "james/1.26-1.26/taming-the-tongue",
+"kind": "strong"
+},
+{
+"id": "h2-091",
+"record": "james/1.27-1.27/comforting-others",
+"kind": "ask"
+},
+{
+"id": "h2-092",
+"record": "james/1.27-1.27/love-not-the-world",
+"kind": "ask"
+},
+{
+"id": "h2-093",
+"record": "james/2.1-2.1/deity-of-christ",
+"kind": "weak"
+},
+{
+"id": "h2-094",
+"record": "james/2.5-2.5/identity-in-christ",
+"kind": "ask"
+},
+{
+"id": "h2-095",
+"record": "james/2.10-2.11/the-ten-commandments",
+"kind": "not-about"
+},
+{
+"id": "h2-096",
+"record": "james/3.1-3.1/leadership",
+"kind": "strong"
+},
+{
+"id": "h2-097",
+"record": "james/3.2-3.2/self-control",
+"kind": "ask"
+},
+{
+"id": "h2-098",
+"record": "james/4.6-4.6/grace-not-earned",
+"kind": "ask"
+},
+{
+"id": "h2-099",
+"record": "james/4.13-4.17/stewardship-of-days",
+"kind": "ask"
+},
+{
+"id": "h2-100",
+"record": "james/5.11-5.11/blessing",
+"kind": "ask"
+},
+{
+"id": "h2-101",
+"record": "james/5.13-5.13/praise",
+"kind": "ask"
+},
+{
+"id": "h2-102",
+"record": "1-peter/2.6-2.7/faith",
+"kind": "ask"
+},
+{
+"id": "h2-103",
+"record": "1-peter/2.9-2.10/praise",
+"kind": "ask"
+},
+{
+"id": "h2-104",
+"record": "1-peter/2.9-2.10/sharing-your-faith",
+"kind": "ask"
+},
+{
+"id": "h2-105",
+"record": "1-peter/2.9-2.10/holiness",
+"kind": "ask"
+},
+{
+"id": "h2-106",
+"record": "1-peter/2.9-2.10/mercy",
+"kind": "ask"
+},
+{
+"id": "h2-107",
+"record": "1-peter/2.16-2.16/surrender-to-god",
+"kind": "ask"
+},
+{
+"id": "h2-108",
+"record": "1-peter/2.17-2.17/fear-of-the-lord",
+"kind": "ask"
+},
+{
+"id": "h2-109",
+"record": "1-peter/2.17-2.17/loving-others",
+"kind": "ask"
+},
+{
+"id": "h2-110",
+"record": "1-peter/3.10-3.12/taming-the-tongue",
+"kind": "ask"
+},
+{
+"id": "h2-111",
+"record": "1-peter/3.12-3.12/prayer",
+"kind": "ask"
+},
+{
+"id": "h2-112",
+"record": "1-peter/3.14-3.14/blessing",
+"kind": "ask"
+},
+{
+"id": "h2-113",
+"record": "1-peter/3.15-3.15/fear-of-the-lord",
+"kind": "ask"
+},
+{
+"id": "h2-114",
+"record": "1-peter/3.18-3.18/resurrection",
+"kind": "ask"
+},
+{
+"id": "h2-115",
+"record": "1-peter/3.18-3.18/presence-of-god",
+"kind": "ask"
+},
+{
+"id": "h2-116",
+"record": "1-peter/3.21-3.22/resurrection",
+"kind": "ask"
+},
+{
+"id": "h2-117",
+"record": "revelation/20.1-20.3/resisting-the-devil",
+"kind": "ask"
+},
+{
+"id": "h2-118",
+"record": "revelation/20.1-20.3/angels",
+"kind": "ask"
+},
+{
+"id": "h2-119",
+"record": "revelation/20.4-20.6/suffering-for-christ",
+"kind": "ask"
+},
+{
+"id": "h2-120",
+"record": "revelation/20.5-20.6/resurrection",
+"kind": "not-about"
+},
+{
+"id": "h2-121",
+"record": "revelation/20.7-20.10/hell",
+"kind": "ask"
+}
+]

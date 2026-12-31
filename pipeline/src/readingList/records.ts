@@ -284,6 +284,30 @@ export interface Review {
   grade: string;
   /** exceptions the reviewer confirms, by name (`RULE_1_EXCEPTION`) */
   exceptions?: readonly string[];
+  /** whether the reader called a central or direct record safe to show to someone in distress */
+  safe?: string;
+  /** set on a review of the finished row (`fix`, `lower`, `drop`, `unsafe`), which is no grade of its own */
+  row_check?: string;
+}
+
+/**
+ * The one exception to "the lower grade stands" (READERS-RULES section 10): one supporting grade for "not the main
+ * subject" is outvoted when every other reader, a blind third reader among them, says central or direct and the third
+ * says safe. Two supporting grades are never outvoted here. The record is then direct, never central. A doubt, a "not
+ * about", a "not safe" or a failed row still wins.
+ */
+export function raisedByThird(mine: readonly Review[]): boolean {
+  const strong = (v: Review): boolean => v.grade === 'central' || v.grade === 'direct';
+  const votes = mine.filter((v) => v.row_check === undefined);
+  const third = votes.filter((v) => v.role === 'third-reader');
+  return (
+    third.length > 0 &&
+    third.every((v) => strong(v) && v.safe === 'yes') &&
+    votes.filter(strong).length >= 2 &&
+    votes.filter((v) => v.grade === 'supporting').length === 1 &&
+    mine.every((v) => (strong(v) || v.grade === 'supporting') && v.safe !== 'no') &&
+    mine.every((v) => v.row_check === undefined || v.row_check === 'fix')
+  );
 }
 
 export interface Issue {
@@ -866,7 +890,9 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         const first = lowest('first-reader');
         const second = lowest('second-reader');
         if (mine.some((v) => v.grade === 'doubt') && status !== 'rejected') err('status', 'a reader doubts that the connection holds at all: doubt drops the record (rule 9)');
-        if (first && second) {
+        if (raisedByThird(mine)) {
+          if (grade !== 'direct') err('grade', 'must be direct: a blind third reader settled it so (never central)');
+        } else if (first && second) {
           if (rank(grade) !== Math.max(rank(first), rank(second))) err('grade', `must be the lower of the two readers\u2019 grades (${first}, ${second})`);
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
         // The text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it

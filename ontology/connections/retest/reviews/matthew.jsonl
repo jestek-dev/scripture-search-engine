@@ -1,0 +1,147 @@
+{"record_id":"matthew/13.10-13.17/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.10-13.17/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Knowing the mysteries is 'given'; the range explains parables, not God's choosing of people"}
+{"record_id":"matthew/13.10-13.15/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.10-13.15/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Callous hearts and closed eyes are the reason Christ gives for speaking in parables","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/13.10-13.17/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.10-13.17/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Kingdom's mysteries are given to disciples; why the Kingdom is told in parables","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/13.13-13.15/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.13-13.15/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"'Would turn again, and I would heal them' is one closing clause; blindness leads"}
+{"record_id":"matthew/13.16-13.17/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.16-13.17/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ says who is blessed and why: their eyes see what prophets longed for","safe":"yes"}
+{"record_id":"matthew/13.18-13.23/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.18-13.23/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Four ways of hearing the word; the good hearer understands and bears fruit","safe":"yes"}
+{"record_id":"matthew/13.18-13.19/resisting-the-devil","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.18-13.19/resisting-the-devil","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows the evil one snatching the word; says nothing of resisting him"}
+{"record_id":"matthew/13.18-13.19/satan","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.18-13.19/satan","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"States plainly what the evil one does to the word not understood","safe":"yes"}
+{"record_id":"matthew/13.20-13.21/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.20-13.21/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The rootless hearer receives with joy, endures a while, then falls: the range's whole point","safe":"yes"}
+{"record_id":"matthew/13.20-13.21/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.20-13.21/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Persecution for the word is the occasion; the hearer's lack of root is the point"}
+{"record_id":"matthew/13.22-13.22/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.22-13.22/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse warns that this age's cares and riches choke the word","safe":"yes"}
+{"record_id":"matthew/13.22-13.22/love-not-the-world","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Whole verse warns that this age's cares and riches choke the word","safe":"yes"}
+{"record_id":"matthew/13.22-13.22/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.22-13.22/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Names the deceitfulness of riches and says what it does; one of two chokers","safe":"yes"}
+{"record_id":"matthew/13.22-13.22/peace-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.22-13.22/peace-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Warns that cares choke the word; a warning, offering no peace to the anxious"}
+{"record_id":"matthew/13.24-13.30/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.24-13.30/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"A parable Christ tells to say what the Kingdom of Heaven is like","safe":"yes"}
+{"record_id":"matthew/13.24-13.30/patience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.24-13.30/patience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The householder waits until harvest; patience is implied, not what the parable states"}
+{"record_id":"matthew/13.24-13.30/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.24-13.30/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Asks where the weeds came from, answers an enemy, and says why removal waits","safe":"yes"}
+{"record_id":"matthew/13.34-13.35/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.34-13.35/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Both verses exist to say Christ's parables fulfil the prophet's words","safe":"yes"}
+{"record_id":"matthew/13.36-13.43/angels","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.36-13.43/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels are the reapers, agents in the judgment; the judgment is the subject"}
+{"record_id":"matthew/13.36-13.43/angels","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels are the reapers, agents of the judgment the explanation is about"}
+{"record_id":"matthew/13.36-13.43/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.36-13.43/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ explains the harvest: evildoers gathered out and burned, the righteous shining","safe":"yes"}
+{"record_id":"matthew/13.36-13.43/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.36-13.43/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The righteous shining is one closing promise; reward is not named and judgment leads"}
+{"record_id":"matthew/13.36-13.43/heavenly-reward","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mostly the weeds' judgment; only the last verse promises the righteous their glory","safe":"yes"}
+{"record_id":"matthew/13.36-13.43/hell","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.36-13.43/hell","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The furnace of fire, weeping and gnashing of teeth, is the stated end of evildoers","safe":"yes"}
+{"record_id":"matthew/13.36-13.43/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.36-13.43/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ interprets his Kingdom parable: its children, its cleansing and its final glory","safe":"yes"}
+{"record_id":"matthew/13.36-13.43/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.36-13.43/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Son of Man sends angels at the end; his return itself is not stated"}
+{"record_id":"matthew/13.37-13.39/satan","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.37-13.39/satan","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Names the devil as the enemy who sows the children of the evil one","safe":"yes"}
+{"record_id":"matthew/13.40-13.43/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.40-13.43/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"'Their Father' is a true passing word; the harvest judgment is the subject"}
+{"record_id":"matthew/13.44-13.46/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.44-13.46/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Selling all pictures cost, but following Christ is not named; the Kingdom's worth is"}
+{"record_id":"matthew/13.44-13.44/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.44-13.44/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joy is the finder's motive; the treasure's worth is the point"}
+{"record_id":"matthew/13.44-13.46/putting-god-first","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.44-13.46/putting-god-first","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Kingdom is worth more than everything else a person has","safe":"yes"}
+{"record_id":"matthew/13.44-13.46/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.44-13.46/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Both men give up all they have for the one treasure","safe":"yes"}
+{"record_id":"matthew/13.47-13.50/angels","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.47-13.50/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels carry out the separating; the judgment is what is taught"}
+{"record_id":"matthew/13.47-13.50/angels","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels carry out the separation; the parable is about the final sorting"}
+{"record_id":"matthew/13.47-13.50/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.47-13.50/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The net is told and explained for the final separating of wicked from righteous","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/13.47-13.50/hell","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/13.47-13.50/hell","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The furnace of fire is the stated end of the wicked; the separating leads","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/13.47-13.50/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/13.47-13.50/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"A Kingdom parable with Christ's own explanation of its end","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/13.47-13.50/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"unsafe","reason":"safe: the same verses are safe no in rows 2-031 and 2-032; alone they end at the furnace, 'the bad they threw away', and could wound someone in spiritual-despair","safe":"no"}
+{"record_id":"matthew/13.51-13.52/studying-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.51-13.52/studying-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The trained scribe brings out new and old; study is implied, teaching pictured"}
+{"record_id":"matthew/13.53-13.58/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.53-13.58/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows unbelief and its result, the opposite of faith; the rejection is the story"}
+{"record_id":"matthew/13.53-13.58/incarnation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.53-13.58/incarnation","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Offended neighbours name his family; nothing says the Word became flesh"}
+{"record_id":"matthew/13.53-13.58/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/13.53-13.58/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mighty works are asked about and withheld; the account is told for his rejection"}
+{"record_id":"matthew/2.1-2.12/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.1-2.12/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Men from the east come to worship; Gentile welcome is implied, never stated"}
+{"record_id":"matthew/2.1-2.6/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/2.1-2.6/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Where the Christ would be born is asked and answered from the prophet","safe":"yes"}
+{"record_id":"matthew/2.1-2.6/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"speakers: both quotes are the chief priests' and scribes' answer to Herod, citing the prophet; name them (affirmed, since Scripture is quoted), not prophet-or-apostle-teaching alone"}
+{"record_id":"matthew/2.1-2.12/seeking-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.1-2.12/seeking-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"They search for the newborn King; a reported act, with no lesson on seeking God"}
+{"record_id":"matthew/2.1-2.12/worship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/2.1-2.12/worship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"They come to worship him and fall down before him; the journey is for this","safe":"yes"}
+{"record_id":"matthew/2.1-2.12/worship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: the mhc sentence turns on condemning 'the Jews, his kinsmen' (rule 5); use mhc 2:2, 'Note, Those in whose hearts the day-star is risen, to give them any thing of the knowledge of Christ, must make it their business to worship him.'"}
+{"record_id":"matthew/2.4-2.6/shepherds-and-the-flock","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.4-2.6/shepherds-and-the-flock","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The ruler 'shall shepherd my people' is one clause; the birthplace is the answer"}
+{"record_id":"matthew/2.4-2.6/shepherds-and-the-flock","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The question is where Christ is born; shepherding describes the promised governor in one clause"}
+{"record_id":"matthew/2.7-2.13/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.7-2.13/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Herod's lie moves the plot; the range says nothing about telling the truth"}
+{"record_id":"matthew/2.9-2.12/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.9-2.12/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Costly gifts are part of their worship; nothing is taught about giving"}
+{"record_id":"matthew/2.9-2.12/guidance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.9-2.12/guidance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Star and dream lead them, but the account is told for worshiping the child"}
+{"record_id":"matthew/2.9-2.12/guidance","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Star and dream lead them; the account is told for worshiping the King"}
+{"record_id":"matthew/2.9-2.12/honor-the-son","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.9-2.12/honor-the-son","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The child Jesus is worshiped and given gifts, and the text lets it stand","safe":"yes"}
+{"record_id":"matthew/2.9-2.11/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.9-2.11/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Their great joy is a step on the way to the child"}
+{"record_id":"matthew/2.12-2.15/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.12-2.15/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joseph does at once what he is told; a reported act, no lesson drawn"}
+{"record_id":"matthew/2.13-2.15/angels","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.13-2.15/angels","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"An angel of the Lord appears and his warning drives the whole account","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/dreams-and-visions","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.13-2.15/dreams-and-visions","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God warns Joseph through a dream, and the flight follows from it","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/gods-protection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.13-2.15/gods-protection","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God keeps the child from Herod by warning Joseph to flee","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.13-2.15/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The stay in Egypt is told as fulfilling 'Out of Egypt I called my son'","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/refuge-and-justice-for-the-oppressed","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.13-2.15/refuge-and-justice-for-the-oppressed","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God orders flight from a violent man; the point is the preserving of his Son"}
+{"record_id":"matthew/2.13-2.15/refuge-and-justice-for-the-oppressed","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God himself tells them to flee a murderous ruler; seeking safety is obedience here","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/refuge-and-justice-for-the-oppressed","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"fix","reason":"source: the mhc sentence only reports the flight and how Herod learned of him; use mhc 2:13, 'He that came to die for us, when his hour was not yet come, fled for his own safety.'; why: say the family is Joseph's, with the child Jesus, so it is not read as a word spoken to every family"}
+{"record_id":"matthew/2.13-2.15/sojourners-and-strangers","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.13-2.15/sojourners-and-strangers","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The family lives in Egypt as fugitives; living as strangers is setting, not subject"}
+{"record_id":"matthew/2.13-2.15/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.13-2.15/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Herod hunts Christ himself; nothing is said of believers suffering for him"}
+{"record_id":"matthew/2.16-2.18/grief-and-loss","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.16-2.18/grief-and-loss","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Rachel weeps for children who are no more and will not be comforted","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"matthew/2.16-2.18/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.16-2.18/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Herod's rage starts the killing; the massacre and mourning are the account"}
+{"record_id":"matthew/2.16-2.18/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.16-2.18/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A tyrant ruler kills Bethlehem's children; the account is his crime and its grief","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"matthew/2.16-2.18/lament","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.16-2.18/lament","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mourning is quoted and described, not brought to God as a lament"}
+{"record_id":"matthew/2.16-2.18/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.16-2.18/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Matthew says Jeremiah's words were fulfilled here, though of the mothers, not Christ himself","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"matthew/2.16-2.18/pregnancy-and-child-loss","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.16-2.18/pregnancy-and-child-loss","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Mothers weep for their dead little ones; loss by murder, not miscarriage","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"matthew/2.19-2.21/angels","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.19-2.21/angels","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"An angel of the Lord appears to Joseph and sends the family home","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/dreams-and-visions","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.19-2.23/dreams-and-visions","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Two dreams, one with an angel, direct each step of the return","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/guidance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/2.19-2.23/guidance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God tells Joseph when to return and where to turn aside; direction makes the account","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/guidance","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God directs Joseph's each move by angel and dream; particular to him, not a pattern","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.19-2.23/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The settling in Nazareth is told as fulfilling what the prophets said","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: the text says 'Nazarene' and never mentions a branch; the link is one expositor's explanation of the name. Use 'prophecies about jesus'; names: 'flight to egypt' is 2:13-15; these verses are the return, so drop it or propose 'return from egypt'"}
+{"record_id":"matthew/2.19-2.23/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/2.19-2.23/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's ordering of events is implied by the fulfilment, not stated as the point"}
+{"record_id":"matthew/2.19-2.23/providence","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Herod's death, the warning and the move to Nazareth bring about what the prophets spoke","safe":"yes"}
+{"record_id":"matthew/2.19-2.23/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"fix","reason":"names: 'flight to egypt' is 2:13-15; these verses are the return, so drop it or propose 'return from egypt'"}

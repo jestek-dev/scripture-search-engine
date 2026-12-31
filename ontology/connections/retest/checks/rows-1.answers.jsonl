@@ -1,0 +1,48 @@
+{"id": "1-001", "ok": true}
+{"id": "1-003", "ok": true}
+{"id": "1-004", "ok": true}
+{"id": "1-007", "ok": true}
+{"id": "1-008", "ok": true}
+{"id": "1-011", "ok": true}
+{"id": "1-016", "ok": true}
+{"id": "1-018", "ok": true}
+{"id": "1-020", "ok": true}
+{"id": "1-023", "ok": true}
+{"id": "1-025", "ok": true}
+{"id": "1-026", "ok": true}
+{"id": "1-027", "ok": true}
+{"id": "1-031", "ok": true}
+{"id": "1-033", "ok": true}
+{"id": "1-034", "ok": true}
+{"id": "1-036", "ok": false, "wrong": ["source: Torrey's heading is the stiff heart, not sin; Keil at 2:3 speaks of Ezekiel not being kept back by fear, and only mentions their sins", "search: 'what is sin' is not answered; rebellion is the reason for the sending, not explained"], "verdict": "lower"}
+{"id": "1-038", "ok": true}
+{"id": "1-040", "ok": true}
+{"id": "1-041", "ok": true}
+{"id": "1-042", "ok": true}
+{"id": "1-043", "ok": true}
+{"id": "1-045", "ok": true}
+{"id": "1-046", "ok": true}
+{"id": "1-048", "ok": false, "wrong": ["quotes: 'fleshly ordinances' does not carry clean and unclean; quote 'with foods and drinks and various washings' (9:10)"], "verdict": "fix"}
+{"id": "1-050", "ok": true}
+{"id": "1-051", "ok": true}
+{"id": "1-052", "ok": true}
+{"id": "1-053", "ok": true}
+{"id": "1-054", "ok": true}
+{"id": "1-059", "ok": true}
+{"id": "1-061", "ok": true}
+{"id": "1-063", "ok": true}
+{"id": "1-064", "ok": true}
+{"id": "1-066", "ok": true}
+{"id": "1-067", "ok": false, "wrong": ["quotes: the only words quoted describe the old high priest; for 'great high priest' add 'into heaven itself, now to appear in the presence of God for us' (9:24)"], "verdict": "fix"}
+{"id": "1-068", "ok": true}
+{"id": "1-071", "ok": true}
+{"id": "1-073", "ok": true}
+{"id": "1-075", "ok": true}
+{"id": "1-076", "ok": true}
+{"id": "1-079", "ok": false, "wrong": ["source: Torrey 'Fatherless: Jotham' says nothing of corrupt rulers; drop it and rest on Clarke 9:14, who does"], "verdict": "fix"}
+{"id": "1-080", "ok": true}
+{"id": "1-081", "ok": true}
+{"id": "1-082", "ok": true}
+{"id": "1-085", "ok": true}
+{"id": "1-086", "ok": true}
+{"id": "1-087", "ok": false, "wrong": ["why: 'no wronged person is told to take revenge' is not in the text; say only that God himself repaid the murders, and that Jotham's curse came on them"], "verdict": "fix"}

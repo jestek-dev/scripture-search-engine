@@ -27,7 +27,7 @@ import { parse } from 'yaml';
 import { validateCoverage, validateReaderBatches, type ReaderBatchEntry } from '../src/readingList/coverage.js';
 import { commentAt, commentsOn, cutExpositions, expositionCheck, isScripture, missingSources, mostlyScripture, ownSentences } from '../src/readingList/expositions.js';
 import { loadLists } from '../src/readingList/load.js';
-import { GRADES, overlaps, parseRef, recordId, slug, validateRecordFiles, within, type Issue, type Lists, type Passage, type Review } from '../src/readingList/records.js';
+import { GRADES, overlaps, parseRef, raisedByThird, recordId, slug, validateRecordFiles, within, type Issue, type Lists, type Passage, type Review } from '../src/readingList/records.js';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const LIST = join(REPO, 'ontology', 'reading-list');
@@ -297,6 +297,8 @@ interface Compiled {
   /** records with `safe: no`: for whom, and why */
   setAside: Obj[];
   because: string[];
+  /** the records the first reader called supporting for "not the main subject" and two others raised (section 10) */
+  was: string[];
   wide: Issue[];
   proposals: string[];
   questions: string[];
@@ -310,7 +312,7 @@ const batchFor = (book: string, chapter: number): string => register().find((b) 
 const LIST_KEYS = ['units', 'records', 'words_only', 'proposals', 'questions_for_jesse'];
 const MAP_KEYS = ['not_about', 'excluded', 'link_enough', 'torrey_no'];
 const SHEET_KEYS = ['book', 'chapter', ...LIST_KEYS, ...MAP_KEYS];
-const RECORD_KEYS = ['at', 'theme', 'grade', 'quotes', 'why', 'speakers', 'treated', 'mode', 'to', 'reach', 'polarity', 'sources', 'consulted', 'search', 'not_for', 'names', 'question', 'label', 'safe', 'unsafe_for', 'fulfils', 'because'];
+const RECORD_KEYS = ['at', 'theme', 'grade', 'quotes', 'why', 'speakers', 'treated', 'mode', 'to', 'reach', 'polarity', 'sources', 'consulted', 'search', 'not_for', 'names', 'question', 'label', 'safe', 'unsafe_for', 'fulfils', 'because', 'was'];
 /** what a reader states of every theme put under `words_only` (the rules say so) */
 const WORDS_ONLY = 'Shares scattered words only; nothing in the chapter is about this theme.';
 /** why a record stands at supporting; the last two are counted, since a source could raise them */
@@ -335,13 +337,14 @@ function compile(path: string): Compiled {
   const s = shortlist(book, chapter);
   if (!s) {
     err('sheet', 'book and chapter do not name a chapter of the text');
-    return { book, chapter, records: [], coverage: {}, errors, setAside: [], because: [], wide: [], proposals: [], questions: [] };
+    return { book, chapter, records: [], coverage: {}, errors, setAside: [], because: [], was: [], wide: [], proposals: [], questions: [] };
   }
   for (const k of LIST_KEYS) if (sheet[k] !== undefined && sheet[k] !== null && !Array.isArray(sheet[k])) err('sheet', `"${k}" must be a list (a dash before each entry)`);
   for (const k of MAP_KEYS) if (sheet[k] !== undefined && sheet[k] !== null && !isObj(sheet[k])) err('sheet', `"${k}" must be written as name: reason`);
   for (const k of ['proposals', 'questions_for_jesse']) if (!arr(sheet[k]).every((x) => typeof x === 'string')) err('sheet', `each entry of "${k}" is one line of text`);
   const setAside: Obj[] = [];
   const because: string[] = [];
+  const was: string[] = [];
   const batch = batchFor(book, chapter);
   const records: Obj[] = [];
   const wide: Issue[] = [];
@@ -422,6 +425,10 @@ function compile(path: string): Compiled {
       }
       if (r.because === 'capped' && !arr(r.speakers).length) wide.push({ record: label, field: 'because', message: 'says a cap lowered it: the second reader confirms which' });
     } else if (r.because !== undefined) err('because', 'is said only of a supporting record', label);
+    if (r.was !== undefined) {
+      if (r.was !== 'not-the-main-subject' || r.grade !== 'direct') err('was', 'is said only of a direct record that its first reader called supporting for "not-the-main-subject"', label);
+      was.push(recordId(p, str(r.theme)));
+    }
     const unsafe = obj(r.unsafe_for);
     if (r.safe === 'no' && Object.keys(unsafe).length === 0) err('unsafe_for', 'a "no" names the people it could wound and how: unsafe_for: {family: reason}', label);
     if (r.safe !== 'no' && r.unsafe_for !== undefined) err('unsafe_for', 'is said only with safe: no', label);
@@ -528,7 +535,7 @@ function compile(path: string): Compiled {
     records: records.map((r) => r.id),
     rulings,
   };
-  return { book, chapter, records, coverage, errors: errors.concat(), setAside, because, proposals: arr(sheet.proposals).map(str), questions: arr(sheet.questions_for_jesse).map(str), wide };
+  return { book, chapter, records, coverage, errors: errors.concat(), setAside, because, was, proposals: arr(sheet.proposals).map(str), questions: arr(sheet.questions_for_jesse).map(str), wide };
 }
 
 const ownDispute = (theme: string, p: Passage): boolean =>
@@ -556,10 +563,11 @@ function reviewsOf(books: readonly string[]): DeskReview[] {
 /**
  * Two readings become one record: the lower grade stands, a doubt or a
  * second reader's "not about" drops the record, and a second reader's "not safe" sets it aside. It never raises a
- * grade and never makes a record safe. Changes the records it is given, and
- * returns what is wrong with the reviews themselves.
+ * grade and never makes a record safe, but for the one exception of READERS-RULES section 10 (`raisedByThird`).
+ * Changes the records it is given, and returns what is wrong with the reviews themselves. `was`: the records the
+ * sheet says were raised, whose first reader wrote supporting.
  */
-function settle(records: readonly Obj[], reviews: readonly DeskReview[], setAside: Obj[] = []): Issue[] {
+function settle(records: readonly Obj[], reviews: readonly DeskReview[], setAside: Obj[] = [], was: ReadonlySet<string> = new Set()): Issue[] {
   const errors: Issue[] = [];
   const rank = (g: string): number => (GRADES as readonly string[]).indexOf(g);
   const by = new Map<string, DeskReview[]>();
@@ -568,9 +576,16 @@ function settle(records: readonly Obj[], reviews: readonly DeskReview[], setAsid
     const id = str(r.id);
     const mine = by.get(id) ?? [];
     by.delete(id);
+    const raised = raisedByThird(mine);
+    if (was.has(id) && !raised) errors.push({ record: id, field: 'review', message: 'the sheet says it was raised, and the reviews do not: two readers besides the first must call it strong, a blind third reader among them, and safe' });
+    if (raised && !was.has(id) && r.grade === 'supporting') errors.push({ record: id, field: 'review', message: 'two other readers call it strong: the sheet writes it as direct with "was: not-the-main-subject", or the third reading is withdrawn' });
     if (r.status === 'note' || mine.length === 0) continue;
-    if (mine.some((v) => v.role === 'first-reader' && v.grade !== r.grade)) {
+    if (mine.some((v) => v.role === 'first-reader' && v.grade !== (was.has(id) ? 'supporting' : r.grade))) {
       errors.push({ record: id, field: 'review', message: 'the sheet was graded again after the review: merge the reviews again' });
+      continue;
+    }
+    if (raised) {
+      r.grade = 'direct';
       continue;
     }
     const no = r.grade !== 'not-about' && mine.some((v) => v.grade === 'not-about');
@@ -608,7 +623,7 @@ function run(paths: readonly string[], write: boolean): number {
   const here = new Set(compiled.map((c) => `${slug(c.book)}/${c.chapter}.`));
   const reviews = reviewsOf(books).filter((v) => here.has(/^[^/]+\/\d+\./.exec(v.record_id)?.[0] ?? ''));
   const second: Obj[] = [];
-  errors.push(...settle([...files.values()].flat(), reviews, second));
+  errors.push(...settle([...files.values()].flat(), reviews, second, new Set(compiled.flatMap((c) => c.was))));
   if (write) {
     const read = new Set(reviews.filter((v) => v.role === 'second-reader').map((v) => v.record_id));
     for (const r of [...files.values()].flat()) if (r.status !== 'note' && !read.has(str(r.id))) errors.push({ record: str(r.id), field: 'review', message: 'was not graded by a second reader' });

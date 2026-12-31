@@ -18,7 +18,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
-import { overlaps, parseRef, slug, type Passage } from '../src/readingList/records.js';
+import { overlaps, parseRef, raisedByThird, slug, type Passage, type Review } from '../src/readingList/records.js';
 import { arr, cardText, compile, lists, obj, PILOT, range, sheetFiles, str, type Obj } from './readingDesk.js';
 
 const GRADES = ['central', 'direct', 'supporting', 'not-about'];
@@ -115,7 +115,23 @@ function answers(out: string, name: 'blind' | 'rows', wanted: readonly string[])
   if (name === 'blind') for (const [id, a] of got) if (rank(str(a.g)) < 0 && a.g !== 'doubt') throw new Error(`${id}: "${str(a.g)}" is not a grade`);
   return got;
 }
-const stillShown = (r: Obj, a: Obj): boolean => a.g !== 'doubt' && rank(lower(str(r.grade), str(a.g))) <= 1;
+/** the third readers' answers, `third.jsonl` in the same folder: {record_id, grade, safe, reason} (section 10) */
+const thirds = (out: string): Map<string, Obj[]> => {
+  const by = new Map<string, Obj[]>();
+  for (const x of jsonl(join(out, 'third.jsonl'))) by.set(str(x.record_id), [...(by.get(str(x.record_id)) ?? []), x]);
+  return by;
+};
+const wasSupporting = (): ReadonlySet<string> => new Set(sheetFiles().map(compile).flatMap((c) => c.was));
+/** the reviews of one record: the first reader's grade, the second's blind answer, and any third reader's */
+function votes(r: Obj, a: Obj, third: readonly Obj[], was: ReadonlySet<string>, model: string): Obj[] {
+  const id = str(r.id);
+  return [
+    { record_id: id, role: 'first-reader', model, grade: was.has(id) ? 'supporting' : r.grade },
+    { record_id: id, role: 'second-reader', model, grade: a.g === 'excluded' ? 'not-about' : str(a.g), reason: a.r, ...(a.s !== undefined ? { safe: a.s } : {}), ...(a.for !== undefined ? { unsafe_for: a.for } : {}) },
+    ...third.map((x) => ({ record_id: id, role: 'third-reader', model, grade: x.grade === 'excluded' ? 'not-about' : x.grade, reason: x.reason, ...(x.safe !== undefined ? { safe: x.safe } : {}) })),
+  ];
+}
+const stillShown = (vs: readonly Obj[]): boolean => raisedByThird(vs as unknown as Review[]) || vs.filter((v) => v.role !== 'third-reader').every((v) => v.grade === 'central' || v.grade === 'direct');
 
 /** a paper for a third reading: the given pairs, grouped by chapter, with nothing that tells who proposed them */
 function paper(file: string, items: string): void {
@@ -140,12 +156,13 @@ function rows(out: string): void {
   const key = keyOf(out);
   const said = answers(out, 'blind', key.map((k) => k.n));
   const all = new Map(records().map((r) => [str(r.id), r]));
+  const [third, was] = [thirds(out), wasSupporting()];
   for (const i of new Set(key.map((k) => k.reader))) {
     const lines: string[] = [];
     let n = 0;
     for (const k of key.filter((x) => x.reader === i && x.record !== undefined)) {
       const r = all.get(k.record!)!;
-      if (!stillShown(r, said.get(k.n)!)) continue;
+      if (!stillShown(votes(r, said.get(k.n)!, third.get(k.record!) ?? [], was, ''))) continue;
       n++;
       const p = r.passage as Passage;
       lines.push(`\n${k.n} | ${p.book} ${range(p)} | ${str(r.theme)} | search: ${str(r.test_search)}`);
@@ -172,7 +189,9 @@ function merge(out: string, model: string): void {
   const key = keyOf(out).filter((k) => k.record !== undefined);
   const said = answers(out, 'blind', key.map((k) => k.n));
   const all = new Map(records().map((r) => [str(r.id), r]));
-  const checked = answers(out, 'rows', key.filter((k) => stillShown(all.get(k.record!)!, said.get(k.n)!)).map((k) => k.n));
+  const [third, was] = [thirds(out), wasSupporting()];
+  const of = (k: Item): Obj[] => votes(all.get(k.record!)!, said.get(k.n)!, third.get(k.record!) ?? [], was, model);
+  const checked = answers(out, 'rows', key.filter((k) => stillShown(of(k))).map((k) => k.n));
   const files = new Map<string, string[]>();
   const table = new Map<string, number>();
   const count = (k: string): void => void table.set(k, (table.get(k) ?? 0) + 1);
@@ -183,8 +202,7 @@ function merge(out: string, model: string): void {
     const second = a.g === 'excluded' ? 'not-about' : str(a.g);
     count(`${str(r.grade)} -> ${second}`);
     const put = (x: Obj): void => void files.set(k.book, [...(files.get(k.book) ?? []), JSON.stringify(x)]);
-    put({ record_id: r.id, role: 'first-reader', model, grade: r.grade });
-    put({ record_id: r.id, role: 'second-reader', model, grade: second, reason: a.r, ...(a.s !== undefined ? { safe: a.s } : {}), ...(a.for !== undefined ? { unsafe_for: a.for } : {}) });
+    of(k).forEach(put);
     if (b && b.ok !== true) {
       count(`row check: ${str(b.verdict)}`);
       const grade = b.verdict === 'drop' ? 'doubt' : b.verdict === 'lower' ? lower('supporting', second) : second;

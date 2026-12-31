@@ -1,0 +1,41 @@
+{"id": "2-002", "ok": true}
+{"id": "2-005", "ok": true}
+{"id": "2-006", "ok": true}
+{"id": "2-008", "ok": true}
+{"id": "2-009", "ok": true}
+{"id": "2-011", "ok": true}
+{"id": "2-012", "ok": true}
+{"id": "2-014", "ok": true}
+{"id": "2-016", "ok": true}
+{"id": "2-017", "ok": true}
+{"id": "2-019", "ok": true}
+{"id": "2-021", "ok": true}
+{"id": "2-022", "ok": true}
+{"id": "2-024", "ok": true}
+{"id": "2-028", "ok": true}
+{"id": "2-029", "ok": true}
+{"id": "2-031", "ok": true}
+{"id": "2-032", "ok": true}
+{"id": "2-033", "ok": false, "wrong": ["safe: the same verses are safe no in rows 2-031 and 2-032; alone they end at the furnace, 'the bad they threw away', and could wound someone in spiritual-despair"], "verdict": "unsafe"}
+{"id": "2-039", "ok": false, "wrong": ["speakers: both quotes are the chief priests' and scribes' answer to Herod, citing the prophet; name them (affirmed, since Scripture is quoted), not prophet-or-apostle-teaching alone"], "verdict": "fix"}
+{"id": "2-041", "ok": false, "wrong": ["source: the mhc sentence turns on condemning 'the Jews, his kinsmen' (rule 5); use mhc 2:2, 'Note, Those in whose hearts the day-star is risen, to give them any thing of the knowledge of Christ, must make it their business to worship him.'"], "verdict": "fix"}
+{"id": "2-046", "ok": true}
+{"id": "2-049", "ok": true}
+{"id": "2-050", "ok": true}
+{"id": "2-051", "ok": true}
+{"id": "2-052", "ok": true}
+{"id": "2-053", "ok": false, "wrong": ["source: the mhc sentence only reports the flight and how Herod learned of him; use mhc 2:13, 'He that came to die for us, when his hour was not yet come, fled for his own safety.'", "why: say the family is Joseph's, with the child Jesus, so it is not read as a word spoken to every family"], "verdict": "fix"}
+{"id": "2-056", "ok": true}
+{"id": "2-058", "ok": true}
+{"id": "2-061", "ok": true}
+{"id": "2-062", "ok": true}
+{"id": "2-063", "ok": true}
+{"id": "2-064", "ok": true}
+{"id": "2-065", "ok": false, "wrong": ["search: the text says 'Nazarene' and never mentions a branch; the link is one expositor's explanation of the name. Use 'prophecies about jesus'", "names: 'flight to egypt' is 2:13-15; these verses are the return, so drop it or propose 'return from egypt'"], "verdict": "fix"}
+{"id": "2-066", "ok": false, "wrong": ["names: 'flight to egypt' is 2:13-15; these verses are the return, so drop it or propose 'return from egypt'"], "verdict": "fix"}
+{"id": "2-067", "ok": true}
+{"id": "2-068", "ok": true}
+{"id": "2-069", "ok": true}
+{"id": "2-071", "ok": true}
+{"id": "2-073", "ok": true}
+{"id": "2-075", "ok": true}

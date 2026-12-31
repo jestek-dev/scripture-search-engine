@@ -486,9 +486,14 @@ do not settle anything; this is written so that everyone knows it.
    against it, its safety has been asked and the answer is yes, and its row
    has passed the detail check. If any of these fails, supporting stands.
 3. **The trial's own records** marked supporting for "not the main subject"
-   are graded again by a fresh reader. One is raised only when two readers
-   who did not write it both say direct or central, at least one of them
-   under Version 3; the other conditions of point 2 hold.
+   are graded again by a fresh reader. One is raised only when every reader
+   who did not write it says direct or central, at least one of them under
+   Version 3. Where one of them said supporting, it stays supporting, unless
+   the theological critic answers that reader's reason from the verse's own
+   words, which must state what the card covers. A reason that concedes the
+   point ("unsaid", "X is the point") counts as supporting. The source must
+   speak to the card's own theme, not its neighbour. The other conditions of
+   point 2 hold.
 4. A doubt, a not-about or an exclusion from any reader still wins, whatever
    the others say. A held subject stays held.
 5. **Settling is finished and locked before the chapters of the miss check
@@ -503,5 +508,7 @@ do not settle anything; this is written so that everyone knows it.
 6. **Over-grading is measured too:** (c) of the records settled as direct or
    central in the same chapters, drawn at random and mixed with weak ones,
    the share a blind third reader puts at supporting or lower. The limit is
-   the same, one in five. The reading passes only if (a), (b) and (c) are all
+   one in ten, on at least 60 records (a strong grade that is wrong misleads;
+   one held back is only lower). Every one graded lower goes to the critic,
+   and raised records are reported apart. The reading passes only if (a), (b) and (c) are all
    within it. All three are fixed before the retest is read.

@@ -1,0 +1,26 @@
+{"record_id":"judges/9.1-9.6/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"judges/9.1-9.6/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Abimelech uses kinship to gain power and slaughters his own brothers","safe":"no","unsafe_for":"abuse"}
+{"record_id":"judges/9.7-9.21/courage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"judges/9.7-9.21/courage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jotham's risky public speech is reported, then he flees; no lesson is drawn"}
+{"record_id":"judges/9.7-9.20/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"judges/9.7-9.20/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Wrong done to Gideon's house is charged; civic justice is not the teaching"}
+{"record_id":"judges/9.7-9.20/justice-and-oppression","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jotham's fable exposes a worthless, murderous ruler and those who crowned him; 9:57 upholds it","safe":"yes"}
+{"record_id":"judges/9.7-9.20/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"fix","reason":"source: Torrey 'Fatherless: Jotham' says nothing of corrupt rulers; drop it and rest on Clarke 9:14, who does"}
+{"record_id":"judges/9.7-9.20/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"judges/9.7-9.20/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Fable of the worthy refusing and the bramble accepting rule: choosing a bad ruler","safe":"yes"}
+{"record_id":"judges/9.22-9.24/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"judges/9.22-9.24/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God acts so the brothers' blood comes back on Abimelech and Shechem","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"judges/9.22-9.24/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"judges/9.22-9.24/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Behind the treachery the narrator shows God steering events to repay bloodshed","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"judges/9.26-9.41/trusting-in-man","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"judges/9.26-9.41/trusting-in-man","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shechem's trust in Gaal is one step in a story of revolt and defeat"}
+{"record_id":"judges/9.46-9.49/idolatry","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"judges/9.46-9.49/idolatry","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The idol's temple is their failed refuge, a setting for the burning"}
+{"record_id":"judges/9.56-9.57/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"judges/9.56-9.57/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The narrator's verdict: God repaid Abimelech's and Shechem's wickedness","safe":"yes"}
+{"record_id":"judges/9.56-9.57/sin","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"judges/9.56-9.57/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Wickedness comes back on their own heads: sin's consequence stated outright","safe":"yes"}
+{"record_id":"judges/9.56-9.57/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"judges/9.56-9.57/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God himself repays the murders; no person is told to take revenge","safe":"yes"}
+{"record_id":"judges/9.56-9.57/vengeance","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God himself repays the murder of the seventy; repayment is the statement made","safe":"yes"}
+{"record_id":"judges/9.56-9.57/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: 'no wronged person is told to take revenge' is not in the text; say only that God himself repaid the murders, and that Jotham's curse came on them"}

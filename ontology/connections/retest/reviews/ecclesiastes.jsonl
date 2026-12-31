@@ -1,0 +1,26 @@
+{"record_id":"ecclesiastes/6.1-6.2/enjoying-gods-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/6.1-6.2/enjoying-gods-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows the lack: wealth given without power to enjoy it, the theme's reverse"}
+{"record_id":"ecclesiastes/6.1-6.2/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.1-6.2/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Riches that cannot be enjoyed; their danger to the soul is not taught"}
+{"record_id":"ecclesiastes/6.1-6.2/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/6.1-6.2/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The Preacher names having everything without enjoying it vanity and an evil disease","safe":"yes"}
+{"record_id":"ecclesiastes/6.3-6.6/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.3-6.6/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"All go to one place serves the point that joyless long life gains nothing"}
+{"record_id":"ecclesiastes/6.3-6.6/mortality","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"All go to one place, but the point is a long life without enjoying good"}
+{"record_id":"ecclesiastes/6.3-6.6/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.3-6.6/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Long life with no good is judged worse than never living","safe":"no","unsafe_for":"suicide-and-self-harm, illness-and-loss"}
+{"record_id":"ecclesiastes/6.7-6.9/contentment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.7-6.9/contentment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Appetite never filled; what the eyes see beats wandering desire","safe":"yes"}
+{"record_id":"ecclesiastes/6.7-6.9/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.7-6.9/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Toil never satisfies, wisdom gains no edge: vanity and chasing after wind","safe":"yes"}
+{"record_id":"ecclesiastes/6.7-6.9/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/6.7-6.9/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Labor is mentioned only to show appetite stays unfilled; no diligence taught"}
+{"record_id":"ecclesiastes/6.10-6.12/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/6.10-6.12/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Life spent like a shadow is a passing picture; the point is human ignorance"}
+{"record_id":"ecclesiastes/6.10-6.12/mortality","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Life like a shadow describes it; the point is man's limits and ignorance before God"}
+{"record_id":"ecclesiastes/6.10-6.12/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/6.10-6.12/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"What is was named long ago, and man cannot contend with the Mightier","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"ecclesiastes/6.10-6.12/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/6.10-6.12/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Words multiply vanity; who knows what is good in a vain, shadowlike life","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"ecclesiastes/6.10-6.12/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/6.10-6.12/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Says man cannot contend with the Mightier: resignation, against the theme's engagement"}

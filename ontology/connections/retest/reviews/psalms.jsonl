@@ -1,0 +1,18 @@
+{"record_id":"psalms/124.1-124.8/deliverance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"psalms/124.1-124.8/deliverance","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The whole psalm tells how the LORD rescued Israel from being swallowed","safe":"yes"}
+{"record_id":"psalms/124.1-124.8/gods-protection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/124.1-124.8/gods-protection","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The LORD on their side kept them from being prey; rescue is the first point","safe":"yes"}
+{"record_id":"psalms/124.1-124.8/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/124.1-124.8/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Israel is called to own the rescue and bless the LORD for it","safe":"yes"}
+{"record_id":"psalms/124.1-124.8/victory-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/124.1-124.8/victory-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The LORD is on their side against foes, but it tells of escape, not victory"}
+{"record_id":"psalms/124.6-124.8/praise","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"psalms/124.6-124.8/praise","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"'Blessed be the LORD' opens the range and gives the reasons for blessing him","safe":"yes"}
+{"record_id":"psalms/124.8-124.8/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/124.8-124.8/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"'Who made heaven and earth' is the ground of help, not the statement itself"}
+{"record_id":"psalms/124.8-124.8/refuge-in-trouble","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/124.8-124.8/refuge-in-trouble","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse confesses where help is found, answering the danger just told","safe":"yes"}
+{"record_id":"psalms/124.8-124.8/the-name-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/124.8-124.8/the-name-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The name stands for the LORD as helper; the name itself is not explained"}
+{"record_id":"psalms/124.8-124.8/trust-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/124.8-124.8/trust-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A plain confession of confidence: our help is in the LORD, the Maker","safe":"yes"}

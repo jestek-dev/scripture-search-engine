@@ -91,6 +91,8 @@ describe('the desk', () => {
     ['a "no" on safety that names nobody', (_s, r) => void (r.safe = 'no'), /names the people it could wound/],
     ['a family that is not on the list', (_s, r) => { r.safe = 'no'; r.unsafe_for = { sad: 'x' }; }, /"sad" is not one of/],
     ['a central record with no expositor read', (_s, r) => { r.sources = [{ id: 'torrey', locator: 'Praise', point: 'x' }]; r.consulted = undefined; }, /names at least one expositor/],
+    ['a raised record that is not direct', (_s, r) => void (r.was = 'not-the-main-subject'), /is said only of a direct record/],
+    ['a raised record its first reader had capped', (_s, r) => { r.grade = 'direct'; r.was = 'capped'; }, /is said only of a direct record/],
     ['a misspelt part of a record', (_s, r) => void (r.qoutes = []), /"qoutes" is not a part of a record/],
     ['a list written as something else', (s) => void (s.proposals = 'one line'), /"proposals" must be a list/],
     ['a quotation that is not in the text', (_s, r) => void (r.quotes = ['Praise the LORD, all you kings']), /quotes/],
@@ -178,6 +180,22 @@ describe('two readings become one record', () => {
     expect(r).toMatchObject({ status: 'rejected', safe_in_distress: 'no' });
     expect(aside).toMatchObject([{ record: 'x', family: 'abuse', by: 'second-reader' }]);
     expect(after('direct', [{ safe: 'yes' }], { safe_in_distress: 'no', status: 'rejected' }).r).toMatchObject({ status: 'rejected', safe_in_distress: 'no' });
+  });
+  it('one exception: a blind third reader who agrees that it is strong and safe raises it to direct, never central', () => {
+    const third = (g: string, more: Obj = {}): Obj => ({ role: 'third-reader', grade: g, safe: 'yes', ...more });
+    expect(after('central', [{ grade: 'supporting' }, third('central')])).toMatchObject({ r: { grade: 'direct', status: 'proposed' }, errors: [] });
+    for (const no of [[third('direct', { safe: 'no' })], [third('direct', { safe: undefined })], [third('direct'), third('supporting')], [third('direct'), { grade: 'supporting', row_check: 'lower' }]]) expect(after('central', [{ grade: 'supporting' }, ...no]).r.grade).toBe('supporting');
+    expect(after('central', [{ grade: 'not-about' }, third('direct')]).r.status).toBe('rejected');
+    expect(after('central', [{ grade: 'doubt' }, third('direct')]).r.status).toBe('rejected');
+    expect(after('supporting', [{ grade: 'direct' }, third('direct')]).errors).toHaveLength(1); // the sheet does not say so
+    const raised = (second: string, ...more: Obj[]): { r: Obj; errors: unknown[] } => {
+      const r: Obj = { id: 'x', grade: 'direct', status: 'proposed' };
+      const rs = [{ role: 'first-reader', grade: 'supporting' }, { role: 'second-reader', grade: second }, ...more].map((v) => ({ record_id: 'x', ...v })) as unknown as Parameters<typeof settle>[1];
+      return { r, errors: settle([r], rs, [], new Set(['x'])) };
+    };
+    expect(raised('direct', third('direct'))).toMatchObject({ r: { grade: 'direct' }, errors: [] });
+    expect(raised('supporting', third('direct'), third('central')).errors).toHaveLength(1); // two against two is not agreement
+    expect(raised('direct').errors).toHaveLength(1); // no blind third reader
   });
   it('refuses a review of an older sheet, or of a record that is not there', () => {
     expect(settle([{ id: 'x', grade: 'direct', status: 'proposed' }], [{ record_id: 'x', role: 'first-reader', grade: 'central' }])).toHaveLength(1);

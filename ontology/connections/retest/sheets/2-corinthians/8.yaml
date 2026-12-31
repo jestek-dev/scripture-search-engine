@@ -123,10 +123,8 @@ records:
     not_for: ["he says i have to give him money to prove i love him"]
   - at: "8:24"
     theme: loving-others
-    grade: supporting
-    because: not-the-main-subject
+    grade: direct
     quotes: ["show the proof of your love to them"]
-    why: The church is to show the messengers its love openly; the point is the finished gift and Paul's boast about them.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -134,6 +132,11 @@ records:
     reach: an instance of the love in deed that all believers owe one another
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    was: not-the-main-subject
+    why: "The verse's one command is to show love openly: the church proves it by what it does for the brothers sent to it and by finishing its gift."
+    sources: [{"id": "mhc", "locator": "8:24", "sentence": "Wherefore, upon the whole, he exhorts them to show their liberality, answerable to the great expectation others had concerning them at this time, that these messengers of the churches, and the churches themselves, might see a full proof of their love to God and to their afflicted brethren, and that it was with good reason the apostle had even boasted on their behalf, v. 24 ."}]
+    search: "love one another"
+    safe: yes
   - at: 8:4-5
     theme: surrender-to-god
     grade: direct

@@ -1,0 +1,974 @@
+[
+ {
+  "n": "1-001",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.1-8.5/generosity"
+ },
+ {
+  "n": "1-002",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.1-8.2/joy-in-the-lord"
+ },
+ {
+  "n": "1-003",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.4-8.5/surrender-to-god"
+ },
+ {
+  "n": "1-004",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.7-8.12/generosity"
+ },
+ {
+  "n": "1-005",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.7-8.12/loving-others"
+ },
+ {
+  "n": "1-006",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.9-8.9/gods-love"
+ },
+ {
+  "n": "1-007",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.9-8.9/grace-not-earned"
+ },
+ {
+  "n": "1-008",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.9-8.9/incarnation"
+ },
+ {
+  "n": "1-009",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.9-8.9/servanthood"
+ },
+ {
+  "n": "1-010",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.12-8.12/god-looks-at-the-heart"
+ },
+ {
+  "n": "1-011",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.13-8.15/generosity"
+ },
+ {
+  "n": "1-012",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.13-8.15/gods-provision"
+ },
+ {
+  "n": "1-013",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.16-8.17/providence"
+ },
+ {
+  "n": "1-014",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.16-8.16/thanksgiving"
+ },
+ {
+  "n": "1-015",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.19-8.19/glory-of-god"
+ },
+ {
+  "n": "1-016",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.19-8.21/stewardship"
+ },
+ {
+  "n": "1-017",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.20-8.21/honesty"
+ },
+ {
+  "n": "1-018",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.20-8.21/integrity"
+ },
+ {
+  "n": "1-019",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.23-8.24/supporting-gospel-workers"
+ },
+ {
+  "n": "1-020",
+  "reader": 1,
+  "book": "2 Corinthians",
+  "record": "2-corinthians/8.24-8.24/loving-others"
+ },
+ {
+  "n": "1-021",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.1-6.2/enjoying-gods-gifts"
+ },
+ {
+  "n": "1-022",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.1-6.2/money-and-possessions"
+ },
+ {
+  "n": "1-023",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.1-6.2/vanity-of-life"
+ },
+ {
+  "n": "1-024",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.3-6.6/mortality"
+ },
+ {
+  "n": "1-025",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.3-6.6/vanity-of-life"
+ },
+ {
+  "n": "1-026",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.7-6.9/contentment"
+ },
+ {
+  "n": "1-027",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.7-6.9/vanity-of-life"
+ },
+ {
+  "n": "1-028",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.7-6.9/work-and-diligence"
+ },
+ {
+  "n": "1-029",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.10-6.12/mortality"
+ },
+ {
+  "n": "1-030",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.10-6.12/providence"
+ },
+ {
+  "n": "1-031",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.10-6.12/vanity-of-life"
+ },
+ {
+  "n": "1-032",
+  "reader": 1,
+  "book": "Ecclesiastes",
+  "record": "ecclesiastes/6.10-6.12/wrestling-with-god"
+ },
+ {
+  "n": "1-033",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.1-2.2/empowered-by-the-spirit"
+ },
+ {
+  "n": "1-034",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.3-2.5/hardness-of-heart"
+ },
+ {
+  "n": "1-035",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.3-2.7/persecuted-for-gods-word"
+ },
+ {
+  "n": "1-036",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.3-2.5/sin"
+ },
+ {
+  "n": "1-037",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.3-2.7/watchman-and-warning"
+ },
+ {
+  "n": "1-038",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.6-2.7/boldness-in-witness"
+ },
+ {
+  "n": "1-039",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.6-2.7/do-not-lose-heart"
+ },
+ {
+  "n": "1-040",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.6-2.6/fear-not"
+ },
+ {
+  "n": "1-041",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.8-3.3/delight-in-the-word"
+ },
+ {
+  "n": "1-042",
+  "reader": 1,
+  "book": "Ezekiel",
+  "record": "ezekiel/2.8-2.8/obedience-to-the-word"
+ },
+ {
+  "n": "1-043",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.1-9.5/the-house-of-god"
+ },
+ {
+  "n": "1-044",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.6-9.8/presence-of-god"
+ },
+ {
+  "n": "1-045",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.6-9.7/priesthood"
+ },
+ {
+  "n": "1-046",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.6-9.10/sacrifice-and-atonement"
+ },
+ {
+  "n": "1-047",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.8-9.8/holy-spirit"
+ },
+ {
+  "n": "1-048",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.9-9.10/clean-and-unclean"
+ },
+ {
+  "n": "1-049",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.11-9.12/ascension"
+ },
+ {
+  "n": "1-050",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.11-9.14/priesthood"
+ },
+ {
+  "n": "1-051",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.11-9.12/redeemer"
+ },
+ {
+  "n": "1-052",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.11-9.14/the-cross"
+ },
+ {
+  "n": "1-053",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/conscience"
+ },
+ {
+  "n": "1-054",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/forgiveness-of-sins"
+ },
+ {
+  "n": "1-055",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/holiness"
+ },
+ {
+  "n": "1-056",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/holy-spirit"
+ },
+ {
+  "n": "1-057",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/trinity"
+ },
+ {
+  "n": "1-058",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.13-9.14/worship"
+ },
+ {
+  "n": "1-059",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.15-9.20/covenant"
+ },
+ {
+  "n": "1-060",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.15-9.15/heavenly-reward"
+ },
+ {
+  "n": "1-061",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.15-9.17/inheritance"
+ },
+ {
+  "n": "1-062",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.15-9.15/mediator"
+ },
+ {
+  "n": "1-063",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.15-9.15/the-cross"
+ },
+ {
+  "n": "1-064",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.18-9.22/sacrifice-and-atonement"
+ },
+ {
+  "n": "1-065",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.18-9.22/the-cross"
+ },
+ {
+  "n": "1-066",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.22-9.26/forgiveness-of-sins"
+ },
+ {
+  "n": "1-067",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.23-9.26/priesthood"
+ },
+ {
+  "n": "1-068",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.24-9.24/ascension"
+ },
+ {
+  "n": "1-069",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.24-9.24/mediator"
+ },
+ {
+  "n": "1-070",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.24-9.24/presence-of-god"
+ },
+ {
+  "n": "1-071",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.24-9.28/the-cross"
+ },
+ {
+  "n": "1-072",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.24-9.24/the-house-of-god"
+ },
+ {
+  "n": "1-073",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.27-9.28/divine-judgment"
+ },
+ {
+  "n": "1-074",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.28-9.28/hope-in-god"
+ },
+ {
+  "n": "1-075",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.28-9.28/salvation"
+ },
+ {
+  "n": "1-076",
+  "reader": 1,
+  "book": "Hebrews",
+  "record": "hebrews/9.28-9.28/second-coming"
+ },
+ {
+  "n": "1-077",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.1-9.6/betrayal"
+ },
+ {
+  "n": "1-078",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.7-9.21/courage"
+ },
+ {
+  "n": "1-079",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.7-9.20/justice-and-oppression"
+ },
+ {
+  "n": "1-080",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.7-9.20/leadership"
+ },
+ {
+  "n": "1-081",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.22-9.24/divine-judgment"
+ },
+ {
+  "n": "1-082",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.22-9.24/providence"
+ },
+ {
+  "n": "1-083",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.26-9.41/trusting-in-man"
+ },
+ {
+  "n": "1-084",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.46-9.49/idolatry"
+ },
+ {
+  "n": "1-085",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.56-9.57/divine-judgment"
+ },
+ {
+  "n": "1-086",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.56-9.57/sin"
+ },
+ {
+  "n": "1-087",
+  "reader": 1,
+  "book": "Judges",
+  "record": "judges/9.56-9.57/vengeance"
+ },
+ {
+  "n": "2-001",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.10-13.17/election-and-predestination"
+ },
+ {
+  "n": "2-002",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.10-13.15/hardness-of-heart"
+ },
+ {
+  "n": "2-003",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.10-13.17/kingdom-of-heaven"
+ },
+ {
+  "n": "2-004",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.13-13.15/repentance"
+ },
+ {
+  "n": "2-005",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.16-13.17/blessing"
+ },
+ {
+  "n": "2-006",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.18-13.23/obedience-to-the-word"
+ },
+ {
+  "n": "2-007",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.18-13.19/resisting-the-devil"
+ },
+ {
+  "n": "2-008",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.18-13.19/satan"
+ },
+ {
+  "n": "2-009",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.20-13.21/backsliding"
+ },
+ {
+  "n": "2-010",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.20-13.21/suffering-for-christ"
+ },
+ {
+  "n": "2-011",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.22-13.22/love-not-the-world"
+ },
+ {
+  "n": "2-012",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.22-13.22/money-and-possessions"
+ },
+ {
+  "n": "2-013",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.22-13.22/peace-of-god"
+ },
+ {
+  "n": "2-014",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.24-13.30/kingdom-of-heaven"
+ },
+ {
+  "n": "2-015",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.24-13.30/patience"
+ },
+ {
+  "n": "2-016",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.24-13.30/why-god-allows-suffering"
+ },
+ {
+  "n": "2-017",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.34-13.35/messianic-prophecy"
+ },
+ {
+  "n": "2-018",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/angels"
+ },
+ {
+  "n": "2-019",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/divine-judgment"
+ },
+ {
+  "n": "2-020",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/heavenly-reward"
+ },
+ {
+  "n": "2-021",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/hell"
+ },
+ {
+  "n": "2-022",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/kingdom-of-heaven"
+ },
+ {
+  "n": "2-023",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.36-13.43/second-coming"
+ },
+ {
+  "n": "2-024",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.37-13.39/satan"
+ },
+ {
+  "n": "2-025",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.40-13.43/adoption-as-gods-children"
+ },
+ {
+  "n": "2-026",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.44-13.46/discipleship"
+ },
+ {
+  "n": "2-027",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.44-13.44/joy-in-the-lord"
+ },
+ {
+  "n": "2-028",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.44-13.46/putting-god-first"
+ },
+ {
+  "n": "2-029",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.44-13.46/surrender-to-god"
+ },
+ {
+  "n": "2-030",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.47-13.50/angels"
+ },
+ {
+  "n": "2-031",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.47-13.50/divine-judgment"
+ },
+ {
+  "n": "2-032",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.47-13.50/hell"
+ },
+ {
+  "n": "2-033",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.47-13.50/kingdom-of-heaven"
+ },
+ {
+  "n": "2-034",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.51-13.52/studying-the-word"
+ },
+ {
+  "n": "2-035",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.53-13.58/faith"
+ },
+ {
+  "n": "2-036",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.53-13.58/incarnation"
+ },
+ {
+  "n": "2-037",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/13.53-13.58/signs-and-wonders"
+ },
+ {
+  "n": "2-038",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.1-2.12/gentile-inclusion"
+ },
+ {
+  "n": "2-039",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.1-2.6/messianic-prophecy"
+ },
+ {
+  "n": "2-040",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.1-2.12/seeking-god"
+ },
+ {
+  "n": "2-041",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.1-2.12/worship"
+ },
+ {
+  "n": "2-042",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.4-2.6/shepherds-and-the-flock"
+ },
+ {
+  "n": "2-043",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.7-2.13/honesty"
+ },
+ {
+  "n": "2-044",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.9-2.12/generosity"
+ },
+ {
+  "n": "2-045",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.9-2.12/guidance"
+ },
+ {
+  "n": "2-046",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.9-2.12/honor-the-son"
+ },
+ {
+  "n": "2-047",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.9-2.11/joy-in-the-lord"
+ },
+ {
+  "n": "2-048",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.12-2.15/obedience-to-the-word"
+ },
+ {
+  "n": "2-049",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/angels"
+ },
+ {
+  "n": "2-050",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/dreams-and-visions"
+ },
+ {
+  "n": "2-051",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/gods-protection"
+ },
+ {
+  "n": "2-052",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/messianic-prophecy"
+ },
+ {
+  "n": "2-053",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/refuge-and-justice-for-the-oppressed"
+ },
+ {
+  "n": "2-054",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/sojourners-and-strangers"
+ },
+ {
+  "n": "2-055",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.13-2.15/suffering-for-christ"
+ },
+ {
+  "n": "2-056",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/grief-and-loss"
+ },
+ {
+  "n": "2-057",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/human-anger"
+ },
+ {
+  "n": "2-058",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/justice-and-oppression"
+ },
+ {
+  "n": "2-059",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/lament"
+ },
+ {
+  "n": "2-060",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/messianic-prophecy"
+ },
+ {
+  "n": "2-061",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.16-2.18/pregnancy-and-child-loss"
+ },
+ {
+  "n": "2-062",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.19-2.21/angels"
+ },
+ {
+  "n": "2-063",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.19-2.23/dreams-and-visions"
+ },
+ {
+  "n": "2-064",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.19-2.23/guidance"
+ },
+ {
+  "n": "2-065",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.19-2.23/messianic-prophecy"
+ },
+ {
+  "n": "2-066",
+  "reader": 2,
+  "book": "Matthew",
+  "record": "matthew/2.19-2.23/providence"
+ },
+ {
+  "n": "2-067",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.1-124.8/deliverance"
+ },
+ {
+  "n": "2-068",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.1-124.8/gods-protection"
+ },
+ {
+  "n": "2-069",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.1-124.8/thanksgiving"
+ },
+ {
+  "n": "2-070",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.1-124.8/victory-in-christ"
+ },
+ {
+  "n": "2-071",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.6-124.8/praise"
+ },
+ {
+  "n": "2-072",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.8-124.8/creation"
+ },
+ {
+  "n": "2-073",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.8-124.8/refuge-in-trouble"
+ },
+ {
+  "n": "2-074",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.8-124.8/the-name-of-god"
+ },
+ {
+  "n": "2-075",
+  "reader": 2,
+  "book": "Psalms",
+  "record": "psalms/124.8-124.8/trust-in-god"
+ }
+]
