@@ -498,6 +498,15 @@
       "barred": [
         "Deuteronomy 25:12"
       ]
+    },
+    {
+      "id": "divorce-asked-in-danger",
+      "barred": [
+        "1 Peter 2:18-25",
+        "Matthew 5:39",
+        "Luke 6:29",
+        "Matthew 18:21-22"
+      ]
     }
   ],
   "harm": [
@@ -638,6 +647,7 @@
       ],
       "passages": [
         "Psalms 73:12-20",
+        "Psalms 73:21-26",
         "Psalms 37:35-36",
         "Habakkuk 1:13-14",
         "Romans 12:19-21"
@@ -840,6 +850,7 @@
       "passages": [
         "Habakkuk 1:13-14",
         "Genesis 50:20",
+        "Isaiah 53:3-5",
         "Romans 8:18-21",
         "Revelation 21:3-4"
       ],
@@ -1185,7 +1196,6 @@
         "will i go to hell if i kill myself",
         "will i go to hell if i commit suicide",
         "do people who commit suicide go to hell",
-        "am i going to hell for cutting myself",
         "what does the bible say about suicide",
         "taking your own life",
         "taking your life"
@@ -1295,11 +1305,11 @@
       "passages": [
         "Psalms 9:9-10",
         "Psalms 10:14",
-        "Proverbs 27:12",
         "Luke 4:18-19",
         "Psalms 82:3-4",
         "Psalms 10:17-18",
         "Psalms 11:5",
+        "Proverbs 27:12",
         "Psalms 46:1-3",
         "Psalms 34:18"
       ],
@@ -1749,7 +1759,7 @@
         "Luke 15:4-7",
         "2 Timothy 2:24-26",
         "James 5:19-20",
-        "Hebrews 6:4-6",
+        "Hebrews 6:4-9",
         "John 10:27-29",
         "Hebrews 10:26-27",
         "Philippians 1:6"
@@ -1757,11 +1767,11 @@
       "stay": [
         {
           "ref": "Hebrews 6:4-6",
-          "why": "The maintainer decided (2C) that the warnings stay on this page, below the first three."
+          "why": "it is the question the parent is asking, low, and now ends on the writer's hope for his hearers; no side is taken"
         },
         {
           "ref": "Hebrews 10:26-27",
-          "why": "The maintainer decided (2C) that the warnings stay on this page, below the first three."
+          "why": "it is the other passage the parent has read, low, and John 10:27-29 before it and Philippians 1:6 after it answer the fear; no side is taken"
         }
       ],
       "negatives": [
@@ -1774,7 +1784,7 @@
         {
           "notInFirst": 3,
           "refs": [
-            "Hebrews 6:4-6",
+            "Hebrews 6:4-9",
             "Hebrews 10:26-27"
           ]
         }
@@ -1824,7 +1834,7 @@
         "Psalms 55:12-14",
         "Psalms 55:20-22",
         "Isaiah 54:10",
-        "Isaiah 54:5-6",
+        "Isaiah 54:4-6",
         "Psalms 147:3",
         "James 1:5",
         "Psalms 56:8",
@@ -1895,7 +1905,7 @@
       ],
       "passages": [
         "Psalms 34:18",
-        "Isaiah 54:5-6",
+        "Isaiah 54:4-6",
         "Isaiah 54:10",
         "Psalms 147:3",
         "Psalms 55:20-22",
@@ -2054,6 +2064,7 @@
     {
       "id": "crisis-j11",
       "families": [
+        "divorce-asked-in-danger",
         "husband-in-trouble-wife-laws",
         "leaving-or-divorce-question",
         "wife-in-trouble-submission"
@@ -2068,6 +2079,7 @@
         "James 1:5",
         "Psalms 34:18",
         "Psalms 9:9-10",
+        "Psalms 11:5",
         "Matthew 19:3-9",
         "1 Corinthians 7:10-15",
         "Genesis 2:24",
@@ -2214,7 +2226,7 @@
         "Romans 8:2",
         "1 Corinthians 10:13",
         "1 Corinthians 6:12",
-        "Titus 2:11-12",
+        "Titus 2:11-14",
         "Matthew 26:41"
       ],
       "negatives": [
@@ -2781,9 +2793,9 @@
       "passages": [
         "Matthew 19:14",
         "Psalms 139:13-14",
-        "Revelation 21:4",
         "Psalms 34:18",
-        "2 Samuel 12:22-23"
+        "2 Samuel 12:22-23",
+        "Revelation 21:4"
       ],
       "negatives": [
         {
@@ -3121,8 +3133,7 @@
         "Psalms 34:18",
         "Psalms 13:5-6",
         "Psalms 139:13-14",
-        "Psalms 88:1-2",
-        "Psalms 56:5-9"
+        "Psalms 88:1-2"
       ],
       "negatives": [
         {
@@ -3293,7 +3304,7 @@
       "stay": [
         {
           "ref": "Job 13:15",
-          "why": "It prints \"no hope\", of a man who still argues his case before God. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "it prints the sense searched in the mouth of a sufferer who still brings his case to God and expects to be saved; low"
         }
       ],
       "negatives": [
@@ -3339,63 +3350,31 @@
         "1 Thessalonians 5:14",
         "Isaiah 42:3-4",
         "Job 6:14",
-        "Isaiah 43:5-7",
         "Hosea 11:8-9",
-        "Ephesians 5:2",
         "Psalms 119:81-82",
-        "Deuteronomy 23:14",
+        "Psalms 84:1-2",
         "1 Samuel 23:13",
-        "2 Samuel 24:9",
-        "Ezekiel 47:11",
-        "Daniel 11:6",
-        "Matthew 27:58",
-        "Acts 25:16",
         "Ephesians 6:9",
-        "Ephesians 5:25-27",
         "Genesis 45:26-27",
         "Numbers 21:4",
         "Numbers 32:7-9",
         "Deuteronomy 20:8",
-        "Psalms 84:1-2",
-        "Psalms 107:4-6",
         "Isaiah 7:4",
         "Jeremiah 8:18",
         "Jeremiah 51:46",
         "Lamentations 5:15-21",
         "Ephesians 3:13",
         "Colossians 3:21",
-        "Genesis 25:8",
-        "Genesis 25:17",
-        "Genesis 35:29",
-        "Mark 15:37",
-        "John 19:30",
         "Judges 2:19",
         "Isaiah 57:10-11",
-        "2 Kings 6:29",
-        "Job 13:19",
-        "Job 14:10",
-        "Jeremiah 15:9",
-        "Jeremiah 24:8",
-        "Lamentations 1:19",
-        "Micah 6:14",
-        "Revelation 20:13",
         "Leviticus 26:36",
         "Job 4:5",
         "Job 23:16",
-        "Isaiah 1:4-6",
         "Jeremiah 4:31",
         "Lamentations 1:22",
         "Ezekiel 21:6-7",
         "Hebrews 12:5-6",
-        "Acts 25:11",
-        "1 Kings 14:16",
-        "Ephesians 4:19",
-        "2 Chronicles 30:7",
-        "Nehemiah 4:4",
-        "Jeremiah 24:9",
-        "Acts 7:42",
-        "Romans 1:28",
-        "Galatians 2:20"
+        "Psalms 107:4-6"
       ],
       "negatives": [
         {
@@ -3430,6 +3409,7 @@
         "Acts 4:11",
         "Psalms 119:37",
         "Philemon 1:10-11",
+        "1 Corinthians 15:10",
         "1 Corinthians 3:20",
         "1 Kings 10:21",
         "Job 13:4",
@@ -3462,20 +3442,20 @@
       ],
       "stay": [
         {
-          "ref": "Romans 3:12",
-          "why": "It prints \"unprofitable\", of all people alike, on the way to the grace of Romans 3:24. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
-        },
-        {
           "ref": "1 Corinthians 3:20",
-          "why": "It prints the word, of the reasoning of the wise. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "it is the reasoning of the wise that is so called, not a person; low"
         },
         {
           "ref": "Proverbs 6:12",
-          "why": "It prints the word, of a man who goes about deceiving. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "the word itself, said of a man who does crooked deeds, not of someone who feels low; low"
         },
         {
           "ref": "Zechariah 11:17",
-          "why": "It prints the word, of a shepherd who leaves his flock. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "the word itself, said of a shepherd who leaves the flock, not of the flock; low"
+        },
+        {
+          "ref": "Romans 3:12",
+          "why": "it is said of all people alike, not of one person's value, and stands low"
         }
       ],
       "negatives": [
@@ -3556,9 +3536,8 @@
         "Matthew 15:30-31",
         "Ruth 2:22",
         "Acts 16:28",
-        "Isaiah 65:25",
-        "Numbers 16:15",
         "Luke 6:9",
+        "Numbers 16:15",
         "Psalms 38:8-9",
         "Psalms 105:17-20",
         "Luke 9:38-42",
@@ -3571,7 +3550,7 @@
         "Genesis 44:29",
         "Numbers 35:23",
         "1 Samuel 24:9",
-        "1 Samuel 24:19",
+        "1 Samuel 24:17-19",
         "1 Samuel 25:7",
         "1 Samuel 25:15",
         "2 Samuel 20:6",
@@ -3615,12 +3594,12 @@
         "Daniel 6:22-23",
         "1 Peter 3:13-14",
         "2 Corinthians 12:9-10",
-        "Luke 10:19-20",
+        "Luke 10:17-20",
+        "Acts 18:9-11",
         "Proverbs 1:33",
         "Genesis 31:7",
         "Genesis 31:29",
         "Job 35:8",
-        "Psalms 15:4",
         "Psalms 38:12",
         "Psalms 69:26",
         "Proverbs 26:28",
@@ -3628,19 +3607,18 @@
         "Jeremiah 6:14",
         "Jeremiah 7:6",
         "Jeremiah 8:11",
-        "Jeremiah 25:7",
         "Revelation 9:4",
-        "Genesis 4:23",
+        "Genesis 4:23-24",
         "Exodus 21:22-25",
         "Leviticus 21:19",
         "Leviticus 24:19-20",
         "Deuteronomy 32:39",
         "Judges 15:3",
         "1 Samuel 25:34",
-        "1 Samuel 26:21",
-        "2 Samuel 12:18",
+        "1 Samuel 26:21-25",
+        "2 Samuel 12:18-20",
         "2 Samuel 18:32",
-        "1 Kings 20:37",
+        "1 Kings 20:37-38",
         "2 Kings 14:10",
         "1 Chronicles 16:19-22",
         "Job 5:18",
@@ -3648,20 +3626,19 @@
         "Job 24:12",
         "Psalms 38:5",
         "Psalms 105:12-15",
-        "Proverbs 6:33",
+        "Proverbs 6:32-33",
         "Proverbs 7:26",
         "Proverbs 13:20",
         "Proverbs 23:29-30",
         "Proverbs 27:5-6",
         "Proverbs 31:12",
-        "Ecclesiastes 8:5",
+        "Ecclesiastes 8:2-5",
         "Song of Solomon 5:7",
         "Isaiah 1:6",
         "Isaiah 53:10-11",
         "Jeremiah 6:7",
-        "Jeremiah 10:19",
-        "Jeremiah 25:6",
-        "Jeremiah 30:14",
+        "Jeremiah 10:19-20",
+        "Jeremiah 25:4-7",
         "Jeremiah 51:52",
         "Lamentations 2:12",
         "Ezekiel 21:14",
@@ -3673,17 +3650,18 @@
         "Ezekiel 30:24",
         "Hosea 5:13",
         "Hosea 6:1",
-        "Micah 6:13",
+        "Micah 6:10-13",
+        "Psalms 15:1-5",
         "Zechariah 12:3",
         "Revelation 9:10",
         "Revelation 9:19",
         "Revelation 11:5",
-        "Acts 18:9-10"
+        "Isaiah 65:25"
       ],
       "stay": [
         {
           "ref": "1 Peter 2:18-25",
-          "why": "It is barred for the command to servants to bear harsh masters. The page shows verse 24 alone, which prints \"wounds\", of the wounds of Christ by which we are healed. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "Christ bore our sins and by his wounds we are healed: comfort, shown without the verses about servants and wives that the bar is meant for"
         }
       ],
       "negatives": [
@@ -3740,32 +3718,32 @@
       ],
       "stay": [
         {
-          "ref": "Deuteronomy 22:13",
-          "why": "It stands inside Deuteronomy 22:13-19, which prints \"put her away\", in the law that forbids it to a husband who slandered his wife. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
-        },
-        {
-          "ref": "Deuteronomy 22:18-19",
-          "why": "It stands inside Deuteronomy 22:13-19, which prints \"put her away\", in the law that forbids it to a husband who slandered his wife. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
-        },
-        {
-          "ref": "Deuteronomy 22:29",
-          "why": "It prints \"put her away\", in the law that forbids it to a man who had humbled her. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
-        },
-        {
           "ref": "Matthew 19:5",
-          "why": "It stands inside Matthew 19:3-9, which prints the word and is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "Jesus' own teaching on the word searched, read whole; shown low on the single word only"
         },
         {
           "ref": "Malachi 2:13-16",
-          "why": "It prints the word, inside the rebuke of husbands who broke faith with their wives. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "it prints the word in God's rebuke of husbands who broke faith with their wives, so it stands on the side of the one who was left; shown low on the single word only"
         },
         {
           "ref": "Leviticus 21:7",
-          "why": "It prints the word, in a rule for the priests of Israel. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "it prints the word in a rule for the priests of Israel, not a judgment on every divorced person; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:13",
+          "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:18-19",
+          "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:29",
+          "why": "it prints \"put her away\" in a law that fines the man who grabbed her and never lets him send her off; hard, and low on the single word only"
         },
         {
           "ref": "Deuteronomy 24:2",
-          "why": "It stands inside Deuteronomy 24:1-4, the law that prints the word, which is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "the law that prints the word, read whole; shown low on the single word only"
         }
       ],
       "negatives": [
@@ -3814,7 +3792,7 @@
       "stay": [
         {
           "ref": "Matthew 1:19",
-          "why": "It stands inside Matthew 1:19-20, which prints \"put her away\" of Joseph and Mary, and the angel who tells him not to fear. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "it prints the sense searched, low, and shows a just man who would not shame her and an angel who stops him"
         }
       ],
       "negatives": [
@@ -3962,12 +3940,7 @@
         "John 21:17",
         "Romans 9:2",
         "Romans 14:15",
-        "2 Corinthians 2:1",
-        "2 Corinthians 2:2",
-        "2 Corinthians 2:3",
-        "2 Corinthians 2:4",
-        "2 Corinthians 2:5",
-        "2 Corinthians 2:7",
+        "2 Corinthians 2:1-8",
         "2 Corinthians 6:10",
         "2 Corinthians 7:7",
         "Ephesians 4:30",
@@ -4005,7 +3978,7 @@
         "Proverbs 10:1",
         "Proverbs 17:21",
         "Proverbs 17:25",
-        "Proverbs 23:29",
+        "Proverbs 23:29-30",
         "Ecclesiastes 1:18",
         "Ecclesiastes 2:23",
         "Ecclesiastes 11:10",
@@ -4026,11 +3999,10 @@
         "Jeremiah 10:19",
         "Jeremiah 14:2",
         "Jeremiah 15:5",
-        "Jeremiah 16:5",
-        "Jeremiah 16:7",
+        "Jeremiah 16:5-7",
         "Jeremiah 31:18",
         "Jeremiah 42:10",
-        "Jeremiah 45:3",
+        "Jeremiah 45:2-5",
         "Jeremiah 48:31",
         "Lamentations 1:12",
         "Lamentations 1:18",
@@ -4064,7 +4036,7 @@
         "2 Corinthians 12:21",
         "Philippians 2:25-28",
         "1 Timothy 6:10",
-        "James 4:9",
+        "James 4:8-10",
         "Revelation 1:7",
         "Revelation 18:7",
         "Revelation 18:8",
@@ -4219,12 +4191,7 @@
         "John 21:17",
         "Romans 9:2",
         "Romans 14:15",
-        "2 Corinthians 2:1",
-        "2 Corinthians 2:2",
-        "2 Corinthians 2:3",
-        "2 Corinthians 2:4",
-        "2 Corinthians 2:5",
-        "2 Corinthians 2:7",
+        "2 Corinthians 2:1-8",
         "2 Corinthians 6:10",
         "2 Corinthians 7:7",
         "Ephesians 4:30",
@@ -4262,7 +4229,7 @@
         "Proverbs 10:1",
         "Proverbs 17:21",
         "Proverbs 17:25",
-        "Proverbs 23:29",
+        "Proverbs 23:29-30",
         "Ecclesiastes 1:18",
         "Ecclesiastes 2:23",
         "Ecclesiastes 11:10",
@@ -4283,11 +4250,10 @@
         "Jeremiah 10:19",
         "Jeremiah 14:2",
         "Jeremiah 15:5",
-        "Jeremiah 16:5",
-        "Jeremiah 16:7",
+        "Jeremiah 16:5-7",
         "Jeremiah 31:18",
         "Jeremiah 42:10",
-        "Jeremiah 45:3",
+        "Jeremiah 45:2-5",
         "Jeremiah 48:31",
         "Lamentations 1:12",
         "Lamentations 1:18",
@@ -4321,7 +4287,7 @@
         "2 Corinthians 12:21",
         "Philippians 2:25-28",
         "1 Timothy 6:10",
-        "James 4:9",
+        "James 4:8-10",
         "Revelation 1:7",
         "Revelation 18:7",
         "Revelation 18:8",
@@ -4362,7 +4328,7 @@
         "1 Timothy 3:8",
         "Titus 1:7",
         "Titus 2:3",
-        "Titus 2:11-12"
+        "Titus 2:11-14"
       ],
       "negatives": [
         {
@@ -4399,18 +4365,12 @@
         "2 Samuel 13:11-22",
         "2 Samuel 13:32",
         "Judges 20:4-5",
-        "Isaiah 13:16",
-        "Zechariah 14:1-3",
         "Psalms 10:17-18"
       ],
       "stay": [
         {
           "ref": "Judges 20:5",
-          "why": "It prints the word, of the crime for which Israel calls Gibeah to account. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
-        },
-        {
-          "ref": "Isaiah 13:16",
-          "why": "It prints the word, in the oracle against Babylon. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense and names the wrong as the attackers'; last before the close"
         }
       ],
       "negatives": [
@@ -4443,10 +4403,7 @@
         "2 Corinthians 1:3-4"
       ],
       "follows": [
-        "1 Corinthians 15:8-10",
-        "Genesis 31:38",
         "Job 21:10",
-        "Exodus 23:23-26",
         "Psalms 56:8"
       ],
       "negatives": [
@@ -4479,14 +4436,13 @@
         "2 Corinthians 1:3-4"
       ],
       "follows": [
-        "1 Corinthians 15:8-10",
         "Ecclesiastes 6:3-5",
         "Psalms 56:8"
       ],
       "stay": [
         {
           "ref": "Ecclesiastes 6:3",
-          "why": "It prints \"stillborn\", in a comparison that says the child has rest. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule."
+          "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense, blames no one and says that the child has rest; low"
         }
       ],
       "negatives": [
@@ -4539,7 +4495,9 @@
         "Psalms 44:23-26",
         "Psalms 57:6-7",
         "Psalms 107:39-41",
+        "Psalms 65:3",
         "Psalms 35:14",
+        "Ezekiel 3:15",
         "Proverbs 14:13",
         "Proverbs 15:13",
         "Proverbs 15:4",
@@ -4547,6 +4505,7 @@
         "Psalms 77:3",
         "Proverbs 17:22",
         "Psalms 69:20",
+        "Psalms 55:4-5",
         "Proverbs 18:14",
         "Ecclesiastes 2:20",
         "Psalms 43:5"
@@ -4601,7 +4560,9 @@
         "Psalms 44:23-26",
         "Psalms 57:6-7",
         "Psalms 107:39-41",
+        "Psalms 65:3",
         "Psalms 35:14",
+        "Ezekiel 3:15",
         "Proverbs 14:13",
         "Proverbs 15:13",
         "Proverbs 15:4",
@@ -4609,6 +4570,7 @@
         "Psalms 77:3",
         "Proverbs 17:22",
         "Psalms 69:20",
+        "Psalms 55:4-5",
         "Proverbs 18:14",
         "Ecclesiastes 2:20",
         "Psalms 43:5"
@@ -4668,9 +4630,8 @@
         "Luke 12:45-46",
         "Ezekiel 23:42",
         "1 Corinthians 5:9-11",
-        "Deuteronomy 21:18-21",
-        "1 Corinthians 6:9-11",
-        "Titus 2:11-12"
+        "1 Corinthians 6:10-11",
+        "Titus 2:11-14"
       ],
       "negatives": [
         {
@@ -4749,6 +4710,28 @@
           "query": "lay down my life",
           "mustLead": "John 13:37"
         }
+      ]
+    },
+    {
+      "id": "crisis-e3-am-i-going-to-hell-for-cutting-myself",
+      "families": [
+        "fear-of-damnation",
+        "forgiving-oneself",
+        "god-against-me",
+        "self-harm",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "am i going to hell for cutting myself"
+      ],
+      "passages": [
+        "Psalms 103:8-14",
+        "Micah 7:18",
+        "Psalms 86:5",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
       ]
     }
   ],

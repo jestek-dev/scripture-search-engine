@@ -11,7 +11,9 @@
  * It replaces only the entries whose id starts with "crisis-", and the register's
  * guard families, which are the approved guard table with every approved addition.
  * A page approved again takes the place of the page it names (`supersedes`). A page
- * the declarations hold back is left out, and named.
+ * the declarations hold back is left out, and named. The barred verses a page may
+ * keep (`stay`) come from the newest approved file that carries a `stay` table, whole;
+ * once one does, the declarations may not add any.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
@@ -51,8 +53,11 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
   const { declarationAuthor, declarationReader } = declarations;
   // The page that stands for each id: the last one approved, which must name the one it replaces.
   const standing = new Map();
+  /** The newest approved stay table, or null while no approved file carries one. */
+  let stayTable = null;
   for (const { bytes, readers } of approved) {
     const file = JSON.parse(bytes.toString('utf8'));
+    if (Array.isArray(file.stay)) stayTable = file.stay;
     const sha256 = createHash('sha256').update(bytes).digest('hex');
     for (const page of file.pages) {
       const before = standing.get(page.id);
@@ -61,6 +66,7 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
     }
   }
   for (const id of Object.keys(declarations.pages)) if (!standing.has(id)) wrong(`no page ${id} was approved`);
+  for (const line of stayTable ?? []) if (!standing.has(line.page)) wrong(`the approved stay table names page ${line.page}, which is no page`);
 
   const result = { answers: [], harm: [], records: [], held: [] };
   for (const { page, date, sha256, readers } of standing.values()) {
@@ -70,6 +76,10 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
     if (own.held !== undefined) { result.held.push({ page: page.id, searches: page.searches.length, why: own.held }); continue; }
     if (typeof declarationReader !== 'string') wrong('no second reader has read the declarations');
 
+    if (stayTable !== null && own.stay !== undefined) wrong(`page ${page.id} declares stay lines; the approved stay table holds every one`);
+    const stay = stayTable === null
+      ? Object.entries(own.stay ?? {}).map(([ref, why]) => ({ ref, why }))
+      : stayTable.filter((line) => line.page === page.id).map(({ ref, why }) => ({ ref, why }));
     const id = `${PREFIX}${page.id.toLowerCase()}`;
     const themeOf = (range) => {
       const held = (own.themes ?? []).filter((concept) => anchors.some((anchor) => anchor.concept === concept && anchor.range === range));
@@ -95,7 +105,7 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
       passages: page.passages.map((range) => some({
         range, warrant: { maintainer: { approved: date, page: page.id } }, theme: themeOf(range),
       })),
-      follow: page.follows, wordForms: page.wordForms, synonyms: page.synonyms, notForms: page.notForms, leftOff: page.leftOff,
+      follow: page.follows, wordForms: page.wordForms, synonyms: page.synonyms, oppositeWords: page.oppositeWords, notForms: page.notForms, leftOff: page.leftOff,
     }));
     // Every condition the approved page carries in a form that can be checked.
     const conditions = [
@@ -105,7 +115,7 @@ export function crisisEntries({ approved, declarations, anchors, wordings, words
     result.harm.push(some({
       id, families: page.families, mode: page.mode ?? 'only', queries: page.searches, passages: page.passages,
       follows: page.follows?.map(rangeOf),
-      stay: Object.entries(own.stay ?? {}).map(([ref, why]) => ({ ref, why })),
+      stay,
       negatives: own.negatives, conditions, pageQuestion: page.openQuestion,
     }));
     const declared = (kind, reasons) => Object.entries(reasons ?? {}).map(([key, reason]) => ({ key, kind, reason, reader: declarationReader }));

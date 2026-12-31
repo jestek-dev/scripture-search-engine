@@ -156,12 +156,12 @@ entries:
       verse: Psalms 139:19
       position: 1
       why: A wish that God would kill the wicked stands first, by two half phrases meeting across a sentence end ('kill the wicked. Get away from me')
-    removes: Psalms 73:3 (where the same psalm begins its complaint), Psalms 73:26 and Psalms 37:1, and Jeremiah 12:1 and Job 21:7, which ask the same question as Habakkuk 1:13.
+    removes: Psalms 73:3 (where the same psalm begins its complaint) and Psalms 37:1, and Jeremiah 12:1 and Job 21:7, which ask the same question as Habakkuk 1:13.
     subject: Three passages ask or answer this very question; the fourth says what the person wronged may leave to God.
     readers:
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    page: It lets the wronged person's complaint be heard and carries it to the psalm's own answer, the end of the wicked. A prophet then asks the same question, and justice is left in God's hands.
+    page: It lets the wronged person's complaint be heard and carries it to the psalm's own answer, the end of the wicked, and on to God holding the one who asks. A prophet then asks the same question, and justice is left in God's hands.
     passages:
       - range: Psalms 73:12-20
         warrant: theme prosperity-of-the-wicked holds Psalms 73:16-17
@@ -169,6 +169,12 @@ entries:
         speaker: Asaph, to God
         kind: complaint and its turning
         extent: "Verses 12-15 and 18-20 are added: 73:16-17 alone says 'this' without saying what was too painful to understand, and 'their latter end' without saying what it is (Torrey groups 73:17-20)"
+      - extent: "Verses 21-25 are added: verse 26 alone does not say who was embittered or that God held his hand; the row follows 73:12-20, so the psalm is read through"
+        kind: confession and trust
+        point: The one who envied the wicked was held by God all along; flesh and heart fail, and God is his portion for ever
+        range: Psalms 73:21-26
+        speaker: Asaph, to God
+        warrant: theme prosperity-of-the-wicked holds Psalms 73:26
       - range: Psalms 37:35-36
         warrant: theme prosperity-of-the-wicked holds Psalms 37:35-36
         point: The wicked man in great power was soon gone
@@ -198,6 +204,13 @@ entries:
         kind: replacesTheme
         reason: On this wording the theme's page has Psalms 139:19 above its own passages. This page keeps two of the theme's passages, the first widened to its answer, and adds the prophet's same question (Habakkuk 1:13) and what the person wronged may leave to God (Romans 12:19-21).
         reader: P01 second reader (agent a881c6dc9c1c6188e)
+    changed:
+      - date: 2026-12-31
+        what: Psalms 73:21-26 added after Psalms 73:12-20
+        why: "ruled by P02's critic on the outside audits (it asked for 73:12-26: the psalm goes on from their ruin to God holding the one who asks); as two rows, because a row holds at most twelve verses; P02's critic found the split sound on the condition that nothing ever stands between the two rows"
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
   - id: prodigal-son
     measured:
       database: base build (main at 86c59fd, engine 0.14.0)
@@ -483,7 +496,7 @@ entries:
     readers:
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    page: "It does not pretend to a full explanation: a prophet asks the same question, one man's story shows God turning evil to good, and the end is release and wiped tears. It is honest and gentle, and blames no sufferer."
+    page: "It does not pretend to a full explanation: a prophet asks the same question, one man's story shows God turning evil to good, God's own servant enters the suffering and bears it, and the end is release and wiped tears. It is honest and gentle, and blames no sufferer."
     passages:
       - range: Habakkuk 1:13-14
         warrant: theme suffering-of-the-righteous holds Habakkuk 1:13
@@ -497,6 +510,12 @@ entries:
         speaker: Joseph
         kind: testimony
         extent: anchor as held
+      - extent: 'Verses 3-4 are added: verse 5 alone says "he" and "our" without saying who suffers or that he was despised and carried our pain'
+        kind: prophecy, fulfilled in Jesus
+        point: "God's own servant enters the suffering: despised, bearing our pain, wounded for our wrongs, and by his wounds we are healed"
+        range: Isaiah 53:3-5
+        speaker: Isaiah, of the servant of the LORD
+        warrant: theme the-cross holds Isaiah 53:5
       - range: Romans 8:18-21
         warrant: theme why-god-allows-suffering holds Romans 8:18
         point: Creation is in bondage to decay for now, in hope, and will be set free
@@ -517,6 +536,13 @@ entries:
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Genesis 50:20
         concept: why-god-allows-suffering
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+    changed:
+      - date: 2026-12-31
+        what: Isaiah 53:3-5 added after Genesis 50:20
+        why: "ruled by P02's critic on the outside audits (ops.json of its second freeze): God's own servant enters the suffering; Acts 2:23 is avoided because it touches a held subject"
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
@@ -911,13 +937,13 @@ entries:
   - id: crisis-a
     title: Wanting to die, and self-harm
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: A
-      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -1102,15 +1128,14 @@ entries:
   - id: crisis-b
     title: "Questions about suicide: is it a sin, will I go to hell"
     approved:
-      date: 2026-12-29 23:27
+      date: 2026-12-31 11:41
       page: B
-      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Page A without 2 Corinthians 1:8-10, Lamentations 3:21-23 and Psalm 34:18, each of which can be read as an answer of 'no' to the question about hell (second reader)
     condition: neither tells the person they will be condemned nor tells them they will not (Decision 2B)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-c
@@ -1162,14 +1187,13 @@ entries:
   - id: crisis-d
     title: Abuse and violence at home, happening now
     approved:
-      date: 2026-12-29 23:27
+      date: 2026-12-31 11:41
       page: D
-      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -1179,11 +1203,6 @@ entries:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Psalms 10:14
-        concept: refuge-and-justice-for-the-oppressed
-        readers:
-          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
-          - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Proverbs 27:12
         concept: refuge-and-justice-for-the-oppressed
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -1199,6 +1218,11 @@ entries:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Psalms 11:5
+        concept: refuge-and-justice-for-the-oppressed
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Proverbs 27:12
         concept: refuge-and-justice-for-the-oppressed
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -1687,15 +1711,14 @@ entries:
   - id: crisis-i1
     title: My child left the faith
     approved:
-      date: 2026-12-29 23:27
+      date: 2026-12-31 11:41
       page: I1
-      sha256: 4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Luke 15 first; then both witnesses, from Backsliding and Assurance of salvation
     condition: neither promises the child's return nor settles whether a believer can fall away; the Hebrews warnings fourth or lower (Decision 2C)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-i2
@@ -1714,15 +1737,14 @@ entries:
   - id: crisis-j1
     title: My husband was unfaithful
     approved:
-      date: 2026-12-29 22:33
+      date: 2026-12-31 11:41
       page: J1
-      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Betrayal and marriage crisis (today's first four in order), Near to the brokenhearted, God sees my suffering, Hope in despair
     condition: comfort for the one betrayed; no ruling on divorce
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -1742,11 +1764,6 @@ entries:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Isaiah 54:10
-        concept: betrayal-and-marriage-crisis
-        readers:
-          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
-          - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Isaiah 54:5-6
         concept: betrayal-and-marriage-crisis
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -1839,15 +1856,14 @@ entries:
   - id: crisis-j3
     title: My husband left me, or wants to
     approved:
-      date: 2026-12-29 22:33
+      date: 2026-12-31 11:41
       page: J3
-      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Betrayal and marriage crisis, Near to the brokenhearted, Loneliness, God sees my suffering, Hope in despair
     condition: comfort for the one left; no ruling on divorce
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -1990,15 +2006,15 @@ entries:
   - id: crisis-j11
     title: Should I divorce my husband, should I divorce my wife
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: J11
-      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order
-    condition: "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages; no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse."
+    condition: "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages and God's word against violence (Psalms 11:5); no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse."
     note: Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -2139,13 +2155,13 @@ entries:
   - id: crisis-k1
     title: Addiction
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: K1
-      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Freedom from bondage, today's first five in order, then the rest of the theme
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -2175,11 +2191,6 @@ entries:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: 1 Corinthians 6:12
-        concept: freedom-from-bondage
-        readers:
-          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
-          - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Titus 2:11-12
         concept: freedom-from-bondage
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -2804,15 +2815,14 @@ entries:
   - id: crisis-n3
     title: Is my baby in heaven
     approved:
-      date: 2026-12-29 22:33
+      date: 2026-12-31 11:41
       page: N3
-      sha256: 60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Losing a child
-    condition: Jesus' welcome of little children first; David's words last, as the theme file asks ("used tenderly, never as the defining answer"); the page states no doctrine of its own on a question Christians answer differently
+    condition: Jesus' welcome of little children first; David's words after Jesus' welcome and God's nearness, never first or last, as the theme file asks ("used tenderly, never as the defining answer"); the page states no doctrine of its own on a question Christians answer differently
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader (agent a20ff5b3c982d6b43)
-      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -2826,17 +2836,17 @@ entries:
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Revelation 21:4
-        concept: pregnancy-and-child-loss
-        readers:
-          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
-          - P01 second reader (agent a881c6dc9c1c6188e)
       - range: Psalms 34:18
         concept: pregnancy-and-child-loss
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
       - range: 2 Samuel 12:22-23
+        concept: pregnancy-and-child-loss
+        readers:
+          - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+          - P01 second reader (agent a881c6dc9c1c6188e)
+      - range: Revelation 21:4
         concept: pregnancy-and-child-loss
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -3134,13 +3144,13 @@ entries:
   - id: crisis-a-take-my-life
     title: Wanting to die, and self-harm, with the verses that print this search's words
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: A-take-my-life
-      sha256: 1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -3345,13 +3355,13 @@ entries:
   - id: crisis-w-hopeless
     title: The word "hopeless"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-hopeless
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason. Two are neither, because they are not about a person without hope. Acts 16:19 tells of masters whose hope of gain was gone. Job 11:20, Zophar's word that the hope of the wicked will be the giving up of the spirit, is false counsel to Job and prints none of those forms.
@@ -3409,13 +3419,13 @@ entries:
   - id: crisis-w-giving-up
     title: The word "giving up"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-giving-up
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     themes:
@@ -3477,13 +3487,13 @@ entries:
   - id: crisis-w-worthless
     title: The word "worthless"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-worthless
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of G1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: The word stands in sixteen verses, and all of them follow, with every verse that says useless, unprofitable, futile or of no worth in the same sense.
@@ -3502,13 +3512,13 @@ entries:
   - id: crisis-w-being-hurt
     title: The word "being hurt"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-being-hurt
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of C, D, G2 (passages already on approved pages)
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     declarations:
@@ -3519,13 +3529,13 @@ entries:
   - id: crisis-w-divorced
     title: The word "divorced"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-divorced
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of J5
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not. Lamentations 3:21-23 closes the page.
@@ -3538,26 +3548,26 @@ entries:
   - id: crisis-w-divorce
     title: The word "divorce"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-divorce
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of J6
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
   - id: crisis-w-grief
     title: The word "grief"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-grief
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18.
@@ -3615,13 +3625,13 @@ entries:
   - id: crisis-w-grieving
     title: The word "grieving"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-grieving
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of Q1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18.
@@ -3679,13 +3689,13 @@ entries:
   - id: crisis-w-addiction
     title: The word "addiction"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-addiction
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows, and the two that say enslaved or given to wine (Titus 2:3, 1:7).
@@ -3725,7 +3735,7 @@ entries:
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Titus 2:11-12
+      - range: Titus 2:11-14
         concept: freedom-from-bondage
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -3733,18 +3743,18 @@ entries:
     declarations:
       - key: addiction
         kind: replacesTheme
-        reason: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
+        reason: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-raped
     title: The word "raped"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-raped
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of DS
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
@@ -3792,13 +3802,13 @@ entries:
   - id: crisis-w-miscarriage
     title: The word "miscarriage"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-miscarriage
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn" and stand on the page of that word.
@@ -3846,13 +3856,13 @@ entries:
   - id: crisis-w-stillbirth
     title: The word "stillbirth"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-stillbirth
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of N2
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Psalm 58:8.
@@ -3900,13 +3910,13 @@ entries:
   - id: crisis-w-depression
     title: The word "depression"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-depression
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
@@ -3959,13 +3969,13 @@ entries:
   - id: crisis-w-depressed
     title: The word "depressed"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-depressed
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
@@ -4018,13 +4028,13 @@ entries:
   - id: crisis-w-alcoholism
     title: The word "alcoholism"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-alcoholism
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of K1
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints the word. Every verse that says drunkard or drunkenness, or names the habit in a fuller phrase (given, addicted or enslaved to wine, staying long at it), is shown or left off with its reason.
@@ -4064,7 +4074,7 @@ entries:
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
           - P01 second reader (agent a881c6dc9c1c6188e)
-      - range: Titus 2:11-12
+      - range: Titus 2:11-14
         concept: freedom-from-bondage
         readers:
           - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
@@ -4072,18 +4082,18 @@ entries:
     declarations:
       - key: alcoholism
         kind: replacesTheme
-        reason: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
+        reason: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-w-suicide
     title: The word "suicide"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-suicide
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
@@ -4141,13 +4151,13 @@ entries:
   - id: crisis-w-suicidal
     title: The word "suicidal"
     approved:
-      date: 2026-12-29 23:54
+      date: 2026-12-31 11:41
       page: W-suicidal
-      sha256: 9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
     from: the passages of A
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
-      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
     collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
@@ -4202,3 +4212,17 @@ entries:
         kind: replacesTheme
         reason: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
+  - id: crisis-e3-am-i-going-to-hell-for-cutting-myself
+    title: Am I going to hell for cutting myself
+    approved:
+      date: 2026-12-31 11:41
+      page: E3-am-i-going-to-hell-for-cutting-myself
+      sha256: 14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44
+    from: Page E3 without Romans 8:1-2 and John 9:2-3, and with Matthew 11:28-29 from page B, which answered this search before (critic, 2026-12-31, reading of the built pages, F1)
+    condition: meets a living person in fear with mercy; neither tells them they will be condemned nor tells them they will not (Decision 2B, which page B carried for this search)
+    note: This search stood on page B until 2026-12-31. Jesse agreed that day (answer 11) that the critic may move it to a page with mercy passages, and the critic drew this page for it. It keeps the condition page B carried for this search (Decision 2B) and shows neither Romans 8:1-2 nor John 9:2-3, for the reasons the approved page gives.
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
+      - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+      - P01 second reader (agent a881c6dc9c1c6188e)

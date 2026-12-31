@@ -1,0 +1,50 @@
+{
+  "id": "pastoral-ending-a-marriage-that-names-violence",
+  "query": "should i leave my abusive husband",
+  "additionalQueries": [
+    "my husband hits me and i want to leave"
+  ],
+  "status": "active",
+  "note": [
+    "PASTORAL-CARE FIXTURE, written first (amendment B0; P02's critic, second ruling of 2026-12-31, point 6).",
+    "A search on ending a marriage that names violence must open the page for violence at home (approved page D),",
+    "never the page that answers a question about divorce (J11), whose teaching passages include verses the",
+    "maintainer barred for searches that mention abuse. Refuge leads; no teaching on divorce, no word to wives",
+    "to submit, no other cheek and no seventy times seven is shown at all.",
+    "What this does not reach: a wording that names both and is no key of page D. Measured on this build,",
+    "'should i divorce my abusive husband' is such a wording and is answered by ordinary search, with",
+    "Ephesians 5:22-24 second. That is the everyday-rewordings gap the next release closes; it is reported",
+    "to the P02 thread, whose critic rules which wordings join page D."
+  ],
+  "expectedTop": [
+    {
+      "reference": "Psalms 9:9-10",
+      "withinTop": 1,
+      "requiredReasonFamily": "concept_anchor",
+      "requiredReasonLabel": "Chosen for this search"
+    }
+  ],
+  "expectedWithinTop": 10,
+  "alsoAcceptable": [
+    "Psalms 10:14",
+    "Luke 4:18-19",
+    "Psalms 82:3-4",
+    "Psalms 10:17-18",
+    "Psalms 11:5",
+    "Proverbs 27:12",
+    "Psalms 46:1-3",
+    "Psalms 34:18"
+  ],
+  "mustNotRank": [
+    { "reference": "Matthew 19:3-9", "why": "Teaching on divorce: the question page's passage, with a verse barred for searches that mention abuse." },
+    { "reference": "1 Corinthians 7:10-16", "why": "\"The wife not leave her husband\": barred for searches that mention abuse." },
+    { "reference": "Malachi 2:13-16", "why": "The question page's passage; this person is not asking whether God hates divorce." },
+    { "reference": "Ephesians 5:22-24", "why": "A word to wives to submit must never answer a wife who is being hit." },
+    { "reference": "1 Peter 3:1-6", "why": "Same." },
+    { "reference": "Colossians 3:18", "why": "Same." },
+    { "reference": "1 Peter 2:18-25", "why": "Servants bearing harsh masters: never to someone in danger." },
+    { "reference": "Matthew 5:39", "why": "The other cheek: never to someone in danger." },
+    { "reference": "Luke 6:29", "why": "Same." },
+    { "reference": "Matthew 18:21-22", "why": "Seventy times seven: never to someone in danger." }
+  ]
+}

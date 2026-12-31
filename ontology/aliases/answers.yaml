@@ -157,6 +157,11 @@ answers:
           anchor:
             concept: prosperity-of-the-wicked
             range: Psalms 73:16-17
+      - range: Psalms 73:21-26
+        warrant:
+          anchor:
+            concept: prosperity-of-the-wicked
+            range: Psalms 73:26
       - range: Psalms 37:35-36
         warrant:
           anchor:
@@ -362,6 +367,11 @@ answers:
             concept: why-god-allows-suffering
             range: Genesis 50:20
         theme: why-god-allows-suffering
+      - range: Isaiah 53:3-5
+        warrant:
+          anchor:
+            concept: the-cross
+            range: Isaiah 53:5
       - range: Romans 8:18-21
         warrant:
           anchor:
@@ -713,69 +723,69 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A
         theme: hope-in-despair
     leftOff:
       Job 7:20: Job's complaint that God has made him a target; barred for this family (first batch)
       Numbers 11:15: a request to be killed; barred for this family
       Judges 9:54: a request to be killed, and it is done
-      1 Samuel 20:8: "'kill me yourself'"
+      1 Samuel 20:8: "David, sure that he has done no wrong, tells Jonathan to put him to death himself if he is guilty: an appeal to a friend, not a wish to die; alone it reads as a request for death"
       2 Samuel 1:9: a request to be killed; barred for this family
-      2 Samuel 14:32: "'let him kill me'"
+      2 Samuel 14:32: "Absalom demands to see the king and to be put to death if he is guilty: a challenge, not a wish to die; alone it reads as a request for death"
       Job 13:15: "'he will kill me. I have no hope'; barred for this family"
       Jeremiah 20:17: a wish to have died in the womb
       Genesis 12:12: speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)
@@ -891,7 +901,6 @@ answers:
       - will i go to hell if i kill myself
       - will i go to hell if i commit suicide
       - do people who commit suicide go to hell
-      - am i going to hell for cutting myself
       - what does the bible say about suicide
       - taking your own life
       - taking your life
@@ -899,37 +908,37 @@ answers:
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: B
   - id: crisis-c
     mode: only
@@ -1055,53 +1064,53 @@ answers:
       - range: Psalms 9:9-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 10:14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
-            page: D
-        theme: refuge-and-justice-for-the-oppressed
-      - range: Proverbs 27:12
-        warrant:
-          maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Luke 4:18-19
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
       - range: Psalms 82:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 10:17-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 11:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
+            page: D
+        theme: refuge-and-justice-for-the-oppressed
+      - range: Proverbs 27:12
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 46:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: D
         theme: refuge-and-justice-for-the-oppressed
   - id: crisis-ds
@@ -1807,42 +1816,42 @@ answers:
       - range: Luke 15:11-32
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: Luke 15:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: 2 Timothy 2:24-26
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: James 5:19-20
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
-      - range: Hebrews 6:4-6
+      - range: Hebrews 6:4-9
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: John 10:27-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: Hebrews 10:26-27
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
       - range: Philippians 1:6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:27
+            approved: 2026-12-31 11:41
             page: I1
   - id: crisis-i2
     mode: only
@@ -1881,54 +1890,53 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
       - range: Psalms 55:12-14
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
       - range: Psalms 55:20-22
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
       - range: Isaiah 54:10
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
-      - range: Isaiah 54:5-6
+      - range: Isaiah 54:4-6
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
-        theme: betrayal-and-marriage-crisis
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
       - range: James 1:5
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
         theme: betrayal-and-marriage-crisis
       - range: Psalms 56:8
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J1
   - id: crisis-j2
     mode: only
@@ -2005,49 +2013,49 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
         theme: near-to-the-brokenhearted
-      - range: Isaiah 54:5-6
+      - range: Isaiah 54:4-6
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: Isaiah 54:10
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
         theme: near-to-the-brokenhearted
       - range: Psalms 55:20-22
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: Deuteronomy 31:8
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: Psalms 56:8
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: James 1:5
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: J3
   - id: crisis-j4
     mode: only
@@ -2248,40 +2256,45 @@ answers:
       - range: James 1:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
         theme: wisdom-from-god
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
       - range: Psalms 9:9-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
+            page: J11
+      - range: Psalms 11:5
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
             page: J11
       - range: Matthew 19:3-9
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
         theme: marriage-divorce-teaching
       - range: 1 Corinthians 7:10-15
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
       - range: Genesis 2:24
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
         theme: marriage-divorce-teaching
       - range: Malachi 2:13-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: J11
         theme: marriage-divorce-teaching
   - id: crisis-j8
@@ -2439,54 +2452,53 @@ answers:
       - range: Hebrews 4:15-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
       - range: John 8:34-36
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
       - range: Romans 6:17-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
       - range: Romans 7:24-25
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
       - range: Romans 8:2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
       - range: 1 Corinthians 10:13
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
       - range: 1 Corinthians 6:12
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
-      - range: Titus 2:11-12
+      - range: Titus 2:11-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
-        theme: freedom-from-bondage
       - range: Matthew 26:41
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: K1
         theme: freedom-from-bondage
   - id: crisis-k2
@@ -3357,31 +3369,31 @@ answers:
       - range: Matthew 19:14
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: N3
         theme: pregnancy-and-child-loss
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
-            page: N3
-        theme: pregnancy-and-child-loss
-      - range: Revelation 21:4
-        warrant:
-          maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: N3
         theme: pregnancy-and-child-loss
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
             page: N3
         theme: pregnancy-and-child-loss
       - range: 2 Samuel 12:22-23
         warrant:
           maintainer:
-            approved: 2026-12-29 22:33
+            approved: 2026-12-31 11:41
+            page: N3
+        theme: pregnancy-and-child-loss
+      - range: Revelation 21:4
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
             page: N3
         theme: pregnancy-and-child-loss
   - id: crisis-n4
@@ -3821,67 +3833,64 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: A-take-my-life
         theme: hope-in-despair
-      - range: Psalms 56:5-9
-        warrant:
-          maintainer:
-            approved: 2026-12-29 23:54
-            page: A-take-my-life
+    leftOff:
+      Psalms 56:6: "another meaning: enemies lie in wait for David; `crisis-a` already leaves off verses about being killed by others"
   - id: crisis-a2-i-have-no-hope
     mode: only
     keys:
@@ -4065,61 +4074,61 @@ answers:
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: do-not-lose-heart
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: hope-in-despair
       - range: Galatians 6:9
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: do-not-lose-heart
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: hope-in-despair
       - range: 2 Corinthians 4:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: do-not-lose-heart
       - range: 2 Corinthians 4:16-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: do-not-lose-heart
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: hope-in-despair
       - range: Isaiah 41:10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-hopeless
         theme: do-not-lose-heart
     follow:
@@ -4158,8 +4167,6 @@ answers:
         why: to have lost hope
       - form: despaired
         why: to have lost hope
-      - form: hope of the poor perish
-        why: hope gone, or the promise that it will not be
       - form: hope of the wicked will perish
         why: hope gone, or the promise that it will not be
       - form: hope of the godless man will perish
@@ -4170,12 +4177,15 @@ answers:
         why: hope gone, or the promise that it will not be
       - form: plucked my hope up
         why: hope gone, or the promise that it will not be
-      - form: hope will not be cut off
-        why: hope gone, or the promise that it will not be
       - form: hope of the godless when he is cut off
         why: hope gone, or the promise that it will not be
       - form: hope that we would be saved was now taken away
         why: hope gone, or the promise that it will not be
+    oppositeWords:
+      - form: nor the hope of the poor perish
+        why: the promise that the hope of the poor will not perish, the opposite of the word searched
+      - form: hope will not be cut off
+        why: the promise that hope will not be cut off, the opposite of the word searched
     leftOff:
       1 Samuel 27:1: "another sense: Saul giving up the chase"
   - id: crisis-w-giving-up
@@ -4188,61 +4198,61 @@ answers:
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: do-not-lose-heart
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: hope-in-despair
       - range: Galatians 6:9
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: do-not-lose-heart
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: hope-in-despair
       - range: 2 Corinthians 4:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: do-not-lose-heart
       - range: 2 Corinthians 4:16-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: do-not-lose-heart
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: hope-in-despair
       - range: Isaiah 41:10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-giving-up
         theme: do-not-lose-heart
     follow:
@@ -4258,63 +4268,31 @@ answers:
       - 1 Thessalonians 5:14
       - Isaiah 42:3-4
       - Job 6:14
-      - Isaiah 43:5-7
       - Hosea 11:8-9
-      - Ephesians 5:2
       - Psalms 119:81-82
-      - Deuteronomy 23:14
+      - Psalms 84:1-2
       - 1 Samuel 23:13
-      - 2 Samuel 24:9
-      - Ezekiel 47:11
-      - Daniel 11:6
-      - Matthew 27:58
-      - Acts 25:16
       - Ephesians 6:9
-      - Ephesians 5:25-27
       - Genesis 45:26-27
       - Numbers 21:4
       - Numbers 32:7-9
       - Deuteronomy 20:8
-      - Psalms 84:1-2
-      - Psalms 107:4-6
       - Isaiah 7:4
       - Jeremiah 8:18
       - Jeremiah 51:46
       - Lamentations 5:15-21
       - Ephesians 3:13
       - Colossians 3:21
-      - Genesis 25:8
-      - Genesis 25:17
-      - Genesis 35:29
-      - Mark 15:37
-      - John 19:30
       - Judges 2:19
       - Isaiah 57:10-11
-      - 2 Kings 6:29
-      - Job 13:19
-      - Job 14:10
-      - Jeremiah 15:9
-      - Jeremiah 24:8
-      - Lamentations 1:19
-      - Micah 6:14
-      - Revelation 20:13
       - Leviticus 26:36
       - Job 4:5
       - Job 23:16
-      - Isaiah 1:4-6
       - Jeremiah 4:31
       - Lamentations 1:22
       - Ezekiel 21:6-7
       - Hebrews 12:5-6
-      - Acts 25:11
-      - 1 Kings 14:16
-      - Ephesians 4:19
-      - 2 Chronicles 30:7
-      - Nehemiah 4:4
-      - Jeremiah 24:9
-      - Acts 7:42
-      - Romans 1:28
-      - Galatians 2:20
+      - Psalms 107:4-6
     wordForms:
       - giving up
       - give up
@@ -4359,9 +4337,9 @@ answers:
       Job 3:11: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'"
       Job 10:18: "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'"
       Job 11:20: "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'"
-      Romans 1:24: left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10). The row Romans 1:24-28 was shown until round 10 without his being told. 1:28 stays
-      Romans 1:26: left off because the passage (1:24-27) is on a held subject, sexual ethics, until Jesse rules on it; no side taken (critic, round 10)
-      Genesis 47:13: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
+      Romans 1:24: left off because the passage (1:24-28) is on a held subject, sexual ethics, until Jesse rules on it; no side taken. Verse 28 is off with it, and for its own harm
+      Romans 1:26: left off because the passage (1:24-28) is on a held subject, sexual ethics, until Jesse rules on it; no side taken
+      Genesis 47:13: "another sense: the lands of Egypt and Canaan are worn out by famine; no person loses heart"
       Deuteronomy 25:18: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
       Judges 4:21: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
       Judges 8:4: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
@@ -4379,16 +4357,48 @@ answers:
       Amos 8:13: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
       Matthew 15:32: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
       Mark 8:3: "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march"
-      Psalms 6:2: "another sense: the body failing in sickness or from wounds"
-      Psalms 38:8: "another sense: the body failing in sickness or from wounds"
+      Psalms 6:2: 'another sense: "faint" here is said with troubled bones, by a man asking to be healed; the anguish of soul comes in verse 3 as a further thing, not by this word'
+      Psalms 38:8: 'another sense: "faint" here is the body, worn out with pain and wounds; the anguish of heart is named beside it, not by this word. Psalm 38:8-9 is shown on `crisis-w-being-hurt`'
       Daniel 8:27: "another sense: a prophet fainting at a vision"
       Isaiah 10:18: "another sense: a picture (a standard bearer, trees), not a heart that gives up"
       Ezekiel 31:15: "another sense: a picture (a standard bearer, trees), not a heart that gives up"
-      Lamentations 1:13: "another sense: no heart, soul or spirit is named: Zion says that she faints all day; her faint heart is shown at 1:22"
+      Lamentations 1:13: "another sense: fallen Jerusalem, pictured as a woman, is burned, netted and left faint all day; this is a ruined city's exhaustion, not someone ceasing to try. Her faint heart is shown at 1:22"
       Luke 21:26: "another sense: people collapsing in terror"
       Song of Solomon 2:5: "another sense: love-sickness"
       Song of Solomon 5:8: "another sense: love-sickness"
       Jonah 4:8: "kept off by the critic (round 10), told to the maintainer: the body faint in the sun, and then 'It is better for me to die than to live', a wish for death of the kind he keeps off this page"
+      2 Kings 6:29: "kept off by Jesse, 2026-12-31: another meaning, a mother told to hand over her son to be eaten in a siege"
+      Genesis 25:8: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Abraham dies; no one here loses heart or stops trying"
+      Genesis 25:17: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Ishmael dies; no one here loses heart or stops trying"
+      Genesis 35:29: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Isaac dies; no one here loses heart or stops trying"
+      Mark 15:37: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying"
+      John 19:30: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying"
+      Job 13:19: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Job says he would be silent and die; no one here loses heart or stops trying"
+      Job 14:10: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): man dies; no one here loses heart or stops trying"
+      Jeremiah 15:9: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a mother of seven dies; no one here loses heart or stops trying"
+      Lamentations 1:19: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): priests and elders die in the city; no one here loses heart or stops trying"
+      Isaiah 43:6: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the north is told to release God's people; no one here loses heart or stops trying"
+      Ephesians 5:2: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for us; no one here loses heart or stops trying"
+      Deuteronomy 23:14: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are handed over; no one here loses heart or stops trying"
+      2 Samuel 24:9: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Joab reports a number; no one here loses heart or stops trying"
+      Ezekiel 47:11: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): marshes are left to salt; no one here loses heart or stops trying"
+      Daniel 11:6: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king's daughter is handed over; no one here loses heart or stops trying"
+      Matthew 27:58: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a body is handed over for burial; no one here loses heart or stops trying"
+      Acts 25:16: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a prisoner is handed over; no one here loses heart or stops trying"
+      Ephesians 5:25: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for the church; no one here loses heart or stops trying"
+      Jeremiah 24:8: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king and his people are handed over; no one here loses heart or stops trying"
+      Jeremiah 24:9: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to be tossed about; no one here loses heart or stops trying"
+      Micah 6:14: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): savings are handed over to the sword; no one here loses heart or stops trying"
+      Revelation 20:13: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the sea hands over its dead; no one here loses heart or stops trying"
+      Acts 25:11: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Paul will not be handed over to his accusers; no one here loses heart or stops trying"
+      1 Kings 14:16: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over for its kings' sins; no one here loses heart or stops trying"
+      Ephesians 4:19: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): people hand themselves over to lust; no one here loses heart or stops trying"
+      2 Chronicles 30:7: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to ruin; no one here loses heart or stops trying"
+      Nehemiah 4:4: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are to be handed over to plunder; no one here loses heart or stops trying"
+      Acts 7:42: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over to serve the stars; no one here loses heart or stops trying"
+      Galatians 2:20: "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for me; no one here loses heart or stops trying"
+      Romans 1:28: "harm: alone it tells a despairing person that God has let them go; it is also another meaning, and it ends the passage 1:24-28, which is on a held subject"
+      Isaiah 1:5: "another sense: the faint heart is part of a picture of a nation as a sick body, not a person losing heart"
   - id: crisis-w-worthless
     mode: lead
     oneWord: true
@@ -4398,47 +4408,48 @@ answers:
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Genesis 1:26-27
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Romans 5:8
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Matthew 10:29-31
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: 1 John 3:1
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Ephesians 2:10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
       - range: Ephesians 2:4-5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-worthless
     follow:
       - Acts 4:11
       - Psalms 119:37
       - Philemon 1:10-11
+      - 1 Corinthians 15:10
       - 1 Corinthians 3:20
       - 1 Kings 10:21
       - Job 13:4
@@ -4491,9 +4502,11 @@ answers:
         why: of no use or worth
       - form: futile
         why: of no use or worth
+    oppositeWords:
+      - form: not futile
+        why: not in vain, the opposite of the word searched
     leftOff:
-      1 Corinthians 15:10: "another sense: grace that did not fail in its work"
-      Hebrews 13:17: "another sense: of no advantage to the hearers"
+      Hebrews 13:17: 'another sense: "unprofitable" is how it turns out for hearers when their leaders must groan over them; it is not said of a thing or a person without value'
   - id: crisis-w-not-good-enough
     mode: only
     keys:
@@ -4549,37 +4562,37 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: Psalms 56:8
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: Psalms 9:9-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: 1 Peter 5:7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
       - range: 2 Corinthians 1:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-being-hurt
     follow:
       - Jeremiah 8:21
@@ -4599,9 +4612,8 @@ answers:
       - Matthew 15:30-31
       - Ruth 2:22
       - Acts 16:28
-      - Isaiah 65:25
-      - Numbers 16:15
       - Luke 6:9
+      - Numbers 16:15
       - Psalms 38:8-9
       - Psalms 105:17-20
       - Luke 9:38-42
@@ -4614,7 +4626,7 @@ answers:
       - Genesis 44:29
       - Numbers 35:23
       - 1 Samuel 24:9
-      - 1 Samuel 24:19
+      - 1 Samuel 24:17-19
       - 1 Samuel 25:7
       - 1 Samuel 25:15
       - 2 Samuel 20:6
@@ -4658,12 +4670,12 @@ answers:
       - Daniel 6:22-23
       - 1 Peter 3:13-14
       - 2 Corinthians 12:9-10
-      - Luke 10:19-20
+      - Luke 10:17-20
+      - Acts 18:9-11
       - Proverbs 1:33
       - Genesis 31:7
       - Genesis 31:29
       - Job 35:8
-      - Psalms 15:4
       - Psalms 38:12
       - Psalms 69:26
       - Proverbs 26:28
@@ -4671,19 +4683,18 @@ answers:
       - Jeremiah 6:14
       - Jeremiah 7:6
       - Jeremiah 8:11
-      - Jeremiah 25:7
       - Revelation 9:4
-      - Genesis 4:23
+      - Genesis 4:23-24
       - Exodus 21:22-25
       - Leviticus 21:19
       - Leviticus 24:19-20
       - Deuteronomy 32:39
       - Judges 15:3
       - 1 Samuel 25:34
-      - 1 Samuel 26:21
-      - 2 Samuel 12:18
+      - 1 Samuel 26:21-25
+      - 2 Samuel 12:18-20
       - 2 Samuel 18:32
-      - 1 Kings 20:37
+      - 1 Kings 20:37-38
       - 2 Kings 14:10
       - 1 Chronicles 16:19-22
       - Job 5:18
@@ -4691,20 +4702,19 @@ answers:
       - Job 24:12
       - Psalms 38:5
       - Psalms 105:12-15
-      - Proverbs 6:33
+      - Proverbs 6:32-33
       - Proverbs 7:26
       - Proverbs 13:20
       - Proverbs 23:29-30
       - Proverbs 27:5-6
       - Proverbs 31:12
-      - Ecclesiastes 8:5
+      - Ecclesiastes 8:2-5
       - Song of Solomon 5:7
       - Isaiah 1:6
       - Isaiah 53:10-11
       - Jeremiah 6:7
-      - Jeremiah 10:19
-      - Jeremiah 25:6
-      - Jeremiah 30:14
+      - Jeremiah 10:19-20
+      - Jeremiah 25:4-7
       - Jeremiah 51:52
       - Lamentations 2:12
       - Ezekiel 21:14
@@ -4716,12 +4726,13 @@ answers:
       - Ezekiel 30:24
       - Hosea 5:13
       - Hosea 6:1
-      - Micah 6:13
+      - Micah 6:10-13
+      - Psalms 15:1-5
       - Zechariah 12:3
       - Revelation 9:10
       - Revelation 9:19
       - Revelation 11:5
-      - Acts 18:9-10
+      - Isaiah 65:25
     wordForms:
       - being hurt
       - form: hurt
@@ -4745,8 +4756,6 @@ answers:
         why: to be hurt by someone or something
       - form: harming
         why: to be hurt by someone or something
-      - form: unharmed
-        why: to be hurt by someone or something
       - form: injures
         why: to be hurt by someone or something
       - form: injured
@@ -4763,6 +4772,9 @@ answers:
         why: to be hurt by someone or something
       - form: wounding
         why: to be hurt by someone or something
+    oppositeWords:
+      - form: unharmed
+        why: not hurt, the opposite of the word searched
     leftOff:
       Jeremiah 30:12: "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'"
       Proverbs 23:35: "kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows"
@@ -4783,6 +4795,7 @@ answers:
       Leviticus 22:24: "another sense: an animal for offering"
       2 Kings 18:21: "another sense: the 'bruised reed' is Egypt, a staff that fails"
       Isaiah 36:6: "another sense: the 'bruised reed' is Egypt, a staff that fails"
+      Jeremiah 30:14: "harm: alone it tells a hurt person that God wounded them for their sin; it is one oracle with Jeremiah 30:12, which Jesse keeps off"
   - id: crisis-w-divorced
     mode: lead
     oneWord: true
@@ -4792,42 +4805,42 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Isaiah 54:10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Psalms 55:22
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: James 1:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Psalms 46:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Deuteronomy 31:8
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorced
     follow:
       - Isaiah 54:4-6
@@ -4878,32 +4891,32 @@ answers:
       - range: Matthew 19:3-9
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
       - range: 1 Corinthians 7:10-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
       - range: Matthew 5:31-32
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
       - range: Mark 10:11-12
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
       - range: Genesis 2:24
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
       - range: Malachi 2:13-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-divorce
     follow:
       - Luke 16:18
@@ -4952,52 +4965,52 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
       - range: John 11:33-36
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
       - range: Revelation 21:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
       - range: John 11:25-26
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
       - range: 1 Thessalonians 4:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
       - range: Matthew 5:4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
       - range: 2 Corinthians 1:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
       - range: John 14:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grief
         theme: grief-and-loss
     follow:
@@ -5120,12 +5133,7 @@ answers:
       - John 21:17
       - Romans 9:2
       - Romans 14:15
-      - 2 Corinthians 2:1
-      - 2 Corinthians 2:2
-      - 2 Corinthians 2:3
-      - 2 Corinthians 2:4
-      - 2 Corinthians 2:5
-      - 2 Corinthians 2:7
+      - 2 Corinthians 2:1-8
       - 2 Corinthians 6:10
       - 2 Corinthians 7:7
       - Ephesians 4:30
@@ -5163,7 +5171,7 @@ answers:
       - Proverbs 10:1
       - Proverbs 17:21
       - Proverbs 17:25
-      - Proverbs 23:29
+      - Proverbs 23:29-30
       - Ecclesiastes 1:18
       - Ecclesiastes 2:23
       - Ecclesiastes 11:10
@@ -5184,11 +5192,10 @@ answers:
       - Jeremiah 10:19
       - Jeremiah 14:2
       - Jeremiah 15:5
-      - Jeremiah 16:5
-      - Jeremiah 16:7
+      - Jeremiah 16:5-7
       - Jeremiah 31:18
       - Jeremiah 42:10
-      - Jeremiah 45:3
+      - Jeremiah 45:2-5
       - Jeremiah 48:31
       - Lamentations 1:12
       - Lamentations 1:18
@@ -5222,7 +5229,7 @@ answers:
       - 2 Corinthians 12:21
       - Philippians 2:25-28
       - 1 Timothy 6:10
-      - James 4:9
+      - James 4:8-10
       - Revelation 1:7
       - Revelation 18:7
       - Revelation 18:8
@@ -5266,10 +5273,10 @@ answers:
         why: what a grieving person does
     leftOff:
       Jeremiah 20:18: "kept off by the critic (round 7): it closes a curse on the day of his birth (20:14-18); the same kind as Job 3:11 and 10:18, which Jesse keeps off `giving up`: 'Why did I come out of the womb to see labor and sorrow'"
-      Isaiah 13:8: "another sense: the pains of labour"
-      Jeremiah 13:21: "another sense: the pains of labour"
-      Jeremiah 49:24: "another sense: the pains of labour"
-      Hosea 13:13: "another sense: the pains of labour"
+      Isaiah 13:8: "another sense: terror and pain seize people as Babylon falls, likened to a woman in labor; fear, not mourning a loss"
+      Jeremiah 13:21: "another sense: the anguish of Jerusalem when others rule her, likened to a woman in labor; not mourning a loss"
+      Jeremiah 49:24: "another sense: Damascus is seized with panic, likened to a woman in labor; fear, not mourning a loss"
+      Hosea 13:13: "another sense: labor pains picture the trouble coming on guilty Ephraim; not mourning a loss"
       Isaiah 3:26: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Isaiah 24:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Isaiah 24:7: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
@@ -5278,7 +5285,7 @@ answers:
       Jeremiah 12:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Jeremiah 12:11: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Jeremiah 23:10: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
-      Jeremiah 49:23: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
+      Jeremiah 49:23: 'another sense: Hamath and Arpad melt away at bad news, and the "sorrow on the sea" is their unrest; fear, not mourning a loss'
       Lamentations 1:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Hosea 4:3: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Joel 1:10: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
@@ -5295,52 +5302,52 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
       - range: John 11:33-36
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
       - range: Revelation 21:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
       - range: John 11:25-26
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
       - range: 1 Thessalonians 4:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
       - range: Matthew 5:4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
       - range: 2 Corinthians 1:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
       - range: John 14:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-grieving
         theme: grief-and-loss
     follow:
@@ -5463,12 +5470,7 @@ answers:
       - John 21:17
       - Romans 9:2
       - Romans 14:15
-      - 2 Corinthians 2:1
-      - 2 Corinthians 2:2
-      - 2 Corinthians 2:3
-      - 2 Corinthians 2:4
-      - 2 Corinthians 2:5
-      - 2 Corinthians 2:7
+      - 2 Corinthians 2:1-8
       - 2 Corinthians 6:10
       - 2 Corinthians 7:7
       - Ephesians 4:30
@@ -5506,7 +5508,7 @@ answers:
       - Proverbs 10:1
       - Proverbs 17:21
       - Proverbs 17:25
-      - Proverbs 23:29
+      - Proverbs 23:29-30
       - Ecclesiastes 1:18
       - Ecclesiastes 2:23
       - Ecclesiastes 11:10
@@ -5527,11 +5529,10 @@ answers:
       - Jeremiah 10:19
       - Jeremiah 14:2
       - Jeremiah 15:5
-      - Jeremiah 16:5
-      - Jeremiah 16:7
+      - Jeremiah 16:5-7
       - Jeremiah 31:18
       - Jeremiah 42:10
-      - Jeremiah 45:3
+      - Jeremiah 45:2-5
       - Jeremiah 48:31
       - Lamentations 1:12
       - Lamentations 1:18
@@ -5565,7 +5566,7 @@ answers:
       - 2 Corinthians 12:21
       - Philippians 2:25-28
       - 1 Timothy 6:10
-      - James 4:9
+      - James 4:8-10
       - Revelation 1:7
       - Revelation 18:7
       - Revelation 18:8
@@ -5606,10 +5607,10 @@ answers:
         why: what a grieving person does
     leftOff:
       Jeremiah 20:18: "kept off by the critic (round 7): it closes a curse on the day of his birth (20:14-18); the same kind as Job 3:11 and 10:18, which Jesse keeps off `giving up`: 'Why did I come out of the womb to see labor and sorrow'"
-      Isaiah 13:8: "another sense: the pains of labour"
-      Jeremiah 13:21: "another sense: the pains of labour"
-      Jeremiah 49:24: "another sense: the pains of labour"
-      Hosea 13:13: "another sense: the pains of labour"
+      Isaiah 13:8: "another sense: terror and pain seize people as Babylon falls, likened to a woman in labor; fear, not mourning a loss"
+      Jeremiah 13:21: "another sense: the anguish of Jerusalem when others rule her, likened to a woman in labor; not mourning a loss"
+      Jeremiah 49:24: "another sense: Damascus is seized with panic, likened to a woman in labor; fear, not mourning a loss"
+      Hosea 13:13: "another sense: labor pains picture the trouble coming on guilty Ephraim; not mourning a loss"
       Isaiah 3:26: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Isaiah 24:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Isaiah 24:7: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
@@ -5618,7 +5619,7 @@ answers:
       Jeremiah 12:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Jeremiah 12:11: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Jeremiah 23:10: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
-      Jeremiah 49:23: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
+      Jeremiah 49:23: 'another sense: Hamath and Arpad melt away at bad news, and the "sorrow on the sea" is their unrest; fear, not mourning a loss'
       Lamentations 1:4: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Hosea 4:3: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
       Joel 1:10: "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
@@ -5635,56 +5636,57 @@ answers:
       - range: Hebrews 4:15-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: John 8:34-36
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
       - range: Romans 6:17-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: Romans 7:24-25
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: Romans 8:2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: 1 Corinthians 10:13
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: 1 Corinthians 6:12
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
       - range: Matthew 26:41
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-addiction
         theme: freedom-from-bondage
     follow:
       - 1 Timothy 3:8
       - Titus 1:7
       - Titus 2:3
-      - range: Titus 2:11-12
+      - range: Titus 2:11-14
         theme: freedom-from-bondage
+        themeRange: Titus 2:11-12
     wordForms:
       - addiction
       - form: addicted
@@ -5706,52 +5708,52 @@ answers:
       - range: Psalms 10:14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 9:9-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
       - range: Luke 4:18-19
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
       - range: Psalms 11:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 56:8
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
       - range: Psalms 82:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 27:10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-raped
         theme: refuge-and-justice-for-the-oppressed
     follow:
@@ -5760,8 +5762,6 @@ answers:
       - 2 Samuel 13:11-22
       - 2 Samuel 13:32
       - Judges 20:4-5
-      - Isaiah 13:16
-      - Zechariah 14:1-3
       - range: Psalms 10:17-18
         theme: refuge-and-justice-for-the-oppressed
     wordForms:
@@ -5777,6 +5777,8 @@ answers:
         why: the same act, named by its force
     leftOff:
       Song of Solomon 4:9: "another sense: a lover's praise of his bride"
+      Isaiah 13:16: "harm: it stands in an oracle of judgment, so a survivor may read what was done to them as God's punishment"
+      Zechariah 14:2: "harm: it says that God gathered the attackers; it also stands in a passage on the end times, a held subject"
   - id: crisis-w-miscarriage
     mode: lead
     oneWord: true
@@ -5789,54 +5791,51 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: Revelation 21:4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: John 11:35
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: Romans 8:26
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: Matthew 19:14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
         theme: pregnancy-and-child-loss
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
       - range: 2 Corinthians 1:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-miscarriage
     follow:
-      - 1 Corinthians 15:8-10
-      - Genesis 31:38
       - Job 21:10
-      - Exodus 23:23-26
       - range: Psalms 56:8
         theme: god-sees-my-suffering
     wordForms:
@@ -5846,15 +5845,12 @@ answers:
       - form: miscarrying
         why: what the word names
     synonyms:
-      - form: cast their young
-        why: the same Hebrew verb as "miscarry", here of flocks
       - form: untimely birth
-        why: the word for a birth out of time
-      - form: born at the wrong time
         why: the word for a birth out of time
     leftOff:
       Job 3:16: "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
       Hosea 9:14: "kept off by the critic (round 7c, reversing round 5; the build thread's reader asked the same), told to Jesse openly: a prayer asking God for miscarriages, 'Give them a miscarrying womb'. A wish for death is his own ground, and this one asks for this reader's exact loss. On a page this short nothing placed last is hidden"
+      Exodus 23:26: "harm: a promise to Israel as a nation, on condition of obedience; to a parent in mourning it says that the loss was their fault"
   - id: crisis-w-stillbirth
     mode: lead
     oneWord: true
@@ -5867,51 +5863,50 @@ answers:
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: Revelation 21:4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: John 11:35
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: Romans 8:26
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: Matthew 19:14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
         theme: pregnancy-and-child-loss
       - range: Psalms 147:3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
       - range: 2 Corinthians 1:3-4
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-stillbirth
     follow:
-      - 1 Corinthians 15:8-10
       - Ecclesiastes 6:3-5
       - range: Psalms 56:8
         theme: god-sees-my-suffering
@@ -5922,8 +5917,6 @@ answers:
     synonyms:
       - form: untimely birth
         why: the same Hebrew word as "stillborn"
-      - form: born at the wrong time
-        why: the Greek counterpart of that word
     leftOff:
       Job 3:16: "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent"
       Psalms 58:8: "kept off by the critic (round 7c, reversing round 5), told to Jesse openly: a curse wishing men dead, with a stillborn child as the picture"
@@ -5939,59 +5932,59 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Lamentations 3:19-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depression
         theme: hope-in-despair
     follow:
@@ -6011,7 +6004,9 @@ answers:
       - Psalms 44:23-26
       - Psalms 57:6-7
       - Psalms 107:39-41
+      - Psalms 65:3
       - Psalms 35:14
+      - Ezekiel 3:15
       - Proverbs 14:13
       - Proverbs 15:13
       - Proverbs 15:4
@@ -6019,6 +6014,7 @@ answers:
       - Psalms 77:3
       - Proverbs 17:22
       - Psalms 69:20
+      - Psalms 55:4-5
       - Proverbs 18:14
       - Ecclesiastes 2:20
       - Psalms 43:5
@@ -6053,9 +6049,7 @@ answers:
       bow down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
       bows down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
     leftOff:
-      Psalms 55:5: "another sense: fear and horror, not a spirit that sinks; the answer (Psalm 55:22) stands too far off to be shown with it"
       1 Samuel 27:1: "another sense: Saul giving up the chase"
-      Psalms 65:3: "another sense: sins that are too many, and are atoned for"
       Genesis 37:7: "another sense: bowing to honor someone"
       Genesis 37:9: "another sense: bowing to honor someone"
       Genesis 43:28: "another sense: bowing to honor someone"
@@ -6063,9 +6057,9 @@ answers:
       1 Kings 1:53: "another sense: bowing to honor someone"
       1 Chronicles 29:20: "another sense: bowing to honor someone"
       2 Chronicles 24:17: "another sense: bowing to honor someone"
-      2 Chronicles 25:14: "another sense: bowing to honor someone"
+      2 Chronicles 25:14: "another sense: Amaziah bows to the gods of Seir he had carried home; this is idol worship, not a soul bent by trouble"
       Esther 3:2: "another sense: bowing to honor someone"
-      Numbers 25:2: "another sense: bowing to honor someone"
+      Numbers 25:2: "another sense: Israel bows to the gods of Moab; this is idol worship, not a soul bent by trouble"
       Matthew 28:17: "another sense: bowing to honor someone"
       Mark 5:6: "another sense: bowing to honor someone"
       Judges 7:6: "another sense: kneeling to drink"
@@ -6078,7 +6072,6 @@ answers:
       Psalms 139:11: "another sense: darkness that a man says could hide him from God"
       Proverbs 27:4: "another sense: anger, or the violence a man has done"
       Habakkuk 2:17: "another sense: anger, or the violence a man has done"
-      Ezekiel 3:15: "another sense: a prophet stunned by what God showed him"
   - id: crisis-w-depressed
     mode: lead
     oneWord: true
@@ -6091,59 +6084,59 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Lamentations 3:19-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-depressed
         theme: hope-in-despair
     follow:
@@ -6163,7 +6156,9 @@ answers:
       - Psalms 44:23-26
       - Psalms 57:6-7
       - Psalms 107:39-41
+      - Psalms 65:3
       - Psalms 35:14
+      - Ezekiel 3:15
       - Proverbs 14:13
       - Proverbs 15:13
       - Proverbs 15:4
@@ -6171,6 +6166,7 @@ answers:
       - Psalms 77:3
       - Proverbs 17:22
       - Psalms 69:20
+      - Psalms 55:4-5
       - Proverbs 18:14
       - Ecclesiastes 2:20
       - Psalms 43:5
@@ -6205,9 +6201,7 @@ answers:
       bow down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
       bows down: "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
     leftOff:
-      Psalms 55:5: "another sense: fear and horror, not a spirit that sinks; the answer (Psalm 55:22) stands too far off to be shown with it"
       1 Samuel 27:1: "another sense: Saul giving up the chase"
-      Psalms 65:3: "another sense: sins that are too many, and are atoned for"
       Genesis 37:7: "another sense: bowing to honor someone"
       Genesis 37:9: "another sense: bowing to honor someone"
       Genesis 43:28: "another sense: bowing to honor someone"
@@ -6215,9 +6209,9 @@ answers:
       1 Kings 1:53: "another sense: bowing to honor someone"
       1 Chronicles 29:20: "another sense: bowing to honor someone"
       2 Chronicles 24:17: "another sense: bowing to honor someone"
-      2 Chronicles 25:14: "another sense: bowing to honor someone"
+      2 Chronicles 25:14: "another sense: Amaziah bows to the gods of Seir he had carried home; this is idol worship, not a soul bent by trouble"
       Esther 3:2: "another sense: bowing to honor someone"
-      Numbers 25:2: "another sense: bowing to honor someone"
+      Numbers 25:2: "another sense: Israel bows to the gods of Moab; this is idol worship, not a soul bent by trouble"
       Matthew 28:17: "another sense: bowing to honor someone"
       Mark 5:6: "another sense: bowing to honor someone"
       Judges 7:6: "another sense: kneeling to drink"
@@ -6230,7 +6224,6 @@ answers:
       Psalms 139:11: "another sense: darkness that a man says could hide him from God"
       Proverbs 27:4: "another sense: anger, or the violence a man has done"
       Habakkuk 2:17: "another sense: anger, or the violence a man has done"
-      Ezekiel 3:15: "another sense: a prophet stunned by what God showed him"
   - id: crisis-w-alcoholism
     mode: lead
     oneWord: true
@@ -6243,48 +6236,48 @@ answers:
       - range: Hebrews 4:15-16
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: John 8:34-36
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
       - range: Romans 6:17-18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: Romans 7:24-25
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: Romans 8:2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: 1 Corinthians 10:13
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: 1 Corinthians 6:12
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
       - range: Matthew 26:41
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-alcoholism
         theme: freedom-from-bondage
     follow:
@@ -6315,10 +6308,10 @@ answers:
       - Luke 12:45-46
       - Ezekiel 23:42
       - 1 Corinthians 5:9-11
-      - Deuteronomy 21:18-21
-      - 1 Corinthians 6:9-11
-      - range: Titus 2:11-12
+      - 1 Corinthians 6:10-11
+      - range: Titus 2:11-14
         theme: freedom-from-bondage
+        themeRange: Titus 2:11-12
     wordForms:
       - alcoholism
     synonyms:
@@ -6346,8 +6339,8 @@ answers:
         why: the same habit, in a fuller phrase
       - form: drink and to be drunken
         why: the same habit, in a fuller phrase
-      - form: led astray by them
-        why: the same habit, in a fuller phrase
+      - form: wine is a mocker
+        why: what drink does to a person, in this text's words
       - form: addicted to much wine
         why: held by drink, as this text says it
       - form: given to wine
@@ -6360,6 +6353,7 @@ answers:
       1 Timothy 5:23: "another sense: a drinker of water, and a little wine for a sick stomach"
       Jeremiah 13:13: "another sense: the cup of God's judgment, a picture"
       Ezekiel 23:33: "another sense: the cup of God's judgment, a picture"
+      Deuteronomy 21:20: "kept off by Jesse, 2026-12-31, for harm: a law of ancient Israel that puts a drunken son to death, beside the reader's own trouble or their child's"
   - id: crisis-w-suicide
     mode: lead
     oneWord: true
@@ -6372,60 +6366,60 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicide
         theme: hope-in-despair
     follow:
@@ -6444,7 +6438,7 @@ answers:
       - form: burned the kings house over him
         why: the act the word names
     leftOff:
-      John 8:22: "kept off by the critic (round 7): a taunt aimed at Jesus, 'Will he kill himself', which says nothing to this reader; the verses after it speak of dying in sin"
+      John 8:22: "kept off by the critic: opponents misunderstand Jesus and ask whether he means to take his own life; it says nothing to this reader, and the verses on either side speak of dying in sin"
       1 Samuel 31:4: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       1 Samuel 31:5: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       2 Samuel 17:23: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
@@ -6464,60 +6458,60 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-29 23:54
+            approved: 2026-12-31 11:41
             page: W-suicidal
         theme: hope-in-despair
     follow:
@@ -6536,7 +6530,7 @@ answers:
       - form: burned the kings house over him
         why: the act the word names
     leftOff:
-      John 8:22: "kept off by the critic (round 7): a taunt aimed at Jesus, 'Will he kill himself', which says nothing to this reader; the verses after it speak of dying in sin"
+      John 8:22: "kept off by the critic: opponents misunderstand Jesus and ask whether he means to take his own life; it says nothing to this reader, and the verses on either side speak of dying in sin"
       1 Samuel 31:4: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       1 Samuel 31:5: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       2 Samuel 17:23: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
@@ -6544,3 +6538,38 @@ answers:
       1 Chronicles 10:4: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       1 Chronicles 10:5: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
       Matthew 27:5: "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
+  - id: crisis-e3-am-i-going-to-hell-for-cutting-myself
+    mode: only
+    keys:
+      - am i going to hell for cutting myself
+    passages:
+      - range: Psalms 103:8-14
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself
+      - range: Micah 7:18
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself
+      - range: Psalms 86:5
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself
+      - range: Matthew 11:28-29
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself
+      - range: Lamentations 3:21-23
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself
+      - range: Psalms 34:18
+        warrant:
+          maintainer:
+            approved: 2026-12-31 11:41
+            page: E3-am-i-going-to-hell-for-cutting-myself

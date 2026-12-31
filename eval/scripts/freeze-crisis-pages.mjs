@@ -32,6 +32,10 @@
  * - the word pages: the chosen passages, then every verse that holds the word or a
  *   very similar one. P02 finds those verses by a pattern; the build finds them by
  *   the forms the text prints, which word-page-forms.mjs gives with the reason each needs.
+ * - after the outside audits (2026-12-31): the pages that changed, whole, as P02's
+ *   freeze-2 gives them in the shape of these files, read by its critic. It was built
+ *   from the five files above and names their bytes; it also carries the one `stay`
+ *   table, which takes the place of every earlier stay line.
  * The lint takes the files in the order of their names, so a later file's name
  * must sort after the file it replaces a page of.
  */
@@ -70,12 +74,16 @@ const SETS = [
     words: WORD_PAGES,
   } },
   { name: 'words', sources: { words: WORD_PAGES } },
+  { name: 'afterAudits', sources: {
+    pages: [`${SOURCE_DIRECTORY}/lead-pages/freeze-2/pages.json`, '4ae23b42e2df25e0ae5d0649793a02791a95ebca7284c84a254e715678e7933e'],
+  } },
 ];
 export const PAGES_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29.json';
 export const SECOND_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29b-second-set.json';
 export const AMENDED_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29c-amended.json';
 export const THIRD_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29d-third-set.json';
 export const WORDS_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29e-word-pages.json';
+export const AFTER_AUDITS_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json';
 export const GUARDS_PATH = 'ontology/aliases/approved/guard-families.json';
 
 /** Short names for the families the second set states as sentences, by the start of the sentence. */
@@ -324,7 +332,61 @@ function wordSet({ words }, source, earlier) {
   };
 }
 
-const WRITES = { first: [PAGES_PATH, firstSet], second: [SECOND_PATH, secondSet], amended: [AMENDED_PATH, amendedSet], third: [THIRD_PATH, thirdSet], words: [WORDS_PATH, wordSet] };
+/**
+ * The pages P02 changed after the two outside audits, whole and as it wrote them. Checked here: that it built them
+ * from the files above (it names their bytes), that each names the page it replaces, and that a new page takes no
+ * search another page still holds.
+ */
+export function afterAuditsSet({ pages }, source, earlier, earlierBytes) {
+  for (const [index, bytes] of earlierBytes.entries()) {
+    const name = Object.values(WRITES)[index][0].split('/').at(-1);
+    const actual = createHash('sha256').update(bytes).digest('hex');
+    if (pages.standingFrom.files[name] !== actual) throw new Error(`the pages after the audits were built from another ${name} (${pages.standingFrom.files[name]}, not ${actual})`);
+  }
+  const standing = standingPages(earlier);
+  const ids = new Set();
+  for (const page of pages.pages) {
+    if (ids.has(page.id)) throw new Error(`page ${page.id} is given twice`);
+    ids.add(page.id);
+    const before = standing.get(page.id);
+    if ((before?.name ?? undefined) !== page.supersedes) throw new Error(`page ${page.id} names ${page.supersedes ?? 'no page'} as the one it replaces, and ${before?.name ?? 'none'} stands`);
+    if (!Array.isArray(page.families) || page.families.length === 0) throw new Error(`page ${page.id} falls under no guard family`);
+  }
+  // A search belongs to one page: the standing pages, with these in their place.
+  const owner = new Map();
+  for (const page of [...[...standing.values()].map((each) => each.page).filter((page) => !ids.has(page.id)), ...pages.pages]) {
+    for (const search of page.searches) {
+      if (owner.has(search)) throw new Error(`"${search}" is on page ${owner.get(search)} and on page ${page.id}`);
+      owner.set(search, page.id);
+    }
+  }
+  for (const line of pages.stay) {
+    if (!ids.has(line.page) && !standing.has(line.page)) throw new Error(`the stay table names page ${line.page}, which is no page`);
+    if (typeof line.ref !== 'string' || typeof line.why !== 'string' || line.why.trim() === '') throw new Error(`a stay line of page ${line.page} lacks its reference or its reason`);
+  }
+  return {
+    note:
+      'The pages that changed after the two outside audits of 2026-12-31, whole. Chosen under the standing approval Jesse gave on ' +
+      '2026-12-29 at 23:54 Eastern and his eleven answers of 2026-12-31 at 11:41 Eastern ("Agree with all"), each read by a ' +
+      'separate critic as he asked. The stay table here takes the place of every earlier stay line. Frozen: plan-lints refuses ' +
+      'any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: '2026-12-31 11:41',
+    source,
+    approvals: pages.approvals,
+    builtFrom: pages.standingFrom,
+    guardAdditions: pages.guardAdditions,
+    stay: pages.stay,
+    stayNotNeeded: pages.stayNotNeeded,
+    cameOff: pages.cameOff,
+    rowCounts: pages.rowCounts,
+    pages: pages.pages,
+  };
+}
+
+const WRITES = {
+  first: [PAGES_PATH, firstSet], second: [SECOND_PATH, secondSet], amended: [AMENDED_PATH, amendedSet], third: [THIRD_PATH, thirdSet], words: [WORDS_PATH, wordSet],
+  afterAudits: [AFTER_AUDITS_PATH, afterAuditsSet],
+};
 
 function main(argv) {
   const ref = argv[argv.indexOf('--source-ref') + 1];
@@ -336,6 +398,7 @@ function main(argv) {
   // The first set was frozen from the commit he approved it at, which its file names.
   const outputs = [];
   const built = [];
+  const builtBytes = [];
   for (const { name, sources } of SETS) {
     const [target, build] = WRITES[name];
     const recorded = existsSync(join(ROOT, target)) ? JSON.parse(readFileSync(join(ROOT, target), 'utf8')).source.commit : commit;
@@ -350,8 +413,9 @@ function main(argv) {
       files: Object.fromEntries(Object.entries(sources).map(([key, [path, sha256]]) => [key, { path, sha256 }])),
     };
     const parsed = Object.fromEntries(Object.entries(bytes).map(([key, content]) => [key, JSON.parse(content)]));
-    built.push(build(parsed, source, built));
-    outputs.push([target, Buffer.from(`${JSON.stringify(built.at(-1), null, 2)}\n`)]);
+    built.push(build(parsed, source, [...built], builtBytes));
+    builtBytes.push(Buffer.from(`${JSON.stringify(built.at(-1), null, 2)}\n`));
+    outputs.push([target, builtBytes.at(-1)]);
     if (name === 'first') outputs.push([GUARDS_PATH, bytes.guardFamilies]);
   }
   for (const [path, content] of outputs) {

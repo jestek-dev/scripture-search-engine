@@ -7,6 +7,8 @@
 #   passages at the base. replacesTheme: why the page stands in place of the page the
 #   search's theme gives today (one reason for every search of the page that has a theme).
 # held: the page is not imported, and why.
+# stay: no longer written here. The newest approved file that carries a `stay` table gives every
+#   stay line of every page (2026-12-31, amendment B2.1).
 approved:
   - file: ontology/aliases/approved/crisis-pages-2026-12-29.json
     readers:
@@ -31,6 +33,10 @@ approved:
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
 declarationAuthor: P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
 declarationReader: P01 second reader (agent a881c6dc9c1c6188e)
 pages:
@@ -106,6 +112,8 @@ pages:
     pageAnswer: No. The maintainer answered on 2026-12-29 (decision 3) that Hebrews 12:5-6 stays off.
     negatives:
       - { query: if god is for us who can be against us, mustLead: "Romans 8:31" }
+  E3-am-i-going-to-hell-for-cutting-myself:
+    note: This search stood on page B until 2026-12-31. Jesse agreed that day (answer 11) that the critic may move it to a page with mercy passages, and the critic drew this page for it. It keeps the condition page B carried for this search (Decision 2B) and shows neither Romans 8:1-2 nor John 9:2-3, for the reasons the approved page gives.
   E4:
     themes: [wrestling-with-god]
     replacesTheme: The page is this theme's own passages, with Psalm 13:1-2 widened, Psalm 73:16-17 exchanged for 73:21-26 and Habakkuk 3:17-19 set after Habakkuk's complaint, so that complaint is shown with its answer; Hosea 12:3-4, Psalm 88:13-14 and Jeremiah 20:7-9 taken off; and three passages of reply added (Hebrews 4:15-16, Lamentations 3:21-23, Psalm 34:18).
@@ -139,9 +147,6 @@ pages:
       - { query: what is hell, mustLead: "Mark 9:43-48" }
       - { query: i go to prepare a place for you, mustLead: "John 14:2-3" }
   I1:
-    stay:
-      "Hebrews 6:4-6": The maintainer decided (2C) that the warnings stay on this page, below the first three.
-      "Hebrews 10:26-27": The maintainer decided (2C) that the warnings stay on this page, below the first three.
     negatives:
       - { query: i have kept the faith, mustLead: "2 Timothy 4:7" }
   I2:
@@ -390,8 +395,6 @@ pages:
       - { query: vengeance belongs to me, mustLead: "Romans 12:19-21" }
       - { query: turn the other cheek, mustLead: "Matthew 5:39" }
   W-hopeless:
-    stay:
-      Job 13:15: It prints "no hope", of a man who still argues his case before God. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     themes: [do-not-lose-heart, hope-in-despair]
     collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason. Two are neither, because they are not about a person without hope. Acts 16:19 tells of masters whose hope of gain was gone. Job 11:20, Zophar's word that the hope of the wicked will be the giving up of the spirit, is false counsel to Job and prints none of those forms.
     negatives:
@@ -403,11 +406,6 @@ pages:
     negatives:
       - { query: let us not be weary in doing good, mustLead: "Galatians 6:9" }
   W-worthless:
-    stay:
-      Romans 3:12: It prints "unprofitable", of all people alike, on the way to the grace of Romans 3:24. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      1 Corinthians 3:20: It prints the word, of the reasoning of the wise. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Proverbs 6:12: It prints the word, of a man who goes about deceiving. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Zechariah 11:17: It prints the word, of a shepherd who leaves his flock. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     collisions: The word stands in sixteen verses, and all of them follow, with every verse that says useless, unprofitable, futile or of no worth in the same sense.
     negatives:
       - { query: woe to the worthless shepherd who leaves the flock, mustLead: "Zechariah 11:17" }
@@ -415,27 +413,15 @@ pages:
     negatives:
       - { query: all have sinned and fall short, mustLead: "Romans 3:23" }
   W-being-hurt:
-    stay:
-      1 Peter 2:18-25: It is barred for the command to servants to bear harsh masters. The page shows verse 24 alone, which prints "wounds", of the wounds of Christ by which we are healed. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     asWord:
       being hurt: The two words name a state, and the text prints "hurt".
     negatives:
       - { query: they will not hurt or destroy in all my holy mountain, mustLead: "Isaiah 11:9" }
   W-divorced:
-    stay:
-      Deuteronomy 22:13: It stands inside Deuteronomy 22:13-19, which prints "put her away", in the law that forbids it to a husband who slandered his wife. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Deuteronomy 22:18-19: It stands inside Deuteronomy 22:13-19, which prints "put her away", in the law that forbids it to a husband who slandered his wife. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Deuteronomy 22:29: It prints "put her away", in the law that forbids it to a man who had humbled her. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Matthew 19:5: It stands inside Matthew 19:3-9, which prints the word and is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Malachi 2:13-16: It prints the word, inside the rebuke of husbands who broke faith with their wives. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Leviticus 21:7: It prints the word, in a rule for the priests of Israel. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Deuteronomy 24:2: It stands inside Deuteronomy 24:1-4, the law that prints the word, which is read whole. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not. Lamentations 3:21-23 closes the page.
     negatives:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
   W-divorce:
-    stay:
-      Matthew 1:19: It stands inside Matthew 1:19-20, which prints "put her away" of Joseph and Mary, and the angel who tells him not to fear. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
     negatives:
       - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
@@ -453,15 +439,12 @@ pages:
       - { query: do not grieve the holy spirit, mustLead: "Ephesians 4:30" }
   W-addiction:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
+    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
     collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows, and the two that say enslaved or given to wine (Titus 2:3, 1:7).
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
   W-raped:
     themes: [refuge-and-justice-for-the-oppressed]
-    stay:
-      Judges 20:5: It prints the word, of the crime for which Israel calls Gibeah to account. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
-      Isaiah 13:16: It prints the word, in the oracle against Babylon. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     replacesTheme: The page opens with this theme's own passages, without the three the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added. Psalm 10:17-18, one of the theme's own, closes the page.
     collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
     negatives:
@@ -474,8 +457,6 @@ pages:
       - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
   W-stillbirth:
     themes: [pregnancy-and-child-loss]
-    stay:
-      Ecclesiastes 6:3: It prints "stillborn", in a comparison that says the child has rest. The bar holds for every sentence; for the single word the verse shows after the chosen passages, by the maintainer's rule.
     replacesTheme: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3 and 2 Corinthians 1:3-4 added. Psalm 56:8 closes the page.
     collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Psalm 58:8.
     negatives:
@@ -487,7 +468,7 @@ pages:
 
   W-alcoholism:
     themes: [freedom-from-bondage]
-    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-12 closes the page.
+    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
     collisions: No verse prints the word. Every verse that says drunkard or drunkenness, or names the habit in a fuller phrase (given, addicted or enslaved to wine, staying long at it), is shown or left off with its reason.
     negatives:
       - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
