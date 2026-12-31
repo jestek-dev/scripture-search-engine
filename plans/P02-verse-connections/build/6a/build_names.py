@@ -4,16 +4,24 @@
     python3 build_names.py <repo>            write ontology/reading-list/names.yaml
     python3 build_names.py <repo> --check    verify the committed file is what the sources give
 
-Source: plans/P02-verse-connections/evidence/rev2/theme-list/names-proposed.yaml, which check-names.py writes
-from names.txt (the list Jesse approved with the final theme list, 2026-12-30). This script adds nothing and
-drops nothing; it re-checks every passage against the text the readers read (the WEB fixture, not the test
-database check-names.py used), and reports what a reviewer should see:
+Sources: plans/P02-verse-connections/evidence/rev2/theme-list/names-proposed.yaml, which check-names.py writes
+from names.txt (the list Jesse approved with the final theme list, 2026-12-30), and the hand file
+ontology/reading-list/names-by-hand.yaml, which holds what the theological critic's reading changed and added
+(each entry names its finding, so what Jesse approved and what the reading changed stay apart). The script
+re-checks every passage against the text the readers read (the WEB fixture, not the test database
+check-names.py used), and reports what a reviewer should see:
 
   N1  every name and other name is plain lower case and is given once in the whole file
   N2  every passage and parallel parses, lies in one book, and both its ends are verses of the text
   N3  a name in the HELD section is marked `held: true`; a reader may not use or propose it
   N4  a name NOT held whose passage or parallel overlaps a range of a subject on hold is reported (a name is a
       locator, so the overlap is allowed; any record on that passage is still held by the passage)
+  N5  a name NOT held whose passage or parallel overlaps a barred passage of guards.yaml and has no note, or a
+      note that says nothing of the guard, is reported (critic's findings NM-33, NM-41): the note is where a
+      caution for the person searching stands
+  N6  the hand file: a change names a listed name and its finding, uses only known keys, and changes something
+      (an `also` it removes is there, one it adds is not, a new passage differs); an addition names its finding
+      and a known section
 """
 import json, os, re, sys
 import yaml
@@ -42,7 +50,54 @@ def parse(ref):
 def overlap(p, q):
     return p[0] == q[0] and p[1] <= q[2] and q[1] <= p[2]
 
-def build(src, held_ranges):
+SECTIONS = ('Parables of Jesus', 'Sayings and teaching of Jesus known by a title', 'The life of Jesus',
+            'The Old Testament', 'Acts and the letters', 'HELD')
+CHANGE_KEYS = {'name', 'finding', 'remove_also', 'add_also', 'passage', 'parallels', 'add_parallels', 'note', 'add_note'}
+ADD_KEYS = {'name', 'finding', 'also', 'passage', 'parallels', 'section', 'note', 'held'}
+
+def apply_hand(src, hand):
+    """the approved rows with the reading's changes and additions -> (rows, problems)"""
+    import copy
+    rows, P = copy.deepcopy(src), []
+    by = {str(r.get('name')): r for r in rows}
+    for c in hand.get('changes') or []:
+        n = str(c.get('name'))
+        if set(c) - CHANGE_KEYS: P.append(f'N6 change {n}: unknown key {sorted(set(c) - CHANGE_KEYS)}')
+        if not c.get('finding'): P.append(f'N6 change {n}: no finding named')
+        r = by.get(n)
+        if r is None: P.append(f'N6 change {n}: no such name in the approved list'); continue
+        before = json.dumps(r, sort_keys=True)
+        also = [str(a) for a in (r.get('also') or [])]
+        for a in c.get('remove_also') or []:
+            if str(a) not in also: P.append(f'N6 change {n}: `{a}` is not an other name of this row')
+            else: also.remove(str(a))
+        for a in c.get('add_also') or []:
+            if str(a) in also: P.append(f'N6 change {n}: `{a}` is already an other name of this row')
+            else: also.append(str(a))
+        if also: r['also'] = also
+        else: r.pop('also', None)
+        if 'passage' in c: r['passage'] = c['passage']
+        if 'parallels' in c: r['parallels'] = list(c['parallels'])
+        for q in c.get('add_parallels') or []:
+            if q in (r.get('parallels') or []): P.append(f'N6 change {n}: {q} is already a parallel')
+            else: r.setdefault('parallels', []).append(q)
+        if 'note' in c:
+            if c['note']: r['note'] = c['note']
+            else: r.pop('note', None)
+        if c.get('add_note'): r['note'] = (r['note'].rstrip('.') + '. ' if r.get('note') else '') + c['add_note']
+        if json.dumps(r, sort_keys=True) == before: P.append(f'N6 change {n}: it changes nothing')
+    for a in hand.get('additions') or []:
+        n = str(a.get('name'))
+        if set(a) - ADD_KEYS: P.append(f'N6 addition {n}: unknown key {sorted(set(a) - ADD_KEYS)}')
+        if not a.get('finding'): P.append(f'N6 addition {n}: no finding named')
+        if a.get('section') not in SECTIONS: P.append(f'N6 addition {n}: unknown section {a.get("section")!r}')
+        r = {'name': n, 'status': 'held' if a.get('held') else 'proposed', 'section': a.get('section')}
+        for k in ('also', 'passage', 'parallels', 'note'):
+            if a.get(k): r[k] = a[k]
+        rows.append(r)
+    return rows, P
+
+def build(src, held_ranges, bars=()):
     """-> (document, problems, report lines)"""
     P, R, out, seen = [], [], [], {}
     for r in src:
@@ -74,6 +129,11 @@ def build(src, held_ranges):
             for ref, p in parsed:
                 for subject, hr, q in held_ranges:
                     if overlap(p, q): R.append(f'N4 {name}: {ref} overlaps {hr}, held under {subject}')
+            # NM-41: a note that says nothing of the guard is reported too
+            if not re.search(r'guard table|must not (answer|carry|be carried|be used)', r.get('note') or ''):
+                hit = sorted({f'{bref} ({fam})' for ref, p in parsed for fam, bref, q in bars if overlap(p, q)})
+                kind = 'a note, but not about the guard' if r.get('note') else 'no note'
+                if hit: R.append(f'N5 {name}: {kind}, and it overlaps {len(hit)} barred passage(s): ' + '; '.join(hit[:4]) + (' ...' if len(hit) > 4 else ''))
     return {'names': out}, P, R
 
 def held_ranges():
@@ -87,8 +147,18 @@ def held_ranges():
                 hr.append((s['id'], g['ref'], q))
     return hr
 
+def guard_bars():
+    g = yaml.safe_load(open(os.path.join(L, 'guards.yaml')))
+    out = []
+    for b in g['bars']:
+        for ref in b['passages']:
+            q = parse(ref)
+            if not isinstance(q, str): out.append(('/'.join(b['families']), ref, q))
+    return out
+
 HEAD = '''# GENERATED by plans/P02-verse-connections/build/6a/build_names.py from
-# plans/P02-verse-connections/evidence/rev2/theme-list/names-proposed.yaml. Do not edit by hand.
+# plans/P02-verse-connections/evidence/rev2/theme-list/names-proposed.yaml (the names Jesse approved) and
+# ontology/reading-list/names-by-hand.yaml (what the critic's reading changed and added). Do not edit by hand.
 #
 # A name is a locator: the passage people mean when they type it. It is not a theme, a grade or a connection, and
 # it adds nothing to any search (the engine build does not read this file; P01 owns the alias layer the names are
@@ -97,8 +167,12 @@ HEAD = '''# GENERATED by plans/P02-verse-connections/build/6a/build_names.py fro
 '''
 
 if __name__ == '__main__':
-    src = yaml.safe_load(open(SRC))
-    doc, problems, report = build(src, held_ranges())
+    approved = yaml.safe_load(open(SRC))
+    hand = yaml.safe_load(open(os.path.join(L, 'names-by-hand.yaml')))
+    src, hand_problems = apply_hand(approved, hand)
+    BARS = guard_bars()
+    doc, problems, report = build(src, held_ranges(), BARS)
+    problems = hand_problems + problems
     text = HEAD + yaml.safe_dump(doc, sort_keys=False, allow_unicode=True, width=200)
     path = os.path.join(L, 'names.yaml')
     if '--check' in sys.argv:
@@ -124,11 +198,34 @@ if __name__ == '__main__':
         _, got, _ = build(d, held_ranges())
         if any(want in g for g in got): refused += 1
         else: problems.append(f'self-test: the planted fault "{what}" was not refused ({want})')
+    HAND_FAULTS = {
+        'a change to a name that is not listed': ({'changes': [{'name': 'no such name', 'finding': 'X', 'add_note': 'x'}]}, 'N6 change no such name: no such name'),
+        'a change that changes nothing': ({'changes': [{'name': 'good samaritan', 'finding': 'X', 'passage': 'Luke 10:25-37'}]}, 'N6 change good samaritan: it changes nothing'),
+        'a change with no finding': ({'changes': [{'name': 'good samaritan', 'add_note': 'x'}]}, 'N6 change good samaritan: no finding named'),
+        'a change that removes an other name the row does not have': ({'changes': [{'name': 'good samaritan', 'finding': 'X', 'remove_also': ['lost son']}]}, 'N6 change good samaritan: `lost son` is not an other name'),
+        'a change with a key the script does not know': ({'changes': [{'name': 'good samaritan', 'finding': 'X', 'passages': 'Luke 10:25-38'}]}, 'N6 change good samaritan: unknown key'),
+        'an addition with no finding': ({'additions': [{'name': 'a new name', 'passage': 'Luke 10:25-37', 'section': 'The life of Jesus'}]}, 'N6 addition a new name: no finding named'),
+        'an addition in a section that does not exist': ({'additions': [{'name': 'a new name', 'finding': 'X', 'passage': 'Luke 10:25-37', 'section': 'Other'}]}, 'N6 addition a new name: unknown section'),
+        'an addition that repeats a listed name': ({'additions': [{'name': 'prodigal son', 'finding': 'X', 'passage': 'Luke 15:11-32', 'section': 'Parables of Jesus'}]}, "N1 the name 'prodigal son' is given twice"),
+    }
+    for what, (h, want) in HAND_FAULTS.items():
+        d, got = apply_hand(approved, h)
+        got = got + build(d, held_ranges())[1]
+        if any(want in g for g in got): refused += 1
+        else: problems.append(f'self-test: the planted fault "{what}" was not refused ({want})')
+    # N5 must fire: a row with no note on a barred passage
+    d = copy.deepcopy(src); d.append({'name': 'a test name', 'status': 'proposed', 'section': 'The Old Testament', 'passage': 'Genesis 9:20-27'})
+    if any(x.startswith('N5 a test name: no note') for x in build(d, held_ranges(), BARS)[2]): refused += 1
+    else: problems.append('self-test: a name with no note on a barred passage was not reported (N5)')
+    d[-1]['note'] = 'a note about something else'
+    if any(x.startswith('N5 a test name: a note, but not about the guard') for x in build(d, held_ranges(), BARS)[2]): refused += 1
+    else: problems.append('self-test: a name whose note is silent on the guard was not reported (N5)')
 
     for r in report: print(r)
     for p in problems: print('PROBLEM', p)
     names = doc['names']
     print(f'{len(names)} names ({sum(1 for n in names if n.get("held"))} held); other names {sum(len(n.get("also", [])) for n in names if not n.get("held"))}; '
-          f'passages named {sum(1 + len(n.get("parallels", [])) for n in names if not n.get("held"))}; names on a held passage {len({r.split(":")[0] for r in report})}; '
-          f'faults refused {refused} of {len(FAULTS)}; Problems: {len(problems)}')
+          f'passages named {sum(1 + len(n.get("parallels", [])) for n in names if not n.get("held"))}; names on a held passage {len({r.split(":")[0] for r in report if r.startswith("N4")})}; '
+          f'names on a barred passage with no word of the guard {sum(1 for r in report if r.startswith("N5"))}; '
+          f'faults refused {refused} of {len(FAULTS) + len(HAND_FAULTS) + 2}; Problems: {len(problems)}')
     sys.exit(1 if problems else 0)

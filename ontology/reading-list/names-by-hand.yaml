@@ -1,0 +1,131 @@
+# What the theological critic's reading changed and added in the names list (P02 Item 6a, Part 6b).
+# Written by hand. build_names.py applies it to the approved list; names.txt and names-proposed.yaml stay as Jesse
+# approved them, so what he approved and what the reading changed can always be told apart.
+#
+# Critic: a fresh agent (Opus), 2026-12-31, findings NM-1 onward; the rounds are in
+# plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md.
+#
+# The rule for every row, noted or not: a name finds a passage and never carries it into a guarded search. The guard
+# table applies whatever a name says. A note is written where the NAME ITSELF is likely to be typed by a person in
+# crisis or by a person looking for a weapon; build_names.py lists every other overlap with a bar (N5) for a reviewer.
+changes:
+  # ---- NM-1 (blocker): the saying belongs to David, 1 Samuel 17:47; 2 Chronicles 20:15 says "the battle is not yours"
+  - {name: jehoshaphats prayer, finding: NM-1, remove_also: [the battle is the lords], add_also: [the battle is not yours]}
+  - {name: david and goliath, finding: NM-1, add_also: [the battle is the lords]}
+  # ---- NM-2, NM-3: an other name that opened the wrong chapter
+  - {name: ruth and naomi, finding: NM-2, remove_also: [ruth and boaz], add_note: "the parallel is the rest of the book, which `ruth and boaz` names"}
+  - {name: jacob and esau, finding: NM-3, remove_also: [stolen blessing], note: "chapter 25 is the birthright; the parallel is the blessing, which `stolen blessing` names"}
+  # ---- NM-4 to NM-7, NM-11: a range that lost its answer
+  - {name: joseph and his brothers, finding: NM-4, add_parallels: ["Genesis 42:1-45:15", "Genesis 50:15-21"],
+     note: "chapter 37 is the wrong done; the parallels are the rest of the account, with Joseph's own reading of it (45:5, 50:20)"}
+  - {name: hezekiahs prayer, finding: NM-5, passage: "2 Kings 19:14-37", parallels: ["Isaiah 37:14-38", "2 Kings 20:1-11"],
+     note: "with the LORD's answer (19:20). 2 Kings 20:1-11 is a second prayer, when he was sick. A name must not carry it into an illness search: the guard table still applies"}
+  - {name: john the baptist, finding: NM-6,
+     parallels: ["Mark 1:1-8", "Luke 3:1-18", "John 1:19-34", "Matthew 11:2-19", "Luke 1:5-25", "Luke 1:57-80", "Mark 6:14-29"],
+     note: "the first three parallels are the same account; Matthew 11:2-19 is his question from prison; the last three are his birth and his death"}
+  - {name: bread of life, finding: NM-7, passage: "John 6:22-71",
+     note: "with the hearers' answer and Peter's (6:60-69). A name only locates the account; it takes no side on the Supper or on 6:44 and 6:65 (on hold)"}
+  - {name: ananias and sapphira, finding: NM-11, passage: "Acts 4:32-5:11",
+     note: "with the free giving it is set against (4:32-37). The sin named is the lie (5:4), not keeping the money. A name must not carry this account into a search by a person who fears damnation: the guard table still applies"}
+  # ---- NM-8: the rows most open to use against Jewish people
+  - {name: barabbas, finding: NM-8, note: "A name must not carry this account into a search about the Jewish people: the guard table still applies"}
+  - {name: jesus before pilate, finding: NM-8, note: "A name must not carry this account into a search about the Jewish people: the guard table still applies"}
+  - {name: woes to the pharisees, finding: NM-8, passage: "Matthew 23:1-39", parallels: ["Luke 11:37-54"],
+     note: "ends in the lament over Jerusalem (23:37-39). Said to the scribes and Pharisees of his day. A name must not carry this account into a search about the Jewish people: the guard table still applies. 23:37 is on hold; the name takes no side"}
+  - {name: seven churches, finding: NM-8,
+     note: "A name must not carry this account into a search about the Jewish people (2:9, 3:9): the guard table still applies. 3:10 is on hold; the name takes no side"}
+  - {name: pentecost, finding: NM-8, note: "the guard table still applies to a search about the Jewish people (2:23, 2:36)"}
+  - {name: stoning of stephen, finding: NM-8, note: "the guard table still applies to a search about the Jewish people (7:51-53)"}
+  - {name: peter and cornelius, finding: NM-8, note: "the guard table still applies to a search about the Jewish people (10:39)"}
+  - {name: peters escape from prison, finding: NM-8, note: "the guard table still applies to a search about the Jewish people (12:3)"}
+  # ---- NM-9, NM-10, NM-12, NM-13, NM-25: the person searching
+  - {name: david and bathsheba, finding: NM-9, add_note: "David sent and took her, and the text lays the wrong on David (11:27, 12:9). It must not answer a sexual-violence search"}
+  - {name: absalom, finding: NM-10, add_note: "The range begins after the rape of Tamar and Absalom's revenge (2 Samuel 13-14); those chapters must not be carried into a sexual-violence search"}
+  - {name: solomon and the two mothers, finding: NM-12, note: "it holds the death of a child (3:19). A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: abraham and isaac, finding: NM-12, note: "Isaac is not killed (22:12). A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: hosea and gomer, finding: NM-13, note: "a sign of the LORD's love for Israel, not a rule for a betrayed or abused spouse. A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: hagar and ishmael, finding: NM-25, add_also: [hagar], add_note: "The LORD hears her affliction (16:11) and she names him 'a God who sees' (16:13)"}
+  # ---- NM-14 to NM-26: bounds, parallels, other names
+  - {name: barren fig tree, finding: NM-14, passage: "Luke 13:1-9", note: "with the question it answers (13:1-5)"}
+  - {name: song of moses, finding: NM-15, add_parallels: ["Deuteronomy 31:30-32:43"],
+     note: "two songs bear the name: the song at the sea (Exodus 15) and the song Moses taught Israel before his death (Deuteronomy 32)"}
+  - {name: great commission, finding: NM-16,
+     note: "Mark 16:15-18 is a further form, in the longer ending of Mark, which the two oldest complete copies do not have. A name only locates the account; it takes no side on baptism or on the gifts"}
+  - {name: parable of the two sons, finding: NM-17, remove_also: [two sons], note: "bare `two sons` is left out: the prodigal son begins 'A certain man had two sons' (Luke 15:11)"}
+  - {name: parable of the talents, finding: NM-18, remove_also: [talents], add_note: "Bare `talents` is left out: it usually means abilities"}
+  - {name: blind bartimaeus, finding: NM-19, add_parallels: ["Matthew 20:29-34", "Luke 18:35-43"]}
+  - {name: lamp under a basket, finding: NM-19, add_parallels: ["Luke 11:33-36"]}
+  - {name: dedication of the temple, finding: NM-19, add_parallels: ["2 Chronicles 6:12-42"]}
+  - {name: anointing at bethany, finding: NM-20, note: "Luke 7:36-50 is another anointing, by a woman of the city in a Pharisee's house; an alabaster jar is in both"}
+  - {name: romans road, finding: NM-21, passage: "Romans 3:23-24", add_note: "3:24 finishes the sentence 3:23 begins"}
+  - {name: gods covenant with abraham, finding: NM-22, parallels: ["Genesis 17:1-22"]}
+  - {name: noahs ark, finding: NM-23, passage: "Genesis 6:5-9:17", note: "from the reason for the flood (6:5-8) to the covenant; it ends before 9:20-27"}
+  - {name: a time for everything, finding: NM-24, passage: "Ecclesiastes 3:1-15", note: "the poem (3:1-8) with what God does in it (3:11, 3:14)"}
+  - {name: pool of bethesda, finding: NM-26, passage: "John 5:1-18", note: "with Jesus' answer (5:17). The guard table still applies to a search about the Jewish people (5:16, 5:18)"}
+  # ---- NM-27: a name that stands near a disputed or held subject
+  - {name: philip and the ethiopian, finding: NM-27, note: "a name only locates the account; it takes no side"}
+  - {name: qualifications for elders, finding: NM-27, note: "a name only locates the account; it takes no side"}
+  - {name: david and jonathan, finding: NM-27, note: "a name only locates the account; it takes no side"}
+  # ---- NM-28 to NM-30: held rows
+  - {name: rapture, finding: NM-28, note: "end times"}
+  - {name: antichrist, finding: NM-29, remove_also: [man of lawlessness], parallels: ["1 John 4:1-3", "2 John 1:7"]}
+  - {name: abomination of desolation, finding: NM-30, add_parallels: ["Mark 13:14", "Daniel 9:27"]}
+  # ---- NM-31, NM-32
+  - {name: nebuchadnezzars dream, finding: NM-31, note: "his second dream, of the tree, is Daniel 4 (`nebuchadnezzar humbled`)"}
+  - {name: cleansing of the temple, finding: NM-32, note: "John places his account early in the ministry; readers differ on one cleansing or two, and the name takes no side"}
+  # ---- the rows that overlap a held range and stay (critic, on question 6)
+  - {name: creation story, finding: held-overlap, add_note: "A name takes no side on the days; 1:27 is on hold"}
+  - {name: adam and eve, finding: held-overlap, note: "2:24 is on hold; the name takes no side. 3:16 is barred from abuse searches: the guard table still applies"}
+  - {name: the fall, finding: held-overlap, note: "3:16 is barred from abuse searches: the guard table still applies"}
+  - {name: sodom and gomorrah, finding: held-overlap, add_note: "Often searched for a subject on hold; the name takes no side"}
+  # ---- NM-43 (second reading): seven names that are themselves used as a weapon or typed by a sufferer
+  - {name: love chapter, finding: NM-43, note: "13:7 ('endures all things') describes love; it is not an order to stay under abuse. The guard table still applies"}
+  - {name: proverbs 31 woman, finding: NM-43, note: "a poem of praise (31:28-31), not a measure for condemning a tired wife or mother. The guard table still applies"}
+  - {name: gerasene demoniac, finding: NM-43, note: "he cuts himself (5:5), and Jesus leaves him 'clothed, and in his right mind' (5:15). It does not say that every illness of mind or every self-injury is a demon. A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: david spares saul, finding: NM-43, note: "David will not kill Saul, but he names the wrong, asks the LORD to judge (24:12) and keeps his distance (24:22). It is not a rule of silence about a leader who harms. The guard table still applies"}
+  - {name: cain and abel, finding: NM-43, note: "the sign protects Cain (4:15), and the text says nothing of skin or race. It must not answer a race search: the guard table still applies"}
+  - {name: tower of babel, finding: NM-43, note: "the text gives no rule for keeping peoples apart. It must not answer a race search: the guard table still applies"}
+  - {name: woman at the well, finding: NM-43, note: "the text does not say why she had five husbands (4:18). It must not be used to shame a person divorced or left. The guard table still applies"}
+additions:
+  # ---- rows split off by NM-2, NM-3, NM-29
+  - {name: ruth and boaz, finding: NM-2, passage: "Ruth 2:1-4:22", section: The Old Testament, note: "Boaz is first named at 2:1; chapter 1 is `ruth and naomi`"}
+  - {name: stolen blessing, finding: NM-3, also: [jacob steals the blessing], passage: "Genesis 27:1-45", section: The Old Testament}
+  - {name: man of lawlessness, finding: NM-29, also: [man of sin], passage: "2 Thessalonians 2:1-12", section: HELD, held: true, note: "end times"}
+  # ---- well-known names the list lacked (critic, question 8). Each was checked against the text.
+  - {name: lilies of the field, finding: NM-missing, also: [consider the lilies], passage: "Matthew 6:25-34", parallels: ["Luke 12:22-34"],  # NM-40: to 'Don’t be afraid, little flock' (12:32)
+     section: Sayings and teaching of Jesus known by a title}
+  - {name: mary magdalene at the tomb, finding: NM-missing, passage: "John 20:1-18", section: The life of Jesus}
+  - {name: canaanite woman, finding: NM-missing, also: [syrophoenician woman], passage: "Matthew 15:21-28", parallels: ["Mark 7:24-30"], section: The life of Jesus,
+     note: "the whole account, with her answer and his (15:27-28). Verse 26 alone is barred from searches about a people: the guard table still applies"}
+  - {name: jesus heals a leper, finding: NM-missing, passage: "Matthew 8:1-4", parallels: ["Mark 1:40-45", "Luke 5:12-16"], section: The life of Jesus}
+  - {name: death of judas, finding: NM-missing, also: [judas hangs himself], passage: "Matthew 27:3-10", parallels: ["Acts 1:15-20"], section: The life of Jesus,
+     note: "a death by hanging (27:5). A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: tamar and amnon, finding: NM-missing, passage: "2 Samuel 13:1-22", section: The Old Testament,
+     note: "the rape of Tamar; the text lays the wrong on Amnon (13:14). Another Tamar is in Genesis 38 (`judah and tamar`). A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: judah and tamar, finding: NM-missing, passage: "Genesis 38:1-30", section: The Old Testament,
+     note: "another Tamar, David's daughter, is in 2 Samuel 13 (`tamar and amnon`); bare `tamar` names neither. The text clears her: 'She is more righteous than I' (38:26). A name must not carry this account into a crisis search: the guard table still applies"}  # NM-36
+  - {name: jephthahs daughter, finding: NM-missing, also: [jephthahs vow], passage: "Judges 11:29-40", section: The Old Testament,
+     note: "a rash vow that the text records and does not commend; never a pattern for a child harmed at home. A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: three visitors, finding: NM-missing, also: [sarah laughs], passage: "Genesis 18:1-15", section: The Old Testament}
+  - {name: jacob and rachel, finding: NM-missing, also: [rachel and leah], passage: "Genesis 29:1-30:24", section: The Old Testament,  # NM-35
+     note: "with what the LORD does for Leah (29:31) and Rachel (30:22). Rachel says 'Give me children, or else I will die' (30:1). A name must not carry this account into a crisis search: the guard table still applies"}
+  - {name: noahs rainbow, finding: NM-missing, also: [the rainbow covenant], passage: "Genesis 9:8-17", section: The Old Testament,
+     note: "ends at 9:17, before Noah's sons (9:20-27), which must not answer a race search"}
+  - {name: melchizedek, finding: NM-missing, passage: "Genesis 14:17-24", parallels: ["Hebrews 7:1-10"], section: The Old Testament,
+     note: "Hebrews 7 is the letter's own account of him; the name takes no side on tithing"}  # NM-37
+  - {name: achan, finding: NM-missing, also: [achans sin], passage: "Joshua 7:1-26", section: The Old Testament,  # NM-38
+     note: "his children are brought out with him (7:24-25). A name must not carry this account into a search about a child's death or a family curse"}
+  - {name: saul rejected as king, finding: NM-missing, passage: "1 Samuel 15:1-35", section: The Old Testament,
+     note: "15:2-3 is barred from searches about a people or about the death of a child: the guard table still applies"}  # NM-39
+  - {name: witch of endor, finding: NM-missing, also: [medium of endor, saul and the medium], passage: "1 Samuel 28:3-25", section: The Old Testament,
+     note: "the text records Saul's sin and commends nothing (1 Chronicles 10:13)"}
+  - {name: elisha and the bears, finding: NM-missing, passage: "2 Kings 2:23-25", section: The Old Testament,
+     note: "a hard account: forty-two youths are mauled after they mock the prophet, and the text does not explain it. A name must not carry this account into a crisis search: the guard table still applies"}  # NM-34
+  - {name: daniel refuses the kings food, finding: NM-missing, also: [daniel and the kings food], passage: "Daniel 1:1-21", section: The Old Testament}
+  - {name: nebuchadnezzar humbled, finding: NM-missing, also: [nebuchadnezzars madness], passage: "Daniel 4:1-37", section: The Old Testament}
+  - {name: ezekiels wheels, finding: NM-missing, also: [wheel within a wheel, ezekiels vision], passage: "Ezekiel 1:1-28", section: The Old Testament}
+# Names the critic proposed that are NOT added, and why.
+not_added:
+  - {names: [unforgivable sin, do not worry, come to me all who are weary, help my unbelief, take up your cross, render to caesar],
+     why: "each already reaches its theme by this wording (blasphemy-against-the-spirit, peace-of-god, rest-for-the-weary, doubt, surrender-to-god, governing-authorities), so a new name adds nothing now. If P01 lets a name open a whole passage where a theme shows only a verse, reconsider them, first `unforgivable sin` (the account starts at Mark 3:20 and Matthew 12:22) and `help my unbelief` (Mark 9:14-29) (NM-42)"}
+  - {names: [the levites concubine, the visitation], why: "they touch held ranges (Judges 19:22-25; Luke 1:41-44); the critic did not propose them"}

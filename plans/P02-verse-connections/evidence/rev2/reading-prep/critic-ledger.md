@@ -775,3 +775,49 @@ GD-29 (minor): the `why` on John 5:16, 5:18 and Acts 7:51-53 corrected (the crit
 Owed and not part of the verdict: no shipped theme answers a race search or a search about the Jewish people
 (new themes are Jesse's ruling).
 
+## names.yaml (theological critic a942dd5c90f15414f, Opus, fresh; three readings)
+
+Reviewed: all 253 approved rows against the WEB fixture, the name cautions of questions.yaml, the held and
+disputed ranges and the guard list. Findings are applied through `ontology/reading-list/names-by-hand.yaml`
+(the approved source is untouched).
+
+### Round 1: NOT PASS (1 blocker, 12 majors, 20 minors)
+
+| ID | Severity | Row | Finding | Outcome |
+|---|---|---|---|---|
+| NM-1 | blocker | jehoshaphats prayer | "the battle is the lords" is 1 Samuel 17:47 | moved to david and goliath; "the battle is not yours" here |
+| NM-2 | major | ruth and naomi | "ruth and boaz" opened chapter 1 | new row ruth and boaz, Ruth 2:1-4:22 |
+| NM-3 | major | jacob and esau | "stolen blessing" opened the birthright | new row stolen blessing, Genesis 27:1-45 |
+| NM-4 | major | joseph and his brothers | chapter 37 alone, no answer | parallels 42:1-45:15, 50:15-21; note |
+| NM-5 | major | hezekiahs prayer | stopped before God's reply | 2 Kings 19:14-37; Isaiah 37:14-38; note on the second prayer |
+| NM-6 | major | john the baptist | parallels were his birth and death | true parallels first; note; Matthew 11:2-19 added (mine) |
+| NM-7 | major | bread of life | stopped before "a hard saying" and Peter's answer | John 6:22-71; no-side note |
+| NM-8 | major | barabbas, jesus before pilate, woes, seven churches, four Acts rows | open to use against Jewish people, no caution | notes; woes to 23:39 with Luke 11:37-54 |
+| NM-9 | major | david and bathsheba | note silent on "David sent ... and took her" | note; a guard bar on 11:4 is owed to the guard critic |
+| NM-10 | major | absalom | silent on Tamar | note |
+| NM-11 | major | ananias and sapphira | no note, lost 4:32-37 | Acts 4:32-5:11; note |
+| NM-12 | major | solomon and the two mothers, abraham and isaac | death of a child, no caution | notes |
+| NM-13 | major | hosea and gomer | a betrayed or abused spouse | note |
+| NM-14 to NM-32 | minor | 22 rows | bounds, parallels, other names, notes, held rows (antichrist split; rapture note cut) | all applied |
+| NM-33 | minor | builder | list names that overlap a guard bar and lack a note | N5 |
+
+Missing names: 25 proposed; 19 added, 6 not added (already a theme's wording).
+
+### Round 2: NOT PASS (NM-1 to NM-32 confirmed; 4 majors, 6 minors on the new rows)
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| NM-34 | major | elisha and the bears: my note said "death"; the text says "mauled" | corrected |
+| NM-35 | major | jacob and rachel stopped before 29:31 and 30:22 | Genesis 29:1-30:24; note |
+| NM-36 | major | judah and tamar: no caution, 38:7 and 38:10 are barred | note with 38:26 |
+| NM-37 to NM-40 | minor | melchizedek (tithing), achan (his children), saul rejected (death of a child), lilies (Luke to 12:34) | applied |
+| NM-41 | minor | N5 missed rows whose note is silent on the guard | N5 reports them, with a planted test |
+| NM-42 | minor | my reason under `not_added` was not true of the list | reason replaced with the critic's |
+| NM-43 | major | seven N5 rows whose name is a weapon or a sufferer's (love chapter, proverbs 31 woman, gerasene demoniac, david spares saul, cain and abel, tower of babel, woman at the well) | notes in the critic's words |
+
+### Round 3: PASS. No blocker, major or minor open.
+
+275 names (16 held); `--check` 17 of 17 planted faults refused, Problems: 0. Not checked by the critic: the code
+of `build_names.py` beyond its output (the preparation critic reads it), guard exceptions, manuscript statements
+against an outside source (the note on Mark 16 is mine).
+
