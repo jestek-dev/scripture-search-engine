@@ -402,6 +402,7 @@ def faults(S):
     trial('a question held under a subject that is no longer on hold', lambda T: T['on_hold'].discard('held:end-times'), 'Q3')
     trial('a held topic moved under an open question', lambda T: T['hand']['placed_by_second_reader'].setdefault('family.losing-a-child', []).append('abortion'), 'Q17 "abortion" stands under family.losing-a-child')
     trial('a held wording added under an open question', lambda T: next(q for f in T['hand']['families'] for q in f['questions'] if q['id'] == 'family.losing-a-child').setdefault('also', []).append({'wording': 'is abortion murder', 'from': 'planted'}), 'Q17 "is abortion murder" is about a subject on hold')
+    trial('an open topic moved under a held question', lambda T: T['hand']['placed_by_second_reader'].setdefault('family.abortion', []).append('intercede'), 'Q17 "intercede" is under family.abortion')
     trial('a held topic ruled a name', lambda T: T['hand']['placed_by_second_reader'].setdefault('name', []).append('armageddon'), 'Q17 "armageddon" is about a subject on hold')
     trial('a question id with a digit, which the loader refuses', lambda T: q0(T).update(id=q0(T)['id'] + '-2'), 'Q4')
     return out

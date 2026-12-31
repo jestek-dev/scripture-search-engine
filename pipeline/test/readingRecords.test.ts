@@ -939,8 +939,9 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(real.heldNames?.has('olivet discourse')).toBe(true);
     expect(real.heldNames?.has('144000')).toBe(true);
     const withNames = lists({ names: real.names, heldNames: real.heldNames });
-    for (const name of ['the olivet discourse', 'rapture of the church', 'The Mark of the Beast']) expect(errorsOf([{ ...lukeCentral, names: [{ name, proposed: true }] }], withNames).join(' ')).toMatch(/a name of a subject on hold/);
-    expect(errorsOf([{ ...lukeCentral, names: [{ name: 'the running father', proposed: true }] }], withNames)).toEqual([]);
+    for (const name of ['the olivet discourse', 'rapture of the church', 'The Mark of the Beast', '144,000', 'the 144,000', '144 000', 'Mark of the Beast.', 'mark-of-the-beast', '\u201cThe Rapture\u201d', 'rapture?', 'Anti-Christ', 'anti christ', 'the  second\u00a0coming']) expect(errorsOf([{ ...lukeCentral, names: [{ name, proposed: true }] }], withNames).join(' ')).toMatch(/a name of a subject on hold/);
+    for (const name of ['the running father', 'enraptured by love', 'the 1000 loaves']) expect(errorsOf([{ ...lukeCentral, names: [{ name, proposed: true }] }], withNames)).toEqual([]);
+    for (const name of ['The Running Father', 'the running-father', ' the running father']) expect(errorsOf([{ ...lukeCentral, names: [{ name, proposed: true }] }], withNames).join(' ')).toMatch(/not plain lower case/);
     const named = (names: unknown[]): string => errorsOf([{ ...lukeCentral, names }], withNames).filter((e) => e.startsWith('names')).join(' | ');
     expect(named(['prodigal son', 'lost son'])).toBe('');
     expect(named(['the wasteful boy'])).toMatch(/is not in names.yaml/);

@@ -858,3 +858,21 @@ they had found a problem in it. They no longer do. Added beside the findings: `l
 | PD-5 | minor | the adversary's other names are written twice; "held, then open" untested | one test compares the two copies; one more fault for `readNames` |
 | PD-6 | minor | `pins.py` said a hold may be widened there; the check refuses it | sentence corrected |
 | PD-7 | minor | the spirits' words at Mark 5:9, 5:12 (and Matthew 8:31, Luke 8:30) had no row; "the olivet discourse" could be proposed | four rows added, for the theological critic; a proposed name that holds a held one is refused |
+
+### Reading 3 (at c0f340e): PD-1 to PD-7 closed; NOT PASS on one major
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| PE-1 | major | a held name could still be proposed in its ordinary spelling ("144,000", "Mark of the Beast.", "Anti-Christ") | `holdsHeldName` compares runs of whole words with marks and spaces taken out; a proposed name is plain lower case; thirteen spellings in the unit test |
+| PE-2 | minor | four new branches had no planted fault | one planted for each |
+| PE-3 | minor | an affirmed row could be deleted (Job 42:7-8, the verdict on Job's friends) | every verse of `AFFIRMED` must stand in an affirmed row |
+| PE-4 | minor | `HELD_WORDS` missed common wordings | six added; no open topic or name uses them today |
+| PE-5 | minor | Hananiah could be labelled `prophet-or-apostle-teaching` | refused unless the row is affirmed. `faithful-person` stays allowed: Asaph corrects himself at Psalm 73:13-15 |
+
+### speakers.yaml, reading 4 (theological critic a031f49a8941d1271): PASS
+
+The four rows are right in speaker, treatment, reason and note; the cap harms no sound use; no other words of Satan or
+a spirit in the 66 books lack a row (every place was searched and read). Reported speech (Mark 5:10, Luke 8:31-32) and
+Micaiah's vision are rightly left as they are, and no row is due at Matthew 12:44 or Luke 11:24, where Christ speaks.
+SP-18 (minor): one sentence added to the header's S5 on the commands that drive a spirit out. SP-19 (minor): the
+evidence file of hand links was printed again (still 26 links).

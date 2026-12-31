@@ -215,4 +215,4 @@ HELD_TOPICS = {
 }
 
 # A wording with one of these words is about a subject on hold whatever else it says ("is abortion murder").
-HELD_WORDS = r'\b(abortions?|homosexual\w*|gays?|lesbian\w*|bisexual\w*|transgender\w*|transsexual\w*|rapture\w*|antichrists?|armageddon|predestin\w*|calvinis\w*|free will)\b'
+HELD_WORDS = r'\b(abortions?|homosexual\w*|gays?|same sex|trans|sex before marriage|premarital sex|end times?|jesus (return|com)\w* back|the elect|lesbian\w*|bisexual\w*|transgender\w*|transsexual\w*|rapture\w*|antichrists?|armageddon|predestin\w*|calvinis\w*|free will)\b'

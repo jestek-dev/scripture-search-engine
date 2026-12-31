@@ -111,6 +111,18 @@ export interface GuardRow {
   /** how many listed searches the bar reaches */
   searches: number;
 }
+/**
+ * Is this a held name, or a longer name with a held one inside it, in any spelling? "the 144,000", "Mark-of-the-Beast.",
+ * "anti christ" and "rapture of the church" are held names. A run of whole words is compared with its spaces taken
+ * out, so "enraptured" is not "rapture".
+ */
+export function holdsHeldName(name: string, held: ReadonlySet<string>): boolean {
+  const words = name.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f'\u2019]/g, '').replace(/(\d)[,.](?=\d)/g, '$1').split(/[^a-z0-9]+/).filter((w) => w !== '');
+  const wanted = new Set([...held].map((h) => h.replaceAll(' ', '')));
+  for (let i = 0; i < words.length; i++) for (let j = i + 1; j <= words.length; j++) if (wanted.has(words.slice(i, j).join(''))) return true;
+  return false;
+}
+
 export interface Lists {
   /** the 66 book names in canonical order */
   books: readonly string[];
@@ -818,16 +830,16 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!Array.isArray(r.names)) err('names', 'must be a list');
       else
         for (const n of r.names) {
-          // "the olivet discourse" and "rapture of the church" are the held names in other words
-          const heldName = (x: string): boolean => [...(lists.heldNames ?? [])].some((h) => ` ${normText(x).toLowerCase()} `.includes(` ${h} `));
           if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) {
             // without the list a held name cannot be told from any other, so nothing is proposed unseen
             if (!lists.heldNames) na('names: a proposed name is not a name of a subject on hold', 'names.yaml is not built yet');
-            else if (heldName(n.name)) err('names', `"${n.name}" is a name of a subject on hold: it is neither used nor proposed`);
+            else if (holdsHeldName(n.name, lists.heldNames)) err('names', `"${n.name}" is a name of a subject on hold: it is neither used nor proposed`);
+            // names.yaml takes no other spelling, so a proposal in one could never be admitted as it stands
+            else if (!/^[a-z0-9]+( [a-z0-9]+)*$/.test(n.name)) err('names', `"${n.name}" is not plain lower case letters, digits and single spaces, as names.yaml writes a name`);
             continue;
           }
           if (!isStr(n)) err('names', 'each name is a name from names.yaml, or {name, proposed: true}');
-          else if (heldName(n)) err('names', `"${n}" is a name of a subject on hold: it is neither used nor proposed`);
+          else if (lists.heldNames && holdsHeldName(n, lists.heldNames)) err('names', `"${n}" is a name of a subject on hold: it is neither used nor proposed`);
           else if (!lists.names) na('names: from names.yaml', 'names.yaml is not built yet');
           else if (!lists.names.has(n)) err('names', `"${n}" is not in names.yaml; write {name, proposed: true} to propose it`);
         }

@@ -85,6 +85,7 @@ def check(doc):
         if sp == 'narrator': P.append(f'K2 {tag}: the narrator needs no row')
         if tr not in TREATS: P.append(f'K3 {tag}: does not say how the text treats these words ({", ".join(TREATS)})')
         if sp in ('adversary', 'unclean-spirit', 'opponent') and tr in ('affirmed', 'not-judged'): P.append(f'K3 {tag}: the words of {sp} are never {tr}')
+        if sp == 'prophet-or-apostle-teaching' and tr != 'affirmed': P.append(f'K3 {tag}: words that are not affirmed are not a prophet\'s or apostle\'s teaching; name the speaker')
         if sp in ('god', 'christ') and tr != 'affirmed': P.append(f'K3 {tag}: the words of {sp} are affirmed')
         by = r.get('by')
         if not isinstance(by, str) or not by.strip(): P.append(f'K4 {tag}: no `by`')
@@ -126,6 +127,10 @@ def check(doc):
     for n, r in enumerate(rows):
         if parsed[n] and r.get('scripture_treats_words_as') == 'affirmed' and any(v not in owned for v in parsed[n]):
             P.append(f'K9 row {n + 1} ({r["range"]}): is affirmed and is not written in pins.py')
+    for ref in pins.AFFIRMED:
+        for v in parse(ref):
+            if v not in owner or rows[owner[v]].get('scripture_treats_words_as') != 'affirmed':
+                P.append(f'K9 {v[0]} {v[1]}:{v[2]} must be in a row marked affirmed (pins.py, {ref})'); break
     voice = {v: who for who, refs in pins.SPOKEN_BY.items() for ref in refs for v in parse(ref)}
     for n, r in enumerate(rows):
         for v in parsed[n] or []:
@@ -177,6 +182,8 @@ if __name__ == '__main__':
         'a row corrected by its own verse': (lambda d: row(d, 'Job 8:1-22').__setitem__('by', 'Job 8:3'), "`by` names only the row's own verses"),
         'an answer hidden behind another chapter\'s verse': (lambda d: (row(d, 'Genesis 4:9').__setitem__('by', 'Genesis 9:5; Genesis 4:10'), d['speakers'].remove(row(d, 'Genesis 4:10-12'))), 'K7 row'),
         'a new affirmed row that is not pinned': (lambda d: d['speakers'].append({'range': 'John 8:48', 'speaker': 'the-jews', 'scripture_treats_words_as': 'affirmed', 'by': 'John 8:48', 'quote': 'and have a demon'}), 'is affirmed and is not written in pins.py'),
+        'the verdict on the friends of Job left out': (lambda d: d['speakers'].remove(row(d, 'Job 42:7-8')), 'K9 Job 42:7 must be in a row marked affirmed'),
+        'a false prophet called a prophet': (lambda d: row(d, 'Jeremiah 28:2-4').__setitem__('speaker', 'prophet-or-apostle-teaching'), 'words that are not affirmed are not a prophet'),
         'the serpent named eve': (lambda d: row(d, 'Genesis 3:1').__setitem__('speaker', 'eve'), "K9 row 1 (Genesis 3:1): Genesis 3:1 is given to 'eve'; pins.py says 'adversary'"),
         'a psalm of the faithful given to Christ': (lambda d: row(d, 'Psalms 22:1-7').__setitem__('speaker', 'christ'), "is given to 'christ'; pins.py says none"),
         'a friend of Job corrected by another friend': (lambda d: row(d, 'Job 4:1-21').__setitem__('by', 'Job 8:3'), '`by` rests on Job 8:3, itself in a row marked corrected'),

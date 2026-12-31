@@ -213,7 +213,9 @@ if __name__ == '__main__':
         'an open name moved onto a held chapter': (lambda d: row(d, 'good samaritan').__setitem__('passage', 'Matthew 24:1-14'), 'N7 good samaritan: touches a held range'),
         'a name of pins.py moved off its passage': (lambda d: row(d, 'seven churches').__setitem__('passage', 'Revelation 2:1-29'), 'N7 seven churches: is written in pins.py'),
         'a held name set free': (lambda d: row(d, 'antichrist').update(status='proposed', section='Teaching'), 'N8 antichrist: is on hold in pins.py'),
-        'an open name that holds a held one': (lambda d: row(d, 'good samaritan').__setitem__('also', ['the rapture of the church']), 'N8 the rapture of the church: holds a name or word'),
+        'an open name that holds a held one': (lambda d: row(d, 'good samaritan').__setitem__('also', ['the olivet discourse']), 'N8 the olivet discourse: holds a name or word'),
+        'an open name with a word of a held subject': (lambda d: row(d, 'good samaritan').__setitem__('also', ['gay marriage passage']), 'N8 gay marriage passage: holds a name or word'),
+        'a new held name that is not pinned': (lambda d: row(d, 'good samaritan').update(status='held', section='HELD'), 'N8 good samaritan: is held here and is not written in pins.py'),
         'a status that is neither': (lambda d: row(d, 'good samaritan').__setitem__('status', 'approved'), 'N3 good samaritan: status must be'),
     }
     refused = 0
