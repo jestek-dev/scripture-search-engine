@@ -1,0 +1,177 @@
+book: Job
+chapter: 38
+units:
+  - [1, 3, "The LORD answers Job out of the whirlwind and summons him to be questioned"]
+  - [4, 7, "Job was not there when God laid the earth's foundations and heaven sang"]
+  - [8, 11, "God shut in the newborn sea and told its waves where to stop"]
+  - [12, 15, "Job has never commanded the dawn that shakes the wicked out of the earth"]
+  - [16, 18, "Job has not seen the sea's depths, death's gates or the earth's width"]
+  - [19, 21, "Job does not know where light and darkness live"]
+  - [22, 30, "God keeps the snow and hail and sends rain, even where nobody lives"]
+  - [31, 33, "Job cannot bind or lead the stars, or set the laws of the heavens"]
+  - [34, 38, "Job cannot command clouds and lightning; wisdom itself is given"]
+  - [39, 41, "God finds prey for the lions and food for the raven's crying young"]
+records:
+  - at: 38:1-7
+    theme: why-god-allows-suffering
+    grade: direct
+    quotes: ["Then the LORD answered Job out of the whirlwind", "Where were you when I laid the foundations of the earth?"]
+    why: God answers the suffering Job himself, yet gives no reason for the suffering; he asks whether Job, who was not there at the beginning, can judge how God orders the world.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "38:1", sentence: "How can he, then, hope to understand the principles of His moral government?"}
+    consulted: {mhc: "agrees: God convinces Job of unadvised speaking before he clears him"}
+    search: why does god allow suffering
+    safe: no
+    unsafe_for:
+      illness-and-loss: "someone newly bereaved who asks why hears only a rebuke for asking"
+      spiritual-despair: "words without knowledge can sound like God silencing a person who is crying out"
+    names: ["god answers job"]
+    question: hardship.trials
+  - at: 38:1-3
+    theme: wrestling-with-god
+    grade: supporting
+    quotes: ["I will question you, then you answer me!"]
+    why: Job had demanded a hearing with God; here God grants it and answers him in person, but as the one who asks the questions.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: objects
+    because: not-the-main-subject
+  - at: 38:4-11
+    theme: creation
+    grade: central
+    quotes: ["Where were you when I laid the foundations of the earth?", "You may come here, but no further."]
+    why: God himself tells how he founded and measured the earth and set doors on the sea, when no human being was there to see or help.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "38:4", sentence: "He did not consult us in making the world, and yet it is well made; why should we expect then that he should take his measures from us in governing it?"}
+    consulted: {clarke: "agrees; he reads the sea's birth beside Genesis 1:1-2"}
+    search: god made the world
+    safe: yes
+    not_for: ["why is god letting this happen"]
+    label: [creation-days, not-cited-for-a-side]
+    question: god.who-god-is
+  - at: 38:4-11
+    theme: design-in-creation
+    grade: direct
+    quotes: ["Who determined its measures, if you know?", "marked out for it my bound"]
+    why: God describes the earth as a builder's work, measured, lined and founded, and the sea as kept inside a limit he marked.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "38:5", sentence: "The earth is formed on an all-wise plan."}
+    consulted: {mhc: "agrees: exactness, symmetry and proportion in all its parts"}
+    search: the world was made with wisdom
+  - at: 38:31-33
+    theme: design-in-creation
+    grade: supporting
+    quotes: ["Do you know the laws of the heavens?"]
+    why: The stars keep their seasons under laws Job neither knows nor set; the point pressed is his smallness, and the ordered sky is what shows it.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 38:4-7
+    theme: angels
+    grade: supporting
+    quotes: ["all the sons of God shouted for joy"]
+    why: The sons of God, whom the commentators take as angels, shouted for joy when God founded the earth; they appear in one line of a passage about its Maker.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Celebrate the praises of God"}
+    because: not-the-main-subject
+  - at: 38:4-7
+    theme: praise
+    grade: supporting
+    quotes: ["when the morning stars sang together"]
+    why: The founding of the earth was met with song and a shout of joy in heaven, before any human voice could join.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 38:22-30
+    theme: providence
+    grade: direct
+    quotes: ["to cause it to rain on a land where there is no man", "which I have reserved against the time of trouble"]
+    why: Snow, hail, lightning, rain and frost come at God's order and for his purposes, some of them where no human being is there to see.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "38:25", sentence: "God has thunder, and lightning, and rain, and frost, at command, but Job has not, and therefore let him not dare to compare himself with God, or to contend with him."}
+    consulted: {kd: "agrees: God directs the weather for more than his rule among men"}
+    search: god is in control
+    safe: yes
+    not_for: ["why did god let the flood destroy my home"]
+    label: [election, not-cited-for-a-side]
+    question: nature.sky-and-weather
+  - at: 38:22-23
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["against the day of battle and war"]
+    why: God says he keeps hail in store for a time of trouble and battle, one line on judgment inside a passage about the weather.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 38:16-18
+    theme: mortality
+    grade: supporting
+    quotes: ["Have the gates of death been revealed to you?"]
+    why: God names the gates of death among the places Job has never seen; death is known to God and hidden from the living.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 38:34-38
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["Who has put wisdom in the inward parts?"]
+    why: Among questions about clouds and lightning God asks who gave the mind its understanding, and the answer meant is himself; the Hebrew of the verse is uncertain.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 38:39-41
+    theme: gods-provision
+    grade: direct
+    quotes: ["Who provides for the raven his prey"]
+    why: God asks who feeds the lions and the raven whose young cry to him, and the answer is that he does, though no person lifts a hand.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "38:41", sentence: "God's feeding the fowls, especially these fowls ( Matt. vi. 26 ), is an encouragement to us to trust him for our daily bread."}
+    consulted: {jfb: "agrees, and points to Luke 12:24"}
+    search: god will provide
+    safe: yes
+    question: nature.animals
+not_about:
+  christ-the-cornerstone: the earth's cornerstone at creation, not Christ or the rejected stone
+  guidance: guiding a constellation, not God guiding a person
+  honesty: lions lie in wait; nothing here about telling the truth
+  joy-in-the-lord: heaven's joy at creation, not a believer's joy in the Lord
+  light-and-darkness: where physical light lives, not John's claims about Christ
+  salvation: "'you were born then' is irony about Job's age, not new birth"
+  serious-illness-and-dying: death's gates are unknown to Job; no word to a dying person
+words_only: [assurance-of-salvation, day-of-the-lord, deity-of-christ, jesus-the-only-way, knowing-god, obedience-to-the-word, spiritual-warfare, studying-the-word, the-house-of-god, walking-in-the-light]

@@ -1,0 +1,200 @@
+book: Job
+chapter: 5
+units:
+  - [1, 7, "Eliphaz: resentment kills the fool, his household falls, and trouble has a cause in man"]
+  - [8, 16, "Eliphaz would seek God, who lifts the low, traps the crafty and saves the needy"]
+  - [17, 27, "Eliphaz: do not despise God's correction; accept it, he promises, and you will be safe and full of years"]
+records:
+  - at: "5:2"
+    theme: human-anger
+    grade: supporting
+    quotes: ["For resentment kills the foolish man"]
+    why: Eliphaz says that a fool's own resentment destroys him; he is hinting at Job, whose outcry was grief and not folly.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, who has just cried out in grief
+    reach: As a general observation only; Proverbs 14:30 says much the same
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Anger, point: "Brings its own punishment"}
+    because: capped
+    not_for: ["is it wrong to be angry at god"]
+  - at: "5:2"
+    theme: envy-and-jealousy
+    grade: supporting
+    quotes: ["jealousy kills the simple"]
+    why: Eliphaz says that jealousy destroys the simple person who holds it; he says it to Job, whom it does not fit.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, who has just cried out in grief
+    reach: As a general observation only; Proverbs 14:30 says of envy that it rots the bones
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Envy, point: "Hurtful to the envious"}
+    because: capped
+  - at: 5:3-5
+    theme: prosperity-of-the-wicked
+    grade: supporting
+    quotes: ["I have seen the foolish taking root, but suddenly I cursed his habitation."]
+    why: Eliphaz claims that a fool who takes root is soon ruined with his children; Job answers in chapter 21 that the wicked often live on in plenty.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whose own children have just died
+    reach: As the friends' view, which Job 21 disputes
+    polarity: objects
+    because: capped
+    not_for: ["my child died", "am i punished for my parents sins"]
+  - at: 5:6-7
+    theme: why-god-allows-suffering
+    grade: supporting
+    quotes: ["man is born to trouble, as the sparks fly upward"]
+    why: Eliphaz says trouble does not come from nowhere, for man is born to it; true of human life, but he means that Job brought his on himself.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, in the losses of chapters 1 and 2
+    reach: As one friend's explanation, which God does not accept in 42:7
+    polarity: objects
+    because: capped
+    not_for: ["why is god letting this happen"]
+  - at: 5:8-9
+    theme: seeking-god
+    grade: supporting
+    quotes: ["I would seek God. I would commit my cause to God"]
+    why: Eliphaz says that in Job's place he would seek God and leave his cause with him; good words, spoken as a reproof to a man already crying to God.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as if he had not sought God
+    reach: The advice is sound elsewhere in Scripture; here it comes from a friend God rebukes
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Seeking God, point: "Desirous of."}
+    because: capped
+    not_for: ["how to seek god"]
+  - at: 5:9-10
+    theme: gods-provision
+    grade: supporting
+    quotes: ["who gives rain on the earth, and sends waters on the fields"]
+    why: Among God's great works Eliphaz names the rain God gives to the earth and its fields.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job
+    reach: Acts 14:17 says the same of God's rain and fruitful seasons to all people
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:11"
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["he sets up on high those who are low"]
+    why: Eliphaz says that God lifts the low and brings mourners to safety; true of God, though Eliphaz offers it with the charge that Job must first be corrected.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, sitting low in the ashes
+    reach: Mary praises God for the same work in Luke 1:52
+    polarity: supports
+    because: capped
+  - at: "5:13"
+    theme: providence
+    grade: direct
+    quotes: ["He takes the wise in their own craftiness"]
+    why: God turns the schemes of cunning people back on themselves and overturns their counsel; Paul quotes this line as Scripture.
+    speakers: [eliphaz]
+    treated: affirmed
+    mode: wisdom-saying
+    to: Job
+    reach: Paul quotes it to the church in 1 Corinthians 3:19, against trust in the wisdom of this world
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "5:13", sentence: "Such frequent proofs has God given of his especial interference in behalf of the innocent, who have been the objects of the plots and evil designs of the wicked, by turning those evil devices against their framers, that he who digs a pit for his neighbor shall fall into it himself has become a universal adage, and has passed, either in so many words or in sense, into all the languages of all the people of the earth."}
+    consulted: {jfb: "notes Paul quotes it as Scripture, and Haman as a case; adds no more"}
+    search: god is in control
+    safe: yes
+    label: [election, not-cited-for-a-side]
+  - at: 5:15-16
+    theme: refuge-and-justice-for-the-oppressed
+    grade: supporting
+    quotes: ["even the needy from the hand of the mighty"]
+    why: Eliphaz says God saves the needy from cruel mouths and from the hand of the mighty, so that injustice is silenced.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job
+    reach: What he says of God is taught in his own right in Psalm 10:17-18; here it is a rebuked friend's speech
+    polarity: supports
+    because: capped
+  - at: 5:15-16
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["So the poor has hope"]
+    why: Eliphaz says the poor have hope because God saves the needy from the hand of the mighty.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job
+    reach: What he says of God is true of him elsewhere; here it is a rebuked friend's speech
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:17-18
+    theme: the-lords-discipline
+    grade: supporting
+    quotes: ["do not despise the chastening of the Almighty", "his hands make whole"]
+    why: Eliphaz says that the one God corrects is happy, for the God who wounds also heals; Proverbs 3:11-12 agrees, but Job's trouble was not correction.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whose suffering the book says was not a punishment
+    reach: Hebrews 12:5-11 teaches this to believers from Proverbs 3; it does not tell a sufferer that his trouble is correction
+    polarity: supports
+    because: capped
+    not_for: ["why is god disciplining me", "is god punishing me"]
+  - at: 5:17-18
+    theme: blessing
+    grade: supporting
+    quotes: ["happy is the man whom God corrects"]
+    why: Eliphaz calls happy the person God corrects, because God heals what he wounds; he misapplies it to Job.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whose suffering the book says was not a punishment
+    reach: Psalm 94:12 says the same as a prayer to God; here it is a rebuked friend's speech
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Blessed, The", point: "Whom God chastens"}
+    because: capped
+    not_for: ["is god punishing me"]
+not_about:
+  counsel-and-advisers: the counsel here is the scheming of the cunning, which God overturns
+  fear-not: Eliphaz guarantees Job safety if he submits; a rebuked friend's promise, not God's word
+  holiness: “holy ones” are beings Job might call on; no call to be holy
+  near-to-the-brokenhearted: "the wounds bound up are God's own correction, not a broken heart"
+  peace-of-god: "peace with wild animals and a safe tent, in Eliphaz's guarantee; not peace of heart"
+  salvation: “born to trouble” is about hardship, not being born again
+  serious-illness-and-dying: Eliphaz promises escape from famine and war, and late death; nothing for the dying
+  taming-the-tongue: "“scourge of the tongue” is other people's slander, not how to use one's own words"
+  worship: God lifts up the low; nobody here exalts God
+  deliverance: "Eliphaz's guarantee that no evil will touch Job; false of Job, and not God's promise"
+words_only: [adoption-as-gods-children, giving-an-answer, knowing-god, obedience-to-the-word, stewardship-of-days, unanswered-prayer]
+torrey_no:
+  "Courts of Justice @4": "“crushed in the gate” is a passing word on the fool's children, not on justice"
+  "Fall of Man, The @6": the verse speaks of trouble; it does not name sin or the fall
+  "Fall of Man, The @7": the verse speaks of trouble; it does not name sin or the fall
+  "Poor, The @16": not a witness for these themes; the poor man's hope is recorded under hope-in-god
+  "Afflicted Saints @17": "Eliphaz takes Job's affliction as correction, which the book denies"
+  "Peace @17": says nothing of peace between people or nations
+  "Reproof @17": "God's chastening, not teachable hearing of a human rebuke"
+  "Judgments @19": "Eliphaz's guarantee of safety to Job, not a judgment on evil"
+  "Judgments @20": "Eliphaz's guarantee of safety to Job, not a judgment on evil"
+  "Privileges of Saints @20": a promise of outward safety, nothing on who a believer is in Christ
+  "Slander @21": "Eliphaz's guarantee of safety from slander; not advice to one slandered"
+  "Peace @23": peace with stones and animals, not between people or nations
+  "Privileges of Saints @23": a promise of outward safety, nothing on who a believer is in Christ
+  "Peace @24": a safe household, not peace between people or nations
+proposals:
+  - "5:19-26: bar from protection, healing, children and long-life searches; Eliphaz's guarantee reads alone as a promise of God, and God rebukes it (42:7)."
+  - "5:4 and 4:7-9: bar from child-loss and illness searches; Eliphaz says them to a father who has just buried his children."

@@ -1,0 +1,105 @@
+book: Job
+chapter: 4
+units:
+  - [1, 6, "Eliphaz opens: Job once strengthened others, and now that trouble touches him he faints"]
+  - [7, 11, "Eliphaz's claim: the innocent do not perish; those who plow iniquity reap it"]
+  - [12, 16, "Eliphaz tells of a night vision, a form he could not make out, and a voice"]
+  - [17, 21, "The voice: no mortal is more just than God; people in houses of clay perish quickly"]
+records:
+  - at: 4:3-5
+    theme: comforting-others
+    grade: supporting
+    quotes: ["Your words have supported him who was falling"]
+    why: Eliphaz grants that Job's words once held up people who were falling, then reproaches Job for fainting when trouble reaches Job himself.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: narrative
+    polarity: supports
+    because: capped
+    not_for: ["what to say to a suffering friend"]
+  - at: 4:3-6
+    theme: integrity
+    grade: supporting
+    quotes: ["Isn’t the integrity of your ways your hope?"]
+    why: Eliphaz concedes that Job's ways have integrity, and uses it to press him about why he faints.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:7-9
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["who ever perished, being innocent?"]
+    why: Eliphaz denies that the innocent are cut off, and says trouble is reaped by those who sow it; the book, and God in 42:7, contradict him about Job.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, bereaved and sick, whom God has called blameless and upright
+    reach: As the mistaken view the book of Job answers, not as counsel to a sufferer
+    polarity: objects
+    because: capped
+    not_for: ["suffering is not punishment", "why do good people suffer", "why am i suffering"]
+  - at: 4:7-9
+    theme: sin
+    grade: supporting
+    quotes: ["those who plow iniquity and sow trouble, reap the same"]
+    why: Eliphaz says that whoever sows trouble reaps it; the picture is used of sin elsewhere in Scripture, but he wrongly turns it on a sufferer.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whom God has called blameless and upright
+    reach: Galatians 6:7-8 teaches the principle to believers; Eliphaz's use of it to explain Job's losses is rebuked in 42:7
+    polarity: warns
+    because: capped
+    not_for: ["why am i suffering", "is god punishing me"]
+  - at: 4:7-11
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["By the breath of God they perish."]
+    why: Eliphaz says the wicked perish by the breath of God's anger, as strong lions are broken; he says it to a man God has not condemned.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whom God has called blameless and upright
+    reach: As a friend's partial truth misapplied; God rebukes the speech in 42:7
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Punishment of the Wicked, The", point: "Is the fruit of their sin"}
+    because: capped
+    not_for: ["is god punishing me"]
+  - at: 4:12-21
+    theme: dreams-and-visions
+    grade: supporting
+    quotes: ["In thoughts from the visions of the night, when deep sleep falls on men"]
+    why: Eliphaz tells of a night vision with a form he could not make out and a voice; the book never says that God sent it.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: vision
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: Visions, point: "To Eliphaz."}
+    because: capped
+    not_for: ["god speaking through dreams"]
+  - at: 4:17-21
+    theme: mortality
+    grade: supporting
+    quotes: ["those who dwell in houses of clay, whose foundation is in the dust"]
+    why: The voice Eliphaz reports says that people live in houses of clay on a foundation of dust, and are destroyed between morning and evening.
+    speakers: [eliphaz]
+    treated: corrected
+    mode: vision
+    polarity: laments
+    because: capped
+not_about:
+  angels: a voice of uncertain origin faults angels in passing, to show how low man is
+  fear-not: Eliphaz tells of his own terror at night; nobody is told not to fear
+  grief-and-loss: "“grieved” in 4:2 means offended or wearied; the speech reproves and does not comfort"
+  hope-in-god: Eliphaz points Job to his own piety as his hope, not to God
+  trust-in-god: the confidence is Job's piety; 4:18 says God does not trust his servants
+  wisdom-from-god: only says that people die without wisdom; nothing about receiving it
+words_only: [building-on-the-rock, creation, deity-of-christ, fear-of-the-lord, gods-unchanging-nature, near-to-the-brokenhearted, studying-the-word, trusting-in-man]
+torrey_no:
+  "Justice of God, The @1": 4:17 compares man's righteousness with God's; it announces no judgment

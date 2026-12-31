@@ -1,0 +1,114 @@
+book: Job
+chapter: 11
+units:
+  - [1, 6, "Zophar calls Job a mocker and says God is punishing him less than he deserves"]
+  - [7, 12, "No one can fathom God, oppose him or hide wrong from him"]
+  - [13, 20, "Zophar: put sin away and you will be safe and hopeful; the wicked have no escape"]
+records:
+  - at: 11:4-6
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["God exacts of you less than your iniquity deserves"]
+    why: Zophar tells Job that he suffers less than his sin deserves; the book says from its first verse that Job is blameless.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, bereaved and sick, whom God has called blameless and upright
+    reach: As the mistaken view the book of Job answers, not as counsel to a sufferer
+    polarity: objects
+    because: capped
+    not_for: ["suffering is not punishment", "is god punishing me"]
+  - at: 11:7-9
+    theme: knowing-god
+    grade: supporting
+    quotes: ["Can you fathom the mystery of God?", "They are high as heaven."]
+    why: Zophar says that no one can fathom God, who is higher than heaven and deeper than Sheol; true, though Zophar himself speaks as if he had.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, to silence him
+    reach: Paul praises God for the same depth in Romans 11:33; here it is a rebuked friend's speech
+    polarity: supports
+    because: capped
+  - at: "11:11"
+    theme: god-looks-at-the-heart
+    grade: supporting
+    quotes: ["For he knows false men. He sees iniquity also"]
+    why: Zophar says that God knows who is false and sees hidden wrong; he hints that Job is such a man, which he is not.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as a hint that he hides sin
+    reach: Hebrews 4:13 teaches that nothing is hidden from God; here it is a false hint against Job
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Wisdom of God, The", point: "The wicked."}
+    because: capped
+    not_for: ["is god punishing me"]
+  - at: 11:13-14
+    theme: repentance
+    grade: supporting
+    quotes: ["If iniquity is in your hand, put it far away."]
+    why: Zophar urges Job to set his heart right, stretch out his hands to God and put sin away; a sound call, given to a man not suffering for sin.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, on the false ground that his sin brought his losses
+    reach: James 4:8 gives believers a like call; here it comes from a rebuked friend
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: capped
+    not_for: ["is god punishing me"]
+  - at: 11:13-14
+    theme: prayer
+    grade: supporting
+    quotes: ["stretch out your hands toward him"]
+    why: Zophar says that hands stretched out to God should go with a heart set right and wrong put away.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as if he had not prayed
+    reach: 1 Timothy 2:8 asks for holy hands in prayer; here it comes from a rebuked friend
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "With preparation of heart."}
+    because: not-the-main-subject
+    not_for: ["when god doesnt answer"]
+  - at: 11:18-20
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["You will be secure, because there is hope."]
+    why: Zophar offers Job hope and safe rest if he puts sin away, and says that the wicked have only death to hope for.
+    speakers: [zophar]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, on the condition of 11:13-14
+    reach: A friend's bargain, not a promise of God; hope in God does not rest on being spared trouble
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hope, point: "Shall perish."}
+    because: capped
+    not_for: ["feeling hopeless"]
+not_about:
+  fear-not: "Zophar's guarantee that Job will not fear if he puts sin away; not God's word"
+  harmony-with-others: “hold their peace” means keep silent
+  honesty: “lie down” is about rest, not telling lies
+  no-other-god: "God's depth is beyond searching out; other gods are not in view"
+  peace-of-god: “hold their peace” means keep silent
+  relapse-and-restoration: the eyes of the wicked fail; nobody rises after a fall
+  rest-for-the-weary: "Zophar's guarantee of safe rest if Job puts sin away; not rest for the weary"
+  salvation: a proverb on a donkey's colt born as a man; not new birth
+  shame: Zophar wants Job shamed for talking; nothing on shame lifted
+excluded:
+  wisdom-from-god: "“the secrets of wisdom” are God's own wisdom, which the card rules out"
+words_only: [deity-of-christ, fear-of-the-lord, god-sees-my-suffering, guidance, holiness, hope-in-despair, jesus-the-only-way, living-water, new-creation, power-of-gods-word, running-from-god, studying-the-word, unanswered-prayer, walking-by-the-spirit]
+torrey_no:
+  "God @7": unsearchable is not the same as being the only God or never changing
+  "Vanity @11": false men are in view, not whether life is empty
+  "Vanity @12": an empty-headed man is in view, not whether life is empty
+  "Fall of Man, The @12": a proverb on the fool; it does not name sin
+  "Steadfastness @13": "steadfastness is Zophar's promised reward, not courage to keep going"
+  "Sin @14": putting sin away is repentance, where it is recorded
+proposals:
+  - "A theme is lacking for God beyond our understanding (11:7-9; Psalm 145:3; Isaiah 40:28; Romans 11:33-36); knowing-god is the nearest."
+  - "11:15-19: bar from fear, sleep, hope and healing searches; Zophar's guarantee reads alone as a promise of God. 11:6: bar from guilt, abuse, illness and grief searches."

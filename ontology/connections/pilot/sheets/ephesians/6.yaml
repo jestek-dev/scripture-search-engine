@@ -1,0 +1,376 @@
+book: Ephesians
+chapter: 6
+units:
+  - [1, 4, "Children, obey and honor your parents; fathers, do not provoke them but nurture them"]
+  - [5, 9, "Slaves serve as serving Christ; masters stop threatening, for one Master is over both"]
+  - [10, 17, "Stand against the devil in the Lord's strength, wearing the whole armor of God"]
+  - [18, 20, "Pray at all times for all the saints, and for Paul to speak boldly"]
+  - [21, 22, "Tychicus will bring news of Paul and comfort their hearts"]
+  - [23, 24, "A closing blessing: peace, love with faith, and grace"]
+records:
+  - at: "6:1-4"
+    theme: family-and-honoring-parents
+    grade: central
+    quotes: ["Honor your father and mother", "don’t provoke your children to wrath"]
+    why: "Paul lays the fifth commandment, with its promise, on children in the church, and at once binds fathers not to provoke them but to nurture them in the Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: law
+    to: "children living at home, and then their fathers; first given to Israel (Exodus 20:12)"
+    reach: "Paul himself gives it to children in the church; long life is the commandment's promise, not a guarantee to each child"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Children, Good", "point": "Shall be blessed"}
+      - {"id": "torrey", "locator": "Children", "point": "Obey parents.", "other_points": ["Judiciously trained."]}
+      - {"id": "mhc", "locator": "6:1", "sentence": "The great duty of children is to obey their parents ( v. 1 ), parents being the instruments of their being, God and nature having given them an authority to command, in subserviency to God; and, if children will be obedient to their pious parents, they will be in a fair way to be pious as they are."}
+    consulted: {"clarke": "no child is bound to obey unreasonable or unscriptural commands"}
+    search: "honor your father and mother"
+    question: family.honouring-parents
+    safe: no
+    unsafe_for: {"abuse": "a child, or a grown child, whom a parent harms may hear that God orders obedience to that parent", "illness-and-loss": "a parent whose child died young may hear that a good child would have lived long"}
+    label: [covenant-continuity, continuity]
+  - at: "6:5-9"
+    theme: work-and-diligence
+    grade: supporting
+    quotes: ["not in the way of service only when eyes are on you", "doing service as to the Lord and not to men"]
+    why: "Speaking to people held in slavery, without approving it, Paul says their work is seen by Christ and is done for him, watched or not."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "enslaved people in the church at Ephesus, and their masters"
+    reach: "honest work done for the Lord carries to any worker; slavery itself is not commended"
+    polarity: supports
+    not_for: ["does the bible approve of slavery"]
+    because: not-the-main-subject
+  - at: "6:10-11"
+    theme: strength-in-weakness
+    grade: supporting
+    quotes: ["be strong in the Lord and in the strength of his might"]
+    why: "The strength Paul calls for is not their own; it is the Lord's might, given to people who have to stand."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:10-18"
+    theme: resisting-the-devil
+    grade: central
+    quotes: ["Put on the whole armor of God, that you may be able to stand against the wiles of the devil.", "praying at all times in the Spirit"]
+    why: "The fight is not with people but with the devil and his powers, and believers stand in the Lord's strength, wearing what God gives, and praying."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Warfare of Saints", "point": "Must be put on.", "other_points": ["Called armour of God.", "The devil.", "Must stand firm in.", "The whole, is required.", "Breastplate of righteousness.", "Girdle of truth.", "Preparation of the gospel.", "Shield of faith.", "Helmet of salvation.", "Sword of the Spirit.", "With prayer."]}
+      - {"id": "torrey", "locator": "Devil, The", "point": "Should be armed against.", "other_points": ["Deceitful.", "Powerful."]}
+      - {"id": "barnes", "locator": "6:10", "sentence": "He closes, therefore, by exhorting them to put on all the strength which they could to meet the enemies with which they had to contend; and in the commencement of his exhortation he reminds them that it was only by the strength of the Lord that they could hope for victory."}
+    search: "spiritual warfare"
+    question: god.satan-and-demons
+    safe: yes
+    not_for: ["is my mental illness a demon"]
+  - at: "6:11-12"
+    theme: satan
+    grade: direct
+    quotes: ["the wiles of the devil", "against the spiritual forces of wickedness in the heavenly places"]
+    why: "Paul describes the enemy behind the struggle; the devil works by schemes, and with him are powers and spiritual forces of evil, not people."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Devil, The", "point": "Deceitful.", "other_points": ["Should be armed against.", "Powerful."]}
+      - {"id": "torrey", "locator": "Titles and Names of the Devil", "point": "Ruler of the darkness of this world"}
+    consulted: {"clarke": "agrees; the devil's plans to deceive and ruin, and evil spirits under him"}
+    search: "the devil in the bible"
+    safe: yes
+    not_for: ["is my mental illness a demon"]
+  - at: "6:13-17"
+    theme: victory-in-christ
+    grade: supporting
+    quotes: ["that you may be able to withstand in the evil day, and having done all, to stand"]
+    why: "With God's armor on, a believer can hold his ground on the evil day and still be standing at the end."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:14"
+    theme: integrity
+    grade: supporting
+    quotes: ["the breastplate of righteousness"]
+    why: "A righteous life is among the things that guard a believer in the fight."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:14"
+    theme: honesty
+    grade: supporting
+    quotes: ["the utility belt of truth buckled around your waist"]
+    why: "Truth is the first thing a believer puts on, and the rest is worn over it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:15"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["the preparation of the Good News of peace"]
+    why: "A believer's feet are to be shod with readiness that comes from the good news of peace."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:16"
+    theme: faith
+    grade: direct
+    quotes: ["the shield of faith, with which you will be able to quench all the fiery darts of the evil one"]
+    why: "Faith is the shield; taking God at his word puts out the burning arrows that the evil one shoots."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Faith", "point": "A shield.", "other_points": ["Overcome the devil."]}
+      - {"id": "barnes", "locator": "6:16", "sentence": "The only way to meet them is by the \"shield of faith;\" by confidence in God, and by relying on his gracious promises and aid."}
+    search: "faith"
+    safe: yes
+    not_for: ["is it my fault because my faith is weak"]
+  - at: "6:16"
+    theme: temptation
+    grade: supporting
+    quotes: ["quench all the fiery darts of the evil one"]
+    why: "Temptations come like burning arrows from the evil one, and faith is what stops them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:17"
+    theme: salvation
+    grade: supporting
+    quotes: ["take the helmet of salvation"]
+    why: "Salvation is the helmet that God gives to guard his people in the fight."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "6:17"
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["the sword of the Spirit, which is the word of God"]
+    why: "God's word is the Spirit's own sword, the weapon a believer is given against the evil one."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:17-18"
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["the sword of the Spirit", "praying at all times in the Spirit"]
+    why: "The Spirit gives the word its edge, and it is in him that believers are to pray."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "6:18-20"
+    theme: prayer
+    grade: central
+    quotes: ["praying at all times in the Spirit", "requests for all the saints", "Pray for me"]
+    why: "Believers are to pray at all times, in the Spirit, watchful and not giving up, for all God's people and for Paul as he speaks in chains."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Prayer, Intercessory", "point": "All saints."}
+      - {"id": "torrey", "locator": "Prayer", "point": "In the Holy Spirit."}
+      - {"id": "mhc", "locator": "6:18", "sentence": "We must pray upon all occasions, and as often as our own and others' necessities call us to it."}
+    search: "intercession"
+    question: walk.prayer
+    safe: yes
+  - at: "6:18"
+    theme: do-not-lose-heart
+    grade: supporting
+    quotes: ["being watchful to this end in all perseverance"]
+    why: "Prayer is to be kept up with perseverance, not dropped when it grows long."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the believers at Ephesus"
+    reach: "written to the whole church, and asked for all the saints"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:19-20"
+    theme: supporting-gospel-workers
+    grade: direct
+    quotes: ["Pray for me, that utterance may be given to me in opening my mouth", "for which I am an ambassador in chains"]
+    why: "Paul, in prison for the good news, asks the church to stand with him by praying that he be given the words and speak boldly."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the church at Ephesus, asked by Paul in prison"
+    reach: "Colossians 4:3 and 2 Thessalonians 3:1 ask other churches for the same prayer"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Missionary Work By Ministers", "point": "To be prayed for."}
+      - {"id": "torrey", "locator": "Ministers", "point": "Pray for them."}
+    consulted: {"mhc": "agrees; pray for all saints, and particularly for God's ministers"}
+    search: "supporting missionaries"
+  - at: "6:19-20"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["to make known with boldness the mystery of the Good News", "an ambassador in chains"]
+    why: "Even an apostle needs prayer to find the words and to speak the good news as he should."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the church at Ephesus, asked by Paul in prison"
+    reach: "a request any witness to Christ may make of fellow believers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:19-20"
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["for which I am an ambassador in chains"]
+    why: "Paul is in chains for the good news, and what he asks for is boldness rather than release."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:21-22"
+    theme: comforting-others
+    grade: supporting
+    quotes: ["that he may comfort your hearts"]
+    why: "Paul sends Tychicus with news of him, so that worried friends may be comforted."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:23-24"
+    theme: benediction
+    grade: central
+    quotes: ["Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ.", "Grace be with all those who love our Lord Jesus Christ"]
+    why: "Paul closes the letter by blessing them; peace, love and faith from the Father and the Lord Jesus, and grace on all who love him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {"id": "mhc", "locator": "6:24", "sentence": "The closing benediction is more extensive than the former; for in this he prays for all true believers at Ephesus, and every where else."}
+    consulted: {"clarke": "agrees; a prayer that God's favor and its blessings be with them"}
+    search: "closing blessing"
+  - at: "6:23"
+    theme: faith
+    grade: supporting
+    quotes: ["love with faith, from God the Father and the Lord Jesus Christ"]
+    why: "Faith, like peace and love, is something Paul asks the Father and the Lord Jesus to give."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:23"
+    theme: peace-of-god
+    grade: supporting
+    quotes: ["Peace be to the brothers"]
+    why: "Paul asks for peace on the believers, and names the Father and the Lord Jesus Christ as its source."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:23"
+    theme: gods-love
+    grade: supporting
+    quotes: ["love with faith, from God the Father and the Lord Jesus Christ"]
+    why: "Love comes to believers from God the Father and the Lord Jesus Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:24"
+    theme: loving-god
+    grade: supporting
+    quotes: ["all those who love our Lord Jesus Christ with incorruptible love"]
+    why: "Paul describes believers as people who love the Lord Jesus Christ with a love that does not decay."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  assurance-of-salvation: '"Knowing" and "the Lord" are scattered words; no one doubts his salvation here'
+  courage: Boldness given in answer to prayer; the hand link on boldness-in-witness carries it
+  deity-of-christ: Father and Son give peace together; that Christ is God is not stated
+  fear-not: Verse 5 tells servants to fear; no one is told not to be afraid
+  god-of-all-comfort: Tychicus does the comforting here, by bringing news
+  grace-not-earned: A parting wish for grace; that it is unearned is not said
+  guidance: '"The will of God" is work done well for him, not direction sought'
+  harmony-with-others: Prayer for all the saints, not living at peace with them
+  jesus-the-only-way: Salvation is a helmet; who alone saves is not spoken of
+  knowing-god: '"Knowing" is about reward and news, not about God himself'
+  obedience-to-the-word: The word is a sword to take up; doing it is not named
+  servant-of-the-lord: The servant is Tychicus, not the servant of Isaiah
+  singleness: '"Singleness of your heart" is sincerity, not being unmarried'
+  stewardship: Tychicus is a faithful helper; nothing is entrusted to be managed
+  studying-the-word: The word as a weapon in hand, not how to study it
+  surrender-to-god: The title "Lord Jesus Christ" only; nothing on yielding one's life
+  truth: Truth as something worn, not what truth is
+excluded:
+  spiritual-warfare: Its card leaves Ephesians 6 to the full-armor theme
+link_enough:
+  parenting: Verses 1-3 speak to children about parents; the parents' own charge is verse 4
+words_only: [adoption-as-gods-children, day-of-the-lord, family-reconciliation, fear-of-the-lord, gods-faithfulness, holy-spirit-the-comforter, honor-the-son, justification-by-faith, love-not-the-world, peace-among-nations, taming-the-tongue, the-cross, walking-by-the-spirit, walking-in-the-light, wrestling-with-god]
+torrey_no:
+  "Anger @4": a father provoking his child, not what to do with one's own anger
+  "Heart, The @5": the servant's sincerity, not God's searching of the heart
+  "Heart, The @6": willing service, not God's searching of the heart
+  "Titles and Names of Saints @6": how servants work, not who a believer is
+  "Scriptures, The @11": the armor as a whole; the word is named only in verse 17
+  "Communion of Saints @18": prayer for the saints, not their meeting, unity or peace
+  "Missionary Work By Ministers @18": prayer for all the saints; Paul's own work is verses 19-20
+  "Faithfulness @21": a trusted messenger is named in passing; no teaching on integrity
+  "Ministers @21": news of a messenger, not how to lead or support one
+  "Grace @24": a parting wish; that grace is unearned is not said
+  "Sincerity @24": love for Christ that lasts, not uprightness of life
+proposals:
+  - "Theme lacking: strength from God (6:10; Philippians 4:13; Isaiah 41:10). strength-in-weakness needs a weakness that 6:10 does not name."
+  - "youth: 6:1-3 is said to the young themselves, but its card gives a child's duty to family-and-honoring-parents."
+  - "work-and-diligence and 6:5-8: keep it off searches about race and slavery; it was used to defend slavery."

@@ -1,0 +1,607 @@
+book: Matthew
+chapter: 5
+units:
+  - [1, 2, "Jesus sits down on the mountain and teaches his disciples, with the crowds near"]
+  - [3, 12, "The Beatitudes: whom God calls blessed, and what he promises them, even under persecution"]
+  - [13, 16, "Disciples are salt and light: seen good works lead people to glorify the Father"]
+  - [17, 20, "Christ came to fulfil the law and prophets; nothing of them fails; a greater righteousness"]
+  - [21, 26, "Murder begins in anger and contempt; be reconciled quickly"]
+  - [27, 30, "Adultery begins in the lustful look; deal ruthlessly with what leads to sin"]
+  - [31, 32, "Christ on putting away a wife"]
+  - [33, 37, "No oaths: let yes be yes and no be no"]
+  - [38, 42, "Not an eye for an eye: do not repay the one who wrongs you"]
+  - [43, 48, "Love your enemies, as the Father is good to the evil and the good"]
+records:
+  - at: 5:9
+    theme: harmony-with-others
+    grade: central
+    quotes: ["Blessed are the peacemakers"]
+    why: Christ calls blessed those who make peace, and says they will be called children of God.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who make peace, with no other limit
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Peace, point: "Blessedness of promoting"}
+      - {id: barnes, locator: "5:9", sentence: "He is the Author of peace, ( 1Cor 14:33 ) and all those who endeavour to promote peace are like him, and are worthy to be called his children."}
+    consulted: {mhc: "agrees, adds nothing"}
+    search: live at peace with everyone
+    safe: yes
+    not_for: ["my husband beats me"]
+  - at: 5:23-26
+    theme: harmony-with-others
+    grade: direct
+    quotes: ["First be reconciled to your brother", "Agree with your adversary quickly"]
+    why: Christ tells the one who has given offence to go and make it right at once, before worship and before the matter reaches a judge.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: a disciple whose brother has something against him
+    reach: the offender's duty to seek peace, for every disciple who has wronged another
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "5:23", sentence: "From all this it is here inferred, that we ought carefully to preserve Christian love and peace with our brethren, and that if at any time a breach happens, we should labour for a reconciliation, by confessing our fault, humbling ourselves to our brother, begging his pardon, and making restitution, or offering satisfaction for wrong done in word or deed, according as the nature of the thing is; and that we should do this quickly for two reasons: 1."}
+    consulted: {jfb: "agrees, adds nothing"}
+    search: peace with all men
+    safe: no
+    unsafe_for: {abuse: "read alone, 'agree with your adversary quickly' presses a person who was harmed to settle with the one who harmed them"}
+  - at: 5:38-42
+    theme: harmony-with-others
+    grade: supporting
+    quotes: ["whoever strikes you on your right cheek, turn to him the other also"]
+    why: Christ tells his disciples to yield under a personal wrong instead of answering it, which ends a quarrel, though his subject is retaliation.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about wrongs done to them personally
+    reach: Romans 12:17-19 gives believers the same charge
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, nonviolence]
+  - at: 5:3-5
+    theme: humble-exaltation
+    grade: direct
+    quotes: ["Blessed are the poor in spirit, for theirs is the Kingdom of Heaven", "Blessed are the gentle, for they shall inherit the earth"]
+    why: Christ promises the Kingdom, comfort and the earth to the poor in spirit, the mourning and the gentle, whom God lifts up.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who are poor in spirit and gentle; it echoes Psalm 37:11
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Meekness, point: "Blessedness of"}
+      - {id: mhc, locator: "5:3", sentence: "The great, high spirits go away with the glory of the kingdoms of the earth; but the humble, mild, and yielding souls obtain the glory of the kingdom of heaven."}
+    consulted: {barnes: "on the meek he speaks of bearing injuries, not of being lifted up"}
+    search: humility
+  - at: 5:3
+    theme: good-news-for-the-poor
+    grade: supporting
+    quotes: ["Blessed are the poor in spirit"]
+    why: Christ gives the Kingdom to the poor in spirit, those who know their need of God; Luke 6:20 has the wider word, "you who are poor".
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who are poor in spirit
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:5
+    theme: inheritance
+    grade: supporting
+    quotes: ["they shall inherit the earth"]
+    why: Christ promises the gentle that they will inherit the earth, in the words of Psalm 37:11; his point is who is blessed.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who are gentle
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:4
+    theme: grief-and-loss
+    grade: supporting
+    quotes: ["Blessed are those who mourn, for they shall be comforted"]
+    why: Christ promises comfort to those who mourn; many read it first of mourning over sin, so it touches bereavement without being only about it.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of those who mourn before God; the kind of mourning is not named
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:4
+    theme: repentance
+    grade: supporting
+    quotes: ["Blessed are those who mourn"]
+    why: The mourning Christ calls blessed takes in sorrow over sin, though the verse does not name sin or turning from it.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of those who mourn before God
+    polarity: supports
+    because: not-the-main-subject
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 5:8
+    theme: holiness
+    grade: central
+    quotes: ["Blessed are the pure in heart, for they shall see God"]
+    why: Christ calls blessed those whose purity is of the heart, and promises that they will see God.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who are pure in heart; Hebrews 12:14 joins holiness and seeing the Lord in the same way
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "5:8", sentence: "This is the most comprehensive of all the beatitudes; here holiness and happiness are fully described and put together."}
+    consulted: {jfb: "agrees, and cites Hebrews 12:14"}
+    search: clean hands and a pure heart
+    safe: yes
+  - at: 5:8
+    theme: heavenly-reward
+    grade: supporting
+    quotes: ["for they shall see God"]
+    why: What the pure in heart are promised is the sight of God himself, though the verse is about purity and names no crown.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who are pure in heart
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:9
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["they shall be called children of God"]
+    why: Peacemakers will be called God's children, because they are like him; how one becomes his child is not the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples who came to him, with the crowds listening
+    reach: said of all who make peace
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:11-12
+    theme: slander-and-false-accusation
+    grade: central
+    quotes: ["say all kinds of evil against you falsely, for my sake", "great is your reward in heaven"]
+    why: Christ calls blessed those who are lied about because of him, and gives them the prophets for company and a reward in heaven.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples reviled and lied about for Christ's sake
+    reach: every disciple so treated, and only when the evil said is false and for his sake
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Slander, point: "Blessed in enduring."}
+      - {id: barnes, locator: "5:11", sentence: "But if, in the faithful endeavour to be Christians, we are reviled, as our Master was, then we are to take it with patience, and to remember that thousands before us have been treated in like manner."}
+    consulted: {clarke: "agrees, adds nothing"}
+    search: when people lie about you
+    safe: no
+    unsafe_for: {abuse: "tells a person who is reviled and mistreated to rejoice; the limit 'for my sake' is easily missed"}
+  - at: 5:11-12
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["great is your reward in heaven"]
+    why: The great reward in heaven is the reason Christ gives his reviled disciples for rejoicing.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples reviled and persecuted for Christ's sake
+    reach: every disciple who suffers for him
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Reward of Saints, The", point: "Is great"}
+      - {id: clarke, locator: "5:12", sentence: "God gives the grace to suffer, and then crowns that grace with glory; hence it is plain, the reward is not of debt, but of grace: Rom 6:23 ."}
+    consulted: {barnes: "agrees; says those who suffer most have the highest rewards, which the text does not say"}
+    search: rewards in heaven
+    not_for: ["being bullied"]
+  - at: 5:11-12
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["Rejoice, and be exceedingly glad"]
+    why: Christ commands gladness under persecution because of the reward in heaven; the joy is commanded here for one situation.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: disciples reviled and persecuted for Christ's sake
+    reach: every disciple who suffers for him
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:13-16
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["You are the light of the world", "let your light shine before men"]
+    why: Christ sets his disciples in the open, as salt and light, so that people who see their good works glorify the Father.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: the disciples who came to him
+    reach: all who follow him; Philippians 2:15 says the same of a church
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Missionaries, All Christians Should Be As", point: "In a holy example", other_points: ["In their intercourse with the world"]}
+      - {id: barnes, locator: "5:14", sentence: "The apostles, and Christian ministers, and all Christians, are lights of the world, because they, by their instructions and examples, show what God requires, what is the condition of man, what is the way of duty, peace, and happiness--the way that leads to heaven."}
+    consulted: {mhc: "agrees, but applies it to ministers first"}
+    search: witnessing
+    names: ["salt and light", "lamp under a basket"]
+  - at: 5:14-16
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["glorify your Father who is in heaven"]
+    why: The aim of the disciples' good works is that others glorify the Father; the verses are about letting the light be seen.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples who came to him
+    reach: all who follow him; 1 Peter 2:12 gives believers the same charge
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:13-16
+    theme: identity-in-christ
+    grade: supporting
+    quotes: ["You are the salt of the earth", "You are the light of the world"]
+    why: Christ tells his disciples what they already are, salt and light, but his point is the work this gives them.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:17-18
+    theme: power-of-gods-word
+    grade: central
+    quotes: ["not even one smallest letter or one tiny pen stroke shall in any way pass away from the law, until all things are accomplished"]
+    why: Christ says he came to fulfil the law and the prophets, and that not a pen stroke will fail before all is accomplished.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "5:18", sentence: "The word of the Lord endures for ever, both that of the law, and that of the gospel."}
+    consulted: {barnes: "agrees; goes on to divide the law into kinds, which the text does not do"}
+    search: gods word stands forever
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 5:17-18
+    theme: trustworthiness-of-scripture
+    grade: supporting
+    quotes: ["not even one smallest letter or one tiny pen stroke"]
+    why: Christ treats the law and the prophets as certain down to the pen stroke, though he speaks here of their fulfilment and lasting force.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 5:17-19
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["whoever shall do and teach them shall be called great in the Kingdom of Heaven"]
+    why: Because he came to fulfil the law and not to destroy it, Christ calls great the one who does and teaches its commandments.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Law of God, The", point: "Blessedness of keeping", other_points: ["Came to fulfil.", "Is absolute and perpetual"]}
+    consulted: {mhc: "agrees on doing and teaching; argues at length for the law's standing, which is disputed"}
+    search: obedience
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 5:19-20
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["there is no way you will enter into the Kingdom of Heaven"]
+    why: Christ says who is great in the Kingdom, and that a righteousness like the scribes' and Pharisees' does not enter it; righteousness is the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 5:21-24
+    theme: human-anger
+    grade: central
+    quotes: ["everyone who is angry with his brother without a cause will be in danger of the judgment", "First be reconciled to your brother"]
+    why: Christ traces murder back to anger and contempt, puts them under God's judgment, and sends the offender to be reconciled.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about anger with a brother
+    reach: all who follow him; 1 John 3:15 says the same of hatred
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Anger, point: "Forbidden"}
+      - {id: mhc, locator: "5:22", sentence: "Christ tells them that rash anger is heart-murder ( v. 22 );"}
+    consulted: {barnes: "agrees, and marks off anger at sin from what Christ forbids"}
+    search: anger
+    question: emotions.anger
+    safe: no
+    unsafe_for: {spiritual-despair: "a scrupulous person hears that one angry word sends them to Gehenna", abuse: "a person who was harmed hears their own anger condemned"}
+  - at: 5:21-22
+    theme: taming-the-tongue
+    grade: supporting
+    quotes: ["Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna"]
+    why: Christ puts words of contempt under judgment together with the anger they come from; the anger is his subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about anger with a brother
+    reach: all who follow him
+    polarity: warns
+    because: not-the-main-subject
+  - at: 5:23-24
+    theme: empty-worship
+    grade: supporting
+    quotes: ["leave your gift there before the altar", "First be reconciled to your brother"]
+    why: Christ has the worshipper leave his gift until he has made peace with the brother he wronged; reconciliation is the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: a worshipper whose brother has something against him
+    reach: all who worship God while someone they wronged waits
+    polarity: warns
+    because: not-the-main-subject
+  - at: 5:21-28
+    theme: the-ten-commandments
+    grade: supporting
+    quotes: ["‘You shall not murder;’", "‘You shall not commit adultery;’"]
+    why: Christ quotes two of the ten commandments and carries each into the heart; the list itself is not given here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 5:27-28
+    theme: thought-life
+    grade: supporting
+    quotes: ["has committed adultery with her already in his heart"]
+    why: Christ counts the lustful look as adultery in the heart, so the inner life is judged too; lust is his subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 5:29-30
+    theme: temptation
+    grade: direct
+    quotes: ["If your right eye causes you to stumble, pluck it out and throw it away from you"]
+    why: In a picture and not as an act to be done to the body, Christ says to give up at any cost what leads one into sin.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about whatever makes them stumble into sin
+    reach: all who follow him, as a picture; the body itself is not to be harmed
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "5:29", sentence: "His design was to teach that the dearest objects, if they caused us to sin, were to be abandoned; that, by all sacrifices and self-denials, we must overcome the evil propensities of our natures, and resist our wanton imaginations."}
+    consulted: {jfb: "agrees, and says plainly that no act on the body is meant"}
+    search: how to resist temptation
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "the words 'pluck it out' and 'cut it off' can be taken as leave to injure the body", spiritual-despair: "a person who keeps falling hears only Gehenna"}
+  - at: 5:29-30
+    theme: hell
+    grade: supporting
+    quotes: ["than for your whole body to be cast into Gehenna"]
+    why: Christ twice names Gehenna as worse than any loss; his subject is getting rid of what leads into sin.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 5:33-37
+    theme: honesty
+    grade: direct
+    quotes: ["let your ‘Yes’ be ‘Yes’ and your ‘No’ be ‘No.’"]
+    why: Christ sets oaths aside and asks for a plain yes or no that can be believed without them.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about swearing by one thing or another to be believed
+    reach: James 5:12 gives believers the same command
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Swearing Falsely", point: "Forbidden"}
+      - {id: barnes, locator: "5:37", sentence: "A man that is truly a Christian, and leads a Christian life, does not need oaths and profaneness to make him believed."}
+    consulted: {mhc: "agrees; most of what he says is about lawful oaths"}
+    search: telling the truth
+  - at: 5:34-35
+    theme: god-reigns
+    grade: supporting
+    quotes: ["for it is the throne of God", "the city of the great King"]
+    why: In forbidding oaths Christ says in passing that heaven is God's throne and that he is the great King.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:34-35
+    theme: zion-city-of-god
+    grade: supporting
+    quotes: ["nor by Jerusalem, for it is the city of the great King"]
+    why: In forbidding oaths Christ calls Jerusalem the city of the great King, as Psalm 48:2 does.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:38-42
+    theme: vengeance
+    grade: central
+    quotes: ["don’t resist him who is evil", "whoever strikes you on your right cheek, turn to him the other also"]
+    why: Christ sets his word against "an eye for an eye" as a rule for personal wrongs, and tells his disciples to give where they could strike back.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about wrongs done to them personally
+    reach: Romans 12:17-19 gives believers the same charge
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Revenge, point: "Forbidden by our Lord", other_points: ["Exercise forbearance."]}
+      - {id: clarke, locator: "5:39", sentence: "Turn to him the other also - That is, rather than avenge thyself, be ready to suffer patiently a repetition of the same injury."}
+    consulted: {mhc: "agrees, and says it does not take away the care of oneself and one's family"}
+    search: getting back at someone
+    label: [war-and-peace, nonviolence]
+    safe: no
+    unsafe_for: {abuse: "'turn to him the other also' tells a beaten person to be struck again"}
+  - at: 5:43-48
+    theme: loving-others
+    grade: central
+    quotes: ["love your enemies, bless those who curse you, do good to those who hate you"]
+    why: Christ corrects "hate your enemy" with love for enemies, shown in blessing, good deeds and prayer, after the Father's own goodness to the unjust.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about those who hate and mistreat them
+    reach: all who follow him; Romans 12:14 and 12:20 give believers the same command
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Enemies, point: "Loved."}
+      - {id: mhc, locator: "5:44", sentence: "Note, it is the great duty of Christians to love their enemies; we cannot have complacency in one that is openly wicked and profane, nor put a confidence in one that we know to be deceitful; nor are we to love all alike; but we must pay respect to the human nature, and so far honour all men: we must take notice, with pleasure, of that even in our enemies which is amiable and commendable; ingenuousness, good temper, learning, and moral virtue, kindness to others, profession of religion, &c., and love that, though they are our enemies."}
+    consulted: {barnes: "agrees, and says it is goodwill to the person and not approval of the conduct"}
+    search: love your enemies
+    label: [war-and-peace, nonviolence]
+    safe: no
+    unsafe_for: {abuse: "'do good to those who hate you' can be heard as an order to stay and serve the one who beats them"}
+  - at: 5:43-48
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["that you may be children of your Father who is in heaven"]
+    why: Those who love their enemies show themselves children of their Father, who is good to all; love for enemies is the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 5:43-48
+    theme: mercy
+    grade: supporting
+    quotes: ["he makes his sun to rise on the evil and the good"]
+    why: The Father gives sun and rain to the just and the unjust alike, and Christ makes that goodness the pattern for loving enemies.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 5:43-48
+    theme: gods-love
+    grade: supporting
+    quotes: ["sends rain on the just and the unjust"]
+    why: The love of enemies that Christ commands is first the Father's own way with evil and good people; the command is the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 5:43-48
+    theme: holiness
+    grade: supporting
+    quotes: ["you shall be perfect, just as your Father in heaven is perfect"]
+    why: Christ makes the Father's perfection his disciples' measure, and in this place it is perfection in love, even for enemies.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples who came to him
+    reach: 1 Peter 1:15-16 gives believers the like command, to be holy as God is holy
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 5:43-45
+    theme: forgiving-others
+    grade: supporting
+    quotes: ["bless those who curse you, do good to those who hate you"]
+    why: Christ asks for blessing and good deeds in return for hatred, which goes with forgiving, though he does not speak of forgiving here.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about those who hate and mistreat them
+    reach: all who follow him; Romans 12:14 gives believers the same command
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, nonviolence]
+  - at: 5:43-45
+    theme: prayer
+    grade: supporting
+    quotes: ["pray for those who mistreat you and persecute you"]
+    why: Praying for persecutors is one of the ways Christ names for loving an enemy; how to pray is not taught here.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about those who mistreat and persecute them
+    reach: all who follow him; Christ and Stephen prayed so (Luke 23:34, Acts 7:60)
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, nonviolence]
+  - at: 5:43-45
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["pray for those who mistreat you and persecute you"]
+    why: Christ tells his disciples how to meet persecutors, with love and prayer; love for enemies is the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, about those who mistreat and persecute them
+    reach: all who follow him; Romans 12:14 gives believers the same command
+    polarity: supports
+    because: not-the-main-subject
+    label: [war-and-peace, nonviolence]
+not_about:
+  comforting-others: God comforts the mourners here; nobody is told to comfort them
+  deliverance: enemies are to be loved here; no rescue from them is told
+  do-not-lose-heart: only the words "don't" and "give" are shared
+  friendship: greeting friends is a passing contrast with loving enemies
+  guidance: "vows to the Lord, nothing on finding direction"
+  jesus-the-only-way: a greater righteousness is asked; Christ is not named as the only way
+  judging-others: the judge is a court's officer, not a critic of others
+  light-and-darkness: the disciples are the light here, not Christ
+  spiritual-gifts: the gift is an offering on the altar
+  work-and-diligence: good works that others see, not labour
+excluded:
+  kindness: its card leaves love commands and mercy to loving-others and mercy
+  persecuted-for-gods-word: its card gives Matthew 5:10-12 to suffering-for-christ and slander
+link_enough:
+  sexual-purity: its card keeps 5:29-30 out, words of cutting the body
+words_only: [courage, discipleship, empowered-by-the-spirit, false-prophets, gentile-inclusion, godly-marriage, grace-not-earned, holy-spirit, justification-by-faith, love-not-the-world, loving-god, peace-of-god, second-coming, spiritual-adultery, the-house-of-god, trust-in-god, wrestling-with-god]
+torrey_no:
+  "Hypocrites @2": "5:2 only opens the teaching; he plainly means 6:2"
+  "Hypocrites @5": "5:5 blesses the gentle; he plainly means 6:5"
+  "Hypocrites @16": "5:16 bids good works be seen; he plainly means 6:16"
+  "Righteousness @6": a hunger for righteousness is blessed, not an upright life described
+  "Righteousness @10": persecution is the point, not whole-life uprightness
+  "Heart, Character of the Renewed @8": the pure heart is blessed; its renewing is not spoken of
+  "Heart, The @8": neither God's searching of hearts nor the guarding of thoughts is spoken of
+  "Riches @8": nothing here of riches or their danger
+  "Persecution @12": the card gives 5:11 away, and 5:12 cannot stand without it
+  "Prophets @12": the prophets are a comparison, and the card gives 5:10-12 away
+  "Blindness, Spiritual @14": the disciples are light; no hardened heart is spoken of
+  "Adoption @16": the Father is glorified; being his child is not the point
+  "Glorifying God @16": others give glory for good works seen; no act of worship is taught
+  "Sabbath, The @17": the Sabbath is not named; its standing is an inference from "the law"
+  "Sabbath, The @18": the Sabbath is not named; its standing is an inference from "the law"
+  "Self-Righteousness @20": a greater righteousness is asked; self-deceit and show are not named
+  "Courts of Justice @22": the council pictures God's judgment; civil justice is not taught
+  "Reviling and Reproaching @22": it judges the one who insults, not the one insulted
+  "Offerings @23": the altar gift is only the setting for reconciliation
+  "Offerings @24": the altar gift is only the setting for reconciliation
+  "Reconciliation With God @24": the peace to be made is with a brother, not with God
+  "Courts of Justice @25": the officer belongs to a picture of urgency
+  "Punishment of the Wicked, The @29": the word is Gehenna, which is the hell theme's own
+  "Offence @29": what makes oneself stumble, not a weaker brother's scruple
+  "Offence @30": what makes oneself stumble, not a weaker brother's scruple
+  "Meekness @38": meekness under wrong, with nothing of God lifting up the humble
+  "Injustice @39": a disciple's own answer to a wrong, not public justice
+  "Titles and Names of Saints @45": being the Father's children shows likeness here, not self-worth
+  "God @48": God's perfection is a pattern for love, not a proof that he is unchanging
+proposals:
+  - "good-works at 5:14-16: Christ's word on good works that others see, and I would grade it central, but the card leaves 5:16 to faith-and-works; I wrote no record. Faith-and-works is the James question, which this verse does not touch."
+  - "suffering-for-christ at 5:10-12: this is the natural unit and I would grade it central, but the card rules out 5:11, so I wrote no record; ask whether the card should allow the whole beatitude."
+  - "forgiving-others at 5:23-24: its wording 'reconcile with your brother' is this verse, yet the card of family-reconciliation keeps the verse from it; I wrote no record."
+  - "family-reconciliation holds 5:23-24 alone, but 'brother' here is any fellow disciple; the harmony-with-others record says so."
+questions_for_jesse: []

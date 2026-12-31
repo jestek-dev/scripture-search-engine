@@ -1,0 +1,479 @@
+book: Romans
+chapter: 9
+units:
+  - [1, 5, "Paul's sorrow for Israel, and the gifts that are theirs, Christ last of all"]
+  - [6, 13, "God's word has not failed: the promise ran through Isaac and Jacob"]
+  - [14, 18, "Is God unjust? Mercy is his to give; he hardened Pharaoh"]
+  - [19, 24, "The potter and the clay: wrath endured, mercy shown to Jews and Gentiles"]
+  - [25, 29, "Hosea and Isaiah: strangers called God's people, and a remnant saved"]
+  - [30, 33, "Gentiles received righteousness by faith; Israel stumbled over the stone"]
+records:
+  - at: 9:6-24
+    theme: election-and-predestination
+    grade: central
+    quotes: ["that the purpose of God according to election might stand", "it is not of him who wills, nor of him who runs, but of God who has mercy"]
+    why: Paul argues from Isaac, Jacob, Moses, Pharaoh and the potter that God's choice rests on his own purpose and mercy, not on birth or works, and that he called both Jews and Gentiles.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Election, point: "According to the purpose of God.", other_points: ["Irrespective of merit.", "Jacob.", "Sovereign.", "To eternal glory."]}
+      - {id: mhc, locator: "9:15", sentence: "To vindicate the righteousness of God, in showing mercy to whom he will, the apostle appeals to that which God himself had spoken, wherein he claims this sovereign power and liberty."}
+    search: does god choose who is saved
+    safe: no
+    unsafe_for: {spiritual-despair: "one who fears God has rejected them may hear themselves named a vessel of wrath, prepared for destruction"}
+    not_for: ["has god rejected me", "why did god make me like this"]
+    label: [election, unconditional-election]
+  - at: 9:14-16
+    theme: mercy
+    grade: direct
+    quotes: ["I will have mercy on whom I have mercy"]
+    why: Asked whether God is unjust, Paul answers with God's word to Moses that mercy and compassion are his to give, and do not come from human will or effort.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Mercy of God, The", point: "To whom he will."}
+      - {id: mhc, locator: "9:16", sentence: "Whatever good comes from God to man, the glory of it is not to be ascribed to the most generous desire, nor to the most industrious endeavour, of man, but only and purely to the free grace and mercy of God."}
+    search: gods mercy
+    safe: yes
+    not_for: ["am i one of the elect", "has god rejected me"]
+    label: [election, unconditional-election]
+  - at: 9:14-16
+    theme: grace-not-earned
+    grade: direct
+    quotes: ["it is not of him who wills, nor of him who runs, but of God who has mercy"]
+    why: What God gives depends on his mercy, not on anyone's wanting or striving, as God himself told Moses.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:16", sentence: "Whatever good comes from God to man, the glory of it is not to be ascribed to the most generous desire, nor to the most industrious endeavour, of man, but only and purely to the free grace and mercy of God."}
+    search: unmerited favor
+    safe: yes
+    not_for: ["am i one of the elect", "has god rejected me"]
+    label: [election, unconditional-election]
+  - at: 9:14-18
+    theme: hardness-of-heart
+    grade: supporting
+    quotes: ["he has mercy on whom he desires, and he hardens whom he desires"]
+    why: Paul cites Pharaoh, whom God raised up to show his power, and says that God hardens whom he desires; the point is God's right to show mercy.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["is my heart hardened", "has god given up on me"]
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 9:10-18
+    theme: providence
+    grade: supporting
+    quotes: ["For this very purpose I caused you to be raised up, that I might show in you my power"]
+    why: God's purpose stood before Rebekah's twins were born, and he raised up even Pharaoh so that his own name would be told in all the earth.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 9:17
+    theme: gods-holy-name
+    grade: supporting
+    quotes: ["that my name might be proclaimed in all the earth"]
+    why: God tells Pharaoh that he raised him up so that God's power would be seen and his name proclaimed in all the earth.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:10-13
+    theme: gods-surprising-choice
+    grade: supporting
+    quotes: ["The elder will serve the younger"]
+    why: Before the twins had done anything good or bad, God set the younger above the elder, against the custom of birth order.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["does god hate me", "my parents favor my sibling"]
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 9:6-9
+    theme: gods-plan-for-israel
+    grade: central
+    quotes: ["it is not as though the word of God has come to nothing", "they are not all Israel that are of Israel"]
+    why: Paul answers that God's word to Israel has not failed, for not all who descend from Israel are Israel, and the promise always ran by God's word, through Isaac.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Jews, The", point: "A spiritual seed of true believers always among", other_points: ["Descendants of Abraham"]}
+      - {id: mhc, locator: "9:6", sentence: "The apostle, having made his way to that which he had to say, concerning the rejection of the body of his countrymen, with a protestation of his own affection for them and a concession of their undoubted privileges, comes in these verses, and the following part of the chapter, to prove that the rejection of the Jews, by the establishment of the gospel dispensation, did not at all invalidate the word of God's promise to the patriarchs: Not as though the word of God hath taken no effect ( v. 6 ), which, considering the present state of the Jews, which created to Paul so much heaviness and continual sorrow ( v. 2 ), might be suspected."}
+    search: gods plan for israel
+    label: [israel-and-the-church, one-people]
+  - at: 9:6-9
+    theme: gods-faithfulness
+    grade: direct
+    quotes: ["it is not as though the word of God has come to nothing"]
+    why: Israel's unbelief does not mean that God's word failed, for he kept it in the son he had promised to Sarah.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:6", sentence: "We are not to ascribe inefficacy to any word of God: nothing that he has spoken does or can fall to the ground; see Isa. lv. 10, 11 ."}
+    search: god keeps his promises
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 9:6-9
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["it is not as though the word of God has come to nothing"]
+    why: Paul begins from this, that the word God spoke to Israel has not come to nothing, though many in Israel do not believe.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:3-5
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["whose is the adoption, the glory, the covenants"]
+    why: Paul names adoption first among the gifts God gave to Israel as a people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:6-9
+    theme: adoption-as-gods-children
+    grade: direct
+    quotes: ["it is not the children of the flesh who are children of God, but the children of the promise"]
+    why: No one is a child of God by descent from Abraham alone; God's children are the children of his promise, as Isaac was.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Adoption, point: "Is according to promise"}
+      - {id: barnes, locator: "9:8", sentence: "Are not of necessity the adopted children of God; or are not so in virtue of their descent merely."}
+    search: children of god
+    label: [israel-and-the-church, one-people]
+  - at: 9:24-26
+    theme: adoption-as-gods-children
+    grade: direct
+    quotes: ["there they will be called ‘children of the living God.’"]
+    why: Paul reads Hosea of those God has called from Jews and Gentiles, so that people who were not his people are now named his people, his beloved and his children.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Adoption, point: "Of Gentiles, predicted"}
+      - {id: barnes, locator: "9:26", sentence: "No higher favour can be conferred on mortals than to be the sons of the living God, members of his family, entitled to his protection, and secure of his watch and care."}
+    search: children of god
+    label: [election, not-cited-for-a-side]
+  - at: 9:24-26
+    theme: gentile-inclusion
+    grade: central
+    quotes: ["not from the Jews only, but also from the Gentiles", "I will call them ‘my people,’ which were not my people"]
+    why: God has called people from the Gentiles as well as from the Jews, and Paul shows from Hosea that God had said he would.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:25", sentence: "The Gentiles had not been the people of God, not owning him, nor being owned by him in that relation: \"But,\" says he, \" I will call them my people, make them such and own them as such, notwithstanding all their unworthiness.\""}
+    search: gentiles in the bible
+    label: [election, not-cited-for-a-side]
+  - at: 9:30-32
+    theme: gentile-inclusion
+    grade: supporting
+    quotes: ["the Gentiles, who didn’t follow after righteousness, attained to righteousness"]
+    why: Gentiles who had not pursued righteousness received it by faith, without the works of the law.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:24-26
+    theme: gods-love
+    grade: supporting
+    quotes: ["her ‘beloved,’ who was not beloved"]
+    why: In Hosea's words God calls "beloved" those who had not been called so, and Paul says that this now reaches Gentiles.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:24-26
+    theme: identity-in-christ
+    grade: supporting
+    quotes: ["they will be called ‘children of the living God.’"]
+    why: Those whom God calls receive their name from him - my people, beloved, children of the living God.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:19-24
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["willing to show his wrath and to make his power known"]
+    why: Paul speaks of God's wrath against vessels prepared for destruction, held back with much patience while he makes his mercy known.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["has god rejected me"]
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 9:22-24
+    theme: slow-to-anger
+    grade: supporting
+    quotes: ["endured with much patience vessels of wrath"]
+    why: God, who could show his wrath at once, bore with much patience those who deserved it, to make his mercy known to those he called.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["has god rejected me"]
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:22-24
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["make known the riches of his glory on vessels of mercy"]
+    why: God means to make the riches of his glory known in the people to whom he shows mercy, from the Jews and from the Gentiles.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:22-24
+    theme: purpose-and-calling
+    grade: supporting
+    quotes: ["us, whom he also called, not from the Jews only, but also from the Gentiles"]
+    why: God calls people from the Jews and from the Gentiles, and what he prepares for them is glory.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:19-21
+    theme: grumbling-and-complaining
+    grade: supporting
+    quotes: ["who are you to reply against God?"]
+    why: To one who charges God with injustice Paul answers that a creature has no standing to accuse its maker, as clay has none against the potter.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["why did god make me like this", "is it ok to be angry at god"]
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 9:27-29
+    theme: remnant
+    grade: central
+    quotes: ["it is the remnant who will be saved"]
+    why: Paul quotes Isaiah that out of an Israel as many as the sand of the sea a remnant will be saved, and that only because the Lord left them a seed did they not end like Sodom.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:29", sentence: "Instead of remnant, שריד sarid, both the Septuagint and the apostle have σπερμα, a seed, intimating that there were left just enough of the righteous to be a seed for a future harvest of true believers."}
+    search: a remnant will return
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 9:5
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Christ as concerning the flesh, who is over all, God, blessed forever"]
+    why: Paul says that Christ came from Israel by human descent, and calls him the one who is over all, God, blessed forever.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Christ is God, point: "As God over all"}
+      - {id: barnes, locator: "9:5", sentence: "This is evidently applied to the Lord Jesus; and it proves that he is Divine."}
+    search: is jesus god
+    question: god.jesus
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 9:5
+    theme: honor-the-son
+    grade: supporting
+    quotes: ["who is over all, God, blessed forever. Amen."]
+    why: Paul speaks of Christ in the words of blessing that belong to God, and closes them with Amen.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:5
+    theme: incarnation
+    grade: supporting
+    quotes: ["from whom is Christ as concerning the flesh"]
+    why: The Christ who is God over all was born, in his human descent, of the people of Israel.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:3-5
+    theme: covenant
+    grade: supporting
+    quotes: ["the covenants, the giving of the law, the service, and the promises"]
+    why: Paul counts the covenants among the gifts that belong to Israel.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:1-2
+    theme: conscience
+    grade: supporting
+    quotes: ["my conscience testifying with me in the Holy Spirit"]
+    why: Paul calls his conscience, in the Holy Spirit, as a witness that he speaks the truth about his sorrow.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:1-3
+    theme: loving-others
+    grade: supporting
+    quotes: ["I have great sorrow and unceasing pain in my heart"]
+    why: Paul grieves without ceasing for his own people, and could wish himself cut off from Christ for their sake.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["i want to die"]
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:30-33
+    theme: justification-by-faith
+    grade: central
+    quotes: ["attained to righteousness, even the righteousness which is of faith"]
+    why: Gentiles who were not seeking righteousness received it by faith, while Israel sought it by works of the law and missed it, stumbling over Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Righteousness Imputed, point: "The righteousness of faith.", other_points: ["Stumble at righteousness by faith.", "The Gentiles attained to"]}
+      - {id: mhc, locator: "9:30", sentence: "How they attained to righteousness, notwithstanding: By faith; not by being proselyted to the Jewish religion, and submitting to the ceremonial law, but by embracing Christ, and believing in Christ, and submitting to the gospel."}
+    search: right with god
+    safe: yes
+    question: god.how-to-be-saved
+    label: [election, not-cited-for-a-side]
+  - at: 9:30-33
+    theme: faith
+    grade: supporting
+    quotes: ["they didn’t seek it by faith, but as it were by works of the law"]
+    why: Righteousness comes to those who believe, and no one who believes in Christ will be disappointed.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:30-33
+    theme: faith-and-works
+    grade: supporting
+    quotes: ["they didn’t seek it by faith, but as it were by works of the law"]
+    why: Paul sets faith and works of the law side by side as two ways of seeking righteousness, and says that only faith received it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["faith without works is dead"]
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:30-33
+    theme: salvation
+    grade: supporting
+    quotes: ["no one who believes in him will be disappointed"]
+    why: The chapter ends with Isaiah's word that no one who believes in the one God laid in Zion will be disappointed.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:31-33
+    theme: christ-the-cornerstone
+    grade: direct
+    quotes: ["I lay in Zion a stumbling stone and a rock of offense"]
+    why: Paul reads the stone that God lays in Zion as Christ, over whom Israel stumbled by seeking righteousness through works, and in whom no believer will be disappointed.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:33", sentence: "Christ himself is to some a stone of stumbling, for which he quotes Isa. viii. 14 ; xxviii. 16 ."}
+    search: christ the cornerstone
+    label: [election, not-cited-for-a-side]
+  - at: 9:31-33
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["even as it is written, “Behold, I lay in Zion a stumbling stone"]
+    why: Paul quotes Isaiah's words about the stone in Zion and applies them to Christ, over whom Israel stumbled.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  blessing: "\"Blessed\" is praise given to Christ; \"the fathers\" are Israel's patriarchs"
+  good-works: the twins had done nothing good or bad; no call to good deeds
+  grief-and-loss: Paul sorrows for living kin who do not believe, not for the dead
+  guidance: a word match only; God's purpose in choosing, not direction for a decision
+  holiness: only the name "Holy Spirit" matches; no call to be holy
+  holy-spirit: a phrase in Paul's oath; nothing is taught about the Spirit
+  holy-spirit-the-comforter: only "Spirit" and "truth" in one verse; no Comforter here
+  honesty: Paul vouches for his own sorrow; he teaches nothing about lying
+  knowing-god: God makes his power known; no one's knowing him is spoken of
+  studying-the-word: "\"The word of God\" is his promise to Israel, not a book to study"
+  truth: Paul says that he speaks truth; nothing on what truth is
+  work-and-diligence: works of the law and God's own work, not daily labor
+  zion-city-of-god: Zion is only where the stone is laid; the stone is Christ
+words_only: [assurance-of-salvation, backsliding, courage, creation, new-creation, obedience-to-the-word, parenting, prayer, refuge-in-trouble, resurrection, seeking-god, servant-of-the-lord, servanthood, the-name-of-god, trinity, virgin-birth]
+torrey_no:
+  "Truth @1": Paul swears that he speaks truly; no teaching on truth or honesty
+  "Promises of God, The @4": the promises are only listed; their keeping comes at 9:6
+  "Titles and Names of Christ @5": the title is God over all, not first and last or an I am
+  "Titles and Names of Saints @8": it says who counts as Abraham's offspring, not a believer's worth
+  "Call of God, The @11": God's purpose in choosing Jacob, not what a person's life is for
+  "Love of God, The @11": half the saying is "Esau I hated"; no comfort about God's love
+  "Mercy of God, The @18": mercy and slowness are not the point here; hardening is set beside mercy
+  "Anger of God, The @18": the verse speaks of hardening; God's wrath is taken up at 9:22
+  "Resignation @20": it silences an objector; nothing of yielding one's life to God
+  "Resignation @21": the potter's right is argued; nothing of yielding one's life to God
+  "Death, Eternal @22": destruction is named, but not hell, Hades or fire
+  "Glory @23": glory prepared in mercy, not a reward or a crown
+  "Titles and Names of Saints @23": vessels of mercy in an argument about God's rights, not self-worth
+  "Righteousness @30": righteousness received by faith, not upright conduct
+  "Righteousness @31": right standing sought by law, not upright conduct
+  "Offence @32": stumbling over Christ, not a brother's scruple over doubtful things
+  "Righteousness @32": right standing sought by works, not upright conduct
+  "Offence @33": Christ is the stone of offense; no disputable matter is in view
+proposals:
+  - "A theme is missing for anguish over family or friends who do not believe (9:1-3, 10:1). grief-and-loss is about death; people search for this pain often."
+  - "9:5: some translations punctuate it as praise of the Father. The WEB and the expositors quoted read it of Christ; if a translation that differs is shown, deity-of-christ does not rest on it there."

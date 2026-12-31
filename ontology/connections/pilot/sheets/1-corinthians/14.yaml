@@ -1,0 +1,331 @@
+book: 1 Corinthians
+chapter: 14
+units:
+  - [1, 5, "Pursue love and desire the gifts, prophecy above all, because it builds up the assembly"]
+  - [6, 12, "Speech nobody understands is a noise in the air; seek to build up the assembly"]
+  - [13, 19, "Pray, sing and give thanks with the understanding, so that others can say Amen"]
+  - [20, 25, "Think as grown people: what languages and prophecy do to an unbeliever who comes in"]
+  - [26, 33, "Order when you come together: take turns, interpret, discern; God is a God of peace"]
+  - [34, 36, "Wives are told to be quiet in the assemblies; the word did not start at Corinth"]
+  - [37, 40, "What Paul writes is the Lord's command: desire prophecy, forbid no language, keep good order"]
+records:
+  - at: 14:1-5
+    theme: loving-others
+    grade: supporting
+    quotes: ["Follow after love and earnestly desire spiritual gifts"]
+    why: Love is to be pursued first, and it shows in choosing the gift that builds others up over the one that builds up oneself.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth
+    reach: carries on chapter 13, where love is asked of every believer
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:2-3
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["in the Spirit he speaks mysteries"]
+    why: In passing, Paul says that a person who speaks in another language speaks mysteries to God in the Spirit.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "14:3"
+    theme: comforting-others
+    grade: supporting
+    quotes: ["speaks to men for their edification, exhortation, and consolation"]
+    why: Paul counts consoling people among the three things that prophecy is for.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:6-19
+    theme: spiritual-gifts
+    grade: central
+    quotes: ["since you are zealous for spiritual gifts, seek that you may abound to the building up of the assembly", "let him who speaks in another language pray that he may interpret"]
+    why: Paul measures a gift by whether the others understand and are built up, so he would rather say five clear words than ten thousand no one can follow.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Miraculous Gifts of the Holy Spirit, point: "For the edification of the Church."}
+      - {id: clarke, locator: "14:12", sentence: "For as much as ye are zealous - Seeing ye affect so much to have spiritual gifts, seek that ye may get those by which ye may excel in edifying the Church."}
+    search: speaking in tongues
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 14:13-17
+    theme: prayer
+    grade: direct
+    quotes: ["I will pray with the spirit, and I will pray with the understanding also"]
+    why: Paul will pray with his spirit and his understanding together, so that those who hear can say Amen and be built up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "With the spirit and understanding."}
+      - {id: torrey, locator: "Prayer, Public", point: "Should not be made in an unknown language"}
+      - {id: mhc, locator: "14:14", sentence: "Note, It should be the concern of such as pray in public to pray intelligibly, not in a foreign language, nor in a language that, if it be not foreign, is above the level of his audience."}
+    search: how to pray
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 14:15-17
+    theme: praise
+    grade: direct
+    quotes: ["I will sing with the spirit, and I will sing with the understanding also"]
+    why: Singing and blessing God are to come from the spirit and be understood, so that the rest can join in with their Amen.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Praise, point: "With the understanding."}
+    consulted: {mhc: "agrees; prayer and song are to be understood so that others may join"}
+    search: sing praises to god
+    question: church.worship-and-music
+  - at: 14:16-17
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["you most certainly give thanks well, but the other person is not built up"]
+    why: Thanks given aloud in the assembly is good, and better when those who hear it can add their Amen.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "14:20"
+    theme: spiritual-growth
+    grade: direct
+    quotes: ["don’t be children in thoughts", "but in thoughts be mature"]
+    why: Paul tells believers taken up with a showy gift to stop thinking like children and be grown up in their understanding.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth
+    reach: Ephesians 4:13-15 asks the same growing up of the whole church
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "14:20", sentence: "But in understanding - Τελειοι γινεσθε, Be ye perfect men, whose vigor of body, and energy of mind show a complete growth, and a well cultivated understanding."}
+    search: spiritual maturity
+  - at: 14:20-25
+    theme: spiritual-gifts
+    grade: direct
+    quotes: ["other languages are for a sign, not to those who believe, but to the unbelieving"]
+    why: Paul weighs languages and prophecy by what they do when an unbeliever walks in; one sounds like madness to him, the other reaches his heart.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Language, point: "A sign to unbelievers.", other_points: ["Sometimes abused."]}
+    consulted: {barnes: "agrees; the main design of tongues was to convince unbelievers"}
+    search: speaking in tongues
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 14:23-25
+    theme: worship
+    grade: supporting
+    quotes: ["he will fall down on his face and worship God, declaring that God is among you indeed"]
+    why: A stranger who hears God's word spoken plainly in the assembly falls on his face and worships God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:23-25
+    theme: presence-of-god
+    grade: supporting
+    quotes: ["declaring that God is among you indeed"]
+    why: The outsider comes to say that God really is among these people when they gather and his word is spoken.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:23-25
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["someone unbelieving or unlearned comes in"]
+    why: Paul wants an unbeliever who comes in to hear words he can understand, because through them he is brought to worship God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:24-25
+    theme: god-looks-at-the-heart
+    grade: supporting
+    quotes: ["the secrets of his heart are revealed"]
+    why: Under the word spoken in the assembly a person finds the secrets of his heart laid open, and knows that God is there.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:26-33
+    theme: spiritual-gifts
+    grade: central
+    quotes: ["let there be two, or at the most three, and in turn; and let one interpret", "you all can prophesy one by one, that all may learn and all may be exhorted"]
+    why: Paul gives the working rules; speak in turn, interpret or keep silent, discern what is said, and let everything build the others up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the assembly at Corinth, where several brought a gift at once
+    reach: rests on what God is like, "not a God of confusion but of peace, as in all the assemblies"
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "14:31", sentence: "For ye may all prophesy one by one - The gifts which God grants are given for the purpose of edification; but there can be no edification where there is confusion; therefore let them speak one by one."}
+      - {id: torrey, locator: Language, point: "Most important in the early church."}
+    search: speaking in tongues
+    label: [continuation-or-cessation-of-gifts, continuation]
+  - at: "14:26"
+    theme: gathering-together
+    grade: central
+    quotes: ["When you come together, each one of you has a psalm", "Let all things be done to build each other up"]
+    why: When the church comes together each brings something, and one rule covers all of it; build each other up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the assembly at Corinth
+    reach: a rule for "all things" done when a church comes together
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:26", sentence: "And yet all religious exercises in public assemblies should have this view, Let all things be done to edifying."}
+    consulted: {barnes: "agrees; calls edification the great principle"}
+    search: build each other up
+    safe: yes
+  - at: 14:29-33
+    theme: false-prophets
+    grade: supporting
+    quotes: ["Let two or three of the prophets speak, and let the others discern."]
+    why: What is spoken as prophecy is not simply taken in; the others who hear it are to weigh it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the prophets and hearers in the assembly at Corinth
+    reach: 1 Thessalonians 5:20-21 gives the same testing to a whole church
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, continuation]
+    because: not-the-main-subject
+  - at: 14:31-33
+    theme: harmony-with-others
+    grade: supporting
+    quotes: ["for God is not a God of confusion but of peace"]
+    why: Paul asks believers to give way to each other when they speak, because God himself is a God of peace.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:33-36
+    theme: men-and-women-in-the-church
+    grade: direct
+    quotes: ["Let the wives be quiet in the assemblies", "Let them ask their own husbands at home"]
+    why: Among his rules for orderly speech Paul tells wives to be quiet in the assemblies and to ask at home; earlier in this letter women pray and prophesy (11:5).
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the wives in the assemblies, within rules that also silence others in turn (14:28, 14:30)
+    reach: how far it reaches today, beside 11:5, is what Christians differ on
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:34", sentence: "Enjoins silence on their women in public assemblies, and to such a degree that they must not ask questions for their own information in the church, but ask their husbands at home."}
+    consulted: {clarke: "says Paul refers to irregular conduct, and that women could prophesy", barnes: "reads it as an absolute rule"}
+    search: women in ministry
+    question: church.women-in-ministry
+    label: [gender-roles-in-church-and-home, complementarian]
+    not_for: ["my husband will not let me speak", "i was silenced in my church when i reported abuse"]
+  - at: 14:33-36
+    theme: godly-marriage
+    grade: supporting
+    quotes: ["Let them ask their own husbands at home"]
+    why: In a rule for the assembly Paul takes it that a wife who wants to learn can ask her husband at home.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the wives in the assemblies at Corinth
+    reach: a rule for the gathering; what husband and wife owe each other is taught in Ephesians 5:21-33
+    polarity: supports
+    label: [gender-roles-in-church-and-home, complementarian]
+    because: not-the-main-subject
+    not_for: ["my husband will not let me speak"]
+  - at: "14:37"
+    theme: trustworthiness-of-scripture
+    grade: direct
+    quotes: ["the things which I write to you, that they are the commandment of the Lord"]
+    why: Paul says that what he is writing to them is the Lord's own command, and that anyone truly spiritual will recognise it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "14:37", sentence: "Here one capable of discerning spirits is specially meant. things that I write ... commandments of the Lord-- a direct assertion of inspiration."}
+    consulted: {clarke: "agrees; what Paul writes is from the same Spirit and is God's command"}
+    search: is the bible trustworthy
+    question: god.the-bible
+  - at: 14:39-40
+    theme: spiritual-gifts
+    grade: central
+    quotes: ["desire earnestly to prophesy, and don’t forbid speaking with other languages"]
+    why: Paul closes the matter; long to prophesy, do not forbid other languages, and let all of it be done decently and in order.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth
+    reach: whether these gifts continue is what Christians differ on; the rule of good order is for every assembly
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "14:40", sentence: 'This verse is connected with 1Co 14:39 , "But (while desiring prophecy, and not forbidding tongues) let all things be done decently."'}
+    search: speaking in tongues
+    question: god.gifts-of-the-spirit
+    label: [continuation-or-cessation-of-gifts, continuation]
+  - at: "14:40"
+    theme: worship
+    grade: direct
+    quotes: ["Let all things be done decently and in order."]
+    why: Paul's last word on the gathered church is that everything done in it should be fitting and orderly.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the assembly at Corinth, at the end of the rules for its meetings
+    reach: a general rule for "all things" done in a church's worship
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "14:40", sentence: "Let all things be done in an appropriate and becoming manner; decorously, as becomes the worship of God."}
+    search: worship
+    question: church.worship-and-music
+not_about:
+  blessing: '"Bless with the spirit" is praising God aloud, not being blessed'
+  deity-of-christ: Scattered words; nothing here says who Christ is
+  family-reconciliation: '"Brothers" are fellow believers; no family is estranged'
+  gods-love: Verse 1 is the love believers are to pursue, not God's love for them
+  guidance: Commands for the assembly; no word on finding one's way
+  judging-others: The visitor is convicted by prophecy; it is not about condemning others
+  kindness: The word is "kinds"; kindness is not spoken of
+  obedience-to-the-word: Verse 36 asks whether the word began with them, not whether they do it
+  peace-among-nations: The peace is an orderly assembly's, not peace between nations
+  peace-of-god: Peace as against confusion in a meeting, not a heart set at rest
+  studying-the-word: Verse 36 says where the word came from, not how to study it
+  thought-life: Verse 20 asks for grown-up judgment, not for guarding one's thoughts
+  trinity: Father, Son and Spirit are not named together here
+  victory-in-christ: '"Greater is he who prophesies" compares two gifts'
+  wrestling-with-god: A speaker without an interpreter is silent; God is not
+  zeal-for-god: They are zealous for gifts, not said to be zealous for God
+words_only: [adoption-as-gods-children, assurance-of-salvation, benediction, conscience, creation, do-not-lose-heart, grace-not-earned, identity-in-christ, knowing-god, love-not-the-world, loving-god, seeking-god, sojourners-and-strangers, the-ten-commandments]
+torrey_no:
+  "Affliction, Consolation Under @3": people consoling people through prophecy, not God's own comfort to the afflicted
+  "Church, The @4": the assembly is built up by a gift; its oneness is not the point
+  "Church, The @13": a prayer to interpret; nothing on the church's oneness or its cornerstone
+  "Music @8": the trumpet is a picture of unclear speech, not of praise
+  "Zeal @12": zeal for gifts, not zeal for God
+  "Life, Spiritual @15": how to pray and sing aloud, not the walk or growth of a life
+  "Holy Spirit, The, is God @25": the visitor says God is among them; the Spirit is not named
+  "Discipline of the Church @34": who speaks in the meeting, not how a church deals with sin
+  "Discipline of the Church @40": good order in worship, not how a church deals with sin
+proposals:
+  - "church.worship-and-music and speech in public prayer: 14:13-19 is the passage on worship in a language people understand; no theme names it."

@@ -1,0 +1,159 @@
+book: Job
+chapter: 6
+units:
+  - [1, 7, "Job: if my anguish were weighed you would see why my words are rash"]
+  - [8, 13, "Job longs for God to end his life, and has no strength left to wait"]
+  - [14, 23, "A fainting man is owed kindness; Job's friends fail him like a dried-up brook"]
+  - [24, 30, "Job asks to be shown his error, and pleads that he is not lying"]
+records:
+  - at: 6:2-7
+    theme: lament
+    grade: supporting
+    quotes: ["Oh that my anguish were weighed", "heavier than the sand of the seas"]
+    why: Job says that his anguish outweighs the sand of the seas and explains his rash words; he says it to his friends, not to God.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 6:2-4
+    theme: wrestling-with-god
+    grade: supporting
+    quotes: ["the arrows of the Almighty are within me"]
+    why: Job, who still calls on God, feels God's arrows in him and God's terrors ranged against him, and says so.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+    not_for: ["is god punishing me"]
+  - at: "6:14"
+    theme: kindness
+    grade: central
+    quotes: ["To him who is ready to faint, kindness should be shown from his friend"]
+    why: Job says that a friend owes kindness to someone about to give way, even to one who is letting go of the fear of God.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: wisdom-saying
+    to: Eliphaz and the friends who came to comfort Job
+    reach: A saying about any friend; 1 Thessalonians 5:14 asks the same of believers toward the fainthearted
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Afflicted, Duty Toward The", point: "To pity them"}
+      - {id: jfb, locator: "6:14", sentence: "If it ought to be used towards all men, much more towards friends."}
+    consulted: {kd: "same sense: the disheartened man should receive love from his friend"}
+    search: showing kindness
+    safe: yes
+  - at: "6:14"
+    theme: comforting-others
+    grade: direct
+    quotes: ["To him who is ready to faint, kindness should be shown from his friend"]
+    why: To friends who came to comfort him and reproved him instead, Job says what a fainting man needs from them is kindness.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: wisdom-saying
+    to: Eliphaz and the friends who came to comfort Job
+    reach: A saying about any friend; 1 Thessalonians 5:14 asks the same of believers toward the fainthearted
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy", point: "The afflicted."}
+      - {id: mhc, locator: "6:14", sentence: "Compassion is a debt owing to those that are in affliction."}
+    search: what to say to a suffering friend
+    safe: yes
+  - at: 6:14-21
+    theme: friendship
+    grade: direct
+    quotes: ["kindness should be shown from his friend", "My brothers have dealt deceitfully as a brook"]
+    why: Job says what a friend owes a man near collapse, and that his friends have failed him like a brook that is dry when travellers need it.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "6:14", sentence: "When a man is afflicted he will see who are his friends indeed and who are but pretenders; for a brother is born for adversity, Prov. xvii. 17 ; xviii. 24 ."}
+    consulted: {jfb: "agrees; the brook is friendship that fails when needed"}
+    search: friends
+    safe: yes
+  - at: 6:15-21
+    theme: betrayal
+    grade: direct
+    quotes: ["My brothers have dealt deceitfully as a brook"]
+    why: Job says that men he called brothers have dealt deceitfully with him, like a brook that has vanished when the caravan reaches it.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: jfb, locator: "6:15", sentence: 'Those whom I regarded as "my brethren," from whom I looked for faithfulness in my adversity, have disappointed me, as the streams failing from drought-- wadies of Arabia, filled in the winter, but dry in the summer, which disappoint the caravans expecting to find water there.'}
+    search: betrayed by a friend
+    safe: yes
+  - at: 6:24-25
+    theme: receiving-correction
+    grade: supporting
+    quotes: ["Teach me, and I will hold my peace."]
+    why: Job offers to be silent and learn if his friends can show him his error, but says their reproof has shown him none.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:24-30
+    theme: slander-and-false-accusation
+    grade: direct
+    quotes: ["Cause me to understand my error", "for surely I will not lie to your face"]
+    why: Reproved for guilt nobody can name, Job asks his friends to show him his error, look him in the face and stop the injustice.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: kd, locator: "6:28", sentence: "Their accusations are עולה; his complaints, on the contrary, are fully justified."}
+    consulted: {jfb: "agrees; he reads 6:29 as a plea to retract the charges"}
+    search: falsely accused
+    safe: yes
+  - at: 6:28-30
+    theme: honesty
+    grade: supporting
+    quotes: ["for surely I will not lie to your face"]
+    why: Job tells his friends that he will not lie to their faces and that there is no injustice on his tongue.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:28-30
+    theme: integrity
+    grade: supporting
+    quotes: ["My cause is righteous."]
+    why: Job holds to his friends' faces that his cause is righteous, as the narrator and God have said of him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+    because: not-the-main-subject
+  - at: "6:27"
+    theme: justice-and-oppression
+    grade: supporting
+    quotes: ["you would even cast lots for the fatherless"]
+    why: Job accuses his friends of being hard enough to gamble for an orphan and sell a friend, which he counts a plain wrong.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Fatherless, point: "Overwhelm."}
+    because: not-the-main-subject
+not_about:
+  care-for-widows: "a charge that the friends would gamble for an orphan; nothing on care for widows"
+  fear-not: "the friends see Job's ruin and are afraid; nobody is told not to fear"
+  god-sees-my-suffering: Job asks his friends, not God, to look at him and teach him
+  holiness: “the Holy One” names God; no call to be holy
+  obedience-to-the-word: 6:25 is about honest words between friends, not doing God's word
+  peace-of-god: “hold my peace” means keep silent
+  wisdom-from-god: Job says wisdom has been driven from him; nothing on God giving it
+words_only: [deity-of-christ, deliverance, do-not-lose-heart, fear-of-the-lord, forgiveness-of-sins, holy-spirit, hunger-for-god, mortality, near-to-the-brokenhearted, power-of-gods-word, redeemer, slow-to-anger, studying-the-word, unanswered-prayer]
+torrey_no:
+  "Deceit @15": their deceit is failing a friend, recorded under betrayal; not about telling the truth
+  "Affliction, Prayer Under @24": spoken to the friends, not a prayer to God
+proposals:
+  - "6:8-13: bar from suicide, self-harm and despair searches; Job asks God to end his life and no hope is in the range, so no record was written for hope-in-despair."

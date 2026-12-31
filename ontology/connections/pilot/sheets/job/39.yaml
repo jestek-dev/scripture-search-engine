@@ -1,0 +1,76 @@
+book: Job
+chapter: 39
+units:
+  - [1, 4, "Mountain goats and deer give birth unwatched by any human, and their young thrive"]
+  - [5, 8, "God set the wild donkey free and gave him the wilderness for a home"]
+  - [9, 12, "The wild ox is strong but will never work for Job"]
+  - [13, 18, "The ostrich, careless of her eggs because God withheld wisdom, outruns the horse"]
+  - [19, 25, "Job did not give the war horse his might or his courage"]
+  - [26, 30, "Hawk and eagle fly, nest and hunt by no wisdom or command of Job's"]
+records:
+  - at: 39:1-30
+    theme: creation
+    grade: supporting
+    quotes: ["whose home I have made the wilderness", "Have you given the horse might?"]
+    why: God shows Job the wild animals one by one as creatures he gave their strength, home and ways; the point is Job's small knowledge beside his Maker's.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [creation-days, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 39:26-30
+    theme: design-in-creation
+    grade: direct
+    quotes: ["Is it by your wisdom that the hawk soars"]
+    why: The hawk's flight south and the eagle's high nest and far sight follow a wisdom that is not Job's; God's question points to the one who gave it.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: kd, locator: "39:26", sentence: "Thus does God work exceeding strangely, but wonderously, apparently by contradictions, but in truth most harmoniously and wisely, in the natural world."}
+    consulted: {mhc: "agrees: God gave the hawk her wisdom, not man"}
+    search: the world was made with wisdom
+    question: nature.animals
+  - at: 39:13-18
+    theme: design-in-creation
+    grade: supporting
+    quotes: ["because God has deprived her of wisdom"]
+    why: Even the ostrich's carelessness with her eggs, and the speed that mocks a horse, are as God gave or withheld; the verses mainly describe the bird.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 39:1-4
+    theme: providence
+    grade: supporting
+    quotes: ["Do you watch when the doe bears fawns?"]
+    why: Wild goats and deer carry and bear their young in seasons no person counts, and the young grow strong; God's watch over them is implied, not stated.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 39:5-8
+    theme: gods-provision
+    grade: supporting
+    quotes: ["The range of the mountains is his pasture."]
+    why: God gave the wild donkey the wilderness for a home and the mountains for pasture, but the verses are mostly about his freedom.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  contentment: whether a wild ox will be content to serve, not a person's contentment
+  fear-not: a horse and an ostrich without fear, not God's word to the afraid
+  gods-love: the ostrich's plumage of love, not God's love for people
+  obedience-to-the-word: a donkey who ignores a driver's shout, not hearing God's word
+  trust-in-god: trusting an ox with farm work, not trusting God
+  wisdom-from-god: wisdom of birds, not wisdom given to a person who asks
+  worship: animals bow down to give birth, not to worship
+words_only: [do-not-lose-heart, fear-of-the-lord, glory-of-god, god-sees-my-suffering, knowing-god, mortality, refuge-in-trouble, zion-city-of-god]
+proposals: ["pregnancy-and-child-loss, not a candidate: 39:1-4 and 39:13-17 (safe births; a mother harsh to her young) should never be shown there."]

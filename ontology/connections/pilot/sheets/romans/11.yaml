@@ -1,0 +1,380 @@
+book: Romans
+chapter: 11
+units:
+  - [1, 6, "God has not rejected his people: a remnant is kept by grace"]
+  - [7, 10, "What Israel sought the chosen obtained; the rest were hardened"]
+  - [11, 16, "Israel's stumble brought salvation to the Gentiles; how much more its fullness"]
+  - [17, 24, "The olive tree: grafted branches must not boast, and broken ones can be grafted again"]
+  - [25, 32, "The mystery: a partial hardening, Israel saved, mercy for all"]
+  - [33, 36, "Praise for the depth of God's wisdom; all things are his"]
+records:
+  - at: 11:11-24
+    theme: gods-plan-for-israel
+    grade: central
+    quotes: ["did they stumble that they might fall? May it never be!", "God is able to graft them in again"]
+    why: "Israel's stumble is not its end: through it salvation came to the Gentiles, who must not boast over the broken branches, for God is able to graft these in again."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Jews, The", point: "Conversion of, illustrated", other_points: ["Blessing to the Gentiles by conversion of.", "Cast off for unbelief", "Unbelief."]}
+      - {id: clarke, locator: "11:12", sentence: "He means a fall quite destructive and ruinous; whereas by their fall, and the fall of them, he means no more than such a lapse as was recoverable; as in the case of Adam's offense."}
+    search: has god rejected israel
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 11:5-6
+    theme: grace-not-earned
+    grade: central
+    quotes: ["if by grace, then it is no longer of works; otherwise grace is no longer grace"]
+    why: "A remnant of Israel stands because grace chose it, and Paul draws the rule: what is by grace is not by works, or it would not be grace."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Grace, point: "Justification by, opposed to that by works", other_points: ["Election."]}
+      - {id: clarke, locator: "11:6", sentence: "And if by grace - Then let these very persons remember, that their election and interest in the covenant of God has no connection with their old Jewish works; for were it of works, grace would lose its proper nature, and cease to be what it is - a free undeserved gift."}
+    search: saved not by works
+    safe: yes
+    label: [election, unconditional-election]
+  - at: 11:5-6
+    theme: justification-by-faith
+    grade: supporting
+    quotes: ["if by grace, then it is no longer of works"]
+    why: "Paul rules out works as the ground on which God's people stand, for then grace would not be grace."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:7-12
+    theme: hardness-of-heart
+    grade: direct
+    quotes: ["the chosen ones obtained it, and the rest were hardened", "did they stumble that they might fall? May it never be!"]
+    why: "Those in Israel who did not obtain what they sought were hardened, as Scripture had said, yet Paul denies that they stumbled in order to fall."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Blindness, Spiritual", point: "Unbelief, the effect of"}
+      - {id: barnes, locator: "11:7", sentence: "This verse affirms simply, that \"the rest were hardened,\" but it does not affirm anything about the mode by which it was done."}
+    search: hardness of heart
+    safe: no
+    unsafe_for: {spiritual-despair: "one who fears God has shut their heart for good reads that God gave eyes that should not see"}
+    not_for: ["is my heart hardened"]
+    label: [election, not-cited-for-a-side]
+  - at: 11:25-27
+    theme: hardness-of-heart
+    grade: supporting
+    quotes: ["a partial hardening has happened to Israel, until the fullness of the Gentiles has come in"]
+    why: "The hardening of Israel is partial and has an \"until\", and Paul sets beside it the promise that their sins will be taken away."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:7-10
+    theme: election-and-predestination
+    grade: supporting
+    quotes: ["the chosen ones obtained it, and the rest were hardened"]
+    why: "Paul says that the chosen ones obtained what Israel was seeking, and that the rest were hardened."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["has god rejected me"]
+    label: [election, unconditional-election]
+    because: not-the-main-subject
+  - at: 11:17-24
+    theme: gentile-inclusion
+    grade: direct
+    quotes: ["you, being a wild olive, were grafted in among them"]
+    why: "Gentile believers are wild olive branches grafted in by faith, who share the root's richness, are carried by that root, and have no ground to boast over Israel."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "11:17", sentence: "The Gentiles, being grafted into the church, partake of the same privileges that the Jews did, the root and fatness."}
+    consulted: {clarke: "calls the olive Israel's privileges, but says that Gentiles fill the Jews' place"}
+    search: gentile inclusion
+    names: [{name: "the olive tree", proposed: true}]
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 11:11-14
+    theme: salvation
+    grade: supporting
+    quotes: ["by their fall salvation has come to the Gentiles"]
+    why: "Salvation came to the Gentiles through Israel's stumble, and Paul works among them hoping to save some of his own people too."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:25-27
+    theme: salvation
+    grade: supporting
+    quotes: ["There will come out of Zion the Deliverer"]
+    why: "Paul says that all Israel will be saved, and quotes that the Deliverer will turn away ungodliness and that God will take away sins."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:26-27
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["when I will take away their sins"]
+    why: "God's covenant with Jacob is that he will take away their sins."
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:26-27
+    theme: covenant
+    grade: supporting
+    quotes: ["This is my covenant with them, when I will take away their sins"]
+    why: "In words from the prophets God names his covenant with Jacob: the Deliverer comes and their sins are taken away."
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:26-27
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["There will come out of Zion the Deliverer, and he will turn away ungodliness from Jacob"]
+    why: "Paul quotes the prophets' promise of a Deliverer from Zion who turns away ungodliness from Jacob."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:28-29
+    theme: gods-faithfulness
+    grade: direct
+    quotes: ["For the gifts and the calling of God are irrevocable"]
+    why: "Though many in Israel oppose the good news they are still beloved for the fathers' sake, because God does not take back his gifts and his calling."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "11:29", sentence: "What he promises he will fulfil; what he purposes to do, he will not change from or repent of."}
+    search: god keeps his promises
+    not_for: ["can a pastor lose his anointing"]
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 11:28-29
+    theme: gods-unchanging-nature
+    grade: supporting
+    quotes: ["For the gifts and the calling of God are irrevocable"]
+    why: "God does not go back on what he has given or on whom he has called."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:30-32
+    theme: mercy
+    grade: central
+    quotes: ["For God has bound all to disobedience, that he might have mercy on all"]
+    why: "Gentiles once disobedient have now received mercy, and Israel, now disobedient, is to receive mercy too; God's purpose toward both is mercy."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "11:32", sentence: "They are represented here as having been accused if their transgressions; tried at God's bar; found guilty on being tried; condemned to the death they had merited; remanded to prison, till the sovereign will, relative to their execution, should be announced; shut or locked up, under the jailer, unbelief; and there both continued in the same state, awaiting the execution of their sentence: but God, in his own compassion, moved by no merit in either party, caused a general pardon by the Gospel to be proclaimed to all."}
+    search: gods mercy
+    safe: yes
+    not_for: ["will everyone go to heaven"]
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 11:11-15
+    theme: providence
+    grade: supporting
+    quotes: ["by their fall salvation has come to the Gentiles"]
+    why: "God turned Israel's stumble to the good of the world, and means Israel's own good through it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:33-36
+    theme: providence
+    grade: direct
+    quotes: ["How unsearchable are his judgments, and his ways past tracing out!", "of him and through him and to him are all things"]
+    why: "No one can trace God's ways or advise him, for all things come from him, go on through him and lead to him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Providence of God, The", point: "Sometimes dark and mysterious"}
+      - {id: mhc, locator: "11:33", sentence: "Compare v. 17, 18 .— How unsearchable are his judgments! that is, his counsels and purposes: and his ways, that is, the execution of these counsels and purposes."}
+    search: gods sovereignty
+    safe: yes
+    not_for: ["why did god let my child die", "why did god let this happen to me"]
+    label: [election, not-cited-for-a-side]
+  - at: 11:33-36
+    theme: praise
+    grade: central
+    quotes: ["Oh the depth of the riches both of the wisdom and the knowledge of God!", "To him be the glory for ever! Amen."]
+    why: "Paul ends his long argument about Israel by praising God for wisdom no one can search out, and gives him the glory for ever."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Glorifying God, point: "Paul."}
+      - {id: mhc, locator: "11:36", sentence: "And so he concludes with a short doxology: To whom be glory for ever, Amen."}
+    consulted: {clarke: "takes the glory as praise from all God's creatures for ever"}
+    search: praise
+  - at: 11:33-36
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["To him be the glory for ever!"]
+    why: "All things are from God and for God, and so the glory is his for ever."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 11:33-36
+    theme: creation
+    grade: supporting
+    quotes: ["For of him and through him and to him are all things"]
+    why: "All things have their source in God, are held by him and exist for him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    label: [creation-days, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:17-22
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["don’t boast over the branches", "Don’t be conceited, but fear"]
+    why: "Gentile believers are warned against pride toward the broken branches, since they stand only by faith and are carried by the root."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:20-23
+    theme: fear-of-the-lord
+    grade: supporting
+    quotes: ["Don’t be conceited, but fear"]
+    why: "Those who stand by faith are told to fear, and to look at both the goodness and the severity of God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["im scared of god"]
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:20-23
+    theme: backsliding
+    grade: supporting
+    quotes: ["if you continue in his goodness; otherwise you also will be cut off"]
+    why: "Paul warns Gentile believers to continue in God's goodness or be cut off, and says that those cut off can be grafted in again if they do not go on in unbelief."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["have i lost my salvation"]
+    label: [perseverance, may-fall-away]
+    because: not-the-main-subject
+  - at: 11:20-23
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["Toward those who fell, severity; but toward you, goodness"]
+    why: "God was severe toward those who fell through unbelief, and good toward those who stand by faith, and he is able to graft the fallen in again."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["is god punishing me"]
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:20-23
+    theme: faith
+    grade: supporting
+    quotes: ["by their unbelief they were broken off, and you stand by your faith"]
+    why: "It is by faith that anyone stands in God's people, and for unbelief that branches were broken off."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:2-4
+    theme: idolatry
+    grade: supporting
+    quotes: ["seven thousand men who have not bowed the knee to Baal"]
+    why: "In Elijah's day, when Israel had turned to Baal, God kept seven thousand who had not bowed to him."
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:2-4
+    theme: loneliness
+    grade: supporting
+    quotes: ["I am left alone, and they seek my life"]
+    why: "Elijah told God that he was the only one left, and God answered that he had kept seven thousand others."
+    speakers: [faithful-person]
+    treated: corrected
+    mode: narrative
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  assurance-of-salvation: "11:29 is said of Israel's calling; 11:22 warns believers and does not assure them"
+  design-in-creation: God's wisdom in his dealings with Jew and Gentile, not in ordering the world
+  do-not-lose-heart: "\"Continue in his goodness\" is a warning, not cheer for the discouraged"
+  envy-and-jealousy: Israel is stirred to want what it missed; no one's envy is corrected
+  faith-and-works: standing by faith is set against unbelief, not against works
+  fear-not: "11:20 tells them to fear; it is the opposite of \"fear not\""
+  guidance: "\"The mind of the Lord\" cannot be known; no direction is promised"
+  holiness: root and branches are holy through the fathers; no call to live holy
+  holy-spirit: the Spirit is not named; the depth is God's own wisdom
+  holy-spirit-the-comforter: "\"Counselor\" here means one who might advise God, not the Spirit"
+  knowing-god: the knowledge is God's own, and no one has known his mind
+  no-other-god: God's ways cannot be searched; other gods are not in view
+  rest-for-the-weary: "\"The rest\" means the others in Israel, not rest for the tired"
+  seeking-god: Israel sought righteousness and did not obtain it; not a call to seek God
+  spiritual-gifts: the gifts are Israel's privileges, not abilities given by the Spirit
+  work-and-diligence: works as a ground of standing with God, not daily labor
+  zion-city-of-god: Zion is only where the Deliverer comes from
+excluded:
+  wisdom-from-god: its card rules out God's own wisdom, which 11:33 praises
+words_only: [davidic-covenant, day-of-the-lord, false-prophets, family-reconciliation, god-sees-my-suffering, good-works, hope-in-despair, incarnation, obedience-to-the-word, prayer, remembrance-and-memorials, sabbath-rest, sexual-purity, those-who-never-heard, walking-by-the-spirit]
+torrey_no:
+  "Election @5": the theme's card gives 11:4-5 to the remnant
+  "Jews, The @5": the theme's card gives 11:4-5 to the remnant
+  "Reward of Saints, The @6": grace is set against works; no reward is spoken of
+  "Call of God, The @8": Israel's blindness, not what a person's life is for
+  "Titles and Names of Christ @26": the title is Deliverer, not an I am or first and last
+  "Perseverance @22": a warning to go on in God's goodness, not cheer for the discouraged
+  "Gospel, The @28": it is about Israel's standing, not how to share the gospel
+  "Gifts of God, The @29": Israel's calling, not daily provision or unearned pardon
+  "Resignation @32": God's purpose of mercy, not yielding one's life to him
+  "God @33": God is past searching out; not that he is one, or unchanging
+  "Holy Spirit, the Personality Of @33": the Spirit is not named here
+  "Resignation @33": wonder at God's ways, not yielding one's life to him
+  "Wisdom of God, The @33": his wisdom in saving, not in creation or in reading hearts
+  "Holy Spirit, the Personality Of @34": the Spirit is not named here
+proposals:
+  - "11:29 is often quoted of ministers' gifts and callings; in context it is Israel's. A bar on such searches may be worth adding."

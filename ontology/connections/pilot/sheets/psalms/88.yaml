@@ -1,0 +1,137 @@
+book: Psalms
+chapter: 88
+units:
+  - [1, 2, "He calls on the God of his salvation day and night and asks to be heard"]
+  - [3, 9, "Near death, shut in, friendless and under God's wrath, he still spreads out his hands every day"]
+  - [10, 12, "He pleads: the dead cannot tell of God's wonders, love and faithfulness"]
+  - [13, 18, "He prays each morning, asks why God hides his face, and ends in darkness with no answer"]
+records:
+  - at: 88:1-18
+    theme: lament
+    grade: central
+    quotes: ["I have cried day and night before you", "Your wrath lies heavily on me", "and my friends into darkness"]
+    why: From first line to last Heman pours out trouble, nearness to death, abandonment and God's anger before the God of his salvation, and the psalm ends in darkness with no relief.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: kd, locator: "88:1", sentence: "Not Ps 77, as the old expositors answer to the question quaenam ode omnium tristissima , but this Psalms 88 is the darkest, gloomiest, of all the plaintive Psalms; for it is true the name “God of my salvation,” with which the praying one calls upon God, and his praying itself, show that the spark of faith within him is not utterly extinguished; but as to the rest, it is all one pouring forth of deep lament in the midst of the severest conflict of temptation in the presence of death, the gloom of melancholy does not brighten up to become a hope, the Psalm dies away in Job-like lamentation."}
+    consulted: {mhc: "agrees; adds that good men may be afflicted as greatly as this"}
+    search: psalms of lament
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "it speaks of the grave as near, of being forgotten by God there, and ends with no way out"
+      spiritual-despair: "read alone it can sound like proof that God has cast the reader off in anger"
+  - at: 88:1-2
+    theme: prayer
+    grade: direct
+    quotes: ["I have cried day and night before you", "Let my prayer enter into your presence"]
+    why: The sufferer prays day and night to the God of his salvation and asks only that his cry be heard; he prays so, and does not teach others how.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Private", point: "Day and night."}
+      - {id: mhc, locator: "88:1", sentence: "He was very frequent and constant in prayer: I have called upon thee daily ( v. 9 ), nay, day and night, v. 1 ."}
+    search: pray without ceasing
+    safe: yes
+  - at: 88:9-14
+    theme: wrestling-with-god
+    grade: direct
+    quotes: ["Do you show wonders to the dead?", "But to you, LORD, I have cried", "Why do you hide your face from me?"]
+    why: He argues with God that the grave cannot praise him, asks why God rejects him, and goes on praying daily; the questions are his, and God gives no answer here.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "88:10", sentence: "The psalmist expostulates with God concerning the present deplorable condition he was in ( v. 10-12 ): \" Wilt thou do a miraculous work to the dead, and raise them to life again?"}
+    consulted: {kd: "calls the complaints petitions poured out before God"}
+    search: arguing with god
+    safe: no
+    unsafe_for:
+      spiritual-despair: "it asks why God rejects him and stops with no answer, which can confirm that fear"
+      suicide-and-self-harm: "the grave as a land of forgetfulness is near the thoughts of someone who longs to be gone"
+      illness-and-loss: "someone newly bereaved could hear that their dead are lost to God's love"
+    not_for: ["what happens when we die", "resurrection hope"]
+  - at: 88:8-9
+    theme: loneliness
+    grade: direct
+    quotes: ["You have taken my friends from me", "I am confined, and I can’t escape", "I have called on you daily, LORD"]
+    why: He has lost his friends, is loathed by them and shut in, and says God did it; the one he still calls on, every day, is the LORD.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: kd, locator: "88:8", sentence: "He is forsaken by all his familiar friends (not: acquaintances, for מידּע signifies more than that), he is alone in the dungeon of wretchedness, where no one comes near him, and whence he cannot make his escape."}
+    consulted: {jfb: "agrees: cut off from sympathy and made hateful to friends"}
+    search: feeling alone
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "says he is loathed and cannot escape, close to the thought that everyone would be better off without them"
+      abuse: "someone cut off by a controlling partner could hear that God took their friends away"
+  - at: 88:3-9
+    theme: hope-in-despair
+    grade: supporting
+    because: capped
+    quotes: ["For my soul is full of troubles", "I have called on you daily, LORD"]
+    why: A believer whose life feels already over says so to God without softening it, and still spreads out his hands; the verses give him company, not an answer.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    not_for: ["want to die", "thinking about suicide", "better off dead"]
+  - at: 88:3-9
+    theme: serious-illness-and-dying
+    grade: supporting
+    because: capped
+    quotes: ["My life draws near to Sheol", "I have spread out my hands to you"]
+    why: A man near death tells God he is counted among the dead and prays daily; that God forgets the dead is how it looks to him, not the Bible's last word.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    not_for: ["what happens when a believer dies", "to die is gain"]
+  - at: 88:8-9
+    theme: grief-and-loss
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["My eyes are dim from grief"]
+    why: His eyes are worn out with sorrow and his friends are gone, and he keeps calling on the LORD; the sorrow is for his whole affliction, not for one who died.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+  - at: 88:13-18
+    theme: suffering-of-the-righteous
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["I am afflicted and ready to die from my youth up", "In the morning, my prayer comes before you"]
+    why: One who prays every morning has been afflicted since his youth and is given no reason; the psalm neither accuses him of a sin nor argues that he is righteous.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    not_for: ["is god punishing me"]
+not_about:
+  day-of-the-lord: "Only the words day and LORD; he cries to God by day"
+  friendship: "Friends are gone; nothing on how to be or choose a friend"
+  gods-faithfulness: "Asks whether the grave can tell of it; does not say God is faithful"
+  guidance: "He asks to be heard and helped, not to be shown a way"
+  holiness: "'Set apart' here means cut off among the dead, not made holy"
+  honesty: "The slain lie in the grave; nothing on truth or lies"
+  kindness: "God's loving kindness, asked about in the grave; not kindness between people"
+  mercy: "Asks whether the grave can declare it; no mercy is described or received"
+  praise: "Asks whether the dead praise God; the psalm itself holds no praise"
+  presence-of-god: "He asks for a hearing and finds God's face hidden; no nearness is promised"
+  salvation: "A title for the God who rescues; nothing on how one is saved"
+  suffering-for-christ: "Lifelong affliction, not suffering for the faith or persecution"
+excluded:
+  unanswered-prayer: "Its card leaves 88:1-2 to hope-in-despair and 88:13-14 to wrestling-with-god"
+words_only: [assurance-of-salvation, empowered-by-the-spirit, knowing-god, living-water, loving-god, walking-by-the-spirit]
+proposals:
+  - "lament: its card gives 88:13-14 to wrestling-with-god, yet the psalm is one lament and must be shown whole; I graded 88:1-18 and read the card as barring those two verses alone."
+  - "unanswered-prayer: the whole of Psalm 88 is Scripture's plainest prayer without an answer. The card shuts out four verses of it; if the whole psalm were allowed there it would be direct, and unsafe for a person in despair."

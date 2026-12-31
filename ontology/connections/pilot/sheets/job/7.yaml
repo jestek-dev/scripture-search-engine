@@ -1,0 +1,126 @@
+book: Job
+chapter: 7
+units:
+  - [1, 5, "Job's days are hard labour; his nights are sleepless and his skin breaks open"]
+  - [6, 10, "Life runs out fast, and one who goes down to Sheol does not come back"]
+  - [11, 16, "Job will not be silent: God guards and frightens him, and he would rather die"]
+  - [17, 21, "Why does God watch man so closely, and not pardon him before he is gone?"]
+records:
+  - at: 7:1-11
+    theme: lament
+    grade: direct
+    quotes: ["wearisome nights are appointed to me", "I will complain in the bitterness of my soul"]
+    why: Sick and sleepless, Job tells his misery, asks God to remember that his life is a breath, and says he will complain aloud.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "7:11", sentence: "Holy David, when he had been meditating on the frailty of human life, made a contrary use of it ( Ps. xxxix. 9 , I was dumb, and opened not my mouth ); but Job, finding himself near expiring, hastens as much to make his complaint as if he had been to make his last will and testament or as if he could not die in peace until he had given vent to his passion."}
+    consulted: {kd: "agrees: he gives free course to his thoughts and feelings"}
+    search: pour out your heart to god
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "says his days are spent without hope, and nothing in the range answers it"
+      illness-and-loss: "a sick man says he will see no more good and not come back"
+    not_for: ["feeling hopeless"]
+  - at: 7:6-10
+    theme: mortality
+    grade: direct
+    quotes: ["My days are swifter than a weaver’s shuttle", "my life is a breath"]
+    why: Job says life passes like a weaver's shuttle, a breath or a cloud, and that the dead do not come home again; he speaks from his pain, before Christ's resurrection.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: torrey, locator: "Life, Natural", point: "A weaver’s shuttle.", other_points: ["Wind."]}
+      - {id: mhc, locator: "7:9", sentence: "Such plain truths as these concerning the shortness and vanity of life, the unavoidableness and irrecoverableness of death, then do us good when we think and speak of them with application to ourselves."}
+    consulted: {jfb: "7:9 means no return to the present order; not a denial of resurrection"}
+    search: life is short
+    safe: no
+    unsafe_for:
+      illness-and-loss: "tells the dying and bereaved that the dead come up no more, with no word of resurrection"
+      suicide-and-self-harm: "says days are spent without hope"
+    not_for: ["my child died", "death of a loved one"]
+  - at: 7:11-21
+    theme: wrestling-with-god
+    grade: direct
+    quotes: ["I will complain in the bitterness of my soul", "How long will you not look away from me", "Why have you set me as a mark for you"]
+    why: Job will not keep silent; he asks God to his face why he watches, frightens and targets him, and why he does not pardon.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "7:11", sentence: "Job, observing perhaps that his friends, though they would not interrupt him in his discourse, yet began to grow weary, and not to heed much what he said, here turns to God, and speaks to him."}
+    consulted: {kd: "calls it dispute with God, wrong in its premise but answering to real anguish", jfb: "notes Job turns Psalm 8's wonder into a protest"}
+    search: arguing with god
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "he prefers strangling and death to his life, and is not answered here"
+      spiritual-despair: "pictures God as a watcher who targets him and will not pardon"
+    not_for: ["want to die", "is god punishing me"]
+  - at: 7:2-4
+    theme: rest-for-the-weary
+    grade: supporting
+    quotes: ["I toss and turn until the dawning of the day"]
+    why: Job longs for rest as a labourer longs for evening shade, and gets nights of tossing until dawn.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 7:13-14
+    theme: dreams-and-visions
+    grade: supporting
+    quotes: ["then you scare me with dreams and terrify me through visions"]
+    why: Job says that when he hopes for sleep he gets terrifying dreams, and lays them at God's door.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+    not_for: ["what do dreams mean", "god speaking through dreams"]
+  - at: 7:17-18
+    theme: testing
+    grade: supporting
+    quotes: ["test him every moment"]
+    why: Job asks why God makes so much of man as to test him every moment; to him the testing feels like being given no peace.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: "7:21"
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["Why do you not pardon my disobedience, and take away my iniquity?"]
+    why: Job asks God why, if he has sinned, God does not pardon it and take it away before he dies.
+    speakers: [faithful-person]
+    treated: not-judged
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+    not_for: ["what happens when i confess", "will god forgive me"]
+not_about:
+  god-of-all-comfort: "Job hopes his bed will comfort him, and it does not; not God's comfort"
+  honesty: the shared words are about lying down, not telling lies
+  hope-in-god: Job says his days are spent without hope
+  second-coming: the eye that sees Job no more is a mortal's; nothing on Christ's return
+  serious-illness-and-dying: a sick man prefers death; nothing here shows God with him in it
+  the-breath-of-life: “breath” is wind, how short life is; not the spirit God gives
+  hope-in-despair: "Job says he would choose death, and no hope is given in the chapter"
+excluded:
+  grumbling-and-complaining: its card gives complaint brought to God to lament; Job speaks to God
+words_only: [false-prophets, walking-by-the-spirit]
+torrey_no:
+  "Life, Natural @1": life as a hired hand's hard term; its shortness is recorded at 7:6-10
+  "Servants @1": the hired hand is a picture of hard life, not teaching on servants
+  "Servants @2": the servant is a picture of longing for rest, not teaching on servants
+  "Vanity @16": “a breath” is how short his days are, said while wishing to die
+  "Love of God, The @17": "Job means it bitterly: God's attention is more than he can bear"
+  "Confession of Sin @20": "“If I have sinned” is a protest, not a confession"
+proposals:
+  - "7:17-18 sounds like Psalm 8:4 but turns it round: bar it from identity, worth and gods-love searches, where it would read as praise."

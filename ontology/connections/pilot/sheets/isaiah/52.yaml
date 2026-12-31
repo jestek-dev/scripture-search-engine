@@ -1,0 +1,259 @@
+book: Isaiah
+chapter: 52
+units:
+  - [1, 2, "Captive Jerusalem is told to wake, dress in splendour and shake off her chains"]
+  - [3, 6, "God will redeem without price a people taken for nothing, because his name is despised"]
+  - [7, 10, "The herald reaches Zion: your God reigns; the ruins sing, and all nations see God's salvation"]
+  - [11, 12, "Leave Babylon clean and without haste; the LORD goes before and behind"]
+  - [13, 15, "God presents his servant: disfigured beyond any man, yet to be lifted very high"]
+records:
+  - at: 52:13-53:12
+    theme: servant-of-the-lord
+    grade: central
+    quotes: ["He will be exalted and lifted up", "a man of suffering and acquainted with disease", "he bore the sins of many"]
+    why: The whole fourth servant song, from God's first word to his last - one man, disfigured and despised, bears the sins of others, dies, and is raised high; Philip told the Ethiopian of Jesus from it.
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: kd, locator: "52:13", sentence: "It is the servant of Jehovah who conducts His people through suffering to glory."}
+    consulted: {jfb: "agrees that the song begins at 52:13 and runs to the end of chapter 53"}
+    search: suffering servant
+    label: [healing-promised-now, not-cited-for-a-side]
+    names: ["suffering servant"]
+    fulfils: [nt-cites, "Acts 8:32-35"]
+  - at: 52:7-10
+    theme: salvation
+    grade: direct
+    quotes: ["who proclaims salvation", "All the ends of the earth have seen the salvation of our God"]
+    why: A herald tells ruined Jerusalem that God himself has come to save, in the sight of every nation; this is first the rescue from Babylon, and Paul hears the gospel's messengers in it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: Jerusalem in ruins and her people captive in Babylon
+    reach: Romans 10:15 uses verse 7 of those sent to preach Christ
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Salvation, point: "Welcome the tidings of.", other_points: ["All the earth shall see", "Of the Gentiles, predicted"]}
+      - {id: mhc, locator: "52:7", sentence: "This must be applied to the preaching of the gospel, which is a proclamation of peace and salvation; it is gospel indeed, good news, glad tidings, tidings of victory over our spiritual enemies and liberty from our spiritual bondage."}
+    search: salvation
+    safe: yes
+    label: [perseverance, not-cited-for-a-side]
+  - at: 52:7
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["the feet of him who brings good news"]
+    why: The runner who brings God's good news is welcome and lovely to those who wait for it; Paul says it of everyone sent to preach Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: Zion, waiting for news that the captives are free
+    reach: Romans 10:15 applies it to the preachers of the gospel
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Missionary Work By Ministers, point: "Excellency of"}
+      - {id: mhc, locator: "52:7", sentence: "This must be applied to the preaching of the gospel, which is a proclamation of peace and salvation; it is gospel indeed, good news, glad tidings, tidings of victory over our spiritual enemies and liberty from our spiritual bondage."}
+    search: evangelism
+    names: [{name: "beautiful feet", proposed: true}]
+    question: church.evangelism-and-missions
+  - at: 52:1-12
+    theme: restoration-of-israel
+    grade: direct
+    quotes: ["captive daughter of Zion", "when the LORD returns to Zion", "He has redeemed Jerusalem"]
+    why: God calls captive Jerusalem to her feet, promises to buy her people back without price, and leads them home from Babylon while the ruined city sings.
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: Jerusalem and the captives of Judah in Babylon
+    reach: said to the exiles; it shows every reader how God keeps his word to his people
+    polarity: supports
+    sources:
+      - {id: kd, locator: "52:9", sentence: "Isa 52:9 Zion is restored, inasmuch as Jehovah turns away her misery, brings back her exiles, and causes the holy city to rise again from her ruins."}
+    consulted: {jfb: "adds that part of it is still to be fulfilled, which others would not say"}
+    search: restoration of israel
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 52:1-9
+    theme: zion-city-of-god
+    grade: direct
+    quotes: ["Put on your strength, Zion", "Jerusalem, the holy city", "when the LORD returns to Zion"]
+    why: Zion, the holy city, lies in the dust as a captive and is told to rise, because her God is coming back to her and reigns.
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: Jerusalem, ruined by Babylon
+    reach: it tells what God did and promised for the city, not what any modern state may claim
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "52:7", sentence: "They immediately spread the joyful tidings, Isa 52:8 , and with a loud voice proclaim that Jehovah is returning to Zion, to resume his residence on his holy mountain, which for some time he seemed to have deserted."}
+    consulted: {kd: "agrees: Jerusalem's degradation is about to end"}
+    search: zion in the bible
+    not_for: ["israel and palestine"]
+  - at: 52:3-6
+    theme: redeemer
+    grade: direct
+    quotes: ["you will be redeemed without money"]
+    why: God's people were taken by oppressors who paid nothing, and he promises to buy them back himself with no price asked of them.
+    speakers: [god]
+    treated: affirmed
+    mode: promise
+    to: the captives of Judah under Babylon
+    reach: 1 Peter 1:18-19 tells believers they too were redeemed not with silver or gold but with Christ's blood
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Redemption, point: "Grace of God."}
+      - {id: jfb, locator: "52:3", sentence: "So the spiritual Israel, \"sold under sin,\" gratuitously ( Ro 7:14 ), shall be redeemed also gratuitously ( Is 55:1 )."}
+    search: redeemer of israel
+    safe: yes
+  - at: 52:5-6
+    theme: gods-holy-name
+    grade: direct
+    quotes: ["my name is blasphemed continually all day long", "Therefore my people shall know my name"]
+    why: Because the captors mock and God's name is despised all day long, God himself will act, so that his people know who he is.
+    speakers: [god]
+    treated: affirmed
+    mode: promise
+    to: the captives of Judah, whose rulers mocked their God
+    reach: Romans 2:24 quotes verse 5 against God's own people, whose conduct dishonours his name
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "52:6", sentence: "God will do something to vindicate his own honour, something for his great name; and his people, who have almost lost the knowledge of it, shall know it to their comfort and shall find it their strong tower."}
+      - {id: torrey, locator: Blasphemy, point: "The wicked addicted to"}
+    search: god acts for his name
+  - at: 52:11-12
+    theme: holiness
+    grade: direct
+    quotes: ["Touch no unclean thing!", "Cleanse yourselves, you who carry the LORD’s vessels"]
+    why: Those who carry home the vessels of God's house must leave Babylon and its uncleanness behind them, and the LORD who asks this goes with them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the exiles leaving Babylon with the temple vessels
+    reach: 2 Corinthians 6:17 takes up the call for the church, to be separate from idols
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Holiness, point: "Avoid everything inconsistent with."}
+      - {id: jfb, locator: "52:11", sentence: "Cyrus restored them ( Ezr 1:7-11 ). be ... clean-- by separating yourselves wholly from Babylonian idolaters, mystical and literal."}
+    search: set apart
+    safe: yes
+    not_for: ["sexual assault", "i feel dirty after being abused"]
+  - at: 52:8-10
+    theme: joy-in-the-lord
+    grade: direct
+    quotes: ["Break out into joy!", "for the LORD has comforted his people"]
+    why: Even the ruins of Jerusalem are told to break into joy, and the reason given is what the LORD has done for his people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: the ruined city of Jerusalem
+    reach: the reason for joy, that the LORD comforts and redeems his people, is Israel's first
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "52:9", sentence: "It is here spoken of as a great blessing, which ought to be welcomed with abundance of joy and thankfulness."}
+    consulted: {kd: "agrees: the ruins are to break out into jubilant shouting"}
+    search: joy
+    safe: yes
+  - at: 52:8-9
+    theme: praise
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Together they sing", "Sing together, you waste places of Jerusalem"]
+    why: Watchmen and ruins sing together because the LORD comes back and redeems; the song is the answer to the news, and the news is the point.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 52:9
+    theme: god-of-all-comfort
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["for the LORD has comforted his people"]
+    why: The LORD's comfort to a ruined city is a deed, her redemption, and it is given as the reason her ruins should sing.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 52:7
+    theme: peace-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["who publishes peace"]
+    why: Peace is the first word of the herald's news and comes from the God who reigns; it is the end of captivity, more than quiet within a troubled heart.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 52:10
+    theme: nations-and-peoples
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["in the eyes of all the nations"]
+    why: God rescues his people in full view of every nation, so that the ends of the earth see his salvation.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 52:13-15
+    theme: nations-and-peoples
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["so he will cleanse many nations"]
+    why: The disfigured servant's work reaches many nations and silences their kings; Paul quotes this for preaching Christ where he had not been named.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    fulfils: [nt-cites, "Romans 15:20-21"]
+  - at: 52:13-15
+    theme: humble-exaltation
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["He will be exalted and lifted up"]
+    why: God announces that the servant whose looks were ruined by suffering will be lifted very high.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 52:5-6
+    theme: the-name-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Therefore my people shall know my name"]
+    why: God will make his name known to his own people by keeping his promise and saying, "Behold, it is I"; the verses do not explain the name.
+    speakers: [god]
+    treated: affirmed
+    mode: promise
+    to: the captives of Judah
+    reach: said to the exiles, of what they would learn when God freed them
+    polarity: supports
+  - at: 52:11-12
+    theme: gods-protection
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["the LORD will go before you", "the God of Israel will be your rear guard"]
+    why: The exiles need not flee in haste, because the LORD himself goes in front of them and guards behind them on the way home.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: the exiles leaving Babylon
+    reach: a promise for that journey, which shows God's care for his own and is no guarantee of safe travel
+    polarity: supports
+not_about:
+  contentment: "'Without money' is about release without a price, not about being content"
+  day-of-the-lord: "'In that day' is the day of rescue, not the day of reckoning"
+  guidance: "The LORD goes before as a guard; no one asks which way to go"
+  repentance: "The LORD returns to Zion; no one is called to turn from sin"
+  second-coming: "God comes back to Zion at the rescue from Babylon; Jesus' return is not named"
+  worship: "The servant is exalted and Zion rejoices; no call to bow before God"
+  wrestling-with-god: "God speaks of his own mocked name; no one argues with him"
+words_only: [assurance-of-salvation, creation, gods-love, harmony-with-others, knowing-god, mortality, peace-among-nations, providence, revival-and-reformation, taming-the-tongue]
+torrey_no:
+  "Ministers @11": "Priests carrying temple vessels must be clean; nothing on leading or supporting ministers"
+  "Prudence @13": "God's servant acts wisely; nothing on asking God for wisdom"
+  "Titles and Names of Christ @13": "'Servant' is neither an I am saying nor the first and last"
+  "Prophecies Respecting Christ @14": "The card of messianic-prophecy leaves Isaiah 42-53 to servant-of-the-lord"
+proposals:
+  - "restoration-of-israel was not a candidate, though 52:1-12 is about it. The cap on a promise to a named people makes it direct, yet the theme is that very people; without the cap I would call it central."
+  - "messianic-prophecy: Romans 15:21 and Acts 8:32-35 read 52:13-53:12 of Christ, and the card shuts the song out; a search for prophecies about Jesus should reach it some way."
+questions_for_jesse:
+  - "servant-of-the-lord is linked by hand in two pieces, 52:13-15 and 53:1-12. It is one song; should the link be 52:13-53:12?"

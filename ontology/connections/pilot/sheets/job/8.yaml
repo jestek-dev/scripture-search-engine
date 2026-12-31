@@ -1,0 +1,119 @@
+book: Job
+chapter: 8
+units:
+  - [1, 7, "Bildad: God is just, so your children sinned; if you were pure he would restore you"]
+  - [8, 10, "Bildad appeals to the learning of earlier generations, since our own days are a shadow"]
+  - [11, 19, "Like papyrus without water, the one who forgets God withers and his trust gives way"]
+  - [20, 22, "Bildad: God does not cast off a blameless man or uphold evildoers"]
+records:
+  - at: 8:3-6
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["If you were pure and upright, surely now he would awaken for you"]
+    why: Bildad says that Job's children died for sin and that a pure man would already be restored; the book, which calls Job upright, refutes him.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whose ten children have just died
+    reach: As the mistaken view the book of Job answers, not as counsel to a sufferer
+    polarity: objects
+    because: capped
+    not_for: ["suffering is not punishment", "why do good people suffer"]
+  - at: 8:3-4
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["Does God pervert justice?"]
+    why: Bildad is right that God never perverts justice, and wrong to conclude that Job's children died for their sin.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, whose ten children have just died
+    reach: Genesis 18:25 says that the Judge of all the earth does right; Bildad's verdict on the children is not to be repeated
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Justice of God, The", point: "Undeviating."}
+    because: capped
+    not_for: ["is god punishing me"]
+  - at: 8:8-9
+    theme: mortality
+    grade: supporting
+    quotes: ["our days on earth are a shadow"]
+    why: Bildad says in passing that our days on earth are a shadow, as a reason to learn from those who lived before.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job
+    reach: David says the same in prayer in 1 Chronicles 29:15
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:11-19
+    theme: prosperity-of-the-wicked
+    grade: supporting
+    quotes: ["He is green before the sun.", "it withers before any other reed"]
+    why: Bildad says that a godless man may look green for a while, but is soon uprooted and forgotten; Job disputes this in chapter 21.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as a hint that he may be such a man
+    reach: As the friends' view, which Job 21 disputes; Psalm 73 looks further
+    polarity: objects
+    because: capped
+  - at: 8:11-13
+    theme: remembrance-and-memorials
+    grade: supporting
+    quotes: ["So are the paths of all who forget God."]
+    why: Bildad compares those who forget God to papyrus that withers without water; Job had not forgotten God.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as a hint that he may be such a man
+    reach: Deuteronomy 8:11-20 gives Israel this warning from God himself
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Forgetting God, point: "Punishment of"}
+    because: capped
+  - at: 8:13-15
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["The hope of the godless man will perish"]
+    why: Bildad says that the hope of a man without God will perish, because what he leans on cannot hold him.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as a hint that he may be such a man
+    reach: Proverbs 11:7 says the same of the wicked; it does not describe a believer who has lost hope
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hope, point: "Shall perish."}
+    because: capped
+    not_for: ["feeling hopeless"]
+  - at: 8:13-15
+    theme: trusting-in-man
+    grade: supporting
+    quotes: ["whose trust is a spider’s web", "He will lean on his house, but it will not stand."]
+    why: Bildad says that a man who forgets God rests on a spider's web, and that the house he leans on will not stand.
+    speakers: [bildad]
+    treated: corrected
+    mode: wisdom-saying
+    to: Job, as a hint that he may be such a man
+    reach: Jeremiah 17:5-6 gives the warning from God himself
+    polarity: warns
+    because: capped
+not_about:
+  joy-in-the-lord: "8:19 is irony on the godless; 8:21 promises Job laughter if he is blameless"
+  shame: "Job's enemies are to be clothed with shame; nothing on shame lifted or godly shame"
+  surrender-to-god: a place denies the man who is gone; nobody denies himself
+  the-first-and-the-last: "“beginning” and “latter end” are Job's fortunes, not God's title"
+excluded:
+  seeking-god: "its card rules out seeking as a technique; Bildad promises prosperity for it (8:5-7)"
+  trust-in-god: its card gives trust that fails to trusting-in-man
+words_only: [abiding-in-christ, adoption-as-gods-children, deity-of-christ, deliverance, god-sees-my-suffering, knowing-god, obedience-to-the-word, praise, refuge-in-trouble, studying-the-word, the-house-of-god]
+torrey_no:
+  "Prayer @5": "Bildad's condition for getting prosperity back, not teaching on how to pray"
+  "Seeking God @5": seeking God as the way to prosperity, which the card rules out
+  "Seeking God @6": seeking God as the way to prosperity, which the card rules out
+  "Uprightness @6": Bildad says uprightness always prospers; Job was upright and suffered
+  "Hypocrites @13": "“godless” here; no false worship and no self-deceit is described"
+proposals:
+  - "8:5-7: bar from prayer, blessing, success and new-beginnings searches; “your latter end would greatly increase” is Bildad's false bargain, often quoted as a promise of God."

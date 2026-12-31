@@ -1,0 +1,607 @@
+book: 1 Peter
+chapter: 2
+units:
+  - [1, 3, "Put away deceit and envy; long for the pure milk of the word and grow"]
+  - [4, 8, "Christ is the living cornerstone: believers are built on him, the disobedient stumble"]
+  - [9, 10, "You are God's own people, shown mercy, called to tell how excellent he is"]
+  - [11, 12, "As foreigners, abstain from fleshly desires; let good conduct answer slander"]
+  - [13, 17, "For the Lord's sake be subject to rulers; live as free people and God's servants"]
+  - [18, 20, "Slaves under harsh masters: God approves those who suffer unjustly for doing good"]
+  - [21, 25, "Christ suffered without retaliating, bore our sins, and brought the straying back to himself"]
+records:
+  - at: "2:1-3"
+    theme: spiritual-growth
+    grade: central
+    quotes: ["long for the pure spiritual milk, that with it you may grow"]
+    why: "Like newborn babies who want milk, believers are to put away malice and long for what feeds them, so that they grow."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all who have been born again through the word (1:23)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Life, Spiritual", point: "Seek to grow in"}
+      - {id: clarke, locator: "2:1", sentence: "We should lay aside all evil dispositions, and desire the sincere milk of the word, that we may grow thereby, 1Pet 2:1-3 ."}
+    consulted: {mhc: "agrees: a strong and constant desire for God's word"}
+    search: "spiritual growth"
+  - at: "2:1-2"
+    theme: taming-the-tongue
+    grade: supporting
+    quotes: ["Putting away therefore all wickedness, all deceit", "and all evil speaking"]
+    why: "Evil speaking of every kind is among the things those born again are to put away."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:1-2"
+    theme: honesty
+    grade: supporting
+    quotes: ["Putting away therefore all wickedness, all deceit, hypocrisies"]
+    why: "Deceit and pretence are among the things believers are to put away, so that they may grow."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:1-3"
+    theme: studying-the-word
+    grade: supporting
+    quotes: ["long for the pure spiritual milk"]
+    why: "The milk that makes believers grow is the word by which they were born again (1:23-25); they are to long for it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:2-3"
+    theme: hunger-for-god
+    grade: supporting
+    quotes: ["long for the pure spiritual milk", "if indeed you have tasted that the Lord is gracious"]
+    why: "Those who have tasted that the Lord is gracious are to long, as babies do, for more of what he gives."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:4-8"
+    theme: christ-the-cornerstone
+    grade: central
+    quotes: ["Behold, I lay in Zion a chief cornerstone, chosen and precious", "The stone which the builders rejected has become the chief cornerstone"]
+    why: "Christ, rejected by men but chosen by God, is the living cornerstone: those who believe are built on him, and those who disobey stumble over him."
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Preciousness of Christ", point: "As the corner-stone of the Church", other_points: ["To God", "To Saints"]}
+      - {id: mhc, locator: "2:4", sentence: "The apostle here gives us a description of Jesus Christ as a living stone; and though to a capricious wit, or an infidel, this description may seem rough and harsh, yet to the Jews, who placed much of their religion in their magnificent temple, and who understood the prophetical style, which calls the Messiah a stone ( Isa. viii. 14 ; xxviii. 16 ), it would appear very elegant and proper."}
+    consulted: {clarke: "agrees: the foundation on which the church is built"}
+    search: "christ the cornerstone"
+    label: [church-polity, not-cited-for-a-side]
+  - at: "2:4-5"
+    theme: the-house-of-god
+    grade: direct
+    quotes: ["You also as living stones are built up as a spiritual house"]
+    why: "Those who come to Christ are themselves built by God into a spiritual house where he is served."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:5", sentence: "To this the apostle answers that the Christian church is a much nobler fabric than the Jewish temple; it is a living temple, consisting not of dead materials, but of living parts."}
+    consulted: {clarke: "agrees: the spiritual house is the Christian family"}
+    search: "the house of god"
+    label: [church-polity, not-cited-for-a-side]
+  - at: "2:4-5"
+    theme: unity-of-the-church
+    grade: supporting
+    quotes: ["You also as living stones are built up as a spiritual house"]
+    why: "Many believers, each a living stone, are built together into one house on Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:4-5"
+    theme: identity-in-christ
+    grade: supporting
+    quotes: ["You also as living stones"]
+    why: "Whoever comes to Christ, the living stone, becomes a living stone and part of a holy priesthood."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:6-8"
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["Because it is contained in Scripture", "a stumbling stone and a rock of offense"]
+    why: "Peter quotes Isaiah 28:16, Psalm 118:22 and Isaiah 8:14 about the stone and says they speak of Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prophecies Respecting Christ", point: "Fulfilled."}
+    consulted: {clarke: "agrees: names Isaiah 28 and Psalm 118 as the prophecies"}
+    search: "messianic prophecy"
+  - at: "2:6-8"
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["a stumbling stone and a rock of offense"]
+    why: "What Isaiah 8:14 says of the LORD, that he is a stone people stumble over, Peter says of Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:6-7"
+    theme: faith
+    grade: supporting
+    quotes: ["He who believes in him will not be disappointed"]
+    why: "Whoever believes in Christ, the stone God laid, will not be let down."
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:7-8"
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["they stumble at the word, being disobedient"]
+    why: "Those who disobey the word about Christ stumble over the very stone God laid."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: "2:9-10"
+    theme: identity-in-christ
+    grade: central
+    quotes: ["you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession", "but now are God’s people"]
+    why: "Believers in Christ are told who they are: chosen by God, his own people, who once had no mercy and now have it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Titles and Names of Saints", point: "Peculiar people", other_points: ["Chosen generation", "Holy nation", "Royal priesthood", "People of God"]}
+      - {id: clarke, locator: "2:9", sentence: "And they had these privileges that they might show forth the praises of Him who had thus called them; αρετας, the virtues, those perfections of the wisdom, justice, truth, and goodness of God, that shone most illustriously in the Christian dispensation."}
+    consulted: {mhc: "agrees: Christians generally are a holy priesthood, sacred to God"}
+    search: "identity in christ"
+    safe: yes
+    label: [israel-and-the-church, not-cited-for-a-side]
+    not_for: ["is my race the chosen race"]
+    question: emotions.worth-and-identity
+  - at: "2:9-10"
+    theme: purpose-and-calling
+    grade: direct
+    quotes: ["that you may proclaim the excellence of him who called you out of darkness into his marvelous light"]
+    why: "God called these people out of darkness and made them his own so that they would tell how excellent he is."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Call of God, The", point: "Is from darkness", other_points: ["Praise God for"]}
+    consulted: {clarke: "agrees: they had these privileges to show forth his praises"}
+    search: "called by god"
+    safe: yes
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: "2:9-10"
+    theme: election-and-predestination
+    grade: supporting
+    quotes: ["you are a chosen race"]
+    why: "Believers are called a chosen race, and their being chosen is a reason to praise God; how he chooses is not discussed."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:9-10"
+    theme: mercy
+    grade: supporting
+    quotes: ["who had not obtained mercy, but now have obtained mercy"]
+    why: "People who once had not received mercy have now received it from God and become his people."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:9-10"
+    theme: holiness
+    grade: supporting
+    quotes: ["a holy nation, a people for God’s own possession"]
+    why: "Believers are called a holy nation because God has made them his own."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:9-10"
+    theme: praise
+    grade: supporting
+    quotes: ["that you may proclaim the excellence of him who called you"]
+    why: "God's people exist to declare how excellent he is."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:9-10"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["that you may proclaim the excellence of him who called you out of darkness"]
+    why: "Those God called out of darkness are to tell of his excellence."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:11"
+    theme: self-control
+    grade: direct
+    quotes: ["abstain from fleshly lusts which war against the soul"]
+    why: "Peter pleads with believers to hold back from bodily desires, because these desires fight against the soul."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:11", sentence: "The duty is to abstain from, and to suppress, the first inclination or rise of fleshly lusts."}
+    consulted: {clarke: "agrees; takes the lusts as all kinds of earthly desires"}
+    search: "self control"
+    safe: yes
+  - at: "2:11-12"
+    theme: integrity
+    grade: supporting
+    quotes: ["having good behavior among the nations"]
+    why: "Believers are to live so well among their neighbors that those who speak against them see their good works."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:11-12"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["they may see your good works and glorify God in the day of visitation"]
+    why: "Good conduct, seen by people who speak against believers, may lead them to glorify God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:11-12"
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["they may see your good works and glorify God in the day of visitation"]
+    why: "Believers are to live well so that others come to glorify God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:12"
+    theme: slander-and-false-accusation
+    grade: supporting
+    quotes: ["in that of which they speak against you as evildoers"]
+    why: "Believers were being called evildoers; Peter's answer is conduct so good that it speaks for itself."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:15"
+    theme: guidance
+    grade: supporting
+    quotes: ["For this is the will of God, that by well-doing you should put to silence the ignorance of foolish men"]
+    why: "God's will for believers under suspicion is named plainly: do good, and so silence ignorant talk."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:16"
+    theme: freedom-from-bondage
+    grade: direct
+    quotes: ["Live as free people, yet not using your freedom for a cloak of wickedness"]
+    why: "Believers are free, and are to use their freedom to serve God and not as a cover for doing wrong."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Liberty, Christian", point: "Not abuse."}
+      - {id: mhc, locator: "2:16", sentence: "He reminds them of the spiritual nature of Christian liberty."}
+    consulted: {clarke: "agrees: free from sin and Satan, servants of God"}
+    search: "christian freedom"
+    safe: yes
+  - at: "2:16"
+    theme: surrender-to-god
+    grade: supporting
+    quotes: ["but as bondservants of God"]
+    why: "Free people are to live as those who belong to God and serve him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:17"
+    theme: fear-of-the-lord
+    grade: supporting
+    quotes: ["Fear God. Honor the king."]
+    why: "God is to be feared, and the king honored: reverence for God stands above respect for rulers."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:17"
+    theme: loving-others
+    grade: supporting
+    quotes: ["Honor all men. Love the brotherhood."]
+    why: "Everyone is to be honored, and fellow believers are to be loved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all whom Peter calls God's people (2:10)"
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:18-21"
+    theme: bondservants-and-masters
+    grade: central
+    quotes: ["not only to the good and gentle, but also to the wicked", "if someone endures pain, suffering unjustly"]
+    why: "Peter tells household slaves to submit even to cruel masters; he calls the beatings unjust, and sets Christ, who suffered for them, beside them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "household slaves who believed in Christ, some under cruel masters"
+    reach: "bound to slavery as it then stood; it does not say that slavery or the beatings are right"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Servants", point: "When patient under injury are acceptable to God", other_points: ["To be subject to them.", "To be submissive even to the froward.", "For conscience towards God.", "Should follow Christ’s example"]}
+      - {id: clarke, locator: "2:20", sentence: "For what glory is it - It appears from this that the poor Christians, and especially those who had been converted to Christianity while in a state of slavery, were often grievously abused, they were buffeted because they were Christians, and because they would not join with their masters in idolatrous worship."}
+    consulted: {mhc: "speaks of the masters' right to service; not followed"}
+    search: "what does the bible say about slavery"
+    safe: no
+    unsafe_for: {abuse: "tells people who are beaten to stay in submission to the one who beats them"}
+    label: [war-and-peace, not-cited-for-a-side]
+    question: society.slavery
+  - at: "2:19-20"
+    theme: conscience
+    grade: supporting
+    quotes: ["because of conscience toward God"]
+    why: "A person may bear unjust pain because of conscience toward God, and God approves it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:19-21"
+    theme: patience
+    grade: direct
+    quotes: ["if when you do well, you patiently endure suffering, this is commendable with God"]
+    why: "God approves the slave who does good, suffers unjustly for it and bears it patiently, as Christ did."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Patience", point: "Suffering with, for well-doing, is acceptable with God"}
+    consulted: {mhc: "agrees: patience under deserved punishment is no credit"}
+    search: "patient"
+    safe: no
+    unsafe_for: {abuse: "praises enduring a beating, and a person being hurt could hear that they must bear it"}
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: "2:19-23"
+    theme: suffering-for-christ
+    grade: central
+    quotes: ["For you were called to this, because Christ also suffered for us", "this is commendable with God"]
+    why: "Those who suffer unjustly for doing good have God's approval, for Christ suffered for them in the same way and left an example."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "2:21", sentence: "The object is, to hold up the example of Christ to those who were called to suffer, and to say to them that they should bear their trials in the same spirit that he evinced in his."}
+    consulted: {clarke: "agrees: those who live godly in Christ must expect persecution"}
+    search: "suffering unjustly"
+    safe: no
+    unsafe_for: {abuse: "says believers are called to bear unjust suffering without answering back"}
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: "2:19-23"
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["if someone endures pain, suffering unjustly", "who didn’t sin"]
+    why: "People who do good may still suffer unjustly, and so did Christ, who had no sin."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:21-23"
+    theme: discipleship
+    grade: direct
+    quotes: ["leaving you an example, that you should follow his steps"]
+    why: "Christ, who did no wrong and did not threaten those who hurt him, left an example, and believers are called to walk in his steps."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Example of Christ, The", point: "Suffering wrongfully.", other_points: ["Being guileless."]}
+      - {id: clarke, locator: "2:21", sentence: "Ye cannot expect to fare better than your master; imitate his example, and his Spirit shall comfort and sustain you."}
+    consulted: {mhc: "agrees: Christ became our example that we should follow his steps"}
+    search: "follow jesus"
+    label: [war-and-peace, not-cited-for-a-side]
+    not_for: ["should i stay with someone who hurts me"]
+  - at: "2:21-22"
+    theme: honesty
+    grade: supporting
+    quotes: ["neither was deceit found in his mouth"]
+    why: "Christ, whose steps believers follow, never spoke deceit."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:21-23"
+    theme: vengeance
+    grade: direct
+    quotes: ["When he was cursed, he didn’t curse back", "committed himself to him who judges righteously"]
+    why: "Christ did not pay back insults or threaten when he suffered, but left the matter to God, who judges justly; believers are to follow him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Revenge", point: "Christ an example of forbearing"}
+      - {id: mhc, locator: "2:23", sentence: "The rudeness, cruelty, and injustice of enemies, will not justify Christians in reviling and revenge; the reasons for sin can never be so great, but we have always stronger reasons to avoid it."}
+    consulted: {clarke: "agrees: refer our cause to God, the righteous judge"}
+    search: "getting back at someone"
+    safe: no
+    unsafe_for: {abuse: "holds up silence under insult and beating as the pattern to follow"}
+    label: [war-and-peace, nonviolence]
+  - at: "2:21-23"
+    theme: trust-in-god
+    grade: supporting
+    quotes: ["committed himself to him who judges righteously"]
+    why: "When he suffered unjustly, Christ entrusted himself to God, who judges justly."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:21-25"
+    theme: servant-of-the-lord
+    grade: supporting
+    quotes: ["neither was deceit found in his mouth", "You were healed by his wounds", "going astray like sheep"]
+    why: "Peter tells of Christ's suffering in the words of Isaiah 53 about the LORD's servant."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:24-25"
+    theme: sin
+    grade: supporting
+    quotes: ["that we, having died to sins, might live to righteousness"]
+    why: "Christ carried our sins so that we would be finished with sin and live rightly; before that we had strayed like sheep."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:25"
+    theme: shepherds-and-the-flock
+    grade: direct
+    quotes: ["you have returned to the Shepherd and Overseer of your souls"]
+    why: "People who had wandered like lost sheep have come back to Christ, the shepherd who watches over their souls."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:25", sentence: "[2.] Jesus Christ is the supreme shepherd and bishop of souls, who is always resident with his flock, and watchful over them."}
+    consulted: {clarke: "agrees: the true and merciful Shepherd called them back"}
+    search: "good shepherd"
+    safe: yes
+    label: [church-polity, not-cited-for-a-side]
+  - at: "2:25"
+    theme: repentance
+    grade: supporting
+    quotes: ["you were going astray like sheep; but now you have returned"]
+    why: "Coming to faith is described as straying sheep returning to their shepherd."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  fear-not: "commands the fear of God, not freedom from fear"
+  gathering-together: "God builds believers into a house; their meeting is not named"
+  god-reigns: "the king here is a human ruler"
+  gods-love: "the love here is believers' love for one another"
+  judging-others: "God judges here; people judging one another is not in view"
+  light-and-darkness: "darkness to light pictures being called; Christ is not named as light"
+  nations-and-peoples: "the holy nation is God's people; the origin of nations is not in view"
+  prayer-for-healing: "no prayer for the sick; Isaiah's healing stands beside dying to sins"
+  supremacy-of-christ: "Christ is precious and chosen; his rank over creation is not named"
+  work-and-diligence: "the works are good deeds seen by neighbors, not labor"
+  zion-city-of-god: "Zion is only where the stone is laid"
+excluded:
+  good-works: "its card leaves 1 Peter 2:12 with honesty"
+  sojourners-and-strangers: "its card keeps 1 Peter 2:11 inside honesty's span"
+link_enough:
+  the-cross: "verse 9 says whose people believers are; the cross is not named"
+words_only: [antichrist, building-on-the-rock, day-of-the-lord, god-sees-my-suffering, loving-god, revival-and-reformation, sacrifice-and-atonement, second-coming, the-breath-of-life, wrestling-with-god]
+torrey_no:
+  "Hypocrites @1": "pretence is to be put away; empty worship and self-deceit are not named"
+  "Sincerity @1": "covered under honesty: deceit and pretence are put away"
+  "New Birth, The @2": "newborn is a likeness for longing; the birth is told in 1:23"
+  "Sincerity @2": "the pure milk is the word, not a person's uprightness"
+  "Election @6": "chosen is said here of Christ, the stone"
+  "Titles and Names of Christ @6": "cornerstone is neither the first and the last nor an I am saying"
+  "Riches @7": "the honor is for those who believe; riches are not named"
+  "Offence @8": "stumbling over Christ, not over a doubtful matter among believers"
+  "Blindness, Spiritual @9": "darkness is what they left; a hardened heart is not named"
+  "Redemption @9": "says they are God's possession; the price paid is not named"
+  "Pilgrims and Strangers @11": "the card keeps this verse inside honesty's span"
+  "Self-Denial @11": "holding back from desires is recorded under self-control"
+  "Warfare of Saints @11": "the fight is with desires; no enemy power or victory is named"
+  "Afflicted Saints @12": "they are spoken against; the point is conduct, not affliction"
+  "Alliance and Society With the Enemies of God @12": "living well among neighbors, not joining with unbelievers"
+  "Glorifying God @12": "others may glorify God; recorded under glory-of-god"
+  "Works, Good @12": "the card leaves this verse with honesty"
+  "Afflictions Made Beneficial @20": "says how unjust pain is borne, not why God allows it"
+  "Holiness @21": "Christ is an example in suffering here"
+  "Meekness @21": "Christ's meekness; God lifting up the humble is not named"
+  "Holiness @22": "Christ's sinlessness; the call to be holy is not made here"
+  "Human Nature of Christ, The @22": "says he did not sin, not that he became flesh"
+  "Prophecies Respecting Christ @22": "Isaiah 53 belongs to servant-of-the-lord, by the card"
+  "Sincerity @22": "Christ's lips without deceit are recorded under honesty"
+  "Strife @23": "silence under insult, not living at peace with others"
+  "Righteousness @24": "living to righteousness is recorded under sin"
+  "Titles and Names of Christ @25": "shepherd here is neither of these titles"

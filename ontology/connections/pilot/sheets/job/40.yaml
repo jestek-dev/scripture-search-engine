@@ -1,0 +1,110 @@
+book: Job
+chapter: 40
+units:
+  - [1, 5, "God calls the man who argued to answer; Job lays his hand on his mouth"]
+  - [6, 14, "God asks whether Job will condemn him, and whether Job can humble the proud"]
+  - [15, 24, "Behemoth, which God made as he made Job, and which nobody can snare"]
+records:
+  - at: 40:1-5
+    theme: wrestling-with-god
+    grade: direct
+    quotes: ["Shall he who argues contend with the Almighty?", "I lay my hand on my mouth."]
+    why: God calls the man who has argued with him to answer, and Job, who had wanted this hearing, says he is small and falls silent.
+    speakers: [god, faithful-person]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: kd, locator: "40:2", sentence: "The question means, will Job persist in this contending with God?"}
+    consulted: {jfb: "agrees: Job had often said he wished to contend"}
+    search: arguing with god
+    safe: no
+    unsafe_for:
+      spiritual-despair: "someone crying out in pain may hear that God forbids them to speak"
+      illness-and-loss: "a mourner angry with God is shown only the rebuke, not God's later word for Job"
+    names: ["god answers job"]
+  - at: 40:1-5
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["Behold, I am of small account."]
+    why: Before God, Job owns that he is small and will say no more; nothing here yet says that God lifts him up.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Humility, point: "Job."}
+    because: not-the-main-subject
+  - at: 40:6-14
+    theme: why-god-allows-suffering
+    grade: direct
+    quotes: ["Will you condemn me, that you may be justified?", "do you have an arm like God?"]
+    why: Job had defended himself by calling God unjust; God asks whether Job could rule the world and put down the wicked, and gives no other explanation.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "40:8", sentence: "Wilt thou not only contend with, but set aside My judgment or justice in the government of the world? condemn-- declare Me unrighteous, in order that thou mayest be accounted righteous (innocent; undeservingly afflicted)."}
+    consulted: {kd: "agrees: God offers Job the government of the world for once"}
+    search: problem of evil
+    safe: no
+    unsafe_for:
+      illness-and-loss: "a grieving person who asks why may hear an accusation that they condemn God"
+      spiritual-despair: "sounds as if honest protest makes God an enemy"
+      abuse: "Job is told he cannot crush the wicked; a victim may hear that nobody will"
+    question: hardship.trials
+  - at: 40:9-14
+    theme: humble-exaltation
+    grade: direct
+    quotes: ["Look at everyone who is proud, and humble him."]
+    why: God challenges Job to bring down every proud person with a look, because that is God's own work and no human arm can do it.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "40:12", sentence: "It is here supposed that God can do it and will do it himself, else he would not have put it thus upon Job. By this God proves himself to be God, that he resists the proud, sits Judge upon them, and is able to bring them to ruin."}
+    consulted: {jfb: "agrees, and compares Isaiah 2:12"}
+    search: god resists the proud
+    question: character.pride-and-humility
+  - at: 40:9-14
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["Crush the wicked in their place."]
+    why: To crush the wicked and hide them in the dust is a thing only God can do; the verses use it to show Job his limits.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 40:15-24
+    theme: leviathan-and-behemoth
+    grade: central
+    quotes: ["See now behemoth, which I made as well as you."]
+    why: God describes behemoth, a grass-eating creature of huge strength at home in marsh and river, which he made and which no one can snare.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "40:15", sentence: "God shows that if Job cannot bring under control the lower animals (of which he selects the two most striking, behemoth on land, leviathan in the water), much less is he capable of governing the world. behemoth-- The description in part agrees with the hippopotamus, in part with the elephant, but exactly in all details with neither."}
+    consulted: {mhc: "agrees on the purpose; his guess at the animal is not used"}
+    search: behemoth in the bible
+    label: [creation-days, not-cited-for-a-side]
+    question: other-beliefs.strange-things
+  - at: 40:15-24
+    theme: creation
+    grade: supporting
+    quotes: ["which I made as well as you"]
+    why: God says he made behemoth just as he made Job; the rest describes the creature and its strength.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [creation-days, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  guidance: "only the words 'the LORD answered'; no direction is sought or given"
+words_only: [justification-by-faith, unanswered-prayer]

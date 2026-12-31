@@ -1,0 +1,309 @@
+book: Romans
+chapter: 10
+units:
+  - [1, 4, "Paul prays for Israel, zealous for God but missing the righteousness Christ gives"]
+  - [5, 10, "The righteousness of faith: the word is near, confess and believe"]
+  - [11, 13, "Whoever believes, whoever calls: one Lord for Jew and Greek"]
+  - [14, 17, "Sent, preached, heard, believed: how faith comes"]
+  - [18, 21, "Israel heard; God is found by strangers and still holds out his hands"]
+records:
+  - at: 10:8-13
+    theme: salvation
+    grade: central
+    quotes: ["if you will confess with your mouth that Jesus is Lord", "Whoever will call on the name of the Lord will be saved"]
+    why: "Paul says how a person is saved: by confessing that Jesus is Lord and believing that God raised him; and whoever calls on the Lord, Jew or Greek, will be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Salvation, point: "Is through faith in Christ", other_points: ["Confession of Christ necessary to"]}
+      - {id: clarke, locator: "10:12", sentence: "One simple way of being saved is proposed to all, viz. faith in the Lord Jesus Christ; because he is the same Lord who has made all and governs all, and is rich in mercy to all that call upon him."}
+    search: how can i be saved
+    safe: yes
+    question: god.how-to-be-saved
+    names: ["romans road"]
+    label: [perseverance, not-cited-for-a-side]
+  - at: 10:3-10
+    theme: justification-by-faith
+    grade: central
+    quotes: ["Christ is the fulfillment of the law for righteousness to everyone who believes", "with the heart one believes resulting in righteousness"]
+    why: "Israel sought to establish a righteousness of its own; Paul sets against it the righteousness that comes through Christ to everyone who believes."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Righteousness Imputed, point: "The righteousness of faith.", other_points: ["Ignorant of.", "Submit not to.", "Christ is the end of the law for"]}
+      - {id: clarke, locator: "10:6", sentence: "But the righteousness which is of faith - As it is most evident that there can be no justification by works, as all are sinful and all in a guilty state; if God will grant salvation at all, it must be by faith: but faith must have an object and a reason for its exercise; the object is Jesus Christ - the reason is the infinite merit of his passion and death."}
+    search: right with god
+    safe: yes
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 10:14-17
+    theme: sharing-your-faith
+    grade: central
+    quotes: ["How will they hear without a preacher?", "How beautiful are the feet of those who preach the Good News of peace"]
+    why: "No one can call on a Lord they have not heard of, so messengers must be sent to preach; Isaiah calls their feet beautiful, though not all who hear believe."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Missionary Work By Ministers, point: "Required", other_points: ["Excellency of"]}
+      - {id: clarke, locator: "10:17", sentence: "So then faith cometh by hearing - Preaching the Gospel is the ordinary means of salvation; faith in Christ is the result of hearing the word, the doctrine of God preached."}
+    search: evangelism
+    question: church.evangelism-and-missions
+    names: [{name: "beautiful feet", proposed: true}]
+  - at: 10:14-17
+    theme: faith
+    grade: direct
+    quotes: ["So faith comes by hearing, and hearing by the word of God"]
+    why: "Paul traces how faith comes about: someone is sent, the word is preached and heard, and hearing it people believe, though not all do."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Faith, point: "Preaching designed to produce"}
+      - {id: clarke, locator: "10:14", sentence: "How then shall they call on him - As the apostle had laid so much stress on believing in order to salvation, and as this doctrine, without farther explanation, might be misunderstood, it was necessary to show how this faith was produced; and therefore he lays the whole doctrine down in a beautifully graduated order."}
+    search: faith comes by hearing
+    safe: yes
+  - at: 10:6-10
+    theme: faith
+    grade: supporting
+    quotes: ["believe in your heart that God raised him from the dead"]
+    why: "The righteousness of faith does not climb to heaven or go down to the abyss; its word is near, and the heart believes that God raised Jesus."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:11-13
+    theme: gentile-inclusion
+    grade: direct
+    quotes: ["For there is no distinction between Jew and Greek"]
+    why: "Jew and Greek have the same Lord, who is rich to all who call on him, and whoever calls will be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:12", sentence: "There is no difference among men about the terms of salvation; they are the same to all."}
+    search: gentile inclusion
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 10:18-21
+    theme: gods-plan-for-israel
+    grade: direct
+    quotes: ["All day long I stretched out my hands to a disobedient and contrary people"]
+    why: "Israel heard, and its own Scriptures foretold that God would be found by others; yet God says that he held out his hands to Israel all day long."
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:21", sentence: "God is represented as stretching out his hands in vain; they rejected him, and he was sought and found by others."}
+    consulted: {jfb: "calls it gracious entreaty, but adds that Israel is put out of its privileges"}
+    search: has god rejected israel
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 10:1-4
+    theme: gods-plan-for-israel
+    grade: direct
+    quotes: ["my heart’s desire and my prayer to God is for Israel, that they may be saved"]
+    why: "Paul longs and prays for Israel's salvation, grants their zeal for God, and says that they missed the righteousness of God, which is in Christ for everyone who believes."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Jews, The", point: "Pray importunately for", other_points: ["Self-righteous."]}
+    consulted: {mhc: "speaks of them with more blame than Paul does here", clarke: "agrees that they sin more through ignorance than malice"}
+    search: will israel be saved
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 10:14-18
+    theme: those-who-never-heard
+    grade: supporting
+    quotes: ["How will they believe in him whom they have not heard?"]
+    why: "Paul says that people cannot believe in one they have not heard, then asks whether Israel had heard, and answers that the message went out to all the earth."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["my father died without knowing jesus", "did my grandmother go to hell"]
+    because: not-the-main-subject
+  - at: 10:14-15
+    theme: supporting-gospel-workers
+    grade: supporting
+    quotes: ["And how will they preach unless they are sent?"]
+    why: "Those who preach the good news must first be sent."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:8-10
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["with the mouth confession is made resulting in salvation"]
+    why: "The word of faith is preached openly, and what the heart believes the mouth confesses, that Jesus is Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:9-13
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["the same Lord is Lord of all"]
+    why: "Paul calls Jesus Lord of all, and applies to him what Joel says of calling on the name of the Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:9-13
+    theme: jesus-the-only-way
+    grade: supporting
+    quotes: ["the same Lord is Lord of all, and is rich to all who call on him"]
+    why: "There is one Lord for everyone, and all who call on him are saved, whatever their people."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:9-13
+    theme: the-name-of-god
+    grade: supporting
+    quotes: ["Whoever will call on the name of the Lord will be saved"]
+    why: "Paul quotes Joel that whoever calls on the name of the Lord will be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:11-13
+    theme: favoritism
+    grade: supporting
+    quotes: ["For there is no distinction between Jew and Greek"]
+    why: "The Lord makes no distinction between peoples, and is rich to all who call on him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:8-10
+    theme: resurrection
+    grade: supporting
+    quotes: ["believe in your heart that God raised him from the dead"]
+    why: "That God raised Jesus from the dead is what the believing heart holds to."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:8-10
+    theme: surrender-to-god
+    grade: supporting
+    quotes: ["confess with your mouth that Jesus is Lord"]
+    why: "The one who is saved confesses Jesus as Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:1
+    theme: prayer
+    grade: supporting
+    quotes: ["my prayer to God is for Israel, that they may be saved"]
+    why: "Paul prays to God for his own people, that they may be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:1-4
+    theme: faith-and-works
+    grade: supporting
+    quotes: ["seeking to establish their own righteousness"]
+    why: "People who worked to establish their own righteousness missed the righteousness God gives in Christ to everyone who believes."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["faith without works is dead"]
+    label: [covenant-continuity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 10:1-4
+    theme: grace-not-earned
+    grade: supporting
+    quotes: ["seeking to establish their own righteousness, they didn’t subject themselves to the righteousness of God"]
+    why: "A righteousness of one's own making does not stand in place of the one God gives in Christ to those who believe."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [covenant-continuity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 10:16-17
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["But they didn’t all listen to the glad news"]
+    why: "Not everyone who hears the good news listens to it, as Isaiah had said."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: laments
+    because: not-the-main-subject
+  - at: 10:16-17
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["faith comes by hearing, and hearing by the word of God"]
+    why: "Faith comes from hearing, and what is heard is God's word, though not all who hear it listen."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:20-21
+    theme: seeking-god
+    grade: supporting
+    quotes: ["I was found by those who didn’t seek me"]
+    why: "God lets himself be found by people who were not seeking him, and holds out his hands to people who refuse him."
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:20-21
+    theme: slow-to-anger
+    grade: supporting
+    quotes: ["All day long I stretched out my hands to a disobedient and contrary people"]
+    why: "God holds out his hands all day long to a people who disobey and contradict him."
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  envy-and-jealousy: God stirs Israel through another nation; no one's envy is taught about
+  guidance: only the words "will" and "Lord" match; no direction is sought
+  knowing-god: "Israel lacks knowledge of God's way of righteousness; not fellowship with God"
+  nations-and-peoples: nothing of how nations began or spread; the one offer is gentile-inclusion's
+  peace-of-god: the peace that the gospel announces, not calm in place of worry
+  studying-the-word: God's word is preached and heard here, not studied
+link_enough:
+  zeal-for-god: 10:1 is Paul's prayer; 10:12 and 10:19-20 do not speak of zeal
+words_only: [assurance-of-salvation, conscience, creation, day-of-the-lord, harmony-with-others, peace-among-nations, walking-in-the-light, witness-testimony, wrestling-with-god]
+torrey_no:
+  "Love to Man @1": Paul prays for his kin; the verse is given to prayer and Israel
+  "Zeal @1": Paul's longing and prayer; zeal for God is named only at 10:2
+  "Righteousness @3": right standing before God, not upright conduct
+  "Self-Righteousness @3": ignorance of God's way, not self-deceit or piety for show
+  "Righteousness @4": right standing given in Christ, not upright conduct
+  "Righteousness @5": the law's terms are quoted as a contrast, not to teach integrity
+  "Heart, The @10": the heart believes; nothing on God searching it or guarding thoughts
+  "Heathen, The @14": preachers are needed for any who have not heard; Gentiles are not named
+  "Peace, Spiritual @15": it is the message of peace with God, not inward calm
+  "Salvation @15": the messengers are welcomed; how to be saved stands at 10:8-13
+proposals:
+  - "10:9-10 belongs on the name 'romans road', which the list ties to Romans 3:23-24 only."
+  - "church.evangelism-and-missions already has the wording 'beautiful feet'; 10:14-17 is where Paul quotes it."

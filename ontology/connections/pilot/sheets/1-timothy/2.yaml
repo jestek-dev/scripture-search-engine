@@ -1,0 +1,294 @@
+book: 1 Timothy
+chapter: 2
+units:
+  - [1, 4, "Pray for everyone, rulers too, because God our Savior desires all people to be saved"]
+  - [5, 7, "One God, one mediator, a ransom for all; for this Paul was sent to the nations"]
+  - [8, 10, "Men are to pray without anger; women are to dress modestly and do good"]
+  - [11, 15, "A woman is to learn quietly, not to teach or rule a man; Adam and Eve"]
+records:
+  - at: "2:1-4"
+    theme: prayer
+    grade: central
+    quotes: ["petitions, prayers, intercessions, and givings of thanks be made for all men"]
+    why: "First of all Paul asks for prayer of every kind for everyone, because God our Savior desires all people to be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Timothy, for the assembly at Ephesus"
+    reach: "for all men and in every place; the ground given is that God desires all to be saved"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Prayer, Intercessory", "point": "Commanded", "other_points": ["All men.", "All in authority.", "Kings."]}
+      - {"id": "clarke", "locator": "2:4", "sentence": "Who will have all men to be saved - Because he wills the salvation of all men; therefore, he wills that all men should be prayed for."}
+    search: "intercession"
+    safe: yes
+    label: [election, not-cited-for-a-side]
+  - at: "2:1-2"
+    theme: praying-for-leaders
+    grade: central
+    quotes: ["for kings and all who are in high places, that we may lead a tranquil and quiet life"]
+    why: "Paul names kings and all in high places among those to be prayed for, so that believers may live quietly in godliness."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Timothy, for the assembly at Ephesus"
+    reach: "for all men and in every place; the ground given is that God desires all to be saved"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Kings", "point": "Prayed for."}
+      - {"id": "torrey", "locator": "Magistrates", "point": "To be prayed for"}
+      - {"id": "mhc", "locator": "2:2", "sentence": "A charge given to Christians to pray for all men in general, and particularly for all in authority."}
+    search: "pray for our leaders"
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: "2:1-2"
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["givings of thanks be made for all men"]
+    why: "Thanks for other people belongs beside the asking when believers pray for them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Timothy, for the assembly at Ephesus"
+    reach: "for all men and in every place; the ground given is that God desires all to be saved"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:1-2"
+    theme: governing-authorities
+    grade: supporting
+    quotes: ["for kings and all who are in high places"]
+    why: "What believers owe their rulers here is prayer, with the hope of living a quiet and godly life under them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Timothy, for the assembly at Ephesus"
+    reach: "for all men and in every place; the ground given is that God desires all to be saved"
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:3-6"
+    theme: salvation
+    grade: central
+    quotes: ["who desires all people to be saved and come to full knowledge of the truth", "who gave himself as a ransom for all"]
+    why: "God our Savior desires all people to be saved, and Christ Jesus, the one mediator, gave himself as a ransom for all."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Salvation", "point": "God is willing to give"}
+      - {"id": "mhc", "locator": "2:4", "sentence": "He will have all to be saved, and to come to the knowledge of the truth, to be saved in the way that he has appointed and not otherwise."}
+    consulted: {"barnes": "agrees that God desires it; he presses it against the other reading, so not rested on"}
+    search: "salvation in christ"
+    question: god.how-to-be-saved
+    safe: yes
+    label: [election, conditional-election]
+  - at: "2:3-6"
+    theme: jesus-the-only-way
+    grade: direct
+    quotes: ["who desires all people to be saved", "one mediator between God and men, the man Christ Jesus"]
+    why: "There is one God and one mediator for everyone, Christ Jesus; and the God who gave that one way desires all people to be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Salvation", "point": "God is willing to give"}
+      - {"id": "mhc", "locator": "2:5", "sentence": "There is one Mediator, and that mediator gave himself a ransom for all."}
+    search: "one mediator between god and men"
+    safe: yes
+    label: [election, conditional-election]
+    not_for: ["did my unbelieving mother go to hell"]
+  - at: "2:5-6"
+    theme: mediator
+    grade: central
+    quotes: ["one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all"]
+    why: "One stands between God and people, the man Christ Jesus, and he does it by giving himself as the ransom."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Christ, the Mediator", "point": "The only one between God and man"}
+      - {"id": "clarke", "locator": "2:5", "sentence": "But this reconciliation required a sacrifice on the part of the peace-maker or mediator; hence what follows."}
+    search: "one mediator"
+    label: [election, not-cited-for-a-side]
+  - at: "2:5-6"
+    theme: the-cross
+    grade: direct
+    quotes: ["who gave himself as a ransom for all"]
+    why: "Christ Jesus gave himself as a ransom, the price that sets others free."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Atonement, The", "point": "Redemption by", "other_points": ["Effected by Christ alone"]}
+      - {"id": "mhc", "locator": "2:6", "sentence": "Observe, The death of Christ was a ransom, a counter-price."}
+    search: "christ died for us"
+    safe: yes
+    label: [election, not-cited-for-a-side]
+  - at: "2:5-6"
+    theme: redeemer
+    grade: supporting
+    quotes: ["who gave himself as a ransom for all"]
+    why: "The one who sets people free pays with himself; Paul calls Christ's giving of himself a ransom."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:5"
+    theme: no-other-god
+    grade: supporting
+    quotes: ["For there is one God"]
+    why: "Paul's ground for praying for everyone is that there is one God over them all."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:5"
+    theme: incarnation
+    grade: supporting
+    quotes: ["the man Christ Jesus"]
+    why: "The one who stands between God and people is himself a man, Christ Jesus."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:3-4"
+    theme: truth
+    grade: supporting
+    quotes: ["come to full knowledge of the truth"]
+    why: "God's desire is that people come to know the truth, and here that goes with being saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:7"
+    theme: honesty
+    grade: supporting
+    quotes: ["I am telling the truth in Christ, not lying"]
+    why: "Paul affirms before Christ that what he says of his calling is true and no lie."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:5-7"
+    theme: gentile-inclusion
+    grade: supporting
+    quotes: ["a teacher of the Gentiles in faith and truth"]
+    why: "Because the ransom is for all, Paul was appointed to teach the nations and not Israel alone."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "2:8"
+    theme: prayer
+    grade: direct
+    quotes: ["that the men in every place pray, lifting up holy hands without anger and doubting"]
+    why: "Wherever believers meet the men are to pray, with clean hands and without anger or disputing."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the men of the assemblies, through Timothy"
+    reach: "Paul says in every place; Mark 11:25 asks everyone who prays to forgive"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Prayer", "point": "Everywhere.", "other_points": ["Lifting up the hands.", "With holiness."]}
+    consulted: {"clarke": "agrees; all places are God's, so prayer may be made anywhere"}
+    search: "how to pray"
+    safe: yes
+    not_for: ["does god hear me if i have doubts"]
+  - at: "2:8"
+    theme: human-anger
+    grade: supporting
+    quotes: ["lifting up holy hands without anger and doubting"]
+    why: "Anger is to be laid down before hands are lifted to pray."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the men of the assemblies, through Timothy"
+    reach: "Paul says in every place"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:8"
+    theme: holiness
+    grade: supporting
+    quotes: ["lifting up holy hands"]
+    why: "The hands lifted in prayer are to be holy, belonging to a life that is clean."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the men of the assemblies, through Timothy"
+    reach: "Paul says in every place"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "2:8-15"
+    theme: men-and-women-in-the-church
+    grade: central
+    quotes: ["Let a woman learn in quietness with full submission.", "I don’t permit a woman to teach, nor to exercise authority over a man"]
+    why: "Paul tells the men how to pray and the women how to dress and to learn; he does not permit a woman to teach or have authority over a man, and gives Adam and Eve as his ground."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the men and women of the assembly at Ephesus, through Timothy"
+    reach: "whether verses 11-12 bind every church or met a need at Ephesus is what Christians differ on"
+    polarity: supports
+    sources:
+      - {"id": "clarke", "locator": "2:11", "sentence": "Let the woman learn in silence - This is generally supposed to be a prohibition of women's preaching."}
+    consulted: {"torrey": "files verse 12 under Discipline of the Church, a heading not tied to this theme"}
+    search: "can women teach in church"
+    question: church.women-in-ministry
+    label: [gender-roles-in-church-and-home, complementarian]
+    not_for: ["am i worth less to god because i am a woman", "my husband says i must be silent"]
+  - at: "2:9-10"
+    theme: good-works
+    grade: supporting
+    quotes: ["but with good works, which is appropriate for women professing godliness"]
+    why: "What best adorns a woman who professes godliness is the good she does, not gold or costly clothes."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the women of the assembly, through Timothy"
+    reach: "1 Peter 3:3-4 says the same to wives; good works are asked of all in Titus 2:14"
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  deity-of-christ: Verse 5 calls Christ a man; that he is God is not stated here
+  doubt: Men are to pray without disputing; no doubter is answered or helped
+  faith: Named in verses 7 and 15; what faith is, is not taught
+  faith-and-works: Good works as a woman's adornment; no debate about faith and works
+  gods-love: Verse 15 is love the women continue in, not God's love
+  grace-not-earned: God desires to save; that it is unearned is not said here
+  self-deception: Eve was deceived by another; no one deceives herself here
+  work-and-diligence: Good deeds, not labor or a work ethic
+words_only: [do-not-lose-heart, fear-of-the-lord, god-reigns, honor-the-son, knowing-god, sharing-your-faith]
+torrey_no:
+  "Life, Natural @2": a quiet life under good rule, not how short life is
+  "Peace @2": public quiet for a godly life, not peace with a neighbor or between nations
+  "Atonement, The @4": God's desire to save; the ransom itself is verse 6
+  "Excellency and Glory of Christ, The @5": he is named mediator; his rank over all things is not
+  "Titles and Names of Christ @5": mediator is not one of those titles
+  "Titles and Names of Christ @6": ransom is not one of those titles
+  "Sobriety @9": modest dress, not mastery of oneself
+  "Wives @9": women in the assembly, not what a wife owes her husband
+  "Wives @10": women in the assembly, not what a wife owes her husband
+  "Discipline of the Church @12": who teaches, not how a church deals with sin
+  "Fall of Man, The @14": shown alone it blames the woman; Romans 5:12 names Adam
+  "Holiness @15": verse 15 shown alone could be heard as salvation by bearing children
+  "Love to Man @15": love is one word in a disputed sentence that misleads when shown alone
+proposals:
+  - "Theme lacking: modest dress and outward beauty (2:9-10; 1 Peter 3:3-4). Questions body.hair-and-dress and body.beauty ask for it."
+  - "2:13-15 has no truthful row alone: verse 14 has been used to demean women and verse 15 wounds the childless. Show it only inside 2:8-15."
+questions_for_jesse:
+  - "Hand link men-and-women-in-the-church at 2:13-15 stands apart from 2:8-12. Its card says the passage is reported whole; should the three links be one, 2:8-15?"

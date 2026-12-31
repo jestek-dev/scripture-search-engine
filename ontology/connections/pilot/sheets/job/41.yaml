@@ -1,0 +1,77 @@
+book: Job
+chapter: 41
+units:
+  - [1, 9, "Nobody can hook, tame, trade or fight Leviathan"]
+  - [10, 11, "If none dares rouse him, who can stand before God, who owes nobody and owns all"]
+  - [12, 24, "Leviathan's limbs, jaws, scales, fiery breath and stone-hard heart"]
+  - [25, 34, "No weapon moves him; he is king over all the sons of pride"]
+records:
+  - at: 41:1-34
+    theme: leviathan-and-behemoth
+    grade: central
+    quotes: ["Can you draw out Leviathan with a fish hook", "On earth there is not his equal"]
+    why: God describes Leviathan from jaws to wake, a creature nobody can catch, tame or wound, to show how far God is above any challenger.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "41:11", sentence: "God, having in the foregoing verses shown Job how unable he was to deal with the leviathan, here sets forth his own power in that massy mighty creature."}
+    consulted: {jfb: "agrees; he calls 41:10 the main drift of the description"}
+    search: leviathan
+    label: [creation-days, not-cited-for-a-side]
+    question: other-beliefs.strange-things
+  - at: 41:10-11
+    theme: providence
+    grade: direct
+    quotes: ["Everything under the heavens is mine."]
+    why: God draws the lesson of Leviathan himself, that nobody can stand against him or put him in debt, because all under heaven is his.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "41:11", sentence: "God's sovereign dominion and independency laid down, v. 11 ."}
+    consulted: {kd: "agrees: every creature under heaven is God's"}
+    search: sovereign over all
+    safe: yes
+    label: [election, not-cited-for-a-side]
+    question: god.who-god-is
+  - at: 41:10-11
+    theme: grace-not-earned
+    grade: supporting
+    quotes: ["Who has first given to me, that I should repay him?"]
+    why: Nobody has given God anything that puts him in debt, words Paul takes up in Romans 11:35; here the point is God's ownership, not salvation.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 41:10-11
+    theme: fear-of-the-lord
+    grade: supporting
+    quotes: ["Who then is he who can stand before me?"]
+    why: If nobody dares rouse Leviathan, nobody can stand against his Maker; awe before God follows from it but is not named.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 41:1-34
+    theme: creation
+    grade: supporting
+    quotes: ["Everything under the heavens is mine.", "that is made without fear"]
+    why: Leviathan is a made thing and belongs to God like everything under heaven; the chapter describes the creature and says little of its making.
+    speakers: [god]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [creation-days, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  covenant: whether Leviathan would bargain to be Job's servant, not God's covenant
+  fear-not: a beast without fear and men afraid of it, not God's comfort
+  hope-in-god: the vain hope of catching Leviathan, not hope in God
+  humble-exaltation: Leviathan rules proud beasts; nobody is humbled or lifted up here
+  new-creation: Leviathan's stone-hard heart is his courage, not a sinner's heart renewed
+words_only: [sexual-purity]

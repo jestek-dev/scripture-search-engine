@@ -1,0 +1,407 @@
+book: Hebrews
+chapter: 6
+units:
+  - [1, 3, "Leave the first lessons about Christ and press on to maturity, if God permits"]
+  - [4, 6, "Those who tasted God's gifts and fell away cannot be renewed again to repentance"]
+  - [7, 8, "Land that drinks the rain and bears a crop is blessed; land that bears thorns is burned"]
+  - [9, 12, "The writer is sure of better things: God remembers their love; keep on to the end"]
+  - [13, 15, "God swore by himself to Abraham, who endured patiently and obtained the promise"]
+  - [16, 18, "God's promise and oath cannot fail, so those who fled to him have strong encouragement"]
+  - [19, 20, "This hope is an anchor of the soul, fixed where Jesus entered for us as high priest"]
+records:
+  - at: 6:1-3
+    theme: spiritual-growth
+    grade: central
+    quotes: ["let’s press on to perfection"]
+    why: Readers who still need milk are told to leave the first lessons about Christ and press on to maturity, as God permits.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "6:1", sentence: "We have here the apostle's advice to the Hebrews—that they would grow up from a state of childhood to the fullness of the stature of the new man in Christ."}
+    consulted: {jfb: "agrees: matured knowledge of those of full age", clarke: "reads perfection as freedom from all sin; not followed"}
+    search: spiritual maturity
+  - at: 6:1-2
+    theme: repentance
+    grade: supporting
+    quotes: ["a foundation of repentance from dead works, of faith toward God"]
+    why: Repentance from dead works stands first in the foundation that every believer in Christ is taught.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:1-2
+    theme: faith
+    grade: supporting
+    quotes: ["of faith toward God"]
+    why: Faith toward God is named, beside repentance, as part of the foundation of Christian teaching.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:1-2
+    theme: baptism
+    grade: supporting
+    quotes: ["of the teaching of baptisms"]
+    why: Teaching about baptisms, in the plural, is listed among the first lessons; nothing more is said of it here.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:1-2
+    theme: resurrection-of-the-dead
+    grade: supporting
+    quotes: ["of resurrection of the dead"]
+    why: The resurrection of the dead is counted among the first principles taught to every believer.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:1-2
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["and of eternal judgment"]
+    why: Eternal judgment is counted among the first principles taught to every believer.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:4-9
+    theme: backsliding
+    grade: central
+    quotes: ["and then fell away, it is impossible to renew them again to repentance", "we are persuaded of better things for you"]
+    why: The writer warns that those who shared God's gifts and then fell away cannot be renewed to repentance, and says he is persuaded of better things for his readers.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Apostates, point: "It is impossible to restore", other_points: ["Saints do not become"]}
+      - {id: clarke, locator: "6:9", sentence: "But, beloved - Here he softens what he had before said; having given them the most solemn warning against apostasy, he now encourages them to persevere, commends the good that is in them, and excites them to watchfulness and activity."}
+    consulted: {mhc: "agrees on the warning; holds these were never truly converted, one side of the dispute"}
+    search: falling away from the faith
+    safe: no
+    unsafe_for: {spiritual-despair: "hears that a person who has drifted can never come back", addiction: "someone who has relapsed may hear that there is no way back"}
+    label: [perseverance, not-cited-for-a-side]
+    not_for: ["is it too late for me to come back to god", "have i committed the unforgivable sin"]
+    question: god.assurance
+  - at: 6:4-9
+    theme: repentance
+    grade: supporting
+    quotes: ["it is impossible to renew them again to repentance"]
+    why: Of those who shared God's gifts and fell away it is said they cannot be renewed to repentance, though the writer expects better of his readers.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+    not_for: ["is it too late to repent", "will god take me back"]
+    because: not-the-main-subject
+  - at: 6:4-9
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["were made partakers of the Holy Spirit"]
+    why: Sharing in the Holy Spirit is named among the gifts of God that make falling away so grave.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:7-8
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["it is rejected and near being cursed, whose end is to be burned"]
+    why: Land that drinks the rain and bears only thorns, rejected and burned, pictures God's judgment on those who receive much and turn away.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:9-12
+    theme: assurance-of-salvation
+    grade: supporting
+    quotes: ["things that accompany salvation", "to the fullness of hope even to the end"]
+    why: The writer is persuaded his readers show what goes with salvation, and wants each to reach full assurance of hope by the same diligence.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, kept-to-the-end]
+    because: not-the-main-subject
+  - at: 6:9-10
+    theme: salvation
+    grade: supporting
+    quotes: ["things that accompany salvation"]
+    why: Their love for God's name, shown in serving the saints, is named among the things that accompany salvation.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, kept-to-the-end]
+    because: not-the-main-subject
+  - at: 6:9-12
+    theme: faith-and-works
+    grade: supporting
+    quotes: ["your work and the labor of love", "through faith and perseverance inherited the promises"]
+    why: Work done in love goes along with salvation, and the promises are inherited through faith and perseverance.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, kept-to-the-end]
+    because: not-the-main-subject
+  - at: 6:10-12
+    theme: do-not-lose-heart
+    grade: central
+    quotes: ["God is not unrighteous, so as to forget your work", "show the same diligence to the fullness of hope even to the end"]
+    why: God does not forget what they have done in love, so each is urged to keep on in the same way to the end.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Perseverance, point: "Leads to assurance of hope."}
+      - {id: clarke, locator: "6:11", sentence: "The same diligence - They had an active faith and a labouring love, and the apostle wishes them to persevere in both."}
+    consulted: {jfb: "agrees: patient perseverance resting on hope and faith"}
+    search: weary in doing good
+    safe: yes
+  - at: 6:10
+    theme: good-works
+    grade: direct
+    quotes: ["God is not unrighteous, so as to forget your work and the labor of love"]
+    why: God, who is just, does not forget the work and love believers show toward his name in serving his people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Works, Good", point: "God remembers", other_points: ["Works and labours of love."]}
+      - {id: mhc, locator: "6:10", sentence: "Good works and labour proceeding from love to God are commendable; and what is done to any in the name of God shall not go unrewarded."}
+    consulted: {barnes: "agrees: God will not fail to reward what his people do for others"}
+    search: good deeds
+  - at: 6:10
+    theme: loving-others
+    grade: supporting
+    quotes: ["the labor of love which you showed toward his name, in that you served the saints"]
+    why: Love toward God's name took the form of serving his people, and God does not forget it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 6:10
+    theme: servanthood
+    grade: supporting
+    quotes: ["in that you served the saints, and still do serve them"]
+    why: The readers served God's people and still do, and God counts it as love toward his own name.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:10-12
+    theme: work-and-diligence
+    grade: supporting
+    quotes: ["show the same diligence", "that you won’t be sluggish"]
+    why: Diligence and not sluggishness is asked for, but in love, faith and hope rather than in daily labor.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:11-12
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["to the fullness of hope even to the end"]
+    why: The writer wants each reader to go on diligently until hope is full.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:11-15
+    theme: patience
+    grade: direct
+    quotes: ["imitators of those who through faith and perseverance inherited the promises", "having patiently endured, he obtained the promise"]
+    why: Readers are to copy those who inherited God's promises through faith and patience, as Abraham waited and received what God swore.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Patience, point: "Necessary to the inheritance of the promises", other_points: ["Faith.", "Abraham."]}
+      - {id: mhc, locator: "6:12", sentence: "The way by which they came to the inheritance was that of faith and patience."}
+    consulted: {clarke: "agrees: they patiently endured difficulties of every kind"}
+    search: waiting patiently for god's promise
+    safe: yes
+    not_for: ["when will god give me a baby"]
+  - at: 6:11-12
+    theme: faith
+    grade: supporting
+    quotes: ["through faith and perseverance inherited the promises"]
+    why: God's promises were inherited through faith joined with perseverance, and readers are to imitate it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:13-15
+    theme: blessing
+    grade: supporting
+    quotes: ["Surely blessing I will bless you, and multiplying I will multiply you."]
+    why: God's sworn word to bless Abraham is quoted to show how sure his promise is.
+    speakers: [god]
+    treated: affirmed
+    mode: promise
+    to: Abraham, after he had offered Isaac
+    reach: Hebrews 6:17-18 takes the oath behind it as encouragement for all the heirs of the promise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:13-18
+    theme: gods-faithfulness
+    grade: central
+    quotes: ["since he could swear by no one greater, he swore by himself", "in which it is impossible for God to lie"]
+    why: God backed his promise to Abraham and its heirs with an oath by himself; he cannot lie, so what he promised is sure.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Promises of God, The", point: "Heirs of.", other_points: ["Inherited through faith and patience."]}
+      - {id: clarke, locator: "6:18", sentence: "That by two immutable things - The promise and oath of God: the promise pledged his faithfulness and justice; the oath, all the infinite perfections of his Godhead, for he sware by himself."}
+    consulted: {mhc: "agrees: the promises may safely be depended upon"}
+    search: god keeps his promises
+  - at: 6:17-18
+    theme: gods-unchanging-nature
+    grade: direct
+    quotes: ["the immutability of his counsel", "by two immutable things, in which it is impossible for God to lie"]
+    why: God's purpose toward the heirs of his promise does not change, and he swore an oath so that they would know it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "6:17", sentence: "No one could honour a God that had not such an immutability of purpose; and all the hope which man can have of heaven is in the fact that He is unchanging."}
+    consulted: {mhc: "agrees: these counsels can never be altered"}
+    search: does god change
+  - at: 6:17-18
+    theme: inheritance
+    grade: supporting
+    quotes: ["to the heirs of the promise"]
+    why: Those who have fled to God for refuge are called heirs of the promise he swore to Abraham.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:17-18
+    theme: god-of-all-comfort
+    grade: supporting
+    quotes: ["we may have a strong encouragement"]
+    why: God swore his oath so that those who fled to him would have strong encouragement.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:17-20
+    theme: hope-in-god
+    grade: central
+    quotes: ["to take hold of the hope set before us", "an anchor of the soul, a hope both sure and steadfast"]
+    why: The hope God's oath makes certain holds the soul like an anchor, because it is fixed where Jesus has gone ahead for us.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Hope, point: "Sure and steadfast.", other_points: ["An Anchor."]}
+      - {id: clarke, locator: "6:19", sentence: "The hope of eternal life is here represented as the soul's anchor; the world is the boisterous, dangerous sea; the Christian course, the voyage; the port, everlasting felicity; and the veil or inner road, the royal dock in which that anchor was cast."}
+    consulted: {mhc: "agrees: full assurance is a higher degree of hope"}
+    search: anchor for the soul
+    safe: yes
+  - at: 6:17-20
+    theme: assurance-of-salvation
+    grade: direct
+    quotes: ["we may have a strong encouragement", "a hope both sure and steadfast"]
+    why: Those who have fled to God can be sure, because their hope rests on his oath and on Jesus, who entered heaven for them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Assurance, point: "Made full by hope"}
+    consulted: {barnes: "says all hope of heaven rests on God's unchanging purpose"}
+    search: assurance of salvation
+    safe: yes
+    label: [perseverance, not-cited-for-a-side]
+  - at: 6:17-20
+    theme: hope-in-despair
+    grade: supporting
+    quotes: ["This hope we have as an anchor of the soul"]
+    why: People who fled to God for refuge are given strong encouragement and a hope that holds; despair itself is not named.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:18-19
+    theme: refuge-in-trouble
+    grade: supporting
+    quotes: ["who have fled for refuge to take hold of the hope set before us"]
+    why: Believers are pictured as people who have fled for refuge and taken hold of the hope God sets before them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:19-20
+    theme: ascension
+    grade: supporting
+    quotes: ["where as a forerunner Jesus entered for us"]
+    why: Jesus has already entered within the veil, the presence of God, going ahead of his people.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  deity-of-christ: calls him Son of God in passing and makes no claim about his deity
+  gods-love: the love in 6:10 is the readers' love, not God's
+  grace-not-earned: names works that go with salvation, and does not speak of grace
+  guidance: God shows that his counsel is sure, not which way to go
+  holiness: only the name Holy Spirit; no call to be holy
+  honesty: says God cannot lie, not how people should speak
+  jesus-the-only-way: says nothing of Christ as the only Savior
+  restoration: renewal here is to repentance, and is called impossible
+  resurrection: names the resurrection of the dead, not the raising of Jesus
+  shame: the open shame is what is done to Christ, not a reader's shame
+  spiritual-gifts: the heavenly gift is tasted by all believers, not a gift for service
+  studying-the-word: the good word of God is tasted; study is not in view
+  the-name-of-god: love shown toward his name; the name itself is not taught
+  victory-in-christ: only the word "greater", of the one men swear by
+link_enough:
+  oaths-and-vows: verses 13-15 tell the promise to Abraham; 16-18 explain the oath
+words_only: [creation, gods-holy-name]
+torrey_no:
+  "Death, Spiritual @1": dead works are named only as what repentance turns from
+  "Sin @1": dead works are named only as what repentance turns from
+  "Perseverance @4": warns of falling away and gives the discouraged no word to go on
+  "Liberality @10": the readers served the saints; giving is not named
+  "Promises of God, The @12": tells readers to imitate those who inherited; God's faithfulness is taught in 13-18
+  "Counsels and Purposes of God, The @17": the counsel is his promise to the heirs, not his rule over events
+  "Titles and Names of Saints @17": heirs shows how sure the promise is, not a believer's worth
+  "Titles and Names of Christ @20": forerunner is neither the first and the last nor an I am saying
+questions_for_jesse: ["stewardship-of-days is linked by hand to Hebrews 6:12, which is about not growing sluggish in faith and hope, not about the use of time"]

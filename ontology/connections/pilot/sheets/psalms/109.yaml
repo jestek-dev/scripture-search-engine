@@ -1,0 +1,278 @@
+book: Psalms
+chapter: 109
+units:
+  - [1, 5, "Hated and lied about in return for love, David asks God to speak, and prays"]
+  - [6, 15, "The curses: judgment asked on one wicked man, his office, his goods and his household"]
+  - [16, 20, "The reason: he hunted the poor and loved cursing; the LORD is asked to repay it"]
+  - [21, 25, "David's own need: poor, wounded, wasted and mocked, he pleads God's name and loving kindness"]
+  - [26, 31, "Help me: they curse, you bless; he will thank God, who stands beside the needy"]
+records:
+  - at: 109:1-5
+    theme: slander-and-false-accusation
+    grade: central
+    quotes: ["They have spoken to me with a lying tongue", "fought against me without a cause", "but I am in prayer"]
+    why: David lays before God the lies and groundless hatred he has been given in return for love, asks him not to stay silent, and answers his accusers with prayer.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: torrey, locator: Slander, point: "Saints exposed to", other_points: ["Often arises from hatred"]}
+      - {id: mhc, locator: "109:4", sentence: "When David's enemies falsely accused him, and misrepresented him, he applied to God and by prayer committed his cause to him."}
+    consulted: {kd: "agrees: he gives up revenge of his own and takes refuge in God"}
+    search: when people lie about you
+    safe: yes
+  - at: 109:26-31
+    theme: slander-and-false-accusation
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["They may curse, but you bless", "to save him from those who judge his soul"]
+    why: The prayer for rescue ends sure that God stands beside a needy man against those who condemn him, so that their curse is not the last word.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:26-31
+    theme: deliverance
+    grade: direct
+    quotes: ["Help me, LORD, my God", "that you, LORD, have done it", "he will stand at the right hand of the needy"]
+    why: David asks the LORD to save him so plainly that all will see God's hand in it, and promises thanks before the rescue has come.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: kd, locator: "109:27", sentence: "All and each one will undeniably perceive, when God at length interposes, that it is His hand which here does that which was impossible in the eyes of men, and that it is His work which has been accomplished in this affliction and in the issue of it."}
+    consulted: {jfb: "agrees: his deliverance is to bring God glory"}
+    search: god will rescue you
+    safe: yes
+  - at: 109:28-31
+    theme: refuge-and-justice-for-the-oppressed
+    grade: direct
+    quotes: ["he will stand at the right hand of the needy"]
+    why: Against people who curse and condemn a man worn down by them, the psalm sets God at the needy man's right hand, on his side and there to save him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "109:31", sentence: "In confidence that God's blessing would come on him, and confusion and shame on his enemies ( Psa 73:13 ), he ceases to regard their curses, and anticipates a season of joyful and public thanksgiving; for God is near to protect ( Psa 16:8 ; 34:6 ) the poor from all unrighteous judges who may condemn him."}
+    consulted: {clarke: "agrees: God will vindicate his servant's innocence"}
+    search: verbal abuse
+    safe: yes
+  - at: 109:30-31
+    theme: justice-and-oppression
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["to save him from those who judge his soul"]
+    why: David praises God because he takes the needy man's side, as in a court, against those who would condemn him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:4-20
+    theme: vengeance
+    grade: direct
+    quotes: ["but I am in prayer", "Let his days be few", "This is the reward of my adversaries from the LORD"]
+    why: Repaid with evil for good, David takes no revenge himself; he asks the LORD for the harshest punishment he can name and leaves it with him, giving no one leave to do it.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: kd, locator: "109:4", sentence: "The assertion that he is “prayer” is intended to say that he, repudiating all revenges of himself, takes refuge in God in prayer and commits his cause into His hands."}
+    consulted: {mhc: "says not from malice or revenge but from zeal for God", clarke: "holds that verses 6 to 19 are the enemies' curses against David"}
+    search: getting back at someone
+    label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for:
+      illness-and-loss: "it wishes a man dead, his wife a widow and his children orphans and unpitied"
+      spiritual-despair: "'let his prayer be turned into sin' can be heard by someone who fears God refuses them"
+      abuse: "an angry partner could use it as a curse, and a child of a cruel father hears the curse fall on children"
+      financial-ruin: "it asks that a creditor seize everything and strangers plunder his work"
+    not_for: ["losing my husband", "praying for the president", "my child died"]
+    names: [{name: "imprecatory psalm", proposed: true}]
+  - at: 109:16-20
+    theme: divine-judgment
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["This is the reward of my adversaries from the LORD"]
+    why: David looks to the LORD to repay a man who hunted the poor and brokenhearted to death; it is a request for judgment on cruelty, not an announcement of the last day.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 109:16-19
+    theme: sin
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he loved cursing, and it came to him"]
+    why: The man's chosen evil returns to him and soaks into him, so that he wears the curse he loved to put on others.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: warns
+    not_for: ["am i cursed"]
+  - at: 109:16-17
+    theme: kindness
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["because he didn’t remember to show kindness"]
+    why: The first charge against the man is that he forgot kindness and hunted the poor instead; its absence is given as the ground for judgment.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: warns
+  - at: 109:6-8
+    theme: betrayal
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Let another take his office"]
+    why: David asks that a man who repaid his love with hatred be removed; Peter says these words of Judas, whose place among the apostles another must take.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    fulfils: [nt-cites, "Acts 1:20"]
+    not_for: ["praying for the president"]
+  - at: 109:21-31
+    theme: lament
+    grade: direct
+    quotes: ["for I am poor and needy", "I fade away like an evening shadow", "I will give great thanks to the LORD"]
+    why: Wounded, wasted and mocked, David tells God exactly how low he is, asks for help on the ground of God's loving kindness, and ends promising thanks.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: kd, locator: "109:21", sentence: "Psa 109:21-25 The thunder and lightning are now as it were followed by a shower of tears of deep sorrowful complaint."}
+    consulted: {mhc: "agrees: he pours out his complaint before God"}
+    search: pour out your heart to god
+    safe: yes
+    not_for: ["anorexia"]
+  - at: 109:21-26
+    theme: mercy
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["because your loving kindness is good", "Save me according to your loving kindness"]
+    why: The plea opens and closes on God's loving kindness as its ground; David urges that God is good and that he himself is needy.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:21
+    theme: gods-holy-name
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["for your name’s sake"]
+    why: David asks God to act for him for the sake of God's own name, as a ground for a personal rescue.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:21-31
+    theme: near-to-the-brokenhearted
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["My heart is wounded within me", "he will stand at the right hand of the needy"]
+    why: A man whose heart is pierced brings it to God and ends sure that God stands beside the needy; the psalm asks for rescue more than for comfort.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:21-25
+    theme: fasting
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["My knees are weak through fasting"]
+    why: In his distress David has fasted until his body is weak; he tells God so as part of his need, and teaches nothing about how to fast.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    not_for: ["anorexia", "how to fast for weight loss"]
+  - at: 109:26-28
+    theme: blessing
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["They may curse, but you bless"]
+    why: Whatever people wish on him, David asks to live under God's blessing, which outweighs their curse.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 109:4-5
+    theme: prayer
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["but I am in prayer"]
+    why: While love is repaid with hatred David turns to prayer; the verses are about the wrong done him, and prayer is what he does with it.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+  - at: 109:1-5
+    theme: wrestling-with-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["God of my praise, don’t remain silent"]
+    why: With liars loud around him David begs God, whom he still praises, not to stay silent; the complaint is against his enemies, not against God.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+  - at: 109:30-31
+    theme: praise
+    grade: direct
+    quotes: ["I will praise him among the multitude"]
+    why: David promises to praise God aloud before many people, because God takes the side of the needy.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "109:30", sentence: "In confidence that God's blessing would come on him, and confusion and shame on his enemies ( Psa 73:13 ), he ceases to regard their curses, and anticipates a season of joyful and public thanksgiving; for God is near to protect ( Psa 16:8 ; 34:6 ) the poor from all unrighteous judges who may condemn him."}
+    search: praise
+  - at: 109:30-31
+    theme: thanksgiving
+    grade: direct
+    quotes: ["I will give great thanks to the LORD with my mouth"]
+    why: Still under attack, David promises great and open thanks to the LORD, because God will stand beside the needy and save him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "109:30", sentence: "In confidence that God's blessing would come on him, and confusion and shame on his enemies ( Psa 73:13 ), he ceases to regard their curses, and anticipates a season of joyful and public thanksgiving; for God is near to protect ( Psa 16:8 ; 34:6 ) the poor from all unrighteous judges who may condemn him."}
+    search: give thanks
+    safe: yes
+not_about:
+  abiding-in-christ: "'Remain' is said of God's silence, not of staying in Christ"
+  assurance-of-salvation: "Onlookers are to know God did this; nothing on assurance of being saved"
+  care-for-widows: "A curse that a man's wife be widowed; no care for widows here"
+  courage: "God stands at the needy man's side; no human act of courage"
+  forgiveness-of-sins: "Asks that a man be found guilty and not forgiven"
+  gods-love: "The love here is David's own, repaid with hatred"
+  guidance: "He asks for rescue, not for a way to go"
+  honesty: "Lies told against him, which is slander; no call to truthfulness"
+  judging-others: "Enemies condemn him; no teaching on judging one another"
+  loving-god: "Speaks of God's loving kindness, not of loving God"
+  repentance: "Asks that a prayer be counted sin; no one turns from sin"
+  shame: "Shame is asked for on accusers; none is lifted, and none leads to repentance"
+  suffering-for-christ: "Hated without cause, but not for his faith"
+excluded:
+  good-news-for-the-poor: "Its card keeps to Luke's announcement and leaves God's defence to justice-and-oppression"
+  knowing-god: "Its card bars 'that they may know' as forced acknowledgment, not knowing God"
+  the-name-of-god: "Its card leaves 'for your name's sake' to gods-holy-name"
+words_only: [adoption-as-gods-children, antichrist, deity-of-christ, delight-in-the-word, do-not-lose-heart, false-prophets, god-sees-my-suffering, godly-marriage, joy-in-the-lord, justification-by-faith, loving-others, obedience-to-the-word, remembrance-and-memorials, seeking-god, servant-of-the-lord, studying-the-word, the-breath-of-life]
+torrey_no:
+  "Children @9": "A curse wished on a wicked man's children, not teaching about children or parents"
+  "Children @10": "A curse wished on a wicked man's children, not teaching about children or parents"
+  "Swearing, Profane @17": "Cursing other people, not an oath or a vow before God"
+  "Swearing, Profane @18": "Cursing other people, not an oath or a vow before God"
+  "Slander @20": "Names what is asked for slanderers; the slandered are served by 1-5 and 26-31"
+proposals:
+  - "speaker: Clarke reads verses 6-19 as the enemies' curses against David. The text does not mark a change of speaker, and Peter cites verse 8 as Scripture, so I wrote faithful-person; a line in the speakers' list would help."
+  - "messianic-prophecy: Acts 1:20 cites 109:8 of Judas, not of Christ, so I made no record there."
+  - "individual-responsibility: 109:9-15 asks that children bear a father's guilt. It is a plea, not God's law (Ezekiel 18:20), and should never answer a search on generational curses."

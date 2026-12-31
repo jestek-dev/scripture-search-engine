@@ -1,0 +1,169 @@
+book: Ecclesiastes
+chapter: 3
+units:
+  - [1, 8, "A season for everything, from birth to death, weeping to dancing"]
+  - [9, 11, "Man toils; God makes all beautiful in its time, past man's finding out"]
+  - [12, 15, "Rejoice, do good, receive God's gift; his work stands forever"]
+  - [16, 17, "Wickedness sits in the courts, but God will judge"]
+  - [18, 22, "Man dies as animals die; so let him rejoice in his works"]
+records:
+  - at: 3:1-15
+    theme: providence
+    grade: central
+    quotes: ["For everything there is a season, and a time for every purpose under heaven", "I know that whatever God does, it shall be forever"]
+    why: Every season of life has its time, God makes each beautiful in its time, and what he does stands, though man cannot find out the whole of it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general, "the sons of men" (3:10)
+    reach: It is said of every human life; it does not tell a reader why a certain thing happened.
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "3:1", sentence: "God by his providence governs the world, and has determined particular things and operations to particular times."}
+      - {id: mhc, locator: "3:11", sentence: "There is a wonderful harmony in the divine Providence and all its disposals, so that the events of it, when they come to be considered in their relations and tendencies, together with the seasons of them, will appear very beautiful, to the glory of God and the comfort of those that trust in him."}
+    search: god is in control
+    names: ["a time for everything"]
+    safe: yes
+    not_for: ["my child died", "is it my time to die"]
+    label: [election, not-cited-for-a-side]
+  - at: 3:16-17
+    theme: divine-judgment
+    grade: central
+    quotes: ["God will judge the righteous and the wicked"]
+    why: The Preacher sees wickedness sitting where justice should be and answers it with the certainty that God will judge righteous and wicked in his time.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who sees courts do wrong
+    reach: God's judgment is said to cover every purpose and every work.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Judgment, The", point: "Predicted in the Old Testament", other_points: ["The righteous and wicked."]}
+      - {id: jfb, locator: "3:17", sentence: "There is a coming judgment in which God will vindicate His righteous ways."}
+    search: gods judgment
+    safe: yes
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 3:16-17
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["in the place of justice, that wickedness was there"]
+    why: In the very place of justice he finds wickedness; no human court puts it right in these verses, but God will judge.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who sees courts do wrong
+    reach: Corrupt judgment is spoken of in general, "under the sun".
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Injustice, point: "Judge with."}
+      - {id: mhc, locator: "3:16", sentence: "Not only from the persons that sat in judgment, but even in the places where judgment was, in pretence, administered, and righteousness was expected, there was iniquity; men met with the greatest wrongs in those courts to which they fled for justice."}
+    search: justice in the bible
+    question: society.justice-and-oppression
+    safe: yes
+  - at: 3:18
+    theme: testing
+    grade: supporting
+    quotes: ["God tests them, so that they may see that they themselves are like animals"]
+    why: God tests people so that they see how frail they are; one clause on the way to the Preacher's point that all must die.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: the sons of men
+    reach: Said of people in general, not of a believer's faith being refined.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:9-13
+    theme: work-and-diligence
+    grade: supporting
+    quotes: ["What profit has he who works in that in which he labors?", "enjoy good in all his labor, is the gift of God"]
+    why: Toil brings no profit of its own, yet to enjoy good in one's labor is God's gift; the verses are about God's times and gifts, not diligence.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who labors
+    reach: Said of "every man" (3:13).
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:9-10
+    theme: vanity-of-life
+    grade: supporting
+    quotes: ["What profit has he who works in that in which he labors?"]
+    why: After the list of times he asks again what a man gains by his toil, and calls it a burden God has given; 3:11-13 go on to answer.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who labors
+    reach: The question of 1:3 asked again for people in general.
+    polarity: laments
+    because: not-the-main-subject
+  - at: 3:12
+    theme: good-works
+    grade: supporting
+    quotes: ["to do good as long as they live"]
+    why: To rejoice and to do good while life lasts is the best a person can do; one phrase, with nothing on grace as the root of good works.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: General counsel for a lifetime, not a way to be saved.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:1-8
+    theme: grief-and-loss
+    grade: supporting
+    quotes: ["a time to weep, and a time to laugh; a time to mourn, and a time to dance"]
+    why: Weeping and mourning have their own time among the seasons of life; the poem allows them and does not comfort the mourner.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: True of every life; it does not say when mourning ought to end.
+    polarity: supports
+    because: not-the-main-subject
+    not_for: ["when will i stop grieving", "my child died"]
+  - at: 3:7
+    theme: taming-the-tongue
+    grade: supporting
+    quotes: ["a time to keep silence, and a time to speak"]
+    why: Silence and speech each have their right time; one pair in a list of the seasons of life.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: A general saying, true of anyone's words.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:19-21
+    theme: the-breath-of-life
+    grade: supporting
+    quotes: ["Who knows the spirit of man, whether it goes upward"]
+    why: Seen from under the sun, man and animal have one breath and one dust, and he asks who knows where man's spirit goes; 12:7 will answer.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: What can be seen of death from this side; not a teaching that nothing is left of a person.
+    polarity: objects
+    because: not-the-main-subject
+    label: [nature-of-hell, not-cited-for-a-side]
+not_about:
+  fear-not: people should fear before God here; it is the opposite sense
+  gathering-together: a time to "build up" walls, not believers meeting
+  gods-love: the "time to love" is human love, not the love of God
+  grace-not-earned: the gift is food and gladness in labor, not salvation
+  judging-others: God judges here; nothing on people judging one another
+  knowing-god: he knows that God's work lasts; not knowing God himself
+  peace-of-god: peace set against war between peoples, not peace of heart
+  prayer-for-healing: the "time to heal" is one of a list; nobody prays
+  salvation: the "time to be born" is natural birth
+  seeking-god: God seeks what is past; nobody seeks God
+  spiritual-gifts: the gift is enjoying one's food and labor, not a gift of the Spirit
+  the-first-and-the-last: from beginning to end is said of God's work, not as his title
+link_enough:
+  mortality: "3:12 says to do good while life lasts; death itself is taught in 3:19-21"
+words_only: [creation, do-not-lose-heart, false-prophets, god-sees-my-suffering, harmony-with-others, loving-god, serious-illness-and-dying, spiritual-warfare, walking-by-the-spirit]
+torrey_no:
+  "Life, Natural @12": counsel to do good while alive; death and breath come at 3:19
+proposals:
+  - "3:8 'a time for war' and 3:3 'a time to kill' say what happens in life, not what is right; they should not answer a search on whether war or killing is allowed."
+  - "3:19-21 is the Preacher's view from under the sun; for a search on whether animals or people have souls it needs 12:7 beside it."

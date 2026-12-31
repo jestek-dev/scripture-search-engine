@@ -1,0 +1,89 @@
+book: Ecclesiastes
+chapter: 1
+units:
+  - [1, 3, "The Preacher's thesis: all is vanity; what does a man gain from his labor?"]
+  - [4, 11, "Generations, sun, wind and rivers go round; nothing is new, nobody is remembered"]
+  - [12, 18, "The king searches by wisdom and finds chasing after wind, and grief"]
+records:
+  - at: 1:2-11
+    theme: vanity-of-life
+    grade: central
+    quotes: ["Vanity of vanities, all is vanity", "there is no new thing under the sun"]
+    why: The Preacher states his thesis, that all is vanity, and proves it from a world that goes round and round and forgets everyone who has lived in it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who looks for lasting gain from life under the sun
+    reach: The book speaks to people in general; it is true of life under the sun, and the book goes on to 12:13.
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:4", sentence: "To prove the vanity of all things under the sun, and their insufficiency to make us happy, Solomon here shows, 1."}
+    consulted: {kd: "agrees: he preaches the vanity of all earthly things", jfb: "agrees: vain when put in the place of God"}
+    search: vanity of vanities
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "read alone it agrees that nothing is gained by living and that nobody will be remembered"
+      spiritual-despair: "it gives the emptiness and, in these verses, no word of God"
+  - at: 1:12-18
+    theme: vanity-of-life
+    grade: direct
+    quotes: ["all is vanity and a chasing after wind", "I perceived that this also was a chasing after wind"]
+    why: The king searches out all that is done under the sky and finds that even great wisdom ends in chasing wind and in more sorrow.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who hopes that knowing more will make life whole
+    reach: The king tells his own search as a lesson for every reader.
+    polarity: supports
+    sources:
+      - {id: kd, locator: "1:15", sentence: "Having now gained such a result in his investigation and research by means of wisdom, he reaches the conclusion that wisdom itself is nothing."}
+    consulted: {jfb: "limits it to speculative knowledge of man's ways, not all wisdom"}
+    search: chasing after wind
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "calls life a burden God gave to afflict people, and says the crooked cannot be made straight"
+      spiritual-despair: "God appears here only as the giver of the burden"
+  - at: 1:16-18
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["For in much wisdom is much grief"]
+    why: The wisest king in Jerusalem finds that wisdom gained by his own search brings grief with it; a limit on wisdom, not a word on God giving it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who seeks wisdom as life's gain
+    reach: A general saying about human wisdom, true of readers now.
+    polarity: objects
+    because: not-the-main-subject
+  - at: 1:3
+    theme: work-and-diligence
+    grade: supporting
+    quotes: ["What does man gain from all his labor"]
+    why: The Preacher asks what lasting gain a man has from all his toil under the sun; his subject is life's emptiness, and labor is his example.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who labors under the sun
+    reach: A general question about toil, taken up again in 2:22 and 3:9 and met in 2:24.
+    polarity: objects
+    because: not-the-main-subject
+  - at: 1:4
+    theme: mortality
+    grade: supporting
+    quotes: ["One generation goes, and another generation comes"]
+    why: People pass away generation after generation while the earth they lived on stays; it is the first proof of vanity, not a teaching on death itself.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: True of every generation.
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  abiding-in-christ: the earth "remains"; nothing on union with Christ
+  god-looks-at-the-heart: the Preacher searches the world; God does not search him
+  grief-and-loss: sorrow that comes with knowledge, not mourning for someone lost
+  seeking-god: he seeks to understand what is done under the sky, not God
+words_only: [creation, deity-of-christ, god-reigns, knowing-god, new-creation, new-heaven-and-earth, obedience-to-the-word, restoration, running-from-god, servant-of-the-lord, studying-the-word]
+proposals:
+  - "A speaker 'preacher' for Ecclesiastes: he is not the narrator who introduces him in 1:2, and no fixed speaker fits; 'narrator' is written for want of one."

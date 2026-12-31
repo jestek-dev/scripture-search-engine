@@ -1,0 +1,270 @@
+book: Revelation
+chapter: 20
+units:
+  - [1, 3, "An angel binds Satan and shuts him in the abyss"]
+  - [4, 6, "Those killed for Jesus live and reign with him; the second death cannot touch them"]
+  - [7, 10, "Satan, released, deceives the nations again; fire falls and he is thrown down"]
+  - [11, 15, "The great white throne: the dead are judged, and Death itself is destroyed"]
+records:
+  - at: 20:1-3
+    theme: satan
+    grade: central
+    quotes: ["the dragon, the old serpent, who is the devil and Satan, who deceives the whole inhabited earth"]
+    why: "John names the dragon as the old serpent, the devil and Satan, the deceiver of the whole earth, and sees one angel from heaven bind him and shut him away."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Titles and Names of the Devil, point: "Old serpent", other_points: ["Dragon"]}
+      - {id: mhc, locator: "20:2", sentence: "Neither the strength of the dragon, nor the subtlety of the serpent, was sufficient to rescue him out of the hands of Christ; he caught hold, and kept his hold."}
+    search: who is satan in the bible
+    question: god.satan-and-demons
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 20:7-10
+    theme: satan
+    grade: central
+    quotes: ["he will come out to deceive the nations", "The devil who deceived them was thrown into the lake of fire"]
+    why: "Satan, let out, does what he always did and deceives the nations into war, but fire falls from God and the deceiver himself is thrown into the lake of fire."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "Shall be condemned at the judgment", other_points: ["Deceived by."]}
+      - {id: clarke, locator: "20:10", sentence: "And the devil - was cast onto the lake - Before Satan was bound, that is, his power was curtailed and restrained; now, he is cast into the lake of fire, his power being totally taken away."}
+    search: the devil in the bible
+    question: god.satan-and-demons
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 20:7-10
+    theme: spiritual-warfare
+    grade: direct
+    quotes: ["They went up over the width of the earth and surrounded the camp of the saints and the beloved city"]
+    why: "Satan gathers the nations to war against God's people, and it is God who ends it, with fire from heaven."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "Shall be condemned at the judgment", other_points: ["Deceived by."]}
+    consulted: {mhc: "says that Satan stirs the nations to war with the saints; read of the church's troubles"}
+    search: battle in the heavenly realms
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 20:1-3
+    theme: spiritual-warfare
+    grade: supporting
+    quotes: ["He seized the dragon, the old serpent, who is the devil and Satan"]
+    why: "An angel from heaven seizes and binds the dragon, who cannot resist."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:7-10
+    theme: divine-judgment
+    grade: direct
+    quotes: ["Fire came down out of heaven from God and devoured them"]
+    why: "God judges the last rebellion: fire falls on the armies that surround his people, and the devil who deceived them is thrown into the lake of fire."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "20:9", sentence: "It is sufficient to know that the destruction of these last foes of God and the church will be certain and entire."}
+    search: gods judgment
+    safe: yes
+    not_for: ["am i going to hell"]
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 20:7-10
+    theme: hell
+    grade: supporting
+    quotes: ["tormented day and night forever and ever"]
+    why: "The devil is thrown into the lake of fire with the beast and the false prophet, and their torment there has no end."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    not_for: ["am i going to hell"]
+    label: [nature-of-hell, eternal-conscious-punishment]
+    because: not-the-main-subject
+  - at: 20:13-15
+    theme: hell
+    grade: central
+    quotes: ["This is the second death, the lake of fire", "If anyone was not found written in the book of life, he was cast into the lake of fire"]
+    why: "Hades gives up its dead to be judged; then Death, Hades and all whose names are not in the book of life are thrown into the lake of fire, called the second death."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Hell, point: "A lake of fire."}
+      - {id: clarke, locator: "20:14", sentence: "This is the second death - The first death consisted in the separation of the soul from the body for a season; the second death in the separation of body and soul from God for ever."}
+    search: hell
+    question: death.judgment-and-hell
+    safe: no
+    unsafe_for: {spiritual-despair: "one who fears being lost reads only the sentence, and no way to be saved", illness-and-loss: "a mourner whose loved one did not believe is shown the lake of fire", suicide-and-self-harm: "one near death, or grieving a suicide, may hear a verdict"}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 20:4-6
+    theme: resurrection-of-the-dead
+    grade: direct
+    quotes: ["Blessed and holy is he who has part in the first resurrection", "Over these, the second death has no power"]
+    why: "John sees people who were killed for Jesus alive and reigning with him, and calls blessed all who share in the first resurrection, for the second death cannot touch them."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection, The", point: "Blessedness of those who have part in the first"}
+    consulted: {mhc: "reads it of a spiritual resurrection, which is one side of the dispute", barnes: "argues against a bodily rising here, which is one side of the dispute"}
+    search: resurrection of the dead
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 20:11-15
+    theme: resurrection-of-the-dead
+    grade: supporting
+    quotes: ["The sea gave up the dead who were in it"]
+    why: "All the dead, small and great, from the sea and from Hades, stand before God to be judged."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    not_for: ["my son drowned"]
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:4-6
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["they will be priests of God and of Christ, and will reign with him"]
+    why: "Those who died for their witness to Jesus and would not worship the beast live and reign with Christ, and serve as priests of God."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Reward of Saints, The", point: "Reigning with Christ."}
+      - {id: mhc, locator: "20:4", sentence: "Those who suffer with Christ shall reign with Christ; they shall reign with him in his spiritual and heavenly kingdom, in a glorious conformity to him in wisdom, righteousness, and holiness, beyond what had been known before in the world."}
+    search: eternal reward
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 20:4-6
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["those who had been beheaded for the testimony of Jesus and for the word of God"]
+    why: "John sees that those beheaded for their testimony to Jesus are not lost: they live and reign with him."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:4-6
+    theme: blessing
+    grade: supporting
+    quotes: ["Blessed and holy is he who has part in the first resurrection"]
+    why: "The one called blessed here is the one over whom the second death has no power."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:4-6
+    theme: priesthood
+    grade: supporting
+    quotes: ["they will be priests of God and of Christ"]
+    why: "Those who share in the first resurrection will be priests of God and of Christ."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:1-3
+    theme: angels
+    grade: supporting
+    quotes: ["an angel coming down out of heaven, having the key of the abyss"]
+    why: "An angel comes from heaven with a key and a chain and binds Satan."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:1-3
+    theme: resisting-the-devil
+    grade: supporting
+    quotes: ["He seized the dragon, the old serpent, who is the devil and Satan"]
+    why: "The devil can be seized, chained and shut away at heaven's command; his power has a limit."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:7-10
+    theme: antichrist
+    grade: supporting
+    quotes: ["where the beast and the false prophet are also"]
+    why: "The beast and the false prophet are already in the lake of fire when the devil is thrown there."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:11-15
+    theme: individual-responsibility
+    grade: supporting
+    quotes: ["They were judged, each one according to his works"]
+    why: "Each of the dead is judged by what is written of his own works."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    not_for: ["am i going to hell"]
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 20:11-15
+    theme: mortality
+    grade: supporting
+    quotes: ["Death and Hades were thrown into the lake of fire"]
+    why: "Death gives up its dead and is itself destroyed."
+    speakers: [narrator]
+    treated: affirmed
+    mode: vision
+    polarity: supports
+    not_for: ["am i going to hell"]
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  deity-of-christ: Jesus is named with God, but nothing is said of who he is
+  false-prophets: the false prophet is already judged; no test of a prophet is given
+  god-reigns: the saints reign with Christ here; the throne of 20:11 is for judging
+  holiness: "\"Holy\" describes those raised; there is no call to be holy"
+  honor-the-son: the martyrs refused the beast's worship; honor to Jesus is not taught
+  image-of-god: "\"Image\" is the beast's idol, not God's image in people"
+  judging-others: God judges the dead; nothing on people judging one another
+  nations-and-peoples: the nations are deceived and gathered; not where they came from
+  rest-for-the-weary: "\"The rest of the dead\" means the others, not rest for the tired"
+  resurrection: it is the martyrs who live; Jesus' own resurrection is not told
+  second-coming: Christ's coming is not told in this chapter; it shows reign and judgment
+  self-deception: Satan deceives the nations; no one deceives himself
+  serious-illness-and-dying: Death is judged in a scene of verdict; no comfort for the dying
+  studying-the-word: the martyrs died for God's word; nothing on studying it
+  work-and-diligence: people are judged by their deeds; nothing on daily labor
+  worship: they refused to worship the beast; the worship of God is not described
+  zion-city-of-god: "\"The beloved city\" is only where the armies gather; Zion is not named"
+words_only: [generosity, sabbath-rest, walking-in-the-light]
+torrey_no:
+  "Confessing Christ @4": they died for their testimony; how to share faith is not taught
+  "Judgment, The @4": the thrones open a scene of reigning; God's judgment of evil comes later
+  "Death, Eternal @6": the promise is escape; the lake of fire itself is described later
+  "Second Coming of Christ, The @6": they reign with Christ; his coming is not told here
+  "Second Coming of Christ, The @11": the last judgment is shown; Christ's coming is not told here
+  "Privileges of Saints @15": the verse speaks of those not written there, not of a believer's worth
+proposals:
+  - "20:12-15 judges by works, yet names the book of life. A search on being saved by works should not land here alone; John 5:24 or Romans 8:1 should stand near it."
+questions_for_jesse:
+  - "divine-judgment's existing hand link 20:11-15 would be safe: no by section 4 (spiritual despair, a mourner of an unbeliever); a hand link carries no such mark."

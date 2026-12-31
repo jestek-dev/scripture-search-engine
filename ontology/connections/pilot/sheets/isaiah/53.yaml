@@ -1,0 +1,195 @@
+book: Isaiah
+chapter: 53
+units:
+  - [1, 3, "Few believed it: he looked like nothing, and we despised and shunned him"]
+  - [4, 6, "The confession: he carried what was ours, and the LORD laid our sin on him"]
+  - [7, 9, "Oppressed and innocent, he went silent to death and was buried"]
+  - [10, 12, "The LORD's purpose: after his offering for sin he lives, justifies many and is honoured"]
+records:
+  - at: 53:4-12
+    theme: the-cross
+    grade: central
+    quotes: ["the LORD has laid on him the iniquity of us all", "When you make his soul an offering for sin", "yet he bore the sins of many"]
+    why: The innocent servant is pierced and dies for the sins of others, because the LORD laid their guilt on him and he poured out his own life for them.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Foretold"}
+      - {id: torrey, locator: "Death of Christ, The", point: "Appointed by God", other_points: ["Foretold", "Was undeserved", "In the company of malefactors", "Was voluntary"]}
+      - {id: mhc, locator: "53:5", sentence: "It was for our good, and in our stead, that Jesus Christ suffered."}
+    consulted: {kd: "agrees: our sins, taken on himself, caused his death"}
+    search: jesus died for our sins
+    safe: yes
+    not_for: ["why has god not healed me", "my father beat me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+    names: ["suffering servant"]
+    question: god.jesus
+    fulfils: [nt-cites, "1 Peter 2:22-25"]
+  - at: 53:6
+    theme: sin
+    grade: direct
+    quotes: ["All we like sheep have gone astray", "Everyone has turned to his own way"]
+    why: Everyone, without exception, has wandered off and chosen his own way, and the verse says so while telling where the LORD put that guilt.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Fall of Man, The", point: "Turned to his own way."}
+      - {id: mhc, locator: "53:6", sentence: "We have all sinned, and have come short of the glory of God ( v. 6 ): All we like sheep have gone astray, one as well as another."}
+    search: what is sin
+    safe: yes
+    fulfils: [nt-cites, "1 Peter 2:24-25"]
+  - at: 53:11
+    theme: justification-by-faith
+    grade: direct
+    quotes: ["My righteous servant will justify many by the knowledge of himself"]
+    why: God says that his righteous servant will make many people right with him, through knowing the servant, and that he does it by bearing their sins.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Justification Before God, point: "Promised in Christ"}
+      - {id: kd, locator: "53:11", sentence: "Because our righteousness has its roots in the forgiveness of sins, as an absolutely unmerited gift of grace without works, the prophecy returns once more from the justifying work of the Servant of God to His sin-expunging work as the basis of all righteousness: “He shall bear their iniquities.”"}
+    search: made right with god
+    safe: yes
+    fulfils: [nt-echoes, "Romans 5:18-19"]
+  - at: 53:10-12
+    theme: resurrection
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["He will prolong his days", "he will see the light and be satisfied"]
+    why: The servant who has died and been buried is afterwards said to live on, see the light and share the spoil; how he lives again is not told.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+  - at: 53:3-12
+    theme: humble-exaltation
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["He was despised and rejected by men", "Therefore I will give him a portion with the great"]
+    why: The one whom people despised, who did not open his mouth and gave up his life, is given by God a place among the great because of it.
+    speakers: [prophet-or-apostle-teaching, god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 53:3-9
+    theme: suffering-of-the-righteous
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["yet we considered him plagued, struck by God, and afflicted", "although he had done no violence"]
+    why: People took the servant's pain as God's verdict on him and were wrong, for he had done no wrong and suffered for theirs; his case is his own, not every sufferer's.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 53:7-9
+    theme: suffering-for-christ
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["yet when he was afflicted he didn’t open his mouth"]
+    why: Christ suffered unjustly and in silence for the sins of others; Peter sets him before believers who suffer for doing right.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    fulfils: [nt-cites, "1 Peter 2:21-23"]
+    not_for: ["my husband beats me", "should i keep quiet about abuse"]
+  - at: 53:7
+    theme: patience
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["As a lamb that is led to the slaughter"]
+    why: The servant bears oppression without a word, of his own will, on the way to dying for others; it is his offering, not a rule that the wronged stay silent.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    fulfils: [nt-cites, "Acts 8:32-35"]
+    not_for: ["my husband beats me", "should i keep quiet about abuse"]
+  - at: 53:4-5
+    theme: prayer-for-healing
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Surely he has borne our sickness", "by his wounds we are healed"]
+    why: The servant bears sickness and sin, and by his wounds there is healing; Matthew quotes this of Jesus healing the sick, and Peter of being healed from our sins.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    fulfils: [nt-cites, "Matthew 8:16-17"]
+    not_for: ["why has god not healed me", "guaranteed healing"]
+  - at: 53:5
+    theme: peace-of-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["The punishment that brought our peace was on him"]
+    why: Peace with God was won for us by what the servant suffered; it is the ground of a quiet heart, and the verse is about how it was won.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 53:12
+    theme: prayer
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["made intercession for the transgressors"]
+    why: The servant, counted among wrongdoers and bearing their sins, pleads with God for them.
+    speakers: [god]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    fulfils: [nt-cites, "Luke 22:37"]
+  - at: 53:1-3
+    theme: sharing-your-faith
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Who has believed our message?"]
+    why: The message about the servant was met with unbelief, because he did not look like anyone great; Paul quotes this when hearers do not accept the gospel.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: laments
+    fulfils: [nt-cites, "Romans 10:16"]
+  - at: 53:9
+    theme: honesty
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["nor was any deceit in his mouth"]
+    why: Among the marks of the servant's innocence is that he never deceived anyone; Peter says it of Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    fulfils: [nt-cites, "1 Peter 2:22"]
+not_about:
+  guidance: "The LORD's pleasure here is his purpose in the servant, not direction for a reader"
+  serious-illness-and-dying: "The servant is put to death; nothing on God beside the dying"
+excluded:
+  sacrifice-and-atonement: "Its card keeps to the ritual; the servant's offering for sin is the-cross's"
+words_only: [antichrist, god-sees-my-suffering, harmony-with-others, knowing-god, prosperity-of-the-wicked, repentance, wrestling-with-god]
+torrey_no:
+  "Titles and Names of Christ @1": "The LORD's arm is his power at work, not an I am title"
+  "Offence @1": "Unbelief at the servant's lowliness, not matters left to conscience"
+  "Prophecies Respecting Christ @2": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+  "Human Nature of Christ, The @3": "Shows a suffering man; does not say that God became man"
+  "Jews, The @3": "The speakers confess that they despised him; nothing on God's plan for Israel"
+  "Prophecies Respecting Christ @3": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+  "Scorning and Mocking @3": "Christ himself is despised here; believers' suffering is recorded at 53:7-9"
+  "Human Nature of Christ, The @4": "Shows him bearing suffering; does not say that God became man"
+  "Prophecies Respecting Christ @4": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+  "Prophecies Respecting Christ @7": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+  "Revenge @7": "He is silent under oppression; nothing is said of taking or leaving revenge"
+  "Prophecies Respecting Christ @9": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+  "Prophecies Respecting Christ @12": "The card of messianic-prophecy leaves Isaiah 42-53 to other themes"
+proposals:
+  - "servant-of-the-lord: the whole song, 52:13-53:12, is graded in Isaiah 52, where it begins."
+  - "messianic-prophecy: the New Testament cites this chapter of Christ at least six times, and Torrey files ten points here under that heading, yet the card shuts it out."

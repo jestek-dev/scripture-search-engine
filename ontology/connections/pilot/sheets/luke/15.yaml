@@ -1,0 +1,304 @@
+book: Luke
+chapter: 15
+units:
+  - [1, 7, "Accused of eating with sinners, Jesus tells of the shepherd who seeks his lost sheep and rejoices"]
+  - [8, 10, "The woman seeks her lost coin; joy before the angels over one sinner repenting"]
+  - [11, 16, "The younger son takes his share, wastes it in a far country, and goes hungry"]
+  - [17, 24, "He comes to himself and goes home; his father runs to him and restores him"]
+  - [25, 32, "The elder son is angry and stays outside; his father comes out and pleads with him"]
+records:
+  - at: 15:3-7
+    theme: repentance
+    grade: central
+    quotes: ["there will be more joy in heaven over one sinner who repents"]
+    why: Christ answers those who murmur at his company by telling of a sought and carried sheep, and says heaven rejoices over one sinner who repents.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "There is joy in heaven over one sinner brought to"}
+      - {id: mhc, locator: "15:7", sentence: "The pleasure that God takes in repenting returning sinners."}
+    search: repentance
+    safe: yes
+    names: ["lost sheep"]
+    question: god.repentance-and-forgiveness
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 15:8-10
+    theme: repentance
+    grade: central
+    quotes: ["joy in the presence of the angels of God over one sinner repenting"]
+    why: The woman searches until she finds her coin, and Christ says there is the same joy before the angels over one sinner repenting.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "There is joy in heaven over one sinner brought to"}
+    consulted: {barnes: "agrees: joy at the recovery of a single sinner"}
+    search: repentance
+    safe: yes
+    names: ["lost coin"]
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 15:17-24
+    theme: repentance
+    grade: central
+    quotes: ["I will get up and go to my father", "Father, I have sinned against heaven and in your sight"]
+    why: The son comes to himself, goes home and confesses his sin, and his father runs to meet him and restores him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "The Prodigal Son.", other_points: ["Illustrated"]}
+    consulted: {mhc: "agrees: God readily receives great sinners upon their repentance"}
+    search: repent and turn to god
+    safe: yes
+    not_for: ["my son died", "my dad hits me and i ran away"]
+    question: god.repentance-and-forgiveness
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 15:3-7
+    theme: gods-love
+    grade: central
+    quotes: ["go after the one that was lost, until he found it", "he carries it on his shoulders, rejoicing"]
+    why: Christ explains his own welcome of sinners by a shepherd who goes after one lost sheep until he finds it and rejoices over it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Joy of God Over His People, The", point: "Repentance."}
+      - {id: mhc, locator: "15:4", sentence: "The care the God of heaven takes of poor wandering sinners."}
+    search: god rejoices over you
+    safe: yes
+    question: god.who-god-is
+  - at: 15:8-10
+    theme: gods-love
+    grade: central
+    quotes: ["seek diligently until she found it", "Rejoice with me, for I have found the drachma"]
+    why: The woman's careful search and gladness over one coin picture how heaven seeks and rejoices over a single sinner.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Joy of God Over His People, The", point: "Repentance."}
+    consulted: {jfb: "agrees: the joy is properly the Great Owner's own"}
+    search: god rejoices over you
+    safe: yes
+  - at: 15:20-24
+    theme: gods-love
+    grade: central
+    quotes: ["ran, fell on his neck, and kissed him", "He was lost and is found"]
+    why: While the son is still far off his father sees him, runs, embraces him and calls for a feast, as God receives a sinner who returns.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Joy of God Over His People, The", point: "Illustrated"}
+      - {id: barnes, locator: "15:22", sentence: "They are beautifully thrown in to fill up the narrative, and to express with more force the general truth that God will treat returning penitents with mercy and with love."}
+    search: god loves you
+    safe: yes
+    not_for: ["my son died", "my dad hits me and i ran away"]
+    question: god.who-god-is
+  - at: 15:18-24
+    theme: mercy
+    grade: central
+    quotes: ["his father saw him and was moved with compassion"]
+    why: The son owns that he is unworthy; his father, moved with compassion, answers with an embrace, a robe, a ring and a feast.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Mercy of God, The", point: "To repentant sinners."}
+      - {id: mhc, locator: "15:20", sentence: "But it is chiefly designed to set forth the grace and mercy of God to poor sinners that repent and return to him, and his readiness to forgive them."}
+    search: mercy and compassion
+    safe: yes
+    not_for: ["my son died", "my dad hits me and i ran away"]
+  - at: 15:18-24
+    theme: forgiveness-of-sins
+    grade: direct
+    quotes: ["Father, I have sinned against heaven and in your sight", "Bring out the best robe and put it on him"]
+    why: The son confesses his sin and is received as a son; the word forgive is not used, but the father's welcome shows it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Pardon, point: "Illustrated"}
+    consulted: {clarke: "agrees: the father's readiness to forgive his disobedient son"}
+    search: confess your sins
+    safe: yes
+    not_for: ["my son died", "my dad hits me and i ran away"]
+    question: god.repentance-and-forgiveness
+  - at: 15:17-24
+    theme: relapse-and-restoration
+    grade: direct
+    quotes: ["when he came to himself", "He was lost and is found"]
+    why: A son who has wasted everything turns home expecting a servant's place, and is given back a son's place.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:22", sentence: "When backsliders repent and do their first works, they shall be received and dressed in their first robes."}
+    search: back to my old ways
+    safe: yes
+    not_for: ["my son died", "my dad hits me and i ran away"]
+    question: emotions.guilt-and-the-past
+  - at: 15:3-7
+    theme: shepherds-and-the-flock
+    grade: direct
+    quotes: ["he carries it on his shoulders, rejoicing"]
+    why: Christ pictures God's search for sinners, and his own, as a shepherd going after one lost sheep and carrying it home.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "15:4", sentence: "Occurring again ( Mt 18:12-14 ); but there to show how precious one of His sheep is to the Good Shepherd; here, to show that the shepherd, though the sheep stray never so widely, will seek it out, and when he hath found, will rejoice over it."}
+    search: god as shepherd
+    safe: yes
+    label: [church-polity, not-cited-for-a-side]
+  - at: 15:25-32
+    theme: envy-and-jealousy
+    grade: direct
+    quotes: ["you never gave me a goat", "But he was angry and would not go in"]
+    why: The elder son resents the feast made for his brother, and his father answers that all he has is his and gladness is right.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "15:31", sentence: "We should not be envious at any favours that God may be pleased to bestow on others, Lk 15:32 ."}
+    search: sibling rivalry
+    question: emotions.jealousy-and-bitterness
+  - at: 15:25-32
+    theme: human-anger
+    grade: supporting
+    quotes: ["he was angry and would not go in"]
+    why: The elder son's anger keeps him outside the feast, and his father comes out to plead with him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:1-7
+    theme: grumbling-and-complaining
+    grade: supporting
+    quotes: ["The Pharisees and the scribes murmured"]
+    why: The Pharisees and scribes murmur at Christ for welcoming sinners, and he answers them with the shepherd's joy.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:25-32
+    theme: grumbling-and-complaining
+    grade: supporting
+    quotes: ["these many years I have served you"]
+    why: The elder son complains against his father's kindness to his brother, as the Pharisees murmured against Christ's.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:3-10
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["Rejoice with me, for I have found my sheep"]
+    why: The joy here is heaven's own over a sinner found, and the finder calls others to share it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:25-32
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["it was appropriate to celebrate and be glad"]
+    why: The father tells his elder son that it was right to be glad when the lost brother was found.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:17-24
+    theme: grace-not-earned
+    grade: supporting
+    quotes: ["Make me as one of your hired servants"]
+    why: The son means to ask for a hired servant's place, and his father gives him a robe, a ring and a feast instead.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:3-7
+    theme: salvation
+    grade: supporting
+    quotes: ["I have found my sheep which was lost"]
+    why: The lost sheep does not find its own way back; the shepherd seeks it, finds it and carries it home.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    label: [perseverance, not-cited-for-a-side]
+  - at: 15:20-24
+    theme: new-creation
+    grade: supporting
+    quotes: ["was dead and is alive again"]
+    why: The father says of the son who came home that he was dead and is alive again, a picture of a sinner brought back.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:13-24
+    theme: sin
+    grade: supporting
+    quotes: ["he wasted his property with riotous living", "I have sinned against heaven"]
+    why: The son's riotous living ends in want and hunger, and he names it sin against heaven before his father restores him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:13-24
+    theme: running-from-god
+    grade: supporting
+    quotes: ["traveled into a far country", "while he was still far off, his father saw him"]
+    why: The son goes far from his father, comes to want, and is met on the road when he turns home.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  caring-for-aging-parents: "The son is dying of hunger; no parent here is ill or old"
+  do-not-lose-heart: "He wanted to fill his belly; nothing here speaks to weariness in doing good"
+  friendship: "Friends are only called in to share the joy; friendship is not taught"
+  gods-provision: "The famine shows the son's want; God's supply of needs is not promised"
+  hope-in-despair: "Hunger brings the son home; the chapter does not speak to wanting to die"
+  presence-of-god: "The joy is in the presence of the angels; nearness to God is not taught"
+link_enough:
+  angels: "15:7 says joy in heaven; only 15:10, already linked, names the angels"
+words_only: [gods-protection, hunger-for-god, marriage-divorce-teaching, refuge-and-justice-for-the-oppressed, seeking-god, sojourners-and-strangers, the-house-of-god, the-ten-commandments, those-who-never-heard, wrestling-with-god]
+torrey_no:
+  "Humility of Christ, The @1": "his company with sinners shows mercy; his lowliness is not the point"
+  "Humility of Christ, The @2": "the charge is that he welcomes sinners; his lowliness is not discussed"
+  "Jews, The @2": "the verse is about sinners welcomed, not God's plan for Israel"
+  "Angels @7": "the verse says heaven and does not name angels; 15:10 does"
+  "Children @12": "an inheritance custom in the story, not teaching for parents or children"
+  "Afflictions Made Beneficial @16": "hunger brings him to himself, but nobody is said to have sent it"
+  "Afflictions Made Beneficial @21": "the verse is a confession; it does not speak of affliction as discipline"
+  "Servants @17": "hired men with bread are part of the story, not teaching on masters"
+  "Anger of God, The @18": "the father is never angry in this parable; he runs in compassion"
+  "Music @25": "music at a household feast, not praise or worship of God"
+  "Conversion @32": "the verse defends the feast; the turning itself is recorded at 15:17-24"
+proposals:
+  - "15:11-32 will be found by parents of a wayward child (question family.wayward-children). It is a picture of God's welcome, not a promise that the child will return; the row should say so."
+  - "15:20-24, 'was dead and is alive again', should stay out of searches about a child who has died; I named one under not_for."
+  - "Searches from a young person who fled a violent home should not be answered with 'I will get up and go to my father'; I named one under not_for."

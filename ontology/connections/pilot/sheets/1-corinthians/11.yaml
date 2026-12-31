@@ -1,0 +1,305 @@
+book: 1 Corinthians
+chapter: 11
+units:
+  - [1, 1, "Imitate me as I imitate Christ; the close of the argument in chapter 10"]
+  - [2, 16, "How men and women are to pray and prophesy in the assembly, and their dependence on each other"]
+  - [17, 22, "Paul rebukes a gathering split at the table, where the poor go hungry and are shamed"]
+  - [23, 26, "What Paul received from the Lord: the bread, the cup, and the Lord's death proclaimed"]
+  - [27, 34, "Examine yourself, discern the body, wait for one another; the Lord's judgment there is discipline"]
+records:
+  - at: "11:1"
+    theme: discipleship
+    grade: central
+    quotes: ["Be imitators of me, even as I also am of Christ."]
+    why: Paul tells the Corinthians to copy his life as he copies Christ's, so following a teacher is always measured by Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth, closing Paul's appeal to give up his own profit for others (10:33)
+    reach: a call to the whole church, bounded by "even as I also am of Christ"
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "11:1", sentence: "We are to follow Christ first, and earthly teachers only so far as they follow Christ."}
+    consulted: {mhc: "agrees; says no leader is to be followed further than he follows Christ"}
+    search: spiritual mentor
+    not_for: ["should i obey my pastor no matter what"]
+  - at: "11:1"
+    theme: leadership
+    grade: supporting
+    quotes: ["Be imitators of me, even as I also am of Christ."]
+    why: An apostle leads by a life others can copy, and only as far as he himself follows Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth
+    reach: Hebrews 13:7 likewise tells believers to imitate the faith of their leaders
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:2-16
+    theme: men-and-women-in-the-church
+    grade: central
+    quotes: ["every woman praying or prophesying with her head uncovered", "neither is the woman independent of the man, nor the man independent of the woman, in the Lord"]
+    why: Paul speaks of head and glory, of women and men praying and prophesying in the assembly and how each appears, and of neither being independent of the other in the Lord.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "11:2", sentence: "There can be little doubt that they had consulted him in their letter ( 1Cor 7:1 ) about the proper manner in which a woman ought to demean herself if she was called upon, under the influence of Divine inspiration, to utter anything in public."}
+    consulted: {clarke: "says praying and prophesying mean the same for the woman as for the man", mhc: "reads the passage for one side only, so not rested on"}
+    search: men and women in the church
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+  - at: 11:2-16
+    theme: worship
+    grade: supporting
+    quotes: ["Is it appropriate that a woman pray to God unveiled?"]
+    why: Paul gives directions for the way men and women appear when they pray and prophesy together before God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:2-16
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["the head of every man is Christ"]
+    why: Paul's argument about the assembly begins by naming Christ the head of every man, and God the head of Christ.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:8-12
+    theme: creation
+    grade: supporting
+    quotes: ["so a man also comes through a woman; but all things are from God"]
+    why: Paul recalls that the first woman came from man and every man since comes through a woman, and that all things are from God.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:17-22
+    theme: unity-of-the-church
+    grade: central
+    quotes: ["when you come together in the assembly, I hear that divisions exist among you"]
+    why: Paul will not praise a church whose divisions show at its own table, where one goes hungry while another is drunk.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Divisions, point: "Condemned in the church"}
+      - {id: jfb, locator: "11:18", sentence: 'The very ordinance instituted for uniting together believers in one body, was made an occasion of "divisions" (schisms). partly-- He hereby excepts the innocent.'}
+    search: divisions in the church
+  - at: 11:17-22
+    theme: gathering-together
+    grade: direct
+    quotes: ["you come together not for the better but for the worse"]
+    why: Meeting is not enough in itself; Paul says this church's meetings do harm, because each eats for himself and the poor are despised.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "11:17", sentence: "Your meetings, and your observance of the ordinances of the gospel, do not promote your edification, your piety, spirituality, and harmony; but tend to division, alienation, and disorder."}
+    search: meeting together
+    safe: yes
+  - at: 11:20-22
+    theme: empty-worship
+    grade: direct
+    quotes: ["it is not the Lord’s supper that you eat", "put them to shame who don’t have enough"]
+    why: They meet in the name of the Lord's supper, but Paul says it is not his supper they eat while they leave the poor hungry and shamed.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "11:20", sentence: "The meaning of this expression seems to be this: \"Though you come together professedly to worship God, and to partake of the Lord's Supper, yet this cannot be the real design which you have in view."}
+    consulted: {mhc: "calls it an abuse of the ordinance and a contempt of the poorer members"}
+    search: going through the motions
+  - at: 11:20-22
+    theme: favoritism
+    grade: supporting
+    quotes: ["put them to shame who don’t have enough"]
+    why: Those who have food eat first and shame those who have none, and Paul calls that despising God's assembly.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 11:20-22
+    theme: drunkenness
+    grade: supporting
+    quotes: ["One is hungry, and another is drunken."]
+    why: Paul names a drunken guest at the church's table as part of what he cannot praise.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [alcohol, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:17-34
+    theme: lords-supper
+    grade: central
+    quotes: ["you proclaim the Lord’s death until he comes", "let a man examine himself", "when you come together to eat, wait for one another"]
+    why: Paul sets the Lord's own words over a table that shamed the poor, and tells them to examine themselves, discern the body and wait for one another.
+    speakers: [prophet-or-apostle-teaching, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Communion of the Lord’s Supper, point: "Discern not the Lord’s body.", other_points: ["Instituted", "Object of", "Both bread and wine are necessary to be received in", "Are guilty of the body and blood of Christ.", "Self-examination commanded before partaking of", "Are visited with judgments."]}
+      - {id: barnes, locator: "11:23", sentence: "He wished evidently to bring before their minds the deeply affecting circumstances of his death; and thus to show them the utter impropriety of their celebrating the ordinance with riot and disorder."}
+    search: the lords supper
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    not_for: ["am i sick because i sinned", "am i too unworthy to take communion"]
+  - at: 11:23-26
+    theme: the-cross
+    grade: direct
+    quotes: ["This is my body, which is broken for you.", "you proclaim the Lord’s death until he comes"]
+    why: The Lord gives bread and cup as his body broken for them and the covenant in his blood, and every such meal proclaims his death.
+    speakers: [prophet-or-apostle-teaching, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Death of Christ, The", point: "Commemorated in the ordinance of the Lord’s supper"}
+      - {id: torrey, locator: "Atonement, The", point: "Commemorated in the Lord’s supper"}
+      - {id: clarke, locator: "11:26", sentence: "Ye do show the Lord's death - As in the passover they showed forth the bondage they had been in, and the redemption they had received from it; so in the eucharist they showed forth the sacrificial death of Christ, and the redemption from sin derived from it."}
+    search: christ died for us
+    safe: yes
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+  - at: 11:23-26
+    theme: remembrance-and-memorials
+    grade: direct
+    quotes: ["Do this in memory of me.", "as often as you drink, in memory of me"]
+    why: Twice the Lord says that the meal is to be kept in memory of him, so his church will go on remembering his death.
+    speakers: [prophet-or-apostle-teaching, christ]
+    treated: affirmed
+    mode: command
+    to: the disciples at the last supper
+    reach: Paul hands it on to the church at Corinth as received from the Lord, "until he comes"
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "11:25", sentence: "The Saviour knew how prone men would be to forget him; and he therefore appointed this ordinance as a means by which his memory should be kept up in the world."}
+    search: remember what god has done
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+  - at: 11:23-26
+    theme: second-coming
+    grade: supporting
+    quotes: ["you proclaim the Lord’s death until he comes"]
+    why: The meal has an end in view; the church keeps it only until the Lord comes.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:23-25
+    theme: covenant
+    grade: direct
+    quotes: ["This cup is the new covenant in my blood."]
+    why: The Lord himself names the cup the new covenant, and says that it stands in his own blood.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "11:25", sentence: "The meaning is, that this was the new compact or covenant which God was to make with man in contradistinction from that made through Moses."}
+    consulted: {jfb: "agrees; the new covenant is ratified by his blood"}
+    search: the new covenant
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 11:23-24
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["When he had given thanks, he broke it"]
+    why: On the night of his betrayal the Lord gave thanks over the bread that he called his broken body.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:23-24
+    theme: betrayal
+    grade: supporting
+    quotes: ["on the night in which he was betrayed took bread"]
+    why: Paul dates the supper by the betrayal; on that very night the Lord Jesus gave bread to his own.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:29-32
+    theme: the-lords-discipline
+    grade: central
+    quotes: ["when we are judged, we are disciplined by the Lord, that we may not be condemned with the world"]
+    why: Paul reads the sickness and deaths that followed the abuse of the supper as the Lord disciplining his own, so that they are not condemned with the world.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "11:32", sentence: "They should not be alarmed, therefore, as if there was no mercy for them; but they should rather regard their calamities as the chastening of the Lord on his own children, and as designed for their salvation."}
+    consulted: {mhc: "agrees; divine chastening is a sign of divine love", torrey: "files verse 32 under Condemnation, a heading not tied to this theme"}
+    search: the lord disciplines those he loves
+    safe: no
+    unsafe_for: {illness-and-loss: "a sick or bereaved person may hear that sickness or a death was punishment for sin", spiritual-despair: "a frightened believer may hear judgment eaten and drunk"}
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    not_for: ["why am i sick", "did god take my loved one because of sin"]
+  - at: 11:29-32
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["that we may not be condemned with the world"]
+    why: Paul sets the Lord's discipline of his own beside the condemnation that the world faces, and says that the one spares them the other.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 11:33-34
+    theme: harmony-with-others
+    grade: supporting
+    quotes: ["when you come together to eat, wait for one another"]
+    why: Paul's remedy for a quarrelling table is a plain courtesy; wait for the others before you eat.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers at Corinth, for their common meal
+    reach: "a direction for one church's table; its courtesy carries, as Romans 15:7 asks of all"
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  angels: '"Because of the angels" is a passing reason; nothing is said of them'
+  deity-of-christ: Verse 3 orders headship; it neither states nor denies that Christ is God
+  deliverance: '"Delivered" here means handed on to the church, not rescued'
+  forgiveness-of-sins: Guilt over the Lord's body is named; God's pardon is not spoken of
+  glory-of-god: Man as God's glory is a step in the covering argument, not God's own glory
+  guidance: '"Lord" and "will" are scattered; no word on being guided'
+  image-of-god: Verse 7 shown alone would seem to deny the woman what Genesis 1:27 gives her
+  judging-others: Verses 28-32 are about judging ourselves, not one another
+  knowing-god: Verse 3 wants them to know an order, not to know God
+  praise: Paul praises or refuses to praise the church; God's praise is not the subject
+  prayer: How those who pray appear, not how to pray
+  rest-for-the-weary: '"The rest" means the remaining matters'
+  serious-illness-and-dying: Sickness is named as discipline; nothing here comforts the dying
+  shame: Rebukes those who shame the poor; no one's shame is lifted here
+  surrender-to-god: The title "Lord" only; nothing on yielding to him
+words_only: [assurance-of-salvation, creation-testifies, do-not-lose-heart, honor-the-son, jesus-the-only-way, no-other-god, restoration, sharing-your-faith, sojourners-and-strangers, wrestling-with-god]
+torrey_no:
+  "Husbands @3": the assembly at prayer, not what husband and wife owe each other at home
+  "Strife @17": divisions of the whole assembly, which are unity-of-the-church's
+  "Strife @18": divisions of the whole assembly, which are unity-of-the-church's
+  "Reproof @17": Paul gives a rebuke; nothing on receiving one, nor on dealing with an offender
+  "Divisions @16": how the church answers the contentious over coverings, not divisions within it
+  "Discipline of the Church @34": Paul will settle other arrangements later; no one's sin is dealt with
+proposals:
+  - "Theme lacking: examining oneself (11:28, 11:31; 2 Corinthians 13:5). Torrey has the heading Self-Examination; no theme here takes it."
+  - "jehovahs-witness-evangelism: 11:3, 'the head of Christ is God', is often raised there; shown alone it could seem to deny Christ's deity. Keep it off deity-of-christ and trinity rows."

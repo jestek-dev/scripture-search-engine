@@ -1,0 +1,109 @@
+book: Psalms
+chapter: 137
+units:
+  - [1, 4, "Captives weep by Babylon's rivers, hang up their harps and will not sing Zion's songs for their tormentors"]
+  - [5, 6, "The singer binds himself never to forget Jerusalem, which he loves above his highest joy"]
+  - [7, 9, "He asks the LORD to remember Edom, and foretells that Babylon will be repaid in kind"]
+records:
+  - at: 137:1-9
+    theme: lament
+    grade: central
+    quotes: ["we wept, when we remembered Zion", "How can we sing the LORD’s song in a foreign land?", "Remember, LORD, against the children of Edom"]
+    why: A people torn from their city weep, cannot sing, refuse to forget, and bring their grief and their rage at the killers before the LORD without hiding any of it.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: jfb, locator: "137:1", sentence: "This Psalm records the mourning of the captive Israelites, and a prayer and prediction respecting the destruction of their enemies."}
+    consulted: {mhc: "agrees; heads the psalm The Sorrows of Captivity", clarke: "says the ending is no license for any act of cruelty"}
+    search: biblical lament
+    safe: no
+    unsafe_for:
+      illness-and-loss: "its last line pictures little children being killed, unbearable to a parent whose child has died"
+      abuse: "someone hurt as a child could hear Scripture calling violence to children happy"
+    names: [{name: "by the rivers of babylon", proposed: true}]
+  - at: 137:1-6
+    theme: sojourners-and-strangers
+    grade: direct
+    quotes: ["By the rivers of Babylon, there we sat down", "in a foreign land", "If I forget you, Jerusalem"]
+    why: Carried off to a land not their own and mocked there, God's people ache for home and will not let the foreign land make them forget where they belong.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "137:1", sentence: "They were posted by the rivers of Babylon, in a strange land, a great way from their own country, whence they were brought as prisoners of war."}
+    consulted: {kd: "adds that home-sickness kept the exiles from giving themselves to heathen ways"}
+    search: far from home
+    safe: yes
+  - at: 137:1-6
+    theme: zion-city-of-god
+    grade: direct
+    quotes: ["if I don’t prefer Jerusalem above my chief joy"]
+    why: With the city in ruins and far away, the singer swears to love Jerusalem above every joy; the psalm speaks of the Jerusalem that Babylon destroyed.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "137:5", sentence: "No: Jerusalem! we remember thee and thy Divine ordinances: and especially thy King and our God, whose indignation we must bear, because we have sinned against him."}
+    consulted: {jfb: "agrees: joyful songs would have meant forgetting the city"}
+    search: zion in the bible
+    not_for: ["israel and palestine"]
+  - at: 137:1-4
+    theme: worship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["we hung up our harps", "How can we sing the LORD’s song in a foreign land?"]
+    why: The LORD's songs are his and not entertainment for mockers, and God's people were once too crushed to sing them; the verses are about their grief.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+  - at: 137:1-9
+    theme: vengeance
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Remember, LORD, against the children of Edom", "he will be happy who repays you, as you have done to us"]
+    why: The exiles' longing for repayment is said to the LORD and not acted on by them; it is part of their lament and is neither softened nor given as a rule.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    label: [war-and-peace, not-cited-for-a-side]
+    not_for: ["my child died", "child abuse", "killing children in war"]
+  - at: 137:1-9
+    theme: divine-judgment
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Daughter of Babylon, doomed to destruction"]
+    why: Babylon, which destroyed Jerusalem, is itself doomed to be repaid as it did to others, and the LORD is asked to remember what Edom said that day.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    not_for: ["my child died"]
+  - at: 137:7
+    theme: gloating-over-downfall
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Raze it! Raze it even to its foundation!"]
+    why: Edom cheered on the ruin of its brother people, and that cheering is what the LORD is asked to remember against them.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: lament
+    polarity: warns
+not_about:
+  day-of-the-lord: "The day Jerusalem fell, a past event, not the prophets' day of the LORD"
+  guidance: "Only shares words; the exiles ask for no direction"
+  joy-in-the-lord: "Tormentors demand joyful songs; the captives have none to give"
+words_only: [building-on-the-rock]
+torrey_no:
+  "Jews, The @5": "The exiles remember Zion; no return or rebuilding is promised here"
+  "Jews, The @6": "Love for Jerusalem, recorded under Zion; nothing on Israel's restoration"
+  "Jews, The @8": "Babylon's repayment, not God's plan or restoration for Israel"
+  "Jews, The @9": "Babylon's repayment, not God's plan or restoration for Israel"
+proposals:
+  - "137:8-9 should be barred from searches about the death or abuse of children, as it is now from race."

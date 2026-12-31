@@ -1,0 +1,553 @@
+book: Hebrews
+chapter: 10
+units:
+  - [1, 4, "The law's yearly sacrifices recall sins; the blood of animals cannot take them away"]
+  - [5, 10, "Christ came to do God's will and offered his body once for all"]
+  - [11, 14, "Priests stand and repeat; Christ offered one sacrifice for sins forever and sat down"]
+  - [15, 18, "The Spirit testifies: God remembers their sins no more, so no offering remains to be made"]
+  - [19, 25, "Therefore draw near, hold fast the hope, and stir one another to love, meeting together"]
+  - [26, 31, "Wilful sin after knowing the truth leaves only judgment; the Lord will judge his people"]
+  - [32, 34, "Remember how you suffered for the faith with joy, sure of a better possession"]
+  - [35, 39, "Do not throw away your boldness; endure, for the righteous live by faith"]
+records:
+  - at: "10:1-4"
+    theme: sacrifice-and-atonement
+    grade: central
+    quotes: ["in those sacrifices there is a yearly reminder of sins", "it is impossible that the blood of bulls and goats should take away sins"]
+    why: "The law's yearly sacrifices kept reminding Israel of sin and could never take it away; they were a shadow of the good to come."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "10:4", sentence: "As the legal sacrifices did not of themselves take away sin, so it was impossible they should, v. 4 ."}
+    consulted: {clarke: "agrees: the insufficiency of the legal sacrifices to take away sin"}
+    search: "why did god require sacrifices"
+  - at: "10:5-10"
+    theme: the-cross
+    grade: central
+    quotes: ["through the offering of the body of Jesus Christ once for all"]
+    why: "Christ came to do God's will, and by offering his own body once for all he did what the sacrifices of the law could not."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Made but once", other_points: ["Was voluntary", "Sanctification by"]}
+      - {id: clarke, locator: "10:9", sentence: "That he may establish the second - The offering of the body of Jesus once for all."}
+    consulted: {mhc: "agrees: we are sanctified by this will, through this offering"}
+    search: "jesus died for our sins"
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: "10:5-10"
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["in the scroll of the book it is written of me"]
+    why: "The writer takes the words of Psalm 40 about coming to do God's will as words of Christ when he came into the world."
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:5-10"
+    theme: incarnation
+    grade: supporting
+    quotes: ["when he comes into the world", "you prepared a body for me"]
+    why: "Christ came into the world in a body God prepared for him, so that he could offer it."
+    speakers: [prophet-or-apostle-teaching, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:10-14"
+    theme: holiness
+    grade: direct
+    quotes: ["we have been sanctified through the offering of the body of Jesus Christ once for all", "he has perfected forever those who are being sanctified"]
+    why: "God's people have been made holy by Christ's one offering, not by repeated sacrifices of their own."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Sanctification", point: "Through the atonement of Christ"}
+    consulted: {mhc: "agrees: this sanctification is owing to the offering he made of himself"}
+    search: "sanctification"
+    safe: yes
+  - at: "10:11-14"
+    theme: the-cross
+    grade: central
+    quotes: ["when he had offered one sacrifice for sins forever, sat down on the right hand of God", "by one offering he has perfected forever"]
+    why: "Priests repeat sacrifices that never take away sins; Christ offered one sacrifice for sins forever, and his work of atoning is finished."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Made but once"}
+      - {id: clarke, locator: "10:14", sentence: "These, therefore, receiving redemption through that blood, have no need of any other offering; as this was a complete atonement, purification, and title to eternal glory."}
+    consulted: {mhc: "agrees; also comments on priesthood here"}
+    search: "atonement"
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: "10:11-14"
+    theme: priesthood
+    grade: direct
+    quotes: ["Every priest indeed stands day by day", "sat down on the right hand of God"]
+    why: "Israel's priests stand daily at work that is never finished; Christ, the priest who offered himself, has sat down."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Christ, the High Priest", point: "Entered into heaven"}
+      - {id: clarke, locator: "10:11", sentence: "Every priest standeth - The office of the Jewish priest is here compared with the office of our High Priest."}
+    consulted: {mhc: "agrees, adds nothing"}
+    search: "jesus our high priest"
+    label: [church-polity, not-cited-for-a-side]
+  - at: "10:12-13"
+    theme: ascension
+    grade: supporting
+    quotes: ["sat down on the right hand of God"]
+    why: "After his one sacrifice Christ sat down at God's right hand, where he waits until his enemies are put under his feet."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:15-18"
+    theme: forgiveness-of-sins
+    grade: central
+    quotes: ["I will remember their sins and their iniquities no more", "Now where remission of these is, there is no more offering for sin"]
+    why: "God has promised in the new covenant to remember his people's sins no more; since they are forgiven, nothing more has to be offered."
+    speakers: [god, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: "the house of Israel, in Jeremiah 31:31-34"
+    reach: "Hebrews 10:15 says the Holy Spirit testifies this to us, believers in Christ"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Pardon", point: "Remembering sins no more."}
+      - {id: clarke, locator: "10:18", sentence: "Now where remission of these is - In any case, where sin is once pardoned, there is no farther need of a sin-offering; but every believer on Christ has his sin blotted out, and therefore needs no other offering for that sin."}
+    consulted: {mhc: "agrees, adds nothing"}
+    search: "god forgives"
+    safe: yes
+    question: god.repentance-and-forgiveness
+  - at: "10:15-18"
+    theme: covenant
+    grade: direct
+    quotes: ["This is the covenant that I will make with them after those days"]
+    why: "Jeremiah's new covenant is quoted: God writes his laws on his people's hearts and remembers their sins no more."
+    speakers: [god]
+    treated: affirmed
+    mode: promise
+    to: "the house of Israel, in Jeremiah 31:31-34"
+    reach: "Hebrews 10:15 says the Holy Spirit testifies this to us, believers in Christ"
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:15", sentence: "The object of the quotation in both cases is, to show that the new covenant contemplated the formation of a holy character or a holy people."}
+    consulted: {mhc: "agrees: the new covenant is founded on Christ's sacrifice"}
+    search: "the new covenant"
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: "10:15-17"
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["The Holy Spirit also testifies to us"]
+    why: "What God promised through Jeremiah is called the Holy Spirit's own testimony to believers."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:15-17"
+    theme: trustworthiness-of-scripture
+    grade: supporting
+    quotes: ["The Holy Spirit also testifies to us"]
+    why: "Words written by Jeremiah are quoted as what the Holy Spirit himself testifies."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:19-22"
+    theme: presence-of-god
+    grade: central
+    quotes: ["boldness to enter into the holy place by the blood of Jesus", "let’s draw near with a true heart in fullness of faith"]
+    why: "By the blood of Jesus believers may enter God's presence without fear, and are told to draw near to him with sincere and trusting hearts."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Access to God", point: "Is by Christ", other_points: ["Saints have, with confidence", "Typified"]}
+      - {id: mhc, locator: "10:19", sentence: "This blood, being sprinkled on the conscience, chases away slavish fear, and gives the believer assurance both of his safety and his welcome into the divine presence."}
+    consulted: {clarke: "agrees: liberty, full access to the holy place"}
+    search: "draw near to god"
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    question: walk.close-to-god
+  - at: "10:19-22"
+    theme: the-cross
+    grade: supporting
+    quotes: ["by the blood of Jesus", "through the veil, that is to say, his flesh"]
+    why: "Jesus' blood and his flesh, given in death, opened the way into God's presence."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:19-22"
+    theme: jesus-the-only-way
+    grade: supporting
+    quotes: ["a new and living way, through the veil"]
+    why: "The way into God's presence is the one Jesus opened by his blood; whether there is another is not the question here."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:19-22"
+    theme: prayer
+    grade: supporting
+    quotes: ["let’s draw near with a true heart in fullness of faith"]
+    why: "Believers are told to come near to God with sincere hearts and full trust; prayer itself is not named."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:19-22"
+    theme: conscience
+    grade: supporting
+    quotes: ["having our hearts sprinkled from an evil conscience"]
+    why: "Those who draw near to God have had their hearts cleansed from a guilty conscience through the blood of Jesus."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:19-22"
+    theme: faith
+    grade: supporting
+    quotes: ["in fullness of faith"]
+    why: "Drawing near to God is to be done in full trust, because Jesus has opened the way."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:19-23"
+    theme: assurance-of-salvation
+    grade: supporting
+    quotes: ["boldness to enter into the holy place by the blood of Jesus", "in fullness of faith"]
+    why: "Believers may come to God boldly and in full trust, resting on Jesus' blood and on the God who keeps his promise."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:23"
+    theme: hope-in-god
+    grade: direct
+    quotes: ["hold fast the confession of our hope without wavering; for he who promised is faithful"]
+    why: "Believers are to hold on to the hope they confess without wavering, because the God who promised is faithful."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Hebrew believers under pressure to give up their confession"
+    reach: "said with \"let us\", to all who draw near to God through Jesus"
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "10:23", sentence: "He is faithful that promised - The eternal life, which is the object of your hope, is promised to you by him who cannot lie; as he then is faithful who has given you this promise, hold fast the profession of your hope."}
+    consulted: {mhc: "agrees: hold fast against all temptation and opposition"}
+    search: "hope in god"
+    safe: yes
+  - at: "10:23"
+    theme: do-not-lose-heart
+    grade: supporting
+    quotes: ["hold fast the confession of our hope without wavering"]
+    why: "The call to hold on without wavering rests on God's faithfulness, not on the reader's strength."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:24"
+    theme: loving-others
+    grade: direct
+    quotes: ["consider how to provoke one another to love and good works"]
+    why: "Believers are to give thought to one another and to how they can stir each other to love and good works."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Hebrew believers, some of whom had stopped meeting"
+    reach: "said with \"let us\", to the whole church"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Love to Man", point: "Provoke each other to."}
+      - {id: barnes, locator: "10:24", sentence: "But there is no danger that Christians will ever be excited to love each other too much, or to perform too many good works ."}
+    consulted: {clarke: "agrees: consider each other's trials and weaknesses, and excite to love"}
+    search: "love one another"
+    safe: yes
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: "10:24-25"
+    theme: day-of-the-lord
+    grade: supporting
+    quotes: ["so much the more as you see the Day approaching"]
+    why: "The Day that is drawing near is given as a reason to meet and encourage one another all the more."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:26-39"
+    theme: backsliding
+    grade: central
+    quotes: ["if we sin willfully after we have received the knowledge of the truth, there remains no more a sacrifice for sins", "But we are not of those who shrink back to destruction"]
+    why: "Those who know the truth and knowingly turn from Christ face judgment, for there is no other sacrifice; the writer counts his readers among those who believe."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Apostates", point: "Guilt and punishment of", other_points: ["Saints do not become"]}
+      - {id: clarke, locator: "10:31", sentence: "Apostates, and all the persecutors and enemies of God's cause and people, may expect the heaviest judgments of an incensed Deity: and these, not for a time, but through eternity."}
+    consulted: {mhc: "agrees: cautions against apostasy, then encouragement to persevere"}
+    search: "falling away from the faith"
+    safe: no
+    unsafe_for: {spiritual-despair: "someone tormented by a sin done knowingly hears that no forgiveness is left", addiction: "someone who has relapsed knowingly hears that no sacrifice remains"}
+    label: [perseverance, not-cited-for-a-side]
+    not_for: ["i keep sinning on purpose will god forgive me", "have i committed the unforgivable sin"]
+    question: god.assurance
+  - at: "10:26-31"
+    theme: divine-judgment
+    grade: central
+    quotes: ["a certain fearful expectation of judgment", "It is a fearful thing to fall into the hands of the living God"]
+    why: "Whoever tramples on the Son of God after knowing the truth faces a worse punishment than under Moses, for the Lord himself will judge."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Anger of God, The", point: "Apostasy."}
+      - {id: clarke, locator: "10:29", sentence: "Of how much sorer punishment - Such offenses were trifling in comparison of this, and in justice the punishment should be proportioned to the offense."}
+    consulted: {mhc: "agrees, adds nothing"}
+    search: "gods judgment on sin"
+    safe: no
+    unsafe_for: {spiritual-despair: "someone afraid of being past forgiveness hears only fire and vengeance", addiction: "someone who has relapsed knowingly hears that only judgment is left"}
+    label: [perseverance, may-fall-away]
+    not_for: ["is god angry with me"]
+  - at: "10:26-31"
+    theme: sin
+    grade: supporting
+    quotes: ["if we sin willfully after we have received the knowledge of the truth"]
+    why: "Sinning wilfully after knowing the truth, by rejecting Christ and his sacrifice, brings judgment."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, may-fall-away]
+    because: not-the-main-subject
+  - at: "10:26-31"
+    theme: covenant
+    grade: supporting
+    quotes: ["has counted the blood of the covenant with which he was sanctified an unholy thing"]
+    why: "To treat the blood of the covenant as unholy is worse than breaking Moses' law, and God will judge it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, may-fall-away]
+    because: not-the-main-subject
+  - at: "10:32-36"
+    theme: suffering-for-christ
+    grade: central
+    quotes: ["you endured a great struggle with sufferings", "knowing that you have for yourselves a better possession"]
+    why: "Believers who were insulted, oppressed and robbed for their faith had borne it with joy, and are urged not to give up that confidence now."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Persecution", point: "The hope of future blessedness supports under", other_points: ["Hebrews."]}
+      - {id: mhc, locator: "10:32", sentence: "He presses them to perseverance by putting them in mind of their former sufferings for Christ: But call to mind the former days, in which, after you were illuminated, you endured a great fight of afflictions, v. 32 ."}
+    consulted: {clarke: "agrees: the first believers in Judea were greatly persecuted"}
+    search: "persecution"
+    safe: no
+    unsafe_for: {abuse: "someone wronged and robbed at home hears that it should be endured with joy", financial-ruin: "someone who has lost everything hears that the loss should be met with joy"}
+    label: [perseverance, not-cited-for-a-side]
+    not_for: ["my husband takes all my money"]
+  - at: "10:32-34"
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["joyfully accepted the plundering of your possessions"]
+    why: "They could lose their goods with joy because they knew they had a better and lasting possession in heaven."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:32-34"
+    theme: loving-others
+    grade: supporting
+    quotes: ["becoming partakers with those who were treated so", "you both had compassion on me in my chains"]
+    why: "The readers had stood beside believers who were mistreated, and had compassion on a prisoner."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:34-36"
+    theme: heavenly-reward
+    grade: supporting
+    quotes: ["a better possession and an enduring one in the heavens", "your boldness, which has a great reward"]
+    why: "A lasting possession in heaven and a great reward are the reason given for not throwing away their confidence."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:35-36"
+    theme: do-not-lose-heart
+    grade: central
+    quotes: ["don’t throw away your boldness, which has a great reward", "you need endurance"]
+    why: "Believers worn by suffering are told not to throw away their confidence, for it has a great reward, and that they need endurance to receive what God promised."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Hebrew believers who had suffered for their faith and were tempted to give up"
+    reach: "10:38-39 takes in all who live by faith"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "10:35", sentence: "He exhorts them not to cast away their confidence, that is, their holy courage and boldness, but to hold fast that profession for which they had suffered so much before, and borne those sufferings so well."}
+    consulted: {clarke: "reads the confidence as free access to God; also ties 36 to long suffering"}
+    search: "tempted to give up"
+    safe: no
+    unsafe_for: {abuse: "coming after wrongs they had borne, it can sound like a call to stay and endure more"}
+    label: [perseverance, not-cited-for-a-side]
+  - at: "10:35-37"
+    theme: patience
+    grade: direct
+    quotes: ["you need endurance so that, having done the will of God, you may receive the promise"]
+    why: "Those who have done God's will still need endurance while they wait for what he promised, and he who is coming will not delay."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Hebrew believers who had suffered for their faith"
+    reach: "10:38-39 takes in all who live by faith"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Patience", point: "Necessary to the inheritance of the promises"}
+      - {id: mhc, locator: "10:36", sentence: "They must first do the will of God before they receive the promise; and, after they have done the will of God, they have need of patience to wait for the time when the promise shall be fulfilled; they have need of patience to live till God calls them away."}
+    consulted: {clarke: "agrees: patience and perseverance are nearly the same"}
+    search: "endurance"
+    safe: no
+    unsafe_for: {abuse: "coming after wrongs they had borne, it can sound like a call to bear more of them"}
+    label: [perseverance, not-cited-for-a-side]
+  - at: "10:36-37"
+    theme: second-coming
+    grade: supporting
+    quotes: ["he who comes will come and will not wait"]
+    why: "The nearness of the one who is coming is given as the reason to endure a little longer."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:38-39"
+    theme: faith
+    grade: direct
+    quotes: ["the righteous one will live by faith", "of those who have faith to the saving of the soul"]
+    why: "God's righteous ones live by faith and do not shrink back, and the writer counts himself and his readers among them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "10:39", sentence: "Thus it is evident that these Christians held fast their faith, preserved their shields, and continued to believe to the saving of their lives as well as to the saving of their souls."}
+    consulted: {mhc: "comments on holding fast the profession of faith"}
+    search: "faith"
+    safe: no
+    unsafe_for: {spiritual-despair: "someone whose faith is failing hears that God has no pleasure in him"}
+    label: [perseverance, not-cited-for-a-side]
+  - at: "10:38-39"
+    theme: justification-by-faith
+    grade: supporting
+    quotes: ["the righteous one will live by faith"]
+    why: "Habakkuk's word that the righteous live by faith is quoted here for holding on in faith, not to explain how one is declared righteous."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:38-39"
+    theme: salvation
+    grade: supporting
+    quotes: ["of those who have faith to the saving of the soul"]
+    why: "Those who believe, and do not shrink back, are said to be saved."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  abiding-in-christ: "only the word \"remains\", of sacrifices"
+  boldness-in-witness: "the boldness is to enter God's presence, not to speak to others"
+  courage: "the boldness is confidence before God, not courage in danger"
+  faith-and-works: "faith and good works are both urged; how they relate is not taught"
+  fasting: "only the word \"fast\" in \"hold fast\""
+  gods-love: "the love here is believers' love for one another"
+  grace-not-earned: "the Spirit of grace is named only as insulted"
+  guidance: "God's will here is Christ's offering, not direction for a reader's life"
+  judging-others: "God judges here; people judging one another is not in view"
+  knowing-god: "knowing here is recalling what God said about vengeance"
+  living-water: "the pure water washes; no living water is spoken of"
+  new-creation: "a true heart is how to draw near; no new creation is named"
+  peace-of-god: "only scattered words; peace is not spoken of"
+  servanthood: "Christ obeys God's will here; serving others is not named"
+  sharing-your-faith: "believers exhort one another here, not outsiders"
+  thought-life: "asks what readers think a rejecter deserves, not how to think"
+  truth: "the truth is the gospel they received; what truth is, is not asked"
+  unity-of-the-church: "tells believers to meet and encourage, not that they are one body"
+  work-and-diligence: "the works are good deeds stirred by love, not labor"
+excluded:
+  good-works: "its card leaves Hebrews 10:24 with gathering-together"
+link_enough:
+  gods-faithfulness: "verse 36 speaks of the reader's endurance, not of God's faithfulness"
+words_only: [antichrist, creation, deity-of-christ, god-sees-my-suffering, holy-spirit-the-comforter, image-of-god, lords-supper, love-not-the-world, loving-god, no-other-god, obedience-to-the-word, opposition-to-gods-work, power-of-gods-word, relapse-and-restoration, remembrance-and-memorials, restoration, stewardship, studying-the-word, surrender-to-god, the-breath-of-life, the-house-of-god, walking-by-the-spirit, walking-in-the-light, watchman-and-warning, witness-testimony]
+torrey_no:
+  "Jews, The @1": "about the law's sacrifices, not Israel's future"
+  "Conscience @2": "says the sacrifices did not end awareness of sins; the cleansed conscience is 10:22"
+  "Pardon @4": "says what animal blood could not do; forgiveness is taught in 15-18"
+  "Servants @5": "Christ's prepared body; nothing about servants"
+  "Apostates @25": "the warning about turning away begins at verse 26"
+  "Second Coming of Christ, The @14": "speaks of the one offering, not of his return"
+  "Witness of the Holy Spirit @14": "the Spirit's testimony begins in verse 15"
+  "Boldness, Holy @19": "boldness to enter God's presence, not to speak or act before people"
+  "Excellency and Glory of Christ, The @19": "the way is into God's presence; his rank over all is not named"
+  "Excellency and Glory of Christ, The @20": "the way is into God's presence; his rank over all is not named"
+  "Emblems of the Holy Spirit, The @22": "the sprinkling and water are not said of the Spirit"
+  "Fall of Man, The @22": "the evil conscience is what the heart is cleansed from"
+  "Heart, Character of the Renewed @22": "a true heart is how to draw near; no new heart is promised"
+  "Warfare of Saints @23": "holding fast a confession; no enemy or battle is named"
+  "Works, Good @24": "the card leaves this verse with gathering-together"
+  "Missionaries, All Christians Should Be As @25": "believers exhort one another, not outsiders"
+  "Pardon @26": "warns that no other sacrifice remains; pardon is taught in 15-18"
+  "Pardon @27": "speaks of judgment, not of pardon"
+  "Grace @29": "the Spirit of grace is named only as insulted"
+  "Titles and Names of the Holy Spirit @29": "the Spirit of grace is named only as insulted"
+  "Hatred to Christ @29": "about those who reject Christ, not those who suffer for him"
+  "Missionaries, All Christians Should Be As @34": "they bore loss with joy; telling others is not named"
+  "Promises of God, The @36": "speaks of the reader's endurance, not of God's faithfulness"

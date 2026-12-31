@@ -1,0 +1,538 @@
+book: 1 Peter
+chapter: 3
+units:
+  - [1, 6, "Wives of unbelieving husbands may win them by pure conduct; God values the inner person"]
+  - [7, 7, "Husbands: live considerately with your wives and honor them as joint heirs of life"]
+  - [8, 12, "All of you: be tender, bless those who insult you, guard your tongue, pursue peace"]
+  - [13, 17, "If you suffer for doing right, do not fear; answer gently for your hope"]
+  - [18, 22, "Christ suffered once for sins, was raised, and rules; the flood pictures baptism"]
+records:
+  - at: "3:1-7"
+    theme: godly-marriage
+    grade: central
+    quotes: ["they may be won by the behavior of their wives without a word", "giving honor to the woman as to the weaker vessel, as also being joint heirs of the grace of life"]
+    why: "Wives may win an unbelieving husband by pure conduct more than words; husbands must live considerately with their wives and honor them as fellow heirs of life."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Christian wives, some with unbelieving husbands, and Christian husbands"
+    reach: "household teaching for believers; how the wife's part applies now is disputed"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Wives", point: "Duty of, to unbelieving husbands.", other_points: ["To be subject to them.", "Not with ornaments.", "With a meek and quiet spirit.", "Sarah."]}
+      - {id: torrey, locator: "Husbands", point: "To respect them."}
+      - {id: barnes, locator: "3:7", sentence: "They were equal heirs of the everlasting inheritance, called in the Scripture \"life;\" and the same \"grace\" connected with that inheritance had been conferred on both."}
+    consulted: {clarke: "calls the husband ruler of the house, one side of the dispute; not followed"}
+    search: "biblical marriage"
+    safe: no
+    unsafe_for: {abuse: "tells a wife to stay in subjection and win him without a word, and names no limit", marriage-crisis: "a deserted or betrayed wife may hear that better conduct would have won him"}
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    question: marriage.husbands-and-wives
+  - at: "3:1-2"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["they may be won by the behavior of their wives without a word"]
+    why: "A husband who does not believe may be won by what he sees in his wife's life, without argument."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:3-4"
+    theme: god-looks-at-the-heart
+    grade: direct
+    quotes: ["Let your beauty come not from the outward adorning", "the hidden person of the heart"]
+    why: "Beauty is not a matter of hair, gold or clothes; what is precious in God's sight is the hidden person of the heart."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Christian wives"
+    reach: "the reason given, what is precious in God's sight, holds for anyone"
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:4", sentence: "The sense is, that whatever pertains to outward decoration, however beautiful and costly, is fading; but that which pertains to the soul is enduring."}
+    consulted: {mhc: "agrees: the inner person is what is to be adorned, in man or woman"}
+    search: "man looks at the outward appearance"
+    safe: yes
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    not_for: ["my husband says i should be quiet"]
+    question: body.beauty
+  - at: "3:5"
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["the holy women who hoped in God"]
+    why: "The holy women of the past are remembered as women who hoped in God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:7"
+    theme: identity-in-christ
+    grade: supporting
+    quotes: ["as also being joint heirs of the grace of life"]
+    why: "A wife is an heir of the grace of life together with her husband, and is to be honored as one."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:7"
+    theme: prayer
+    grade: supporting
+    quotes: ["that your prayers may not be hindered"]
+    why: "A husband who does not honor his wife hinders his own prayers."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "Christian husbands"
+    reach: "household teaching for believing husbands"
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:8-12"
+    theme: harmony-with-others
+    grade: central
+    quotes: ["be like-minded, compassionate, loving as brothers", "Let him seek peace and pursue it"]
+    why: "Believers are to be of one mind and tender with each other, to answer insult with blessing, and to seek peace and go after it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Peace", point: "Seek.", other_points: ["Necessary to the enjoyment of life"]}
+      - {id: clarke, locator: "3:10", sentence: "He must live peaceably with all men; seek peace where it has been lost; restore it where it has been broken; and pursue it where it seems to be flying away."}
+    consulted: {mhc: "agrees: seek and pursue peace even when it is denied"}
+    search: "live at peace with everyone"
+    safe: no
+    unsafe_for: {abuse: "tells people to bless those who wrong them, which someone being hurt could take as a call to stay"}
+  - at: "3:8"
+    theme: kindness
+    grade: supporting
+    quotes: ["compassionate, loving as brothers, tenderhearted, courteous"]
+    why: "Believers are to be compassionate, tenderhearted and courteous to one another."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:8-9"
+    theme: loving-others
+    grade: supporting
+    quotes: ["loving as brothers"]
+    why: "Believers are to love each other as brothers, and to bless even those who insult them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:8-9"
+    theme: blessing
+    grade: direct
+    quotes: ["but instead blessing, knowing that you were called to this, that you may inherit a blessing"]
+    why: "God calls his people to bless those who do them wrong, as people who will themselves inherit his blessing."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:9", sentence: "He warns them not to return evil for evil, nor railing for railing; but, on the contrary, \"when they rail at you, do you bless them; when they give you evil words, do you give them good ones; for Christ has both by his word and example called you to bless those that curse you, and has settled a blessing on you as your everlasting inheritance, though you were unworthy.\""}
+    consulted: {clarke: "agrees: implore God's blessing even on enemies"}
+    search: "what does it mean to be blessed"
+  - at: "3:9"
+    theme: vengeance
+    grade: central
+    quotes: ["not rendering evil for evil or insult for insult; but instead blessing"]
+    why: "Believers must not pay back evil or insult with the same, but give a blessing instead, because that is what God called them to."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Revenge", point: "Forbidden by our Lord"}
+      - {id: clarke, locator: "3:9", sentence: "Not rendering evil for evil - Purposing, saying, doing nothing but good; and invariably returning good for evil."}
+    consulted: {mhc: "agrees: Christ by word and example calls us to bless"}
+    search: "repay evil for evil"
+    safe: no
+    unsafe_for: {abuse: "tells people to bless those who wrong them, which someone being hurt could take as a call to stay"}
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: "3:10-12"
+    theme: taming-the-tongue
+    grade: supporting
+    quotes: ["let him keep his tongue from evil and his lips from speaking deceit"]
+    why: "Whoever wants to see good days is to keep the tongue from evil, turn from wrong and pursue peace."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "Israel, in Psalm 34"
+    reach: "quoted by Peter as the reason for believers to bless and not insult"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:10"
+    theme: honesty
+    grade: supporting
+    quotes: ["his lips from speaking deceit"]
+    why: "Lips are to be kept from deceit; the psalm names it as part of a good life."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "Israel, in Psalm 34"
+    reach: "quoted by Peter for all believers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:12"
+    theme: prayer
+    grade: supporting
+    quotes: ["his ears open to their prayer"]
+    why: "The Lord watches over the righteous and listens when they pray."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "Israel, in Psalm 34"
+    reach: "quoted by Peter for all believers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:12"
+    theme: god-sees-my-suffering
+    grade: supporting
+    quotes: ["the eyes of the Lord are on the righteous, and his ears open to their prayer"]
+    why: "The Lord sees those who do right and hears their prayer, and sets himself against those who do evil."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "Israel, in Psalm 34"
+    reach: "quoted by Peter for believers who were being insulted"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:14-17"
+    theme: suffering-for-christ
+    grade: central
+    quotes: ["even if you should suffer for righteousness’ sake, you are blessed", "suffer for doing what is right than for doing evil"]
+    why: "Believers who suffer for doing right are blessed and need not be afraid; they are to answer gently and keep a good conscience."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "3:14", sentence: "But and if ye suffer - God may permit you to be tried and persecuted for righteousness' sake, but this cannot essentially harm you; he will press even this into your service, and make it work for your good."}
+      - {id: mhc, locator: "3:14", sentence: "Secondly, To suffer for righteousness sake is the honour and happiness of a Christian; to suffer for the cause of truth, a good conscience, or any part of a Christian's duty, is a great honour; the delight of it is greater than the torment, the honour more than the disgrace, and the gain much greater than the loss."}
+    consulted: {jfb: "agrees: it is the cause, not the suffering, that makes the martyr"}
+    search: "suffering for christ"
+    safe: no
+    unsafe_for: {abuse: "says it may be God's will to suffer while doing right, which someone being hurt could take as his will for them"}
+  - at: "3:14-15"
+    theme: fear-not
+    grade: direct
+    quotes: ["Don’t fear what they fear, neither be troubled", "But sanctify the Lord God in your hearts"]
+    why: "Believers threatened for doing right are told not to be afraid or troubled, but to honor the Lord as holy in their hearts."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:14", sentence: "Thirdly, Christians have no reason to be afraid of the threats or rage of any of their enemies."}
+    consulted: {clarke: "agrees: whoever fears God need have no other fear"}
+    search: "do not be afraid"
+    safe: yes
+  - at: "3:14"
+    theme: blessing
+    grade: supporting
+    quotes: ["even if you should suffer for righteousness’ sake, you are blessed"]
+    why: "People who suffer for doing right are called blessed, even while they suffer."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:15-16"
+    theme: giving-an-answer
+    grade: central
+    quotes: ["Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you", "with humility and fear, having a good conscience"]
+    why: "Believers are to be ready to explain their hope to anyone who asks, humbly and reverently, with a life that bears it out."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:15", sentence: "Thirdly, Every Christian is bound to answer and apologize for the hope that is in him."}
+      - {id: clarke, locator: "3:15", sentence: "Thus sanctify the Lord God in your hearts, and you will ever be ready to give a reason of the hope that is in you to every serious and candid inquirer after truth."}
+    consulted: {barnes: "agrees: be able and willing to state the grounds of your hope"}
+    search: "always be ready to give an answer"
+  - at: "3:15-16"
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["everyone who asks you a reason concerning the hope that is in you"]
+    why: "When people ask about a believer's hope, the believer is to be ready to tell them, gently."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:15"
+    theme: hope-in-god
+    grade: supporting
+    quotes: ["a reason concerning the hope that is in you"]
+    why: "Believers carry a hope that others notice and ask about, and for which they can give a reason."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:15"
+    theme: fear-of-the-lord
+    grade: supporting
+    quotes: ["But sanctify the Lord God in your hearts"]
+    why: "The Lord is to be honored as holy in the heart, and the answer for one's hope given in reverence."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:16"
+    theme: conscience
+    grade: supporting
+    quotes: ["having a good conscience"]
+    why: "A good conscience goes with the answer, so that those who speak evil of a good life are put to shame."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "believers scattered through Asia Minor, living among people who spoke ill of them"
+    reach: "said to all of them together: \"all of you\" (3:8)"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:17-18"
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["suffer for doing what is right", "the righteous for the unrighteous"]
+    why: "People may suffer for doing right, and Christ, who was righteous, suffered for the unrighteous."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: the-cross
+    grade: central
+    quotes: ["Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to God"]
+    why: "Christ, who was righteous, suffered once for the sins of the unrighteous, to bring them to God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Reconciliation to God effected by", other_points: ["Made but once"]}
+      - {id: mhc, locator: "3:18", sentence: "In the case of our Lord's suffering, it was the just that suffered for the unjust; he substituted himself in our room and stead, and bore our iniquities."}
+    consulted: {clarke: "refers to his notes on Romans 5"}
+    search: "jesus died for our sins"
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+    question: god.jesus
+  - at: "3:18"
+    theme: presence-of-god
+    grade: supporting
+    quotes: ["that he might bring you to God"]
+    why: "Bringing people to God is named as the purpose of Christ's suffering."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: jesus-the-only-way
+    grade: supporting
+    quotes: ["that he might bring you to God"]
+    why: "It is Christ, by his one suffering for sins, who brings people to God; other ways are not discussed."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: salvation
+    grade: supporting
+    quotes: ["the righteous for the unrighteous, that he might bring you to God"]
+    why: "Christ suffered for sins so that the unrighteous might be brought to God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["but made alive in the Spirit"]
+    why: "Christ, put to death in the flesh, was made alive in the Spirit."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: trinity
+    grade: supporting
+    quotes: ["that he might bring you to God", "but made alive in the Spirit"]
+    why: "Christ, God and the Spirit are named together in what Christ's death and raising did."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:18"
+    theme: resurrection
+    grade: supporting
+    quotes: ["being put to death in the flesh, but made alive in the Spirit"]
+    why: "Christ was put to death and made alive."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "3:20"
+    theme: slow-to-anger
+    grade: supporting
+    quotes: ["God waited patiently in the days of Noah while the ship was being built"]
+    why: "God waited patiently with disobedient people all the time Noah was building the ship."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:20-21"
+    theme: baptism
+    grade: central
+    quotes: ["This is a symbol of baptism, which now saves you—not the putting away of the filth of the flesh, but the answer of a good conscience toward God"]
+    why: "Noah's rescue through water pictures baptism, which saves not as a washing of the body but as the answer of a good conscience toward God, through Jesus' resurrection."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Baptism", point: "Typified"}
+      - {id: mhc, locator: "3:21", sentence: "Declares what he means by saving baptism; not the outward ceremony of washing with water, which, in itself, does no more than put away the filth of the flesh, but it is that baptism wherein there is a faithful answer or restipulation of a resolved good conscience, engaging to believe in, and be entirely devoted to, God, the Father, Son, and Holy Ghost, renouncing at the same time the flesh, the world, and the devil."}
+    consulted: {clarke: "argues here for sprinkling, one side of the dispute; not followed"}
+    search: "baptism"
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    question: church.baptism
+  - at: "3:21"
+    theme: conscience
+    grade: supporting
+    quotes: ["the answer of a good conscience toward God"]
+    why: "Baptism is described as the answer of a good conscience toward God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:21-22"
+    theme: resurrection
+    grade: supporting
+    quotes: ["through the resurrection of Jesus Christ"]
+    why: "What baptism pictures comes through the resurrection of Jesus, who now is at God's right hand."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "3:22"
+    theme: ascension
+    grade: direct
+    quotes: ["who is at the right hand of God, having gone into heaven"]
+    why: "Jesus has gone into heaven and is at God's right hand, with every power made subject to him."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Ascension of Christ, The", point: "Was to supreme power and dignity"}
+      - {id: mhc, locator: "3:22", sentence: "Upon his ascension into heaven, Christ is enthroned at the right hand of the Father."}
+    consulted: {clarke: "agrees, adds nothing"}
+    search: "seated at the right hand"
+  - at: "3:22"
+    theme: supremacy-of-christ
+    grade: direct
+    quotes: ["angels and authorities and powers being made subject to him"]
+    why: "Every angel, authority and power has been made subject to the risen Christ at God's right hand."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Power of Christ, The", point: "Supreme."}
+      - {id: clarke, locator: "3:22", sentence: "Angels and authorities and powers - That is, all creatures and beings, both in the heavens and in the earth, are put under subjection to Jesus Christ."}
+    consulted: {mhc: "agrees: all power is committed to Jesus"}
+    search: "is christ supreme over all"
+  - at: "3:22"
+    theme: angels
+    grade: supporting
+    quotes: ["angels and authorities and powers being made subject to him"]
+    why: "Angels are named among the powers that are subject to the risen Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  deity-of-christ: "tells of Christ's rule at God's right hand; his deity is not stated"
+  do-not-lose-heart: "only the word \"ready\"; nobody here is weary"
+  gathering-together: "a ship is built; believers meeting is not named"
+  gods-love: "the love here is love of life and of fellow believers"
+  grace-not-earned: "calls life a grace; how it is received is not taught"
+  guidance: "God's will here is that one may suffer, not direction for a choice"
+  holiness: "the women are called holy in passing; no call to be holy"
+  humble-exaltation: "a gentle and humble manner; God lifting up the humble is not named"
+  justification-by-faith: "the righteous one is Christ; being declared righteous is not named"
+  obedience-to-the-word: "husbands who do not obey the word are mentioned, not taught about"
+  peace-of-god: "the peace here is peace with other people"
+  serious-illness-and-dying: "the death here is Christ's, for sins"
+link_enough:
+  slander-and-false-accusation: "verses 9 and 10 tell believers how to answer and speak, not comfort the slandered"
+words_only: [adoption-as-gods-children, assurance-of-salvation, benediction, disputable-matters, family-reconciliation, hope-in-despair, knowing-god, living-water, loving-god, no-other-gospel, power-of-gods-word, romantic-love-and-intimacy, seeking-god, studying-the-word, surrender-to-god, walking-by-the-spirit, walking-in-the-light]
+torrey_no:
+  "Chastity @1": "the wife's whole conduct; sexual purity is not singled out"
+  "Chastity @2": "pure behavior here is her whole conduct, not sexual purity alone"
+  "Meekness @4": "a gentle spirit is precious; God lifting up the humble is not named"
+  "Holiness @5": "the women are called holy in passing; no call to be holy"
+  "Grace @7": "calls life a grace; how it is received is not taught"
+  "Reviling and Reproaching @9": "forbids paying back insults; recorded under vengeance"
+  "Righteousness @12": "God's care for the righteous, not a description of integrity"
+  "Life, Natural @13": "asks who will harm those who do good; mortality is not in view"
+  "Righteousness @14": "suffering for doing right is recorded under suffering-for-christ"
+  "Heart, The @15": "honoring the Lord in the heart; neither thoughts nor God's searching"
+  "Meekness @15": "the humble manner of the answer; no lifting up by God"
+  "Hell @19": "spirits in prison; hell is not named and the meaning is disputed"
+  "Baptism With the Holy Spirit @20": "Noah's water pictures baptism; the Spirit is not named here"
+  "Repentance @20": "God waited; nobody is said to repent"
+  "Baptism With the Holy Spirit @21": "the Spirit is not named in this verse"
+proposals:
+  - "The desk lists no dispute at 3:19-20: who the spirits in prison are, and what Christ preached, is read in several ways. Never show it as a second chance after death."
+  - "gods-protection: 3:12-13 is no promise that a person who does good will not be harmed; verse 14 says at once that they may be."
+  - "A theme or question for someone whose husband or wife does not believe: 3:1-2 speaks to it, and no theme is about it."

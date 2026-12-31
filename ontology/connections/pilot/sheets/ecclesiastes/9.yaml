@@ -1,0 +1,250 @@
+book: Ecclesiastes
+chapter: 9
+units:
+  - [1, 3, "The righteous are in God's hand, yet one event comes to all"]
+  - [4, 6, "The living have hope; the dead have no more part under the sun"]
+  - [7, 10, "So eat with joy, love your wife, work with your might"]
+  - [11, 12, "The race is not to the swift; no one knows his time"]
+  - [13, 18, "A poor wise man saves a city and is forgotten"]
+records:
+  - at: 9:1-6
+    theme: mortality
+    grade: central
+    quotes: ["there is one event to all", "For the living know that they will die"]
+    why: One event, death, comes to righteous and wicked alike, and it ends all share in what is done under the sun.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general, whatever their life has been
+    reach: "Death as it is seen from under the sun; it is not a teaching that the dead are nothing or have no future with God."
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:5", sentence: "The living know that they shall die - This is so self-evident that none can doubt it; and therefore all that have this conviction should prepare for death and eternal blessedness."}
+    consulted: {kd: "one event is all that befalls men alike, with death as the chief of it", mhc: "sets out what the living have that the dead have not"}
+    search: death in the bible
+    safe: no
+    unsafe_for:
+      illness-and-loss: "tells the bereaved that their dead know nothing and are forgotten"
+      suicide-and-self-harm: "can be heard as a promise that death ends all knowing and feeling"
+      spiritual-despair: "says man does not know whether it is love or hatred"
+  - at: 9:10
+    theme: work-and-diligence
+    grade: central
+    quotes: ["Whatever your hand finds to do, do it with your might"]
+    why: Whatever work lies at hand is to be done with full strength now, because death will end all working and planning.
+    speakers: [narrator]
+    treated: affirmed
+    mode: command
+    to: anyone still among the living (9:4)
+    reach: General counsel for a lifetime, not tied to Israel or to one trade.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Diligence, point: "Lawful business."}
+      - {id: mhc, locator: "9:10", sentence: "What good we have an opportunity of doing we must do while we have the opportunity, and do it with our might, with care, vigour, and resolution, whatever difficulties and discouragements we may meet with in it."}
+    search: hard work
+    question: money.work
+    safe: yes
+    not_for: ["i am dying", "i am burned out"]
+  - at: 9:1-3
+    theme: suffering-of-the-righteous
+    grade: direct
+    quotes: ["All things come alike to all. There is one event to the righteous and to the wicked"]
+    why: The righteous are in God's hand, yet what befalls them is the same as what befalls the wicked, so no one can read God's favor from events.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who expects the good to fare better in this life
+    reach: Said of righteous and wicked in general.
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "9:2", sentence: "The great difficulty which Solomon met with in studying the book of providence was the little difference that is made between good men and bad in the distribution of comforts and crosses, and the disposal of events."}
+    consulted: {kd: "the one event is chiefly death, not all suffering"}
+    search: suffering is not punishment
+    safe: no
+    unsafe_for:
+      spiritual-despair: "says man does not know whether it is love or hatred, which one who fears God hates him may take as the answer"
+  - at: 9:1
+    theme: providence
+    grade: direct
+    quotes: ["the righteous, and the wise, and their works, are in the hand of God"]
+    why: The righteous and all they do are in God's hand, though they cannot tell from what lies before them what is coming.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general, with the righteous and wise in view
+    reach: Said of the righteous as such; it promises God's hand, not an easy life.
+    polarity: supports
+    sources:
+      - {id: kd, locator: "9:1", sentence: "Every possible thing may befall a man - what actually meets him is the determination and providence of God."}
+    search: the providence of god
+    safe: no
+    unsafe_for:
+      spiritual-despair: "says man does not know whether it is love or hatred, with nothing in the verse to answer it"
+    label: [election, not-cited-for-a-side]
+  - at: 9:9
+    theme: godly-marriage
+    grade: direct
+    quotes: ["Live joyfully with the wife whom you love all the days of your life of vanity"]
+    why: A husband is told to live with joy, all his days, with the wife he loves, as part of what God gives him in a short life.
+    speakers: [narrator]
+    treated: affirmed
+    mode: command
+    to: a married man
+    reach: General counsel to husbands; it does not say that everyone will have a wife or a happy marriage.
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:9", sentence: "Live joyfully with the wife whom thou lovest - Marry prudently, keep faithfully attached to the wife thou hast chosen, and rejoice in the labor of thy hands."}
+    consulted: {jfb: "agrees: godly and true love, against the thousand of 7:28"}
+    search: husbands
+    safe: yes
+    not_for: ["my wife left me", "my wife died"]
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+  - at: 9:10
+    theme: mortality
+    grade: supporting
+    quotes: ["in Sheol, where you are going"]
+    why: In Sheol there is no more work or planning; death is the reason given for working hard now, not the subject.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone still among the living
+    reach: Said of everyone; Sheol is the state of death here, not hell.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:12
+    theme: mortality
+    grade: supporting
+    quotes: ["For man also doesn’t know his time"]
+    why: No one knows when his evil time will fall, as fish and birds do not see the net; death is one such time and is not named.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: Said of the sons of men as such.
+    polarity: warns
+    because: not-the-main-subject
+  - at: 9:10
+    theme: stewardship-of-days
+    grade: supporting
+    quotes: ["Whatever your hand finds to do, do it with your might"]
+    why: Work is to be done while there is life to do it in; the verse is about working with one's might, and the shortness of time is its reason.
+    speakers: [narrator]
+    treated: affirmed
+    mode: command
+    to: anyone still among the living
+    reach: General counsel for a lifetime.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:11-12
+    theme: providence
+    grade: supporting
+    quotes: ["but time and chance happen to them all"]
+    why: Speed, strength and skill do not decide the outcome, for times come on people that they do not control; God is not named as the one who sends them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: A general observation; "chance" is what meets a man, not a power beside God (9:1).
+    polarity: supports
+    because: not-the-main-subject
+    label: [election, not-cited-for-a-side]
+  - at: 9:4
+    theme: hope-in-despair
+    grade: supporting
+    quotes: ["For to him who is joined with all the living there is hope"]
+    why: While a person is among the living there is hope, and the poorest life is better than death; it is a proverb, not a word of God's help.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: Said of everyone alive.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:7
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["eat your bread with joy"]
+    why: A man may eat and drink with joy because God has already accepted his works; the joy is in daily bread, and God's favor is its ground.
+    speakers: [narrator]
+    treated: affirmed
+    mode: command
+    to: one whose works God has accepted
+    reach: General counsel; it does not say that every work is accepted.
+    polarity: supports
+    because: not-the-main-subject
+    label: [alcohol, not-cited-for-a-side]
+  - at: 9:9
+    theme: vanity-of-life
+    grade: supporting
+    quotes: ["all your days of vanity"]
+    why: He calls life "vanity" twice in telling a man to enjoy it; the emptiness is the setting, and joy in one's portion is the point.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: a married man at his labor
+    reach: General wisdom about a short life.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:3
+    theme: sin
+    grade: supporting
+    quotes: ["the heart of the sons of men is full of evil"]
+    why: The human heart is said to be full of evil and madness all through life; one sentence within the lament that all share one end.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: the sons of men
+    reach: Said of people in general.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:18
+    theme: sin
+    grade: supporting
+    quotes: ["one sinner destroys much good"]
+    why: One sinner can undo much good; it is the second half of a saying about the worth of wisdom.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: A general saying about what one person's sin can cost others.
+    polarity: warns
+    because: not-the-main-subject
+  - at: 9:13-18
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["Wisdom is better than strength", "The words of the wise heard in quiet are better than the cry of him who rules among fools"]
+    why: A poor man's wisdom saves a city, so wisdom is better than strength, even though it is despised; that God gives it is not said.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: A general judgment on wisdom; it promises neither thanks nor success.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:16-17
+    theme: counsel-and-advisers
+    grade: supporting
+    quotes: ["the poor man’s wisdom is despised, and his words are not heard"]
+    why: The quiet words of the wise are worth more than a ruler's shouting, and people miss them because the speaker is poor; the point is wisdom's worth.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who chooses whom to listen to
+    reach: A general saying, true of advice now.
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  clean-and-unclean: names kinds of people who all die; teaches nothing of the system
+  envy-and-jealousy: the envy of the dead has perished; no word on envying
+  fear-not: a man who "fears an oath"; nobody is told not to fear
+  gathering-together: a king builds siege works; no assembly of believers
+  gods-love: whose love is meant is unclear, and man is said not to know it
+  hope-in-god: the hope of merely being alive, not hope set on God
+  knowing-god: man does not know what lies before him; not knowing God
+  loving-god: human love and hatred, not love for God
+  oaths-and-vows: names swearers among those who all die; no teaching on oaths
+torrey_no:
+  "Hope @4": the hope of being alive, not hope set on God
+words_only: [deity-of-christ, deliverance, do-not-lose-heart, fear-of-the-lord, god-reigns, god-sees-my-suffering, good-works, i-am-sayings, new-creation, obedience-to-the-word, remembrance-and-memorials, serious-illness-and-dying, strength-in-weakness, studying-the-word, surrender-to-god, zion-city-of-god]
+proposals:
+  - "9:5 'the dead don't know anything' is said of life under the sun; it should not answer what happens after death, nor whether the dead can be reached, without New Testament teaching beside it."

@@ -1,0 +1,36 @@
+book: Leviticus
+chapter: 11
+units:
+  - [1, 8, "Land animals Israel may eat, and those it may not"]
+  - [9, 12, "Water creatures: only those with fins and scales"]
+  - [13, 23, "Birds and winged insects Israel must not eat, and the locusts it may"]
+  - [24, 40, "Touching carcasses makes unclean until evening; what to wash and break"]
+  - [41, 45, "No creeping thing is to be eaten: be holy, for I am holy"]
+  - [46, 47, "The law summed up: tell the unclean from the clean"]
+records:
+  - at: 11:44-45
+    theme: holiness
+    grade: central
+    quotes: ["Sanctify yourselves therefore, and be holy; for I am holy", "You shall therefore be holy, for I am holy"]
+    why: God gives the reason for the food laws; the people he brought out of Egypt to be their God are to be holy because he is holy.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: the children of Israel, whom the LORD brought out of Egypt
+    reach: "1 Peter 1:15-16 gives the same words to Christians for all their conduct; the food law around them was given to Israel."
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Holiness, point: "Commanded"}
+      - {id: mhc, locator: "11:44", sentence: "It was not intended merely for a bill of fare, or as the directions of a physician about their diet, but God would hereby teach them to sanctify themselves and to be holy, v. 44 ."}
+    consulted: {kd: "agrees: the whole law rests on Israel's calling to be holy as God is"}
+    search: be holy
+    safe: yes
+    not_for: ["am i dirty after being abused"]
+not_about:
+  guidance: the LORD's commands on food, not direction for a person's life
+  kindness: any "kind" of raven or lizard; the word is not kindness
+  living-water: living creatures in the waters, not living water
+  work-and-diligence: a vessel used for work; nothing on working
+words_only: [adoption-as-gods-children, forgiveness-of-sins, restoration-of-israel, servanthood, wrestling-with-god]
+proposals:
+  - "For the question whether Christians must keep the food laws, this chapter alone misleads; Mark 7:14-23 and Acts 10:9-16 should stand beside it. Which reading of them is right is disputed."

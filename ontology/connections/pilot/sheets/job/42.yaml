@@ -1,0 +1,307 @@
+book: Job
+chapter: 42
+units:
+  - [1, 6, "Job confesses God's unstoppable purpose and his own ignorance, and repents, having seen God"]
+  - [7, 9, "God rebukes the three friends, upholds Job, and accepts Job's prayer for them"]
+  - [10, 11, "God restores Job; his family and acquaintances come to eat with him and comfort him"]
+  - [12, 15, "God blesses Job's later years with herds, sons, and daughters who inherit"]
+  - [16, 17, "Job lives to see four generations and dies old and full of days"]
+records:
+  - at: 42:1-2
+    theme: providence
+    grade: central
+    quotes: ["no purpose of yours can be restrained"]
+    why: Job, with nothing yet explained or given back, confesses to God that he can do all things and that nothing can hold back what he purposes.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "42:2", sentence: "He subscribes to the truth of God's unlimited power, knowledge, and dominion, to prove which was the scope of God's discourse out of the whirlwind, v. 2 ."}
+    consulted: {jfb: "agrees, and adds that God's plans will be seen to be good"}
+    search: god is in control
+    safe: yes
+    not_for: ["did god want me to be abused", "why did my baby die"]
+    label: [election, not-cited-for-a-side]
+    question: god.who-god-is
+  - at: 42:1-6
+    theme: why-god-allows-suffering
+    grade: direct
+    quotes: ["things too wonderful for me, which I didn’t know", "but now my eye sees you"]
+    why: Job is never told why he suffered; he owns that the matter is beyond him, and rests because he has now met God himself.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "42:3", sentence: "Not merely my words, but my whole thoughts and ways were \"without knowledge.\" too wonderful-- I rashly denied that Thou hast any fixed plan in governing human affairs, merely because Thy plan was \"too wonderful\" for my comprehension."}
+    consulted: {kd: "agrees: the plans on which God acts are beyond human grasp"}
+    search: why do bad things happen to good people
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "'I abhor myself' can confirm a person in hating themselves"
+      illness-and-loss: "a mourner may hear that they must repent of asking why"
+    names: ["god answers job"]
+    question: hardship.trials
+  - at: 42:1-6
+    theme: repentance
+    grade: direct
+    quotes: ["Therefore I abhor myself, and repent in dust and ashes."]
+    why: Having seen God, Job takes back what he said without understanding and repents in dust and ashes; it is his words he turns from, not a sin that caused his losses.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "Job.", other_points: ["Self-abhorrence."]}
+    consulted: {kd: "agrees: what Job rejects is his previous conduct"}
+    search: godly sorrow
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "'I abhor myself' can confirm a person in hating themselves"
+      illness-and-loss: "read alone, it suggests that the sufferer's trouble was their own fault"
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    question: god.repentance-and-forgiveness
+  - at: 42:1-6
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["I have uttered that which I didn’t understand"]
+    why: Job gives up his case against God, confesses that God's purpose stands, and bows, though nothing he lost has yet come back.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "42:1", sentence: "Then, when God had said all that to him concerning his own greatness and power appearing in the creatures, then Job answered the Lord ( v. 1 ), not by way of contradiction (he had promised not so to answer again, ch. xl. 5 ), but by way of submission; and thus we must all answer the calls of God."}
+    consulted: {jfb: "agrees: Job retracts his rash speeches"}
+    search: surrender to god
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "'I abhor myself' can confirm a person in hating themselves"
+      illness-and-loss: "a mourner may hear that they must repent of asking why"
+  - at: 42:5-6
+    theme: knowing-god
+    grade: direct
+    quotes: ["I had heard of you by the hearing of the ear, but now my eye sees you."]
+    why: Job sets what he had only heard about God beside meeting him now, and the meeting changes how he sees himself.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "42:5", sentence: "Job implies also that, besides this literal seeing, he now saw spiritually what he had indistinctly taken on hearsay before God's infinite wisdom."}
+    consulted: {kd: "agrees: a living perception of God, no longer by tradition"}
+    search: what does it mean to know god
+    not_for: ["i hate myself"]
+    question: walk.close-to-god
+  - at: 42:5-6
+    theme: presence-of-god
+    grade: supporting
+    quotes: ["but now my eye sees you"]
+    why: God has come and spoken to Job, who says he now sees him; the stress falls on knowing God rather than on his staying near.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:6-9
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["repent in dust and ashes", "the LORD accepted Job"]
+    why: The man who bows in dust and ashes is the one God then calls his servant and accepts, though the text does not say one came because of the other.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Humility, point: "Job."}
+    because: not-the-main-subject
+  - at: 42:7-9
+    theme: suffering-of-the-righteous
+    grade: direct
+    quotes: ["you have not spoken of me the thing that is right, as my servant Job has"]
+    why: God is angry with the friends, who had told Job his suffering proved his guilt, and calls the sufferer his servant who spoke rightly.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "42:7", sentence: "Job hath-- Job had spoken rightly in relation to them and their argument, denying their theory, and the fact which they alleged, that he was peculiarly guilty and a hypocrite; but wrongly in relation to God, when he fell into the opposite extreme of almost denying all guilt."}
+    consulted: {clarke: "agrees: full proof of Job's innocence against his friends' accusations"}
+    search: suffering is not punishment
+    safe: yes
+    question: hardship.trials
+  - at: 42:7-9
+    theme: prayer
+    grade: direct
+    quotes: ["my servant Job shall pray for you, for I will accept him"]
+    why: God tells the friends to have Job pray for them and accepts him when he does; the injured man intercedes for those who wronged him.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Intercessory", point: "Friends."}
+    consulted: {mhc: "agrees, and compares Christ praying for his persecutors"}
+    search: intercession
+    safe: yes
+    question: walk.prayer
+  - at: 42:7-9
+    theme: wrestling-with-god
+    grade: supporting
+    quotes: ["as my servant Job has"]
+    why: After all Job's protest God still calls him his servant and says he spoke rightly, while the men who defended God are rebuked.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:7-9
+    theme: comforting-others
+    grade: supporting
+    quotes: ["My wrath is kindled against you, and against your two friends"]
+    why: The friends who came to comfort Job and accused him instead are told by God that they spoke wrongly; a warning to anyone who explains another's pain.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 42:7-9
+    theme: mediator
+    grade: supporting
+    quotes: ["my servant Job shall pray for you, for I will accept him"]
+    why: The friends may come back to God only through Job's offering and prayer; the man who once longed for a go-between stands as one.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:7-9
+    theme: sacrifice-and-atonement
+    grade: supporting
+    quotes: ["offer up for yourselves a burnt offering"]
+    why: God orders seven bulls and seven rams as a burnt offering, so that he will not deal with the friends by their folly.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:7-10
+    theme: forgiving-others
+    grade: supporting
+    quotes: ["when he prayed for his friends"]
+    why: Job prays for the men who had accused him; the text reports the prayer and does not speak of what he felt or call it forgiveness.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:7-10
+    theme: friendship
+    grade: supporting
+    quotes: ["when he prayed for his friends"]
+    why: Job prays for friends who had failed him, and God is reconciled to them; one act of friendship, reported and not taught.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:10-12
+    theme: restoration
+    grade: direct
+    quotes: ["The LORD restored Job’s prosperity", "blessed the latter end of Job more than his beginning"]
+    why: God gives back to Job twice what he had lost and brings his people to his table; it is what God did for Job, not a promise to every sufferer.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "42:10", sentence: "10. turned ... captivity-- proverbial for restored, or amply indemnified him for all he had lost ( Eze 16:53 ; Psa 14:7 ; Ho 6:11 )."}
+    consulted: {mhc: "agrees; he also sees a picture of heaven's glory after affliction"}
+    search: restoration
+    safe: no
+    unsafe_for:
+      illness-and-loss: "someone whose loss will not be given back sees a sufferer repaid double"
+      financial-ruin: "can be heard as a promise that right prayer brings back twice the money"
+    names: ["job restored"]
+  - at: 42:12-17
+    theme: blessing
+    grade: direct
+    quotes: ["So the LORD blessed the latter end of Job more than his beginning."]
+    why: The narrator credits Job's later years, his herds, children and long life, to the LORD's blessing; it tells what God gave one man, not what faith earns.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: kd, locator: "42:12", sentence: "Job 42:12 The author now describes the manner of Job’s being blessed."}
+    consulted: {mhc: "agrees: he calls the increase a special token of God's favour"}
+    search: gods blessing
+    not_for: ["how do i get god to bless me with money", "will god give me another baby"]
+  - at: 42:11
+    theme: comforting-others
+    grade: supporting
+    quotes: ["They comforted him, and consoled him"]
+    why: Job's family and acquaintances come late, eat with him, console him and bring gifts; reported simply, after the friends' failed comfort.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:11
+    theme: family-reconciliation
+    grade: supporting
+    quotes: ["all his brothers, all his sisters"]
+    why: Brothers and sisters who had kept away (Job 19:13) come and eat at Job's table again; the verse does not mention the estrangement.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:13-15
+    theme: inheritance
+    grade: supporting
+    quotes: ["gave them an inheritance among their brothers"]
+    why: Job gives his daughters a share with their brothers, a family inheritance mentioned in passing and not the promised land or the hope in Christ.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 42:13-15
+    theme: parenting
+    grade: supporting
+    quotes: ["Their father gave them an inheritance"]
+    why: Job provides for his daughters as well as his sons; one reported act of a father, with no teaching drawn from it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Parents, point: "To provide for them."}
+    because: not-the-main-subject
+  - at: 42:16-17
+    theme: aging-and-old-age
+    grade: supporting
+    quotes: ["being old and full of days"]
+    why: Job lives to see four generations and dies old and full of days; a closing notice about one long life, not a word to the old.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  contentment: a gift of money from visitors, not contentment or debt
+  god-of-all-comfort: relatives comfort Job here; the verse does not say God comforts
+  guidance: "'the LORD said' and 'commanded'; nobody seeks direction for a life"
+  servant-of-the-lord: Job called my servant, not the Servant of Isaiah's songs
+  the-first-and-the-last: Job's beginning and latter end, not a title of God
+  the-house-of-god: guests eat in Job's own house, not God's
+words_only: [assurance-of-salvation, obedience-to-the-word, salvation, the-name-of-god]
+torrey_no:
+  "Sin @6": "Job retracts rash words; the verse does not teach what sin is or does"
+  "Prayer, Answers To @10": "the text says when Job was restored, not that he had asked for it"
+  "Prayer, Intercessory @10": "restoration came as he prayed; 42:7-9 makes the point without a return on prayer"
+proposals:
+  - "pregnancy-and-child-loss and grief-and-loss, not candidates: 42:12-17 must not be shown there; seven new sons do not replace the dead children."
+  - "42:6: the Hebrew has no object for 'abhor'; JFB and KD take it as Job's words or conduct, not himself. Any row that shows it could carry that note."

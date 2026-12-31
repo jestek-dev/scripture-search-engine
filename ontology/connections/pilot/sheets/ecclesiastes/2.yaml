@@ -1,0 +1,253 @@
+book: Ecclesiastes
+chapter: 2
+units:
+  - [1, 11, "The king tries mirth, wine, building, wealth and music; all is vanity"]
+  - [12, 17, "Wisdom excels folly, yet the wise man dies like the fool"]
+  - [18, 23, "He must leave his labor to another, and his nights have no rest"]
+  - [24, 26, "To eat, drink and enjoy good in labor is from God's hand"]
+records:
+  - at: 2:1-11
+    theme: vanity-of-life
+    grade: central
+    quotes: ["behold, all was vanity and a chasing after wind, and there was no profit under the sun"]
+    why: The king keeps no pleasure, work or treasure from himself, then looks at all of it and finds that it was vanity with no lasting profit.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who looks for life's meaning in pleasure or possessions
+    reach: He made the trial to see what is good for "the sons of men" (2:3), so its result is for everyone.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Vanity, point: "Worldly pleasure is", other_points: ["Worldly enjoyment is", "Worldly possessions are", "Worldly labour is"]}
+      - {id: kd, locator: "2:1", sentence: "This was his intention; but this experiment also to find out the summum bonum proves itself a failure: he found a life of pleasure to be a hollow life; that also, viz., devotedness to mirth, was to him manifestly vanity."}
+    search: what is the point of life
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "a man who had everything says there was no profit in any of it, and no answer follows here"
+  - at: 2:12-17
+    theme: vanity-of-life
+    grade: direct
+    quotes: ["So I hated life, because the work that is worked under the sun was grievous to me"]
+    why: Wisdom is better than folly, yet death and forgetting take the wise man like the fool, so the Preacher calls this vanity too and hates life.
+    speakers: [narrator]
+    treated: not-judged
+    mode: wisdom-saying
+    to: anyone who asks what wisdom gains if the wise also die
+    reach: The question is every reader's; the hatred of life is what he felt, and is not taught.
+    polarity: laments
+    sources:
+      - {id: torrey, locator: Vanity, point: "Worldly wisdom is"}
+    consulted: {mhc: "agrees; he hated life for its toils and constant disappointments"}
+    search: life is meaningless
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "a voice of Scripture says 'I hated life', with no answer in the range"
+      illness-and-loss: "says the dead, wise or foolish, will be long forgotten"
+  - at: 2:18-23
+    theme: vanity-of-life
+    grade: central
+    quotes: ["For what does a man have of all his labor and of the striving of his heart", "This also is vanity and a great evil"]
+    why: All he worked for must go to a man who never labored for it, perhaps a fool, so a life of toil and sleepless striving is vanity.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who lives for what his labor will leave behind
+    reach: He turns from his own case to "a man" in general in 2:21-22.
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "2:20", sentence: "He caused his heart to despair of all his labour ( v. 20 ); he took pains to possess himself with a deep sense of the vanity of worldly business, that it would not bring in the advantage and satisfaction he had formerly flattered himself with the hopes of."}
+    consulted: {torrey: "files 2:21 under Vanity, but as worldly wisdom rather than labor"}
+    search: life feels meaningless
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "despair of all he has done, and days that are only sorrows, before the answer of 2:24"
+      financial-ruin: "tells one who has lost his life's work that it was for nothing"
+  - at: 2:14-16
+    theme: mortality
+    grade: direct
+    quotes: ["Indeed, the wise man must die just like the fool!"]
+    why: One event happens to the wise and to the fool; wisdom cannot keep a man from dying or from being forgotten.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who trusts his wisdom to set him apart from others
+    reach: Death is said to come to all, readers included; what lies beyond it is not spoken of here.
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "2:16", sentence: "There is no remembrance - The wise and the fool are equally subject to death; and, in most instances, they are equally forgotten."}
+    consulted: {kd: "agrees: death comes to both and brings the same to both"}
+    search: why do people die
+    safe: no
+    unsafe_for:
+      illness-and-loss: "tells the dying and the bereaved that there is no memory of the dead forever"
+      suicide-and-self-harm: "asks why he was wise at all, since the end is the same"
+  - at: 2:18-24
+    theme: work-and-diligence
+    grade: direct
+    quotes: ["make his soul enjoy good in his labor", "even in the night his heart takes no rest"]
+    why: Labor for its own gain ends in another man's hands and in sleepless nights; to enjoy good in one's labor is from the hand of God.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who works under the sun
+    reach: General wisdom about toil, spoken of "a man" (2:21-24).
+    polarity: supports
+    sources:
+      - {id: kd, locator: "2:24", sentence: "Not a useless sluggard-life, but a life which connects together enjoyment and labour, is that which Koheleth thinks the best in the world."}
+    consulted: {mhc: "agrees; it is labour for the meat that perishes that satisfies so little"}
+    search: what does the bible say about work
+    question: money.work
+    safe: yes
+    not_for: ["i hate my life", "i lost my job"]
+  - at: 2:13-14
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["Then I saw that wisdom excels folly, as far as light excels darkness"]
+    why: The Preacher sees that wisdom is as much better than folly as light than darkness, though both men die; he does not say here where wisdom comes from.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: people in general
+    reach: A general judgment on wisdom's worth.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:26
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["God gives wisdom, knowledge, and joy"]
+    why: Wisdom is named first among three things God gives to the man who pleases him; the verse is about God's giving, not about how to get wisdom.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "the man who pleases God, set against the sinner"
+    reach: A general saying, with its condition; not a wage that a reader may claim.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:24-26
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["God gives wisdom, knowledge, and joy"]
+    why: The joy the king could not get for himself is something God gives; the verses speak of joy in food and labor, not of rejoicing in the Lord himself.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "a man at his labor, and the man who pleases God"
+    reach: General wisdom, with its condition; not a guarantee of happiness.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:1-11
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["I didn’t withhold my heart from any joy"]
+    why: The king looks for joy in every earthly pleasure and finds that it does not last; it shows where joy is not found and does not name where it is.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who seeks joy in pleasure
+    reach: The trial was made for "the sons of men" (2:3).
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:1-11
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["Whatever my eyes desired, I didn’t keep from them"]
+    why: He gave his eyes everything the world offers and it left no profit; that bears out the warning against loving the world without giving the command.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who expects the world to satisfy
+    reach: The trial was made for "the sons of men" (2:3).
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:4-11
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["I also gathered silver and gold for myself"]
+    why: Houses, herds, silver and gold are among the things the king gathered and found empty; wealth is one part of a wider trial.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who looks to possessions for lasting gain
+    reach: The trial was made for "the sons of men" (2:3).
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:18-21
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["yet he shall leave it for his portion to a man who has not labored for it"]
+    why: Whatever a man gains by his labor he must leave to another at death; the point is the vanity of toil, and gain's short life is its proof.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone who gathers for himself
+    reach: Spoken of "a man" in general (2:21).
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:26
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["to gather and to heap up"]
+    why: The sinner's toil of gathering and heaping up ends in another's hands; one half of a saying about God's giving.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "the sinner, set against the man who pleases God"
+    reach: A general saying; not a promise that wealth will pass to the godly reader.
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:22-23
+    theme: rest-for-the-weary
+    grade: supporting
+    quotes: ["even in the night his heart takes no rest"]
+    why: The man who strives under the sun has sorrow by day and no rest at night; it knows the weariness and does not offer the rest.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: anyone worn out by striving
+    reach: Spoken of "a man" in general.
+    polarity: laments
+    because: not-the-main-subject
+  - at: 2:24
+    theme: gods-provision
+    grade: supporting
+    quotes: ["that it is from the hand of God"]
+    why: Food, drink and good in one's labor come from God's hand; the verse is about enjoying them more than about needs being met.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: a man at his labor
+    reach: General wisdom about daily gifts; no promise of plenty.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:26
+    theme: vanity-of-life
+    grade: supporting
+    quotes: ["This also is vanity and a chasing after wind"]
+    why: The sinner gathers and heaps up only to hand it on, and the refrain is spoken over that too; the verse is first about what God gives.
+    speakers: [narrator]
+    treated: affirmed
+    mode: wisdom-saying
+    to: "the sinner, set against the man who pleases God"
+    reach: A general saying about gathering for oneself.
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  abiding-in-christ: wisdom "remained with" the king; nothing on union with Christ
+  gathering-together: he builds houses; no assembly of believers
+  grief-and-loss: sorrow of toil, not mourning for someone lost
+  kindness: every "kind" of fruit; the word is not kindness
+  knowing-god: God gives knowledge; knowing God himself is not spoken of
+  light-and-darkness: light is a picture of wisdom here, not of Christ
+  salvation: servants "born in my house"; nothing on being saved
+  walking-in-the-light: the fool's darkness is lack of sense, not a walk with God
+words_only: [false-prophets, god-looks-at-the-heart, god-reigns, god-sees-my-suffering, gods-love, good-works, hope-in-despair, living-water, serious-illness-and-dying, servant-of-the-lord, testing, the-house-of-god]
+torrey_no:
+  "Happiness of the Wicked, The @1": the king's own trial of pleasure, not the wicked flourishing
+  "Servants @7": lists slaves as his property; teaches nothing about masters or servants
+  "Music @8": court singers for his own delight, not praise of God
+  "Music @10": his own delight, not praise of God
+  "Music @11": his own delight, not praise of God
+  "Life, Natural @17": he hates life for its toil; nothing on why people die
+  "Afflictions of the Wicked, The @23": the sorrow of any man who strives, not judgment on the wicked
+proposals:
+  - "hope-in-despair: 2:17-20 speaks despair ('I hated life') but holds no hope, so it is not a connection; it should never be shown to a search for reasons to live."

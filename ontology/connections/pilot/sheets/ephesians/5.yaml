@@ -1,0 +1,551 @@
+book: Ephesians
+chapter: 5
+units:
+  - [1, 2, "Copy your Father as loved children: walk in love as Christ loved and gave himself"]
+  - [3, 7, "Immorality, greed and filthy talk do not fit saints; God's wrath on them is real"]
+  - [8, 14, "Once darkness, now light in the Lord: live as light, expose the dark, wake up"]
+  - [15, 17, "Walk as wise people, use the time, understand what the Lord wants"]
+  - [18, 20, "Not drunk but filled with the Spirit: singing to one another and to the Lord, always thankful"]
+  - [21, 33, "Submit to one another: wives and husbands, after the pattern of Christ and the assembly"]
+records:
+  - at: "5:1-2"
+    theme: loving-others
+    grade: central
+    quotes: ["Walk in love, even as Christ also loved us and gave himself up for us"]
+    why: "God's beloved children are to copy their Father by living in love, and the measure of that love is Christ, who gave himself up for us."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Love to Man", "point": "After the example of Christ"}
+      - {"id": "barnes", "locator": "5:2", "sentence": "He showed his love by giving himself to die for us, and we should evince similar love to one another, 1Jn 3:16 ."}
+    search: "love one another"
+    safe: yes
+    label: [war-and-peace, not-cited-for-a-side]
+    not_for: ["should i stay with someone who hurts me"]
+  - at: "5:2"
+    theme: the-cross
+    grade: direct
+    quotes: ["gave himself up for us, an offering and a sacrifice to God"]
+    why: "Christ loved us and gave himself up for us; Paul calls his death an offering and a sacrifice that pleased God."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Atonement, The", "point": "Acceptable to God", "other_points": ["Love of Christ."]}
+      - {"id": "torrey", "locator": "Death of Christ, The", "point": "Acceptable, as a sacrifice to God"}
+      - {"id": "clarke", "locator": "5:2", "sentence": "Hath given himself for us - Christ hath died in our stead, and become thereby a sacrifice for our sins."}
+    search: "christ died for us"
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: "5:1-2"
+    theme: gods-love
+    grade: supporting
+    quotes: ["even as Christ also loved us and gave himself up for us"]
+    why: "Believers are God's beloved children, and Christ's giving of himself shows how he loved them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:1-2"
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["Be therefore imitators of God, as beloved children."]
+    why: "Those whom God loves as his children are to grow like their Father."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:1-2"
+    theme: discipleship
+    grade: supporting
+    quotes: ["Be therefore imitators of God"]
+    why: "To follow Christ is to copy him, and the thing to copy here is his love."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:3-8"
+    theme: sexual-purity
+    grade: central
+    quotes: ["sexual immorality, and all uncleanness", "let it not even be mentioned among you, as becomes saints"]
+    why: "Sexual immorality and uncleanness, in act and in talk, do not fit God's people; it is no small thing, and they are no longer what they were."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Chastity", "point": "Required in speech", "other_points": ["Breach of, punished"]}
+      - {"id": "mhc", "locator": "5:3", "sentence": "Walk in love, and shun fornication and all uncleanness."}
+    search: "sexual purity"
+    safe: no
+    unsafe_for: {"spiritual-despair": "someone ashamed of a repeated sexual sin may hear only that he has no inheritance and is under wrath", "addiction": "a person caught in pornography may read verse 5 as a final sentence on him"}
+    label: [held:sexual-ethics, not-cited-for-a-side]
+    not_for: ["i keep failing with porn am i still saved"]
+  - at: "5:3-8"
+    theme: holiness
+    grade: supporting
+    quotes: ["as becomes saints", "Walk as children of light"]
+    why: "Paul's reason for a clean life is what these people are; saints, and light in the Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:3-4"
+    theme: taming-the-tongue
+    grade: direct
+    quotes: ["nor filthiness, nor foolish talking, nor jesting, which are not appropriate, but rather giving of thanks"]
+    why: "Filthy talk and coarse joking do not fit God's people; thanks to God is what belongs in their mouths."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "mhc", "locator": "5:4", "sentence": "If men abounded more in good and pious expressions, they would not be so apt to utter ill and unbecoming words; for shall blessing and cursing, lewdness and thanksgivings, proceed out of the same mouth?"}
+    consulted: {"barnes": "agrees; he reads it of obscene and trifling talk"}
+    search: "guard my mouth"
+    question: speech.profanity
+  - at: "5:3-4"
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["but rather giving of thanks"]
+    why: "In place of filthy and foolish talk Paul puts the giving of thanks."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:3-5"
+    theme: covetousness
+    grade: direct
+    quotes: ["covetous man (who is an idolater)"]
+    why: "Paul sets covetousness beside sexual sin, says it is not to be named among saints, and calls the covetous man an idolater with no inheritance in the Kingdom."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {"id": "torrey", "locator": "Covetousness", "point": "Is idolatry", "other_points": ["In saints.", "Excludes from heaven"]}
+    consulted: {"mhc": "agrees; the covetous man makes a god of his money"}
+    search: "covetousness in the bible"
+  - at: "5:5"
+    theme: idolatry
+    grade: supporting
+    quotes: ["covetous man (who is an idolater)"]
+    why: "Wanting more and more is itself a kind of idol worship."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: "5:5"
+    theme: inheritance
+    grade: supporting
+    quotes: ["has any inheritance in the Kingdom of Christ and God"]
+    why: "There is an inheritance in the Kingdom of Christ and God, and a life given over to these sins has no part in it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: "5:5"
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["has any inheritance in the Kingdom of Christ and God"]
+    why: "The Kingdom belongs to Christ and to God, and those who live by immorality and greed have no inheritance in it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:5-7"
+    theme: divine-judgment
+    grade: direct
+    quotes: ["because of these things the wrath of God comes on the children of disobedience"]
+    why: "Whatever smooth words say, God's wrath comes on those who live in disobedience, so believers are not to share in what they do."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {"id": "torrey", "locator": "Punishment of the Wicked, The", "point": "Disobeying God."}
+      - {"id": "torrey", "locator": "Anger of God, The", "point": "The wicked."}
+    consulted: {"mhc": "agrees; the wrath comes sometimes now, but chiefly in the world to come"}
+    search: "gods wrath"
+    safe: no
+    unsafe_for: {"spiritual-despair": "a frightened believer who has sinned may hear only that he is shut out"}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: "5:5-7"
+    theme: sin
+    grade: supporting
+    quotes: ["because of these things the wrath of God comes"]
+    why: "These sins shut people out of the Kingdom and bring God's wrath, whatever anyone says to excuse them."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: "5:6-7"
+    theme: false-prophets
+    grade: supporting
+    quotes: ["Let no one deceive you with empty words"]
+    why: "Some will talk as though these sins do not matter; Paul says their words are empty and God's wrath is real."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: warns
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:6-11"
+    theme: love-not-the-world
+    grade: direct
+    quotes: ["don’t be partakers with them", "Have no fellowship with the unfruitful deeds of darkness"]
+    why: "Those who are now light in the Lord are not to share in the deeds of the dark, but to show them for what they are."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Alliance and Society With the Enemies of God", "point": "Forbidden", "other_points": ["Exhortations to hate and avoid"]}
+      - {"id": "jfb", "locator": "5:7", "sentence": "Here fellowship with wicked workers is forbidden; in Ep 5:11 , with their wicked works."}
+    search: "worldliness"
+  - at: "5:8"
+    theme: identity-in-christ
+    grade: direct
+    quotes: ["you were once darkness, but are now light in the Lord"]
+    why: "In the Lord these people are no longer what they were; they were darkness, and now they are light, and they are to live as what they are."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Titles and Names of Saints", "point": "Children of light"}
+    consulted: {"mhc": "agrees; God's grace had made a mighty change in them"}
+    search: "identity in christ"
+    safe: yes
+  - at: "5:8-14"
+    theme: walking-in-the-light
+    grade: central
+    quotes: ["Walk as children of light", "Awake, you who sleep, and arise from the dead, and Christ will shine on you."]
+    why: "People who were darkness are now light in the Lord, so they are to live in goodness, righteousness and truth, bring hidden evil into the light, and wake to Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "barnes", "locator": "5:8", "sentence": "The meaning here is, that they should live as became those who had been enlightened to see the evil of sin, and the beauty of virtue and religion."}
+    consulted: {"jfb": "agrees; their darkness is past, so they have no fellowship with it"}
+    search: "walking in the light"
+  - at: "5:8-10"
+    theme: integrity
+    grade: supporting
+    quotes: ["in all goodness and righteousness and truth"]
+    why: "The light shows itself in a life that is good, right and true, and that asks what pleases the Lord."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:8-10"
+    theme: honesty
+    grade: supporting
+    quotes: ["in all goodness and righteousness and truth"]
+    why: "Truth is one of the three marks of a life lived in the light."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:11-14"
+    theme: sin
+    grade: supporting
+    quotes: ["the unfruitful deeds of darkness"]
+    why: "Sin is a deed of darkness that bears no fruit, and light shows it for what it is."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:14"
+    theme: light-and-darkness
+    grade: supporting
+    quotes: ["Christ will shine on you"]
+    why: "Christ himself is the light that shines on the one who wakes."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:14"
+    theme: repentance
+    grade: supporting
+    quotes: ["Awake, you who sleep, and arise from the dead"]
+    why: "The call is to wake and get up from among the dead, with the word that Christ will give light."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:15-17"
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["not as unwise, but as wise", "understand what the will of the Lord is"]
+    why: "Being wise here means watching how you live, using the time well, and understanding what the Lord wants."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    because: not-the-main-subject
+  - at: "5:18-20"
+    theme: walking-by-the-spirit
+    grade: direct
+    quotes: ["be filled with the Spirit"]
+    why: "Instead of being drunk they are to be filled with the Spirit, and it shows in songs shared, hearts that sing to the Lord, and constant thanks."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Indwelling of the Holy Spirit, The", "point": "Saints full of"}
+    consulted: {"clarke": "agrees; filled with the Spirit of God instead of wine, so that they are wise"}
+    search: "life in the spirit"
+    label: [alcohol, not-cited-for-a-side]
+  - at: "5:18-20"
+    theme: trinity
+    grade: supporting
+    quotes: ["be filled with the Spirit", "in the name of our Lord Jesus Christ to God, even the Father"]
+    why: "In one sentence believers are filled with the Spirit and give thanks to God the Father in the name of the Lord Jesus Christ."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    label: [alcohol, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:19-20"
+    theme: praise
+    grade: central
+    quotes: ["singing and making melody in your heart to the Lord"]
+    why: "Believers are to sing psalms, hymns and spiritual songs, to one another and from the heart to the Lord, thanking the Father for everything."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Praise", "point": "In psalms and hymns &c."}
+      - {"id": "torrey", "locator": "Music", "point": "Of joy and gladness."}
+    consulted: {"barnes": "agrees; singing in the heart is praising God from the heart"}
+    search: "sing praises to god"
+  - at: "5:19-20"
+    theme: worship
+    grade: direct
+    quotes: ["speaking to one another in psalms, hymns, and spiritual songs"]
+    why: "Christian singing is spoken to one another and offered to the Lord, and it is the heart that makes the music."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "the saints at Ephesus"
+    reach: "written to all who believe; the letter's rule for a new life"
+    polarity: supports
+    sources:
+      - {"id": "barnes", "locator": "5:19", "sentence": "Singing, as here meant, is a direct and solemn act of worship, and should be considered such as really as prayer."}
+    search: "worship"
+    question: church.worship-and-music
+  - at: "5:21-33"
+    theme: godly-marriage
+    grade: central
+    quotes: ["subjecting yourselves to one another in the fear of Christ", "Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her", "let the wife see that she respects her husband"]
+    why: "Within a call to submit to one another, wives are told to be subject as the assembly is to Christ, and husbands to love as Christ loved, giving himself up."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: "wives and husbands in the assembly at Ephesus, each addressed in turn"
+    reach: "a pattern for Christian marriage, drawn from Christ and the assembly; how headship works is disputed"
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Marriage", "point": "Christ’s union with his church."}
+      - {"id": "torrey", "locator": "Wives", "point": "To reverence them.", "other_points": ["To be subject to them."]}
+      - {"id": "torrey", "locator": "Husbands", "point": "To love them.", "other_points": ["Have authority over their wives"]}
+      - {"id": "mhc", "locator": "5:22", "sentence": "From v. 22 to the end he speaks of the duties of husbands and wives; and he speaks of these in a Christian manner, setting the church as an example of the wife's subjection, and Christ as an example of love in husbands."}
+    search: "biblical marriage"
+    question: marriage.husbands-and-wives
+    safe: no
+    unsafe_for: {"abuse": "a wife who is being hurt may hear that she must be subject in everything to the man who hurts her"}
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    not_for: ["my husband beats me", "my husband says the bible says i have to obey him"]
+  - at: "5:21-33"
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["Christ also is the head of the assembly, being himself the savior of the body"]
+    why: "Christ is head of the assembly, which is subject to him, and he is head as the one who saved it."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:21-33"
+    theme: unity-of-the-church
+    grade: supporting
+    quotes: ["we are members of his body"]
+    why: "Christ has one assembly, which he loves, cleanses and cares for, and all who belong to it are members of his body."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:21-33"
+    theme: salvation
+    grade: supporting
+    quotes: ["being himself the savior of the body"]
+    why: "In passing Paul calls Christ the savior of his body, the assembly he gave himself up for."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:25-27"
+    theme: holiness
+    grade: direct
+    quotes: ["that he might sanctify her", "that she should be holy and without defect"]
+    why: "Christ gave himself up for the assembly in order to make it holy, and he will present it to himself without spot."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {"id": "torrey", "locator": "Sanctification", "point": "The Church made glorious by", "other_points": ["Through the word of God"]}
+      - {"id": "clarke", "locator": "5:26", "sentence": "That he might sanctify and cleanse it - The Church is represented as the spouse of Christ, as the woman is the spouse of the man; and, to prepare this Church for himself, he washes, cleanses, and sanctifies it."}
+    search: "sanctification"
+    safe: yes
+    label: [baptism-and-salvation, baptism-as-means]
+  - at: "5:25-27"
+    theme: the-cross
+    grade: supporting
+    quotes: ["gave himself up for her"]
+    why: "Christ's giving up of himself is the pattern for husbands, and its purpose was to make his people holy."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:25-27"
+    theme: gods-love
+    grade: supporting
+    quotes: ["even as Christ also loved the assembly and gave himself up for her"]
+    why: "Christ loved his people enough to give himself for them, and he means to bring them to glory without a stain."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [gender-roles-in-church-and-home, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "5:25-27"
+    theme: baptism
+    grade: supporting
+    quotes: ["having cleansed her by the washing of water with the word"]
+    why: "Paul speaks of a washing of water with the word by which Christ cleanses his people; many readers take the washing to be baptism."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, baptism-as-means]
+    because: not-the-main-subject
+  - at: "5:25-27"
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["having cleansed her by the washing of water with the word"]
+    why: "The word has a part in the cleansing that Christ does for his people."
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, baptism-as-means]
+    because: not-the-main-subject
+not_about:
+  assurance-of-salvation: Members of his body grounds a husband's care; no one's doubt is answered
+  deity-of-christ: Verse 5 names Christ and God together; that he is God is not stated
+  fear-not: The fear of Christ in verse 21 is reverence, not a fear to lay aside
+  knowing-god: '"Know this" is about who has no inheritance, not about knowing God'
+  obedience-to-the-word: In verse 26 the word cleanses; hearing and doing are not spoken of
+  shame: Verse 12 is about evil deeds; it must not silence someone who was wronged
+  studying-the-word: The word is what cleanses in verse 26; study is not spoken of
+  surrender-to-god: The title "Lord Jesus Christ" only; nothing on yielding one's life
+  the-name-of-god: Thanks are given in Christ's name; God's own name is not the subject
+  truth: Truth as a way of living, not what truth is
+excluded:
+  holy-spirit: Its card leaves 5:18 with holy-spirit-the-comforter and drunkenness
+words_only: [ascension, creation, deliverance-from-demons, do-not-lose-heart, fear-of-the-lord, god-sees-my-suffering, gods-unchanging-nature, loving-god]
+torrey_no:
+  "Titles and Names of Saints @1": beloved children is adoption's point, recorded there
+  "Holiness @1": the likeness to God asked for here is love, not holiness
+  "Offerings @2": Christ's offering of himself is the cross, not the Old Testament ritual
+  "Deceit @6": empty words that excuse sin, recorded under false-prophets, not truth-telling
+  "Blindness, Spiritual @8": saints brought out of darkness, not a heart being hardened
+  "Communion of Saints @11": no fellowship with dark deeds; believers' own fellowship is not named
+  "Missionaries, All Christians Should Be As @11": exposing evil deeds, not telling the gospel
+  "Reproof @11": evil deeds are to be exposed; nothing on taking correction or on church process
+  "Heathen, The @12": what is done in secret, not the nations or their welcome
+  "Joy @19": singing and thanks are named; joy is not
+  "Titles and Names of Christ @23": head of the assembly, not one of those titles
+  "Love of Christ, The @24": the assembly's subjection; his love is verse 25
+  "Love to Man @25": a husband's love for his wife, recorded under godly-marriage
+  "Christ is God @25": the husband image shows his love; his deity is not stated
+  "Union With Christ @25": about marriage and the assembly, not one believer's worth or abiding
+  "Baptism With the Holy Spirit @26": water and word are named, the Spirit is not
+  "Emblems of the Holy Spirit, The @26": water and word are named, the Spirit is not
+  "Excellency and Glory of the Church, The @26": a people made holy, not God's house
+  "Christ is God @27": he presents the assembly to himself; his deity is not stated
+  "Excellency and Glory of the Church, The @27": a people made holy, not God's house
+  "Assurance @30": a ground for a husband's care, not an answer to doubt
+  "Titles and Names of Saints @30": members of one body together; one's own worth is not the point
+  "Union With Christ @30": members of one body together; abiding in him is not spoken of
+proposals:
+  - "Theme lacking: Christ and the church (5:23-32; Colossians 1:18; Revelation 19:7-8). Twelve Torrey headings here find no theme whose point is the church as loved and cleansed by Christ."
+  - "holy-spirit: its card gives 5:18 to holy-spirit-the-comforter, though 'filled with the spirit' is holy-spirit's own wording and nothing in 5:18 speaks of comfort."
+  - "shame: keep 5:12 off searches by people who were abused; 'a shame even to speak' could silence them."
+questions_for_jesse:
+  - "Hand link holy-spirit-the-comforter at 5:18: the verse commands being filled with the Spirit and says nothing of the Comforter. Should it move to holy-spirit?"
+  - "Hand link refuge-and-justice-for-the-oppressed at 5:11-13: it carries 'it is a shame even to speak' of what is done in secret. Could a survivor hear in it that she should keep silent?"
