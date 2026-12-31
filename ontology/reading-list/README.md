@@ -124,6 +124,19 @@ Known limits, stated so nobody takes more from this than is there:
 - The two CI steps (the byte-identical build, and `check_all.py`) have not yet run in CI: nothing here is merged or
   in a pull request. The Python checks have been run on Linux only.
 
+## The lists are locked for the trial reading (provisional, 2026-12-31)
+
+The lists as they stood at commit `ea56d62` (pinned in `list-pins.json`) are
+locked for the trial reading of Item 8 (sets A and H1, 61 chapters). This was
+the coordinator's call and not the maintainer's approval. It can be undone and
+changes no search result. The points this page keeps for the maintainer stay
+open (the two readings on the nature of hell, which held passages to release
+first, and the rest). If an answer changes a list, the list is updated and
+every trial record it touches is done again. Every held subject stays held.
+Set H2 waits for the maintainer's answer on true passages that are unsafe for
+a person in crisis. The full reading does not start until he has seen the
+trial's cost and results.
+
 ## The record validator (Item 6a, "Done when" 4, 6 and 8)
 
 The reading will write three kinds of file under `ontology/connections/`

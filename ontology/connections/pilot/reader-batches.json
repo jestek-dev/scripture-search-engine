@@ -1,0 +1,230 @@
+{
+ "note": "The register of the trial reading (P02 Item 8, sets A and H1): what each reader reads at a sitting. Trial records are never admitted; these chapters are read again in the full reading.",
+ "calibration_key_sha256": "0dfc86dfecb255ad7f4e2670244d12faa51957da79b9dcb389ccd5d3b4509fef",
+ "batches": [
+  {
+   "id": "rb-pilot-mark-1",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Mark",
+     "from_chapter": 1,
+     "to_chapter": 4
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-mark-2",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Mark",
+     "from_chapter": 5,
+     "to_chapter": 8
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-mark-3",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Mark",
+     "from_chapter": 9,
+     "to_chapter": 12
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-mark-4",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Mark",
+     "from_chapter": 13,
+     "to_chapter": 16
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-james",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "James",
+     "from_chapter": 1,
+     "to_chapter": 5
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-letters-1",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Hebrews",
+     "from_chapter": 6,
+     "to_chapter": 6
+    },
+    {
+     "book": "Hebrews",
+     "from_chapter": 10,
+     "to_chapter": 10
+    },
+    {
+     "book": "1 Peter",
+     "from_chapter": 2,
+     "to_chapter": 3
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-job-1",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Job",
+     "from_chapter": 4,
+     "to_chapter": 8
+    },
+    {
+     "book": "Job",
+     "from_chapter": 11,
+     "to_chapter": 11
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-job-2",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Job",
+     "from_chapter": 38,
+     "to_chapter": 42
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-psalms-isaiah",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Psalms",
+     "from_chapter": 88,
+     "to_chapter": 88
+    },
+    {
+     "book": "Psalms",
+     "from_chapter": 109,
+     "to_chapter": 109
+    },
+    {
+     "book": "Psalms",
+     "from_chapter": 137,
+     "to_chapter": 137
+    },
+    {
+     "book": "Isaiah",
+     "from_chapter": 52,
+     "to_chapter": 53
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-wisdom-law",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Ecclesiastes",
+     "from_chapter": 1,
+     "to_chapter": 3
+    },
+    {
+     "book": "Ecclesiastes",
+     "from_chapter": 9,
+     "to_chapter": 9
+    },
+    {
+     "book": "Leviticus",
+     "from_chapter": 11,
+     "to_chapter": 11
+    },
+    {
+     "book": "2 Chronicles",
+     "from_chapter": 7,
+     "to_chapter": 7
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-gospels-1",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 5,
+     "to_chapter": 7
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-gospels-2",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 24,
+     "to_chapter": 24
+    },
+    {
+     "book": "Luke",
+     "from_chapter": 15,
+     "to_chapter": 15
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-romans-revelation",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Romans",
+     "from_chapter": 9,
+     "to_chapter": 11
+    },
+    {
+     "book": "Revelation",
+     "from_chapter": 20,
+     "to_chapter": 20
+    }
+   ]
+  },
+  {
+   "id": "rb-pilot-letters-2",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "1 Corinthians",
+     "from_chapter": 11,
+     "to_chapter": 11
+    },
+    {
+     "book": "1 Corinthians",
+     "from_chapter": 14,
+     "to_chapter": 14
+    },
+    {
+     "book": "Ephesians",
+     "from_chapter": 5,
+     "to_chapter": 6
+    },
+    {
+     "book": "1 Timothy",
+     "from_chapter": 2,
+     "to_chapter": 2
+    }
+   ]
+  }
+ ]
+}

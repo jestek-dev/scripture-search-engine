@@ -28,6 +28,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { HIDDEN_ADVERSARY, loadLists, readDisputed, readGuards, readNames, readQuestions, readSpeakers, readThemes, readTorreyHeadings, type DisputedDoc, type GuardsDoc, type NamesDoc, type QuestionsDoc, type ThemesDoc, type TorreyHeadingsDoc } from '../src/readingList/load.js';
+import { bare, mostlyScripture, wholeSentences } from '../src/readingList/expositions.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -610,6 +611,11 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
   });
   it('an expositor\u2019s sentence must be found where the record says it is', () => {
     expect(errorsOf([jer31], lists({ expositionHas: () => false })).join(' ')).toMatch(/not found in its comment/);
+    // the lookup is never skipped, least of all for a sentence that shares no word with the theme (it used to be)
+    const invented = { ...jer31, sources: [{ id: 'mhc', locator: '31:31', sentence: 'The moon is made of green cheese and nobody minds.' }] };
+    expect(errorsOf([invented], lists({ expositionHas: () => false })).join(' ')).toMatch(/not found in its comment/);
+    expect(validateRecords([invented], lists(), {}).cautions.map((c) => c.message).join(' ')).toMatch(/shares no word/);
+    expect(validateRecords([invented], lists({ expositionHas: null }), {}).notApplicable.map((n) => n.check).join(' ')).toMatch(/expositor/);
   });
   it('a record that is not safe to show a person in distress is rejected', () => {
     expect(errorsOf([{ ...john14, safe_in_distress: 'no' }]).join(' ')).toMatch(/is rejected/);
@@ -1555,3 +1561,35 @@ describe('reading records: a list that is present and wrong stops the run (PC-1,
   });
 });
 
+describe('the expositors\u2019 own words', () => {
+  const body = 'Motives to Patience. 7 Be patient therefore, brethren, unto the coming of the Lord. The apostle does not say that God sends all pain; he says that the Lord is near. Wait for him.';
+  it('accepts whole sentences, and runs of them', () => {
+    const whole = 'The apostle does not say that God sends all pain; he says that the Lord is near.';
+    expect(wholeSentences(body, whole)).toBe(true);
+    expect(wholeSentences(body, `${whole} Wait for him.`)).toBe(true);
+  });
+  it('refuses half a sentence, which can say the opposite', () => {
+    expect(wholeSentences(body, 'God sends all pain')).toBe(false);
+    expect(wholeSentences(body, 'The apostle does not say')).toBe(false);
+    expect(wholeSentences(body, 'he says that the Lord is near.')).toBe(false); // it began after a semicolon
+    expect(wholeSentences(body, '')).toBe(false);
+  });
+  it('knows a printed Bible verse from a comment on it', () => {
+    const verse = ['Be patient therefore, brothers, until the coming of the Lord.'];
+    expect(mostlyScripture('7 Be patient therefore, brethren, unto the coming of the Lord.', verse)).toBe(true);
+    expect(mostlyScripture('The apostle bids the poor wait without revenge, for their judge is near.', verse)).toBe(false);
+  });
+  it('keeps Greek and Hebrew words in the comparison', () => {
+    expect(bare('\u03c7\u03b1\u03c1\u03b9\u03c2 is grace')).not.toBe(bare('is grace'));
+  });
+});
+
+describe('a note on a closed theme', () => {
+  it('stands, because it only marks a link that is there; a new record is refused', () => {
+    const l = lists();
+    const t = l.themes.get('family-reconciliation')!;
+    const closed = new Map(l.themes).set(t.id, { ...t, card: { acceptsConnections: false, crisis: false } });
+    expect(errorsOf([lukeNote], lists({ themes: closed }))).toEqual([]);
+    expect(errorsOf([rec(p('Luke', 15, 1, 32), t.id, { batch: 'rb-gospels-03', grade: 'not-about', why: 'No.', origins: ['torrey'], status: 'proposed' })], lists({ themes: closed })).join(' ')).toMatch(/accepts no connections/);
+  });
+});

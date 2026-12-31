@@ -883,3 +883,25 @@ PE-1 to PE-5 closed; no blocker or major. PF-1 (minor): `build_names.py` compare
 runs of words as the validator does, with a planted fault. PF-2 (minor): the K3 and K9 descriptions completed; the two
 redundant steps in `holdsHeldName` are harmless and stay. Not checked by the critic: a real CI run, Windows, and the
 files in the subfolders, which `check_shortlists.py` and `check_cards.py` rebuild but the pins do not cover.
+
+## Item 8: the trial reading, its rules, its key and its desk (2026-12-31)
+
+The lists are locked provisionally at `ea56d62` (the coordinator's call; see the README of `ontology/reading-list`).
+
+### READERS-RULES.md and the 40 calibration pairs (critic a9a92584614a8789c, Opus)
+
+| Reading | Verdict | Findings and outcome |
+|---|---|---|
+| 1 | NOT PASS | rules RR-1 to RR-17, key CK-1 to CK-11: all taken. The weightiest: a quota on central records removed; unlisted speakers were doubtful by default; standing instructions for 2 Chronicles 7:14, Malachi 3:10, Philippians 4:13, Jeremiah 29:11, Matthew 18:20, Mark 16:9-20; the question of safety asked of eight families; six pairs of the key replaced because their answer was open to dispute |
+| 2 | NOT PASS, and PASS once its words are in, with no third reading | R2-1 (major) rule 7 sheltered a reading of faith as a guaranteed return (Mark 11:22-24); R2-2 (major) two answers for the abused wife at Ephesians 5:21-33; R2-3 (major) a side forced where both sides claim the same words; R2-4 (major) an example gave away a pair; R2-5 (minor) two additions missing from section 8; K2-1 (major) Hebrews 13:5-6 may be central; K2-2 (minor) wording. All put in as the critic wrote them |
+
+The key is kept outside the repository, away from the readers; its sha256 is in `reader-batches.json`.
+
+### The reading desk (critic a3acc67e7fee7d892, Opus)
+
+| Reading | Verdict | Findings and outcome |
+|---|---|---|
+| 1 | NOT PASS | RD-1 (blocker) a caution made the validator skip the check that a sentence is the expositor's own; RD-2 to RD-14: all mended |
+| 2 | NOT PASS | RE-1 (major) 42% of the King James verses Matthew Henry prints passed as his own words: they are now found by their place; RE-2 (major) half sentences at a citation ("v. 7, 8"); RE-3 (major) a blank `link_enough`; RE-4 (major) no test of the desk: `readingDesk.test.ts` added; RE-5 to RE-10 (minor): all mended |
+| 3 | NOT PASS | RF-1 (major) Keil and Delitzsch's printed verses in Job; RF-2 (major) a test that passed for the wrong reason; RF-3 to RF-5 (minor): mended, each refusal then removed in turn and caught |
+| 4 | PASS | RG-1 (minor) four verses of Keil and Delitzsch in quotation marks: refused now. RG-2 (minor) the block runs one sentence too far at Job 40:1-3 and 40:6, on the safe side: left |

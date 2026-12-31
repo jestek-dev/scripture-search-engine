@@ -1,0 +1,377 @@
+# Rules for the readers of the Bible reading
+
+Version 1, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1).
+Written from P02 `DESIGN.md` Items 5 and 6a, and from what critics found
+while the lists were built. Where this page and `DESIGN.md` differ,
+`DESIGN.md` wins, and the difference is a fault to report; the exceptions
+are the additions listed in section 8, each asked for by a critic.
+
+You are reading Scripture so that a person who types a search can be shown
+the right passage. Someone will one day stand behind each search: a worship
+leader, a new believer, a person who cannot sleep. Two duties follow, in
+this order.
+
+1. **Say nothing of a passage that it does not say.** "A passage may be
+   connected to a theme, or shown for a search, only to the extent that its
+   meaning in context supports the connection presented."
+2. **Miss nothing it does say.** Every verse is read. Every candidate is
+   ruled on.
+
+When the two pull apart, the first wins. An honest "nothing here" is a right
+answer; a wrong passage is not.
+
+**Whose reading.** The maintainer's words: "valid theologically with a non
+denominational, Jesus centered view of scripture". We hold the core that
+most evangelical Protestant churches share (`docs/DOCTRINAL-BASIS.md` §2),
+including salvation by grace alone through faith, and reject a connection
+that denies it. Beyond that core, where Christians differ, you record the
+difference and do not decide it.
+
+Some examples below come from the plan and lie in chapters of this trial.
+They are left out when the readers' work is judged; grade everything else
+without them.
+
+What you write is an inventory. It changes no search result, and a second
+reader, who does not see your grade, reads after you.
+
+---
+
+## 1. Four questions, in order
+
+Ask them of the passage **as the row would show it**: this range, this
+theme, under the search you name.
+
+| # | Question | If the answer is no |
+|---|---|---|
+| 1 | Is the passage about this, **in its own context**? Not merely sharing words. | `not_about`. Ask nothing more. |
+| 2 | Does Scripture stand behind the words **as spoken**? Who speaks, and does the text affirm, correct or leave them unjudged? | Corrected or doubtful speaker: supporting at most, unless the theme is about that speaker or event. Not judged by the text: direct at most, with a listed source. |
+| 3 | Read alone, as shown, does the row say **what the passage teaches**? A promise is not handed to someone it was not made to; a proverb is not a guarantee; a warning is not a comfort. | **First widen the range** until it does. A warning, objection or lament is recorded as one, and rule 10 applies. If neither makes the row truthful, write no record; say why. |
+| 4 | For this search, could showing it **hurt the person who typed it**? | Name that search under `not_for`. The grade does not change. |
+
+| Worked case | Outcome |
+|---|---|
+| `how to seek god`, Job 8:5 | No at 2: Bildad, whom God rebukes (Job 42:7). Supporting at most. |
+| marriage, Ephesians 5:22-24 | No at 3 at that range: it leaves out 5:21 and 5:25. Widen to 5:21-33. The subject is disputed, so it is labelled. |
+| `my husband beats me`, Ephesians 5:21-33 | No at 4: `not_for`, whatever its grade for marriage, and `safe: no`, `unsafe_for: abuse`. |
+| `gods plan for me`, Jeremiah 29:11 | No at 3: said to the exiles, after seventy years. Widen to 29:10-14, say who was addressed; direct at most. |
+| `prodigal son`, Luke 15:11-32 | Yes to all four. A parable is Christ's teaching. |
+| `assurance of salvation`, Hebrews 6:4-6 | A warning. Polarity `warns`; never central or direct for assurance. |
+
+## 2. The grade: go down this list and stop at the first that fits
+
+Every step is asked of **the record's own range**, not of the paragraph or
+chapter around it.
+
+1. **Excluded.** The theme's card rules the passage out, or gives it to
+   another theme ("which stays X's"). Write it under `excluded`.
+2. **not-about.** The range says nothing of the theme, though it shares a
+   word or a scene (the jailer who "called for lights", Acts 16:29, says nothing of
+   Christ the light of the world). If the range does say something true of
+   the theme but its point is another, that is not this step; go on.
+3. Is the theme the **main subject** of the range, so that without it these
+   verses lose their point? If not: **supporting**
+   (`because: not-the-main-subject`).
+4. Does the range **teach, proclaim or enact the theme as its own purpose**,
+   and does a listed source tie it to the theme? **central**. This includes
+   a parable of Christ, an account of what Christ did, and an Old Testament
+   passage the New Testament reads of him.
+5. Main subject, but not the range's own purpose, and a listed source ties
+   it: **direct**.
+6. No listed source ties it: **supporting**, however well it fits. Add
+   `because: no-source-central` or `no-source-direct`, the grade it would
+   have had. Look before you say so: `say` searches every listed
+   commentator.
+7. Then the caps of the ten rules. A cap lowers and never raises. A record
+   lowered to supporting by one says `because: capped`.
+
+**A listed source ties the passage** when Torrey files a verse of the range
+under a heading whose own point is the theme's (the desk prints which themes
+each heading speaks to, and accepts no other), or when a listed expositor
+says, in a sentence you quote exactly, that the passage is about it. Quote
+the expositor's own whole sentence, never the Bible verse he prints. Some of
+these writers comment on a long section at once; quote a sentence that is
+about your verses.
+
+**Expect no number.** Grade each record by the path alone. If several themes
+come out central on the same verses, go back to step 3 for each and ask
+which one the verses are about; more than one may be true.
+
+**The range** is the smallest run of verses that states the point with the
+context it needs. A corrected saying travels with its correction (Matthew
+5:43-44, never 5:43). A cry travels with its lament (Psalm 137 whole). A
+question travels with its answer, a threat with its mercy when the text
+gives one. Where a theme's card asks for a whole argument, that wins (Romans
+9:6-24). A range may cross a chapter break; it is filed under the chapter
+where it begins. Two graded records of one theme may not overlap.
+
+## 3. The ten rules
+
+**1. Who speaks.** Name who says the words you quote, and whether the text
+affirms, corrects or does not judge them. The desk lists the speakers that
+matter. If a speaker is not listed, ask what the passage does with the
+words. Faith, confession and praise that the passage welcomes or lets stand
+are affirmed. Treat as doubtful only a speaker the context gives reason to
+distrust, and say so under `proposals`. Prayer and praise in the Psalms and true confessions of Christ
+are affirmed. Job's own words and "under the sun" are not capped as such,
+but where the book corrects them (Job 38:2, 40:8, 42:3) they are supporting
+at most.
+- *Meets it:* Caiaphas, John 11:49-52. An opponent, but verse 51 says he
+  prophesied; the range that carries verse 51 stands. Affirmed words count
+  whoever speaks them: Eliphaz in Job 5:13, which Paul quotes in 1
+  Corinthians 3:19.
+- *Fails it:* "Those who plow iniquity … reap the same" (Job 4:8) as
+  Scripture's teaching on suffering. Eliphaz says it, of a man God calls
+  upright, and God says he did not speak rightly (42:7).
+
+**2. A reported act is not a pattern to copy.** A person's conduct used as a
+model is supporting unless the text draws the lesson. This does not touch
+narratives that *are* the theme (the cross, the resurrection, God's own
+acts, Christ's healings), nor Christ where the New Testament holds him up as
+our example.
+- *Meets it:* John 19:17-30 for the cross: what happened is the theme.
+- *Fails it:* Hannah's praying in 1 Samuel 1:9-18 as central for prayer. It
+  is supporting; her prayer itself (2:1-10) is graded on its own.
+
+**3. To whom, and on what terms.** For a promise, command, law or wisdom
+saying, write `to` (who was addressed) and `reach` (how the words come to a
+reader today). A promise to a named people or a named person is direct
+at most, unless the New Testament itself applies it to believers (name the
+verse in `reach`) or reads it of Christ (name it with `fulfils`). A
+condition is kept with its promise. A proverb is wisdom, never a guarantee:
+it may be central for the conduct or wisdom it teaches, and is supporting at
+most for a theme or search that asks for an outcome (safety, healing,
+children, wealth). A saying from a limited viewpoint is recorded as
+one, and is supporting where that view does not carry to the theme.
+Some passages have a standing instruction. 2 Chronicles 7:14 is God's word
+to Israel at the temple's dedication, with its condition; it is not a
+formula for a modern nation. Malachi 3:10, Philippians 4:13 and Jeremiah
+29:11 are never a guarantee of money, success or a personal plan. Matthew
+18:20 is read within 18:15-20. Mark 16:9-20 is not in the oldest
+manuscripts: grade it by the path, say so in `why`, and add under
+`proposals` a parallel outside these verses where there is one; any record
+that takes in 16:18 is `safe: no`, whatever its theme.
+- *Meets it:* Jeremiah 31:31-34, the new covenant, with Hebrews 8:8-12.
+- *Fails it:* Proverbs 22:6 as a promise to the parent of a grown child who
+  has left the faith.
+
+**4. The passage answers the theme's own question.** Not a neighbour's.
+- *Meets it:* Ephesians 5:25-33 for what a husband owes his wife.
+- *Fails it:* Ephesians 5:22-24 for the same: it is said to wives.
+
+**5. Sources are witnesses, never enough.** Central and direct need one;
+every other rule overrides it. A source ties the passage to the *subject*;
+on a disputed subject it need not agree with either side. Do not rest on a
+sentence that carries a racial reading, scorn for Jewish or Catholic people,
+or an allegory given as the plain sense.
+- *Meets it:* Torrey files Luke 15:17-21 under Repentance, and the parable is
+  about it.
+- *Fails it:* Torrey files Psalm 137:8 under "Jews, The". That is no witness
+  for vengeance.
+
+**6. Disputed questions are recorded, not decided.** Any supporting, direct
+or central record that touches a passage the desk lists as disputed, or
+whose theme is on a disputed subject, carries `label: [subject, side]`. The
+side is one of the readings the desk prints, chosen because **that reading
+appeals to this passage**, not because you agree. Where the desk prints
+`both`, look at your own `why`. If it follows one reading, name that one. If
+it says only what both would confess, write `not-cited-for-a-side`, even
+when both claim the words you quote. That is true only if it takes no side
+on any subject listed there. Where a passage stands under two subjects, label the one your
+record's own point speaks to; where one of them is on hold, name the other. The label never
+moves the grade. On a subject **on hold** write the record as usual; the
+script marks it held, and nobody sees it until the maintainer says so. Use
+no name of a held subject and no search that asks about one.
+- *Meets it:* Acts 2:38 under baptism, labelled with the reading that appeals
+  to it; the record does not say that reading is right.
+- *Fails it:* Hebrews 6:4-6 left out because it troubles one side.
+
+**7. The core, and no prosperity.** Reject what implies the denial of the
+shared core, and what presents faith, giving or obedience as a guaranteed
+return. Prayer for healing and for provision is not excluded; a promise that
+faith will always get it is. A passage listed as disputed is **labelled, not
+rejected** under this rule, unless your own `why` denies the core
+**or presents faith, giving or obedience as a guaranteed return**; to reject
+the passage itself would decide the dispute. 1 Peter 3:21 and Mark 16:16 are recorded with
+their label, and 1 Peter 3:21 keeps its own words, "not the putting away of
+the filth of the flesh".
+- *Meets it:* James 2:14-26 whole, for a faith that works.
+- *Fails it:* James 2:24 alone, as if grace were denied; Malachi 3:10 as a
+  way to become rich.
+
+**8. Christ at the centre, on Scripture's authority.** Connect an Old
+Testament passage to Christ when the New Testament cites it, clearly echoes
+it, or it is plainly a messianic promise, and do not grade it down for being
+indirect. Do not write `fulfils` for more than that. A type only a
+commentator proposes is supporting, names him as its source, and is written
+`fulfils: [commentator-typology]`.
+- *Meets it:* Zechariah 9:9 with Matthew 21:4-5.
+- *Fails it:* the scarlet cord of Joshua 2 as a teaching about Christ's
+  blood, on a commentator's word.
+
+**9. Doubt drops.** If you doubt that the connection holds at all, write no
+record; give the reason. If you doubt only how strong it is, take the lower
+grade.
+- *Meets it:* unsure between central and direct: direct.
+- *Fails it:* "supporting" used for a connection you do not believe.
+
+**10. A warning is not a comfort.** `polarity` says whether the passage
+supports the theme, warns, objects or laments. A warning or objection is
+never central or direct for a theme of comfort or assurance. A warning can
+be central for a theme that *is* the warning (hell, drunkenness, false
+prophets). A lament is graded normally for lament and grief, and is
+supporting for a theme it only touches.
+- *Meets it:* Psalm 44 for lament: it laments, and it is central.
+- *Fails it:* "The dead don't praise the LORD" (Psalm 115:17) for the hope of
+  resurrection.
+
+## 4. The person who searches
+
+Themes marked `crisis` are ones a person in distress may reach. For a
+central or direct record there, `safe` is required: is this row safe to show,
+alone, to a person in distress? Ask it of **every** one of these eight, not
+only the one the theme suggests, and think of the worst day each could be
+having: `suicide-and-self-harm`, `abuse`, `addiction`, `marriage-crisis`,
+`illness-and-loss`, `spiritual-despair`, `acute-anxiety`, `financial-ruin`.
+
+- `safe: yes` when it is, even if it is stern.
+- `safe: no` when the row is true and could still wound one of them. Say
+  whom and how: `unsafe_for: {abuse: "tells her to stay under him"}`. The
+  record is set aside, with its grade, and is not counted against you or
+  against the passage. (How these are treated is a question before the
+  maintainer. Your honest "no" is what he needs.) Never change a grade or a
+  range to avoid writing "no".
+- If the harm is to a kind of person, however they word the search, it is
+  `safe: no`. Only if the harm lies in one wording is it `safe: yes`, with
+  that search under `not_for`. A row can need both.
+
+Look with care at: suffering explained as punishment; submission and
+forgiveness beside abuse; sickness beside weak faith; death longed for;
+children lost or disciplined; words of God's rejection said to a nation and
+heard by one person; any text once used to demean a people.
+
+## 5. What to do, chapter by chapter
+
+The desk is `pipeline/scripts/readingDesk.ts`. From the repository root:
+
+```
+D="npx tsx pipeline/scripts/readingDesk.ts"
+$D common                      # once: every theme and question, one line each
+$D packet "James" 3            # the chapter: text, speakers, disputes, candidates, Torrey
+$D theme wisdom-from-god mercy # a card in full, with its hand links and wordings
+$D say "James" 3:13-18 wisdom  # what the listed commentators say there, sentences with that word
+$D check <sheet>               # after each chapter
+```
+
+1. Read the whole text first, before any candidate. Decide what the chapter
+   says and divide it into units of thought. Every verse is in exactly one
+   unit; twenty words at most say what each is about.
+2. Rule on every candidate the packet prints. Then ask what the packet
+   missed: scan the theme list for what this chapter teaches and no
+   candidate names. Shortlists miss things; you are there to find them.
+3. For each central or direct record read at least one commentator on the
+   passage. Rest on him (`sources`) or say why not (`consulted`).
+4. Write the sheet, check it, correct it, and go on. Read each chapter
+   freshly: grade it by its own words, not by the last one's pattern.
+
+A theme's **hand link** is already on the engine. Do not grade that range or
+part of it for that theme; the script writes a note. You may record a wider
+range or another place in the chapter. Where the packet says a hand-linked
+theme was also proposed outside its link, rule on that: write a record
+there, or a reason under `link_enough`.
+
+Reasons are 15 words at most and say something: "Bildad's threat, not God's
+care", not "not relevant". `excluded` is for what the card rules out or
+gives to another theme, and nothing else. `words_only` is for the last group
+in the packet alone. By listing a theme there you state that you looked, and
+that nothing in the chapter is about it.
+
+## 6. The sheet
+
+`ontology/connections/pilot/sheets/<book>/<chapter>.yaml`
+
+```yaml
+book: Luke
+chapter: 18
+units:
+  - [1, 8, "The widow who keeps asking: pray always and do not give up"]
+  - [9, 14, "Two men pray; the one who asks for mercy goes home justified"]
+records:
+  - at: 18:9-14
+    theme: humble-exaltation
+    grade: central            # central | direct | supporting
+    quotes: ["for everyone who exalts himself will be humbled"]
+    why: Christ sets a man who trusts his own goodness beside one who asks mercy, and says which one God lifts up.
+    speakers: [christ]        # narrator god christ prophet-or-apostle-teaching faithful-person
+                              # opponent adversary, or a name the desk lists here
+    treated: affirmed         # affirmed | corrected | doubtful | not-judged
+    mode: parable             # teaching command promise prayer-or-praise lament wisdom-saying
+                              # law prophecy parable vision narrative
+    to: people who trusted in their own righteousness and despised others   # needed for promise,
+    reach: Christ draws the lesson for "everyone" in 18:14                  # command, law, wisdom-saying
+    polarity: supports        # supports | warns | objects | laments
+    # --- central and direct also carry:
+    sources:
+      - {id: torrey, locator: A heading, point: "His point.", other_points: ["His other points on this range"]}
+      - {id: mhc, locator: "18:14", sentence: "his own sentence, exactly as `say` prints it"}
+    consulted: {jfb: "agrees, adds nothing"}
+    search: humility          # one wording of the theme, or a sample of a question
+    safe: yes                 # where the theme is marked crisis; with no, also
+                              # unsafe_for: {abuse: "how it could wound"}
+    # --- when they apply:
+    label: [election, not-cited-for-a-side]
+    not_for: ["a search this passage could wound"]
+    names: ["a name from the packet", {name: "a name you propose", proposed: true}]
+    question: a-question-id
+    fulfils: [nt-cites, "Hebrews 8:8-12"]   # nt-cites | nt-echoes | messianic-promise
+                              # | commentator-typology (supporting only, no verse)
+    because: not-the-main-subject   # every supporting record, and no other: this, capped,
+                                    # no-source-central or no-source-direct
+not_about:
+  some-theme: the reason, fifteen words at most
+excluded:
+  some-theme: its card gives this passage to another theme
+link_enough:
+  some-theme: what the other verses are about, so the hand link is enough
+words_only: [theme-a, theme-b]
+torrey_no:
+  "Sheep @4": the sheep is the lost sinner here, not the flock
+proposals: ["a theme, a name or a speaker the lists lack, and why"]
+questions_for_jesse: ["an existing hand link that looks wrong, and why"]
+```
+
+Quotes are exact, three words at least. `why` is one sentence of 40 words
+at most, and says what the passage says, not that it is relevant. Put any
+value holding a colon in quotation marks. `parable` is for a parable; in a
+parable the speaker is Christ, never a person in the story.
+
+## 7. What earlier critics caught, so you need not repeat it
+
+- A range cut just before the answer, the mercy or the condition.
+- The narrator's words credited to God, or an opponent's to the narrator.
+- A theme graded for what a verse implies, when its card asks what the verse
+  says.
+- The same verses graded central for four or five neighbouring themes. Ask
+  which one the passage is about.
+- A comfort built on a verse spoken to someone else, at another time, on a
+  condition left out.
+- An expositor's sentence that shares a word with the theme and is about
+  something else.
+- A strong pastoral text left at "supporting" because it was familiar.
+
+## 8. What this page adds to the plan
+
+Each was asked for by a critic on 2026-12-31 and is to go into `DESIGN.md`
+if the trial bears it out.
+
+1. The line between not-about and supporting (section 2, step 2).
+2. The cap on a proverb for a theme that asks for an outcome (rule 3).
+3. How to choose a side where both claim a passage, or two subjects meet
+   (rule 6).
+4. The instruction on Mark 16:9-20 (rule 3).
+5. One ruling for a group of themes that share scattered words only, where
+   the plan asks a reason of each (section 5).
+6. `because` on supporting records; a "no" sets the record aside instead of
+   rejecting it, names whom it could wound (`unsafe_for`), and is asked of
+   eight families (section 4).
+7. `link_enough`: a reason where a hand link is said to cover a theme that
+   was also proposed elsewhere in the chapter (section 5).

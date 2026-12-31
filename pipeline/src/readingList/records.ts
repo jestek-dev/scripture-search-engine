@@ -481,7 +481,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (r.theme !== undefined && !theme) err('theme', 'is not an id on the theme list (a Torrey heading with no theme is a coverage-log line, not a record)');
     if (theme) {
       if (!theme.card) na('theme: the card accepts connections', 'the theme cards are not built yet');
-      else if (!theme.card.acceptsConnections) err('theme', 'the theme\u2019s card accepts no connections');
+      // a note only marks a link that is already there, so a closed theme may carry one; it may take nothing new
+      else if (!theme.card.acceptsConnections && r.status !== 'note') err('theme', 'the theme\u2019s card accepts no connections');
     }
     if (r.id !== undefined) {
       if (!isStr(r.id)) err('id', 'must be a string');
@@ -696,8 +697,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             if (!ref || !within({ book: passage.book, from: ref, to: ref }, passage)) err('sources', `the locator of "${s.id}" is the verse commented on, as chapter:verse, and it must be a verse of the range`);
             if (!isStr(s.sentence)) err('sources', `"${s.id}" is an expositor: the record quotes the sentence in which it says what the passage is about`);
             else if (wordCount(s.sentence) < 5) err('sources', `the sentence quoted from "${s.id}" is too short to say what the passage is about: quote the sentence, five words at least`);
-            else if (shown && theme && !sharesWording(s.sentence, theme)) caution('sources', `the sentence quoted from "${s.id}" shares no word with the theme or its wordings; the second reader confirms it says the passage is about the theme`);
             else if (ref) {
+              if (shown && theme && !sharesWording(s.sentence, theme)) caution('sources', `the sentence quoted from "${s.id}" shares no word with the theme or its wordings; the second reader confirms it says the passage is about the theme`);
               if (!lists.expositionHas) na('sources: the expositor\u2019s sentence is found at its locator', 'the exposition texts were not given to the validator');
               else if (!lists.expositionHas(s.id, passage.book, ref, s.sentence)) err('sources', `the sentence quoted from "${s.id}" is not found in its comment on ${s.locator}`);
             }
