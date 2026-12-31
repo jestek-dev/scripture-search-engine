@@ -1,13 +1,13 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: AWAITING APPROVAL (Jesse). The pages part (B0) goes ahead under his standing approval
-and his answers of 2026-12-31. B1 to B8 change checks, engine code and release steps that rev 5
-does not name, so his yes to this amendment is what makes them final. **Building began on
-2026-12-31, 12:00 Eastern, before his yes, at the coordinator's request and under his answer 1,
-on the draft branch only; it is not approved by him.** Each part is its own commit (`P01-B<n>:`)
-and is reverted if he does not want it. Two things wait for his yes and are not built: the
-Torrey wording (B4.1, because it changes an existing test's expected value) and the governance
-note (B7).
+Status: APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), as put to him at commit
+ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). IN BUILD. Building had begun at
+12:00 on the draft branch, at the coordinator's request under his answer 1; commits 21860a2 (B4
+opposite words) and f8aef24 (B3) predate his yes and are covered by it. Changed since the text
+he approved, and marked where they stand: answer 7 is applied to `giving up` only (P02's
+objection; this is what he was told, that more verses come off `giving up`); B4.1 changes one
+existing test's expected value, which waits for his explicit yes and is not built; B4.4 is new.
+The governance note (B7) is copy draft and stays a draft until he approves its wording.
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
 overall assessment); PASS in round 3 at e09e7ea; rounds in `CRITIC-LEDGER.md`.
 

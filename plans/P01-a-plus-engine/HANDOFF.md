@@ -484,3 +484,16 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 - **Nothing is built.** B1 to B8 wait for his yes. P02 is building the new freeze and its critic is ruling on the rest of the audits' scripture findings.
 
 **Next step:** his yes to amendment B; then B4's code, P02's freeze taken in, and the order in the amendment.
+
+### 2026-12-31 12:25 Eastern: amendment B approved by Jesse; building; P02's second freeze has arrived
+
+- **Jesse, 12:23 Eastern: "Yes, approved"** (message `cmsg_01P3QsU2j86UJUbajEtMTYp26CvpmFqHWMrSWx3TZkURDA`), to "Approve these fixes to build?", asked at 12:00 Eastern on the text at ccac920.
+- **Building began before his yes**, at 12:00 Eastern, at the coordinator's request under his answer 1 (fix what the audits found), on the draft branch only. 21860a2 (B4, opposite words) and f8aef24 (B3, limit) were committed before it. His yes covers them.
+- **Corrected after the critic's PASS, on P02's objection (its message of 12:08 Eastern):** answer 7 applies to `giving up`, the page the question and its note described. Single-word pages keep every verse that prints the word, low, unless off for a recorded harm or a held subject (his words of 2026-12-29). The passing text had said "on every word page". What he was told when asked to approve was that more verses come off `giving up`, which is what is built.
+- **Found while building B4.1 (defect B4-D1, open, waits for Jesse):** `eval/test/whole-search-pages.test.ts:150` expects the old Torrey wording on a passage wider than Torrey cites (Luke 6:27-28, cited Luke 6:27). The amendment's Keep line said no existing expected value changes; that was wrong. The Torrey wording is not built until he says yes to that one value.
+- **Built and run so far (cloud container):** B4 opposite words: `pipeline/test/answerPages.test.ts` 146 passed, `eval/test/whole-search-pages.test.ts` 35 then 37 passed, engine suite 199 passed, `npm run typecheck` clean. B3: the same eval file (limit cases), typecheck clean. The whole pipeline suite takes over five minutes here; its result is logged with B0.
+- **P02's second freeze:** `claude/project-thread-mak7f4` at 881f75f, `plans/P02-verse-connections/evidence/rev2/lead-pages/freeze-2/pages.json`, sha256 73efc64ca50c8f7075c49007581bed9c02838023a5670e4b6a058ecb5bfc6402: 28 whole pages (one new: the self-harm search of page B gets its own page of six mercy passages, answer 11), one `stay` table of 18 rows, `oppositeWords` on three pages, one new guard family for J11. P02's critic read them and passed after one major fixed. Rows: `giving up` 79 to 47, `being hurt` 147 to 145, `grief` and `grieving` 236 to 230, `depression` and `depressed` 37 to 40, `worthless` 40 to 41, `alcoholism` 38 to 37, `miscarriage` 13 to 10, `raped` 17 to 15, `stillbirth` 11 to 10.
+- **What the freeze asks of the engine, beyond the amendment as approved (B4.4, small):** a closing follower wider than its theme's own passage (Titus 2:11-14, theme passage 2:11-12) must say so truthfully; and an opposite form that contains a similar word (`not futile`, `futile`) must be labelled opposite.
+
+**Next step:** B4.4 and the freeze taken in (B0), then B2, B1, B6, B8; ask Jesse for the one Torrey test value.
+
