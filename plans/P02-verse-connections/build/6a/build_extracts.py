@@ -166,9 +166,28 @@ def norm_ref(ref):
     return re.sub(r'\s*([,;])\s*', r'\1 ', re.sub(r'\s*[-–]\s*', '-', ref)).strip()
 def first_chapter(ref):
     m = re.match(r'(\d+):', ref); return int(m.group(1)) if m else None
+# a verse written after another book's name ("Jas 1:17" in the Nahum ledger) is not a verse of this chapter
+ABBR = {'ps': 'psalms', 'pss': 'psalms', 'psa': 'psalms', 'jn': 'john', 'mk': 'mark', 'lk': 'luke', 'mt': 'matthew', 'ex': 'exodus', 'gn': 'genesis', 'dt': 'deuteronomy', 'jas': 'james',
+        'phil': 'philippians', 'phlm': 'philemon', 'kgs': 'kings', 'chr': 'chronicles', 'chron': 'chronicles', 'cor': 'corinthians', 'thess': 'thessalonians', 'tim': 'timothy', 'pet': 'peter',
+        'sam': 'samuel', 'song': 'song', 'cant': 'song', 'eccl': 'ecclesiastes', 'exod': 'exodus', 'ezek': 'ezekiel', 'judg': 'judges', 'josh': 'joshua', 'matt': 'matthew', 'rev': 'revelation',
+        'heb': 'hebrews', 'rom': 'romans', 'gal': 'galatians', 'eph': 'ephesians', 'col': 'colossians', 'tit': 'titus', 'jer': 'jeremiah', 'isa': 'isaiah', 'deut': 'deuteronomy', 'gen': 'genesis',
+        'lev': 'leviticus', 'num': 'numbers', 'neh': 'nehemiah', 'esth': 'esther', 'prov': 'proverbs', 'lam': 'lamentations', 'dan': 'daniel', 'hos': 'hosea', 'obad': 'obadiah', 'mic': 'micah',
+        'nah': 'nahum', 'hab': 'habakkuk', 'zeph': 'zephaniah', 'hag': 'haggai', 'zech': 'zechariah', 'mal': 'malachi'}
+BOOKWORDS = sorted({w.lower() for b in BOOKS for w in b.split() if w[0].isalpha() and w.lower() != 'of'})
+CUR = {'book': None}
+def other_book(text, pos):
+    # True only when the word before the verse is plainly the name of a book other than the one being read
+    m = re.search(r'([A-Z][A-Za-z]+)\.?\s+$', text[max(0, pos - 24):pos])
+    if not m: return False
+    w = m.group(1).lower()
+    named = {ABBR[w]} if w in ABBR else {x for x in BOOKWORDS if len(w) >= 3 and x.startswith(w)}
+    if not named: return False
+    cur = {x.lower() for x in (CUR['book'] or '').split() if x[0].isalpha()}
+    return not (named & cur)
 def in_chapter(text, ch, cap=6):
     out = []
     for m in VT.finditer(text):
+        if other_book(text, m.start()): continue
         r = norm_ref(m.group(0))
         if first_chapter(r) == ch and r not in out: out.append(r)
     return ', '.join(out[:cap]) or None
@@ -176,7 +195,7 @@ SPLIT = re.compile(r'(?=\*\*(?:Already|Checked|Deliberately|Not proposed|NOT pro
 NONE_HEAD = re.compile(r'^[\s\-*|>(\d.]*\**\s*(none\b|no\s|n/a|honest-and-empty\s*\**\s*[—–-]\s*none)', re.I)
 ALREADY = re.compile(r'already an? (?:engine |pack )?anchor\b|already anchored|already the pack|already in the pack|no new proposals|no (?:candidate|extension) needed', re.I)
 DECLINED = re.compile(r'NOT proposed|not proposed|no action|considered and declined|deliberately NOT|NOT extended|not extended|none new|not urged|NOT routed|not routed')
-WEIGHT = re.compile(r'\bw\s*=?\s*0?\.\d|\bweight\s*(?:of\s*)?0?\.\d|proposed weight|\|\s*(?:low|medium|medium-high|high)\b')
+WEIGHT = re.compile(r'\bw\s*=?\s*0?\.\d|\bweight\s*(?:of\s*)?0?\.\d|proposed weight|\|\s*(?:low|medium|medium-high|high)\b|\|\s*0?\.\d{1,2}\s*(?:\||$|—|–)')
 QUOTED = re.compile(r'"[^"]{0,400}"|“[^”]{0,400}”')
 ROUTE = re.compile(r'\b(ROUTED|ROUTE|ROUTES)\b|\b[Rr]outed to (?:the )?(?:backlog|roster|corpus|row)|\b[Rr]outes? to (?:the )?(?:corpus-blocked|roster|backlog)|\b[Rr]oster row \d+|\b[Rr]outed, not duplicated')
 ROUTE_NEG = re.compile(r'NOT routed|not routed|NOT added|not added|withheld|deliberately NOT(?! proposed)|NOT tagged')
@@ -237,7 +256,9 @@ def route_rows(book, ch, line, src, force=None):
             before = [x for x in re.findall(ID_BT, clause[:m.start()]) if x not in NOT_AN_ID]
             pick = [x for x in after if x in NAME2ID or x in ALIAS] or [x for x in before[::-1] if x in NAME2ID or x in ALIAS] or after or before[::-1]
             if pick: tags = [pick[0]]
-        status = force or ('declined' if ROUTE_NEG.search(QUOTED.sub('""', clause)) else 'routed')
+        # "NOT added" after the routing words is about the chapter's display tag or about another theme: the routing stands
+        q = QUOTED.sub('""', clause); mq = ROUTE.search(q)
+        status = force or ('declined' if re.search(r'NOT routed|not routed', q) or ROUTE_NEG.search(q[:mq.start()] if mq else q) else 'routed')
         ref = in_chapter(clause, ch, cap=8) or in_chapter(line, ch, cap=8)
         for t in tags:
             row(book, ch, 'anchor', status, t, ref, clause[max(0, m.start() - 60):], src, from_routing=True); n += 1
@@ -256,7 +277,7 @@ def shaped(seg):
 for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
     s = os.path.basename(path)[:-3]
     if s not in BYSLUG: problems.append('sweep file with no book: ' + s); continue
-    book = BYSLUG[s]; src = 'bible-rollout/sweep/%s.md' % s
+    book = BYSLUG[s]; src = 'bible-rollout/sweep/%s.md' % s; CUR['book'] = book
     names = '|'.join(re.escape(n) for n in ALIASES.get(book, [book]))
     CORR1 = re.compile(r'(?:%s)\s+(\d+):\s*\**\s*(ADD|DROP)\b\**\s+`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?' % names)
     CORR2 = re.compile(r'\b(ADD|DROP)\b\**\s*[—–-]\s*(?:%s)\s+(\d+):\s*\**`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?' % names)
@@ -300,13 +321,16 @@ for path in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
             if block == 'anchor' and not is_none and shaped(text): is_route = False
             # in a new-concept part only a line that BEGINS with the routing word is a routing; the rest propose a theme
             PROPOSAL = re.match(r'[\s\-*|>]*\**\s*(?:[Pp]roposed[- ]id:?\s*\**\s*)?(?:`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`|([a-z][a-z0-9]*(?:-[a-z0-9]+)+)(?=\**\s*(?:\||—|–|\(|:)))', text)
+            if not PROPOSAL and block == 'newconcept':
+                PROPOSAL = re.match(r'\s*[-*]\s+\**()([a-z][a-z0-9]{3,})\**\s*\|\s', text)
+                if PROPOSAL and PROPOSAL.group(2) in NOT_AN_ID | {'none', 'nothing', 'candidate', 'candidates'}: PROPOSAL = None
             if PROPOSAL and (PROPOSAL.group(1) or PROPOSAL.group(2)) in NOT_AN_ID:
                 PROPOSAL = re.match(r'[\s\-*|>]*\**\s*(?:proposed-id|re-proposed)\s*\**:?\s*`([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`()', text)
             # in a new-concept part a line that begins with an id proposes a theme, even if it goes on to name a roster row
             if block == 'newconcept' and PROPOSAL and not re.match(r'[\s\-*|>(]*\**\s*(ROUTED|ROUTE|Routed|routed)\b', text): is_route = False
             if is_route or block == 'routing':
                 # "None. (ROUTED to row 32: ...)" is a routing; "none for this chapter (checked: `x`, roster row 9)" is a no
-                if is_route: n = route_rows(book, ch, text_for_route, src, 'declined' if is_none and not re.search(r'ROUTED|\bROUTE\b|[Rr]outed to', text) else None)
+                if is_route: n = route_rows(book, ch, text_for_route, src, 'declined' if is_none and not re.search(r'ROUTED|\bROUTE\b|[Rr]outed to|→\s*(?:the\s+)?(?:corpus-blocked\s+)?roster row|[Rr]outings?:', text) else None)
                 else:
                     ids_ = [x for x in re.findall(ID_BT, text) if x in NAME2ID or x in ALIAS]
                     n = 0

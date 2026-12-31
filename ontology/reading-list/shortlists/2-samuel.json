@@ -4231,6 +4231,12 @@
 "ref": null,
 "status": "declined",
 "text": "nt\" / \"throne established forever\" phrasings are carried by roster row 44's own covenant-extension check (see Decisions)."
+},
+{
+"kind": "anchor",
+"ref": null,
+"status": "routed",
+"text": "`davidic-covenant` engine-side material routed to backlog: `davidic-covenant` (roster row 44 — DEFERRED-to-re-pin; 2 Sam 7 is that row's own named home text, and its covenant-extension check + no-messianic-read-back not…"
 }
 ],
 "wording": {
@@ -11695,7 +11701,7 @@
 {
 "kind": "anchor",
 "ref": "16:20-23, 16:3-4",
-"status": "declined",
+"status": "routed",
 "text": "`counsel-and-advisers` routing as at ch. 15 (roster row 15; 16:20–23 sibling refs). Ziba's misrepresentation of Mephibosheth (16:3–4) deliberately NOT used to justify the slander ADD — the chapter itself passes no verdi…"
 }
 ]
@@ -14811,7 +14817,7 @@
 {
 "kind": "anchor",
 "ref": "19:21",
-"status": "declined",
+"status": "routed",
 "text": "material at 19:21 (\"because he cursed the LORD’s anointed\") routed to backlog: `the-lords-anointed` (roster row 46 — 2 Sam 19 is among that row's own blocking refs); NOT added as a display tag here, consistent with the…"
 }
 ],
@@ -16448,7 +16454,7 @@
 {
 "kind": "anchor",
 "ref": "22:33-40",
-"status": "declined",
+"status": "routed",
 "text": "`deliverance` engine-side material routed to backlog: `deliverance` (roster row 32 — SKIPPED-blocked; 2 Sam 22 is among that row's own requested refs). Display KEEP stands under §11.1. `no-other-god` considered and not…"
 }
 ],

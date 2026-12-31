@@ -708,12 +708,12 @@
 {
 "kind": "anchor",
 "ref": "2:11",
-"status": "declined",
+"status": "routed",
 "text": "backlog roster row 40, DEFERRED-to-re-pin) considered for 2:11 \"Many nations shall join themselves to the LORD in that day, and shall be my people\" — NOT tagged: thin single-verse in this chapter, and the substance is h…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "gentile-inclusion"
 },
 {
@@ -3373,15 +3373,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "8:20-23",
-"status": "declined",
-"text": "backlog roster row 40) considered for 8:20-23 — NOT tagged: register mismatch with the row's church-inclusion substance (the Gentiles-welcomed-without-the-law question"
-},
-{
-"kind": "anchor",
-"ref": "8:23",
+"ref": "8:20-23, 8:23",
 "status": "routed",
-"text": "n 8th tag here would also pad to the hard ceiling. Evidence ROUTED to backlog row 40: \"ten men out of all the languages of the nations will take hold of the skirt of him who is a Jew, saying, ‘We will go with you, for w…"
+"text": "backlog roster row 40) considered for 8:20-23 — NOT tagged: register mismatch with the row's church-inclusion substance (the Gentiles-welcomed-without-the-law question"
 }
 ]
 },

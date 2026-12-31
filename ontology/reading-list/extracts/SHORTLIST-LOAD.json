@@ -1,6 +1,6 @@
 {
  "chapters": 1189,
- "lines_to_rule_on": 56000,
+ "lines_to_rule_on": 55998,
  "median_per_chapter": 40,
  "ninetieth_percentile": 90,
  "heaviest": [
@@ -19,10 +19,10 @@
  ],
  "theme_lines_by_strongest_source": {
   "hand": 1682,
-  "sweep": 2557,
+  "sweep": 2555,
   "august": 2448,
   "alias": 74,
-  "wording": 28068
+  "wording": 28069
  },
  "theme_lines_marked_held": 32,
  "tag_lines_marked_held": 28

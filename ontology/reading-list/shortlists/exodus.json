@@ -3523,12 +3523,12 @@
 {
 "kind": "anchor",
 "ref": "6:6-8",
-"status": "declined",
+"status": "routed",
 "text": "6:6–8 \"I will\" deliverance chain → roster row 32 (`deliverance`, SKIPPED-blocked)."
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "deliverance"
 },
 {
@@ -3690,12 +3690,12 @@
 {
 "kind": "anchor",
 "ref": "6:9, 6:6",
-"status": "declined",
+"status": "routed",
 "text": "outings: 6:6 \"I will redeem you with an outstretched arm\" → roster row 23 (`redeemer`, SKIPPED-blocked) — noted for that row's eventual curator as OT national-redemption vocabulary beside its Job register"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "redeemer"
 },
 {
@@ -8185,7 +8185,7 @@
 {
 "kind": "anchor",
 "ref": "13:16",
-"status": "declined",
+"status": "routed",
 "text": "13:16) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked)"
 }
 ],
@@ -8256,12 +8256,12 @@
 {
 "kind": "anchor",
 "ref": "13:15",
-"status": "declined",
+"status": "routed",
 "text": "13:15) → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked) — noted as candidate refs for those rows' eventual curators, not duplicated here."
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -10909,12 +10909,12 @@
 {
 "kind": "anchor",
 "ref": "16:6, 16:12, 16:7, 16:10, 16:20, 16:28, 16:32, 16:33-34",
-"status": "declined",
+"status": "routed",
 "text": "bread with which I fed you in the wilderness\"; 16:33–34) → roster row 33 (`remembrance-and-memorials`, SKIPPED-blocked) — candidate refs noted, not duplicated."
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "remembrance-and-memorials"
 },
 {
@@ -14369,15 +14369,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "21:13",
+"ref": "21:13, 21:13-14",
 "status": "routed",
 "text": ":13) — the institution’s root text; adopted id, engine work routed to roster row 25"
-},
-{
-"kind": "anchor",
-"ref": "21:13-14",
-"status": "declined",
-"text": "the appointed refuge (21:13–14) → roster row 25 (`cities-of-refuge`, SKIPPED-blocked, root text"
 }
 ]
 },
@@ -14755,15 +14749,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "21:19, 21:34, 21:18-36",
+"ref": "21:19, 21:34, 21:18-36, 21:10-11, 21:23-25, 21:18-22:15",
 "status": "routed",
 "text": "sured-remedy statutes run 21:18–36; adopted id, engine work routed to roster row 28"
-},
-{
-"kind": "anchor",
-"ref": "21:10-11, 21:18-36, 21:23-25, 21:18-22:15",
-"status": "declined",
-"text": "1:23–25, which the book doc’s motif line already records) → roster row 28 (`restitution`, SKIPPED-blocked, whose reason names Exod 21:18–22:15)"
 }
 ]
 },
@@ -17805,12 +17793,12 @@
 {
 "kind": "anchor",
 "ref": "25:8, 25:22, 25:16, 25:21-22, 25:17-22",
-"status": "declined",
+"status": "routed",
 "text": "s-blocked routing: the mercy-seat query family (25:17–22) → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked, whose reason names Exod 29–30 alongside Lev 16) — noted for that row’s eventual curator alongside the…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -18186,7 +18174,7 @@
 {
 "kind": "anchor",
 "ref": "28:3, 28:30, 28:2, 28:40",
-"status": "declined",
+"status": "routed",
 "text": "us-blocked routing: 28:3’s spirit-of-wisdom craftsmanship → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 31; 35–36) — candidate ref noted, not duplicated. Read-back bar honored (group-…"
 }
 ],
@@ -19025,15 +19013,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "29:14, 29:36, 29:37",
+"ref": "29:14, 29:36, 29:37, 29:46, 29:43, 29:10-37",
 "status": "routed",
 "text": "fy it\" (29:37) — adopted OT-ritual register id; engine work routed to roster row 1"
-},
-{
-"kind": "anchor",
-"ref": "29:46, 29:43, 29:10-37",
-"status": "declined",
-"text": "laying-on-of-hands, and atonement query families belong to roster row 1’s eventual pack; see Decisions record.)"
 }
 ],
 "wording": {
@@ -19741,15 +19723,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "31:2, 31:3-5, 31:6",
+"ref": "31:2, 31:3-5, 31:6, 31:13-15, 31:13, 31:3, 31:11, 31:1-11",
 "status": "routed",
 "text": "nd the wise-hearted gifted (31:6) — adopted id; engine work routed to roster row 3"
-},
-{
-"kind": "anchor",
-"ref": "31:13-15, 31:13, 31:3, 31:11, 31:1-11",
-"status": "declined",
-"text": "alel\", \"God and creativity\", \"is art a calling from God\") → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 31 and whose unresolved extension check the wisdom-from-god candidate above ser…"
 }
 ],
 "wording": {
@@ -19810,12 +19786,12 @@
 {
 "kind": "anchor",
 "ref": "31:3",
-"status": "declined",
+"status": "routed",
 "text": "31:3's Spirit-filling-for-a-task → roster row 13 (`empowered-by-the-spirit`, DEFERRED) — noted as an OT candidate ref beside its Judges refrain, not duplicated here."
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "empowered-by-the-spirit"
 },
 {
@@ -20816,7 +20792,7 @@
 {
 "kind": "anchor",
 "ref": "32:14",
-"status": "declined",
+"status": "routed",
 "text": "ORD turned away from the evil which he said he would do\") → roster row 7 (`god-relents`, SKIPPED-blocked) — the classic narrative relenting text, noted as a candidate ref for that row's eventual pack beside its Jer/Jona…"
 }
 ]
@@ -21365,15 +21341,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "32:30",
+"ref": "32:30, 32:30-33, 32:32-33",
 "status": "routed",
 "text": "sin.\" (32:30) — adopted OT-ritual register id; engine work routed to roster row 1"
-},
-{
-"kind": "anchor",
-"ref": "32:30-33, 32:32-33",
-"status": "declined",
-"text": "32:30–33 (atonement sought, \"blot me out of your book\") → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked), where the tag already routes. Motif witnessed, not proposed: the blot-out-of-your-book exchange (32:32…"
 }
 ],
 "wording": {
@@ -21620,12 +21590,12 @@
 {
 "kind": "anchor",
 "ref": "32:26-29, 32:29",
-"status": "declined",
+"status": "routed",
 "text": "rd-zeal, \"Consecrate yourselves today to the LORD\" 32:29) → roster row 36 (`zeal-for-god`, SKIPPED-blocked) — same register as its Phinehas case"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "zeal-for-god"
 }
 ],
@@ -23914,15 +23884,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "35:30, 35:34",
+"ref": "35:30, 35:34, 35:10, 35:25-26, 35:1, 35:4, 35:29, 35:30-35",
 "status": "routed",
 "text": "ach, both he and Oholiab\" (35:34) — adopted id; engine work routed to roster row 3"
-},
-{
-"kind": "anchor",
-"ref": "35:10, 35:25-26, 35:1, 35:4, 35:29, 35:30-35",
-"status": "declined",
-"text": "and to teach; the wise-hearted women spinning, 35:25–26) → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 35–36) — candidate refs noted, not duplicated."
 }
 ],
 "wording": {
@@ -24653,15 +24617,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "36:1, 36:8",
+"ref": "36:1, 36:8, 36:1-2",
 "status": "routed",
 "text": "ork of a skillful workman\" (36:8) — adopted id; engine work routed to roster row 3"
-},
-{
-"kind": "anchor",
-"ref": "36:1, 36:1-2, 36:8",
-"status": "declined",
-"text": "-blocked routing: 36:1–2, 36:8 (the wise-hearted at work) → roster row 3 (`craftsmanship-and-creativity`, DEFERRED, whose reason names Exod 35–36) — candidate refs noted, not duplicated."
 }
 ],
 "wording": {
@@ -25183,12 +25141,12 @@
 {
 "kind": "anchor",
 "ref": "38:25-26",
-"status": "declined",
+"status": "routed",
 "text": "for everyone who passed over to those who were counted\") → roster row 1 (`sacrifice-and-atonement`, SKIPPED-blocked) — ch 30's atonement money materialized, noted beside the chs 29–30 refs already routed there."
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "sacrifice-and-atonement"
 },
 {
@@ -25197,12 +25155,12 @@
 {
 "kind": "anchor",
 "ref": "38:8, 38:21-31, 38:21",
-"status": "declined",
-"text": "nestly\", \"financial accountability in church\" — is real but routes to roster row 16 rather than a fresh mint; see Decisions record.)"
+"status": "routed",
+"text": "e counted, according to the commandment of Moses,\" 38:21) → roster row 16 (`stewardship`, DEFERRED) — the accountable-handling-of-entrusted-resources register, noted as candidate refs for that row's eventual pack, not d…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "stewardship"
 },
 {
@@ -25560,7 +25518,15 @@
 },
 {
 "chapter": 40,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "anointing",
+"ref": "40:9, 40:15",
+"said": "anointing | genuine gap: \"anointing in the Bible\", \"what does it mean to be anointed\", \"anointing oil meaning\" are search-scale queries with no vocabulary home — no engine pack, adopted id, or roster row carries the pra…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -25884,14 +25850,6 @@
 },
 {
 "from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "40:9, 40:15",
-"status": "routed",
-"text": "ngine pack, adopted id, or roster row carries the practice (roster row 46 `the-lords-anointed` is the touch-not-the-king narrative register, a different theme"
-}
-],
 "wording": {
 "in_one_verse": false,
 "wordings": [
@@ -25907,7 +25865,7 @@
 "wordings_matched": 1
 }
 },
-"strongest": "sweep",
+"strongest": "wording",
 "theme": "the-lords-anointed"
 },
 {

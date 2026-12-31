@@ -2442,15 +2442,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "6:16, 6:42",
+"ref": "6:16, 6:42, 6:16-17, 6:32-33",
 "status": "routed",
 "text": "- KEEP `davidic-covenant` [adopted/roster row 44] — “There shall not fail you a man in my sight to sit on the throne of Israel” (6:16), closing “Remember your loving kindnesses to David your servant.” (6:42)."
-},
-{
-"kind": "anchor",
-"ref": "6:16-17, 6:32-33",
-"status": "declined",
-"text": "routed to backlog: `davidic-covenant` (roster row 44) — 6:16-17, 42 are temple-side promise texts for that pack when PR-β lands; recorded here, not duplicated as a new proposal. `nations-and-peoples` considered and NOT…"
 }
 ],
 "wording": {
@@ -6393,12 +6387,12 @@
 {
 "kind": "anchor",
 "ref": "10:6-15, 10:6, 10:8, 10:13",
-"status": "declined",
+"status": "routed",
 "text": "routed to backlog: `counsel-and-advisers` (roster row 15) — 2 Chr 10:6-15 is the counsel-narrative twin of the roster’s named 1 Kgs 12:6-15 signature text: “King Rehoboam took counsel with the old men” (10:6), “But he a…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "counsel-and-advisers"
 },
 {
@@ -7814,15 +7808,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "13:5",
+"ref": "13:5, 13:9-11",
 "status": "routed",
 "text": "- KEEP `davidic-covenant` [adopted/roster row 44] — the sermon’s ground: “gave the kingdom over Israel to David forever… by a covenant of salt” (13:5, shared verse with `covenant`, the promise’s specific register per th…"
-},
-{
-"kind": "anchor",
-"ref": "13:5, 13:9-11",
-"status": "declined",
-"text": "routed to backlog: `davidic-covenant` (roster row 44) — 13:5 (“a covenant of salt”) is a stress-text for that pack at re-pin. `priesthood` considered and NOT added — 13:9-11 states the Aaronic office’s legitimacy inside…"
 }
 ],
 "wording": {
@@ -9888,7 +9876,7 @@
 "see_also": [
 "loving-god"
 ],
-"source": "sweep-anchor-declined",
+"source": "sweep-anchor-routed",
 "tag": "wholehearted-devotion"
 }
 ],
@@ -10059,7 +10047,7 @@
 "alias": [
 {
 "basis": "lexicon",
-"source": "sweep-anchor-declined",
+"source": "sweep-anchor-routed",
 "tag": "wholehearted-devotion"
 }
 ]
@@ -11060,7 +11048,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "18:12, 18:21-22, 18:22, 18:27",
+"ref": "18:12, 18:21-22, 18:27",
 "status": "proposed",
 "text": "[engine] — the chapter enacts the concept’s own test and substance: four hundred prophets promise victory “with one mouth” (18:12) while carrying “a lying spirit in the mouth of all his prophets” (18:21-22), and Micaiah…"
 },
@@ -12331,15 +12319,9 @@
 "sweep": [
 {
 "kind": "anchor",
-"ref": "19:2",
+"ref": "19:2, 19:7",
 "status": "routed",
 "text": "- KEEP `unequally-yoked` [adopted/roster row 47] — “Should you help the wicked, and love those who hate the LORD? Because of this, wrath is on you from before the LORD.” (19:2) — political-military alliance register, ke…"
-},
-{
-"kind": "anchor",
-"ref": "19:2, 19:7",
-"status": "declined",
-"text": "routed to backlog: `unequally-yoked` (roster row 47) — 19:2 is the OT verdict text for that pack at re-pin. `favoritism` display tag considered and NOT added — 19:7 is one verse inside the judges’ charge; carried as an…"
 }
 ]
 },
@@ -24941,7 +24923,7 @@
 "ref": "33:11, 33:13",
 "said": "routed to backlog: `exile-and-captivity` (roster row 45, Jesse-gated routing — nothing prejudged) — 33:11 (Manasseh’s personal captivity, “bound him with fetters, and carried him to Babylon”) is recorded for that row’s…",
 "see_also": [],
-"source": "sweep-anchor-declined",
+"source": "sweep-anchor-routed",
 "tag": "exile-and-captivity"
 }
 ],

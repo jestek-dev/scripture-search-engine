@@ -112,7 +112,7 @@ for p in sorted(glob.glob(H + '/bible-rollout/sweep/*.md')):
         for m in re.finditer(r'(?:^|[.;:|])\s*[-*\s]*\**DROP\**[\s:—–-]{1,4}`([a-z][a-z0-9-]*)`', l):
             drops += 1
             if not any(x['kind'] == 'drop' and x['book'] == b and x['tag'] == m.group(1) for x in sweep): bad('A3e %s:%d DROP `%s` is in the ledger and not in the extract' % (os.path.basename(p), i, m.group(1)))
-        m = re.match(r'\s*[-*]\s+\**(?:proposed-id\s+)?`?([a-z][a-z0-9]*(?:-[a-z0-9]+)+)`?\**\s*\|\s*\**[Rr]ationale', l)
+        m = re.match(r'\s*[-*]\s+\**(?:proposed-id\s+)?`?([a-z][a-z0-9]*(?:-[a-z0-9]+)*)`?\**\s*\|\s*\**[Rr]ationale', l)
         if m and m.group(1) not in ('proposed-id', 'honest-and-empty'):
             newids += 1
             if m.group(1) not in newhave[b] and m.group(1) not in ids and m.group(1) not in files: bad('A3f %s:%d proposes %s, which sweep-new-concepts.jsonl does not hold for this book' % (os.path.basename(p), i, m.group(1)))

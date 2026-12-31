@@ -48873,7 +48873,7 @@
 {
 "kind": "anchor",
 "ref": "74:13-14",
-"status": "declined",
+"status": "routed",
 "text": "None. Seam check: clean. (Corpus-blocked roster row 50, `leviathan-and-behemoth`, needs no routing: the row already carries Ps 74:13-14 as its own recorded ref, and the display tag sits per the 2026-08-25 pass.)"
 }
 ],
@@ -84247,12 +84247,12 @@
 {
 "kind": "anchor",
 "ref": "120:7",
-"status": "declined",
+"status": "routed",
 "text": "erse seam noted: no engine anchor on Ps 120. Corpus-blocked roster row 29 (`peace-among-nations`) needs no routing: 120:7 \"I am for peace, but when I speak, they are for war.\" is the lone peace-seeker among haters, not…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "peace-among-nations"
 },
 {

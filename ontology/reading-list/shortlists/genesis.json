@@ -14665,7 +14665,15 @@
 },
 {
 "chapter": 25,
-"new_themes_the_sweep_proposed": [],
+"new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "birthright",
+"ref": "25:31, 25:34",
+"said": "birthright | rationale: no id in the concept index, the adopted list, or the roster serves birthright queries; corpus-blocked roster row 26 `inheritance` is adjacent but is the Joshua land-allotment (and NT in-Christ) r…",
+"see_also": []
+}
+],
 "tags_with_no_theme": [],
 "themes": [
 {
@@ -14943,20 +14951,6 @@
 },
 "strongest": "wording",
 "theme": "incarnation"
-},
-{
-"from": {
-"sweep": [
-{
-"kind": "anchor",
-"ref": "25:31, 25:34",
-"status": "declined",
-"text": "st, or the roster serves birthright queries; corpus-blocked roster row 26 `inheritance` is adjacent but is the Joshua land-allotment (and NT in-Christ) register, noted to avoid duplication, not routed — Esau's despised…"
-}
-]
-},
-"strongest": "sweep-not-proposed",
-"theme": "inheritance"
 },
 {
 "from": {

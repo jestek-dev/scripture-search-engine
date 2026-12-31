@@ -9038,7 +9038,7 @@
 "sweep": [
 {
 "kind": "add",
-"ref": "9:9, 9:18, 9:3",
+"ref": "9:9, 9:18",
 "status": "proposed",
 "text": "— WEB quote: \"I stayed on the mountain forty days and forty nights. I neither ate bread nor drank water.\" (9:9, repeated at 9:18) — Moses' two forty-day fasts, the second explicitly penitential and bound to intercession…"
 },
@@ -20949,12 +20949,12 @@
 {
 "kind": "anchor",
 "ref": "22:5, 22:1-3",
-"status": "declined",
+"status": "routed",
 "text": "-to-him duty (\"you shall restore it to him\") is adjacent to roster row 28 `restitution`'s Exodus property-law territory — Deut 22:1–3 noted as candidate refs for that row's curator if its scope covers lost-property rest…"
 }
 ]
 },
-"strongest": "sweep-not-proposed",
+"strongest": "sweep",
 "theme": "restitution"
 },
 {
@@ -24265,6 +24265,13 @@
 {
 "chapter": 27,
 "new_themes_the_sweep_proposed": [
+{
+"listed_theme": null,
+"proposed_id": "amen",
+"ref": "27:15, 27:15-26",
+"said": "amen | the people's twelve-fold sworn assent — \"All the people shall answer and say, ‘Amen.’\" (27:15) — is the practice behind heavy real queries (\"what does amen mean\", \"why do we say amen\", \"amen in the bible\") with n…",
+"see_also": []
+},
 {
 "listed_theme": null,
 "proposed_id": "secret-sin",
