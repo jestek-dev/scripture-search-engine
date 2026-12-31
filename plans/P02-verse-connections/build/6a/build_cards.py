@@ -89,6 +89,14 @@ for t in ids:
             if not citable(n): bad(tid, f'narrow: line {n} cannot be cited')
         if not any(re.search(r'narrow', line(n) or '', re.I) for n in nj['lines']): bad(tid, 'narrow: none of the cited lines uses the word')
         if not isinstance(nj.get('accepts'), bool) or not nj.get('why'): bad(tid, 'narrow: accepts (true or false) and why are required')
+    # a theme whose file states a closed design without using the word "narrow" (for example "locates the two
+    # passages where Scripture itself says ..."): the judgment cites the lines and says why
+    cbd = j.get('closed_by_design')
+    if cbd:
+        if nj: bad(tid, 'closed_by_design and narrow may not both be given')
+        if not cbd.get('lines') or not cbd.get('why'): bad(tid, 'closed_by_design: lines and why are required')
+        for n in cbd.get('lines', []):
+            if not citable(n): bad(tid, f'closed_by_design: line {n} cannot be cited')
     remembered = tid.startswith('remembered-')
     anchors = len([l for l in L if re.match(r'\s+- ref:', l)])
     related = []
@@ -100,6 +108,7 @@ for t in ids:
             elif L[i].strip() and not L[i].lstrip().startswith('#'): break
     if remembered: accepts, why = False, 'a remembered-phrase theme: one saying, its own passage'
     elif nj and nj['accepts'] is False: accepts, why = False, nj['why']
+    elif cbd: accepts, why = False, cbd['why']
     else: accepts, why = True, (nj['why'] if nj else None)
     if tid in fired: crisis, cwhy = True, f"a guarded search fires it today ({fired[tid]['searches']} searches, for example \"{fired[tid]['examples'][0]}\")"
     elif (t.get('file') or '').startswith('pastoral-'): crisis, cwhy = True, 'one of the pastoral themes written for a person in crisis'
@@ -112,7 +121,7 @@ for t in ids:
                   'label': {'text': L[label_n - 1].split(':', 1)[1].strip(), 'line': label_n},
                   'covers': covers, 'does_not_cover': not_, 'rules_out': rules_out, 'neighbours': related,
                   'anchors': anchors, 'single_passage': remembered or anchors == 1,
-                  'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None,
+                  'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None, 'closed_by_design': cbd or None,
                   'crisis': crisis, 'crisis_reason': cwhy, 'disputed_subjects': subj})
 for k in judg:
     if k not in {t['id'] for t in ids}: bad(k, 'is not an id on the theme list')

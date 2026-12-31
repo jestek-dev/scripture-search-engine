@@ -1,0 +1,604 @@
+{
+ "inheritance": {
+  "covers": [
+   "Inheritance in both registers, described side by side: the Old Testament land-allotment theme and the New Testament in-Christ inheritance; 'our inheritance in Christ', 'the LORD is my inheritance'.",
+   [
+    7,
+    8,
+    9,
+    28,
+    30,
+    31,
+    33,
+    34
+   ]
+  ],
+  "not": [
+   "The pack adjudicates no typology: it does not say the land 'really means' heaven, nor that the New Testament hope is a metaphor.",
+   [
+    10,
+    11,
+    12
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to adjudicate typology",
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   [
+    "Ephesians 1:11, election-and-predestination's anchor",
+    [
+     15,
+     16,
+     17
+    ]
+   ]
+  ]
+ },
+ "integrity": {
+  "covers": [
+   "Integrity as whole-life uprightness: 'man of integrity', walk in integrity; the book of Job's own repeated word for its protagonist.",
+   [
+    6,
+    7,
+    10,
+    29,
+    31,
+    32,
+    33
+   ]
+  ],
+  "not": [
+   "Not honesty's truth-telling register; Job 1:1, 8 stay with suffering-of-the-righteous and testing.",
+   [
+    8,
+    9,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "Job 1:1, 8 (suffering-of-the-righteous and testing), Job 31:1 and Psalm 101:3 (sexual-purity's), Job 31:32 (hospitality's)",
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ]
+  ]
+ },
+ "jehovahs-witness-evangelism": {
+  "covers": [
+   "A master (umbrella) concept naming a use-case, not a doctrine: the passages most frequently studied when discussing faith with Jehovah's Witnesses.",
+   [
+    7,
+    8,
+    9,
+    51,
+    55
+   ]
+  ],
+  "not": [
+   "The description stays descriptive and charitable; the engine never adjudicates against any group. A devotional name query (bare 'jehovah') must not fire a movement-evangelism concept.",
+   [
+    12,
+    13,
+    15,
+    16,
+    29,
+    30
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage that is not a deliberate dual anchor with its home pack",
+    [
+     9,
+     10
+    ]
+   ],
+   [
+    "a passage used to adjudicate against a group",
+    [
+     13,
+     14,
+     15,
+     16
+    ]
+   ]
+  ]
+ },
+ "jesus-the-only-way": {
+  "covers": [
+   "Salvation is found in Christ alone: the one way to the Father, the one saving name, the one mediator between God and men; the exclusivity register.",
+   [
+    4,
+    5,
+    6,
+    24,
+    28,
+    30,
+    32,
+    34
+   ]
+  ],
+  "not": [
+   "Distinct from salvation's how-can-I-be-saved register; the engine never adjudicates between religions.",
+   [
+    5,
+    6,
+    7,
+    8
+   ]
+  ],
+  "rules_out": [
+   [
+    "Matthew 7:13-14 as a bare exclusivism slogan: the anchor claims the two-ways structure and 'few find it'",
+    [
+     85,
+     87,
+     88,
+     89
+    ]
+   ],
+   [
+    "a passage used to adjudicate between religions",
+    [
+     7,
+     8
+    ]
+   ]
+  ],
+  "narrow_other": [
+   85,
+   87
+  ]
+ },
+ "joy-in-the-lord": {
+  "covers": [
+   "Joy in the Lord: the joy of the LORD, rejoice in the Lord always, fullness of joy, joy comes in the morning.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    15
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "judging-others": {
+  "covers": [
+   "The judge-not command itself: 'judge not', judging others, the speck and the beam.",
+   [
+    6,
+    7,
+    33,
+    35,
+    36,
+    38,
+    39
+   ]
+  ],
+  "not": [
+   "The texts forbid hypocritical condemnation, not moral discernment; gray-area liberty is disputable-matters', and the pack adjudicates nothing.",
+   [
+    6,
+    7,
+    26,
+    27,
+    28
+   ]
+  ],
+  "rules_out": [
+   [
+    "a reading that forbids moral discernment (Matthew 7:5 ends 'then you can see clearly')",
+    [
+     26,
+     27
+    ]
+   ],
+   [
+    "Luke 6:37 (forgiving-others'), Romans 14:10-12 (judgment-seat-of-christ's), Romans 2:5-11 (divine-judgment's), James 2:13 (mercy's)",
+    [
+     19,
+     21,
+     22,
+     23
+    ]
+   ]
+  ]
+ },
+ "judgment-seat-of-christ": {
+  "covers": [
+   "Locates the two passages where Scripture itself says 'judgment seat of Christ' (2 Corinthians 5:10; Romans 14:10, with 14:11-12 completing the sentence).",
+   [
+    9,
+    10,
+    11,
+    24,
+    26,
+    27
+   ]
+  ],
+  "not": [
+   "Encodes no schema distinguishing the bema from the great white throne; whether that seat is the same event as Revelation 20:11-15 is a question the engine never answers.",
+   [
+    7,
+    8,
+    9,
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "Matthew 6:2-4: it does not name the judgment seat, and pairing it here is the rewards-schema link this pack refuses to encode",
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   [
+    "Matthew 25:14-30, Luke 19:11-27, 2 Timothy 4:8: soundness call deferred with the same schema caution",
+    [
+     19,
+     20
+    ]
+   ],
+   [
+    "1 Corinthians 3:9-15, already anchored by building-on-the-rock",
+    [
+     21,
+     22
+    ]
+   ]
+  ],
+  "closed_by_design": {
+   "lines": [
+    9,
+    10,
+    11,
+    15
+   ],
+   "why": "the file's design is to locate only the two passages where Scripture itself says 'judgment seat of Christ', and it lists the passages deliberately left out"
+  }
+ },
+ "justice-and-oppression": {
+  "covers": [
+   "The civic and economic register: justice in the Bible, oppression of the poor, corrupt courts and leaders, dishonest scales, withheld wages, tyrant rulers.",
+   [
+    7,
+    8,
+    17,
+    18,
+    19,
+    48,
+    50,
+    51,
+    53
+   ]
+  ],
+  "not": [
+   "Not the personal abuse-crisis register (refuge-and-justice-for-the-oppressed, whose lexicon and anchors are untouched); national-scale justice material never takes pastoral ids.",
+   [
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 82:3-4 and Isaiah 1:17, the abuse-crisis pack's anchors",
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    "Isaiah 1:11-17 (empty-worship's), Exodus 3:7 (god-sees-my-suffering's), Ezekiel 18 (individual-responsibility), James 2:1-9 (favoritism's), James 5:1-3 (money-and-possessions'), Psalm 9:7-8 (divine-judgment's), Micah 6:8",
+    [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   ]
+  ]
+ },
+ "justification-by-faith": {
+  "covers": [
+   "Locates where Scripture states justification by faith: justified by faith, justification, declared righteous, made right with God.",
+   [
+    10,
+    11,
+    36,
+    40,
+    43,
+    45,
+    47
+   ]
+  ],
+  "not": [
+   "It never adjudicates between traditions' formulations.",
+   [
+    11,
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to adjudicate between traditions' formulations",
+    [
+     11,
+     12,
+     13
+    ]
+   ]
+  ]
+ },
+ "kindness": {
+  "covers": [
+   "Kindness: 'what does the Bible say about kindness', be kind, showing kindness.",
+   [
+    6,
+    33,
+    35,
+    36,
+    37,
+    38
+   ]
+  ],
+  "not": [
+   "Not the love-command anchors of loving-others; 'loving kindness' stays mercy's hesed formula, and Galatians 5:22 stays remembered-fruit-of-the-spirit's.",
+   [
+    9,
+    10,
+    11,
+    19,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "the fourteen love-command anchors of loving-others",
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   [
+    "Galatians 5:22, remembered-fruit-of-the-spirit's",
+    [
+     22
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    11,
+    12
+   ],
+   "accepts": true,
+   "why": "'a narrow pack keeps the claim narrow' explains why it was not folded into loving-others; the file itself names hesed narratives waiting to be added (Ruth 2:20; 3:10; 2 Samuel 9)"
+  }
+ },
+ "kingdom-of-heaven": {
+  "covers": [
+   "The New Testament announcement register of the Kingdom of God: at hand, receive it, enter it, parables of it.",
+   [
+    12,
+    13,
+    42,
+    55,
+    56,
+    57
+   ]
+  ],
+  "not": [
+   "Not the doxological-kingship register (god-reigns keeps the reigns psalms); it adjudicates no millennial or already/not-yet scheme.",
+   [
+    10,
+    11,
+    12,
+    37,
+    39,
+    40
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to adjudicate a millennial or already/not-yet scheme",
+    [
+     37,
+     38,
+     39,
+     40
+    ]
+   ],
+   [
+    "Matthew 6:33 (gods-provision's and putting-god-first's), John 3:3, 5 (salvation's and holy-spirit's), Luke 9:57-62 (discipleship's), Luke 18:18-27 (money-and-possessions'), Acts 1:3 (resurrection's), Mark 9:47 (hell's territory)",
+    [
+     19,
+     20,
+     23,
+     24,
+     25,
+     26
+    ]
+   ],
+   [
+    "1 Chronicles 28-29 and the reigns psalms, god-reigns' territory",
+    [
+     11,
+     12,
+     16,
+     17
+    ]
+   ]
+  ]
+ },
+ "kinsman-redeemer": {
+  "covers": [
+   "The whole goel institution including the levirate duty: kinsman redeemer, near kinsman, levirate marriage, Boaz redeems Ruth.",
+   [
+    6,
+    7,
+    8,
+    26,
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "not": [
+   "The pack keeps to what the text says about the institution; the redemption-in-Christ register stays with the existing New Testament concepts: no New Testament anchor here, no read-back.",
+   [
+    14,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "any New Testament anchor, or a read-back of redemption in Christ",
+    [
+     15,
+     16
+    ]
+   ],
+   [
+    "Job's redeemer confession (redeemer's register)",
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ]
+  ]
+ },
+ "knowing-god": {
+  "covers": [
+   "Knowing God: the relational, devotional knowledge-of-God register; know the LORD, what does it mean to know God.",
+   [
+    6,
+    36,
+    38,
+    39,
+    40,
+    41
+   ]
+  ],
+  "not": [
+   "Not hunger-for-god's desire register; the Exodus and Ezekiel recognition formula ('that you may know that I am the LORD') is acknowledgment forced by God's acts, a different register, and is deliberately not appended.",
+   [
+    8,
+    9,
+    16,
+    17,
+    18,
+    19
+   ]
+  ],
+  "rules_out": [
+   [
+    "the recognition formula of Exodus and Ezekiel, 'that you may know that I am the LORD'",
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ]
+  ],
+  "narrow_other": [
+   21
+  ]
+ },
+ "lament": {
+  "covers": [
+   "Lament as the biblical practice and form: how to lament, psalms of lament, the composed and communal register (Lamentations, the lament psalms as a genre, the taught dirges); complaint brought TO God.",
+   [
+    10,
+    15,
+    16,
+    17,
+    18,
+    54,
+    56,
+    57,
+    58
+   ]
+  ],
+  "not": [
+   "Not complaint against God (grumbling-and-complaining), not the individual's protest-engagement (wrestling-with-god), and not personal-grief scenes (grief-and-loss); the turn to hope belongs to the packs that own it.",
+   [
+    10,
+    11,
+    12,
+    13,
+    21,
+    22,
+    23,
+    31,
+    32
+   ]
+  ],
+  "rules_out": [
+   [
+    "personal-grief scenes (1 Samuel 15:35; 30:4; 2 Samuel 18:33; 19:4; 1 Chronicles 7:22), served by grief-and-loss",
+    [
+     21,
+     22,
+     23
+    ]
+   ],
+   [
+    "Psalm 13:1-2, Psalm 88:13-14 and Jeremiah 20:7-9, wrestling-with-god's",
+    [
+     14,
+     15,
+     24,
+     25,
+     26
+    ]
+   ],
+   [
+    "the turn to hope in Lamentations 3:21-26 and the other owned slices (3:37-38, 3:64-66, 3:8, 3:44); Ruth 1:20-21",
+    [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   ]
+  ]
+ }
+}
