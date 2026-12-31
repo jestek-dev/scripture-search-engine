@@ -463,8 +463,10 @@ function compareWithBase(register, base, normalize, bad, { snapshot, baseSnapsho
         if (same(before[id], snapshot.pages[id])) continue;
         // A page new in this change has no earlier rows to differ from.
         if (before[id] === undefined && !baseEntries.has(id)) continue;
-        const named = newChanges.some((value) => value.id === id && isText(value.reason))
-          || newRetired.some((value) => value.id === id && isText(value.reason));
+        // The line says that the page itself changed, as `explained` asks for every other field. A
+        // retired line answers only for a page that is gone: one that still stands was not retired.
+        const named = explained(id, 'page')
+          || (!entries.has(id) && newRetired.some((value) => value.id === id && isText(value.reason)));
         if (!named) {
           bad(`page "${id}": its rows in ${SNAPSHOT_PATH} differ from the base commit without a new changes line {id: "${id}", what: ["page"], reason}`);
         }

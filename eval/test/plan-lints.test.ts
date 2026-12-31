@@ -508,6 +508,25 @@ describe('the page snapshot against the base commit', () => {
     expect(lintWith(without, snapshotOf())).toEqual([failure]);
     expect(lintWith(snapshotOf(), without)).toEqual([failure]);
   });
+
+  it('takes only a line that says the page changed: not one about another field, one with no what, or a retired line while the page stands', () => {
+    const failure = 'page "lead-page": its rows in eval/baselines/pages.snapshot.json differ from the base commit without a new changes line {id: "lead-page", what: ["page"], reason}';
+    const changedWith = (line: Json, history: 'changes' | 'retired' = 'changes') =>
+      lintWith(snapshotOf('Chosen for this search.'), snapshotOf(), (state) => { state.register[history].push(line); });
+    expect(changedWith({ id: 'lead-page', what: ['conditions'], reason: 'a condition was reworded' })).toEqual([failure]);
+    expect(changedWith({ id: 'lead-page', reason: 'something changed' })).toEqual([failure]);
+    expect(changedWith({ id: 'lead-page', what: 'page', reason: 'not a list' })).toEqual([failure]);
+    expect(changedWith({ id: 'lead-page', what: ['conditions', 'page'], reason: 'a condition and the label of its theme were reworded' })).toEqual([]);
+    // The page still stands in the register, so a retired line with its id explains nothing.
+    expect(changedWith({ id: 'lead-page', reason: 'retired' }, 'retired')).toEqual([failure]);
+    // A page that is gone from the register and from the snapshot is answered for by its retired line.
+    const gone = { pages: { 'approved-page': snapshotOf().pages['approved-page'], 'own-page': snapshotOf().pages['own-page'] } };
+    const retire = (state: ReturnType<typeof healthy>) => {
+      state.register.harm = state.register.harm.filter((each: { id: string }) => each.id !== 'lead-page');
+      state.register.retired.push({ id: 'lead-page', reason: 'the page was withdrawn' });
+    };
+    expect(lintWith(gone, snapshotOf(), retire).filter((line) => line.includes('pages.snapshot.json'))).toEqual([]);
+  });
 });
 
 describe('the approved files', () => {
@@ -593,6 +612,70 @@ describe('register lint against a git history', () => {
     state.frozen.set(ANCHORS, Buffer.from('[1, 2]'));
     save(state, 'returned');
     expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`${ANCHORS} is absent at the base commit`)]);
+  });
+
+  /** B1-C3: the snapshot rule as CI runs it, read from the working tree and from the base commit. */
+  describe('reads the page snapshot from the repository', () => {
+    const SNAPSHOT = 'eval/baselines/pages.snapshot.json';
+    const rows = (label: string) => [{ reference: 'Psalms 139:13-14', score: 2, reasons: [{ label, provenance: null }], verses: [] }];
+    const pages = (label = 'Chosen for this search') => JSON.stringify({
+      pages: { 'approved-page': rows('Chosen for this search'), 'own-page': rows('Chosen for this search'), 'lead-page': rows(label) },
+    });
+    const put = (root: string, content: string) => {
+      mkdirSync(dirname(join(root, SNAPSHOT)), { recursive: true });
+      writeFileSync(join(root, SNAPSHOT), content);
+    };
+    const named = (reason: string) => {
+      const state = healthy();
+      state.register.changes.push({ id: 'lead-page', what: ['page'], reason });
+      return state;
+    };
+
+    it('passes the first snapshot and an unchanged one', () => {
+      const { root, save } = repository();
+      const before = save(healthy(), 'the register, no snapshot yet');
+      put(root, pages());
+      const first = save(healthy(), 'the first snapshot');
+      expect(lintRepository(root, before, normalizedPhrase)).toEqual([]);
+      expect(lintRepository(root, first, normalizedPhrase)).toEqual([]);
+    });
+
+    it('refuses rows that differ from the base commit until a changes line names the page', () => {
+      const { root, save } = repository();
+      put(root, pages());
+      const base = save(healthy(), 'good');
+      put(root, pages('Chosen for this search.'));
+      save(healthy(), 'one label changed, and no word about it');
+      expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`page "lead-page": its rows in ${SNAPSHOT} differ from the base commit`)]);
+      save(named('the label of its theme was reworded'), 'and the line that says so');
+      expect(lintRepository(root, base, normalizedPhrase)).toEqual([]);
+    });
+
+    it('refuses a snapshot deleted or emptied in the change', () => {
+      for (const broken of [null, '{}', 'not json', '{"pages": []}']) {
+        const { root, git, save } = repository();
+        put(root, pages());
+        const base = save(healthy(), 'good');
+        if (broken === null) git('rm', '-q', SNAPSHOT);
+        else put(root, broken);
+        save(healthy(), 'the snapshot is gone');
+        expect(lintRepository(root, base, normalizedPhrase), String(broken)).toEqual([expect.stringContaining(`${SNAPSHOT} is at the base commit and is now missing or is not a page snapshot`)]);
+      }
+    });
+
+    it('refuses a snapshot deleted in one push and back with other rows in the next', () => {
+      const { root, git, save } = repository();
+      put(root, pages());
+      const honest = save(healthy(), 'good');
+      git('rm', '-q', SNAPSHOT);
+      git('commit', '-q', '-m', 'deleted');
+      const base = git('rev-parse', 'HEAD');
+      put(root, pages('Chosen for this search.'));
+      save(healthy(), 'returned with another label');
+      // Against the commit that lacks it, it would read as a first snapshot: the history says otherwise.
+      expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`${SNAPSHOT} is absent at the base commit but its history holds one`)]);
+      expect(lintRepository(root, honest, normalizedPhrase)).toEqual([expect.stringContaining('page "lead-page": its rows')]);
+    });
   });
 
   it('compares a push of several commits with the commit it replaced', () => {

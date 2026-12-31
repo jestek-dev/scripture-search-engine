@@ -1,6 +1,6 @@
 /** Gate G13 (`eval/registers.json`), proved over a seeded engine. */
 
-import { copyFileSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
@@ -17,6 +17,7 @@ import {
 } from '../src/gates/harmRegister.js';
 import { gateApplicability, pass } from '../src/gates/types.js';
 import { GAUNTLET_GATE_ROSTER, parseGauntletOptions } from '../src/gauntletMachineReport.js';
+import { PAGES_COMPARED, harmRegisterForRun } from '../src/harmRegisterRun.js';
 import { openCorpus } from '../src/nodeSqlitePort.js';
 import { buildReport } from '../src/report.js';
 
@@ -351,6 +352,47 @@ describe('G13 whole rows and the page snapshot', () => {
     expect(codesOf(short)).toEqual(['passage-order', 'snapshot-mismatch']);
   });
 
+  it('fails on a changed or blank word of Scripture, and on any other field the engine returned', async () => {
+    const input = register(ONLY);
+    type Wide = ReturnType<typeof row> & { verses: { targetId: string; excerpt: string }[] };
+    const worded = (rows: ReturnType<typeof row>[]) => rows.map((each) => ({
+      ...each, excerpt: `the text of ${each.reference}`,
+      ...('verses' in each ? { verses: (each as Wide).verses.map((verse) => ({ ...verse, excerpt: `the text of ${verse.targetId}` })) } : {}),
+    }));
+    const snapshot = await pageSnapshotOf(changed((rows) => worded(rows)), input);
+    const against = async (change: (rows: ReturnType<typeof row>[]) => unknown[]) =>
+      harmRegisterGate(changed((rows) => change(worded(rows))), input, { snapshot });
+    expect((await against((rows) => rows)).status).toBe('pass');
+
+    // One inner verse of the first row says something else, or nothing: reference, order, score and reasons are unchanged.
+    const inner = parseAnchorRef('Matthew 5:43-48')!.start + 1;
+    for (const text of ['hate your enemies', '']) {
+      const result = await against(([first, ...rest]) => {
+        const wide = first as Wide;
+        return [{ ...wide, verses: wide.verses.map((verse) => verse.targetId === `WEB:${inner}` ? { ...verse, excerpt: text } : verse) }, ...rest];
+      });
+      expect(codesOf(result), JSON.stringify(text)).toEqual(['snapshot-mismatch']);
+      expect(result.findings![0]!.message).toContain(`page only-page, key 1, row 1: Matthew 5:43-48: the text of verse ${inner} is not the text the snapshot was written from`);
+    }
+    // The text of a row of one verse.
+    const single = await against((rows) => rows.map((each) => each.reference === 'Luke 6:35' ? { ...each, excerpt: 'X' } : each));
+    expect(codesOf(single)).toEqual(['snapshot-mismatch']);
+    expect(single.findings![0]!.message).toContain('Luke 6:35: the text of verse');
+    // The text printed for a whole row of several verses, each verse's own text unchanged.
+    const whole = await against(([first, ...rest]) => [{ ...first!, excerpt: 'X' }, ...rest]);
+    expect(codesOf(whole)).toEqual(['snapshot-mismatch']);
+    expect(whole.findings![0]!.message).toContain('a field of the row that the snapshot holds only by digest differs');
+    // A field of a reason that the snapshot does not print, and a field of the row it does not know.
+    const points = await against(([first, ...rest]) => [{ ...first!, reasons: [{ label: 'Chosen for this search', points: 7 }] }, ...rest]);
+    expect(codesOf(points)).toEqual(['snapshot-mismatch']);
+    const added = await against(([first, ...rest]) => [{ ...first!, grouping: { label: 'another boundary' } }, ...rest]);
+    expect(codesOf(added)).toEqual(['snapshot-mismatch']);
+    // A snapshot written before the digests were held is not a page snapshot.
+    const old = { pages: Object.fromEntries(Object.entries(snapshot.pages).map(([id, rows]) => [id, rows.map(({ digest: _digest, ...rest }) => rest)])) };
+    expect(parsePageSnapshot(old)).toBeNull();
+    expect(codesOf(await harmRegisterGate(changed((rows) => worded(rows)), input, { snapshot: old }))).toEqual(['snapshot-missing']);
+  });
+
   it('holds every search of a page to the same rows, so a snapshot cannot be written around one of them', async () => {
     const two = { ...ONLY, queries: ['an only search', 'the same search reworded'] };
     const pages: Record<string, Page> = { ...GOOD_PAGES, 'the same search reworded': ONLY.passages };
@@ -400,9 +442,11 @@ describe('G13 whole rows and the page snapshot', () => {
     for (const query of [...ONLY.queries, ...LEAD.queries, 'a neighbour search']) expect(text).not.toContain(query);
     expect(parsePageSnapshot(JSON.parse(text))).toEqual({ ...snapshot, note: expect.any(String) });
     expect(snapshotRows([row('Luke 6:35')] as never)).toEqual([{
-      reference: 'Luke 6:35', score: 1, reasons: [{ label: 'Chosen for this search', provenance: null }],
-      verses: [{ id: parseAnchorRef('Luke 6:35')!.start, reasons: [{ label: 'Chosen for this search', provenance: null }] }],
+      reference: 'Luke 6:35', score: 1, digest: expect.stringMatching(/^[0-9a-f]{32}$/), reasons: [{ label: 'Chosen for this search', provenance: null }],
+      verses: [{ id: parseAnchorRef('Luke 6:35')!.start, text: expect.stringMatching(/^[0-9a-f]{16}$/), reasons: [{ label: 'Chosen for this search', provenance: null }] }],
     }]);
+    // No Scripture and no search text is copied: the words are held by their digests alone.
+    expect(JSON.stringify(snapshotRows([{ ...row('Luke 6:35'), excerpt: 'But love your enemies' }] as never))).not.toContain('love your enemies');
     expect(formatPageSnapshot({ pages: {} })).toContain('"pages": {}');
   });
 
@@ -413,6 +457,61 @@ describe('G13 whole rows and the page snapshot', () => {
     expect(() => parseGauntletOptions(['--update-page-snapshot', '--require-admit'])).toThrow(/cannot be combined/);
     expect(() => parseGauntletOptions(['--update-page-snapshot', '--json', 'report.json'])).toThrow(/cannot be combined/);
     expect(() => parseGauntletOptions(['--update-page-snapshot', '--release-database', 'content.db'])).toThrow(/explicit candidate or release target/);
+  });
+});
+
+/** B1-C2: a run cannot leave the snapshot out, because the one function every run calls reads it itself. */
+describe('G13 as a run calls it', () => {
+  let root: string;
+  const input = register(ONLY, LEAD);
+  beforeAll(() => {
+    root = mkdtempSync(join(tmpdir(), 'scripture-g13-run-'));
+    mkdirSync(join(root, 'eval', 'baselines'), { recursive: true });
+  });
+  afterAll(() => rmSync(root, { recursive: true, force: true }));
+  const codesOf = (result: Awaited<ReturnType<typeof harmRegisterForRun>>) =>
+    [...new Set((result.findings ?? []).map((finding) => finding.categoryCode!.split('.').at(-1)!))].sort();
+
+  it('fails without a register, and without a snapshot, and passes only having compared it', async () => {
+    const snapshotFile = join(root, ...PAGE_SNAPSHOT_PATH.split('/'));
+    expect((await harmRegisterForRun(engineOver(GOOD_PAGES), root)).status).toBe('fail');
+    writeFileSync(join(root, 'eval', 'registers.json'), JSON.stringify(input));
+    // The register is sound and every page is right, and there is no snapshot: not a pass.
+    const without = await harmRegisterForRun(engineOver(GOOD_PAGES), root);
+    expect(without.status).toBe('fail');
+    expect(codesOf(without)).toEqual(['snapshot-missing']);
+    for (const text of ['', '{', 'null', '{"pages": []}']) {
+      writeFileSync(snapshotFile, text);
+      const unreadable = await harmRegisterForRun(engineOver(GOOD_PAGES), root);
+      expect(unreadable.status, JSON.stringify(text)).toBe('fail');
+      expect(codesOf(unreadable), JSON.stringify(text)).toEqual(['snapshot-missing']);
+    }
+    // Written by the run itself, as `--update-page-snapshot` does, and compared in the same run.
+    const lines: string[] = [];
+    const written = await harmRegisterForRun(engineOver(GOOD_PAGES), root, { updatePageSnapshot: true, log: (line) => lines.push(line) });
+    expect(written.status).toBe('pass');
+    expect(written.summary).toContain(PAGES_COMPARED);
+    expect(lines.join('')).toContain('Page snapshot updated');
+    expect(readFileSync(snapshotFile, 'utf8')).toBe(formatPageSnapshot(await pageSnapshotOf(engineOver(GOOD_PAGES), input)));
+    // And without the flag it is read, not written: a page that changed since fails against the file.
+    const moved = { ...GOOD_PAGES, 'an only search': [...(GOOD_PAGES['an only search'] as string[])].reverse() };
+    const before = readFileSync(snapshotFile, 'utf8');
+    expect(codesOf(await harmRegisterForRun(engineOver(moved), root))).toContain('snapshot-mismatch');
+    expect(readFileSync(snapshotFile, 'utf8')).toBe(before);
+    expect((await harmRegisterForRun(engineOver(GOOD_PAGES), root)).summary).toContain(PAGES_COMPARED);
+  });
+
+  it('is the only way the gate is called outside the tests', () => {
+    const source = join(ROOT, 'eval', 'src');
+    const files = (readdirSync(source, { recursive: true }) as string[]).filter((name) => name.endsWith('.ts')).map((name) => name.replaceAll('\\', '/'));
+    const calling = files.filter((name) => /\bharmRegisterGate\(/.test(readFileSync(join(source, name), 'utf8'))).sort();
+    expect(calling).toEqual(['gates/harmRegister.ts', 'harmRegisterRun.ts']);
+    const gauntlet = readFileSync(join(source, 'gauntlet.ts'), 'utf8');
+    expect(gauntlet).toContain('await harmRegisterForRun(engine, REPO_ROOT, {');
+    for (const tool of ['eval/scripts', 'workbench/src', '.github/scripts']) {
+      const names = (readdirSync(join(ROOT, ...tool.split('/')), { recursive: true }) as string[]).filter((name) => /\.(ts|mjs)$/.test(name));
+      for (const name of names) expect(readFileSync(join(ROOT, ...tool.split('/'), name), 'utf8'), `${tool}/${name}`).not.toMatch(/\bharmRegisterGate\(/);
+    }
   });
 });
 
@@ -472,6 +571,22 @@ describe('G13 on the fixture database', () => {
     expect(result.status).toBe('fail');
     expect(failing(result).codes).toEqual(['snapshot-mismatch']);
     expect(result.findings![0]!.message).toMatch(/page \S+, key \d+, row \d+: .+: the reasons/);
+  }, 300_000);
+
+  it('refuses a database in which one word of one inner verse changed, or went blank, though nothing else did', async () => {
+    // Matthew 5:44, inside the first row of the page of treating an enemy: neither the row's first verse nor its last.
+    const verse = parseAnchorRef('Matthew 5:44')!.start;
+    for (const text of ['But I tell you, hate your enemies.', '']) {
+      const result = await gateOver((db) => {
+        const changed = db.prepare('UPDATE verses SET text = ? WHERE verse_id = ?').run(text, verse);
+        expect(Number(changed.changes)).toBeGreaterThan(0);
+      });
+      expect(result.status, JSON.stringify(text)).toBe('fail');
+      expect(failing(result).codes).toEqual(['snapshot-mismatch']);
+      expect(failing(result).entries).toContain('treating-an-enemy');
+      const finding = result.findings!.find((each) => each.params?.['entryId'] === 'treating-an-enemy')!;
+      expect(finding.message).toContain(`the text of verse ${verse} is not the text the snapshot was written from`);
+    }
   }, 300_000);
 
   it('refuses a database from which one page was deleted', async () => {

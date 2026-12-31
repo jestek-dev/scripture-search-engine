@@ -138,6 +138,15 @@ jobs:
           path: eval/.runs/gauntlet-report.json
           if-no-files-found: error
 
+      - name: Remove the committed page snapshot, so that only this run's is compared
+        # If the run below died before it wrote the file, the comparison two
+        # steps on would hold the committed file against itself and be green,
+        # and that file would be uploaded as this system's. With the file
+        # removed, a run that wrote nothing leaves a deletion, which is red.
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
+        shell: bash
+        run: rm -f eval/baselines/pages.snapshot.json
+
       - name: Regenerate ordering snapshot and page snapshot on this OS
         # One run rewrites both files in place. The page snapshot
         # (eval/baselines/pages.snapshot.json, gate G13) is written from the

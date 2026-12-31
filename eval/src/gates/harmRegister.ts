@@ -11,18 +11,22 @@
  * Two comparisons hold the page itself (amendment B1). Every row is opened by
  * the reference it prints, and must carry exactly those verses in that order.
  * And every search of a page must return the rows a committed snapshot holds
- * for that page (`eval/baselines/pages.snapshot.json`): reference, score, and
- * every reason of the row and of each verse. A changed label is a changed
- * page, though no verse moved.
+ * for that page (`eval/baselines/pages.snapshot.json`): reference, score,
+ * every reason of the row and of each verse, a digest of each verse's text,
+ * and a digest of the whole row as the engine returned it. A changed label or
+ * a changed word of Scripture is a changed page, though no verse moved.
  *
  * It adjudicates nothing (CLAUDE.md #6). What is right for a search was
  * decided by people when the entry was written; this only proves that the
  * database in hand still shows exactly that.
  */
 
+import { createHash } from 'node:crypto';
+
 import type { ScriptureEngine } from '@jestek-dev/scripture-engine';
 
 import { parseAnchorRef } from '../../../pipeline/src/importers/ontologyImporter.js';
+import { canonicalJsonSha256 } from './probes.js';
 import {
   fail,
   notApplicable,
@@ -283,19 +287,42 @@ export interface SnapshotReason {
   readonly provenance: string | null;
 }
 
-/** One row of a page as the engine returns it. It holds no search text. */
+/**
+ * One row of a page as the engine returns it. It holds no search text and no
+ * Scripture: the words a reader is shown are held by their digests.
+ */
 export interface SnapshotRow {
   readonly reference: string;
   readonly score: number;
+  /**
+   * SHA-256 (first 32 hex digits) of the whole row as the engine returned it,
+   * in canonical JSON: every field, printed here or not (the text, the kind
+   * and points of each reason, why the verses travel together).
+   */
+  readonly digest: string;
   readonly reasons: readonly SnapshotReason[];
-  readonly verses: readonly { readonly id: number; readonly reasons: readonly SnapshotReason[] }[];
+  readonly verses: readonly {
+    readonly id: number;
+    /** SHA-256 (first 16 hex digits) of the verse's text as shown. */
+    readonly text: string;
+    readonly reasons: readonly SnapshotReason[];
+  }[];
 }
 
 export interface PageSnapshot {
   readonly pages: Readonly<Record<string, readonly SnapshotRow[]>>;
 }
 
-type Reasoned = { readonly targetId: string; readonly reasons: ResultRow['reasons'] };
+type Reasoned = { readonly targetId: string; readonly excerpt?: unknown; readonly reasons: ResultRow['reasons'] };
+
+function textDigest(excerpt: unknown): string {
+  return createHash('sha256').update(JSON.stringify(excerpt ?? null), 'utf8').digest('hex').slice(0, 16);
+}
+
+/** Undefined fields are absent fields: the row is digested as it would be sent. */
+function rowDigest(row: unknown): string {
+  return canonicalJsonSha256(JSON.parse(JSON.stringify(row)) as unknown).slice(0, 32);
+}
 
 function verseId(targetId: string): number {
   return Number(targetId.split(':')[1] ?? Number.NaN);
@@ -312,8 +339,9 @@ export function snapshotRows(results: readonly ResultRow[]): readonly SnapshotRo
     return {
       reference: row.reference,
       score: row.score,
+      digest: rowDigest(row),
       reasons: snapshotReasons(row.reasons),
-      verses: members.map((verse) => ({ id: verseId(verse.targetId), reasons: snapshotReasons(verse.reasons) })),
+      verses: members.map((verse) => ({ id: verseId(verse.targetId), text: textDigest(verse.excerpt), reasons: snapshotReasons(verse.reasons) })),
     };
   });
 }
@@ -343,7 +371,8 @@ export function formatPageSnapshot(snapshot: PageSnapshot): string {
   return [
     '{',
     `  "note": ${JSON.stringify(
-      'What every registered page returns, row by row: reference, score, the reasons of the row and of each verse. ' +
+      'What every registered page returns, row by row: reference, score, the reasons of the row and of each verse, ' +
+      'a digest of each verse\'s text, and a digest of the whole row as the engine returned it. ' +
       'Gate G13 holds every search of a page to these rows. Rewritten by `npm run gauntlet -- --update-page-snapshot`; ' +
       'a changed page needs a line in the changes of eval/registers.json.')},`,
     `  "pages": {${pages.length === 0 ? '' : `\n${pages.join(',\n')}\n  `}}`,
@@ -360,8 +389,10 @@ export function parsePageSnapshot(input: unknown): PageSnapshot | null {
   for (const rows of Object.values(input['pages'])) {
     const sound = Array.isArray(rows) && rows.every((row) =>
       isRecord(row) && typeof row['reference'] === 'string' && typeof row['score'] === 'number' &&
+      typeof row['digest'] === 'string' && /^[0-9a-f]{32}$/.test(row['digest']) &&
       isReasons(row['reasons']) && Array.isArray(row['verses']) && row['verses'].every((verse) =>
-        isRecord(verse) && typeof verse['id'] === 'number' && isReasons(verse['reasons'])));
+        isRecord(verse) && typeof verse['id'] === 'number' &&
+        typeof verse['text'] === 'string' && /^[0-9a-f]{16}$/.test(verse['text']) && isReasons(verse['reasons'])));
     if (!sound) return null;
   }
   return input as unknown as PageSnapshot;
@@ -378,8 +409,13 @@ function rowDifference(shown: SnapshotRow | undefined, held: SnapshotRow | undef
     JSON.stringify(shown.reasons) !== JSON.stringify(held.reasons) ? 'the reasons of the row differ' : null,
     JSON.stringify(shown.verses.map((verse) => verse.id)) !== JSON.stringify(held.verses.map((verse) => verse.id))
       ? 'the verses differ'
-      : JSON.stringify(shown.verses) !== JSON.stringify(held.verses) ? 'the reasons of its verses differ' : null,
+      : JSON.stringify(shown.verses.map((verse) => verse.reasons)) !== JSON.stringify(held.verses.map((verse) => verse.reasons))
+        ? 'the reasons of its verses differ' : null,
   ].filter((part) => part !== null);
+  const texts = shown.verses.filter((verse, index) => held.verses[index]?.id === verse.id && held.verses[index]!.text !== verse.text);
+  if (texts.length > 0) parts.push(`the text of verse ${texts.map((verse) => verse.id).join(', ')} is not the text the snapshot was written from`);
+  // Nothing printed above differs: what does is a field the snapshot holds only inside the row's digest.
+  if (parts.length === 0) parts.push('a field of the row that the snapshot holds only by digest differs (the kind or points of a reason, the text of the row, or why its verses travel together)');
   return `${shown.reference}: ${parts.join('; ')}`;
 }
 
