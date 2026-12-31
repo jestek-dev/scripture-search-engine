@@ -1,16 +1,666 @@
 {
- "design-in-creation": {"covers": ["The world made with wisdom, order and purpose: fixed ordinances govern the heavens, the earth is formed to be inhabited, human beings are deliberately woven together.", [2, 3, 4, 32, 42]], "not": ["Not the act of making (creation) nor wisdom for living (wisdom-from-god); the id names what the texts teach, never the modern argument, and no anchor is claimed to teach fine-tuning physics.", [4, 5, 6, 9, 10]], "rules_out": [["a passage claimed to teach fine-tuning physics or the modern argument", [5, 6, 36]], ["Proverbs 8's personified-Wisdom chapter", [48]]]},
- "discipleship": {"covers": ["Following Jesus in two registers: the Gospels' call-and-cost texts and the epistles' imitation and mentoring chain (2 Timothy 2:2); make disciples, fishers of men.", [12, 13, 52, 53, 54, 55]], "not": ["'Take up your cross' and 'deny yourself' are surrender-to-god's (Luke 9:23, Matthew 16:24), and Matthew 28:19-20 is not re-anchored here.", [16, 17, 18, 24, 25, 26]], "rules_out": [["Luke 9:23 and Matthew 16:24, surrender-to-god's", [16, 17, 18]], ["John 13:34-35 (loving-others'), Luke 18:18-27 (money-and-possessions'), John 8:36 (freedom-from-bondage's), Titus 2:3-5 (godly-marriage's)", [23, 28, 29, 30, 31]], ["Matthew 28:19-20, which already carries four themes' anchors and is not re-anchored", [24, 25, 26, 27]]]},
- "disputable-matters": {"covers": ["The Romans 14 disputable-matters sense: doubtful things, gray areas, the weaker brother.", [4, 15, 16, 17, 19]], "not": ["Not doubt or doubting God (no bare 'doubt' token), and not worldliness texts (James 4:4 and 1 John 2:15-17 live in love-not-the-world).", [7, 8, 9, 10]], "rules_out": [["James 4:4 and 1 John 2:15-17: worldliness texts, not gray-area texts", [9, 10]], ["passages on doubting God", [7, 8]]]},
- "divine-judgment": {"covers": ["God's judgment on evil: the narrative judgments (the flood, Babel, Sodom) and the texts that announce a day of righteous judgment.", [2, 3, 19, 20, 36, 44, 45]], "not": ["Not the destiny vocabulary (hell) nor the believer-accountability register (judgment-seat-of-christ); it encodes no judgment timetable and renders no verdicts.", [4, 5, 12, 13, 19, 23]], "rules_out": [["any passage used to settle a judgment timetable (whether Revelation 20:11-15 and the bema are one event or two)", [19, 21, 22]]]},
- "do-not-lose-heart": {"covers": ["Discouragement, the mild register: 'I'm discouraged', weary in doing good, Galatians 6:9's keep-going word; for a give-up search, perseverance right behind crisis comfort.", [3, 6, 7, 24, 25, 36, 40]], "not": ["Not the crisis register: 'feeling hopeless', 'want to die' and the rest of the crisis vocabulary stay exclusively on hope-in-despair.", [4, 5, 25, 26, 27]], "rules_out": [["Galatians 6:9's keep-going word served to a suicidal search", [7, 8]]]},
- "doubt": {"covers": ["For the doubter: 'I believe. Help my unbelief!' answered, not rebuked; Jesus meets doubters, he does not scold them.", [10, 11, 12, 81, 84]], "not": ["Not 'doubtful things' (the Romans 14 sense, disputable-matters); Romans 14:23 is about eating against conscience, not wavering faith, and is deliberately not anchored.", [26, 27, 28, 34, 35]], "rules_out": [["Romans 14:23 ('he who doubts is condemned if he eats')", [34, 35]], ["Hebrews 11:6 and other rebuke-adjacent rows in a doubter's results", [18, 19, 20]], ["a counsel passage as the first word a doubter reads (James 1:5-6 is kept, but it counsels)", [13, 14, 15]]]},
- "dreams-and-visions": {"covers": ["Dreams and visions as the Bible describes them: God speaking through dreams in the patriarchal and Daniel narratives, interpretation belonging to God, and the Joel promise quoted at Pentecost.", [1, 2, 3, 4]], "not": ["It is descriptive: it does not teach the searcher to seek private revelation and adjudicates nothing about anyone's dream; 'how to interpret my dreams' is deliberately excluded.", [8, 9, 10, 11, 14, 15]], "rules_out": [["a passage used as a technique for interpreting one's own dreams, or to seek private revelation", [10, 14, 15, 16, 18, 19]]]},
- "drunkenness": {"covers": ["The what-does-the-Bible-say teaching register: the texts' warnings against drunkenness; alcohol in the Bible.", [18, 31, 41, 43]], "not": ["Not the person in addiction crisis (freedom-from-bondage's register); it adjudicates no abstinence-versus-moderation position, and the judgment imagery of Isaiah 28:1-8 and Jeremiah 13:13 is not anchored.", [16, 17, 27, 28, 31, 32]], "rules_out": [["Isaiah 28:1-8 and Jeremiah 13:13: judgment imagery", [27, 28, 29]], ["2 Timothy 1:7 and the soldier and athlete figures (self-control's anchors): the wrong texts", [12, 13]], ["a passage used to adjudicate abstinence versus moderation", [31, 32, 33]]]},
- "election-and-predestination": {"covers": ["What the texts say: foreknew, predestined, called, justified, glorified; chosen before the foundation of the world; election as ground for thanks.", [8, 9, 10, 37, 40]], "not": ["It adjudicates nothing between the historic readings of those words; the potter texts of Romans 9:6-24 should enter with their whole argument, not as a detached proof-text.", [11, 22, 23, 24, 25]], "rules_out": [["any passage used to adjudicate between the historic readings", [10, 11]], ["the potter texts of Romans 9 as a detached proof-text, apart from the whole argument of 9:6-24", [22, 23, 24, 25]], ["Romans 11:4-5 (remnant's), 11:6 (grace-not-earned's), 11:25-29 (gods-plan-for-israel's)", [19, 20]]]},
- "empowered-by-the-spirit": {"covers": ["The Old Testament empowerment-for-a-task refrain: 'The LORD's Spirit came on him'.", [8, 9, 27]], "not": ["Not the New Testament person-and-gift register (holy-spirit keeps it); Nehemiah 9:20, 30 stay routed to holy-spirit, and Judges 16:20, the Spirit's departure from Samson, is deliberately not anchored.", [9, 10, 11, 12, 13, 14]], "rules_out": [["New Testament passages: the read-back bar", [9, 10]], ["Judges 16:20", [13, 14, 15]], ["Nehemiah 9:20, 30", [11, 12]]]},
- "empty-worship": {"covers": ["Worship and piety performed for show, or offered while justice and obedience are withheld: why God rejects worship; religion performed for show generally (alms, prayer, fasting).", [8, 9, 10, 11, 12]], "not": ["Not the positive register (worship) nor the inward mechanism (self-deception); Galatians 2:11-14 is conduct inconsistency under peer pressure, not piety performed for show.", [13, 14, 15, 16]], "rules_out": [["Galatians 2:11-14", [13, 14, 15]], ["Proverbs 16:6", [19, 20]]]},
- "enjoying-gods-gifts": {"covers": ["Enjoyment as received gift: Ecclesiastes' refrain, eat, drink and enjoy good in all your labor, it is the gift of God; 'does God want me to enjoy life'.", [6, 7, 19, 20, 38, 40]], "not": ["Never hedonism or entitlement, and not contentment's enough-amid-lack register; 1 Timothy 6:17 stays contentment's and James 1:17 gods-unchanging-nature's.", [11, 14, 16, 17, 19, 20]], "rules_out": [["a passage used for hedonism or entitlement, or framed by abundance, increase or prosperity", [19, 20, 21, 22]], ["1 Timothy 6:17 (contentment's) and James 1:17 (gods-unchanging-nature's)", [14, 15, 16, 17]]], "narrow_other": [31]},
- "envy-and-jealousy": {"covers": ["Human envy: envy, jealousy, sibling rivalry; struggling with envy.", [1, 2, 14, 31, 32, 43, 47]], "not": ["Not divine jealousy ('a jealous God', Exodus 20:5, is the opposite register), and not the comparison vocabulary, which contentment owns.", [6, 7, 14, 15, 16, 17]], "rules_out": [["God's covenant jealousy (Exodus 20:5) served to a searcher struggling with envy", [14, 15, 16, 17]], ["the love poem of 1 Corinthians 13 beyond verse 4's envy clause", [50]]], "narrow_other": [50]},
- "faith-and-works": {"covers": ["Faith and works: faith without works, dead faith, 'show me your faith', justified by works.", [2, 4, 6, 7, 8]], "not": null, "rules_out": []}
+ "design-in-creation": {
+  "covers": [
+   "The world made with wisdom, order and purpose: fixed ordinances govern the heavens, the earth is formed to be inhabited, human beings are deliberately woven together.",
+   [
+    2,
+    3,
+    4,
+    32,
+    42
+   ]
+  ],
+  "not": [
+   "Not the act of making (creation) nor wisdom for living (wisdom-from-god); the id names what the texts teach, never the modern argument, and no anchor is claimed to teach fine-tuning physics.",
+   [
+    4,
+    5,
+    6,
+    9,
+    10
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage claimed to teach fine-tuning physics or the modern argument",
+    [
+     5,
+     6,
+     36
+    ]
+   ],
+   [
+    "Proverbs 8's personified-Wisdom chapter, deliberately not anchored: Proverbs 3:19-20 (anchored here) teaches the design substance without the dispute",
+    [
+     48,
+     49,
+     50
+    ]
+   ],
+   [
+    "Jeremiah 33:25 (anchored here) taken as a passage about nature: its point is covenant certainty to Israel, and the appointed natural order is the premise, not the topic",
+    [
+     57,
+     58,
+     59
+    ]
+   ],
+   [
+    "the no-other-God clause of Isaiah 45:18 (the verse is anchored here for its purpose-of-the-world statement), which belongs to no-other-god: shared chapter, two honest registers",
+    [
+     92,
+     93,
+     94,
+     95
+    ]
+   ]
+  ],
+  "notes_only": [
+   15
+  ]
+ },
+ "discipleship": {
+  "covers": [
+   "Following Jesus in two registers: the Gospels' call-and-cost texts and the epistles' imitation and mentoring chain (2 Timothy 2:2); make disciples, fishers of men.",
+   [
+    12,
+    13,
+    52,
+    53,
+    54,
+    55
+   ]
+  ],
+  "not": [
+   "'Take up your cross' and 'deny yourself' are surrender-to-god's (Luke 9:23, Matthew 16:24); this pack anchors the adjacent verses and the call and mentoring texts, and Matthew 10:37-39 ('Whoever doesn't take his cross') is anchored here. Matthew 28:19-20 is not re-anchored.",
+   [
+    16,
+    17,
+    18,
+    19,
+    24,
+    25,
+    26,
+    114,
+    115
+   ]
+  ],
+  "rules_out": [
+   [
+    "Luke 9:23 and Matthew 16:24, which stay surrender-to-god's: disjoint by design",
+    [
+     16,
+     17,
+     18,
+     61,
+     62,
+     74,
+     75
+    ]
+   ],
+   [
+    "John 13:34-35 (stays loving-others'), Luke 18:18-27 (stays money-and-possessions' span), John 8:36 (stays freedom-from-bondage's), Titus 2:3-5 (stays godly-marriage's)",
+    [
+     23,
+     28,
+     29,
+     30,
+     31,
+     81,
+     86,
+     87
+    ]
+   ],
+   [
+    "Matthew 28:19-20, which already carries four packs' anchors (baptism, trinity, nations-and-peoples, mormon-evangelism) and is not re-anchored",
+    [
+     24,
+     25,
+     26,
+     27
+    ]
+   ]
+  ]
+ },
+ "disputable-matters": {
+  "covers": [
+   "The Romans 14 disputable-matters sense: doubtful things, gray areas, the weaker brother.",
+   [
+    4,
+    15,
+    16,
+    17,
+    19
+   ]
+  ],
+  "not": [
+   "Not doubt or doubting God (no bare 'doubt' token), and not worldliness texts (James 4:4 and 1 John 2:15-17 live in love-not-the-world).",
+   [
+    7,
+    8,
+    9,
+    10
+   ]
+  ],
+  "rules_out": [
+   [
+    "James 4:4 and 1 John 2:15-17: worldliness texts, not gray-area texts",
+    [
+     9,
+     10
+    ]
+   ],
+   [
+    "passages on doubting God",
+    [
+     7,
+     8
+    ]
+   ]
+  ]
+ },
+ "divine-judgment": {
+  "covers": [
+   "God's judgment on evil: the narrative judgments (the flood, Babel, Sodom) and the texts that announce a day of righteous judgment.",
+   [
+    2,
+    3,
+    19,
+    20,
+    36,
+    44,
+    45
+   ]
+  ],
+  "not": [
+   "Not the destiny vocabulary (hell) nor the believer-accountability register (judgment-seat-of-christ); it encodes no judgment timetable and renders no verdicts.",
+   [
+    4,
+    5,
+    12,
+    13,
+    19,
+    23
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage used to settle a judgment timetable (whether Revelation 20:11-15 and the bema are one event or two)",
+    [
+     19,
+     21,
+     22
+    ]
+   ]
+  ]
+ },
+ "do-not-lose-heart": {
+  "covers": [
+   "Discouragement, the mild register: 'I'm discouraged', weary in doing good, Galatians 6:9's keep-going word; for a give-up search, perseverance right behind crisis comfort.",
+   [
+    3,
+    6,
+    7,
+    24,
+    25,
+    36,
+    40
+   ]
+  ],
+  "not": [
+   "Not the crisis register: 'feeling hopeless', 'want to die' and the rest of the crisis vocabulary stay exclusively on hope-in-despair.",
+   [
+    4,
+    5,
+    25,
+    26,
+    27
+   ]
+  ],
+  "rules_out": [
+   [
+    "Galatians 6:9's keep-going word (anchored here) served to a suicidal search",
+    [
+     7,
+     8
+    ]
+   ]
+  ],
+  "notes_only": [
+   16,
+   44,
+   49
+  ]
+ },
+ "doubt": {
+  "covers": [
+   "For the doubter: 'I believe. Help my unbelief!' answered, not rebuked; Jesus meets doubters, he does not scold them.",
+   [
+    10,
+    11,
+    12,
+    81,
+    84
+   ]
+  ],
+  "not": [
+   "Not 'doubtful things' (the Romans 14 sense, disputable-matters); Romans 14:23 is about eating against conscience, not wavering faith, and is deliberately not anchored.",
+   [
+    26,
+    27,
+    28,
+    34,
+    35
+   ]
+  ],
+  "rules_out": [
+   [
+    "Romans 14:23 ('he who doubts is condemned if he eats')",
+    [
+     34,
+     35
+    ]
+   ],
+   [
+    "Hebrews 11:6 and other rebuke-adjacent rows in a doubter's results",
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   [
+    "a counsel passage as the first word a doubter reads: James 1:5-6 is kept (anchored here), promise first ('without reproach'), then the call to ask in faith, but it counsels",
+    [
+     13,
+     14,
+     15,
+     102,
+     103,
+     104
+    ]
+   ],
+   [
+    "the unbelief-of-Israel register (Romans 11; Hebrews 3) and 'because of your unbelief' (Matthew 17:20) for a doubter: different claims",
+    [
+     70,
+     71,
+     72
+    ]
+   ]
+  ],
+  "notes_only": [
+   75
+  ]
+ },
+ "dreams-and-visions": {
+  "covers": [
+   "Dreams and visions as the Bible describes them: God speaking through dreams in the patriarchal and Daniel narratives, interpretation belonging to God, and the Joel promise quoted at Pentecost.",
+   [
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "not": [
+   "It is descriptive: it does not teach the searcher to seek private revelation and adjudicates nothing about anyone's dream; 'how to interpret my dreams' is deliberately excluded.",
+   [
+    8,
+    9,
+    10,
+    11,
+    14,
+    15
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used as a technique for interpreting one's own dreams, or to seek private revelation",
+    [
+     10,
+     14,
+     15,
+     16,
+     18,
+     19
+    ]
+   ]
+  ]
+ },
+ "drunkenness": {
+  "covers": [
+   "The what-does-the-Bible-say teaching register: the texts' warnings against drunkenness; alcohol in the Bible.",
+   [
+    18,
+    31,
+    41,
+    43
+   ]
+  ],
+  "not": [
+   "Not the person in addiction crisis (freedom-from-bondage's register); it adjudicates no abstinence-versus-moderation position, and the judgment imagery of Isaiah 28:1-8 and Jeremiah 13:13 is not anchored.",
+   [
+    16,
+    17,
+    27,
+    28,
+    31,
+    32
+   ]
+  ],
+  "rules_out": [
+   [
+    "Isaiah 28:1-8 and Jeremiah 13:13: judgment imagery",
+    [
+     27,
+     28,
+     29
+    ]
+   ],
+   [
+    "2 Timothy 1:7 and the soldier and athlete figures (self-control's anchors): the wrong texts",
+    [
+     12,
+     13
+    ]
+   ],
+   [
+    "a passage used to adjudicate abstinence versus moderation",
+    [
+     31,
+     32,
+     33
+    ]
+   ],
+   [
+    "Romans 13:14 (stays self-control's), 1 Thessalonians 5:9-10 (stays serious-illness-and-dying's), and 1 Corinthians 6:11, 'such were some of you' (that verse stays its neighbors')",
+    [
+     47,
+     48,
+     61,
+     73,
+     74
+    ]
+   ]
+  ],
+  "notes_only": [
+   84
+  ]
+ },
+ "election-and-predestination": {
+  "covers": [
+   "What the texts say: foreknew, predestined, called, justified, glorified; chosen before the foundation of the world; election as ground for thanks.",
+   [
+    8,
+    9,
+    10,
+    37,
+    40
+   ]
+  ],
+  "not": [
+   "It adjudicates nothing between the historic readings of those words; the potter texts of Romans 9:6-24 should enter with their whole argument, not as a detached proof-text. Romans 8:29-30 is anchored here, a span sibling of image-of-god's 8:29, and Ephesians 1:5 is a dual shared with adoption-as-gods-children.",
+   [
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    22,
+    23,
+    24,
+    25
+   ]
+  ],
+  "rules_out": [
+   [
+    "any passage used to adjudicate between the historic readings",
+    [
+     10,
+     11
+    ]
+   ],
+   [
+    "the potter texts of Romans 9 as a detached proof-text, apart from the whole argument of 9:6-24",
+    [
+     22,
+     23,
+     24,
+     25
+    ]
+   ],
+   [
+    "Romans 11:4-5 (remnant's), 11:6 (grace-not-earned's), 11:25-29 (gods-plan-for-israel's)",
+    [
+     19,
+     20
+    ]
+   ],
+   [
+    "Ephesians 1:13-14, the pledge-of-our-inheritance verses the inheritance pack claims: adjacent, disjoint (1:11 stays here)",
+    [
+     61,
+     62,
+     63
+    ]
+   ]
+  ]
+ },
+ "empowered-by-the-spirit": {
+  "covers": [
+   "The Old Testament empowerment-for-a-task refrain: 'The LORD's Spirit came on him'.",
+   [
+    8,
+    9,
+    27
+   ]
+  ],
+  "not": [
+   "Not the New Testament person-and-gift register (holy-spirit keeps it); Nehemiah 9:20, 30 stay routed to holy-spirit, and Judges 16:20, the Spirit's departure from Samson, is deliberately not anchored. The pack reports the refrain and adjudicates nothing about the Spirit's OT and NT modes of working.",
+   [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    21,
+    22,
+    23
+   ]
+  ],
+  "rules_out": [
+   [
+    "New Testament passages: the read-back bar",
+    [
+     9,
+     10
+    ]
+   ],
+   [
+    "Judges 16:20",
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   [
+    "Nehemiah 9:20, 30",
+    [
+     11,
+     12
+    ]
+   ]
+  ]
+ },
+ "empty-worship": {
+  "covers": [
+   "Worship and piety performed for show, or offered while justice and obedience are withheld: why God rejects worship; religion performed for show generally (alms, prayer, fasting).",
+   [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  ],
+  "not": [
+   "Not the positive register (worship) nor the inward mechanism (self-deception); Galatians 2:11-14 is conduct inconsistency under peer pressure, not piety performed for show.",
+   [
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "Galatians 2:11-14",
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   [
+    "Proverbs 16:6's atonement-vocabulary saying, which stays out",
+    [
+     19,
+     20
+    ]
+   ],
+   [
+    "Matthew 6:6, the secret room: the positive counterpart, which stays with prayer",
+    [
+     76,
+     77
+    ]
+   ]
+  ],
+  "notes_only": [
+   28
+  ]
+ },
+ "enjoying-gods-gifts": {
+  "covers": [
+   "Enjoyment as received gift: Ecclesiastes' refrain, eat, drink and enjoy good in all your labor, it is the gift of God; 'does God want me to enjoy life'.",
+   [
+    6,
+    7,
+    19,
+    20,
+    38,
+    40
+   ]
+  ],
+  "not": [
+   "Never hedonism or entitlement (the power to enjoy is itself given, never earned or demanded), and not contentment's enough-amid-lack register; 1 Timothy 6:17 stays contentment's and James 1:17 gods-unchanging-nature's.",
+   [
+    11,
+    14,
+    16,
+    17,
+    19,
+    20,
+    67,
+    68
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used for hedonism or entitlement, or framed by abundance, increase or prosperity",
+    [
+     19,
+     20,
+     21,
+     22
+    ]
+   ],
+   [
+    "1 Timothy 6:17 (contentment's) and James 1:17 (gods-unchanging-nature's)",
+    [
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   [
+    "Ecclesiastes 3:1-8 (which stays seasons-of-life's), 3:11 (conscience's), 3:14 (fear-of-the-lord's): verse-disjoint claims on a shared chapter",
+    [
+     48,
+     49,
+     50
+    ]
+   ]
+  ],
+  "narrow_other": [
+   31
+  ]
+ },
+ "envy-and-jealousy": {
+  "covers": [
+   "Human envy: envy, jealousy, sibling rivalry; struggling with envy.",
+   [
+    1,
+    2,
+    14,
+    31,
+    32,
+    43,
+    47
+   ]
+  ],
+  "not": [
+   "Not divine jealousy ('a jealous God', Exodus 20:5, is an honest match in the opposite register: demoted, never forbidden), and not the comparison vocabulary, which contentment owns; it never adjudicates the searcher's heart.",
+   [
+    6,
+    7,
+    14,
+    15,
+    16,
+    17,
+    21,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "God's covenant jealousy (Exodus 20:5) served first to a searcher struggling with envy: demoted, never forbidden",
+    [
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   [
+    "the love poem of 1 Corinthians 13 beyond verse 4's envy clause: the passage claim is narrow",
+    [
+     48,
+     50
+    ]
+   ]
+  ],
+  "narrow_other": [
+   50
+  ]
+ },
+ "faith-and-works": {
+  "covers": [
+   "Faith and works: faith without works, dead faith, 'show me your faith', justified by works.",
+   [
+    2,
+    4,
+    6,
+    7,
+    8
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ }
 }

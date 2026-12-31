@@ -25,7 +25,7 @@
   ],
   "rules_out": [
    [
-    "Philippians 4:19 as an unconditional wealth guarantee: a promise of needs met, NEEDS not riches",
+    "Philippians 4:19 (anchored here) as an unconditional wealth guarantee: a promise of needs met, NEEDS not riches",
     [
      13,
      14,
@@ -72,12 +72,13 @@
   ],
   "rules_out": [
    [
-    "1 Samuel 16:7 (god-looks-at-the-heart's) and the 2 Corinthians 12 my-weakness register (strength-in-weakness)",
+    "1 Samuel 16:7 (which stays god-looks-at-the-heart's) and the 2 Corinthians 12 my-weakness register (strength-in-weakness)",
     [
      20,
      21,
      24,
-     25
+     25,
+     65
     ]
    ],
    [
@@ -102,11 +103,9 @@
    ]
   ],
   "not": [
-   "The engine reports what the texts teach and never argues; Hebrews 13:8 is left out, and Numbers 23:19 is not a treatise on divine embodiment.",
+   "The engine reports what the texts teach and never argues; Numbers 23:19 is anchored here for God's reliability of word, not as a treatise on divine embodiment.",
    [
     5,
-    14,
-    15,
     57,
     58,
     59
@@ -114,15 +113,7 @@
   ],
   "rules_out": [
    [
-    "Hebrews 13:8, 'the same yesterday today and forever': not a map anchor here",
-    [
-     14,
-     15,
-     16
-    ]
-   ],
-   [
-    "Numbers 23:19 read as a treatise on divine embodiment: its contextual point is God's reliability of word",
+    "Numbers 23:19 (anchored here) read as a treatise on divine embodiment: its contextual point is God's reliability of word",
     [
      57,
      58,
@@ -130,6 +121,9 @@
      60
     ]
    ]
+  ],
+  "notes_only": [
+   15
   ]
  },
  "good-news-for-the-poor": {
@@ -157,8 +151,10 @@
   ],
   "rules_out": [
    [
-    "Luke's justice-shaped refs, partitioned to the Micah row",
+    "Luke's justice-shaped references, partitioned to justice-and-oppression's side so the two do not compete",
     [
+     7,
+     8,
      10,
      11
     ]
@@ -175,7 +171,7 @@
  },
  "good-works": {
   "covers": [
-   "Good works and good deeds on plain queries: Titus makes good works its refrain, always downstream of grace; 'zealous for good works'.",
+   "Good works and good deeds: Titus makes good works its refrain, always downstream of grace; 'zealous for good works', 'what does the Bible say about good deeds'.",
    [
     16,
     17,
@@ -204,15 +200,29 @@
     ]
    ],
    [
-    "Titus 3:8 and Matthew 5:16 (faith-and-works'), Ephesians 2:10 (identity-in-christ's), Galatians 6:9-10 (do-not-lose-heart's), 1 Peter 2:12 (honesty's), Hebrews 10:24 (gathering-together's), Titus 2:9-10 and 3:1-2",
+    "Titus 3:8 and Matthew 5:16 (which stay faith-and-works'), Ephesians 2:10 (identity-in-christ's), Galatians 6:9-10 (do-not-lose-heart's), 1 Peter 2:12 (honesty's), Hebrews 10:24 (gathering-together's), Titus 2:9-10 (bondservants-and-masters'), Titus 3:1-2 (governing-authorities')",
     [
      26,
      27,
      28,
      29,
-     30
+     30,
+     72
+    ]
+   ],
+   [
+    "Titus 2:11-12 (which stays freedom-from-bondage's), 2:13 (deity-of-christ's and second-coming's), 2:3-5 (godly-marriage's)",
+    [
+     58,
+     59,
+     60,
+     65,
+     66
     ]
    ]
+  ],
+  "notes_only": [
+   37
   ]
  },
  "governing-authorities": {
@@ -230,19 +240,22 @@
    ]
   ],
   "not": [
-   "The phrases 'government' and 'governing authorities' stay with praying-for-leaders; the pack adjudicates no modern application.",
+   "Not the prayer-and-submission register: 1 Peter 2:13-17 stays praying-for-leaders' alone, while Romans 13:1-7 is shared with it (one dual anchor, the register's central text: the believer-and-state question here). The pack adjudicates no modern application.",
    [
-    11,
-    12,
-    15,
-    16,
+    18,
+    19,
+    21,
     30,
-    31
+    31,
+    67,
+    68,
+    69,
+    70
    ]
   ],
   "rules_out": [
    [
-    "1 Peter 2:13-17, praying-for-leaders' alone",
+    "1 Peter 2:13-17, which stays praying-for-leaders' alone",
     [
      21
     ]
@@ -254,7 +267,21 @@
      30,
      31
     ]
+   ],
+   [
+    "Matthew 22:37-39 (which stays loving-others' territory) and Acts 16:30-31 (salvation's)",
+    [
+     54,
+     55,
+     85,
+     86
+    ]
    ]
+  ],
+  "notes_only": [
+   12,
+   34,
+   73
   ]
  },
  "grace-not-earned": {
@@ -286,11 +313,14 @@
    ]
   ],
   "not": [
-   "Not lament, which is complaint brought TO God in faith (wrestling-with-god carries that register today).",
+   "Not lament, which is complaint brought TO God in faith (lament carries that register; complaint AGAINST God and his leaders stays here).",
    [
     10,
     11,
-    12
+    12,
+    80,
+    81,
+    82
    ]
   ],
   "rules_out": [
@@ -301,7 +331,17 @@
      13,
      14
     ]
+   ],
+   [
+    "1 Corinthians 10:13, which stays remembered-a-way-of-escape's",
+    [
+     41,
+     42
+    ]
    ]
+  ],
+  "notes_only": [
+   25
   ]
  },
  "guidance": {
@@ -337,7 +377,7 @@
     ]
    ],
    [
-    "a passage presented as private oracle-on-demand (Isaiah 30:21 is in context a promise to returned Israel after discipline)",
+    "a passage presented as private oracle-on-demand: Isaiah 30:21 is kept here, but in context it is a promise to returned Israel after discipline",
     [
      45,
      46,
@@ -351,6 +391,9 @@
      6
     ]
    ]
+  ],
+  "notes_only": [
+   17
   ]
  },
  "hardness-of-heart": {
@@ -397,13 +440,19 @@
     ]
    ],
    [
-    "a reading that adjudicates between the two directions",
+    "a reading that adjudicates between the two directions: the LORD's own stated hardening is reported in the text's own voice, adjudicating nothing",
     [
      8,
      10,
-     11
+     11,
+     61,
+     62,
+     63
     ]
    ]
+  ],
+  "notes_only": [
+   70
   ]
  },
  "harmony-with-others": {
@@ -419,15 +468,38 @@
    ]
   ],
   "not": [
-   "Deliberately distinct from loving-others (the love command itself) and forgiving-others (repair after offense).",
+   "Deliberately distinct from loving-others (the love command itself) and forgiving-others (repair after offense); the church-body register of Ephesians 4:4-6 is unity-of-the-church's, while Ephesians 4:2-3 stays this pack's.",
    [
     7,
-    8
+    8,
+    35,
+    36,
+    37,
+    38
    ]
   ],
-  "rules_out": [],
+  "rules_out": [
+   [
+    "Romans 12:18 (anchored here) pressed without its own honest limits, 'if it is possible, as much as it is up to you'",
+    [
+     24,
+     25,
+     26
+    ]
+   ],
+   [
+    "Ephesians 4:4-6, the adjacent church-body register, unity-of-the-church's",
+    [
+     35,
+     36
+    ]
+   ]
+  ],
   "narrow_other": [
    52
+  ],
+  "notes_only": [
+   48
   ]
  },
  "head-coverings": {
@@ -456,9 +528,10 @@
   ],
   "rules_out": [
    [
-    "1 Corinthians 11:23-26 and 11:28, lords-supper's",
+    "1 Corinthians 11:23-26 and 11:28, which stay lords-supper's",
     [
-     18
+     18,
+     41
     ]
    ],
    [
@@ -571,7 +644,7 @@
     ]
    ],
    [
-    "the 'cut it off' sayings (Mark 9:43-48, Matthew 18:8-9) routed into a self-harm search",
+    "the 'cut it off' sayings routed into a self-harm search: Mark 9:43-48 and Matthew 18:8-9 are anchored here for hell searches only, and the pastoral fixtures gate them for those queries",
     [
      24,
      25,
@@ -600,12 +673,18 @@
    ]
   ],
   "not": [
-   "sexual-purity keeps its multi-word phrases; the bare word purity belongs to the general call to holiness.",
+   "Not sexual purity as its own subject: sexual-purity keeps its multi-word phrases, and the bare word 'purity' has its honest home in the general call to holiness. 1 Thessalonians 4:3 ('your sanctification, that you abstain from sexual immorality') is anchored here as the noun's own definitional sentence.",
    [
     13,
-    14
+    14,
+    41,
+    42,
+    43
    ]
   ],
-  "rules_out": []
+  "rules_out": [],
+  "notes_only": [
+   20
+  ]
  }
 }

@@ -41,6 +41,10 @@
      23
     ]
    ]
+  ],
+  "notes_only": [
+   15,
+   17
   ]
  },
  "peace-of-god": {
@@ -110,7 +114,18 @@
      26,
      27
     ]
+   ],
+   [
+    "a passage used to promise an outcome or to adjudicate a modern political question: the gist describes the narratives",
+    [
+     33,
+     34,
+     35
+    ]
    ]
+  ],
+  "notes_only": [
+   6
   ]
  },
  "pleasing-god-not-people": {
@@ -152,7 +167,10 @@
     3
    ],
    "why": "the file calls it a small concept, kept small on purpose"
-  }
+  },
+  "notes_only": [
+   48
+  ]
  },
  "power-of-gods-word": {
   "covers": [
@@ -178,7 +196,7 @@
   ],
   "rules_out": [
    [
-    "Matthew 24:35 as a claim about manuscript transmission: it teaches the indestructible certainty of Jesus' words",
+    "Matthew 24:35 (anchored here) as a claim about manuscript transmission: it teaches the indestructible certainty of Jesus' words",
     [
      55,
      56,
@@ -186,7 +204,7 @@
     ]
    ],
    [
-    "the 'you are gods' deification misuse of John 10: only the unbreakability parenthesis is anchored",
+    "the 'you are gods' deification misuse of John 10: only the unbreakability parenthesis, John 10:35, is anchored here",
     [
      89,
      90,
@@ -194,6 +212,9 @@
      92
     ]
    ]
+  ],
+  "notes_only": [
+   16
   ]
  },
  "praise": {
@@ -227,7 +248,7 @@
    ]
   ],
   "not": [
-   "Mark 11:24 is honest as believing prayer and forbidden as a claim-it guarantee; John 14:13-14 is never the leading answer to the name-it-claim-it slogan.",
+   "Mark 11:24 is anchored here in its honest believing-prayer frame and forbidden as a claim-it guarantee; John 14:13-14 is anchored here, rankable on its own words, and is never the leading answer to the name-it-claim-it slogan.",
    [
     68,
     69,
@@ -239,7 +260,7 @@
   ],
   "rules_out": [
    [
-    "Mark 11:24 as a claim-it guarantee",
+    "Mark 11:24 (anchored here) as a claim-it guarantee",
     [
      68,
      69,
@@ -247,7 +268,7 @@
     ]
    ],
    [
-    "John 14:13-14 as the leading answer to the name-it-claim-it slogan",
+    "John 14:13-14 (anchored here) as the leading answer to the name-it-claim-it slogan",
     [
      79,
      80,
@@ -291,8 +312,9 @@
     ]
    ],
    [
-    "Psalm 33:12 as a national-election promise",
+    "Psalm 33:12 (anchored here, at low weight) as a national-election promise: the anchor claims a passage about nations under God",
     [
+     68,
      69,
      70,
      71,
@@ -300,7 +322,7 @@
     ]
    ],
    [
-    "Jeremiah 29:7 as a covenant claim over the polity: it was written to exiles about the pagan city holding them",
+    "Jeremiah 29:7 (anchored here) as a covenant claim over the polity: it was written to exiles about the pagan city holding them",
     [
      42,
      43,
@@ -341,7 +363,7 @@
    ]
   ],
   "not": [
-   "The Job mediator row is a different register, deliberately not absorbed.",
+   "Job's mediator register (the mediator theme) is a different register, cross-noted and deliberately not absorbed.",
    [
     11,
     12,
@@ -351,7 +373,7 @@
   ],
   "rules_out": [
    [
-    "the Job mediator row, a different register, deliberately not absorbed",
+    "Job's mediator register, a different register, deliberately not absorbed (mediator's)",
     [
      11,
      12,
@@ -393,7 +415,21 @@
      14,
      15
     ]
+   ],
+   [
+    "a prosperity-shaped resolution: where the psalm lands (Psalm 73:26, anchored here and shared with three pastoral themes), God himself, not adjusted circumstances, is the portion",
+    [
+     64,
+     65,
+     66,
+     67,
+     68,
+     69
+    ]
    ]
+  ],
+  "notes_only": [
+   71
   ]
  },
  "providence": {
@@ -412,7 +448,7 @@
    ]
   ],
   "not": [
-   "Not gods-provision (needs met); Romans 8:28 is deliberately not an anchor; and providence must not slide into 'God will make it work out for my increase'.",
+   "Not gods-provision (needs met), and not kingship declared (god-reigns'; governance exercised is here). Romans 8:28 is deliberately not an anchor, and providence must not slide into 'God will make it work out for my increase'. Acts 17:26-28 is anchored here for the governance frame, shared with nations-and-peoples.",
    [
     5,
     7,
@@ -420,7 +456,15 @@
     20,
     28,
     29,
-    30
+    30,
+    77,
+    78,
+    79,
+    113,
+    114,
+    115,
+    116,
+    117
    ]
   ],
   "rules_out": [
@@ -451,15 +495,30 @@
     ]
    ],
    [
-    "Matthew 6:26, gods-provision's row",
+    "Matthew 6:26, gods-provision's anchor: the birds fed belong to provision, the sparrow's fall to providence",
     [
      11,
-     12
+     12,
+     147,
+     148,
+     149
+    ]
+   ],
+   [
+    "Isaiah 40:18-20 (stays idolatry's), 40:29-31 (strength-in-weakness's), 40:5 (glory-of-god's), 40:1 (god-of-all-comfort's)",
+    [
+     180,
+     181,
+     182,
+     183
     ]
    ]
   ],
   "narrow_other": [
    21
+  ],
+  "notes_only": [
+   111
   ]
  },
  "putting-god-first": {
@@ -477,8 +536,10 @@
    ]
   ],
   "not": [
-   "Never give-to-get: no wording implies putting God first purchases outcomes; the surrounding span's provision promise stays with gods-provision.",
+   "Never give-to-get: no wording implies putting God first purchases outcomes. Matthew 6:33 is anchored here for its own first clause, the priorities command, shared with gods-provision; the surrounding span's provision promise stays where it lives.",
    [
+    21,
+    22,
     23,
     24,
     27,
@@ -489,11 +550,15 @@
   ],
   "rules_out": [
    [
-    "Haggai 1:6-11 and 2:15-19 framed as give-to-get: they are covenant discipline and covenant pledge",
+    "Haggai 1:2-11 and 2:15-19 (anchored here) framed as give-to-get: they are covenant discipline and covenant pledge",
     [
      27,
      28,
-     29
+     29,
+     69,
+     70,
+     75,
+     76
     ]
    ],
    [
@@ -510,8 +575,11 @@
     39
    ],
    "accepts": true,
-   "why": "'narrow one-anchor design' describes what the corpus held; the file names the Haggai texts and Matthew 10:37 as waiting"
-  }
+   "why": "'narrow one-anchor design' describes what the corpus held when the theme was made (Matthew 6:33 alone); the file itself anchors the Haggai texts as riders and names Matthew 10:37, so it sets no limit on passages"
+  },
+  "notes_only": [
+   46
+  ]
  },
  "receiving-correction": {
   "covers": [
@@ -559,7 +627,17 @@
      22,
      23
     ]
+   ],
+   [
+    "Proverbs 27:17, which stays friendship's territory",
+    [
+     51,
+     52
+    ]
    ]
+  ],
+  "notes_only": [
+   30
   ]
  }
 }

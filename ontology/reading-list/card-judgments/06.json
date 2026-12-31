@@ -22,25 +22,52 @@
   ],
   "rules_out": [
    [
-    "a passage used to license combativeness (2 Corinthians 10:5 never licenses it; 1 Peter 3:15's humility clause governs)",
+    "a passage used to license combativeness: 2 Corinthians 10:5 is anchored here but never licenses it (its context is Paul's conflict with opponents of his ministry, a warfare metaphor), and 1 Peter 3:15's humility clause governs",
     [
      10,
      11,
+     81,
+     82,
+     83,
      84,
      85
     ]
    ],
    [
-    "movement-specific verses under the bare 'apologetics' query",
+    "movement-specific verses: the bare 'apologetics' list is general defense-of-the-faith only",
     [
+     122,
      123,
      124
+    ]
+   ],
+   [
+    "Titus 1:9 (kept at low weight) read as every believer's duty: in its elder-qualification context the ability to answer contradiction is required of overseers specifically",
+    [
+     113,
+     114,
+     115
+    ]
+   ],
+   [
+    "Romans 1:18-20 (shared with those-who-never-heard and creation-testifies) used as if the witness persuades: in 1:18-32 the witness is suppressed, not persuasive unto faith",
+    [
+     264,
+     265,
+     266,
+     267,
+     268,
+     269
     ]
    ]
   ],
   "narrow_other": [
    242,
    269
+  ],
+  "notes_only": [
+   145,
+   294
   ]
  },
  "gloating-over-downfall": {
@@ -131,7 +158,19 @@
      23,
      24
     ]
+   ],
+   [
+    "1 Corinthians 6:20 ('glorify God in your body'), which stays surrender-to-god's anchor",
+    [
+     55,
+     56,
+     113,
+     114
+    ]
    ]
+  ],
+  "notes_only": [
+   51
   ]
  },
  "god-looks-at-the-heart": {
@@ -209,22 +248,27 @@
   ],
   "rules_out": [
    [
-    "Isaiah 24:23 or 52:7 tagged into a New Testament kingdom-announcement concept: the read-back the conventions bar",
+    "Isaiah 24:23 or 52:7 tagged into a New Testament kingdom-announcement concept, the read-back the conventions bar (Isaiah 52:7 is anchored here, in the doxological kingship register)",
     [
+     9,
      10,
      11
     ]
    ],
    [
-    "Psalm 103:19 (providence's), Psalm 9:7-8 (divine-judgment's), Psalm 24:3-4 (holiness's), Psalm 95:6 (worship's)",
+    "Psalm 103:19 (providence's), Psalm 9:7-8 (divine-judgment's), Psalm 24:3-4 (which stay with holiness), Psalm 95:6 (worship's)",
     [
      20,
      21,
      22,
      23,
-     24
+     24,
+     55
     ]
    ]
+  ],
+  "notes_only": [
+   35
   ]
  },
  "god-relents": {
@@ -239,14 +283,17 @@
    ]
   ],
   "not": [
-   "Never divine fickleness; it harmonizes nothing, and gods-unchanging-nature's witnesses (Numbers 23:19, Malachi 3:6) stand beside it, adjudicated by neither pack.",
+   "Never divine fickleness; it harmonizes nothing and adjudicates no doctrine of immutability: gods-unchanging-nature's witnesses (Numbers 23:19, Malachi 3:6) stand beside it, adjudicated by neither pack.",
    [
     11,
     12,
     13,
     15,
     16,
-    17
+    17,
+    40,
+    41,
+    42
    ]
   ],
   "rules_out": [
@@ -260,14 +307,20 @@
     ]
    ],
    [
-    "Jonah 4:2 and 4:10-11 (gods-compassion-for-outsiders'), the Exodus 34:6-7 formula family (slow-to-anger's)",
+    "Jonah 4:2 and 4:10-11 (which stay gods-compassion-for-outsiders'), and the Exodus 34:6-7 formula family (slow-to-anger's), except Joel 2:13, anchored here for its final 'relents' clause",
     [
      24,
      25,
      26,
-     27
+     27,
+     62,
+     68,
+     69
     ]
    ]
+  ],
+  "notes_only": [
+   36
   ]
  },
  "godly-marriage": {
@@ -328,14 +381,17 @@
    ]
   ],
   "not": [
-   "Not the God-loves-you assurance register (gods-love), the relenting verse (god-relents takes Jonah 3:10), the origin-of-nations register (nations-and-peoples) or the inward hesed register (mercy).",
+   "Not the God-loves-you assurance register (gods-love), the relenting verse (god-relents takes Jonah 3:10), the origin-of-nations register (nations-and-peoples) or the inward hesed register (mercy). The pack reports Jonah's own argument and adjudicates nothing about the scope of salvation.",
    [
     10,
     11,
     16,
     17,
     20,
-    21
+    21,
+    30,
+    31,
+    32
    ]
   ],
   "rules_out": [
@@ -352,6 +408,13 @@
     [
      22,
      23
+    ]
+   ],
+   [
+    "a passage used to adjudicate the scope of salvation",
+    [
+     31,
+     32
     ]
    ]
   ],
@@ -390,23 +453,29 @@
    ]
   ],
   "not": [
-   "Not the revelation and honor of the name (the-name-of-god: I AM, the third commandment, the name as refuge); Psalm 23:3 stays restoration's and Matthew 6:9 inside prayer's span.",
+   "Not the revelation and honor of the name (the-name-of-god: I AM, the third commandment, the name as refuge); Psalm 23:3 stays restoration's and Matthew 6:9 inside prayer's span: 'hallowed be your name' here carries the Ezekiel 36:23 sanctify-my-great-name register, the petition's Old Testament background, not a Matthew claim. It adjudicates nothing about Israel, the nations, or prayer formulas.",
    [
     9,
     10,
     11,
     15,
-    18
+    18,
+    19,
+    20,
+    21,
+    29,
+    30
    ]
   ],
   "rules_out": [
    [
-    "Psalm 23:3 (restoration's) and Matthew 6:9 (inside prayer's span)",
+    "Psalm 23:3 (which stays restoration's) and Matthew 6:9 (inside prayer's span)",
     [
      15,
      16,
      18,
-     19
+     19,
+     71
     ]
    ]
   ]
@@ -423,13 +492,31 @@
     29
    ]
   ],
-  "not": null,
+  "not": [
+   "Not our love for one another: the bare word 'love' defaults here, and loving-others is listed as a related theme, deliberately not given the word as well.",
+   [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  ],
   "rules_out": [
    [
     "Isaiah 43:1-3 (fear-not's) and 43:5-7 (restoration-of-israel's)",
     [
      103,
      104
+    ]
+   ],
+   [
+    "Psalm 147:1 (which stays praise's), 147:2 (restoration-of-israel's), 147:3 (near-to-the-brokenhearted's)",
+    [
+     95,
+     96,
+     97
     ]
    ]
   ]
@@ -456,10 +543,12 @@
   ],
   "rules_out": [
    [
-    "any passage used to adjudicate eschatology",
+    "any passage used to adjudicate eschatology: the mystery is quoted as the text states it, with no timetable or scheme adjudicated",
     [
      12,
-     13
+     13,
+     46,
+     47
     ]
    ],
    [
@@ -468,6 +557,13 @@
      13,
      14,
      15
+    ]
+   ],
+   [
+    "Romans 11:4-5, which the remnant pack anchors (this theme is kept to verses 1-2 there)",
+    [
+     37,
+     38
     ]
    ]
   ]
@@ -499,7 +595,7 @@
   ],
   "rules_out": [
    [
-    "Psalm 91's promises as a talisman or force-field claim, apart from the condition of verse 9 (Satan's use of 91:11-12 in Matthew 4:6 is the canonical warning)",
+    "Psalm 91's promises (anchored here) as a talisman or force-field claim, apart from the condition of verse 9 (Satan's use of 91:11-12 in Matthew 4:6 is the canonical warning)",
     [
      15,
      16,

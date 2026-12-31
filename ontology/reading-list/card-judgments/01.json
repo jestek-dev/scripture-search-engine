@@ -1,14 +1,522 @@
 {
- "abiding-in-christ": {"covers": ["Remaining in union with Christ: 'abide in me', the vine and the branches.", [9, 10, 13, 17]], "not": ["Not God drawing near to us (presence-of-god), nor ethical conduct (walking-in-the-light).", [7, 8, 9]], "rules_out": [["passages about God drawing near to us, which are presence-of-god's", [7, 8]], ["passages about ethical conduct, which are walking-in-the-light's", [8, 9]]]},
- "adoption-as-gods-children": {"covers": ["The adoption metaphor: adopted by God, the Spirit of adoption, 'Abba, Father', children of God.", [10, 37, 39, 40, 41]], "not": ["Not identity as God's workmanship (identity-in-christ); in Romans 8, verse 16 stays assurance-of-salvation's and 17 suffering-for-christ's, and 1 John 3:1 stays gods-love's.", [7, 9, 14, 15, 19, 20]], "rules_out": [["Deuteronomy 14:1 read back as the Pauline adoption metaphor: it is an Old Testament Israel-as-God's-children text", [22, 23, 24]]]},
- "aging-and-old-age": {"covers": ["The aging believer's own side: growing old, strength in old age, 'does God still use me when I'm old'.", [13, 14, 40, 42]], "not": ["Not the caregiver's side, the children's duty, which caring-for-aging-parents covers.", [11, 12, 13]], "rules_out": [["the 'old man' of Ephesians 4:22, the put-off-the-old-self register, the wrong sense entirely", [7, 8]]], "narrow": {"lines": [16, 17, 18], "accepts": true, "why": "narrow when it was written because one witness was in the text then; the file itself names the further passages to add (lines 20-27)"}},
- "angels": {"covers": ["Angels in the Bible: it locates angelic scenes, the angel of the LORD, guardian angels.", [7, 10, 40, 41, 42]], "not": ["It never presents angels as objects of devotion; the guardian texts stay with gods-protection (Psalm 91:9-12), refuge-in-trouble (Psalm 34:7), hospitality (Hebrews 13:2) and resurrection (Matthew 28:5-6).", [10, 11, 17, 18, 19, 20]], "rules_out": [["a passage used to present angels as objects of devotion (Revelation 19:10 and 22:8-9 correct that)", [9, 10, 11]], ["passages where the identification of the figure is not settled (Joshua 5:13-15, Exodus 23:20-23, Mark 16:5, Luke 24:4, Acts 1:10, John 12:29)", [12, 13, 14, 15]]]},
- "antichrist": {"covers": ["The antichrist as the texts describe the figure: the antichrist of 1 John, the man of sin or of lawlessness of 2 Thessalonians 2, the beast of Revelation.", [8, 9, 10, 17, 18]], "not": ["It endorses no historical or modern identification, and Daniel's little-horn texts are not anchored, because identifying them with the antichrist is contested.", [18, 19, 20, 21, 22]], "rules_out": [["Daniel's little-horn texts (Daniel 7:8, 20-25; 8:9-12, 23-25; 11:36-45)", [20, 21, 22, 23]], ["any passage used to identify the figure with a historical or modern person", [17, 18, 19]]]},
- "appointed-feasts": {"covers": ["The LORD's festal calendar as a system: the appointed feasts, the feasts of the LORD, the feast of tabernacles or booths.", [6, 30, 31, 34, 35]], "not": ["Not Passover itself (Passover-specific searches go to passover), and not Isaiah 1:14, which is empty-worship's rejection context.", [7, 8, 9, 14, 15, 16]], "rules_out": [["Isaiah 1:14 ('my soul hates your appointed feasts'), empty-worship's rejection context", [14, 15, 16]], ["Purim (Esther 9:20-32) presented as commanded by the LORD: it was instituted outside the law of Moses", [11, 12, 13]], ["wedding and banquet feasts", [23, 24]]]},
- "ascension": {"covers": ["The event between the resurrection and the second coming: Jesus taken up to heaven and seated at the right hand.", [4, 5, 6, 33, 35]], "not": ["Not the promise of return (second-coming's reading of Acts 1:11), nor Luke 24:46-48 and Acts 1:8 (sharing-your-faith's), nor Acts 1:4-5 (holy-spirit's).", [9, 10, 15, 16]], "rules_out": [["Acts 2:34-35, which is messianic-prophecy territory", [16, 17, 18]]]},
- "asking-in-gods-will": {"covers": ["Confidence in asking that is grounded in God's will, not entitlement: it routes 'name it and claim it' and 'ask amiss' to the canon's actual teaching.", [5, 6, 7, 8, 34, 42, 54]], "not": ["John 14:13-14 and Mark 11:24 are deliberately absent (they live at the bottom of prayer in their honest frames), and 'according to his will' phrasing stays prayer's.", [16, 17, 18, 24, 25]], "rules_out": [["John 14:13-14 and Mark 11:24, and any use that would push those verses up", [16, 17, 18, 19, 20]], ["a passage used to make God's power a technique", [9]]]},
- "assurance-of-salvation": {"covers": ["'Am I really saved?': the passages that name assurance, grounded in God's hold.", [3, 15, 22, 50]], "not": ["Not faith defined as assurance (Hebrews 11:1 is remembered-faith-as-assurance's), and it never adjudicates the perseverance debates or uses 'eternal security' party vocabulary.", [7, 8, 10, 12, 13, 14, 15, 16]], "rules_out": [["Hebrews 11:1, a different sense of assurance", [7, 8, 10]], ["a passage used to adjudicate the perseverance debates", [12, 13, 15, 16]]]},
- "backsliding": {"covers": ["Drift and apostasy from the faith: backsliding, falling away from the faith, drifting from God, 'left the faith'; Hebrews' warnings described with the texts' own urgency.", [15, 16, 22, 53, 55, 56, 57]], "not": ["Not the personal 'failed again' sobriety and restoration crisis (relapse-and-restoration), and it adjudicates neither the perseverance-of-the-saints question nor its denial.", [14, 15, 22, 23, 24]], "rules_out": [["relapse-crisis texts given as the answer to 'my child left the faith'", [17, 18]], ["1 Timothy 6:10 (contentment's), 2 Timothy 2:19 (assurance-of-salvation's), Hebrews 10:24-25 (gathering-together's), Jeremiah 17:5-6 (trusting-in-man's)", [29, 30, 31, 32, 33]], ["a warning passage used to adjudicate whether a believer can fall away", [20, 21, 22, 23, 24]]]},
- "baptism": {"covers": ["The passages where Scripture speaks of baptism, and who says so: baptism, baptized into Christ.", [11, 12, 72, 76]], "not": ["Deliberately silent on mode and timing: immersion or other modes, believer or infant, nothing here scores or settles any of it; plain narrative 'baptized' searches never fire it.", [9, 10, 12, 13, 14, 75]], "rules_out": [["a passage used to settle mode or timing (immersion or other modes, believer or infant)", [9, 10, 12, 13]], ["1 Peter 3:21 without its own guard, 'not the putting away of the filth of the flesh'", [14, 15, 16]]]},
- "benediction": {"covers": ["The scripture benedictions a worship leader reaches for when closing a service: the Aaronic blessing and the New Testament closing blessings.", [8, 9, 10]], "not": ["It never adjudicates liturgy, and its register is liturgical, not material return.", [10, 11, 28, 29]], "rules_out": [["blessing as material return", [27, 28, 29]]]}
+ "abiding-in-christ": {
+  "covers": [
+   "Remaining in union with Christ: 'abide in me', the vine and the branches.",
+   [
+    9,
+    10,
+    13,
+    17
+   ]
+  ],
+  "not": [
+   "Not God drawing near to us (presence-of-god), nor ethical conduct (walking-in-the-light).",
+   [
+    7,
+    8,
+    9
+   ]
+  ],
+  "rules_out": [
+   [
+    "passages about God drawing near to us, which are presence-of-god's",
+    [
+     7,
+     8
+    ]
+   ],
+   [
+    "passages about ethical conduct, which are walking-in-the-light's",
+    [
+     8,
+     9
+    ]
+   ]
+  ]
+ },
+ "adoption-as-gods-children": {
+  "covers": [
+   "The adoption metaphor: adopted by God, the Spirit of adoption, 'Abba, Father', children of God.",
+   [
+    10,
+    37,
+    39,
+    40,
+    41
+   ]
+  ],
+  "not": [
+   "Not identity as God's workmanship (identity-in-christ); in Romans 8, verse 16 stays assurance-of-salvation's and 17 suffering-for-christ's, and 1 John 3:1 stays gods-love's.",
+   [
+    7,
+    9,
+    14,
+    15,
+    19,
+    20,
+    45
+   ]
+  ],
+  "rules_out": [
+   [
+    "Deuteronomy 14:1 read back as the Pauline adoption metaphor: it is anchored here as the Old Testament Israel-as-children register, described as such",
+    [
+     22,
+     23,
+     24,
+     67,
+     68,
+     69
+    ]
+   ],
+   [
+    "Deuteronomy 14:3-21, which stays clean-and-unclean's",
+    [
+     69,
+     70
+    ]
+   ]
+  ]
+ },
+ "aging-and-old-age": {
+  "covers": [
+   "The aging believer's own side: growing old, strength in old age, 'does God still use me when I'm old'.",
+   [
+    13,
+    14,
+    40,
+    42
+   ]
+  ],
+  "not": [
+   "Not the caregiver's side, the children's duty, which caring-for-aging-parents covers.",
+   [
+    11,
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "the 'old man' of Ephesians 4:22, the put-off-the-old-self register, the wrong sense entirely",
+    [
+     7,
+     8
+    ]
+   ],
+   [
+    "Psalm 92:1, which stays thanksgiving's",
+    [
+     48
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    16,
+    17,
+    18
+   ],
+   "accepts": true,
+   "why": "narrow when it was written because one witness was in the text then; the file itself names the further passages to add (lines 20-27)"
+  },
+  "notes_only": [
+   30
+  ]
+ },
+ "angels": {
+  "covers": [
+   "Angels in the Bible: it locates angelic scenes, the angel of the LORD, guardian angels.",
+   [
+    7,
+    10,
+    40,
+    41,
+    42
+   ]
+  ],
+  "not": [
+   "It never presents angels as objects of devotion; the guardian texts stay with gods-protection (Psalm 91:9-12), refuge-in-trouble (Psalm 34:7), hospitality (Hebrews 13:2) and resurrection (Matthew 28:5-6).",
+   [
+    10,
+    11,
+    17,
+    18,
+    19,
+    20
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to present angels as objects of devotion (Revelation 19:10 and 22:8-9 correct that)",
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   [
+    "passages where the identification of the figure is not settled (Joshua 5:13-15, Exodus 23:20-23, Mark 16:5, Luke 24:4, Acts 1:10, John 12:29)",
+    [
+     12,
+     13,
+     14,
+     15
+    ]
+   ]
+  ]
+ },
+ "antichrist": {
+  "covers": [
+   "The antichrist as the texts describe the figure: the antichrist of 1 John, the man of sin or of lawlessness of 2 Thessalonians 2, the beast of Revelation.",
+   [
+    8,
+    9,
+    10,
+    17,
+    18
+   ]
+  ],
+  "not": [
+   "It endorses no historical or modern identification, and Daniel's little-horn texts are not anchored, because identifying them with the antichrist is contested.",
+   [
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "Daniel's little-horn texts (Daniel 7:8, 20-25; 8:9-12, 23-25; 11:36-45)",
+    [
+     20,
+     21,
+     22,
+     23
+    ]
+   ],
+   [
+    "any passage used to identify the figure with a historical or modern person",
+    [
+     17,
+     18,
+     19
+    ]
+   ]
+  ],
+  "notes_only": [
+   32
+  ]
+ },
+ "appointed-feasts": {
+  "covers": [
+   "The LORD's festal calendar as a system: the appointed feasts, the feasts of the LORD, the feast of tabernacles or booths.",
+   [
+    6,
+    30,
+    31,
+    34,
+    35
+   ]
+  ],
+  "not": [
+   "Not Passover itself (Passover-specific searches go to passover), and not Isaiah 1:14, which is empty-worship's rejection context.",
+   [
+    7,
+    8,
+    9,
+    14,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "Isaiah 1:14 ('my soul hates your appointed feasts'), empty-worship's rejection context",
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    "Purim presented as commanded by the LORD: Esther 9:20-28 is anchored here, but as instituted outside the law of Moses, imposed by the Jews on themselves",
+    [
+     11,
+     12,
+     13,
+     72,
+     73
+    ]
+   ],
+   [
+    "wedding and banquet feasts",
+    [
+     23,
+     24
+    ]
+   ]
+  ]
+ },
+ "ascension": {
+  "covers": [
+   "The event between the resurrection and the second coming: Jesus taken up to heaven and seated at the right hand.",
+   [
+    4,
+    5,
+    6,
+    33,
+    35
+   ]
+  ],
+  "not": [
+   "Not the promise of return as such: Acts 1:9-11 is shared with second-coming's 1:11 (the verse carries both the departure, this theme's, and the promise of return; neither reading displaces the other). Luke 24:46-48 and Acts 1:8 stay sharing-your-faith's and Acts 1:4-5 holy-spirit's.",
+   [
+    9,
+    10,
+    11,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "Acts 2:34-35, which is messianic-prophecy territory",
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   [
+    "Ephesians 4:11-12, which stays spiritual-gifts'",
+    [
+     65,
+     66
+    ]
+   ]
+  ]
+ },
+ "asking-in-gods-will": {
+  "covers": [
+   "Confidence in asking that is grounded in God's will, not entitlement: it routes 'name it and claim it' and 'ask amiss' to the canon's actual teaching.",
+   [
+    5,
+    6,
+    7,
+    8,
+    34,
+    42,
+    54
+   ]
+  ],
+  "not": [
+   "John 14:13-14 and Mark 11:24 are deliberately absent (they live at the bottom of prayer in their honest frames), and 'according to his will' phrasing stays prayer's. The concept attributes and never adjudicates: no 'this saying is false' copy anywhere.",
+   [
+    10,
+    11,
+    16,
+    17,
+    18,
+    24,
+    25
+   ]
+  ],
+  "rules_out": [
+   [
+    "John 14:13-14 and Mark 11:24, and any use that would push those verses up",
+    [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   [
+    "a passage used to make God's power a technique",
+    [
+     9
+    ]
+   ]
+  ],
+  "notes_only": [
+   46
+  ]
+ },
+ "assurance-of-salvation": {
+  "covers": [
+   "'Am I really saved?': the passages that name assurance, grounded in God's hold.",
+   [
+    3,
+    15,
+    22,
+    50
+   ]
+  ],
+  "not": [
+   "Not faith defined as assurance (Hebrews 11:1 is remembered-faith-as-assurance's), and it never adjudicates the perseverance debates or uses 'eternal security' party vocabulary.",
+   [
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "rules_out": [
+   [
+    "Hebrews 11:1, a different sense of assurance",
+    [
+     7,
+     8,
+     10
+    ]
+   ],
+   [
+    "a passage used to adjudicate the perseverance debates",
+    [
+     12,
+     13,
+     15,
+     16
+    ]
+   ]
+  ]
+ },
+ "backsliding": {
+  "covers": [
+   "Drift and apostasy from the faith: backsliding, falling away from the faith, drifting from God, 'left the faith'; Hebrews' warnings described with the texts' own urgency.",
+   [
+    15,
+    16,
+    22,
+    53,
+    55,
+    56,
+    57
+   ]
+  ],
+  "not": [
+   "Not the personal 'failed again' sobriety and restoration crisis (relapse-and-restoration), and it adjudicates neither the perseverance-of-the-saints question nor its denial.",
+   [
+    14,
+    15,
+    22,
+    23,
+    24
+   ]
+  ],
+  "rules_out": [
+   [
+    "relapse-crisis texts given as the answer to 'my child left the faith'",
+    [
+     17,
+     18
+    ]
+   ],
+   [
+    "1 Timothy 6:10 (contentment's), 2 Timothy 2:19 (assurance-of-salvation's), Hebrews 10:24-25 (gathering-together's), Jeremiah 17:5-6 (trusting-in-man's)",
+    [
+     29,
+     30,
+     31,
+     32,
+     33,
+     67,
+     68,
+     83,
+     84
+    ]
+   ],
+   [
+    "a warning passage used to adjudicate whether a believer can fall away: Hebrews 6:4-6 is anchored here and described with the text's own urgency, not adjudicated",
+    [
+     20,
+     21,
+     22,
+     23,
+     24,
+     48,
+     60,
+     61,
+     62
+    ]
+   ]
+  ]
+ },
+ "baptism": {
+  "covers": [
+   "The passages where Scripture speaks of baptism, and who says so: baptism, baptized into Christ.",
+   [
+    11,
+    12,
+    72,
+    76
+   ]
+  ],
+  "not": [
+   "Deliberately silent on mode and timing: immersion or other modes, believer or infant, nothing here scores or settles any of it.",
+   [
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to settle mode or timing (immersion or other modes, believer or infant)",
+    [
+     9,
+     10,
+     12,
+     13
+    ]
+   ],
+   [
+    "1 Peter 3:21 (anchored here) without its own guard, 'not the putting away of the filth of the flesh'",
+    [
+     14,
+     15,
+     16
+    ]
+   ]
+  ]
+ },
+ "benediction": {
+  "covers": [
+   "The scripture benedictions a worship leader reaches for when closing a service: the Aaronic blessing and the New Testament closing blessings.",
+   [
+    8,
+    9,
+    10
+   ]
+  ],
+  "not": [
+   "It never adjudicates liturgy, and its register is liturgical, not material return.",
+   [
+    10,
+    11,
+    28,
+    29
+   ]
+  ],
+  "rules_out": [
+   [
+    "blessing as material return",
+    [
+     27,
+     28,
+     29
+    ]
+   ]
+  ]
+ }
 }

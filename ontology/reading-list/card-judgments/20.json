@@ -1,19 +1,826 @@
 {
- "vanity-of-life": {"covers": ["Vanity of life: 'vanity of vanities', life feels meaningless, what is the point of life, chasing after wind; the Preacher's own thesis.", [8, 9, 29, 32, 34, 35, 36, 37, 38]], "not": ["It does not resolve the book's tension for him and glues no consolation on: the anchors are the hard verses, and Ecclesiastes 12:13-14's conclusion is fear-of-the-lord's anchor, not claimed here.", [11, 12, 13, 14, 29, 30]], "rules_out": [["Ecclesiastes 3:19 (mortality's), 3:1-8 (seasons-of-life's), 3:12-13 (enjoying-gods-gifts') and 12:13 (fear-of-the-lord's)", [16, 17, 18, 19]], ["a consolation glued on that flattens the book's honesty", [13, 14]]]},
- "vengeance": {"covers": ["Vengeance: revenge in the Bible, 'vengeance is mine', getting back at someone, repay evil for evil; what Scripture says about vengeance (leave it to God's wrath, overcome evil with good).", [6, 18, 19, 51, 53, 54, 55, 56, 57, 58]], "not": ["Never endorsement: the imprecatory psalms hand vengeance to God rather than take it, and the Old Testament refs where vengeance is commanded or regulated are described without adjudication.", [19, 20, 21, 22]], "rules_out": [["a passage read as endorsement of taking vengeance", [18, 19, 20]], ["Nahum 1:2-3 (inside divine-judgment's span), Isaiah 61:2 (god-of-all-comfort's), Matthew 5:44-45 (loving-others'), Luke 6:37 (forgiving-others')", [25, 26, 28, 29, 30, 31, 32]], ["the conscience question about one's own reaction to a downfall (gloating-over-downfall, not folded here)", [10, 11, 12, 13]]], "narrow_other": [10]},
- "victory-in-christ": {"covers": ["Victory in Christ: more than conquerors, victory in Jesus, overcome the world, the battle belongs to the LORD, God fights for us, greater is he who is in you.", [2, 7, 8, 9, 10, 11, 15, 17, 18]], "not": null, "rules_out": []},
- "virgin-birth": {"covers": ["The virgin birth: locates where Scripture states that Jesus was conceived by the Holy Spirit and born of the virgin Mary.", [22, 23, 73, 76, 79, 83]], "not": ["A distinct concept, not an incarnation extension; the pack locates and attributes and never adjudicates, and the claim rests on Matthew and Luke's explicit narratives, not on Isaiah 7:14 standing alone.", [14, 15, 25, 26, 27]], "rules_out": [["Galatians 4:4, checked and declined: 'born to a woman' names only a mother", [36, 37, 38]], ["Luke 2's nativity narrative, deliberately not anchored: the announcement to the shepherds states no virginal conception", [40, 41]], ["Isaiah 7:14 standing alone or as adjudicated fulfillment: the identification is Matthew's attributed citation", [27, 137, 138, 139, 141, 142]]]},
- "waiting-for-a-child": {"covers": ["Waiting for a child: barrenness and the long wait for promised children; struggling to conceive, infertility, childless, waiting on God for a baby. The waiting register: the ache of the empty crib.", [1, 2, 9, 10, 38, 40, 41, 47, 48, 49, 50, 51]], "not": ["Not the grief of the emptied crib (pregnancy-and-child-loss, the loss register); it must never preach the barrenness narratives' arc as a promise: Scripture nowhere guarantees a child to every waiting couple.", [7, 10, 11, 16, 17, 18]], "rules_out": [["Mark 11:24 recruited as a claim-a-baby guarantee, the exact wrong-comfort pairing", [24, 25, 26]], ["a passage chosen for ask-and-receive mechanics rather than the God-hears, God-remembers, God-sees framing", [21, 22, 23]], ["Luke 1:37, deliberately not anchored", [31, 32]]]},
- "walking-by-the-spirit": {"covers": ["Walking by the Spirit: 'walk in the Spirit', 'led by the Spirit', 'life in the Spirit'; the Spirit-led daily-walk register.", [7, 8, 34, 36, 37, 38, 39, 40]], "not": ["Not the fruit itself: Galatians 5:22-23 stays remembered-fruit-of-the-spirit's (the fruit is what the walk produces); this pack takes 5:16-18 and 5:25 only.", [14, 18, 20]], "rules_out": [["Galatians 5:22-23 (the fruit pack's), 5:1 and 5:13 (freedom-from-bondage's), 5:19-21 (envy-and-jealousy's)", [18, 19, 20]], ["Romans 8:16 (assurance-of-salvation's), 8:17 (suffering-for-christ's), 8:1-2 and 8:26: this pack stops at 8:13-14", [21, 22, 23]]], "narrow_other": [11, 12]},
- "walking-in-the-light": {"covers": ["Walking in the light, deliberately the ethical sense: living and thinking the way the Word says, walking as Jesus walked; walking in truth.", [2, 3, 4, 23, 24, 27, 29]], "not": ["Not the cosmological light and darkness of the John 1 prologue, a different idea wearing the same vocabulary; the what-is-truth register is kept out.", [4, 5, 17]], "rules_out": [["John 1:4-9, removed: creation and incarnation texts that say nothing about how a believer walks", [5, 6, 7]], ["the cosmological John light-claims, which now live in the light-and-darkness pack", [19, 20, 21]]]},
- "warfare": {"covers": ["War in the Old Testament: rules of war in the Bible, laws of warfare, what does the Bible say about war; the war-law register.", [9, 10, 13, 27, 29, 30, 31, 32]], "not": ["Not the armor-of-God register (spiritual-warfare) nor the peace register (peace-among-nations); the pack reports the war-law and adjudicates no ethic and no modern application.", [8, 9, 23, 24, 25]], "rules_out": [["Deuteronomy 20:16-18's herem command as a highlight: neither softened nor endorsed, and not anchored", [16, 17, 18, 19]], ["a passage used to adjudicate an ethic or a modern application", [23, 24, 25]], ["swords-into-plowshares and world peace, peace-among-nations'", [12, 13, 14]]]},
- "watchman-and-warning": {"covers": ["The watchman's charge: watchman, warn the wicked, responsibility to warn others, blood on your hands; the charge stated twice at length in Ezekiel.", [16, 20, 45, 47, 48, 49, 50]], "not": ["Not New Testament evangelism vocabulary (sharing-your-faith): answering the blood-accountability charge with be-my-witnesses anchors would be a register mismatch.", [14, 15, 16, 17]], "rules_out": [["Ezekiel 33:20 (individual-responsibility's), 33:30-32 (empty-worship's and obedience-to-the-word's), Acts 20:28-31 (leadership-adjacent, not claimed)", [27, 28, 29, 30]], ["Luke 9:21, Jesus warning the disciples to tell no one: the wrong sense entirely", [9, 10, 11]]]},
- "why-god-allows-suffering": {"covers": ["Why God allows suffering: Scripture's own answers, and its refusals to answer, to why a good, sovereign God permits evil and suffering; why do bad things happen to good people, the problem of evil, where is God when it hurts.", [3, 4, 5, 40, 43, 45, 48, 50]], "not": ["It adjudicates nothing; suffering-for-christ owns bare 'suffering' and the persecution register, and Romans 8:28 and Revelation 21:4 are not anchored here.", [5, 6, 13, 14, 23, 24]], "rules_out": [["Romans 8:28 and Revelation 21:4 as this theme's own: display ownership stays with remembered-all-things-for-good and new-heaven-and-earth", [13, 14, 15]], ["the persecution register, suffering-for-christ's", [23, 24, 25]]]},
- "wisdom-from-god": {"covers": ["Wisdom and discernment as God's gift, the sense of 'I need wisdom': need wisdom, ask God for wisdom, lacking wisdom, discernment.", [3, 15, 19, 20, 21, 22, 23]], "not": ["Not 'the wisdom of God', God's own attribute, a different sense from wisdom-given-to-people.", [9, 10, 11]], "rules_out": [["Torrey's 'WISDOM OF GOD, THE' heading: God's own attribute, exactly the sense-slip the audit warned about", [9, 10, 11, 12]]]},
- "witness-testimony": {"covers": ["Witness and testimony to Jesus: John's apologetic framework, testimony to Jesus' identity; the testimony of John the Baptist, witnesses to Jesus, the voice of one crying in the wilderness.", [6, 7, 26, 28, 29, 30, 31]], "not": ["Not the believer's-evangelism register, which sharing-your-faith keeps untouched.", [7, 8]], "rules_out": [["the Great-Commission anchors of sharing-your-faith, which hijacked 'witnesses to jesus'", [8, 9, 10]], ["John 1:29 (the-cross's), 1:32-33 (holy-spirit's), 3:30 (surrender-to-god's)", [12, 13, 14]]]},
- "work-and-diligence": {"covers": ["Work and diligence: hard work, work ethic, diligent, what does the Bible say about work; quiet diligent labor.", [3, 9, 11, 12, 13, 14, 15, 16]], "not": ["Distinct from remembered-work-as-for-the-lord, which is the single Colossians 3:23 remembered phrasing plus new-job queries.", [5, 6]], "rules_out": [["Colossians 3:23, the single remembered phrasing of remembered-work-as-for-the-lord", [5, 6]]]},
- "worship": {"covers": ["Worship: worship the LORD, come let us worship, bow down before him, worship in spirit and in truth, we exalt you, worthy of worship.", [2, 7, 8, 9, 10, 11, 12, 16]], "not": null, "rules_out": []},
- "wrestling-with-god": {"covers": ["Wrestling with God: struggling with God while refusing to let go of him (Jacob at the Jabbok, the lament psalms' 'how long', Job demanding his hearing); arguing with God, angry at God, when God is silent. The register is engagement, not resignation.", [1, 2, 3, 4, 5, 40, 42, 44, 45, 46, 49, 50]], "not": ["Not doubt (the doubter wavers about believing; the wrestler believes and protests), not surrender-to-god (the laying down), and not hope-in-despair, which owns the crisis register and the resolution verses of the very psalms this pack anchors.", [8, 9, 12, 13, 15, 16, 17]], "rules_out": [["the resolution verses Psalm 13:5-6 and 88:1-2, hope-in-despair's: this pack anchors the complaint verses (13:1-2; 88:13-14)", [16, 17, 18]], ["Lamentations 3, deliberately not anchored: three concepts already own its slices", [19, 20, 21]], ["an anchor that meets the wrestler with rebuke (the sense-inversion sweep found none)", [34, 35, 36]]]},
- "zeal-for-god": {"covers": ["Zeal for God: zealous for God, zealous for the LORD; the range of what Scripture says about zeal, described, adjudicated by none.", [10, 11, 20, 29, 30, 31]], "not": ["Not desire (hunger-for-god names desire, not zeal); the pack anchors the LORD's commendation of a unique, priestly act and does not anchor the act verses as a highlight.", [6, 7, 8, 15]], "rules_out": [["Numbers 25:7-8, the act verses, as a highlight: the vigilante-violence caution", [5, 6, 7, 8]], ["zeal treated as self-certifying: Romans 10:2's zeal-without-knowledge caution is described, not weaponized", [9, 53, 54, 55]]]},
- "zion-city-of-god": {"covers": ["Zion, the city of God: Zion in the Bible, Mount Zion; Zion as the psalms sing it, the city God dwells in and defends.", [28, 29, 31, 33, 34, 35, 36]], "not": ["It adjudicates no modern political claim; Hebrews 12:22 (heavenly Zion) stays angels'.", [18, 29]], "rules_out": [["a passage used for a modern political claim", [28, 29]], ["Psalm 46:1-3 and 46:10 (refuge-in-trouble's), 146:10 (god-reigns'), 147:2 (restoration-of-israel's), 65:4 (worship's), 9:18, 9:7-8, 9:10, and Hebrews 12:22 (angels')", [12, 13, 14, 15, 16, 17, 18]]]}
+ "vanity-of-life": {
+  "covers": [
+   "Vanity of life: 'vanity of vanities', life feels meaningless, what is the point of life, chasing after wind; the Preacher's own thesis.",
+   [
+    8,
+    9,
+    29,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  ],
+  "not": [
+   "It does not resolve the book's tension for him and glues no consolation on: the anchors are the hard verses, and Ecclesiastes 12:13-14's conclusion is fear-of-the-lord's anchor, not claimed here.",
+   [
+    11,
+    12,
+    13,
+    14,
+    29,
+    30
+   ]
+  ],
+  "rules_out": [
+   [
+    "Ecclesiastes 3:19 (mortality's), 3:1-8 (seasons-of-life's), 3:12-13 (enjoying-gods-gifts') and 12:13-14 (stays fear-of-the-lord's)",
+    [
+     16,
+     17,
+     18,
+     19,
+     60
+    ]
+   ],
+   [
+    "a consolation glued on that flattens the book's honesty",
+    [
+     13,
+     14
+    ]
+   ]
+  ]
+ },
+ "vengeance": {
+  "covers": [
+   "Vengeance: revenge in the Bible, 'vengeance is mine', getting back at someone, repay evil for evil; what Scripture says about vengeance (leave it to God's wrath, overcome evil with good).",
+   [
+    6,
+    18,
+    19,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  ],
+  "not": [
+   "Never endorsement: the imprecatory psalms hand vengeance to God rather than take it, and the Old Testament refs where vengeance is commanded or regulated are described without adjudication.",
+   [
+    19,
+    20,
+    21,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage read as endorsement of taking vengeance",
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   [
+    "Nahum 1:2-3 (inside divine-judgment's span), Isaiah 61:2 (god-of-all-comfort's), Matthew 5:44-45 (stays loving-others'), Luke 6:37 (forgiving-others'), Romans 12:18 (stays harmony-with-others'), 12:15 (grief-and-loss'), 12:13 (hospitality's), Leviticus 19:15 (stays favoritism's), 19:26 and 19:31 (occult-and-divination's), 19:33-34 (hospitality's), Hebrews 10:19-22 (stays priesthood's territory), 1 Thessalonians 5:1-3 (stays day-of-the-lord's), 5:6-8 (drunkenness's), 5:12-13 (leadership's), Lamentations 3:21-26 (stays hope-in-despair's, gods-faithfulness' and trust-in-god's), 3:37-38 (providence's)",
+    [
+     25,
+     26,
+     28,
+     29,
+     30,
+     31,
+     32,
+     69,
+     70,
+     77,
+     78,
+     84,
+     91,
+     92,
+     98,
+     99,
+     106,
+     107
+    ]
+   ],
+   [
+    "the conscience question about one's own reaction to a downfall (gloating-over-downfall, not folded here)",
+    [
+     10,
+     11,
+     12,
+     13
+    ]
+   ]
+  ],
+  "narrow_other": [
+   10
+  ]
+ },
+ "victory-in-christ": {
+  "covers": [
+   "Victory in Christ: more than conquerors, victory in Jesus, overcome the world, the battle belongs to the LORD, God fights for us, greater is he who is in you.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    17,
+    18
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "virgin-birth": {
+  "covers": [
+   "The virgin birth: locates where Scripture states that Jesus was conceived by the Holy Spirit and born of the virgin Mary.",
+   [
+    22,
+    23,
+    73,
+    76,
+    79,
+    83
+   ]
+  ],
+  "not": [
+   "A distinct concept, not an incarnation extension; the pack locates and attributes and never adjudicates, and the claim rests on Matthew and Luke's explicit narratives, not on Isaiah 7:14 standing alone. Matthew 1:20 is anchored here for what the angel says about the conception, shared with dreams-and-visions (the dream medium); Isaiah 7:14 is anchored here, a dual with messianic-prophecy.",
+   [
+    14,
+    15,
+    25,
+    26,
+    27,
+    30,
+    31,
+    32,
+    33
+   ]
+  ],
+  "rules_out": [
+   [
+    "Galatians 4:4, checked and declined: 'born to a woman' names only a mother",
+    [
+     36,
+     37,
+     38
+    ]
+   ],
+   [
+    "Luke 2's nativity narrative, deliberately not anchored: the announcement to the shepherds states no virginal conception",
+    [
+     40,
+     41
+    ]
+   ],
+   [
+    "Isaiah 7:14 (anchored here) standing alone or as adjudicated fulfillment: the identification is Matthew's own citation, quoted as such, with no adjudication added",
+    [
+     27,
+     119,
+     120,
+     121,
+     137,
+     138,
+     139,
+     141,
+     142
+    ]
+   ]
+  ],
+  "notes_only": [
+   56
+  ]
+ },
+ "waiting-for-a-child": {
+  "covers": [
+   "Waiting for a child: barrenness and the long wait for promised children; struggling to conceive, infertility, childless, waiting on God for a baby. The waiting register: the ache of the empty crib.",
+   [
+    1,
+    2,
+    9,
+    10,
+    38,
+    40,
+    41,
+    47,
+    48,
+    49,
+    50,
+    51
+   ]
+  ],
+  "not": [
+   "Not the grief of the emptied crib (pregnancy-and-child-loss, the loss register); it must never preach the barrenness narratives' arc as a promise: Scripture nowhere guarantees a child to every waiting couple.",
+   [
+    7,
+    10,
+    11,
+    16,
+    17,
+    18
+   ]
+  ],
+  "rules_out": [
+   [
+    "Mark 11:24 recruited as a claim-a-baby guarantee, the exact wrong-comfort pairing",
+    [
+     24,
+     25,
+     26
+    ]
+   ],
+   [
+    "a passage chosen for ask-and-receive mechanics rather than the God-hears, God-remembers, God-sees framing",
+    [
+     21,
+     22,
+     23
+    ]
+   ],
+   [
+    "Luke 1:37, deliberately not anchored",
+    [
+     31,
+     32
+    ]
+   ],
+   [
+    "a barrenness narrative preached as a promise: Scripture nowhere guarantees a child to every waiting couple",
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   [
+    "Isaiah 54:1 (anchored here, weighted low) as a promise of conception: the barren one addressed is Zion, and its comfort to the childless does not run through promised conception",
+    [
+     130,
+     131,
+     132,
+     133
+    ]
+   ],
+   [
+    "Psalm 113:9 (anchored here) as a mechanism to operate: it is a praise of God's character, who he is",
+    [
+     75,
+     76
+    ]
+   ],
+   [
+    "Genesis 30:1, 'Give me children, or else I die', the rawest cry, deliberately not anchored itself",
+    [
+     115,
+     116
+    ]
+   ]
+  ]
+ },
+ "walking-by-the-spirit": {
+  "covers": [
+   "Walking by the Spirit: 'walk in the Spirit', 'led by the Spirit', 'life in the Spirit'; the Spirit-led daily-walk register.",
+   [
+    7,
+    8,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  ],
+  "not": [
+   "Not the fruit itself: Galatians 5:22-23 stays remembered-fruit-of-the-spirit's (the fruit is what the walk produces); this pack takes 5:16-18 and 5:25 only.",
+   [
+    14,
+    18,
+    20
+   ]
+  ],
+  "rules_out": [
+   [
+    "Galatians 5:22-23 (the fruit pack's), 5:1 and 5:13 (freedom-from-bondage's), 5:19-21 (envy-and-jealousy's)",
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   [
+    "Romans 8:16 (assurance-of-salvation's), 8:17 (suffering-for-christ's), 8:1-2 and 8:26, which stay with their packs: this pack stops at 8:13-14",
+    [
+     21,
+     22,
+     23,
+     58
+    ]
+   ]
+  ],
+  "narrow_other": [
+   11,
+   12
+  ]
+ },
+ "walking-in-the-light": {
+  "covers": [
+   "Walking in the light, deliberately the ethical sense: living and thinking the way the Word says, walking as Jesus walked; walking in truth.",
+   [
+    2,
+    3,
+    4,
+    23,
+    24,
+    27,
+    29
+   ]
+  ],
+  "not": [
+   "Not the cosmological light and darkness of the John 1 prologue, a different idea wearing the same vocabulary; the what-is-truth register is kept out.",
+   [
+    4,
+    5,
+    17
+   ]
+  ],
+  "rules_out": [
+   [
+    "John 1:4-9, removed: creation and incarnation texts that say nothing about how a believer walks",
+    [
+     5,
+     6,
+     7
+    ]
+   ],
+   [
+    "the cosmological John light-claims, which now live in the light-and-darkness pack",
+    [
+     19,
+     20,
+     21
+    ]
+   ]
+  ]
+ },
+ "warfare": {
+  "covers": [
+   "War in the Old Testament: rules of war in the Bible, laws of warfare, what does the Bible say about war; the war-law register.",
+   [
+    9,
+    10,
+    13,
+    27,
+    29,
+    30,
+    31,
+    32
+   ]
+  ],
+  "not": [
+   "Not the armor-of-God register (spiritual-warfare owns it, and Ephesians 6's armor passage is anchored on remembered-full-armor-of-god) nor the peace register (peace-among-nations); the pack reports the war-law and adjudicates no ethic and no modern application.",
+   [
+    8,
+    9,
+    23,
+    24,
+    25
+   ]
+  ],
+  "rules_out": [
+   [
+    "Deuteronomy 20:16-18's herem command as a highlight: neither softened nor endorsed, and not anchored",
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   [
+    "a passage used to adjudicate an ethic or a modern application",
+    [
+     23,
+     24,
+     25
+    ]
+   ],
+   [
+    "swords-into-plowshares and world peace, peace-among-nations'",
+    [
+     12,
+     13,
+     14
+    ]
+   ]
+  ]
+ },
+ "watchman-and-warning": {
+  "covers": [
+   "The watchman's charge: watchman, warn the wicked, responsibility to warn others, blood on your hands; the charge stated twice at length in Ezekiel.",
+   [
+    16,
+    20,
+    45,
+    47,
+    48,
+    49,
+    50
+   ]
+  ],
+  "not": [
+   "Not New Testament evangelism vocabulary (sharing-your-faith): answering the blood-accountability charge with be-my-witnesses anchors would be a register mismatch.",
+   [
+    14,
+    15,
+    16,
+    17
+   ]
+  ],
+  "rules_out": [
+   [
+    "Ezekiel 33:20 (stays individual-responsibility's), 33:30-32 (empty-worship's and obedience-to-the-word's), Acts 20:28-31 (leadership-adjacent, not claimed)",
+    [
+     27,
+     28,
+     29,
+     30,
+     55,
+     56
+    ]
+   ],
+   [
+    "Luke 9:21, Jesus warning the disciples to tell no one: the wrong sense entirely",
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   [
+    "a passage used to instruct condemnation of others: the gist describes the accountability the text states",
+    [
+     40,
+     41,
+     42,
+     43
+    ]
+   ]
+  ]
+ },
+ "why-god-allows-suffering": {
+  "covers": [
+   "Why God allows suffering: Scripture's own answers, and its refusals to answer, to why a good, sovereign God permits evil and suffering; why do bad things happen to good people, the problem of evil, where is God when it hurts.",
+   [
+    3,
+    4,
+    5,
+    40,
+    43,
+    45,
+    48,
+    50
+   ]
+  ],
+  "not": [
+   "It adjudicates nothing; suffering-for-christ owns bare 'suffering' and the persecution register, and Romans 8:28 and Revelation 21:4 are not anchored here.",
+   [
+    5,
+    6,
+    13,
+    14,
+    23,
+    24
+   ]
+  ],
+  "rules_out": [
+   [
+    "Romans 8:28 and Revelation 21:4 as this theme's own: display ownership stays with remembered-all-things-for-good and new-heaven-and-earth",
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   [
+    "the persecution register, suffering-for-christ's",
+    [
+     23,
+     24,
+     25
+    ]
+   ],
+   [
+    "John 9:2-3 (anchored here) generalized into 'all suffering exists to display miracles': he answers this case, not every case",
+    [
+     118,
+     119,
+     120,
+     121
+    ]
+   ],
+   [
+    "Luke 13:2-5 (anchored here) read as if the victims were worse sinners: Jesus denies it and turns the question into a summons to repentance",
+    [
+     125,
+     126,
+     127,
+     128,
+     129
+    ]
+   ],
+   [
+    "1 Peter 4:19 (anchored here) taken for the chapter's persecution register, which is suffering-for-christ's ground: it is kept because verse 19 states the principle at the level of suffering in doing good generally",
+    [
+     90,
+     91,
+     92,
+     93,
+     94
+    ]
+   ]
+  ]
+ },
+ "wisdom-from-god": {
+  "covers": [
+   "Wisdom and discernment as God's gift, the sense of 'I need wisdom': need wisdom, ask God for wisdom, lacking wisdom, discernment.",
+   [
+    3,
+    15,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  ],
+  "not": [
+   "Not 'the wisdom of God', God's own attribute, a different sense from wisdom-given-to-people.",
+   [
+    9,
+    10,
+    11
+   ]
+  ],
+  "rules_out": [
+   [
+    "passages on the wisdom of God as God's own attribute (Torrey's 'WISDOM OF GOD, THE' heading): a different sense from wisdom-given-to-people, exactly the sense-slip the audit warned about",
+    [
+     9,
+     10,
+     11,
+     12
+    ]
+   ]
+  ]
+ },
+ "witness-testimony": {
+  "covers": [
+   "Witness and testimony to Jesus: John's apologetic framework, testimony to Jesus' identity; the testimony of John the Baptist, witnesses to Jesus, the voice of one crying in the wilderness.",
+   [
+    6,
+    7,
+    26,
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "not": [
+   "Not the believer's-evangelism register, which sharing-your-faith keeps untouched.",
+   [
+    7,
+    8
+   ]
+  ],
+  "rules_out": [
+   [
+    "the Great-Commission anchors of sharing-your-faith, which hijacked 'witnesses to jesus'",
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   [
+    "John 1:29 (stays the-cross's), 1:32-33 (holy-spirit's), 3:30 (stays surrender-to-god's)",
+    [
+     12,
+     13,
+     14,
+     36,
+     50,
+     51
+    ]
+   ]
+  ]
+ },
+ "work-and-diligence": {
+  "covers": [
+   "Work and diligence: hard work, work ethic, diligent, what does the Bible say about work; quiet diligent labor.",
+   [
+    3,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "not": [
+   "Distinct from remembered-work-as-for-the-lord, which is the single Colossians 3:23 remembered phrasing plus new-job queries.",
+   [
+    5,
+    6
+   ]
+  ],
+  "rules_out": [
+   [
+    "Colossians 3:23, the single remembered phrasing of remembered-work-as-for-the-lord",
+    [
+     5,
+     6
+    ]
+   ]
+  ]
+ },
+ "worship": {
+  "covers": [
+   "Worship: worship the LORD, come let us worship, bow down before him, worship in spirit and in truth, we exalt you, worthy of worship.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "wrestling-with-god": {
+  "covers": [
+   "Wrestling with God: struggling with God while refusing to let go of him (Jacob at the Jabbok, the lament psalms' 'how long', Job demanding his hearing); arguing with God, angry at God, when God is silent. The register is engagement, not resignation.",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    40,
+    42,
+    44,
+    45,
+    46,
+    49,
+    50
+   ]
+  ],
+  "not": [
+   "Not doubt (the doubter wavers about believing; the wrestler believes and protests), not surrender-to-god (the laying down), and not hope-in-despair, which owns the crisis register and the resolution verses of the very psalms this pack anchors.",
+   [
+    8,
+    9,
+    12,
+    13,
+    15,
+    16,
+    17
+   ]
+  ],
+  "rules_out": [
+   [
+    "the resolution verses Psalm 13:5-6 and 88:1-2, hope-in-despair's: this pack anchors the complaint verses (13:1-2; 88:13-14, kept here) and stays on the complaint, deliberately disjoint",
+    [
+     16,
+     17,
+     18,
+     65,
+     66
+    ]
+   ],
+   [
+    "Lamentations 3, deliberately not anchored: three concepts already own its slices",
+    [
+     19,
+     20,
+     21
+    ]
+   ],
+   [
+    "the practice and form register ('how to lament', 'psalms of lament', Lamentations, the composed and communal laments), which lament carries",
+    [
+     127,
+     128,
+     129,
+     130,
+     131,
+     132
+    ]
+   ]
+  ],
+  "notes_only": [
+   29
+  ]
+ },
+ "zeal-for-god": {
+  "covers": [
+   "Zeal for God: zealous for God, zealous for the LORD; the range of what Scripture says about zeal, described, adjudicated by none.",
+   [
+    10,
+    11,
+    20,
+    29,
+    30,
+    31
+   ]
+  ],
+  "not": [
+   "Not desire (hunger-for-god names desire, not zeal); the pack anchors the LORD's commendation of a unique, priestly act and does not anchor the act verses as a highlight.",
+   [
+    6,
+    7,
+    8,
+    15
+   ]
+  ],
+  "rules_out": [
+   [
+    "Numbers 25:7-8, the act verses, as a highlight: the vigilante-violence caution",
+    [
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   [
+    "zeal treated as self-certifying: the zeal-without-knowledge caution of Romans 10:2 (anchored here) is described, not weaponized",
+    [
+     9,
+     53,
+     54,
+     55
+    ]
+   ]
+  ]
+ },
+ "zion-city-of-god": {
+  "covers": [
+   "Zion, the city of God: Zion in the Bible, Mount Zion; Zion as the psalms sing it, the city God dwells in and defends.",
+   [
+    28,
+    29,
+    31,
+    33,
+    34,
+    35,
+    36
+   ]
+  ],
+  "not": [
+   "It adjudicates no modern political claim; Hebrews 12:22 (heavenly Zion) stays angels'.",
+   [
+    18,
+    29
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used for a modern political claim",
+    [
+     28,
+     29
+    ]
+   ],
+   [
+    "Psalm 46:1-3 and 46:10 (stay refuge-in-trouble's), 146:10 (god-reigns'), 147:2 (stays restoration-of-israel's), 65:4 (stays worship's), 9:18 (justice-and-oppression's), 9:7-8 (stays divine-judgment's), 9:10 (the-name-of-god's), and Hebrews 12:22 (angels')",
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     41,
+     46,
+     47,
+     48,
+     53,
+     59
+    ]
+   ]
+  ]
+ }
 }

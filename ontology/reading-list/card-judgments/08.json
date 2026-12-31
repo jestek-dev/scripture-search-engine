@@ -1,16 +1,636 @@
 {
- "holy-spirit-the-comforter": {"covers": ["The Holy Spirit as Comforter: the Counselor, Comforter, Helper, Advocate query family and the John 14-16 titles (Spirit of truth).", [5, 6, 8, 17, 23, 25, 27, 28, 29, 30]], "not": ["Not the general Holy Spirit pack: 'holy spirit' and 'filled with the spirit' moved to holy-spirit, whose Acts anchors are the filled scenes.", [13, 14, 15, 16]], "rules_out": [["the filled scenes of Acts (holy-spirit's anchors)", [15, 16, 17]]]},
- "holy-spirit": {"covers": ["The Holy Spirit: the general who-is, filled-with, how-does-he-work query family, with the outpoured-Spirit promise folded in.", [7, 8, 22, 23, 24, 53, 55, 56]], "not": ["Does not carry comforter, counselor, helper, advocate or spirit of truth (holy-spirit-the-comforter's, whose John 14-16 anchors this pack never claims); the Old Testament empowerment-for-a-task register stays separate.", [17, 18, 19, 20, 31, 32, 33]], "rules_out": [["the John 14-16 anchors of holy-spirit-the-comforter", [19, 20]], ["Joel 2:28-29 and Acts 2:17 (dreams-and-visions'), Acts 2:38 (baptism's and repentance's), Acts 2:24, 31-33, Acts 1:8 (sharing-your-faith's), Acts 13:2-3 (fasting's)", [25, 26, 35, 36, 37, 38]], ["the Judges empowerment-for-a-task register", [31, 32, 33]]]},
- "honesty": {"covers": ["Honesty: telling the truth, lying, 'do not lie', speak truth.", [2, 9, 11, 12, 13, 14, 15]], "not": ["Two of the book's leads were rejected or rehomed: Romans 13:13 (its target is debauchery and strife) and 1 Thessalonians 4:11-12 (quiet diligent labor, work-and-diligence).", [2, 3, 4, 5, 6]], "rules_out": [["Romans 13:13: the 'walk honestly' reading is a KJV artifact", [3, 4]], ["1 Thessalonians 4:11-12, rehomed to work-and-diligence", [4, 5, 6]]]},
- "honor-the-son": {"covers": ["The Father wills that all honor the Son as they honor the Father; the risen Jesus rightly receives worship: 'should we worship Jesus', 'praying to Jesus'.", [7, 8, 26, 28, 29, 30, 31]], "not": ["Devotional-practice-shaped, distinct from identity-shaped deity queries (deity-of-christ); generic worship phrasings stay with the worship pack.", [2, 3, 17, 18, 19]], "rules_out": [["the contrast refs where angels and apostles refuse worship (Revelation 19:10; 22:8-9; Acts 10:25-26): they live in the comment, never as anchors", [35, 36, 37, 38]]], "narrow_other": [21]},
- "hope-in-god": {"covers": ["Hope: hope in God, living hope, an anchor for the soul, hope does not disappoint, a future and a hope.", [2, 7, 8, 9, 10, 11, 15]], "not": null, "rules_out": []},
- "hospitality": {"covers": ["Hospitality: welcoming and providing for strangers; show hospitality, welcome the stranger, entertain strangers.", [1, 2, 20, 25, 26, 27, 39, 40]], "not": ["Not generosity (cheerful giving): adjacent but not the same intent.", [3, 4, 5]], "rules_out": []},
- "humble-exaltation": {"covers": ["God exalts the humble: exaltation comes from God, reached through humility; God opposes the proud and lifts the lowly in his time.", [5, 6, 7, 18, 19, 24, 30, 31, 46]], "not": ["Never career technique; Proverbs 4:7-8 was left out because it is about exalting wisdom, a different subject.", [19, 20, 21, 22]], "rules_out": [["Proverbs 3:35, 'shame will be the promotion of fools': the word in irony", [3, 4, 5]], ["Proverbs 4:7-8, about exalting wisdom", [19, 20, 21]], ["a passage used as career technique", [18, 19]]]},
- "hunger-for-god": {"covers": ["The desire register: longing, thirst, dryness; hunger for God, 'as the deer pants', spiritually dry, spiritual drought.", [8, 9, 10, 18, 20, 21, 22, 28, 29]], "not": ["Deliberately distinct from presence-of-god (nearness language) and worship (adoration register); the thirst frame stays grace, never technique.", [7, 8, 56, 57]], "rules_out": [["Ephesians 5:18, rejected: its subject is Spirit-filled living contrasted with drunkenness, not appetite for God", [13, 14, 15]], ["Ephesians 3:17-18, which lands on gods-love", [15, 16]]]},
- "i-am-sayings": {"covers": ["Jesus' 'I am' declarations in John, the predicated sayings and the absolute uses: a saying-locator pack ('I am the bread of life', 'before Abraham came into existence').", [3, 4, 5, 23, 26, 28, 30]], "not": ["A saying-locator, never a doctrine-scorer; 'I am the resurrection and the life' as a phrase lives in resurrection.", [4, 5, 13, 14, 15, 18, 19]], "rules_out": [["a passage scored for doctrine instead of located as a saying", [4, 5]]]},
- "identity-in-christ": {"covers": ["Self-worth and identity in Christ: identity, self worth, God's workmanship, every spiritual blessing; identity conferred, not achieved.", [3, 19, 21, 24, 25, 26, 33, 54]], "not": ["'Fearfully and wonderfully made' belongs to creation and is not repeated here; 'am i enough' was rejected for now.", [7, 8, 9, 14, 15]], "rules_out": []},
- "idolatry": {"covers": ["The worship of idols and other gods: the command-law spine, the prophets' idol-satires, the narratives, and the New Testament close; the object register.", [7, 8, 9, 10, 11, 33, 36, 38, 45]], "not": ["Not the positive side (worship), the relationship register (spiritual-adultery) or the monotheism claim (no-other-god): deliberately separate concepts.", [10, 11, 12, 13]], "rules_out": [["the relationship register (spiritual-adultery) and the monotheism claim (no-other-god)", [11, 12, 13]]]},
- "image-of-god": {"covers": ["Humanity made in God's image; human dignity: the whole canonical arc, image conferred, transmitted, grounding dignity, perfectly borne by Christ, restored in the believer.", [2, 16, 17, 18, 19, 30, 32, 33, 39]], "not": ["Not the personal-worth register (identity-in-christ owns identity and self worth): imago dei is a claim about humanity; it never adjudicates between image-doctrine schools.", [7, 8, 10, 11, 19, 20, 21]], "rules_out": [["a passage used to adjudicate between image-doctrine schools (substantive, relational, functional)", [19, 20, 21]], ["'fearfully and wonderfully made' and 'in the beginning', creation's", [12, 13]]]},
- "incarnation": {"covers": ["Locates where Scripture states that the Word became flesh: incarnation, 'the word became flesh', 'God became man'.", [9, 10, 79, 85, 89, 91, 97]], "not": ["The pack locates and attributes; it never adjudicates christological formulations.", [12, 13]], "rules_out": [["a quoted verse that merely shares 'god' and 'flesh' (1 Corinthians 15:50; Psalm 73:26): hijacking a quoted verse is the wrong-scripture harm class", [62, 63, 64, 65, 66]], ["a passage used to adjudicate a christological formulation", [12, 13]]], "narrow_other": [57, 66, 92, 95]},
- "individual-responsibility": {"covers": ["'Am I punished for my parents' sins', generational curses, generational sin, personal responsibility before God: 'the soul who sins shall die'.", [7, 8, 39, 41, 42, 43, 44, 46]], "not": ["The tension between the visiting-iniquity texts and Ezekiel 18 is described as the texts state it and harmonized by neither pack; the engine never adjudicates the doctrine. Exodus 20:5-6 is not re-anchored.", [17, 18, 19, 20, 21, 22]], "rules_out": [["Exodus 20:5-6 (inside idolatry's span), Ezekiel 18:30-32 (repentance's), Ezekiel 33:30-32 (empty-worship's), Jeremiah 31:31-34 (covenant's)", [17, 18, 24, 25, 26]], ["parenting's anchors (Colossians 3:20-21, Ephesians 6:4, Deuteronomy 6:6-7): a wrong-register answer to a tender question", [11, 12, 13, 14]], ["a reading that harmonizes or adjudicates the doctrine", [19, 20, 21, 22]]]}
+ "holy-spirit-the-comforter": {
+  "covers": [
+   "The Holy Spirit as Comforter: the Counselor, Comforter, Helper, Advocate query family and the John 14-16 titles (Spirit of truth).",
+   [
+    5,
+    6,
+    8,
+    17,
+    23,
+    25,
+    27,
+    28,
+    29,
+    30
+   ]
+  ],
+  "not": [
+   "Not the general Holy Spirit pack: the phrases 'holy spirit' and 'filled with the spirit' moved to holy-spirit, whose Acts anchors are the filled scenes; Ephesians 5:18 ('be filled with the Spirit') stays anchored here, a dual anchor with drunkenness.",
+   [
+    13,
+    14,
+    15,
+    16,
+    20,
+    73,
+    75
+   ]
+  ],
+  "rules_out": [
+   [
+    "the filled scenes of Acts (holy-spirit's anchors)",
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   [
+    "John 16:13 ('he will guide you into all truth', anchored here) paired with personal decision-guidance: the paraclete discourse is its honest home, and that pairing would decontextualize the promise",
+    [
+     65,
+     66,
+     67,
+     68,
+     69
+    ]
+   ]
+  ]
+ },
+ "holy-spirit": {
+  "covers": [
+   "The Holy Spirit: the general who-is, filled-with, how-does-he-work query family, with the outpoured-Spirit promise folded in.",
+   [
+    7,
+    8,
+    22,
+    23,
+    24,
+    53,
+    55,
+    56
+   ]
+  ],
+  "not": [
+   "Does not carry comforter, counselor, helper, advocate or spirit of truth (holy-spirit-the-comforter's, whose John 14-16 anchors this pack never claims); the Old Testament empowerment-for-a-task register stays separate.",
+   [
+    17,
+    18,
+    19,
+    20,
+    31,
+    32,
+    33
+   ]
+  ],
+  "rules_out": [
+   [
+    "the John 14-16 anchors of holy-spirit-the-comforter",
+    [
+     19,
+     20
+    ]
+   ],
+   [
+    "Acts 2:17 (dreams-and-visions'), Acts 2:38 (baptism's and repentance's), Acts 2:24, 31-33 (resurrection's and trinity's), Acts 1:8 (sharing-your-faith's; this pack takes 1:4-5), Acts 13:2-3 (fasting's), Acts 4:29 (boldness-in-witness's) and 4:30 (signs-and-wonders')",
+    [
+     35,
+     36,
+     37,
+     38,
+     66,
+     75,
+     76,
+     77
+    ]
+   ],
+   [
+    "the Judges empowerment-for-a-task register",
+    [
+     31,
+     32,
+     33
+    ]
+   ],
+   [
+    "Joel 2:28-29 treated as another theme's alone: it is shared, anchored here as the outpoured-Spirit promise itself and on dreams-and-visions for its dreams clause (the header's older note that it stays there is superseded by the anchor)",
+    [
+     25,
+     26,
+     27,
+     106,
+     107,
+     108,
+     109
+    ]
+   ]
+  ],
+  "notes_only": [
+   14
+  ]
+ },
+ "honesty": {
+  "covers": [
+   "Honesty: telling the truth, lying, 'do not lie', speak truth.",
+   [
+    2,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  ],
+  "not": [
+   "Two of the book's leads were rejected or rehomed: Romans 13:13 (its target is debauchery and strife) and 1 Thessalonians 4:11-12 (quiet diligent labor, work-and-diligence).",
+   [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "rules_out": [
+   [
+    "Romans 13:13: the 'walk honestly' reading is a KJV artifact",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "1 Thessalonians 4:11-12, rehomed to work-and-diligence",
+    [
+     4,
+     5,
+     6
+    ]
+   ]
+  ]
+ },
+ "honor-the-son": {
+  "covers": [
+   "The Father wills that all honor the Son as they honor the Father; the risen Jesus rightly receives worship: 'should we worship Jesus', 'praying to Jesus'.",
+   [
+    7,
+    8,
+    26,
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "not": [
+   "Devotional-practice-shaped, distinct from identity-shaped deity queries (deity-of-christ); generic worship phrasings stay with the worship pack.",
+   [
+    2,
+    3,
+    17,
+    18,
+    19
+   ]
+  ],
+  "rules_out": [
+   [
+    "the contrast refs where angels and apostles refuse worship (Revelation 19:10; 22:8-9; Acts 10:25-26): they live in the comment, never as anchors",
+    [
+     35,
+     36,
+     37,
+     38
+    ]
+   ],
+   [
+    "the Isaiah 45:23 echo in Philippians 2 read back onto Isaiah 45: stated as an echo, never read back (Philippians 2:6-7 is deity-of-christ's span)",
+    [
+     62,
+     63,
+     64,
+     65,
+     66
+    ]
+   ]
+  ],
+  "narrow_other": [
+   21
+  ]
+ },
+ "hope-in-god": {
+  "covers": [
+   "Hope: hope in God, living hope, an anchor for the soul, hope does not disappoint, a future and a hope.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "hospitality": {
+  "covers": [
+   "Hospitality: welcoming and providing for strangers; show hospitality, welcome the stranger, entertain strangers.",
+   [
+    1,
+    2,
+    20,
+    25,
+    26,
+    27,
+    39,
+    40
+   ]
+  ],
+  "not": [
+   "Not generosity (cheerful giving): adjacent but not the same intent.",
+   [
+    3,
+    4,
+    5
+   ]
+  ],
+  "rules_out": [],
+  "notes_only": [
+   98,
+   99
+  ]
+ },
+ "humble-exaltation": {
+  "covers": [
+   "God exalts the humble: exaltation comes from God, reached through humility; God opposes the proud and lifts the lowly in his time.",
+   [
+    5,
+    6,
+    7,
+    18,
+    19,
+    24,
+    30,
+    31,
+    46
+   ]
+  ],
+  "not": [
+   "Never career technique; Proverbs 4:7-8 was left out because it is about exalting wisdom, a different subject.",
+   [
+    19,
+    20,
+    21,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "Proverbs 3:35, 'shame will be the promotion of fools': the word in irony",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "Proverbs 4:7-8, about exalting wisdom",
+    [
+     19,
+     20,
+     21
+    ]
+   ],
+   [
+    "a passage used as career technique",
+    [
+     18,
+     19
+    ]
+   ]
+  ],
+  "notes_only": [
+   14,
+   43,
+   52
+  ]
+ },
+ "hunger-for-god": {
+  "covers": [
+   "The desire register: longing, thirst, dryness; hunger for God, 'as the deer pants', spiritually dry, spiritual drought.",
+   [
+    8,
+    9,
+    10,
+    18,
+    20,
+    21,
+    22,
+    28,
+    29
+   ]
+  ],
+  "not": [
+   "Deliberately distinct from presence-of-god (nearness language) and worship (adoration register); the thirst frame stays grace, never technique.",
+   [
+    7,
+    8,
+    56,
+    57
+   ]
+  ],
+  "rules_out": [
+   [
+    "Ephesians 5:18, rejected: its subject is Spirit-filled living contrasted with drunkenness, not appetite for God",
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   [
+    "Ephesians 3:17-18, which lands on gods-love",
+    [
+     15,
+     16
+    ]
+   ]
+  ],
+  "notes_only": [
+   2
+  ]
+ },
+ "i-am-sayings": {
+  "covers": [
+   "Jesus' 'I am' declarations in John, the predicated sayings and the absolute uses: a saying-locator pack ('I am the bread of life', 'before Abraham came into existence').",
+   [
+    3,
+    4,
+    5,
+    23,
+    26,
+    28,
+    30
+   ]
+  ],
+  "not": [
+   "A saying-locator, never a doctrine-scorer. John 11:25 is anchored here (the locator claim, a single verse), shared with resurrection-of-the-dead's John 11:25-26; only the search phrase 'I am the resurrection and the life' lives in resurrection.",
+   [
+    4,
+    5,
+    13,
+    14,
+    15,
+    18,
+    19,
+    42,
+    43,
+    44
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage scored for doctrine instead of located as a saying",
+    [
+     4,
+     5
+    ]
+   ],
+   [
+    "John 8:24 (anchored here), 'unless you believe that I am he', pressed beyond what the English shows: the Greek is the bare 'I am', and the fuller observation is signposted as a reading",
+    [
+     48,
+     49,
+     50,
+     51
+    ]
+   ]
+  ]
+ },
+ "identity-in-christ": {
+  "covers": [
+   "Self-worth and identity in Christ: identity, self worth, God's workmanship, every spiritual blessing; identity conferred, not achieved.",
+   [
+    3,
+    19,
+    21,
+    24,
+    25,
+    26,
+    33,
+    54
+   ]
+  ],
+  "not": [
+   "Not the divine-scrutiny question 'God looks at the heart' (moved to god-looks-at-the-heart; the 1 Samuel 16:7 anchor stays here, shared with that pack). Psalm 139:13-14 is anchored here and shared with creation, hope-in-despair and pregnancy-and-child-loss: the passage honestly serves all these registers.",
+   [
+    10,
+    11,
+    12,
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "rules_out": [],
+  "notes_only": [
+   8,
+   14
+  ]
+ },
+ "idolatry": {
+  "covers": [
+   "The worship of idols and other gods: the command-law spine, the prophets' idol-satires, the narratives, and the New Testament close; the object register.",
+   [
+    7,
+    8,
+    9,
+    10,
+    11,
+    33,
+    36,
+    38,
+    45
+   ]
+  ],
+  "not": [
+   "Not the positive side (worship), the relationship register (spiritual-adultery) or the monotheism claim (no-other-god): deliberately separate concepts.",
+   [
+    10,
+    11,
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "the relationship register (spiritual-adultery) and the monotheism claim (no-other-god)",
+    [
+     11,
+     12,
+     13
+    ]
+   ]
+  ],
+  "notes_only": [
+   3,
+   23
+  ]
+ },
+ "image-of-god": {
+  "covers": [
+   "Humanity made in God's image; human dignity: the whole canonical arc, image conferred, transmitted, grounding dignity, perfectly borne by Christ, restored in the believer.",
+   [
+    2,
+    16,
+    17,
+    18,
+    19,
+    30,
+    32,
+    33,
+    39
+   ]
+  ],
+  "not": [
+   "Not the personal-worth register (identity-in-christ owns identity and self worth): imago dei is a claim about humanity; it never adjudicates between image-doctrine schools.",
+   [
+    7,
+    8,
+    10,
+    11,
+    19,
+    20,
+    21
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to adjudicate between image-doctrine schools (substantive, relational, functional)",
+    [
+     19,
+     20,
+     21
+    ]
+   ]
+  ],
+  "notes_only": [
+   12,
+   13
+  ]
+ },
+ "incarnation": {
+  "covers": [
+   "Locates where Scripture states that the Word became flesh: incarnation, 'the word became flesh', 'God became man'.",
+   [
+    9,
+    10,
+    79,
+    85,
+    89,
+    91,
+    97
+   ]
+  ],
+  "not": [
+   "The pack locates and attributes; it never adjudicates christological formulations.",
+   [
+    12,
+    13
+   ]
+  ],
+  "rules_out": [
+   [
+    "a quoted verse that merely shares 'god' and 'flesh' (1 Corinthians 15:50; Psalm 73:26): hijacking a quoted verse is the wrong-scripture harm class",
+    [
+     62,
+     63,
+     64,
+     65,
+     66
+    ]
+   ],
+   [
+    "a passage used to adjudicate a christological formulation",
+    [
+     12,
+     13
+    ]
+   ],
+   [
+    "1 John 4:2-3, deliberately not anchored: verse 3 is the spirit that does NOT confess it, so the passage names the doctrine by denial",
+    [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   ]
+  ],
+  "narrow_other": [
+   57,
+   66,
+   92,
+   95
+  ],
+  "notes_only": [
+   19,
+   75
+  ]
+ },
+ "individual-responsibility": {
+  "covers": [
+   "'Am I punished for my parents' sins', generational curses, generational sin, personal responsibility before God: 'the soul who sins shall die'.",
+   [
+    7,
+    8,
+    39,
+    41,
+    42,
+    43,
+    44,
+    46
+   ]
+  ],
+  "not": [
+   "The tension between the visiting-iniquity texts and Ezekiel 18 is described as the texts state it and harmonized by neither pack; the engine never adjudicates the doctrine. Exodus 20:5-6 is not re-anchored.",
+   [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  ],
+  "rules_out": [
+   [
+    "Exodus 20:5-6 (inside idolatry's span), Ezekiel 18:30-32 (which stays repentance's), Ezekiel 33:30-32 (empty-worship's), Jeremiah 31:31-34 (covenant's)",
+    [
+     17,
+     18,
+     24,
+     25,
+     26,
+     59,
+     66,
+     72
+    ]
+   ],
+   [
+    "parenting's anchors (Colossians 3:20-21, Ephesians 6:4, Deuteronomy 6:6-7): a wrong-register answer to a tender question",
+    [
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    "a reading that harmonizes or adjudicates the doctrine",
+    [
+     19,
+     20,
+     21,
+     22
+    ]
+   ]
+  ]
+ }
 }

@@ -25,7 +25,7 @@
   ],
   "rules_out": [
    [
-    "Isaiah 54:17 as an incantation, apart from its 'heritage of the LORD's servants' clause",
+    "Isaiah 54:17 (anchored here) as an incantation, apart from its 'heritage of the LORD's servants' clause",
     [
      24,
      25
@@ -45,7 +45,10 @@
     17
    ],
    "why": "one anchor per pack, deliberately (the remembered design): both clauses name exactly one verse"
-  }
+  },
+  "notes_only": [
+   20
+  ]
  },
  "remembered-transformed-not-conformed": {
   "covers": [
@@ -231,15 +234,13 @@
     35
    ]
   ],
-  "not": [
-   "Malachi 3:16-18 is a theme witness, not a phrase witness (the book never uses a remnant word): a lower-confidence flag.",
-   [
-    11,
-    12,
-    13
-   ]
-  ],
-  "rules_out": []
+  "not": null,
+  "rules_out": [],
+  "notes_only": [
+   11,
+   12,
+   13
+  ]
  },
  "repentance": {
   "covers": [
@@ -255,7 +256,16 @@
    ]
   ],
   "not": null,
-  "rules_out": []
+  "rules_out": [
+   [
+    "the letter-grief arc of 2 Corinthians 7:8-12, which church-discipline anchors; 7:10, godly sorrow, stays here",
+    [
+     29,
+     30,
+     31
+    ]
+   ]
+  ]
  },
  "resisting-the-devil": {
   "covers": [
@@ -358,23 +368,28 @@
    ]
   ],
   "not": [
-   "Not the oppressed person's rescue (refuge-and-justice-for-the-oppressed is untouched); 'eye for an eye' is not a lexicon entry.",
+   "Not the oppressed person's rescue (refuge-and-justice-for-the-oppressed is untouched): this pack is civil remedy. Leviticus 24:18-21, the talion text, is anchored here.",
    [
     5,
     6,
-    11,
-    12
+    14,
+    15
    ]
   ],
   "rules_out": [
    [
-    "an allegorized reading of Luke 19:8: described, not allegorized",
+    "Luke 19:8 (anchored here) allegorized: a story the law's numbers walk into, described, not allegorized",
     [
      7,
      8,
      9
     ]
    ]
+  ],
+  "notes_only": [
+   11,
+   12,
+   13
   ]
  },
  "restoration-of-israel": {
@@ -419,15 +434,12 @@
      32,
      33
     ]
-   ],
-   [
-    "exile and captivity vocabulary: that routing call stays with Jesse",
-    [
-     16,
-     17,
-     18
-    ]
    ]
+  ],
+  "notes_only": [
+   16,
+   17,
+   18
   ]
  },
  "restoration": {
@@ -470,23 +482,30 @@
    ]
   ],
   "not": [
-   "resurrection owns bare 'resurrection', 'raised from the dead', 'he is risen'; the engine reports what the texts teach and adjudicates nothing.",
+   "resurrection owns bare 'resurrection', 'raised from the dead', 'he is risen' and the Easter-event register; 1 Corinthians 15:20 is anchored here for the first-fruits promise and shared with that pack. The engine reports what the texts teach and adjudicates nothing.",
    [
     9,
     10,
     17,
-    18
+    18,
+    58,
+    59,
+    60,
+    61
    ]
   ],
   "rules_out": [
    [
-    "Job 19:26 as a load-bearing bodily-resurrection proof: the Hebrew is famously difficult, the dispute noted, at low weight",
+    "Job 19:26 (inside Job 19:25-27, anchored here at low weight and shared with redeemer) as a load-bearing bodily-resurrection proof: the Hebrew is famously difficult, the dispute noted",
     [
      121,
      122,
      123,
      124,
-     125
+     125,
+     126,
+     127,
+     128
     ]
    ],
    [
@@ -497,12 +516,30 @@
      18,
      19
     ]
+   ],
+   [
+    "a fuller anti-immaterial gloss on the 'spiritual body' of 1 Corinthians 15:42-44 (anchored here): the passage's own contrast is perishable and imperishable",
+    [
+     46,
+     47,
+     48,
+     49,
+     50
+    ]
+   ],
+   [
+    "John 5:28-29 (anchored here) used to adjudicate the two outcomes: it borders divine-judgment and hell, and the justification stays descriptive",
+    [
+     99,
+     100,
+     101
+    ]
    ]
   ]
  },
  "resurrection": {
   "covers": [
-   "He is risen: the resurrection of Jesus, the empty tomb, raised from the dead, 'I am the resurrection and the life', with the bodily-evidence register (witnesses of the resurrection).",
+   "He is risen: the resurrection of Jesus, the empty tomb, raised from the dead, 'I am the resurrection and the life'; also resurrection power, being raised with Christ and newness of life, with the bodily-evidence register (witnesses of the resurrection).",
    [
     2,
     7,
@@ -511,6 +548,9 @@
     10,
     11,
     15,
+    17,
+    18,
+    19,
     20,
     21,
     30
@@ -519,13 +559,27 @@
   "not": null,
   "rules_out": [
    [
-    "1 John 1:1-2 as resurrection-appearance testimony alone: its referent is the whole incarnate life of the Word",
+    "1 John 1:1-2 (anchored here, at the pack floor) as resurrection-appearance testimony alone: its referent is the whole incarnate life of the Word",
     [
      138,
      139,
      140
     ]
+   ],
+   [
+    "1 Corinthians 15:3, 'died for our sins', which stays the-cross's; verse 4, 'raised on the third day', stays here, and the appearances list of verses 5-6 is anchored here",
+    [
+     79,
+     80,
+     81,
+     82,
+     83
+    ]
    ]
+  ],
+  "notes_only": [
+   123,
+   174
   ]
  }
 }

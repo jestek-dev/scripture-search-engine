@@ -1,16 +1,638 @@
 {
- "stewardship-of-days": {"covers": ["Redeeming the time: time management as stewardship of days, walking wisely because the days are evil; make the best use of the time, procrastination.", [7, 8, 21, 23, 24, 25, 27]], "not": ["Not a productivity system; Psalm 1:2 is rejected for this topic (its subject is delight in the law).", [8, 9, 13, 14]], "rules_out": [["Psalm 1:2, rejected for this topic: it anchors delight-in-the-word instead", [13, 14, 15]], ["a passage framed as a productivity system", [7, 8, 9]]]},
- "stewardship": {"covers": ["Stewardship as entrusted-resources faithfulness: the parable of the talents, faithful with little, 'well done, good and faithful servant', faithful steward.", [10, 31, 34, 36, 37, 38, 39, 40]], "not": ["Never a return formula; not work-and-diligence's labor ethic, the numbered-days time register (stewardship-of-days), or the money vocabulary (contentment, money-and-possessions).", [8, 9, 13, 14, 16, 17, 18, 31, 32]], "rules_out": [["a passage framed as a return formula", [30, 31, 32]], ["1 Peter 4:10, spiritual-gifts' anchor", [20]], ["the Proverbs 6 ant anchors, work-and-diligence's", [11, 12]]]},
- "studying-the-word": {"covers": ["Studying the Word, the scripture-engagement sense: study the Bible, the word of God, rightly dividing the word, how to study the Bible.", [3, 8, 11, 12, 17, 19, 20, 22, 23, 24]], "not": ["Not delight and meditation (delight-in-the-word): Colossians 3:16 anchors its indwelling register there, not here.", [8, 9, 10, 13, 14]], "rules_out": [["Colossians 3:16 and the meditation phrasings (Psalm 1:2, Joshua 1:8), delight-in-the-word's", [9, 10, 12, 13, 14]], ["Matthew 24:35 as personal assurance: its own words are about the permanence of Christ's words", [4, 5, 6]]]},
- "suffering-for-christ": {"covers": ["Suffering as a Christian: fiery trial, unjust suffering, sharing Christ's sufferings; why do Christians suffer, persecution, persecuted.", [9, 10, 11, 14, 16, 17, 18, 19, 20, 21, 22]], "not": ["Distinct from serious-illness-and-dying (the illness and dying pastoral register) and god-sees-my-suffering (the God-who-sees comfort register).", [8, 9]], "rules_out": [["Hebrews 11:25, a rejected lead: a mid-sentence clause about Moses' choice", [11, 12]], ["2 Timothy 2:12 with its warning hidden: the verse's second half is kept in view", [72, 73, 74]]]},
- "suffering-of-the-righteous": {"covers": ["The righteous do suffer: Scripture's candid witness that affliction is not proportional to godliness; 'many are the afflictions of the righteous', suffering is not punishment.", [4, 5, 25, 28, 30, 32, 35]], "not": ["suffering-for-christ owns bare 'suffering' and the persecution register; why-god-allows-suffering owns the why and allow question family; the engine adjudicates nothing.", [5, 6, 12, 13, 14]], "rules_out": [["Psalm 34:19 as a formula of exemption: 'delivers him out of them all' is testimony of God's faithfulness", [50, 51, 52]], ["the persecution register and the why/allow question family", [12, 13, 14]]]},
- "supporting-gospel-workers": {"covers": ["The send-and-sustain register: missionaries, supporting missionaries, supporting gospel workers, sending out missionaries, partnership in the gospel.", [11, 12, 31, 36, 37, 38, 39, 40]], "not": ["Not hospitality's welcoming-strangers register, generosity's open-handed giving broadly, or tithing's tithe.", [7, 8, 10, 11]], "rules_out": [["the stranger anchors (Genesis 18, Hebrews 13:2), hospitality's", [8, 9, 10]], ["Philippians 4:11-13 (contentment's) and 4:19 (gods-provision's)", [18, 19]]], "narrow": {"lines": [22], "accepts": true, "why": "'narrow one-anchor design' describes what the corpus held: one in-corpus anchor carries the fixture and the riders wait"}},
- "supremacy-of-christ": {"covers": ["Christ preeminent over all: image of the invisible God, agent and goal of creation, head of the church; 'firstborn of all creation', all things created through him.", [3, 4, 19, 22, 23, 29, 31]], "not": ["The disputed-text handling is the pack: firstborn-as-rank is stated as the standard conservative-evangelical consensus it is, signposted; the engine adjudicates nothing.", [4, 5, 6, 7, 8]], "rules_out": [["'firstborn' read as first-created", [36]]]},
- "surrender-to-god": {"covers": ["Surrender: surrender to God, 'all to Jesus I surrender', take up your cross, a living sacrifice, deny yourself, lordship, Jesus is Lord.", [2, 7, 8, 9, 10, 11, 15, 17, 18]], "not": null, "rules_out": []},
- "taming-the-tongue": {"covers": ["Taming the tongue: gossip, guard my mouth, the power of the tongue, careless words, slow to speak, speak the truth in love.", [8, 12, 13, 14, 15, 16, 18, 19]], "not": null, "rules_out": []},
- "temptation": {"covers": ["The teaching on temptation itself: where temptation comes from, the first temptation, the Lord's own, the sympathetic high priest; Jesus tempted in the wilderness, how to resist temptation.", [8, 9, 10, 11, 37, 39, 40, 41, 43]], "not": ["The response side is elsewhere (remembered-a-way-of-escape keeps 1 Corinthians 10:13 and the bare words; resisting-the-devil); testing owns God-tests-his-people: God tests, never tempts.", [6, 7, 8, 15, 16, 20, 21]], "rules_out": [["1 Corinthians 10:13, not re-anchored here", [15, 16, 17]], ["God-tests-his-people texts: Scripture itself splits the senses (James 1:13: God tests, never tempts)", [20, 21]], ["Matthew 26:41 (freedom-from-bondage's), James 1:12 (heavenly-reward's), 1 Timothy 6:9 (inside contentment's span)", [22, 23, 24, 30, 31]]]},
- "testing": {"covers": ["God testing his people: why does God test us, God tested Abraham, the testing of your faith; the refining metaphor (tested by fire, refined, the refiner's fire).", [1, 2, 3, 21, 22, 30, 32, 33, 40, 41, 42]], "not": ["Not trials and joy (remembered-joy-in-trials), not temptation (God tests, never tempts), not chastening (testing proves; discipline corrects); it never adjudicates why God tests.", [7, 12, 13, 14, 16, 17, 27, 28]], "rules_out": [["James 1:2-4 and the trials phrasings, remembered-joy-in-trials'", [7, 8, 9]], ["temptation texts: God tests, never tempts", [12, 13, 14]], ["chastening texts, the-lords-discipline's", [16, 17]], ["Job 1:21, surrender-to-god's", [97, 98]]]},
- "thanksgiving": {"covers": ["Giving thanks: give thanks, thank you Lord, gratitude, a thankful heart, in everything give thanks, count your blessings.", [2, 7, 8, 9, 10, 11, 12, 16]], "not": null, "rules_out": []},
- "the-breath-of-life": {"covers": ["Human beings live by God-breathed spirit: more than dust, a soul or spirit given by God, distinct from the body and returning to him; do humans have souls, body and soul.", [6, 7, 28, 31, 33, 35, 37]], "not": ["Takes no position on dichotomy versus trichotomy or philosophical-dualism debates: the gist stays at the texts' level.", [8, 9, 10]], "rules_out": [["a passage used to take a position on dichotomy, trichotomy or dualism", [8, 9, 10]], ["Matthew 10:28 reduced to an anthropology datum: it grounds fearless confession", [76, 77, 78]]], "narrow_other": [61]},
- "the-cross": {"covers": ["The cross and atonement: Jesus died for our sins, the blood of Jesus, the Lamb of God, 'by his wounds we are healed', Christ died for us, atonement, propitiation.", [2, 7, 8, 9, 10, 11, 12, 16, 21]], "not": null, "rules_out": []}
+ "stewardship-of-days": {
+  "covers": [
+   "Redeeming the time: time management as stewardship of days, walking wisely because the days are evil; make the best use of the time, procrastination.",
+   [
+    7,
+    8,
+    21,
+    23,
+    24,
+    25,
+    27
+   ]
+  ],
+  "not": [
+   "Not a productivity system; Psalm 1:2 is rejected for this topic (its subject is delight in the law).",
+   [
+    8,
+    9,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 1:2, rejected for this topic: it anchors delight-in-the-word instead",
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   [
+    "a passage framed as a productivity system",
+    [
+     7,
+     8,
+     9
+    ]
+   ]
+  ]
+ },
+ "stewardship": {
+  "covers": [
+   "Stewardship as entrusted-resources faithfulness: the parable of the talents, faithful with little, 'well done, good and faithful servant', faithful steward.",
+   [
+    10,
+    31,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  ],
+  "not": [
+   "Never a return formula; not work-and-diligence's labor ethic, the numbered-days time register (stewardship-of-days), or the money vocabulary (contentment, money-and-possessions).",
+   [
+    8,
+    9,
+    13,
+    14,
+    16,
+    17,
+    18,
+    31,
+    32
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage framed as a return formula",
+    [
+     30,
+     31,
+     32
+    ]
+   ],
+   [
+    "1 Peter 4:10, spiritual-gifts' anchor",
+    [
+     20
+    ]
+   ],
+   [
+    "the Proverbs 6 ant anchors, work-and-diligence's",
+    [
+     11,
+     12
+    ]
+   ]
+  ]
+ },
+ "studying-the-word": {
+  "covers": [
+   "Studying the Word, the scripture-engagement sense: study the Bible, the word of God, rightly dividing the word, how to study the Bible.",
+   [
+    3,
+    8,
+    11,
+    12,
+    17,
+    19,
+    20,
+    22,
+    23,
+    24
+   ]
+  ],
+  "not": [
+   "Not delight and meditation (delight-in-the-word): Colossians 3:16 anchors its indwelling register there, not here.",
+   [
+    8,
+    9,
+    10,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "Colossians 3:16 and the meditation phrasings (Psalm 1:2, Joshua 1:8), delight-in-the-word's",
+    [
+     9,
+     10,
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    "Matthew 24:35 (anchored here, rehomed from an assurance topic) as personal assurance: its own words are about the permanence of Christ's words",
+    [
+     4,
+     5,
+     6
+    ]
+   ]
+  ]
+ },
+ "suffering-for-christ": {
+  "covers": [
+   "Suffering as a Christian: fiery trial, unjust suffering, sharing Christ's sufferings; why do Christians suffer, persecution, persecuted.",
+   [
+    9,
+    10,
+    11,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  ],
+  "not": [
+   "Distinct from serious-illness-and-dying (the illness and dying pastoral register) and god-sees-my-suffering (the God-who-sees comfort register).",
+   [
+    8,
+    9
+   ]
+  ],
+  "rules_out": [
+   [
+    "Hebrews 11:25, a rejected lead: a mid-sentence clause about Moses' choice",
+    [
+     11,
+     12
+    ]
+   ],
+   [
+    "2 Timothy 2:12 with its warning hidden: the verse's second half is kept in view",
+    [
+     72,
+     73,
+     74
+    ]
+   ],
+   [
+    "Matthew 5:11, the say-evil-falsely verse, which slander-and-false-accusation anchors: adjacent, disjoint",
+    [
+     32,
+     33,
+     34
+    ]
+   ]
+  ]
+ },
+ "suffering-of-the-righteous": {
+  "covers": [
+   "The righteous do suffer: Scripture's candid witness that affliction is not proportional to godliness; 'many are the afflictions of the righteous', suffering is not punishment.",
+   [
+    4,
+    5,
+    25,
+    28,
+    30,
+    32,
+    35
+   ]
+  ],
+  "not": [
+   "suffering-for-christ owns bare 'suffering' and the persecution register; why-god-allows-suffering owns the why and allow question family; the engine adjudicates nothing.",
+   [
+    5,
+    6,
+    12,
+    13,
+    14
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 34:19 (anchored here) as a formula of exemption: 'delivers him out of them all' is testimony of God's faithfulness",
+    [
+     50,
+     51,
+     52
+    ]
+   ],
+   [
+    "the persecution register and the why/allow question family",
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    "Paul's use of Psalm 44:22 in Romans 8:36 read back onto the psalm: it is attributed New Testament use (Psalm 44:22 is anchored here)",
+    [
+     76,
+     77,
+     78
+    ]
+   ]
+  ]
+ },
+ "supporting-gospel-workers": {
+  "covers": [
+   "The send-and-sustain register: missionaries, supporting missionaries, supporting gospel workers, sending out missionaries, partnership in the gospel.",
+   [
+    11,
+    12,
+    31,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  ],
+  "not": [
+   "Not hospitality's welcoming-strangers register, generosity's open-handed giving broadly, or tithing's tithe.",
+   [
+    7,
+    8,
+    10,
+    11
+   ]
+  ],
+  "rules_out": [
+   [
+    "the stranger anchors (Genesis 18, Hebrews 13:2), hospitality's",
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   [
+    "Philippians 4:11-13 (stays contentment's) and 4:19 (gods-provision's)",
+    [
+     18,
+     19,
+     48
+    ]
+   ],
+   [
+    "support framed as a giving-to-get formula: it is described as partnership and fruit",
+    [
+     26,
+     27,
+     28,
+     29
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    22
+   ],
+   "accepts": true,
+   "why": "'narrow one-anchor design' describes what the corpus held: one in-corpus anchor carries the fixture and the riders wait"
+  }
+ },
+ "supremacy-of-christ": {
+  "covers": [
+   "Christ preeminent over all: image of the invisible God, agent and goal of creation, head of the church; 'firstborn of all creation', all things created through him.",
+   [
+    3,
+    4,
+    19,
+    22,
+    23,
+    29,
+    31
+   ]
+  ],
+  "not": [
+   "The disputed-text handling is the pack: firstborn-as-rank is stated as the standard conservative-evangelical consensus it is, signposted; the engine adjudicates nothing.",
+   [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  ],
+  "rules_out": [
+   [
+    "'firstborn' in Colossians 1:15 (anchored here, shared with image-of-god) read as first-created: it is a title of rank, grounded in verse 16, verse 18's own purpose gloss and the rank-usage of Psalm 89:27",
+    [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     43,
+     44
+    ]
+   ]
+  ]
+ },
+ "surrender-to-god": {
+  "covers": [
+   "Surrender: surrender to God, 'all to Jesus I surrender', take up your cross, a living sacrifice, deny yourself, lordship, Jesus is Lord.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    17,
+    18
+   ]
+  ],
+  "not": [
+   "Not the adjacent discipleship verses (Luke 9:57-62; Matthew 16:25-26): discipleship anchors them and neither pack claims the other's; this pack keeps 'take up your cross' and 'deny yourself'.",
+   [
+    24,
+    25,
+    26,
+    27
+   ]
+  ],
+  "rules_out": [
+   [
+    "Luke 9:57-62 and Matthew 16:25-26, the adjacent verses discipleship anchors",
+    [
+     24,
+     25,
+     26,
+     27
+    ]
+   ],
+   [
+    "Romans 6:16, which went to obedience-to-the-word (Romans 6:13 is anchored here)",
+    [
+     45,
+     46
+    ]
+   ]
+  ]
+ },
+ "taming-the-tongue": {
+  "covers": [
+   "Taming the tongue: gossip, guard my mouth, the power of the tongue, careless words, slow to speak, speak the truth in love.",
+   [
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "temptation": {
+  "covers": [
+   "The teaching on temptation itself: where temptation comes from, the first temptation, the Lord's own, the sympathetic high priest; Jesus tempted in the wilderness, how to resist temptation.",
+   [
+    8,
+    9,
+    10,
+    11,
+    37,
+    39,
+    40,
+    41,
+    43
+   ]
+  ],
+  "not": [
+   "The response side is elsewhere (remembered-a-way-of-escape keeps 1 Corinthians 10:13 and the bare words; resisting-the-devil); testing owns God-tests-his-people: God tests, never tempts.",
+   [
+    6,
+    7,
+    8,
+    15,
+    16,
+    20,
+    21
+   ]
+  ],
+  "rules_out": [
+   [
+    "1 Corinthians 10:13, not re-anchored here",
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   [
+    "God-tests-his-people texts: Scripture itself splits the senses (James 1:13, anchored here: God tests, never tempts)",
+    [
+     20,
+     21
+    ]
+   ],
+   [
+    "Matthew 26:41 (stays freedom-from-bondage's), James 1:12 (heavenly-reward's), 1 Timothy 6:9 (inside contentment's span)",
+    [
+     22,
+     23,
+     24,
+     30,
+     31,
+     68,
+     69
+    ]
+   ]
+  ],
+  "notes_only": [
+   49
+  ]
+ },
+ "testing": {
+  "covers": [
+   "God testing his people: why does God test us, God tested Abraham, the testing of your faith; the refining metaphor (tested by fire, refined, the refiner's fire).",
+   [
+    1,
+    2,
+    3,
+    21,
+    22,
+    30,
+    32,
+    33,
+    40,
+    41,
+    42
+   ]
+  ],
+  "not": [
+   "Not trials and joy (remembered-joy-in-trials), not temptation (God tests, never tempts), not chastening (testing proves; discipline corrects); it never adjudicates why God tests. 1 Peter 1:6-7 is anchored here and shared with suffering-for-christ: the passage is both.",
+   [
+    7,
+    12,
+    13,
+    14,
+    16,
+    17,
+    27,
+    28,
+    67,
+    68,
+    69
+   ]
+  ],
+  "rules_out": [
+   [
+    "James 1:2-4 and the trials phrasings, remembered-joy-in-trials'",
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   [
+    "temptation texts: God tests, never tempts",
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    "chastening texts, the-lords-discipline's",
+    [
+     16,
+     17
+    ]
+   ],
+   [
+    "Job 1:21, surrender-to-god's",
+    [
+     97,
+     98
+    ]
+   ],
+   [
+    "Malachi 3:10, watchlisted, which sits later in the chapter and stays with tithing",
+    [
+     112,
+     113
+    ]
+   ]
+  ],
+  "notes_only": [
+   47,
+   70
+  ]
+ },
+ "thanksgiving": {
+  "covers": [
+   "Giving thanks: give thanks, thank you Lord, gratitude, a thankful heart, in everything give thanks, count your blessings.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
+   ]
+  ],
+  "not": null,
+  "rules_out": []
+ },
+ "the-breath-of-life": {
+  "covers": [
+   "Human beings live by God-breathed spirit: more than dust, a soul or spirit given by God, distinct from the body and returning to him; do humans have souls, body and soul.",
+   [
+    6,
+    7,
+    28,
+    31,
+    33,
+    35,
+    37
+   ]
+  ],
+  "not": [
+   "Takes no position on dichotomy versus trichotomy or philosophical-dualism debates: the gist stays at the texts' level.",
+   [
+    8,
+    9,
+    10
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to take a position on dichotomy, trichotomy or dualism",
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   [
+    "Matthew 10:28 (anchored here) reduced to an anthropology datum: it grounds fearless confession",
+    [
+     76,
+     77,
+     78
+    ]
+   ],
+   [
+    "Genesis 2:7 (anchored here) as proof of a distinct soul or spirit: nephesh there means the whole living person, so the anchor teaches God-breathed life",
+    [
+     44,
+     45,
+     46,
+     47
+    ]
+   ],
+   [
+    "Job 32:8 (anchored here, at low weight) given more weight than its speaker allows: Elihu is an uncorrected but human speaker",
+    [
+     90,
+     91,
+     92,
+     93
+    ]
+   ]
+  ],
+  "narrow_other": [
+   61
+  ],
+  "notes_only": [
+   15
+  ]
+ },
+ "the-cross": {
+  "covers": [
+   "The cross and atonement: Jesus died for our sins, the blood of Jesus, the Lamb of God, 'by his wounds we are healed', Christ died for us, atonement, propitiation.",
+   [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    21
+   ]
+  ],
+  "not": null,
+  "rules_out": [],
+  "notes_only": [
+   31
+  ]
+ }
 }

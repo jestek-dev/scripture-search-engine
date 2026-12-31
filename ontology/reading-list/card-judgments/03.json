@@ -1,16 +1,612 @@
 {
- "counsel-and-advisers": {"covers": ["The human-advisers register: take counsel, weigh advisers, beware the flatterer's counsel; a multitude of counselors, seeking advice.", [10, 11, 35, 37]], "not": ["Not asking God for wisdom (wisdom-from-god) nor God's own leading (guidance), and not the Counselor of John 14-16 (holy-spirit-the-comforter).", [9, 10, 17, 18]], "rules_out": [["Psalm 1:1, which stays in delight-in-the-word's territory", [22, 23]], ["the Holy Spirit as Counselor (John 14-16)", [17, 18, 19]]]},
- "courage": {"covers": ["Human courage to act rightly at personal risk where no divine word is recorded: Esther before the king, Nehemiah refusing the temple, the three refusing the image.", [10, 11, 12, 32]], "not": ["Not the comfort-command register 'do not be afraid' (fear-not keeps it, with Joshua 1:9); Psalm 27:14 stays trust-in-god's and Esther 4:14 providence's.", [12, 13, 14, 18, 19]], "rules_out": [["'do not be afraid' and 'take courage' commands, fear-not's register", [12, 13, 14]], ["Esther 4:14 (providence's) and Daniel 3:19-20 (persecuted-for-gods-word's)", [18, 19, 20, 21]]]},
- "covenant": {"covers": ["The covenant institution texts: cutting, sign, mediator, renewal; the covenant with Abraham, the new covenant.", [9, 10, 39, 42]], "not": ["Not the promise-keeping register 'God keeps his promises' (gods-faithfulness), nor the communion phrasings (lords-supper owns 'do this in remembrance of me').", [8, 9, 14]], "rules_out": [["promise-keeping passages that name no covenant, gods-faithfulness's register", [8, 9]]]},
- "covetousness": {"covers": ["The sin register: coveting what belongs to another; 'you shall not covet'.", [13, 49, 51]], "not": ["Not the remedy register: contentment owns wealth, money, love of money, comparison and Hebrews 13:5.", [11, 12, 13, 20]], "rules_out": [["Hebrews 13:5 (contentment's), Colossians 3:1-2 (thought-life's), James 4:7 (resisting-the-devil's), James 4:10 (humble-exaltation's), James 4:11-12 (judging-others')", [20, 22, 23, 24, 25]]]},
- "craftsmanship-and-creativity": {"covers": ["Craft as calling: craft offered to God, skillful work, Bezalel, God and creativity.", [14, 18, 19, 40, 43, 44]], "not": ["Not wisdom-seeking (wisdom-from-god's ask-for-wisdom register), and not the worship command texts, which worship keeps.", [9, 10, 13, 14, 17]], "rules_out": [["Exodus 31:13-17, sabbath-rest's covenant-sign register", [16, 17]], ["James 1:5 and the Proverbs wisdom anchors: the wrong register", [10, 11, 12]]]},
- "creation-testifies": {"covers": ["Creation itself as God's ongoing witness to every person: the heavens, the seasons and providence declare the Creator.", [4, 5, 6, 43]], "not": ["Not the act of making (creation) nor the fate-of-the-unevangelized question (those-who-never-heard); it adjudicates nothing about anyone's response.", [7, 9, 10, 11]], "rules_out": [["'general revelation' and 'without excuse' texts used for the never-heard question, which stays in those-who-never-heard", [17, 18, 19, 20]], ["a passage used to adjudicate anyone's response to the witness", [6, 7]]], "narrow_other": [70]},
- "creation": {"covers": ["Creation: in the beginning God created, God made the world, all things were made through him, 'fearfully and wonderfully made'.", [2, 7, 9, 10, 11]], "not": null, "rules_out": [["Hebrews 3:4 presented as a standalone proof: in Hebrews 3 it serves the Moses and Christ comparison", [81, 82, 83]]]},
- "davidic-covenant": {"covers": ["God's promise to David as the text says it: offspring, house, throne established forever, father-son, chastening without abandonment, the lamp not extinguished.", [23, 24, 25, 35, 37]], "not": ["No messianic read-back and no New Testament anchor: the fulfillment register stays with the existing New Testament themes (messianic-prophecy).", [22, 25, 26, 27]], "rules_out": [["New Testament fulfillment passages, messianic-prophecy's register", [25, 26, 27]]], "narrow": {"lines": [15, 16], "accepts": true, "why": "minted narrow in the sense of separate from covenant; within the Davidic register the file sets no limit beyond no read-back"}},
- "day-of-the-lord": {"covers": ["The day of the LORD: the prophets' named day of reckoning, and the New Testament's use of the same phrase.", [6, 7, 36]], "not": ["Not judgment in general (divine-judgment is broader), not the New Testament event read back on the Old Testament texts (second-coming), and no timetable claim anywhere.", [7, 8, 9, 30, 31]], "rules_out": [["second-coming read back on the Old Testament texts", [8, 9]], ["any passage used for a timetable claim", [30, 31, 32]]]},
- "death-and-burial": {"covers": ["The practice register: burial charges, the family grave, dying well; funerals and burial in the Bible.", [8, 9, 10, 31, 32]], "not": ["Not the you-are-dust teaching register (mortality), not bare death and the death of a believer (serious-illness-and-dying), not the empty-tomb texts (resurrection).", [7, 8, 13, 14, 15]], "rules_out": [["Ecclesiastes' material, which is mortality's", [11]], ["Genesis 50:20 (providence's) and Genesis 23:4 (sojourners-and-strangers')", [18, 19]]]},
- "deity-of-christ": {"covers": ["The passages curated sources name for Christ's deity: 'Jesus is God', the Word was God, the fullness of deity.", [4, 5, 12, 14, 28]], "not": ["'Before Abraham' wording lives in i-am-sayings; Psalm 82 itself is never anchored to this or any deification reading.", [21, 22, 100, 101]], "rules_out": [["Psalm 82 anchored to a deification reading", [100, 101]]]},
- "delight-in-the-word": {"covers": ["The delight and meditation register: loving, meditating on, dwelling in the Word; meditate day and night.", [10, 11, 25, 26]], "not": ["Not hearing and doing (obedience-to-the-word) nor the study and workman register (studying-the-word); it carries no prosperity or success vocabulary.", [8, 9, 17, 18, 19]], "rules_out": [["Joshua 1:8 recruited by material-frame searches for its 'prosperous' and 'good success'", [16, 17, 18, 19]]]},
- "deliverance-from-demons": {"covers": ["The Gospels' deliverance narrative: casting out demons, demon possession, unclean spirits.", [7, 8, 17, 53, 54, 56]], "not": ["Not the believer's resistance posture (resisting-the-devil), not habitual sin and addiction (freedom-from-bondage); it renders no verdict on any deliverance practice.", [9, 10, 11, 12, 28, 29]], "rules_out": [["a passage used to render a verdict on a deliverance practice", [28, 29, 30]], ["Mark 5:19 (sharing-your-faith's), Luke 11:13 (holy-spirit's), Mark 9:23-24 (doubt's), Luke 9:23 (surrender-to-god's)", [32, 33, 34, 35, 36]]]},
- "deliverance": {"covers": ["The plain rescue register: 'the LORD delivered me', 'God will deliver you', God will rescue you.", [5, 6, 30, 31, 33]], "not": ["Not gospel salvation (salvation), the shielding register (gods-protection) nor the crisis register (freedom-from-bondage); Proverbs' act-consequence generalizations are not anchored.", [6, 7, 8, 18, 19]], "rules_out": [["Proverbs 11:8 and 12:13, act-consequence generalizations", [18, 19]], ["Deuteronomy 7:23, the destroy-the-nations register: wrong intent", [20, 21]]]}
+ "counsel-and-advisers": {
+  "covers": [
+   "The human-advisers register: take counsel, weigh advisers, beware the flatterer's counsel; a multitude of counselors, seeking advice.",
+   [
+    10,
+    11,
+    35,
+    37
+   ]
+  ],
+  "not": [
+   "Not asking God for wisdom (wisdom-from-god) nor God's own leading (guidance), and not the Counselor of John 14-16 (holy-spirit-the-comforter).",
+   [
+    9,
+    10,
+    17,
+    18
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 1:1, which stays in delight-in-the-word's territory",
+    [
+     22,
+     23
+    ]
+   ],
+   [
+    "the Holy Spirit as Counselor (John 14-16)",
+    [
+     17,
+     18,
+     19
+    ]
+   ]
+  ],
+  "notes_only": [
+   59
+  ]
+ },
+ "courage": {
+  "covers": [
+   "Human courage to act rightly at personal risk where no divine word is recorded: Esther before the king, Nehemiah refusing the temple, the three refusing the image.",
+   [
+    10,
+    11,
+    12,
+    32
+   ]
+  ],
+  "not": [
+   "Not the comfort-command register 'do not be afraid' (fear-not keeps it, with Joshua 1:9); Psalm 27:14 stays trust-in-god's and Esther 4:14 providence's.",
+   [
+    12,
+    13,
+    14,
+    18,
+    19
+   ]
+  ],
+  "rules_out": [
+   [
+    "'do not be afraid' and 'take courage' commands, fear-not's register",
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   [
+    "Esther 4:14 (providence's) and Daniel 3:19-20 (persecuted-for-gods-word's)",
+    [
+     18,
+     19,
+     20,
+     21,
+     71
+    ]
+   ]
+  ],
+  "notes_only": [
+   35,
+   40
+  ]
+ },
+ "covenant": {
+  "covers": [
+   "The covenant institution texts: cutting, sign, mediator, renewal; the covenant with Abraham, the new covenant.",
+   [
+    9,
+    10,
+    39,
+    42
+   ]
+  ],
+  "not": [
+   "Not the promise-keeping register 'God keeps his promises' (gods-faithfulness), nor the supper phrasings ('do this in remembrance' stays on lords-supper): Luke 22:20 is anchored here for the covenant clause.",
+   [
+    8,
+    9,
+    14,
+    78,
+    79,
+    80
+   ]
+  ],
+  "rules_out": [
+   [
+    "the promise-keeping register 'God keeps his promises', gods-faithfulness's",
+    [
+     8,
+     9
+    ]
+   ]
+  ],
+  "notes_only": [
+   25
+  ]
+ },
+ "covetousness": {
+  "covers": [
+   "The sin register: coveting what belongs to another; 'you shall not covet'.",
+   [
+    13,
+    49,
+    51
+   ]
+  ],
+  "not": [
+   "Not the remedy register: contentment owns wealth, money, love of money, comparison and Hebrews 13:5. Exodus 20:17 is shared: a verse-scoped sibling claim inside the-ten-commandments' Exodus 20:1-17 span.",
+   [
+    11,
+    12,
+    13,
+    17,
+    18,
+    19,
+    20
+   ]
+  ],
+  "rules_out": [
+   [
+    "Hebrews 13:5 (contentment's), Colossians 3:1-2 (thought-life's), James 4:7 (resisting-the-devil's), James 4:10 (humble-exaltation's), James 4:11-12 (judging-others')",
+    [
+     20,
+     22,
+     23,
+     24,
+     25
+    ]
+   ]
+  ],
+  "notes_only": [
+   75
+  ]
+ },
+ "craftsmanship-and-creativity": {
+  "covers": [
+   "Craft as calling: craft offered to God, skillful work, Bezalel, God and creativity.",
+   [
+    14,
+    18,
+    19,
+    40,
+    43,
+    44
+   ]
+  ],
+  "not": [
+   "Not wisdom-seeking (wisdom-from-god's ask-for-wisdom register), and not the worship command texts, which worship keeps; it does not adjudicate anything about art forms or worship style.",
+   [
+    9,
+    10,
+    13,
+    14,
+    17,
+    33,
+    34,
+    35
+   ]
+  ],
+  "rules_out": [
+   [
+    "Exodus 31:13-17, sabbath-rest's covenant-sign register",
+    [
+     16,
+     17
+    ]
+   ],
+   [
+    "James 1:5 and the Proverbs wisdom anchors: the wrong register",
+    [
+     10,
+     11,
+     12
+    ]
+   ]
+  ]
+ },
+ "creation-testifies": {
+  "covers": [
+   "Creation itself as God's ongoing witness to every person: the heavens, the seasons and providence declare the Creator.",
+   [
+    4,
+    5,
+    6,
+    43
+   ]
+  ],
+  "not": [
+   "Not the act of making (creation) nor the fate-of-the-unevangelized question (those-who-never-heard); it adjudicates nothing about anyone's response.",
+   [
+    7,
+    9,
+    10,
+    11
+   ]
+  ],
+  "rules_out": [
+   [
+    "the fate-of-the-unevangelized question, which stays in those-who-never-heard; Romans 1:19-20 itself is anchored here and shared with that theme (a dual anchor)",
+    [
+     9,
+     10,
+     17,
+     18,
+     19,
+     20,
+     66,
+     67,
+     68
+    ]
+   ],
+   [
+    "a passage used to adjudicate anyone's response to the witness",
+    [
+     6,
+     7
+    ]
+   ],
+   [
+    "Romans 1:19-20 used as if the witness saves: in 1:18-32 the witness is suppressed, not persuasive unto faith (context kept)",
+    [
+     64,
+     65,
+     66,
+     67
+    ]
+   ],
+   [
+    "Job 12:7-9 flattened into a serene nature-hymn: it is Job's retort to Zophar, kept here at low weight",
+    [
+     107,
+     108,
+     109,
+     110,
+     111
+    ]
+   ]
+  ],
+  "narrow_other": [
+   70
+  ]
+ },
+ "creation": {
+  "covers": [
+   "Creation: in the beginning God created, God made the world, all things were made through him, 'fearfully and wonderfully made'.",
+   [
+    2,
+    7,
+    9,
+    10,
+    11
+   ]
+  ],
+  "not": null,
+  "rules_out": [
+   [
+    "Hebrews 3:4 presented as a standalone proof: it is anchored here because it asserts, as a general truth, that all things have God as builder, but in Hebrews 3 it serves the Moses and Christ comparison",
+    [
+     81,
+     82,
+     83,
+     84
+    ]
+   ]
+  ]
+ },
+ "davidic-covenant": {
+  "covers": [
+   "God's promise to David as the text says it: offspring, house, throne established forever, father-son, chastening without abandonment, the lamp not extinguished.",
+   [
+    23,
+    24,
+    25,
+    35,
+    37
+   ]
+  ],
+  "not": [
+   "No messianic read-back and no New Testament anchor: the fulfillment register stays with the existing New Testament themes (messianic-prophecy). 2 Samuel 7:12-16, this pack's charter text, is anchored here, a dual anchor shared with covenant.",
+   [
+    18,
+    19,
+    20,
+    22,
+    25,
+    26,
+    27
+   ]
+  ],
+  "rules_out": [
+   [
+    "New Testament fulfillment passages, messianic-prophecy's register",
+    [
+     25,
+     26,
+     27
+    ]
+   ]
+  ],
+  "narrow": {
+   "lines": [
+    15,
+    16
+   ],
+   "accepts": true,
+   "why": "minted narrow in the sense of separate from covenant; within the Davidic register the file sets no limit beyond no read-back"
+  }
+ },
+ "day-of-the-lord": {
+  "covers": [
+   "The day of the LORD: the prophets' named day of reckoning, and the New Testament's use of the same phrase.",
+   [
+    6,
+    7,
+    36
+   ]
+  ],
+  "not": [
+   "Not judgment in general (divine-judgment is broader), not the New Testament event read back on the Old Testament texts (second-coming), and no timetable claim anywhere.",
+   [
+    7,
+    8,
+    9,
+    30,
+    31
+   ]
+  ],
+  "rules_out": [
+   [
+    "second-coming read back on the Old Testament texts",
+    [
+     8,
+     9
+    ]
+   ],
+   [
+    "any passage used for a timetable claim",
+    [
+     30,
+     31,
+     32
+    ]
+   ]
+  ],
+  "notes_only": [
+   14,
+   17
+  ]
+ },
+ "death-and-burial": {
+  "covers": [
+   "The practice register: burial charges, the family grave, dying well; funerals and burial in the Bible.",
+   [
+    8,
+    9,
+    10,
+    31,
+    32
+   ]
+  ],
+  "not": [
+   "Not the you-are-dust teaching register (mortality), not bare death and the death of a believer (serious-illness-and-dying), not the empty-tomb texts (resurrection); it describes the practices the texts narrate, prescribes no funeral rite and adjudicates no cremation or burial question.",
+   [
+    7,
+    8,
+    13,
+    14,
+    15,
+    25,
+    26,
+    27
+   ]
+  ],
+  "rules_out": [
+   [
+    "Ecclesiastes' material, which is mortality's",
+    [
+     11
+    ]
+   ],
+   [
+    "Genesis 50:20 (providence's) and Genesis 23:4 (sojourners-and-strangers')",
+    [
+     18,
+     19,
+     69
+    ]
+   ],
+   [
+    "a passage used to prescribe a funeral rite or to adjudicate the cremation or burial question",
+    [
+     26,
+     27
+    ]
+   ]
+  ]
+ },
+ "deity-of-christ": {
+  "covers": [
+   "The passages curated sources name for Christ's deity: 'Jesus is God', the Word was God, the fullness of deity.",
+   [
+    4,
+    5,
+    12,
+    14,
+    28
+   ]
+  ],
+  "not": [
+   "Psalm 82 itself is never anchored to this or any deification reading (Jesus' Psalm 82 reply is an a-fortiori argument, not a retraction). John 8:58 is shared: a deliberate dual anchor with i-am-sayings, which owns the saying-locator register; here the anchor carries the deity claim itself.",
+   [
+    63,
+    64,
+    65,
+    99,
+    100,
+    101
+   ]
+  ],
+  "rules_out": [
+   [
+    "Psalm 82 anchored to a deification reading",
+    [
+     100,
+     101
+    ]
+   ],
+   [
+    "Isaiah 9:6 (anchored here) presented as adjudicated fulfillment: the identification of the child with Jesus is New Testament-attributed fact, and no fulfillment tag lands on Isaiah 9 itself",
+    [
+     130,
+     131,
+     132
+    ]
+   ]
+  ],
+  "notes_only": [
+   20,
+   82
+  ]
+ },
+ "delight-in-the-word": {
+  "covers": [
+   "The delight and meditation register: loving, meditating on, dwelling in the Word; meditate day and night.",
+   [
+    10,
+    11,
+    25,
+    26
+   ]
+  ],
+  "not": [
+   "Not hearing and doing (obedience-to-the-word) nor the study and workman register (studying-the-word); it carries no prosperity or success vocabulary.",
+   [
+    8,
+    9,
+    17,
+    18,
+    19
+   ]
+  ],
+  "rules_out": [
+   [
+    "Joshua 1:8 (anchored here for its meditation) recruited by material-frame searches for its 'prosperous' and 'good success'",
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ]
+  ]
+ },
+ "deliverance-from-demons": {
+  "covers": [
+   "The Gospels' deliverance narrative: casting out demons, demon possession, unclean spirits.",
+   [
+    7,
+    8,
+    17,
+    53,
+    54,
+    56
+   ]
+  ],
+  "not": [
+   "Not the believer's resistance posture (resisting-the-devil), not habitual sin and addiction (freedom-from-bondage); it renders no verdict on any deliverance practice.",
+   [
+    9,
+    10,
+    11,
+    12,
+    28,
+    29
+   ]
+  ],
+  "rules_out": [
+   [
+    "a passage used to render a verdict on a deliverance practice",
+    [
+     28,
+     29,
+     30
+    ]
+   ],
+   [
+    "Mark 5:19 (sharing-your-faith's), Luke 11:13 (holy-spirit's), Mark 9:23-24 (doubt's), Luke 9:23 (surrender-to-god's)",
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     62,
+     83
+    ]
+   ]
+  ],
+  "notes_only": [
+   22
+  ]
+ },
+ "deliverance": {
+  "covers": [
+   "The plain rescue register: 'the LORD delivered me', 'God will deliver you', God will rescue you.",
+   [
+    5,
+    6,
+    30,
+    31,
+    33
+   ]
+  ],
+  "not": [
+   "Not gospel salvation (salvation), the shielding register (gods-protection) nor the crisis register (freedom-from-bondage); Proverbs' act-consequence generalizations are not anchored. The pack reports the texts' own testimony of rescue and promises no outcome.",
+   [
+    6,
+    7,
+    8,
+    18,
+    19,
+    24,
+    25,
+    26
+   ]
+  ],
+  "rules_out": [
+   [
+    "Proverbs 11:8 and 12:13, act-consequence generalizations",
+    [
+     18,
+     19
+    ]
+   ],
+   [
+    "Deuteronomy 7:23, the destroy-the-nations register: wrong intent",
+    [
+     20,
+     21
+    ]
+   ],
+   [
+    "a passage used to promise an outcome: the pack reports the texts' own testimony of rescue",
+    [
+     24,
+     25,
+     26
+    ]
+   ],
+   [
+    "Judges 2:16, 18 (stay inside backsliding's anchor), Ezra 8:22 (stays inside fasting's), Esther 4:16 (stays courage's), 1 Samuel 7:12, Ebenezer (goes to remembrance-and-memorials)",
+    [
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     50,
+     70
+    ]
+   ]
+  ],
+  "notes_only": [
+   15,
+   64
+  ]
+ }
 }

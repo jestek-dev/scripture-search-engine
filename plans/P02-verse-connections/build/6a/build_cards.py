@@ -49,6 +49,38 @@ STOP = set('the a an and or of to in for on with by is are it its this that not 
 def stems(text):
     return {w[:5] for w in re.findall(r"[a-z0-9]+", text.lower().replace('\u2019', "'").replace("'s", '')) if w not in STOP and (len(w) >= 3 or w.isdigit())}
 
+# Language that marks a boundary (B) or a caution (C) in a theme file. Every comment line that uses it must be either
+# cited by a card sentence (within two lines) or listed in the judgment's "notes_only" (a note about search wording,
+# the tokenizer, the corpus of the day or history, which states no limit on passages). Round 1 of the critics' reading
+# found that most card faults were such lines missed or misread; this makes the reading of each one a recorded choice.
+BOUNDARY = re.compile(r"\bstays?\b|went to|BOUNDAR|[Bb]oundar|neither pack claims|not anchored|NOT anchored|[Dd]eliberately (NOT|not|excluded|declined)|DECLINED|declined|not claimed|NOT claimed|untouched|not re-anchored|NOT re-anchored|excluded|EXCLUDED|rejected|REJECTED")
+CAUTION = re.compile(r"adjudicat|promises? no|prescribes no|diagnos|names no|[Nn]ever (teach|preach|endors|a |an |the |as |used|read|generaliz|flatten|weaponiz)|counsels no|takes no position|must never|must NOT|must not|NEVER|does NOT|do NOT|is NOT|are NOT|not a promise|no guarantee|nowhere guarantee|not a mechanism|not a technique|in context|typolog|caveat|CAVEAT|GUARDRAIL|guardrail|misappl|misuse|out of context|proof-?text")
+# Scripture references, so that a does-not-cover or rules-out sentence that names one of the theme's OWN anchored
+# passages must say that the passage is kept (the critics' most harmful finding: a shared passage shown as ruled out).
+BOOKS = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings','1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah','Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi','Matthew','Mark','Luke','John','Acts','Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians','Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon','Hebrews','James','1 Peter','2 Peter','1 John','2 John','3 John','Jude','Revelation']
+_bk = '|'.join(sorted((re.escape(b) for b in BOOKS + ['Psalm']), key=len, reverse=True))
+REF = re.compile(r"(?<![A-Za-z0-9] )(?<![A-Za-z])(" + _bk + r")\s+(\d+)(?::(\d+)(?:-(?:(\d+):)?(\d+))?)?")
+MORE = re.compile(r"\s*(?:,|;|and|or|to)\s+(\d+):(\d+)(?:-(\d+))?")
+def refs(text):
+    out = []; i = 0
+    for m in REF.finditer(text):
+        b = 'Psalms' if m.group(1) == 'Psalm' else m.group(1); c = int(m.group(2))
+        if m.group(3) is None: out.append((b, c, 0, 10**6, c))
+        else:
+            v1 = int(m.group(3)); c2 = int(m.group(4)) if m.group(4) else c; v2 = int(m.group(5)) if m.group(5) else v1
+            out.append((b, c, v1, v2, c2))
+        j = m.end()
+        while True:
+            n = MORE.match(text, j)
+            if not n: break
+            out.append((b, int(n.group(1)), int(n.group(2)), int(n.group(3) or n.group(2)), int(n.group(1)))); j = n.end()
+    return out
+def overlap(r, a):
+    if r[0] != a[0]: return False
+    lo = lambda x: (x[1], x[2]); hi = lambda x: (x[4], x[3])
+    return lo(r) <= hi(a) and lo(a) <= hi(r)
+KEPT = re.compile(r"anchored here|is here|are here|stays? here|shared|kept|this theme's own|here for|belongs? here|keystone|its own anchor", re.I)
+
 def theme_file(t):
     # theme-ids.json gives a shipped theme's file name without its ending; a not-shipped theme has a draft file
     if t.get('status') == 'not-shipped': return 'ontology/reading-list/draft-themes/' + t['id'] + '.yaml'
@@ -95,6 +127,12 @@ for t in ids:
     for kind, lines in j.get('rules_out', []):
         s = sentence('rules_out', [kind, lines], 0.4)
         if s: rules_out.append({'kind': s['text'], 'lines': s['lines']})
+    own = [r for l in L if re.match(r'\s+- ref:', l) for r in refs(l.split('ref:', 1)[1])]
+    for name, sent in [('does_not_cover', not_)] + [('rules_out', {'text': r['kind']}) for r in rules_out]:
+        if not sent: continue
+        hit = [r for r in refs(sent['text']) if any(overlap(r, a) for a in own)]
+        if hit and not KEPT.search(sent['text']):
+            bad(tid, f"{name}: names {hit[0][0]} {hit[0][1]}" + (f":{hit[0][2]}" if hit[0][2] else '') + ", which overlaps one of the theme's own anchors, and does not say the passage is kept (\"anchored here\", \"shared\", \"kept\")")
     # "narrow": every comment line that uses the word is accounted for, either as a statement about the theme
     # (judged: does it close the theme to new passages?) or as a use of the word for something else
     narrow_lines = [i + 1 for i, l in enumerate(L) if l.lstrip().startswith('#') and re.search(r'narrow', l, re.I)]
@@ -115,6 +153,16 @@ for t in ids:
         if not cbd.get('lines') or not cbd.get('why'): bad(tid, 'closed_by_design: lines and why are required')
         for n in cbd.get('lines', []):
             if not citable(n): bad(tid, f'closed_by_design: line {n} cannot be cited')
+    notes_only = j.get('notes_only', [])
+    for n in notes_only:
+        if not citable(n): bad(tid, f'notes_only: line {n} is not a comment, label or wording line')
+    read = set(notes_only) | set(other) | set(nj['lines'] if nj else []) | set(cbd['lines'] if cbd else [])
+    for sent in [covers, not_]:
+        if sent: read |= set(sent['lines'])
+    for r in rules_out: read |= set(r['lines'])
+    for i, l in enumerate(L):
+        if l.lstrip().startswith('#') and (BOUNDARY.search(l) or CAUTION.search(l)) and not any(abs(i + 1 - k) <= 2 for k in read):
+            bad(tid, f'line {i + 1} has boundary or caution language that no sentence cites and notes_only does not list: {l.strip()[:90]}')
     remembered = tid.startswith('remembered-')
     anchors = len([l for l in L if re.match(r'\s+- ref:', l)])
     related = []
@@ -139,7 +187,7 @@ for t in ids:
                   'label': {'text': L[label_n - 1].split(':', 1)[1].strip(), 'line': label_n},
                   'covers': covers, 'does_not_cover': not_, 'rules_out': rules_out, 'neighbours': related,
                   'anchors': anchors, 'single_passage': remembered or anchors == 1,
-                  'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None, 'closed_by_design': cbd or None,
+                  'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None, 'closed_by_design': cbd or None, 'notes_only': sorted(notes_only),
                   'crisis': crisis, 'crisis_reason': cwhy, 'disputed_subjects': subj})
 for k in judg:
     if k not in {t['id'] for t in ids}: bad(k, 'is not an id on the theme list')
