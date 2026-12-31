@@ -477,7 +477,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 **Next step:** his answers to P02 with his message attached; then the amendment for his approval, P02's new freeze, and the fixes.
 
-### 2026-12-31 12:35 Eastern: Jesse's answers; amendment B written and passed by its critic
+### 2026-12-31 11:58 Eastern: Jesse's answers; amendment B written and passed by its critic (this heading first said 12:35 by mistake)
 
 - **Jesse, 11:41 Eastern: "Agree with all"** to the eleven numbered questions (yes to each recommendation). Before he answered he was also told that his yes to 7 keeps off every verse that holds the searched words in a different meaning. Sent to P02 with his message attached.
 - **`AMENDMENT-B.md`** holds what the audits change: B0 pages (P02, no approval asked), B1 page gate and snapshot, B2 lint, B3 limit, B4 labels, B5 release database test, B6 signing, B7 who signs this release, B8 release steps, and what is not done with reasons. Status AWAITING APPROVAL. One critic, overall only, three rounds (2 blockers and 11 majors in round 1, two majors in round 2, PASS in round 3): `CRITIC-LEDGER.md`, "Amendment B".
