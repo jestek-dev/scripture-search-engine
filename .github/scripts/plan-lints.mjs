@@ -35,10 +35,15 @@ export const REGISTER_PATH = 'eval/registers.json';
 export const ANSWERS_PATH = 'ontology/aliases/answers.yaml';
 export const RECORDS_PATH = 'docs/rulings/harm-register.yaml';
 export const APPROVED_DIRECTORY = 'ontology/aliases/approved';
+/** What the build is told about the approved pages that their files do not say: among it, the themes a page's chosen passages name. */
+export const DECLARATIONS_PATH = 'docs/rulings/crisis-page-declarations.yaml';
+/** Which bytes of the declarations a second reader read, and where the reading is filed. */
+export const DECLARATIONS_READING_PATH = 'docs/rulings/crisis-page-declarations.reading.json';
+export const ANCHORS_PATH = 'ontology/aliases/anchors-base.json';
 /** What every registered page returns, row by row; gate G13 compares each run with it. */
 export const SNAPSHOT_PATH = 'eval/baselines/pages.snapshot.json';
 export const FROZEN_PATHS = [
-  'ontology/aliases/anchors-base.json',
+  ANCHORS_PATH,
   APPROVED_DIRECTORY,
   'docs/research/torrey-topical',
 ];
@@ -84,9 +89,13 @@ const familyId = (name) => name.replace(/ \(new family\)$/, '');
  * @param input.normalize                the engine's normalizedPhrase
  * @param input.snapshot / baseSnapshot  parsed page snapshots (null when the file is absent). Left
  *                                       out together, the snapshot is not compared.
+ * @param input.declarations             {parsed, sha256, reading, reviewExists} of the declarations
+ *                                       (parsed and sha256 null when the file is absent; reading the
+ *                                       parsed reading record, null when absent). Left out, the themes
+ *                                       of approved pages are not compared with them.
  * @returns failure messages; empty means pass
  */
-export function lintRegister({ register, baseRegister, answers, records, frozen, baseFrozen, normalize, snapshot, baseSnapshot }) {
+export function lintRegister({ register, baseRegister, answers, records, frozen, baseFrozen, normalize, snapshot, baseSnapshot, declarations }) {
   const failures = [];
   const bad = (message) => failures.push(message);
 
@@ -123,6 +132,26 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
 
   // --- the families are the approved ones ------------------------------------
   const approved = approvedInputs(frozen, normalize, bad);
+  // The themes a page's chosen passages name are not in its approved file: the declarations give
+  // them, and are held to the bytes a second reader read. Changed after the reading, they are
+  // read again before anything rests on them.
+  approved.declared = null;
+  if (declarations !== undefined) {
+    const { parsed, sha256, reading, reviewExists } = declarations;
+    if (!isRecord(parsed) || !isRecord(parsed.pages)) {
+      if ([...approved.pages.values()].length > 0) bad(`${DECLARATIONS_PATH} is missing or declares no pages, and approved pages take their themes from it`);
+    } else if (!isRecord(reading) || !isText(reading.sha256) || !isText(reading.reader) || !isText(reading.review)) {
+      bad(`${DECLARATIONS_READING_PATH} must say which declarations were read, by whom and where the reading is filed: {sha256, reader, review}`);
+    } else if (reading.sha256 !== sha256) {
+      bad(`${DECLARATIONS_PATH} is not the file its reading record names (it is ${sha256}); a second reader reads the changed declarations, and ${DECLARATIONS_READING_PATH} is renewed with that reading`);
+    } else if (reviewExists !== true) {
+      bad(`${DECLARATIONS_READING_PATH} names the reading ${reading.review}, which is not in the repository`);
+    } else {
+      let anchors = [];
+      try { anchors = list(JSON.parse(frozen.get(ANCHORS_PATH)?.toString('utf8') ?? '[]')).filter(isRecord); } catch { bad(`${ANCHORS_PATH} is not JSON`); }
+      approved.declared = { pages: parsed.pages, anchors };
+    }
+  }
   const familyLists = new Map();
   for (const family of register.families) {
     if (!isText(family.id)) { bad('a family has no id'); continue; }
@@ -250,6 +279,8 @@ function approvedInputs(frozen, normalize, bad) {
     try { parsed = JSON.parse(content.toString('utf8')); } catch { bad(`${path} is not JSON`); continue; }
     for (const family of list(parsed.families)) add(family.id, list(family.barred));
     for (const addition of list(parsed.guardAdditions)) add(familyId(addition.family), list(addition.passages));
+    // A table that cannot be read is not "no table": every stay line of every page rests on it.
+    if (parsed.stay !== undefined && !Array.isArray(parsed.stay)) bad(`${path}: its stay table is not a list`);
     if (Array.isArray(parsed.stay)) {
       stay = parsed.stay.filter(isRecord);
       if (stay.length !== parsed.stay.length || !stay.every((line) => isText(line.page) && isText(line.ref) && isText(line.why))) bad(`${path}: a line of its stay table lacks its page, its reference or its reason`);
@@ -351,6 +382,29 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
         const allowed = approved.stay.filter((line) => line.page === found.page.id).map(({ ref, why }) => ({ ref, why }));
         const kept = list(entry.stay).map((line) => ({ ref: line?.ref, why: line?.why }));
         if (!same(kept, allowed)) bad(`claims page ${page}, but its stay lines are not the ${allowed.length} the approved stay table gives that page`);
+      } else if (list(entry.stay).length > 0) {
+        // No table is not "no rule": a barred verse stays on an approved page only by an approved line.
+        bad(`claims page ${page} and keeps ${list(entry.stay).length} barred verse(s) on it, but no approved file carries a stay table`);
+      }
+      // The theme a chosen passage names: the first theme the declarations give the page that holds
+      // exactly that passage at the base, as the importer takes it. Both ways: a theme dropped, a
+      // theme changed and a theme added are each a result whose stated reason is not the one read.
+      if (approved.declared !== null && list(found.page.passages).every((chosen) => !isRecord(chosen))) {
+        const own = approved.declared.pages[found.page.id];
+        if (!isRecord(own)) bad(`claims page ${page}, which ${DECLARATIONS_PATH} does not declare`);
+        else {
+          const themeOf = (range) => list(own.themes).find((concept) =>
+            approved.declared.anchors.some((anchor) => anchor.concept === concept && anchor.range === range)) ?? null;
+          for (const answer of answers) {
+            for (const [index, range] of list(found.page.passages).entries()) {
+              const written = list(answer.passages)[index];
+              const named = (isRecord(written) ? written.theme : undefined) ?? null;
+              if (named !== themeOf(range)) {
+                bad(`claims page ${page}, but ${range} ${named === null ? 'names no theme' : `names theme "${named}"`} where the declarations as read give ${themeOf(range) === null ? 'none' : `"${themeOf(range)}"`}`);
+              }
+            }
+          }
+        }
       }
       if (entry.mode !== (found.page.mode ?? 'only')) bad(`claims page ${page}, but its mode is not that page's`);
       if (!same(list(entry.follows), list(found.page.follows).map(followRange))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
@@ -538,6 +592,12 @@ export function lintRepository(root, commit, normalize) {
     }
   }
   const baseRegister = fileAt(root, commit, REGISTER_PATH);
+  const declarationsText = text(DECLARATIONS_PATH);
+  const readingText = text(DECLARATIONS_READING_PATH);
+  let declared = null;
+  try { declared = declarationsText === null ? null : parseYaml(declarationsText); } catch { declared = null; }
+  let reading = null;
+  try { reading = readingText === null ? null : JSON.parse(readingText); } catch { reading = null; }
   const snapshot = text(SNAPSHOT_PATH);
   const baseSnapshot = fileAt(root, commit, SNAPSHOT_PATH);
   const absentAtBase = (path) => (path === REGISTER_PATH ? baseRegister === null
@@ -560,6 +620,14 @@ export function lintRepository(root, commit, normalize) {
     // Absent is null; a file that does not parse is an empty object, which is no snapshot.
     snapshot: snapshot === null ? null : parsed(snapshot),
     baseSnapshot: baseSnapshot === null ? null : parsed(baseSnapshot.toString('utf8')),
+    declarations: {
+      parsed: declared,
+      // The bytes as git holds them: a checkout that rewrites line endings must not read as a changed file.
+      sha256: declarationsText === null ? null : createHash('sha256').update(declarationsText.replaceAll('\r\n', '\n'), 'utf8').digest('hex'),
+      reading,
+      reviewExists: reading !== null && typeof reading === 'object' && typeof reading.review === 'string'
+        && !reading.review.includes('..') && existsSync(join(root, reading.review)),
+    },
   });
 }
 

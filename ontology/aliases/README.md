@@ -141,8 +141,25 @@ word study. A sentence or a question gets an `only` page.
   help this person stand first; one that would wound stands low, never last.
 - The page is approved first: seen by the maintainer, or chosen under his standing approval
   and checked by a separate critical reader. The lint refuses one that does not claim an
-  approved page, and compares its forms, its synonyms, its followers, what it leaves off and
-  why.
+  approved page, and compares its forms, its synonyms, its opposite words, its followers,
+  what it leaves off and why.
+- **`stay`: a barred verse that stays on an approved page.** Every such line of every page
+  comes from one table, `stay: [{page, ref, why}]`, in the newest file under `approved/` that
+  carries one. That table replaces the earlier one whole: a new approved file with a `stay`
+  table must repeat every line that still holds, for every page, or the lint turns each
+  page that lost its line red. To add or lift one, approve a new file with the whole table;
+  a line in `eval/registers.json` alone is refused, and so is an approved page that keeps a
+  barred verse while no approved file has a table.
+- **The theme a chosen passage names** on an approved page comes from
+  `docs/rulings/crisis-page-declarations.yaml` (the first theme declared for the page that
+  holds exactly that passage in `anchors-base.json`). The lint compares the answers with it
+  both ways, and holds the declarations to the bytes a second reader read:
+  `docs/rulings/crisis-page-declarations.reading.json` gives their sha256 and the filed
+  reading. After any change to the declarations a second reader reads them again and that
+  record is renewed; until then the lint is red.
+- **Every file under `approved/` is pinned** by its sha256 in
+  `eval/test/plan-lints.test.ts` ("the approved files") until it is on `main`, where the
+  lint itself refuses a change to it. A new approved file needs its line there.
 
 **What goes with a page, in the same change:** its entry in `eval/registers.json`
 (what it must and must not show, for ever), its record in

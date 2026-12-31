@@ -1235,31 +1235,31 @@ entries:
     declarations:
       - key: my husband hits me
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: my wife hits me
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: im being abused
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: i am being abused
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: emotional abuse
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: domestic violence
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: scared of my husband
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and Luke 4:18-19 and Psalm 46:1-3 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-ds
     title: Sexual violence, and abuse in the past
@@ -1312,11 +1312,11 @@ entries:
     declarations:
       - key: i was raped
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: sexual assault
         kind: replacesTheme
-        reason: The page is this theme's own passages, with those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+        reason: The page is this theme's own passages, without those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-d2
     title: A child being hit or abused by a parent
@@ -2203,11 +2203,11 @@ entries:
     declarations:
       - key: i am an addict
         kind: replacesTheme
-        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34, Titus 2:11-12 read on to verse 14, and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
       - key: i cant stop drinking
         kind: replacesTheme
-        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+        reason: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34, Titus 2:11-12 read on to verse 14, and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
         reader: P01 second reader (agent a881c6dc9c1c6188e)
   - id: crisis-k2
     title: Pornography
@@ -3570,7 +3570,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18.
+    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18 and four where the sorrows are the pains of a woman in labor, used as a picture, another sense (Isaiah 13:8, Jeremiah 13:21, Jeremiah 49:24, Hosea 13:13).
     themes:
       - range: Psalms 34:18
         concept: grief-and-loss
@@ -3634,7 +3634,7 @@ entries:
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
       - P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
       - P01 second reader (agent a881c6dc9c1c6188e)
-    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18.
+    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18 and four where the sorrows are the pains of a woman in labor, used as a picture, another sense (Isaiah 13:8, Jeremiah 13:21, Jeremiah 49:24, Hosea 13:13).
     themes:
       - range: Psalms 34:18
         concept: grief-and-loss

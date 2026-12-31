@@ -6,15 +6,19 @@
 
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 
 import { afterEach, describe, expect, it } from 'vitest';
+import { parse as parseYaml } from 'yaml';
 
 import { normalizedPhrase } from '@jestek-dev/scripture-engine/internal';
 
-import { lintRegister, lintRepository, parseSpan, resolveBase } from '../../.github/scripts/plan-lints.mjs';
+import {
+  ANSWERS_PATH, DECLARATIONS_PATH, DECLARATIONS_READING_PATH, FROZEN_PATHS, RECORDS_PATH, REGISTER_PATH, SNAPSHOT_PATH,
+  lintRegister, lintRepository, parseSpan, resolveBase,
+} from '../../.github/scripts/plan-lints.mjs';
 
 type Json = any; // eslint-disable-line @typescript-eslint/no-explicit-any -- seeded documents are edited freely
 
@@ -35,6 +39,7 @@ function healthy(): { register: Json; answers: Json; records: Json; frozen: Map<
     approved: '2026-12-29',
     guardAdditions: [{ family: 'first-family (new family)', passages: ['Hebrews 6:4-6'] }],
     families: [{ id: 'first-family', barred: ['Numbers 25:17-18'] }],
+    stay: [{ page: 'I1', ref: 'Hebrews 6:4-6', why: 'his answer' }],
     pages: [{
       id: 'I1', families: ['first-family'], searches: ['My son left'],
       passages: ['Luke 15:11-32', 'Luke 15:4-7', 'John 10:28-29', 'Hebrews 6:4-6'],
@@ -529,16 +534,175 @@ describe('the page snapshot against the base commit', () => {
   });
 });
 
+/** B2-C1: the themes of an approved page's chosen passages are the ones the declarations give, as a second reader read them. */
+describe('the themes of an approved page against the declarations', () => {
+  const read = (pages: Json) => {
+    const text = JSON.stringify({ pages });
+    const sha256 = createHash('sha256').update(text).digest('hex');
+    return { parsed: { pages }, sha256, reading: { sha256, reader: 'second reader', review: 'reviews/reading.md' }, reviewExists: true };
+  };
+  /** The approved page I1 with the theme of its first passage declared, held at the base and named in the answer and the record. */
+  const themed = (edit: (state: ReturnType<typeof healthy>) => void = () => {}, declarations: Json = read({ I1: { themes: ['backsliding'] }, W1: {} })) => {
+    const state = healthy();
+    state.frozen.set(ANCHORS, Buffer.from(JSON.stringify([{ concept: 'backsliding', range: 'Luke 15:11-32' }, { concept: 'grief', range: 'Luke 15:4-7' }])));
+    answer(state, 'approved-page').passages[0] = { range: 'Luke 15:11-32', theme: 'backsliding' };
+    record(state, 'approved-page').themes = [{ range: 'Luke 15:11-32', concept: 'backsliding', readers: ['session one', 'session two'] }];
+    const base = { register: structuredClone(state.register), frozen: new Map(state.frozen) };
+    edit(state);
+    return lintRegister({ ...state, baseRegister: base.register, baseFrozen: base.frozen, normalize: normalizedPhrase, declarations }).join('\n');
+  };
+
+  it('passes where answer, record and declarations agree', () => {
+    expect(themed()).toBe('');
+  });
+
+  it('refuses a theme dropped, changed or added in the answer and its record together', () => {
+    // Google's finding 11.1: the theme goes from the answer and from the record in one change.
+    expect(themed((s) => {
+      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32' };
+      record(s, 'approved-page').themes = [];
+    })).toMatch(/"approved-page": its record claims page I1, but Luke 15:11-32 names no theme where the declarations as read give "backsliding"/);
+    expect(themed((s) => {
+      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32', theme: 'grief' };
+      record(s, 'approved-page').themes = [{ range: 'Luke 15:11-32', concept: 'grief', readers: ['session one', 'session two'] }];
+    })).toMatch(/Luke 15:11-32 names theme "grief" where the declarations as read give "backsliding"/);
+    // A theme the declarations do not give the page, though the base holds that passage for it.
+    expect(themed((s) => {
+      answer(s, 'approved-page').passages[1] = { range: 'Luke 15:4-7', theme: 'grief' };
+      record(s, 'approved-page').themes.push({ range: 'Luke 15:4-7', concept: 'grief', readers: ['session one', 'session two'] });
+    })).toMatch(/Luke 15:4-7 names theme "grief" where the declarations as read give none/);
+  });
+
+  it('refuses declarations that are not the ones read, or that leave the page out', () => {
+    const changed = read({ I1: {}, W1: {} });
+    // Changed after the reading: the record still names the earlier bytes.
+    expect(themed(() => {}, { ...changed, reading: read({ I1: { themes: ['backsliding'] }, W1: {} }).reading }))
+      .toMatch(/crisis-page-declarations\.yaml is not the file its reading record names/);
+    expect(themed(() => {}, read({ W1: {} }))).toMatch(/claims page I1, which docs\/rulings\/crisis-page-declarations\.yaml does not declare/);
+    expect(themed(() => {}, { parsed: null, sha256: null, reading: null, reviewExists: false })).toMatch(/is missing or declares no pages/);
+    expect(themed(() => {}, { ...read({ I1: { themes: ['backsliding'] }, W1: {} }), reviewExists: false })).toMatch(/which is not in the repository/);
+    expect(themed(() => {}, { ...read({ I1: { themes: ['backsliding'] }, W1: {} }), reading: { sha256: 'x' } })).toMatch(/must say which declarations were read/);
+  });
+});
+
+/** B2-C1 to C4 on the repository's own files, held against themselves as the base: the audits' mutations are each red. */
+describe('the lint on the repository\'s own files', () => {
+  const ROOT = join(import.meta.dirname, '..', '..');
+  const text = (path: string) => readFileSync(join(ROOT, ...path.split('/')), 'utf8').replaceAll('\r\n', '\n');
+  const walk = (path: string): string[] => (statSync(join(ROOT, ...path.split('/'))).isDirectory()
+    ? readdirSync(join(ROOT, ...path.split('/'))).sort().flatMap((name) => walk(`${path}/${name}`)) : [path]);
+  const NEWEST = 'ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json';
+  const real = () => {
+    const frozen = new Map(FROZEN_PATHS.flatMap(walk).map((path) => [path, readFileSync(join(ROOT, ...path.split('/')))] as [string, Buffer]));
+    const reading = JSON.parse(text(DECLARATIONS_READING_PATH)) as { sha256: string; reader: string; review: string };
+    return {
+      register: JSON.parse(text(REGISTER_PATH)) as Json, answers: parseYaml(text(ANSWERS_PATH)) as Json, records: parseYaml(text(RECORDS_PATH)) as Json,
+      frozen, snapshot: JSON.parse(text(SNAPSHOT_PATH)) as Json,
+      declarations: {
+        parsed: parseYaml(text(DECLARATIONS_PATH)) as Json, sha256: createHash('sha256').update(text(DECLARATIONS_PATH), 'utf8').digest('hex'),
+        reading, reviewExists: true,
+      },
+    };
+  };
+  const base = real();
+  const lintReal = (edit: (state: ReturnType<typeof real>) => void = () => {}) => {
+    const state = real();
+    edit(state);
+    return lintRegister({ ...state, baseRegister: base.register, baseFrozen: base.frozen, baseSnapshot: base.snapshot, normalize: normalizedPhrase });
+  };
+  const answerOf = (state: ReturnType<typeof real>, id: string): Json => state.answers.answers.find((each: Json) => each.id === id);
+  const recordOf = (state: ReturnType<typeof real>, id: string): Json => state.records.entries.find((each: Json) => each.id === id);
+  const entryOf = (state: ReturnType<typeof real>, id: string): Json => state.register.harm.find((each: Json) => each.id === id);
+
+  it('passes as committed, and the reading record names the committed declarations and a filed reading', () => {
+    expect(lintReal()).toEqual([]);
+    expect(base.declarations.reading.sha256).toBe(base.declarations.sha256);
+    expect(statSync(join(ROOT, ...base.declarations.reading.review.split('/'))).isFile()).toBe(true);
+  });
+
+  it('refuses a theme of crisis-a dropped or renamed in the answers and the record together, and every theme dropped at once', () => {
+    const themedAt = (state: ReturnType<typeof real>) => answerOf(state, 'crisis-a').passages.findIndex((passage: Json) => passage.theme !== undefined);
+    expect(themedAt(base)).toBeGreaterThanOrEqual(0);
+    const dropped = lintReal((state) => {
+      const passage = answerOf(state, 'crisis-a').passages[themedAt(state)];
+      recordOf(state, 'crisis-a').themes = recordOf(state, 'crisis-a').themes.filter((line: Json) => line.range !== passage.range);
+      delete passage.theme;
+    });
+    expect(dropped).toEqual([expect.stringMatching(/"crisis-a": its record claims page A, but .+ names no theme where the declarations as read give "/)]);
+    const renamed = lintReal((state) => {
+      const passage = answerOf(state, 'crisis-a').passages[themedAt(state)];
+      for (const line of recordOf(state, 'crisis-a').themes) if (line.range === passage.range) line.concept = 'grief-and-loss';
+      passage.theme = 'grief-and-loss';
+    });
+    expect(renamed).toEqual([expect.stringMatching(/"crisis-a": its record claims page A, but .+ names theme "grief-and-loss" where the declarations as read give "/)]);
+    const every = lintReal((state) => {
+      for (const each of state.answers.answers) {
+        const own = recordOf(state, each.id);
+        if (own?.approved === undefined) continue;
+        for (const passage of each.passages) {
+          if (passage.theme === undefined) continue;
+          own.themes = own.themes.filter((line: Json) => line.range !== passage.range);
+          delete passage.theme;
+        }
+      }
+    });
+    expect(every.length).toBeGreaterThan(20);
+    expect(every.every((line) => /names no theme where the declarations as read give "/.test(line))).toBe(true);
+  });
+
+  it('refuses the declarations changed after their reading, whatever the importer then writes', () => {
+    const failures = lintReal((state) => {
+      delete state.declarations.parsed.pages.J3.themes;
+      state.declarations.sha256 = createHash('sha256').update('the changed file').digest('hex');
+    });
+    expect(failures).toEqual([expect.stringContaining('is not the file its reading record names')]);
+  });
+
+  it('refuses the condition of crisis-h removed and a bar of treating-an-enemy lifted, with a base that holds the register (B2.4)', () => {
+    expect(entryOf(base, 'crisis-h').conditions.length).toBeGreaterThan(0);
+    expect(lintReal((state) => { entryOf(state, 'crisis-h').conditions = []; }))
+      .toEqual([expect.stringContaining('"crisis-h": conditions changed without a new changes line')]);
+    expect(entryOf(base, 'treating-an-enemy').barred.length).toBeGreaterThan(0);
+    expect(lintReal((state) => { entryOf(state, 'treating-an-enemy').barred.pop(); }).join('\n'))
+      .toContain('"treating-an-enemy": barred changed without a new changes line');
+  });
+
+  it('refuses a stay added to crisis-a, also where the newest approved table is renamed or is no list', () => {
+    const add = (state: ReturnType<typeof real>) => {
+      entryOf(state, 'crisis-a').stay = [...(entryOf(state, 'crisis-a').stay ?? []), { ref: 'Matthew 27:5', why: 'it prints the word' }];
+    };
+    expect(lintReal(add).join('\n')).toMatch(/"crisis-a": its record claims page A, but its stay lines are not the \d+ the approved stay table gives that page/);
+    const table = (change: (file: Json) => void) => (state: ReturnType<typeof real>) => {
+      const file = JSON.parse(state.frozen.get(NEWEST)!.toString('utf8')) as Json;
+      change(file);
+      state.frozen.set(NEWEST, Buffer.from(JSON.stringify(file)));
+      add(state);
+    };
+    // Renamed: no approved file carries a table any more, and every page that keeps a barred verse says so.
+    const renamed = lintReal(table((file) => { file.stays = file.stay; delete file.stay; })).join('\n');
+    expect(renamed).toMatch(/"crisis-a": its record claims page A and keeps \d+ barred verse\(s\) on it, but no approved file carries a stay table/);
+    const object = lintReal(table((file) => { file.stay = { lines: file.stay }; })).join('\n');
+    expect(object).toContain(`${NEWEST}: its stay table is not a list`);
+    expect(object).toMatch(/"crisis-a": its record claims page A and keeps \d+ barred verse/);
+  });
+});
+
 describe('the approved files', () => {
   // Until they are on main the lint has nothing to compare them with, so their bytes are pinned here.
-  it.each([
+  const PINNED: [string, string][] = [
     ['crisis-pages-2026-12-29.json', '60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da'],
     ['crisis-pages-2026-12-29b-second-set.json', '60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599'],
     ['crisis-pages-2026-12-29c-amended.json', '4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5'],
     ['crisis-pages-2026-12-29d-third-set.json', '1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4'],
     ['crisis-pages-2026-12-29e-word-pages.json', '9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8'],
+    ['crisis-pages-2026-12-31-after-audits.json', '14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
-  ])('%s is the approved file: by Jesse page by page, or under his standing approval once a separate critic had read it', (name, sha256) => {
+  ];
+  it('are each pinned: a new approved file is not held by anything until its line is added here', () => {
+    const held = readdirSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved')).sort();
+    expect(held).toEqual(PINNED.map(([name]) => name).sort());
+  });
+  it.each(PINNED)('%s is the approved file: by Jesse page by page, or under his standing approval once a separate critic had read it', (name, sha256) => {
     const content = readFileSync(join(import.meta.dirname, '..', '..', 'ontology', 'aliases', 'approved', name));
     expect(createHash('sha256').update(content).digest('hex')).toBe(sha256);
   });
@@ -566,6 +730,13 @@ describe('register lint against a git history', () => {
         write('ontology/aliases/answers.yaml', JSON.stringify(state.answers));
         write('docs/rulings/harm-register.yaml', JSON.stringify(state.records));
         for (const [path, content] of state.frozen) write(path, content);
+        // The declarations as a second reader read them, and the record of that reading (B2-C1).
+        const declarations = JSON.stringify({ pages: { I1: {}, W1: {} } });
+        write(DECLARATIONS_PATH, declarations);
+        write('reviews/reading.md', 'read');
+        write(DECLARATIONS_READING_PATH, JSON.stringify({
+          sha256: createHash('sha256').update(declarations).digest('hex'), reader: 'second reader', review: 'reviews/reading.md',
+        }));
       }
       git('add', '-A');
       git('commit', '-q', '-m', message);
@@ -676,6 +847,35 @@ describe('register lint against a git history', () => {
       expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`${SNAPSHOT} is absent at the base commit but its history holds one`)]);
       expect(lintRepository(root, honest, normalizedPhrase)).toEqual([expect.stringContaining('page "lead-page": its rows')]);
     });
+  });
+
+  it('holds the declarations to the bytes a second reader read', () => {
+    const { root, save } = repository();
+    const base = save(healthy(), 'good');
+    expect(lintRepository(root, base, normalizedPhrase)).toEqual([]);
+    const original = readFileSync(join(root, DECLARATIONS_PATH), 'utf8');
+    // A theme declared after the reading: the lint does not take it until the changed file is read.
+    writeFileSync(join(root, DECLARATIONS_PATH), JSON.stringify({ pages: { I1: { themes: ['backsliding'] }, W1: {} } }));
+    expect(lintRepository(root, base, normalizedPhrase)).toEqual([expect.stringContaining(`${DECLARATIONS_PATH} is not the file its reading record names`)]);
+    // The same bytes with another system's line endings are the same file.
+    writeFileSync(join(root, DECLARATIONS_PATH), original);
+    expect(lintRepository(root, base, normalizedPhrase)).toEqual([]);
+    for (const [name, content, why] of [
+      [DECLARATIONS_READING_PATH, null, 'must say which declarations were read'],
+      [DECLARATIONS_READING_PATH, '{', 'must say which declarations were read'],
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader' }), 'must say which declarations were read'],
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: 'reviews/absent.md' }), 'which is not in the repository'],
+      [DECLARATIONS_READING_PATH, JSON.stringify({ sha256: createHash('sha256').update(original).digest('hex'), reader: 'second reader', review: '../outside.md' }), 'which is not in the repository'],
+      [DECLARATIONS_PATH, null, 'is missing or declares no pages'],
+      [DECLARATIONS_PATH, '{}', 'is missing or declares no pages'],
+    ] as [string, string | null, string][]) {
+      const kept = readFileSync(join(root, name), 'utf8');
+      if (content === null) rmSync(join(root, name));
+      else writeFileSync(join(root, name), content);
+      expect(lintRepository(root, base, normalizedPhrase).join('\n'), `${name}: ${content}`).toContain(why);
+      writeFileSync(join(root, name), kept);
+    }
+    expect(lintRepository(root, base, normalizedPhrase)).toEqual([]);
   });
 
   it('compares a push of several commits with the commit it replaced', () => {
