@@ -38,3 +38,7 @@ Jesse's standing approval and verified by the critic. 23 pages now. They belong 
 bars live in `../later-set/changes.json` (`guardAdditions`) and the build reads them; the build also refuses a search
 answered twice. Rebuild: `python3 -I build-theme-pages.py <repo>` (Problems: 0), then
 `python3 -I render-theme-pages.py <repo> > pages-rendered.md`.
+
+**Added 2026-12-31, round 14:** single-word pages `sickness`/`sick`/`illness` (104 rows), `curse`/`curses`/`cursed` (149),
+`cursing` (152) and `enemies`/`enemy` (400), with their leads SK1, CS1, CS2, EN2. 27 pages and 32 word-page entries now.
+Later set, not Release A. `theme-pages.json` sha256 `a65bd66c...`.

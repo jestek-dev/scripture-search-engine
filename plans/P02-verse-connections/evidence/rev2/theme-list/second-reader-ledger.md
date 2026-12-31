@@ -148,3 +148,46 @@ against approved pages (the build now does: no clash); it did not test passages 
 named (the build reports none stopped). Not tested by anyone: what these searches show on engine 0.14.0 today, except
 `how should i treat my enemies`; how each wording behaves once P01's whole-search key exists. `i hit my child`,
 `i hurt my child`, `i am a bully`, `my child is a bully`, `protection from enemies` are named as needing separate work.
+
+## Round 14 (2026-12-31): single-word pages `sickness`, `curse`, `cursing`, `enemies`. All four pass once changed; changes applied; Problems: 0.
+
+Drawn under Jesse's word rule and standing approval. The critic compared every verse in the database that prints a counted
+word with the rows of `sickness`, `curse` and `enemies` (none missing), read all 241 hard rows of `enemies`, and changed no
+file. It ruled that I may apply without another round if the build reports Problems: 0 and the counts, row 25 and last rows
+match its table. They do:
+
+| Page | Lead | Rows | Row 25 | Ends on |
+|---|---|---|---|---|
+| `sickness`, `sick`, `illness` | SK1 | 104 | 2 Timothy 4:20 | Isaiah 33:24 |
+| `curse`, `curses`, `cursed` | CS1 | 149 | Deuteronomy 30:19-20 | Revelation 22:3 |
+| `cursing` | CS2 | 152 | Deuteronomy 30:19-20 | Revelation 22:3 |
+| `enemies`, `enemy` | EN2 | 400 | Micah 7:7-8 | 1 Corinthians 15:25-26 |
+
+Main rulings (all applied; the notes of each page in `data.py` carry the reasons):
+- `sickness`: 2 Corinthians 12:7-10 third in the lead; 2 Chronicles 6:28-30 to `first`; 2 Kings 13:14 to plain (Elisha's
+  illness was no judgment); Matthew 25:41-46 low; Psalm 41:5-12. `plague` stays uncounted. Isaiah 53:3-6 may stay in `first`,
+  never cut to verse 5. John 11:1-15 stays, low, always to verse 14. Mark 16:18 off (as before).
+- `curse`: Romans 8:1-2 first and Galatians 3:10-14 second, as on CU1; Proverbs 3:33 to plain; Genesis 3:14-15 before
+  3:17-19; Jeremiah 15:10-11 and 1 Kings 21:8-13 to hard; Numbers 5:16-28 as ONE row; extents ending on mercy (1 Corinthians
+  16:22-24, Hebrews 6:7-9, 2 Kings 22:19-20), 2 Peter 2:12-15, Job 31:29-30. Off, Jesse's own kind: Job 3:1, 3:8, Jeremiah
+  20:14, 20:15. Deuteronomy 21:22-23 stays lowest, and is now barred from suicide searches with Galatians 3:13
+  (`../later-set/changes.json`).
+- `cursing`: speech first is right, and the whole `curse` page follows by the word rule. Checked by me after the changes, as
+  the critic asked: the plain and hard groups of the two pages are identical; they differ only in their leads.
+- `enemies`: lead right; nothing off. Four rows from `first` to plain (Proverbs 16:7, Psalm 41:10-12, Deuteronomy 33:26-29,
+  2 Thessalonians 3:14-15); two from hard to `first` (Psalm 31:7-8, Lamentations 3:52-58); about forty from hard to plain with
+  new extents (Solomon's prayer, accounts, laments); three from plain to hard; Romans 11:28-32; the sixteen lowest rows in a
+  given order (plunder of women, a child's death and the siege verses as low as the rows where God is called the enemy).
+
+One ruling NOT applied as given, my decision, not re-read by the critic: it asked for Micah 7:5-6 to become 7:5-7, but verse
+7 already stands in `first` as Micah 7:7-8 (its own row 25), and the build shows no verse twice. Micah 7:5-6 stays, hard.
+
+To be named to Jesse: the four verses off `curse` and `cursing`; Mark 16:18 off `sickness`; kept though close to his kinds:
+2 Chronicles 21:18-19 ("incurable disease", of King Jehoram), Jeremiah 15:10-11, Deuteronomy 21:22-23; Numbers 5:16-28 stays
+very low (some cite it in the abortion debate, a held subject; no side taken, no label on pregnancy); nothing off `enemies`;
+`plague` not counted.
+
+Not checked by the critic: how the engine displays these pages; the rows of `cursing` after about row 26 one by one (it
+relied on the `curse` page; I confirmed the two agree); whether another page shares these rows and needs the same extents
+(not checked by me either); every guard family against every row. Not tested by anyone: these words inside longer searches;
+the takeover test on both databases.
