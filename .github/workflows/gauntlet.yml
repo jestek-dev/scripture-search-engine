@@ -475,11 +475,12 @@ jobs:
 
       - name: Fetch pinned sources (cache miss)
         if: steps.sources-cache.outputs.cache-hit != 'true'
-        # A fetch failure fails the job loudly — never a silent skip. This is
-        # the step that is deterministically red until the re-pin lands.
+        # A fetch failure fails the job loudly — never a silent skip. The one
+        # source it may go on without is one recorded as removed upstream that
+        # the build does not read (pipeline/src/buildInputs.ts).
         run: |
           if ! npm run fetch:sources --workspace pipeline; then
-            echo "::error::sources unfetchable — re-pin required (docs/source-repins.md)"
+            echo "::error::a source could not be fetched. If the log says unreachable, run this job again; if it says mismatch, a reviewed re-pin is needed (docs/source-repins.md)"
             exit 1
           fi
 

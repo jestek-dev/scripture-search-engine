@@ -13,7 +13,7 @@ import { crc32 } from 'node:zlib';
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { fetchAll, fingerprintArchiveBytes } from '../scripts/fetchSources.js';
+import { askingAgain, fetchAll, fingerprintArchiveBytes } from '../scripts/fetchSources.js';
 import { readVerified } from '../src/buildArtifact.js';
 import { buildReads } from '../src/buildInputs.js';
 import { EXPOSITION_SOURCES } from '../src/expositionSources.js';
@@ -203,7 +203,7 @@ it('ends the command with an error, naming the source, when one is missing, and 
   const present = run();
   expect(present.stdout).toContain('0 fetched, 1 already present');
   expect(present.status).toBe(0);
-});
+}, 30_000); // It asks the closed port three times.
 
 it('goes on to the next source after one that nothing can supply', async () => {
   const text = Buffer.from('plain text');
@@ -269,5 +269,39 @@ describe('a source its manifest records as removed upstream', () => {
     expect(ids).toEqual(expect.arrayContaining(['web', 'tsk-text']));
     expect(ids.filter((id) => !buildReads(id))).toEqual([]);
     expect(() => readVerified({ sources: [source({ id: 'torrey' })] }, 'torrey', 'topics.jsonl')).toThrow('not listed in buildInputs.ts');
+  });
+});
+
+describe('asking again', () => {
+  const URL_ = 'https://example.invalid/a.txt';
+  const asks = (...answers: (Buffer | number | 'broken' | 'refused')[]) => {
+    const seen = { count: 0 };
+    const fetcher = ((input: string | URL | Request) => {
+      const answer = answers[seen.count++]!;
+      return served(answer === 'refused' ? {} : { [String(input)]: answer })(input);
+    }) as typeof fetch;
+    return { seen, fetcher: askingAgain(fetcher, [0, 0]) };
+  };
+
+  it('gets the file after a refused connection and one that breaks off midway', async () => {
+    const { seen, fetcher } = asks('refused', 'broken', Buffer.from('text'));
+    expect(await (await fetcher(URL_)).text()).toBe('text');
+    expect(seen.count).toBe(3);
+  });
+
+  it('gives up after three tries, with the last reason', async () => {
+    const { seen, fetcher } = asks('refused', 'refused', 'refused', Buffer.from('text'));
+    await expect(fetcher(URL_)).rejects.toThrow('ECONNREFUSED');
+    expect(seen.count).toBe(3);
+  });
+
+  it('takes an answer at its word: a status, or bytes that are not the pinned ones', async () => {
+    const status = asks(404, Buffer.from('text'));
+    expect((await status.fetcher(URL_)).status).toBe(404);
+    expect(status.seen.count).toBe(1);
+    const other = asks(Buffer.from('other'), Buffer.from('text'));
+    const pinned = { id: 'a', label: 'a', rightsClass: 'public_domain', licenseRecord: 'x', sourceUrl: URL_, sha256: sha(Buffer.from('text')), bytes: 4, maxTier: 'public_distribution' } as const;
+    expect((await fetchAll([pinned], { sources, fetcher: other.fetcher })).failures).toHaveLength(1);
+    expect(other.seen.count).toBe(1);
   });
 });

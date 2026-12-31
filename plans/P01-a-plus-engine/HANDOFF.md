@@ -11,8 +11,8 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | 3. The page paths in the engine | High | PASSED (round of 32a9fad, after Jesse's yes to F1) |
 | 4. The release database decides | High | PASSED (round 3, 1c1c596) |
 | 5. The rows | High | PASSED (round 2, 912dde3); 29 searches and Romans 6:1-2 added since (3c7844e), and the pages passed their ninth and tenth readings |
-| 6. The fetch, and release preparation | High | PASSED (round 5, 32a9fad). Torrey: Jesse said yes on 2026-12-31, and the change is made; its critic confirms it |
-| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey. Both are closed since; round 4 reads the commit that holds them |
+| 6. The fetch, and release preparation | High | PASSED (round 7, aebafbf), with Torrey as Jesse decided on 2026-12-31 (`evidence/build/reviews/item6-round6-7.md`). The retry made since is read in the same round as the sweep's last look |
+| Final sweep | | Round 3 (f7df854): both critics pass, but for F1 and Torrey. Both are closed since. Round 4 (aebafbf): both critics PASS; their minors changed the fetch once more, and both confirm on that commit |
 
 **Open RELEASE proofs:** 1.6 (`plan-lints` required on main), 4.3 (a mint run), 5.5 (outside audit of the rows, before Jesse signs), 6.4 (Torrey is decided; the fetch green in CI), 6.5 (sign, merge, mint, tag). 2.7, 3.7 and 5.4b were answered by Jesse (`AMENDMENT-A.md`).
 
@@ -37,7 +37,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
    - `verify`, on both systems: the suites, and only by one test (`gauntlet-machine-report`, which waits for the signatures). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
-   - `battery (full artifact)`, all parts: its build fetches every source, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that `Fetch pinned sources` and the build itself are green.
+   - `battery (full artifact)`, all parts: its build fetches every source, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that `Fetch pinned sources` and the build itself are green. If the fetch says `unreachable`, that is the network: run the job again.
    - `plan-lints` must be green, and is.
    Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
    Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
@@ -65,7 +65,7 @@ Not before the final sweep. Each step needs the one before it. All commands run 
    ```
    It is saved as `eval/.runs/review-packet.md`, and its SHA-256 goes into the probe approval.
 4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected. The descriptor may say so for 90 days, until 2027-03-29; after that the tests fail until a release is minted.
-5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails. It publishes nothing: the release is a draft.
+5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails. If its fetch says `unreachable`, that is the network: start it again. It publishes nothing: the release is a draft.
 6. **Descriptor:** a pull request that replaces `artifacts/content-artifact.json` with the file of that run (artifact `content-artifact-descriptor`), byte for byte. Its text is `docs/descriptor-pr-template.md`, filled in. Merge it and note the merge commit.
 7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes. With the merge commit checked out:
    ```sh
@@ -425,8 +425,18 @@ Not before the final sweep. Each step needs the one before it. All commands run 
 
 - **Jesse, 00:00 Eastern, on the decision card:** "Yes, record it as lost and go on".
 - **Made** (Item 6, deliverable 2, option (b)): `pipeline/manifests/torrey.json` records that upstream removed the file, where a copy was looked for, and what we hold. The fetch still tries the address, reports the file as lost and goes on, but only because no build step reads it: `pipeline/src/buildInputs.ts` says which sources the build reads, and the build refuses to open one that is not listed there. A source the build reads still stops everything, marked or not.
-- **Item 6 critic, round 6** (`evidence/build/reviews/item6-round6.md`), on the change before it was on this branch: PASS, four minors. J20: the record now names the Actions cache, which had held the file and was gone by 2026-10-20 (run 39505065664 says "Cache not found"; run 33930756095 of 2026-09-04 still had it). J21: a test now reads every source the build opens and holds it against the list. J22: this header, the release steps and the audit prompt say what is true now, and gate G1 names a source recorded as removed. J23: fixed before (7c92cf3).
+- **Item 6 critic, round 6** (`evidence/build/reviews/item6-round6-7.md`), on the change before it was on this branch: PASS, four minors. J20: the record now names the Actions cache, which had held the file and was gone by 2026-10-20 (run 39505065664 says "Cache not found"; run 33930756095 of 2026-09-04 still had it). J21: a test now reads every source the build opens and holds it against the list. J22: this header, the release steps and the audit prompt say what is true now, and gate G1 names a source recorded as removed. J23: fixed before (7c92cf3).
 - **Run on it:** typecheck 0; the real fetch with 17 sources present ends without an error and names Torrey, and with the record taken out ends in an error; two full builds, from the tree before and after, are the same bytes (874f5000... at `--built-at 2026-12-30T00:00:00.000Z`); pipeline suite 544 of 544 before J21's test, 16 of 16 in its file after; gauntlet red in G2 and G8 alone.
 - **Left as it is, and said to Jesse:** the weekly check that every source still answers (`sources.yml`) stays red for Torrey.
 
 **Next step:** the Item 6 critic confirms this commit; CI: `Fetch pinned sources` green in `battery`; final sweep, round 4.
+
+### 2026-12-31 00:35 Eastern: final sweep round 4 passes; the fetch asks again after a dropped connection
+
+- **Item 6 critic, round 7, and both sweep critics, round 4, on aebafbf: PASS**, no blocker, no major. Reviews: `item6-round6-7.md`, `sweep-round4-coverage.md`, `sweep-round4-regression.md`.
+- **CI on aebafbf:** `gauntlet-machine-report` is the only failing test on Windows and on Linux; browser step and byte comparison green on both. In `battery` the fetch reported Torrey as lost and went on, as meant, and then stopped on another source: one dropped connection to crosswire.org for `kd`, which served the pinned file again minutes later.
+- **J24 = SA13 = SB9, fixed:** the command asks an address up to three times when the connection fails or breaks off, never after an answer (a status, or other bytes). Three tests. The message and the workflow no longer advise a re-pin for a network fault.
+- **SA14:** the pull request's text corrected. **SA15:** the row above names the review. **SA16 and half of SB10:** taken with the status lines, when the critics confirm. **SB10, the rest:** the comment in `mint-artifact.yml` corrected.
+- **From the P02 thread:** Luke 6:29 is barred nowhere for abuse, and Galatians 3:13 only by a note for suicide. No page of this release shows either verse (every range in `answers.yaml` checked). They are taken with its next set. A near wording outside the pages can still meet them, which is the known limit.
+
+**Next step:** the three critics confirm this commit; `battery` fetches and builds in CI; then the status lines and the outside audit.

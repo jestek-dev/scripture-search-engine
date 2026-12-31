@@ -70,8 +70,8 @@ jobs:
         run: npm run verify -- --require-admit --pending-debt-ok
 
       - name: Fetch pinned sources
-        # Every manifest checksum must verify. A drifted source fails here,
-        # before any bytes exist to be reviewed.
+        # Every source the build reads must match its manifest's checksum. A
+        # drifted source fails here, before any bytes exist to be reviewed.
         run: npm run fetch:sources --workspace pipeline
 
       # The build below overwrites artifacts/content-artifact.json with the

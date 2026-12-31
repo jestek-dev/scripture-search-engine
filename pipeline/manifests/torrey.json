@@ -8,7 +8,7 @@
   "bytes": 148324,
   "upstreamRemoved": {
     "lastChecked": "2026-12-30",
-    "record": "The pinned address answered 404 on 2026-12-25, 2026-12-29 and 2026-12-30, and so did the same path on the default branch on 2026-12-29. On 2026-12-29 no copy was found in the Wayback Machine, in Software Heritage or on the maintainer's machine; the GitHub Actions cache of the sources, which once held it, was already gone on 2026-10-20. What we still hold is the part taken from the file: docs/research/torrey-topical/torrey-miller-topics.json, 311 of its 620 topics. On 2026-12-31 all 21,002 of its references were found in other copies of the 1897 book (plans/P01-a-plus-engine/evidence/build/torrey-1897-check.txt)."
+    "record": "The pinned address answered 404 on 2026-12-25, 2026-12-29 and 2026-12-30, and so did the same path on the default branch on 2026-12-29. On 2026-12-29 no copy was found in the Wayback Machine, in Software Heritage or on the maintainer's machine; the GitHub Actions cache of the sources, which once held it, was already gone on 2026-10-20. What we still hold is the part taken from the file: docs/research/torrey-topical/torrey-miller-topics.json, 311 of its 620 topics. On 2026-12-30 all 21,002 of its references were found in other copies of the 1897 book (plans/P01-a-plus-engine/evidence/build/torrey-1897-check.txt)."
   },
   "maxTier": "public_distribution",
   "derivedFrom": ["nave"],

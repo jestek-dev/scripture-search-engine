@@ -290,6 +290,28 @@ export interface FetchReport {
   readonly lost: readonly string[];
 }
 
+/**
+ * A fetcher that asks again when the connection fails or breaks off midway.
+ * An answer is never asked for twice: a status or other bytes are the host's
+ * word, and only a reviewed change settles those. One dropped connection among
+ * eighteen downloads used to end a whole CI run or mint.
+ */
+export function askingAgain(fetcher: typeof fetch, pauses: readonly number[] = [2_000, 5_000]): typeof fetch {
+  return async (input, init) => {
+    for (let tries = 0; ; tries += 1) {
+      try {
+        const response = await fetcher(input, init);
+        // Read here, so that a break midway through the bytes counts as one.
+        return response.ok ? new Response(await response.arrayBuffer(), { status: response.status }) : response;
+      } catch (error) {
+        const pause = pauses[tries];
+        if (pause === undefined) throw error;
+        await new Promise((resolve) => setTimeout(resolve, pause));
+      }
+    }
+  };
+}
+
 /** Puts every pinned source into `sources`, from the first address that serves what its manifest pins. */
 export async function fetchAll(
   manifests: readonly SourceManifest[],
@@ -392,6 +414,7 @@ async function main(): Promise<void> {
   const { fetched, cached, failures, drift, lost } = await fetchAll(manifests, {
     sources: SOURCES,
     force: process.argv.includes('--force'),
+    fetcher: askingAgain(fetch),
     say: (text) => void process.stdout.write(text),
   });
 
@@ -414,7 +437,10 @@ async function main(): Promise<void> {
   }
 
   if (failures.length > 0) {
-    process.stderr.write(`\n${failures.length} source(s) failed:\n  ${failures.join('\n  ')}\n`);
+    process.stderr.write(
+      `\n${failures.length} source(s) failed:\n  ${failures.join('\n  ')}\n` +
+        '"unreachable" is the network, after three tries: run this again. It is not a reason to re-pin.\n',
+    );
     process.exitCode = 1;
   }
 }

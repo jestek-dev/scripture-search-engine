@@ -7,6 +7,9 @@ are in /mnt/project-files/sources/torrey-1897/PROVENANCE.md):
 
   python3 -I torrey-1897-check.py ccel-ttt.xml newtopicaltextbo00torr_djvu.txt
 
+CCEL's text is probably what the lost file was made from: both double the same
+two headings. It is a second copy, not an independent witness. The scan is one.
+
 A reference counts as found when CCEL's copy has all its verses under the same
 topic. One not found there is looked up by its own line, and then by hand in the
 OCR of the 1897 scan (BY_HAND): each phrase must still be in the scan as given.
