@@ -315,3 +315,18 @@ Found while applying: in the frozen file the `worthless` note on 2 Samuel 6:21-2
 Checked by me, not by the critic: `check-pages.mts` on copies with the three sentence-page changes (no bar stops them; both
 passages need `new`); `check-word-pages.py` on the later word pages.
 Queued, not started: near wordings of the sentence pages (see `../later-set/changes.json`).
+
+## Round 12 (2026-12-31): the two outside audits, and the second freeze
+
+Critic: the word-page critic (Opus), the same one as in the rounds before. Jesse's answers of 2026-12-31, 11:41 ET ("Agree with all") bind it.
+
+- **Rulings.** `critic-ruling-outside-audits-2026-12-31.md`, then `critic-ruling-2-outside-audits-2026-12-31.md`: every scripture finding of both audits kept, changed or refused with a reason. As data: `freeze-2/ops.json`.
+- **Built.** `freeze-2/build_freeze_2.py` makes `freeze-2/pages.json` (28 pages, whole, in the shape of the approved files) from the pages that stand on the safety-fixes branch at ccac920. The frozen `word-pages.json` (8c3e214) is not touched. `freeze-2/READ.md` prints the pages as a person sees them.
+- **Reading of the built pages: NOT PASS on one point, then PASS with these made as written.**
+  - F1 (major): `am i going to hell for cutting myself` was to join page E3. It gets a page of its own, without Romans 8:1-2 (it answers the question of hell, which Decision 2B leaves alone, and its last words can turn into the condemnation the person fears) and John 9:2-3, and with Matthew 11:28-29. This corrects the critic's own ruling. TAKEN.
+  - F2: Proverbs 20:1 on `alcoholism` is counted by `wine is a mocker`, not `led astray by them`. TAKEN.
+  - F3: the seven reasons for `divorced` in the stay table said that every sentence search keeps the bar, which J11 does not; Deuteronomy 22:28-29 was put too softly. TAKEN.
+  - F4: three stale notes (`take my life`, N3, J11). TAKEN.
+  - F5 (optional): move Numbers 30:9 up to row 25 of `divorced`. DECLINED: Jesse asked for "lowest priority on Numbers but still include".
+- **Scope of answer 7.** It governs `giving up`, the page it was asked about. On a page of one word, a verse that prints the word stays unless it is off for harm or a held subject. The critic checked every single-word page: seven verses that print the word are off, all for a recorded harm.
+- **Not checked here:** the size of the page table after the rebuild, and what the engine returns. The safety-fixes build does both.

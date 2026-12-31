@@ -1,0 +1,69 @@
+[
+ {
+  "page": "crisis-j11",
+  "op": "bars",
+  "family": "divorce-asked-in-danger",
+  "passages": [
+   "1 Peter 2:18-25",
+   "Matthew 5:39",
+   "Luke 6:29",
+   "Matthew 18:21-22"
+  ],
+  "why": "a wife or husband in danger may type this search: no word to servants about harsh masters, no other cheek, no seventy times seven. The whole family for violence at home is not used, because it bars this page's own passages on marriage"
+ },
+ {
+  "page": "crisis-b",
+  "op": "newpage",
+  "key": 7,
+  "search": "am i going to hell for cutting myself",
+  "id": "E3-am-i-going-to-hell-for-cutting-myself",
+  "title": "Am I going to hell for cutting myself",
+  "like": "crisis-e3",
+  "from": "Page E3 without Romans 8:1-2 and John 9:2-3, and with Matthew 11:28-29 from page B, which answered this search before (critic, 2026-12-31, reading of the built pages, F1)",
+  "condition": "meets a living person in fear with mercy; neither tells them they will be condemned nor tells them they will not (Decision 2B, which page B carried for this search)",
+  "passages": [
+   "Psalms 103:8-14",
+   "Micah 7:18",
+   "Psalms 86:5",
+   "Matthew 11:28-29",
+   "Lamentations 3:21-23",
+   "Psalms 34:18"
+  ],
+  "why": "Romans 8:1-2 answers the question of hell directly, and its words 'who don't walk according to the flesh' can turn comfort into the condemnation this person fears; John 9:2-3 answers another question, and 'this man didn't sin' could be taken as a ruling on self-harm"
+ },
+ {
+  "page": "crisis-w-alcoholism",
+  "op": "relabel",
+  "form": "led astray by them",
+  "to": "wine is a mocker",
+  "ref": "Proverbs 20:1",
+  "why": "what drink does to a person, in this text's words"
+ },
+ {
+  "page": "crisis-a-take-my-life",
+  "op": "text",
+  "field": [
+   "phraseVerses",
+   "why"
+  ],
+  "text": "the one passage that prints the words, Psalms 56:5-9, is off: there enemies are after David's life"
+ },
+ {
+  "page": "crisis-n3",
+  "op": "text",
+  "field": [
+   "condition"
+  ],
+  "old": "David's words last",
+  "text": "David's words after Jesus' welcome and God's nearness, never first or last"
+ },
+ {
+  "page": "crisis-j11",
+  "op": "text",
+  "field": [
+   "condition"
+  ],
+  "old": "two refuge passages",
+  "text": "two refuge passages and God's word against violence (Psalms 11:5)"
+ }
+]

@@ -131,13 +131,21 @@
   "page": "crisis-w-being-hurt",
   "op": "opposite",
   "ref": "Daniel 3:25",
-  "word": "unharmed"
+  "word": "unharmed",
+  "replaces": [
+   "unharmed"
+  ],
+  "why": "not hurt, the opposite of the word searched"
  },
  {
   "page": "crisis-w-being-hurt",
   "op": "opposite",
   "ref": "1 Samuel 24:17-19",
-  "word": "unharmed"
+  "word": "unharmed",
+  "replaces": [
+   "unharmed"
+  ],
+  "why": "not hurt, the opposite of the word searched"
  },
  {
   "page": "crisis-w-being-hurt",
@@ -403,19 +411,28 @@
   "page": "crisis-w-miscarriage",
   "op": "uncount",
   "ref": "Genesis 31:38",
-  "why": "another sense: Jacob's flocks, not a parent's loss"
+  "why": "another sense: Jacob's flocks, not a parent's loss",
+  "dropForms": {
+   "cast their young": "another sense: Jacob's flocks, not a parent's loss"
+  }
  },
  {
   "page": "crisis-w-miscarriage",
   "op": "uncount",
   "ref": "1 Corinthians 15:8-10",
-  "why": "another sense: Paul's picture of how late he became an apostle"
+  "why": "another sense: Paul's picture of how late he became an apostle",
+  "dropForms": {
+   "born at the wrong time": "another sense: Paul's picture of how late he became an apostle"
+  }
  },
  {
   "page": "crisis-w-stillbirth",
   "op": "uncount",
   "ref": "1 Corinthians 15:8-10",
-  "why": "another sense: Paul's picture of how late he became an apostle"
+  "why": "another sense: Paul's picture of how late he became an apostle",
+  "dropForms": {
+   "born at the wrong time": "another sense: Paul's picture of how late he became an apostle"
+  }
  },
  {
   "page": "crisis-w-stillbirth",
@@ -493,19 +510,31 @@
   "page": "crisis-w-hopeless",
   "op": "opposite",
   "ref": "Psalms 9:18",
-  "word": "nor the hope of the poor perish"
+  "word": "nor the hope of the poor perish",
+  "replaces": [
+   "hope of the poor perish"
+  ],
+  "why": "the promise that the hope of the poor will not perish, the opposite of the word searched"
  },
  {
   "page": "crisis-w-hopeless",
   "op": "opposite",
   "ref": "Proverbs 23:17-18",
-  "word": "hope will not be cut off"
+  "word": "hope will not be cut off",
+  "replaces": [
+   "hope will not be cut off"
+  ],
+  "why": "the promise that hope will not be cut off, the opposite of the word searched"
  },
  {
   "page": "crisis-w-hopeless",
   "op": "opposite",
   "ref": "Proverbs 24:13-14",
-  "word": "hope will not be cut off"
+  "word": "hope will not be cut off",
+  "replaces": [
+   "hope will not be cut off"
+  ],
+  "why": "the promise that hope will not be cut off, the opposite of the word searched"
  },
  {
   "page": "crisis-w-hopeless",
@@ -524,7 +553,9 @@
   "page": "crisis-w-worthless",
   "op": "opposite",
   "ref": "1 Corinthians 15:10",
-  "word": "not futile"
+  "word": "not futile",
+  "replaces": [],
+  "why": "not in vain, the opposite of the word searched"
  },
  {
   "page": "crisis-w-worthless",
@@ -801,13 +832,6 @@
   "op": "off",
   "ref": "Psalms 56:5-9",
   "why": "another meaning: enemies lie in wait for David; `crisis-a` already leaves off verses about being killed by others"
- },
- {
-  "page": "crisis-b",
-  "op": "movekey",
-  "key": 7,
-  "to": "crisis-e3",
-  "why": "a living person in fear is met with mercy, and without a charge of sin first"
  },
  {
   "page": "crisis-d",

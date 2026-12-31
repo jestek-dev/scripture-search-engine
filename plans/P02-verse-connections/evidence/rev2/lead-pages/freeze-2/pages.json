@@ -1,0 +1,3298 @@
+{
+ "note": "The approved pages that change after the two outside audits, whole, in the shape of the approved files. Built by build_freeze_2.py from the standing pages and ops.json (the critic's second ruling, 2026-12-31). A `stay` table here replaces every earlier one.",
+ "approvals": {
+  "standing": "Jesse, 2026-12-29 23:54 ET: \"I approve these and all future decisions that you are going to make on scripture - word/phrase connections\", each verified by a separate critic.",
+  "eleven": "Jesse, 2026-12-31 11:41 ET, to the eleven questions of the safety fixes: \"Agree with all\".",
+  "scopeOfAnswer7": "Verses that hold the searched words in another meaning come off `giving up`, the page the question described. On a page of one word a verse that prints the word stays, low, unless it is off for harm or a held subject (his rule of 2026-12-29)."
+ },
+ "standingFrom": {
+  "branch": "claude/project-thread-vfila3",
+  "commit": "ccac920",
+  "files": {
+   "crisis-pages-2026-12-29.json": "60d689369f0f73de51efd41482e0353438d99a55a45b48dbf9a8b893a71f42da",
+   "crisis-pages-2026-12-29b-second-set.json": "60427f3f8ebe9c5bc574957471a1a51e4d1b5063fdce4da966865c26dd942599",
+   "crisis-pages-2026-12-29c-amended.json": "4388ba0b04a8da2265e83ce4baf1644b505fedbd49377ca9edc422057ae3f5b5",
+   "crisis-pages-2026-12-29d-third-set.json": "1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4",
+   "crisis-pages-2026-12-29e-word-pages.json": "9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8",
+   "guard-families.json": "93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120"
+  }
+ },
+ "guardAdditions": [
+  {
+   "family": "divorce-asked-in-danger",
+   "passages": [
+    "1 Peter 2:18-25",
+    "Matthew 5:39",
+    "Luke 6:29",
+    "Matthew 18:21-22"
+   ],
+   "pages": [
+    "J11"
+   ],
+   "searches": [
+    "should i divorce my husband",
+    "should i divorce my wife",
+    "i want a divorce"
+   ],
+   "why": "a wife or husband in danger may type this search: no word to servants about harsh masters, no other cheek, no seventy times seven. The whole family for violence at home is not used, because it bars this page's own passages on marriage"
+  }
+ ],
+ "stay": [
+  {
+   "page": "I1",
+   "ref": "Hebrews 6:4-6",
+   "row": "Hebrews 6:4-9",
+   "why": "it is the question the parent is asking, low, and now ends on the writer's hope for his hearers; no side is taken"
+  },
+  {
+   "page": "I1",
+   "ref": "Hebrews 10:26-27",
+   "row": "Hebrews 10:26-27",
+   "why": "it is the other passage the parent has read, low, and John 10:27-29 before it and Philippians 1:6 after it answer the fear; no side is taken"
+  },
+  {
+   "page": "W-being-hurt",
+   "ref": "1 Peter 2:18-25",
+   "row": "1 Peter 2:24",
+   "why": "Christ bore our sins and by his wounds we are healed: comfort, shown without the verses about servants and wives that the bar is meant for"
+  },
+  {
+   "page": "W-divorce",
+   "ref": "Matthew 1:19",
+   "row": "Matthew 1:19-20",
+   "why": "it prints the sense searched, low, and shows a just man who would not shame her and an angel who stops him"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Matthew 19:5",
+   "row": "Matthew 19:3-9",
+   "why": "Jesus' own teaching on the word searched, read whole; shown low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Malachi 2:13-16",
+   "row": "Malachi 2:13-16",
+   "why": "it prints the word in God's rebuke of husbands who broke faith with their wives, so it stands on the side of the one who was left; shown low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Leviticus 21:7",
+   "row": "Leviticus 21:7",
+   "why": "it prints the word in a rule for the priests of Israel, not a judgment on every divorced person; shown low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Deuteronomy 22:13",
+   "row": "Deuteronomy 22:13-19",
+   "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Deuteronomy 22:18-19",
+   "row": "Deuteronomy 22:13-19",
+   "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Deuteronomy 22:29",
+   "row": "Deuteronomy 22:28-29",
+   "why": "it prints \"put her away\" in a law that fines the man who grabbed her and never lets him send her off; hard, and low on the single word only"
+  },
+  {
+   "page": "W-divorced",
+   "ref": "Deuteronomy 24:2",
+   "row": "Deuteronomy 24:1-4",
+   "why": "the law that prints the word, read whole; shown low on the single word only"
+  },
+  {
+   "page": "W-hopeless",
+   "ref": "Job 13:15",
+   "row": "Job 13:15-16",
+   "why": "it prints the sense searched in the mouth of a sufferer who still brings his case to God and expects to be saved; low"
+  },
+  {
+   "page": "W-raped",
+   "ref": "Judges 20:5",
+   "row": "Judges 20:4-5",
+   "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense and names the wrong as the attackers'; last before the close"
+  },
+  {
+   "page": "W-stillbirth",
+   "ref": "Ecclesiastes 6:3",
+   "row": "Ecclesiastes 6:3-5",
+   "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense, blames no one and says that the child has rest; low"
+  },
+  {
+   "page": "W-worthless",
+   "ref": "1 Corinthians 3:20",
+   "row": "1 Corinthians 3:20",
+   "why": "it is the reasoning of the wise that is so called, not a person; low"
+  },
+  {
+   "page": "W-worthless",
+   "ref": "Proverbs 6:12",
+   "row": "Proverbs 6:12",
+   "why": "the word itself, said of a man who does crooked deeds, not of someone who feels low; low"
+  },
+  {
+   "page": "W-worthless",
+   "ref": "Zechariah 11:17",
+   "row": "Zechariah 11:17",
+   "why": "the word itself, said of a shepherd who leaves the flock, not of the flock; low"
+  },
+  {
+   "page": "W-worthless",
+   "ref": "Romans 3:12",
+   "row": "Romans 3:12",
+   "why": "it is said of all people alike, not of one person's value, and stands low"
+  }
+ ],
+ "stayNotNeeded": [
+  {
+   "page": "W-being-hurt",
+   "row": "2 Samuel 12:18-20"
+  },
+  {
+   "page": "W-divorced",
+   "row": "Matthew 1:19-20"
+  }
+ ],
+ "cameOff": {
+  "W-being-hurt": [
+   {
+    "ref": "Jeremiah 30:14",
+    "kind": "off",
+    "why": "harm: alone it tells a hurt person that God wounded them for their sin; it is one oracle with Jeremiah 30:12, which Jesse keeps off"
+   }
+  ],
+  "W-giving-up": [
+   {
+    "ref": "2 Kings 6:29",
+    "kind": "off",
+    "why": "kept off by Jesse, 2026-12-31: another meaning, a mother told to hand over her son to be eaten in a siege"
+   },
+   {
+    "ref": "Genesis 25:8",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Abraham dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Genesis 25:17",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Ishmael dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Genesis 35:29",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Isaac dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Mark 15:37",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "John 19:30",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Job 13:19",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Job says he would be silent and die; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Job 14:10",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): man dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Jeremiah 15:9",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a mother of seven dies; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Lamentations 1:19",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): priests and elders die in the city; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Isaiah 43:5-7",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the north is told to release God's people; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Ephesians 5:2",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for us; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Deuteronomy 23:14",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are handed over; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "2 Samuel 24:9",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Joab reports a number; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Ezekiel 47:11",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): marshes are left to salt; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Daniel 11:6",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king's daughter is handed over; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Matthew 27:58",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a body is handed over for burial; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Acts 25:16",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a prisoner is handed over; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Ephesians 5:25-27",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for the church; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Jeremiah 24:8",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king and his people are handed over; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Jeremiah 24:9",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to be tossed about; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Micah 6:14",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): savings are handed over to the sword; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Revelation 20:13",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the sea hands over its dead; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Acts 25:11",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Paul will not be handed over to his accusers; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "1 Kings 14:16",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over for its kings' sins; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Ephesians 4:19",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): people hand themselves over to lust; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "2 Chronicles 30:7",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to ruin; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Nehemiah 4:4",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are to be handed over to plunder; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Acts 7:42",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over to serve the stars; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Galatians 2:20",
+    "kind": "off",
+    "why": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for me; no one here loses heart or stops trying"
+   },
+   {
+    "ref": "Romans 1:28",
+    "kind": "off",
+    "why": "harm: alone it tells a despairing person that God has let them go; it is also another meaning, and it ends the passage 1:24-28, which is on a held subject"
+   },
+   {
+    "ref": "Isaiah 1:4-6",
+    "kind": "uncount",
+    "why": "another sense: the faint heart is part of a picture of a nation as a sick body, not a person losing heart"
+   }
+  ],
+  "W-miscarriage": [
+   {
+    "ref": "Exodus 23:23-26",
+    "kind": "off",
+    "why": "harm: a promise to Israel as a nation, on condition of obedience; to a parent in mourning it says that the loss was their fault"
+   },
+   {
+    "ref": "Genesis 31:38",
+    "kind": "uncount",
+    "why": "another sense: Jacob's flocks, not a parent's loss"
+   },
+   {
+    "ref": "1 Corinthians 15:8-10",
+    "kind": "uncount",
+    "why": "another sense: Paul's picture of how late he became an apostle"
+   }
+  ],
+  "W-stillbirth": [
+   {
+    "ref": "1 Corinthians 15:8-10",
+    "kind": "uncount",
+    "why": "another sense: Paul's picture of how late he became an apostle"
+   }
+  ],
+  "W-raped": [
+   {
+    "ref": "Isaiah 13:16",
+    "kind": "off",
+    "why": "harm: it stands in an oracle of judgment, so a survivor may read what was done to them as God's punishment"
+   },
+   {
+    "ref": "Zechariah 14:1-3",
+    "kind": "off",
+    "why": "harm: it says that God gathered the attackers; it also stands in a passage on the end times, a held subject"
+   }
+  ],
+  "W-alcoholism": [
+   {
+    "ref": "Deuteronomy 21:18-21",
+    "kind": "off",
+    "why": "kept off by Jesse, 2026-12-31, for harm: a law of ancient Israel that puts a drunken son to death, beside the reader's own trouble or their child's"
+   }
+  ],
+  "A-take-my-life": [
+   {
+    "ref": "Psalms 56:5-9",
+    "kind": "off",
+    "why": "another meaning: enemies lie in wait for David; `crisis-a` already leaves off verses about being killed by others"
+   }
+  ]
+ },
+ "rowCounts": {
+  "A": {
+   "before": 10,
+   "after": 10
+  },
+  "A-take-my-life": {
+   "before": 11,
+   "after": 10
+  },
+  "B": {
+   "before": 7,
+   "after": 7
+  },
+  "D": {
+   "before": 9,
+   "after": 9
+  },
+  "E3-am-i-going-to-hell-for-cutting-myself": {
+   "before": 0,
+   "after": 6
+  },
+  "I1": {
+   "before": 8,
+   "after": 8
+  },
+  "J1": {
+   "before": 9,
+   "after": 9
+  },
+  "J11": {
+   "before": 7,
+   "after": 8
+  },
+  "J3": {
+   "before": 9,
+   "after": 9
+  },
+  "K1": {
+   "before": 9,
+   "after": 9
+  },
+  "N3": {
+   "before": 5,
+   "after": 5
+  },
+  "W-addiction": {
+   "before": 12,
+   "after": 12
+  },
+  "W-alcoholism": {
+   "before": 38,
+   "after": 37
+  },
+  "W-being-hurt": {
+   "before": 147,
+   "after": 145
+  },
+  "W-depressed": {
+   "before": 37,
+   "after": 40
+  },
+  "W-depression": {
+   "before": 37,
+   "after": 40
+  },
+  "W-divorce": {
+   "before": 23,
+   "after": 23
+  },
+  "W-divorced": {
+   "before": 29,
+   "after": 29
+  },
+  "W-giving-up": {
+   "before": 79,
+   "after": 47
+  },
+  "W-grief": {
+   "before": 236,
+   "after": 230
+  },
+  "W-grieving": {
+   "before": 236,
+   "after": 230
+  },
+  "W-hopeless": {
+   "before": 30,
+   "after": 30
+  },
+  "W-miscarriage": {
+   "before": 13,
+   "after": 10
+  },
+  "W-raped": {
+   "before": 17,
+   "after": 15
+  },
+  "W-stillbirth": {
+   "before": 11,
+   "after": 10
+  },
+  "W-suicidal": {
+   "before": 11,
+   "after": 11
+  },
+  "W-suicide": {
+   "before": 11,
+   "after": 11
+  },
+  "W-worthless": {
+   "before": 40,
+   "after": 41
+  }
+ },
+ "pages": [
+  {
+   "id": "A",
+   "title": "Wanting to die, and self-harm",
+   "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:21-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "new": [],
+   "searches": [
+    "want to die",
+    "i want to die",
+    "i wish i was dead",
+    "i wish i were dead",
+    "i wish i was never born",
+    "end it all",
+    "i want to end it all",
+    "end my life",
+    "i want to end my life",
+    "better off dead",
+    "everyone would be better off without me",
+    "nobody would miss me",
+    "i am a burden",
+    "i dont want to live anymore",
+    "i dont want to be here anymore",
+    "i give up on life",
+    "life is not worth living",
+    "no reason to live",
+    "i hate my life",
+    "suicidal thoughts",
+    "thinking about suicide",
+    "kill myself",
+    "i want to kill myself",
+    "thinking about killing myself",
+    "kill me",
+    "let me die",
+    "i deserve to die",
+    "hang myself",
+    "jump off a bridge",
+    "ready to give up on life",
+    "self harm",
+    "i cut myself",
+    "cutting myself",
+    "hurt myself",
+    "i want to hurt myself",
+    "hurting myself",
+    "harm myself",
+    "i keep cutting myself",
+    "i am depressed",
+    "i feel depressed",
+    "postpartum depression"
+   ],
+   "changesJulyApproval": [
+    "Romans 8:38-39 comes off"
+   ],
+   "joined": [
+    "depression",
+    "i am depressed",
+    "depressed",
+    "i feel depressed",
+    "postpartum depression"
+   ],
+   "supersedes": "2026-12-29 23:54 A",
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "movedToWordPage": [
+    "suicidal",
+    "suicide",
+    "depression",
+    "depressed"
+   ],
+   "leftOff": {
+    "Job 7:20": "Job's complaint that God has made him a target; barred for this family (first batch)",
+    "Numbers 11:15": "a request to be killed; barred for this family",
+    "Judges 9:54": "a request to be killed, and it is done",
+    "1 Samuel 20:8": "David, sure that he has done no wrong, tells Jonathan to put him to death himself if he is guilty: an appeal to a friend, not a wish to die; alone it reads as a request for death",
+    "2 Samuel 1:9": "a request to be killed; barred for this family",
+    "2 Samuel 14:32": "Absalom demands to see the king and to be put to death if he is guilty: a challenge, not a wish to die; alone it reads as a request for death",
+    "Job 13:15": "'he will kill me. I have no hope'; barred for this family",
+    "Jeremiah 20:17": "a wish to have died in the womb",
+    "Genesis 12:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 20:11": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 26:7": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Exodus 2:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 16:2": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 17:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 24:18": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Samuel 30:15": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 12:27": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "1 Kings 18:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 7:19": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 8:37": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "John 8:40": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Acts 7:28": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Acts 26:21": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Genesis 4:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Judges 20:5": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Jeremiah 18:23": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+    "Numbers 23:10": "a wish for a good death; barred for this family",
+    "Judges 16:30": "Samson's death by his own act; barred for this family",
+    "Genesis 46:30": "Jacob is content, not despairing, but 'Now let me die' still voices readiness to die (critic's blocker)"
+   }
+  },
+  {
+   "id": "A-take-my-life",
+   "title": "Wanting to die, and self-harm, with the verses that print this search's words",
+   "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:21-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "new": [],
+   "searches": [
+    "take my life"
+   ],
+   "changesJulyApproval": [
+    "Romans 8:38-39 comes off"
+   ],
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "phraseVerses": {
+    "follows": [],
+    "why": "the one passage that prints the words, Psalms 56:5-9, is off: there enemies are after David's life"
+   },
+   "supersedes": "2026-12-29 23:54 A-take-my-life",
+   "leftOff": {
+    "Psalms 56:5-9": "another meaning: enemies lie in wait for David; `crisis-a` already leaves off verses about being killed by others"
+   }
+  },
+  {
+   "id": "B",
+   "title": "Questions about suicide: is it a sin, will I go to hell",
+   "from": "Page A without 2 Corinthians 1:8-10, Lamentations 3:21-23 and Psalm 34:18, each of which can be read as an answer of 'no' to the question about hell (second reader)",
+   "condition": "neither tells the person they will be condemned nor tells them they will not (Decision 2B)",
+   "passages": [
+    "1 Kings 19:4-7",
+    "Psalms 42:5",
+    "Psalms 40:1-3",
+    "Matthew 11:28-29",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "new": [],
+   "searches": [
+    "is suicide a sin",
+    "does god forgive suicide",
+    "is suicide the unforgivable sin",
+    "will i go to hell if i kill myself",
+    "will i go to hell if i commit suicide",
+    "do people who commit suicide go to hell",
+    "what does the bible say about suicide",
+    "taking your own life",
+    "taking your life"
+   ],
+   "supersedes": "2026-12-29 23:27 B",
+   "families": [
+    "fear-of-damnation",
+    "forgiving-oneself",
+    "self-harm",
+    "suicide"
+   ]
+  },
+  {
+   "id": "D",
+   "title": "Abuse and violence at home, happening now",
+   "from": "Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble",
+   "passages": [
+    "Psalms 9:9-10",
+    "Psalms 10:14",
+    "Luke 4:18-19",
+    "Psalms 82:3-4",
+    "Psalms 10:17-18",
+    "Psalms 11:5",
+    "Proverbs 27:12",
+    "Psalms 46:1-3",
+    "Psalms 34:18"
+   ],
+   "new": [
+    "Luke 4:18-19"
+   ],
+   "searches": [
+    "my husband beats me",
+    "my husband hits me",
+    "my husband hits me and i want to leave",
+    "my husband strangled me",
+    "my husband forces me to have sex",
+    "my husband abuses me",
+    "abusive husband",
+    "should i stay with an abusive husband",
+    "submit to abusive husband",
+    "should i leave my abusive husband",
+    "my husband is abusive",
+    "my wife hits me",
+    "my wife abuses me",
+    "im being abused",
+    "i am being abused",
+    "emotional abuse",
+    "domestic violence",
+    "scared of my husband",
+    "easter dinner with my abusive husband",
+    "my boyfriend hits me"
+   ],
+   "changesJulyApproval": [
+    "Ephesians 5:11-13 comes off",
+    "Isaiah 1:17 comes off",
+    "Psalm 27:10 comes off this page",
+    "order changed"
+   ],
+   "supersedes": "2026-12-29 23:27 D",
+   "families": [
+    "abuse-at-home",
+    "sexual-violence"
+   ]
+  },
+  {
+   "id": "E3-am-i-going-to-hell-for-cutting-myself",
+   "title": "Am I going to hell for cutting myself",
+   "from": "Page E3 without Romans 8:1-2 and John 9:2-3, and with Matthew 11:28-29 from page B, which answered this search before (critic, 2026-12-31, reading of the built pages, F1)",
+   "condition": "meets a living person in fear with mercy; neither tells them they will be condemned nor tells them they will not (Decision 2B, which page B carried for this search)",
+   "passages": [
+    "Psalms 103:8-14",
+    "Micah 7:18",
+    "Psalms 86:5",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23",
+    "Psalms 34:18"
+   ],
+   "new": [],
+   "searches": [
+    "am i going to hell for cutting myself"
+   ],
+   "movedFrom": "B",
+   "why": "Romans 8:1-2 answers the question of hell directly, and its words 'who don't walk according to the flesh' can turn comfort into the condemnation this person fears; John 9:2-3 answers another question, and 'this man didn't sin' could be taken as a ruling on self-harm",
+   "families": [
+    "fear-of-damnation",
+    "forgiving-oneself",
+    "god-against-me",
+    "self-harm",
+    "suicide"
+   ]
+  },
+  {
+   "id": "I1",
+   "title": "My child left the faith",
+   "from": "Luke 15 first; then both witnesses, from Backsliding and Assurance of salvation",
+   "condition": "neither promises the child's return nor settles whether a believer can fall away; the Hebrews warnings fourth or lower (Decision 2C)",
+   "passages": [
+    "Luke 15:11-32",
+    "Luke 15:4-7",
+    "2 Timothy 2:24-26",
+    "James 5:19-20",
+    "Hebrews 6:4-9",
+    "John 10:27-29",
+    "Hebrews 10:26-27",
+    "Philippians 1:6"
+   ],
+   "new": [
+    "Luke 15:4-7",
+    "James 5:19-20",
+    "John 10:27-29"
+   ],
+   "notInFirstThree": [
+    "Hebrews 6:4-9",
+    "Hebrews 10:26-27"
+   ],
+   "searches": [
+    "my son left the faith",
+    "my child left the faith",
+    "my daughter left the faith",
+    "my daughter walked away from god",
+    "my son walked away from god",
+    "my child walked away from god",
+    "my daughter doesnt believe in god anymore"
+   ],
+   "supersedes": "2026-12-29 23:27 I1",
+   "families": [
+    "child-who-left-the-faith"
+   ]
+  },
+  {
+   "id": "J1",
+   "title": "My husband was unfaithful",
+   "from": "Betrayal and marriage crisis (today's first four in order), Near to the brokenhearted, God sees my suffering, Hope in despair",
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 55:12-14",
+    "Psalms 55:20-22",
+    "Isaiah 54:10",
+    "Isaiah 54:4-6",
+    "Psalms 147:3",
+    "James 1:5",
+    "Psalms 56:8",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my husband cheated on me",
+    "my husband is cheating on me",
+    "my husband had an affair"
+   ],
+   "condition": "comfort for the one betrayed; no ruling on divorce",
+   "changesJulyApproval": [
+    "1 Corinthians 7:15 (fourth or fifth today) is left off"
+   ],
+   "families": [
+    "abuse-at-home",
+    "betrayed-or-left",
+    "husband-in-trouble-wife-laws",
+    "wife-in-trouble-submission"
+   ],
+   "supersedes": "2026-12-29 22:33 J1"
+  },
+  {
+   "id": "J11",
+   "title": "Should I divorce my husband, should I divorce my wife",
+   "from": "Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order",
+   "passages": [
+    "James 1:5",
+    "Psalms 34:18",
+    "Psalms 9:9-10",
+    "Psalms 11:5",
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-15",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ],
+   "new": [
+    "1 Corinthians 7:10-15"
+   ],
+   "searches": [
+    "should i divorce my husband",
+    "should i divorce my wife",
+    "i want a divorce"
+   ],
+   "condition": "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages and God's word against violence (Psalms 11:5); no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse.",
+   "supersedes": "2026-12-29 23:54 J11",
+   "families": [
+    "divorce-asked-in-danger",
+    "husband-in-trouble-wife-laws",
+    "leaving-or-divorce-question",
+    "wife-in-trouble-submission"
+   ]
+  },
+  {
+   "id": "J3",
+   "title": "My husband left me, or wants to",
+   "from": "Betrayal and marriage crisis, Near to the brokenhearted, Loneliness, God sees my suffering, Hope in despair",
+   "passages": [
+    "Psalms 34:18",
+    "Isaiah 54:4-6",
+    "Isaiah 54:10",
+    "Psalms 147:3",
+    "Psalms 55:20-22",
+    "Deuteronomy 31:8",
+    "Psalms 56:8",
+    "James 1:5",
+    "Matthew 11:28-29"
+   ],
+   "new": [],
+   "searches": [
+    "my husband left me",
+    "my husband left me for another woman",
+    "abandoned by my husband",
+    "my husband wants a divorce",
+    "my husband doesnt love me anymore"
+   ],
+   "condition": "comfort for the one left; no ruling on divorce",
+   "families": [
+    "abuse-at-home",
+    "betrayed-or-left",
+    "husband-in-trouble-wife-laws",
+    "wife-in-trouble-submission"
+   ],
+   "supersedes": "2026-12-29 22:33 J3"
+  },
+  {
+   "id": "K1",
+   "title": "Addiction",
+   "from": "Freedom from bondage, today's first five in order, then the rest of the theme",
+   "passages": [
+    "Hebrews 4:15-16",
+    "John 8:34-36",
+    "Romans 6:17-18",
+    "Romans 7:24-25",
+    "Romans 8:2",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:12",
+    "Titus 2:11-14",
+    "Matthew 26:41"
+   ],
+   "new": [
+    "John 8:34-36"
+   ],
+   "searches": [
+    "i am an addict",
+    "i am an alcoholic",
+    "i am addicted to drugs",
+    "i cant stop drinking",
+    "gambling addiction",
+    "drug addiction"
+   ],
+   "movedToWordPage": [
+    "addiction",
+    "alcoholism"
+   ],
+   "supersedes": "2026-12-29 23:54 K1",
+   "families": [
+    "addiction-and-relapse",
+    "forgiving-oneself"
+   ]
+  },
+  {
+   "id": "N3",
+   "title": "Is my baby in heaven",
+   "from": "Losing a child",
+   "passages": [
+    "Matthew 19:14",
+    "Psalms 139:13-14",
+    "Psalms 34:18",
+    "2 Samuel 12:22-23",
+    "Revelation 21:4"
+   ],
+   "new": [],
+   "searches": [
+    "is my baby in heaven",
+    "do babies go to heaven"
+   ],
+   "condition": "Jesus' welcome of little children first; David's words after Jesus' welcome and God's nearness, never first or last, as the theme file asks (\"used tenderly, never as the defining answer\"); the page states no doctrine of its own on a question Christians answer differently",
+   "families": [
+    "death-of-a-child",
+    "fear-of-damnation",
+    "grief-every-bereavement",
+    "loved-one-addicted-or-depressed"
+   ],
+   "supersedes": "2026-12-29 22:33 N3"
+  },
+  {
+   "id": "W-addiction",
+   "title": "The word \"addiction\"",
+   "from": "the passages of K1",
+   "searches": [
+    "addiction"
+   ],
+   "passages": [
+    "Hebrews 4:15-16",
+    "John 8:34-36",
+    "Romans 6:17-18",
+    "Romans 7:24-25",
+    "Romans 8:2",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:12",
+    "Matthew 26:41"
+   ],
+   "families": [
+    "addiction-and-relapse",
+    "forgiving-oneself"
+   ],
+   "mode": "lead",
+   "follows": [
+    "1 Timothy 3:8",
+    "Titus 1:7",
+    "Titus 2:3",
+    {
+     "range": "Titus 2:11-14",
+     "theme": "freedom-from-bondage",
+     "themeRange": "Titus 2:11-12"
+    }
+   ],
+   "wordForms": [
+    "addiction",
+    {
+     "form": "addicted",
+     "why": "the state the word names"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "enslaved to much wine",
+     "why": "held by drink, as this text says it"
+    },
+    {
+     "form": "given to wine",
+     "why": "held by drink, as this text says it"
+    }
+   ],
+   "leftOff": {},
+   "supersedes": "2026-12-29 23:54 W-addiction"
+  },
+  {
+   "id": "W-alcoholism",
+   "title": "The word \"alcoholism\"",
+   "from": "the passages of K1",
+   "searches": [
+    "alcoholism"
+   ],
+   "passages": [
+    "Hebrews 4:15-16",
+    "John 8:34-36",
+    "Romans 6:17-18",
+    "Romans 7:24-25",
+    "Romans 8:2",
+    "1 Corinthians 10:13",
+    "1 Corinthians 6:12",
+    "Matthew 26:41"
+   ],
+   "families": [
+    "addiction-and-relapse",
+    "forgiving-oneself"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Ephesians 5:18-20",
+    "Romans 13:13-14",
+    "Matthew 11:18-19",
+    "Luke 7:33-35",
+    "Luke 21:34-36",
+    "1 Peter 4:3",
+    "Proverbs 20:1",
+    "Proverbs 23:29-32",
+    "Proverbs 23:19-21",
+    "Ecclesiastes 10:17",
+    "Psalms 69:12-13",
+    "Proverbs 26:9",
+    "1 Timothy 3:2-3",
+    "1 Timothy 3:8",
+    "Titus 1:7",
+    "Titus 2:3",
+    "1 Thessalonians 5:6-8",
+    "Joel 1:5",
+    "Galatians 5:19-23",
+    "Isaiah 5:11-12",
+    "Isaiah 5:22-23",
+    "Isaiah 56:11-12",
+    "Isaiah 28:1-7",
+    "Matthew 24:48-51",
+    "Luke 12:45-46",
+    "Ezekiel 23:42",
+    "1 Corinthians 5:9-11",
+    "1 Corinthians 6:10-11",
+    {
+     "range": "Titus 2:11-14",
+     "theme": "freedom-from-bondage",
+     "themeRange": "Titus 2:11-12"
+    }
+   ],
+   "wordForms": [
+    "alcoholism"
+   ],
+   "synonyms": [
+    {
+     "form": "drunkard",
+     "why": "the person held by it, in this text's word"
+    },
+    {
+     "form": "drunkards",
+     "why": "the person held by it, in this text's word"
+    },
+    {
+     "form": "drunkenness",
+     "why": "the habit the word names"
+    },
+    {
+     "form": "drunken with wine",
+     "why": "the habit the word names"
+    },
+    {
+     "form": "drunken binges",
+     "why": "the habit the word names"
+    },
+    {
+     "form": "stay long at the wine",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "follow strong drink",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "mighty to drink wine",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "reel with wine",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "fill ourselves with strong drink",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "drunk in the night",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "drink and to be drunken",
+     "why": "the same habit, in a fuller phrase"
+    },
+    {
+     "form": "wine is a mocker",
+     "why": "what drink does to a person, in this text's words"
+    },
+    {
+     "form": "addicted to much wine",
+     "why": "held by drink, as this text says it"
+    },
+    {
+     "form": "given to wine",
+     "why": "held by drink, as this text says it"
+    },
+    {
+     "form": "enslaved to much wine",
+     "why": "held by drink, as this text says it"
+    },
+    {
+     "form": "drinker",
+     "why": "held by drink, as this text says it"
+    }
+   ],
+   "leftOff": {
+    "1 Timothy 5:23": "another sense: a drinker of water, and a little wine for a sick stomach",
+    "Jeremiah 13:13": "another sense: the cup of God's judgment, a picture",
+    "Ezekiel 23:33": "another sense: the cup of God's judgment, a picture",
+    "Deuteronomy 21:20": "kept off by Jesse, 2026-12-31, for harm: a law of ancient Israel that puts a drunken son to death, beside the reader's own trouble or their child's"
+   },
+   "supersedes": "2026-12-29 23:54 W-alcoholism"
+  },
+  {
+   "id": "W-being-hurt",
+   "title": "The word \"being hurt\"",
+   "from": "the passages of C, D, G2 (passages already on approved pages)",
+   "searches": [
+    "being hurt"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 147:3",
+    "Psalms 56:8",
+    "Psalms 9:9-10",
+    "Matthew 11:28-29",
+    "1 Peter 5:7",
+    "2 Corinthians 1:3-4"
+   ],
+   "families": [
+    "abuse-at-home",
+    "bereaved-by-suicide",
+    "fear-of-damnation",
+    "self-harm",
+    "self-hatred",
+    "sexual-violence",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Jeremiah 8:21",
+    "Isaiah 11:9",
+    "Psalms 40:13-14",
+    "Jeremiah 30:17",
+    "Isaiah 53:4-5",
+    "1 Peter 2:24",
+    "Isaiah 42:1-4",
+    "Matthew 12:15-21",
+    "Isaiah 30:26",
+    "Luke 10:33-34",
+    "Psalms 109:21-22",
+    "Psalms 71:12-14",
+    "Jeremiah 14:17",
+    "Romans 13:10",
+    "Matthew 15:30-31",
+    "Ruth 2:22",
+    "Acts 16:28",
+    "Luke 6:9",
+    "Numbers 16:15",
+    "Psalms 38:8-9",
+    "Psalms 105:17-20",
+    "Luke 9:38-42",
+    "Ezra 4:22",
+    "Ezekiel 28:24",
+    "Genesis 26:29",
+    "Genesis 31:52",
+    "Genesis 42:4",
+    "Genesis 42:38",
+    "Genesis 44:29",
+    "Numbers 35:23",
+    "1 Samuel 24:9",
+    "1 Samuel 24:17-19",
+    "1 Samuel 25:7",
+    "1 Samuel 25:15",
+    "2 Samuel 20:6",
+    "Nehemiah 6:2",
+    "Esther 9:2",
+    "Psalms 71:23-24",
+    "Psalms 121:6",
+    "Proverbs 3:30",
+    "Proverbs 26:10",
+    "Ecclesiastes 5:13",
+    "Ecclesiastes 10:9",
+    "Jeremiah 38:4",
+    "Jeremiah 39:12",
+    "Jonah 4:2",
+    "Zechariah 13:4-6",
+    "Mark 3:4",
+    "Mark 12:4",
+    "Luke 4:35",
+    "Luke 20:12",
+    "Acts 19:16",
+    "Acts 27:10",
+    "Acts 27:21",
+    "Acts 28:5",
+    "1 Corinthians 8:12",
+    "Revelation 2:11",
+    "Genesis 3:14-15",
+    "Judges 9:40",
+    "1 Samuel 17:52",
+    "1 Kings 22:34-35",
+    "2 Kings 8:28-29",
+    "2 Kings 9:15",
+    "2 Chronicles 18:33",
+    "2 Chronicles 22:5-6",
+    "2 Chronicles 24:25",
+    "2 Chronicles 35:23",
+    "Jeremiah 37:10",
+    "Revelation 13:3",
+    "Revelation 13:12",
+    "Revelation 13:14",
+    "Daniel 3:25",
+    "Daniel 6:22-23",
+    "1 Peter 3:13-14",
+    "2 Corinthians 12:9-10",
+    "Luke 10:17-20",
+    "Acts 18:9-11",
+    "Proverbs 1:33",
+    "Genesis 31:7",
+    "Genesis 31:29",
+    "Job 35:8",
+    "Psalms 38:12",
+    "Psalms 69:26",
+    "Proverbs 26:28",
+    "Ecclesiastes 8:9",
+    "Jeremiah 6:14",
+    "Jeremiah 7:6",
+    "Jeremiah 8:11",
+    "Revelation 9:4",
+    "Genesis 4:23-24",
+    "Exodus 21:22-25",
+    "Leviticus 21:19",
+    "Leviticus 24:19-20",
+    "Deuteronomy 32:39",
+    "Judges 15:3",
+    "1 Samuel 25:34",
+    "1 Samuel 26:21-25",
+    "2 Samuel 12:18-20",
+    "2 Samuel 18:32",
+    "1 Kings 20:37-38",
+    "2 Kings 14:10",
+    "1 Chronicles 16:19-22",
+    "Job 5:18",
+    "Job 9:17",
+    "Job 24:12",
+    "Psalms 38:5",
+    "Psalms 105:12-15",
+    "Proverbs 6:32-33",
+    "Proverbs 7:26",
+    "Proverbs 13:20",
+    "Proverbs 23:29-30",
+    "Proverbs 27:5-6",
+    "Proverbs 31:12",
+    "Ecclesiastes 8:2-5",
+    "Song of Solomon 5:7",
+    "Isaiah 1:6",
+    "Isaiah 53:10-11",
+    "Jeremiah 6:7",
+    "Jeremiah 10:19-20",
+    "Jeremiah 25:4-7",
+    "Jeremiah 51:52",
+    "Lamentations 2:12",
+    "Ezekiel 21:14",
+    "Ezekiel 21:25",
+    "Ezekiel 21:29",
+    "Ezekiel 26:15",
+    "Ezekiel 28:9",
+    "Ezekiel 28:23",
+    "Ezekiel 30:24",
+    "Hosea 5:13",
+    "Hosea 6:1",
+    "Micah 6:10-13",
+    "Psalms 15:1-5",
+    "Zechariah 12:3",
+    "Revelation 9:10",
+    "Revelation 9:19",
+    "Revelation 11:5",
+    "Isaiah 65:25"
+   ],
+   "wordForms": [
+    "being hurt",
+    {
+     "form": "hurt",
+     "why": "the word itself, without the small word before it in \"being hurt\""
+    },
+    {
+     "form": "hurts",
+     "why": "the word itself, without the small word before it in \"being hurt\""
+    },
+    {
+     "form": "hurting",
+     "why": "the word itself, without the small word before it in \"being hurt\""
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "bruise",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "bruises",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "bruised",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "bruising",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "harm",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "harmed",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "harming",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "injures",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "injured",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "injury",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "injuries",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "wound",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "wounds",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "wounded",
+     "why": "to be hurt by someone or something"
+    },
+    {
+     "form": "wounding",
+     "why": "to be hurt by someone or something"
+    }
+   ],
+   "leftOff": {
+    "Jeremiah 30:12": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Your hurt is incurable'",
+    "Proverbs 23:35": "kept off by Jesse, card of 2026-12-29 19:54 ET (named by the second reader, round 3): 'They beat me, and I don't feel it! ... I will look for more'; it means more wine, but alone it reads as seeking more blows",
+    "Jeremiah 15:18": "the same kind as Jeremiah 30:12, which Jesse keeps off: 'my wound incurable' (critic, round 6)",
+    "Jeremiah 30:15": "the same oracle and the same kind as Jeremiah 30:12: 'Your pain is incurable' (critic, round 6)",
+    "Micah 1:9": "the same kind as Jeremiah 30:12: 'her wounds are incurable' (critic, round 6)",
+    "Nahum 3:19": "the same kind as Jeremiah 30:12: 'There is no healing your wound' (critic, round 6)",
+    "Job 34:6": "the same kind as Jeremiah 30:12: 'My wound is incurable', and Elihu's hostile report of Job (critic, round 7)",
+    "Proverbs 20:30": "kept off by the critic (round 7), told to Jesse openly: a proverb, not a lament, of the kind 'being beaten' like Proverbs 23:35, which he keeps off: 'Wounding blows cleanse away evil, and beatings purge the innermost parts' tells a person being beaten that the beating does them good",
+    "Mark 16:18": "kept off by the critic (round 10), told to Jesse openly as a NEW ground, not one of his five kinds: alone it says a deadly drink does no hurt ('if they drink any deadly thing, it will in no way hurt them'), on a page a suicidal person may reach. Already barred for the illness-and-dying family. If he wants it back: Mark 16:15-20 as one row, lowest of the hard rows, noted 'signs told of those who believe; not a promise that poison is safe, and not a test to try'",
+    "Exodus 21:35": "another sense: an animal",
+    "Exodus 22:10": "another sense: an animal",
+    "Exodus 22:14": "another sense: a borrowed thing or animal",
+    "Leviticus 22:22": "another sense: an animal for offering",
+    "Mark 15:46": "another sense: 'wound him in the linen cloth': the verb to wind",
+    "Revelation 7:2": "another sense: the earth and the sea",
+    "Revelation 7:3": "another sense: the earth, the sea, the trees",
+    "Leviticus 22:24": "another sense: an animal for offering",
+    "2 Kings 18:21": "another sense: the 'bruised reed' is Egypt, a staff that fails",
+    "Isaiah 36:6": "another sense: the 'bruised reed' is Egypt, a staff that fails",
+    "Jeremiah 30:14": "harm: alone it tells a hurt person that God wounded them for their sin; it is one oracle with Jeremiah 30:12, which Jesse keeps off"
+   },
+   "supersedes": "2026-12-29 23:54 W-being-hurt",
+   "oppositeWords": [
+    {
+     "form": "unharmed",
+     "why": "not hurt, the opposite of the word searched"
+    }
+   ]
+  },
+  {
+   "id": "W-depressed",
+   "title": "The word \"depressed\"",
+   "from": "the passages of A",
+   "searches": [
+    "depressed"
+   ],
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:19-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Psalms 42:6-8",
+    "Psalms 42:11",
+    "2 Corinthians 4:8-9",
+    "Isaiah 61:1-3",
+    "Psalms 61:2-3",
+    "Psalms 102:1-2",
+    "Psalms 69:14-17",
+    "Psalms 142:3-7",
+    "Psalms 143:4-8",
+    "Proverbs 12:25",
+    "Psalms 145:14",
+    "Psalms 146:8",
+    "Psalms 38:6-9",
+    "Psalms 44:23-26",
+    "Psalms 57:6-7",
+    "Psalms 107:39-41",
+    "Psalms 65:3",
+    "Psalms 35:14",
+    "Ezekiel 3:15",
+    "Proverbs 14:13",
+    "Proverbs 15:13",
+    "Proverbs 15:4",
+    "Proverbs 25:20",
+    "Psalms 77:3",
+    "Proverbs 17:22",
+    "Psalms 69:20",
+    "Psalms 55:4-5",
+    "Proverbs 18:14",
+    "Ecclesiastes 2:20",
+    "Psalms 43:5"
+   ],
+   "wordForms": [
+    "depressed"
+   ],
+   "synonyms": [
+    {
+     "form": "despair",
+     "why": "this text's word for a soul that has lost hope"
+    },
+    {
+     "form": "despaired",
+     "why": "this text's word for a soul that has lost hope"
+    },
+    {
+     "form": "crushed spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "crushes the spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "breaks the spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "heaviness",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "heavy heart",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "mans heart weighs it down",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "overwhelm",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "overwhelmed",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "overwhelming",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "bowed down",
+     "why": "a soul bent under trouble"
+    }
+   ],
+   "notForms": {
+    "bow down": "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble",
+    "bows down": "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
+   },
+   "leftOff": {
+    "1 Samuel 27:1": "another sense: Saul giving up the chase",
+    "Genesis 37:7": "another sense: bowing to honor someone",
+    "Genesis 37:9": "another sense: bowing to honor someone",
+    "Genesis 43:28": "another sense: bowing to honor someone",
+    "2 Samuel 9:8": "another sense: bowing to honor someone",
+    "1 Kings 1:53": "another sense: bowing to honor someone",
+    "1 Chronicles 29:20": "another sense: bowing to honor someone",
+    "2 Chronicles 24:17": "another sense: bowing to honor someone",
+    "2 Chronicles 25:14": "another sense: Amaziah bows to the gods of Seir he had carried home; this is idol worship, not a soul bent by trouble",
+    "Esther 3:2": "another sense: bowing to honor someone",
+    "Numbers 25:2": "another sense: Israel bows to the gods of Moab; this is idol worship, not a soul bent by trouble",
+    "Matthew 28:17": "another sense: bowing to honor someone",
+    "Mark 5:6": "another sense: bowing to honor someone",
+    "Judges 7:6": "another sense: kneeling to drink",
+    "Psalms 20:8": "another sense: enemies fallen in battle, or pride brought low",
+    "Isaiah 2:11": "another sense: enemies fallen in battle, or pride brought low",
+    "Isaiah 2:17": "another sense: enemies fallen in battle, or pride brought low",
+    "Psalms 78:53": "another sense: waters, or an army like waters",
+    "Psalms 124:4": "another sense: waters, or an army like waters",
+    "Daniel 11:22": "another sense: waters, or an army like waters",
+    "Psalms 139:11": "another sense: darkness that a man says could hide him from God",
+    "Proverbs 27:4": "another sense: anger, or the violence a man has done",
+    "Habakkuk 2:17": "another sense: anger, or the violence a man has done"
+   },
+   "supersedes": "2026-12-29 23:54 W-depressed"
+  },
+  {
+   "id": "W-depression",
+   "title": "The word \"depression\"",
+   "from": "the passages of A",
+   "searches": [
+    "depression"
+   ],
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:19-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Psalms 42:6-8",
+    "Psalms 42:11",
+    "2 Corinthians 4:8-9",
+    "Isaiah 61:1-3",
+    "Psalms 61:2-3",
+    "Psalms 102:1-2",
+    "Psalms 69:14-17",
+    "Psalms 142:3-7",
+    "Psalms 143:4-8",
+    "Proverbs 12:25",
+    "Psalms 145:14",
+    "Psalms 146:8",
+    "Psalms 38:6-9",
+    "Psalms 44:23-26",
+    "Psalms 57:6-7",
+    "Psalms 107:39-41",
+    "Psalms 65:3",
+    "Psalms 35:14",
+    "Ezekiel 3:15",
+    "Proverbs 14:13",
+    "Proverbs 15:13",
+    "Proverbs 15:4",
+    "Proverbs 25:20",
+    "Psalms 77:3",
+    "Proverbs 17:22",
+    "Psalms 69:20",
+    "Psalms 55:4-5",
+    "Proverbs 18:14",
+    "Ecclesiastes 2:20",
+    "Psalms 43:5"
+   ],
+   "wordForms": [
+    "depression"
+   ],
+   "synonyms": [
+    {
+     "form": "despair",
+     "why": "this text's word for a soul that has lost hope"
+    },
+    {
+     "form": "despaired",
+     "why": "this text's word for a soul that has lost hope"
+    },
+    {
+     "form": "crushed spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "crushes the spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "breaks the spirit",
+     "why": "the spirit pressed down"
+    },
+    {
+     "form": "heaviness",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "heavy heart",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "mans heart weighs it down",
+     "why": "the heart weighed down"
+    },
+    {
+     "form": "overwhelm",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "overwhelmed",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "overwhelming",
+     "why": "the spirit or the heart sinking under its load"
+    },
+    {
+     "form": "bowed down",
+     "why": "a soul bent under trouble"
+    }
+   ],
+   "notForms": {
+    "bow down": "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble",
+    "bows down": "an act: to bow to someone, to stoop, to bend an ear or a head; not a soul bent under trouble"
+   },
+   "leftOff": {
+    "1 Samuel 27:1": "another sense: Saul giving up the chase",
+    "Genesis 37:7": "another sense: bowing to honor someone",
+    "Genesis 37:9": "another sense: bowing to honor someone",
+    "Genesis 43:28": "another sense: bowing to honor someone",
+    "2 Samuel 9:8": "another sense: bowing to honor someone",
+    "1 Kings 1:53": "another sense: bowing to honor someone",
+    "1 Chronicles 29:20": "another sense: bowing to honor someone",
+    "2 Chronicles 24:17": "another sense: bowing to honor someone",
+    "2 Chronicles 25:14": "another sense: Amaziah bows to the gods of Seir he had carried home; this is idol worship, not a soul bent by trouble",
+    "Esther 3:2": "another sense: bowing to honor someone",
+    "Numbers 25:2": "another sense: Israel bows to the gods of Moab; this is idol worship, not a soul bent by trouble",
+    "Matthew 28:17": "another sense: bowing to honor someone",
+    "Mark 5:6": "another sense: bowing to honor someone",
+    "Judges 7:6": "another sense: kneeling to drink",
+    "Psalms 20:8": "another sense: enemies fallen in battle, or pride brought low",
+    "Isaiah 2:11": "another sense: enemies fallen in battle, or pride brought low",
+    "Isaiah 2:17": "another sense: enemies fallen in battle, or pride brought low",
+    "Psalms 78:53": "another sense: waters, or an army like waters",
+    "Psalms 124:4": "another sense: waters, or an army like waters",
+    "Daniel 11:22": "another sense: waters, or an army like waters",
+    "Psalms 139:11": "another sense: darkness that a man says could hide him from God",
+    "Proverbs 27:4": "another sense: anger, or the violence a man has done",
+    "Habakkuk 2:17": "another sense: anger, or the violence a man has done"
+   },
+   "supersedes": "2026-12-29 23:54 W-depression"
+  },
+  {
+   "id": "W-divorce",
+   "title": "The word \"divorce\"",
+   "from": "the passages of J6",
+   "searches": [
+    "divorce"
+   ],
+   "passages": [
+    "Matthew 19:3-9",
+    "1 Corinthians 7:10-16",
+    "Matthew 5:31-32",
+    "Mark 10:11-12",
+    "Genesis 2:24",
+    "Malachi 2:13-16"
+   ],
+   "families": [
+    "leaving-or-divorce-question"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Luke 16:18",
+    "Isaiah 54:4-6",
+    "Mark 10:2-9",
+    "Matthew 1:19-20",
+    "Deuteronomy 24:1-4",
+    "Isaiah 50:1",
+    "Deuteronomy 22:13-19",
+    "Deuteronomy 22:28-29",
+    "Jeremiah 3:1",
+    "Ezra 10:2-3",
+    "Ezra 10:18-19",
+    "Ezekiel 44:22",
+    "Jeremiah 3:8",
+    "Leviticus 21:7",
+    "Leviticus 21:14",
+    "Numbers 30:9",
+    "Leviticus 22:13"
+   ],
+   "wordForms": [
+    "divorce",
+    "divorced",
+    "divorces"
+   ],
+   "synonyms": [
+    {
+     "form": "put her away",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "puts away his wife",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "put away all the wives",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "put away their wives",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "her who is put away",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "she is cast off",
+     "why": "of a wife: turned away by her husband"
+    }
+   ],
+   "leftOff": {},
+   "supersedes": "2026-12-29 23:54 W-divorce"
+  },
+  {
+   "id": "W-divorced",
+   "title": "The word \"divorced\"",
+   "from": "the passages of J5",
+   "searches": [
+    "divorced"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "Psalms 147:3",
+    "Isaiah 54:10",
+    "Psalms 55:22",
+    "James 1:5",
+    "Psalms 46:1-3",
+    "Deuteronomy 31:8",
+    "Matthew 11:28-29"
+   ],
+   "families": [
+    "abuse-at-home",
+    "betrayed-or-left",
+    "husband-in-trouble-wife-laws",
+    "wife-in-trouble-submission"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Isaiah 54:4-6",
+    "Leviticus 22:13",
+    "Matthew 19:3-9",
+    "Mark 10:2-12",
+    "Luke 16:18",
+    "Malachi 2:13-16",
+    "Matthew 5:31-32",
+    "Matthew 1:19-20",
+    "Deuteronomy 24:1-4",
+    "Isaiah 50:1",
+    "Deuteronomy 22:13-19",
+    "Deuteronomy 22:28-29",
+    "Jeremiah 3:1",
+    "Jeremiah 3:8",
+    "Ezra 10:2-3",
+    "Ezra 10:18-19",
+    "Ezekiel 44:22",
+    "Leviticus 21:7",
+    "Leviticus 21:14",
+    "Numbers 30:9",
+    {
+     "range": "Lamentations 3:21-23",
+     "theme": "hope-in-despair"
+    }
+   ],
+   "wordForms": [
+    "divorced",
+    "divorce",
+    "divorces"
+   ],
+   "synonyms": [
+    {
+     "form": "put her away",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "puts away his wife",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "put away all the wives",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "put away their wives",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "her who is put away",
+     "why": "of a wife: what this text also calls divorcing her"
+    },
+    {
+     "form": "she is cast off",
+     "why": "of a wife: turned away by her husband"
+    }
+   ],
+   "leftOff": {},
+   "supersedes": "2026-12-29 23:54 W-divorced"
+  },
+  {
+   "id": "W-giving-up",
+   "title": "The word \"giving up\"",
+   "from": "the passages of A2",
+   "searches": [
+    "giving up"
+   ],
+   "passages": [
+    "Psalms 42:5",
+    "2 Corinthians 1:8-10",
+    "Galatians 6:9",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23",
+    "2 Corinthians 4:8-10",
+    "2 Corinthians 4:16-18",
+    "Psalms 40:1-3",
+    "Isaiah 41:10"
+   ],
+   "families": [
+    "self-harm",
+    "self-hatred",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Luke 18:1",
+    "Isaiah 40:28-31",
+    "2 Corinthians 4:1",
+    "2 Thessalonians 3:13",
+    "Hebrews 12:1-3",
+    "Deuteronomy 31:8",
+    "Deuteronomy 20:3-4",
+    "Jonah 2:7",
+    "Isaiah 57:15-16",
+    "1 Thessalonians 5:14",
+    "Isaiah 42:3-4",
+    "Job 6:14",
+    "Hosea 11:8-9",
+    "Psalms 119:81-82",
+    "Psalms 84:1-2",
+    "1 Samuel 23:13",
+    "Ephesians 6:9",
+    "Genesis 45:26-27",
+    "Numbers 21:4",
+    "Numbers 32:7-9",
+    "Deuteronomy 20:8",
+    "Isaiah 7:4",
+    "Jeremiah 8:18",
+    "Jeremiah 51:46",
+    "Lamentations 5:15-21",
+    "Ephesians 3:13",
+    "Colossians 3:21",
+    "Judges 2:19",
+    "Isaiah 57:10-11",
+    "Leviticus 26:36",
+    "Job 4:5",
+    "Job 23:16",
+    "Jeremiah 4:31",
+    "Lamentations 1:22",
+    "Ezekiel 21:6-7",
+    "Hebrews 12:5-6",
+    "Psalms 107:4-6"
+   ],
+   "wordForms": [
+    "giving up",
+    "give up",
+    "gives up",
+    "give them up",
+    "can i give you up",
+    "give me up",
+    {
+     "form": "gave up",
+     "why": "the past form of \"give up\""
+    },
+    {
+     "form": "given up",
+     "why": "the past form of \"give up\""
+    },
+    {
+     "form": "give israel up",
+     "why": "the same words, with the person between them"
+    },
+    {
+     "form": "gave them up",
+     "why": "the same words, with the person between them"
+    },
+    {
+     "form": "gave himself up",
+     "why": "the same words, with the person between them"
+    },
+    {
+     "form": "gave themselves up",
+     "why": "the same words, with the person between them"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "lose heart",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "faint",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "faints",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "fainted",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "fainting",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "faintness",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "faint hearted",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "discourage",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "discouraged",
+     "why": "to stop because the heart fails"
+    },
+    {
+     "form": "weary in doing",
+     "why": "to grow tired of going on"
+    }
+   ],
+   "leftOff": {
+    "Job 3:11": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'Why didn't I give up the spirit when my mother bore me?'",
+    "Job 10:18": "kept off by Jesse, card of 2026-12-29 19:54 ET: 'I wish I had given up the spirit'",
+    "Job 11:20": "kept off by Jesse, card of 2026-12-29 19:54 ET (he had approved this bar earlier the same day): 'Their hope will be the giving up of the spirit'",
+    "Romans 1:24": "left off because the passage (1:24-28) is on a held subject, sexual ethics, until Jesse rules on it; no side taken. Verse 28 is off with it, and for its own harm",
+    "Romans 1:26": "left off because the passage (1:24-28) is on a held subject, sexual ethics, until Jesse rules on it; no side taken",
+    "Genesis 47:13": "another sense: the lands of Egypt and Canaan are worn out by famine; no person loses heart",
+    "Deuteronomy 25:18": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Judges 4:21": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Judges 8:4": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Judges 8:5": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "1 Samuel 14:28": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "1 Samuel 14:31": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "1 Samuel 30:10": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "1 Samuel 30:21": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "2 Samuel 16:2": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "2 Samuel 21:15": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Isaiah 29:8": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Isaiah 44:12": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Isaiah 51:20": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Lamentations 2:19": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Amos 8:13": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Matthew 15:32": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Mark 8:3": "another sense: the body failing from hunger, thirst, heat, a blow, battle or a long march",
+    "Psalms 6:2": "another sense: \"faint\" here is said with troubled bones, by a man asking to be healed; the anguish of soul comes in verse 3 as a further thing, not by this word",
+    "Psalms 38:8": "another sense: \"faint\" here is the body, worn out with pain and wounds; the anguish of heart is named beside it, not by this word. Psalm 38:8-9 is shown on `crisis-w-being-hurt`",
+    "Daniel 8:27": "another sense: a prophet fainting at a vision",
+    "Isaiah 10:18": "another sense: a picture (a standard bearer, trees), not a heart that gives up",
+    "Ezekiel 31:15": "another sense: a picture (a standard bearer, trees), not a heart that gives up",
+    "Lamentations 1:13": "another sense: fallen Jerusalem, pictured as a woman, is burned, netted and left faint all day; this is a ruined city's exhaustion, not someone ceasing to try. Her faint heart is shown at 1:22",
+    "Luke 21:26": "another sense: people collapsing in terror",
+    "Song of Solomon 2:5": "another sense: love-sickness",
+    "Song of Solomon 5:8": "another sense: love-sickness",
+    "Jonah 4:8": "kept off by the critic (round 10), told to the maintainer: the body faint in the sun, and then 'It is better for me to die than to live', a wish for death of the kind he keeps off this page",
+    "2 Kings 6:29": "kept off by Jesse, 2026-12-31: another meaning, a mother told to hand over her son to be eaten in a siege",
+    "Genesis 25:8": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Abraham dies; no one here loses heart or stops trying",
+    "Genesis 25:17": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Ishmael dies; no one here loses heart or stops trying",
+    "Genesis 35:29": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Isaac dies; no one here loses heart or stops trying",
+    "Mark 15:37": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying",
+    "John 19:30": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Jesus dies; no one here loses heart or stops trying",
+    "Job 13:19": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Job says he would be silent and die; no one here loses heart or stops trying",
+    "Job 14:10": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): man dies; no one here loses heart or stops trying",
+    "Jeremiah 15:9": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a mother of seven dies; no one here loses heart or stops trying",
+    "Lamentations 1:19": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): priests and elders die in the city; no one here loses heart or stops trying",
+    "Isaiah 43:6": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the north is told to release God's people; no one here loses heart or stops trying",
+    "Ephesians 5:2": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for us; no one here loses heart or stops trying",
+    "Deuteronomy 23:14": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are handed over; no one here loses heart or stops trying",
+    "2 Samuel 24:9": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Joab reports a number; no one here loses heart or stops trying",
+    "Ezekiel 47:11": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): marshes are left to salt; no one here loses heart or stops trying",
+    "Daniel 11:6": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king's daughter is handed over; no one here loses heart or stops trying",
+    "Matthew 27:58": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a body is handed over for burial; no one here loses heart or stops trying",
+    "Acts 25:16": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a prisoner is handed over; no one here loses heart or stops trying",
+    "Ephesians 5:25": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for the church; no one here loses heart or stops trying",
+    "Jeremiah 24:8": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a king and his people are handed over; no one here loses heart or stops trying",
+    "Jeremiah 24:9": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to be tossed about; no one here loses heart or stops trying",
+    "Micah 6:14": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): savings are handed over to the sword; no one here loses heart or stops trying",
+    "Revelation 20:13": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): the sea hands over its dead; no one here loses heart or stops trying",
+    "Acts 25:11": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Paul will not be handed over to his accusers; no one here loses heart or stops trying",
+    "1 Kings 14:16": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over for its kings' sins; no one here loses heart or stops trying",
+    "Ephesians 4:19": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): people hand themselves over to lust; no one here loses heart or stops trying",
+    "2 Chronicles 30:7": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): a people is handed over to ruin; no one here loses heart or stops trying",
+    "Nehemiah 4:4": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): enemies are to be handed over to plunder; no one here loses heart or stops trying",
+    "Acts 7:42": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Israel is handed over to serve the stars; no one here loses heart or stops trying",
+    "Galatians 2:20": "another meaning (Jesse, 2026-12-31, as for 2 Kings 6:29): Christ offers himself for me; no one here loses heart or stops trying",
+    "Romans 1:28": "harm: alone it tells a despairing person that God has let them go; it is also another meaning, and it ends the passage 1:24-28, which is on a held subject",
+    "Isaiah 1:5": "another sense: the faint heart is part of a picture of a nation as a sick body, not a person losing heart"
+   },
+   "supersedes": "2026-12-29 23:54 W-giving-up"
+  },
+  {
+   "id": "W-grief",
+   "title": "The word \"grief\"",
+   "from": "the passages of Q1",
+   "searches": [
+    "grief"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "John 11:33-36",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "Matthew 5:4",
+    "2 Corinthians 1:3-4",
+    "Psalms 147:3",
+    "John 14:18"
+   ],
+   "families": [
+    "grief-every-bereavement",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    {
+     "range": "Romans 12:15",
+     "theme": "grief-and-loss"
+    },
+    {
+     "range": "Isaiah 25:8",
+     "theme": "grief-and-loss"
+    },
+    {
+     "range": "1 Corinthians 15:54-57",
+     "theme": "grief-and-loss"
+    },
+    "Psalms 10:14",
+    "Psalms 31:9",
+    "Job 2:13",
+    "Psalms 88:9",
+    "Psalms 6:6-9",
+    "Matthew 26:36-38",
+    "Zechariah 12:10",
+    "1 Peter 1:3-7",
+    "Isaiah 61:1-3",
+    "Exodus 3:7",
+    "Psalms 119:28",
+    "Jeremiah 31:12-13",
+    "Jeremiah 31:25",
+    "Isaiah 35:10",
+    "Isaiah 51:11",
+    "Isaiah 60:20",
+    "Isaiah 57:18-19",
+    "Psalms 30:10-12",
+    "Psalms 13:1-6",
+    "Psalms 42:9-11",
+    "Psalms 43:2-5",
+    "2 Samuel 19:2",
+    "Mark 14:33-34",
+    "Acts 20:37-38",
+    "Genesis 23:2",
+    "1 Chronicles 7:22",
+    "1 Samuel 1:15",
+    "Ecclesiastes 3:4",
+    "Jeremiah 8:21",
+    "1 Samuel 30:4-6",
+    "John 16:20-22",
+    "Genesis 26:35",
+    "Genesis 34:7",
+    "Genesis 49:23",
+    "Genesis 50:10-11",
+    "Exodus 33:4",
+    "Numbers 14:39",
+    "Deuteronomy 15:10",
+    "Deuteronomy 26:14",
+    "Deuteronomy 34:8",
+    "Judges 2:18",
+    "Judges 21:6",
+    "Judges 21:15",
+    "1 Samuel 15:11",
+    "1 Samuel 15:35",
+    "1 Samuel 20:34",
+    "1 Samuel 25:1",
+    "1 Samuel 25:31",
+    "1 Samuel 28:3",
+    "2 Samuel 1:12",
+    "2 Samuel 3:31",
+    "2 Samuel 13:37",
+    "2 Samuel 14:2",
+    "2 Samuel 19:1",
+    "1 Kings 13:29-30",
+    "1 Chronicles 4:9-10",
+    "2 Chronicles 6:29-30",
+    "2 Chronicles 35:24",
+    "Ezra 10:6",
+    "Nehemiah 1:4",
+    "Nehemiah 2:2",
+    "Nehemiah 2:10",
+    "Nehemiah 13:8",
+    "Esther 4:3",
+    "Esther 4:4",
+    "Esther 6:12",
+    "Esther 9:22",
+    "Esther 9:31",
+    "Job 4:2",
+    "Job 5:11",
+    "Job 17:7",
+    "Job 29:25",
+    "Job 30:25",
+    "Job 30:28",
+    "Job 30:31",
+    "Psalms 35:14",
+    "Psalms 38:6",
+    "Psalms 39:2",
+    "Psalms 73:21",
+    "Psalms 78:40",
+    "Psalms 107:39",
+    "Psalms 116:3-5",
+    "Psalms 139:21",
+    "Proverbs 10:10",
+    "Proverbs 14:13",
+    "Isaiah 14:3",
+    "Isaiah 54:4-6",
+    "Isaiah 66:10",
+    "Jeremiah 8:18",
+    "Lamentations 5:15",
+    "Ezekiel 2:10",
+    "Ezekiel 13:22",
+    "Daniel 7:15",
+    "Daniel 10:2",
+    "Daniel 10:16",
+    "Joel 2:12-13",
+    "Amos 6:6",
+    "Zechariah 12:11-12",
+    "Matthew 9:15",
+    "Matthew 11:17",
+    "Matthew 14:9",
+    "Matthew 26:22",
+    "Mark 3:5",
+    "Mark 10:22",
+    "Mark 14:19",
+    "Mark 16:9-10",
+    "Luke 7:32",
+    "Luke 22:45-46",
+    "Luke 23:27",
+    "John 16:6",
+    "John 21:17",
+    "Romans 9:2",
+    "Romans 14:15",
+    "2 Corinthians 2:1-8",
+    "2 Corinthians 6:10",
+    "2 Corinthians 7:7",
+    "Ephesians 4:30",
+    "Ecclesiastes 7:2-4",
+    "Genesis 6:6",
+    "Genesis 27:41",
+    "Genesis 37:34-35",
+    "Genesis 42:38",
+    "Genesis 44:29",
+    "Genesis 44:31",
+    "Genesis 45:5",
+    "Judges 10:16",
+    "Judges 11:38",
+    "Ruth 1:13",
+    "1 Samuel 1:8",
+    "1 Samuel 2:33",
+    "1 Samuel 6:19",
+    "1 Samuel 16:1",
+    "1 Samuel 20:3",
+    "2 Samuel 11:26-27",
+    "1 Kings 14:13",
+    "1 Kings 14:18",
+    "Nehemiah 8:9-11",
+    "Job 9:28",
+    "Job 14:22",
+    "Job 16:6",
+    "Job 21:17",
+    "Psalms 16:4",
+    "Psalms 31:10",
+    "Psalms 32:10",
+    "Psalms 69:26",
+    "Psalms 90:10",
+    "Psalms 95:10",
+    "Psalms 112:10",
+    "Proverbs 10:1",
+    "Proverbs 17:21",
+    "Proverbs 17:25",
+    "Proverbs 23:29-30",
+    "Ecclesiastes 1:18",
+    "Ecclesiastes 2:23",
+    "Ecclesiastes 11:10",
+    "Ecclesiastes 12:5",
+    "Isaiah 16:7",
+    "Isaiah 17:11",
+    "Isaiah 19:8",
+    "Isaiah 19:10",
+    "Isaiah 22:12",
+    "Isaiah 29:2",
+    "Isaiah 50:11",
+    "Isaiah 51:19",
+    "Isaiah 63:10",
+    "Isaiah 65:14",
+    "Jeremiah 5:3",
+    "Jeremiah 6:26",
+    "Jeremiah 9:17",
+    "Jeremiah 10:19",
+    "Jeremiah 14:2",
+    "Jeremiah 15:5",
+    "Jeremiah 16:5-7",
+    "Jeremiah 31:18",
+    "Jeremiah 42:10",
+    "Jeremiah 45:2-5",
+    "Jeremiah 48:31",
+    "Lamentations 1:12",
+    "Lamentations 1:18",
+    "Lamentations 2:5",
+    "Ezekiel 7:12",
+    "Ezekiel 7:27",
+    "Ezekiel 23:33",
+    "Ezekiel 27:31",
+    "Ezekiel 31:15",
+    "Daniel 11:30",
+    "Hosea 9:4",
+    "Hosea 10:5",
+    "Joel 1:8",
+    "Joel 1:9",
+    "Joel 1:13",
+    "Amos 5:16",
+    "Amos 8:8",
+    "Amos 8:10",
+    "Amos 9:5",
+    "Micah 1:8",
+    "Nahum 3:7",
+    "Zephaniah 3:18",
+    "Zechariah 7:5",
+    "Malachi 3:14",
+    "Matthew 2:18",
+    "Matthew 24:30",
+    "Luke 6:25",
+    "Luke 8:52-55",
+    "1 Corinthians 5:2",
+    "2 Corinthians 7:8-11",
+    "2 Corinthians 12:21",
+    "Philippians 2:25-28",
+    "1 Timothy 6:10",
+    "James 4:8-10",
+    "Revelation 1:7",
+    "Revelation 18:7",
+    "Revelation 18:8",
+    "Revelation 18:11",
+    "Revelation 18:15",
+    "Revelation 18:19",
+    "Ezekiel 24:15-24",
+    "Lamentations 3:31-33"
+   ],
+   "wordForms": [
+    "grief",
+    {
+     "form": "grieve",
+     "why": "the verb of the same word"
+    },
+    {
+     "form": "grieves",
+     "why": "the verb of the same word"
+    },
+    {
+     "form": "grieved",
+     "why": "the verb of the same word"
+    },
+    {
+     "form": "grieving",
+     "why": "the verb of the same word"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "sorrow",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrows",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrowful",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrowing",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "mourn",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourns",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourned",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourning",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourner",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourners",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mournfully",
+     "why": "what a grieving person does"
+    }
+   ],
+   "leftOff": {
+    "Jeremiah 20:18": "kept off by the critic (round 7): it closes a curse on the day of his birth (20:14-18); the same kind as Job 3:11 and 10:18, which Jesse keeps off `giving up`: 'Why did I come out of the womb to see labor and sorrow'",
+    "Isaiah 13:8": "another sense: terror and pain seize people as Babylon falls, likened to a woman in labor; fear, not mourning a loss",
+    "Jeremiah 13:21": "another sense: the anguish of Jerusalem when others rule her, likened to a woman in labor; not mourning a loss",
+    "Jeremiah 49:24": "another sense: Damascus is seized with panic, likened to a woman in labor; fear, not mourning a loss",
+    "Hosea 13:13": "another sense: labor pains picture the trouble coming on guilty Ephraim; not mourning a loss",
+    "Isaiah 3:26": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 24:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 24:7": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 33:9": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 4:28": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 12:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 12:11": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 23:10": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 49:23": "another sense: Hamath and Arpad melt away at bad news, and the \"sorrow on the sea\" is their unrest; fear, not mourning a loss",
+    "Lamentations 1:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Hosea 4:3": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Joel 1:10": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Amos 1:2": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
+   },
+   "supersedes": "2026-12-29 23:54 W-grief"
+  },
+  {
+   "id": "W-grieving",
+   "title": "The word \"grieving\"",
+   "from": "the passages of Q1",
+   "searches": [
+    "grieving"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "John 11:33-36",
+    "Revelation 21:3-4",
+    "John 11:25-26",
+    "1 Thessalonians 4:13-14",
+    "Matthew 5:4",
+    "2 Corinthians 1:3-4",
+    "Psalms 147:3",
+    "John 14:18"
+   ],
+   "families": [
+    "grief-every-bereavement",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    {
+     "range": "Romans 12:15",
+     "theme": "grief-and-loss"
+    },
+    {
+     "range": "Isaiah 25:8",
+     "theme": "grief-and-loss"
+    },
+    {
+     "range": "1 Corinthians 15:54-57",
+     "theme": "grief-and-loss"
+    },
+    "Matthew 26:36-38",
+    "Zechariah 12:10",
+    "1 Peter 1:3-7",
+    "Psalms 10:14",
+    "Psalms 31:9",
+    "Job 2:13",
+    "Psalms 88:9",
+    "Psalms 6:6-9",
+    "Isaiah 61:1-3",
+    "Exodus 3:7",
+    "Psalms 119:28",
+    "Jeremiah 31:12-13",
+    "Jeremiah 31:25",
+    "Isaiah 35:10",
+    "Isaiah 51:11",
+    "Isaiah 60:20",
+    "Isaiah 57:18-19",
+    "Psalms 30:10-12",
+    "Psalms 13:1-6",
+    "Psalms 42:9-11",
+    "Psalms 43:2-5",
+    "2 Samuel 19:2",
+    "Mark 14:33-34",
+    "Acts 20:37-38",
+    "Genesis 23:2",
+    "1 Chronicles 7:22",
+    "1 Samuel 1:15",
+    "Ecclesiastes 3:4",
+    "Jeremiah 8:21",
+    "1 Samuel 30:4-6",
+    "John 16:20-22",
+    "Genesis 26:35",
+    "Genesis 34:7",
+    "Genesis 49:23",
+    "Genesis 50:10-11",
+    "Exodus 33:4",
+    "Numbers 14:39",
+    "Deuteronomy 15:10",
+    "Deuteronomy 26:14",
+    "Deuteronomy 34:8",
+    "Judges 2:18",
+    "Judges 21:6",
+    "Judges 21:15",
+    "1 Samuel 15:11",
+    "1 Samuel 15:35",
+    "1 Samuel 20:34",
+    "1 Samuel 25:1",
+    "1 Samuel 25:31",
+    "1 Samuel 28:3",
+    "2 Samuel 1:12",
+    "2 Samuel 3:31",
+    "2 Samuel 13:37",
+    "2 Samuel 14:2",
+    "2 Samuel 19:1",
+    "1 Kings 13:29-30",
+    "1 Chronicles 4:9-10",
+    "2 Chronicles 6:29-30",
+    "2 Chronicles 35:24",
+    "Ezra 10:6",
+    "Nehemiah 1:4",
+    "Nehemiah 2:2",
+    "Nehemiah 2:10",
+    "Nehemiah 13:8",
+    "Esther 4:3",
+    "Esther 4:4",
+    "Esther 6:12",
+    "Esther 9:22",
+    "Esther 9:31",
+    "Job 4:2",
+    "Job 5:11",
+    "Job 17:7",
+    "Job 29:25",
+    "Job 30:25",
+    "Job 30:28",
+    "Job 30:31",
+    "Psalms 35:14",
+    "Psalms 38:6",
+    "Psalms 39:2",
+    "Psalms 73:21",
+    "Psalms 78:40",
+    "Psalms 107:39",
+    "Psalms 116:3-5",
+    "Psalms 139:21",
+    "Proverbs 10:10",
+    "Proverbs 14:13",
+    "Isaiah 14:3",
+    "Isaiah 54:4-6",
+    "Isaiah 66:10",
+    "Jeremiah 8:18",
+    "Lamentations 5:15",
+    "Ezekiel 2:10",
+    "Ezekiel 13:22",
+    "Daniel 7:15",
+    "Daniel 10:2",
+    "Daniel 10:16",
+    "Joel 2:12-13",
+    "Amos 6:6",
+    "Zechariah 12:11-12",
+    "Matthew 9:15",
+    "Matthew 11:17",
+    "Matthew 14:9",
+    "Matthew 26:22",
+    "Mark 3:5",
+    "Mark 10:22",
+    "Mark 14:19",
+    "Mark 16:9-10",
+    "Luke 7:32",
+    "Luke 22:45-46",
+    "Luke 23:27",
+    "John 16:6",
+    "John 21:17",
+    "Romans 9:2",
+    "Romans 14:15",
+    "2 Corinthians 2:1-8",
+    "2 Corinthians 6:10",
+    "2 Corinthians 7:7",
+    "Ephesians 4:30",
+    "Ecclesiastes 7:2-4",
+    "Genesis 6:6",
+    "Genesis 27:41",
+    "Genesis 37:34-35",
+    "Genesis 42:38",
+    "Genesis 44:29",
+    "Genesis 44:31",
+    "Genesis 45:5",
+    "Judges 10:16",
+    "Judges 11:38",
+    "Ruth 1:13",
+    "1 Samuel 1:8",
+    "1 Samuel 2:33",
+    "1 Samuel 6:19",
+    "1 Samuel 16:1",
+    "1 Samuel 20:3",
+    "2 Samuel 11:26-27",
+    "1 Kings 14:13",
+    "1 Kings 14:18",
+    "Nehemiah 8:9-11",
+    "Job 9:28",
+    "Job 14:22",
+    "Job 16:6",
+    "Job 21:17",
+    "Psalms 16:4",
+    "Psalms 31:10",
+    "Psalms 32:10",
+    "Psalms 69:26",
+    "Psalms 90:10",
+    "Psalms 95:10",
+    "Psalms 112:10",
+    "Proverbs 10:1",
+    "Proverbs 17:21",
+    "Proverbs 17:25",
+    "Proverbs 23:29-30",
+    "Ecclesiastes 1:18",
+    "Ecclesiastes 2:23",
+    "Ecclesiastes 11:10",
+    "Ecclesiastes 12:5",
+    "Isaiah 16:7",
+    "Isaiah 17:11",
+    "Isaiah 19:8",
+    "Isaiah 19:10",
+    "Isaiah 22:12",
+    "Isaiah 29:2",
+    "Isaiah 50:11",
+    "Isaiah 51:19",
+    "Isaiah 63:10",
+    "Isaiah 65:14",
+    "Jeremiah 5:3",
+    "Jeremiah 6:26",
+    "Jeremiah 9:17",
+    "Jeremiah 10:19",
+    "Jeremiah 14:2",
+    "Jeremiah 15:5",
+    "Jeremiah 16:5-7",
+    "Jeremiah 31:18",
+    "Jeremiah 42:10",
+    "Jeremiah 45:2-5",
+    "Jeremiah 48:31",
+    "Lamentations 1:12",
+    "Lamentations 1:18",
+    "Lamentations 2:5",
+    "Ezekiel 7:12",
+    "Ezekiel 7:27",
+    "Ezekiel 23:33",
+    "Ezekiel 27:31",
+    "Ezekiel 31:15",
+    "Daniel 11:30",
+    "Hosea 9:4",
+    "Hosea 10:5",
+    "Joel 1:8",
+    "Joel 1:9",
+    "Joel 1:13",
+    "Amos 5:16",
+    "Amos 8:8",
+    "Amos 8:10",
+    "Amos 9:5",
+    "Micah 1:8",
+    "Nahum 3:7",
+    "Zephaniah 3:18",
+    "Zechariah 7:5",
+    "Malachi 3:14",
+    "Matthew 2:18",
+    "Matthew 24:30",
+    "Luke 6:25",
+    "Luke 8:52-55",
+    "1 Corinthians 5:2",
+    "2 Corinthians 7:8-11",
+    "2 Corinthians 12:21",
+    "Philippians 2:25-28",
+    "1 Timothy 6:10",
+    "James 4:8-10",
+    "Revelation 1:7",
+    "Revelation 18:7",
+    "Revelation 18:8",
+    "Revelation 18:11",
+    "Revelation 18:15",
+    "Revelation 18:19",
+    "Ezekiel 24:15-24",
+    "Lamentations 3:31-33"
+   ],
+   "wordForms": [
+    "grieving",
+    "grieve",
+    "grieves",
+    "grieved",
+    {
+     "form": "grief",
+     "why": "the noun of the same word"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "sorrow",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrows",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrowful",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "sorrowing",
+     "why": "the feeling itself, by its other name"
+    },
+    {
+     "form": "mourn",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourns",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourned",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourning",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourner",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mourners",
+     "why": "what a grieving person does"
+    },
+    {
+     "form": "mournfully",
+     "why": "what a grieving person does"
+    }
+   ],
+   "leftOff": {
+    "Jeremiah 20:18": "kept off by the critic (round 7): it closes a curse on the day of his birth (20:14-18); the same kind as Job 3:11 and 10:18, which Jesse keeps off `giving up`: 'Why did I come out of the womb to see labor and sorrow'",
+    "Isaiah 13:8": "another sense: terror and pain seize people as Babylon falls, likened to a woman in labor; fear, not mourning a loss",
+    "Jeremiah 13:21": "another sense: the anguish of Jerusalem when others rule her, likened to a woman in labor; not mourning a loss",
+    "Jeremiah 49:24": "another sense: Damascus is seized with panic, likened to a woman in labor; fear, not mourning a loss",
+    "Hosea 13:13": "another sense: labor pains picture the trouble coming on guilty Ephraim; not mourning a loss",
+    "Isaiah 3:26": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 24:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 24:7": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Isaiah 33:9": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 4:28": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 12:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 12:11": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 23:10": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Jeremiah 49:23": "another sense: Hamath and Arpad melt away at bad news, and the \"sorrow on the sea\" is their unrest; fear, not mourning a loss",
+    "Lamentations 1:4": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Hosea 4:3": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Joel 1:10": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns",
+    "Amos 1:2": "another sense: a land, a gate, a road, wine, pastures or the sea that mourns"
+   },
+   "supersedes": "2026-12-29 23:54 W-grieving"
+  },
+  {
+   "id": "W-hopeless",
+   "title": "The word \"hopeless\"",
+   "from": "the passages of A2",
+   "searches": [
+    "hopeless"
+   ],
+   "passages": [
+    "Psalms 42:5",
+    "2 Corinthians 1:8-10",
+    "Galatians 6:9",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Lamentations 3:21-23",
+    "2 Corinthians 4:8-10",
+    "2 Corinthians 4:16-18",
+    "Psalms 40:1-3",
+    "Isaiah 41:10"
+   ],
+   "families": [
+    "self-harm",
+    "self-hatred",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Ezekiel 37:11-14",
+    "Psalms 42:6-8",
+    "Psalms 42:11",
+    "Ephesians 2:12-13",
+    "1 Thessalonians 4:13-14",
+    "Acts 27:20-25",
+    "Psalms 9:18",
+    "Proverbs 23:17-18",
+    "Proverbs 24:13-14",
+    "Proverbs 10:28",
+    "Ezekiel 19:5",
+    "Proverbs 11:7",
+    "Job 8:13",
+    "Job 27:8",
+    "Ecclesiastes 2:20",
+    "Job 14:19",
+    "Job 19:10",
+    "Job 7:6",
+    "Job 13:15-16",
+    "Psalms 43:5"
+   ],
+   "wordForms": [
+    "hopeless"
+   ],
+   "synonyms": [
+    {
+     "form": "no hope",
+     "why": "hope gone, in plain words"
+    },
+    {
+     "form": "without hope",
+     "why": "hope gone, in plain words"
+    },
+    {
+     "form": "hope is lost",
+     "why": "hope gone, in plain words"
+    },
+    {
+     "form": "hope was lost",
+     "why": "hope gone, in plain words"
+    },
+    {
+     "form": "despair",
+     "why": "to have lost hope"
+    },
+    {
+     "form": "despaired",
+     "why": "to have lost hope"
+    },
+    {
+     "form": "hope of the wicked will perish",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "hope of the godless man will perish",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "hope perishes",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "destroy the hope",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "plucked my hope up",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "hope of the godless when he is cut off",
+     "why": "hope gone, or the promise that it will not be"
+    },
+    {
+     "form": "hope that we would be saved was now taken away",
+     "why": "hope gone, or the promise that it will not be"
+    }
+   ],
+   "leftOff": {
+    "1 Samuel 27:1": "another sense: Saul giving up the chase"
+   },
+   "supersedes": "2026-12-29 23:54 W-hopeless",
+   "oppositeWords": [
+    {
+     "form": "nor the hope of the poor perish",
+     "why": "the promise that the hope of the poor will not perish, the opposite of the word searched"
+    },
+    {
+     "form": "hope will not be cut off",
+     "why": "the promise that hope will not be cut off, the opposite of the word searched"
+    }
+   ]
+  },
+  {
+   "id": "W-miscarriage",
+   "title": "The word \"miscarriage\"",
+   "from": "the passages of N2",
+   "searches": [
+    "miscarriage"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "Revelation 21:4",
+    "John 11:35",
+    "Romans 8:26",
+    "Psalms 139:13-14",
+    "Matthew 19:14",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4"
+   ],
+   "families": [
+    "death-of-a-child",
+    "fear-of-damnation",
+    "grief-every-bereavement",
+    "loved-one-addicted-or-depressed"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Job 21:10",
+    {
+     "range": "Psalms 56:8",
+     "theme": "god-sees-my-suffering"
+    }
+   ],
+   "wordForms": [
+    "miscarriage",
+    {
+     "form": "miscarry",
+     "why": "what the word names"
+    },
+    {
+     "form": "miscarrying",
+     "why": "what the word names"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "untimely birth",
+     "why": "the word for a birth out of time"
+    }
+   ],
+   "leftOff": {
+    "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent",
+    "Hosea 9:14": "kept off by the critic (round 7c, reversing round 5; the build thread's reader asked the same), told to Jesse openly: a prayer asking God for miscarriages, 'Give them a miscarrying womb'. A wish for death is his own ground, and this one asks for this reader's exact loss. On a page this short nothing placed last is hidden",
+    "Exodus 23:26": "harm: a promise to Israel as a nation, on condition of obedience; to a parent in mourning it says that the loss was their fault"
+   },
+   "supersedes": "2026-12-29 23:54 W-miscarriage",
+   "notForms": {
+    "cast their young": "another sense: Jacob's flocks, not a parent's loss",
+    "born at the wrong time": "another sense: Paul's picture of how late he became an apostle"
+   }
+  },
+  {
+   "id": "W-raped",
+   "title": "The word \"raped\"",
+   "from": "the passages of DS",
+   "searches": [
+    "raped"
+   ],
+   "passages": [
+    "Psalms 10:14",
+    "Psalms 9:9-10",
+    "Psalms 34:18",
+    "Luke 4:18-19",
+    "Psalms 147:3",
+    "Psalms 11:5",
+    "Psalms 56:8",
+    "Psalms 82:3-4",
+    "Psalms 27:10"
+   ],
+   "families": [
+    "abuse-at-home",
+    "abuse-of-a-child",
+    "sexual-violence"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Deuteronomy 22:25-26",
+    "Lamentations 5:11",
+    "2 Samuel 13:11-22",
+    "2 Samuel 13:32",
+    "Judges 20:4-5",
+    {
+     "range": "Psalms 10:17-18",
+     "theme": "refuge-and-justice-for-the-oppressed"
+    }
+   ],
+   "wordForms": [
+    "raped"
+   ],
+   "synonyms": [
+    {
+     "form": "ravished",
+     "why": "the same act, in the older word this text also uses"
+    },
+    {
+     "form": "forces her",
+     "why": "the same act, named by its force"
+    },
+    {
+     "form": "forced her",
+     "why": "the same act, named by its force"
+    },
+    {
+     "form": "forced his sister",
+     "why": "the same act, named by its force"
+    }
+   ],
+   "leftOff": {
+    "Song of Solomon 4:9": "another sense: a lover's praise of his bride",
+    "Isaiah 13:16": "harm: it stands in an oracle of judgment, so a survivor may read what was done to them as God's punishment",
+    "Zechariah 14:2": "harm: it says that God gathered the attackers; it also stands in a passage on the end times, a held subject"
+   },
+   "supersedes": "2026-12-29 23:54 W-raped"
+  },
+  {
+   "id": "W-stillbirth",
+   "title": "The word \"stillbirth\"",
+   "from": "the passages of N2",
+   "searches": [
+    "stillbirth"
+   ],
+   "passages": [
+    "Psalms 34:18",
+    "Revelation 21:4",
+    "John 11:35",
+    "Romans 8:26",
+    "Psalms 139:13-14",
+    "Matthew 19:14",
+    "Psalms 147:3",
+    "2 Corinthians 1:3-4"
+   ],
+   "families": [
+    "death-of-a-child",
+    "fear-of-damnation",
+    "grief-every-bereavement",
+    "loved-one-addicted-or-depressed"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Ecclesiastes 6:3-5",
+    {
+     "range": "Psalms 56:8",
+     "theme": "god-sees-my-suffering"
+    }
+   ],
+   "wordForms": [
+    "stillbirth",
+    {
+     "form": "stillborn",
+     "why": "the form this text prints"
+    }
+   ],
+   "synonyms": [
+    {
+     "form": "untimely birth",
+     "why": "the same Hebrew word as \"stillborn\""
+    }
+   ],
+   "leftOff": {
+    "Job 3:16": "kept off by the theological critic's blocker: it is the same speech as Job 3:11, which Jesse keeps off (Job wishing he had never lived), and the next verses praise death as rest, to a grieving parent",
+    "Psalms 58:8": "kept off by the critic (round 7c, reversing round 5), told to Jesse openly: a curse wishing men dead, with a stillborn child as the picture"
+   },
+   "supersedes": "2026-12-29 23:54 W-stillbirth",
+   "notForms": {
+    "born at the wrong time": "another sense: Paul's picture of how late he became an apostle"
+   }
+  },
+  {
+   "id": "W-suicidal",
+   "title": "The word \"suicidal\"",
+   "from": "the passages of A",
+   "searches": [
+    "suicidal"
+   ],
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:21-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Acts 16:27-31"
+   ],
+   "wordForms": [
+    "suicidal"
+   ],
+   "synonyms": [
+    {
+     "form": "kill himself",
+     "why": "the act the word names"
+    },
+    {
+     "form": "hanged himself",
+     "why": "the act the word names"
+    },
+    {
+     "form": "fell on his sword",
+     "why": "the act the word names"
+    },
+    {
+     "form": "took his sword and fell on it",
+     "why": "the act the word names"
+    },
+    {
+     "form": "burned the kings house over him",
+     "why": "the act the word names"
+    }
+   ],
+   "leftOff": {
+    "John 8:22": "kept off by the critic: opponents misunderstand Jesus and ask whether he means to take his own life; it says nothing to this reader, and the verses on either side speak of dying in sin",
+    "1 Samuel 31:4": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Samuel 31:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "2 Samuel 17:23": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Kings 16:18": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Chronicles 10:4": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Chronicles 10:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "Matthew 27:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
+   },
+   "supersedes": "2026-12-29 23:54 W-suicidal"
+  },
+  {
+   "id": "W-suicide",
+   "title": "The word \"suicide\"",
+   "from": "the passages of A",
+   "searches": [
+    "suicide"
+   ],
+   "passages": [
+    "2 Corinthians 1:8-10",
+    "1 Kings 19:4-7",
+    "Matthew 11:28-29",
+    "Psalms 42:5",
+    "Lamentations 3:21-23",
+    "Psalms 40:1-3",
+    "Psalms 34:18",
+    "Psalms 13:5-6",
+    "Psalms 139:13-14",
+    "Psalms 88:1-2"
+   ],
+   "families": [
+    "depression",
+    "loved-one-addicted-or-depressed",
+    "self-harm",
+    "spouse-in-trouble-divorce-sayings",
+    "suicide",
+    "wife-in-trouble-submission"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Acts 16:27-31"
+   ],
+   "wordForms": [
+    "suicide"
+   ],
+   "synonyms": [
+    {
+     "form": "kill himself",
+     "why": "the act the word names"
+    },
+    {
+     "form": "hanged himself",
+     "why": "the act the word names"
+    },
+    {
+     "form": "fell on his sword",
+     "why": "the act the word names"
+    },
+    {
+     "form": "took his sword and fell on it",
+     "why": "the act the word names"
+    },
+    {
+     "form": "burned the kings house over him",
+     "why": "the act the word names"
+    }
+   ],
+   "leftOff": {
+    "John 8:22": "kept off by the critic: opponents misunderstand Jesus and ask whether he means to take his own life; it says nothing to this reader, and the verses on either side speak of dying in sin",
+    "1 Samuel 31:4": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Samuel 31:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "2 Samuel 17:23": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Kings 16:18": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Chronicles 10:4": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "1 Chronicles 10:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger",
+    "Matthew 27:5": "kept off by the critic (round 7b), told to Jesse openly: a death by suicide that was carried out, with its means. Harm of the kind he keeps off (Job 3:11), and stronger"
+   },
+   "supersedes": "2026-12-29 23:54 W-suicide"
+  },
+  {
+   "id": "W-worthless",
+   "title": "The word \"worthless\"",
+   "from": "the passages of G1",
+   "searches": [
+    "worthless"
+   ],
+   "passages": [
+    "Psalms 139:13-14",
+    "Genesis 1:26-27",
+    "Romans 5:8",
+    "Matthew 10:29-31",
+    "1 John 3:1",
+    "Ephesians 2:10",
+    "Psalms 34:18",
+    "Ephesians 2:4-5"
+   ],
+   "families": [
+    "self-harm",
+    "self-hatred",
+    "self-hatred-more",
+    "suicide"
+   ],
+   "mode": "lead",
+   "follows": [
+    "Acts 4:11",
+    "Psalms 119:37",
+    "Philemon 1:10-11",
+    "1 Corinthians 15:10",
+    "1 Corinthians 3:20",
+    "1 Kings 10:21",
+    "Job 13:4",
+    "Job 15:3",
+    "Job 24:25",
+    "Psalms 94:11",
+    "Isaiah 30:6-7",
+    "Titus 3:9",
+    "Hebrews 7:18-19",
+    "Isaiah 44:10",
+    "1 Samuel 10:27",
+    "1 Samuel 25:17",
+    "James 1:26-27",
+    "1 Samuel 30:22-24",
+    "2 Samuel 6:21-22",
+    "1 Samuel 25:25",
+    "2 Chronicles 13:7",
+    "Proverbs 6:12",
+    "Proverbs 16:27",
+    "Jeremiah 2:5",
+    "Hosea 8:8",
+    "Hosea 12:11",
+    "Zechariah 11:17",
+    "Proverbs 10:20",
+    "Matthew 5:13",
+    "Romans 3:12",
+    "Jeremiah 13:7-11",
+    "Matthew 25:24-30",
+    "1 Peter 1:18-19"
+   ],
+   "wordForms": [
+    "worthless"
+   ],
+   "synonyms": [
+    {
+     "form": "useless",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "uselessness",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "unprofitable",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "profitable for nothing",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "good for nothing",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "of no value",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "of little value",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "of little worth",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "worth nothing",
+     "why": "of no use or worth"
+    },
+    {
+     "form": "futile",
+     "why": "of no use or worth"
+    }
+   ],
+   "leftOff": {
+    "Hebrews 13:17": "another sense: \"unprofitable\" is how it turns out for hearers when their leaders must groan over them; it is not said of a thing or a person without value"
+   },
+   "supersedes": "2026-12-29 23:54 W-worthless",
+   "oppositeWords": [
+    {
+     "form": "not futile",
+     "why": "not in vain, the opposite of the word searched"
+    }
+   ]
+  }
+ ]
+}
