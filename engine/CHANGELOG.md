@@ -49,16 +49,17 @@ version cannot ship.
   word carries the **new label `Similar word: …`**
   (`Similar words: …` when it holds more than one). In a merged row that follows, a verse
   shown only as context has an empty `reasons` list in `verses[]`.
-- **New reason label `Opposite word: …`** (`Opposite words: …` for more than
-  one), for a verse on a word's page that holds only a word the page lists as
-  the opposite of the search (`unharmed` on `being hurt`). It is shown only
+- **New reason label `Opposite word: …`** (`Opposite words: …` when what
+  follows is more than one word, whether one phrase such as `not futile` or
+  several forms), for a verse on a word's page that holds only a word the page
+  lists as the opposite of the search (`unharmed` on `being hurt`). It is shown only
   where the verse holds neither the word nor a similar one, and it wins over a
   similar word it contains (`not futile` over `futile`). 0.15.0 was never
   released with these verses labelled `Similar word`.
 - **A chosen passage wider than its theme's own passage says so.** The source
   line of `Chosen for this search` then reads `…; includes Titus 2:11-12 from
-  the theme: Freedom from bondage`, and the theme's own reason stands only on
-  the verses the theme names.
+  the theme: Freedom from bondage` on every verse of the row, and no verse of
+  that row carries a separate `Theme: …` reason.
 - **`rankOptions.limit` must be a whole number of zero or more, or left out.**
   `createEngine` throws a `RangeError` for anything else (`-1` used to drop the
   last row of a page). `null` from a plain JavaScript app means the default;
@@ -83,9 +84,9 @@ version cannot ship.
   for no other wording, however near. **A rewording of a covered search does
   not open its page yet**: add a word such as "tonight" or "please", or write
   out a contraction, and the search is answered as on 0.14.0, which can show a
-  verse the page keeps off (265 such rewordings tried by hand on the full
-  database: a barred verse first in 47, among the first five in 111; the same
-  on 0.14.0). That is the work of the next release. Near wordings made from the registered ones
+  verse the page keeps off (a script made 268 such rewordings from one in four
+  of the sentence searches and ran them on the full database: a barred verse
+  first in 57, among the first five in 112; the same three numbers on 0.14.0). That is the work of the next release. Near wordings made from the registered ones
   by small changes, many of them ungrammatical, keep the answer of 0.14.0: of
   3,470, 2,290 show a verse that is barred from the page beside them, 1,693 of
   those among the first five. On the pages for sentences typed in distress it is

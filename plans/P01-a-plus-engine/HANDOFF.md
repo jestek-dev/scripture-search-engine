@@ -50,7 +50,7 @@ Rewritten on 2026-12-31 after the two outside audits (amendment B, item B8). Not
 
 **What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the tag, read the results back to him.
 
-**Every command below runs at the top of the repository.** On a machine that has never held it, or one that has:
+**Every command below runs at the top of the repository.** The machine needs Node 22 or newer (CI uses 24), `git`, `unzip` (the source fetch unpacks with it) and, for step 7, a signed-in `gh`. On a machine that has never held the repository, or one that has:
 
 ```sh
 git clone https://github.com/jestek-dev/scripture-search-engine.git   # only if there is no clone yet
@@ -65,9 +65,13 @@ npm run build:engine
 
 1. **Outside reread.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-amendment-b.md` to Codex or Google (the first audits came from `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md`). It reads the 28 changed pages whole and tries the changed guards. Its findings are recorded in this log and settled before step 3.
 2. **The pull request, and its checks, before anyone signs.** Draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
-   - `verify`, on both systems: the suites, and only by the two tests of `eval/test/gauntlet-machine-report.test.ts`, which wait for the signatures. The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures.
-   - `Committed page snapshot matches this OS byte-for-byte` must be green on both systems, and the cross-platform job must find the two systems' page snapshots identical. These do not wait for a signature.
-   - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
+   - `verify`, on both systems, by three steps and no others:
+     - `Unit tests`: one test only, in `eval/test/gauntlet-machine-report.test.ts`, which waits for the signatures. Any other failing test is a fault.
+     - `Admission gauntlet and baseline approval`: skipped while that test is red; when it runs it is red too (G2 and G8) until the signatures.
+     - `Regenerate ordering snapshot and page snapshot on this OS`: red by design, because that run ends with exit code 1 whether or not it rewrote a file.
+   - Inside `verify`, the two steps `Committed ordering snapshot matches this OS byte-for-byte` and `Committed page snapshot matches this OS byte-for-byte` **must be green on both systems**. They run after a red step too, and are the proof before signing that Linux and Windows give the committed bytes (run 53017545779 on b8e1d55: both green on both, and the two uploaded page snapshots have the same SHA-256 as the committed file).
+   - `cross-platform ordering (G2)` and `ordering snapshot provenance` are skipped until `verify` is green, so they first run after the signatures (step 3). They must be green then, before the merge.
+   - `battery (full artifact) — cross-leg agreement` is red while the battery's build is.
    - `battery (full artifact)`: its build fetches the sources, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that the build itself is green. Its fetch step is skipped when the sources are in the Actions cache, so a green battery does not show that the downloads still work. The check that does is the next command, which downloads every source again and compares each with its pinned checksum (17 files, about 75 MiB):
      ```sh
      npm run fetch:sources --workspace pipeline -- --force
@@ -85,7 +89,14 @@ npm run build:engine
    npm run gauntlet -- --update-page-snapshot
    npm run gauntlet
    ```
-   Each of the first three writes one file under `eval/baselines/` (`probes.json`, `ordering.snapshot.json`, `pages.snapshot.json`) and then ends with "refusing report and success exit" and exit code 1. That is by design: a run cannot vouch for a file it has just written. The third is needed only when a page changed. The fourth, plain run must be red for G2 and G8 only.
+   Each of the first three writes one file under `eval/baselines/` (`probes.json`, `ordering.snapshot.json`, `pages.snapshot.json`) and ends with exit code 1 either way. Where the file really changed, the run ends with "refusing report and success exit": a run cannot vouch for a file it has just written. Where the file came out the same (as on a fresh clone of this branch, where the three are committed), the run prints a whole report and is red for G2 and G8 only. The third is needed only when a page changed. The fourth, plain run must be red for G2 and G8 only.
+
+   Two more generated files follow the fixtures under `eval/golden/`, and the sweep suite fails when they are stale. After any new or changed golden fixture:
+   ```sh
+   npm run compile-universe --workspace sweep
+   npm run select-seeds --workspace sweep
+   ```
+   and commit `sweep/universe/`. After the last page change, also `node eval/scripts/measure-harm.mjs ... --write yes` (the whole command is in the log entry of 2026-12-31 14:40 Eastern) and the changed-results file. Then every suite, `npm test`, before anything is said to be green.
 
    **Then sign:**
    ```sh
@@ -117,7 +128,7 @@ npm run build:engine
    It is saved as `eval/.runs/review-packet.md`, and the SHA-256 it prints is the one the page shows and the probe approval quotes. Our dry run of both is `plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.txt`.
 4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected.
 
-   **The deadline.** The descriptor may say so until 2027-03-29T00:00:00Z. From that moment the suite fails (`eval/test/release-contract.test.ts`), and the mint runs the suite before it builds anything. So **the mint of step 5 must start before 2027-03-29T00:00:00Z** (2027-03-28, 8 PM Eastern). No extension is prepared: a ready-made one is the permanent escape that test's own comment warns against. If the date passes, the remedy is a reviewed pull request that Jesse decides then.
+   **The deadline.** The descriptor may say so until 2027-03-29T00:00:00Z. From that moment the suite fails (`eval/test/release-contract.test.ts`), and the mint runs the suite before it builds anything. The mint tests the clock when its suites run, some minutes after it starts, and a failed mint needs time to be understood. So **start the mint of step 5 at least a day before 2027-03-29T00:00:00Z** (that moment is 2027-03-28, 8 PM Eastern in daylight time). No extension is prepared: a ready-made one is the permanent escape that test's own comment warns against. If the date passes, the remedy is a reviewed pull request that Jesse decides then.
 5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register (with the page snapshot), a golden search or the battery fails. If its fetch says `unreachable`, start it again. It publishes nothing: the release is a draft. Note the run's number (in its address, after `/actions/runs/`).
 6. **Descriptor:** a pull request that replaces `artifacts/content-artifact.json` with the file of that run (artifact `content-artifact-descriptor`), byte for byte. Its text is `docs/descriptor-pr-template.md`, filled in. Merge it and note the merge commit.
 7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes:

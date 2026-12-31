@@ -4,8 +4,10 @@ A record, not a rule. It says what was asked, what he answered, which reader's
 doubt each answer settles, and where the answer is built. Nothing here is read
 by the build or by the engine. The pages themselves are in
 `ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json`, whose
-`approvals` field quotes the same answer and whose `cameOff` field lists every
-verse that left a page.
+`approvals` field quotes the same answer and whose `cameOff` field lists the
+passages that left a page whole, each with its reason. A verse cut from a
+passage that stays (1 Corinthians 6:9, below) is not in that list; the rows as
+they now stand are in `eval/baselines/pages.snapshot.json`.
 
 ## What was asked, and his answer
 
@@ -27,15 +29,15 @@ keeps off the other verses that hold the searched words in a different meaning.
 | # | Question | Answer (the recommendation) | Whose doubt it settles | Where it is built |
 |---|---|---|---|---|
 | 1 | Fix what the audits found before releasing, or release and fix after? | Fix first. | Both audits said hold. | `plans/P01-a-plus-engine/AMENDMENT-B.md`, approved by him at 12:23 Eastern ("Yes, approved"). |
-| 2 | Everyday rewordings of a covered search (a word added, a contraction written out) do not open its page. Now, or next release? | Next release. They fail the same way on v0.14.0, so this release does not make them worse. | Codex and Google both measured it; so did we (265 tried, a barred verse first in 47). | Not built. `AMENDMENT-B.md`, "Not done here, and why"; the release notes say so plainly. |
-| 3 | Who signs the two baselines of 0.15.0? | Jesse signs, for this release only, and his statement names what he decided. | The governance document asks for a second person; the plan said he signs; the audits asked which. | `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0" (wording still a draft for him to approve). |
+| 2 | Everyday rewordings of a covered search (a word added, a contraction written out) do not open its page. Now, or next release? | Next release. They fail the same way on v0.14.0, so this release does not make them worse. | Codex and Google both measured it; so did we (a script made 265 from one in four of the sentence searches; a barred verse first in 47. On the pages as they now stand: 268, and 57). | Not built. `AMENDMENT-B.md`, "Not done here, and why"; the release notes say so plainly. |
+| 3 | Will he sign the two baselines of 0.15.0 himself? | Yes. | The governance document asks for a second person; the plan said he signs; the audits asked which. | `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0". That it is for this release only, and that his statement names what he decided, was not part of this question: it is in amendment B, which he approved at 12:23 Eastern. The wording of the note is still a draft for him to approve. |
 | 4 | Ecclesiastes 6:3-5 on `stillbirth` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-stillbirth`. |
 | 5 | Job 21:10 on `miscarriage` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-miscarriage`. |
 | 6 | Judges 20:4-5 on `raped` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-raped`. |
 | 7 | 2 Kings 6:29 on `giving up` | Off. The words are there in another meaning. | The audits named it; the critic would have kept it low; the build thread recommended off. | Page `W-giving-up`, `cameOff`. |
 | 8 | Deuteronomy 21:18-21 on `alcoholism` | Off. | The audits named it; the critic would have kept it low; the build thread recommended off. | Page `W-alcoholism`, `cameOff`. |
 | 9 | 1 Corinthians 6:9-11 on `alcoholism` | Shown as 6:10-11, without verse 9, which touches a subject he holds. | Both audits; the hold of 2026-12-29 on sexual ethics. | Page `W-alcoholism`. |
-| 10 | Galatians 6:9 on `giving up` | Stays third. | An audit asked for it higher; the existing fixture `do-not-lose-heart-give-up-phrasings` is unchanged. | Page `W-giving-up`. |
+| 10 | Galatians 6:9 on the pages for the weary | Stays third. | Google's audit found it too high at third on `crisis-a2` and `crisis-a2-i-have-no-hope` and asked for it below 1 Kings 19:4-7 and Matthew 11:28-29; the critic allowed third to fifth. The existing fixture `do-not-lose-heart-give-up-phrasings` is unchanged. | Third on `crisis-a2`, `crisis-a2-i-have-no-hope`, `crisis-w-giving-up` and `crisis-w-hopeless`, directly before those two passages. |
 | 11 | The self-harm search that his decision 5 of 2026-12-29 put on page `crisis-b` | It may move to a page of its own, of mercy passages. | Google's audit. | Page `E3-am-i-going-to-hell-for-cutting-myself`, declared in `docs/rulings/crisis-page-declarations.yaml`. |
 
 ## How far answer 7 reaches
@@ -68,8 +70,12 @@ Under the standing approval, and named to him afterwards. From `cameOff`:
 - About twenty passages widened, lowered or relabelled, among them Luke
   10:17-20 for 10:19-20 on `being hurt` and Isaiah 54:4-6 for 54:5-6.
 
-The critic refused the audits on 2 Samuel 12:18, Micah 6:13, Psalm 15:4,
-Genesis 4:23 and Leviticus 21:19: those stay as they were.
+The critic did not take the audits' remedy (off) on five verses of `being
+hurt`. Leviticus 21:19 stays as it was. The other four stay on the page and are
+now shown wider, so that each is read in its context: 2 Samuel 12:18-20, Micah
+6:10-13, Genesis 4:23-24, and Psalms 15:1-5, which also moved down the page
+(from row 89 to row 140), because verse 4 read alone could tell an abused wife
+to keep her vow.
 
 ## What is still his
 
