@@ -86,3 +86,68 @@ Known limits, stated so nobody takes more from this than is there:
   for.
 - None of these checks is run by CI yet, and the check that the engine build
   is byte-identical with and without this folder has not been run.
+
+## The record validator (Item 6a, "Done when" 4, 6 and 8)
+
+The reading will write three kinds of file under `ontology/connections/`
+(none exists yet): records, a coverage log, and batch result files. Their
+validators are in `pipeline/src/readingList/`:
+
+| File | Validates | Tests |
+|---|---|---|
+| `records.ts` | one record file against the plan's field table and required-fields table | `pipeline/test/readingRecords.test.ts` |
+| `coverage.ts` | the coverage log (every verse in exactly one unit, a ruling on every shortlist candidate), the register of reader batches, and a check batch's result file (the verdict is recomputed from the counts) | same |
+| `load.ts` | reads the real text, theme ids, hand links and Torrey's references, and runs the record validator over `ontology/connections/` | |
+
+```
+cd pipeline && npx vitest run test/readingRecords.test.ts
+npx tsx pipeline/src/readingList/load.ts .
+```
+
+The tests hold the plan's five worked records (they validate, the Psalm 73
+notes and the wider record together), a bad example of every field, each
+kind of record with each required field removed in turn, the two records a
+critic wrote against the third draft (Matthew 28:18-20 and Romans 9:14-18
+with no label are refused, whatever their theme), and a Torrey heading with
+no theme (a coverage-log line, never a record).
+
+**A check that cannot run says so.** The cards, `questions.yaml`,
+`names.yaml`, `speakers.yaml`, `disputed-passages.yaml`, the exposition texts
+and Item 7's trigger do not exist yet. Each check that needs one is reported
+as NOT APPLICABLE with its reason, never as passed, and a record marked
+`eligible` fails while any check on it could not be run. A named speaker, or
+a disputed-subject label, is refused outright until its list exists.
+
+**Where the plan was silent, and what was chosen** (each is the preparation
+thread's reading, open to correction):
+
+- A record's `id` is `<book>/<chapter>.<verse>-<chapter>.<verse>/<theme>`,
+  for example `luke/15.11-15.32/repentance`.
+- Status changes: a note stays a note; a rejection is final; a record is
+  never deleted; a held record leaves the hold only as rejected or with
+  Jesse's release written on it (`TRANSITIONS` in `records.ts`).
+- A rejected record does not block a later record of the same theme on an
+  overlapping range (the cry of Psalm 137:8-9 rejected, the whole psalm
+  written). Every other graded record does.
+- `claims_fulfilment` is one of `none`, `nt-cites`, `nt-echoes`,
+  `messianic-promise`, `commentator-typology` (rule 8's own cases). The last
+  is supporting at most, names the expositor, and needs no `nt_link`.
+- A source that is an expositor gives the verse commented on as its locator
+  and the sentence relied on; Torrey gives the heading, and the heading must
+  list a verse of the record's range.
+- A review may give the grade `doubt`; the record is then rejected (rule 9).
+- The hold applies to supporting, direct and central records that touch a
+  held subject's range or whose theme's card names a held subject. Notes,
+  `not-about` records and rejected records are not shown and are not held.
+- The text leaves a few verses out (Acts 8:37). A range may pass over one
+  and may not begin or end on one.
+
+**What no script checks.** Whether the quoted words carry the theme, whether
+Scripture stands behind the speaker, polarity, the terms of a promise, and
+the side a passage is cited for are the second reader's. The grade path's
+caps for a narrative used as a model (rule 2), a promise to a named people
+(rule 3) and a warning under a comfort theme (rule 10) are not checked. A
+corrected speaker graded central or direct is printed as a CAUTION for the
+second reader, because rule 1 allows it where the theme is about that
+speaker.
+

@@ -1,0 +1,693 @@
+/**
+ * P02 Item 6a: the validator for the records of the verse-by-verse reading.
+ *
+ * Written from the field table and the required-fields table of
+ * `plans/P02-verse-connections/DESIGN.md` (Item 6a, "The record"). A record
+ * is one JSON object: a passage, a theme, and (unless it is a note on an
+ * existing hand link) a grade with what supports it.
+ *
+ * This file does NO I/O. Everything it needs to know about the Bible text
+ * and the lists comes in through `Lists`, so the tests can state small lists
+ * and the loader (`load.ts`) can read the real ones.
+ *
+ * GATE DISCIPLINE. A check whose list does not exist yet is reported under
+ * `notApplicable` WITH A REASON; it never counts as passed. And a record
+ * marked `eligible` fails while any check on it could not be run, so nothing
+ * becomes showable on the strength of an unrun check.
+ *
+ * Nothing here is read by the engine build. The build reads
+ * `ontology/concepts/` and `ontology/aliases/` only.
+ */
+
+export interface VerseRef {
+  chapter: number;
+  verse: number;
+}
+/** Consecutive verses of ONE book. A record may cross a chapter break. */
+export interface Passage {
+  book: string;
+  from: VerseRef;
+  to: VerseRef;
+}
+
+export interface ThemeCard {
+  /** false for the `remembered-…` themes and any theme its file calls deliberately narrow */
+  acceptsConnections: boolean;
+  /** true when a person in distress may reach the theme */
+  crisis: boolean;
+  /** the disputed subject the theme belongs to, if any */
+  disputedSubject?: string;
+}
+export interface ThemeEntry {
+  id: string;
+  /** listed but not shipped (Item 9): may hold records, never an eligible one */
+  notShipped: boolean;
+  /** the theme's own wordings (its lexicon), for `test_search` */
+  wordings: readonly string[];
+  /** the ranges the theme file already links by hand */
+  handLinks: readonly Passage[];
+  /** null until the cards are built */
+  card: ThemeCard | null;
+}
+export interface Subject {
+  id: string;
+  onHold: boolean;
+  /** the named readings: the allowed values of `side` */
+  readings: readonly string[];
+}
+export interface DisputedRange {
+  subject: string;
+  passage: Passage;
+  /** one of the subject's readings, `both`, or `hold-only` */
+  side: string;
+}
+export interface SpeakerRange {
+  speaker: string;
+  passage: Passage;
+}
+export interface TorreyRef {
+  heading: string;
+  book: string;
+  chapter: number;
+  verseStart: number;
+  verseEnd: number;
+}
+export interface ReaderBatch {
+  id: string;
+  /** one of the nine check batches, or `pilot` */
+  checkBatch: string;
+}
+export interface BatchVerdict {
+  checkBatch: string;
+  verdict: 'pass' | 'fail';
+  /** the pilot's file: lets records into a scratch build only */
+  scratchOnly: boolean;
+}
+
+export interface Lists {
+  /** the 66 book names in canonical order */
+  books: readonly string[];
+  /** the number of the chapter's last verse; undefined if the chapter does not exist */
+  lastVerse(book: string, chapter: number): number | undefined;
+  /** undefined for a verse this text leaves out (Acts 8:37 in the WEB) */
+  verseText(book: string, chapter: number, verse: number): string | undefined;
+  themes: ReadonlyMap<string, ThemeEntry>;
+  subjects: ReadonlyMap<string, Subject> | null;
+  disputed: readonly DisputedRange[] | null;
+  speakers: readonly SpeakerRange[] | null;
+  /** question id to its sample wordings */
+  questions: ReadonlyMap<string, readonly string[]> | null;
+  names: ReadonlySet<string> | null;
+  torrey: readonly TorreyRef[] | null;
+  readerBatches: ReadonlyMap<string, ReaderBatch>;
+  /** validated result files, by check batch */
+  results: ReadonlyMap<string, BatchVerdict>;
+  /** does the search qualify for this theme's section on the test database (Item 7's trigger)? */
+  qualifies: ((theme: string, search: string) => boolean) | null;
+  /** does this listed expositor, commenting on this verse, say this sentence? */
+  expositionHas: ((sourceId: string, book: string, at: VerseRef, sentence: string) => boolean) | null;
+}
+
+export const GRADES = ['central', 'direct', 'supporting', 'not-about'] as const;
+export type Grade = (typeof GRADES)[number];
+export const STATUSES = ['note', 'proposed', 'challenged', 'eligible', 'rejected', 'held'] as const;
+export type Status = (typeof STATUSES)[number];
+export const FIXED_SPEAKERS = [
+  'narrator',
+  'god',
+  'christ',
+  'prophet-or-apostle-teaching',
+  'faithful-person',
+  'opponent',
+  'adversary',
+] as const;
+export const TREATS = ['affirmed', 'corrected', 'not-judged'] as const;
+export const MODES = [
+  'teaching',
+  'command',
+  'promise',
+  'prayer-or-praise',
+  'lament',
+  'wisdom-saying',
+  'law',
+  'prophecy',
+  'parable',
+  'vision',
+  'narrative',
+] as const;
+/** modes for which rule 3 asks who was addressed and how the words reach a reader */
+export const ADDRESSED_MODES: readonly string[] = ['promise', 'command', 'law', 'wisdom-saying'];
+export const POLARITIES = ['supports', 'warns', 'objects', 'laments'] as const;
+export const ORIGINS = ['august-tag', 'torrey', 'shortlist', 'reading'] as const;
+export const FULFILMENTS = ['none', 'nt-cites', 'nt-echoes', 'messianic-promise', 'commentator-typology'] as const;
+export const NOT_CITED = 'not-cited-for-a-side';
+
+/**
+ * The closed source list (DESIGN, "The closed source list"), with the books
+ * each one covers. `nave`, `tsk`, `tsk-text` and `openbible-topics` are not
+ * citable and are not here.
+ */
+export const SOURCES: Readonly<Record<string, 'any' | 'ot' | 'nt' | 'psalms'>> = {
+  torrey: 'any',
+  mhc: 'any',
+  jfb: 'any',
+  clarke: 'any',
+  barnes: 'nt',
+  kd: 'ot',
+  'maclaren-psalms': 'psalms',
+  'treasury-of-david-01': 'psalms',
+  'treasury-of-david-02': 'psalms',
+  'treasury-of-david-03': 'psalms',
+  'treasury-of-david-04': 'psalms',
+  'treasury-of-david-06': 'psalms',
+};
+
+export const FIELDS = [
+  'id',
+  'batch',
+  'passage',
+  'theme',
+  'grade',
+  'quotes',
+  'why',
+  'speakers',
+  'scripture_treats_words_as',
+  'mode',
+  'addressed_to',
+  'reach',
+  'polarity',
+  'sources',
+  'sources_consulted',
+  'web_witness',
+  'claims_fulfilment',
+  'nt_link',
+  'disputed_question',
+  'side',
+  'released_by',
+  'safe_in_distress',
+  'test_search',
+  'must_not_answer',
+  'names',
+  'answers_question',
+  'already_hand_linked',
+  'origins',
+  'status',
+] as const;
+const NOTE_FIELDS: readonly string[] = ['id', 'passage', 'theme', 'batch', 'origins', 'status', 'already_hand_linked'];
+
+/**
+ * Status changes allowed between two versions of a record file. The plan
+ * says "allowed transitions" and prints no table; this one is the
+ * preparation thread's reading of it and is stated in the README:
+ * a note stays a note; a rejection is final; a held record leaves the hold
+ * only as rejected or with Jesse's release written on it.
+ */
+export const TRANSITIONS: Readonly<Record<Status, readonly Status[]>> = {
+  note: ['note'],
+  proposed: ['proposed', 'challenged', 'eligible', 'rejected', 'held'],
+  challenged: ['challenged', 'proposed', 'eligible', 'rejected', 'held'],
+  eligible: ['eligible', 'challenged', 'rejected', 'held'],
+  rejected: ['rejected'],
+  held: ['held', 'rejected', 'proposed', 'challenged', 'eligible'],
+};
+
+export interface Review {
+  record_id: string;
+  role: string;
+  grade: string;
+}
+
+export interface Issue {
+  /** the record's id, or `#<index>` when it has none */
+  record: string;
+  field: string;
+  message: string;
+}
+export interface NotApplicable {
+  check: string;
+  reason: string;
+  /** the records the check could not be run on */
+  records: string[];
+}
+export interface Report {
+  errors: Issue[];
+  /** not failures: combinations the second reader must look at */
+  cautions: Issue[];
+  notApplicable: NotApplicable[];
+}
+
+export interface Options {
+  /** the same file at the base commit, for the status-transition check */
+  previous?: readonly unknown[];
+  /** the reviews file; without it the "lower of two readers" check cannot run */
+  reviews?: readonly Review[];
+  /** `real` refuses the pilot's scratch-only result file */
+  build?: 'scratch' | 'real';
+}
+
+// ---------------------------------------------------------------- helpers
+
+const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+const isStr = (x: unknown): x is string => typeof x === 'string' && x.trim().length > 0;
+const isStrArr = (x: unknown): x is string[] => Array.isArray(x) && x.every(isStr);
+const key = (r: VerseRef): number => r.chapter * 1000 + r.verse;
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+export function slug(book: string): string {
+  return book.toLowerCase().replace(/\s+/g, '-');
+}
+/** `luke/15.11-15.32/repentance`: book, first chapter and verse, last chapter and verse, theme */
+export function recordId(p: Passage, theme: string): string {
+  return `${slug(p.book)}/${p.from.chapter}.${p.from.verse}-${p.to.chapter}.${p.to.verse}/${theme}`;
+}
+export function overlaps(a: Passage, b: Passage): boolean {
+  return a.book === b.book && key(a.from) <= key(b.to) && key(b.from) <= key(a.to);
+}
+export function within(inner: Passage, outer: Passage): boolean {
+  return inner.book === outer.book && key(outer.from) <= key(inner.from) && key(inner.to) <= key(outer.to);
+}
+function isOld(lists: Lists, book: string): boolean {
+  const i = lists.books.indexOf(book);
+  return i >= 0 && i < 39;
+}
+/** quotation marks and spacing differ between a reader's copy and the text; the words may not */
+export function normText(s: string): string {
+  return s
+    .replace(/[\u2018\u2019\u201B\u2032]/g, "'")
+    .replace(/[\u201C\u201D\u201F\u2033]/g, '"')
+    .replace(/[\u2013\u2014]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+export function wordCount(s: string): number {
+  return s.trim().split(/\s+/).filter(Boolean).length;
+}
+function parsePassage(x: unknown): Passage | string {
+  if (!isObj(x)) return 'must be an object {book, from: {chapter, verse}, to: {chapter, verse}}';
+  const ref = (r: unknown): VerseRef | null =>
+    isObj(r) && Number.isInteger(r.chapter) && Number.isInteger(r.verse) && Object.keys(r).length === 2
+      ? { chapter: r.chapter as number, verse: r.verse as number }
+      : null;
+  const from = ref(x.from);
+  const to = ref(x.to);
+  if (!isStr(x.book) || !from || !to || Object.keys(x).length !== 3) return 'must be exactly {book, from: {chapter, verse}, to: {chapter, verse}}';
+  return { book: x.book, from, to };
+}
+/**
+ * Every verse of the passage that the text holds, in order; null if the
+ * range leaves a chapter or begins or ends on a verse the text does not hold.
+ * A verse the translation leaves out in the middle of a range is passed over.
+ */
+function versesOf(p: Passage, lists: Lists): VerseRef[] | null {
+  const out: VerseRef[] = [];
+  const has = (r: VerseRef): boolean => lists.verseText(p.book, r.chapter, r.verse) !== undefined;
+  if (!has(p.from) || !has(p.to)) return null;
+  for (let c = p.from.chapter; c <= p.to.chapter; c++) {
+    const n = lists.lastVerse(p.book, c);
+    if (n === undefined) return null;
+    const first = c === p.from.chapter ? p.from.verse : 1;
+    const last = c === p.to.chapter ? p.to.verse : n;
+    if (first < 1 || last > n || first > last) return null;
+    for (let v = first; v <= last; v++) if (has({ chapter: c, verse: v })) out.push({ chapter: c, verse: v });
+  }
+  return out;
+}
+/** `Hebrews 8:8-12`, `Luke 1:32-33`, `1 John 1:9` */
+export function parseRef(s: string, lists: Lists): Passage | null {
+  const m = /^(.+?)\s+(\d+):(\d+)(?:\s*-\s*(?:(\d+):)?(\d+))?$/.exec(s.trim());
+  if (!m || !lists.books.includes(m[1]!)) return null;
+  const from = { chapter: Number(m[2]), verse: Number(m[3]) };
+  const to = m[5] ? { chapter: m[4] ? Number(m[4]) : from.chapter, verse: Number(m[5]) } : from;
+  const p = { book: m[1]!, from, to };
+  return versesOf(p, lists) ? p : null;
+}
+
+// --------------------------------------------------------------- validator
+
+export function validateRecords(records: readonly unknown[], lists: Lists, opts: Options = {}): Report {
+  const errors: Issue[] = [];
+  const cautions: Issue[] = [];
+  const naMap = new Map<string, NotApplicable>();
+  const naByRecord = new Map<string, string[]>();
+  const seen = new Map<string, number>();
+  const graded: { id: string; theme: string; passage: Passage }[] = [];
+
+  records.forEach((raw, index) => {
+    const label = isObj(raw) && isStr(raw.id) ? raw.id : `#${index}`;
+    const err = (field: string, message: string): void => void errors.push({ record: label, field, message });
+    const caution = (field: string, message: string): void => void cautions.push({ record: label, field, message });
+    const na = (check: string, reason: string): void => {
+      const e = naMap.get(check) ?? { check, reason, records: [] };
+      e.records.push(label);
+      naMap.set(check, e);
+      naByRecord.set(label, [...(naByRecord.get(label) ?? []), check]);
+    };
+    if (!isObj(raw)) return err('record', 'a record is one JSON object');
+    const r = raw;
+
+    for (const k of Object.keys(r)) if (!(FIELDS as readonly string[]).includes(k)) err(k, 'is not a field of a record');
+    for (const k of ['id', 'passage', 'theme', 'batch', 'origins', 'status']) if (r[k] === undefined) err(k, 'is required on every record');
+
+    // ---- passage, theme, id
+    const parsed = r.passage === undefined ? null : parsePassage(r.passage);
+    let passage: Passage | null = null;
+    let verses: VerseRef[] | null = null;
+    if (typeof parsed === 'string') err('passage', parsed);
+    else if (parsed) {
+      if (!lists.books.includes(parsed.book)) err('passage', `"${parsed.book}" is not a book of the text`);
+      else if (key(parsed.from) > key(parsed.to)) err('passage', 'the first verse comes after the last');
+      else {
+        verses = versesOf(parsed, lists);
+        if (!verses) err('passage', 'names a verse that does not exist in the text');
+        else passage = parsed;
+      }
+    }
+    const theme = isStr(r.theme) ? lists.themes.get(r.theme) : undefined;
+    if (r.theme !== undefined && !theme) err('theme', 'is not an id on the theme list (a Torrey heading with no theme is a coverage-log line, not a record)');
+    if (theme) {
+      if (!theme.card) na('theme: the card accepts connections', 'the theme cards are not built yet');
+      else if (!theme.card.acceptsConnections) err('theme', 'the theme\u2019s card accepts no connections');
+    }
+    if (r.id !== undefined) {
+      if (!isStr(r.id)) err('id', 'must be a string');
+      else {
+        if (passage && isStr(r.theme) && r.id !== recordId(passage, r.theme)) err('id', `must be "${recordId(passage, r.theme)}" (book, first verse, last verse, theme)`);
+        if (seen.has(r.id)) err('id', `is used twice (records ${seen.get(r.id)} and ${index})`);
+        seen.set(r.id, index);
+      }
+    }
+
+    // ---- status, origins, batch
+    const status = (STATUSES as readonly unknown[]).includes(r.status) ? (r.status as Status) : null;
+    if (r.status !== undefined && !status) err('status', `must be one of ${STATUSES.join(', ')}`);
+    if (r.origins !== undefined) {
+      if (!Array.isArray(r.origins) || r.origins.length === 0 || !r.origins.every((o) => (ORIGINS as readonly unknown[]).includes(o)))
+        err('origins', `must be a non-empty list drawn from ${ORIGINS.join(', ')}`);
+      else if (new Set(r.origins).size !== r.origins.length) err('origins', 'names an origin twice');
+    }
+    const batch = isStr(r.batch) ? lists.readerBatches.get(r.batch) : undefined;
+    if (r.batch !== undefined && !batch) err('batch', 'is not a registered reader batch');
+
+    // ---- a note on an existing hand link
+    const insideHandLink = !!(passage && theme && theme.handLinks.some((h) => within(passage!, h)));
+    if (r.already_hand_linked !== undefined && typeof r.already_hand_linked !== 'boolean') err('already_hand_linked', 'must be true or false');
+    const isNote = r.already_hand_linked === true || status === 'note';
+    if (isNote) {
+      if (r.already_hand_linked !== true) err('already_hand_linked', 'a note carries already_hand_linked: true');
+      if (status !== 'note') err('status', 'a record that is already hand-linked is a note: its status is "note"');
+      if (passage && theme && !insideHandLink) err('already_hand_linked', 'the range is neither equal to nor inside a range the theme links by hand, so this is an ordinary record');
+      for (const k of Object.keys(r)) if (!NOTE_FIELDS.includes(k) && (FIELDS as readonly string[]).includes(k)) err(k, 'a note carries no grade, quotes or source: hand links are never re-graded by the reading');
+      return;
+    }
+    if (insideHandLink) err('already_hand_linked', 'the range equals or lies inside a range the theme already links by hand: write a note, hand links are never re-graded');
+
+    // ---- grade and what each grade must carry
+    const grade = (GRADES as readonly unknown[]).includes(r.grade) ? (r.grade as Grade) : null;
+    if (r.grade === undefined) err('grade', 'is required on every record that is not a note');
+    else if (!grade) err('grade', `must be one of ${GRADES.join(', ')}`);
+    const shown = grade === 'central' || grade === 'direct';
+    const need = (field: string, why: string): void => {
+      if (r[field] === undefined) err(field, `is required ${why}`);
+    };
+    need('why', 'on every graded record');
+    if (grade && grade !== 'not-about') for (const f of ['quotes', 'speakers', 'scripture_treats_words_as', 'mode', 'polarity']) need(f, 'on a supporting, direct or central record');
+    if (shown) for (const f of ['sources', 'sources_consulted', 'test_search']) need(f, 'on a central or direct record');
+    // a rejected record is kept as history and does not stand in the way of the right range (Psalm 137:8-9 rejected, Psalm 137 whole written)
+    if (passage && grade && status !== 'rejected') graded.push({ id: label, theme: String(r.theme), passage });
+    if (grade === 'not-about' && Array.isArray(r.origins) && r.origins.every((o) => o === 'reading'))
+      err('origins', 'a not-about record is written only when a source, an August tag or a sweep entry proposed the connection; any other "no" is a line in the coverage log');
+
+    // ---- why
+    if (r.why !== undefined) {
+      if (!isStr(r.why)) err('why', 'must be one sentence');
+      else if (wordCount(r.why) > 40) err('why', `is ${wordCount(r.why)} words; 40 at most`);
+    }
+
+    // ---- quotes: the words must stand in the passage
+    const quoteVerses: VerseRef[][] = [];
+    if (r.quotes !== undefined) {
+      if (!isStrArr(r.quotes) || r.quotes.length === 0) err('quotes', 'must be a non-empty list of the passage\u2019s own words');
+      else if (verses && passage) {
+        const parts = verses.map((v) => normText(lists.verseText(passage!.book, v.chapter, v.verse) ?? ''));
+        const starts: number[] = [];
+        let text = '';
+        for (const p of parts) {
+          starts.push(text.length);
+          text += p + ' ';
+        }
+        for (const q of r.quotes) {
+          const at = text.indexOf(normText(q));
+          if (at < 0) {
+            err('quotes', `"${q.slice(0, 60)}" does not occur in the passage`);
+            continue;
+          }
+          const end = at + normText(q).length;
+          quoteVerses.push(verses.filter((_, i) => starts[i]! < end && starts[i]! + parts[i]!.length > at));
+        }
+      }
+    }
+
+    // ---- speakers
+    if (r.speakers !== undefined) {
+      if (!isStrArr(r.speakers) || r.speakers.length === 0) err('speakers', 'must be a non-empty list');
+      else {
+        const named = r.speakers.filter((s) => !(FIXED_SPEAKERS as readonly string[]).includes(s));
+        if (!lists.speakers) {
+          for (const s of named) err('speakers', `"${s}" is not one of the fixed speakers, and speakers.yaml does not exist yet to name anyone else`);
+          na('speakers: matches speakers.yaml for that range', 'speakers.yaml comes from Item 5 and is not built yet');
+        } else if (passage) {
+          const inRange = lists.speakers.filter((s) => overlaps(s.passage, passage!));
+          for (const s of named) if (!inRange.some((x) => x.speaker === s)) err('speakers', `"${s}" is not listed in speakers.yaml for any verse of this range`);
+          for (const vs of quoteVerses)
+            for (const s of lists.speakers)
+              if (vs.some((v) => overlaps(s.passage, { book: passage!.book, from: v, to: v })) && !r.speakers.includes(s.speaker))
+                err('speakers', `speakers.yaml gives "${s.speaker}" as the speaker of quoted words; the record does not name them`);
+        }
+        const gospel = passage && ['Matthew', 'Mark', 'Luke', 'John'].includes(passage.book);
+        if (r.mode === 'parable' && gospel && (r.speakers.length !== 1 || r.speakers[0] !== 'christ'))
+          err('speakers', 'for a parable of the Gospels the speaker is Christ; people inside the story are not recorded as speakers');
+      }
+    }
+
+    // ---- the short fixed sets
+    const oneOf = (field: string, allowed: readonly string[]): void => {
+      if (r[field] !== undefined && !allowed.includes(r[field] as string)) err(field, `must be one of ${allowed.join(', ')}`);
+    };
+    oneOf('scripture_treats_words_as', TREATS);
+    oneOf('mode', MODES);
+    oneOf('polarity', POLARITIES);
+    if (r.scripture_treats_words_as === 'not-judged' && grade === 'central') err('grade', 'a speaker the text does not judge is direct at most (grade path, step 7, rule 1)');
+    if (r.scripture_treats_words_as === 'corrected' && shown)
+      caution('grade', 'the speaker is corrected by the text: supporting, unless the theme is about that speaker or event (rule 1). The second reader must confirm the exception');
+    if (shown && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);
+    for (const f of ['addressed_to', 'reach']) if (r[f] !== undefined && !isStr(r[f])) err(f, 'must be a short text');
+
+    // ---- sources
+    const sourceIds: string[] = [];
+    if (r.sources !== undefined) {
+      if (!Array.isArray(r.sources)) err('sources', 'must be a list of {id, locator}');
+      else {
+        if (shown && r.sources.length === 0) err('sources', 'a central or direct record needs a source from the closed list (rule 5); with none it is supporting');
+        for (const s of r.sources) {
+          if (!isObj(s) || !isStr(s.id) || !isStr(s.locator) || Object.keys(s).some((k) => !['id', 'locator', 'sentence'].includes(k))) {
+            err('sources', 'each source is {id, locator} with, for an expositor, the sentence quoted');
+            continue;
+          }
+          const scope = Object.hasOwn(SOURCES, s.id) ? SOURCES[s.id] : undefined;
+          if (!scope) {
+            err('sources', `"${s.id}" is not on the closed source list`);
+            continue;
+          }
+          sourceIds.push(s.id);
+          if (!passage) continue;
+          if ((scope === 'nt' && isOld(lists, passage.book)) || (scope === 'ot' && !isOld(lists, passage.book)) || (scope === 'psalms' && passage.book !== 'Psalms'))
+            err('sources', `"${s.id}" does not cover ${passage.book}`);
+          if (s.id.startsWith('treasury-of-david') && passage.from.chapter >= 111 && passage.to.chapter <= 119)
+            err('sources', 'Psalms 111 to 119 are not among the admitted volumes of the Treasury of David');
+          if (s.id === 'torrey') {
+            if (!lists.torrey) na('sources: the Torrey locator resolves', 'the Torrey extract was not given to the validator');
+            else if (!lists.torrey.some((t) => t.heading === s.locator && overlaps(passage!, { book: t.book, from: { chapter: t.chapter, verse: t.verseStart }, to: { chapter: t.chapter, verse: t.verseEnd } })))
+              err('sources', `Torrey lists no verse of this range under the heading "${s.locator}"`);
+          } else {
+            const at = /^(\d+):(\d+)$/.exec(s.locator);
+            const ref = at ? { chapter: Number(at[1]), verse: Number(at[2]) } : null;
+            if (!ref || !within({ book: passage.book, from: ref, to: ref }, passage)) err('sources', `the locator of "${s.id}" is the verse commented on, as chapter:verse, and it must be a verse of the range`);
+            if (!isStr(s.sentence)) err('sources', `"${s.id}" is an expositor: the record quotes the sentence in which it says what the passage is about`);
+            else if (ref) {
+              if (!lists.expositionHas) na('sources: the expositor\u2019s sentence is found at its locator', 'the exposition texts were not given to the validator');
+              else if (!lists.expositionHas(s.id, passage.book, ref, s.sentence)) err('sources', `the sentence quoted from "${s.id}" is not found in its comment on ${s.locator}`);
+            }
+          }
+        }
+      }
+    }
+    if (r.sources_consulted !== undefined) {
+      if (!Array.isArray(r.sources_consulted)) err('sources_consulted', 'must be a list of {id, not_used_because}');
+      else
+        for (const s of r.sources_consulted) {
+          if (!isObj(s) || !isStr(s.id) || !isStr(s.not_used_because) || Object.keys(s).length !== 2) err('sources_consulted', 'each entry is {id, not_used_because}');
+          else if (!Object.hasOwn(SOURCES, s.id)) err('sources_consulted', `"${s.id}" is not on the closed source list`);
+          else if (sourceIds.includes(s.id)) err('sources_consulted', `"${s.id}" is both relied on and listed as not used`);
+        }
+    }
+    if (r.web_witness !== undefined) {
+      const w = r.web_witness;
+      if (!isObj(w) || !isStr(w.url) || !/^https:\/\/\S+$/.test(w.url) || !isStr(w.date) || !DATE.test(w.date) || !isStr(w.sentence) || Object.keys(w).length !== 3)
+        err('web_witness', 'is {url (https), date (YYYY-MM-DD), sentence}');
+      if (sourceIds.length === 0) err('web_witness', 'the internet is a second witness, never the only source');
+    }
+
+    // ---- fulfilment in Christ (rule 8)
+    oneOf('claims_fulfilment', FULFILMENTS);
+    const claim = typeof r.claims_fulfilment === 'string' && r.claims_fulfilment !== 'none' ? r.claims_fulfilment : null;
+    if (r.nt_link !== undefined) {
+      const link = isStr(r.nt_link) ? parseRef(r.nt_link, lists) : null;
+      if (!link) err('nt_link', 'must be a verse or range of the text, written "Book chapter:verse"');
+      else if (isOld(lists, link.book)) err('nt_link', 'must be a New Testament verse');
+      if (!claim) err('nt_link', 'is given only when the record claims fulfilment in Christ');
+    }
+    if (claim && claim !== 'commentator-typology' && r.nt_link === undefined) err('nt_link', 'is required when the record claims fulfilment in Christ');
+    if (claim === 'commentator-typology') {
+      if (shown) err('grade', 'typology that only a commentator proposes is supporting at most (rule 8)');
+      if (!sourceIds.some((s) => s !== 'torrey')) err('sources', 'typology a commentator proposes is attributed to that commentator: name the expositor');
+    }
+
+    // ---- disputed subjects and subjects on hold (rule 6, Decision 13)
+    const cardSubject = theme?.card?.disputedSubject;
+    const labelled = grade !== null && grade !== 'not-about';
+    let touchesHold = false;
+    if (!lists.disputed || !lists.subjects) {
+      if (labelled) na('disputed_question: required when the range overlaps a disputed or held passage', 'disputed-passages.yaml is not built yet');
+      if (r.disputed_question !== undefined || r.side !== undefined || r.released_by !== undefined)
+        err('disputed_question', 'cannot be checked: the list of disputed subjects does not exist yet');
+    } else {
+      const hit = passage ? lists.disputed.filter((d) => overlaps(d.passage, passage!)) : [];
+      const subjects = new Set(hit.map((d) => d.subject));
+      if (cardSubject) subjects.add(cardSubject);
+      touchesHold = [...subjects].some((s) => lists.subjects!.get(s)?.onHold);
+      if (!labelled) {
+        for (const f of ['disputed_question', 'side']) if (r[f] !== undefined) err(f, 'a not-about record carries no label');
+      } else {
+        if (subjects.size > 0) {
+          if (r.disputed_question === undefined) err('disputed_question', `is required: ${hit.length ? 'the range overlaps a listed passage' : 'the theme\u2019s card names a disputed subject'} (${[...subjects].join(', ')}). The label follows the passage, whatever the theme`);
+          else if (!subjects.has(String(r.disputed_question))) err('disputed_question', `must be the subject this passage or theme is listed under (${[...subjects].join(', ')})`);
+        }
+        if (r.disputed_question !== undefined) {
+          const subject = isStr(r.disputed_question) ? lists.subjects.get(r.disputed_question) : undefined;
+          if (!subject) err('disputed_question', 'is not a listed disputed subject');
+          if (r.side === undefined) err('side', 'is required with disputed_question');
+          else if (subject && r.side !== NOT_CITED && !subject.readings.includes(String(r.side))) err('side', `must be one of the subject\u2019s named readings (${subject.readings.join(', ')}) or ${NOT_CITED}`);
+        } else if (r.side !== undefined) err('side', 'is given only with disputed_question');
+      }
+      if (!theme?.card && labelled) na('disputed_question: required when the theme\u2019s card names a disputed subject', 'the theme cards are not built yet');
+      const mustHold = touchesHold && labelled && status !== 'rejected';
+      if (r.released_by !== undefined) {
+        const rb = r.released_by;
+        if (!isObj(rb) || rb.who !== 'jesse' || !isStr(rb.date) || !DATE.test(rb.date) || !isStr(rb.citation) || Object.keys(rb).length !== 3)
+          err('released_by', 'is {who: "jesse", date (YYYY-MM-DD), citation of the merged pull request or dated message that holds his yes}; no other value is accepted');
+        if (!touchesHold) err('released_by', 'is written only on a record that touches a subject on hold');
+        if (status === 'held') err('released_by', 'a record that is still held carries no release');
+      } else if (mustHold && status !== 'held') err('status', 'the record touches a subject on hold: it is "held" until Jesse\u2019s yes is written on it (released_by)');
+    }
+
+    // ---- safe in distress
+    oneOf('safe_in_distress', ['yes', 'no']);
+    if (theme?.card) {
+      if (theme.card.crisis && shown) need('safe_in_distress', 'when the theme\u2019s card has crisis: true');
+    } else if (theme && shown) na('safe_in_distress: required when the card has crisis: true', 'the theme cards are not built yet');
+    if (r.safe_in_distress === 'no' && status !== 'rejected') err('status', 'a record that is not safe to show a person in distress is rejected');
+
+    // ---- test_search
+    if (r.test_search !== undefined) {
+      if (!isStr(r.test_search)) err('test_search', 'must be one search');
+      else if (theme && !theme.notShipped) {
+        const want = normText(r.test_search).toLowerCase();
+        const own = theme.wordings.some((w) => normText(w).toLowerCase() === want);
+        if (!own) {
+          if (!lists.questions) na('test_search: taken from the theme\u2019s wordings or questions.yaml', 'questions.yaml is not built yet, and the search is not one of the theme\u2019s own wordings');
+          else if (![...lists.questions.values()].some((ws) => ws.some((w) => normText(w).toLowerCase() === want)))
+            err('test_search', 'must be one of the theme\u2019s own wordings or a wording in questions.yaml');
+        }
+        if (!lists.qualifies) na('test_search: qualifies for the theme\u2019s section on the test database', 'Item 7\u2019s trigger is not built yet');
+        else if (!lists.qualifies(theme.id, r.test_search)) err('test_search', 'does not qualify for this theme\u2019s section on the test database (firing the theme is not enough)');
+      }
+    }
+
+    // ---- must_not_answer, names, answers_question
+    if (r.must_not_answer !== undefined && !isStrArr(r.must_not_answer)) err('must_not_answer', 'must be a list of searches');
+    if (r.names !== undefined) {
+      if (!Array.isArray(r.names)) err('names', 'must be a list');
+      else
+        for (const n of r.names) {
+          if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) continue;
+          if (!isStr(n)) err('names', 'each name is a name from names.yaml, or {name, proposed: true}');
+          else if (!lists.names) na('names: from names.yaml', 'names.yaml is not built yet');
+          else if (!lists.names.has(n)) err('names', `"${n}" is not in names.yaml; write {name, proposed: true} to propose it`);
+        }
+    }
+    if (r.answers_question !== undefined) {
+      if (!isStr(r.answers_question)) err('answers_question', 'must be a question id');
+      else if (!lists.questions) na('answers_question: an id from questions.yaml', 'questions.yaml is not built yet');
+      else if (!lists.questions.has(r.answers_question)) err('answers_question', 'is not a question id in questions.yaml');
+    }
+
+    // ---- the two readers
+    if (grade) {
+      if (!opts.reviews) na('grade: the lower of the two readers\u2019 grades', 'no reviews file was given');
+      else {
+        const mine = opts.reviews.filter((v) => v.record_id === r.id);
+        const first = mine.find((v) => v.role === 'first-reader');
+        const second = mine.find((v) => v.role === 'second-reader');
+        if (mine.some((v) => v.grade === 'doubt') && status !== 'rejected') err('status', 'a reader doubts that the connection holds at all: doubt drops the record (rule 9)');
+        if (first && second) {
+          const rank = (g: string): number => (GRADES as readonly string[]).indexOf(g);
+          if (rank(first.grade) >= 0 && rank(second.grade) >= 0 && rank(grade) !== Math.max(rank(first.grade), rank(second.grade)))
+            err('grade', `must be the lower of the two readers\u2019 grades (${first.grade}, ${second.grade})`);
+        } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
+      }
+    }
+
+    // ---- eligible
+    if (status === 'eligible') {
+      if (!shown) err('status', 'only a central or direct record can be eligible; supporting is never eligible');
+      if (theme?.notShipped) err('status', 'a record on a not-shipped theme cannot be eligible');
+      if (batch) {
+        const result = lists.results.get(batch.checkBatch);
+        if (!result) err('status', `an eligible record needs the result file of its check batch (${batch.checkBatch})`);
+        else if (result.verdict !== 'pass') err('status', `the check batch ${batch.checkBatch} did not pass: none of its records can be eligible`);
+        else if (result.scratchOnly && opts.build === 'real') err('status', 'the pilot\u2019s result file is scratch-only and is refused for a real build');
+      }
+      const unrun = naByRecord.get(label) ?? [];
+      if (unrun.length) err('status', `cannot be eligible while ${unrun.length} check(s) could not be run on it: ${unrun.join('; ')}`);
+    }
+  });
+
+  // ---- no overlap between two graded records of one theme (notes and rejected records are exempt)
+  for (let i = 0; i < graded.length; i++)
+    for (let j = i + 1; j < graded.length; j++) {
+      const a = graded[i]!;
+      const b = graded[j]!;
+      if (a.theme === b.theme && a.id !== b.id && overlaps(a.passage, b.passage)) errors.push({ record: b.id, field: 'id', message: `overlaps another graded record of the same theme (${a.id})` });
+    }
+
+  // ---- status transitions against the previous version of the file
+  if (opts.previous) {
+    const now = new Map<string, Record<string, unknown>>();
+    for (const r of records) if (isObj(r) && isStr(r.id)) now.set(r.id, r);
+    for (const p of opts.previous) {
+      if (!isObj(p) || !isStr(p.id)) continue;
+      const cur = now.get(p.id);
+      if (!cur) {
+        errors.push({ record: p.id, field: 'status', message: 'was removed: a record is rejected, never deleted, so the question is not asked twice' });
+        continue;
+      }
+      const from = p.status as Status;
+      const to = cur.status as Status;
+      if (TRANSITIONS[from] && !(TRANSITIONS[from] as readonly unknown[]).includes(to)) errors.push({ record: p.id, field: 'status', message: `cannot go from "${from}" to "${String(to)}"` });
+    }
+  } else if (records.length) {
+    naMap.set('status: allowed transitions', { check: 'status: allowed transitions', reason: 'no previous version of the file was given', records: [] });
+  }
+
+  return { errors, cautions, notApplicable: [...naMap.values()] };
+}
