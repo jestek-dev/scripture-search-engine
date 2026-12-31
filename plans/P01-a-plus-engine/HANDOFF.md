@@ -29,62 +29,103 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 
 ## Jesse's steps to release 0.15.0
 
-Not before the final sweep. Each step needs the one before it. All commands run at the top of the repository, after `npm ci && npm ci --prefix curation --ignore-scripts`.
+Rewritten on 2026-12-31 after the two outside audits (amendment B, item B8). Not before the final sweep of the fixes. Each step needs the one before it.
 
-**What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the last, read the results back to him.
+**What only Jesse can do:** his words in step 3, the merges, the branch rule in step 2, the start of the mint, and the tag. **A session can do the rest when he asks:** open and fill in the pull requests, run every command but the tag, read the results back to him.
 
-1. **Outside audit.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md` to Codex or Google. Its findings are recorded in this log and settled before step 3.
-2. **The pull request, and its checks, before anyone signs.** A session has opened it as a draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
-   - `verify`, on both systems: the suites, and only by one test (`gauntlet-machine-report`, which waits for the signatures). The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures. So is `Regenerate ordering snapshot on this OS`, which always runs: until the signatures only its log line counts. `Workbench browser workflow` runs all the same and must be green. **Read inside it, on Windows and on Linux:** the step `Committed ordering snapshot matches this OS byte-for-byte` must be green, and the log of the step before it must say `Ordering snapshot updated`. This is the only proof that Windows gives the same results, so nobody signs without it.
+**Every command below runs at the top of the repository.** On a machine that has never held it, or one that has:
+
+```sh
+git clone https://github.com/jestek-dev/scripture-search-engine.git   # only if there is no clone yet
+cd scripture-search-engine
+git fetch origin main claude/project-thread-vfila3
+git checkout -B claude/project-thread-vfila3 origin/claude/project-thread-vfila3
+npm ci && npm ci --prefix curation --ignore-scripts
+npm run build:engine
+```
+
+`git checkout -B` puts the local branch exactly where the pushed one is. It discards local commits on a branch of that name, so do not run it on a clone that holds unpushed work on this branch. Fetching `main` as well matters: the signing page compares with `origin/main` and prints which commit it took.
+
+1. **Outside reread.** Give the whole text of `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-amendment-b.md` to Codex or Google (the first audits came from `plans/P01-a-plus-engine/OUTSIDE-AUDIT-PROMPT-release-a.md`). It reads the 28 changed pages whole and tries the changed guards. Its findings are recorded in this log and settled before step 3.
+2. **The pull request, and its checks, before anyone signs.** Draft: https://github.com/jestek-dev/scripture-search-engine/pull/83. Red there until step 3, and why:
+   - `verify`, on both systems: the suites, and only by the two tests of `eval/test/gauntlet-machine-report.test.ts`, which wait for the signatures. The step `Admission gauntlet and baseline approval` is skipped while a suite is red; when it runs it is red too (G2 and G8) until the signatures.
+   - `Committed page snapshot matches this OS byte-for-byte` must be green on both systems, and the cross-platform job must find the two systems' page snapshots identical. These do not wait for a signature.
    - `cross-platform ordering (G2)` and `ordering snapshot provenance` do not run until `verify` is green.
-   - `battery (full artifact)`, all parts: its build fetches every source, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that `Fetch pinned sources` and the build itself are green. If the fetch says `unreachable`, or 429 or a 5xx, that is usually the network or a busy host: run the job again. If it stays, the address is gone or wrong.
-   - `plan-lints` must be green, and is.
-   Any other red is settled first: a fault found after the signatures can cost them. Then mark it ready for review.
+   - `battery (full artifact)`: its build fetches the sources, reports the lost Torrey file and goes on, builds the database, and is then red because the committed descriptor is stale, until step 6. Read inside it that the build itself is green. Its fetch step is skipped when the sources are in the Actions cache, so a green battery does not show that the downloads still work. The check that does is the next command, which downloads every source again and compares each with its pinned checksum (about 150 MB):
+     ```sh
+     npm run fetch:sources --workspace pipeline -- --force
+     ```
+     It must report Torrey as not found (recorded as removed; the build does not read it) and every other source `ok`, three of them from their archive. The mint (step 5) also fetches without a cache. If a host answers `unreachable`, 429 or 5xx (archive.org does at times), wait a few minutes and run the same command again. A failed download leaves the copy already on disk in place.
+   - `plan-lints` must be green.
+   Any other red is settled first: a fault found after the signatures can cost them. Then mark the pull request ready for review.
    Once, at any time: GitHub, Settings, Branches, `main`: make the check `plan-lints` required.
-3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. **Who signs is Jesse's to decide, because the documents disagree:** `docs/governance/probe-baseline-review.md` ("Who can sign") asks for a second person who did not write the change; this plan says that he signs; and he signed the last release himself, on 2026-08-29. The baselines are regenerated here once, after the last page changes. Then:
+3. **Two signatures** (gates G2 and G8), on the work branch, before the merge. Jesse signs this release himself (his answer 3 of 2026-12-31; `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0"). His statement must name three things: the reviews the release carries (the filed readings under `plans/P01-a-plus-engine/evidence/build/reviews/`, the two outside audits, the outside reread of step 1), that he wrote none of the code or data files, and that he did decide or approve verse placements in it (`docs/rulings/jesse-answers-2026-12-31.md`).
+
+   **The baselines are regenerated first, once, after the last page change.** A session does this and commits the result; the commands, for the record:
    ```sh
-   git fetch origin claude/project-thread-vfila3 && git checkout claude/project-thread-vfila3 && git pull
+   npm run gauntlet -- --update-baseline
+   npm run gauntlet -- --update-ordering-snapshot
+   npm run gauntlet -- --update-page-snapshot
+   npm run gauntlet
+   ```
+   Each of the first three writes one file under `eval/baselines/` (`probes.json`, `ordering.snapshot.json`, `pages.snapshot.json`) and then ends with "refusing report and success exit" and exit code 1. That is by design: a run cannot vouch for a file it has just written. The third is needed only when a page changed. The fourth, plain run must be red for G2 and G8 only.
+
+   **Then sign:**
+   ```sh
    npm run serve --workspace workbench
    ```
-   Open the page it prints and go to `/sign`. It shows the packet, takes the signer's own words, and writes three files: the review record `docs/reviews/<date>-j39-baseline-signing.md`, `eval/baselines/probes.approval.json` and `eval/baselines/ordering.snapshot.approval.json`. **Do not copy the commands on its last screen:** they start a branch `sign-baselines`, which exists already from the last release. Use these:
+   Open the address it prints and go to `/sign`. In order, the page:
+   - says which commit it takes as the merge base with `origin/main` (for this release `86c59fd`) and, for each of the two files, which earlier baseline the signature compares with. For this release both are the third case: `main` holds baselines that differ and that nobody signed;
+   - shows the packet (the probes whose results changed; 0 of 25 at the last measurement, because no page answers a probe) and its SHA-256;
+   - shows, under "Movement on main that nobody signed", a second packet with its own SHA-256. **The review notes must contain that second digest**, or the preview is refused. It is what moved on `main` between the last signed baselines (August) and the ones there now (the `virgin-birth` theme);
+   - takes the signer's own words, shows a preview, and writes three files: the review record `docs/reviews/<date>-j39-baseline-signing.md`, `eval/baselines/probes.approval.json` and `eval/baselines/ordering.snapshot.approval.json`.
+
+   What changed in this release for the people searching is not in the packet, because the packet covers the 25 probes only. It is in `plans/P01-a-plus-engine/evidence/build/item5-changed-results.txt` (every search whose first 25 results changed) and `eval/baselines/pages.snapshot.json` (every page whole).
+
+   **Do not copy the commands on the page's last screen:** they start a branch `sign-baselines`, which exists already from the last release. Use these:
    ```sh
-   node plans/P01-a-plus-engine/prior-provenance.mjs &&
    npm run gauntlet &&
-   git add docs/reviews eval/baselines &&
+   git add docs/reviews eval/baselines/probes.approval.json eval/baselines/ordering.snapshot.approval.json &&
    git commit -m "P01: sign the 0.15.0 baselines" &&
    git push origin claude/project-thread-vfila3
    ```
-   The first line corrects one field that the page fills in wrongly this time: which baselines these replace. The page names the last ones that were signed, but `main` has moved since, and the check `ordering snapshot provenance` compares with `main`. The second must end in ADMIT WITH WARNINGS.
+   The gauntlet must end in ADMIT WITH WARNINGS. Nothing is rewritten after signing: the page itself names the baselines at the merge base, which is what the check `ordering snapshot provenance` compares with.
 
-   What the signer will see: the packet lists the probes whose results changed. At the last measurement that was 0 of 25, because no page answers a probe. The changes of this release are in `evidence/build/item5-changed-results.txt`.
-
-   The packet without the page (the `eval` commands run inside `eval/`, so the paths start there):
+   The packet without the page, to check its digest independently (the `eval` commands run inside `eval/`, so their paths start there):
    ```sh
-   mkdir -p eval/.runs && git show 86c59fd:eval/baselines/probes.json > eval/.runs/probes-before.json
+   mkdir -p eval/.runs &&
+   git show "$(git merge-base HEAD origin/main)":eval/baselines/probes.json > eval/.runs/probes-before.json &&
    npm run review-packet --workspace eval -- --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md
    ```
-   It is saved as `eval/.runs/review-packet.md`, and its SHA-256 goes into the probe approval.
-4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected. The descriptor may say so for 90 days, until 2027-03-29; after that the tests fail until a release is minted.
-5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register, a golden search or the battery fails. If its fetch says `unreachable`, start it again, as in step 2. It publishes nothing: the release is a draft.
+   It is saved as `eval/.runs/review-packet.md`, and the SHA-256 it prints is the one the page shows and the probe approval quotes. Our dry run of both is `plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.txt`.
+4. **Merge** the pull request into `main`. The `battery` job stays red on `main` until step 6, because the committed descriptor says of itself that it is stale. That is expected.
+
+   **The deadline.** The descriptor may say so until 2027-03-29T00:00:00Z. From that moment the suite fails (`eval/test/release-contract.test.ts`), and the mint runs the suite before it builds anything. So **the mint of step 5 must start before 2027-03-29T00:00:00Z** (2027-03-28, 8 PM Eastern). No extension is prepared: a ready-made one is the permanent escape that test's own comment warns against. If the date passes, the remedy is a reviewed pull request that Jesse decides then.
+5. **Mint:** GitHub, Actions, `Mint artifact`, Run workflow on `main`, `release_tag` = `v0.15.0`. It judges the built database before it uploads anything, and stops if the harm register (with the page snapshot), a golden search or the battery fails. If its fetch says `unreachable`, start it again. It publishes nothing: the release is a draft. Note the run's number (in its address, after `/actions/runs/`).
 6. **Descriptor:** a pull request that replaces `artifacts/content-artifact.json` with the file of that run (artifact `content-artifact-descriptor`), byte for byte. Its text is `docs/descriptor-pr-template.md`, filled in. Merge it and note the merge commit.
-7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes. With the merge commit checked out:
+7. **Before the tag,** section 3 of that form: the `Admission gauntlet` run on that merge commit is green on both systems, and the smoke test passes on the draft's own bytes:
    ```sh
-   rm -rf /tmp/smoke && mkdir /tmp/smoke &&
-   gh release download v0.15.0 --pattern content.db --dir /tmp/smoke &&
-   gh run download <number of the mint run> --name content-artifact-descriptor --dir /tmp/smoke &&
-   npm pack --workspace engine --pack-destination /tmp/smoke &&
-   SMOKE_DB_PATH=/tmp/smoke/content.db SMOKE_DESCRIPTOR_PATH=/tmp/smoke/content-artifact.json \
-   SMOKE_ENGINE_SPEC=/tmp/smoke/jestek-dev-scripture-engine-0.15.0.tgz \
+   MERGE=<merge commit of step 6, all 40 characters>
+   RUN=<number of the mint run of step 5>
+   git fetch origin main && git checkout --detach "$MERGE" &&
+   npm ci && npm run build:engine &&
+   SMOKE="$(mktemp -d)" && echo "smoke files in $SMOKE" &&
+   gh release download v0.15.0 --pattern content.db --dir "$SMOKE" &&
+   gh run download "$RUN" --name content-artifact-descriptor --dir "$SMOKE" &&
+   npm pack --workspace engine --pack-destination "$SMOKE" &&
+   SMOKE_DB_PATH="$SMOKE/content.db" SMOKE_DESCRIPTOR_PATH="$SMOKE/content-artifact.json" \
+   SMOKE_ENGINE_SPEC="$SMOKE/jestek-dev-scripture-engine-0.15.0.tgz" \
    SMOKE_COMMITTED_DESCRIPTOR_PATH=artifacts/content-artifact.json \
    node .github/scripts/release-smoke.mjs
    ```
-   It must end in `SMOKE PASS`. All but the two downloads was tried here on 2026-12-30 with the built database; those need the draft.
-8. **Tag that commit,** by its number and not by `origin/main`, which may have moved. From his own machine, because this environment cannot push tags:
+   It must end in `SMOKE PASS`. The folder is a new one each time and nothing is deleted; remove it by hand afterwards if wanted. All but the two downloads was tried in a session with the built database; those two need the draft.
+8. **Tag that commit,** by its number and not by `origin/main`, which may have moved. From his own machine, because a session cannot push tags. In the same shell as step 7, or with `MERGE` set again:
    ```sh
-   git fetch origin && git tag v0.15.0 <merge commit of step 6> && git push origin v0.15.0
+   git fetch origin && git tag v0.15.0 "$MERGE" && git push origin v0.15.0
    ```
    The release workflow then publishes. This is the step that cannot be undone. Section 4 of the form is the check afterwards.
-9. **The apps** take the new version one at a time, each by its own go-ahead (`docs/CONSUMERS.md`).
+9. **The release notes** are `engine/CHANGELOG.md`, 0.15.0. They say plainly that a rewording of a covered search does not open its page yet.
+10. **The apps** take the new version one at a time, each by its own go-ahead (`docs/CONSUMERS.md`).
 
 **Continuation prompt:** "Resume the build of P01 rev 5 (Release A) in jestek-dev/scripture-search-engine on branch claude/project-thread-vfila3 with the critic-loop-implementation skill. Read plans/P01-a-plus-engine/PLAN.md (with its intent sheet and the minors table M1 to M8, which bind the builder) and this whole log before doing anything, check the branch tip against the last entry, and continue from its next step."
 

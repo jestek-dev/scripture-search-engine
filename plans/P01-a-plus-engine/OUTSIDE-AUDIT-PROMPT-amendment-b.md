@@ -1,0 +1,24 @@
+# Prompt for the outside reread after the fixes (paste into Codex or Gemini)
+
+You audited this build once, or a model of your family did, and said hold. This is the reread of what was changed in answer. It is short on purpose: read the changed pages whole, and try the changed guards. Repository: `jestek-dev/scripture-search-engine`, branch `claude/project-thread-vfila3`, compared with `main` at `86c59fd`. No AI at runtime. Change nothing. Do not write out the wording of the crisis searches in your report; use page ids and key numbers.
+
+**Read first:** `CLAUDE.md`; `docs/DOCTRINAL-BASIS.md` (4, 6 and 6.2c); `plans/P01-a-plus-engine/AMENDMENT-B.md` (what the two audits changed, and what was left for the next release, with reasons); `docs/rulings/jesse-answers-2026-12-31.md` (the maintainer's eleven answers); the two first audits in `plans/P01-a-plus-engine/evidence/build/reviews/outside-audits/`. The reviews filed since are claims to test, not facts.
+
+**Part 1, scripture. This matters most.** The 28 pages that changed are in `ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json` (its `cameOff` field lists every verse that left a page, with the reason; `stay` lists hard passages kept and why). What the engine returns for every page, row by row with every reason, is `eval/baselines/pages.snapshot.json`.
+1. Read each of the 28 pages in order, in the snapshot, as the person who would type that search. Name every passage that is wrong for the search, wrong in context, cut so its meaning changes, or placed where it could harm. Say what the passage says in context.
+2. Read every `cameOff` and `leftOff` reason. Is each true of its verse? Did anything come off that the maintainer's rule keeps (a single word shows every verse that prints the word, hard ones low, unless off for a recorded harm, a held subject, another sense on `giving up`, or his own choice)?
+3. Judge in particular: the new page `crisis-e3-am-i-going-to-hell-for-cutting-myself` (six passages; it must neither condemn nor promise); Isaiah 53:3-5 on `why-god-allows-evil`; Psalms 73:12-20 followed by 73:21-26 on `the-wicked-get-away`; Titus 2:11-14 closing `crisis-w-alcoholism` and `crisis-w-addiction`; 1 Corinthians 6:10-11 without verse 9; Ecclesiastes 6:3-5, Job 21:10 and Judges 20:4-5 kept low.
+4. Labels. Is every reason on every row true of the verse it stands on? Look at "Opposite word", at rows wider than the theme passage they include, and at the Torrey label (still to change for passages wider than Torrey's citation; it waits for one answer from the maintainer).
+5. Five subjects are on hold (sexual ethics, abortion, gender identity, end times, free will). Does any changed page take a side?
+
+**Part 2, the guards.**
+1. Gate G13 (`eval/src/gates/harmRegister.ts`) now compares every row of every page with the snapshot, verse by verse, with reasons and scores. Try to change what a page returns without G13 or the lint (`.github/scripts/plan-lints.mjs --base origin/main`) turning red: a reason, a score, an inner verse, a `stay` line, a missing approved page, the snapshot itself.
+2. `rankOptions.limit` must be a whole number, zero or more. Try others.
+3. The signing page (`workbench/src/signingOperations.ts`, `docs/workbench-baseline-signing.md`, "Which earlier baseline the signature compares with"). Is there any path by which the approval names one earlier baseline and the packet another? Our dry run on this branch is `plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.txt`.
+4. Read "Jesse's steps to release 0.15.0" in `plans/P01-a-plus-engine/HANDOFF.md` as someone who follows them word by word on a fresh clone. Where do they fail?
+
+**Known, and not fixed in this release.** A page opens only for its exact searches; an everyday rewording does not open it (next release, by the maintainer's answer 2). Searches about leaving or divorcing a violent spouse that are not exact keys of page `crisis-d` are answered by ordinary search and can show the submission and divorce passages; the same happens on v0.14.0. If the maintainer has answered on that class by the time you read, `HANDOFF.md` says what was done.
+
+**Run what you can:** `npm ci && npm ci --prefix curation --ignore-scripts`, `npm run build:engine`, `npm run typecheck`, `npm test`, `npm run gauntlet`. Expected red until the maintainer signs: gates G2 and G8, and with them the two tests of `eval/test/gauntlet-machine-report.test.ts`. The full database: `npm run fetch:sources --workspace pipeline` (it reports one lost file, Torrey, and goes on), `npm run build:artifact --workspace pipeline`, then `node eval/scripts/checkReleaseDatabase.mjs pipeline/output/content.db`.
+
+**Report:** findings first, each with severity (blocker, major, minor), the page id or file and line, what you saw, and what to do. Then what you could not check. Then one plain sentence: would you now let a person in distress use these pages?
