@@ -126,28 +126,64 @@ thread's reading, open to correction):
 - Status changes: a note stays a note; a rejection is final; a record is
   never deleted; a held record leaves the hold only as rejected or with
   Jesse's release written on it (`TRANSITIONS` in `records.ts`).
-- A rejected record does not block a later record of the same theme on an
-  overlapping range (the cry of Psalm 137:8-9 rejected, the whole psalm
-  written). Every other graded record does.
+- A rejection is not undone by writing the same ground again. After a
+  rejection, the only record of that theme that may touch the rejected range
+  is a wider one that takes in the whole of it (the cry of Psalm 137:8-9
+  rejected, the whole psalm written). Verse 9 alone, or verses 7-8, is
+  refused.
+- No record can be `eligible` unless the previous version of its file was
+  given to the validator, so a rejected record cannot come back by being
+  written fresh. CI is to pass the folder at the base commit to `load.ts`.
 - `claims_fulfilment` is one of `none`, `nt-cites`, `nt-echoes`,
   `messianic-promise`, `commentator-typology` (rule 8's own cases). The last
   is supporting at most, names the expositor, and needs no `nt_link`.
 - A source that is an expositor gives the verse commented on as its locator
   and the sentence relied on; Torrey gives the heading, and the heading must
   list a verse of the record's range.
-- A review may give the grade `doubt`; the record is then rejected (rule 9).
+- A review gives one of the four grades or `doubt`; the record is then
+  rejected (rule 9). Any other word is an error, not a skipped check. A
+  reader who reviewed twice is taken at the lower grade.
+- **Rule 1, a corrected or doubtful speaker.** The script cannot know when
+  "the theme is about that speaker or event". So a central or direct record
+  whose words are corrected by the text, or are spoken by `opponent`,
+  `adversary` or anyone named in `speakers.yaml`, is printed as a CAUTION
+  and cannot be `eligible` until the second reader's review records the
+  exception by name (`rule-1-theme-is-about-the-speaker`). The adversary's
+  words are never `affirmed`, even where he quotes Scripture (Matthew 4:6).
+  Where `speakers.yaml` says how the text treats a speaker's words, the
+  record must agree.
+- **The source test.** Torrey listing a verse under some heading is not
+  enough: the heading's own point must be the theme's (his "Jews, The" at
+  Psalm 137:8 is no witness for `vengeance`). That needs a table of Torrey's
+  311 headings and the themes each speaks to, which the plan does not list
+  among its six files. Until it is written and reviewed, the check is
+  reported not applicable and no record resting on Torrey can be eligible.
+  **It is added to the lists this preparation must write.**
+- A release (`released_by`) cites the merged pull request by number or
+  address, or the message by its id, and is not dated in the future.
+- `not-about` is refused under a disputed subject's own theme on a passage a
+  side appeals to: that "no" is itself one side's reading.
 - The hold applies to supporting, direct and central records that touch a
   held subject's range or whose theme's card names a held subject. Notes,
   `not-about` records and rejected records are not shown and are not held.
 - The text leaves a few verses out (Acts 8:37). A range may pass over one
   and may not begin or end on one.
+- A quotation is at least three words or a whole verse; `why` is one
+  sentence; a record is never longer than Psalm 119 (176 verses), and over
+  40 verses the second reader is asked to confirm it needs them all.
+- `addressed_to` and `reach` are asked for on supporting records too, where
+  the mode is promise, command, law or wisdom saying (the field table sets
+  no grade limit; the required-fields table names central and direct).
+- The pilot's result file is refused unless the build is explicitly a
+  scratch one. A result file's verdict is recomputed from its counts, and
+  its calibration passages are checked against a key fixed beforehand, which
+  the file cannot restate.
 
 **What no script checks.** Whether the quoted words carry the theme, whether
 Scripture stands behind the speaker, polarity, the terms of a promise, and
 the side a passage is cited for are the second reader's. The grade path's
 caps for a narrative used as a model (rule 2), a promise to a named people
-(rule 3) and a warning under a comfort theme (rule 10) are not checked. A
-corrected speaker graded central or direct is printed as a CAUTION for the
-second reader, because rule 1 allows it where the theme is about that
-speaker.
+(rule 3) and a warning under a comfort theme (rule 10) are not checked, and
+neither is whether an expositor's quoted sentence says what the record says
+it does.
 

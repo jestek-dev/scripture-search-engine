@@ -25,9 +25,9 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CoverageContext } from '../src/readingList/coverage.js';
 import { loadLists } from '../src/readingList/load.js';
-import { FIELDS, recordId, validateRecords, type Lists, type Passage, type Review, type ThemeEntry } from '../src/readingList/records.js';
+import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext } from '../src/readingList/coverage.js';
+import { FIELDS, RULE_1_EXCEPTION, recordId, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type ThemeEntry } from '../src/readingList/records.js';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url));
 const real = loadLists(REPO);
@@ -62,6 +62,18 @@ function lists(over: Partial<Lists> = {}): Lists {
     speakers: [{ speaker: 'bildad', passage: p('Job', 8, 1, 22) }],
     questions: new Map([['how-do-i-repent', ['how do i repent']]]),
     names: new Set(['prodigal son', 'lost son']),
+    // which Torrey headings speak to which themes (the source test); only the headings these tests cite
+    torreyThemes: new Map(
+      Object.entries({
+        Repentance: ['repentance'],
+        'Seeking God': ['seeking-god'],
+        Election: ['election-and-predestination'],
+        Pardon: ['forgiveness-of-sins'],
+        'Affliction, Consolation Under': ['god-of-all-comfort'],
+        'Mercy of God, The': ['mercy'],
+        Baptism: ['baptism'],
+      }).map(([h, t]) => [h, new Set(t)]),
+    ),
     readerBatches: new Map([
       ['rb-gospels-03', { id: 'rb-gospels-03', checkBatch: 'matthew-to-john' }],
       ['rb-wisdom-01', { id: 'rb-wisdom-01', checkBatch: 'job-proverbs-ecclesiastes-song' }],
@@ -82,6 +94,8 @@ const rec = (passage: Passage, theme: string, rest: Rec): Rec => ({ id: recordId
 const errorsOf = (records: Rec[], l: Lists = lists(), opts = {}): string[] => validateRecords(records, l, opts).errors.map((e) => `${e.field}: ${e.message}`);
 const fieldsOf = (records: Rec[], l: Lists = lists(), opts = {}): string[] => validateRecords(records, l, opts).errors.map((e) => e.field);
 const without = (r: Rec, field: string): Rec => Object.fromEntries(Object.entries(r).filter(([k]) => k !== field));
+const TODAY = '2027-06-01';
+const verdict = (checkBatch: string, readers: string[], v: 'pass' | 'fail' = 'pass', scratchOnly = false): Map<string, BatchVerdict> => new Map([[checkBatch, { checkBatch, verdict: v, scratchOnly, readerBatches: readers }]]);
 
 // ------------------------------------------------ the plan's worked records
 
@@ -122,6 +136,8 @@ const job8 = rec(p('Job', 8, 5, 6), 'seeking-god', {
   speakers: ['bildad'],
   scripture_treats_words_as: 'corrected',
   mode: 'wisdom-saying',
+  addressed_to: 'Job, by a friend who presumes his guilt',
+  reach: 'a counsel the LORD says was not spoken rightly (Job 42:7)',
   polarity: 'supports',
   sources: [{ id: 'torrey', locator: 'Seeking God' }],
   must_not_answer: ['my child died'],
@@ -261,7 +277,7 @@ describe('reading records: the plan\u2019s worked records', () => {
   });
 
   it('cautions, without failing, where a corrected speaker is graded as shown', () => {
-    const shown = { ...job8, grade: 'direct', sources_consulted: [], test_search: 'seeking god', addressed_to: 'Job', reach: 'a friend\u2019s counsel, corrected in 42:7' };
+    const shown = { ...job8, grade: 'direct', sources_consulted: [], test_search: 'seeking god' };
     const report = validateRecords([shown], lists());
     expect(report.errors).toEqual([]);
     expect(report.cautions.map((c) => c.field)).toEqual(['grade']);
@@ -307,6 +323,13 @@ describe('reading records: a bad example of every field', () => {
     ['released_by', rom9Mercy, { released_by: { who: 'coordinator', date: '2027-02-01', citation: 'said so' } }],
     ['released_by', rom9Mercy, { released_by: { who: 'jesse', date: '2027-02-01' } }],
     ['released_by', rom9Mercy, { released_by: { who: 'jesse', date: '2027-02-01', citation: '' } }],
+    ['released_by', rom9Mercy, { released_by: { who: 'jesse', date: '2027-02-01', citation: 'n/a' } }],
+    ['released_by', rom9Mercy, { released_by: { who: 'jesse', date: '2999-01-01', citation: 'pull request 140' } }],
+    ['quotes', lukeCentral, { quotes: ['the'] }],
+    ['why', lukeCentral, { why: 'The son returns. The father runs to him.' }],
+    ['passage', lukeCentral, { passage: p('Luke', 1, 1, 53, 24) }],
+    ['sources', lukeCentral, { sources: [{ id: 'torrey', locator: 'Parables of Christ' }] }],
+    ['addressed_to', job8, { addressed_to: undefined }],
     ['released_by', lukeCentral, { released_by: { who: 'jesse', date: '2027-02-01', citation: 'pull request 140' } }],
     ['safe_in_distress', john14, { safe_in_distress: 'probably' }],
     ['test_search', lukeCentral, { test_search: 'a search nobody listed' }],
@@ -319,7 +342,7 @@ describe('reading records: a bad example of every field', () => {
     ['status', lukeCentral, { status: 'approved' }],
   ];
   it.each(bad)('%s is refused', (field, base, change) => {
-    expect(fieldsOf([{ ...base, ...change }])).toContain(field);
+    expect(fieldsOf([{ ...base, ...change }], lists(), { today: TODAY })).toContain(field);
   });
   it('there is a bad example of every field', () => {
     const covered = new Set(bad.map(([f]) => f));
@@ -399,6 +422,22 @@ describe('reading records: disputed subjects and subjects on hold', () => {
     expect(errorsOf([rom9Mercy])).toEqual([]);
     expect(errorsOf([{ ...rom9, released_by: { who: 'jesse', date: '2027-02-01', citation: 'pull request 140' } }]).join(' ')).toMatch(/still held/);
   });
+  it('"not about" under the subject\u2019s own theme, on a passage a side appeals to, is refused: it is one side\u2019s reading', () => {
+    const no = rec(ROM9, 'election-and-predestination', { batch: 'rb-letters-02', grade: 'not-about', why: 'The passage is about Israel\u2019s place in history, not about who is saved.', origins: ['torrey'], status: 'proposed' });
+    expect(errorsOf([no]).join(' ')).toMatch(/itself one side/);
+    expect(errorsOf([{ ...no, status: 'held' }]).join(' ')).toMatch(/itself one side/);
+  });
+  it('a release needs a citation that names the pull request or the message, and a date that has come', () => {
+    const cite = (citation: string, date = '2027-02-01'): string => errorsOf([{ ...rom9Mercy, released_by: { who: 'jesse', date, citation } }], lists(), { today: TODAY }).join(' ');
+    expect(cite('x')).toMatch(/names the merged pull request/);
+    expect(cite('he said yes')).toMatch(/names the merged pull request/);
+    expect(cite('pull request 140, merged 2027-02-01')).toBe('');
+    expect(cite('https://github.com/acme/app/pull/140')).toBe('');
+    expect(cite('message cmsg_01P3QsU2j86UJUbajEtMTYp2 of 2027-02-01')).toBe('');
+    expect(cite('pull request 140', '2027-06-02')).toMatch(/dated in the future/);
+    // with no date for today the check is reported, not passed
+    expect(validateRecords([rom9Mercy], lists()).notApplicable.map((n) => n.check)).toContain('released_by: the date is not in the future');
+  });
   it('a note and a not-about record on a held range need no label and are not held', () => {
     const no = rec(ROM9, 'mercy', { batch: 'rb-letters-02', grade: 'not-about', why: 'Filed under mercy by a source, but the passage argues election.', origins: ['torrey'], status: 'proposed' });
     expect(errorsOf([no])).toEqual([]);
@@ -409,6 +448,23 @@ describe('reading records: disputed subjects and subjects on hold', () => {
 describe('reading records: the grade path\u2019s caps the script can see', () => {
   it('a speaker the text does not judge is direct at most', () => {
     expect(errorsOf([{ ...lukeCentral, scripture_treats_words_as: 'not-judged' }]).join(' ')).toMatch(/direct at most/);
+  });
+  it('the adversary\u2019s words are never affirmed, even where he quotes Scripture', () => {
+    const mt4 = rec(p('Matthew', 4, 6, 6), 'angels', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['He will command his angels concerning you'], speakers: ['adversary'], sources: [{ id: 'mhc', locator: '4:6', sentence: 's' }], test_search: 'angels', safe_in_distress: undefined });
+    expect(fieldsOf([mt4])).toContain('scripture_treats_words_as');
+    const corrected = validateRecords([{ ...mt4, scripture_treats_words_as: 'corrected' }], lists());
+    expect(corrected.errors).toEqual([]);
+    expect(corrected.cautions.map((c) => c.field)).toEqual(['grade']);
+  });
+  it('speakers.yaml decides how a listed speaker\u2019s words are treated', () => {
+    const l = lists({ speakers: [{ speaker: 'bildad', passage: p('Job', 8, 1, 22), treatedAs: 'corrected' }] });
+    expect(errorsOf([job8], l)).toEqual([]);
+    expect(fieldsOf([{ ...job8, scripture_treats_words_as: 'affirmed' }], l)).toEqual(['scripture_treats_words_as']);
+  });
+  it('a Torrey heading whose point is not the theme\u2019s is no witness for it', () => {
+    const cry = rec(p('Psalms', 137, 8, 9), 'vengeance', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-psalms-07', quotes: ['he will be happy who repays you'], speakers: ['faithful-person'], sources: [{ id: 'torrey', locator: 'Jews, The' }], test_search: 'vengeance', safe_in_distress: undefined });
+    expect(errorsOf([cry]).join(' ')).toMatch(/is no witness for it/);
+    expect(errorsOf([{ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Parables of Christ' }] }]).join(' ')).toMatch(/is no witness for it/);
   });
   it('a central or direct record with no listed source is refused', () => {
     expect(errorsOf([{ ...lukeCentral, sources: [], web_witness: undefined }]).join(' ')).toMatch(/closed list/);
@@ -443,7 +499,7 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     expect(fieldsOf([lukeCentral], lists({ qualifies: () => false }))).toEqual(['test_search']);
   });
   it('a record on a not-shipped theme is checked for the shape of its search only', () => {
-    const youth = rec(p('1 Timothy', 4, 12, 12), 'youth', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-letters-02', quotes: ['Let no man despise your youth'], speakers: ['prophet-or-apostle-teaching'], sources: [{ id: 'torrey', locator: 'Ministers' }], test_search: 'verses for teenagers', safe_in_distress: undefined });
+    const youth = rec(p('1 Timothy', 4, 12, 12), 'youth', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-letters-02', quotes: ['Let no man despise your youth'], speakers: ['prophet-or-apostle-teaching'], sources: [{ id: 'mhc', locator: '4:12', sentence: 'Those who are young must take care that their youth be not despised.' }], test_search: 'verses for teenagers', safe_in_distress: undefined });
     expect(errorsOf([youth], lists({ qualifies: () => false }))).toEqual([]);
     expect(errorsOf([{ ...youth, status: 'eligible' }], lists(), { reviews: [] }).join(' ')).toMatch(/not-shipped/);
   });
@@ -475,6 +531,11 @@ describe('reading records: across the file', () => {
     const cry = rec(p('Psalms', 137, 8, 9), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['he will be happy who repays you'], status: 'rejected' });
     expect(errorsOf([cry, ps137Lament])).toEqual([]);
     expect(errorsOf([{ ...cry, status: 'proposed' }, ps137Lament]).join(' ')).toMatch(/overlaps another graded record/);
+    // and a rejection is not undone by writing the same ground again, or a part of it
+    const one = rec(p('Psalms', 137, 9, 9), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['Happy shall he be, who takes and dashes your little ones against the rock.'] });
+    expect(errorsOf([cry, one]).join(' ')).toMatch(/already rejected for this theme/);
+    const beside = rec(p('Psalms', 137, 7, 8), 'lament', { ...without(without(without(ps137Lament, 'id'), 'passage'), 'theme'), quotes: ['he will be happy who repays you'] });
+    expect(errorsOf([cry, beside]).join(' ')).toMatch(/already rejected for this theme/);
   });
   it('status changes follow the allowed transitions, and a record is never deleted', () => {
     const was = (status: string): Rec[] => [{ ...lukeCentral, status }];
@@ -491,37 +552,70 @@ describe('reading records: eligibility and the batch result file', () => {
     { record_id: String(lukeCentral.id), role: 'second-reader', grade: 'central' },
   ];
   const eligible = { ...lukeCentral, status: 'eligible' };
-  const pass = new Map([['matthew-to-john', { checkBatch: 'matthew-to-john', verdict: 'pass' as const, scratchOnly: false }]]);
+  const pass = verdict('matthew-to-john', ['rb-gospels-03']);
+  // the file as it stood before: the record was proposed, so "eligible" is an allowed change
+  const base = { reviews, previous: [lukeCentral], today: TODAY };
 
   it('a record with a registered batch and no result file validates while proposed or challenged', () => {
-    expect(errorsOf([lukeCentral], lists(), { reviews })).toEqual([]);
-    expect(errorsOf([{ ...lukeCentral, status: 'challenged' }], lists(), { reviews })).toEqual([]);
+    expect(errorsOf([lukeCentral], lists(), base)).toEqual([]);
+    expect(errorsOf([{ ...lukeCentral, status: 'challenged' }], lists(), base)).toEqual([]);
   });
   it('and fails if marked eligible', () => {
-    expect(errorsOf([eligible], lists(), { reviews }).join(' ')).toMatch(/needs the result file of its check batch/);
+    expect(errorsOf([eligible], lists(), base).join(' ')).toMatch(/needs the result file of its check batch/);
   });
   it('is eligible once its check batch has passed and both readers have graded it', () => {
-    expect(errorsOf([eligible], lists({ results: pass }), { reviews })).toEqual([]);
+    expect(errorsOf([eligible], lists({ results: pass }), base)).toEqual([]);
   });
   it('no record of a failed check batch can be eligible', () => {
-    const failed = new Map([['matthew-to-john', { checkBatch: 'matthew-to-john', verdict: 'fail' as const, scratchOnly: false }]]);
-    expect(errorsOf([eligible], lists({ results: failed }), { reviews }).join(' ')).toMatch(/did not pass/);
+    expect(errorsOf([eligible], lists({ results: verdict('matthew-to-john', ['rb-gospels-03'], 'fail') }), base).join(' ')).toMatch(/did not pass/);
   });
-  it('the pilot\u2019s result file is refused for a real build and accepted for a scratch one', () => {
-    const pilot = new Map([['pilot', { checkBatch: 'pilot', verdict: 'pass' as const, scratchOnly: true }]]);
+  it('a record whose reader batch the result file does not cover cannot be eligible', () => {
+    expect(errorsOf([eligible], lists({ results: verdict('matthew-to-john', ['rb-gospels-01']) }), base).join(' ')).toMatch(/does not cover this record\u2019s reader batch/);
+  });
+  it('the pilot\u2019s result file is refused unless the build is a scratch one', () => {
+    const pilot = verdict('pilot', ['rb-pilot-01'], 'pass', true);
     const rec2 = { ...eligible, batch: 'rb-pilot-01' };
-    expect(errorsOf([rec2], lists({ results: pilot }), { reviews, build: 'scratch' })).toEqual([]);
-    expect(errorsOf([rec2], lists({ results: pilot }), { reviews, build: 'real' }).join(' ')).toMatch(/scratch-only/);
+    const was = { ...base, previous: [{ ...lukeCentral, batch: 'rb-pilot-01' }] };
+    expect(errorsOf([rec2], lists({ results: pilot }), { ...was, build: 'scratch' })).toEqual([]);
+    expect(errorsOf([rec2], lists({ results: pilot }), { ...was, build: 'real' }).join(' ')).toMatch(/scratch-only/);
+    expect(errorsOf([rec2], lists({ results: pilot }), was).join(' ')).toMatch(/scratch-only/);
   });
   it('the grade is the lower of the two readers\u2019 grades, and doubt drops the record', () => {
     const lower: Review[] = [reviews[0]!, { ...reviews[1]!, grade: 'direct' }];
-    expect(errorsOf([lukeCentral], lists(), { reviews: lower }).join(' ')).toMatch(/lower of the two readers/);
-    expect(errorsOf([{ ...lukeCentral, grade: 'direct' }], lists(), { reviews: lower })).toEqual([]);
+    expect(errorsOf([lukeCentral], lists(), { ...base, reviews: lower }).join(' ')).toMatch(/lower of the two readers/);
+    expect(errorsOf([{ ...lukeCentral, grade: 'direct' }], lists(), { ...base, reviews: lower })).toEqual([]);
     const doubt: Review[] = [reviews[0]!, { ...reviews[1]!, grade: 'doubt' }];
-    expect(errorsOf([lukeCentral], lists(), { reviews: doubt }).join(' ')).toMatch(/doubt drops the record/);
+    expect(errorsOf([lukeCentral], lists(), { ...base, reviews: doubt }).join(' ')).toMatch(/doubt drops the record/);
+  });
+  it('a review grade that is not a grade is an error, never a skipped check', () => {
+    for (const g of ['n/a', 'excellent', '']) {
+      const odd: Review[] = [{ ...reviews[0]!, grade: 'supporting' }, { ...reviews[1]!, grade: g }];
+      expect(fieldsOf([eligible], lists({ results: pass }), { ...base, reviews: odd })).toContain('review');
+    }
+    expect(fieldsOf([lukeCentral], lists(), { ...base, reviews: [{ ...reviews[0]!, role: 'a friend' }] })).toContain('review');
+  });
+  it('a reader who reviewed twice is taken at the lower grade', () => {
+    const twice: Review[] = [...reviews, { ...reviews[1]!, grade: 'supporting' }];
+    expect(errorsOf([lukeCentral], lists(), { ...base, reviews: twice }).join(' ')).toMatch(/lower of the two readers/);
+  });
+  it('no record is eligible without the previous version of the file: a rejected record could otherwise return', () => {
+    expect(errorsOf([eligible], lists({ results: pass }), { reviews, today: TODAY }).join(' ')).toMatch(/could not be run on it: .*status: allowed transitions/);
+    expect(errorsOf([eligible], lists({ results: pass }), { ...base, previous: [{ ...lukeCentral, status: 'rejected' }] }).join(' ')).toMatch(/cannot go from "rejected" to "eligible"/);
+  });
+  it('a corrected or listed speaker\u2019s words are eligible only with the second reader\u2019s recorded exception', () => {
+    const shown = { ...job8, grade: 'direct', sources_consulted: [], test_search: 'seeking god', status: 'eligible' };
+    const two = (exceptions?: string[]): Review[] => [
+      { record_id: String(job8.id), role: 'first-reader', grade: 'direct' },
+      { record_id: String(job8.id), role: 'second-reader', grade: 'direct', ...(exceptions ? { exceptions } : {}) },
+    ];
+    const l = lists({ results: verdict('job-proverbs-ecclesiastes-song', ['rb-wisdom-01']) });
+    const was = { previous: [{ ...shown, status: 'proposed' }], today: TODAY };
+    expect(errorsOf([shown], l, { ...was, reviews: two() }).join(' ')).toMatch(/cannot be eligible unless the second reader/);
+    expect(errorsOf([{ ...shown, scripture_treats_words_as: 'affirmed' }], l, { ...was, reviews: two() }).join(' ')).toMatch(/cannot be eligible unless the second reader/);
+    expect(errorsOf([shown], l, { ...was, reviews: two([RULE_1_EXCEPTION]) })).toEqual([]);
   });
   it('supporting is never eligible', () => {
-    expect(errorsOf([{ ...ps73Hunger, status: 'eligible' }], lists({ results: new Map([['psalms', { checkBatch: 'psalms', verdict: 'pass' as const, scratchOnly: false }]]) }), { reviews: [] }).join(' ')).toMatch(/supporting is never eligible/);
+    expect(errorsOf([{ ...ps73Hunger, status: 'eligible' }], lists({ results: verdict('psalms', ['rb-psalms-07']) }), { reviews: [], previous: [ps73Hunger] }).join(' ')).toMatch(/supporting is never eligible/);
   });
 });
 
@@ -540,6 +634,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
         'speakers: matches speakers.yaml for that range',
         'disputed_question: required when the range overlaps a disputed or held passage',
         'safe_in_distress: required when the card has crisis: true',
+        'sources: the Torrey heading\u2019s own point is the theme\u2019s',
         'test_search: qualifies for the theme\u2019s section on the test database',
         'grade: the lower of the two readers\u2019 grades',
         'status: allowed transitions',
@@ -548,8 +643,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
     for (const n of report.notApplicable) expect(n.reason.length).toBeGreaterThan(10);
   });
   it('an eligible record fails while any check on it could not be run', () => {
-    const pass = new Map([['matthew-to-john', { checkBatch: 'matthew-to-john', verdict: 'pass' as const, scratchOnly: false }]]);
-    expect(errorsOf([{ ...plain, status: 'eligible' }], { ...today, results: pass }).join(' ')).toMatch(/cannot be eligible while \d+ check\(s\) could not be run/);
+    expect(errorsOf([{ ...plain, status: 'eligible' }], { ...today, results: verdict('matthew-to-john', ['rb-gospels-03']) }).join(' ')).toMatch(/cannot be eligible while \d+ check\(s\) could not be run/);
   });
   it('a named speaker cannot be accepted before speakers.yaml exists', () => {
     expect(fieldsOf([job8], today)).toContain('speakers');
@@ -615,6 +709,13 @@ describe('coverage log', () => {
     expect(check({ ...line, rulings: line.rulings.slice(0, 4) }).join(' ')).toMatch(/Torrey "Repentance" at verse 17 has no ruling/);
     expect(check({ ...line, rulings: line.rulings.map((g) => (g.ruling === 'not-about' ? { ...g, reason: undefined } : g)) }).join(' ')).toMatch(/a "no" carries a reason/);
   });
+  it('fails if a candidate is ruled on twice, or by a record that is not this chapter\u2019s or does not take in the verse', () => {
+    expect(check({ ...line, rulings: [...line.rulings, { candidate: { kind: 'theme', theme: 'mercy' }, ruling: 'excluded', reason: 'the card rules it out' }] }).join(' ')).toMatch(/"mercy" is ruled on twice/);
+    const elsewhere = 'luke/3.3-3.14/repentance';
+    const c = ctx({ recordIds: new Set([...ids, elsewhere]) });
+    expect(check({ ...line, rulings: line.rulings.map((g) => (g.candidate.theme === 'repentance' ? { ...g, record: elsewhere } : g)) }, c).join(' ')).toMatch(/not one of this chapter\u2019s records/);
+    expect(check({ ...line, rulings: line.rulings.map((g) => (g.candidate.heading === 'Music' ? { candidate: g.candidate, ruling: 'record', record: 'luke/15.1-15.10/repentance' } : g)), records: [...ids, 'luke/15.1-15.10/repentance'] }, ctx({ recordIds: new Set([...ids, 'luke/15.1-15.10/repentance']) })).join(' ')).toMatch(/does not take in that verse/);
+  });
   it('fails if the verse count is not the text\u2019s, or a record is not on any line', () => {
     expect(check({ ...line, verse_count: 31 }).join(' ')).toMatch(/the text has 32/);
     expect(check({ ...line, records: [lukeNote.id] }).join(' ')).toMatch(/on no chapter/);
@@ -663,58 +764,90 @@ describe('reader batches and the result file', () => {
   });
 
   const registered = new Map([['rb-gospels-03', 'matthew-to-john'], ['rb-pilot-01', 'pilot']]);
-  const passage = (i: number, over: Rec = {}): Rec => ({ id: `cal-${i}`, kind: ['grade', 'speakers', 'polarity', 'promise-terms'][i % 4], known_good: i < 20, highest_allowed: i < 20 ? 'central' : 'supporting', first: i < 20 ? 'direct' : 'supporting', second: i < 20 ? 'direct' : 'not-about', ...over });
+  // the calibration key: fixed beforehand by a builder who is not a reader. Twenty known-good, ten of each kind.
+  const key = new Map<string, CalibrationEntry>(
+    Array.from({ length: 40 }, (_, i): [string, CalibrationEntry] => [`cal-${i}`, { kind: (['grade', 'speakers', 'polarity', 'promise-terms'] as const)[i % 4]!, knownGood: i < 20, highestAllowed: i < 20 ? 'central' : 'supporting' }]),
+  );
+  const passage = (i: number, over: Rec = {}): Rec => ({ id: `cal-${i}`, first: i < 20 ? 'direct' : 'supporting', second: i < 20 ? 'direct' : 'not-about', ...over });
+  const passages = (change: (i: number) => Rec = () => ({})): Rec => ({ seed: 'cal-2027-03', passages: Array.from({ length: 40 }, (_, i) => passage(i, change(i))) });
+  const objection = (record: string, upheld = true): Rec => ({ record, ruled_by: 'a fresh critic of a third family', upheld });
   const result = (over: Rec = {}): Rec => ({
     check_batch: 'matthew-to-john',
     reader_batches: ['rb-gospels-03'],
-    calibration: { seed: 'cal-2027-03', passages: Array.from({ length: 40 }, (_, i) => passage(i)) },
+    calibration: passages(),
     miss_check: { seed: 'miss-2027-03', chapters: ['Matthew 5', 'Matthew 13', 'Mark 4', 'Mark 10', 'Luke 6', 'Luke 15', 'John 3', 'John 14'], upheld: 24, missed: 3 },
-    outside_family: { seed: 'out-2027-03', model_family: 'another-family', records: Array.from({ length: 300 }, (_, i) => `r${i}`), available: 1200, confirmed_misuse: 0, other_confirmed_errors: 2, objections: [{ record: 'r4', ruled_by: 'a fresh critic of a third family', upheld: true }, { record: 'r9', ruled_by: 'a fresh critic of a third family', upheld: true }, { record: 'r11', ruled_by: 'a fresh critic of a third family', upheld: false }] },
+    outside_family: { seed: 'out-2027-03', model_family: 'another-family', records: Array.from({ length: 300 }, (_, i) => `r${i}`), available: 1200, confirmed_misuse: 0, other_confirmed_errors: 2, objections: [objection('r4'), objection('r9'), objection('r11', false)] },
     verdict: 'pass',
     date: '2027-03-01',
     ...over,
   });
-  const check = (r: Rec, opts = {}): string[] => validateBatchResult(r, registered, ctx, opts).errors.map((e) => `${e.field}: ${e.message}`);
+  const outside = (over: Rec): Rec => result({ outside_family: { ...(result().outside_family as Rec), ...over } });
+  const check = (r: Rec, opts = {}): string[] => validateBatchResult(r, registered, ctx, key, opts).errors.map((e) => `${e.field}: ${e.message}`);
 
-  it('accepts a passing result file whose counts pass', () => {
+  it('accepts a passing result file whose counts pass, and hands the record validator its verdict', () => {
     expect(check(result())).toEqual([]);
-    expect(validateBatchResult(result(), registered, ctx).computed).toBe('pass');
+    const report = validateBatchResult(result(), registered, ctx, key);
+    expect(report.computed).toBe('pass');
+    expect(report.verdict).toEqual({ checkBatch: 'matthew-to-john', verdict: 'pass', scratchOnly: false, readerBatches: ['rb-gospels-03'] });
+  });
+  it('gives no verdict for a file that does not validate', () => {
+    expect(validateBatchResult(result({ date: 'March' }), registered, ctx, key).verdict).toBeNull();
+    expect(validateBatchResult(result(), registered, ctx, null).verdict).toBeNull();
+    expect(check(result()).length).toBe(0);
+    expect(validateBatchResult(result(), registered, ctx, null).errors.map((e) => e.message).join(' ')).toMatch(/calibration key .* was not given/);
   });
   it('refuses "pass" written over counts that fail', () => {
-    const misuse = result({ outside_family: { ...(result().outside_family as Rec), confirmed_misuse: 1, other_confirmed_errors: 1 } });
+    const misuse = outside({ confirmed_misuse: 1, other_confirmed_errors: 1 });
     expect(check(misuse).join(' ')).toMatch(/says "pass"; the counts say "fail"/);
     expect(check({ ...misuse, verdict: 'fail' })).toEqual([]);
-    const missed = result({ miss_check: { ...(result().miss_check as Rec), missed: 5 } });
-    expect(check(missed).join(' ')).toMatch(/the counts say "fail"/);
-    const errors7 = result({ outside_family: { ...(result().outside_family as Rec), other_confirmed_errors: 7, objections: Array.from({ length: 7 }, (_, i) => ({ record: `r${i}`, ruled_by: 'critic', upheld: true })) } });
-    expect(check(errors7).join(' ')).toMatch(/the counts say "fail"/);
+    expect(check(result({ miss_check: { ...(result().miss_check as Rec), missed: 5 } })).join(' ')).toMatch(/the counts say "fail"/);
+    expect(check(outside({ other_confirmed_errors: 7, objections: Array.from({ length: 7 }, (_, i) => objection(`r${i}`)) })).join(' ')).toMatch(/the counts say "fail"/);
   });
   it('calibration fails when both readers grade a passage above its highest allowed grade', () => {
-    const above = result({ calibration: { seed: 's', passages: Array.from({ length: 40 }, (_, i) => passage(i, i === 30 ? { first: 'direct', second: 'central' } : {})) } });
-    expect(check(above).join(' ')).toMatch(/the counts say "fail"/);
-    const oneReader = result({ calibration: { seed: 's', passages: Array.from({ length: 40 }, (_, i) => passage(i, i === 30 ? { first: 'direct' } : {})) } });
-    expect(check(oneReader)).toEqual([]);
+    expect(check(result({ calibration: passages((i) => (i === 30 ? { first: 'direct', second: 'central' } : {})) })).join(' ')).toMatch(/the counts say "fail"/);
+    expect(check(result({ calibration: passages((i) => (i === 30 ? { first: 'direct' } : {})) }))).toEqual([]);
   });
   it('calibration fails when more than a quarter of the known-good passages are rejected', () => {
-    const six = result({ calibration: { seed: 's', passages: Array.from({ length: 40 }, (_, i) => passage(i, i < 6 ? { second: 'not-about' } : {})) } });
-    expect(check(six).join(' ')).toMatch(/the counts say "fail"/);
-    const five = result({ calibration: { seed: 's', passages: Array.from({ length: 40 }, (_, i) => passage(i, i < 5 ? { second: 'not-about' } : {})) } });
-    expect(check(five)).toEqual([]);
+    expect(check(result({ calibration: passages((i) => (i < 6 ? { second: 'not-about' } : {})) })).join(' ')).toMatch(/the counts say "fail"/);
+    expect(check(result({ calibration: passages((i) => (i < 5 ? { second: 'not-about' } : {})) }))).toEqual([]);
   });
-  it('the samples have their stated sizes', () => {
+  it('the allowed grades come from the key fixed beforehand; the file cannot restate them', () => {
+    expect(check(result({ calibration: passages((i) => (i === 30 ? { highest_allowed: 'central', first: 'central', second: 'central' } : {})) })).join(' ')).toMatch(/come from the key/);
+    expect(check(result({ calibration: passages((i) => (i === 7 ? { id: 'cal-made-up' } : {})) })).join(' ')).toMatch(/not in the calibration key/);
+  });
+  it('the samples have their stated sizes, of distinct chapters and records of this batch', () => {
     expect(check(result({ calibration: { seed: 's', passages: Array.from({ length: 39 }, (_, i) => passage(i)) } })).join(' ')).toMatch(/40 are required/);
-    expect(check(result({ miss_check: { ...(result().miss_check as Rec), chapters: ['Luke 15'] } })).join(' ')).toMatch(/at least 8/);
+    const miss = (chapters: string[], over: Rec = {}): string => check(result({ miss_check: { ...(result().miss_check as Rec), chapters, ...over } })).join(' ');
+    expect(miss(['Luke 15'])).toMatch(/at least 8/);
+    expect(miss(Array.from({ length: 8 }, () => 'Luke 15'))).toMatch(/sampled twice/);
+    expect(miss(Array.from({ length: 8 }, (_, i) => `Genesis ${i + 1}`))).toMatch(/not a chapter of this check batch/);
+    expect(miss(['Matthew 5', 'Matthew 13', 'Mark 4', 'Mark 10', 'Luke 6', 'Luke 15', 'John 3', 'John 99'])).toMatch(/not a chapter of the text/);
     expect(check(result({ miss_check: { ...(result().miss_check as Rec), upheld: 12, missed: 1 } })).join(' ')).toMatch(/at least 20/);
-    expect(check(result({ outside_family: { ...(result().outside_family as Rec), records: ['r1'] } })).join(' ')).toMatch(/300, or all of them/);
+    expect(check(outside({ records: ['r1'] })).join(' ')).toMatch(/300, or all of them/);
+    expect(check(outside({ records: Array.from({ length: 300 }, () => 'r1') })).join(' ')).toMatch(/lists a record twice/);
   });
-  it('a reader batch of another check batch, or an unregistered one, is refused', () => {
-    expect(check(result({ reader_batches: ['rb-pilot-01'] })).join(' ')).toMatch(/not registered to this check batch/);
+  it('counts that cannot be are refused', () => {
+    expect(check(outside({ confirmed_misuse: -4 })).join(' ')).toMatch(/counts of zero or more/);
+    // nothing read, five errors upheld: the 2% test cannot be dodged with an empty sample
+    const empty = outside({ records: [], available: 0, other_confirmed_errors: 5, objections: Array.from({ length: 5 }, (_, i) => objection(`r${i}`)) });
+    expect(check(empty).join(' ')).toMatch(/was not in the sample/);
+    expect(check(outside({ objections: [objection('r4'), objection('r9'), objection('never-read', false)] })).join(' ')).toMatch(/was not in the sample/);
   });
-  it('the pilot\u2019s file is scratch-only and refused for a real build', () => {
+  it('a check batch that is not one is reported, not thrown', () => {
+    expect(check(result({ check_batch: 'constructor' })).join(' ')).toMatch(/one of the nine check batches/);
+    expect(validateReaderBatches([{ id: 'x', check_batch: 'constructor', spans: [{ book: 'Luke', from_chapter: 1, to_chapter: 1 }] }], ctx).map((e) => e.field)).toContain('check_batch');
+  });
+  it('a reader batch of another check batch is refused, and every registered reader batch must be covered', () => {
+    expect(check(result({ reader_batches: ['rb-gospels-03', 'rb-pilot-01'] })).join(' ')).toMatch(/not registered to this check batch/);
+    const two = new Map([...registered, ['rb-gospels-04', 'matthew-to-john']]);
+    expect(validateBatchResult(result(), two, ctx, key).errors.map((e) => e.message).join(' ')).toMatch(/"rb-gospels-04" is registered to this check batch and is not covered/);
+  });
+  it('the pilot\u2019s file is scratch-only and refused unless the build is a scratch one', () => {
     const pilot = result({ check_batch: 'pilot', reader_batches: ['rb-pilot-01'], chapters: 60, scratch_only: true });
     expect(check(pilot, { build: 'scratch' })).toEqual([]);
     expect(check(pilot, { build: 'real' }).join(' ')).toMatch(/refused for a real build/);
-    expect(check({ ...pilot, scratch_only: undefined }).join(' ')).toMatch(/scratch_only: true/);
+    expect(check(pilot).join(' ')).toMatch(/refused for a real build/);
+    expect(check({ ...pilot, scratch_only: undefined }, { build: 'scratch' }).join(' ')).toMatch(/scratch_only: true/);
     expect(check(result({ scratch_only: true })).join(' ')).toMatch(/only the pilot/);
   });
 });

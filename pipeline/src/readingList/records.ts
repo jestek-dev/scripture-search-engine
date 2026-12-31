@@ -64,6 +64,8 @@ export interface DisputedRange {
 export interface SpeakerRange {
   speaker: string;
   passage: Passage;
+  /** how the text treats this speaker's words here, where Item 5's list says; the record must then agree */
+  treatedAs?: 'affirmed' | 'corrected' | 'not-judged';
 }
 export interface TorreyRef {
   heading: string;
@@ -82,6 +84,8 @@ export interface BatchVerdict {
   verdict: 'pass' | 'fail';
   /** the pilot's file: lets records into a scratch build only */
   scratchOnly: boolean;
+  /** the reader batches the result file covers */
+  readerBatches: readonly string[];
 }
 
 export interface Lists {
@@ -99,6 +103,13 @@ export interface Lists {
   questions: ReadonlyMap<string, readonly string[]> | null;
   names: ReadonlySet<string> | null;
   torrey: readonly TorreyRef[] | null;
+  /**
+   * Which Torrey headings have, as their own point, which themes (the source
+   * test asks for "a heading whose own point is the theme's": Torrey's "Jews,
+   * The" at Psalm 137:8 is no witness for `vengeance`). null until that table
+   * is written and reviewed.
+   */
+  torreyThemes: ReadonlyMap<string, ReadonlySet<string>> | null;
   readerBatches: ReadonlyMap<string, ReaderBatch>;
   /** validated result files, by check batch */
   results: ReadonlyMap<string, BatchVerdict>;
@@ -141,6 +152,11 @@ export const POLARITIES = ['supports', 'warns', 'objects', 'laments'] as const;
 export const ORIGINS = ['august-tag', 'torrey', 'shortlist', 'reading'] as const;
 export const FULFILMENTS = ['none', 'nt-cites', 'nt-echoes', 'messianic-promise', 'commentator-typology'] as const;
 export const NOT_CITED = 'not-cited-for-a-side';
+/** written by the second reader on its review when rule 1's exception holds: the theme is about that speaker or event */
+export const RULE_1_EXCEPTION = 'rule-1-theme-is-about-the-speaker';
+export const REVIEW_ROLES = ['first-reader', 'second-reader', 'third-reader', 'outside-family'] as const;
+/** the longest chapter of the Bible (Psalm 119); no record is longer */
+export const LONGEST_RECORD = 176;
 
 /**
  * The closed source list (DESIGN, "The closed source list"), with the books
@@ -214,7 +230,10 @@ export const TRANSITIONS: Readonly<Record<Status, readonly Status[]>> = {
 export interface Review {
   record_id: string;
   role: string;
+  /** one of the four grades, or `doubt` (rule 9: doubt drops the record) */
   grade: string;
+  /** exceptions the reviewer confirms, by name (`RULE_1_EXCEPTION`) */
+  exceptions?: readonly string[];
 }
 
 export interface Issue {
@@ -241,8 +260,10 @@ export interface Options {
   previous?: readonly unknown[];
   /** the reviews file; without it the "lower of two readers" check cannot run */
   reviews?: readonly Review[];
-  /** `real` refuses the pilot's scratch-only result file */
+  /** only `scratch` accepts the pilot's scratch-only result file; left out, the build is taken to be a real one */
   build?: 'scratch' | 'real';
+  /** today's date, YYYY-MM-DD, so that a release dated in the future is refused */
+  today?: string;
 }
 
 // ---------------------------------------------------------------- helpers
@@ -252,6 +273,8 @@ const isStr = (x: unknown): x is string => typeof x === 'string' && x.trim().len
 const isStrArr = (x: unknown): x is string[] => Array.isArray(x) && x.every(isStr);
 const key = (r: VerseRef): number => r.chapter * 1000 + r.verse;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+/** a pull request by number or address, or a message by its id */
+const CITATION = /\b(?:pull request|PR)\s*#?\d+\b|\/pull\/\d+\b|\bcmsg_[A-Za-z0-9]{12,}\b/i;
 
 export function slug(book: string): string {
   return book.toLowerCase().replace(/\s+/g, '-');
@@ -331,6 +354,12 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
   const naByRecord = new Map<string, string[]>();
   const seen = new Map<string, number>();
   const graded: { id: string; theme: string; passage: Passage }[] = [];
+  const rejected: { id: string; theme: string; passage: Passage }[] = [];
+  if (opts.reviews)
+    for (const v of opts.reviews) {
+      if (!(REVIEW_ROLES as readonly string[]).includes(v.role)) errors.push({ record: v.record_id, field: 'review', message: `the role "${v.role}" is not one of ${REVIEW_ROLES.join(', ')}` });
+      if (!(GRADES as readonly string[]).includes(v.grade) && v.grade !== 'doubt') errors.push({ record: v.record_id, field: 'review', message: `the grade "${v.grade}" given by the ${v.role} is not a grade` });
+    }
 
   records.forEach((raw, index) => {
     const label = isObj(raw) && isStr(raw.id) ? raw.id : `#${index}`;
@@ -359,7 +388,11 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       else {
         verses = versesOf(parsed, lists);
         if (!verses) err('passage', 'names a verse that does not exist in the text');
-        else passage = parsed;
+        else {
+          passage = parsed;
+          if (verses.length > LONGEST_RECORD) err('passage', `covers ${verses.length} verses: a record is the smallest run of verses that states the point with its necessary context`);
+          else if (verses.length > 40) caution('passage', `covers ${verses.length} verses; the second reader confirms that the point needs them all`);
+        }
       }
     }
     const theme = isStr(r.theme) ? lists.themes.get(r.theme) : undefined;
@@ -414,13 +447,18 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (shown) for (const f of ['sources', 'sources_consulted', 'test_search']) need(f, 'on a central or direct record');
     // a rejected record is kept as history and does not stand in the way of the right range (Psalm 137:8-9 rejected, Psalm 137 whole written)
     if (passage && grade && status !== 'rejected') graded.push({ id: label, theme: String(r.theme), passage });
+    if (passage && grade && status === 'rejected') rejected.push({ id: label, theme: String(r.theme), passage });
+    if (!opts.previous) na('status: allowed transitions', 'no previous version of the file was given');
     if (grade === 'not-about' && Array.isArray(r.origins) && r.origins.every((o) => o === 'reading'))
       err('origins', 'a not-about record is written only when a source, an August tag or a sweep entry proposed the connection; any other "no" is a line in the coverage log');
 
     // ---- why
     if (r.why !== undefined) {
       if (!isStr(r.why)) err('why', 'must be one sentence');
-      else if (wordCount(r.why) > 40) err('why', `is ${wordCount(r.why)} words; 40 at most`);
+      else {
+        if (wordCount(r.why) > 40) err('why', `is ${wordCount(r.why)} words; 40 at most`);
+        if (/[.!?]["'\u2019\u201D)]?\s+["'\u2018\u201C(]?[A-Z]/.test(r.why.trim())) err('why', 'is one sentence');
+      }
     }
 
     // ---- quotes: the words must stand in the passage
@@ -442,6 +480,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             continue;
           }
           const end = at + normText(q).length;
+          if (wordCount(q) < 3 && !parts.includes(normText(q))) err('quotes', `"${q}" is too short to carry a theme: quote at least three words, or a whole verse`);
           quoteVerses.push(verses.filter((_, i) => starts[i]! < end && starts[i]! + parts[i]!.length > at));
         }
       }
@@ -459,9 +498,12 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
           const inRange = lists.speakers.filter((s) => overlaps(s.passage, passage!));
           for (const s of named) if (!inRange.some((x) => x.speaker === s)) err('speakers', `"${s}" is not listed in speakers.yaml for any verse of this range`);
           for (const vs of quoteVerses)
-            for (const s of lists.speakers)
-              if (vs.some((v) => overlaps(s.passage, { book: passage!.book, from: v, to: v })) && !r.speakers.includes(s.speaker))
-                err('speakers', `speakers.yaml gives "${s.speaker}" as the speaker of quoted words; the record does not name them`);
+            for (const s of lists.speakers) {
+              if (!vs.some((v) => overlaps(s.passage, { book: passage!.book, from: v, to: v }))) continue;
+              if (!r.speakers.includes(s.speaker)) err('speakers', `speakers.yaml gives "${s.speaker}" as the speaker of quoted words; the record does not name them`);
+              if (s.treatedAs && r.scripture_treats_words_as !== undefined && r.scripture_treats_words_as !== s.treatedAs)
+                err('scripture_treats_words_as', `speakers.yaml records the words of "${s.speaker}" here as ${s.treatedAs}`);
+            }
         }
         const gospel = passage && ['Matthew', 'Mark', 'Luke', 'John'].includes(passage.book);
         if (r.mode === 'parable' && gospel && (r.speakers.length !== 1 || r.speakers[0] !== 'christ'))
@@ -477,9 +519,14 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     oneOf('mode', MODES);
     oneOf('polarity', POLARITIES);
     if (r.scripture_treats_words_as === 'not-judged' && grade === 'central') err('grade', 'a speaker the text does not judge is direct at most (grade path, step 7, rule 1)');
-    if (r.scripture_treats_words_as === 'corrected' && shown)
-      caution('grade', 'the speaker is corrected by the text: supporting, unless the theme is about that speaker or event (rule 1). The second reader must confirm the exception');
-    if (shown && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);
+    const said = isStrArr(r.speakers) ? r.speakers : [];
+    if (said.includes('adversary') && r.scripture_treats_words_as === 'affirmed') err('scripture_treats_words_as', 'the text never stands behind the adversary\u2019s use of words, even where he quotes Scripture (Matthew 4:6)');
+    // Rule 1: a corrected or doubtful speaker is supporting, unless the theme is about that speaker or event. The
+    // script cannot know the exception, so it asks for the second reader's word before such a record can be shown.
+    const doubtfulSpeaker = r.scripture_treats_words_as === 'corrected' || said.some((x) => x === 'adversary' || x === 'opponent' || !(FIXED_SPEAKERS as readonly string[]).includes(x));
+    const needsRule1 = shown && doubtfulSpeaker;
+    if (needsRule1) caution('grade', 'the words are a corrected, opposing or listed speaker\u2019s: supporting, unless the theme is about that speaker or event (rule 1). The record cannot be eligible until the second reader records that exception on its review');
+    if (grade && grade !== 'not-about' && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);
     for (const f of ['addressed_to', 'reach']) if (r[f] !== undefined && !isStr(r[f])) err(f, 'must be a short text');
 
     // ---- sources
@@ -508,6 +555,10 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             if (!lists.torrey) na('sources: the Torrey locator resolves', 'the Torrey extract was not given to the validator');
             else if (!lists.torrey.some((t) => t.heading === s.locator && overlaps(passage!, { book: t.book, from: { chapter: t.chapter, verse: t.verseStart }, to: { chapter: t.chapter, verse: t.verseEnd } })))
               err('sources', `Torrey lists no verse of this range under the heading "${s.locator}"`);
+            if (shown && theme) {
+              if (!lists.torreyThemes) na('sources: the Torrey heading\u2019s own point is the theme\u2019s', 'the table of Torrey headings and the themes they speak to is not written yet');
+              else if (!lists.torreyThemes.get(s.locator)?.has(theme.id)) err('sources', `the point of Torrey\u2019s heading "${s.locator}" is not this theme\u2019s: it is no witness for it (the source test)`);
+            }
           } else {
             const at = /^(\d+):(\d+)$/.exec(s.locator);
             const ref = at ? { chapter: Number(at[1]), verse: Number(at[2]) } : null;
@@ -567,6 +618,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       touchesHold = [...subjects].some((s) => lists.subjects!.get(s)?.onHold);
       if (!labelled) {
         for (const f of ['disputed_question', 'side']) if (r[f] !== undefined) err(f, 'a not-about record carries no label');
+        if (grade === 'not-about' && cardSubject && hit.some((d) => d.subject === cardSubject))
+          err('grade', `"not about" under the disputed subject\u2019s own theme, on a passage a side appeals to, is itself one side\u2019s reading (${cardSubject}): write no record, or a held one`);
       } else {
         if (subjects.size > 0) {
           if (r.disputed_question === undefined) err('disputed_question', `is required: ${hit.length ? 'the range overlaps a listed passage' : 'the theme\u2019s card names a disputed subject'} (${[...subjects].join(', ')}). The label follows the passage, whatever the theme`);
@@ -585,6 +638,11 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         const rb = r.released_by;
         if (!isObj(rb) || rb.who !== 'jesse' || !isStr(rb.date) || !DATE.test(rb.date) || !isStr(rb.citation) || Object.keys(rb).length !== 3)
           err('released_by', 'is {who: "jesse", date (YYYY-MM-DD), citation of the merged pull request or dated message that holds his yes}; no other value is accepted');
+        else {
+          if (!CITATION.test(rb.citation)) err('released_by', 'the citation names the merged pull request (by number or address) or the message (by its id) that holds his yes; a release with no such citation is refused');
+          if (!opts.today) na('released_by: the date is not in the future', 'today\u2019s date was not given to the validator');
+          else if (rb.date > opts.today) err('released_by', 'is dated in the future');
+        }
         if (!touchesHold) err('released_by', 'is written only on a record that touches a subject on hold');
         if (status === 'held') err('released_by', 'a record that is still held carries no release');
       } else if (mustHold && status !== 'held') err('status', 'the record touches a subject on hold: it is "held" until Jesse\u2019s yes is written on it (released_by)');
@@ -636,14 +694,17 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!opts.reviews) na('grade: the lower of the two readers\u2019 grades', 'no reviews file was given');
       else {
         const mine = opts.reviews.filter((v) => v.record_id === r.id);
-        const first = mine.find((v) => v.role === 'first-reader');
-        const second = mine.find((v) => v.role === 'second-reader');
+        const rank = (g: string): number => (GRADES as readonly string[]).indexOf(g);
+        // where a reader reviewed twice, that reader's lowest grade stands
+        const lowest = (role: string): string | undefined => mine.filter((v) => v.role === role && rank(v.grade) >= 0).sort((a, b) => rank(b.grade) - rank(a.grade))[0]?.grade;
+        const first = lowest('first-reader');
+        const second = lowest('second-reader');
         if (mine.some((v) => v.grade === 'doubt') && status !== 'rejected') err('status', 'a reader doubts that the connection holds at all: doubt drops the record (rule 9)');
         if (first && second) {
-          const rank = (g: string): number => (GRADES as readonly string[]).indexOf(g);
-          if (rank(first.grade) >= 0 && rank(second.grade) >= 0 && rank(grade) !== Math.max(rank(first.grade), rank(second.grade)))
-            err('grade', `must be the lower of the two readers\u2019 grades (${first.grade}, ${second.grade})`);
+          if (rank(grade) !== Math.max(rank(first), rank(second))) err('grade', `must be the lower of the two readers\u2019 grades (${first}, ${second})`);
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
+        if (needsRule1 && status === 'eligible' && !mine.some((v) => v.role === 'second-reader' && v.exceptions?.includes(RULE_1_EXCEPTION)))
+          err('status', `a corrected, opposing or listed speaker\u2019s words cannot be eligible unless the second reader\u2019s review records "${RULE_1_EXCEPTION}"`);
       }
     }
 
@@ -655,7 +716,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         const result = lists.results.get(batch.checkBatch);
         if (!result) err('status', `an eligible record needs the result file of its check batch (${batch.checkBatch})`);
         else if (result.verdict !== 'pass') err('status', `the check batch ${batch.checkBatch} did not pass: none of its records can be eligible`);
-        else if (result.scratchOnly && opts.build === 'real') err('status', 'the pilot\u2019s result file is scratch-only and is refused for a real build');
+        else if (result.scratchOnly && opts.build !== 'scratch') err('status', 'the pilot\u2019s result file is scratch-only and is refused for a real build');
+        else if (!result.readerBatches.includes(batch.id)) err('status', `the result file of ${batch.checkBatch} does not cover this record\u2019s reader batch (${batch.id})`);
       }
       const unrun = naByRecord.get(label) ?? [];
       if (unrun.length) err('status', `cannot be eligible while ${unrun.length} check(s) could not be run on it: ${unrun.join('; ')}`);
@@ -669,6 +731,12 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       const b = graded[j]!;
       if (a.theme === b.theme && a.id !== b.id && overlaps(a.passage, b.passage)) errors.push({ record: b.id, field: 'id', message: `overlaps another graded record of the same theme (${a.id})` });
     }
+
+  // ---- a rejection is not undone by writing the same range, a part of it, or a range beside it
+  for (const g of graded)
+    for (const x of rejected)
+      if (g.theme === x.theme && overlaps(g.passage, x.passage) && !(within(x.passage, g.passage) && recordId(g.passage, g.theme) !== recordId(x.passage, x.theme)))
+        errors.push({ record: g.id, field: 'id', message: `covers ground already rejected for this theme (${x.id}); only a wider range that takes in the whole of the rejected one may be written` });
 
   // ---- status transitions against the previous version of the file
   if (opts.previous) {
@@ -685,8 +753,6 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       const to = cur.status as Status;
       if (TRANSITIONS[from] && !(TRANSITIONS[from] as readonly unknown[]).includes(to)) errors.push({ record: p.id, field: 'status', message: `cannot go from "${from}" to "${String(to)}"` });
     }
-  } else if (records.length) {
-    naMap.set('status: allowed transitions', { check: 'status: allowed transitions', reason: 'no previous version of the file was given', records: [] });
   }
 
   return { errors, cautions, notApplicable: [...naMap.values()] };

@@ -14,7 +14,7 @@
  * No I/O here. Nothing in this file is read by the engine build.
  */
 
-import { GRADES, slug, wordCount, type Issue } from './records.js';
+import { GRADES, slug, wordCount, type BatchVerdict, type Issue } from './records.js';
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const isStr = (x: unknown): x is string => typeof x === 'string' && x.trim().length > 0;
@@ -90,6 +90,7 @@ export function validateCoverage(book: string, lines: readonly unknown[], ctx: C
     const short = ctx.shortlist(chapter);
     const ruledThemes = new Set<string>();
     const ruledTorrey = new Set<string>();
+    const here = new Set(Array.isArray(raw.records) ? raw.records.filter(isStr) : []);
     if (!Array.isArray(raw.rulings)) err('rulings', 'must be a list');
     else
       for (const g of raw.rulings) {
@@ -103,9 +104,11 @@ export function validateCoverage(book: string, lines: readonly unknown[], ctx: C
           what = c.theme;
           if (!ctx.themeIds.has(c.theme)) err('rulings', `"${c.theme}" is not an id on the theme list`);
           if (g.ruling === 'no-fitting-theme') err('rulings', `"${c.theme}": "no fitting theme" is a ruling on a Torrey heading, not on a theme`);
+          if (ruledThemes.has(c.theme)) err('rulings', `"${c.theme}" is ruled on twice`);
           ruledThemes.add(c.theme);
         } else if (c.kind === 'torrey' && isStr(c.heading) && isInt(c.verse)) {
           what = `Torrey "${c.heading}" at verse ${c.verse}`;
+          if (ruledTorrey.has(`${c.heading}\u0000${c.verse}`)) err('rulings', `${what} is ruled on twice`);
           ruledTorrey.add(`${c.heading}\u0000${c.verse}`);
         } else {
           err('rulings', 'a candidate is {kind: "theme", theme} or {kind: "torrey", heading, verse}');
@@ -113,7 +116,14 @@ export function validateCoverage(book: string, lines: readonly unknown[], ctx: C
         }
         if (g.ruling === 'record') {
           if (!isStr(g.record) || !ctx.recordIds.has(g.record)) err('rulings', `${what}: "became a record" names the record, and it must be in the record file`);
+          else if (!here.has(g.record)) err('rulings', `${what}: the record named is not one of this chapter\u2019s records`);
           else if (c.kind === 'theme' && !g.record.endsWith(`/${String(c.theme)}`)) err('rulings', `${what}: the record named is under another theme`);
+          else if (c.kind === 'torrey') {
+            // the record must take in the verse Torrey cites
+            const m = /\/(\d+)\.(\d+)-(\d+)\.(\d+)\//.exec(g.record);
+            const v = c.verse as number;
+            if (!m || Number(m[1]) !== chapter || v < Number(m[2]) || (Number(m[3]) === chapter && v > Number(m[4]))) err('rulings', `${what}: the record named does not take in that verse`);
+          }
         } else if (!isStr(g.reason)) err('rulings', `${what}: a "no" carries a reason`);
         else if (wordCount(g.reason) > 15) err('rulings', `${what}: the reason is ${wordCount(g.reason)} words; 15 at most`);
       }
@@ -166,7 +176,7 @@ export function validateReaderBatches(entries: readonly unknown[], ctx: BatchCon
     if (!isObj(raw) || !isStr(raw.id) || !isStr(raw.check_batch) || !Array.isArray(raw.spans) || raw.spans.length === 0) return err('batch', 'a reader batch is {id, check_batch, spans: [{book, from_chapter, to_chapter}]}');
     if (ids.has(raw.id)) err('id', 'is registered twice');
     ids.add(raw.id);
-    const books = raw.check_batch === PILOT ? null : CHECK_BATCHES[raw.check_batch];
+    const books = raw.check_batch === PILOT ? null : Object.hasOwn(CHECK_BATCHES, raw.check_batch) ? CHECK_BATCHES[raw.check_batch] : undefined;
     if (books === undefined) err('check_batch', `must be one of the nine check batches or "${PILOT}"`);
     let verses = 0;
     for (const s of raw.spans) {
@@ -196,30 +206,48 @@ export interface ResultReport {
   errors: Issue[];
   /** what the counts themselves say, whatever the file's `verdict` line says */
   computed: 'pass' | 'fail' | null;
+  /** what the record validator may rely on; null unless the file validates */
+  verdict: BatchVerdict | null;
+}
+/** One calibration passage, as fixed BEFOREHAND by a builder who is not a reader. The result file cannot restate it. */
+export interface CalibrationEntry {
+  kind: (typeof CALIBRATION_KINDS)[number];
+  knownGood: boolean;
+  highestAllowed: string;
 }
 
 /**
  * `registered`: reader batch id to its check batch (from the register).
- * `opts.build === 'real'` refuses the pilot's file, which is scratch-only.
+ * `key`: the calibration passages with their fixed outcomes; without it no verdict can be checked.
+ * Only `opts.build === 'scratch'` accepts the pilot's file, which is scratch-only.
  */
-export function validateBatchResult(raw: unknown, registered: ReadonlyMap<string, string>, ctx: BatchContext, opts: { build?: 'scratch' | 'real' } = {}): ResultReport {
+export function validateBatchResult(
+  raw: unknown,
+  registered: ReadonlyMap<string, string>,
+  ctx: BatchContext,
+  key: ReadonlyMap<string, CalibrationEntry> | null,
+  opts: { build?: 'scratch' | 'real' } = {},
+): ResultReport {
   const errors: Issue[] = [];
   const label = isObj(raw) && isStr(raw.check_batch) ? raw.check_batch : 'result file';
   const err = (field: string, message: string): void => void errors.push({ record: label, field, message });
   if (!isObj(raw)) {
     err('file', 'a result file is one JSON object');
-    return { errors, computed: null };
+    return { errors, computed: null, verdict: null };
   }
   const batch = raw.check_batch;
   const isPilot = batch === PILOT;
-  const books = isStr(batch) && !isPilot ? CHECK_BATCHES[batch] : undefined;
+  const books = isStr(batch) && !isPilot && Object.hasOwn(CHECK_BATCHES, batch) ? CHECK_BATCHES[batch] : undefined;
   if (!isStr(batch) || (!isPilot && !books)) err('check_batch', `must be one of the nine check batches or "${PILOT}"`);
   if (isPilot && raw.scratch_only !== true) err('scratch_only', 'the pilot\u2019s result file is marked scratch_only: true');
   if (!isPilot && raw.scratch_only !== undefined) err('scratch_only', 'only the pilot\u2019s result file is scratch-only');
-  if (isPilot && opts.build === 'real') err('check_batch', 'the pilot\u2019s result file is refused for a real build');
+  if (isPilot && opts.build !== 'scratch') err('check_batch', 'the pilot\u2019s result file is refused for a real build');
   if (!isStr(raw.date) || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date)) err('date', 'must be a date, YYYY-MM-DD');
   if (!Array.isArray(raw.reader_batches) || raw.reader_batches.length === 0 || !raw.reader_batches.every(isStr)) err('reader_batches', 'must list the reader batches of this check batch');
-  else for (const id of raw.reader_batches) if (registered.get(id) !== batch) err('reader_batches', `"${id}" is not registered to this check batch`);
+  else {
+    for (const id of raw.reader_batches) if (registered.get(id) !== batch) err('reader_batches', `"${id}" is not registered to this check batch`);
+    for (const [id, b] of registered) if (b === batch && !raw.reader_batches.includes(id)) err('reader_batches', `"${id}" is registered to this check batch and is not covered by the file`);
+  }
 
   let chapters = 0;
   if (books) for (const b of books) chapters += ctx.chapterCount(b) ?? 0;
@@ -228,32 +256,39 @@ export function validateBatchResult(raw: unknown, registered: ReadonlyMap<string
 
   let failed = false;
 
-  // 1. calibration: 40 passages with outcomes fixed beforehand
+  // 1. calibration: 40 passages whose outcomes were fixed beforehand; the file gives only what the readers graded
   const cal = raw.calibration;
-  if (!isObj(cal) || !isStr(cal.seed) || !Array.isArray(cal.passages)) err('calibration', 'is {seed, passages: [{id, kind, known_good, highest_allowed, first, second}]}');
+  if (!key) err('calibration', 'the calibration key (the passages and their outcomes, fixed beforehand by a builder who is not a reader) was not given: the verdict cannot be checked');
+  else if (!isObj(cal) || !isStr(cal.seed) || !Array.isArray(cal.passages)) err('calibration', 'is {seed, passages: [{id, first, second}]}');
   else {
     const ps = cal.passages.filter(isObj);
     if (cal.passages.length !== 40 || ps.length !== 40) err('calibration', `has ${cal.passages.length} passages; 40 are required`);
-    for (const k of CALIBRATION_KINDS) {
-      const n = ps.filter((p) => p.kind === k).length;
-      if (n !== 10) err('calibration', `has ${n} passages on ${k}; ten on each of grade, speakers, polarity and the terms of a promise`);
-    }
-    const good = ps.filter((p) => p.known_good === true);
-    if (good.length !== 20) err('calibration', `has ${good.length} known-good passages; half (20) must be known-good, so that rejecting everything fails too`);
-    if (new Set(ps.map((p) => p.id)).size !== ps.length) err('calibration', 'lists a passage twice');
+    if (new Set(ps.map((x) => x.id)).size !== ps.length) err('calibration', 'lists a passage twice');
+    const known: CalibrationEntry[] = [];
     let goodRejected = 0;
-    for (const p of ps) {
-      const ok = isStr(p.id) && typeof p.known_good === 'boolean' && rank(p.highest_allowed) >= 0 && [p.first, p.second].every((g) => rank(g) >= 0 || g === 'doubt');
-      if (!ok) {
-        err('calibration', `passage ${String(p.id)}: needs id, known_good, highest_allowed and both readers\u2019 grades`);
-        failed = true;
+    for (const x of ps) {
+      const k = isStr(x.id) ? key.get(x.id) : undefined;
+      if (!k) {
+        err('calibration', `passage ${String(x.id)} is not in the calibration key`);
         continue;
       }
-      const above = (g: unknown): boolean => rank(g) >= 0 && rank(g) < rank(p.highest_allowed);
-      if (above(p.first) && above(p.second)) failed = true;
-      if (p.known_good === true && [p.first, p.second].some((g) => g === 'not-about' || g === 'doubt')) goodRejected++;
+      if (Object.keys(x).some((f) => !['id', 'first', 'second'].includes(f))) err('calibration', `passage ${String(x.id)}: the file gives the two readers\u2019 grades only; its kind and allowed grade come from the key`);
+      known.push(k);
+      if (![x.first, x.second].every((g) => rank(g) >= 0 || g === 'doubt')) {
+        err('calibration', `passage ${String(x.id)}: needs both readers\u2019 grades`);
+        continue;
+      }
+      const above = (g: unknown): boolean => rank(g) >= 0 && rank(g) < rank(k.highestAllowed);
+      if (above(x.first) && above(x.second)) failed = true;
+      if (k.knownGood && [x.first, x.second].some((g) => g === 'not-about' || g === 'doubt')) goodRejected++;
     }
-    if (good.length > 0 && goodRejected > good.length / 4) failed = true;
+    for (const kind of CALIBRATION_KINDS) {
+      const n = known.filter((k) => k.kind === kind).length;
+      if (n !== 10) err('calibration', `has ${n} passages on ${kind}; ten on each of grade, speakers, polarity and the terms of a promise`);
+    }
+    const good = known.filter((k) => k.knownGood).length;
+    if (good !== 20) err('calibration', `has ${good} known-good passages; half (20) must be known-good, so that rejecting everything fails too`);
+    if (good > 0 && goodRejected > good / 4) failed = true;
   }
 
   // 2. miss check: a seeded sample of chapters read blind by the second reader
@@ -261,7 +296,15 @@ export function validateBatchResult(raw: unknown, registered: ReadonlyMap<string
   if (!isObj(miss) || !isStr(miss.seed) || !Array.isArray(miss.chapters) || !isInt(miss.upheld) || !isInt(miss.missed)) err('miss_check', 'is {seed, chapters, upheld, missed}');
   else {
     const floor = Math.max(8, Math.ceil(chapters * 0.05));
-    if (miss.chapters.length < floor) err('miss_check', `sampled ${miss.chapters.length} chapters; at least ${floor} (5% of the batch, and never fewer than 8)`);
+    const sampled = new Set<string>();
+    for (const c of miss.chapters) {
+      const m = isStr(c) ? /^(.+) (\d+)$/.exec(c) : null;
+      if (!m || ctx.verseCount(m[1]!, Number(m[2])) === undefined) err('miss_check', `"${String(c)}" is not a chapter of the text`);
+      else if (books && !books.includes(m[1]!)) err('miss_check', `"${String(c)}" is not a chapter of this check batch`);
+      else if (sampled.has(c as string)) err('miss_check', `"${String(c)}" is sampled twice`);
+      else sampled.add(c as string);
+    }
+    if (sampled.size < floor) err('miss_check', `sampled ${sampled.size} chapters; at least ${floor} (5% of the batch, and never fewer than 8)`);
     if (miss.upheld < 20) err('miss_check', `rests on ${miss.upheld} upheld connections; the sample is enlarged until there are at least 20`);
     if (miss.missed < 0 || miss.missed > miss.upheld) err('miss_check', 'the count of misses is not between 0 and the upheld connections');
     if (miss.missed > miss.upheld / 5) failed = true;
@@ -269,24 +312,32 @@ export function validateBatchResult(raw: unknown, registered: ReadonlyMap<string
 
   // 3. the sealed sample read by a different model family
   const out = raw.outside_family;
-  if (!isObj(out) || !isStr(out.seed) || !isStr(out.model_family) || !Array.isArray(out.records) || !isInt(out.available) || !isInt(out.confirmed_misuse) || !isInt(out.other_confirmed_errors) || !Array.isArray(out.objections))
-    err('outside_family', 'is {seed, model_family, records, available, confirmed_misuse, other_confirmed_errors, objections: [{record, ruled_by, upheld}]}');
+  const count = (x: unknown): x is number => isInt(x) && x >= 0;
+  if (!isObj(out) || !isStr(out.seed) || !isStr(out.model_family) || !Array.isArray(out.records) || !out.records.every(isStr) || !count(out.available) || !count(out.confirmed_misuse) || !count(out.other_confirmed_errors) || !Array.isArray(out.objections))
+    err('outside_family', 'is {seed, model_family, records, available, confirmed_misuse, other_confirmed_errors, objections: [{record, ruled_by, upheld}]}, with counts of zero or more');
   else {
     const want = Math.min(300, out.available);
-    if (out.records.length !== want) err('outside_family', `read ${out.records.length} records; ${want} are required (300, or all of them if there are fewer)`);
+    const read = new Set(out.records as string[]);
+    if (read.size !== out.records.length) err('outside_family', 'lists a record twice');
+    if (read.size !== want) err('outside_family', `read ${read.size} records; ${want} are required (300, or all of them if there are fewer)`);
     let upheld = 0;
     for (const o of out.objections) {
       if (!isObj(o) || !isStr(o.record) || !isStr(o.ruled_by) || typeof o.upheld !== 'boolean') err('outside_family', 'each objection is {record, ruled_by, upheld}: who ruled on it is recorded');
-      else if (o.upheld) upheld++;
+      else {
+        if (!read.has(o.record)) err('outside_family', `the objection to "${o.record}" is to a record that was not in the sample`);
+        if (o.upheld) upheld++;
+      }
     }
     if (upheld !== out.confirmed_misuse + out.other_confirmed_errors) err('outside_family', 'the upheld objections do not add up to the confirmed misuses and errors');
     if (out.confirmed_misuse > 0) failed = true;
-    if (out.records.length > 0 && out.other_confirmed_errors > out.records.length * 0.02) failed = true;
+    if (out.other_confirmed_errors > read.size * 0.02) failed = true;
   }
 
   const computed = errors.length > 0 ? null : failed ? 'fail' : 'pass';
   if (raw.verdict !== 'pass' && raw.verdict !== 'fail') err('verdict', 'must be "pass" or "fail"');
   else if (computed !== null && raw.verdict !== computed) err('verdict', `says "${raw.verdict}"; the counts say "${computed}"`);
   else if (computed === null && raw.verdict === 'pass') err('verdict', 'cannot be "pass" while the file itself does not validate');
-  return { errors, computed };
+  const verdict: BatchVerdict | null =
+    errors.length === 0 && computed !== null ? { checkBatch: batch as string, verdict: computed, scratchOnly: isPilot, readerBatches: raw.reader_batches as string[] } : null;
+  return { errors, computed: errors.length === 0 ? computed : null, verdict };
 }

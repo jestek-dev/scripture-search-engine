@@ -7,7 +7,7 @@
  * `null`, and the validator reports every check that needed it as
  * NOT APPLICABLE with the reason. Nothing is guessed in their place.
  *
- * Usage:  npx tsx pipeline/src/readingList/load.ts <repo root>
+ * Usage:  npx tsx pipeline/src/readingList/load.ts <repo root> [<ontology/connections at the base commit>]
  *   validates every record file under `ontology/connections/` and exits 1
  *   on any error. With no record file it says so and exits 0.
  */
@@ -75,6 +75,7 @@ export function loadLists(repo: string): Lists {
     verseText: (book, chapter, verse) => text.get(`${book}\u0000${chapter}\u0000${verse}`),
     themes,
     torrey,
+    torreyThemes: null,
     // not built yet: each makes the validator report its checks as not applicable, with the reason
     subjects: null,
     disputed: null,
@@ -88,7 +89,11 @@ export function loadLists(repo: string): Lists {
   };
 }
 
-function main(repo: string): number {
+/**
+ * `previousDir`: the same folder at the base commit (CI checks it out), for the status-transition check. Without it
+ * that check is reported as not applicable on every record, and no record can be eligible.
+ */
+function main(repo: string, previousDir?: string): number {
   const dir = join(repo, 'ontology', 'connections');
   const files = existsSync(dir) ? readdirSync(dir, { recursive: true }).map(String).filter((f) => f.endsWith('.jsonl') && !/(^|[\\/])(coverage|reviews)[\\/]/.test(f)) : [];
   if (files.length === 0) {
@@ -98,7 +103,8 @@ function main(repo: string): number {
   const lists = loadLists(repo);
   let problems = 0;
   for (const f of files.sort()) {
-    const report = validateRecords(jsonl(join(dir, f)), lists);
+    const before = previousDir ? (existsSync(join(previousDir, f)) ? jsonl(join(previousDir, f)) : []) : undefined;
+    const report = validateRecords(jsonl(join(dir, f)), lists, { previous: before, today: new Date().toISOString().slice(0, 10) });
     for (const e of report.errors) console.log(`${f}: ${e.record}: ${e.field}: ${e.message}`);
     for (const c of report.cautions) console.log(`${f}: CAUTION ${c.record}: ${c.field}: ${c.message}`);
     for (const n of report.notApplicable) console.log(`${f}: NOT APPLICABLE (${n.records.length} records): ${n.check}: ${n.reason}`);
@@ -108,4 +114,4 @@ function main(repo: string): number {
   return problems === 0 ? 0 : 1;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) process.exit(main(resolve(process.argv[2] ?? '.')));
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) process.exit(main(resolve(process.argv[2] ?? '.'), process.argv[3] ? resolve(process.argv[3]) : undefined));
