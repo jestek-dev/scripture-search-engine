@@ -8,6 +8,18 @@ he approved, and marked where they stand: answer 7 is applied to `giving up` onl
 objection; this is what he was told, that more verses come off `giving up`); B4.1 changes one
 existing test's expected value, which waits for his explicit yes and is not built; B4.4 is new.
 The governance note (B7) is copy draft and stays a draft until he approves its wording.
+
+**Revision 2, 2026-12-31 (plan critic round 4, A30 to A35). AWAITING HIS ANSWER on B4.4(b).**
+The text he approved is the text at ccac920, which is the text the critic passed at 3d38fd7.
+All three changes named above were made after that text: c539c8d (answer 7 and the Torrey
+test) 90 seconds before his yes, and not what he had been asked about; f1c5682 (B4.4) during
+the build. The plan critic reread them at 6c83e93: c539c8d is sound; B4.4(a) is a
+clarification inside what he approved; **B4.4(b) relaxes an existing refusal of the build and
+changes four labels, and needs his own yes** (asked in the thread on 2026-12-31, 16:31
+Eastern, with B4.1 and B7's wording). Until he answers, (b) stays built, because it can be
+undone: on no, both pages go back to Titus 2:11-12 with the theme label and (b) comes out.
+This revision also records the third freeze (B0), gives B4.1 a path for a no, reconciles B4.2
+with B4.4, and rewrites "What needs Jesse". Nothing else changed.
 Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
 overall assessment); PASS in round 3 at e09e7ea; rounds in `CRITIC-LEDGER.md`.
 
@@ -39,12 +51,17 @@ passing text had said "on every word page".)
 - **Must:** no result of any registered or unregistered search changes except by B0's data and
   B4's labels. The one change of behaviour is B3: a limit that is not a whole number of zero or
   more now throws instead of returning a surprising list. Every check below is added to what
-  exists; none replaces or loosens an existing check.
+  exists; none replaces or loosens an existing check. **One exception, revision 2, and only on
+  his yes:** B4.4(b) lets the importer and the build take a follower that names a theme and is
+  wider than that theme's passage, which both refused before; in its place they refuse a
+  `themeRange` that is not exactly one base passage of the theme inside the follower.
 - **Keep:** `ENGINE_VERSION` stays 0.15.0 and schema stays 10 (neither is released; the merge
   base is 0.14.0 and schema 9; B0 moves the layer fingerprint). The byte limit of
   `curated_aliases` in `eval/budgets.json` is not raised. One existing test's expected value
   changes, in B4.1, and only on his explicit yes; no other does. The two baselines are
-  regenerated once, as rev 5 already says.
+  regenerated once, as rev 5 already says. (Revision 2: they were regenerated twice, at
+  6560e20 after the second freeze and at 08de1b3 after the third, which his answer of 15:07
+  brought after the first regeneration. Neither is signed, so no signature was spent.)
 - **Out of scope, by his answer 2:** opening a page for a rewording of its search.
 
 ## Order
@@ -109,11 +126,21 @@ Owner: the P02 thread. Its critic's ruling is on `claude/project-thread-mak7f4` 
   test for J11 (a divorce search that names abuse opens a D page, not J11) is added by this
   build as a golden fixture.
 
+- **Third freeze, 2026-12-31, 15:07 Eastern (revision 2; his own answer, so no further approval
+  is asked).** On a card in the P02 thread ("Send 112 searches about an abusive marriage to
+  your abuse page now?") he chose "Only four now, no limit change". P02's third freeze (its
+  81a071a, its critic round 13) adds those four searches to page D and corrects one title and
+  one stay reason; no passage of any page moves. Taken in as
+  `ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json` by the same script,
+  which refuses anything more. 97 pages, 502 searches. Recorded in
+  `docs/rulings/jesse-answers-2026-12-31.md`.
+
 Done when: P02 names the commit and hashes and its critic's read of the built pages is filed;
 this build's item critic rereads every changed page against the ruling and these answers
 (proof: review file in `evidence/build/reviews/`; where: this branch; PASS); the fixture and the
-full database return the same rows for every page (proof: a script comparing all 96 pages, as
-the amendment's critic measured for today's data; where: cloud; PASS).
+full database return the same rows for every page (proof: a script comparing all pages, 96 when
+this was written and 97 since the third freeze, as the amendment's critic measured for today's
+data; where: cloud; PASS).
 
 ## B1. The page gate compares the whole result (Item 1, G13). Tier High
 
@@ -220,22 +247,32 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    `eval/test/whole-search-pages.test.ts:150` sets up a page that shows Luke 6:27-28 where
    Torrey cites Luke 6:27, and expects `...; named in Torrey's topical textbook under: Enemies`.
    It becomes `...; includes Luke 6:27, named in Torrey's topical textbook under: Enemies`.
+   **If he says no, or has not answered when the page snapshot is made final (revision 2):**
+   the wording stays as it is, the four rows are listed in the release notes as a known limit
+   (they credit Torrey with verses of the row he does not cite), B4 closes without point 1, and
+   point 1 goes to the next release. A yes after that changes labels in the page snapshot, so
+   it is then a change of its own with a regenerated snapshot, before anyone signs.
 2. **Opposite words.** A page may list `oppositeWords`. They count in the build's rule that
    every verse holding a listed form is shown or stands in `leftOff`. A verse that holds the
-   word itself or a similar word is labelled as today; a verse counted only for an opposite word
+   word itself or a similar word is labelled as today, where "holds" means outside any opposite
+   form (point 4a); a verse counted only for an opposite word
    is labelled `Opposite word: <form>` (plural as for the other two), never `Similar`. The list
    is stored in the page's existing `similar_words` column, each opposite form behind one marker
    character that the tokenizer never emits and that is not the list's separator; the engine
    strips it before matching. No column is added. If the table would pass its byte limit the
    build stops and asks Jesse.
    Done when: every label in the page snapshot that differs from the build at 573c456 is
-   explained by B0's data, by its `oppositeWords`, or by point 1 (proof: a diff of the labels
+   explained by B0's data, by its `oppositeWords`, by point 1 or by point 4 (proof: a diff of the labels
    before and after with each difference attributed, filed in `evidence/build/`; cloud; PASS).
 3. No gloss label is built. On `giving up` the verses that hold the words in another meaning
    come off (answer 7). On a single-word page a verse that prints the word in another sense
    stays and says `Shared word: <word>`, which is true of it: the verse does share the word.
-4. **Added in the build, after his approval, for P02's second freeze (small; named to him in the
-   closing report).** (a) An opposite form that holds a similar word inside it (`not futile`
+4. **Added in the build, after his approval, for P02's second freeze.** Revision 2: (a) is a
+   clarification of point 2 and is named to him in the closing report; **(b) awaits his yes**
+   (asked 2026-12-31, 16:31 Eastern), because it relaxes a refusal the importer and the build
+   made before and changes the four labels of Titus 2:11-12 on `crisis-w-addiction` and
+   `crisis-w-alcoholism`. On no, both pages return to 2:11-12 with the theme label, and (b)
+   comes out of the importer, the build and the engine. (a) An opposite form that holds a similar word inside it (`not futile`
    holds `futile`) is labelled opposite: the word and its synonyms are looked for in what the
    opposite forms leave of the verse. (b) A follower wider than its theme's own passage (Titus
    2:11-14, where the theme holds 2:11-12) is written `{range, theme, themeRange}`; every verse
@@ -343,8 +380,20 @@ no signature, no tag) and each works (proof: its transcript; cloud; PASS).
   with the first three before and after, and `pages.snapshot.json` holds each new page whole;
   neither is copied into each record.
 - **The fetch's message when a host is down** (Codex minor). Next release.
+- **The other 108 searches about leaving or divorcing a violent spouse** (revision 2). His
+  answer of 15:07: "Only four now, no limit change". On the full build the page table holds
+  1,044,480 of its 1,048,576 bytes, so no further search fits in this release. Next release,
+  with the table that stores each page once.
 
 ## What needs Jesse
 
-One answer: approve amendment B to build. His approval covers the COPY DRAFT in B7 unless he
-says otherwise. The outside reread, signing, merging, the mint and the tag stay his.
+He approved amendment B to build on 2026-12-31 at 12:23 Eastern. Open with him now (revision 2):
+
+1. B4.1: yes or no to one existing test's expected value, so that four passages stop crediting
+   Torrey with verses he does not cite. Asked 12:24 Eastern. The path for a no is in B4.1.
+2. B4.4(b): yes or no to Titus 2:11-14 on `crisis-w-addiction` and `crisis-w-alcoholism`, which
+   needed one build rule relaxed after his approval. Asked 16:31 Eastern.
+3. B7: the wording of the governance note. It is copy draft and stays a draft until he approves
+   it; his approval of the amendment did not cover the wording.
+
+Then, his as before: the outside reread, signing, merging, the mint and the tag.
