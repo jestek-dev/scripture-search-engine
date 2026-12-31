@@ -37,7 +37,7 @@ import pins
 
 repo = sys.argv[1]
 L = os.path.join(repo, 'ontology', 'reading-list')
-FIXED = ['narrator', 'god', 'christ', 'prophet-or-apostle-teaching', 'faithful-person', 'opponent', 'adversary']
+FIXED = ['narrator', 'god', 'christ', 'angel', 'prophet-or-apostle-teaching', 'faithful-person', 'opponent', 'adversary']
 TREATS = ['affirmed', 'corrected', 'doubtful', 'not-judged']
 KEYS = {'range', 'speaker', 'scripture_treats_words_as', 'by', 'quote', 'note', 'no_answer_row'}
 

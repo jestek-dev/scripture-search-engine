@@ -1,0 +1,342 @@
+book: Mark
+chapter: 6
+units:
+  - [1, 6, "Nazareth takes offence at Jesus, and he marvels at its unbelief"]
+  - [7, 13, "Jesus sends out the twelve with little; they preach repentance and heal"]
+  - [14, 29, "Herod's fear, and how he had John the Baptizer put to death"]
+  - [30, 34, "Jesus calls the tired apostles to rest, then has compassion on a shepherdless crowd"]
+  - [35, 44, "Five loaves and two fish feed five thousand men"]
+  - [45, 52, "Jesus prays, then comes over the sea to his frightened, uncomprehending disciples"]
+  - [53, 56, "The sick are brought to him from everywhere and are made well"]
+records:
+  - at: 6:1-6
+    theme: faith
+    grade: supporting
+    quotes: ["He marveled because of their unbelief"]
+    why: People who know Jesus' family and trade take offence at him, and he marvels that they do not believe.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+    not_for: ["why am i not healed"]
+    names: ["jesus rejected at nazareth"]
+  - at: 6:7-13
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["began to send them out two by two", "They went out and preached that people should repent"]
+    why: Jesus sends the twelve out in pairs, tells them how to travel and what to do when refused, and they go and preach.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: command
+    to: the twelve, for one journey
+    reach: The travel orders were for that mission; the sending widens to all nations in Matthew 28:19-20.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Missionary Work By Ministers", point: "Christ sent his disciples to labour in", other_points: ["Apostles."]}
+    consulted: {mhc: "they had received that they might give, and learned that they might teach"}
+    search: evangelism
+    question: church.evangelism-and-missions
+  - at: 6:7-13
+    theme: supporting-gospel-workers
+    grade: direct
+    quotes: ["He commanded them that they should take nothing for their journey, except a staff only", "Wherever you enter into a house, stay there until you depart from there"]
+    why: Jesus sends his messengers out without bread or money, to be lodged in the houses that receive them.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: command
+    to: the twelve, for one journey
+    reach: An order for that mission, not a rule for every worker; Paul draws the lasting principle in 1 Corinthians 9:14.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Missionary Work By Ministers", point: "Christ sent his disciples to labour in", other_points: ["Apostles."]}
+    consulted: {mhc: "those they preached to would cheerfully supply what they lacked"}
+    search: sending out missionaries
+    question: church.evangelism-and-missions
+  - at: 6:10-11
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["it will be more tolerable for Sodom and Gomorrah in the day of judgment than for that city"]
+    why: Jesus tells the twelve that a town which refuses them and will not hear faces a heavier day of judgment than Sodom.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 6:12-13
+    theme: repentance
+    grade: supporting
+    quotes: ["preached that people should repent"]
+    why: Sent by Jesus, the twelve make repentance the message they carry from village to village.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 6:12-13
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["anointed many with oil who were sick and healed them"]
+    why: The twelve, given authority by Jesus, anoint many sick people with oil, and they are healed.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 6:17-29
+    theme: suffering-for-christ
+    grade: direct
+    quotes: ["It is not lawful for you to have your brother’s wife", "he went and beheaded him in the prison"]
+    why: John is imprisoned and beheaded because he told Herod plainly that his marriage was against God's law.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Martyrdom", point: "John the Baptist."}
+    consulted: {jfb: "calls John a blessed martyr"}
+    search: persecution
+    safe: "no"
+    unsafe_for: {abuse: "one living under a violent person may read that speaking the truth ends in death, with no rescue told"}
+    names: ["beheading of john the baptist"]
+  - at: 6:17-20
+    theme: courage
+    grade: supporting
+    quotes: ["For John had said to Herod, “It is not lawful for you to have your brother’s wife.”"]
+    why: John tells a ruler to his face that his marriage is unlawful, and is bound in prison for it.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 6:19-28
+    theme: vengeance
+    grade: supporting
+    quotes: ["Herodias set herself against him and desired to kill him"]
+    why: Herodias nurses her grudge against the man who rebuked her until a feast gives her the chance to have him killed.
+    speakers: [narrator]
+    treated: not-judged
+    mode: narrative
+    polarity: warns
+    because: capped
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 6:22-28
+    theme: oaths-and-vows
+    grade: supporting
+    quotes: ["for the sake of his oaths and of his dinner guests, he didn’t wish to refuse her"]
+    why: Herod swears to give a dancer whatever she asks, and rather than break the oath before his guests he has John killed.
+    speakers: [narrator]
+    treated: not-judged
+    mode: narrative
+    polarity: warns
+    because: capped
+  - at: 6:20-27
+    theme: conscience
+    grade: supporting
+    quotes: ["knowing that he was a righteous and holy man", "The king was exceedingly sorry"]
+    why: Herod knows John is righteous and is sorry at the request, yet orders his death to save face before his guests.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 6:30-32
+    theme: rest-for-the-weary
+    grade: direct
+    quotes: ["Come away into a deserted place, and rest awhile"]
+    why: Jesus sees that the returning apostles have not even time to eat, and calls them away to rest with him.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the apostles, back from their mission
+    reach: Said to them for that day; his wider call to all who are weary is Matthew 11:28.
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "6:31", sentence: "With what kindness and compassion doth Christ say to them, Come, and rest!"}
+    consulted: {clarke: "rest is necessary for those who labor"}
+    search: tired
+    question: body.rest
+    safe: yes
+  - at: "6:34"
+    theme: shepherds-and-the-flock
+    grade: direct
+    quotes: ["he had compassion on them because they were like sheep without a shepherd"]
+    why: Jesus sees the crowd as sheep whom no one is leading, and in compassion he teaches them many things.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "6:34", sentence: "When he saw much people, instead of being moved with displeasure, because they disturbed him when he desired to be private, as many a man, many a good man, would have been, he was moved with compassion toward them, and looked upon them with concern, because they were as sheep having no shepherd, they seemed to be well-inclined, and manageable as sheep, and willing to be taught, but they had no shepherd, none to lead and guide them in the right way, none to feed them with good doctrine: and therefore, in compassion to them, he not only healed their sick, as it is in Matthew, but he taught them many things, and we may be sure that they were all true and good, and fit for them to learn."}
+    consulted: {jfb: "he gives up privacy and rest to minister to shepherdless sheep"}
+    search: shepherd
+    safe: yes
+  - at: "6:34"
+    theme: mercy
+    grade: direct
+    quotes: ["he had compassion on them because they were like sheep without a shepherd"]
+    why: Though the crowd breaks in on his rest, Jesus is moved with compassion for them and gives them what they lack.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "6:34", sentence: "When he saw much people, instead of being moved with displeasure, because they disturbed him when he desired to be private, as many a man, many a good man, would have been, he was moved with compassion toward them, and looked upon them with concern, because they were as sheep having no shepherd, they seemed to be well-inclined, and manageable as sheep, and willing to be taught, but they had no shepherd, none to lead and guide them in the right way, none to feed them with good doctrine: and therefore, in compassion to them, he not only healed their sick, as it is in Matthew, but he taught them many things, and we may be sure that they were all true and good, and fit for them to learn."}
+    consulted: {jfb: "moved, as was his wont in such cases, with compassion"}
+    search: mercy and compassion
+    question: god.jesus
+    safe: yes
+  - at: 6:35-44
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["He took the five loaves and the two fish", "They all ate and were filled"]
+    why: With five loaves and two fish Jesus feeds five thousand men until all are filled, and twelve baskets are left over.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: clarke, locator: "6:44", sentence: "It is a miracle which could not be counterfeited, and a full proof of the divinity of Christ."}
+    consulted: {jfb: "all were seated so as to witness the miracle"}
+    search: miracles of jesus
+    question: god.jesus
+    safe: yes
+    names: ["feeding of the five thousand"]
+  - at: 6:35-44
+    theme: gods-provision
+    grade: direct
+    quotes: ["for they have nothing to eat", "They all ate and were filled"]
+    why: When a hungry crowd has nothing and the disciples see no way to feed it, Jesus gives everyone enough from what little there is.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "6:41", sentence: "V. The provision he made for them all; all his hearers he generously made his guests, and treated them at a splendid entertainment: so it might truly be called, because a miraculous one."}
+    consulted: {jfb: "scanty provisions, yet a plentiful meal for each and all"}
+    search: when resources run out
+    question: god.promises-and-provision
+    safe: yes
+    names: ["feeding of the five thousand"]
+  - at: 6:45-46
+    theme: prayer
+    grade: supporting
+    quotes: ["he went up the mountain to pray"]
+    why: After a day of crowds Jesus sends everyone away and goes up the mountain by himself to pray.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:45-52
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["he came to them, walking on the sea", "for they hadn’t understood about the loaves"]
+    why: Jesus walks over the sea to his disciples and the wind stops, a wonder they would have grasped had they understood the loaves.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles", point: "Do not consider."}
+      - {id: mhc, locator: "6:52", sentence: "It was because they considered not the miracle of the loaves; had they given that its due weight, they would not have been so much surprised at this; for his multiplying the bread was as great an instance of his power as his walking on the water."}
+    consulted: {barnes: "they forgot the power shown in feeding the five thousand"}
+    search: miracles of jesus
+    question: god.jesus
+    safe: yes
+    names: ["jesus walks on water"]
+  - at: 6:47-51
+    theme: fear-not
+    grade: direct
+    quotes: ["Cheer up! It is I! Don’t be afraid"]
+    why: To disciples straining against the wind and terrified at the sight of him, Jesus says who he is and tells them not to fear.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "6:50", sentence: "He encouraged them, and silenced their fears, by making himself known to them; he talked familiarly with them, saying, Be of good cheer, it is I; be not afraid."}
+    consulted: {jfb: "from his mouth the words It is I pass expression"}
+    search: do not be afraid
+    question: emotions.fear-and-worry
+    safe: yes
+    names: ["jesus walks on water"]
+  - at: 6:47-51
+    theme: god-sees-my-suffering
+    grade: supporting
+    quotes: ["Seeing them distressed in rowing, for the wind was contrary to them"]
+    why: From the land Jesus sees his disciples struggling in the dark against the wind, and he comes to them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:47-51
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["he came to them, walking on the sea", "Cheer up! It is I! Don’t be afraid"]
+    why: Jesus walks on the sea and says "It is I", words in which expositors hear God's own "I AM"; Mark does not say so outright.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 6:53-56
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["as many as touched him were made well"]
+    why: Wherever Jesus goes in that region the sick are laid before him, and all who touch even his garment are made well.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: no-source-direct
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 6:53-56
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["begged him that they might just touch the fringe of his garment"]
+    why: People carry their sick to Jesus from the whole region and beg to touch his garment, and those who touch him are made well.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "6:56", sentence: "Let him go where he would, he was crowded with patients—in towns, in the cities, in the villages about the cities; they laid the sick in the streets, to be in his way, and begged leave for them to touch if it were but the border of his garment, as the woman with the bloody issue did, by whom, it should seem, this method of application was first brought in; and as many as touched, were made whole."}
+    consulted: {jfb: "all this went on while the Lord was in that region"}
+    search: healing for the sick
+    question: body.sickness
+    safe: "no"
+    unsafe_for: {illness-and-loss: "a sick person who has prayed and is not healed reads that all who touched him were made well"}
+not_about:
+  blessing: Jesus gives thanks over bread; what being blessed means is not taught
+  contentment: Taking no money is an order for one journey, not teaching on contentment
+  do-not-lose-heart: The matched words are Herod's rash promise to a dancer
+  gods-protection: Herod, not God, keeps John safe, and then kills him
+  holiness: John is called holy in passing; nobody is called to be holy
+  hope-in-despair: The matched words are Herod's rash promise to a dancer
+  kingdom-of-heaven: The kingdom is Herod's own, half of it offered to a dancer
+  obedience-to-the-word: Crowds and Herod hear gladly; the text draws nothing on doing
+  resurrection: Herod only imagines that John has risen
+  sabbath-rest: The Sabbath is only the day he taught in Nazareth
+  the-cross: They cross a lake; his death is not in view
+  wisdom-from-god: Townsfolk puzzle over Jesus' wisdom; nobody is told how to receive it
+  work-and-diligence: The works are miracles; the carpenter taunt teaches nothing about labor
+words_only: [ascension, creation, discipleship, family-reconciliation, freedom-from-bondage, generosity, gods-holy-name, holy-spirit, honor-the-son, loving-god, near-to-the-brokenhearted, salvation, surrender-to-god, walking-by-the-spirit, walking-in-the-light]
+torrey_no:
+  "Human Nature of Christ, The @3": Neighbours name his trade and family; nothing on the Word becoming flesh
+  "Humility of Christ, The @3": They despise him; the text draws no lesson of humility
+  "Jews, The @3": One town takes offence; Israel's future is not in view
+  "Prophecies Respecting Christ @3": No prophecy is quoted here
+  "Wives @17": Herodias is named as an unlawful wife; no teaching on marriage
+  "Holiness @20": John is called holy in passing; no call to holiness
+  "Parents @24": A mother uses her daughter for a murder; nothing on raising children
+proposals:
+  - "6:11: the Sodom sentence is absent from the oldest manuscripts of Mark; Matthew 10:14-15 holds the same words and is the safer place for divine-judgment."

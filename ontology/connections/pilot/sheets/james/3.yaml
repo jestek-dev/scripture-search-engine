@@ -1,0 +1,127 @@
+book: James
+chapter: 3
+units:
+  - [1, 2, "Few should be teachers, who are judged more strictly; everyone stumbles, most of all in speech"]
+  - [3, 6, "Bit, rudder and spark: the small tongue steers and burns the whole"]
+  - [7, 12, "No one can tame the tongue; blessing God and cursing people should not share a mouth"]
+  - [13, 18, "Wisdom from below brings envy and disorder; wisdom from above is pure and makes peace"]
+records:
+  - at: 3:1
+    theme: leadership
+    grade: direct
+    quotes: ["Let not many of you be teachers", "we will receive heavier judgment"]
+    why: James warns that few should become teachers in the church, because those who teach will be judged more strictly.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers, many of whom wished to teach
+    reach: said to anyone who would teach in the church, James counting himself among them
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:1", sentence: "We are not to suppose, in the interpretation of this chapter, that the apostle argued against a desire to enter the ministry, in itself considered, and where there are proper qualifications; but he endeavoured to suppress a spirit which has not been uncommon in the world, to become public teachers as a means of more influence and power, and without any suitable regard to the proper endowments for such an office."}
+    label: [church-polity, not-cited-for-a-side]
+    question: church.pastors-and-leaders
+    search: leadership in the bible
+    safe: yes
+  - at: 3:2
+    theme: sin
+    grade: supporting
+    quotes: ["we all stumble in many things"]
+    why: Everyone, James included, stumbles in many ways; he says so to lead into the hardest case, speech.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:2
+    theme: self-control
+    grade: supporting
+    quotes: ["able to bridle the whole body also"]
+    why: Whoever governs his speech can govern his whole body; self-mastery is the measure, the tongue the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:2-12
+    theme: taming-the-tongue
+    grade: central
+    quotes: ["the tongue is a fire", "nobody can tame the tongue", "these things ought not to be so"]
+    why: James teaches at length that the small tongue steers and ruins a whole life, that no one can tame it, and that it must not both bless and curse.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:2", sentence: "The more quick and lively the tongue is, the more should we thus take care to govern it."}
+    question: speech.the-tongue
+    search: taming the tongue
+  - at: 3:6
+    theme: hell
+    grade: supporting
+    quotes: ["is set on fire by Gehenna"]
+    why: Gehenna is named as the source of the tongue's destroying fire; nothing is taught about hell itself.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:13-17
+    theme: good-works
+    grade: supporting
+    quotes: ["Let him show by his good conduct", "full of mercy and good fruits"]
+    why: Good conduct and good fruits are the evidence by which true wisdom is known; wisdom is the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: those in the church who think themselves wise
+    reach: said to anyone who is "wise and understanding among you"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:13-18
+    theme: wisdom-from-god
+    grade: central
+    quotes: ["the wisdom that is from above is first pure, then peaceful"]
+    why: James tells how to know the wisdom that comes from God, pure, peaceful, gentle and full of mercy, from the envious and ambitious kind that does not.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:13", sentence: "As the sins before condemned arise from an affectation of being thought more wise than others, and being endued with more knowledge than they, so the apostle in these verses shows the difference between men's pretending to be wise and their being really so, and between the wisdom which is from beneath (from earth or hell) and that which is from above."}
+    question: direction.wisdom-and-learning
+    search: discernment
+  - at: 3:14-18
+    theme: harmony-with-others
+    grade: direct
+    quotes: ["sown in peace by those who make peace"]
+    why: Jealousy and selfish ambition breed disorder, while God's wisdom is peaceful, and a harvest of righteousness grows where people make peace.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Peace, point: "The fruit of righteousness should be sown in", other_points: ["Heavenly wisdom."]}
+      - {id: mhc, locator: "3:18", sentence: "Those who are truly wise do what they can to preserve peace, that it may not be broken; and to make peace, that where it is lost it may be restored."}
+    question: relationships.conflict
+    search: avoid quarreling
+    safe: yes
+    not_for: ["how do i keep the peace with my abusive husband"]
+not_about:
+  blessing: people bless God with the tongue here; God's blessing of people is not meant
+  favoritism: impartiality is one word in a list of wisdom's marks
+  guidance: a bit guides a horse; God's guidance is not spoken of
+  honesty: a warning not to boast of wisdom while envious, not teaching on truthfulness
+  kindness: kinds of animals and a gentle wisdom; kindness is not named
+  mercy: mercy is one mark in the list of what wisdom is
+  peace-among-nations: peace among believers, not between nations
+  peace-of-god: peace made between people, not an inner calm from God
+  truth: lying against the truth by false boasting; what truth is stays unasked
+link_enough:
+  image-of-god: verse 10 returns to the tongue; verse 9 carries the image of God
+words_only: [creation, deity-of-christ, design-in-creation, false-prophets, god-sees-my-suffering, knowing-god, obedience-to-the-word, spiritual-gifts, studying-the-word]
+torrey_no:
+  "Perfection @2": a hypothetical person who never sins in speech, not growth or holiness taught
+  "Meekness @13": the gentleness of wisdom; no lifting up of the humble is spoken of
+  "Meekness @17": gentleness as a mark of wisdom; no lifting up of the humble is spoken of

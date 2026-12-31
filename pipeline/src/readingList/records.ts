@@ -169,6 +169,7 @@ export const FIXED_SPEAKERS = [
   'narrator',
   'god',
   'christ',
+  'angel', // sent by God: he brings God's word and is not God (Revelation 22:9)
   'prophet-or-apostle-teaching',
   'faithful-person',
   'opponent',

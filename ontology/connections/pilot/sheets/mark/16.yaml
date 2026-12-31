@@ -1,0 +1,311 @@
+book: Mark
+chapter: 16
+units:
+  - [1, 8, "The women find the tomb open, hear that Jesus has risen, and flee afraid"]
+  - [9, 14, "Jesus appears alive; his mourning followers do not believe it, and he rebukes them"]
+  - [15, 18, "Jesus sends them to preach to all; belief and unbelief; signs that will accompany believers"]
+  - [19, 20, "Jesus is received up to God's right hand; they preach everywhere, and signs confirm the word"]
+records:
+  - at: 16:1-7
+    theme: resurrection
+    grade: central
+    quotes: ["He has risen! He is not here. See the place where they laid him!"]
+    why: At the open tomb a young man in white (Mark's words; Matthew 28:5 says an angel) tells the women that the crucified Jesus has risen and goes before his disciples.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "16:6", sentence: "The assurance that was given them by an angel, that the Lord Jesus was risen from the dead, and had taken leave of his sepulchre, and had left him there to tell those so who came thither to enquire after him."}
+    search: he is risen
+    question: god.jesus
+    names: ["resurrection of jesus"]
+    safe: yes
+  - at: 16:6-7
+    theme: relapse-and-restoration
+    grade: supporting
+    quotes: ["go, tell his disciples and Peter"]
+    why: A young man in white (Matthew 28:5 says an angel) sends word that Jesus has risen to the disciples who deserted him, and names Peter, who had denied him.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:9
+    theme: deliverance-from-demons
+    grade: supporting
+    quotes: ["from whom he had cast out seven demons"]
+    why: The verse, not in the oldest manuscripts, recalls that Jesus had cast seven demons out of Mary Magdalene.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:9-14
+    theme: resurrection
+    grade: direct
+    quotes: ["he appeared first to Mary Magdalene", "he was revealed to the eleven themselves as they sat at the table"]
+    why: Risen, Jesus appears to Mary, to two walkers and to the eleven, who had not believed those who saw him; these verses are not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection of Christ, The", point: "Reproved for their unbelief of.", other_points: ["Mary Magdalene.", "On the first day of the week", "On the third day after his death", "Very slow to believe."]}
+    consulted: {mhc: "agrees, and fills in each appearance from Luke and John"}
+    search: jesus appeared to his disciples
+    safe: yes
+    not_for: ["i am struggling to believe"]
+  - at: 16:14
+    theme: hardness-of-heart
+    grade: supporting
+    quotes: ["he rebuked them for their unbelief and hardness of heart"]
+    why: Jesus rebukes his own disciples for hardness of heart in not believing those who saw him risen; the verse is not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:15
+    theme: sharing-your-faith
+    grade: central
+    quotes: ["Go into all the world and preach the Good News to the whole creation"]
+    why: The risen Jesus sends his disciples to preach the Good News to everyone in all the world; the verse is not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the eleven, after he had risen
+    reach: "Matthew 28:19-20 gives the same charge, with all nations in view and to the end of the age"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Missionary Work By Ministers", point: "Commanded", other_points: ["No limits to the sphere of"]}
+      - {id: barnes, locator: "16:15", sentence: "Jesus has graciously ordered that the preaching of the gospel shall be stopped by no barriers."}
+    search: evangelism
+    question: church.evangelism-and-missions
+  - at: 16:15
+    theme: nations-and-peoples
+    grade: supporting
+    quotes: ["Go into all the world"]
+    why: The risen Jesus sends the Good News to all the world; the verse is not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the eleven, after he had risen
+    reach: "Matthew 28:19 names all nations"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:15-16
+    theme: salvation
+    grade: direct
+    quotes: ["He who believes and is baptized will be saved; but he who disbelieves will be condemned"]
+    why: Jesus says that whoever believes the Good News and is baptized will be saved, and whoever disbelieves will be condemned; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: all who hear the Good News preached
+    reach: "said of everyone who believes; John 3:16-18 says the same of belief and unbelief"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Salvation", point: "Is through faith in Christ"}
+      - {id: clarke, locator: "16:16", sentence: "He that believeth - He that credits this Gospel as a revelation from God: and is baptized - takes upon him the profession of it, obliging himself to walk according to its precepts: he shall be saved - redeemed from sin here, and brought at last to the enjoyment of my eternal glory."}
+    search: how can i be saved
+    question: god.how-to-be-saved
+    safe: yes
+    not_for: ["my father died without believing"]
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 16:15-16
+    theme: baptism
+    grade: direct
+    quotes: ["He who believes and is baptized will be saved"]
+    why: Sending his disciples to preach, Jesus joins being baptized with believing the Good News; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: all who hear the Good News preached
+    reach: "Matthew 28:19 commands baptism for disciples of all nations"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Baptism", point: "Appointed an ordinance of the Christian church"}
+    consulted: {barnes: "agrees that baptism is commanded, and goes on to weigh its bearing on salvation, which is disputed"}
+    search: baptism
+    question: church.baptism
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 16:15-16
+    theme: faith
+    grade: supporting
+    quotes: ["He who believes and is baptized will be saved"]
+    why: Jesus sets believing the Good News against disbelieving it, with salvation or condemnation the outcome; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: all who hear the Good News preached
+    reach: "said of everyone who believes; John 3:16-18 says the same"
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:15-16
+    theme: jesus-the-only-way
+    grade: supporting
+    quotes: ["he who disbelieves will be condemned"]
+    why: The Good News is to be offered to the whole creation, and the one who disbelieves it will be condemned; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:15-16
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["he who disbelieves will be condemned"]
+    why: Jesus says that the one who disbelieves the Good News will be condemned; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:17
+    theme: deliverance-from-demons
+    grade: supporting
+    quotes: ["in my name they will cast out demons"]
+    why: Jesus names casting out demons in his name among the signs that will accompany believers; the verse is not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: those who believe the Good News the eleven would preach
+    reach: "Acts 8:7 and 16:18 show it in the first mission; whether it is for today is disputed"
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, continuation]
+    because: not-the-main-subject
+  - at: 16:17-18
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["These signs will accompany those who believe"]
+    why: Jesus lists signs that will accompany those who believe, from new languages to the healing of the sick; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: those who believe the Good News the eleven would preach
+    reach: "Acts 2:4, 16:18 and 28:3-8 show such signs in the first mission; whether they continue is disputed"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "16:17", sentence: "Not that all who believe, shall be able to produce these signs, but some, even as many as were employed in propagating the faith, and bringing others to it; for signs are intended for them that believe not; see 1 Cor. xiv. 22 ."}
+    search: signs and wonders
+    question: god.gifts-of-the-spirit
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "says that drinking a deadly thing will not hurt the believer"
+      illness-and-loss: "\"they will recover\" tells the sick or bereaved that faith was lacking"
+      acute-anxiety: "may drive someone to test his faith by danger, or to doubt it because no signs come"
+    label: [continuation-or-cessation-of-gifts, continuation]
+  - at: 16:17-18
+    theme: spiritual-gifts
+    grade: supporting
+    quotes: ["they will speak with new languages"]
+    why: Jesus names speaking with new languages among the signs that will accompany believers; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: those who believe the Good News the eleven would preach
+    reach: "Acts 2:4 shows it at Pentecost; whether it continues is disputed"
+    polarity: supports
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "says that drinking a deadly thing will not hurt the believer"
+      illness-and-loss: "\"they will recover\" tells the sick or bereaved that faith was lacking"
+    label: [continuation-or-cessation-of-gifts, continuation]
+    because: not-the-main-subject
+  - at: 16:17-18
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["they will lay hands on the sick, and they will recover"]
+    why: Jesus names the healing of the sick by laying on of hands among the signs; the verses are not in the oldest manuscripts.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: those who believe the Good News the eleven would preach
+    reach: "Acts 28:8 shows it with Paul; it is no guarantee that each sick person will recover (2 Timothy 4:20)"
+    polarity: supports
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "says that drinking a deadly thing will not hurt the believer"
+      illness-and-loss: "\"they will recover\" tells the sick or bereaved that faith was lacking"
+    label: [healing-promised-now, promised-in-the-atonement]
+    because: not-the-main-subject
+  - at: 16:19
+    theme: ascension
+    grade: central
+    quotes: ["was received up into heaven and sat down at the right hand of God"]
+    why: After speaking to his disciples the Lord Jesus is received up into heaven and sits down at God's right hand; the verse is not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "16:19", sentence: "After the Lord had spoken - These things, and conversed with them for forty days, he was taken up into heaven, there to appear in the presence of God for us."}
+    consulted: {barnes: "agrees: at God's right hand he is raised to the highest honour"}
+    search: ascension of jesus
+  - at: 16:19
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["sat down at the right hand of God"]
+    why: The risen Lord takes his seat at the right hand of God; the verse is not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:20
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["the Lord working with them and confirming the word by the signs that followed"]
+    why: As the disciples preach everywhere, the Lord works with them and confirms the word by signs; the verse is not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles", point: "First preaching of the gospel confirmed by", other_points: ["Were evidences of a divine commission"]}
+    consulted: {barnes: "agrees: the signs showed that God was with them and had sent them"}
+    search: miracles in the bible
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, cessation]
+  - at: 16:20
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["They went out and preached everywhere"]
+    why: The disciples go out and preach everywhere, and the Lord works with them; the verse is not in the oldest manuscripts.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  creation: "\"The whole creation\" is everyone who must hear the gospel, not the world's making"
+  fear-not: The women flee afraid; "don't be amazed" is no comfort for the fearful
+  grace-not-earned: The verse names faith and baptism; it does not say that salvation is unearned
+  guidance: "\"Lord\" and \"will\" are only shared words; no one is asking the way"
+  justification-by-faith: The text says saved, not declared righteous; the "right hand" is Christ's seat
+  rest-for-the-weary: "\"The rest\" means the other disciples, not rest"
+  sabbath-rest: The Sabbath only dates the buying of the spices
+  work-and-diligence: The Lord works with the preachers; human labour is not the subject
+excluded:
+  doubt: The card keeps rebukes of unbelief away from a doubter, and 16:14 is one
+words_only: [day-of-the-lord, deity-of-christ, discipleship, god-looks-at-the-heart, new-creation, restoration, seeking-god, studying-the-word, surrender-to-god, the-lords-anointed, the-name-of-god, walking-in-the-light, why-god-allows-suffering]
+torrey_no:
+  "Reproof @14": Jesus rebukes unbelief; how to take or give correction is not taught
+  "Ministers @16": the verse is on believing or not, not on ministers or their support
+  "Ministers @20": all who were sent preach; leading or supporting ministers is not in view
+  "Devil, The @17": demons are cast out; the devil and resisting him are not named
+  "Power of Christ, The @17": his name works through believers; his rank over all is not stated here
+  "Power of Christ, The @18": the signs are the believers'; Christ's rank over all is not stated here
+proposals:
+  - "Parallels outside 16:9-20: for resurrection, Luke 24:13-43 and John 20:11-29."
+  - "For sharing-your-faith and nations-and-peoples, and for baptism, Matthew 28:18-20 and Luke 24:46-48."
+  - "For salvation, faith, jesus-the-only-way and divine-judgment, John 3:16-18."
+  - "For ascension and supremacy-of-christ, Luke 24:50-53, Acts 1:9-11 and Ephesians 1:20-23."
+  - "For signs-and-wonders, spiritual-gifts, deliverance-from-demons and prayer-for-healing, Hebrews 2:3-4, Acts 2:1-4, Mark 6:7-13 and James 5:13-16; for hardness-of-heart, Mark 8:17-21."
+  - "The angels card says the figure at 16:5 is not settled, while section 9 point 7 has him written as an angel; no angels record is made here, and the card and the rule should be squared."

@@ -1,0 +1,211 @@
+book: Mark
+chapter: 15
+units:
+  - [1, 5, "Bound before Pilate, Jesus owns his kingship and answers his accusers nothing"]
+  - [6, 15, "Pilate, knowing the envy behind it, frees a murderer and hands over Jesus to please the crowd"]
+  - [16, 20, "The soldiers mock and beat Jesus as king, then lead him out to be crucified"]
+  - [21, 32, "Jesus is crucified between robbers, and passers-by, priests and robbers insult him"]
+  - [33, 39, "Darkness, the forsaken cry, Jesus' death, the torn veil, and the centurion's confession"]
+  - [40, 41, "The women who had followed and served Jesus watch from afar"]
+  - [42, 47, "Joseph boldly asks for the body and lays Jesus in a rock tomb"]
+records:
+  - at: 15:2-5
+    theme: slander-and-false-accusation
+    grade: supporting
+    quotes: ["But Jesus made no further answer, so that Pilate marveled"]
+    why: The chief priests accuse Jesus of many things before Pilate, and he makes no answer to them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: ["jesus before pilate"]
+    because: not-the-main-subject
+  - at: 15:6-15
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["Pilate, wishing to please the multitude, released Barabbas to them"]
+    why: Pilate can name no evil that Jesus has done, yet to please a crowd he frees a murderer and has Jesus flogged and handed over to be crucified.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    sources:
+      - {id: torrey, locator: "Courts of Justice", point: "Immediately executed."}
+      - {id: mhc, locator: "15:14", sentence: "Though he was not so weak as to be governed by their opinion, to believe him guilty, yet he was so wicked as to be swayed by their outrage, to condemn him, though he believed him innocent; induced thereunto by reasons of state, and the wisdom of the world."}
+    search: corrupt leaders
+    question: society.justice-and-oppression
+    names: ["barabbas"]
+    safe: yes
+    not_for: ["who killed jesus"]
+  - at: 15:10
+    theme: envy-and-jealousy
+    grade: supporting
+    quotes: ["for envy the chief priests had delivered him up"]
+    why: Pilate sees that the chief priests have handed Jesus over because of envy.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:16-20
+    theme: the-cross
+    grade: supporting
+    quotes: ["They struck his head with a reed and spat on him"]
+    why: On the way to the cross soldiers crown Jesus with thorns, beat him, spit on him and mock him as king.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 15:22-39
+    theme: the-cross
+    grade: central
+    quotes: ["My God, my God, why have you forsaken me?", "Jesus cried out with a loud voice, and gave up the spirit"]
+    why: Jesus is crucified among robbers, mocked for not saving himself, cries out as one forsaken in the darkness, and dies; the veil is torn and a centurion confesses him.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:33", sentence: "The darkness signified the present cloud which the human soul of Christ was under, when he was making it an offering for sin."}
+    consulted: {barnes: "discusses the hour of the crucifixion, and points to the psalm behind the cry"}
+    search: the cross
+    question: god.jesus
+    names: ["crucifixion"]
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 15:27-28
+    theme: servant-of-the-lord
+    grade: supporting
+    quotes: ["He was counted with transgressors"]
+    why: Jesus is crucified between two robbers, and the text cites Isaiah's words about the servant counted with transgressors.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:33-39
+    theme: lament
+    grade: supporting
+    quotes: ["My God, my God, why have you forsaken me?"]
+    why: In the darkness Jesus cries out to God in the opening words of a lament psalm, and then dies.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 15:33-37
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["My God, my God, why have you forsaken me?"]
+    why: Dying on the cross, Jesus makes the first words of Psalm 22 his own.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:37-38
+    theme: presence-of-god
+    grade: supporting
+    quotes: ["The veil of the temple was torn in two from the top to the bottom"]
+    why: As Jesus dies, the temple veil is torn in two from top to bottom; Hebrews 10:19-20 speaks of the way through the veil that he opened.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:37-39
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Truly this man was the Son of God!"]
+    why: Seeing how Jesus dies, the Roman centurion in charge says that this man truly was the Son of God.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:39", sentence: "The centurion who commanded the detachment which had the oversight of the execution was convinced, and confessed that this Jesus was the Son of God, v. 39 ."}
+    search: is jesus god
+    question: god.jesus
+  - at: 15:37-39
+    theme: witness-testimony
+    grade: supporting
+    quotes: ["Truly this man was the Son of God!"]
+    why: A Roman centurion who watched Jesus die bears witness that he was the Son of God.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:40-41
+    theme: discipleship
+    grade: supporting
+    quotes: ["followed him and served him"]
+    why: Women who had followed and served Jesus since Galilee are still watching when he dies.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:42-47
+    theme: death-and-burial
+    grade: direct
+    quotes: ["wound him in the linen cloth and laid him in a tomb which had been cut out of a rock"]
+    why: Joseph of Arimathaea asks for Jesus' body, wraps it in linen and lays it in a rock tomb, while two women see where he is laid.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:42", sentence: "When the body of Christ was begged, in order to its being buried, and why such haste was made with the funeral;"}
+    search: burial in the bible
+    question: death.funerals-and-burial
+    names: ["burial of jesus"]
+    safe: yes
+  - at: 15:43-46
+    theme: courage
+    grade: supporting
+    quotes: ["He boldly went in to Pilate, and asked for Jesus’ body"]
+    why: Joseph, a member of the council, goes boldly to Pilate and asks for the body of a man just executed.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 15:43
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["who also himself was looking for God’s Kingdom"]
+    why: Mark says in passing that Joseph of Arimathaea, who asked for Jesus' body, was himself looking for God's Kingdom.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 15:44-47
+    theme: resurrection
+    grade: supporting
+    quotes: ["saw where he was laid"]
+    why: Pilate confirms with the centurion that Jesus is dead, and two women see the tomb in which he is laid.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  gathering-together: "\"Build\" is the mockers' word about the temple, not about building one another up"
+  heavenly-reward: The crown is of thorns, put on Jesus in mockery; no reward is promised
+  sabbath-rest: The Sabbath only explains why the burial was hurried
+  salvation: "\"He saved others\" is a mocker's taunt, not teaching on how to be saved"
+words_only: [creation, deliverance, do-not-lose-heart, gentile-inclusion, god-reigns, god-sees-my-suffering, gods-plan-for-israel, holy-spirit, hope-in-despair, justification-by-faith, no-other-god, obedience-to-the-word, prayer, spiritual-gifts, surrender-to-god, trustworthiness-of-scripture, unity-of-the-church, walking-by-the-spirit]
+torrey_no:
+  "Prophecies Respecting Christ @28": the verse cites Isaiah 53, which the card leaves to servant-of-the-lord
+  "Waiting Upon God @43": one clause on Joseph's looking for the Kingdom; waiting is not taught
+  "Human Nature of Christ, The @46": his body is buried; the text does not speak of the Word becoming flesh
+proposals:
+  - "15:28 is not in the oldest manuscripts. The desk says nothing of it. Luke 22:37 has the same citation from Jesus' own lips, and is the better place for servant-of-the-lord."
+  - "A theme for fearing or pleasing people is lacking: 15:15, \"wishing to please the multitude\", is a plain warning of it."
+  - "Speaker: the centurion of 15:39 is not on the list. Mark lets his confession stand (compare 1:1), so it is recorded as affirmed."
+  - "The bar on searches about the Jewish people at 15:13-14 should reach every range that contains those verses, and 15:29-32 as well."

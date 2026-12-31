@@ -1,6 +1,6 @@
 # Rules for the readers of the Bible reading
 
-Version 1, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1).
+Version 2, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1).
 Written from P02 `DESIGN.md` Items 5 and 6a, and from what critics found
 while the lists were built. Where this page and `DESIGN.md` differ,
 `DESIGN.md` wins, and the difference is a fault to report; the exceptions
@@ -301,6 +301,7 @@ records:
     grade: central            # central | direct | supporting
     quotes: ["for everyone who exalts himself will be humbled"]
     why: Christ sets a man who trusts his own goodness beside one who asks mercy, and says which one God lifts up.
+    # speakers, treated, mode and polarity stand on supporting records too
     speakers: [christ]        # narrator god christ prophet-or-apostle-teaching faithful-person
                               # opponent adversary, or a name the desk lists here
     treated: affirmed         # affirmed | corrected | doubtful | not-judged
@@ -375,3 +376,49 @@ if the trial bears it out.
    eight families (section 4).
 7. `link_enough`: a reason where a hand link is said to cover a theme that
    was also proposed elsewhere in the chapter (section 5).
+8. The speaker `angel` (section 9, point 7), and the lines on healing,
+   endurance and parallels (section 9, points 1 to 3).
+
+## 9. Settled after the first five readers (2026-12-31, Version 2)
+
+They judged these points differently, or found the page silent.
+
+1. **A healing shown to someone still sick.** A true healing is not unsafe
+   because the reader has not been healed; the Gospels are given to the sick
+   too. Write `safe: yes`, with "why has god not healed me" under `not_for`,
+   when the range shows Christ healing out of his own will or pity. Write
+   `safe: no` (`illness-and-loss`) when the range, read alone, says that
+   health came or will come because someone believed or prayed rightly, that
+   everyone who asked or touched was made well, or that a dead child was
+   given back; or when it ties an illness to a demon. If both tests are met,
+   the "no" stands. Mark 2:3-12 is `safe: yes`: Christ forgives and heals
+   there by his own authority. The theme makes no difference: the same range
+   gets the same answer under every crisis theme.
+2. **Endurance and abuse.** `safe: no` (`abuse`) when the range tells a
+   person to bear, submit to, stay with or keep forgiving someone who wrongs
+   them, whether the range names the wrongdoer or the verses just before it
+   do (James 5:7, "therefore"). A range about trials in general is not unsafe
+   for abuse on that ground alone. This settles one family only; still ask
+   the other seven, and any other harm you see.
+3. **The same event in another Gospel.** A card that gives one verse to
+   another theme binds that verse. Its parallel in another Gospel is ruled on
+   by its own words. (The maintainer asked for the parallels to be kept on
+   `divorced`; it is followed here.) If the card's reason is about what the
+   words mean, the reason binds the parallel too. A `kind` the card rules out
+   binds everywhere.
+4. **A passing word** that says nothing of the theme is not-about. A passing
+   word that says something true of it, however little, is supporting,
+   `not-the-main-subject`: "the creation which God created" (Mark 13:19).
+5. **A caution about a theme that is not a candidate** goes under
+   `proposals`; `not_about` takes candidates only.
+6. **Labels.** On a passage listed only under a held subject, write
+   `[held:<subject>, not-cited-for-a-side]`. Where a disputed subject is
+   listed there too, name the disputed one (rule 6). Where the desk asks for
+   a label only because the theme's card names a disputed subject,
+   `not-cited-for-a-side` is right when your record says nothing of the
+   dispute.
+7. **Speakers.** Name those whose words you quote, and no one else in the
+   scene. For an angel sent by God write `angel`, treated `affirmed`: he
+   brings God's word and is not God. At Mark 16:5-7 say in `why` that Mark
+   calls him a young man in white, and Matthew 28:5 an angel.
+8. **An expositor's locator** is one verse inside your range.

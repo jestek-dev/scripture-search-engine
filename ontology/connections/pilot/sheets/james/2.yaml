@@ -1,0 +1,222 @@
+book: James
+chapter: 2
+units:
+  - [1, 4, "Faith in the glorious Lord Jesus does not go with seating the rich above the poor"]
+  - [5, 7, "God chose the poor to be heirs; you dishonour them and favour your oppressors"]
+  - [8, 11, "The royal law is love of neighbour; partiality breaks it, and one breach breaks the whole"]
+  - [12, 13, "Speak and act as people to be judged by the law of freedom; mercy triumphs over judgment"]
+  - [14, 17, "Faith that says kind words and gives nothing is dead"]
+  - [18, 20, "Faith is shown by works; even demons believe that God is one"]
+  - [21, 26, "Abraham and Rahab: their faith was at work in what they did"]
+records:
+  - at: 2:1
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["our glorious Lord Jesus Christ"]
+    why: James calls Jesus Christ our glorious Lord, a title of glory given in passing while he forbids partiality.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers in the assembly
+    reach: said to all who hold the faith of Christ
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:5
+    theme: gods-surprising-choice
+    grade: direct
+    quotes: ["Didn’t God choose those who are poor in this world to be rich in faith"]
+    why: God chose people who are poor in the world's eyes to be rich in faith and heirs of his Kingdom, against the church's own preference.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:5", sentence: "It is great partiality, it is injustice, and it is to set ourselves against God, who has chosen the poor, and will honour and advance them (if good), let who will despise them."}
+    search: god chooses the weak
+  - at: 2:5
+    theme: good-news-for-the-poor
+    grade: supporting
+    quotes: ["heirs of the Kingdom which he promised to those who love him"]
+    why: The poor in this world are named heirs of the Kingdom, recalled here as a reason not to dishonour them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:5
+    theme: identity-in-christ
+    grade: supporting
+    quotes: ["rich in faith and heirs of the Kingdom"]
+    why: Believers the world counts poor are called rich in faith and heirs, though the verse argues against partiality.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:5
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["heirs of the Kingdom which he promised to those who love him"]
+    why: The Kingdom is promised to those who love God and the poor are its heirs; its coming is not the subject.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 2:5
+    theme: loving-god
+    grade: supporting
+    quotes: ["which he promised to those who love him"]
+    why: Heirs of the Kingdom are described as those who love God; love for him is named, not taught.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:5-7
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["Don’t the rich oppress you", "rich in faith"]
+    why: The truly rich are the poor with faith, while the wealthy oppress and blaspheme; the point is the church's partiality.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:8-9
+    theme: loving-others
+    grade: direct
+    quotes: ["You shall love your neighbor as yourself", "if you show partiality, you commit sin"]
+    why: James quotes the royal law, love your neighbor as yourself, as the thing to do, and shows that partiality breaks it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers, who were favouring the rich
+    reach: Christ gives the same command to all his disciples (Matthew 22:39)
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Love to Man, point: "Is the fulfilling of the law"}
+      - {id: mhc, locator: "2:8", sentence: "The scripture gives us this as a law, to love our neighbour as ourselves; it is what still remains in full force, and is rather carried higher and further by Christ than made less important to us."}
+    label: [covenant-continuity, continuity]
+    question: relationships.loving-others
+    search: love your neighbor
+    safe: yes
+  - at: 2:9-11
+    theme: sin
+    grade: direct
+    quotes: ["if you show partiality, you commit sin", "he has become guilty of all"]
+    why: Favouring the rich is called sin, and whoever breaks one command has broken the whole law, because one God gave them all.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Sin, point: "Is transgressed by every."}
+      - {id: clarke, locator: "2:10", sentence: "For, if God should be obeyed in any one instance, he should be obeyed in all, as the authority and reason of obedience are the same in every case; he therefore who breaks one of these laws is, in effect, if not in fact, guilty of the whole."}
+    label: [covenant-continuity, continuity]
+    question: god.sin
+    search: what is sin
+    safe: no
+    unsafe_for:
+      spiritual-despair: "one who fears he is beyond pardon reads that a single stumble makes him guilty of everything"
+  - at: 2:10-11
+    theme: the-ten-commandments
+    grade: supporting
+    quotes: ["Do not commit adultery", "Do not commit murder"]
+    why: Two of the Ten Commandments are quoted to show that one Lawgiver stands behind every command.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [covenant-continuity, continuity]
+    because: not-the-main-subject
+  - at: 2:12
+    theme: freedom-from-bondage
+    grade: supporting
+    quotes: ["men who are to be judged by the law of freedom"]
+    why: The law believers will be judged by is called a law of freedom; the verse urges right speech and action.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers in the assembly
+    reach: said to all who are under the law of freedom
+    polarity: supports
+    label: [covenant-continuity, continuity]
+    because: not-the-main-subject
+  - at: 2:12-13
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["judgment is without mercy to him who has shown no mercy"]
+    why: A coming judgment, without mercy for the merciless, is the reason given for showing mercy now.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers in the assembly
+    reach: said to all who will be judged by the law of freedom
+    polarity: supports
+    label: [covenant-continuity, continuity]
+    because: not-the-main-subject
+  - at: 2:14-17
+    theme: generosity
+    grade: supporting
+    quotes: ["you didn’t give them the things the body needs"]
+    why: A believer without clothes or food is sent off with good wishes and nothing given; the scene illustrates a dead faith.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 2:19-20
+    theme: no-other-god
+    grade: supporting
+    quotes: ["You believe that God is one. You do well."]
+    why: To believe that God is one is called right, and then shown to be no more than demons believe.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:26
+    theme: the-breath-of-life
+    grade: supporting
+    quotes: ["the body apart from the spirit is dead"]
+    why: That a body without its spirit is dead is taken as known, and used as a picture of faith without works.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  forgiveness-of-sins: guilt under the law is stated; pardon is not
+  friendship: Abraham is called God's friend; friendship between people is not discussed
+  gods-faithfulness: a promised Kingdom is named, not God's keeping of his word
+  gods-love: love here is people's love for God and for a neighbour
+  guidance: no direction is asked for or given
+  judging-others: judges here are those who favour the rich, not fault-finders
+  love-not-the-world: the poor in this world, not love of the world
+  peace-of-god: "'Go in peace' is an empty farewell to a hungry person"
+  salvation: asks what kind of faith saves, which stays with faith-and-works
+  surrender-to-god: Jesus is named Lord; no call to yield is made
+  work-and-diligence: works that show faith, not labour
+excluded:
+  faith: its card leaves the works debate to faith-and-works
+  justification-by-faith: its card leaves 'justified by works' to faith-and-works
+link_enough:
+  favoritism: verses 14-26 are about a faith without works, which its card gives elsewhere
+  mercy: verse 12 is about how to speak and act; verse 13 carries the mercy
+words_only: [antichrist, assurance-of-salvation, do-not-lose-heart, family-reconciliation, harmony-with-others, holy-spirit, hope-in-despair, jesus-the-only-way, knowing-god, peace-among-nations, sacrifice-and-atonement, sharing-your-faith, the-name-of-god, trust-in-god, unity-of-the-church]
+torrey_no:
+  "Christ, the King @1": Jesus is called glorious; his reign is not spoken of
+  "Courts of Justice @2": the assembly's seating; the justice card gives 2:1-9 to favoritism
+  "Promises of God, The @5": the promise is named, not God's faithfulness to it
+  "Justification Before God @10": guilt for one breach; James draws no word on justification here
+  "Forgiveness of Injuries @13": mercy to the poor man, not pardon of an injury
+  "Vanity @14": faith without works is useless; life's emptiness is not meant
+  "Privileges of Saints @23": Abraham's title, given to show his faith at work
+  "Titles and Names of Saints @23": Abraham's title, given to show his faith at work
+proposals:
+  - "disputed list: James 2:14-26 (2:21, 2:24, justified by works) is not listed, though Protestants and Catholics read it differently"
+  - "good-news-for-the-poor: its card says 'on Luke's own texts'; James 2:5 says the same thing and may deserve more than supporting"

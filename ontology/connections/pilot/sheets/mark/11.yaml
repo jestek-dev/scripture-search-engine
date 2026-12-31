@@ -1,0 +1,210 @@
+book: Mark
+chapter: 11
+units:
+  - [1, 11, "Jesus rides a young donkey into Jerusalem while the crowd cries Hosanna, and looks round the temple"]
+  - [12, 14, "Hungry, Jesus finds a fig tree with leaves only and says it will bear no more"]
+  - [15, 19, "He drives out the traders: God's house is for prayer, for all nations; the leaders plot"]
+  - [20, 26, "The tree has withered; have faith in God, pray believing, and forgive as you pray"]
+  - [27, 33, "Asked by what authority he acts, Jesus asks about John's baptism, and they will not answer"]
+records:
+  - at: 11:7-10
+    theme: praise
+    grade: direct
+    quotes: ["Hosanna! Blessed is he who comes in the name of the Lord!"]
+    why: As Jesus rides towards Jerusalem the people spread garments and branches before him and shout praise to the one who comes in the Lord's name.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "11:9", sentence: "Christ reckons himself honoured by the faith and praises of the multitude, and it is God that brings people to do him this honour beyond their own intentions."}
+    search: praise
+    names: [triumphal entry]
+  - at: 11:7-10
+    theme: messianic-prophecy
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Blessed is he who comes in the name of the Lord!"]
+    why: The crowd greets Jesus with the words of Psalm 118:25-26, and he comes as the king on a young donkey of Zechariah 9:9.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [triumphal entry]
+  - at: 11:9-10
+    theme: kingdom-of-heaven
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Blessed is the kingdom of our father David that is coming"]
+    why: The crowd hails Jesus as bringing the kingdom promised to David, though Mark does not say how much of it they understood.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 11:15-17
+    theme: the-house-of-god
+    grade: central
+    quotes: ["My house will be called a house of prayer for all the nations"]
+    why: Jesus drives the trade out of the temple and teaches from Isaiah what God's house is for, prayer and for all the nations.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "11:15", sentence: "We do not find that Christ met with food elsewhere, when he missed of it on the fig-tree; but the zeal of God's house so ate him up, and made him forget himself, that he came, hungry as he was, to Jerusalem, and went straight to the temple, and began to reform those abuses which the day before he had marked out; to show that when the Redeemer came to Zion, his errand was, to turn away ungodliness from Jacob ( Rom. xi. 26 ), and that he came not, as he was falsely accused, to destroy the temple, but to purify and refine it, and reduce his church to its primitive rectitude."}
+    consulted: {barnes: "points to Isaiah and to Jeremiah 7:11"}
+    search: the temple in the bible
+    names: [cleansing of the temple]
+  - at: 11:15-17
+    theme: prayer
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["will be called a house of prayer"]
+    why: Jesus says that God means his house to be a place where all peoples pray.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    names: [cleansing of the temple]
+  - at: 11:15-17
+    theme: nations-and-peoples
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["a house of prayer for all the nations"]
+    why: Jesus quotes Isaiah that God's house is meant for people of every nation.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    names: [cleansing of the temple]
+  - at: 11:15-17
+    theme: empty-worship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["But you have made it a den of robbers!"]
+    why: Jesus condemns those who use the place of worship as cover for gain, in the words Jeremiah spoke against the temple.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    names: [cleansing of the temple]
+  - at: 11:15-17
+    theme: zeal-for-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["began to throw out those who sold and those who bought in the temple"]
+    why: Jesus acts with his own authority to clear God's house of what does not belong there; John 2:17 calls this zeal.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [cleansing of the temple]
+  - at: 11:20-23
+    theme: signs-and-wonders
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["The fig tree which you cursed has withered away."]
+    why: The tree withers at Jesus' word, and he uses the disciples' wonder to turn them to faith in God.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [cursing of the fig tree]
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 11:22-24
+    theme: faith
+    grade: central
+    quotes: ["Have faith in God."]
+    why: Jesus tells his disciples to have faith in God, for whom moving a mountain is not too hard, and to pray trusting him.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples, who marvelled at the withered tree
+    reach: "Jesus says \"whoever\"; 1 John 5:14 applies such asking to believers with its limit, \"according to his will\"."
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "11:23", sentence: "From the nature of the case supposed--that they might wish a mountain removed and cast into the sea, a thing far removed from anything which they could be thought actually to desire--it is plain that not physical but moral obstacles to the progress of His kingdom were in the Redeemer's view, and that what He designed to teach was the great lesson, that no obstacle should be able to stand before a confiding faith in God."}
+    consulted: {barnes: "agrees: strong confidence that God is able"}
+    search: what is faith
+    label: [healing-promised-now, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {illness-and-loss: "Read alone, a sick or bereaved person hears that they were refused because they doubted.", financial-ruin: "It is quoted as if believing hard enough brings money, and failure is then their fault."}
+    not_for: ["name it and claim it"]
+  - at: 11:22-26
+    theme: prayer
+    grade: central
+    quotes: ["all things whatever you pray and ask for, believe that you have received them", "Whenever you stand praying, forgive"]
+    why: Jesus teaches his disciples to pray trusting God and with a forgiving heart; elsewhere he himself prays "not what I desire, but what you desire".
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples, who marvelled at the withered tree
+    reach: "1 John 5:14 applies such asking to believers with its limit, \"according to his will\"; the condition of forgiving stays with it."
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "11:22", sentence: "Christ teacheth them from hence to pray in faith ( v. 22 );"}
+      - {id: torrey, locator: Prayer, point: "Standing."}
+    consulted: {jfb: "agrees: verse 24 is for prayer in general, and forgiving is needed for all prayer"}
+    search: how to pray
+    label: [healing-promised-now, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {illness-and-loss: "A person whose prayer for healing was not granted could hear that they did not believe enough.", abuse: "Someone being harmed could hear that God will not hear them until they forgive the one who harms them."}
+    not_for: ["name it and claim it"]
+  - at: 11:25-26
+    theme: forgiving-others
+    grade: central
+    quotes: ["Whenever you stand praying, forgive, if you have anything against anyone"]
+    why: Jesus tells those who come to pray to forgive whatever they hold against anyone, and warns that the unforgiving are not forgiven.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples, as people who pray
+    reach: "Paul gives the same command to the church (Colossians 3:13); it asks no one to stay in harm's way or call the wrong small."
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Forgiveness of Injuries, point: "Commanded", other_points: ["Our need of forgiveness."]}
+    consulted: {jfb: "agrees: repeated from the Sermon on the Mount"}
+    search: forgive others
+    safe: no
+    unsafe_for: {abuse: "A person being hurt could hear that God will not forgive them unless they let it go.", spiritual-despair: "Someone who cannot yet forgive a deep wrong could hear that they are shut out."}
+  - at: 11:25-26
+    theme: forgiveness-of-sins
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["neither will your Father in heaven forgive your transgressions"]
+    why: Jesus ties the Father's forgiveness to a heart that forgives, and warns the one who will not.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+  - at: 11:27-33
+    theme: witness-testimony
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["The baptism of John—was it from heaven, or from men?"]
+    why: Asked for his authority, Jesus points to John, whose witness the leaders had refused to believe.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+not_about:
+  ascension: The Mount of Olives is on the road into the city; no ascension here.
+  baptism: John's baptism is named only to ask who sent him.
+  blessing: '"Blessed" greets the king; nobody is blessed or told of blessing.'
+  contentment: Money changers' tables are not teaching on contentment.
+  deity-of-christ: He acts with authority, but the chapter does not say he is God.
+  fear-not: The leaders fear Jesus and the crowd; nobody is told not to fear.
+  guidance: Shares only the words "the Lord".
+  hope-in-despair: Cutting branches has nothing to do with despair.
+  sharing-your-faith: Verses 29 and 33 are Jesus' reply to opponents.
+  the-name-of-god: '"In the name of the Lord" means sent by him.'
+excluded:
+  doubt: Its card keeps words that set doubt against faith away from a doubter.
+words_only: [assurance-of-salvation, creation, day-of-the-lord, discipleship, do-not-lose-heart, false-prophets, fear-of-the-lord, god-looks-at-the-heart, god-sees-my-suffering, honor-the-son, jesus-the-only-way, knowing-god, obedience-to-the-word, praying-for-leaders, remembrance-and-memorials, salvation, second-coming, seeking-god, surrender-to-god, unanswered-prayer, walking-in-the-light, zion-city-of-god]
+torrey_no:
+  "Ascension of Christ, The @1": the Mount of Olives is only the road into the city here
+  "Hatred to Christ @18": the hatred is against Christ himself, not a Christian's suffering
+proposals:
+  - "A theme for the authority of Jesus (Mark 1:22, 2:10, 11:27-33, Matthew 28:18): the last unit of this chapter is about it and no theme on the list is."
+  - "The fig tree (11:12-14, 20-21) is usually read as a sign of judgment on fruitless worship; Mark does not say so, so no record was written for divine-judgment. A second reader may wish to weigh it."

@@ -1,0 +1,468 @@
+book: James
+chapter: 1
+units:
+  - [1, 1, "James greets the twelve tribes in the Dispersion"]
+  - [2, 4, "Count trials joy: tested faith produces endurance, and endurance makes complete"]
+  - [5, 8, "Ask God for wisdom; he gives freely; ask in faith and not double-minded"]
+  - [9, 11, "The lowly brother glories in being raised, the rich in being brought low"]
+  - [12, 12, "Whoever endures trial is blessed and will receive the crown of life"]
+  - [13, 15, "God tempts no one; desire conceives sin, and sin produces death"]
+  - [16, 18, "Every good gift is from the unchanging Father, who gave us birth by his word"]
+  - [19, 21, "Swift to hear, slow to speak and to anger; receive the implanted word"]
+  - [22, 25, "Do the word and do not only hear it; the doer is blessed"]
+  - [26, 27, "Worthless religion with an unbridled tongue, and pure religion that cares for orphans and widows"]
+records:
+  - at: 1:2-4
+    theme: why-god-allows-suffering
+    grade: direct
+    quotes: ["the testing of your faith produces endurance"]
+    why: James tells believers what their trials do, testing faith and producing an endurance that makes them complete, and so gives one of Scripture's reasons for them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the twelve tribes in the Dispersion, believers under many kinds of trial
+    reach: said to "my brothers", those who hold the faith of the Lord Jesus Christ (2:1)
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Afflictions Made Beneficial, point: "In exercising our patience"}
+      - {id: barnes, locator: "1:4", sentence: "Every one who is afflicted should desire that the fair effects of affliction should be produced on his mind, or that there should be produced in his soul precisely the results which his trials are adapted to accomplish."}
+    question: hardship.trials
+    search: why do bad things happen to good people
+    safe: no
+    unsafe_for:
+      illness-and-loss: "tells someone newly bereaved or gravely ill to count it all joy"
+  - at: 1:2-4
+    theme: spiritual-growth
+    grade: supporting
+    quotes: ["that you may be perfect and complete, lacking in nothing"]
+    why: Endurance under trial is said to bring believers to maturity, though the verses are about how to meet the trials.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers in the Dispersion under trial
+    reach: said to "my brothers", so to all who believe
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:5-8
+    theme: wisdom-from-god
+    grade: central
+    quotes: ["if any of you lacks wisdom, let him ask of God", "let him ask in faith, without any doubting"]
+    why: James tells anyone who lacks wisdom to ask God, who gives freely and without reproach, and adds the condition that he ask in faith.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: believers in the Dispersion under trial
+    reach: said to "any of you" who hold the faith of Christ (2:1); the condition of verses 6-8 goes with it
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "1:5", sentence: "The object of the writer was to encourage those who felt their need of wisdom, to go and ask it of God; and it would not contribute anything to furnish such a specific encouragement to say of God that he gives to all men liberally whether they ask or not ."}
+    question: direction.wisdom-and-learning
+    search: ask god for wisdom
+    not_for: ["i am struggling with doubt"]
+  - at: 1:5-8
+    theme: prayer
+    grade: direct
+    quotes: ["let him ask of God, who gives to all liberally and without reproach", "let him ask in faith"]
+    why: A person in need of wisdom is told to ask God, to expect generosity from him, and to ask with an undivided trust.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers in the Dispersion who lack wisdom
+    reach: said to "any of you"; the promise is of wisdom, not of whatever is asked
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "In faith."}
+    consulted: {mhc: "agrees that our asking needs a believing, steady mind; adds nothing further"}
+    question: walk.prayer
+    search: how to pray
+    safe: no
+    unsafe_for:
+      spiritual-despair: "one who is wavering reads that he will receive nothing from the Lord"
+      illness-and-loss: "a sick person may conclude that healing was refused because he doubted"
+  - at: 1:5-8
+    theme: faith
+    grade: supporting
+    quotes: ["let him ask in faith, without any doubting"]
+    why: Faith appears as the way to ask God for wisdom, set against a mind that is tossed two ways.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers in the Dispersion who lack wisdom
+    reach: said to "any of you"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:9-11
+    theme: humble-exaltation
+    grade: direct
+    quotes: ["Let the brother in humble circumstances glory in his high position", "in that he is made humble"]
+    why: The lowly believer is told to glory in how high he now stands, and the rich one in being brought low, because riches pass like a flower.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: poor and rich among the scattered believers
+    reach: said of any "brother", low or rich, in the church
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:9", sentence: "Those of low degree may rejoice, if they are exalted to be rich in faith and heirs of the kingdom of God (as Dr. Whitby explains this place); and the rich may rejoice in humbling providences, as they produce a lowly and humble disposition of mind, which is highly valuable in the sight of God."}
+    search: god exalts the humble
+  - at: 1:9-11
+    theme: money-and-possessions
+    grade: direct
+    quotes: ["the rich man will also fade away in his pursuits"]
+    why: James tells the rich to glory in being humbled, since they and their pursuits wither like a flower in the scorching sun.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the rich, set beside the poor brother
+    reach: a warning to anyone who rests on wealth
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Riches, point: "Cannot secure prosperity", other_points: ["When converted, rejoice in being humbled."]}
+      - {id: mhc, locator: "1:10", sentence: "Riches are too uncertain (says Mr. Baxter on this place), too inconsiderable things to make any great or just alteration in our minds."}
+    question: money.wealth-and-greed
+    search: danger of riches
+  - at: 1:10-11
+    theme: mortality
+    grade: supporting
+    quotes: ["like the flower in the grass, he will pass away"]
+    why: The rich man passes away like a flower in the grass; that brevity is given as the reason not to boast in wealth.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:12
+    theme: do-not-lose-heart
+    grade: direct
+    quotes: ["Blessed is a person who endures temptation", "he will receive the crown of life"]
+    why: James calls the person who keeps on under trial blessed, and points him to the crown of life promised to those who love the Lord.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: believers under trial in the Dispersion
+    reach: promised to "those who love him", so to every believer who endures
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:12", sentence: "It is not the man who suffers only that is blessed, but he who endures, who with patience and constancy goes through all difficulties in the way of his duty."}
+    question: hardship.perseverance
+    search: dont give up
+    safe: yes
+    not_for: ["should i stay with my abusive husband"]
+  - at: 1:12
+    theme: blessing
+    grade: supporting
+    quotes: ["Blessed is a person who endures temptation"]
+    why: The one called blessed here is not the comfortable man but the one who endures; the verse is about endurance and its crown.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: believers under trial
+    reach: promised to all who love the Lord
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:12
+    theme: loving-god
+    grade: supporting
+    quotes: ["which the Lord promised to those who love him"]
+    why: Those who endure and receive the crown are described as those who love the Lord.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: believers under trial
+    reach: promised to all who love the Lord
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:13-15
+    theme: sin
+    grade: direct
+    quotes: ["The sin, when it is full grown, produces death"]
+    why: James traces sin from a person's own desire to its birth and to its end in death, and will not let God be blamed for it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Sin, point: "When finished brings forth death", other_points: ["The fruit of lust."]}
+      - {id: clarke, locator: "1:15", sentence: "Sin is a small matter in its commencement; but by indulgence it grows great, and multiplies itself beyond all calculation."}
+    question: god.sin
+    search: consequences of sin
+    safe: yes
+    not_for: ["is my illness a punishment for sin"]
+  - at: 1:17
+    theme: gods-provision
+    grade: supporting
+    quotes: ["Every good gift and every perfect gift is from above"]
+    why: Every good gift comes down from the Father; the point is his unmixed goodness rather than the supply of needs.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:17-18
+    theme: grace-not-earned
+    grade: supporting
+    quotes: ["Of his own will he gave birth to us"]
+    why: New life is counted among the Father's gifts and came by his own will; that it is unearned is implied, not argued.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:18
+    theme: new-creation
+    grade: direct
+    quotes: ["he gave birth to us by the word of truth", "first fruits of his creatures"]
+    why: God by his own will gave believers birth through the word of truth, to be a first portion of what he is making new.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "New Birth, The", point: "Is of the will of God", other_points: ["The word of God."]}
+      - {id: mhc, locator: "1:18", sentence: "A true Christian is a creature begotten anew."}
+    search: new creation
+    safe: yes
+  - at: 1:18
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["he gave birth to us by the word of truth"]
+    why: The word of truth is the means by which God gave us birth; the verse is about his giving, with the word as instrument.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:19-20
+    theme: human-anger
+    grade: central
+    quotes: ["slow to speak, and slow to anger", "the anger of man doesn’t produce the righteousness of God"]
+    why: Every believer is told to be slow to anger, and given the reason, that human anger does not bring about the righteousness God wants.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's "beloved brothers", as they hear the word and one another
+    reach: said to "every man"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Anger, point: "Be slow to"}
+      - {id: barnes, locator: "1:20", sentence: "The particular meaning of this passage is, that wrath in the mind of man will not have any tendency to make him righteous."}
+    question: emotions.anger
+    search: anger management
+    safe: yes
+    not_for: ["i am angry at the person who abused me"]
+  - at: 1:19-20
+    theme: self-control
+    grade: supporting
+    quotes: ["swift to hear, slow to speak, and slow to anger"]
+    why: Holding back speech and temper is self-control in practice, though the verses speak of anger and hearing rather than of the virtue.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's beloved brothers
+    reach: said to "every man"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:21
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["the implanted word, which is able to save your souls"]
+    why: The implanted word is said to be able to save; the command itself is to put away evil and receive it humbly.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's beloved brothers
+    reach: said to all who have received the word
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:21
+    theme: salvation
+    grade: supporting
+    quotes: ["which is able to save your souls"]
+    why: The word received with humility is able to save souls; the verse is about receiving it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's beloved brothers
+    reach: said to all who have received the word
+    label: [perseverance, not-cited-for-a-side]
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:21-25
+    theme: studying-the-word
+    grade: supporting
+    quotes: ["he who looks into the perfect law of freedom and continues"]
+    why: Receiving the word and looking intently into it are commended, but for the sake of doing it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's beloved brothers
+    reach: said to all who hear the word
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:22-25
+    theme: blessing
+    grade: supporting
+    quotes: ["this man will be blessed in what he does"]
+    why: The doer of the word is blessed in his doing; the passage is about doing what one hears.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: hearers of the word who also do it
+    reach: said of anyone who hears and does
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:25
+    theme: freedom-from-bondage
+    grade: supporting
+    quotes: ["the perfect law of freedom"]
+    why: God's word is named a law of freedom, a rule that sets free; the verse's point is to continue in it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:25-27
+    theme: good-works
+    grade: supporting
+    quotes: ["a doer of the work", "to visit the fatherless and widows in their affliction"]
+    why: The doer is blessed in his work, and the work named is care for orphans and widows; the point is what true religion is.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:26
+    theme: taming-the-tongue
+    grade: direct
+    quotes: ["he doesn’t bridle his tongue"]
+    why: A person who thinks himself religious and leaves his tongue unbridled has a worthless religion.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Slander, point: "Men shall give account for"}
+      - {id: mhc, locator: "1:26", sentence: "There is no strength nor power in that religion which will not enable a man to bridle his tongue."}
+    question: speech.the-tongue
+    search: the power of the tongue
+  - at: 1:26
+    theme: self-deception
+    grade: supporting
+    quotes: ["but deceives his heart"]
+    why: The man with an unbridled tongue deceives his own heart about his religion; the verse is about what that religion is worth.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:26-27
+    theme: empty-worship
+    grade: central
+    quotes: ["this man’s religion is worthless", "Pure religion and undefiled before our God and Father is this"]
+    why: James sets a religion that is worthless before God, for all its show, beside the pure religion God accepts, mercy to orphans and widows and an unstained life.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:26", sentence: "V. The apostle next informs us how we may distinguish between a vain religion and that which is pure and approved of God."}
+    search: religious hypocrisy
+  - at: 1:27
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["to keep oneself unstained by the world"]
+    why: Keeping unstained by the world is the second half of pure religion here, named and not developed.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:27
+    theme: holiness
+    grade: supporting
+    quotes: ["to keep oneself unstained by the world"]
+    why: Pure and undefiled religion includes a life kept clean, one part of what the verse defines.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:27
+    theme: comforting-others
+    grade: supporting
+    quotes: ["to visit the fatherless and widows in their affliction"]
+    why: Going to the bereaved in their affliction is part of pure religion; the verse defines religion rather than teaching how to comfort.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:27
+    theme: loving-others
+    grade: supporting
+    quotes: ["to visit the fatherless and widows in their affliction"]
+    why: Care for those with no one to defend them is love in practice, though the verse calls it pure religion.
+    label: [war-and-peace, not-cited-for-a-side]
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  assurance-of-salvation: a reward promised to those who endure, not how one knows he is saved
+  deity-of-christ: a greeting that names God and the Lord Jesus Christ, with nothing taught about it
+  faith-and-works: hearing and doing the word here; faith and works comes in 2:14-26
+  generosity: God gives here and the lowly brother is raised; nobody is taught to give
+  gods-faithfulness: a crown is promised, but God's keeping of promises is not the subject
+  gods-love: verse 12 speaks of people who love God
+  guidance: wisdom is given to the one who asks; no direction for a life
+  kindness: mercy to orphans and widows is commanded; kindness is never named
+  putting-god-first: the double-minded man wavers in asking; priorities are not discussed
+  serious-illness-and-dying: the death in verse 15 is what sin produces, not a sickbed
+  servant-of-the-lord: James calls himself a servant; Isaiah's Servant is not in view
+  spiritual-gifts: every good gift from the Father, not gifts for ministry in the church
+  surrender-to-god: a title in a greeting and a wavering mind, no call to yield
+  truth: "the word of truth is the gospel that gives birth; truth itself is not examined"
+  work-and-diligence: endurance's work and doing the word, not labour
+excluded:
+  slow-to-anger: its card rules out James 1:19, the human virtue
+  testing: its card gives James 1:2-4 to remembered-joy-in-trials
+link_enough:
+  doubt: verses 7-8 rebuke, and the card keeps rebuke from the doubter
+  obedience-to-the-word: verses 18 and 21 are birth by the word and receiving it, before the doing
+  temptation: verses 2-4 and 12 are trials to endure, which its card gives elsewhere
+words_only: [antichrist, backsliding, benediction, creation, design-in-creation, false-prophets, family-reconciliation, glory-of-god, god-looks-at-the-heart, god-sees-my-suffering, honesty, knowing-god, light-and-darkness, repentance]
+torrey_no:
+  "Jews, The @1": a greeting to the scattered tribes; no plan or restoration of Israel is spoken of
+  "Holiness @2": trials are to be met with joy; holiness is not named
+  "Holiness @3": testing produces endurance here, not holiness
+  "Temptation @2": trials that test faith, not enticement to sin
+  "Temptation @3": the testing of faith, not enticement to sin
+  "Faith @3": faith is what is tested; the verse is about the endurance produced
+  "Patience @3": the patience card leaves James 1:2-4 to remembered-joy-in-trials
+  "Patience @4": the patience card leaves James 1:2-4 to remembered-joy-in-trials
+  "Afflicted Saints @4": what endurance completes, not the comfort or innocence of those who suffer
+  "Gifts of God, The @5": wisdom is given to those who ask; it stands under wisdom-from-god
+  "Steadfastness @6": steady trust in asking, not keeping on when discouraged
+  "Decision @8": a double mind in prayer, not a call to follow or to yield
+  "Poor, The @9": the lowly believer's standing, not justice, giving or favouritism
+  "Affliction, Consolation Under @12": a reward for enduring, not comfort in grief or illness
+  "Assurance @12": a promise to those who endure, not how to know one is saved
+  "Promises of God, The @12": the crown is promised; God's faithfulness is not discussed
+  "Temptation @12": trial endured and approved, which the card gives to heavenly-reward
+  "Death, Eternal @15": sin's end is called death; hell is not named
+  "Steadfastness @17": God's unchanging nature, not a person's keeping on
+  "Gospel, The @18": the gospel as the means of birth, not its finality or its preaching
+  "Meekness @21": humility in receiving the word; no lifting up is spoken of
+  "Forgetting God @25": forgetting what one heard, not a memorial of God's deeds
+  "Perfection @25": the law is called perfect, not the believer
+  "Perseverance @25": continuing in the word, not keeping on under discouragement
+  "Heart, Character of the Unrenewed @26": self-deceit about religion, not a hardened heart
+  "Vanity @26": worthless religion, not the emptiness of life
+  "Missionaries, All Christians Should Be As @27": care for orphans and widows, not telling the gospel
+proposals:
+  - "patience: its card leaves James 1:2-4 to a closed remembered-phrase theme, yet verses 3-4 teach what endurance does; a reader of that theme would expect them"
+  - "testing: its card rules out James 1:2-4 although 'testing of your faith' is one of its own wordings and the verse's words"
+  - "a theme for the goodness of God as giver (James 1:16-18, Psalm 145:9); only gods-unchanging-nature and gods-provision come near"
+questions_for_jesse:
+  - "betrayal-and-marriage-crisis is linked by hand to James 1:5, which is about asking God for wisdom and says nothing of betrayal"

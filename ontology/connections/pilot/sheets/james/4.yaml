@@ -1,0 +1,271 @@
+book: James
+chapter: 4
+units:
+  - [1, 3, "Quarrels come from cravings; prayers fail when asked for selfish pleasure"]
+  - [4, 6, "Friendship with the world is enmity with God, who opposes the proud and gives grace to the humble"]
+  - [7, 10, "Submit to God, resist the devil, draw near, repent, be humbled, and he will lift you up"]
+  - [11, 12, "Do not speak against or judge a brother; there is one lawgiver"]
+  - [13, 17, "Boastful plans forget that life is a vapour; say, if the Lord wills"]
+records:
+  - at: 4:1-3
+    theme: harmony-with-others
+    grade: direct
+    quotes: ["Where do wars and fightings among you come from"]
+    why: James asks where the fights among believers come from and answers that they come from their own cravings, which they pursue even in prayer.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Strife, point: "Lusts."}
+      - {id: mhc, locator: "4:1", sentence: "The former chapter speaks of envying one another, as the great spring of strifes and contentions; this chapter speaks of a lust after worldly things, and a setting too great a value upon worldly pleasures and friendships, as that which carried their divisions to a shameful height."}
+    question: relationships.conflict
+    search: avoid quarreling
+    safe: no
+    unsafe_for:
+      abuse: "a victim may hear that the violence at home comes from their own desires"
+      marriage-crisis: "a wronged spouse may hear that both are equally to blame"
+  - at: 4:2-3
+    theme: prayer
+    grade: supporting
+    quotes: ["You don’t have, because you don’t ask", "you ask with wrong motives"]
+    why: Two failures of prayer are named, not asking and asking for one's own pleasures, inside a rebuke of quarrels.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 4:2-3
+    theme: unanswered-prayer
+    grade: supporting
+    quotes: ["You ask, and don’t receive, because you ask with wrong motives"]
+    why: One reason a prayer goes unanswered is given, a selfish motive; it is a rebuke to these readers, not the explanation of every silence.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: capped
+  - at: 4:5
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["The Spirit who lives in us yearns jealously"]
+    why: God's Spirit lives in believers and longs for them jealously; the line supports the warning against friendship with the world.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 4:6
+    theme: grace-not-earned
+    grade: supporting
+    quotes: ["But he gives more grace", "gives grace to the humble"]
+    why: God gives more grace, and gives it to the humble; the verse turns on pride and humility.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:6-10
+    theme: humble-exaltation
+    grade: central
+    quotes: ["God resists the proud, but gives grace to the humble", "Humble yourselves in the sight of the Lord, and he will exalt you"]
+    why: God opposes the proud and gives grace to the humble, so James calls his readers to humble themselves before the Lord, who will lift them up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: quarrelling believers who had befriended the world
+    reach: Scripture's general word on proud and humble (Proverbs 3:34), applied by James to the church
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Humility, point: "Receive more grace.", other_points: ["Lifted up by God."]}
+      - {id: mhc, locator: "4:6", sentence: "We are taught to observe the difference God makes between pride and humility."}
+    question: character.pride-and-humility
+    search: god resists the proud
+  - at: 4:7
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["Be subject therefore to God"]
+    why: Because God opposes the proud, James calls his readers to put themselves under God and stand against the devil.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: quarrelling believers who had befriended the world
+    reach: said to the church, and to every believer who has gone his own way
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "4:7", sentence: "Submit - to God - Continue to bow to all his decisions, and to all his dispensations."}
+    question: walk.obedience
+    search: surrender to god
+    safe: yes
+  - at: 4:7
+    theme: victory-in-christ
+    grade: supporting
+    quotes: ["Resist the devil, and he will flee from you"]
+    why: The devil flees from those who submit to God and resist him; the verse commands the resistance rather than proclaiming a victory.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: quarrelling believers who had befriended the world
+    reach: said to all believers, with submission to God first
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:8
+    theme: seeking-god
+    grade: direct
+    quotes: ["Draw near to God, and he will draw near to you"]
+    why: Those who draw near to God, with clean hands and undivided hearts, are promised that he will draw near to them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: double-minded believers called to repent
+    reach: said to sinners who turn back to God; the cleansing goes with the promise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:8", sentence: "Those that draw nigh to God in a way of duty shall find God drawing nigh to them in a way of mercy."}
+    question: walk.close-to-god
+    search: how to seek god
+  - at: 4:8
+    theme: holiness
+    grade: supporting
+    quotes: ["Cleanse your hands, you sinners. Purify your hearts"]
+    why: Clean hands and pure hearts are asked of those who come near to God, one step in a call to repent.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: double-minded believers
+    reach: said to the church
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:8-10
+    theme: repentance
+    grade: central
+    quotes: ["Cleanse your hands, you sinners", "Humble yourselves in the sight of the Lord"]
+    why: James calls sinners to come back to God, cleanse hands and heart, grieve over their sin and humble themselves, with the promise that God will draw near and lift them up.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: double-minded believers who had befriended the world
+    reach: said to the church, and to any sinner who turns to God
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "Humility."}
+      - {id: mhc, locator: "4:10", sentence: "If we be truly penitent and humble under the marks of God's displeasure, we shall in a little time know the advantages of his favour; he will lift us up out of trouble, or he will lift us up in our spirits and comforts under trouble; he will lift us up to honour and safety in the world, or he will lift us up in our way to heaven, so as to raise our hearts and affections above the world."}
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    question: god.repentance-and-forgiveness
+    search: repent and turn to god
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "a person in deep depression is told to weep and turn joy to gloom"
+      spiritual-despair: "one already crushed by guilt hears that he must mourn more"
+      illness-and-loss: "a mourner may take the grief as something God demands"
+  - at: 4:11-12
+    theme: taming-the-tongue
+    grade: direct
+    quotes: ["Don’t speak against one another, brothers"]
+    why: Believers are forbidden to speak against one another, because running a brother down sets the speaker above God's law.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers who were speaking against each other
+    reach: said to "brothers", so to the whole church
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Slander, point: "Forbidden", other_points: ["Judging charitably."]}
+      - {id: clarke, locator: "4:11", sentence: "Speak not evil one of another - Perhaps this exhortation refers to evil speaking, slander, and backbiting in general, the writer having no particular persons in view."}
+    question: speech.gossip-and-secrets
+    search: gossip
+    not_for: ["is it wrong to tell someone my husband hits me"]
+  - at: 4:13-16
+    theme: providence
+    grade: direct
+    quotes: ["If the Lord wills, we will both live, and do this or that"]
+    why: People who plan their trade without God are told that they do not know tomorrow, and that both their life and their plans rest on the Lord's will.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: traders who boast of their plans
+    reach: said to anyone who plans for tomorrow
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:15", sentence: "Therefore both our counsels for action and our conduct in action should be entirely referred to God; all we design and all we do should be with a submissive dependence on God."}
+    label: [election, not-cited-for-a-side]
+    question: direction.decisions-and-plans
+    search: god is in control
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "one who feels worthless reads that his life is only a vapour"
+      illness-and-loss: "the dying or bereaved read that a life simply vanishes, as the Lord wills"
+  - at: 4:13-16
+    theme: guidance
+    grade: supporting
+    quotes: ["If the Lord wills, we will both live, and do this or that"]
+    why: Plans are to be made under God's will; how he shows that will is not said.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: traders who boast of their plans
+    reach: said to anyone who plans for tomorrow
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:13-17
+    theme: stewardship-of-days
+    grade: supporting
+    quotes: ["you don’t know what your life will be like tomorrow"]
+    why: Life is short and tomorrow unknown, so good should not be left undone; the target is boasting, not the use of time.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: traders who boast of their plans
+    reach: said to anyone who plans for tomorrow
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:17
+    theme: sin
+    grade: central
+    quotes: ["who knows to do good and doesn’t do it, to him it is sin"]
+    why: James defines sin to include leaving undone the good one knows to do.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Sin, point: "Omission of what we know to be good is"}
+      - {id: mhc, locator: "4:17", sentence: "Omissions are sins which will come into judgment, as well as commissions."}
+    question: god.sin
+    search: what is sin
+    safe: yes
+  - at: 4:17
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["knows to do good and doesn’t do it"]
+    why: Knowing what is good and not doing it is sin; the saying defines sin rather than teaching how to hear the word.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  family-reconciliation: "brothers here are fellow believers speaking against each other, not an estranged family"
+  friendship: friendship with the world, not friendship between people
+  hope-in-despair: the devil flees when resisted; nothing is said to one who despairs
+  joy-in-the-lord: careless laughter must turn to mourning over sin; joy in God is not meant
+  knowing-god: a question that begins "don't you know", not knowledge of God
+  lament: mourning over one's own sin, not complaint brought to God
+  running-from-god: the devil flees; no one here runs from God
+  walking-by-the-spirit: the Spirit longs for us; the daily walk is not described
+  worship: God will lift up the humble; no one is worshipping
+excluded:
+  spiritual-adultery: its card gives James 4:4 to love-not-the-world
+words_only: [assurance-of-salvation, do-not-lose-heart, glory-of-god, zion-city-of-god]
+torrey_no:
+  "Ambition @1": cravings behind quarrels, before the word on pride begins
+  "Ambition @2": cravings behind quarrels, before the word on pride begins
+  "Envy @5": God's Spirit yearns jealously here, not a person who envies
+  "Affliction, Consolation Under @7": a command to resist the devil, not comfort in grief or illness
+  "Heart, The @8": a call to purify the heart, not God's scrutiny of it or guarding thoughts
+  "Joy @9": laughter to be turned to mourning over sin, not joy in the Lord
+  "Death, Eternal @12": God alone saves and destroys; hell is not named
+  "Happiness of the Wicked, The @13": traders who presume on tomorrow, not the wicked who flourish
+  "Self-Delusion @13": presuming on tomorrow, not deceiving oneself about one's own state
+  "Happiness of the Wicked, The @14": every life is a vapour, not the wicked alone

@@ -1,0 +1,388 @@
+book: Mark
+chapter: 12
+units:
+  - [1, 12, "Tenants beat the servants and kill the beloved son; the rejected stone becomes the head of the corner"]
+  - [13, 17, "A trap about taxes: give Caesar what is his, and God what is his"]
+  - [18, 27, "Sadducees mock the resurrection; Jesus answers from Scripture that God is God of the living"]
+  - [28, 34, "The greatest commandment: love the one God with all you are, and your neighbour as yourself"]
+  - [35, 37, "David himself calls the Christ Lord, so how is he only his son?"]
+  - [38, 40, "Beware of scribes who love honour, devour widows' houses and pray for show"]
+  - [41, 44, "A poor widow's two small coins are more than all the rich gave"]
+records:
+  - at: 12:1-12
+    theme: divine-judgment
+    grade: direct
+    quotes: ["He will come and destroy the farmers, and will give the vineyard to others."]
+    why: Jesus tells the leaders who want him dead that God, who sent servants and then his own Son, will judge those who kill him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "12:9", sentence: "He will come, and destroy the husbandmen, whom he would have saved."}
+    consulted: {barnes: "gives cross references only"}
+    search: gods judgment
+    names: [wicked tenants]
+    label: [millennial-views, not-cited-for-a-side]
+    safe: yes
+    not_for: ["has god rejected the jews"]
+  - at: 12:10-11
+    theme: christ-the-cornerstone
+    grade: central
+    quotes: ["The stone which the builders rejected was made the head of the corner."]
+    why: Jesus closes the story of the murdered son with Psalm 118 - the one the builders threw away is the one God makes the chief stone.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "12:10", sentence: "The stone which the builders rejected, notwithstanding that, is become the Head of the corner, is highly advanced as the Head-stone, and of necessary use and influence as the Corner-stone."}
+    consulted: {barnes: "points to Psalm 118:22"}
+    search: the stone the builders rejected
+  - at: 12:10-11
+    theme: messianic-prophecy
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Haven’t you even read this Scripture"]
+    why: Jesus quotes Psalm 118:22-23 of himself, the Son whom the leaders are about to reject.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:1-11
+    theme: the-cross
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["They took him, killed him, and cast him out of the vineyard."]
+    why: In a story told days before his death, Jesus says the owner's beloved son is killed by those he was sent to; it does not say why he dies.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    names: [wicked tenants]
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 12:1-9
+    theme: deity-of-christ
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Therefore still having one, his beloved son"]
+    why: The prophets are servants, but Jesus tells of himself as the owner's one beloved son.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    names: [wicked tenants]
+  - at: 12:1-9
+    theme: persecuted-for-gods-word
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["beating some, and killing some"]
+    why: The servants beaten and killed one after another stand for the prophets God sent to his people.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    names: [wicked tenants]
+  - at: 12:13-17
+    theme: governing-authorities
+    grade: central
+    quotes: ["Give to Caesar the things that are Caesar’s, and to God the things that are God’s."]
+    why: Asked whether to pay Caesar's tax, Jesus says to give Caesar what is his, and sets beside it what is owed to God.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "12:17", sentence: "\"Pay your tribute, therefore, without murmuring or disputing, but be sure to render to God the things that are God's."}
+    consulted: {jfb: "agrees: a general rule that no one could call sedition"}
+    search: should christians pay taxes
+    label: [war-and-peace, not-cited-for-a-side]
+  - at: 12:18-27
+    theme: resurrection-of-the-dead
+    grade: central
+    quotes: ["He is not the God of the dead, but of the living."]
+    why: To men who deny any resurrection Jesus answers that the dead are raised, by God's power, and shows it from God's words to Moses.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection, The", point: "Is not incredible"}
+      - {id: jfb, locator: "12:27", sentence: "It was because the Pentateuch was regarded by all classes as the fundamental source of the Hebrew religion, and all the succeeding books of the Old Testament but as developments of it, that our Lord would show that even there the doctrine of the Resurrection was taught."}
+    consulted: {barnes: "adds that former marriages may still be remembered and known"}
+    search: resurrection of the dead
+    label: [millennial-views, not-cited-for-a-side]
+    safe: yes
+    not_for: ["will i still be married to my husband in heaven"]
+  - at: 12:18-27
+    theme: resurrection
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["But about the dead, that they are raised"]
+    why: Jesus defends the rising of all the dead; his own rising is not spoken of here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:24-25
+    theme: angels
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["but are like angels in heaven"]
+    why: Jesus says in passing that angels are in heaven and do not marry; people who rise will be like them in this, not become angels.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:24-27
+    theme: studying-the-word
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["not knowing the Scriptures nor the power of God"]
+    why: Jesus traces a serious mistake to not knowing the Scriptures, and reasons from the words of one passage.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:28-34
+    theme: loving-god
+    grade: central
+    quotes: ["You shall love the Lord your God with all your heart, with all your soul, with all your mind, and with all your strength."]
+    why: Asked which commandment is greatest, Jesus answers that it is to love the one God with everything we are.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: command
+    to: "Israel, in the words of Deuteronomy 6:4-5, and the scribe who asked"
+    reach: Jesus calls it the greatest of all commandments, so it stands for all who hear him.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Affections, The", point: "Should be supremely set upon God"}
+      - {id: barnes, locator: "12:30", sentence: "They were required to love God above all other beings or things, and with all the faculties of their minds."}
+    search: the greatest commandment
+    names: [greatest commandment]
+  - at: 12:28-34
+    theme: loving-others
+    grade: central
+    quotes: ["You shall love your neighbor as yourself."]
+    why: Asked for one commandment Jesus gives two, setting love for the neighbour beside love for God as the commandments none exceed.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: command
+    to: "Israel, in the words of Leviticus 19:18, and the scribe who asked"
+    reach: Paul lays the same command on the church in Romans 13:9.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Love to Man, point: "Love to self is the measure of"}
+      - {id: jfb, locator: "12:31", sentence: "But as sincerely as ourselves we are to love all mankind, and with the same readiness to do and suffer for them as we should reasonably desire them to show to us."}
+    search: love your neighbor
+    names: [greatest commandment]
+    label: [war-and-peace, not-cited-for-a-side]
+    safe: yes
+  - at: 12:28-34
+    theme: no-other-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he is one, and there is none other but he"]
+    why: Jesus begins the greatest commandment with God being one, and the scribe adds that there is no other.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    names: [greatest commandment]
+  - at: 12:32-34
+    theme: kingdom-of-heaven
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["You are not far from God’s Kingdom."]
+    why: Jesus tells a scribe who sees that love matters more than offerings that he is near the Kingdom, not yet that he is in it.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 12:32-34
+    theme: empty-worship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["is more important than all whole burnt offerings and sacrifices"]
+    why: A scribe says, and Jesus approves, that loving God and neighbour matters more than any offering.
+    speakers: [faithful-person, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:35-37
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Therefore David himself calls him Lord, so how can he be his son?"]
+    why: Jesus asks how the Christ can be only David's son when David, by the Spirit, calls him his Lord; he leaves the answer to his hearers.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "12:37", sentence: "The human and divine natures of Christ, and the spirituality of His kingdom--of which the highest earthly sovereigns are honored if they be counted worthy to be its subjects--furnish the only key to this puzzle."}
+    consulted: {mhc: "agrees: he is Son of God, and as such David's Lord"}
+    search: deity of christ
+  - at: 12:35-37
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["The Lord said to my Lord"]
+    why: Jesus reads the first words of Psalm 110 as David speaking of the Christ by the Holy Spirit.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "12:36", sentence: "Yet they could not tell them how, notwithstanding that it was very proper for David, in spirit, the spirit of prophecy, to call him his Lord, as he doth, Ps. cx. 1 ."}
+    search: old testament prophecies about christ
+  - at: 12:35-37
+    theme: supremacy-of-christ
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Sit at my right hand, until I make your enemies the footstool of your feet."]
+    why: The psalm Jesus quotes seats the Christ at God's right hand, above David and with every enemy to be put under him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:35-37
+    theme: trustworthiness-of-scripture
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["For David himself said in the Holy Spirit"]
+    why: Jesus says David spoke this psalm in the Holy Spirit, and rests his argument on its very words.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:35-37
+    theme: holy-spirit
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["David himself said in the Holy Spirit"]
+    why: Jesus says in passing that the Holy Spirit spoke through David when he wrote the psalm.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 12:38-40
+    theme: empty-worship
+    grade: direct
+    quotes: ["for a pretense make long prayers"]
+    why: Jesus warns against religious teachers who love to be honoured, rob widows and cover it with long prayers.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "12:40", sentence: "For show, or pretending great devotion."}
+    consulted: {mhc: "agrees: piety used as a mask for fraud"}
+    search: religious hypocrisy
+  - at: 12:38-40
+    theme: justice-and-oppression
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["those who devour widows’ houses"]
+    why: Jesus says respected men who take the homes of widows will be judged the more severely.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 12:38-40
+    theme: divine-judgment
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["These will receive greater condemnation."]
+    why: Jesus says that those who prey on widows behind a show of prayer face a heavier judgment.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 12:38-40
+    theme: humble-exaltation
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["to get the best seats in the synagogues"]
+    why: Jesus warns against men who live for robes, greetings and the best seats; it shows the pride God judges.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+  - at: 12:38-40
+    theme: prayer
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["for a pretense make long prayers"]
+    why: Jesus condemns long prayers made for show by men who do harm; it is no word against praying long.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+  - at: 12:38-44
+    theme: care-for-widows
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["those who devour widows’ houses", "this poor widow gave more than all those who are giving into the treasury"]
+    why: Jesus condemns men who strip widows of their homes, and then notices and honours a poor widow whom others pass by.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [widows mite]
+  - at: 12:41-44
+    theme: generosity
+    grade: central
+    quotes: ["she, out of her poverty, gave all that she had to live on"]
+    why: Jesus says a poor widow's two small coins are more than the large gifts of the rich, because they gave what they could spare.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Liberality, point: "Poor widow."}
+      - {id: barnes, locator: "12:44", sentence: "That the highest evidence of love to the cause of religion is not the amount given, but the amount compared with our means."}
+    consulted: {mhc: "agrees: Christ looks at the heart of the giver"}
+    search: generosity
+    names: [widows mite]
+    label: [tithing, not-cited-for-a-side]
+    not_for: ["i can not pay my rent should i still give to church"]
+  - at: 12:41-44
+    theme: god-looks-at-the-heart
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["this poor widow gave more than all those who are giving into the treasury"]
+    why: Where others saw two tiny coins, Jesus saw what the gift cost the one who gave it.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [widows mite]
+not_about:
+  contentment: Money is given here; nothing is said of being content.
+  fear-not: The leaders fear the crowd; nobody is told not to fear.
+  forgiveness-of-sins: Verse 40 speaks of condemnation, not of pardon.
+  gathering-together: A tower is built, not believers.
+  godly-marriage: Verse 25 says marriage ends at the resurrection; no teaching on married life.
+  gods-love: The love commanded here is ours for God and neighbour.
+  good-news-for-the-poor: A poor woman is honoured for giving; no good news is announced to her.
+  guidance: Shares only the words "the Lord".
+  holiness: Shares only the word Holy in "Holy Spirit".
+  knowing-god: The Sadducees do not know the Scriptures; knowing God himself is not spoken of.
+  power-of-gods-word: Jesus argues from Scripture; that it endures or acts is not the point.
+  sharing-your-faith: The widow gives money; she tells nobody of Christ.
+  surrender-to-god: She gives all she has, but the text draws a lesson on giving.
+  victory-in-christ: '"Greater" here compares commandments and condemnation.'
+words_only: [adoption-as-gods-children, appointed-feasts, ascension, assurance-of-salvation, creation, discipleship, do-not-lose-heart, empowered-by-the-spirit, false-prophets, family-reconciliation, fear-of-the-lord, gods-plan-for-israel, image-of-god, inheritance, jesus-the-only-way, justification-by-faith, new-creation, parenting, refuge-in-trouble, servant-of-the-lord, servanthood, testing, walking-by-the-spirit, walking-in-the-light, wrestling-with-god]
+torrey_no:
+  "Scriptures, The @10": the psalm is quoted to name the rejected Son, not to teach about Scripture
+  "Hypocrites @13": flattery to set a trap, not piety performed for show
+  "Hypocrites @15": flattery to set a trap, not piety performed for show
+  "Prudence @32": the scribe answers wisely; wisdom as God's gift is not spoken of
+  "Riches @42": the rich give from plenty; the danger of riches is not the lesson
+  "Missionaries, All Christians Should Be As @44": she gives money; no gospel is shared
+proposals:
+  - "Mark 12:1-12 and 12:9 have been used against the Jewish people. The words are aimed at the leaders who plotted (12:12); any record here should be read with that in view, and the desk lists no dispute or guard for it."
+  - "Mark 12:41-44 beside 12:40: some read the widow's gift as Jesus' grief over a system that took her last coins, not only as praise. A guard for searches about being pressed for money by a church would be wise."
+  - "A theme or name for 'the Shema' (Mark 12:29, Deuteronomy 6:4): people search it by name."

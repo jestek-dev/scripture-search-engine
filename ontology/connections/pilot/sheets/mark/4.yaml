@@ -1,0 +1,260 @@
+book: Mark
+chapter: 4
+units:
+  - [1, 9, "The parable of the sower: one seed, four kinds of ground"]
+  - [10, 12, "The mystery of the Kingdom is given to those around Jesus; those outside hear parables"]
+  - [13, 20, "The parable explained: four ways of hearing the word, and only one bears fruit"]
+  - [21, 25, "The lamp goes on a stand; take heed what you hear"]
+  - [26, 29, "God's Kingdom grows like seed, the sower does not know how, until harvest"]
+  - [30, 34, "The mustard seed, smallest to greatest; Jesus explains everything privately to his disciples"]
+  - [35, 41, "Jesus stills the storm and asks his frightened disciples about their faith"]
+records:
+  - at: 4:3-20
+    theme: obedience-to-the-word
+    grade: central
+    quotes: ["those who hear the word, accept it, and bear fruit"]
+    why: Jesus tells of one seed on four grounds and explains it, that the word is lost, withers or is choked in some hearers, and bears fruit in those who accept it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "4:14", sentence: "And so, the great general lesson held forth in this parable of the sower is, that however faithful the preacher, and how pure soever his message, the effect of the preaching of the word depends upon the state of the hearer's heart."}
+    consulted: {mhc: "draws out seven lessons on hearers of the word, agreeing"}
+    search: hearing and doing
+    not_for: ["hundredfold return on my giving"]
+    names: ["parable of the sower"]
+  - at: 4:10-12
+    theme: hardness-of-heart
+    grade: supporting
+    quotes: ["hearing they may hear and not understand"]
+    why: With words from Isaiah Jesus speaks of those outside, who see and hear and do not understand or turn; the text does not call it hardness.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["does god not want to forgive me"]
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 4:10-12
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["To you is given the mystery of God’s Kingdom"]
+    why: Jesus tells those around him that the mystery of God's Kingdom is given to them, while those outside have only parables.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    not_for: ["does god not want to forgive me"]
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 4:14-15
+    theme: satan
+    grade: supporting
+    quotes: ["Satan comes and takes away the word"]
+    why: In explaining the parable Jesus says that Satan at once takes the word from some who have heard it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:16-17
+    theme: backsliding
+    grade: direct
+    quotes: ["They have no root in themselves, but are short-lived."]
+    why: Some receive the word at once with joy, but having no root they stumble as soon as trouble or persecution comes because of it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: jfb, locator: "4:16", sentence: "The great truth here taught is that hearts superficially impressed are apt to receive the truth with readiness, and even with joy ( Lu 8:13 ); but the heat of tribulation or persecution because of the word, or the trials which their new profession brings upon them quickly dries up their relish for the truth, and withers all the hasty promise of fruit which they showed."}
+    search: falling away from the faith
+    question: god.assurance
+    safe: yes
+    not_for: ["have i lost my salvation"]
+    label: [perseverance, not-cited-for-a-side]
+  - at: 4:16-17
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["When oppression or persecution arises because of the word"]
+    why: Jesus says that oppression and persecution come because of the word, and that hearers without root do not stand under them.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 4:18-19
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["the lusts of other things entering in choke the word"]
+    why: Jesus says the cares of this age, the deceit of riches and desires for other things choke the word in some who have heard it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:14-20
+    theme: spiritual-growth
+    grade: supporting
+    quotes: ["some thirty times, some sixty times, and some one hundred times"]
+    why: The word bears fruit, in differing measure, in those who hear and accept it, and fails to in those with no root or many cares.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    not_for: ["hundredfold return on my giving"]
+    because: not-the-main-subject
+  - at: 4:21-25
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["Take heed what you hear."]
+    why: A lamp is meant to be seen, and Jesus tells his hearers to take care how they listen, for more is given to those who hear.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciples and others who asked Jesus about the parables
+    reach: "Jesus widens it to any who have ears to hear (4:23)"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:24", sentence: "It concerns those who hear the word of the gospel, to mark what they hear, and to make a good use of it, because their weal or woe depends upon it; what he had said before he saith again, If any man have ears to hear, let him hear, v. 23 ."}
+    consulted: {barnes: "takes 'measure' of how well one attends to what is heard, not of money"}
+    search: practice what you hear
+    not_for: ["give and god will give you more money"]
+    names: ["lamp under a basket"]
+  - at: 4:21-23
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["Isn’t it put on a stand?"]
+    why: What is hidden is meant to come to light, as a lamp is meant for its stand; Mark does not say outright that the disciples are the lamp.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:26-32
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["God’s Kingdom is as if a man should cast seed on the earth", "It’s like a grain of mustard seed"]
+    why: Jesus likens God's Kingdom to seed that grows while the sower does not know how, and to a tiny mustard seed that becomes the greatest of herbs.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "4:28", sentence: "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear-- beautiful allusion to the succession of similar stages, though not definitely marked periods, in the Christian life, and generally in the kingdom of God."}
+      - {id: mhc, locator: "4:26", sentence: "So is the kingdom of God; so is the gospel, when it is sown, and received, as seed in good ground."}
+    search: parables of the kingdom
+    label: [millennial-views, not-cited-for-a-side]
+    names: ["growing seed", "parable of the mustard seed"]
+  - at: 4:26-29
+    theme: spiritual-growth
+    grade: supporting
+    quotes: ["first the blade, then the ear, then the full grain in the ear"]
+    why: The seed grows by stages that the sower neither causes nor understands; Jesus says this of God's Kingdom, and the commentators apply it to grace in a person.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:35-41
+    theme: fear-not
+    grade: direct
+    quotes: ["Why are you so afraid? How is it that you have no faith?"]
+    why: Jesus stills the storm his disciples thought would kill them, and only then asks why they are so afraid.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "4:40", sentence: "It is worthy of notice how considerately the Lord defers this rebuke till He had first removed the danger, in the midst of which they would not have been in a state to listen to anything. how is it that ye have no faith?-- next to none, or none in present exercise."}
+      - {id: jfb, locator: "4:40", sentence: "Faith dispels fear, but only in proportion to its strength."}
+    search: do not be afraid
+    question: emotions.fear-and-worry
+    safe: yes
+    not_for: ["is my anxiety a lack of faith"]
+    names: ["jesus calms the storm"]
+  - at: 4:35-41
+    theme: faith
+    grade: direct
+    quotes: ["How is it that you have no faith?"]
+    why: In the storm the disciples wake Jesus as if he did not care; when he has calmed it he asks how it is that they have no faith.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "4:40", sentence: "Faith they had, for they applied to Christ for relief: but little, for they were afraid, though Christ was in the ship."}
+    consulted: {clarke: "says they had already had proofs of Jesus' power and goodness"}
+    search: how to have more faith
+    safe: yes
+    not_for: ["is my anxiety a lack of faith"]
+    names: ["jesus calms the storm"]
+  - at: 4:35-41
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Who then is this, that even the wind and the sea obey him?"]
+    why: Wind and sea obey Jesus' word, and the disciples are left in awe, asking who he is.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "4:39", sentence: "None but the God of the storms and the billows could awe, by a word, the troubled elements, and send a universal peace and stillness among the winds and waves."}
+      - {id: clarke, locator: "4:39", sentence: "Who but God could act thus?"}
+    search: is jesus god
+    names: ["jesus calms the storm"]
+  - at: 4:35-41
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["The wind ceased and there was a great calm."]
+    why: At Jesus' word a violent storm becomes a great calm, and it makes his disciples ask who he is.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:39", sentence: "This miracle which Christ wrought for the relief of his disciples, in stilling the storm, we had before ( Matt. viii. 23 , &c.); but it is here more fully related."}
+    search: miracles of jesus
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    names: ["jesus calms the storm"]
+  - at: 4:35-41
+    theme: deliverance
+    grade: supporting
+    quotes: ["Teacher, don’t you care that we are dying?"]
+    why: The disciples cry out that they are dying, and Jesus wakes and saves them from the storm.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:35-41
+    theme: incarnation
+    grade: supporting
+    quotes: ["He himself was in the stern, asleep on the cushion"]
+    why: Jesus sleeps in the stern through the storm, as a tired man does, and then commands the wind and the sea.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  do-not-lose-heart: The rootless hearers stumble under trouble; nothing here is said to lift the discouraged
+  joy-in-the-lord: The joy of 4:16 is a quick welcome of the word that does not last
+  peace-of-god: "'Peace! Be still!' is a command to the sea, not peace given to a heart"
+  resisting-the-devil: Satan takes the word away; nothing is said of resisting him
+  refuge-in-trouble: "'Be still' is said to the sea; the rescue is recorded under deliverance"
+  resurrection: It is the sun that has risen
+  victory-in-christ: "'Greater' is said of the mustard plant"
+words_only: [creation, false-prophets, harmony-with-others, no-other-god, resurrection-of-the-dead, studying-the-word]
+torrey_no:
+  "Perseverance @5": seed that withers for want of root; not encouragement to keep going
+  "Perseverance @17": hearers who stumble at once; a warning, recorded under backsliding
+  "Emblems of the Holy Spirit, The @26": Jesus says the seed is like the Kingdom, not the Spirit
+  "Reproof @40": Jesus questions their fear; the passage is not about taking correction
+proposals:
+  - "A theme for why Jesus taught in parables: 4:10-12 and 4:33-34 answer it, and no listed theme names it"
+  - "'Peace! Be still!' will draw searches for peace and for 'be still'; the storm record under fear-not is the true home"
+questions_for_jesse:
+  - "The hand link of Mark 4:19 to money-and-possessions begins in mid-sentence; 4:18-19 would say who is choked"

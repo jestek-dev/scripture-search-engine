@@ -1,0 +1,393 @@
+book: Mark
+chapter: 9
+units:
+  - [1, 1, "Some standing there will see God's Kingdom come with power"]
+  - [2, 8, "Jesus is changed in glory before three disciples, and the Father's voice names him his Son"]
+  - [9, 13, "Coming down: silence until he has risen; Elijah has come; the Son of Man must suffer"]
+  - [14, 29, "A father brings his tormented son; weak faith is answered; this kind comes out by prayer"]
+  - [30, 32, "Jesus again tells the disciples he will be killed and will rise on the third day"]
+  - [33, 37, "They argued who was greatest; the first must be last and servant, and receive a child"]
+  - [38, 41, "Do not forbid the man outside your group; a cup of water will not lose its reward"]
+  - [42, 48, "Do not make a little one stumble; cut off what makes you stumble rather than enter Gehenna"]
+  - [49, 50, "Salted with fire; have salt in yourselves and be at peace with one another"]
+records:
+  - at: 9:1
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["until they see God’s Kingdom come with power"]
+    why: Jesus tells those standing with him that some of them will live to see God's Kingdom come with power; when and how is read in several ways.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: some of those standing with Jesus that day
+    reach: "It was kept for them; a reader learns that the Kingdom Jesus announced has come with power, and is promised no date."
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:1", sentence: "A prediction of Christ's kingdom now near approaching, v. 1 ."}
+    consulted: {barnes: "no comment of his own on this verse here"}
+    search: kingdom
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 9:2-8
+    theme: glory-of-god
+    grade: direct
+    quotes: ["he was changed into another form in front of them", "This is my beloved Son. Listen to him."]
+    why: On the mountain three disciples see Jesus shining in glory, the cloud covers them, and the voice from it calls him the beloved Son.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:2", sentence: "He had begun to give notice to his disciples of his death and sufferings; and, to prevent their offence at that, he gives them this glimpse of his glory, to show that his sufferings were voluntary, and what a virtue the dignity and glory of his person would put into them, and to prevent the offence of the cross."}
+    consulted: {barnes: "gives cross references only"}
+    search: show me your glory
+    names: [transfiguration]
+  - at: 9:2-8
+    theme: deity-of-christ
+    grade: supporting
+    because: no-source-direct
+    quotes: ["This is my beloved Son. Listen to him."]
+    why: Moses and Elijah stand beside Jesus, but he alone is changed in glory and he alone is called the beloved Son by the voice from the cloud.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [transfiguration]
+  - at: 9:7-8
+    theme: honor-the-son
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["This is my beloved Son. Listen to him."]
+    why: The Father himself tells the disciples to listen to his Son, and then they see no one but Jesus.
+    speakers: [god, narrator]
+    treated: affirmed
+    mode: command
+    to: Peter, James and John on the mountain
+    reach: The church received their witness (2 Peter 1:16-18), so the Father's word about his Son is for all who hear it.
+    polarity: supports
+  - at: 9:2-8
+    theme: witness-testimony
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["a voice came out of the cloud"]
+    why: The Father bears witness aloud, before three men, that Jesus is his beloved Son.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+  - at: 9:9-10
+    theme: resurrection
+    grade: direct
+    quotes: ["until after the Son of Man had risen from the dead"]
+    why: Jesus speaks beforehand of the day he will have risen from the dead, and his disciples cannot yet make out what he means.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection of Christ, The", point: "Foretold by Himself", other_points: ["At first did not understand the predictions respecting."]}
+      - {id: mhc, locator: "9:10", sentence: "The disciples were at a loss what the rising from the dead should mean; they could not form any notion of the Messiah's dying ( Luke xviii. 34 ), and therefore were willing to think that the rising he speaks of, was figurative, his rising from his present mean and low estate to the dignity and dominion they were in expectation of."}
+    search: raised from the dead
+    safe: yes
+  - at: 9:11-13
+    theme: messianic-prophecy
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["How is it written about the Son of Man, that he should suffer many things and be despised?"]
+    why: Asked about Elijah, Jesus says the Scriptures also foretold that the Son of Man would suffer and be despised.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:14-29
+    theme: deliverance-from-demons
+    grade: central
+    quotes: ["I command you, come out of him, and never enter him again!"]
+    why: Where his disciples had failed, Jesus commands the spirit that tormented a boy from childhood to leave for good, and raises him by the hand.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:14", sentence: "We have here the story of Christ casting the devil out of a child, somewhat more fully related than it was in Matt. xvii. 14 , &c."}
+    consulted: {jfb: "agrees; follows the father's growing faith step by step"}
+    search: casting out demons
+    safe: no
+    unsafe_for: {illness-and-loss: "The boy's fits look like epilepsy; a family could hear that their child's illness is a demon.", spiritual-despair: "Someone mentally ill could hear that a spirit has them and only prayer and fasting will do."}
+  - at: 9:21-27
+    theme: faith
+    grade: direct
+    quotes: ["If you can believe, all things are possible to him who believes.", "I believe. Help my unbelief!"]
+    why: Jesus turns the father's "if you can" back into a call to believe, and answers a faith that admits its own weakness.
+    speakers: [christ, faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    to: the father of the tormented boy
+    reach: Jesus says "him who believes" of anyone, but of what God is able to do; it is no guarantee that every request is granted.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Faith, point: "All difficulties overcome by"}
+      - {id: jfb, locator: "9:23", sentence: "Thus the Lord helps the birth of faith in that struggling soul; and now, though with pain and sore travail, it comes to the birth, as Trench, borrowing from Olshausen, expresses it."}
+    consulted: {barnes: "agrees, but adds that God does nothing for us without faith"}
+    search: increase my faith
+    safe: no
+    unsafe_for: {illness-and-loss: "A parent whose child was not healed could hear that they did not believe enough."}
+    not_for: ["why did God not heal my child"]
+  - at: 9:21-27
+    theme: doubt
+    grade: direct
+    quotes: ["I believe. Help my unbelief!"]
+    why: A father confesses with tears that his faith is mixed with unbelief, and Jesus does not send him away but frees his son.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:24", sentence: "In our unbelief and our doubts we need his aid, nor can we ever put sufficient reliance on him without his gracious help."}
+    consulted: {jfb: "agrees: he owns his unbelief and appeals to Christ against it"}
+    search: help my unbelief
+    safe: no
+    unsafe_for: {illness-and-loss: "A parent whose child was not healed hears that all is possible to one who believes, and blames their own doubt."}
+  - at: 9:21-27
+    theme: mercy
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["have compassion on us and help us"]
+    why: A father at the end of his strength asks Jesus for compassion, and Jesus helps his son.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+  - at: 9:21-27
+    theme: prayer-for-healing
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["if you can do anything, have compassion on us and help us"]
+    why: A father pleads with Jesus for a son afflicted from childhood, and Jesus frees him; the story promises no cure to others.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    not_for: ["why did God not heal my child"]
+  - at: 9:17-27
+    theme: parenting
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["I brought to you my son"]
+    why: A father brings his suffering son to Jesus and pleads for him, though his own faith is weak.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+  - at: 9:14-29
+    theme: signs-and-wonders
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["But Jesus took him by the hand and raised him up; and he arose."]
+    why: Jesus frees a boy whom no one else could help; Mark tells it as mercy and a lesson in faith, not as a sign to prove who he is.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 9:28-29
+    theme: prayer
+    grade: direct
+    quotes: ["This kind can come out by nothing but by prayer and fasting."]
+    why: Asked in private why they had failed, Jesus tells his disciples that such a work is done only by prayer, not by a power they own.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "9:29", sentence: "\"Howbeit this kind goeth not out but by prayer and fasting\" ( Mt 17:21 ), that is, though nothing is impossible to faith, yet such a height of faith as is requisite for such triumphs is not to be reached either in a moment or without effort--either with God in prayer or with ourselves in self-denying exercises."}
+    consulted: {clarke: "refers to his note on Matthew only"}
+    search: prayer
+    safe: no
+    unsafe_for: {illness-and-loss: "A family whose sick child is not better could hear that they have not prayed or fasted enough."}
+  - at: 9:28-29
+    theme: fasting
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["by prayer and fasting"]
+    why: Jesus names fasting beside prayer as the way such a spirit is driven out; some of the oldest manuscripts have only "prayer".
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:30-32
+    theme: resurrection
+    grade: direct
+    quotes: ["on the third day he will rise again"]
+    why: Jesus teaches his disciples that men will kill him and that on the third day he will rise, though they do not understand and dare not ask.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:31", sentence: "But still it is observable that when Christ spoke of his death, he alway spoke of his resurrection, which took away the reproach of it from himself, and should have taken away the grief of it from his disciples."}
+    search: the resurrection of jesus
+    safe: yes
+  - at: 9:30-32
+    theme: the-cross
+    grade: direct
+    quotes: ["The Son of Man is being handed over to the hands of men, and they will kill him"]
+    why: Jesus tells his disciples plainly, before it happens, that he will be handed over and killed, and will rise.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:31", sentence: "Is given to me to make atonement by his sufferings and death, and will in due time be taken and killed."}
+    search: the cross
+    safe: yes
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 9:33-37
+    theme: humble-exaltation
+    grade: central
+    quotes: ["If any man wants to be first, he shall be last of all, and servant of all."]
+    why: The disciples have argued over who is greatest, and Jesus answers that whoever would be first must be last, setting a child among them.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:35", sentence: "[3.] That those who are most humble and self-denying, do most resemble Christ, and shall be most tenderly owned by him."}
+    consulted: {jfb: "agrees, from the parallel in Matthew 18:4"}
+    search: humility
+  - at: 9:33-35
+    theme: leadership
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he shall be last of all, and servant of all"]
+    why: Jesus tells the twelve, who will lead his church, that the one who wants first place must serve everyone.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+  - at: 9:36-37
+    theme: hospitality
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Whoever receives one such little child in my name receives me"]
+    why: Jesus takes a child in his arms and says that to welcome such a child in his name is to welcome him.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 9:38-40
+    theme: unity-of-the-church
+    grade: direct
+    quotes: ["For whoever is not against us is on our side."]
+    why: John wanted to stop a man who worked in Jesus' name outside their company, and Jesus tells them not to forbid him.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "9:38", sentence: "Thus apt are we to imagine that those do not follow Christ at all, who do not follow him with us, and that those do nothing well, who do not just as we do."}
+    consulted: {jfb: "agrees, but says Jesus did not call it indifferent whether the man joined them"}
+    search: divisions in the church
+  - at: 9:41
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["he will in no way lose his reward"]
+    why: Jesus promises that even a cup of water given to someone because they are Christ's will not lose its reward.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: whoever helps a disciple because he belongs to Christ
+    reach: Jesus says "whoever", so the promise is open to any reader who does the same; it is no payment earned towards salvation.
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:41", sentence: "Their feeblest service will be accepted; and acts of love, that may be forgotten by man, will be remembered by him , and rewarded in heaven."}
+    consulted: {mhc: "agrees: the smallest kindness done for Christ's sake is accepted and rewarded"}
+    search: heavenly reward
+  - at: 9:41
+    theme: kindness
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["whoever will give you a cup of water to drink in my name"]
+    why: Jesus notices a kindness as small as a cup of water, when it is done for his sake.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: whoever helps a disciple because he belongs to Christ
+    reach: Jesus says "whoever", so any reader may take it up.
+    polarity: supports
+  - at: 9:41
+    theme: good-works
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["he will in no way lose his reward"]
+    why: Jesus says the least good deed done for one of his own will not be forgotten.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: whoever helps a disciple because he belongs to Christ
+    reach: Jesus says "whoever", so any reader may take it up; the deed follows from belonging to Christ and does not earn it.
+    polarity: supports
+  - at: 9:42-48
+    theme: sin
+    grade: direct
+    quotes: ["If your hand causes you to stumble, cut it off."]
+    why: Jesus warns that to lead a believer into sin, or to keep what leads oneself into it, is worse than losing one's life or limb.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "9:43", sentence: "Pain to Be Preferred to Sin."}
+    consulted: {barnes: "agrees; takes the worm and the fire as figures from Isaiah"}
+    search: consequences of sin
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "Told to cut off a hand, a person who injures themselves could take it as leave to do so.", spiritual-despair: "Someone sure they are lost could hear only the fire."}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 9:43-48
+    theme: discipleship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["It is better for you to enter into life maimed"]
+    why: Jesus tells his disciples in strong figures to give up whatever makes them stumble, however dear, for the sake of entering life.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 9:50
+    theme: harmony-with-others
+    grade: direct
+    quotes: ["Have salt in yourselves, and be at peace with one another."]
+    why: Having begun with a quarrel over who was greatest, Jesus ends by telling his disciples to keep their salt and live at peace together.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, who had been arguing over rank
+    reach: "Paul gives the same command to a whole church (1 Thessalonians 5:13)."
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Peace, point: "Have, with each other."}
+      - {id: jfb, locator: "9:50", sentence: "Have salt in yourselves-- See to it that ye retain in yourselves those precious qualities that will make you a blessing to one another, and to all around you. and-- with respect to the miserable strife out of which all this discourse has sprung, in one concluding word. have peace one with another-- This is repeated in 1Th 5:13 ."}
+    search: getting along with others
+    safe: yes
+    not_for: ["my husband says I should keep the peace after he hits me"]
+not_about:
+  fear-not: The disciples are afraid; nobody here is told not to fear.
+  forgiveness-of-sins: White as snow describes Jesus' clothing, not washed sins.
+  hunger-for-god: '"Taste death" is not a hunger for God.'
+  peace-of-god: Peace with one another is commanded, not peace of heart.
+  serious-illness-and-dying: '"Taste death" dates the promise; it speaks to no dying person.'
+  suffering-for-christ: Verse 12 is about the Son of Man's suffering, not a Christian's.
+  work-and-diligence: The "mighty work" is a miracle, not daily labour.
+  servant-of-the-lord: Verse 12 may echo Isaiah 53, but names no servant.
+words_only: [do-not-lose-heart, guidance, hope-in-despair, jesus-the-only-way, living-water, no-other-god, pregnancy-and-child-loss, providence, second-coming, sharing-your-faith, the-breath-of-life, the-name-of-god, walking-by-the-spirit]
+torrey_no:
+  "Affliction, Prayer Under @24": he asks help for his unbelief; no lament and no word that God saw
+  "Offence @42": causing a believer to sin, not gray areas between believers
+  "Offence @43": what makes a person sin, not disputable matters
+  "Punishment of the Wicked, The @44": Gehenna belongs to hell by the card
+proposals:
+  - "A theme for causing others to stumble (Mark 9:42, Matthew 18:6-7, Romans 14:13): Torrey has the heading Offence and no theme owns it; disputable-matters is narrower."
+  - "A theme for how Christ receives children (Mark 9:36-37, 10:13-16): Mark says it twice and parenting is about the parent's task, not the child's welcome."
+  - "Mark 9:14-29: one child's illness is told as a spirit's work. A person searching epilepsy or mental illness should not be shown it; must-not-appear lines for those searches would be wise."

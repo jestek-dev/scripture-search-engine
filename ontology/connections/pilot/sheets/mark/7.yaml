@@ -1,0 +1,274 @@
+book: Mark
+chapter: 7
+units:
+  - [1, 8, "Challenged over unwashed hands, Jesus answers with Isaiah: lips near God, hearts far away"]
+  - [9, 13, "Corban: a tradition used to escape helping father and mother"]
+  - [14, 23, "What defiles a person comes from the heart, not from food"]
+  - [24, 30, "A Syrophoenician mother begs for her daughter, and the demon leaves"]
+  - [31, 37, "Jesus opens a deaf man's ears and frees his tongue"]
+records:
+  - at: 7:5-8
+    theme: empty-worship
+    grade: central
+    quotes: ["This people honors me with their lips, but their heart is far from me", "They worship me in vain, teaching as doctrines the commandments of men"]
+    why: Asked why his disciples ignore the elders' tradition, Jesus says with Isaiah that worship from the lips alone, taught by human rules, is in vain.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: the Pharisees and scribes who questioned him
+    reach: A rebuke to certain teachers, in Isaiah's words; it warns anyone whose worship is only outward.
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "7:7", sentence: "They rested in the outside of all their religious exercises, and their hearts were not right with God in them, and this was worshipping God in vain; for neither was he pleased with such sham-devotions, nor were they profited by them."}
+    consulted: {clarke: "Christ exposes their hypocrisy"}
+    search: vain worship
+    question: church.worship-and-music
+  - at: 7:5-8
+    theme: worship
+    grade: supporting
+    quotes: ["They worship me in vain, teaching as doctrines the commandments of men"]
+    why: Jesus says that honor paid to God with the lips while the heart stays far off is worship in vain.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 7:8-13
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["For you set aside the commandment of God, and hold tightly to the tradition of men", "making void the word of God by your tradition"]
+    why: Jesus charges teachers with rejecting what God commanded in order to keep their own tradition, and proves it from their Corban rule.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: the Pharisees and scribes who questioned him
+    reach: Said of one tradition; it warns against letting any human rule cancel God's command.
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Scriptures, The", point: "Make, of none effect through their traditions."}
+      - {id: mhc, locator: "7:8", sentence: "He reproves them for laying aside the commandment of God, and overlooking that, not urging that in their preaching, and in their discipline conniving at the violation of that, as if that were no longer of force, v. 8 ."}
+    consulted: {clarke: "keeping your traditions you have annihilated God's commandments"}
+    search: keep my commandments
+    question: walk.obedience
+  - at: 7:9-13
+    theme: trustworthiness-of-scripture
+    grade: supporting
+    quotes: ["For Moses said", "making void the word of God by your tradition"]
+    why: Jesus calls what Moses commanded the word of God, and will not let a human tradition stand over it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 7:9-13
+    theme: family-and-honoring-parents
+    grade: direct
+    quotes: ["Honor your father and your mother", "then you no longer allow him to do anything for his father or his mother"]
+    why: Jesus holds that honoring father and mother includes helping them, and that no gift vowed to God excuses a son from it.
+    speakers: [christ]
+    treated: affirmed
+    mode: law
+    to: the Pharisees and scribes, about grown children and their parents
+    reach: The command is repeated to Christians in Ephesians 6:2.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Children", point: "Sometimes devoted their property to avoid supporting parents"}
+      - {id: mhc, locator: "7:10", sentence: "Hence it is easy to infer, that it is the duty of children, if their parents be poor, to relieve them, according to their ability; and if those children are worthy to die, that curse their parents, much more those that starve them."}
+    search: honoring your father and mother
+    question: family.honouring-parents
+    safe: "no"
+    unsafe_for: {abuse: "one harmed by a parent reads a death sentence for speaking evil of a father or mother"}
+  - at: 7:9-13
+    theme: caring-for-aging-parents
+    grade: supporting
+    quotes: ["then you no longer allow him to do anything for his father or his mother"]
+    why: Jesus condemns a religious vow that let grown children withhold the help their parents should have had from them.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 7:1-23
+    theme: clean-and-unclean
+    grade: central
+    quotes: ["There is nothing from outside of the man that going into him can defile him", "All these evil things come from within and defile the man"]
+    why: Asked why his disciples eat with unwashed hands, Jesus teaches that nothing entering from outside defiles a person, but the evil that comes from the heart.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    to: the Pharisees and scribes, then the crowd, then the disciples
+    reach: Jesus says it to "all of you" in 7:14 and explains it to his disciples.
+    polarity: supports
+    label: [covenant-continuity, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "7:18", sentence: "Cannot render his soul polluted; cannot make him a sinner , so as to need this purifying as a religious observance."}
+    consulted: {mhc: "eating with unwashed hands they called eating with defiled hands"}
+    search: clean and unclean
+    question: body.food-laws
+  - at: 7:14-23
+    theme: god-looks-at-the-heart
+    grade: supporting
+    quotes: ["because it doesn’t go into his heart, but into his stomach", "For from within, out of the hearts of men"]
+    why: Jesus turns from washed hands and food to the heart as the place where a person is truly defiled.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 7:20-23
+    theme: sin
+    grade: central
+    quotes: ["For from within, out of the hearts of men, proceed evil thoughts", "All these evil things come from within and defile the man"]
+    why: Jesus says where sin comes from, a person's own heart, names thirteen kinds of it, and says that these defile a person.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: his disciples, in the house
+    reach: He speaks of the hearts of men, without exception.
+    polarity: supports
+    label: [covenant-continuity, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Heart, Character of the Unrenewed", point: "A treasury of evil"}
+      - {id: barnes, locator: "7:20", sentence: "They render the soul corrupt and abominable in the sight of God."}
+    search: what is sin
+    question: god.sin
+    safe: yes
+    not_for: ["intrusive thoughts"]
+  - at: 7:20-23
+    theme: thought-life
+    grade: supporting
+    quotes: ["out of the hearts of men, proceed evil thoughts"]
+    why: Jesus names evil thoughts first among the things that come out of the heart and defile a person.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+    not_for: ["intrusive thoughts"]
+  - at: 7:20-23
+    theme: sexual-purity
+    grade: supporting
+    quotes: ["adulteries, sexual sins, murders, thefts"]
+    why: Jesus counts adulteries, sexual sins and lustful desires among the evils that come from the heart and defile a person.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 7:20-23
+    theme: covetousness
+    grade: supporting
+    quotes: ["covetings, wickedness, deceit, lustful desires"]
+    why: Jesus counts covetings among the evils that come from within a person and defile him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 7:20-23
+    theme: honesty
+    grade: supporting
+    quotes: ["covetings, wickedness, deceit, lustful desires"]
+    why: Jesus counts deceit among the evils that come from within a person and defile him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 7:24-30
+    theme: deliverance-from-demons
+    grade: direct
+    quotes: ["She begged him that he would cast the demon out of her daughter", "The demon has gone out of your daughter"]
+    why: A Gentile mother begs Jesus for her daughter, answers him humbly, and finds the child at home with the demon gone.
+    speakers: [christ, narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "7:26", sentence: "Christ gave poor supplicants leave to be thus free with him; she besought him that he would cast forth the devil out of her daughter, v. 26 ."}
+    consulted: {jfb: "the deed was done the moment he spoke"}
+    search: casting out demons
+    question: god.satan-and-demons
+    safe: "no"
+    unsafe_for: {abuse: "a woman who has been demeaned hears Jesus speak of children and dogs as she begs for help"}
+    names: ["canaanite woman"]
+  - at: 7:24-30
+    theme: faith
+    grade: supporting
+    quotes: ["Yet even the dogs under the table eat the children’s crumbs"]
+    why: Put off at first, the mother keeps asking and trusts that a crumb from Jesus is enough; he grants it for what she said.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    names: ["canaanite woman"]
+  - at: 7:24-30
+    theme: gentile-inclusion
+    grade: supporting
+    quotes: ["Now the woman was a Greek, a Syrophoenician by race", "Let the children be filled first"]
+    why: Jesus says the children are fed first, and yet he gives this Gentile woman what she asks.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [israel-and-the-church, not-cited-for-a-side]
+  - at: 7:24-30
+    theme: parenting
+    grade: supporting
+    quotes: ["She begged him that he would cast the demon out of her daughter"]
+    why: A mother comes to Jesus for her little daughter and will not leave without his help.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 7:31-37
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["Immediately his ears were opened, and the impediment of his tongue was released", "He makes even the deaf hear and the mute speak"]
+    why: Jesus takes a deaf man aside, opens his ears and frees his tongue, and the people are astonished at what he has done.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The deaf and dumb cured"}
+      - {id: mhc, locator: "7:33", sentence: "Ordinarily, he wrought his miracles publicly before all the people, to show that they would bear the strictest scrutiny and inspection; but this he did privately, to show that he did not seek his own glory, and to teach us to avoid every thing that savours of ostentation."}
+    search: miracles of jesus
+    question: god.jesus
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 7:31-37
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["They begged him to lay his hand on him"]
+    why: Friends bring a deaf man and beg Jesus to lay his hand on him, and Jesus heals him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [healing-promised-now, not-cited-for-a-side]
+not_about:
+  deity-of-christ: The word of God here is Moses' command, not a title of Jesus
+  guidance: The woman calls Jesus Lord; no one seeks direction
+  humble-exaltation: Pride is only named among evils; nothing on God lifting the humble
+  new-creation: The heart is shown as the source of evil; no new heart is promised
+  serious-illness-and-dying: The death named is a penalty in the law
+  studying-the-word: Tradition set over God's command, not how to study Scripture
+words_only: [adoption-as-gods-children, assurance-of-salvation, discipleship, do-not-lose-heart, empowered-by-the-spirit, forgiveness-of-sins, holy-spirit, honor-the-son, hope-in-despair, jesus-the-only-way, knowing-god, servanthood, sharing-your-faith, surrender-to-god, the-house-of-god, unanswered-prayer, walking-by-the-spirit, walking-in-the-light]
+torrey_no:
+  "Jews, The @3": Explains a custom of the time; Israel's future is not in view
+  "Jews, The @4": Explains a custom of the time; Israel's future is not in view
+  "Reproof @18": Jesus asks if they still do not understand; nothing on taking correction
+  "Pride @20": Pride is one item in a list; nothing on God lifting the humble
+  "Pride @21": Pride is one item in a list; nothing on God lifting the humble
+  "Pride @22": Pride is one item in a list; nothing on God lifting the humble

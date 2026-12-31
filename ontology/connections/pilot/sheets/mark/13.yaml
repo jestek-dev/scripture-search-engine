@@ -1,0 +1,367 @@
+book: Mark
+chapter: 13
+units:
+  - [1, 4, "Jesus foretells the temple's fall; four disciples ask when, and what sign"]
+  - [5, 8, "Do not be led astray or troubled by false claimants, wars and earthquakes; the end is not yet"]
+  - [9, 13, "Persecution for Christ's sake: witness before rulers, words from the Spirit, betrayal by family, endurance"]
+  - [14, 20, "Flee Judea when the abomination stands; unmatched oppression, shortened for the chosen"]
+  - [21, 23, "False christs and false prophets will work signs; do not believe them"]
+  - [24, 27, "The Son of Man comes in clouds with power and gathers his chosen"]
+  - [28, 31, "The fig tree: know that it is near; Christ's words will not pass away"]
+  - [32, 37, "No one but the Father knows the day; so watch, like servants awaiting their lord"]
+records:
+  - at: 13:1-2
+    theme: the-house-of-god
+    grade: supporting
+    quotes: ["There will not be left here one stone on another"]
+    why: A disciple admires the temple's great stones, and Jesus says that not one of them will be left on another.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:5-6
+    theme: false-prophets
+    grade: direct
+    quotes: ["Be careful that no one leads you astray"]
+    why: Jesus tells his disciples to take care, because many will come using his name and claiming to be him, and will lead many astray.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James, John and Andrew, who had asked for a sign
+    reach: "Jesus gives the warning to all in 13:37, \"What I tell you, I tell all\""
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "13:5", sentence: "They must take heed that they be not deceived by the seducers and imposters that should now shortly arise ( v. 5, 6 );"}
+    search: false teachers
+    question: god.false-teaching
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:7-8
+    theme: fear-not
+    grade: supporting
+    quotes: ["don’t be troubled"]
+    why: Jesus tells his disciples not to be troubled when they hear of wars, since such things must happen and are not yet the end.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James, John and Andrew, asking when the temple would fall
+    reach: "Jesus extends what he says here to all in 13:37"
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:9-13
+    theme: suffering-for-christ
+    grade: central
+    quotes: ["You will be hated by all men for my name’s sake", "he who endures to the end will be saved"]
+    why: Jesus warns his disciples that courts, rulers and their own families will turn on them because of him, and promises salvation to the one who endures.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    to: Peter, James, John and Andrew, and with them the first witnesses
+    reach: "Jesus says \"I tell all\" in 13:37, and 2 Timothy 3:12 says all who live godly in Christ will be persecuted"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "13:9", sentence: "They must take heed that they be not drawn away from Christ, and from their duty to him, by the sufferings they should meet with for Christ's sake."}
+    consulted: {jfb: "explains the courts of verse 9, and sends the reader to Matthew 10 for the rest"}
+    search: persecution
+    safe: no
+    unsafe_for: {abuse: "beatings and a family's violence, then praise for enduring: she may hear that she must stay"}
+    not_for: ["my family beats me"]
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:9-13
+    theme: do-not-lose-heart
+    grade: supporting
+    quotes: ["he who endures to the end will be saved"]
+    why: Jesus closes his warning of courts and hatred with a word to keep going to the end.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples who would be hated for his name
+    reach: "Jesus says \"I tell all\" in 13:37; it is said of enduring for his name"
+    polarity: supports
+    safe: no
+    unsafe_for: {abuse: "beatings and a family's violence, then praise for enduring: she may hear that she must stay"}
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:9-13
+    theme: salvation
+    grade: supporting
+    quotes: ["he who endures to the end will be saved"]
+    why: Jesus says that the disciple hated for his name who endures to the end will be saved.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples who would be hated for his name
+    reach: "Jesus says \"I tell all\" in 13:37; it is said of holding to him, not of earning salvation"
+    polarity: supports
+    safe: no
+    unsafe_for: {abuse: "beatings and a family's violence, then praise for enduring: she may hear that she must stay"}
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:12-13
+    theme: betrayal
+    grade: supporting
+    quotes: ["Brother will deliver up brother to death"]
+    why: Jesus foretells that brothers, parents and children will hand over their own kin to death because of his name.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:9-11
+    theme: boldness-in-witness
+    grade: direct
+    quotes: ["don’t be anxious beforehand", "say whatever will be given you in that hour"]
+    why: Jesus tells disciples who will stand trial for him not to be anxious about what to say, for the Holy Spirit will give them words.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples brought before councils, rulers and kings for his sake
+    reach: "Acts 4:8-13 shows it kept for Peter and John; Jesus says \"I tell all\" in 13:37"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "13:11", sentence: "Note, Those whom Christ calls out to be advocates for him, shall be furnished with full instructions: and when we are engaged in the service of Christ, we may depend upon the aids of the Spirit of Christ."}
+    consulted: {jfb: "agrees: not anxious over such public appearances for Christ"}
+    search: overcoming fear of evangelism
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:11
+    theme: holy-spirit
+    grade: direct
+    quotes: ["it is not you who speak, but the Holy Spirit"]
+    why: Jesus promises that when his disciples are handed over for him, the Holy Spirit himself will be the one speaking through them.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: disciples led away and handed over for his sake
+    reach: "Acts 4:8 shows it kept; it is a promise for witnesses on trial, not for every kind of speech"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Holy Spirit, the Teacher, The", point: "Teaches saints to answer persecutors."}
+    consulted: {mhc: "agrees that the Spirit gives the words"}
+    search: holy spirit
+    question: god.holy-spirit
+    safe: yes
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:11
+    theme: peace-of-god
+    grade: supporting
+    quotes: ["don’t be anxious beforehand"]
+    why: Jesus tells disciples facing trial for him not to be anxious over their words, because the Spirit will supply them.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: disciples led away and handed over for his sake
+    reach: "Acts 4:8 shows it kept for Peter; it speaks of trial for Christ, not every worry"
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:10
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["The Good News must first be preached to all the nations"]
+    why: Jesus says that before the end the Good News must be preached to every nation.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Gospel, The", point: "The Gentiles."}
+    consulted: {mhc: "agrees that persecution does not stop the gospel reaching the nations"}
+    search: evangelism
+    question: church.evangelism-and-missions
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:10
+    theme: nations-and-peoples
+    grade: supporting
+    quotes: ["must first be preached to all the nations"]
+    why: Jesus says that God's Good News is meant to be preached to all the nations.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:19
+    theme: creation
+    grade: supporting
+    quotes: ["the beginning of the creation which God created"]
+    why: Measuring how great the coming oppression will be, Jesus says in passing that God created the creation and that it had a beginning.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:19-20
+    theme: providence
+    grade: supporting
+    quotes: ["for the sake of the chosen ones, whom he picked out, he shortened the days"]
+    why: Jesus says the Lord has set a limit on the days of oppression, for the sake of those he chose.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:20
+    theme: election-and-predestination
+    grade: supporting
+    quotes: ["for the sake of the chosen ones, whom he picked out"]
+    why: Jesus says the Lord shortened the days of oppression for the sake of the chosen ones whom he picked out.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:21-23
+    theme: false-prophets
+    grade: central
+    quotes: ["false christs and false prophets will arise and will show signs and wonders"]
+    why: Jesus forewarns his disciples not to believe those who announce another Christ, even when false prophets back the claim with signs and wonders.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James, John and Andrew, with the chosen ones in view
+    reach: "Jesus gives the warning to all in 13:37, \"What I tell you, I tell all\""
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "13:22", sentence: "False Christs shall rise, and false prophets that shall preach them up; or such, as, though they pretend not to be Christs, set up for prophets, and undertake to foretel things to come, and they shall show signs and lying wonders; so early did the mystery of iniquity begin to work, 2 Thess. ii. 7 ."}
+    search: false prophets
+    question: god.false-teaching
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:21-23
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["will show signs and wonders, that they may lead astray"]
+    why: Jesus warns that false prophets too will show signs and wonders, so a sign alone does not prove who sent it.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:24-27
+    theme: day-of-the-lord
+    grade: supporting
+    quotes: ["the sun will be darkened, the moon will not give its light"]
+    why: Jesus describes the days of his coming with the darkened sun and moon by which the prophets described the day of the LORD.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:24-27
+    theme: second-coming
+    grade: central
+    quotes: ["they will see the Son of Man coming in clouds with great power and glory"]
+    why: Jesus says that he, the Son of Man, will be seen coming in clouds with great power and glory, and will gather his chosen ones from everywhere.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "13:26", sentence: "That this language finds its highest interpretation in the Second Personal Coming of Christ, is most certain."}
+    consulted: {mhc: "agrees that these verses point to the second coming"}
+    search: jesus is coming back
+    safe: yes
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:26-27
+    theme: angels
+    grade: supporting
+    quotes: ["he will send out his angels"]
+    why: Jesus says that at his coming he will send out his angels to gather his chosen ones.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:26-27
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["coming in clouds with great power and glory"]
+    why: Jesus says he will come with great power and glory and will command the angels.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:31
+    theme: power-of-gods-word
+    grade: central
+    quotes: ["Heaven and earth will pass away, but my words will not pass away"]
+    why: Jesus says that heaven and earth will pass away but his own words never will.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "13:31", sentence: "Heaven and earth shall pass away; but my words shall not pass away-- the strongest possible expression of the divine authority by which He spake; not as Moses or Paul might have said of their own inspiration, for such language would be unsuitable in any merely human mouth."}
+    consulted: {mhc: "agrees: none of these predictions will fail"}
+    search: my words will not pass away
+    question: god.the-bible
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:32-37
+    theme: second-coming
+    grade: central
+    quotes: ["of that day or that hour no one knows", "Watch therefore, for you don’t know when the lord of the house is coming"]
+    why: Jesus says that only the Father knows the day, so his servants must stay awake and ready for their lord's return.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James, John and Andrew
+    reach: "Jesus says it to everyone in 13:37, \"What I tell you, I tell all: Watch!\""
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Second Coming of Christ, The", point: "Should watch for.", other_points: ["Time of, unknown", "Suddenly."]}
+      - {id: mhc, locator: "13:35", sentence: "We ought to be always upon our watch, in expectation of his return, v. 35-37 ."}
+    search: the return of christ
+    safe: yes
+    label: ["held:end-times", not-cited-for-a-side]
+  - at: 13:32-37
+    theme: prayer
+    grade: supporting
+    quotes: ["Watch, keep alert, and pray"]
+    why: Jesus tells his disciples to pray as they keep watch, because they do not know when the time is.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James, John and Andrew
+    reach: "Jesus says it to everyone in 13:37"
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 13:34-37
+    theme: stewardship
+    grade: supporting
+    quotes: ["given authority to his servants, and to each one his work"]
+    why: In Jesus' parable the absent master leaves his house in his servants' charge, each with his own work, until he returns.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    label: ["held:end-times", not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  assurance-of-salvation: The chapter calls for endurance and watching; it does not tell anyone he is saved
+  divine-judgment: It foretells the temple's fall and an unknown day; it never says God is judging
+  freedom-from-bondage: "\"Watch and pray\" here is readiness for Christ's return, not escape from a habit"
+  gods-holy-name: "\"My name's sake\" says why disciples are hated, not why God acts"
+  guidance: No one is shown a way; the words shared are only "lord" and "will"
+  holiness: No call to be holy; the match is on "be" and "Holy Spirit"
+  kindness: "\"What kind of stones\" is about building stones, not kindness"
+  kingdom-of-heaven: "\"Kingdom against kingdom\" is war between nations, not God's Kingdom"
+  knowing-god: It is about not knowing the hour, not about knowing God
+  no-other-gospel: The Good News goes to all nations; no rival gospel is in view
+  parenting: Parents and children betray each other here; nothing is said of raising them
+  serious-illness-and-dying: Death here is by betrayal and execution for Christ, not by illness
+  work-and-diligence: The servant's work is the charge he keeps till his lord returns, not diligent labor
+words_only: [adoption-as-gods-children, deity-of-christ, deliverance, family-reconciliation, glory-of-god, god-reigns, grace-not-earned, honor-the-son, praying-for-leaders, repentance, revival-and-reformation, running-from-god, servant-of-the-lord, studying-the-word, surrender-to-god, the-breath-of-life, the-first-and-the-last, the-name-of-god, those-who-never-heard, trinity]
+torrey_no:
+  "Judgment, The @32": the unknown day is the Son of Man's coming; judgment is not named
+  "Judgment, The @33": the prayer and watching are for the Lord's return; judgment is not named

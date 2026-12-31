@@ -1,0 +1,330 @@
+book: Mark
+chapter: 8
+units:
+  - [1, 9, "Jesus has compassion on a hungry crowd and feeds four thousand from seven loaves"]
+  - [10, 13, "The Pharisees demand a sign from heaven, and he refuses it"]
+  - [14, 21, "The disciples worry about bread; Jesus asks why they still do not understand"]
+  - [22, 26, "A blind man at Bethsaida sees, in two touches"]
+  - [27, 30, "Peter answers Jesus' question: You are the Christ"]
+  - [31, 33, "Jesus foretells his death and rising, and rebukes Peter for opposing it"]
+  - [34, 38, "The terms of following: deny self, take the cross, lose life to save it"]
+records:
+  - at: 8:1-9
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["he took the seven loaves", "They ate and were filled"]
+    why: With seven loaves and a few small fish Jesus feeds about four thousand people, and seven baskets are left over.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "8:8", sentence: "The bounty of Christ is inexhaustible, and, to evidence that, Christ repeated this miracle, to show that he is still the same for the succour and supply of his people that attend upon him."}
+    consulted: {jfb: "shows it is a second miracle, distinct from the five thousand"}
+    search: miracles of jesus
+    question: god.jesus
+    safe: yes
+    names: ["feeding of the four thousand"]
+  - at: 8:1-9
+    theme: gods-provision
+    grade: direct
+    quotes: ["they have stayed with me now three days and have nothing to eat", "They ate and were filled"]
+    why: Jesus sees that people who stayed with him three days have no food left, and gives them enough before he sends them home.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "8:3", sentence: "Christ's time to act for the relief of his people, is, when things are brought to the last extremity; when they were ready to faint, Christ provided for them."}
+    consulted: {jfb: "they had not thought of provisions, but the Lord did"}
+    search: when resources run out
+    question: god.promises-and-provision
+    safe: yes
+    names: ["feeding of the four thousand"]
+  - at: 8:1-9
+    theme: mercy
+    grade: direct
+    quotes: ["I have compassion on the multitude"]
+    why: Jesus says he has compassion on the hungry crowd, will not send them home to faint on the road, and feeds them.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy of Christ, The", point: "Poor."}
+      - {id: jfb, locator: "8:2", sentence: "I have compassion on the multitude-- an expression of that deep emotion in the Redeemer's heart which always preceded some remarkable interposition for relief."}
+    search: mercy and compassion
+    question: god.jesus
+    safe: yes
+  - at: 8:6-7
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["Having given thanks, he broke them"]
+    why: Before he shares out seven loaves among a great crowd, Jesus gives thanks for them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:11-13
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Why does this generation seek a sign", "no sign will be given to this generation"]
+    why: Pharisees who have come to test him demand a sign from heaven, and Jesus, sighing deeply, refuses to give one on demand.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    to: the Pharisees who came to test him
+    reach: Said to that generation; it warns against demanding proof while refusing what God has shown.
+    polarity: warns
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "8:11", sentence: "They demanded of him a sign from heaven, as if the signs he gave them on earth, which were more familiar to them, and were more capable of being examined and enquired into, were not sufficient."}
+    consulted: {barnes: "no such sign as they asked, that is, from heaven"}
+    search: signs and wonders
+    safe: yes
+    not_for: ["god give me a sign"]
+  - at: 8:14-21
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["When I broke the five loaves among the five thousand", "Don’t you understand yet"]
+    why: Jesus asks his disciples to recall both feedings, and why they still do not understand what these should have shown them.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 8:14-21
+    theme: gods-provision
+    grade: supporting
+    quotes: ["Why do you reason that it’s because you have no bread"]
+    why: When the disciples fret over one loaf, Jesus points them back to the baskets left over when he fed thousands.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:14-21
+    theme: hardness-of-heart
+    grade: supporting
+    quotes: ["Is your heart still hardened"]
+    why: Jesus asks his own disciples whether their hearts are still hardened, since they saw the loaves and do not understand.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [election, not-cited-for-a-side]
+  - at: 8:17-21
+    theme: remembrance-and-memorials
+    grade: supporting
+    quotes: ["Having ears, don’t you hear? Don’t you remember"]
+    why: Jesus answers his disciples' worry by making them recall, number by number, what he did for the crowds.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:22-26
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["Then again he laid his hands on his eyes", "was restored, and saw everyone clearly"]
+    why: Jesus leads a blind man out of the village by the hand and touches him twice, until he sees everyone clearly.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The blind restored to sight"}
+      - {id: clarke, locator: "8:23", sentence: "It required a miracle to restore the sight, and this was done in consequence of Christ having laid his hands upon the blind man: it required no miracle to separate the eyelids, and, therefore, natural means only were employed - this was done by rubbing them with spittle; but whether by Christ, or by the blind man, is not absolutely certain."}
+    search: miracles of jesus
+    question: god.jesus
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 8:22-26
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["They brought a blind man to him and begged him to touch him"]
+    why: Friends bring a blind man and beg Jesus to touch him, and Jesus restores his sight, not all at once.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 8:27-30
+    theme: witness-testimony
+    grade: direct
+    quotes: ["But who do you say that I am", "You are the Christ"]
+    why: Jesus asks his disciples who they say he is, and Peter confesses that he is the Christ, not merely a prophet.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "8:29", sentence: "They prove that he is the true Messiah, the Son of God, and Saviour of the world: this the works he did witnessed concerning him; and this his disciples, who were the eye-witnesses of those works, here profess their belief of; which cannot but be a satisfaction to us in making the same inference from them."}
+    consulted: {clarke: "notes only that some copies add Son of the living God"}
+    search: messiah
+    question: god.jesus
+    names: ["peters confession"]
+  - at: 8:31-33
+    theme: the-cross
+    grade: direct
+    quotes: ["the Son of Man must suffer many things", "be killed, and after three days rise again"]
+    why: Jesus teaches openly that he must suffer, be rejected, be killed and rise, and calls Peter's refusal of it the mind of men, not of God.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: his disciples
+    reach: He tells them what will happen to him; the gospel later says it was for our sins, 1 Corinthians 15:3.
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "8:31", sentence: "Now that the disciples are convinced that Jesus is the Christ, they may bear to hear of his sufferings, which Christ now begins to give them notice of, v. 31 ."}
+    consulted: {clarke: "his sufferings were certain and necessary"}
+    search: the cross
+    question: god.jesus
+    safe: yes
+  - at: 8:31-33
+    theme: resurrection
+    grade: supporting
+    quotes: ["be killed, and after three days rise again"]
+    why: Before it happens Jesus tells his disciples that he will be killed and after three days rise again.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:31-33
+    theme: satan
+    grade: supporting
+    quotes: ["Get behind me, Satan! For you have in mind not the things of God, but the things of men"]
+    why: When Peter would turn him from the cross, Jesus answers him as "Satan", for he speaks against what God intends.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:34-38
+    theme: discipleship
+    grade: central
+    quotes: ["Whoever wants to come after me, let him deny himself, and take up his cross, and follow me", "whoever will lose his life for my sake and the sake of the Good News will save it"]
+    why: Jesus tells the whole crowd what following him costs, and why no gain in this world is worth refusing it.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitude, together with his disciples
+    reach: He says it to "whoever wants to come after me".
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "8:34", sentence: "These miracles of Christ should engage us all to follow him, whatever it cost us, not only as they were confirmations of his mission, but as they were explications of his design, and the tendency of that grace which he came to bring; plainly intimating that by his Spirit he would do that for our blind, deaf, lame, leprous, diseased, possessed souls, which he did for the bodies of those many who in those distresses applied themselves to him."}
+    consulted: {clarke: "the cross means bold profession and readiness to suffer"}
+    search: cost of discipleship
+    question: walk.obedience
+    not_for: ["want to die", "my husband beats me"]
+  - at: 8:34-37
+    theme: surrender-to-god
+    grade: central
+    quotes: ["let him deny himself, and take up his cross, and follow me"]
+    why: Jesus asks anyone who would follow him to let go of his claim on his own life, and promises that life lost for him is saved.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitude, together with his disciples
+    reach: He says it to "whoever wants to come after me".
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devotedness to God", point: "Self-denial.", other_points: ["Bearing the cross."]}
+    consulted: {clarke: "the cross means bold profession and readiness to suffer"}
+    search: take up your cross
+    question: walk.obedience
+    safe: "no"
+    unsafe_for: {abuse: "deny yourself and take up your cross has been used to keep people under a violent spouse", suicide-and-self-harm: "one who wants to die may read losing his life as something Christ asks"}
+  - at: 8:34-38
+    theme: suffering-for-christ
+    grade: direct
+    quotes: ["whoever will lose his life for my sake and the sake of the Good News will save it"]
+    why: Jesus calls his followers to carry a cross and be ready to lose life itself for him and the Good News, and not to be ashamed of him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: the multitude, together with his disciples
+    reach: He says it to "whoever wants to come after me".
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "8:34", sentence: "Christ requires the same condition; but, instead of the yoke of the law, he brings in his own doctrine, which he calls his yoke, Mat 11:29 : and his cross, the taking up of which not only implies a bold profession of Christ crucified, but also a cheerful submitting to all the sufferings and persecutions to which he might be exposed, and even to death itself."}
+    search: suffering for christ
+    question: hardship.trials
+    safe: "no"
+    unsafe_for: {abuse: "a cross to carry has been used to tell people to bear violence at home", suicide-and-self-harm: "one who wants to die may read losing his life as something Christ asks"}
+  - at: 8:35-38
+    theme: boldness-in-witness
+    grade: supporting
+    quotes: ["For whoever will be ashamed of me and of my words in this adulterous and sinful generation"]
+    why: Jesus warns against being ashamed of him and his words before a hostile generation, whatever it costs.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 8:36-37
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["For what does it profit a man to gain the whole world and forfeit his life"]
+    why: Jesus asks what use it is to gain everything in the world at the price of one's own life.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 8:36-37
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["For what does it profit a man to gain the whole world and forfeit his life"]
+    why: Jesus sets the whole world on one side and a person's life on the other, and says the world is not worth it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: "8:38"
+    theme: second-coming
+    grade: supporting
+    quotes: ["when he comes in his Father’s glory with the holy angels"]
+    why: Jesus speaks of the day he will come in his Father's glory, and of being ashamed then of those now ashamed of him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+    label: [millennial-views, not-cited-for-a-side]
+  - at: "8:38"
+    theme: angels
+    grade: supporting
+    quotes: ["when he comes in his Father’s glory with the holy angels"]
+    why: Jesus says that the holy angels will be with him when he comes in his Father's glory.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  blessing: He blesses fish before a meal; what being blessed means is not taught
+  false-prophets: Mark leaves the yeast unexplained; no test of teachers is given
+  fasting: The crowd is hungry because food ran out, not keeping a fast
+  holiness: Only the angels are called holy
+  jesus-the-only-way: On the way is a road to villages; other faiths are not discussed
+  near-to-the-brokenhearted: The crowd is hungry, not brokenhearted
+  resisting-the-devil: A rebuke to Peter; nobody is told to resist the devil
+  shame: Being ashamed of Christ, not a person carrying shame
+  sharing-your-faith: Losing life for the Good News, not how to tell it
+words_only: [deity-of-christ, do-not-lose-heart, glory-of-god, god-looks-at-the-heart, god-sees-my-suffering, holy-spirit, hope-in-despair, i-am-sayings, obedience-to-the-word, salvation, seeking-god, servanthood, sojourners-and-strangers, studying-the-word, suffering-of-the-righteous, testing, the-house-of-god, trinity, walking-by-the-spirit, walking-in-the-light]
+torrey_no:
+  "Jews, The @15": Names two parties of the time; Israel's future is not in view
+  "Reproof @17": Jesus questions his disciples; nothing on how to take correction
+  "Gospel, The @35": Life lost for the gospel; its content and telling are not taught
+proposals:
+  - "The list has no theme for who Jesus is as the Christ, the Messiah confessed (Mark 8:27-30; Matthew 16:13-20; John 11:27); witness-testimony is the nearest."

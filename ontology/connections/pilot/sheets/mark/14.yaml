@@ -1,0 +1,448 @@
+book: Mark
+chapter: 14
+units:
+  - [1, 2, "The chief priests and scribes look for a way to seize Jesus secretly and kill him"]
+  - [3, 9, "A woman pours costly ointment on Jesus; he defends her good work and promises it will be remembered"]
+  - [10, 11, "Judas, one of the twelve, offers to hand Jesus over, and is promised money"]
+  - [12, 16, "Two disciples prepare the Passover in the upper room, as Jesus had told them"]
+  - [17, 21, "At the table Jesus says one of the twelve will betray him, and pronounces woe"]
+  - [22, 26, "Jesus gives the bread and the cup, his body and covenant blood; they sing a hymn"]
+  - [27, 31, "Jesus foretells their scattering, his rising and Peter's denial; Peter insists he will not"]
+  - [32, 42, "Gethsemane: Jesus in sorrow prays for the cup to pass and yields; the disciples sleep"]
+  - [43, 52, "Judas betrays Jesus with a kiss; he is seized, and all his followers flee"]
+  - [53, 65, "Before the council: false witnesses, Jesus' confession that he is the Christ, condemnation and mockery"]
+  - [66, 72, "Peter denies Jesus three times, remembers his words, and weeps"]
+records:
+  - at: 14:3-9
+    theme: honor-the-son
+    grade: direct
+    quotes: ["She has done a good work for me", "She has anointed my body beforehand for the burying"]
+    why: A woman pours very costly ointment on Jesus, and he receives the honour, defends her against her critics and promises that it will be told everywhere.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:3", sentence: "This was an extraordinary piece of respect paid him by a good woman that thought nothing too good to bestow upon Christ, and to do him honour."}
+    consulted: {jfb: "speaks of her love to Christ, poured out at so much cost"}
+    search: honor the son
+    names: ["anointing at bethany"]
+  - at: 14:3-9
+    theme: worship
+    grade: supporting
+    quotes: ["She broke the jar and poured it over his head"]
+    why: A woman gives Jesus something very costly, and he calls what others named waste a good work done for him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:3-9
+    theme: good-works
+    grade: supporting
+    quotes: ["She has done a good work for me", "She has done what she could"]
+    why: Jesus calls the woman's costly gift to him a good work, and says that she did what she could.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:3-9
+    theme: death-and-burial
+    grade: supporting
+    quotes: ["She has anointed my body beforehand for the burying"]
+    why: Jesus says that the ointment poured on him has anointed his body beforehand for burial.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:9
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["wherever this Good News may be preached throughout the whole world"]
+    why: Promising that the woman's deed will be told, Jesus takes it that the Good News will be preached throughout the whole world.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: those at table in Bethany, about the woman
+    reach: "the promise is hers; Matthew 28:19-20 gives the charge to preach"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:10-11
+    theme: betrayal
+    grade: direct
+    quotes: ["Judas Iscariot, who was one of the twelve, went away to the chief priests, that he might deliver him to them"]
+    why: Judas, one of the twelve, goes to the chief priests to hand Jesus over, and looks for his chance once they promise him money.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:10", sentence: "Judas, his disguised enemy, contracted with them for the betraying of him, v. 10, 11 ."}
+    search: who betrayed jesus
+    safe: yes
+  - at: 14:12-16
+    theme: passover
+    grade: direct
+    quotes: ["when they sacrificed the Passover", "they prepared the Passover"]
+    why: On the day the Passover was sacrificed, Jesus sends two disciples to prepare the meal, and they find everything as he had said.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:12", sentence: "It was on the first day of that feast, which (taking in all the eight days of the feast) was called, The feast of unleavened bread, even that day when they killed the passover, v. 12 ."}
+    search: passover in the bible
+  - at: 14:17-21
+    theme: betrayal
+    grade: central
+    quotes: ["one of you will betray me—he who eats with me"]
+    why: At the Passover table Jesus tells the twelve that one who eats with him will betray him, and pronounces woe on that man.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:18", sentence: "They were pleasing themselves with the society one of another, but Christ casts a damp upon the joy of that, by telling them, One of you that eateth with me shall betray me, v. 18 ."}
+    search: betrayal in the bible
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "\"better for that man if he had not been born\" can be heard as said of the reader"
+      spiritual-despair: "one who believes he has betrayed Christ may read the woe as his own sentence"
+  - at: 14:22-25
+    theme: lords-supper
+    grade: central
+    quotes: ["Take, eat. This is my body", "This is my blood of the new covenant, which is poured out for many"]
+    why: At his last Passover Jesus gives his disciples bread and a cup, naming them his body and his blood of the new covenant.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve at the Passover table
+    reach: "1 Corinthians 11:23-26 hands it on to the church, until he comes"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:22", sentence: "It was instituted to be a ratification of the covenant made with us in him, and a sign of the conveyance of those benefits to us, which were purchased for us by his death; and therefore he broke the bread to them ( v. 22 ), and said, Take, eat of it: he gave the cup to them, and ordered them to drink of it, v. 23 ."}
+    search: the lords supper
+    question: church.lords-supper
+    names: ["last supper"]
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+  - at: 14:22-24
+    theme: the-cross
+    grade: direct
+    quotes: ["my blood of the new covenant, which is poured out for many"]
+    why: On the night before he dies Jesus says that his blood is poured out for many.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:24", sentence: "How comfortable is this to poor repenting sinners, that the blood of Christ is shed for many!"}
+    search: the blood of jesus
+    question: god.jesus
+    safe: yes
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+  - at: 14:23-24
+    theme: covenant
+    grade: direct
+    quotes: ["This is my blood of the new covenant"]
+    why: Jesus gives his disciples the cup and names his poured-out blood the blood of the new covenant.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:24", sentence: "It is called the blood of the New Testament; for the covenant of grace became a testament, and of force by the death of Christ, the testator, Heb. ix. 16 ."}
+    search: the new covenant
+    label: [covenant-continuity, not-cited-for-a-side]
+  - at: 14:22-23
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["when he had given thanks, he gave to them"]
+    why: On the night of his betrayal Jesus gives thanks before he hands the cup to his disciples.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:25
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["until that day when I drink it anew in God’s Kingdom"]
+    why: Jesus looks past his death to the day when he will drink the fruit of the vine anew in God's Kingdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve at the Passover table
+    reach: "Matthew 26:29 says he will drink it with his disciples; Luke 13:29 widens the table to many"
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:26
+    theme: praise
+    grade: supporting
+    quotes: ["When they had sung a hymn"]
+    why: Jesus and his disciples sing a hymn together before they go out to the Mount of Olives on the night of his arrest.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:27-28
+    theme: shepherds-and-the-flock
+    grade: supporting
+    quotes: ["I will strike the shepherd, and the sheep will be scattered"]
+    why: Jesus takes Zechariah's struck shepherd as himself and the scattered sheep as his disciples, and promises to go before them again.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:27-28
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["for it is written, ‘I will strike the shepherd, and the sheep will be scattered.’"]
+    why: Jesus quotes Zechariah 13:7 of himself and of his disciples on the night he is struck.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:27-28
+    theme: resurrection
+    grade: supporting
+    quotes: ["after I am raised up, I will go before you into Galilee"]
+    why: Before his arrest Jesus tells the disciples who will desert him that he will be raised and will go ahead of them to Galilee.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the eleven who would stumble that night
+    reach: "said to them; Mark 16:7 shows it kept"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:32-42
+    theme: prayer
+    grade: central
+    quotes: ["Watch and pray, that you may not enter into temptation", "Again he went away and prayed, saying the same words"]
+    why: In deep sorrow Jesus prays to his Father three times, and tells his sleeping disciples to watch and pray so that they do not enter into temptation.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    to: Peter, James and John
+    reach: "Hebrews 5:7 holds up Christ's prayers with tears; Ephesians 6:18 tells all believers to be watchful and pray"
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:35", sentence: "It was but a little before this, that in prayer he lifted up his eyes ( John xvii. 1 ); but here, being in an agony, he fell upon his face, accommodating himself to his present humiliation, and teaching us thus to abase ourselves before God; it becomes us to be low, when we come into the presence of the Most High."}
+    consulted: {clarke: "explains \"Abba, Father\" as the Son's submission and affection"}
+    search: prayer
+    question: walk.prayer
+    names: ["gethsemane"]
+    safe: yes
+  - at: 14:32-36
+    theme: surrender-to-god
+    grade: central
+    quotes: ["However, not what I desire, but what you desire"]
+    why: Sorrowful even to death, Jesus asks his Father to remove the cup, and yields himself to what the Father desires.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:36", sentence: "Note, Even that which we cannot expect to be done for us, we ought yet to believe that God is able to do: and when we submit to his will, and refer ourselves to his wisdom and mercy, it must be with a believing acknowledgment of his power, that all things are possible to him."}
+    consulted: {clarke: "agrees: the words show his complete submission to his Father's will"}
+    search: surrender to god
+    safe: yes
+    not_for: ["should i stay with a husband who hits me"]
+  - at: 14:35-36
+    theme: asking-in-gods-will
+    grade: direct
+    quotes: ["all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire"]
+    why: Jesus asks plainly for what he wants, trusts that his Father is able to do it, and leaves the answer to his Father's will.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:36", sentence: "Note, Even that which we cannot expect to be done for us, we ought yet to believe that God is able to do: and when we submit to his will, and refer ourselves to his wisdom and mercy, it must be with a believing acknowledgment of his power, that all things are possible to him."}
+    search: name it and claim it
+    question: walk.prayer
+    safe: yes
+  - at: 14:35-41
+    theme: unanswered-prayer
+    grade: supporting
+    quotes: ["Please remove this cup from me", "The hour has come"]
+    why: Jesus asks three times for the hour to pass from him, and the hour comes all the same.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:32-36
+    theme: serious-illness-and-dying
+    grade: supporting
+    quotes: ["My soul is exceedingly sorrowful, even to death"]
+    why: Facing his own death, Jesus is greatly troubled, says so to his friends, and pours it out to his Father.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    because: not-the-main-subject
+  - at: 14:37-38
+    theme: freedom-from-bondage
+    grade: supporting
+    quotes: ["The spirit indeed is willing, but the flesh is weak"]
+    why: Jesus tells disciples who are willing but weak to watch and pray, so that they do not enter into temptation.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James and John
+    reach: "Galatians 5:16-17 speaks to all believers of flesh and Spirit at odds; Mark's scene is not about addiction"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:43-46
+    theme: betrayal
+    grade: central
+    quotes: ["he who betrayed him had given them a sign"]
+    why: Judas, one of the twelve, leads an armed crowd to Jesus and marks him out for arrest with a kiss.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:45", sentence: "Judas betrayed him with a kiss; abusing the freedom Christ used to allow his disciples of kissing his cheek at their return when they had been any time absent."}
+    search: judas betrays jesus
+    names: ["arrest of jesus"]
+    safe: yes
+  - at: 14:48-50
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["this is so that the Scriptures might be fulfilled"]
+    why: Jesus tells those who arrest him that it is happening so that the Scriptures might be fulfilled.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:48-50
+    theme: loneliness
+    grade: supporting
+    quotes: ["They all left him, and fled"]
+    why: When Jesus is seized, every one of his friends leaves him and runs away.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    because: not-the-main-subject
+  - at: 14:53-65
+    theme: justice-and-oppression
+    grade: supporting
+    quotes: ["sought witnesses against Jesus to put him to death, and found none"]
+    why: The council looks for evidence that will let it put Jesus to death, finds none that agrees, and condemns him all the same.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    names: ["jesus before the high priest"]
+    because: not-the-main-subject
+  - at: 14:55-59
+    theme: slander-and-false-accusation
+    grade: direct
+    quotes: ["many gave false testimony against him, and their testimony didn’t agree with each other"]
+    why: Many give false testimony against Jesus before the council, and even so their accounts do not agree.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:55", sentence: "Great diligence was used to procure, for love or money, false witnesses against Christ."}
+    consulted: {jfb: "agrees, and hears the psalmist's complaint of false witnesses in it"}
+    search: falsely accused
+    safe: yes
+  - at: 14:61-62
+    theme: deity-of-christ
+    grade: central
+    quotes: ["I am. You will see the Son of Man sitting at the right hand of Power"]
+    why: Asked under trial whether he is the Christ, the Son of God, Jesus says "I am", and that he will sit at God's right hand.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:61", sentence: "He asked, Art thou the Son of the Blessed? that is the Son of God? for, as Dr. Hammond observes, the Jews, when they named God, generally added, blessed for ever; and thence the Blessed is the title of God, a peculiar title, and applied to Christ, Rom. ix. 5 ."}
+    consulted: {jfb: "agrees: he confesses that he is the Messiah and the Son of the Blessed One"}
+    search: is jesus god
+    question: god.jesus
+  - at: 14:61-62
+    theme: ascension
+    grade: supporting
+    quotes: ["the Son of Man sitting at the right hand of Power"]
+    why: Jesus tells the council that they will see him seated at the right hand of Power.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:61-62
+    theme: second-coming
+    grade: supporting
+    quotes: ["coming with the clouds of the sky"]
+    why: Jesus tells the council that they will see the Son of Man coming with the clouds of the sky.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 14:61-62
+    theme: witness-testimony
+    grade: supporting
+    quotes: ["I am. You will see the Son of Man"]
+    why: When the false witnesses have failed, Jesus himself testifies before the high priest that he is the Christ.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:66-72
+    theme: repentance
+    grade: supporting
+    quotes: ["When he thought about that, he wept"]
+    why: After denying Jesus three times Peter remembers what Jesus had said to him, and weeps.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: ["peters denial"]
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  adoption-as-gods-children: "\"Abba, Father\" is the Son's own prayer; believers' adoption is not spoken of"
+  betrayal-and-marriage-crisis: Judas betrays his teacher, not a spouse; the theme betrayal carries these verses
+  blessing: Bread is blessed, and "the Blessed" is God; blessing itself is not taught
+  bondservants-and-masters: The high priest's servants only strike or question; nothing is taught about slavery
+  contentment: Judas is promised money; the text does not speak of his desire or of contentment
+  gathering-together: "\"Build\" is said of a temple by false witnesses, not of building one another up"
+  grumbling-and-complaining: The disciples scold a woman; it is not complaint against God or his leaders
+  priesthood: The high priest presides as a judge; nothing is said of what priests are for
+  rest-for-the-weary: "\"Take your rest\" is said to men who failed to watch, not to the weary"
+  salvation: "\"Not been born\" is said of the betrayer; new birth is not in view"
+  work-and-diligence: The "good work" is an act of devotion, not labour
+link_enough:
+  temptation: Peter's denial is told as a fall; temptation is taught only in verse 38
+words_only: [courage, creation, discipleship, do-not-lose-heart, false-prophets, giving-an-answer, gods-provision, good-news-for-the-poor, holy-spirit, hope-in-despair, idolatry, light-and-darkness, mortality, no-other-god, obedience-to-the-word, peace-of-god, power-of-gods-word, putting-god-first, refuge-in-trouble, resurrection-of-the-dead, sabbath-rest, seeking-god, sexual-purity, studying-the-word, the-breath-of-life, the-lords-anointed, thought-life, unity-of-the-church, walking-by-the-spirit, watchman-and-warning]
+torrey_no:
+  "Deceit @1": the priests' cunning is told as part of the plot; truthfulness is not taught
+  "Murmuring @4": the disciples murmur at a woman, not against God or his leaders
+  "Murmuring @5": the disciples murmur at a woman, not against God or his leaders
+  "Titles and Names of Christ @61": the high priest's title for Christ, not an "I am" saying in John
+  "Prophecies Respecting Christ @65": Mark tells of the spitting and blows; he cites no prophecy here
+  "Servants @65": these officers strike Jesus; nothing is taught about servants and masters
+  "Temptation @67": Peter's fear and denial are told; the verses do not speak of temptation
+  "Language @70": Peter's Galilean accent only gives him away
+proposals:
+  - "A theme for self-confidence and pride before a fall is lacking: 14:27-31 with 14:66-72 (Peter's \"yet I will not\") would be its plainest Gospel passage; the questions list has character.pride-and-humility and no theme answers it."
+  - "A theme for caring for the poor is lacking: 14:7, \"whenever you want to, you can do them good\", is said to people who used the poor as an argument, and must not be shown as an excuse for neglect."
+  - "The hold on suicide searches at 14:21 should reach every range that contains the verse, and searches for despair too, not suicide alone."
+  - "Speakers: Peter at 14:29-31 (corrected by 14:30 and by what follows), the false witnesses at 14:57-58 (corrected) and the high priest at 14:61-64 (opponent) are not on the list."

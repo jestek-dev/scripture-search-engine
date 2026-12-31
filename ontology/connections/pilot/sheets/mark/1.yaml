@@ -1,0 +1,439 @@
+book: Mark
+chapter: 1
+units:
+  - [1, 8, "The good news begins as the prophets wrote: John baptizes and points to one mightier than he"]
+  - [9, 11, "Jesus is baptized; the Spirit descends and the Father calls him his beloved Son"]
+  - [12, 13, "The Spirit drives Jesus into the wilderness, where Satan tempts him and angels serve him"]
+  - [14, 15, "Jesus announces God's Kingdom: repent, and believe in the Good News"]
+  - [16, 20, "Jesus calls four fishermen, and at once they leave all and follow"]
+  - [21, 28, "Jesus teaches with authority and commands an unclean spirit out of a man"]
+  - [29, 34, "Jesus heals Simon's mother-in-law, then the city's sick and demon-possessed"]
+  - [35, 39, "Jesus prays alone before dawn, then goes on to preach in other towns"]
+  - [40, 45, "Jesus, moved with compassion, touches a leper and makes him clean"]
+records:
+  - at: 1:2-8
+    theme: witness-testimony
+    grade: central
+    quotes: ["After me comes he who is mightier than I", "the voice of one crying in the wilderness"]
+    why: The prophets' voice in the wilderness is John, who prepares the Lord's way and tells the crowds that one mightier than he is coming, who will baptize in the Holy Spirit.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:2", sentence: "Christ himself had taken notice of this, and applied it to John ( Matt. xi. 10 ), who was God's messenger, sent to prepare Christ's way."}
+    consulted: {barnes: "only names the two prophets, Malachi 3:1 and Isaiah 40:3"}
+    search: testimony of john the baptist
+    names: ["john the baptist"]
+  - at: 1:1-3
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["As it is written in the prophets", "Make ready the way of the Lord!"]
+    why: Mark opens the good news of Jesus Christ by quoting Malachi 3:1 and Isaiah 40:3, the promised messenger and the voice that readies the Lord's way.
+    speakers: [narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:1", sentence: "Quotations are here borrowed from two prophecies—that of Isaiah, which was the longest, and that of Malachi, which was the latest (and there were above three hundred years between them), both of whom spoke to the same purport concerning the beginning of the gospel of Jesus Christ, in the ministry of John. 1."}
+    consulted: {clarke: "discusses the reading 'Isaiah the prophet' for 'the prophets'"}
+    search: old testament prophecies about christ
+  - at: 1:1-3
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Jesus Christ, the Son of God"]
+    why: Mark names Jesus the Son of God and says the way Isaiah saw prepared for the LORD is the way prepared for him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Christ is God, point: "As Jehovah, the Messenger of the covenant"}
+      - {id: clarke, locator: "1:1", sentence: "Son of God - To point out his Divine origin; and thus glancing at his miraculous conception."}
+    search: deity of christ
+  - at: 1:4-5
+    theme: baptism
+    grade: central
+    quotes: ["preaching the baptism of repentance for forgiveness of sins"]
+    why: John preaches and gives a baptism of repentance, and the people are baptized in the Jordan confessing their sins, before Jesus begins his work.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:4", sentence: "And, lastly, All those who received his doctrine, and submitted to his institution, he baptized with water, as the manner of the Jews was to admit proselytes, in token of their cleansing themselves by repentance and reformation (which were the duties required), and of God's cleansing them both by remission and by sanctification, which were the blessings promised."}
+    consulted: {clarke: "calls baptism the type or pledge of the forgiveness that repentance prepares for"}
+    search: baptism
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 1:4-5
+    theme: repentance
+    grade: direct
+    quotes: ["the baptism of repentance for forgiveness of sins", "confessing their sins"]
+    why: John calls the people to a baptism of repentance, and they come to him openly confessing their sins.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:4", sentence: "He preached repentance, in order to it; he told people that there must be a renovation of their hearts and a reformation of their lives, that they must forsake their sins and turn to God, and upon those terms and no other, their sins should be forgiven."}
+    search: turn from sin
+    safe: yes
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 1:4-5
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["repentance for forgiveness of sins"]
+    why: Forgiveness of sins is what John's baptism of repentance looks toward, and those who come confess their sins.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:7-8
+    theme: holy-spirit
+    grade: direct
+    quotes: ["he will baptize you in the Holy Spirit"]
+    why: John says his own baptism is only in water, but the mightier one who comes after him will baptize in the Holy Spirit.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: the crowds from Judea and Jerusalem who came to John
+    reach: "The risen Christ repeats it to his disciples (Acts 1:5), and Paul says it of all believers (1 Corinthians 12:13)"
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "1:8", sentence: "It is he only who can communicate the Holy Spirit; and water baptism is nothing, but as it points out, and leads to, the baptism of the Holy Ghost."}
+    consulted: {barnes: "lists Joel 2:28, Acts 1:5 and 1 Corinthians 12:13 for the words"}
+    search: baptized in the holy spirit
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 1:9-11
+    theme: witness-testimony
+    grade: direct
+    quotes: ["You are my beloved Son, in whom I am well pleased."]
+    why: As Jesus comes up from the Jordan, God himself says from heaven who he is, his beloved Son.
+    speakers: [god, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:9", sentence: "See how honourably God owned him, when he submitted to John's baptism."}
+    search: witnesses to jesus
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    names: ["baptism of jesus"]
+  - at: 1:9-11
+    theme: baptism
+    grade: direct
+    quotes: ["was baptized by John in the Jordan"]
+    why: Jesus himself comes from Nazareth and is baptized by John, and there the Spirit descends and the Father speaks.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:9", sentence: "See how humbly he owned God, by coming to be baptized of John; and thus it became him to fulfil all righteousness."}
+    consulted: {clarke: "sends the reader to his note on Matthew 3"}
+    search: baptism
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    names: ["baptism of jesus"]
+  - at: 1:9-11
+    theme: trinity
+    grade: supporting
+    quotes: ["the Spirit descending on him like a dove", "You are my beloved Son"]
+    why: The Son stands in the Jordan, the Spirit comes down on him, and the Father speaks from heaven, all three in one scene.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: no-source-central
+  - at: 1:9-11
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["You are my beloved Son"]
+    why: The Father calls Jesus his beloved Son from the opened heavens; what that Sonship is, the scene does not explain.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:9-11
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["the Spirit descending on him like a dove"]
+    why: The Spirit comes down on Jesus at his baptism, before his public work begins.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:12-13
+    theme: angels
+    grade: supporting
+    quotes: ["and the angels were serving him"]
+    why: Angels serve Jesus in the wilderness, where he is alone among wild animals and tempted by Satan.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: ["temptation of jesus"]
+    because: not-the-main-subject
+  - at: 1:12-13
+    theme: resisting-the-devil
+    grade: supporting
+    quotes: ["in the wilderness forty days, tempted by Satan"]
+    why: Satan is named as the one who tempts Jesus for forty days; Mark does not tell how Jesus answered him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:14-15
+    theme: repentance
+    grade: central
+    quotes: ["Repent, and believe in the Good News."]
+    why: Jesus' first preaching in Mark announces that God's Kingdom is near and calls his hearers to repent and believe.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the people of Galilee, at the start of Jesus' preaching
+    reach: "The apostles carry the same call to all people everywhere (Acts 17:30, 20:21)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "By Christ.", other_points: ["Faith."]}
+      - {id: mhc, locator: "1:14", sentence: "Thus the preaching of the gospel began, and thus it continues; still the call is, Repent, and believe, and live a life of repentance and a life of faith."}
+    search: repentance
+    question: god.how-to-be-saved
+    safe: yes
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 1:14-15
+    theme: faith
+    grade: direct
+    quotes: ["believe in the Good News"]
+    why: Jesus asks for belief in the good news he announces, joined with repentance.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the people of Galilee, at the start of Jesus' preaching
+    reach: "The apostles preach the same faith to Jews and Greeks (Acts 20:21)"
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Faith, point: "The gospel.", other_points: ["Accompanied by repentance."]}
+      - {id: mhc, locator: "1:14", sentence: "By repentance we must lament and forsake our sins, and by faith we must receive the forgiveness of them."}
+    search: what is faith
+    safe: yes
+  - at: 1:14-15
+    theme: salvation
+    grade: supporting
+    quotes: ["Repent, and believe in the Good News."]
+    why: Jesus tells his hearers how to receive the good news of God's Kingdom, by repenting and believing; the word used is Kingdom, not salvation.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the people of Galilee, at the start of Jesus' preaching
+    reach: "Paul gives the same two as his message to all (Acts 20:21)"
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:16-20
+    theme: discipleship
+    grade: central
+    quotes: ["Come after me, and I will make you into fishers for men."]
+    why: Jesus calls two pairs of brothers from their nets, and at once they leave work, boat and father to go after him.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:16", sentence: "Those whom Christ called, must leave all, to follow him; and by his grace he inclines them to do so."}
+    search: follow jesus
+    names: ["calling of the disciples"]
+  - at: 1:16-20
+    theme: surrender-to-god
+    grade: supporting
+    quotes: ["Immediately they left their nets, and followed him."]
+    why: Four men give up their nets, boat and family trade when Jesus calls; it is their act, not a rule laid on all.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:16-20
+    theme: gods-surprising-choice
+    grade: supporting
+    quotes: ["for they were fishermen"]
+    why: The first men Jesus calls are fishermen at work with their nets, not teachers or men of rank.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:16-18
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["I will make you into fishers for men"]
+    why: Jesus promises Simon and Andrew that he will make them people who gather others.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: Simon and Andrew, called to be with Jesus and later sent
+    reach: A word to two apostles; others share the work through the commission to make disciples (Matthew 28:19-20)
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:21-28
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["For with authority he commands even the unclean spirits, and they obey him!"]
+    why: The people already marvel at Jesus' teaching, and when an unclean spirit obeys his word they see the same authority in it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+      - {id: mhc, locator: "1:23", sentence: "As soon as Christ began to preach, he began to work miracles for the confirmation of his doctrine; and they were such as intimated the design and tendency of his doctrine, which were to conquer Satan, and cure sick souls."}
+    search: miracles of jesus
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 1:29-31
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["He came and took her by the hand and raised her up."]
+    why: They tell Jesus that Simon's mother-in-law is sick, and he takes her hand and the fever leaves her.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:29", sentence: "He cured his mother-in-law, who was sick."}
+    consulted: {jfb: "notes how complete and immediate the cure was"}
+    search: healing for the sick
+    safe: yes
+    not_for: ["why has god not healed me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+    names: [{name: "jesus heals peters mother in law", proposed: true}]
+  - at: 1:29-31
+    theme: servanthood
+    grade: supporting
+    quotes: ["and she served them"]
+    why: Raised from her fever, Simon's mother-in-law at once serves Jesus and those with him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:32-34
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["He healed many who were sick with various diseases"]
+    why: At sunset the whole city brings its sick to the door where Jesus is, and he heals many of them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:32", sentence: "Nor was it some one particular disease, that Christ set up for the cure of, but he healed those that were sick of divers diseases, for his word was a panpharmacon—a salve for every sore."}
+    search: healing for the sick
+    safe: yes
+    not_for: ["why has god not healed me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 1:32-34
+    theme: deliverance-from-demons
+    grade: direct
+    quotes: ["cast out many demons"]
+    why: Those possessed by demons are brought with the sick, and Jesus casts out many demons and forbids them to speak.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Many and divers diseases healed"}
+      - {id: mhc, locator: "1:32", sentence: "And that miracle particularly which he wrought in the synagogue, he repeated in the house at night; for he cast out many devils, and suffered not the devils to speak, for he made them know who he was, and that silenced them."}
+    search: casting out demons
+    safe: yes
+  - at: 1:32-34
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["healed many who were sick with various diseases"]
+    why: Jesus works many healings in one evening, but Mark tells of mercy to a crowd and of demons kept silent, not of proof.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:35
+    theme: prayer
+    grade: direct
+    quotes: ["departed into a deserted place, and prayed there"]
+    why: After a crowded evening Jesus rises before daylight and goes out alone to pray.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Private", point: "Christ was constant in"}
+      - {id: mhc, locator: "1:35", sentence: "He prayed, prayed alone; to set us an example of secret prayer."}
+    search: pray in secret
+    question: walk.prayer
+    safe: yes
+  - at: 1:36-39
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["that I may preach there also, because I came out for this reason"]
+    why: With everyone in Capernaum looking for him, Jesus goes on to the next towns, because preaching is what he came out to do.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:40-42
+    theme: mercy
+    grade: direct
+    quotes: ["Being moved with compassion, he stretched out his hand, and touched him"]
+    why: A leper kneels and says Jesus can cleanse him if he will, and Jesus, moved with compassion, touches him and says he will.
+    speakers: [christ, faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy of Christ, The", point: "Diseased."}
+      - {id: clarke, locator: "1:40", sentence: "He is moved with tender compassion towards him: this is the alone source of all human salvation."}
+    search: mercy and compassion
+    safe: yes
+    not_for: ["why has god not healed me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+    names: ["jesus heals a leper"]
+  - at: 1:40-44
+    theme: clean-and-unclean
+    grade: direct
+    quotes: ["offer for your cleansing the things which Moses commanded"]
+    why: Jesus touches a leper, whom the law counts unclean, makes him clean, and sends him to the priest with the offering Moses commanded.
+    speakers: [christ, faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "1:40", sentence: "It was by the law considered as unclean to touch a leprous man."}
+    search: ceremonially unclean
+    label: [covenant-continuity, not-cited-for-a-side]
+not_about:
+  guidance: "'The way of the Lord' is the road readied for Christ, not direction for life"
+  holiness: "The demon calls Jesus 'the Holy One'; nobody is called to be holy here"
+  honor-the-son: Mark names Jesus the Son; nobody asks whether to worship him here
+  knowing-god: The unclean spirit knows who Jesus is; that is not fellowship with God
+  no-other-gospel: The good news is announced, not guarded against a different one
+  sabbath-rest: The Sabbath is only the day he taught in the synagogue
+words_only: [ascension, assurance-of-salvation, creation, day-of-the-lord, empowered-by-the-spirit, godly-marriage, jesus-the-only-way, new-heaven-and-earth, no-other-god, refuge-in-trouble, restoration, resurrection, servant-of-the-lord, the-house-of-god, zion-city-of-god]
+torrey_no:
+  "Gospel, The @14": Christ announces the Kingdom; not believers sharing, the poor, or a rival gospel
+  "Gospel, The @15": the call to believe is recorded under faith and repentance
+  "Servants @20": hired men are only mentioned as left with Zebedee
+  "Titles and Names of Christ @24": an unclean spirit's words, and no 'I am' saying
+  "Diligence @35": Jesus rises early to pray, not to work
+proposals:
+  - "A theme for the authority of Jesus (his word, over demons, sickness, sin, the Sabbath, the storm): 1:21-28 is about it and no listed theme names it"
+  - "A theme for why Jesus came: 1:38 says it outright, and so does 2:17"
+  - "trinity 1:9-11: no listed commentator on Mark ties the baptism to the Trinity, so the plainest scene of the three together is held at supporting"

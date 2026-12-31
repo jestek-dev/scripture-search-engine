@@ -1,0 +1,337 @@
+book: James
+chapter: 5
+units:
+  - [1, 6, "Woe to the rich who hoard, cheat their workers of wages and kill the righteous"]
+  - [7, 11, "Be patient until the Lord comes, like the farmer, the prophets and Job"]
+  - [12, 12, "Do not swear; let yes be yes and no be no"]
+  - [13, 18, "Pray in trouble, sing in gladness, pray over the sick, confess and pray for one another"]
+  - [19, 20, "Whoever brings back a wanderer saves a soul from death"]
+records:
+  - at: 5:1-6
+    theme: money-and-possessions
+    grade: central
+    quotes: ["Your riches are corrupted", "You have lived in luxury on the earth"]
+    why: James tells the rich to weep, because the wealth they hoarded, withheld from their workers and spent on luxury will stand as witness against them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: rich landowners who cheated their labourers
+    reach: a warning to all who hoard wealth and live by defrauding others
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Riches, point: "Abuse.", other_points: ["Corruptible.", "Hoard up.", "Fraud.", "Sensual indulgence."]}
+    consulted: {clarke: "agrees that the profligate rich are warned; his sentence is used under divine-judgment"}
+    question: money.wealth-and-greed
+    search: woe to the rich
+  - at: 5:1-6
+    theme: divine-judgment
+    grade: direct
+    quotes: ["weep and howl for your miseries that are coming on you", "as in a day of slaughter"]
+    why: James announces that God has heard the cheated workers and that misery is coming on the rich who robbed and killed.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: rich landowners who cheated their labourers
+    reach: a warning to all who grow rich by oppression
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Condemnation, point: "Oppression."}
+      - {id: clarke, locator: "5:1", sentence: "The profligate rich are in danger of God's judgments, because of their pride, fraudulent dealings, riotous living, and cruelty, Jam 5:1-6 ."}
+    label: [nature-of-hell, not-cited-for-a-side]
+    search: gods judgment on sin
+    safe: yes
+  - at: 5:1-6
+    theme: prosperity-of-the-wicked
+    grade: supporting
+    quotes: ["You have lived in luxury on the earth, and taken your pleasure"]
+    why: The unjust rich live in luxury at the cost of the righteous, and their end is announced; the old complaint itself is not voiced.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    to: rich landowners who cheated their labourers
+    reach: a warning to all who grow rich by oppression
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:4
+    theme: god-sees-my-suffering
+    grade: supporting
+    quotes: ["have entered into the ears of the Lord of Armies"]
+    why: The cries of cheated labourers have reached the Lord's ears; it is said to accuse those who robbed them.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:7-9
+    theme: second-coming
+    grade: direct
+    quotes: ["until the coming of the Lord", "the coming of the Lord is at hand"]
+    why: Believers are to wait patiently and steady their hearts because the Lord is coming, and is near.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers who suffered under the rich
+    reach: said to all "brothers" who wait for the Lord
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Second Coming of Christ, The", point: "Should be patient to."}
+      - {id: mhc, locator: "5:8", sentence: "The Judge is now a great deal nearer, in his coming to judge the world, than when this epistle was written, nearer by above seventeen hundred years; and therefore this should have the greater effect upon us."}
+    label: [millennial-views, not-cited-for-a-side]
+    search: jesus is coming back
+    safe: no
+    unsafe_for:
+      abuse: "'be patient therefore' was said to people their masters had cheated; one who is beaten at home hears wait, and do not grumble"
+  - at: 5:7-11
+    theme: patience
+    grade: central
+    quotes: ["Be patient therefore, brothers, until the coming of the Lord", "the Lord is full of compassion and mercy"]
+    why: James tells suffering believers to be patient until the Lord comes, with the farmer, the prophets and Job as examples and the Lord's compassion as the outcome.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers who suffered under the rich
+    reach: said to all "brothers" who wait for the Lord
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Patience, point: "Illustrated", other_points: ["Prophets.", "Job."]}
+      - {id: barnes, locator: "5:11", sentence: "His object was to recommend patience under trials , not mercy shown to others ; and this he does by showing (a) that Job was an eminent instance of it, and (b) that the result was such as to encourage us to be patient."}
+    question: character.patience
+    search: how to be patient
+    safe: no
+    unsafe_for:
+      abuse: "one who is being harmed may hear that she must wait it out and not complain"
+  - at: 5:9
+    theme: harmony-with-others
+    grade: supporting
+    quotes: ["Don’t grumble, brothers, against one another"]
+    why: Believers under pressure are not to turn on one another; the verse is about grumbling before the judge.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers under pressure
+    reach: said to all "brothers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:10
+    theme: persecuted-for-gods-word
+    grade: supporting
+    quotes: ["the prophets who spoke in the name of the Lord"]
+    why: The prophets suffered for speaking in the Lord's name; they are named only as an example of perseverance.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: suffering believers
+    reach: said to all "brothers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:10-11
+    theme: do-not-lose-heart
+    grade: direct
+    quotes: ["we call them blessed who endured", "You have heard of the perseverance of Job"]
+    why: The prophets and Job are held up to people under suffering as those who kept on, and whom the Lord treated with compassion in the end.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: believers who suffered under the rich
+    reach: said to all "brothers"; Job's outcome shows the Lord's heart and is no promise of the same recovery
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "5:11", sentence: "Job also is proposed as an example for the encouragement of the afflicted."}
+    question: hardship.perseverance
+    search: tempted to give up
+    safe: no
+    unsafe_for:
+      abuse: "one who is being harmed may hear that to stay and endure is the blessed thing"
+  - at: 5:10-11
+    theme: suffering-of-the-righteous
+    grade: supporting
+    quotes: ["an example of suffering and of perseverance"]
+    why: The prophets and Job, all righteous, suffered; James uses them to teach perseverance.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: suffering believers
+    reach: said to all "brothers"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:11
+    theme: mercy
+    grade: supporting
+    quotes: ["the Lord is full of compassion and mercy"]
+    why: The outcome of Job's story shows a Lord full of compassion and mercy; the verse is about perseverance under trial.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:11
+    theme: blessing
+    grade: supporting
+    quotes: ["we call them blessed who endured"]
+    why: Those who endured are the ones called blessed; the verse is about endurance.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:12
+    theme: honesty
+    grade: supporting
+    quotes: ["let your “yes” be “yes”, and your “no”, “no”"]
+    why: A plain yes or no that can be trusted is to take the place of oaths; the command is about swearing.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: James's brothers
+    reach: Christ says the same to all his disciples (Matthew 5:34-37)
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:13
+    theme: praise
+    grade: supporting
+    quotes: ["Is any cheerful? Let him sing praises."]
+    why: The cheerful are told to sing praises, one line in a passage on prayer.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: anyone in the assembly
+    reach: said to "any among you"
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:13-18
+    theme: prayer
+    grade: central
+    quotes: ["Is any among you suffering? Let him pray", "pray for one another"]
+    why: James calls the church to pray in suffering, over the sick and for one another, and points to Elijah, a man like us, whose earnest prayer God answered.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers and elders of the assembly
+    reach: said to "any among you" in the church; Elijah's answer is an example, not a guarantee of every request
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Intercessory", point: "Commanded", other_points: ["The sick.", "Encouragement to"]}
+    consulted: {clarke: "agrees, and adds that such prayer leaves the outcome to God's glory and the sick man's good"}
+    label: [healing-promised-now, not-cited-for-a-side]
+    question: walk.prayer
+    search: how to pray
+    safe: no
+    unsafe_for:
+      illness-and-loss: "one who prayed and was not healed, or whose loved one died, hears that faith would have healed"
+      spiritual-despair: "one who feels unrighteous concludes that God will not hear"
+  - at: 5:14-16
+    theme: comforting-others
+    grade: supporting
+    quotes: ["let them pray over him"]
+    why: The sick person is not left alone, since elders come and believers pray for one another; the passage teaches prayer.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the believers and elders of the assembly
+    reach: said to the church
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 5:15
+    theme: faith
+    grade: supporting
+    quotes: ["the prayer of faith will heal him who is sick"]
+    why: The elders' prayer for the sick is called a prayer of faith, and it is the Lord who raises him; faith itself is not explained.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: the sick person and the elders who pray over him
+    reach: given to the church as it prays, with the raising up in the Lord's hands
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 5:15-16
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["If he has committed sins, he will be forgiven", "Confess your sins to one another"]
+    why: A sick person who has sinned will be forgiven, and believers are to confess to one another; the "if" keeps sickness from being laid to sin.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: the sick person prayed over, and the believers around him
+    reach: said to the church
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 5:17-18
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["it didn’t rain on the earth for three years and six months"]
+    why: Drought and rain came at Elijah's prayer; James recalls it to encourage prayer by people no different from him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 5:19-20
+    theme: backsliding
+    grade: central
+    quotes: ["if any among you wanders from the truth and someone turns him back"]
+    why: One who has wandered from the truth can be brought back, and whoever turns him back saves a soul from death and covers many sins.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Backsliding, point: "Endeavour to bring back those guilty of"}
+      - {id: clarke, locator: "5:19", sentence: "Err from the truth - Stray away from the Gospel of Christ; and one convert him - reclaim him from his error, and bring him back to the fold of Christ."}
+    label: [perseverance, not-cited-for-a-side]
+    search: drifting from god
+    safe: yes
+    not_for: ["is it my fault my son left the faith"]
+  - at: 5:19-20
+    theme: repentance
+    grade: supporting
+    quotes: ["he who turns a sinner from the error of his way"]
+    why: A sinner is turned from the error of his way; the verses speak to the one who goes after him.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 5:19-20
+    theme: church-discipline
+    grade: supporting
+    quotes: ["someone turns him back"]
+    why: Members of the church are to bring back one who strays; no procedure or gathering of the church is described.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  false-prophets: true prophets who suffered, and no test of anyone who speaks for God
+  guidance: speaks of the Lord's coming and his name, not of direction for a life
+  judging-others: grumbling against each other before the Judge; condemning others is not the matter
+  salvation: a straying believer brought back, not how a person is first saved
+  suffering-for-christ: suffering of any kind, with prophets and Job as examples, not suffering for Christ's name
+  the-lords-anointed: the sick are anointed with oil; no king is spared
+  the-name-of-god: people speak and pray in the Lord's name; the name is not explained
+  truth: a man wanders from the truth; what truth is stays unasked
+excluded:
+  serious-illness-and-dying: its card rules out forcing serious illness into a healing narrative
+link_enough:
+  justice-and-oppression: verses 1-3 are about hoarded wealth, which its card gives to money-and-possessions
+words_only: [assurance-of-salvation, benediction, day-of-the-lord, family-reconciliation, jesus-the-only-way, knowing-god]
+torrey_no:
+  "Amusements and Pleasures, Worldly @1": luxury won by fraud, not love of the world or life's emptiness
+  "Amusements and Pleasures, Worldly @5": luxury won by fraud, not love of the world or life's emptiness
+  "Masters @4": hired labourers cheated of wages, not bondservants and their masters
+  "Servants @4": hired labourers cheated of wages, not bondservants and their masters
+  "Prophecy @10": the prophets' suffering, not the truth of Scripture or a test of prophets
+  "Joy @13": a cheerful person is told to sing; joy itself is not taught
+  "Life, Natural @15": a sick man raised up by the Lord, not why people die
+  "Missionaries, All Christians Should Be As @16": prayer for fellow believers, not telling the gospel
+  "Missionaries, All Christians Should Be As @19": going after a straying brother, not telling the gospel to outsiders
+  "Missionaries, All Christians Should Be As @20": going after a straying brother, not telling the gospel to outsiders
+  "Privileges of Saints @16": a duty to pray for each other, not who a believer is
+  "Righteousness @16": a righteous person's prayer is heard; uprightness is not taught
+  "Death, Eternal @20": a soul saved from death; hell is not named

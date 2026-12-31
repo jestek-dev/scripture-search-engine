@@ -1,0 +1,255 @@
+book: Mark
+chapter: 3
+units:
+  - [1, 6, "Jesus heals a withered hand on the Sabbath, grieved at hard hearts; his enemies plot"]
+  - [7, 12, "Crowds from every side press to touch him; unclean spirits fall down before him"]
+  - [13, 19, "Jesus appoints twelve to be with him and to be sent out"]
+  - [20, 30, "Charged with serving Beelzebul, Jesus speaks of the strong man bound and the sin never forgiven"]
+  - [31, 35, "Whoever does the will of God is Jesus' brother, sister and mother"]
+records:
+  - at: 3:1-6
+    theme: sabbath-rest
+    grade: central
+    quotes: ["Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?"]
+    why: Watched by men who want to accuse him, Jesus asks whether the Sabbath is for doing good or harm, and answers by healing a man's hand.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:1", sentence: "When he entered again into the synagogue, he improved the opportunity he had there, of doing good, and having, no doubt, preached a sermon there, he wrought a miracle for the confirmation of it, or at least for the confirmation of this truth—that it is lawful to do good on the sabbath day."}
+    search: sabbath
+    label: [sabbath, not-cited-for-a-side]
+    names: [{name: "man with the withered hand", proposed: true}]
+  - at: 3:1-6
+    theme: hardness-of-heart
+    grade: direct
+    quotes: ["being grieved at the hardening of their hearts"]
+    why: Faced with a man in need they will not answer Jesus' question; he is angry and grieved at their hardened hearts, and they go out to plot his death.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "3:5", sentence: "The sin he had an eye to, was, the hardness of their hearts, their insensibleness of the evidence of his miracles, and their inflexible resolution to persist in unbelief."}
+    consulted: {barnes: "describes a hard heart as one that nothing moves, not even the suffering of others"}
+    search: hardness of heart
+    safe: yes
+    label: [election, not-cited-for-a-side]
+  - at: 3:1-6
+    theme: human-anger
+    grade: supporting
+    quotes: ["looked around at them with anger, being grieved"]
+    why: Jesus is angry at hearts that would leave a man unhealed, and his anger is joined with grief and issues in healing; it gives no licence to ours.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    not_for: ["is my anger righteous"]
+    because: not-the-main-subject
+  - at: 3:1-6
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["his hand was restored as healthy as the other"]
+    why: Jesus restores a man's withered hand at a word; the man asked for nothing, and the point made is about the Sabbath.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:1-6
+    theme: opposition-to-gods-work
+    grade: supporting
+    quotes: ["conspired with the Herodians against him, how they might destroy him"]
+    why: Men who came to accuse Jesus answer his act of healing by joining with others to plan his death.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:7-10
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["as many as had diseases pressed on him that they might touch him"]
+    why: Hearing what he has done, people come from every side, and because he has healed many the sick press forward just to touch him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:10", sentence: "He healed many; divers sorts of patients, ill of divers sorts of diseases; though numerous, though various, he healed them."}
+    search: healing for the sick
+    safe: yes
+    not_for: ["why has god not healed me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 3:11-12
+    theme: deliverance-from-demons
+    grade: direct
+    quotes: ["The unclean spirits, whenever they saw him, fell down before him"]
+    why: Unclean spirits fall down at the sight of Jesus and cry out who he is, and he sternly forbids them to make him known.
+    speakers: [narrator, unclean-spirit]
+    treated: doubtful
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:11", sentence: "Devils were effectually conquered; those whom unclean spirits had got possession of, when they saw him, trembled at his presence, and they also fell down before him, not to supplicate his favour, but to deprecate his wrath, and by their own terrors were compelled to own that he was the Son of God, v. 1 ."}
+    search: unclean spirits
+    safe: yes
+  - at: 3:13-19
+    theme: discipleship
+    grade: direct
+    quotes: ["that they might be with him, and that he might send them out to preach"]
+    why: Jesus calls those he wants and appoints twelve, first to be with him and then to be sent out by him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:14", sentence: "The choice Christ made of the twelve apostles to be his constant followers and attendants, and to be sent abroad as there was occasion, to preach the gospel."}
+    search: discipleship
+    names: ["twelve disciples"]
+  - at: 3:13-15
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["that he might send them out to preach"]
+    why: Jesus appoints the twelve with a view to sending them out to preach; the sending is theirs, as his apostles.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:22-27
+    theme: deliverance-from-demons
+    grade: central
+    quotes: ["How can Satan cast out Satan?", "unless he first binds the strong man"]
+    why: Accused of casting out demons by their prince, Jesus answers that Satan does not fight himself; a stronger one has entered his house and bound him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:27", sentence: "It is plain, Christ's design is to enter into the strong man's house, to take possession of the interest he has in the world, and to spoil his goods, and convert them to his own service; and therefore it is natural to suppose that he will thus bind the strong man, will forbid him to speak when he would, and to stay where he would, and thus show that he has gained a victory over him."}
+    search: casting out demons
+    question: god.satan-and-demons
+    safe: yes
+    names: [{name: "binding the strong man", proposed: true}]
+  - at: 3:22-27
+    theme: satan
+    grade: direct
+    quotes: ["If Satan has risen up against himself, and is divided, he can’t stand, but has an end."]
+    why: Jesus speaks of Satan as a ruler with a house he guards, who does not war on himself but can be bound and plundered.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:26", sentence: "Satan is so subtle, that he will never voluntarily quit his possession; If Satan cast out Satan, his kingdom is divided against itself, and it cannot stand, v. 23-26 ."}
+    search: satan in the bible
+    safe: yes
+    names: [{name: "a house divided", proposed: true}]
+  - at: 3:22-27
+    theme: resisting-the-devil
+    grade: supporting
+    quotes: ["no one can enter into the house of the strong man to plunder unless he first binds the strong man"]
+    why: Jesus shows that he has power over Satan; he tells here what he does, not what his hearers are to do.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:22-27
+    theme: victory-in-christ
+    grade: supporting
+    quotes: ["then he will plunder his house"]
+    why: Jesus pictures himself as the one who binds the strong man and carries off what he held.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:20-30
+    theme: slander-and-false-accusation
+    grade: supporting
+    quotes: ["By the prince of the demons he casts out the demons."]
+    why: Jesus is called insane by those close to him and demon-possessed by the scribes, and he calls the scribes to him and answers the charge.
+    speakers: [narrator, christ, opponent]
+    treated: corrected
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:28-30
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["all sins of the descendants of man will be forgiven", "never has forgiveness"]
+    why: Jesus says every sin and blasphemy will be forgiven, except to blaspheme the Holy Spirit, said to men who called the Spirit's work in him unclean.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["have i committed the unforgivable sin", "will god ever forgive me"]
+    because: capped
+  - at: 3:28-30
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["whoever may blaspheme against the Holy Spirit never has forgiveness"]
+    why: The Spirit is the one by whom Jesus works, and to call him an unclean spirit is a sin Jesus says is never forgiven.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["have i committed the unforgivable sin"]
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:28-30
+    theme: divine-judgment
+    grade: supporting
+    quotes: ["but is subject to eternal condemnation"]
+    why: Jesus warns the scribes that whoever blasphemes the Holy Spirit is subject to eternal condemnation.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    not_for: ["have i committed the unforgivable sin"]
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:31-35
+    theme: family-and-honoring-parents
+    grade: central
+    quotes: ["Behold, my mother and my brothers!"]
+    why: With his mother and brothers waiting outside, Jesus looks at those sitting round him and calls whoever does God's will his family.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:34", sentence: "He looked upon those that at about him, and pronounced those of them that not only heard, but did, the will of God, to be to him as his brother, and sister, and mother; as much esteemed, loved, and cared for, as his nearest relations, v. 33-35 ."}
+    search: family of god
+    question: church.what-the-church-is
+    safe: yes
+    not_for: ["should i cut off my family"]
+    names: [{name: "jesus mother and brothers", proposed: true}]
+  - at: 3:31-35
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["For whoever does the will of God is my brother, my sister, and mother."]
+    why: Jesus names one mark of those who are his family, that they do the will of God.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "3:35", sentence: "He looked upon those that at about him, and pronounced those of them that not only heard, but did, the will of God, to be to him as his brother, and sister, and mother; as much esteemed, loved, and cared for, as his nearest relations, v. 33-35 ."}
+    search: obedience
+not_about:
+  betrayal: Judas is named in a list as the betrayer; nothing is told of it here
+  deity-of-christ: Only unclean spirits say 'Son of God' here, and Jesus silences them
+  friendship: "The 'friends' of 3:21 try to seize Jesus, thinking him insane"
+  grief-and-loss: Jesus grieves over hard hearts, not over a death
+  holiness: "'Holy' is only in the Spirit's name; no call to be holy"
+  kingdom-of-heaven: "The 'kingdom' of 3:24 is any divided realm, and then Satan's"
+  resurrection: "'Risen up' is said of Satan against himself"
+words_only: [assurance-of-salvation, do-not-lose-heart, god-looks-at-the-heart, hope-in-despair, i-am-sayings, knowing-god, loving-god, salvation, the-house-of-god, the-name-of-god, those-who-never-heard, walking-by-the-spirit, wrestling-with-god]
+proposals:
+  - "3:24-25, the divided house, is Satan's house; it should not be shown for unity-of-the-church"
+  - "3:28-30 answers a question people ask in fear (have I committed the unforgivable sin?); the closed theme blasphemy-against-the-spirit should carry it, with 3:30, which says what the scribes had done"

@@ -1,0 +1,172 @@
+book: Mark
+chapter: 5
+units:
+  - [1, 20, "Jesus frees a man held by a legion of demons and sends him home to tell of the Lord's mercy"]
+  - [21, 24, "Jairus begs Jesus to come and lay hands on his dying daughter"]
+  - [25, 34, "A woman ill twelve years touches his clothes, is healed, and is called Daughter"]
+  - [35, 43, "Word comes that the girl is dead; Jesus says only believe, and raises her"]
+records:
+  - at: 5:18-20
+    theme: sharing-your-faith
+    grade: central
+    quotes: ["tell them what great things the Lord has done for you and how he had mercy on you", "began to proclaim in Decapolis how Jesus had done great things for him"]
+    why: Jesus sends the freed man home to tell his own people what the Lord has done for him, and he goes and tells it through the ten cities.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: command
+    to: the man who had been possessed by demons
+    reach: A command to one man; the same witness is laid on Christ's people in Acts 1:8.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Missionaries, All Christians Should Be As", point: "Restored demoniac."}
+      - {id: barnes, locator: "5:20", sentence: "So the desire of sinners freed from sin is to honour Jesus; to ascribe all to his power; and to invite the world to participate in the same salvation, and to join them in doing honour to the Son of God."}
+    consulted: {jfb: "calls it being a missionary for Christ where he was known"}
+    search: tell others about jesus
+    question: church.evangelism-and-missions
+    names: ["gerasene demoniac"]
+  - at: 5:18-20
+    theme: mercy
+    grade: supporting
+    quotes: ["how he had mercy on you"]
+    why: Jesus himself names what was done for the man among the tombs as the Lord's mercy on him.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:1-20
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["sitting, clothed, and in his right mind", "Nobody had the strength to tame him"]
+    why: Jesus does what no chain or strength could do for this man, and those who see and hear of it are afraid and marvel.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 5:21-43
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["Immediately the flow of her blood was dried up", "Immediately the girl rose up and walked", "They were amazed with great amazement"]
+    why: Jesus heals a woman whom no physician could help and raises a dead girl by a word, before witnesses who are amazed.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "5:35", sentence: "Christ, having healed an incurable disease, here goes on to triumph over death, as in the beginning of the chapter he had triumphed over an outrageous devil."}
+    consulted: {barnes: "the greatness of the miracle was to be made known"}
+    search: miracles of jesus
+    question: god.jesus
+    safe: "no"
+    unsafe_for: {illness-and-loss: "a parent whose child was not raised, or a sick person not healed, may ask why not theirs"}
+    names: ["jairus daughter", "woman with the issue of blood"]
+  - at: 5:21-43
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Please come and lay your hands on her, that she may be made healthy, and live", "If I just touch his clothes, I will be made well"]
+    why: A father begs for his dying child and a sick woman reaches for his clothes; Jesus turns neither away, and heals the one and raises the other.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "5:22", sentence: "Here is one, that comes openly to beg a cure for a sick child; and it is no less a person than one of the rulers of the synagogue, one that presided in the synagogue-worship or, as some think, one of the judges of the consistory court, which was in every city, consisting of twenty-three."}
+    consulted: {clarke: "sees God's power and goodness in a most difficult case"}
+    search: healing
+    question: body.sickness
+    safe: "no"
+    unsafe_for: {illness-and-loss: "someone who prayed and was not healed, or whose child died, may hear that they asked or believed too little"}
+    names: ["jairus daughter", "woman with the issue of blood"]
+  - at: 5:25-34
+    theme: faith
+    grade: direct
+    quotes: ["Daughter, your faith has made you well"]
+    why: A woman whom no one could help trusts that touching Jesus is enough, and he tells her before the crowd that her faith has made her well.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "5:28", sentence: "The strong faith that she had in the power of Christ to heal her; she said within herself, though it doth not appear that she was encouraged by any preceding instance to say it, If I may but touch his clothes, I shall be whole, v. 28 ."}
+    consulted: {jfb: "the touch of faith is what Jesus acknowledges and seeks out"}
+    search: faith
+    question: walk.faith-and-doubt
+    safe: "no"
+    unsafe_for: {illness-and-loss: "a sick person who is not healed may hear that their faith is too small"}
+    names: ["woman with the issue of blood"]
+  - at: 5:25-34
+    theme: god-sees-my-suffering
+    grade: supporting
+    quotes: ["He looked around to see her who had done this thing", "Go in peace, and be cured of your disease"]
+    why: Jesus stops in a pressing crowd to find one woman who had suffered twelve years, hears all of it, and calls her Daughter.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 5:35-43
+    theme: faith
+    grade: supporting
+    quotes: ["Don’t be afraid, only believe"]
+    why: When Jairus hears that his daughter is dead, Jesus asks him to go on believing, and then raises her.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    not_for: ["my child died"]
+  - at: 5:35-43
+    theme: fear-not
+    grade: supporting
+    quotes: ["Don’t be afraid, only believe"]
+    why: Jesus meets a father's worst news with a word against fear, and goes with him to the child and raises her.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    not_for: ["my child died"]
+  - at: 5:35-43
+    theme: grief-and-loss
+    grade: supporting
+    quotes: ["he saw an uproar, weeping, and great wailing", "Taking the child by the hand"]
+    why: Jesus enters a house wailing for a dead child, takes her parents in with him, and gives her back to them alive.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+    not_for: ["my child died"]
+  - at: 5:22-24
+    theme: parenting
+    grade: supporting
+    quotes: ["My little daughter is at the point of death"]
+    why: A father falls at Jesus' feet and begs him for his dying daughter, and Jesus goes with him.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+not_about:
+  deity-of-christ: "Verse 7 is a demon's cry; the passage draws no claim from it"
+  do-not-lose-heart: The crowd presses on Jesus; nobody is discouraged in doing good
+  freedom-from-bondage: Demons hold this man; no habit, addiction or slavery to sin is in view
+  friendship: His friends are only the people he is to tell
+  guidance: Jesus sends one man home; nothing on seeking God's direction
+  honesty: She tells what was done to her; lying is not in question
+  hope-in-despair: The cutting is the demons' work; no word here is spoken to despair
+  jesus-the-only-way: The man tells what Jesus did; nothing on other ways to God
+  peace-of-god: "Go in peace dismisses a healed woman; anxiety is not the subject"
+  suffering-for-christ: She suffers from illness and physicians, not for Christ
+  the-cross: Jesus crosses a lake; his death is not spoken of
+  the-house-of-god: The house is the healed man's own home
+  truth: She tells the facts of her healing; no teaching on what truth is
+excluded:
+  serious-illness-and-dying: Its card keeps healing narratives out of this theme
+link_enough:
+  deliverance-from-demons: Verses 16-20 tell the town's fear and the man's sending, which sharing-your-faith keeps
+words_only: [assurance-of-salvation, backsliding, comforting-others, creation, day-of-the-lord, discipleship, empowered-by-the-spirit, faith-and-works, family-reconciliation, fear-of-the-lord, harmony-with-others, holy-spirit-the-comforter, justification-by-faith, knowing-god, obedience-to-the-word, refuge-in-trouble, remembrance-and-memorials, surrender-to-god, the-breath-of-life, the-name-of-god, walking-by-the-spirit, walking-in-the-light, watchman-and-warning, why-god-allows-suffering, zion-city-of-god]
