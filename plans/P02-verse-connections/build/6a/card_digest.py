@@ -35,6 +35,8 @@ for f in sorted(glob.glob(repo + '/ontology/concepts/*.yaml'))[a:b]:
     for i, l in cues[:8]:
         print(f'{i}|' + re.sub(r'^#\s?', '', l))
     if len(cues) > 8: print(f'(+{len(cues) - 8} more cue lines)')
+    for i, l in enumerate(L):
+        if l.lstrip().startswith('#') and re.search('narrow', l, re.I): print(f'NARROW {i + 1}|' + l.strip()[2:150])
     rel = [(i + 1, l.strip()) for i, l in enumerate(L) if l.startswith('related:') or (re.match(r'\s+- [a-z0-9-]+\s*$', l) and i > anc and not re.match(r'\s+- ref:', l))]
     refs = len([l for l in L if re.match(r'\s+- ref:', l)])
     print(f'ANCHORS {refs}  REL ' + ' '.join(f'{i}:{l.lstrip("- ")}' for i, l in rel[:12]))

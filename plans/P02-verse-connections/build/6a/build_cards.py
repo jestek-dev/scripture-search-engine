@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""P02 Item 6a, Done-when 2: the theme cards.
+    python3 -I plans/P02-verse-connections/build/6a/build_cards.py <repo> [--partial]
+Reads the hand-written judgments (ontology/reading-list/card-judgments/*.json: for each theme, one sentence on what
+it covers and one on what it leaves out, each with the line numbers of the theme file it is drawn from; the kinds of
+passage the file rules out; and how the file's word "narrow" is to be read), the theme files themselves, and three
+lists: crisis-themes.json (built by crisis-themes.mts), crisis-by-hand.json and disputed-by-theme.json (hand-written,
+reviewed). Writes ontology/reading-list/cards.jsonl, one card a line, and prints every problem it finds.
+A card is refused when a sentence cites no line, cites a line that is blank or is not a comment, label or wording,
+or shares too few words with the lines it cites. Nothing here is read by the engine build."""
+import glob, hashlib, json, os, re, sys
+repo = sys.argv[1]; partial = '--partial' in sys.argv
+RL = repo + '/ontology/reading-list/'
+problems = []
+def bad(tid, msg): problems.append(f'{tid}: {msg}')
+
+ids = json.load(open(RL + 'theme-ids.json'))['themes']
+judg = {}
+for f in sorted(glob.glob(RL + 'card-judgments/*.json')):
+    for k, v in json.load(open(f)).items():
+        if k in judg: bad(k, 'judged twice')
+        judg[k] = v
+def opt(name, default):
+    p = RL + name
+    return json.load(open(p)) if os.path.exists(p) else default
+fired = opt('extracts/crisis-themes.json', {'themes': {}})['themes']
+by_hand = opt('crisis-by-hand.json', {'themes': {}})['themes']
+disputed = opt('disputed-by-theme.json', {'subjects': {}, 'themes': {}})
+
+STOP = set('the a an and or of to in for on with by is are it its this that not nor no from as at be which who whom whose their his her they them than into out up so but if when where what does do did has have had never only also each any all both own stays stay keeps keep theme themes passage passages register one two used here there'.split())
+def stems(text):
+    return {w[:5] for w in re.findall(r"[a-z0-9]+", text.lower().replace('\u2019', "'").replace("'s", '')) if w not in STOP and (len(w) >= 3 or w.isdigit())}
+
+def theme_file(t):
+    # theme-ids.json gives a shipped theme's file name without its ending; a not-shipped theme has a draft file
+    if t.get('status') == 'not-shipped': return 'ontology/reading-list/draft-themes/' + t['id'] + '.yaml'
+    return 'ontology/concepts/' + t['file'] + '.yaml'
+
+cards = []
+for t in ids:
+    tid = t['id']; path = theme_file(t)
+    if not os.path.exists(repo + '/' + path):
+        if not (partial and tid not in judg): bad(tid, f'no theme file at {path}')
+        continue
+    raw = open(repo + '/' + path, encoding='utf8').read(); L = raw.split('\n')
+    j = judg.get(tid)
+    if j is None:
+        if not partial: bad(tid, 'no judgment written')
+        continue
+    line = lambda n: L[n - 1] if 1 <= n <= len(L) else None
+    label_n = next((i + 1 for i, l in enumerate(L) if l.startswith('label:')), None)
+    lex_n = next((i + 1 for i, l in enumerate(L) if l.startswith('lexicon:')), None)
+    anc_n = next((i + 1 for i, l in enumerate(L) if l.startswith('anchors:')), None)
+    if None in (label_n, lex_n, anc_n): bad(tid, 'theme file lacks label, lexicon or anchors'); continue
+    def citable(n):
+        l = line(n)
+        if l is None or not l.strip(): return False
+        s = l.strip()
+        return s.startswith('#') or n == label_n or (lex_n < n < anc_n and s.startswith('- '))
+    def sentence(name, pair, need_overlap):
+        if pair is None: return None
+        text, lines = pair
+        if not isinstance(text, str) or not text.strip() or not isinstance(lines, list) or not lines:
+            bad(tid, f'{name}: a sentence and at least one cited line are required'); return None
+        if lines != sorted(set(lines)): bad(tid, f'{name}: cited lines are listed once each, in order')
+        for n in lines:
+            if not citable(n): bad(tid, f'{name}: line {n} is blank, or is not a comment, the label or a wording')
+        src = stems(' '.join((line(n) or '') for n in lines) + ' ' + tid.replace('-', ' '))
+        mine = stems(text)
+        share = len(mine & src) / max(1, len(mine))
+        if share < need_overlap: bad(tid, f'{name}: only {share:.0%} of its words are in the cited lines ({sorted(mine - src)})')
+        return {'text': text.strip(), 'lines': lines}
+    covers = sentence('covers', j.get('covers'), 0.6)
+    if covers is None: bad(tid, 'covers: every card says what the theme covers')
+    not_ = sentence('does_not_cover', j.get('not'), 0.5)
+    rules_out = []
+    for kind, lines in j.get('rules_out', []):
+        s = sentence('rules_out', [kind, lines], 0.4)
+        if s: rules_out.append({'kind': s['text'], 'lines': s['lines']})
+    # "narrow": every comment line that uses the word is accounted for, either as a statement about the theme
+    # (judged: does it close the theme to new passages?) or as a use of the word for something else
+    narrow_lines = [i + 1 for i, l in enumerate(L) if l.lstrip().startswith('#') and re.search(r'narrow', l, re.I)]
+    nj = j.get('narrow'); other = j.get('narrow_other', [])
+    seen = set(other) | set(nj['lines'] if nj else [])
+    for n in narrow_lines:
+        if not any(abs(n - s) <= 2 for s in seen): bad(tid, f'line {n} uses "narrow" and the judgment does not account for it')
+    if nj:
+        for n in nj['lines']:
+            if not citable(n): bad(tid, f'narrow: line {n} cannot be cited')
+        if not any(re.search(r'narrow', line(n) or '', re.I) for n in nj['lines']): bad(tid, 'narrow: none of the cited lines uses the word')
+        if not isinstance(nj.get('accepts'), bool) or not nj.get('why'): bad(tid, 'narrow: accepts (true or false) and why are required')
+    remembered = tid.startswith('remembered-')
+    anchors = len([l for l in L if re.match(r'\s+- ref:', l)])
+    related = []
+    r0 = next((i for i, l in enumerate(L) if l.startswith('related:')), None)
+    if r0 is not None:
+        for i in range(r0 + 1, len(L)):
+            m = re.match(r'\s+- ([a-z0-9-]+)\s*$', L[i])
+            if m: related.append({'id': m.group(1), 'line': i + 1})
+            elif L[i].strip() and not L[i].lstrip().startswith('#'): break
+    if remembered: accepts, why = False, 'a remembered-phrase theme: one saying, its own passage'
+    elif nj and nj['accepts'] is False: accepts, why = False, nj['why']
+    else: accepts, why = True, (nj['why'] if nj else None)
+    if tid in fired: crisis, cwhy = True, f"a guarded search fires it today ({fired[tid]['searches']} searches, for example \"{fired[tid]['examples'][0]}\")"
+    elif (t.get('file') or '').startswith('pastoral-'): crisis, cwhy = True, 'one of the pastoral themes written for a person in crisis'
+    elif tid in by_hand: crisis, cwhy = bool(by_hand[tid].get('crisis', True)), 'by hand: ' + by_hand[tid]['why']
+    else: crisis, cwhy = False, None
+    subj = disputed['themes'].get(tid, [])
+    for s in subj:
+        if s not in disputed['subjects']: bad(tid, f'disputed subject "{s}" is not on the list of subjects')
+    cards.append({'id': tid, 'file': path, 'file_sha256': hashlib.sha256(raw.encode()).hexdigest(), 'shipped': t.get('status') != 'not-shipped',
+                  'label': {'text': L[label_n - 1].split(':', 1)[1].strip(), 'line': label_n},
+                  'covers': covers, 'does_not_cover': not_, 'rules_out': rules_out, 'neighbours': related,
+                  'anchors': anchors, 'single_passage': remembered or anchors == 1,
+                  'accepts_connections': accepts, 'accepts_note': why, 'narrow': nj or None,
+                  'crisis': crisis, 'crisis_reason': cwhy, 'disputed_subjects': subj})
+for k in judg:
+    if k not in {t['id'] for t in ids}: bad(k, 'is not an id on the theme list')
+if not partial or not problems:
+    with open(RL + 'cards.jsonl', 'w', encoding='utf8') as f:
+        for c in cards: f.write(json.dumps(c, ensure_ascii=False, sort_keys=True) + '\n')
+for p in problems: print(p)
+print(f'{len(cards)} cards of {len(ids)}; without a does-not-cover sentence: {sum(1 for c in cards if c["does_not_cover"] is None)}; '
+      f'closed to new passages: {sum(1 for c in cards if not c["accepts_connections"])}; crisis: {sum(1 for c in cards if c["crisis"])}')
+print(f'Problems: {len(problems)}')
+sys.exit(1 if problems else 0)
