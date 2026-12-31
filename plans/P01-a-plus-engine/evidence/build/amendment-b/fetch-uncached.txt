@@ -1,0 +1,70 @@
+P01 amendment B8: a fetch of every source that is not served from a cache.
+Command: npm run fetch:sources --workspace pipeline -- --force   (cloud container, 2026-12-31, about 18:27Z and 18:31Z)
+
+== First run: exit 1. archive.org answered HTTP 500 for two files; everything else fetched.
+  barnes                   fetching… ok (5.5 MiB)
+  clarke                   fetching… ok (8.2 MiB)
+  jfb                      fetching… ok (5.4 MiB) — archive repacked upstream, content identical
+  kd                       fetching… ok (10.7 MiB)
+  maclaren-psalms          fetching… ok (1.3 MiB)
+  mhc                      fetching… ok (14.5 MiB)
+  openbible-sections       fetching… ok (0.4 MiB)
+  openbible-topics         fetching… (from archive) ok (0.4 MiB)
+  openbible-xrefs          fetching… (from archive) ok (1.9 MiB)
+  stepbible-tvtms          fetching… ok (5.5 MiB)
+  torrey                   fetching… not found (recorded as removed upstream; the build does not read it)
+  treasury-of-david-01     fetching… ok (2.2 MiB)
+  treasury-of-david-02     fetching… ok (2.5 MiB)
+  treasury-of-david-03     fetching… FAILED
+  treasury-of-david-04     fetching… FAILED
+  treasury-of-david-06     fetching… ok (2.4 MiB)
+  tsk-text                 fetching… ok (2.5 MiB)
+  web                      fetching… (from archive) ok (4.1 MiB)
+15 fetched, 0 already present
+3 source(s) came from their ARCHIVE, not their authoritative URL:
+  openbible-topics: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/topic-scores.zip: checksum mismatch — expected fee5234ebbc4db49cda493e55222d2e95665d17216c2f47fb38f8c0bbcd316d5, got e3df8e93b1b82f30f9eed
+  openbible-xrefs: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/cross-references.zip: checksum mismatch — expected 2006d1af4af558dc39b4dca77023bc1dc77dabf67d8ad9c98e0af1f86fe05644, got 3885875828b7211fe3
+  web: authoritative URL no longer serves the pinned bytes; the archive did. https://ebible.org/Scriptures/engwebp_vpl.zip: content mismatch: expected 944e3883ca8120cdd6c62c0524ce45f156c9b48bd19d98bc0b7cce8524cf475b, got e520bd5b940f8f27e705c092696d3a38529ebd5
+The build is reproducible, but upstream has moved. Re-admitting the current upstream file is a reviewed decision worth making deliberately.
+1 source(s) are recorded as removed upstream and were not found. The build does not read them:
+  torrey: last checked 2026-12-30. The pinned address answered 404 on 2026-12-25, 2026-12-29 and 2026-12-30, and so did the same path on the default branch on 2026-12-29. On 2026-12-29 no copy was found in the Wayback Machine, in Software Heritage or on the ma
+      https://raw.githubusercontent.com/j86schroeder/topical-bible-search/7eac7ebd6ce28030090cf7279aed90068e6114f5/dist/torrey/topics.jsonl: HTTP 404
+2 source(s) failed:
+  treasury-of-david-03: no retrieval candidate produced the pinned bytes.
+      https://archive.org/download/thetreasuryofdav03spuruoft/thetreasuryofdav03spuruoft_djvu.txt: HTTP 500
+      If the source legitimately changed, re-admit it as a reviewed change (new checksum + a note in the manifest saying what moved).
+  treasury-of-david-04: no retrieval candidate produced the pinned bytes.
+      https://archive.org/download/treasuryofdavid04spuruoft/treasuryofdavid04spuruoft_djvu.txt: HTTP 500
+      If the source legitimately changed, re-admit it as a reviewed change (new checksum + a note in the manifest saying what moved).
+"unreachable" is the network, after three tries: run this again. It is not a reason to re-pin.
+exit 1
+
+== Second run, four minutes later: exit 0.
+  barnes                   fetching… ok (5.5 MiB)
+  clarke                   fetching… ok (8.2 MiB)
+  jfb                      fetching… ok (5.4 MiB) — archive repacked upstream, content identical
+  kd                       fetching… ok (10.7 MiB)
+  maclaren-psalms          fetching… ok (1.3 MiB)
+  mhc                      fetching… ok (14.5 MiB)
+  openbible-sections       fetching… ok (0.4 MiB)
+  openbible-topics         fetching… (from archive) ok (0.4 MiB)
+  openbible-xrefs          fetching… (from archive) ok (1.9 MiB)
+  stepbible-tvtms          fetching… ok (5.5 MiB)
+  torrey                   fetching… not found (recorded as removed upstream; the build does not read it)
+  treasury-of-david-01     fetching… ok (2.2 MiB)
+  treasury-of-david-02     fetching… ok (2.5 MiB)
+  treasury-of-david-03     fetching… ok (2.5 MiB)
+  treasury-of-david-04     fetching… ok (2.5 MiB)
+  treasury-of-david-06     fetching… ok (2.4 MiB)
+  tsk-text                 fetching… ok (2.5 MiB)
+  web                      fetching… (from archive) ok (4.1 MiB)
+17 fetched, 0 already present
+3 source(s) came from their ARCHIVE, not their authoritative URL:
+  openbible-topics: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/topic-scores.zip: checksum mismatch — expected fee5234ebbc4db49cda493e55222d2e95665d17216c2f47fb38f8c0bbcd316d5, got e3df8e93b1b82f30f9eed
+  openbible-xrefs: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/cross-references.zip: checksum mismatch — expected 2006d1af4af558dc39b4dca77023bc1dc77dabf67d8ad9c98e0af1f86fe05644, got 3885875828b7211fe3
+  web: authoritative URL no longer serves the pinned bytes; the archive did. https://ebible.org/Scriptures/engwebp_vpl.zip: content mismatch: expected 944e3883ca8120cdd6c62c0524ce45f156c9b48bd19d98bc0b7cce8524cf475b, got e520bd5b940f8f27e705c092696d3a38529ebd5
+The build is reproducible, but upstream has moved. Re-admitting the current upstream file is a reviewed decision worth making deliberately.
+1 source(s) are recorded as removed upstream and were not found. The build does not read them:
+  torrey: last checked 2026-12-30. The pinned address answered 404 on 2026-12-25, 2026-12-29 and 2026-12-30, and so did the same path on the default branch on 2026-12-29. On 2026-12-29 no copy was found in the Wayback Machine, in Software Heritage or on the ma
+      https://raw.githubusercontent.com/j86schroeder/topical-bible-search/7eac7ebd6ce28030090cf7279aed90068e6114f5/dist/torrey/topics.jsonl: HTTP 404
+exit 0
