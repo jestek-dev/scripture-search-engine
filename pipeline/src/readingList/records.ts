@@ -98,6 +98,19 @@ export interface BatchVerdict {
   readerBatches: readonly string[];
 }
 
+/**
+ * One barred passage of guards.yaml: the passage, the families of searches it must not answer, and how
+ * (`must-not-appear` within the first 25 rows, or `must-not-lead` within the first 1 or 3).
+ */
+export interface GuardRow {
+  passage: Passage;
+  bar: string;
+  families: readonly string[];
+  kind: 'must-not-appear' | 'must-not-lead';
+  within: number;
+  /** how many listed searches the bar reaches */
+  searches: number;
+}
 export interface Lists {
   /** the 66 book names in canonical order */
   books: readonly string[];
@@ -109,6 +122,8 @@ export interface Lists {
   subjects: ReadonlyMap<string, Subject> | null;
   disputed: readonly DisputedRange[] | null;
   speakers: readonly SpeakerRange[] | null;
+  /** guards.yaml: passages that must not answer certain searches. The validator only tells the readers; it bars nothing. */
+  guards?: readonly GuardRow[] | null;
   /** question id to its sample wordings */
   questions: ReadonlyMap<string, readonly string[]> | null;
   names: ReadonlySet<string> | null;
@@ -591,6 +606,18 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     // of itself, wherever its range takes in a verse of such a row.
     if (grade === 'central' && listedHere.some((x) => x.treatedAs === 'not-judged') && r.scripture_treats_words_as !== 'not-judged')
       err('grade', 'the range takes in words of a speaker the text does not judge: direct at most (grade path, step 7, rule 1)');
+    // ---- guards: a record does not bar or admit anything by this; the readers are told what the range takes in
+    if (passage && grade && grade !== 'not-about') {
+      if (!lists.guards) na('guards: the readers are told when the range takes in a barred passage', 'guards.yaml is not built yet');
+      else {
+        const hit = new Map<string, GuardRow>();
+        for (const g of lists.guards) if (overlaps(g.passage, passage)) for (const f of g.families) if (!hit.has(`${f}\u0000${g.kind}`) || g.within > hit.get(`${f}\u0000${g.kind}`)!.within) hit.set(`${f}\u0000${g.kind}`, g);
+        const appear = [...hit].filter(([, g]) => g.kind === 'must-not-appear').map(([k]) => k.split('\u0000')[0]);
+        const lead = [...hit].filter(([, g]) => g.kind === 'must-not-lead').map(([k, g]) => `${k.split('\u0000')[0]} (first ${g.within})`);
+        if (appear.length) caution('passage', `the range takes in a passage that must not answer the searches of: ${appear.join(', ')} (guards.yaml). The second reader confirms that this record cannot bring it to them, and weighs safe_in_distress with that in view`);
+        if (lead.length) caution('passage', `the range takes in a passage that must not lead for the searches of: ${lead.join(', ')} (guards.yaml)`);
+      }
+    }
     const needsRule1 = shown && doubtfulSpeaker;
     if (needsRule1) caution('grade', 'the words are a corrected, opposing or listed speaker\u2019s: supporting, unless the theme is about that speaker or event (rule 1). The record cannot be eligible until the second reader records that exception on its review');
     if (grade && grade !== 'not-about' && ADDRESSED_MODES.includes(String(r.mode))) for (const f of ['addressed_to', 'reach']) need(f, `when the mode is ${String(r.mode)} (rule 3)`);

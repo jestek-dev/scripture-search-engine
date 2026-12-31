@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists, readDisputed, readSpeakers, type DisputedDoc } from '../src/readingList/load.js';
+import { loadLists, readDisputed, readGuards, readSpeakers, type DisputedDoc, type GuardsDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -52,6 +52,8 @@ function lists(over: Partial<Lists> = {}): Lists {
   }
   return {
     ...real,
+    // the guard list has its own tests below; the fixtures here are not written around it
+    guards: [],
     themes,
     subjects: new Map([
       ['election-and-free-will', { id: 'election-and-free-will', onHold: true, readings: ['unconditional-election', 'conditional-election'] }],
@@ -774,6 +776,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
     heldNames: null,
     torreyThemes: null,
     speakers: null,
+    guards: null,
     readerBatches: lists().readerBatches,
   };
   const plain = { ...without(without(without(without(lukeCentral, 'names'), 'answers_question'), 'safe_in_distress'), 'web_witness') };
@@ -786,6 +789,7 @@ describe('reading records: a check that cannot run says so, and never passes', (
       expect.arrayContaining([
         'theme: the card accepts connections',
         'speakers: matches speakers.yaml for that range',
+        'guards: the readers are told when the range takes in a barred passage',
         'disputed_question: required when the range overlaps a disputed or held passage',
         'safe_in_distress: required when the card has crisis: true',
         'sources: the Torrey heading\u2019s own point is the theme\u2019s',
@@ -1295,3 +1299,66 @@ describe('reader batches and the result file', () => {
     expect(check(result({ scratch_only: true })).join(' ')).toMatch(/only the pilot/);
   });
 });
+
+describe('guards.yaml: passages that must not answer certain searches', () => {
+  const hasVerse = (b: string, c: number, v: number): boolean => real.verseText(b, c, v) !== undefined;
+  const rows = real.guards ?? [];
+  const at = (book: string, chapter: number, verse: number) => rows.filter((g) => overlaps1(g.passage, p(book, chapter, verse, verse)));
+  it('the real list is read: the plan\u2019s table, the approved bars and the softened ones', () => {
+    expect(rows.length).toBeGreaterThan(400);
+    // the plan's table: nowhere on the first page for a person being hit at home
+    expect(at('Ephesians', 5, 22).some((g) => g.families.includes('abuse-at-home') && g.kind === 'must-not-appear' && g.within === 25)).toBe(true);
+    // Jesse's answer on Decision 2C: the Hebrews warnings stay on the page of a grieving parent, below the first three
+    expect(at('Hebrews', 6, 4).filter((g) => g.families.includes('child-who-left-the-faith'))).toMatchObject([{ kind: 'must-not-lead', within: 3 }]);
+    expect(at('Proverbs', 22, 6).filter((g) => g.families.includes('child-who-left-the-faith'))).toMatchObject([{ kind: 'must-not-lead', within: 1 }]);
+    // approved with the crisis pages, and ruled later by the critic
+    expect(at('Luke', 6, 29).some((g) => g.families.includes('abuse-at-home'))).toBe(true);
+    expect(at('Galatians', 3, 13).some((g) => g.families.includes('suicide') && g.families.includes('bereaved-by-suicide'))).toBe(true);
+    // what no row of speakers.yaml can cap: the angel's word to Hagar, never counsel to go back to harm
+    expect(at('Genesis', 16, 9).flatMap((g) => g.families)).toEqual(expect.arrayContaining(['abuse-at-home', 'abuse-of-a-child']));
+    // every row reaches at least one search
+    for (const g of rows) expect(g.searches).toBeGreaterThan(0);
+  });
+  it('a record whose range takes in a barred passage tells the readers, and bars nothing', () => {
+    const l = lists({ guards: rows });
+    const wide = rec(p('Ephesians', 5, 21, 33), 'marriage', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), batch: 'rb-epistles-01', quotes: ['Husbands, love your wives'] });
+    const report = validateRecords([wide], lists({ guards: rows, readerBatches: new Map([['rb-epistles-01', { id: 'rb-epistles-01', checkBatch: 'romans-to-galatians' }]]) }));
+    const said = report.cautions.filter((c) => c.field === 'passage').map((c) => c.message).join(' ');
+    expect(said).toMatch(/must not answer the searches of: .*abuse-at-home/);
+    expect(report.errors.filter((e) => e.field === 'passage')).toEqual([]);
+    // a lead-only bar is named as such
+    const prov = validateRecords([rec(p('Proverbs', 22, 6, 6), 'parenting', { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['Train up a child'] })], l);
+    expect(prov.cautions.map((c) => c.message).join(' ')).toMatch(/must not lead for the searches of: .*child-who-left-the-faith \(first 1\)/);
+    // a passage no bar touches says nothing, and a not-about note says nothing either
+    expect(validateRecords([john14], l).cautions.map((c) => c.message).join(' ')).not.toMatch(/guards\.yaml/);
+    const base = { ...without(without(without(john14, 'id'), 'passage'), 'theme'), quotes: ['Wives, be subject to your own husbands'] };
+    expect(validateRecords([rec(p('Ephesians', 5, 22, 24), 'marriage', { ...base, grade: 'supporting' })], l).cautions.map((c) => c.message).join(' ')).toMatch(/guards\.yaml/);
+    expect(validateRecords([rec(p('Ephesians', 5, 22, 24), 'marriage', { ...base, grade: 'not-about' })], l).cautions.map((c) => c.message).join(' ')).not.toMatch(/guards\.yaml/);
+  });
+  it('a guards.yaml that would read as protection and give none is refused', () => {
+    const base = (): GuardsDoc => ({
+      families: [{ id: 'abuse-at-home' }],
+      groups: [{ id: 'abuse-at-home', carries: ['abuse-at-home'], searches: ['my husband hits me'] }],
+      bars: [{ id: 'table.abuse-at-home', families: ['abuse-at-home'], kind: 'must-not-appear', within: 25, passages: ['Ephesians 5:22-24'], applies_to: ['abuse-at-home'] }],
+    });
+    expect(readGuards(base(), real.books, hasVerse)).toMatchObject([{ bar: 'table.abuse-at-home', searches: 1 }]);
+    const wrong: [string, (d: GuardsDoc) => void, RegExp][] = [
+      ['a family the file does not list', (d) => (d.bars![0]!.families = ['no-such-family']), /names the family no-such-family/],
+      ['a group the file does not list', (d) => (d.bars![0]!.applies_to = ['no-such-group']), /applies to the group no-such-group/],
+      ['a group that does not carry the family', (d) => (d.groups![0]!.carries = ['suicide']), /carries none of its families/],
+      ['a bar that reaches no group', (d) => (d.bars![0]!.applies_to = []), /reaches no group/],
+      ['a group with no search', (d) => (d.groups![0]!.searches = []), /reaches no search/],
+      ['a passage that is not in the text', (d) => (d.bars![0]!.passages = ['Ephesians 5:99']), /is not in the text/],
+      ['no passage', (d) => (d.bars![0]!.passages = []), /bars no passage/],
+      ['a kind that is not one of the two', (d) => (d.bars![0]!.kind = 'discouraged'), /neither must-not-appear nor must-not-lead/],
+      ['a loosened window', (d) => (d.bars![0]!.within = 10), /a window of 10/],
+      ['a lead-only bar with a page-wide window', (d) => { d.bars![0]!.kind = 'must-not-lead'; }, /a window of 25/],
+    ];
+    for (const [, change, message] of wrong) {
+      const d = base();
+      change(d);
+      expect(() => readGuards(d, real.books, hasVerse)).toThrow(message);
+    }
+  });
+});
+

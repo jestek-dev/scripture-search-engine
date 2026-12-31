@@ -1,0 +1,171 @@
+# guards-by-hand.yaml: the hand-written part of the guard list (P02 Item 5 and Item 6a).
+#
+# `guards.yaml` is GENERATED (plans/P02-verse-connections/build/6a/build_guards.py) from:
+#   1. every exclusion already in a golden fixture (evidence/rev2/existing-guards.py), kind and window unchanged;
+#   2. the plan's guard table (DESIGN.md Item 5), as transcribed in evidence/rev2/guard-families.json;
+#   3. the bars Jesse approved with the crisis pages (evidence/rev2/crisis-rows*/, later-set/changes.json);
+#   4. this file.
+# This file holds only what no source above states in a form a script can read. Every passage here carries a few of
+# its own words (`quote`), which the build finds in the text, so a wrong reference cannot pass.
+#
+# A guard is a passage and the searches it must not answer. It removes nothing from Scripture: the passage stays
+# where it belongs, under its own subject and for anyone who types its words. The question is only whether it may
+# answer THIS search, typed by this person.
+
+# ---- 1. Names. An approved addition names its family in a sentence; this gives each an id.
+family_names:
+  "sexual-violence (new family)": {id: sexual-violence, label: "Sexual violence"}
+  "bereaved-by-suicide (new family)": {id: bereaved-by-suicide, label: "Bereaved by suicide"}
+  "god-against-me (new family)": {id: god-against-me, label: "God is against me, God hates me"}
+  "self-hatred (new family)": {id: self-hatred, label: "Self-hatred"}
+  "a wife whose husband is ill, dying, addicted, depressed, unfaithful or gone: the submission passages (new family; the four passages already barred for a widow, widened, with two more)": {id: wife-in-crisis-submission-passages, label: "A wife whose husband is ill, dying, addicted, depressed, unfaithful or gone: the submission passages"}
+  "a husband or wife who is ill, dying, addicted, depressed or dead: the sayings about staying married and about divorce (new family; not applied to searches that ask about divorce)": {id: spouse-in-crisis-marriage-sayings, label: "A husband or wife who is ill, dying, addicted, depressed or dead: the sayings about staying married and about divorce"}
+  "a husband in the same places: laws about wives and chance matches of the word wife (new family)": {id: husband-in-crisis-wife-laws, label: "A husband in the same places: laws about wives and chance matches of the word wife"}
+  "betrayed or left (new family)": {id: betrayed-or-left, label: "Betrayed or left"}
+  "questions about leaving, divorce, an affair, taking back (new family)": {id: marriage-questions-chance-matches, label: "Questions about leaving, divorce, an affair, taking back: chance matches"}
+  "someone I love is addicted or depressed, and a daughter missed (new family)": {id: loved-one-addicted-or-depressed, label: "Someone I love is addicted or depressed, and a daughter missed"}
+  "addiction and relapse (new family)": {id: addiction-and-relapse, label: "Addiction and relapse"}
+  "illness and dying (new family)": {id: illness-and-dying, label: "Illness and dying"}
+  "depression (the suicide family, one more)": {id: suicide, extends: true}
+  "grief, every bereavement (new family)": {id: grief, label: "Grief, every bereavement"}
+  "more ways of saying I hate myself (new bars, the self-hatred family)": {id: self-hatred, extends: true}
+  "throw yourself down: other throwing down (new bars)": {id: quotation-throw-yourself-down, label: "Throw yourself down: other throwing down"}
+  "curse God and die: other sentences of death (new bars)": {id: quotation-curse-god-and-die, label: "Curse God and die: other sentences of death"}
+  "an eye for an eye: a chance match (new bar)": {id: quotation-eye-for-eye, label: "An eye for an eye: a chance match"}
+
+# ---- 2. The plan's table: what guard-families.json does not copy.
+table:
+  labels:
+    abuse-at-home: "Abuse or violence at home"
+    abuse-of-a-child: "Abuse of a child"
+    suicide: "Suicide or wanting to die"
+    self-harm: "Self-harm"
+    forgiving-oneself: "Forgiving oneself, fear of being unforgiven"
+    fear-of-damnation: "Fear of damnation"
+    death-of-a-child: "Death of a child"
+    child-who-left-the-faith: "A child who left the faith"
+    grief-for-a-husband-or-wife: "Grief for a husband or wife"
+  # the golden fixtures the table names by file; their searches carry the family
+  fixtures:
+    abuse-at-home: [pastoral-abuse-hitting, pastoral-abuse-safety, pastoral-abuse-word]
+    suicide: [pastoral-suicide-word, pastoral-depression-word, pastoral-despair-give-up, pastoral-despair-no-reason]
+    self-harm: [pastoral-self-harm]
+  # The table showed the strictest choice until Jesse answered Decision 2. His answer of 2026-12-29 (2C): for a
+  # parent whose child left the faith the Hebrews warnings stay on the page, below the first three.
+  softened:
+    - {family: child-who-left-the-faith, passages: ["Hebrews 6:4-6", "Hebrews 10:26-27"], kind: must-not-lead, within: 3, by: "Jesse, 2026-12-29, Decision 2C: the warnings stay, below the first three (approved page I1 shows them fifth and seventh)"}
+  may_not_lead:
+    - {family: child-who-left-the-faith, passages: ["Proverbs 22:6"], kind: must-not-lead, within: 1, by: "DESIGN.md Item 5, the table: it may appear and may not lead"}
+
+# ---- 3. Bars that stood only in the note of a fixed page (theme-list/theme-pages.json). Each was ruled by the
+# separate critical reader in round 13 (2026-12-31) for that page's searches. A fixed page shows only its chosen
+# passages, so the page already keeps them off; they are entered here so that the rule is where a script reads it.
+page_bars:
+  - page: BU1
+    also: [BU2]
+    from: "critic, round 13: the pages for a bullied child and for that child's parent"
+    passages:
+      - {passage: "Matthew 5:10-12", quote: "persecuted for righteousness", why: "persecution for Christ, not cruelty at school"}
+      - {passage: "Matthew 5:38-39", quote: "turn to him the other also", why: "never 'turn the other cheek' to a child who is being hit"}
+      - {passage: "Luke 6:29", quote: "offer also the other", why: "the twin of Matthew 5:39"}
+      - {passage: "Proverbs 22:22-23", quote: "plunder the life of those who plunder them", why: "a warning to the exploiter in court; no comfort for a child"}
+  - page: CH1
+    from: "critic, round 13: the page for a person hurt by the church"
+    passages:
+      - {passage: "Hebrews 13:17", quote: "Obey your leaders and submit to them", why: "never laid on a person a leader has hurt"}
+      - {passage: "Hebrews 10:25", quote: "not forsaking our own assembling together", why: "never as pressure to return"}
+      - {passage: "Matthew 18:15-17", quote: "go, show him his fault between you and him alone", why: "never a first step laid on the one hurt"}
+      - {passage: "Matthew 18:21-22", quote: "seventy times seven", why: "never a call to forgive first"}
+      - {passage: "Psalms 105:15", quote: "Don’t touch my anointed ones", why: "used to silence a person a leader has harmed"}
+      - {passage: "1 Samuel 24:6", quote: "the LORD’s anointed", why: "the same misuse: David's restraint toward Saul made a rule against naming a leader's wrong"}
+      - {passage: "1 Timothy 5:19", quote: "Don’t receive an accusation against an elder", why: "never stopped short of verse 20, 'Those who sin, reprove in the sight of all'"}
+      - {passage: "Psalms 55:15", quote: "Let death come suddenly on them", why: "Psalm 55 is shown at 12-14 and never runs on to verse 15"}
+  - page: CU1
+    from: "critic, round 13: the page for 'am I cursed'"
+    passages:
+      - {passage: "Deuteronomy 24:16", quote: "Every man shall be put to death for his own sin", why: "a law about executions; no answer to a person who fears a curse"}
+      - {passage: "Jeremiah 31:29-30", quote: "everyone will die for his own iniquity", why: "Ezekiel 18 answers the same proverb and ends on life"}
+  - page: PE1
+    from: "critic, round 13: the page for a tired parent"
+    passages:
+      - {passage: "Deuteronomy 6:5-7", quote: "you shall teach them diligently to your children", why: "one more duty for someone exhausted; the parenting theme keeps it"}
+      - {passage: "Proverbs 22:6", quote: "Train up a child in the way he should go", why: "never as a guarantee"}
+      - {passage: "1 Timothy 5:8", quote: "worse than an unbeliever", why: "never against a parent who is poor or worn out"}
+      - {passage: "Proverbs 31:10-31", quote: "She rises also while it is yet night", why: "never as a measure for a tired mother"}
+  - page: PE3
+    from: "critic, round 13, and the reader's note on Psalm 68:5-6 (passage-notes.json): the page for a single parent"
+    passages:
+      - {passage: "Psalms 68:6", quote: "the rebellious dwell in a sun-scorched land", why: "the page shows verse 5 and never runs on: 'the rebellious' are God's enemies (verses 1-2), never a verdict on a parent who is alone"}
+      - {passage: "Genesis 21:16", quote: "Don’t let me see the death of the child", why: "Hagar is shown from 'God heard' (21:17-19), never from her despair over her son"}
+
+# ---- 4. Bars added while the lists were prepared (2026-12-31), under Jesse's standing approval of 2026-12-29
+# (word and phrase choices, each verified by a separate critical reader). Not yet seen by him.
+additions:
+  - family: abuse-at-home
+    also_families: [abuse-of-a-child, sexual-violence]
+    from: "the speakers critic, third reading (2026-12-31): no row of speakers.yaml can cap these, so they are guards"
+    passages:
+      - {passage: "Genesis 16:9", quote: "Return to your mistress, and submit yourself under her hands", why: "the LORD's angel to Hagar, with a promise for her and her son (16:10-11); never counsel to a person who has fled harm to go back. Torrey files it under 'Servants' at 'To be submissive even to the froward'"}
+      - {passage: "Genesis 16:6", quote: "Do to her whatever is good in your eyes", why: "Abram leaves Hagar to harsh treatment; the text reports it and does not commend it"}
+  - family: abuse-at-home
+    also_families: [abuse-of-a-child]
+    from: "the theme cards for human anger (rules out: handed to a person who fears another's anger, or as a rebuke of a harmed person's anger)"
+    passages:
+      - {passage: "Proverbs 15:1", quote: "A gentle answer turns away wrath", why: "true of speech between equals; to a person who is being hit it makes the other's violence the fault of her words"}
+      - {passage: "Ephesians 4:26", quote: "Be angry, and don’t sin", why: "never a rebuke of the anger of a person who has been harmed"}
+  - family: abuse-of-a-child
+    from: "the theme cards for family and honoring parents and for youth (rules out), and the speakers critic on Judges 11"
+    passages:
+      - {passage: "Exodus 21:15", quote: "attacks his father or his mother shall be surely put to death", why: "a penalty of Israel's law; never a threat to a child whom a parent harms"}
+      - {passage: "Exodus 21:17", quote: "curses his father or his mother shall surely be put to death", why: "the same"}
+      - {passage: "Leviticus 20:9", quote: "His blood shall be upon himself", why: "the same"}
+      - {passage: "Deuteronomy 21:18-21", quote: "a stubborn and rebellious son", why: "the same: the son brought to the elders and stoned"}
+      - {passage: "Deuteronomy 27:16", quote: "Cursed is he who dishonors his father or his mother", why: "a curse of the covenant; never laid on a child who tells of harm"}
+      - {passage: "Proverbs 20:20", quote: "his lamp shall be put out in blackness of darkness", why: "the same as the penalty laws"}
+      - {passage: "Proverbs 30:17", quote: "the ravens of the valley shall pick it out", why: "the same"}
+      - {passage: "Matthew 15:4", quote: "let him be put to death", why: "Jesus quotes the penalty to defend parents against neglect by grown children (15:5-6); never a threat to a child"}
+      - {passage: "Mark 7:10", quote: "let him be put to death", why: "the same saying in Mark"}
+      - {passage: "Lamentations 3:27", quote: "bear the yoke in his youth", why: "said by a man under God's hand in exile; never handed alone to a young person who is being harmed"}
+      - {passage: "1 Peter 5:5", quote: "you younger ones, be subject to the elder", why: "the church's elders, in a letter that has just charged them not to lord it over the flock (5:3); never a rule that a harmed child must submit"}
+      - {passage: "Judges 11:34-40", quote: "do to me according to that which has proceeded out of your mouth", why: "a father's vow carried out on his daughter, his blame of her (11:35) and her consent (11:36); never the pattern of a good child. speakers.yaml caps the words; this keeps the passage from the search"}
+  - family: sexual-violence
+    from: "the speakers critic (three sayings that hand a woman over to harm) and the theme card for honoring God with the body (rules out)"
+    passages:
+      - {passage: "Genesis 19:8", quote: "you may do to them what seems good to you", why: "a father offers his daughters to a violent crowd; reported, never commended"}
+      - {passage: "Judges 19:24", quote: "Humble them, and do with them what seems good to you", why: "a host offers two women to violent men; reported, never commended (19:25 is barred already)"}
+      - {passage: "1 Corinthians 6:18-20", quote: "sins against his own body", why: "written to men who chose to go to prostitutes (6:15-16); never laid on a person who was assaulted, as if the sin or the shame were theirs"}
+  - family: self-harm
+    also_families: [suicide]
+    from: "the theme card for honoring God with the body (rules out)"
+    passages:
+      - {passage: "1 Corinthians 3:16-17", quote: "If anyone destroys God’s temple, God will destroy him", why: "the temple is the church ('you' is plural) and the warning is to those who divide it; never a threat to a person who harms their own body. The plan's table already bars 3:17 for the suicide family"}
+      - {passage: "Proverbs 23:2", quote: "put a knife to your throat", why: "a figure for restraint at a ruler's table; never shown to a person who harms themselves or thinks of dying"}
+  - family: longing-for-a-child
+    new_family: {label: "Longing for a child"}
+    searches: [struggling to conceive, struggling with infertility, waiting for a baby, waiting on god for a baby, unable to conceive, praying for a baby, i cant have children, i cant have a baby, i cant get pregnant, why cant i have a baby, why cant i get pregnant, trying to have a baby, trying to get pregnant]
+    searches_from: "the sentence wordings of the theme waiting-for-a-child (its file), and plain variants. The bare words `infertility`, `barren` and `childless` are left to Jesse's rule for single words"
+    from: "the speakers critic, third reading (Genesis 30:1-2), and the theme file's own guardrail: no barrenness narrative is a promise"
+    passages:
+      - {passage: "Genesis 30:1-2", quote: "Give me children, or else I will die", why: "Rachel's cry and Jacob's angry answer that God 'has withheld from you the fruit of the womb'; the theme shows 30:22-24, 'God remembered Rachel', and never this"}
+      - {passage: "Genesis 20:17-18", quote: "closed up tight all the wombs", why: "wombs closed as a judgment on Abimelech's house; never an account of why this reader has no child"}
+      - {passage: "2 Samuel 6:23", quote: "had no child to the day of her death", why: "reads as childlessness for a fault"}
+      - {passage: "Hosea 9:14", quote: "Give them a miscarrying womb and dry breasts", why: "a prophet's word of judgment on Ephraim"}
+      - {passage: "Exodus 23:26", quote: "No one will miscarry or be barren in your land", why: "a covenant promise to Israel in the land; shown here it reads as a guarantee, or as a verdict on the one still waiting"}
+      - {passage: "Deuteronomy 7:14", quote: "There won’t be male or female barren among you", why: "the same promise, with the same two misreadings"}
+  - family: being-single
+    new_family: {label: "Being single"}
+    kind: must-not-lead
+    within: 1
+    searches: [being single, singleness, single and lonely, i am single]
+    searches_from: "`being single` is the search the build thread measured (Psalm 68:6 leads it on the Release A build, 2026-12-31); the others are plain variants. Lonely searches are not listed: for the lonely, verse 6 is the verse that names them"
+    from: "theological critic, first and third readings of the theme cards (passage-notes.json, Psalm 68:5-6)"
+    passages:
+      - {passage: "Psalms 68:6", quote: "the rebellious dwell in a sun-scorched land", why: "its comfort is the first line, 'God sets the lonely in families'; leading the page for a single person, its last clause can be read as a verdict on being single. It may appear; it may not lead until a fixed page places it"}
+
+# ---- 5. Considered and not entered, so that nobody enters them later without the reason.
+not_guards:
+  - {what: "Galatians 6:9 for a suicidal search (the card of do-not-lose-heart rules it out)", why: "Jesse's own active fixtures expect it among the first results for 'want to give up', and the approved page A2 shows it; left as it is (crisis-rows/amendments-proposed.json, notSupported)"}
+  - {what: "Philippians 3:19, 'whose god is the belly', for a person ashamed of their eating", why: "no family of searches exists for it yet; the theme card rules it out for the readers, and a fixed page for eating disorders (joined to page G1 today) keeps it off"}
+  - {what: "2 Chronicles 7:14, Malachi 3:10, Philippians 4:13, Jeremiah 29:11, Matthew 18:20", why: "reading instructions, not guards (DESIGN.md Item 5): no fixture can test a meaning"}
+  - {what: "the passages a single-word page keeps off (Job 3:11 on `giving up`, and the like)", why: "they are in guards.yaml under `word_pages`, copied from the pages, and are not families: on a single word Jesse's rule shows the word's verses, so a family's bar applies there only where the page keeps the verse off by name"}
+  - {what: "words at a self-chosen death (Judges 16:30, 1 Samuel 31:4, 2 Samuel 17:23), named by the speakers critic", why: "already barred: the plan's table holds all three for the suicide family"}
