@@ -32,6 +32,7 @@ import {
   SigningOperationsError,
   absoluteLocalPathFindings,
   guardedRepositoryWriteTarget,
+  parseShownPacket,
   parseSigningForm,
   type SigningForm,
   type SigningIdentity,
@@ -520,5 +521,180 @@ describe('the earlier baseline is the one this change replaces (merge base with 
     const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unavailable');
     expect(error.message).toContain('git fetch origin main');
     await expectSigningError(operationsFor(root).preview(FORM), 'merge_base_unavailable');
+  });
+  /** B6-C1: what is signed is the packet that was shown, or nothing is. */
+  describe('holds the preview and the write to the packet that was shown', () => {
+    it('refuses both when origin/main moved after the packet was shown, and takes them when nothing moved', async () => {
+      const { root, main } = scaffoldUnsignedMain();
+      // As a fetch of the work branch alone leaves it: origin/main still at the last signed commit.
+      originMainAt(root, `${main}~1`);
+      const operations = operationsFor(root);
+      const packet = await operations.reviewPacket();
+      expect(packet.cases).toEqual({ probes: 2, ordering: 2 });
+      expect(packet.shown).toEqual({
+        packetSha256: packet.packetSha256, unsignedPacketSha256: null,
+        priorProbesBlobSha1: packet.prior.probes.blobSha1, priorOrderingBlobSha1: packet.prior.ordering.blobSha1,
+        lastSignedProbesBlobSha1: null, lastSignedOrderingBlobSha1: null,
+      });
+      const preview = await operations.preview(FORM, packet.shown);
+      expect(preview.digests.reviewPacketSha256).toBe(packet.packetSha256);
+
+      // `git fetch origin main`, with no reload of the page: the earlier baseline is now main's, which nobody signed.
+      originMainAt(root, main);
+      const refused = await expectSigningError(operations.preview(FORM, packet.shown), 'packet_changed');
+      expect(refused.message).toContain('packetSha256');
+      expect(refused.message).toContain('Generate the review packet again');
+      // Naming the unsigned packet's digest, which this page never showed, does not get past it.
+      const now = await operations.reviewPacket();
+      expect(now.cases).toEqual({ probes: 3, ordering: 3 });
+      const named = { ...FORM, reviewNotes: `${FORM.reviewNotes}\n\nPacket ${now.shown.unsignedPacketSha256}.` };
+      await expectSigningError(operations.preview(named, packet.shown), 'packet_changed');
+      // Nor does a write that confirms the earlier preview.
+      await expectSigningError(operations.write(FORM, preview.confirmDigest, packet.shown), 'packet_changed');
+      expect(git(root, ['status', '--porcelain', '--', 'docs', PROBES_APPROVAL_PATH, ORDERING_APPROVAL_PATH])).toBe('');
+      // With the packet generated again and read, the same reviewer signs what is shown now.
+      const again = await operations.preview(named, now.shown);
+      expect(again.digests.reviewPacketSha256).toBe(now.packetSha256);
+      await operations.write(named, again.confirmDigest, now.shown);
+      expectCiAccepts(root, main);
+    });
+
+    it('catches a change in the ordering snapshot alone, which no packet digest shows', async () => {
+      const { root, main } = scaffoldUnsignedMain(['ordering']);
+      originMainAt(root, `${main}~1`);
+      const operations = operationsFor(root);
+      const packet = await operations.reviewPacket();
+      originMainAt(root, main);
+      const refused = await expectSigningError(operations.preview(FORM, packet.shown), 'packet_changed');
+      // The probe baseline on main is the signed one still, so the packet's own digest did not move.
+      expect((await operations.reviewPacket()).packetSha256).toBe(packet.packetSha256);
+      expect(refused.message).toContain('priorOrderingBlobSha1');
+      expect(refused.message).not.toContain('packetSha256');
+    });
+
+    it('reads what was shown strictly: every digest present and well formed', () => {
+      const shown = {
+        packetSha256: 'a'.repeat(64), unsignedPacketSha256: null, priorProbesBlobSha1: 'b'.repeat(40), priorOrderingBlobSha1: 'c'.repeat(40),
+        lastSignedProbesBlobSha1: null, lastSignedOrderingBlobSha1: 'd'.repeat(40),
+      };
+      expect(parseShownPacket(shown)).toEqual(shown);
+      const { lastSignedOrderingBlobSha1: _dropped, ...without } = shown;
+      for (const bad of [undefined, null, 'x', {}, without, { ...shown, packetSha256: null }, { ...shown, packetSha256: 'A'.repeat(64) },
+        { ...shown, priorProbesBlobSha1: 'b'.repeat(64) }, { ...shown, unsignedPacketSha256: '' }, { ...shown, extra: 'x' }]) {
+        try {
+          parseShownPacket(bad);
+          throw new Error(`accepted ${JSON.stringify(bad)}`);
+        } catch (error) {
+          expect(error, JSON.stringify(bad)).toBeInstanceOf(SigningOperationsError);
+          expect((error as SigningOperationsError).code).toBe('packet_not_shown');
+        }
+      }
+      // The form itself carries it beside the reviewer's fields, as it carries confirmDigest.
+      expect(() => parseSigningForm({ ...FORM, shown, confirmDigest: 'x' })).not.toThrow();
+    });
+  });
+
+  /** B6-C2, C3, C5: where main's file cannot be established the page refuses; it never falls back to the last signed baseline. */
+  describe('never guesses what main holds', () => {
+    it('says so only of a checkout with no remote at all', async () => {
+      const packet = await operationsFor(scaffoldSigningRepo()).reviewPacket();
+      expect(packet.mergeBase).toMatchObject({ commit: null, originMain: null });
+      expect(packet.mergeBase.note).toContain('no remote at all');
+      expect(packet.cases).toEqual({ probes: 1, ordering: 1 });
+    });
+
+    it('refuses a checkout whose remote is not named origin, though main there holds an unsigned baseline', async () => {
+      const { root, main } = scaffoldUnsignedMain();
+      git(root, ['remote', 'rename', 'origin', 'github']);
+      git(root, ['update-ref', 'refs/remotes/github/main', main]);
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unavailable');
+      expect(error.message).toContain('(github) but none named origin');
+      await expectSigningError(operationsFor(root).preview(FORM), 'merge_base_unavailable');
+    });
+
+    it('refuses when origin/main shares no commit with this checkout, as in a shallow clone, and says how to deepen it', async () => {
+      const root = scaffoldSigningRepo();
+      const unrelated = git(root, ['commit-tree', git(root, ['rev-parse', 'HEAD^{tree}']), '-m', 'a history this checkout does not reach']);
+      originMainAt(root, unrelated);
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unavailable');
+      expect(error.message).toContain('git fetch --unshallow origin');
+      expect(error.message).not.toContain('is not known');
+    });
+
+    it('refuses when the baseline at the merge base cannot be read, instead of taking the last signed one', async () => {
+      const { root, main } = scaffoldUnsignedMain();
+      // The object is gone, as in a partial clone: the commit lists the file and git cannot hand it over.
+      const blob = git(root, ['rev-parse', `${main}:${PROBES_BASELINE_PATH}`]);
+      rmSync(path.join(root, '.git', 'objects', blob.slice(0, 2), blob.slice(2)));
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unreadable');
+      expect(error.message).toContain(PROBES_BASELINE_PATH);
+      await expectSigningError(operationsFor(root).preview(FORM), 'merge_base_unreadable');
+    });
+
+    it('refuses when the baseline at the merge base is not JSON', async () => {
+      const root = scaffoldSigningRepo();
+      git(root, ['reset', '--quiet', '--hard', 'HEAD~1']);
+      writeFileSync(path.join(root, ...ORDERING_SNAPSHOT_PATH.split('/')), '{ not json');
+      git(root, ['add', '-A']);
+      git(root, ['commit', '--quiet', '-m', 'main: a broken snapshot']);
+      originMainAt(root, git(root, ['rev-parse', 'HEAD']));
+      writeRepoFile(root, PROBES_BASELINE_PATH, baselineFor(IDENTITY_B, ['X:2', 'X:1']));
+      writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_B, 'X:2'));
+      git(root, ['add', '-A']);
+      git(root, ['commit', '--quiet', '-m', 'this change: generation B']);
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'merge_base_unreadable');
+      expect(error.message).toContain(ORDERING_SNAPSHOT_PATH);
+    });
+
+    it('refuses a first baseline: the merge base holds none, and this page does not sign a bootstrap', async () => {
+      const root = scaffoldSigningRepo();
+      git(root, ['reset', '--quiet', '--hard', 'HEAD~1']);
+      git(root, ['rm', '--quiet', PROBES_BASELINE_PATH]);
+      git(root, ['commit', '--quiet', '-m', 'main: no probe baseline']);
+      originMainAt(root, git(root, ['rev-parse', 'HEAD']));
+      writeRepoFile(root, PROBES_BASELINE_PATH, baselineFor(IDENTITY_B, ['X:2', 'X:1']));
+      writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_B, 'X:2'));
+      git(root, ['add', '-A']);
+      git(root, ['commit', '--quiet', '-m', 'this change: generation B']);
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'bootstrap_unsupported');
+      expect(error.message).toContain(PROBES_BASELINE_PATH);
+    });
+
+    it('refuses when the approval on main binds main\'s own file for another engine, so that no unsigned movement could be shown', async () => {
+      const root = scaffoldSigningRepo();
+      git(root, ['reset', '--quiet', '--hard', 'HEAD~1']);
+      const onMain = baselineFor(IDENTITY_M, ['X:3', 'X:1']);
+      writeRepoFile(root, PROBES_BASELINE_PATH, onMain);
+      const approval = JSON.parse(readFileSync(path.join(root, ...PROBES_APPROVAL_PATH.split('/')), 'utf8')) as Record<string, unknown>;
+      // The digest of main's file, and the identity of the one before it.
+      writeRepoFile(root, PROBES_APPROVAL_PATH, { ...approval, baselineSha256: canonicalJsonSha256(onMain) });
+      git(root, ['add', '-A']);
+      git(root, ['commit', '--quiet', '-m', 'main: regenerated, with an approval that names the wrong engine']);
+      originMainAt(root, git(root, ['rev-parse', 'HEAD']));
+      writeRepoFile(root, PROBES_BASELINE_PATH, baselineFor(IDENTITY_B, ['X:2', 'X:1']));
+      writeRepoFile(root, ORDERING_SNAPSHOT_PATH, snapshotFor(IDENTITY_B, 'X:2'));
+      git(root, ['add', '-A']);
+      git(root, ['commit', '--quiet', '-m', 'this change: generation B']);
+      const error = await expectSigningError(operationsFor(root).reviewPacket(), 'prior_not_found');
+      expect(error.message).toContain('another engine identity');
+    });
+  });
+
+  it('signs through an unsigned movement of the ordering snapshot alone: it is shown, and there is no packet digest to name (B6-C7)', async () => {
+    const { root, main } = scaffoldUnsignedMain(['ordering']);
+    const operations = operationsFor(root);
+    const packet = await operations.reviewPacket();
+    expect(packet.cases).toEqual({ probes: 2, ordering: 3 });
+    expect(packet.unsignedMovement.probes).toBeNull();
+    expect(packet.unsignedMovement.ordering).toMatchObject({
+      probes: [{ id: 'probe-one', changed: true, beforeTop: ['X:1@4.5'], afterTop: ['X:3@4.5'] }],
+      mergeBaseBlobSha1: git(root, ['rev-parse', `${main}:${ORDERING_SNAPSHOT_PATH}`]),
+    });
+    expect(packet.shown.unsignedPacketSha256).toBeNull();
+    expect(packet.shown.lastSignedOrderingBlobSha1).toBe(git(root, ['rev-parse', `${main}~1:${ORDERING_SNAPSHOT_PATH}`]));
+    // Plain notes are taken: the amendment gives only the probe packet a digest.
+    const preview = await operations.preview(FORM, packet.shown);
+    await operations.write(FORM, preview.confirmDigest, packet.shown);
+    expectCiAccepts(root, main);
   });
 });
