@@ -77,6 +77,32 @@ now shown wider, so that each is read in its context: 2 Samuel 12:18-20, Micah
 (from row 89 to row 140), because verse 4 read alone could tell an abused wife
 to keep her vow.
 
+## A twelfth answer the same day: four searches on the page for violence at home
+
+On 2026-12-31 at 15:07 Eastern, on a card in the passages thread that asked
+"Send 112 searches about an abusive marriage to your abuse page now?", he chose
+**"Only four now, no limit change"**. The card named the four and said that the
+rest wait and are listed as a known gap.
+
+- The four ask about divorce and name an abusive husband. They now open page
+  `D` (violence at home, happening now): its nine passages, unchanged, first
+  Psalms 9:9-10 and last Psalms 34:18. On 0.14.0 ordinary search answers them
+  with Ephesians 5:22-24 first
+  (`plans/P01-a-plus-engine/evidence/build/item5-changed-results.txt`).
+- The page-table limit in `eval/budgets.json` stays at 1,048,576 bytes. On a
+  full build the table holds 1,044,480, so 4,096 are free and no further search
+  fits in this release.
+- The other 108 searches the passages thread measured wait for the next release.
+- Frozen as `ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json`.
+  The freeze script refuses a fifth search and any passage, follower, family or
+  stay line that moves.
+- To be said to him plainly: Proverbs 27:12, the verse about taking refuge from
+  danger that he limited to this page, also shows on these four searches. The
+  page's record note said it "gives no verdict on leaving or staying"; the
+  second reader found that untrue of this verse, the passages thread's critic
+  agreed, kept the verse, and rewords the note in its next freeze. No searcher
+  sees the note.
+
 ## What is still his
 
 The wording of the exception in question 3; one existing test line for the

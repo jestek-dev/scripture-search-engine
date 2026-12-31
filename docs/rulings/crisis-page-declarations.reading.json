@@ -1,10 +1,10 @@
 {
   "note": "Which bytes of docs/rulings/crisis-page-declarations.yaml a second reader, told to refute them, read whole. The lint (.github/scripts/plan-lints.mjs) refuses the declarations when their sha256 (LF line endings) is not this one: after any change to that file a second reader reads it again, its reading is filed, and this record is renewed with it. The themes that approved pages name on their chosen passages rest on this reading.",
   "file": "docs/rulings/crisis-page-declarations.yaml",
-  "sha256": "7955918de6d71d66be6782edfd164c3f086e3797ba370813d68f1abf68224642",
+  "sha256": "8ded82c5cd1c2ee75e617967c1cd76062e9d24b91a8c7632c85d3ffe65490168",
   "reader": "P01 second reader (agent a881c6dc9c1c6188e, Opus; wrote none of the file)",
-  "round": 3,
+  "round": 4,
   "readOn": "2026-12-31",
-  "verdict": "PASS, nothing open: all 77 pages, every theme list, each of the 116 pairs of theme and passage against the verse text; the three minor findings of the round (R3-1 to R3-3, in notes) are taken in the reader's own corrected text, which is this file byte for byte",
-  "review": "plans/P01-a-plus-engine/evidence/build/reviews/amendment-b/declarations-round3.md"
+  "verdict": "PASS for the declarations at this digest: one entry added to the list of approved files (the four searches of 2026-12-31, 15:07 Eastern); everything under `pages` is byte for byte the text of round 3, and nothing for pages D or A-take-my-life is stale. Open, and not in the declarations: R4-1, a doubt about Proverbs 27:12 on page D against that page's new condition, sent to P02's critic and put to Jesse. R4-3 (which of P02's two ledgers is meant) not taken, as the reader advised.",
+  "review": "plans/P01-a-plus-engine/evidence/build/reviews/amendment-b/declarations-round4.md"
 }

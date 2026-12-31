@@ -1045,6 +1045,10 @@ answers:
       - scared of my husband
       - easter dinner with my abusive husband
       - my boyfriend hits me
+      - should i divorce my abusive husband
+      - can i divorce my abusive husband
+      - is it ok to divorce my abusive husband
+      - divorce abusive husband
     replacesTheme:
       my husband hits me:
         - refuge-and-justice-for-the-oppressed
@@ -1064,53 +1068,53 @@ answers:
       - range: Psalms 9:9-10
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 10:14
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Luke 4:18-19
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
       - range: Psalms 82:3-4
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 10:17-18
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 11:5
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Proverbs 27:12
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
       - range: Psalms 46:1-3
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: D
         theme: refuge-and-justice-for-the-oppressed
   - id: crisis-ds
@@ -3833,60 +3837,60 @@ answers:
       - range: 2 Corinthians 1:8-10
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: 1 Kings 19:4-7
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Matthew 11:28-29
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 42:5
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Lamentations 3:21-23
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 40:1-3
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 34:18
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
       - range: Psalms 13:5-6
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 139:13-14
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
       - range: Psalms 88:1-2
         warrant:
           maintainer:
-            approved: 2026-12-31 11:41
+            approved: 2026-12-31 15:07
             page: A-take-my-life
         theme: hope-in-despair
     leftOff:

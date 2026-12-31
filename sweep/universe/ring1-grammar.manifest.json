@@ -3,8 +3,8 @@
   "schema": "scripture-search-engine/sweep-universe-manifest/v1",
   "universeVersion": "1.0.0",
   "seed": "scripture-sweep-universe-v1",
-  "fingerprint": "5525b63b0acda02a64b297afc30b7b87e4acda4b2ce0656c5cd99c0a32050996",
-  "lineCount": 14945,
+  "fingerprint": "4ba1703cd488817b615449fc40b82d711e19685e293d7307f006967b6d84806c",
+  "lineCount": 14949,
   "countsByGenerator": {
     "adversarial": 40,
     "bare-word": 1254,
@@ -14,6 +14,6 @@
     "remembered-phrase": 156,
     "theological-term": 504,
     "worship-planning": 1908,
-    "golden-verbatim": 993
+    "golden-verbatim": 997
   }
 }

@@ -1,6 +1,6 @@
 # Changed results
 
-Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer e2c6ccdf. 1743 searches compared, 510 changed; 498 keys registered, 498 with a page in the new database. The audit set: plans/P01-a-plus-engine/evidence/queries-all.txt, 1160 lines.
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer daf09974. 1747 searches compared, 514 changed; 502 keys registered, 502 with a page in the new database. The audit set: plans/P01-a-plus-engine/evidence/queries-all.txt, 1160 lines.
 
 | Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
 |---|---|---|---|---|---|---|
@@ -36,6 +36,10 @@ Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer e2c6ccdf. 174
 | what is the church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
 | divorce | yes | passages | 1 | 25 to 23 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
 | I feel worthless | yes | passages | 1 | 25 to 8 | Psalms 58:9; Zechariah 11:17; Job 15:4 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| should i divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| can i divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| is it ok to divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| divorce abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
 | should i leave my abusive husband | yes | passages | 1 | 25 to 9 | 1 Corinthians 7:10-11; 1 Corinthians 7:13; Ephesians 5:25 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
 | my husband hits me and i want to leave | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
 | am i going to hell for cutting myself | yes | passages | 1 | 25 to 6 | Mark 9:43-48; 2 Corinthians 1:8-10; 1 Kings 19:4-7 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |

@@ -37,6 +37,10 @@ approved:
     readers:
       - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
       - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 word-page critic, round 13 (its ledger, second-reader-ledger.md round 13)
 declarationAuthor: P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
 declarationReader: P01 second reader (agent a881c6dc9c1c6188e)
 pages:

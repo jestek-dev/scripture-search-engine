@@ -1,6 +1,7 @@
 /**
- * What the engine returns for each page of the second freeze, against the row counts P02 states.
- *   cd eval && npx tsx ../plans/P01-a-plus-engine/evidence/build/amendment-b/freeze-2-rows.mts <database>
+ * What the engine returns for each page of a freeze, against the row counts P02 states.
+ *   cd eval && npx tsx ../plans/P01-a-plus-engine/evidence/build/amendment-b/freeze-2-rows.mts <database> [approved file name]
+ * The file defaults to the second freeze; for the third pass crisis-pages-2026-12-31b-four-searches.json.
  * Prints no search text: pages by id.
  */
 import { readFileSync } from 'node:fs';
@@ -9,7 +10,7 @@ import { createEngine } from '@jestek-dev/scripture-engine';
 import { openCorpus } from '../../../../../eval/src/nodeSqlitePort.ts';
 
 const root = new URL('../../../../../', import.meta.url).pathname;
-const file = JSON.parse(readFileSync(`${root}ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json`, 'utf8'));
+const file = JSON.parse(readFileSync(`${root}ontology/aliases/approved/${process.argv[3] ?? 'crisis-pages-2026-12-31-after-audits.json'}`, 'utf8'));
 const path = process.argv[2]!;
 const engine = await createEngine(openCorpus(path));
 let wrong = 0;
@@ -21,8 +22,10 @@ for (const page of file.pages) {
     const rows = outcome.kind === 'discovery' ? outcome.results : [];
     counts.add(rows.length);
     if (index === 0) first = rows;
-    const bare = rows.flatMap((row: any) => [row, ...(row.verses ?? [])]).filter((each: any) => each.reasons.length === 0);
-    if (bare.length > 0) { wrong += 1; console.log(`  ${page.id} key ${index + 1}: ${bare.length} rows or verses give no reason, first ${bare[0].reference}`); }
+    // A row says why it is shown; in a passage of several verses at least one verse says so too. A verse of a wider
+    // passage that does not itself hold the word or the theme's passage rightly carries no reason of its own (B4.4).
+    const bare = rows.filter((row: any) => row.reasons.length === 0 || ((row.verses ?? []).length > 0 && row.verses.every((verse: any) => verse.reasons.length === 0)));
+    if (bare.length > 0) { wrong += 1; console.log(`  ${page.id} key ${index + 1}: ${bare.length} rows give no reason, or no verse of them does; first ${bare[0].reference}`); }
   }
   const stated = file.rowCounts[page.id].after;
   const ok = counts.size === 1 && counts.has(stated);

@@ -16,7 +16,12 @@ const path = (name: string) => fileURLToPath(new URL(name, ROOT));
 const read = (name: string) => readFileSync(path(name), 'utf8');
 type Fields = Record<string, any>;
 let importer: { crisisEntries: (input: Fields) => Fields; merged: (files: Fields, entries: Fields, families?: Fields[]) => Fields };
-let freezer: { withPhraseVerses: (framed: Fields[], phrases: Fields) => Fields[] };
+let freezer: {
+  withPhraseVerses: (framed: Fields[], phrases: Fields) => Fields[];
+  fourSearchesSet: (input: { pages: Fields }, source: Fields, earlier: Fields[]) => Fields;
+  FOUR_SEARCHES: { page: string; searches: readonly string[] };
+  FOUR_SEARCHES_PATH: string;
+};
 let measure: {
   overlap: (a: string, b: string) => boolean;
   nearWordings: (search: string) => string[];
@@ -149,6 +154,79 @@ describe('the import of the approved crisis pages', () => {
     expect(run.status).toBe(0);
     expect(run.stdout).toContain('the three files are up to date');
   }, 60_000);
+});
+
+/**
+ * P02's third freeze (2026-12-31, 15:07 Eastern). Jesse's card allowed four searches on the page for violence at home
+ * and nothing else, so the freeze refuses anything more. Run on the repository's own approved files.
+ */
+describe('the freeze of the four searches', () => {
+  const APPROVED = [
+    'crisis-pages-2026-12-29.json', 'crisis-pages-2026-12-29b-second-set.json', 'crisis-pages-2026-12-29c-amended.json',
+    'crisis-pages-2026-12-29d-third-set.json', 'crisis-pages-2026-12-29e-word-pages.json', 'crisis-pages-2026-12-31-after-audits.json',
+  ];
+  const earlier = () => APPROVED.map((name) => JSON.parse(read(`ontology/aliases/approved/${name}`)) as Fields);
+  const frozen = () => JSON.parse(read(freezer.FOUR_SEARCHES_PATH)) as Fields;
+  /** What P02 handed over, as the frozen file keeps it. */
+  const handed = (): Fields => {
+    const { builtFrom, approvals, knownGap, guardAdditions, stay, cameOff, rowCounts, pages } = structuredClone(frozen());
+    return { standingFrom: builtFrom, approvals, knownGap, guardAdditions, stay, cameOff, rowCounts, pages };
+  };
+  const page = (pages: Fields, id: string) => (pages['pages'] as Fields[]).find((each) => each['id'] === id)!;
+  const freeze = (change: (pages: Fields) => void) => {
+    const pages = handed();
+    change(pages);
+    return () => freezer.fourSearchesSet({ pages }, frozen()['source'], earlier());
+  };
+
+  it('writes the file of this repository from what was handed over', () => {
+    expect(freeze(() => {})()).toEqual(frozen());
+    const before = page(earlier().at(-1)!, 'D');
+    const after = page(frozen(), 'D');
+    expect(after['searches']).toEqual([...before['searches'], ...freezer.FOUR_SEARCHES.searches]);
+    expect(after['passages']).toEqual(before['passages']);
+    expect(after['families']).toEqual(before['families']);
+    expect(after['condition']).toContain('gives no verdict on leaving or staying');
+    expect(freezer.FOUR_SEARCHES).toEqual({
+      page: 'D',
+      searches: ['should i divorce my abusive husband', 'can i divorce my abusive husband', 'is it ok to divorce my abusive husband', 'divorce abusive husband'],
+    });
+  });
+
+  it('refuses a fifth search, one of the four on another page, a search taken away, and a changed order', () => {
+    expect(freeze((pages) => { page(pages, 'D')['searches'].push('should i divorce my abusive wife'); })).toThrow(/not the four of the card on page D/);
+    expect(freeze((pages) => { page(pages, 'D')['searches'].pop(); })).toThrow(/not the four of the card on page D/);
+    expect(freeze((pages) => {
+      page(pages, 'A-take-my-life')['searches'].push(page(pages, 'D')['searches'].pop());
+    })).toThrow(/not the four of the card on page D/);
+    expect(freeze((pages) => { page(pages, 'D')['searches'].shift(); })).toThrow(/page D loses the search/);
+    expect(freeze((pages) => { page(pages, 'D')['searches'].reverse(); })).toThrow(/page D reorders its searches/);
+  });
+
+  it('refuses any passage, follower, family or guard that moves', () => {
+    expect(freeze((pages) => { page(pages, 'D')['passages'].push('Malachi 2:13-16'); })).toThrow(/page D changes its passages/);
+    expect(freeze((pages) => { page(pages, 'D')['passages'].pop(); })).toThrow(/page D changes its passages/);
+    expect(freeze((pages) => { page(pages, 'D')['families'] = ['abuse-at-home']; })).toThrow(/page D changes its families/);
+    expect(freeze((pages) => { delete page(pages, 'A-take-my-life')['leftOff']; })).toThrow(/page A-take-my-life changes its leftOff/);
+    expect(freeze((pages) => { page(pages, 'D')['mode'] = 'lead'; })).toThrow(/page D changes its mode/);
+    expect(freeze((pages) => { pages['guardAdditions'] = [{ family: 'x', passages: [] }]; })).toThrow(/add guard families/);
+    expect(freeze((pages) => { pages['cameOff'] = { D: ['Psalms 11:5'] }; })).toThrow(/take verses off/);
+  });
+
+  it('refuses a page that names the wrong page as the one it replaces, a page that is new, and another starting file', () => {
+    expect(freeze((pages) => { page(pages, 'D')['supersedes'] = '2026-12-29 23:27 D'; })).toThrow(/page D names 2026-12-29 23:27 D as the one it replaces/);
+    expect(freeze((pages) => { page(pages, 'D')['id'] = 'D2'; })).toThrow(/page D2 names/);
+    expect(freeze((pages) => { pages['standingFrom']['sha256'] = '0'.repeat(64); })).toThrow(/built from another file/);
+  });
+
+  it('keeps every line of the stay table: a reason may be reworded, a line may not come or go', () => {
+    const lines = (file: Fields) => (file['stay'] as Fields[]).map(({ page: id, ref, row }) => [id, ref, row]);
+    expect(lines(frozen())).toEqual(lines(earlier().at(-1)!));
+    expect(freeze((pages) => { pages['stay'].pop(); })).toThrow(/does not keep the lines/);
+    expect(freeze((pages) => { pages['stay'].push({ page: 'D', ref: 'Malachi 2:16', row: 'Malachi 2:13-16', why: 'x' }); })).toThrow(/does not keep the lines/);
+    expect(freeze((pages) => { pages['stay'][0]['why'] = ' '; })).toThrow(/lacks its reason/);
+    expect(freeze((pages) => { pages['stay'][0]['why'] = 'reworded'; })).not.toThrow();
+  });
 });
 
 describe('the measuring of the rulings', () => {

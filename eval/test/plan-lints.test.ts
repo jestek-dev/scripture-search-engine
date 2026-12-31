@@ -591,7 +591,8 @@ describe('the lint on the repository\'s own files', () => {
   const text = (path: string) => readFileSync(join(ROOT, ...path.split('/')), 'utf8').replaceAll('\r\n', '\n');
   const walk = (path: string): string[] => (statSync(join(ROOT, ...path.split('/'))).isDirectory()
     ? readdirSync(join(ROOT, ...path.split('/'))).sort().flatMap((name) => walk(`${path}/${name}`)) : [path]);
-  const NEWEST = 'ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json';
+  /** The newest approved file, which carries the stay table in force. */
+  const NEWEST = 'ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json';
   const real = () => {
     const frozen = new Map(FROZEN_PATHS.flatMap(walk).map((path) => [path, readFileSync(join(ROOT, ...path.split('/')))] as [string, Buffer]));
     const reading = JSON.parse(text(DECLARATIONS_READING_PATH)) as { sha256: string; reader: string; review: string };
@@ -672,10 +673,18 @@ describe('the lint on the repository\'s own files', () => {
       entryOf(state, 'crisis-a').stay = [...(entryOf(state, 'crisis-a').stay ?? []), { ref: 'Matthew 27:5', why: 'it prints the word' }];
     };
     expect(lintReal(add).join('\n')).toMatch(/"crisis-a": its record claims page A, but its stay lines are not the \d+ the approved stay table gives that page/);
+    // Two approved files carry a stay table since the four searches (2026-12-31); the change is made to each, or the
+    // earlier table would stand in for the newest.
     const table = (change: (file: Json) => void) => (state: ReturnType<typeof real>) => {
-      const file = JSON.parse(state.frozen.get(NEWEST)!.toString('utf8')) as Json;
-      change(file);
-      state.frozen.set(NEWEST, Buffer.from(JSON.stringify(file)));
+      const carrying = [...state.frozen.keys()].filter((path) => path.startsWith('ontology/aliases/approved/crisis-pages-')
+        && (JSON.parse(state.frozen.get(path)!.toString('utf8')) as Json).stay !== undefined);
+      expect(carrying).toContain(NEWEST);
+      expect(carrying.sort().at(-1)).toBe(NEWEST);
+      for (const path of carrying) {
+        const file = JSON.parse(state.frozen.get(path)!.toString('utf8')) as Json;
+        change(file);
+        state.frozen.set(path, Buffer.from(JSON.stringify(file)));
+      }
       add(state);
     };
     // Renamed: no approved file carries a table any more, and every page that keeps a barred verse says so.
@@ -696,6 +705,7 @@ describe('the approved files', () => {
     ['crisis-pages-2026-12-29d-third-set.json', '1163d37c4ce4b3cea7c43e9705674b3793bc87454239513c297f559eb2e352e4'],
     ['crisis-pages-2026-12-29e-word-pages.json', '9bdce8267377ddcfb44f9bb9b37ccfb24dd1a1e0f2ac83d730b93a1bb71623b8'],
     ['crisis-pages-2026-12-31-after-audits.json', '14ef2f214b02476f4fb5b2e0c0291dfb1cbfd39e0281bd73202f7e5094e4fa44'],
+    ['crisis-pages-2026-12-31b-four-searches.json', 'aabe5ff8b6180c7c57b02cfd2c6adc0756a77a18e54d6392b064afe1a0f3ff60'],
     ['guard-families.json', '93d89aa2fb3a42184eeb6d8206d621cd2e5c43ddb51cd130bdb53e29b147e120'],
   ];
   it('are each pinned: a new approved file is not held by anything until its line is added here', () => {

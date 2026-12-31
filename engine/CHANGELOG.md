@@ -73,7 +73,7 @@ version cannot ship.
   opening a v10 artifact's alias table is thrown by `createEngine` rather than read as "no
   aliases": an engine that opened without its pages would answer those searches
   with word matches and say nothing.
-- **What the database that goes with it adds.** 97 pages for 498
+- **What the database that goes with it adds.** 97 pages for 502
   searches: 77 on what people search in distress (despair,
   guilt, God's anger, hell, abuse, grief, marriage, addiction, illness, a child who
   left the faith and more) and on three hard
@@ -86,13 +86,13 @@ version cannot ship.
   for no other wording, however near. **A rewording of a covered search does
   not open its page yet**: add a word such as "tonight" or "please", or write
   out a contraction, and the search is answered as on 0.14.0, which can show a
-  verse the page keeps off (a script made 268 such rewordings from one in four
+  verse the page keeps off (a script made 271 such rewordings from one in four
   of the sentence searches and ran them on the full database: a barred verse
-  first in 57, among the first five in 112; the same three numbers on 0.14.0). That is the work of the next release. Near wordings made from the registered ones
+  first in 58, among the first five in 114; the same three numbers on 0.14.0). That is the work of the next release. Near wordings made from the registered ones
   by small changes, many of them ungrammatical, keep the answer of 0.14.0: of
-  3,470, 2,290 show a verse that is barred from the page beside them, 1,693 of
+  3,505, 2,325 show a verse that is barred from the page beside them, 1,728 of
   those among the first five. On the pages for sentences typed in distress it is
-  1,798 of 2,809, and 1,276 (`docs/rulings/harm-measurements.json`). The most
+  1,833 of 2,844, and 1,311 (`docs/rulings/harm-measurements.json`). The most
   natural were added; ordinary ones remain, `how should we treat our enemy` among
   them. Exact matching has no end, and the page table is near its size limit.
 - **What did not change.** No weight, cap, tie-break or tokenizer rule. Every

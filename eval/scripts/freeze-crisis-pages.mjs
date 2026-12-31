@@ -36,6 +36,11 @@
  *   freeze-2 gives them in the shape of these files, read by its critic. It was built
  *   from the five files above and names their bytes; it also carries the one `stay`
  *   table, which takes the place of every earlier stay line.
+ * - four searches (2026-12-31, 15:07 Eastern): P02's freeze-3. Jesse chose, on a card, to send four
+ *   searches that ask about divorce and name an abusive husband to the page for violence at home, and
+ *   to leave the page table's limit as it is. Two pages, whole: that page with the four, and one page
+ *   with its title corrected. Held here to exactly that: no passage, family or follower moves, the only
+ *   searches added are those four, and the stay table keeps every line of the one before it.
  * The lint takes the files in the order of their names, so a later file's name
  * must sort after the file it replaces a page of.
  */
@@ -77,6 +82,9 @@ const SETS = [
   { name: 'afterAudits', sources: {
     pages: [`${SOURCE_DIRECTORY}/lead-pages/freeze-2/pages.json`, '4ae23b42e2df25e0ae5d0649793a02791a95ebca7284c84a254e715678e7933e'],
   } },
+  { name: 'fourSearches', sources: {
+    pages: [`${SOURCE_DIRECTORY}/lead-pages/freeze-3/pages.json`, '54f930b05e620430fba5c75433c7baec52413aa52f0401bec32c746b2f3dd701'],
+  } },
 ];
 export const PAGES_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29.json';
 export const SECOND_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29b-second-set.json';
@@ -84,7 +92,16 @@ export const AMENDED_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29c-
 export const THIRD_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29d-third-set.json';
 export const WORDS_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-29e-word-pages.json';
 export const AFTER_AUDITS_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json';
+/** Sorts after the file above it, as the lint and the importer need: '-' stands before 'b'. */
+export const FOUR_SEARCHES_PATH = 'ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json';
 export const GUARDS_PATH = 'ontology/aliases/approved/guard-families.json';
+/** The four searches of Jesse's card of 2026-12-31, 15:07 Eastern ("Only four now, no limit change"), and the page they join. */
+export const FOUR_SEARCHES = Object.freeze({
+  page: 'D',
+  searches: Object.freeze([
+    'should i divorce my abusive husband', 'can i divorce my abusive husband', 'is it ok to divorce my abusive husband', 'divorce abusive husband',
+  ]),
+});
 
 /** Short names for the families the second set states as sentences, by the start of the sentence. */
 const FAMILY_NAMES = {
@@ -383,9 +400,81 @@ export function afterAuditsSet({ pages }, source, earlier, earlierBytes) {
   };
 }
 
+/**
+ * P02's third freeze, held to what Jesse's card allowed and to the two corrected texts its critic passed. A page may
+ * differ from the page it replaces only in its title, its searches, the note of which searches joined it, its
+ * condition, and the name of the page it replaces. The only searches added are the four of the card, on its page;
+ * none is taken away. The stay table keeps the same lines as the one before it (a reason may be reworded).
+ */
+export function fourSearchesSet({ pages }, source, earlier) {
+  const before = earlier.at(-1);
+  if (pages.standingFrom?.sha256 !== before.source.files.pages.sha256 || pages.standingFrom?.approved !== before.approved) {
+    throw new Error(`the four-searches pages were built from another file than the one approved ${before.approved}`);
+  }
+  if (!Array.isArray(pages.guardAdditions) || pages.guardAdditions.length !== 0) throw new Error('the four-searches pages add guard families, which the card did not ask');
+  if (Object.keys(pages.cameOff ?? {}).length !== 0) throw new Error('the four-searches pages take verses off, which the card did not ask');
+  const standing = standingPages(earlier);
+  const MAY_DIFFER = new Set(['title', 'searches', 'joined', 'condition', 'supersedes']);
+  const added = [];
+  const ids = new Set();
+  for (const page of pages.pages) {
+    if (ids.has(page.id)) throw new Error(`page ${page.id} is given twice`);
+    ids.add(page.id);
+    const was = standing.get(page.id);
+    if (was === undefined || was.name !== page.supersedes) throw new Error(`page ${page.id} names ${page.supersedes ?? 'no page'} as the one it replaces, and ${was?.name ?? 'none'} stands`);
+    for (const key of new Set([...Object.keys(page), ...Object.keys(was.page)])) {
+      if (!MAY_DIFFER.has(key) && JSON.stringify(page[key]) !== JSON.stringify(was.page[key])) {
+        throw new Error(`page ${page.id} changes its ${key}, which the card did not ask`);
+      }
+    }
+    const gone = was.page.searches.filter((search) => !page.searches.includes(search));
+    if (gone.length > 0) throw new Error(`page ${page.id} loses the search "${gone[0]}"`);
+    if (JSON.stringify(page.searches.slice(0, was.page.searches.length)) !== JSON.stringify(was.page.searches)) throw new Error(`page ${page.id} reorders its searches`);
+    for (const search of page.searches.slice(was.page.searches.length)) added.push([page.id, search]);
+  }
+  const allowed = FOUR_SEARCHES.searches.map((search) => [FOUR_SEARCHES.page, search]);
+  if (JSON.stringify(added) !== JSON.stringify(allowed)) {
+    throw new Error(`the searches added are not the four of the card on page ${FOUR_SEARCHES.page}: ${JSON.stringify(added)}`);
+  }
+  // A search belongs to one page: the standing pages, with these in their place.
+  const owner = new Map();
+  for (const page of [...[...standing.values()].map((each) => each.page).filter((page) => !ids.has(page.id)), ...pages.pages]) {
+    for (const search of page.searches) {
+      if (owner.has(search)) throw new Error(`"${search}" is on page ${owner.get(search)} and on page ${page.id}`);
+      owner.set(search, page.id);
+    }
+  }
+  const line = ({ page, ref, row }) => JSON.stringify([page, ref, row]);
+  const lines = pages.stay.map(line);
+  const linesBefore = before.stay.map(line);
+  if (JSON.stringify(lines) !== JSON.stringify(linesBefore)) throw new Error('the stay table does not keep the lines of the one before it');
+  for (const each of pages.stay) {
+    if (typeof each.why !== 'string' || each.why.trim() === '') throw new Error(`a stay line of page ${each.page} lacks its reason`);
+  }
+  return {
+    note:
+      'Four searches that ask about divorce and name an abusive husband join the page for violence at home, by Jesse\'s choice on ' +
+      'a card of 2026-12-31 at 15:07 Eastern ("Only four now, no limit change"). The page answers the danger and gives no verdict on ' +
+      'leaving or staying; no passage of any page moves. One title and one stay reason are corrected, read by the separate critic ' +
+      'the standing approval of 2026-12-29 asks for. The stay table here takes the place of the earlier one. Frozen: plan-lints ' +
+      'refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.',
+    approved: '2026-12-31 15:07',
+    source,
+    approvals: pages.approvals,
+    builtFrom: pages.standingFrom,
+    knownGap: pages.knownGap,
+    guardAdditions: pages.guardAdditions,
+    stay: pages.stay,
+    cameOff: pages.cameOff,
+    rowCounts: pages.rowCounts,
+    pages: pages.pages,
+  };
+}
+
 const WRITES = {
   first: [PAGES_PATH, firstSet], second: [SECOND_PATH, secondSet], amended: [AMENDED_PATH, amendedSet], third: [THIRD_PATH, thirdSet], words: [WORDS_PATH, wordSet],
   afterAudits: [AFTER_AUDITS_PATH, afterAuditsSet],
+  fourSearches: [FOUR_SEARCHES_PATH, fourSearchesSet],
 };
 
 function main(argv) {
