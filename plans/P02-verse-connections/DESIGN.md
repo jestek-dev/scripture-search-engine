@@ -3579,6 +3579,21 @@ databases, the fixtures, and the exit script. The states in
 `ontology/lexicon-inventory.yaml`. Jesse's approval of the list as a
 whole was asked on 2026-12-30 and is not yet given.
 
+**Answered by Jesse on 2026-12-30, 23:46 ET.** On the decision card "Approve
+the final theme list so the Bible reading can start?" he chose "Approve, and
+add the Youth theme". This is his answer to Decision 7 (the list is frozen)
+and his ruling on the sixth new theme. The list the reading works from is:
+the 289 themes in `ontology/concepts/` at `main` `86c59fd`, and six new
+themes, each "listed, not shipped by wording": `human-anger`, `patience`,
+`purpose-and-calling`, `honoring-god-with-the-body`,
+`family-and-honoring-parents` and `youth` (cards and pages in
+`evidence/rev2/theme-list/data.py`; `theme-pages.json` sha256 `e7028b79...`).
+A new theme after this is added one at a time, by him. The five subjects on
+hold stay on hold. What his answer does not do: it builds nothing, it does
+not approve this plan's unverified parts (Item 4(c)), and Item 6a's six list
+files, cards and shortlists are still to be built from this list. The
+single-word page for `youth` is owed and goes through the critic first.
+
 ## Order of work
 
 | Step | Work | Needs first | Owner |

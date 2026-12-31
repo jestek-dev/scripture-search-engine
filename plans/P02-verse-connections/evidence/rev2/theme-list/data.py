@@ -59,7 +59,7 @@
              'status': 'listed, not shipped by wording. Crisis is true because a harmed child may type its words; those searches stay on page D2'},
             {'id': 'youth',
              'label': 'Youth',
-             'jesse': 'NOT yet agreed: a sixth candidate, put to Jesse with the final theme list (new themes are his ruling, one at a time)',
+             'jesse': 'AGREED by Jesse on 2026-12-30, 23:46 ET: he chose "Approve, and add the Youth theme" on the card that put the final theme list to him. The sixth new theme',
              'covers': "what the Bible says to the young themselves: remembering God while young, an example in spite of youth, keeping one's way pure, God's call and presence for a young person, mercy for the sins of youth",
              'doesNotCover': "raising children (parenting keeps that); a child's duty to parents (family-and-honoring-parents); a young person in crisis (the crisis pages answer those searches and are not changed)",
              'neighbours': ['parenting', 'family-and-honoring-parents', 'wisdom-from-god', 'pastoral-sexual-purity', 'discipleship'],
@@ -67,7 +67,7 @@
                          "young person; the 'rod' proverbs",
              'crisis': True,
              'pages': ['YT1'],
-             'status': 'CANDIDATE, not agreed. If agreed: listed, not shipped by wording, like the five. Crisis is true because a young person in trouble may type its words; the page carries the guards. The critical reader (round 3): recommend it; '
+             'status': 'AGREED 2026-12-30 (was a candidate). Listed, not shipped by wording, like the five. Crisis is true because a young person in trouble may type its words; the page carries the guards. The critical reader (round 3): recommend it; '
                        'a small theme and not urgent'}],
  'PAGES': {'AN1': {'theme': 'human-anger',
                    'title': 'My anger: what to do with it',
@@ -390,7 +390,7 @@
                    'searches': ['wrath'],
                    'note': 'A lead for the single word only; `gods wrath` and `wrath of god` keep what they show today. The rows after it are the rows of the anger word pages, which already count wrath.'},
            'YT1': {'theme': 'youth',
-                   'title': 'For young people (candidate theme)',
+                   'title': 'For young people',
                    'passages': ['1 Timothy 4:12', 'Jeremiah 1:6-8', 'Psalms 71:5', 'Matthew 11:28-30', 'Proverbs 3:5-6', 'Psalms 119:9-11', 'Ecclesiastes 12:1', '2 Timothy 2:22', '1 John 2:14', 'Psalms 25:7'],
                    'why': {'1 Timothy 4:12': "'Let no man despise your youth; but be an example to those who believe'",
                            'Ecclesiastes 12:1': "'Remember also your Creator in the days of your youth'; seventh, not second: it ends 'I have no pleasure in them', which lands as despair on a depressed teenager (critic, round 3)",
@@ -405,7 +405,7 @@
                    'searches': ['teenagers', 'teenager', 'teens', 'verses for teens', 'verses for teenagers', 'young people', 'verses for young people'],
                    'guards': ['abuse-of-a-child', 'suicide', 'self-harm'],
                    'guardsWhy': 'a young person in trouble may type these words',
-                   'note': 'Drawn up only so the candidate can be judged. The single word `youth` is printed in the Bible, so if Jesse agrees to the theme it gets a single-word page under the word rule (these passages, then every verse that prints '
+                   'note': 'Jesse agreed to the theme on 2026-12-30, so the single-word page for `youth` is now owed. Drawn up first only so the candidate could be judged. The single word `youth` is printed in the Bible, so if Jesse agrees to the theme it gets a single-word page under the word rule (these passages, then every verse that prints '
                            'youth or young man), verified by the critical reader first. Ecclesiastes 11:9-10, Lamentations 3:27, Titus 2:6 and 1 Peter 5:5 would stand among its word rows, not in the lead. If Jesse says no to the theme, this stays '
                            'as a fixed page (critic, round 3).',
                    'changes': "critic, round 3: Titus 2:6-8 comes off (only verse 6 is about younger men; 7-8 are Paul's instructions to Titus as a teacher); Ecclesiastes 12:1 moves from second to seventh; 1 John 2:13-14 cut to 2:14; Matthew "

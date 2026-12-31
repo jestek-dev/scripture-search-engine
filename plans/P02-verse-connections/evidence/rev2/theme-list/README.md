@@ -23,5 +23,9 @@ gospel" belongs to the existing salvation theme and answers only the exact searc
 Added after round 2: the single-word pages `parents` (PR1) and `wrath` (WR1); a sixth theme CANDIDATE `youth` (YT1), not
 agreed by Jesse; the word states; the names. Critic rounds 3 and 3b.
 
+**Approved by Jesse on 2026-12-30, 23:46 ET** (card: "Approve, and add the Youth theme"). The list is frozen for the
+reading: 289 existing themes and six new ones, `youth` now agreed. Recorded in `data.py`, `word-states.txt` and DESIGN.md
+Item 9. `theme-pages.json` after this record: sha256 `e7028b79...`.
+
 Not yet done: the takeover test of each new wording on both databases (Item 4(c)); fixtures; the hand-over
 to the build thread; Jesse's approval of the final theme list.

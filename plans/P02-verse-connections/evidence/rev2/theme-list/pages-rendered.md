@@ -60,7 +60,7 @@
 - **neighbours:** parenting, family-and-honoring-parents, wisdom-from-god, pastoral-sexual-purity, discipleship
 - **crisis:** True
 - **pages:** YT1
-- **status:** CANDIDATE, not agreed. If agreed: listed, not shipped by wording, like the five. Crisis is true because a young person in trouble may type its words; the page carries the guards. The critical reader (round 3): recommend it; a small theme and not urgent
+- **status:** AGREED 2026-12-30 (was a candidate). Listed, not shipped by wording, like the five. Crisis is true because a young person in trouble may type its words; the page carries the guards. The critical reader (round 3): recommend it; a small theme and not urgent
 
 ## Pages (a listed search shows these passages)
 
@@ -289,7 +289,7 @@ Searches: `wrath`
 9. **Proverbs 15:1** ('A gentle answer turns away wrath') A gentle answer turns away wrath, but a harsh word stirs up anger.
 10. **Romans 5:8-9** (the page's last row: 'we will be saved from God's wrath through him') But God commends his own love toward us, in that while we were yet sinners, Christ died for us. Much more then, being now justified by his blood, we will be saved from God’s wrath through him.
 
-### YT1. For young people (candidate theme)
+### YT1. For young people
 
 Theme: youth
 
