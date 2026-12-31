@@ -198,6 +198,15 @@ export function lintRegister({ register, baseRegister, answers, records, frozen,
     if (!ids.has(record.id)) bad(`${RECORDS_PATH}: "${record.id}" is no register entry`);
   }
 
+  // --- every approved page that stands is here, once, with every search it owns ---
+  for (const [name, { page, owns }] of approved.live) {
+    const claiming = recordList.filter((record) => isRecord(record.approved) && `${record.approved.date} ${record.approved.page}` === name);
+    if (claiming.length !== 1) { bad(`approved page ${page.id} (${name}) is claimed by ${claiming.length} records, expected 1`); continue; }
+    const entry = entries.find((each) => each.id === claiming[0].id);
+    const held = new Set(list(entry?.queries).filter(isText).map(normalize));
+    for (const search of owns) if (!held.has(search)) bad(`approved page ${page.id} (${name}) owns "${search}", which "${claiming[0].id}" does not answer`);
+  }
+
   // --- against the base commit -----------------------------------------------
   for (const [path, content] of baseFrozen) {
     const current = frozen.get(path);
@@ -224,6 +233,10 @@ function approvedInputs(frozen, normalize, bad) {
   const families = new Map();
   const pages = new Map();
   const searches = new Map();
+  /** The newest `stay` table any approved file carries, whole; null while none does. */
+  let stay = null;
+  /** The names of the pages a later page replaced. */
+  const replaced = new Set();
   const add = (id, refs) => families.set(id, new Set([...(families.get(id) ?? []), ...refs]));
   for (const [path, content] of frozen) {
     if (!path.startsWith(`${APPROVED_DIRECTORY}/`)) continue;
@@ -231,6 +244,10 @@ function approvedInputs(frozen, normalize, bad) {
     try { parsed = JSON.parse(content.toString('utf8')); } catch { bad(`${path} is not JSON`); continue; }
     for (const family of list(parsed.families)) add(family.id, list(family.barred));
     for (const addition of list(parsed.guardAdditions)) add(familyId(addition.family), list(addition.passages));
+    if (Array.isArray(parsed.stay)) {
+      stay = parsed.stay.filter(isRecord);
+      if (stay.length !== parsed.stay.length || !stay.every((line) => isText(line.page) && isText(line.ref) && isText(line.why))) bad(`${path}: a line of its stay table lacks its page, its reference or its reason`);
+    }
     for (const page of list(parsed.pages)) {
       if (!isText(parsed.approved)) bad(`${path} has no approval date`);
       if (list(page.families).length === 0) bad(`${path}: page ${page.id} falls under no guard family`);
@@ -240,6 +257,7 @@ function approvedInputs(frozen, normalize, bad) {
       else pages.set(name, { page, name, sha256: createHash('sha256').update(content).digest('hex'), path });
       // A page approved again gives up every search of the one it replaces; what it no longer lists is free for another page.
       for (const [search, owner] of [...searches]) if (owner.name === page.supersedes) searches.delete(search);
+      if (isText(page.supersedes)) replaced.add(page.supersedes);
       for (const search of list(page.searches).filter(isText)) {
         const owner = searches.get(normalize(search));
         // A page approved later may take a search over, but only by naming the page it replaces.
@@ -248,12 +266,18 @@ function approvedInputs(frozen, normalize, bad) {
       }
     }
   }
-  return { families, pages, searches };
+  // The pages that stand: each with the searches it still owns.
+  const live = new Map([...pages].filter(([name]) => !replaced.has(name)).map(([name, found]) => [name, { ...found, owns: [] }]));
+  for (const [search, owner] of searches) live.get(owner.name)?.owns.push(search);
+  return { families, pages, searches, stay, live };
 }
 
 /** A follower is written as its reference, or as {range, theme}. */
 const followRange = (follow) => (isRecord(follow) ? follow.range : follow);
 const followTheme = (follow) => (isRecord(follow) ? follow.theme ?? null : null);
+const followThemeRange = (follow) => (isRecord(follow) ? follow.themeRange ?? null : null);
+/** A chosen passage of an approved page is written as its reference, or as {range, theme, sameSubject}. */
+const passageRange = (passage) => (isRecord(passage) ? passage.range : passage);
 
 function checkRecord(entry, answers, record, approved, normalize, bad) {
   const readers = list(record.readers);
@@ -315,12 +339,27 @@ function checkRecord(entry, answers, record, approved, normalize, bad) {
     else if (found === undefined) bad(`claims page ${page} approved ${date}, which no approved file holds`);
     else {
       if (sha256 !== found.sha256) bad(`gives a sha256 that is not the approved file's (${found.sha256})`);
-      if (!same(found.page.passages, entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
+      if (!same(list(found.page.passages).map(passageRange), entry.passages)) bad(`claims page ${page}, but its passages are not that page's`);
+      // A barred verse stays only where the newest approved stay table says so, for the reason it gives.
+      if (approved.stay !== null) {
+        const allowed = approved.stay.filter((line) => line.page === found.page.id).map(({ ref, why }) => ({ ref, why }));
+        const kept = list(entry.stay).map((line) => ({ ref: line?.ref, why: line?.why }));
+        if (!same(kept, allowed)) bad(`claims page ${page}, but its stay lines are not the ${allowed.length} the approved stay table gives that page`);
+      }
       if (entry.mode !== (found.page.mode ?? 'only')) bad(`claims page ${page}, but its mode is not that page's`);
       if (!same(list(entry.follows), list(found.page.follows).map(followRange))) bad(`claims page ${page}, but its follows are not the ones approved with it`);
       // What a word's page leaves off is approved with it, and so is how its verses were found.
       for (const answer of answers) {
         if (!same(list(answer.follow).map(followTheme), list(found.page.follows).map(followTheme))) bad(`claims page ${page}, but a follower names another theme than the one approved with it`);
+        if (!same(list(answer.follow).map(followThemeRange), list(found.page.follows).map(followThemeRange))) bad(`claims page ${page}, but a follower names another passage of its theme than the one approved with it`);
+        if (!same(list(answer.oppositeWords), list(found.page.oppositeWords))) bad(`claims page ${page}, but its oppositeWords are not the ones approved with it`);
+        // Where the approved page itself says which theme a chosen passage names, the answer says the same.
+        for (const [index, chosen] of list(found.page.passages).entries()) {
+          if (!isRecord(chosen)) continue;
+          const written = list(answer.passages)[index];
+          if ((written?.theme ?? null) !== (chosen.theme ?? null)) bad(`claims page ${page}, but ${chosen.range} does not name the theme approved with it`);
+          if ((written?.sameSubject === true) !== (chosen.sameSubject === true)) bad(`claims page ${page}, but ${chosen.range} does not carry the same-subject mark approved with it`);
+        }
         if (!same(list(answer.wordForms), list(found.page.wordForms))) bad(`claims page ${page}, but its wordForms are not the ones approved with it`);
         if (!same(list(answer.synonyms), list(found.page.synonyms))) bad(`claims page ${page}, but its synonyms are not the ones approved with it`);
         if (!same(answer.notForms ?? {}, found.page.notForms ?? {})) bad(`claims page ${page}, but its notForms are not the ones approved with it`);

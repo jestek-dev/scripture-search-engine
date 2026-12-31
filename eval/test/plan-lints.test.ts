@@ -197,6 +197,82 @@ describe('register lint', () => {
     expect(lint(edit, null).join('\n')).toMatch(message);
   });
 
+  /** Rewrites the approved file of a state, and the hash its records give for it. */
+  const reapprove = (state: ReturnType<typeof healthy>, edit: (file: Json) => void): void => {
+    const file = JSON.parse(state.frozen.get(APPROVED)!.toString('utf8'));
+    edit(file);
+    const bytes = Buffer.from(JSON.stringify(file));
+    state.frozen.set(APPROVED, bytes);
+    for (const each of state.records.entries) if (each.approved !== undefined) each.approved.sha256 = createHash('sha256').update(bytes).digest('hex');
+  };
+  /** As `lint`, with the base's frozen files the state's own: a fault of the state, not a changed frozen file. */
+  const lintOwn = (edit: (state: ReturnType<typeof healthy>) => void): string => {
+    const state = healthy();
+    edit(state);
+    return lintRegister({ ...state, baseRegister: null, baseFrozen: state.frozen, normalize: normalizedPhrase }).join('\n');
+  };
+  const stayTable = (file: Json): void => { file.stay = [{ page: 'I1', ref: 'Hebrews 6:4-6', row: 'Hebrews 6:4-6', why: 'his answer' }]; };
+
+  it('holds every stay line of an approved page to the newest approved stay table (amendment B2.1)', () => {
+    expect(lintOwn((s) => reapprove(s, stayTable))).toBe('');
+    // Google's finding 5: a stay added to an approved page, with a changes line that names it, lifted a family bar unseen.
+    expect(lintOwn((s) => {
+      reapprove(s, stayTable);
+      entry(s, 'lead-page').stay = [{ ref: 'Numbers 25:17-18', why: 'it prints the word' }];
+      s.register.changes.push({ id: 'lead-page', field: 'stay', why: 'kept', date: '2026-12-31' });
+    })).toMatch(/"lead-page": its record claims page W1, but its stay lines are not the 0 the approved stay table gives that page/);
+    expect(lintOwn((s) => { reapprove(s, stayTable); entry(s, 'approved-page').stay[0].why = 'another reason'; })).toMatch(/stay lines are not the 1 the approved/);
+    expect(lintOwn((s) => { reapprove(s, stayTable); entry(s, 'approved-page').stay = []; })).toMatch(/stay lines are not the 1 the approved/);
+    expect(lintOwn((s) => reapprove(s, (file) => { file.stay = [{ page: 'I1', ref: 'Hebrews 6:4-6' }]; }))).toMatch(/stay table lacks its page, its reference or its reason/);
+    // A later file's table takes the place of an earlier one, whole.
+    const later = (s: ReturnType<typeof healthy>, stay: Json[]) => {
+      reapprove(s, stayTable);
+      s.frozen.set('ontology/aliases/approved/pages-later.json', Buffer.from(JSON.stringify({ approved: '2026-12-31', stay, pages: [] })));
+    };
+    expect(lintOwn((s) => later(s, []))).toMatch(/stay lines are not the 0 the approved/);
+    expect(lintOwn((s) => { later(s, []); entry(s, 'approved-page').stay = []; })).not.toMatch(/stay lines/);
+  });
+
+  it('holds opposite words, and the passage of a follower\'s theme, to the approved page (amendment B2.1)', () => {
+    expect(lintOwn((s) => { answer(s, 'lead-page').oppositeWords = [{ form: 'worthy', why: 'the opposite' }]; })).toMatch(/oppositeWords are not the ones approved/);
+    const wider = (s: ReturnType<typeof healthy>, themeRange: string | undefined) => {
+      reapprove(s, (file) => { file.pages[1].follows = [{ range: 'Acts 4:11-12', theme: 'grief', themeRange: 'Acts 4:11' }]; });
+      entry(s, 'lead-page').follows = ['Acts 4:11-12'];
+      answer(s, 'lead-page').follow = [{ range: 'Acts 4:11-12', theme: 'grief', ...(themeRange === undefined ? {} : { themeRange }) }];
+      record(s, 'lead-page').themes = [{ range: 'Acts 4:11-12', concept: 'grief', readers: ['session one', 'session two'] }];
+    };
+    expect(lintOwn((s) => wider(s, 'Acts 4:11'))).toBe('');
+    expect(lintOwn((s) => wider(s, 'Acts 4:12'))).toMatch(/names another passage of its theme than the one approved/);
+    expect(lintOwn((s) => wider(s, undefined))).toMatch(/names another passage of its theme than the one approved/);
+  });
+
+  it('wants every approved page that stands to be claimed once, with every search it owns (amendment B2.2)', () => {
+    // Codex's row: an approved page deleted from the answers, the register and the records together.
+    expect(lintOwn((s) => {
+      for (const list of [s.register.harm, s.answers.answers, s.records.entries]) list.splice(list.findIndex((each: Json) => each.id === 'approved-page'), 1);
+    })).toMatch(/approved page I1 \(2026-12-29 I1\) is claimed by 0 records, expected 1/);
+    expect(lintOwn((s) => reapprove(s, (file) => { file.pages[0].searches.push('My daughter left'); })))
+      .toMatch(/approved page I1 \(2026-12-29 I1\) owns "my daughter left", which "approved-page" does not answer/);
+    expect(lintOwn((s) => { s.records.entries.push({ ...record(s, 'approved-page'), id: 'own-page' }); })).toMatch(/is claimed by 2 records/);
+    // A page a later one replaced is not looked for; the one that stands is.
+    const replacedBy = (s: ReturnType<typeof healthy>) => s.frozen.set('ontology/aliases/approved/pages-later.json', Buffer.from(JSON.stringify({
+      approved: '2026-12-31', pages: [{ id: 'I1', supersedes: '2026-12-29 I1', families: ['first-family'], searches: ['My son left'], passages: ['Luke 15:11-32'] }],
+    })));
+    expect(lintOwn(replacedBy)).toMatch(/approved page I1 \(2026-12-31 I1\) is claimed by 0 records/);
+    expect(lintOwn(replacedBy)).not.toMatch(/\(2026-12-29 I1\) is claimed/);
+  });
+
+  it('holds a chosen passage to the theme and same-subject mark its approved page states (amendment B2.3)', () => {
+    const themed = (s: ReturnType<typeof healthy>, written: Json) => {
+      reapprove(s, (file) => { file.pages[0].passages[0] = { range: 'Luke 15:11-32', theme: 'prodigal', sameSubject: true }; });
+      answer(s, 'approved-page').passages[0] = { range: 'Luke 15:11-32', ...written };
+      record(s, 'approved-page').themes = written.theme === undefined ? [] : [{ range: 'Luke 15:11-32', concept: written.theme, readers: ['session one', 'session two'] }];
+    };
+    expect(lintOwn((s) => themed(s, { theme: 'prodigal', sameSubject: true }))).toBe('');
+    expect(lintOwn((s) => themed(s, { sameSubject: true }))).toMatch(/Luke 15:11-32 does not name the theme approved with it/);
+    expect(lintOwn((s) => themed(s, { theme: 'prodigal' }))).toMatch(/Luke 15:11-32 does not carry the same-subject mark approved with it/);
+  });
+
   it('wants two readers behind every theme a result names', () => {
     const named = (themes: unknown, passage: object = { theme: 'vengeance' }) => lint((state) => {
       Object.assign(answer(state, 'own-page').passages[1], passage);
@@ -337,12 +413,18 @@ describe('register lint', () => {
   });
 
   it('refuses a second approved page for the same name or the same search, unless it names the page it replaces', () => {
-    const second = (page: object, approved = '2026-12-30') => lint((state) => {
-      state.frozen.set('ontology/aliases/approved/pages-2.json', Buffer.from(JSON.stringify({
+    // `claimed`: the page also has its entry, answer and record, as every approved page that stands must (amendment B2.2).
+    const second = (page: object, approved = '2026-12-30', claimed = false) => lint((state) => {
+      const file = Buffer.from(JSON.stringify({
         approved, pages: [{ id: 'Z1', families: ['first-family'], searches: ['another search'], passages: ['John 3:16'], ...page }],
-      })));
+      }));
+      state.frozen.set('ontology/aliases/approved/pages-2.json', file);
+      if (!claimed) return;
+      state.register.harm.push({ id: 'second-page', families: ['first-family'], mode: 'only', queries: ['another search'], passages: ['John 3:16'], barred: [], negatives: [] });
+      state.answers.answers.push({ id: 'second-page', mode: 'only', keys: ['another search'], passages: [{ range: 'John 3:16' }] });
+      state.records.entries.push({ id: 'second-page', readers: ['session one', 'session two'], approved: { date: approved, page: 'Z1', sha256: createHash('sha256').update(file).digest('hex') } });
     }).join('\n');
-    expect(second({})).toBe('');
+    expect(second({}, undefined, true)).toBe('');
     expect(second({ id: 'I1' }, '2026-12-29')).toMatch(/already defined by/);
     expect(second({ searches: ['MY SON, left'] })).toMatch(/already answered by page I1/);
     expect(second({ searches: ['my son left'], supersedes: '2026-12-29 I2' })).toMatch(/already answered by page I1/);
