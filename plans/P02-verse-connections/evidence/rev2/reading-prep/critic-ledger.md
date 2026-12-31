@@ -479,3 +479,32 @@ have no file; the table kept the last). Fixed in `build_themes.py`: 14 file name
 
 **After applying:** `check_disputed.py`: 25 subjects, 493 ranges, faults refused 27 of 27, Problems: 0.
 `build_themes.py --check`, `check_shortlists.py`, `check_cards.py`: Problems: 0. `tsc` clean; 206 tests pass.
+
+## Part 6a, round 2: PASS
+
+Critic: T (the same agent, resumed). Commit reviewed: 87f6736. It read the diff, `load.ts`, `records.ts` and the
+tests, ran `check_disputed.py` and the 206 tests. It did not repeat the switch-the-rule-off trials or run the rest of
+the pipeline tests.
+
+**Verdicts.** The 20 disputed subjects: PASS. `held:end-times`: PASS. `held:free-will`: PASS. README choice 3:
+PASS. README choice 7: PASS as written, with the code wider than the words in one case (TD-47). **Part 6a as a
+whole: PASS on condition that TD-47 is applied**, which the critic said needs no further reading.
+
+| id | severity | finding | outcome |
+|---|---|---|---|
+| TD-3 | (round 1) | the pregnancy-and-child-loss card | WITHDRAWN by the critic: it had read `disputed_subjects` in cards.jsonl and assumed the validator used it; the loader does not carry `held_nearby` |
+| TD-47 | major | the label rule counted the theme card's subjects, so Psalm 139:13-16 under `image-of-god` had to be labelled "capital-punishment" and the true label was refused | fixed: the rule looks at the subjects of the passage. A held label that comes from the card alone still gives way to the card's disputed subject (my addition, so that a record under `election-and-predestination` cannot carry the held label and take a side unseen). Test added; with the old rule it fails, and with the card case dropped it fails |
+| TD-48 | minor | the README's note on hell gave only the case for dropping the second reading | replaced with the critic's sentences; The Village Church's words are as the critic read them |
+| TD-49 | minor | 1 Thessalonians 5:6-8 "not drink" is not quite true | reworded as given |
+
+Rulings with no change: every sentence of mine put to it is right (Acts 2:17, 1 Peter 1:1-2, Isaiah 11 and 65,
+2 Peter 3, Daniel 2:44, John 6:47-58, the `not_listed` reasons, the four notes and the header). A
+perseverance-side record on John 6:37 is not held, and that is the line it meant. Romans 11:5-7 stays held whole.
+
+**After applying:** `check_disputed.py` 493 ranges, faults 27 of 27, Problems: 0; `build_themes.py --check`,
+`check_shortlists.py`: Problems: 0; `tsc` clean; 207 tests pass.
+
+**Part 6a state: PASS.** What no critic read: the mechanical side as code (`check_disputed.py`, `build_themes.py`,
+the loader); it goes to the preparation critic with the Part 6b loaders. Open for Jesse, not for a critic: whether
+the nature of hell keeps two readings (an anchor confession names one); the release-first list, when he freezes
+the lists.

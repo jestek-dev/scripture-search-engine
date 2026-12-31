@@ -682,10 +682,17 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
           if (r.disputed_question === undefined) err('disputed_question', `is required: ${hit.length ? 'the range overlaps a listed passage' : 'the theme\u2019s card names a disputed subject'} (${[...subjects].join(', ')}). The label follows the passage, whatever the theme`);
           else if (!subjects.has(String(r.disputed_question))) err('disputed_question', `must be the subject this passage or theme is listed under (${[...subjects].join(', ')})`);
           else {
-            // A held subject names no reading. Where a disputed subject is listed too, the label is the disputed
-            // one: labelled with the held one, a record could take a side and never meet the balance test.
-            const open = [...subjects].filter((s) => lists.subjects!.get(s)?.onHold === false);
-            if (lists.subjects.get(String(r.disputed_question))?.onHold && open.length > 0)
+            // A held subject names no reading. Where the PASSAGE is listed under a disputed subject too, the label
+            // is the disputed one: labelled with the held one, a record could take a side and never meet the
+            // balance test. Where the passage is listed under the held subject and no disputed one, the held
+            // label is the true one, whatever the theme's card names (Psalm 139:13-16 under image-of-god is not
+            // a record about the death penalty). A held label that comes from the card alone gives way to the
+            // card's disputed subject.
+            const q = String(r.disputed_question);
+            const isOpen = (s: string): boolean => lists.subjects!.get(s)?.onHold === false;
+            const ofPassage = new Set(hit.map((d) => d.subject));
+            const open = (ofPassage.has(q) ? [...ofPassage] : [...subjects]).filter(isOpen);
+            if (lists.subjects.get(q)?.onHold && open.length > 0)
               err('disputed_question', `the label is the disputed subject (${open.join(', ')}), not the held one: a held subject names no reading, and a record labelled with it could take a side unseen`);
           }
         }

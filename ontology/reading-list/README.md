@@ -488,8 +488,10 @@ reading, open to correction):
    the plan rejects a connection that denies the core.
 7. *One label a record, and it is the disputed subject.* A passage may be listed under several subjects
    (Jeremiah 31:31-34 under three). The validator asks for one `disputed_question`, which must be one of them.
-   Where one of them is a held subject and another is disputed, the label must be the disputed one (critic's
-   finding TD-5): a held subject names no reading, so a record labelled with it could teach one side, be released,
+   Where the passage is listed under a held subject and under a disputed one, the label must be the disputed one
+   (critic's finding TD-5; a held label that comes from the theme's card alone likewise gives way to the card's
+   disputed subject, and a passage listed under a held subject only keeps the held label whatever the card names:
+   TD-47): a held subject names no reading, so a record labelled with it could teach one side, be released,
    and never meet the balance test. A held subject is the label only where the passage is listed under nothing
    else. Readers are told: the label is the subject the record's own point speaks to, and `not-cited-for-a-side`
    is true only if the record takes a side in none of the subjects the passage is listed under. No script can
@@ -522,9 +524,11 @@ so the caution stands in the file's header as well.
 - *The nature of hell.* The nine-point core says "judgment; eternal states", so the file names two readings
   (eternal conscious punishment; conditional immortality). He should know that The Gospel Coalition's Confessional
   Statement, one of his three anchors, confesses "judgment and eternal conscious punishment in hell" (article 13,
-  read 2026-12-31); Lighthouse's statement speaks of judgment and does not name hell; The Village Church's page
-  could not be reached on that day (the critic reports "eternal punishment"). If he wants the second reading
-  dropped, the subject stops being a dispute and its ranges go.
+  read 2026-12-31); Lighthouse's statement speaks of judgment and does not name hell; The Village Church's
+  statement says that those outside Christ endure "eternal punishment" (read by the critic 2026-12-31; the page
+  would not load for the preparation thread). Those who hold the second reading also confess the judgment and an
+  outcome that is for ever, and keeping it named is not an endorsement. He may keep both readings, or drop the
+  second; if he drops it, the subject stops being a dispute and its ranges go.
 - *The pregnancy-and-child-loss theme* keeps a caution for the reader about the abortion debate and is **not**
   held: only the five held passages are (Psalm 139:13-16 among them), under that theme as under any other. A test
   proves a new comfort passage for a parent who has lost a baby is not frozen.

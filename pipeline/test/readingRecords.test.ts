@@ -849,6 +849,17 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(holdErrors(jer)).toBe('');
     expect(holdErrors({ ...jer, status: 'proposed' })).toMatch(/on hold/);
   });
+  it('a passage listed under a held subject only keeps the held label, whatever the theme\u2019s card names', () => {
+    // the image-of-god card names capital-punishment; Psalm 139:13-16 is listed under held:abortion and nothing else
+    expect(real.themes.get('image-of-god')?.card?.disputedSubjects).toEqual(['capital-punishment']);
+    const womb = on(p('Psalms', 139, 13, 16), 'image-of-god', { disputed_question: 'held:abortion', side: 'not-cited-for-a-side', status: 'held' });
+    expect(holdErrors(womb)).toBe('');
+    expect(holdErrors({ ...womb, status: 'proposed' })).toMatch(/on hold/);
+    // a held label that comes from the card alone gives way to the card's disputed subject
+    const fromCard = on(p('Psalms', 34, 18, 18), 'election-and-predestination', { disputed_question: 'held:free-will', side: 'not-cited-for-a-side', status: 'held' });
+    expect(errorsOf([fromCard], withReal).join(' ')).toMatch(/the label is the disputed subject \(election\)/);
+    expect(holdErrors({ ...fromCard, disputed_question: 'election' })).toBe('');
+  });
   it('a record that takes a side on election is held on any passage; one that takes none is held only on a held passage', () => {
     expect(real.subjects?.get('election')?.sideHeldWith).toBe('held:free-will');
     // 2 Peter 3:9 is an election passage that is NOT on the held list
