@@ -20,10 +20,12 @@ OSIS = ('Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra
         'Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev').split()
 # CCEL's markup points every reference to a one-chapter book at verse 1; its printed text is right.
 ONE_CHAPTER = {'Obadiah': 'Ob', 'Philemon': 'Phm', '2 John': '2Jo', '3 John': '3Jo', 'Jude': 'Jude'}
-# Slips in CCEL's copy.
+# Slips in CCEL's copy, and one range it marks up wrongly.
 BY_HAND = {
     ('Deceit', 'Obadiah', 1, 7): 'Use, to themselves. Jer. 37: 9. Oba.3:7.',  # verses 3 and 7
     ('Heedfulness', 'Philippians', 3, 2): 'Against false teachers. Phi. 3: 2.',
+    ('Kings', '2 Samuel', 2, 4): 'David. 2 Sam. 2: 4, to 1 Kin. 2:11.',
+    ('Kings', '1 Kings', 2, 11): 'David. 2 Sam. 2: 4, to 1 Kin. 2:11.',
     ('Vows', 'Leviticus', 22, 18): 'Offering sacrifices. Lev. 7: 16. Lev. 22: 18,22.',
 }
 # Two headings CCEL's copy lost; build_dataset.py records the same. Their lines stand under these.
