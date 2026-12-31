@@ -904,3 +904,29 @@ Both critics PASS on the same revision. Status set to AWAITING APPROVAL. The min
 Not verified by either: Torrey in the Actions cache; Maskil's handling of `score` and of two reasons on one row; the workbench suite with G13 in the roster; G13, the lint, the importer and the engine path as they will be written; the theology of each page (the pages were Jesse's to approve and are P02's content); critic A ran no suite or build, critic B's gauntlet runs used its own minimal version of the page path.
 
 Five rounds, same two critics throughout, both of the author's model family. No outside audit of rev 5.
+
+## Amendment B (2026-12-31): overall review only, by Jesse's instruction of 2026-12-21 for plan updates
+
+**Round 1.** Critic a1caee390351daa0f (Opus, fresh), commit 573c456. NOT PASS: 2 blockers, 11 majors, 5 minors. Scores: intent 7, code truth 5, no regression 5, safeguards 7, executability 7, strength 7, consistency 7.
+It measured (read-only): fixture and full database return the same rows for all 96 pages; `engine.passage` agrees with every printed reference on all 498 searches; packet digest `b38f33e4` reproduces for base 86c59fd; 76 live approved pages each claimed once; the 2027-03-29T00:00:00Z deadline is right.
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| A1 | blocker | B6 as drafted breaks the usual merged-first signing: the merge base then holds the new baseline, so the packet would be empty | fixed: three cases, the usual one unchanged, unsigned movement shown in a second packet |
+| A2 | blocker | B3 rejected `limit: null`, which a test requires to mean no limit | fixed: null and undefined are absent |
+| A3 | major | "every approved page claimed" false for 27 superseded pages | fixed: pages no later page supersedes (76) |
+| A4 | major | `stay` held to the approved file needs all eight pages that keep one, not only changed pages | fixed: the new freeze carries a `stay` table for all eight |
+| A5 | major | B0 adopted the ruling's "(died)" labels while B4.3 built none | fixed: answer 7 quoted in full; the nine verses come off; P02's critic told |
+| A6 | major | "holds the approved pages whole" overclaimed: conditions, negatives, own bars, `oppositeWords` | fixed: `oppositeWords` compared; the rest named in B2.4 with a one-time read bound by hash |
+| A7 | major | audit findings with no disposition (first-release protection of measured pages; readers' doubts; `removes`; Google 11.2) | fixed: B2.4, B8, "Not done here" |
+| A8 | major | B1.3's proof needed a green `verify`, which is red until signing | fixed: split into a PASS proof before signing and a RELEASE proof after |
+| A9 | major | the dry-run digest would differ once the layer moves | fixed: compared with an independent run on the same base |
+| A10 | major | no build order, no final review, line 5.5 not addressed | fixed: "Order" section; a targeted outside reread |
+| A11 | major | the snapshot has no path through the workbench train | recorded as a limit in B1.5 with the manual step |
+| A12 | major | known untrue labels left (Psalm 9:18, Proverbs 20:1) and the done-when forbade fixing them | fixed: sent to P02's critic; done-when attributes every changed label |
+| A13 | major | B7 made Jesse a standing signer, beyond answer 3 | fixed: a dated exception for 0.15.0 only, naming his own verse decisions; `sign.html` in scope |
+| A14 | minor | B5 duplicated B1 | reduced to two tests |
+| A15 | minor | first-release behaviour of the snapshot lint unstated | stated |
+| A16 | minor | re-dating the descriptor could repeat for ever | no extension is prepared |
+| A17 | minor | only Maskil checked | stated: only Maskil's web app calls the engine |
+| A18 | minor | loose wording (verse-level reasons; which label wins; the every-verse rule) | stated |

@@ -3,6 +3,8 @@
 Status: AWAITING APPROVAL (Jesse). Nothing below is built. The pages part (B0) goes ahead under
 his standing approval and his answers of 2026-12-31; B1 to B8 change checks, engine code and
 release steps that rev 5 does not name, so they wait for his yes to this amendment.
+Review: one critic on the whole amendment (he asked on 2026-12-21 that plan updates loop on an
+overall assessment); rounds in `CRITIC-LEDGER.md`.
 
 ## Why
 
@@ -10,22 +12,43 @@ Codex and Google audited Release A at 041e4d3
 (`evidence/build/reviews/outside-audits/`). Both said to hold the release. What reproduced is in
 `HANDOFF.md` (entries of 2026-12-31) and `evidence/build/outside-audits-check/results.txt`.
 Jesse answered "Agree with all" on 2026-12-31, 11:41 Eastern, to eleven numbered questions in the
-build thread. His answers that bind this amendment:
+build thread, each worded so that yes was the recommendation. Those that bind this amendment:
 
 1. Fix what the audits found before releasing.
 2. Everyday rewordings wait for the next release.
 3. He signs the two baselines himself.
 4. to 11. Verse decisions, listed under B0.
 
+**Answer 7 in full.** The question named 2 Kings 6:29 on `giving up`. Before he answered, the
+thread told him: "It also sets the rule for other verses that contain the searched words in a
+different meaning. Yes keeps such verses off, as the page does today." So his yes is general:
+Amendment A's second ground holds for the word itself as well as its synonyms.
+
 ## Intent (added to the rev 5 intent sheet)
 
-- **Must:** no result of any page changes except by B0's data and B4's labels. Every check below
-  is added to what exists; none replaces or loosens an existing check.
-- **Keep:** `ENGINE_VERSION` stays 0.15.0 and schema stays 10 (neither is released). The byte
-  limit of `curated_aliases` in `eval/budgets.json` is not raised. No test's expected value
-  changes except the two baselines, regenerated once as rev 5 already says.
-- **Out of scope, by his answer 2:** opening a page for a rewording of its search. Recorded for
-  the next release in "Not done here".
+- **Must:** no result of any registered or unregistered search changes except by B0's data and
+  B4's labels. The one change of behaviour is B3: a limit that is not a whole number of zero or
+  more now throws instead of returning a surprising list. Every check below is added to what
+  exists; none replaces or loosens an existing check.
+- **Keep:** `ENGINE_VERSION` stays 0.15.0 and schema stays 10 (neither is released; the merge
+  base is 0.14.0 and schema 9; B0 moves the layer fingerprint). The byte limit of
+  `curated_aliases` in `eval/budgets.json` is not raised. No existing test's expected value
+  changes; the two baselines are regenerated once, as rev 5 already says.
+- **Out of scope, by his answer 2:** opening a page for a rewording of its search.
+
+## Order
+
+B0 (new freeze taken in), B4, B2, B1.1, B3, B6, B7, B8; then, once and in this order: the two
+baselines and the page snapshot (B1.2) regenerated; B5's check on the full database built from
+sources; the item critic's reread of the changed pages; both sweep critics on the whole branch
+against 86c59fd, including the one-time read of B2.4; CI. Then his release steps, which begin
+with the outside reread (below).
+
+**Line 5.5 (an outside reader has audited the rows).** Both audits read 041e4d3 and B0 changes
+rows after it. 5.5 is met by a targeted outside reread: one outside model reads the pages B0
+changed and the code diff since 041e4d3, from a short prompt this build prepares
+(`OUTSIDE-AUDIT-PROMPT-amendment-b.md`). It is his step, before he signs. He may waive it; that
+would be his explicit decision, recorded in the log.
 
 ## B0. The pages (data; P02's thread and its critic; no approval asked)
 
@@ -34,28 +57,46 @@ Owner: the P02 thread. Its critic's ruling is on `claude/project-thread-mak7f4` 
 
 - Off for harm: Jeremiah 30:14 (`being hurt`), Romans 1:28 (`giving up`), Exodus 23:23-26
   (`miscarriage`), Isaiah 13:16 and Zechariah 14:1-3 (`raped`). Not counted as matches: Isaiah
-  1:4-6, Genesis 31:38, 1 Corinthians 15:8-10. About twenty widened, lowered or relabelled, as the
-  ruling lists. Pages N3, J1, J3, J11 change as it lists.
+  1:4-6, Genesis 31:38, 1 Corinthians 15:8-10. The widenings, lower places and page changes
+  (N3, J1, J3, J11) are as the ruling lists.
 - By Jesse's answers: Ecclesiastes 6:3-5, Job 21:10 and Judges 20:4-5 stay, low (4, 5, 6).
-  2 Kings 6:29 is off, and a verse that holds the searched words in another meaning stays off (7).
-  Deuteronomy 21:18-21 is off `alcoholism` (8). 1 Corinthians 6:10-11 is shown there without
-  verse 9 (9). Galatians 6:9 stays third; fixture `do-not-lose-heart-give-up-phrasings` is not
-  touched (10). The self-harm search of `crisis-b` may move to a page the critic proposes (11).
+  2 Kings 6:29 is off (7). Deuteronomy 21:18-21 is off `alcoholism` (8). 1 Corinthians 6:10-11
+  is shown there without verse 9 (9). Galatians 6:9 stays third; fixture
+  `do-not-lose-heart-give-up-phrasings` is not touched (10). The self-harm search of `crisis-b`
+  may move to a page the critic proposes (11).
+- **Answer 7 overrides the ruling's lines that keep a verse with a "(died)" label.** These hold
+  the words of `giving up` in the sense of dying and come off, each with that reason in
+  `leftOff`: Genesis 25:8, 25:17, 35:29; John 19:30; Mark 15:37; Job 13:19, 14:10; Jeremiah
+  15:9; Lamentations 1:19. P02's critic may keep one only by recording why it is not that case.
+  Jesse is told the list in the closing report.
 - Still owed by P02's critic before the freeze: a ruling on every other scripture finding in the
-  two audits (Codex M1 to M8 and its section 2; Google 15 and 16), each kept, changed or refused
-  with a reason, and the `leftOff` reasons the audits call inaccurate rewritten.
-- The new freeze carries, per page, `stay` (verses a family bars that this page keeps, with the
-  reason) and `oppositeWords` (B4). The build takes it in as rev 5 Item 5 does: frozen by script
-  and hash into `ontology/aliases/approved/`, `answers.yaml` and the register rebuilt from it.
+  two audits (Codex section 1, M1 to M8, and section 2; Google 15 and 16), each kept, changed or
+  refused with a reason; the `leftOff` reasons the audits call inaccurate rewritten; and the
+  labels the audits call untrue (`hope of the poor perish` at Psalm 9:18 on `hopeless`, `led
+  astray by them` at Proverbs 20:1 on `alcoholism`, `unharmed`, the two Proverbs rows of E26)
+  settled as opposite words, other forms, or left off.
+- **What the new freeze must carry.** Approved files are never edited, so the new file is added
+  beside them and supersedes pages as the earlier sets do. Besides the changed pages it holds:
+  per word page `oppositeWords` (B4); and one table for every approved page that keeps a verse
+  a guard family bars, changed or not, giving `stay: [{ref, why}]` (eight pages today:
+  `crisis-i1` and the word pages `hopeless`, `worthless`, `being-hurt`, `divorced`, `divorce`,
+  `raped`, `stillbirth`).
+- The build takes it in as rev 5 Item 5 does: copied by script and hash into
+  `ontology/aliases/approved/`, `answers.yaml` and the register rebuilt from it. The ruling's
+  test for J11 (a divorce search that names abuse opens a D page, not J11) is added by this
+  build as a golden fixture.
 
-Done when: P02 names the commit and hashes; its critic's read of the built pages is filed; this
-build's item critic rereads every changed page against the ruling (proof: review file in
-`evidence/build/reviews/`; where: this branch; class PASS).
+Done when: P02 names the commit and hashes and its critic's read of the built pages is filed;
+this build's item critic rereads every changed page against the ruling and these answers
+(proof: review file in `evidence/build/reviews/`; where: this branch; PASS); the fixture and the
+full database return the same rows for every page (proof: a script comparing all 96 pages, as
+the amendment's critic measured for today's data; where: cloud; PASS).
 
 ## B1. The page gate compares the whole result (Item 1, G13). Tier High
 
 Touches: `eval/src/gates/harmRegister.ts`, `eval/baselines/pages.snapshot.json` (new),
-`eval/src/gauntletMachineReport.ts` and `eval/src/gauntlet.ts` (flag), `.github/workflows/gauntlet.yml`, `eval/test/`.
+`eval/src/gauntletMachineReport.ts` and `eval/src/gauntlet.ts` (flag),
+`.github/scripts/plan-lints.mjs`, `.github/workflows/gauntlet.yml`, `eval/test/`.
 Depends on: B0, B4 (the snapshot is generated after both). Affects: Item 1, Item 6 steps.
 
 Today G13 compares the first and last verse of each row, and asks only that a reason exists.
@@ -65,51 +106,77 @@ Today G13 compares the first and last verse of each row, and asks only that a re
    Done when: a test removes an inner verse, and another reverses two verses, and G13 fails with
    `unreadable-result` (proof: `eval/test/harm-register.test.ts`; where: cloud; PASS).
 2. A committed snapshot holds, for each page id, its rows as the engine returns them: reference,
-   every verse id, score, and every reason's label and provenance label. It holds no search text.
+   score, the row's reasons, and for every verse its id and its own reasons, each reason with
+   its label and provenance label. It holds no search text. It is written one row to a line.
    G13 requires every search of the page to return exactly those rows, and fails with
    `snapshot-mismatch` (naming page, key number, row) or `snapshot-missing`.
    `npm run gauntlet -- --update-page-snapshot` rewrites it.
    Done when: tests change one reason's text, one score and one verse in a result and G13 fails
    each time; the unchanged build passes (proof: tests; cloud; PASS).
-3. Both CI legs regenerate the snapshot and fail on any difference from the committed file, and
-   the cross-leg job byte-compares the two, as it does for the ordering snapshot.
-   Done when: the run on the pull request shows both steps green on Windows and Linux (proof: CI
-   run link in HANDOFF; where: GitHub Actions; PASS).
+3. Both CI legs regenerate the snapshot and fail on any difference from the committed file, in
+   a step that runs after a red suite too (`if: !cancelled()`, as the ordering snapshot's step
+   does), and the cross-leg job byte-compares the two.
+   Done when, before signing: the difference step is green on Windows and Linux and its log
+   shows the snapshot was written (proof: CI run link in HANDOFF; GitHub Actions; PASS). After
+   signing: the cross-leg comparison is green (it needs `verify`, which is red until then;
+   RELEASE).
 4. `plan-lints --base`: a page whose snapshot rows differ from the base needs a line in the
-   register's `changes` naming that page. Done when: a test changes a page's rows without the
-   line and the lint fails (proof: `eval/test/plan-lints.test.ts`; cloud; PASS).
+   register's `changes` naming that page; a snapshot present at the base and deleted fails.
+   A base with no snapshot (this pull request) passes as the first one, as the register does.
+   Done when: tests for the three cases (proof: `eval/test/plan-lints.test.ts`; cloud; PASS).
+5. **Recorded limit.** The workbench's data trains regenerate two baseline files and no others
+   (`workbench/src/trainStages.ts`). A later train that changes a theme label shown on a page
+   will fail G13 until someone runs `--update-page-snapshot` by hand and adds the `changes`
+   line. That is the intended stop; train support is for the next release and is written into
+   `docs/workbench-baseline-signing.md` as a known step.
 
 Critic focus: the check cannot pass on a damaged row; the snapshot cannot be regenerated around
 a difference on one platform only; no existing G13 finding is removed.
 Rollback: revert the commits; the snapshot is a new file.
 
-## B2. The lint holds the approved pages whole (Item 1). Tier High
+## B2. What the lint holds on an approved page (Item 1). Tier High
 
-Touches: `.github/scripts/plan-lints.mjs`, `eval/test/plan-lints.test.ts`. Depends on: B0. Affects: Item 5.
+Touches: `.github/scripts/plan-lints.mjs`, `eval/test/plan-lints.test.ts`. Depends on: B0.
 
-1. `stay` on a page with an approved record must equal that page's `stay` in the approved file
-   (none there means none allowed). Done when: adding a `stay` to `crisis-a` with a `changes`
-   line fails (proof: test reproducing Google's finding 5; cloud; PASS).
-2. Every page of every approved file is claimed by exactly one record of the register, and its
-   searches are all present. Done when: deleting approved page `crisis-c2` from the answers, the
-   register and the declarations together fails against `main` (proof: test reproducing Codex's
-   row; cloud; PASS).
+1. `stay` on a page with an approved record must equal that page's entry in the newest approved
+   `stay` table (no entry means none allowed), and `oppositeWords` is compared as `synonyms` is.
+   Done when: adding a `stay` to `crisis-a` with a `changes` line fails (the test reproduces
+   Google's finding 5), and the eight pages that keep one pass (proof: tests; cloud; PASS).
+2. Every approved page that no later page supersedes is claimed by exactly one record, with
+   every search it still owns after supersession (76 pages today). Done when: deleting approved
+   page `crisis-c2` from the answers, the register and the declarations together fails against
+   `main` (the test reproduces Codex's row; cloud; PASS).
 3. A chosen passage's theme and same-subject mark on an approved page are compared with the
    approved file where it holds them. Done when: a test drops one and the lint fails (PASS).
+4. **What the lint still does not hold against `main` on this first release, and what stands in
+   for it:** a page's conditions, its negatives, its own bars, and the 20 pages measured here
+   (Codex section 3; Google 11.2 for bars on one page; family bars are already held). From the
+   next release the lint compares them with the register on `main`; a test here shows that with
+   a base that holds the register, removing the condition of `crisis-h` and a bar of
+   `treating-an-enemy` fails. For this release both sweep critics read the final
+   `eval/registers.json` and `pages.snapshot.json` whole, against the approved files, the
+   ruling, the plan and the audits' mutation tables; their review names both files' sha256; the
+   log and the signing statement name that review; a change to either file after it reopens it.
+   Done when: the review is filed with the hashes and they match the files at the commit Jesse
+   signs (proof: review file; `sha256sum`; this branch; PASS).
 
-Critic focus: each of the audits' mutations that touch an approved page now turns the lint red
-against `main`, not only against the branch.
+Critic focus: every mutation in the audits' tables that touches an approved page's passages,
+followers, word lists, `stay`, themes or membership turns the lint red against `main`; what does
+not is named in point 4 and read by people.
 
 ## B3. A result limit must be a whole number, zero or more (Item 3). Tier Normal
 
 Touches: `engine/src/createEngine.ts`, `engine/test/`, `docs/implementation-plan.md` section 5.
-`rankOptions.limit`, when given, must be an integer of zero or more; anything else throws a
-`RangeError` that names the value, before any query runs. Zero returns no rows. Absent keeps
-today's behaviour (a page returns every row; ordinary discovery uses its default).
-Done when: tests give -1, 2.5, NaN and Infinity and each throws; 0 and 25 behave as stated; the
-consumer contract says so (proof: engine tests; cloud; PASS). Maskil passes no negative or
-fractional limit (proof: grep of its call sites recorded in HANDOFF; ADVISORY).
-Critic focus: a page's closing row can no longer be cut off by a bad limit.
+`rankOptions.limit` absent, `undefined` or `null` keeps today's behaviour (a page returns every
+row; ordinary discovery uses its default; `eval/test/whole-search-pages.test.ts:209` already
+requires `null` to mean no limit). Any other value must be an integer of zero or more, or the
+call throws a `RangeError` naming the value before any query runs. Zero returns no rows.
+Done when: tests give -1, 2.5, NaN, Infinity and a string and each throws; `null`, `undefined`,
+0 and 25 behave as stated; the consumer contract says so (proof: engine tests; cloud; PASS).
+Of the three consumers only Maskil's web app calls the engine today; its limit use is checked
+when it takes 0.15.0 (ADVISORY; that repository is not open to this build).
+Critic focus: a page's closing row can no longer be cut off by a bad limit; no supported call
+starts to throw.
 
 ## B4. Labels say only what is true (Items 2 and 3). Tier High
 
@@ -122,69 +189,91 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    Where the two are equal the label is unchanged. Done when: the four pages the audit names
    (`good-samaritan`, `the-fall`, `i-keep-sinning`, `give-me-strength`) print the cited verses,
    and the five equal ones are byte for byte as before (proof: tests; cloud; PASS).
-2. **Opposite words.** A page may list `oppositeWords`. A verse counted only for one of them is
-   labelled `Opposite word: <form>` (plural as for the other two labels), never `Similar`. It is
-   stored inside the page's existing word columns with a marker, so no column is added. If the
-   table would pass its byte limit the build stops and asks Jesse.
-   Done when: `unharmed` on `being hurt` and the two Proverbs rows on `hopeless` (defect E26)
-   print `Opposite`; no other label in the snapshot differs from before except by B0 (proof: a
-   diff of the snapshot's labels before and after, filed in `evidence/build/`; cloud; PASS).
-3. No gloss label is built. By Jesse's answer 7 a verse holding the words in another meaning is
-   left off, so there is nothing to gloss.
+2. **Opposite words.** A page may list `oppositeWords`. They count in the build's rule that
+   every verse holding a listed form is shown or stands in `leftOff`. A verse that holds the
+   word itself or a similar word is labelled as today; a verse counted only for an opposite word
+   is labelled `Opposite word: <form>` (plural as for the other two), never `Similar`. The list
+   is stored in the page's existing `similar_words` column, each opposite form behind one marker
+   character that the tokenizer never emits and that is not the list's separator; the engine
+   strips it before matching. No column is added. If the table would pass its byte limit the
+   build stops and asks Jesse.
+   Done when: every label in the page snapshot that differs from the build at 573c456 is
+   explained by B0's data, by its `oppositeWords`, or by point 1 (proof: a diff of the labels
+   before and after with each difference attributed, filed in `evidence/build/`; cloud; PASS).
+3. No gloss label is built. By answer 7 a verse holding the words in another meaning is left
+   off, so there is nothing to gloss.
 
 Critic focus: every label on every page is true of its verse; nothing else moved.
 
-## B5. The release database is checked against the snapshot (Item 4). Tier Normal
+## B5. A release database with damaged pages is refused (Item 4). Tier Low
 
-Touches: `eval/scripts/checkReleaseDatabase.mjs`, `eval/test/release-report.test.ts`.
-The release check runs every registered search on the database it is given and compares
-references, verses and reason labels with B1's snapshot. A page whose rows are missing or
-differ fails the check, so a database that has lost page rows cannot be admitted.
-Done when: a test deletes one page's rows from a copy and the check fails; the full database
-built from sources passes (proof: test; and the battery job's run; PASS).
-The engine itself still cannot tell a missing page from an unregistered search; it does no I/O
+The release check already runs the gauntlet, and G13 with it, on the release database
+(`eval/scripts/checkReleaseDatabase.mjs`). With B1 that comparison is whole. Added here: one
+test that a release database with one changed label, and one with one page's rows deleted,
+fails the check (proof: `eval/test/release-report.test.ts`; cloud; PASS).
+The engine itself still cannot tell a missing page from an unregistered search; it does no I/O,
 and the descriptor's hash is what binds an app to an accepted database. Recorded, not changed.
 
 ## B6. Signing shows the reviewer the packet the record names (Item 6). Tier High
 
-Touches: `workbench/src/signingOperations.ts`, `workbench/test/signingOperations.test.ts`, `plans/P01-a-plus-engine/prior-provenance.mjs`
-(deleted), HANDOFF steps.
-The sign page takes the earlier baseline from the merge base with `origin/main`, the one CI's
-provenance check requires, shows which commit that is, renders the packet from it, and writes
-both approvals from the same source. Nothing is rewritten after signing.
-Done when: a test with a merge base whose baseline differs from the last signed one produces a
-packet whose digest matches the approval and a `priorProvenance` that CI's check accepts; the
-script is gone; a dry run on this branch (no signature written) prints packet digest
-`b38f33e4...` for base 86c59fd, the value Codex measured (proof: tests; dry-run output in
+Touches: `workbench/src/signingOperations.ts`, `workbench/test/signingOperations.test.ts`,
+`docs/workbench-baseline-signing.md`, `plans/P01-a-plus-engine/prior-provenance.mjs` (deleted),
+HANDOFF steps.
+
+The sign page today takes the earlier baseline from the last signed one. CI's provenance check
+requires the record to name the baseline at the merge base. Three cases, each tested:
+
+1. The baseline at the merge base with `origin/main` is the same file as the current one (the
+   usual train: merged first, signed once). Nothing changes: the last signed baseline is the
+   earlier one, as the page and its test do now.
+2. It differs and is itself signed. The merge-base baseline is the earlier one for the packet
+   and for both records.
+3. It differs and is not signed (this release: `main` at 86c59fd holds a baseline nobody
+   signed). As case 2, and the page also shows a second packet, from the last signed baseline
+   to the merge-base one, with its digest, so that movement nobody signed is in front of the
+   reviewer. The reviewer's statement names that digest.
+
+Nothing is rewritten after signing; the script is deleted.
+Done when: tests for the three cases; in cases 2 and 3 the packet's digest matches the approval
+and `priorProvenance` is what CI's check accepts; a dry run on this branch with no signature
+written prints, for base 86c59fd, the same digest as an independent
+`npm run review-packet --workspace eval` run on the same base (proof: tests; dry-run output in
 `evidence/build/`; cloud; PASS).
-Critic focus: there is no path by which the approval names one earlier baseline and the packet
-another.
+Critic focus: no path by which the approval names one earlier baseline and the packet another;
+the usual train's flow is untouched; unsigned movement is always shown.
 
-## B7. Who may sign (governance). Tier Low, wording is Jesse's to approve
+## B7. Who signs this release (governance). Tier Low, wording is Jesse's to approve
 
-`docs/governance/probe-baseline-review.md`, "Who can sign", point 2 now reads that the reviewer
-"is a distinct identity from the repository owner acting alone". Jesse signed v0.14.0 himself
-and has decided to sign this release (answer 3). COPY DRAFT of the replacement for point 2:
+`docs/governance/probe-baseline-review.md`, "Who can sign", points 1 to 3 stay as they are.
+Jesse has decided to sign this release himself (answer 3). COPY DRAFT of a dated note added
+under those points, for this release only:
 
-> 2. **is Jesse, or a person Jesse names for that review.** When Jesse signs, the second pair of
->    eyes is the review the change already carries and the approval names: the filed reviews of
->    readers who did not write the change and, for a release, at least one audit by a model of
->    another family, with its findings settled.
+> **Exception for 0.15.0 (Jesse, 2026-12-31).** Jesse signs the two baselines of 0.15.0
+> himself. He wrote none of its code or data. He did decide these of its verse placements, and
+> his statement says so: Ecclesiastes 6:3-5, Job 21:10, Judges 20:4-5, 2 Kings 6:29,
+> Deuteronomy 21:18-21, 1 Corinthians 6:10-11, Galatians 6:9. The second pair of eyes for this
+> release is the reviews it carries and his statement names: the filed reviews of readers who
+> did not write the change, the two outside audits, and the outside reread. This exception does
+> not reach later baselines or rank-metric approvals.
 
-Point 1 (the signer did not author the change) stays. Done when: the document reads so and the
-approval's statement names the reviews and audits (class RELEASE; his words at signing).
+`workbench/static/sign.html` quotes point 2; a line under the quotation points to the
+exception. Done when: the document and the page read so, and the approvals' statements name the
+reviews, the audits and his own verse decisions (RELEASE; his words at signing).
 
 ## B8. The release steps (Item 6). Tier Low
 
-`HANDOFF.md`, "Jesse's steps to release 0.15.0", rewritten: commands that work on a fresh clone
-(`git fetch origin main claude/project-thread-vfila3`, `git checkout -B ...`, `npm run
-build:engine`), the regeneration commands for both baselines and the page snapshot, full paths,
-`mktemp -d` for the smoke test, shell variables for run number and merge commit, a fetch check
-that is not served from cache, and the descriptor's deadline: the suite fails from
-2027-03-29T00:00:00Z and the mint runs the suite first, so the mint must start before then; if
-it has passed, a reviewed pull request re-dates the descriptor's `stale.since` with the reason,
-and the mint follows. Also: `pipeline/vitest.config.ts` timeouts moved under `test:`, and
-Jesse's eleven answers recorded in `docs/rulings/`.
+`HANDOFF.md`, "Jesse's steps to release 0.15.0", rewritten: the outside reread first; commands
+that work on a fresh clone (`git fetch origin main claude/project-thread-vfila3`,
+`git checkout -B ...`, `npm run build:engine`); the regeneration commands for both baselines
+and the page snapshot; full paths; `mktemp -d` for the smoke test; shell variables for run
+number and merge commit; a fetch check that is not served from cache; and the descriptor's
+deadline. The suite fails from 2027-03-29T00:00:00Z and the mint runs the suite first, so the
+mint must start before then. No extension is prepared: a ready-made one is the permanent escape
+the test's own comment warns against. If the date passes, the remedy is a reviewed pull request
+that Jesse decides then. The release notes say plainly that a rewording of a covered search
+does not open its page yet. Also: `pipeline/vitest.config.ts` timeouts moved under `test:`;
+and Jesse's eleven answers, with the readers' doubts they settle (Exodus 23:23-26, Jeremiah
+30:14 and the rest), recorded in `docs/rulings/`.
 Done when: a critic follows every command on a fresh clone as far as a session can (no merge,
 no signature, no tag) and each works (proof: its transcript; cloud; PASS).
 
@@ -194,15 +283,15 @@ no signature, no tag) and each works (proof: its transcript; cloud; PASS).
   changes to crisis sentences, a barred verse first in 47 and in the first five in 111, the same
   on v0.14.0. Next release: a closed, reviewed list of lead-ins and endings and a table that
   stores each page once.
-- **Proof that a new page's measured harm is real, and prose that says something** (Google 11.3,
-  11.4; Codex "first release" 3, 4). These are what the readers and Jesse's merge are for. From
-  the next release the lint compares against a register on `main`, which Codex showed catches
-  the changes it tried.
-- **Removing a bar where no result changes** (Google 11.2). Needs a `changes` line today and is
-  visible in the pull request. Kept as is.
+- **Machine proof that a new page's measured harm is real, and that its prose says something**
+  (Google 11.3, 11.4; Codex section 3, actions 3 and 4). Read by people: B2.4 for this release,
+  the lint against `main` and the readers afterwards.
+- **A record, per approved page, of the right results it removes** (Codex section 2). Every
+  changed result of every search is already listed in
+  `evidence/build/item5-changed-results.txt`; it is not copied into each record.
 - **The fetch's message when a host is down** (Codex minor). Next release.
 
 ## What needs Jesse
 
 One answer: approve amendment B to build. His approval covers the COPY DRAFT in B7 unless he
-says otherwise. Signing, merging, the mint and the tag stay his, as in rev 5.
+says otherwise. The outside reread, signing, merging, the mint and the tag stay his.
